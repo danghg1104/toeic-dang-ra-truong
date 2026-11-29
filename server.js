@@ -506,7 +506,7 @@ function isAllowedOrigin(origin, req) {
     process.env.APP_ORIGIN,
     process.env.APP_URL,
     process.env.RENDER_EXTERNAL_URL,
-    'https://toeic-dang-ra-truong.onrender.com',
+    'https://vient-u.onrender.com',
     'capacitor://localhost',
     'ionic://localhost'
   ].filter(Boolean);
@@ -4696,7 +4696,7 @@ if (require.main === module) {
   console.log(`=======================================================`);
 
   // Cơ chế chống ngủ đông Render (Cold-Start Prevention Keep-Alive)
-  const EXTERNAL_URL = process.env.RENDER_EXTERNAL_URL || process.env.APP_URL || (process.env.RENDER ? 'https://toeic-dang-ra-truong.onrender.com' : '');
+  const EXTERNAL_URL = process.env.RENDER_EXTERNAL_URL || process.env.APP_URL || (process.env.RENDER ? 'https://vient-u.onrender.com' : '');
   if (EXTERNAL_URL) {
     console.log(`⏱️ Kích hoạt Keep-Alive tự động chống spin-down cho Render: ${EXTERNAL_URL}`);
     setInterval(() => {

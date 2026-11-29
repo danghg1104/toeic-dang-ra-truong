@@ -382,7 +382,7 @@
             if (typeof location !== 'undefined' && location.origin && !location.origin.includes('localhost') && !location.origin.includes('127.0.0.1')) {
                 return location.origin;
             }
-            return 'https://toeic-dang-ra-truong.onrender.com';
+            return 'https://vient-u.onrender.com';
         }
 
         toggleSound() {

@@ -11,5 +11,5 @@ jobs:
     steps:
       - name: Ping Render Healthcheck
         run: |
-          curl -fsS --max-time 30 https://toeic-dang-ra-truong.onrender.com/health
+          curl -fsS --max-time 30 https://vient-u.onrender.com/health
           echo ""

@@ -9423,7 +9423,7 @@ if (typeof module !== 'undefined' && module.exports) module.exports.normalizeDic
                         console.warn('[Google Auth] One Tap không hiển thị:', reason);
                         renderGoogleOfficialButtons();
                         if (reason === 'unregistered_origin') {
-                            showToast('⚠️ Google chưa cho phép đăng nhập từ địa chỉ này. Quản trị viên cần thêm https://toeic-dang-ra-truong.onrender.com vào Authorized JavaScript origins trong Google Cloud Console. Bạn vẫn có thể đăng nhập bằng Email và mật khẩu.');
+                            showToast('⚠️ Google chưa cho phép đăng nhập từ địa chỉ này. Quản trị viên cần thêm https://vient-u.onrender.com vào Authorized JavaScript origins trong Google Cloud Console. Bạn vẫn có thể đăng nhập bằng Email và mật khẩu.');
                         }
                     } else if (notification.isDismissedMoment()) {
                         if (notification.getDismissedReason() !== 'credential_returned') {
