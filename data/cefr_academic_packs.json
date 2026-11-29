@@ -1,0 +1,197 @@
+{
+  "C1": [
+    {
+      "id": "c1_01",
+      "title": "Behavioral Economics: Why Default Options Shape Retirement Savings",
+      "category": "C1 · Economics & Policy",
+      "accent": "US",
+      "blurb": "Phân tích tâm lý trì hoãn tài chính và cơ chế tự động ghi danh quỹ hưu trí.",
+      "transcript": [
+        "Lecturer: Good morning. Today we examine why intelligent employees frequently leave matching pension funds unclaimed.",
+        "Traditional economic models assume individuals evaluate long-term compound returns rationally and enroll immediately.",
+        "In practice, however, status-quo bias and complex paperwork lead nearly forty percent of new staff to postpone signing up.",
+        "When employers reversed the enrollment rule—automatically registering workers while allowing an easy opt-out—participation jumped above eighty-five percent.",
+        "Notice the crucial distinction: freedom of choice remained intact, yet shifting the default neutralized everyday procrastination."
+      ],
+      "quiz": [
+        { "q": "Why do many workers delay joining voluntary pension plans?", "options": ["A. Interest rates are lower than bank accounts.", "B. Paperwork friction and status-quo bias deter action.", "C. Employers forbid enrollment during probation.", "D. Compound returns apply only to executives."], "answer": "B" },
+        { "q": "What happened after companies switched to automatic enrollment with an opt-out?", "options": ["A. Participation surged past 85 percent.", "B. Over half of staff resigned immediately.", "C. Retirement benefits were cut in half.", "D. Workers lost the right to withdraw."], "answer": "A" },
+        { "q": "What does the lecturer emphasize about the policy change?", "options": ["A. It removed personal choice completely.", "B. It increased corporate tax bills.", "C. It preserved choice while overcoming inertia.", "D. It relied on mandatory salary deductions."], "answer": "C" }
+      ]
+    },
+    {
+      "id": "c1_02",
+      "title": "Urban Acoustic Ecology: Designing Quieter Transit Corridors",
+      "category": "C1 · Architecture & Science",
+      "accent": "UK",
+      "blurb": "Tác động của tiếng ồn giao thông tần số thấp lên giấc ngủ và vật liệu hấp thụ âm đô thị.",
+      "transcript": [
+        "Host: Welcome to Urban Science Weekly. Dr. Patel, why are concrete sound barriers along rail lines losing favor?",
+        "Dr. Patel: Solid vertical walls bounce low-frequency rumble across high-rise apartments rather than absorbing it.",
+        "Recent field trials show that sloped timber baffles filled with recycled mineral wool scatter energy upward safely.",
+        "Moreover, replacing welded joints with continuous seamless rails lowers peak decibel readings by nearly a third.",
+        "Quiet streets are not merely a luxury; chronic nighttime noise elevates cardiovascular stress even when residents do not wake."
+      ],
+      "quiz": [
+        { "q": "What flaw do solid vertical concrete barriers have?", "options": ["A. They collapse easily in coastal winds.", "B. They reflect low-frequency noise onto tall buildings.", "C. They block railway signaling equipment.", "D. They cost less than mineral wool."], "answer": "B" },
+        { "q": "How do continuous seamless rails improve transit corridors?", "options": ["A. They cut peak noise levels by roughly one-third.", "B. They double passenger capacity per train.", "C. They eliminate the need for timber stations.", "D. They reduce electricity usage during rain."], "answer": "A" },
+        { "q": "What health point does Dr. Patel make at the end?", "options": ["A. Night noise harms the heart even without waking sleepers.", "B. Daytime noise is harmless near offices.", "C. Sleep quality depends strictly on room lighting.", "D. Apartments above floor ten receive zero traffic sound."], "answer": "A" }
+      ]
+    },
+    {
+      "id": "c1_03",
+      "title": "Supply Chain Resilience: Nearshoring vs. Inventory Buffers",
+      "category": "C1 · Global Trade",
+      "accent": "US",
+      "blurb": "Bài toán đánh đổi giữa chuỗi cung ứng tinh gọn 'just-in-time' và mô hình dự phòng đa nguồn.",
+      "transcript": [
+        "For nearly three decades, manufacturers chased razor-thin warehouse costs under strict just-in-time scheduling.",
+        "That efficiency worked smoothly until single-port bottlenecks stalled entire assembly lines across three continents.",
+        "Yet abandoning global suppliers altogether would raise retail prices beyond what many households can absorb.",
+        "Consequently, leading operations chiefs now combine dual-sourcing for critical microchips with modest regional safety stock."
+      ],
+      "quiz": [
+        { "q": "What vulnerability did strict just-in-time logistics reveal?", "options": ["A. Warehouse roofs degraded rapidly.", "B. Disruptions at a single port halted global factories.", "C. Microchips became obsolete overnight.", "D. Shipping insurance became illegal."], "answer": "B" },
+        { "q": "Why do companies avoid moving all production domestically?", "options": ["A. Full localization would push retail prices too high.", "B. Domestic factories lack electricity.", "C. Workers refuse regional contracts.", "D. Dual-sourcing uses slower ships."], "answer": "A" }
+      ]
+    },
+    {
+      "id": "c1_04",
+      "title": "Algorithmic Weather Forecasting & Coastal Flood Warnings",
+      "category": "C1 · Climate Tech",
+      "accent": "UK",
+      "blurb": "So sánh mô hình vật lý truyền thống với mạng dự báo khí tượng thế hệ mới.",
+      "transcript": [
+        "Conventional atmospheric models solve millions of fluid-dynamics equations on supercomputers, often taking hours per run.",
+        "New hybrid forecasting systems train neural networks on forty years of satellite pressure maps to generate ten-day tracks in minutes.",
+        "Crucially, human meteorologists still cross-check extreme storm surges because rare events remain sparse in historical archives.",
+        "Pairing rapid computation with seasoned human judgment gives coastal authorities vital extra hours for orderly evacuation."
+      ],
+      "quiz": [
+        { "q": "Why must human forecasters still verify extreme storm predictions?", "options": ["A. Neural networks cannot run faster than supercomputers.", "B. Rare extreme events are underrepresented in past data.", "C. Satellite maps cover only inland cities.", "D. Supercomputers no longer measure air pressure."], "answer": "B" },
+        { "q": "What is the main operational benefit of the hybrid model?", "options": ["A. It removes all coastal flood walls.", "B. It buys emergency teams extra evacuation time.", "C. It predicts weather two years ahead.", "D. It replaces satellite telemetry."], "answer": "B" }
+      ]
+    },
+    {
+      "id": "c1_05",
+      "title": "Cognitive Load in Digital Textbooks & Multimodal Slides",
+      "category": "C1 · Education Research",
+      "accent": "US",
+      "blurb": "Tại sao quá nhiều hiệu ứng động làm giảm khả năng ghi nhớ dài hạn của sinh viên.",
+      "transcript": [
+        "Many educational apps pack screens with flashing badges, background music, and pop-up trivia alongside dense paragraphs.",
+        "Cognitive-load researchers note that working memory can juggle only a handful of novel elements simultaneously.",
+        "When decorative animations compete for visual attention, learners exhaust mental bandwidth before processing the core argument.",
+        "Clean visual hierarchy paired with targeted self-checks consistently outperforms flashy but cluttered courseware."
+      ],
+      "quiz": [
+        { "q": "What flaw do crowded learning apps create according to researchers?", "options": ["A. Decorative elements overload limited working memory.", "B. Silent screens confuse language learners.", "C. Short paragraphs lower exam difficulty.", "D. Self-checks block compound learning."], "answer": "A" },
+        { "q": "What instructional design performs best?", "options": ["A. Continuous background music", "B. Clean layout combined with focused retrieval quizzes", "C. Flashing trivia windows on every word", "D. Long unformatted essays without headings"], "answer": "B" }
+      ]
+    },
+    {
+      "id": "c1_06",
+      "title": "Desalination Brine: Turning Waste Streams into Industrial Minerals",
+      "category": "C1 · Environmental Engineering",
+      "accent": "UK",
+      "blurb": "Giải pháp khai thác magie và muối công nghiệp từ phụ phẩm nhà máy lọc nước biển.",
+      "transcript": [
+        "Coastal desalination plants deliver vital drinking water to arid cities, yet they discharge concentrated brine back into shallow bays.",
+        "If released unmixed, dense salt plumes sink toward seagrass beds and deplete dissolved oxygen along the seabed.",
+        "Pilot refineries now extract magnesium and caustic soda from that brine stream before dilution, offsetting plant energy bills.",
+        "What once looked strictly like an ecological liability is gradually turning into a secondary mineral supply."
+      ],
+      "quiz": [
+        { "q": "How can unmixed brine harm shallow coastal ecosystems?", "options": ["A. It raises water temperatures above boiling.", "B. Dense plumes sink and reduce oxygen near seagrass.", "C. It dissolves sandy beaches overnight.", "D. It blocks sunlight at the ocean surface."], "answer": "B" },
+        { "q": "What economic benefit do pilot refineries add?", "options": ["A. Recovering valuable minerals helps offset energy costs.", "B. They eliminate ocean currents.", "C. They stop rainfall shortages inland.", "D. They replace drinking-water pipes."], "answer": "A" }
+      ]
+    }
+  ],
+  "C2": [
+    {
+      "id": "c2_01",
+      "title": "Regulatory Capture vs. Independent Safety Oversight in Aviation",
+      "category": "C2 · Governance & Ethics",
+      "accent": "UK",
+      "blurb": "Phân tích ranh giới giữa hợp tác kỹ thuật và độc lập giám sát pháp lý cấp cao.",
+      "transcript": [
+        "Moderator: Critics contend that delegating airworthiness inspections to manufacturers blurs the line between advisor and referee.",
+        "Professor Vance: Precisely. Technical complexity often forces agencies to lean on industry specialists who built the aircraft.",
+        "Yet unless inspectors answer to an independent civil board with subpoena authority, commercial deadlines subtly erode safety margins.",
+        "Robust oversight demands transparent telemetry logs, protected internal whistleblowers, and mandatory third-party replication."
+      ],
+      "quiz": [
+        { "q": "What structural tension does Professor Vance highlight?", "options": ["A. Regulators lack access to airports.", "B. Relying on manufacturer experts can weaken independent safety margins.", "C. Whistleblowers design aircraft faster than engineers.", "D. Civil boards set ticket prices unfairly."], "answer": "B" },
+        { "q": "Which safeguard is explicitly recommended for robust oversight?", "options": ["A. Private negotiations without logs", "B. Eliminating third-party audits", "C. Protected whistleblowers and transparent telemetry records", "D. Faster commercial certification deadlines"], "answer": "C" }
+      ]
+    },
+    {
+      "id": "c2_02",
+      "title": "The Jevons Paradox: Why Energy Efficiency Sometimes Spurs Consumption",
+      "category": "C2 · Macroeconomic Theory",
+      "accent": "US",
+      "blurb": "Nghịch lý kinh tế học khi công nghệ tiết kiệm năng lượng lại làm tổng cầu tăng vọt.",
+      "transcript": [
+        "At first glance, doubling the fuel efficiency of data centers or freight engines ought to cut total energy use in half.",
+        "In 1865, economist William Stanley Jevons observed the opposite: cheaper effective power unlocks new applications once deemed uneconomical.",
+        "Modern cloud computing illustrates this rebound effect vividly—far cheaper processing per calculation spurred exponential model training.",
+        "Efficiency remains indispensable, yet meeting climate targets requires pairing technical gains with explicit carbon caps."
+      ],
+      "quiz": [
+        { "q": "What does the Jevons Paradox state?", "options": ["A. More efficient technology can lower effective cost and drive higher total usage.", "B. Coal engines consume less fuel than solar grids.", "C. Carbon taxes stop cloud computing permanently.", "D. Economists always oppose hardware efficiency."], "answer": "A" },
+        { "q": "What policy conclusion follows from the speaker's argument?", "options": ["A. Stop improving software efficiency.", "B. Combine efficiency gains with binding emissions limits.", "C. Ban all commercial data centers.", "D. Return to nineteenth-century factories."], "answer": "B" }
+      ]
+    },
+    {
+      "id": "c2_03",
+      "title": "Semantic Drift: How Legal Clauses Change Meaning Across Jurisdictions",
+      "category": "C2 · Linguistics & Law",
+      "accent": "UK",
+      "blurb": "Sắc thái ngôn ngữ học pháp lý trong hợp đồng xuyên quốc gia (C2 nuance).",
+      "transcript": [
+        "Bilingual contracts routinely declare both language versions equally authoritative, yet subtle semantic asymmetries persist.",
+        "Consider the English phrase 'reasonable endeavors' alongside 'best endeavors'—courts interpret the latter as obligating substantial financial sacrifice.",
+        "Translating both loosely with an identical everyday adjective invites costly litigation once market prices swing sharply.",
+        "Skilled legal drafters therefore attach explicit behavioral benchmarks instead of trusting ambiguous qualifiers alone."
+      ],
+      "quiz": [
+        { "q": "Why can translating 'best endeavors' loosely cause disputes?", "options": ["A. Courts distinguish levels of financial effort required.", "B. Bilingual contracts are invalid everywhere.", "C. Judges ignore written definitions.", "D. Adjectives cannot appear in legal clauses."], "answer": "A" },
+        { "q": "How do skilled drafters avoid ambiguity?", "options": ["A. By deleting one language version", "B. By specifying concrete behavioral benchmarks", "C. By substituting shorter synonyms", "D. By leaving terms undefined intentionally"], "answer": "B" }
+      ]
+    },
+    {
+      "id": "c2_04",
+      "title": "Paleoclimate Proxies: Reading Ancient Monsoons Through Cave Minerals",
+      "category": "C2 · Earth Sciences",
+      "accent": "US",
+      "blurb": "Giải mã biến thiên khí hậu hàng vạn năm qua tỷ lệ đồng vị oxy trong thạch nhũ hang động.",
+      "transcript": [
+        "Written weather logs extend barely two centuries, far too brief to gauge rare multi-decade droughts.",
+        "Geochemists overcome this horizon by slicing millimeter-thin layers from ancient stalagmites formed drop by drop inside limestone caves.",
+        "Shifts in oxygen-isotope ratios preserve an annual fingerprint of monsoon intensity stretching back fifty thousand years.",
+        "Cross-calibrating cave records with tree rings exposes long oceanic cycles hidden from modern satellite datasets."
+      ],
+      "quiz": [
+        { "q": "Why do cave stalagmites complement historical weather logs?", "options": ["A. They preserve annual rainfall signatures spanning tens of millennia.", "B. They contain written records from early sailors.", "C. They predict next week's coastal winds.", "D. They grow only during satellite launches."], "answer": "A" },
+        { "q": "Why do scientists cross-check stalagmites with tree rings?", "options": ["A. To uncover multi-decade oceanic cycles invisible in short modern data", "B. To replace limestone caves with forests", "C. To measure cave air conditioning", "D. To date recent urban buildings"], "answer": "A" }
+      ]
+    },
+    {
+      "id": "c2_05",
+      "title": "Rhetorical Hedging & Academic Skepticism in Peer-Reviewed Journals",
+      "category": "C2 · Academic Discourse",
+      "accent": "UK",
+      "blurb": "Phân biệt sắc thái khiêm tốn khoa học ('suggest', 'correlate') với khẳng định nhân quả tuyệt đối.",
+      "transcript": [
+        "Readers unaccustomed to scholarly journals sometimes misinterpret hedged verbs like 'suggests' or 'appears consistent with' as researcher uncertainty.",
+        "In fact, disciplined hedging signals precisely how far the empirical sample supports a claim without overstating causality.",
+        "By contrast, sweeping press headlines frequently strip away every caveat, turning a modest statistical correlation into a rigid prescription.",
+        "Mastering C2 reading hinges on noticing these modal qualifiers—distinguishing what data proves from what authors merely hypothesize."
+      ],
+      "quiz": [
+        { "q": "What function does hedging serve in scholarly writing?", "options": ["A. It hides missing experiment data.", "B. It calibrates claims strictly to what evidence supports.", "C. It replaces statistical tables with opinions.", "D. It forces newspapers to rewrite articles."], "answer": "B" },
+        { "q": "According to the speaker, what distinguishes C2 academic reading?", "options": ["A. Skipping caveats to read faster", "B. Separating proven findings from cautious hypotheses via qualifiers", "C. Memorizing every verb synonym alphabetically", "D. Preferring dramatic headlines over abstracts"], "answer": "B" }
+      ]
+    }
+  ]
+}

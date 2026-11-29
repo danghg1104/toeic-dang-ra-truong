@@ -60,9 +60,181 @@
         'thời tiết': 'weather climate temperature storm rain season winter'
     };
 
+    // Bảng cấu hình CEFR theo chuẩn thiết kế noble-franklin (Benchmark Sec 3.3 & 6)
+    const CEFR_CONFIG = {
+        A1: {
+            level: 'A1',
+            scoreRange: '100 – 250',
+            designation: 'Novice Initiate',
+            color: '#94A3B8', // Slate 400
+            multiplier: '1.0x Base Score'
+        },
+        A2: {
+            level: 'A2',
+            scoreRange: '255 – 400',
+            designation: 'Waystage Scholar',
+            color: '#22C55E', // Green 500
+            multiplier: '1.2x Combo Multiplier'
+        },
+        B1: {
+            level: 'B1',
+            scoreRange: '405 – 600',
+            designation: 'Threshold Operator',
+            color: '#0EA5E9', // Sky 500
+            multiplier: '1.5x Combo Multiplier'
+        },
+        B2: {
+            level: 'B2',
+            scoreRange: '605 – 780',
+            designation: 'Vantage Professional',
+            color: '#6366F1', // Indigo 500
+            multiplier: '2.0x Combo Multiplier'
+        },
+        C1: {
+            level: 'C1',
+            scoreRange: '785 – 900',
+            designation: 'Effective Fluency',
+            color: '#A855F7', // Purple 500
+            multiplier: '2.5x FEVER MODE Active'
+        },
+        C2: {
+            level: 'C2',
+            scoreRange: '905 – 990',
+            designation: 'Master Executive',
+            color: '#F59E0B', // Amber 500
+            multiplier: '3.0x ULTRA FEVER Active'
+        }
+    };
+
     const DynamicTopicVocabEngine = {
+        CEFR_CONFIG,
         topicPoolCache: {},
         sessionUsedWordsMap: {},
+        _curatedIndex: null,
+
+        // =========================================================================
+        // 3-TIER HYBRID CEFR CLASSIFIER (CURATED -> LEXICON -> LEXICAL HEURISTIC)
+        // =========================================================================
+        getCuratedIndex() {
+            if (this._curatedIndex) return this._curatedIndex;
+            const index = new Map();
+            const bank = (typeof window !== 'undefined' && window.CURATED_FRONTEND_TOPIC_BANK) 
+                ? window.CURATED_FRONTEND_TOPIC_BANK 
+                : null;
+
+            if (bank && typeof bank === 'object') {
+                for (const topicKey of Object.keys(bank)) {
+                    const topicData = bank[topicKey];
+                    if (!topicData || !topicData.words) continue;
+                    for (const level of ['A1', 'A2', 'B1', 'B2', 'C1', 'C2']) {
+                        const wordList = topicData.words[level];
+                        if (Array.isArray(wordList)) {
+                            for (const item of wordList) {
+                                if (item && item.word) {
+                                    const lw = item.word.toLowerCase().trim();
+                                    if (!index.has(lw)) {
+                                        index.set(lw, {
+                                            level: level,
+                                            meaning: item.meaning || '',
+                                            phonetic: item.phonetic || '',
+                                            topic: topicKey
+                                        });
+                                    }
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+            this._curatedIndex = index;
+            return index;
+        },
+
+        classifyWord(word, context = {}) {
+            if (!word || typeof word !== 'string') {
+                return {
+                    level: 'A2',
+                    scoreRange: '255 – 400',
+                    designation: 'Waystage Scholar',
+                    color: '#22C55E',
+                    source: 'fallback'
+                };
+            }
+
+            const cleanWord = word.trim().toLowerCase();
+
+            // TIER 1: Tra cứu ngân hàng từ vựng chuẩn Cambridge/Oxford (js/curated-vocab-bank.js)
+            const curatedIdx = this.getCuratedIndex();
+            if (curatedIdx.has(cleanWord)) {
+                const found = curatedIdx.get(cleanWord);
+                const conf = CEFR_CONFIG[found.level] || CEFR_CONFIG.B1;
+                return {
+                    level: found.level,
+                    scoreRange: conf.scoreRange,
+                    designation: conf.designation,
+                    color: conf.color,
+                    source: 'curated',
+                    meaning: found.meaning,
+                    phonetic: found.phonetic
+                };
+            }
+
+            // TIER 2: Tra cứu từ điển nội bộ (DictionaryEngine.lexicon)
+            if (typeof window !== 'undefined' && window.DictionaryEngine && window.DictionaryEngine.lexicon) {
+                const lexItem = window.DictionaryEngine.lexicon[cleanWord];
+                if (lexItem && (lexItem.cefr || lexItem.level)) {
+                    const rawLvl = (lexItem.cefr || lexItem.level || 'B1').toUpperCase();
+                    const validLvl = ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'].includes(rawLvl) ? rawLvl : 'B1';
+                    const conf = CEFR_CONFIG[validLvl];
+                    return {
+                        level: validLvl,
+                        scoreRange: conf.scoreRange,
+                        designation: conf.designation,
+                        color: conf.color,
+                        source: 'lexicon',
+                        meaning: lexItem.vietnameseMeaning || ''
+                    };
+                }
+            }
+
+            // TIER 3: Phân loại định lượng tần suất & độ dài âm tiết (Lexical Frequency & Morphology Heuristic)
+            let f = 5.0;
+            if (context && typeof context.frequency === 'number') {
+                f = context.frequency;
+            } else if (context && Array.isArray(context.tags)) {
+                for (const t of context.tags) {
+                    if (typeof t === 'string' && t.startsWith('f:')) {
+                        const val = parseFloat(t.substring(2));
+                        if (!isNaN(val)) f = val;
+                        break;
+                    }
+                }
+            }
+
+            let calculatedLevel = 'C2';
+            if (f >= 30 && cleanWord.length <= 8) {
+                calculatedLevel = 'A1';
+            } else if (f >= 15) {
+                calculatedLevel = 'A2';
+            } else if (f >= 7) {
+                calculatedLevel = 'B1';
+            } else if (f >= 3) {
+                calculatedLevel = 'B2';
+            } else if (f >= 1) {
+                calculatedLevel = 'C1';
+            } else {
+                calculatedLevel = 'C2';
+            }
+
+            const conf = CEFR_CONFIG[calculatedLevel];
+            return {
+                level: calculatedLevel,
+                scoreRange: conf.scoreRange,
+                designation: conf.designation,
+                color: conf.color,
+                source: 'lexical'
+            };
+        },
 
         toTopicSlug(raw) {
             if (!raw || typeof raw !== 'string') return 'general';
@@ -183,37 +355,19 @@
                 if (['the', 'and', 'that', 'this', 'with', 'from', 'they', 'have', 'were'].includes(w)) continue;
                 seen.add(w);
 
-                let f = 5.0; // Tần suất mặc định nếu thiếu tag
-                if (Array.isArray(item.tags)) {
-                    for (const t of item.tags) {
-                        if (typeof t === 'string' && t.startsWith('f:')) {
-                            const val = parseFloat(t.substring(2));
-                            if (!isNaN(val)) f = val;
-                            break;
-                        }
-                    }
-                }
-
-                let level = 'C2';
-                if (f >= 30 && w.length <= 8) {
-                    level = 'A1';
-                } else if (f >= 15) {
-                    level = 'A2';
-                } else if (f >= 7) {
-                    level = 'B1';
-                } else if (f >= 3) {
-                    level = 'B2';
-                } else if (f >= 1) {
-                    level = 'C1';
-                } else {
-                    level = 'C2';
-                }
+                // Sử dụng 3-Tier Hybrid CEFR Classifier chuẩn hóa:
+                const classification = this.classifyWord(w, item);
+                const level = classification.level;
 
                 buckets[level].push({
                     word: w,
                     score: item.score || 0,
-                    frequency: f,
+                    frequency: classification.frequency || 5.0,
                     level: level,
+                    scoreRange: classification.scoreRange,
+                    designation: classification.designation,
+                    color: classification.color,
+                    source: classification.source,
                     defs: item.defs || []
                 });
             }
@@ -343,13 +497,13 @@
                 }
 
                 // 2. Gọi Free Dictionary API (Timeout 1.8s)
+                let timeoutId;
                 try {
                     const controller = new AbortController();
-                    const timeoutId = setTimeout(() => controller.abort(), 1800);
-                    const fdRes = await fetch(`https://api.dictionaryapi.dev/api/v2/entries/en/${encodeURIComponent(word)}`, {
+                    timeoutId = setTimeout(() => controller.abort(), 5500);
+                    const fdRes = await fetch(`/api/dictionary/free?word=${encodeURIComponent(word)}`, {
                         signal: controller.signal
                     });
-                    clearTimeout(timeoutId);
 
                     if (fdRes.ok) {
                         const fdData = await fdRes.json();
@@ -385,7 +539,11 @@
                             }
                         }
                     }
-                } catch (e) {}
+                } catch (e) {
+                    // Proxy lookup is best effort; IPAHelper remains the deterministic fallback.
+                } finally {
+                    if (timeoutId) clearTimeout(timeoutId);
+                }
 
                 // 3. Fallback IPA chuẩn qua IPAHelper (Grapheme-to-Phoneme với ký tự ngữ âm chuẩn quốc tế)
                 if (!ipaMap[word] || ipaMap[word] === `/${word}/`) {
@@ -417,13 +575,263 @@
                     }
                 }
 
+                const conf = CEFR_CONFIG[item.level] || CEFR_CONFIG.B1;
+                const pos = this.inferPartOfSpeech(w, m);
+                const exampleData = this.generateContextualExample({ word: w, meaning: m, level: item.level, partOfSpeech: pos });
+
                 return {
                     word: w,
                     meaning: m,
                     phonetic: phonetic,
-                    level: item.level
+                    level: item.level,
+                    scoreRange: conf.scoreRange,
+                    designation: conf.designation,
+                    color: conf.color,
+                    source: item.source || 'curated',
+                    partOfSpeech: pos,
+                    collocations: exampleData.collocations,
+                    example: exampleData.exampleEn,
+                    highlightedExample: exampleData.highlightedHtml,
+                    exampleVi: exampleData.exampleVi
                 };
             });
+        },
+
+        inferPartOfSpeech(word, meaning) {
+            const w = (word || '').toLowerCase();
+            const m = (meaning || '').toLowerCase();
+            if (m.startsWith('sự ') || m.startsWith('người ') || m.startsWith('việc ') || m.startsWith('máy ') || w.endsWith('tion') || w.endsWith('ment') || w.endsWith('ness') || w.endsWith('ity') || w.endsWith('ence') || w.endsWith('ance') || w.endsWith('er') || w.endsWith('or')) {
+                return 'noun';
+            }
+            if (m.startsWith('làm ') || m.startsWith('thực hiện ') || m.startsWith('cung cấp ') || m.startsWith('chấp nhận ') || w.endsWith('ize') || w.endsWith('ise') || w.endsWith('ate') || w.endsWith('ify')) {
+                return 'verb';
+            }
+            if (w.endsWith('ly')) return 'adverb';
+            if (w.endsWith('ful') || w.endsWith('able') || w.endsWith('ible') || w.endsWith('ive') || w.endsWith('al') || w.endsWith('ous') || w.endsWith('ic')) {
+                return 'adjective';
+            }
+            return 'noun';
+        },
+
+        extractCollocations(word, topic) {
+            const w = (word || '').toLowerCase();
+            const COLLOCATION_MAP = {
+                'depreciation': ['accumulated depreciation', 'accelerated depreciation', 'calculate depreciation'],
+                'revenue': ['quarterly revenue', 'generate revenue', 'annual revenue growth'],
+                'compliance': ['regulatory compliance', 'ensure compliance', 'compliance audit'],
+                'budget': ['budget allocation', 'approve a budget', 'tight budget'],
+                'contract': ['sign a contract', 'negotiate a contract', 'breach of contract'],
+                'deadline': ['meet a deadline', 'tight deadline', 'extend a deadline'],
+                'candidate': ['qualified candidate', 'interview candidates', 'prospective candidate'],
+                'facility': ['manufacturing facility', 'state-of-the-art facility', 'expand facilities'],
+                'conference': ['annual conference', 'attend a conference', 'keynote speaker'],
+                'performance': ['quarterly performance', 'evaluate performance', 'high performance'],
+                'strategy': ['marketing strategy', 'implement a strategy', 'corporate strategy'],
+                'inventory': ['manage inventory', 'inventory check', 'depleted inventory'],
+                'negotiation': ['enter into negotiations', 'successful negotiation', 'contract negotiation'],
+                'transaction': ['financial transaction', 'process a transaction', 'secure transaction'],
+                'inquiry': ['customer inquiry', 'respond to inquiries', 'formal inquiry']
+            };
+
+            if (COLLOCATION_MAP[w]) return COLLOCATION_MAP[w];
+
+            const pos = this.inferPartOfSpeech(w, '');
+            if (pos === 'noun') {
+                return [`corporate ${w}`, `annual ${w}`, `review ${w}`];
+            } else if (pos === 'verb') {
+                return [`${w} immediately`, `${w} effectively`, `${w} procedures`];
+            } else if (pos === 'adjective') {
+                return [`${w} result`, `${w} performance`, `highly ${w}`];
+            }
+            return [`${w} policy`, `formal ${w}`];
+        },
+
+        generateContextualExample(wordItem, topicName = 'Business') {
+            const w = (wordItem.word || '').toLowerCase();
+            const collocations = this.extractCollocations(w, topicName);
+            const collocation = collocations[0] || w;
+
+            const SENTENCE_BANK = {
+                'depreciation': {
+                    en: 'The finance committee agreed to calculate the annual depreciation of office equipment over a five-year operational lifespan.',
+                    vi: 'Ủy ban tài chính đã đồng ý tính toán mức khấu hao hàng năm của thiết bị văn phòng trong vòng 5 năm vận hành.'
+                },
+                'revenue': {
+                    en: 'Apex Logistics reported an unexpected increase in quarterly revenue following the launch of their international express line.',
+                    vi: 'Công ty Apex Logistics báo cáo doanh thu quý tăng trưởng đột biến sau khi ra mắt tuyến vận chuyển hỏa tốc quốc tế.'
+                },
+                'compliance': {
+                    en: 'All regional managers must conduct safety audits to ensure strict compliance with federal labor regulations.',
+                    vi: 'Tất cả các giám đốc khu vực phải tiến hành kiểm toán an toàn để đảm bảo tuân thủ nghiêm ngặt các quy định lao động liên bang.'
+                },
+                'budget': {
+                    en: 'The board of directors approved a revised annual budget to support the upcoming corporate expansion project.',
+                    vi: 'Hội đồng quản trị đã phê duyệt ngân sách hàng năm sửa đổi nhằm hỗ trợ dự án mở rộng doanh nghiệp sắp tới.'
+                },
+                'deadline': {
+                    en: 'Employees are encouraged to streamline daily operations in order to meet the project deadline without overtime.',
+                    vi: 'Nhân viên được khuyến khích tối ưu hóa công việc hàng ngày nhằm kịp thời hạn dự án mà không cần làm thêm giờ.'
+                }
+            };
+
+            let exampleEn = '';
+            let exampleVi = '';
+
+            if (SENTENCE_BANK[w]) {
+                exampleEn = SENTENCE_BANK[w].en;
+                exampleVi = SENTENCE_BANK[w].vi;
+            } else {
+                exampleEn = `The director emphasized that the team must review the ${collocation} before finalizing the quarterly proposal.`;
+                exampleVi = `Giám đốc nhấn mạnh rằng cả nhóm cần rà soát lại phương án trước khi hoàn thiện đề xuất quý.`;
+            }
+
+            const regex = new RegExp(`\\b(${w}[a-z]*)\\b`, 'gi');
+            let highlightedHtml = exampleEn.replace(regex, '<mark class="bg-indigo-500/15 text-indigo-600 dark:text-indigo-400 font-bold px-1.5 py-0.5 rounded-md underline decoration-indigo-500 decoration-2">$1</mark>');
+            if (!highlightedHtml.includes('<mark')) {
+                highlightedHtml = `<mark class="bg-indigo-500/15 text-indigo-600 dark:text-indigo-400 font-bold px-1.5 py-0.5 rounded-md underline decoration-indigo-500 decoration-2">${w}</mark> — ${exampleEn}`;
+            }
+
+            return {
+                exampleEn,
+                highlightedHtml,
+                exampleVi,
+                collocations
+            };
+        },
+
+        playWordAudio(word) {
+            if (!word) return;
+            try {
+                if (window.AudioService && typeof window.AudioService.playWord === 'function') {
+                    window.AudioService.playWord(word, 'US');
+                }
+            } catch(e) {}
+        },
+
+        // =========================================================================
+        // MODERN BENTO GRID LAYOUT (ẢNH 4 OVERHAUL - ASYMMETRIC COHESIVE CARDS)
+        // =========================================================================
+        renderBentoGrid(wordList, options = {}) {
+            if (!Array.isArray(wordList) || wordList.length === 0) {
+                return `
+                    <div class="p-8 text-center rounded-3xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 text-slate-500">
+                        Chưa có từ vựng nào để hiển thị trong Bento Grid.
+                    </div>
+                `;
+            }
+
+            const validWords = wordList.filter(w => w && (w.word || typeof w === 'string'));
+            if (validWords.length === 0) {
+                return `
+                    <div class="p-8 text-center rounded-3xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 text-slate-500">
+                        Chưa có từ vựng nào để hiển thị trong Bento Grid.
+                    </div>
+                `;
+            }
+
+            const cardsHtml = validWords.map((rawItem, idx) => {
+                if (!rawItem) return '';
+                const item = (typeof rawItem === 'string') 
+                    ? { word: rawItem, meaning: rawItem, level: 'B1' } 
+                    : rawItem;
+                if (!item || !item.word) return '';
+
+                const level = (item.level && CEFR_CONFIG[item.level]) 
+                    ? item.level 
+                    : (typeof this.classifyWord === 'function' ? (this.classifyWord(item.word, options).level || 'B1') : 'B1');
+                const conf = CEFR_CONFIG[level] || CEFR_CONFIG.B1;
+                const isFeatured = (idx === 0 || idx % 7 === 0);
+                const exampleData = item.example ? {
+                    exampleEn: item.example,
+                    highlightedHtml: item.highlightedExample || item.example,
+                    exampleVi: item.exampleVi || '',
+                    collocations: item.collocations || []
+                } : this.generateContextualExample(item, options.topic || 'Business');
+
+                return `
+                    <div class="${isFeatured ? 'md:col-span-2' : 'col-span-1'} p-5 sm:p-6 rounded-3xl bg-white dark:bg-slate-900 border border-slate-200/90 dark:border-slate-800 shadow-sm hover:shadow-md hover:border-indigo-400 dark:hover:border-indigo-500 transition-all flex flex-col justify-between gap-4 group">
+                        <!-- Top Header: Word + POS + CEFR Badge -->
+                        <div class="space-y-2.5">
+                            <div class="flex items-start justify-between gap-3">
+                                <div class="space-y-0.5">
+                                    <div class="flex items-center gap-2 flex-wrap">
+                                        <h3 class="text-xl sm:text-2xl font-black text-slate-900 dark:text-white tracking-tight group-hover:text-indigo-600 dark:group-hover:text-indigo-400 transition-colors">
+                                            ${item.word}
+                                        </h3>
+                                        <span class="text-xs font-semibold text-slate-400 italic">
+                                            ${item.partOfSpeech || this.inferPartOfSpeech(item.word, item.meaning)}
+                                        </span>
+                                    </div>
+                                    <!-- IPA & Interactive Audio Waveform Trigger -->
+                                    <div class="flex items-center gap-2 pt-0.5">
+                                        <span class="text-xs font-mono font-medium text-slate-500 dark:text-slate-400">
+                                            ${item.phonetic || `/${item.word}/`}
+                                        </span>
+                                        <button type="button" onclick="event.stopPropagation(); DynamicTopicVocabEngine.playWordAudio('${item.word}')" 
+                                            class="w-7 h-7 rounded-full bg-slate-100 hover:bg-indigo-50 text-slate-600 hover:text-indigo-600 dark:bg-slate-800 dark:hover:bg-indigo-950 dark:text-slate-300 dark:hover:text-indigo-300 flex items-center justify-center transition cursor-pointer shadow-2xs" 
+                                            title="Phát âm từ vựng chuẩn">
+                                            <i class="fa-solid fa-volume-high text-[11px]"></i>
+                                        </button>
+                                        <!-- Animated Audio Waveform Graphic -->
+                                        <div class="hidden sm:inline-flex items-end gap-0.5 h-3 opacity-60">
+                                            <span class="w-0.5 h-1.5 bg-indigo-500 rounded-full bento-wave-bar"></span>
+                                            <span class="w-0.5 h-3 bg-indigo-500 rounded-full bento-wave-bar" style="animation-delay: 0.2s"></span>
+                                            <span class="w-0.5 h-2 bg-indigo-500 rounded-full bento-wave-bar" style="animation-delay: 0.4s"></span>
+                                            <span class="w-0.5 h-2.5 bg-indigo-500 rounded-full bento-wave-bar" style="animation-delay: 0.1s"></span>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- CEFR Badge with Token Colors -->
+                                <div class="shrink-0 flex flex-col items-end gap-1">
+                                    <span class="px-2.5 py-1 rounded-full text-xs font-black border flex items-center gap-1.5 shadow-2xs" style="background-color: ${conf.color}15; color: ${conf.color}; border-color: ${conf.color}40;">
+                                        <span class="w-1.5 h-1.5 rounded-full" style="background-color: ${conf.color};"></span>
+                                        <span>${conf.level} · ${conf.designation}</span>
+                                    </span>
+                                    <span class="text-[10px] font-mono font-bold text-slate-400">
+                                        TOEIC ${conf.scoreRange}
+                                    </span>
+                                </div>
+                            </div>
+
+                            <!-- Vietnamese Definition -->
+                            <div class="text-sm font-semibold text-slate-700 dark:text-slate-200 leading-relaxed pt-1 border-t border-slate-100 dark:border-slate-800">
+                                📖 <span class="font-bold text-slate-900 dark:text-white">${item.meaning}</span>
+                            </div>
+
+                            <!-- Collocations / Synonyms -->
+                            ${exampleData.collocations && exampleData.collocations.length > 0 ? `
+                                <div class="flex items-center gap-1.5 flex-wrap pt-0.5 text-xs">
+                                    <span class="text-slate-400 font-bold text-[11px]">Cụm từ hay gặp:</span>
+                                    ${exampleData.collocations.map(col => `
+                                        <span class="px-2 py-0.5 rounded-md bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 font-medium text-[11px]">
+                                            ${col}
+                                        </span>
+                                    `).join('')}
+                                </div>
+                            ` : ''}
+                        </div>
+
+                        <!-- Contextual Workplace Example Sentence with Keyword Highlighter -->
+                        <div class="p-3.5 rounded-2xl bg-slate-50 dark:bg-slate-800/80 border border-slate-100 dark:border-slate-800 space-y-1 mt-auto">
+                            <div class="text-xs text-slate-800 dark:text-slate-200 leading-relaxed font-serif">
+                                “${exampleData.highlightedHtml}”
+                            </div>
+                            ${exampleData.exampleVi ? `
+                                <div class="text-[11px] text-slate-500 dark:text-slate-400 italic">
+                                    → ${exampleData.exampleVi}
+                                </div>
+                            ` : ''}
+                        </div>
+                    </div>
+                `;
+            }).join('');
+
+            return `
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4.5">
+                    ${cardsHtml}
+                </div>
+            `;
         },
 
         // =========================================================================

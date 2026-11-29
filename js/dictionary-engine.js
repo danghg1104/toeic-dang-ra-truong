@@ -243,8 +243,8 @@
             }
 
             const audioSources = {
-                us: def.audio?.us || `/api/tts?text=${encodeURIComponent(word)}&accent=US&lang=en-US`,
-                uk: def.audio?.uk || `/api/tts?text=${encodeURIComponent(word)}&accent=UK&lang=en-GB`
+                us: (def.audio?.us && !/^\/api\/tts|translate_tts/i.test(def.audio.us) ? def.audio.us : ''),
+                uk: (def.audio?.uk && !/^\/api\/tts|translate_tts/i.test(def.audio.uk) ? def.audio.uk : '')
             };
 
             // Đăng ký nguồn audio cho AudioService
@@ -315,7 +315,7 @@
                 });
             }
 
-            const examTag = def.examContext || def.examTag || (def.lists && def.lists[0]) || 'TOEIC / VSTEP';
+            const examTag = def.examContext || def.examTag || (def.lists && def.lists[0]) || 'Chuẩn Thực Chiến';
             const toeicNote = def.examContext || def.toeicNote || '';
 
             return {
@@ -325,8 +325,8 @@
                 matchedForm: def.matchedForm || '',
                 ipa: { us: ipaUs, uk: ipaUk },
                 audio: {
-                    us: def.audio?.us || `/api/tts?text=${encodeURIComponent(word)}&lang=en-US`,
-                    uk: def.audio?.uk || `/api/tts?text=${encodeURIComponent(word)}&lang=en-GB`
+                    us: (def.audio?.us && !/^\/api\/tts|translate_tts/i.test(def.audio.us) ? def.audio.us : ''),
+                    uk: (def.audio?.uk && !/^\/api\/tts|translate_tts/i.test(def.audio.uk) ? def.audio.uk : '')
                 },
                 partOfSpeech: partOfSpeech,
                 vi: viMeaning,
@@ -346,7 +346,7 @@
                 toeicNote: toeicNote,
                 examples: examples.length ? examples : (senses[0]?.examples || []),
                 sources: def.sources || [
-                    { name: 'Wiktionary / AI Lexicographer', license: 'CC BY-SA 3.0', url: 'https://noblefranklin.edu.vn' }
+                    { name: 'Kho Từ vựng Thực chiến', license: 'Internal', url: '#tu-dien' }
                 ],
                 flags: {
                     exactMatch: true,
@@ -466,7 +466,7 @@
 
             if (isSingleEnglishWord) {
                 const [fdSettled, dmSettled] = await Promise.allSettled([
-                    fetch(`https://api.dictionaryapi.dev/api/v2/entries/en/${encodeURIComponent(englishWord)}`).then(r => r.ok ? r.json() : null),
+                    fetch(`/api/dictionary/free?word=${encodeURIComponent(englishWord)}`).then(r => r.ok ? r.json() : null),
                     fetch(`/api/datamuse/words?ml=${encodeURIComponent(englishWord)}&md=dpf&max=10`).then(r => r.ok ? r.json() : [])
                 ]);
 
@@ -482,7 +482,7 @@
                     const baseForm = gtxData.dict[0].base_form;
                     if (baseForm && baseForm.toLowerCase() !== englishWord) {
                         try {
-                            const fdBaseRes = await fetch(`https://api.dictionaryapi.dev/api/v2/entries/en/${encodeURIComponent(baseForm)}`);
+                            const fdBaseRes = await fetch(`/api/dictionary/free?word=${encodeURIComponent(baseForm)}`);
                             if (fdBaseRes.ok) {
                                 freeDictData = await fdBaseRes.json();
                             }
@@ -687,7 +687,7 @@
 
             // Local data integration (Tầng 2)
             const local = this.lexicon[cleanKey] || this.lexicon[englishWord];
-            const examTag = local?.examTag || (isSingleEnglishWord ? 'TOEIC · Cambridge B1-C1' : 'Cụm từ & Thành ngữ chuẩn thi');
+            const examTag = local?.examTag || (isSingleEnglishWord ? 'TOEIC & CEFR B1-C1' : 'Cụm từ & Thành ngữ chuẩn thi');
             const toeicNote = local?.toeicNote || (dictBlocks.length > 0 ? `💡 Lưu ý bài thi: Nhận biết rõ từ loại [${dictBlocks[0].pos}] để tránh bẫy ngữ pháp Part 5!` : '');
 
             // Main Part of Speech
@@ -740,7 +740,7 @@
             return this.lookupWord(vnQuery);
         },
 
-        // Hệ thống phát âm US / UK & Web Speech API chuẩn tốc độ
+        // Hệ thống phát âm thu âm người thật US / UK (0% giọng AI)
         speak(text, lang = 'en-US') {
             const wordToSpeak = text || this.currentEntry?.englishTargetWord || this.currentEntry?.headword || 'hello';
             const speed = this.currentAudioSpeed || 1.0;
@@ -758,24 +758,17 @@
                 } catch(e) {}
             }
 
-            // Ưu tiên 2 (Fallback cho cụm từ, idioms, câu dài): window.speechSynthesis
+            // Ưu tiên 2 (Chỉ phát nếu có nguồn thu âm người thật trong AudioService):
             this.speakViaSynthesis(wordToSpeak, effectiveLang, speed);
         },
 
         speakViaSynthesis(text, lang, speed) {
             const isUK = lang === 'en-GB' || lang === 'UK';
-            if (window.UniversalAudioEngine && typeof window.UniversalAudioEngine.speak === 'function') {
+            if (window.AudioService && typeof window.AudioService.playWord === 'function') {
+                window.AudioService.playWord(text, isUK ? 'UK' : 'US', { lang: isUK ? 'en-GB' : 'en-US', rate: speed || 0.92 });
+            } else if (window.UniversalAudioEngine && typeof window.UniversalAudioEngine.speak === 'function') {
                 window.UniversalAudioEngine.speak(text, { accent: isUK ? 'UK' : 'US', lang: isUK ? 'en-GB' : 'en-US', rate: speed || 0.92 });
-                return;
             }
-            if (!('speechSynthesis' in window)) return;
-            try {
-                window.speechSynthesis.cancel();
-                const u = new SpeechSynthesisUtterance(text);
-                u.lang = lang;
-                u.rate = speed || this.currentAudioSpeed || 1.0;
-                window.speechSynthesis.speak(u);
-            } catch(e) {}
         },
 
         // Chuyển đổi tốc độ phát âm: Chuẩn 1.0x -> Chậm 0.75x -> Rất chậm 0.5x
@@ -885,7 +878,7 @@
                             <span class="w-6 h-6 rounded-lg bg-indigo-600 text-white flex items-center justify-center text-xs font-black">?</span>
                             <span class="text-xs font-black uppercase text-indigo-900 dark:text-indigo-300 tracking-wider">Thử thách phản xạ nhanh (Mini-Quiz)</span>
                         </div>
-                        <span class="text-[11px] font-bold text-indigo-600 dark:text-indigo-400">+3 XP khi trả lời đúng</span>
+
                     </div>
                     <div class="text-xs text-slate-800 dark:text-white font-medium">
                         ${question}
@@ -916,7 +909,7 @@
                 btn.classList.add('bg-emerald-600', 'text-white', 'border-emerald-600');
                 btn.querySelector('i')?.setAttribute('class', 'fa-solid fa-circle-check text-white');
                 feedback.className = 'text-xs font-bold text-emerald-600 flex items-center gap-1.5 pt-1';
-                feedback.innerHTML = '<i class="fa-solid fa-circle-check"></i> <span>Chính xác tuyệt đối! Bạn đã ghi nhớ từ rất tốt (+3 XP)!</span>';
+                feedback.innerHTML = '<i class="fa-solid fa-circle-check"></i> <span>Chính xác tuyệt đối! Bạn đã ghi nhớ từ rất tốt!</span>';
                 if (window.StudySync) {
                     window.StudySync.broadcastLearning('DICT_QUIZ_CORRECT', this.currentEntry?.headword || 'vocab', 3);
                 }

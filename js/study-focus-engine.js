@@ -215,7 +215,7 @@
                 }
 
                 if (typeof showToast === 'function') {
-                    showToast(`✨ Xuất sắc! Bạn đã hoàn thành ${focusMinutes} phút tập trung học sâu (+${focusMinutes * 2} XP)!`);
+                    showToast(`✨ Xuất sắc! Bạn đã hoàn thành ${focusMinutes} phút tập trung học sâu!`);
                 }
             } else if (typeof showToast === 'function') {
                 showToast('Đã thoát Chế độ Tập trung.');

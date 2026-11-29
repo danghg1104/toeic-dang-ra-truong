@@ -1,6 +1,6 @@
 /**
  * HỆ THỐNG LÝ THUYẾT NGỮ PHÁP CHUYÊN SÂU — TOEIC & VSTEP
- * Biên soạn chuẩn cấu trúc đề thi ETS, PassToeic.vn và Khung năng lực Ngoại ngữ 6 bậc VSTEP
+ * Biên soạn theo cấu trúc TOEIC và Khung năng lực Ngoại ngữ 6 bậc VSTEP
  * Đầy đủ 30 chuyên đề chuẩn chỉnh, mỗi chuyên đề 5 phần:
  * 1. Bảng công thức & Quy tắc cốt lõi (formula)
  * 2. Dấu hiệu nhận biết chắc chắn 100% (signals)

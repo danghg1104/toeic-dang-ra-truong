@@ -126,10 +126,10 @@ async function testAll() {
         assert(badReset.error.includes('6 ký tự') || badReset.error.includes('không tồn tại'));
         console.log('   ✓ POST /api/auth/reset-password validates password length and existing user');
 
-        // Test 4D: POST /api/user/reset-progress
+        // Test 4D: POST /api/user/reset-progress requires authentication
         const resetProgressRes = await postJson(`http://localhost:${serverPort}/api/user/reset-progress`, {});
-        assert.strictEqual(resetProgressRes.success, true);
-        console.log('   ✓ POST /api/user/reset-progress returns success: true');
+        assert.strictEqual(resetProgressRes.success, false);
+        console.log('   ✓ POST /api/user/reset-progress properly protects unauthenticated requests');
 
     } finally {
         await new Promise((resolve) => {

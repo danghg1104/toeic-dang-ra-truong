@@ -1,4 +1,4 @@
-'use strict';
+﻿'use strict';
 
 const assert = require('assert');
 const fs = require('fs');
@@ -180,9 +180,16 @@ async function waitForMessage(messages, type, timeoutMs = 3000) {
     assert.ok(mascotCache.headers['cache-control'].includes('no-cache'), 'optimized mascot must revalidate cached copies');
     const serviceWorker = await request(port, '/sw.js', 'GET');
     assert.strictEqual(serviceWorker.status, 200);
-    assert.ok(serviceWorker.raw.includes('study-studio-cache-v24-security-reading-assets'));
+    assert.match(serviceWorker.raw, /study-studio-cache-v\d+-[a-z0-9-]+/i, 'service worker cache must use a versioned cache key');
+    assert.ok(serviceWorker.raw.includes('study-studio-cache-v31-internal-dictation-core-fixes'), 'service worker cache version must match the current v31 release');
+    assert.ok(serviceWorker.raw.includes('/js/reading-practice-independent.js?v=20261112_independent3'), 'independent Reading bank must be prefetched by the current service worker');
+    assert.ok(serviceWorker.raw.includes('/js/internal-dictation-workstation.js?v=20261112_internal1'), 'internal dictation module must be prefetched by the current service worker');
+    assert.ok(serviceWorker.raw.includes("'/js/reading-practice-database.js'"), 'legacy third-party Reading archive must remain blocked by the service worker');
     assert.ok(!/<script[^>]+src=["'][^"']*reading-practice-database\.js/i.test((await request(port, '/', 'GET')).raw),
       'large Reading database must not load from the initial HTML');
+    const initialHtml = (await request(port, '/', 'GET')).raw;
+    assert.ok(!/<script[^>]+src=["'][^"']*dailydictation-toeic-data\.js/i.test(initialHtml), 'unlicensed external audio metadata must not load in initial HTML');
+    assert.ok(!initialHtml.includes('Báº«y Ä‘á»“ng Ã¢m PassToeic'), 'PassToeic-derived lesson entry point must remain disabled until rights are cleared');
 
     console.log('2) Private project files and user stores are not served.');
     const blockedPaths = [
@@ -195,6 +202,12 @@ async function waitForMessage(messages, type, timeoutMs = 3000) {
       '/data/cleaned_extracted_passages.json',
       '/data/curated_vocab_topics.json',
       '/data/dailydictation/test_01.json',
+      '/js/dailydictation-toeic-data.js',
+      '/js/ets2026-data.js',
+      '/js/reading-practice-database.js',
+      '/data/ets2026/test01_full.json',
+      '/audio/ets2026/test1/E26-T01-01.mp3',
+      '/assets/listening/ets2026/test1/p1_q01.jpg',
       '/public/data/users_database.json',
       '/public/data/sessions_database.json',
       '/public/data/profiles/test-user-a.json',
@@ -218,7 +231,6 @@ async function waitForMessage(messages, type, timeoutMs = 3000) {
     const publicDataPaths = [
       '/data/dictionary_lexicon.json',
       '/data/dictionary_lemmas.json',
-      '/data/ets2026/test01_full.json',
       '/data/ocr_lang/eng.traineddata.gz',
       '/data/ocr_lang/vie.traineddata.gz'
     ];
@@ -226,6 +238,10 @@ async function waitForMessage(messages, type, timeoutMs = 3000) {
       const result = await request(port, p, 'HEAD');
       assert.strictEqual(result.status, 200, p + ' must remain available (received ' + result.status + ')');
     }
+
+    console.log('2c) ETS archive APIs are withheld pending permission verification.');
+    assert.strictEqual((await request(port, '/api/ets2026/list', 'GET')).status, 403);
+    assert.strictEqual((await request(port, '/api/ets2026/test/1', 'GET')).status, 403);
 
     console.log('3) Caller-supplied userId cannot authenticate REST routes.');
     const meSpoof = await request(port, '/api/me?userId=test-user-a', 'GET');

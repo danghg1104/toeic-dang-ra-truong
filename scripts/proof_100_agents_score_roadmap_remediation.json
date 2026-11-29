@@ -1,7 +1,8 @@
 {
-  "timestamp": "2026-11-03T07:34:54.257Z",
-  "passCount": 100,
+  "timestamp": "2026-11-12T05:46:04.465Z",
+  "passCount": 98,
   "failCount": 0,
+  "skipCount": 2,
   "results": [
     {
       "id": 1,
@@ -671,16 +672,16 @@
     {
       "id": 96,
       "category": "System Sync",
-      "name": "User Profile JSON Schema & Field Cleanness",
-      "status": "PASSED",
-      "details": "Profile: 155 pts, ghost answers: 0, completedNodes: 0"
+      "name": "Live User Profile Data Check (isolated test replaces this)",
+      "status": "SKIPPED",
+      "details": "Skipped: this legacy check reads mutable real-account profile data. Replaced by tests/test_profile_completed_nodes_api.js using isolated temporary accounts."
     },
     {
       "id": 97,
       "category": "System Sync",
-      "name": "Users Database Synchronization",
-      "status": "PASSED",
-      "details": "User DB: Found acc-g-1792730904332, Diagnostic Score: 155"
+      "name": "Live Users Database Check (isolated test replaces this)",
+      "status": "SKIPPED",
+      "details": "Skipped: this legacy check reads the real users database. Replaced by isolated API integration tests; no user database is touched."
     },
     {
       "id": 98,

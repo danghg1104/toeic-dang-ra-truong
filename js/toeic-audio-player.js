@@ -296,13 +296,24 @@
         }
 
         _setupMobileAudioUnlock() {
-            const unlockHandler = () => {
-                this.audio.play().then(() => {
-                    this.audio.pause();
-                    this.audio.currentTime = 0;
-                }).catch(() => {});
+            const removeUnlockListeners = () => {
                 document.removeEventListener('touchstart', unlockHandler);
                 document.removeEventListener('click', unlockHandler);
+            };
+            const unlockHandler = (event) => {
+                const target = event && event.target;
+                const isPlaybackControl = Boolean(target && typeof target.closest === 'function' &&
+                    target.closest('button[onclick*="togglePlay"], button[onclick*="replay"], audio, video'));
+                // Play/tap already supplies user activation. Never auto-pause it afterwards.
+                if (isPlaybackControl) {
+                    removeUnlockListeners();
+                    return;
+                }
+                this.audio.play().then(() => {
+                    this.audio.pause();
+                    try { this.audio.currentTime = 0; } catch (e) {}
+                }).catch(() => {});
+                removeUnlockListeners();
             };
             document.addEventListener('touchstart', unlockHandler, { once: true, passive: true });
             document.addEventListener('click', unlockHandler, { once: true, passive: true });

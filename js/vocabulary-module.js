@@ -823,7 +823,7 @@
 
         setupPopstateListener() {
             window.addEventListener('popstate', (e) => {
-                const path = window.location.pathname;
+                const path = window.location.pathname || '';
                 if (path.includes('/study')) {
                     const parts = path.split('/');
                     const studyIdx = parts.indexOf('study');
@@ -833,6 +833,15 @@
                     this.showMatchView(false);
                 } else if (path === '/vocabulary' || window.location.hash === '#vocabulary') {
                     this.showHubView(false);
+                } else {
+                    ['view-vocabulary-study', 'view-vocabulary-match'].forEach(id => {
+                        const el = document.getElementById(id);
+                        if (el) el.classList.add('hidden');
+                    });
+                    if (typeof switchTab === 'function') {
+                        const h = (window.location.hash || '').replace('#', '') || 'hom-nay';
+                        switchTab(h, true);
+                    }
                 }
             });
         },
@@ -917,11 +926,11 @@
             this.showHubView(true);
         },
 
-        navigateToStudy(topicSlug = 'contracts', wordIndex = 0) {
+        navigateToStudy(topicSlug = 'contracts', wordIndex = 0, studyTab = null) {
             try {
                 window.history.pushState({ view: 'vocabulary-study', slug: topicSlug, wordIndex }, '', `/vocabulary/${topicSlug}/study`);
             } catch (e) {}
-            this.showStudyView(topicSlug, wordIndex, true);
+            this.showStudyView(topicSlug, wordIndex, true, studyTab);
         },
 
         navigateToMatch() {
@@ -943,12 +952,12 @@
             if (shouldScroll) window.scrollTo({ top: 0, behavior: 'smooth' });
         },
 
-        showStudyView(topicSlug = 'contracts', wordIndex = 0, shouldScroll = true) {
+        showStudyView(topicSlug = 'contracts', wordIndex = 0, shouldScroll = true, studyTab = null) {
             this.hideAllViews();
             this.loadTopicWords(topicSlug);
             this.currentWordIndex = Math.max(0, Math.min(wordIndex, this.currentWords.length - 1));
             this.isFlipped = false;
-            this.activeStudyTab = 'word';
+            this.activeStudyTab = (studyTab && ['word', 'lesson', 'quiz', 'spelling', 'srs'].includes(studyTab)) ? studyTab : 'word';
 
             const view = document.getElementById('view-vocabulary-study');
             if (view) {
@@ -991,56 +1000,145 @@
             }
             this.currentTopicTitle = resolvedTitle;
 
+            const rawList = window.vocabDecksDatabase && window.vocabDecksDatabase[resolvedTitle];
+            const deckLevelMatch = String(resolvedTitle || '').match(/\b(A1|A2|B1|B2|C1|C2)\b/i);
+            const inferredLevel = deckLevelMatch ? deckLevelMatch[1].toUpperCase() : 'B1–B2';
+
+            const buildContextualCloze = (word, rawExample, meaning, collocation) => {
+                const cleanedEx = String(rawExample || '').replace(/^["“”']+|[""”']+$/g, '').trim();
+                const target = String(word || '').trim();
+                if (cleanedEx && target) {
+                    const escRe = s => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+                    // Match exact phrase, headword, or inflected word (e.g. stem >= 4 chars + suffix)
+                    const directRe = new RegExp(`\\b${escRe(target)}\\b`, 'i');
+                    if (directRe.test(cleanedEx)) {
+                        return cleanedEx.replace(directRe, '_______');
+                    }
+                    const headToken = target.split(/[\s/]+/)[0];
+                    if (headToken && headToken.length >= 4) {
+                        const stem = headToken.replace(/(e|s|ed|ing|y)$/i, '');
+                        const stemPrefix = stem.length >= 4 ? stem : headToken.slice(0, 4);
+                        const inflectRe = new RegExp(`\\b${escRe(stemPrefix)}[a-z'-]{0,7}\\b`, 'i');
+                        if (inflectRe.test(cleanedEx)) {
+                            return cleanedEx.replace(inflectRe, '_______');
+                        }
+                    }
+                }
+                if (collocation && String(collocation).trim()) {
+                    return `Complete the phrase for "${meaning}": ${String(collocation).replace(new RegExp(target.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'), 'i'), '_______')}`;
+                }
+                return `Select the word meaning "${meaning}" in "${resolvedTitle}": _______.`;
+            };
+
+            const mapRawWord = (item, idx) => {
+                const id = `${topicSlug}-${idx + 1}`;
+                const targetWord = String(item.word || '').trim();
+                const cleanExEn = String(item.example || `In ${resolvedTitle}, specialists apply "${targetWord}" accurately.`).replace(/^["“”']+|["“”']+$/g, '').trim();
+                const cleanExVi = String(item.exampleVi || `Ví dụ vận dụng từ "${targetWord}" (${item.meaning}) trong chủ đề ${resolvedTitle}.`).trim();
+                const cleanColloc = String(item.collocation || `${targetWord} context`).trim();
+
+                // Pick 3 real distractors from sibling cards in the same deck (or fallback cross-deck pool)
+                const siblings = (Array.isArray(rawList) ? rawList : [])
+                    .filter(s => s && s.word && String(s.word).trim().toLowerCase() !== targetWord.toLowerCase());
+                const pickedDistractors = [];
+                if (siblings.length > 0) {
+                    for (let step = 1; pickedDistractors.length < 3 && step <= siblings.length + 3; step++) {
+                        const candidate = siblings[(idx * 5 + step * 3) % siblings.length];
+                        if (candidate && !pickedDistractors.some(p => p.word.toLowerCase() === candidate.word.toLowerCase())) {
+                            pickedDistractors.push(candidate);
+                        }
+                    }
+                }
+                const reservePool = [
+                    { word: 'subordinate clause', meaning: 'mệnh đề phụ thuộc' },
+                    { word: 'provisional measure', meaning: 'biện pháp tạm thời' },
+                    { word: 'reciprocal waiver', meaning: 'thỏa thuận miễn trừ song phương' }
+                ];
+                while (pickedDistractors.length < 3) {
+                    const r = reservePool[pickedDistractors.length];
+                    if (r.word.toLowerCase() !== targetWord.toLowerCase()) pickedDistractors.push(r);
+                    else pickedDistractors.push({ word: `alt-term-${pickedDistractors.length + 1}`, meaning: 'thuật ngữ khác ngữ cảnh' });
+                }
+
+                // Deterministically rotate correct option across A/B/C/D
+                const keys = ['A', 'B', 'C', 'D'];
+                const correctSlot = (idx + targetWord.length) % 4;
+                const options = [];
+                let dCursor = 0;
+                for (let k = 0; k < 4; k++) {
+                    if (k === correctSlot) {
+                        options.push({
+                            key: keys[k],
+                            text: targetWord,
+                            isCorrect: true,
+                            explanation: `Chính xác! "${targetWord}" (${item.meaning}). Câu gốc: "${cleanExEn}"`
+                        });
+                    } else {
+                        const dist = pickedDistractors[dCursor++];
+                        options.push({
+                            key: keys[k],
+                            text: dist.word,
+                            isCorrect: false,
+                            explanation: `Chưa đúng. "${dist.word}" mang nghĩa "${dist.meaning}", không khớp câu ngữ cảnh này.`
+                        });
+                    }
+                }
+
+                const tipText = String(item.tip || '').trim();
+                const synMatch = tipText.match(/(?:đồng nghĩa|synonym|tương đương)\s*(?:với|:)?\s*([A-Za-z][A-Za-z\s,/-]{2,45})/i);
+                const derivedSynonyms = Array.isArray(item.synonyms) && item.synonyms.length
+                    ? item.synonyms
+                    : synMatch
+                        ? synMatch[1].split(/[,/]/).map(s => s.trim()).filter(Boolean).slice(0, 3)
+                        : [cleanColloc];
+
+                return {
+                    id,
+                    topicSlug,
+                    word: targetWord,
+                    type: item.pos || this.guessPosType(targetWord, item.meaning),
+                    ipaUS: item.phonetic || '/.../',
+                    ipaUK: item.phonetic || '/.../',
+                    vietnameseMeaning: item.meaning || '',
+                    englishDefinition: item.enDef || `${resolvedTitle} (${inferredLevel}): ${cleanExEn}`,
+                    level: item.level || inferredLevel,
+                    examples: [
+                        {
+                            en: cleanExEn,
+                            vi: cleanExVi
+                        }
+                    ],
+                    collocations: [
+                        { phrase: cleanColloc, meaning: item.meaning || cleanExVi }
+                    ],
+                    synonyms: derivedSynonyms,
+                    antonyms: Array.isArray(item.antonyms) && item.antonyms.length ? item.antonyms : [`tránh nhầm với ${pickedDistractors[0].word}`],
+                    wordFamily: [
+                        { word: targetWord, pos: item.pos || this.guessPosType(targetWord, item.meaning), meaning: item.meaning }
+                    ],
+                    trapAndMistake: {
+                        incorrect: `Tránh nhầm "${targetWord}" với "${pickedDistractors[0].word}" (${pickedDistractors[0].meaning}).`,
+                        correct: `Ghi nhớ cụm chuẩn: ${cleanColloc}.`,
+                        explanation: tipText || `Dùng "${targetWord}" đúng ngữ cảnh ${resolvedTitle} (${inferredLevel}).`
+                    },
+                    memoryHook: tipText || `Ghi nhớ cụm "${cleanColloc}" gắn với ví dụ "${cleanExEn}".`,
+                    tags: [`#${inferredLevel.toLowerCase()}`, `#${topicSlug}`],
+                    quiz: {
+                        question: buildContextualCloze(targetWord, cleanExEn, item.meaning, cleanColloc),
+                        options
+                    },
+                    dictationHint: targetWord.split('').map((c, i) => i === 0 || i === targetWord.length - 1 || c === ' ' ? c : '_').join(' ')
+                };
+            };
             if (resolvedTitle.toLowerCase() === 'contracts') {
-                this.currentWords = contractsRichWords;
-            } else if (window.vocabDecksDatabase && window.vocabDecksDatabase[resolvedTitle]) {
-                const rawList = window.vocabDecksDatabase[resolvedTitle];
-                // Adapt raw cards into full VocabularyWord objects
-                this.currentWords = rawList.map((item, idx) => {
-                    const id = `${topicSlug}-${idx + 1}`;
-                    return {
-                        id,
-                        topicSlug,
-                        word: item.word,
-                        type: this.guessPosType(item.word, item.meaning),
-                        ipaUS: item.phonetic || '/.../',
-                        ipaUK: item.phonetic || '/.../',
-                        vietnameseMeaning: item.meaning || '',
-                        englishDefinition: `Standard professional English definition for "${item.word}".`,
-                        level: '600+',
-                        examples: [
-                            {
-                                en: item.example || `The executive will review the ${item.word} carefully.`,
-                                vi: item.exampleVi || `Ban giám đốc sẽ xem xét kỹ lưỡng ${item.meaning}.`
-                            }
-                        ],
-                        collocations: [
-                            { phrase: item.collocation || `${item.word} policy`, meaning: `quy định liên quan đến ${item.meaning}` }
-                        ],
-                        synonyms: ['standard practice', 'corporate term'],
-                        antonyms: ['opposite factor'],
-                        wordFamily: [
-                            { word: item.word, pos: 'core', meaning: item.meaning }
-                        ],
-                        trapAndMistake: {
-                            incorrect: `Avoid confusing ${item.word} with informal colloquial words.`,
-                            correct: `Use ${item.word} properly in business context.`,
-                            explanation: `Chú ý phân biệt từ loại và ngữ cảnh câu hỏi trong đề thi TOEIC Part 5.`
-                        },
-                        memoryHook: item.tip || `Ghi nhớ từ "${item.word}" gắn liền với ngữ cảnh doanh nghiệp ${resolvedTitle}.`,
-                        tags: [`#${topicSlug}`, '#toeic'],
-                        quiz: {
-                            question: `The committee requires a thorough understanding of _______ before finalizing the report.`,
-                            options: [
-                                { key: 'A', text: item.word, isCorrect: true, explanation: `Chính xác. "${item.word}" phù hợp nhất với ngữ cảnh.` },
-                                { key: 'B', text: 'unrelated concept', isCorrect: false, explanation: 'Sai ngữ cảnh.' },
-                                { key: 'C', text: 'misleading term', isCorrect: false, explanation: 'Sai nghĩa.' },
-                                { key: 'D', text: 'irregular form', isCorrect: false, explanation: 'Sai cấu trúc.' }
-                            ]
-                        },
-                        dictationHint: item.word.split('').map((c, i) => i === 0 || i === item.word.length - 1 || c === ' ' ? c : '_').join(' ')
-                    };
-                });
+                // Preserve rich Contracts entries and append expanded B2 cards without hardcoding 12.
+                const richSeen = new Set(contractsRichWords.map(w => w.word.toLowerCase()));
+                const extra = (rawList || [])
+                    .filter(item => !richSeen.has((item.word || '').toLowerCase()))
+                    .map((item, idx) => mapRawWord(item, contractsRichWords.length + idx));
+                this.currentWords = contractsRichWords.concat(extra);
+            } else if (rawList) {
+                this.currentWords = rawList.map(mapRawWord);
             } else {
                 this.currentWords = contractsRichWords;
             }
@@ -1084,50 +1182,50 @@
             const w = this.currentWords[idx] || contractsRichWords[0];
             const isMastered = !!this.masteredWordsMap[w.id];
             const isBookmarked = !!this.bookmarkedWordsMap[w.id];
+            const q = window._roadmapVocabQueue;
+            const qDecks = Array.isArray(q?.decks) ? q.decks : [];
+            const qIdx = qDecks.indexOf(this.currentTopicTitle);
+            const nextDeckName = (qDecks.length > 1 && window.PersonalizedRoadmapEngine)
+                ? [...qDecks.slice(qIdx + 1), ...qDecks.slice(0, Math.max(0, qIdx))].find(d => d !== this.currentTopicTitle && !window.PersonalizedRoadmapEngine._isVocabDeckDone(d, !!q.recall)) || ''
+                : '';
 
             container.innerHTML = `
-                <div class="space-y-4 pb-20 max-w-7xl mx-auto">
-                    <!-- 4.1. TOP UTILITY HEADER -->
-                    <div class="glass-panel rounded-3xl p-4 sm:p-5 border border-white/70 dark:border-slate-800 shadow-sm flex flex-wrap items-center justify-between gap-3">
-                        <!-- Breadcrumb & Back Button -->
+                <div class="space-y-4 pb-32 max-w-6xl mx-auto">
+                    <!-- 4.1. TOP UTILITY HEADER (Minimalist Hairline) -->
+                    <div class="bg-white/95 dark:bg-slate-900/95 backdrop-blur-sm rounded-2xl px-4 py-3 border border-slate-200/80 dark:border-slate-800 shadow-2xs flex flex-wrap items-center justify-between gap-3">
                         <div class="flex items-center gap-3">
-                            <button onclick="VocabularyEngine.navigateToHub()" class="w-9 h-9 rounded-2xl bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-slate-700 dark:text-slate-200 hover:bg-purple-50 hover:text-purple-600 flex items-center justify-center transition shadow-xs" title="Quay lại Trung tâm từ vựng">
+                            <button onclick="VocabularyEngine.navigateToHub()" class="w-8 h-8 rounded-xl bg-slate-50 dark:bg-slate-800 border border-slate-200/80 dark:border-slate-700 text-slate-600 dark:text-slate-300 hover:text-slate-900 dark:hover:text-white hover:bg-slate-100 flex items-center justify-center transition cursor-pointer" title="Quay lại Trung tâm từ vựng">
                                 <i class="fa-solid fa-arrow-left text-xs"></i>
                             </button>
                             <div>
-                                <div class="flex items-center gap-2 text-xs font-semibold text-slate-400">
-                                    <button onclick="VocabularyEngine.navigateToHub()" class="hover:text-purple-600 transition">Từ vựng</button>
-                                    <i class="fa-solid fa-chevron-right text-[8px]"></i>
-                                    <span>Business & Workplace</span>
-                                    <i class="fa-solid fa-chevron-right text-[8px]"></i>
-                                    <span class="text-purple-700 dark:text-purple-300 font-bold">${this.currentTopicTitle}</span>
+                                <div class="flex items-center gap-1.5 text-[11px] font-medium text-slate-400">
+                                    <button onclick="VocabularyEngine.navigateToHub()" class="hover:text-slate-700 dark:hover:text-slate-200 transition cursor-pointer">Từ vựng</button>
+                                    <i class="fa-solid fa-chevron-right text-[8px] opacity-70"></i>
+                                    <span class="text-slate-600 dark:text-slate-300 font-semibold">${this.currentTopicTitle}</span>
                                 </div>
-                                <h1 class="text-sm sm:text-base font-black text-slate-900 dark:text-white mt-0.5">
-                                    Học từ mới · <span class="text-purple-600 dark:text-purple-400 font-bold">Thẻ ${idx + 1}/${total}</span>
-                                </h1>
+                                <div class="flex items-center gap-2 mt-0.5 flex-wrap">
+                                    <h1 class="text-sm font-bold text-slate-900 dark:text-white tracking-tight">Học từ mới</h1>
+                                    <span class="px-2 py-0.5 rounded-md bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 text-[11px] font-semibold tabular-nums">Thẻ ${idx + 1}/${total}</span>
+                                    ${nextDeckName ? `<button type="button" onclick="VocabularyEngine.advanceRoadmapDeck(0)" class="px-2 py-0.5 rounded-md bg-blue-50 dark:bg-blue-950/50 text-blue-700 dark:text-blue-300 border border-blue-200/80 dark:border-blue-800 text-[11px] font-semibold hover:bg-blue-100 transition cursor-pointer" title="Chuyển sang: ${nextDeckName}">Chủ đề ${qIdx >= 0 ? qIdx + 1 : 1}/${qDecks.length} · Sang chủ đề tiếp →</button>` : ''}
+                                </div>
                             </div>
                         </div>
 
                         <!-- Utility Switches & Controls -->
-                        <div class="flex items-center gap-2 sm:gap-3 flex-wrap">
-                            <!-- Switch Tự phát âm -->
-                            <button type="button" onclick="StudyFocusEngine.toggle('Từ vựng: ' + (VocabularyEngine.currentTopic ? VocabularyEngine.currentTopic.name : 'Vocabulary'))" class="px-3 py-1.5 rounded-xl bg-amber-50 hover:bg-amber-100 text-amber-800 dark:bg-amber-950/40 dark:text-amber-300 border border-amber-200 dark:border-amber-800 text-xs font-bold flex items-center gap-1.5 transition shadow-2xs cursor-pointer" title="Bật/Tắt Chế độ tập trung học sâu (Alt+Z)">
-                                    <i class="fa-solid fa-eye text-[11px] text-amber-600 dark:text-amber-400"></i>
-                                    <span>Tập trung</span>
-                                </button>
-                            <button onclick="VocabularyEngine.toggleAutoPronounce()" class="px-3 py-1.5 rounded-xl border text-xs font-bold flex items-center gap-1.5 transition ${this.autoPronounce ? 'bg-purple-600 text-white border-purple-600 shadow-sm' : 'bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 border-slate-200 dark:border-slate-700'}">
+                        <div class="flex items-center gap-1.5 flex-wrap">
+                            <button type="button" onclick="StudyFocusEngine.toggle('Từ vựng: ' + (VocabularyEngine.currentTopic ? VocabularyEngine.currentTopic.name : 'Vocabulary'))" class="px-2.5 py-1.5 rounded-xl bg-slate-50 hover:bg-slate-100 text-slate-700 dark:bg-slate-800 dark:text-slate-300 border border-slate-200/80 dark:border-slate-700 text-xs font-semibold flex items-center gap-1.5 transition cursor-pointer" title="Bật/Tắt Chế độ tập trung học sâu (Alt+Z)">
+                                <i class="fa-solid fa-eye text-[11px] text-amber-600 dark:text-amber-400"></i>
+                                <span>Tập trung</span>
+                            </button>
+                            <button onclick="VocabularyEngine.toggleAutoPronounce()" class="px-2.5 py-1.5 rounded-xl border text-xs font-semibold flex items-center gap-1.5 transition cursor-pointer ${this.autoPronounce ? 'bg-slate-900 text-white border-slate-900 dark:bg-indigo-600 dark:border-indigo-600' : 'bg-slate-50 dark:bg-slate-800 text-slate-600 dark:text-slate-300 border-slate-200/80 dark:border-slate-700 hover:bg-slate-100'}">
                                 <i class="fa-solid fa-volume-high text-[11px]"></i>
                                 <span class="hidden sm:inline">Tự phát âm</span>
                             </button>
-
-                            <!-- Switch Học nhanh -->
-                            <button onclick="VocabularyEngine.toggleFastStudy()" class="px-3 py-1.5 rounded-xl border text-xs font-bold flex items-center gap-1.5 transition ${this.fastStudyMode ? 'bg-amber-500 text-white border-amber-500 shadow-sm' : 'bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 border-slate-200 dark:border-slate-700'}">
+                            <button onclick="VocabularyEngine.toggleFastStudy()" class="px-2.5 py-1.5 rounded-xl border text-xs font-semibold flex items-center gap-1.5 transition cursor-pointer ${this.fastStudyMode ? 'bg-amber-500 text-white border-amber-500' : 'bg-slate-50 dark:bg-slate-800 text-slate-600 dark:text-slate-300 border-slate-200/80 dark:border-slate-700 hover:bg-slate-100'}">
                                 <i class="fa-solid fa-bolt text-[11px]"></i>
                                 <span class="hidden sm:inline">Học nhanh</span>
                             </button>
-
-                            <!-- Bookmark Current Word -->
-                            <button onclick="VocabularyEngine.toggleBookmarkCurrentWord()" class="w-9 h-9 rounded-xl border flex items-center justify-center transition ${isBookmarked ? 'bg-purple-100 border-purple-300 text-purple-700' : 'bg-slate-100 dark:bg-slate-800 border-slate-200 dark:border-slate-700 text-slate-600 hover:text-purple-600'}" title="Lưu vào Sổ tay từ vựng">
+                            <button onclick="VocabularyEngine.toggleBookmarkCurrentWord()" class="w-8 h-8 rounded-xl border flex items-center justify-center transition cursor-pointer ${isBookmarked ? 'bg-indigo-50 border-indigo-200 text-indigo-700 dark:bg-indigo-950/60 dark:border-indigo-800 dark:text-indigo-300' : 'bg-slate-50 dark:bg-slate-800 border-slate-200/80 dark:border-slate-700 text-slate-500 hover:text-slate-900'}" title="Lưu vào Sổ tay từ vựng">
                                 <i class="${isBookmarked ? 'fa-solid' : 'fa-regular'} fa-bookmark text-xs"></i>
                             </button>
                         </div>
@@ -1135,99 +1233,95 @@
 
                     <!-- 4.2 & 4.3. TWO-COLUMN SPLIT WORKSPACE -->
                     <div class="grid grid-cols-1 lg:grid-cols-12 gap-5 items-start">
-                        <!-- ============================================== -->
-                        <!-- CỘT TRÁI: WORD RAIL NAVIGATOR (3 CỘT / 25%)      -->
-                        <!-- ============================================== -->
-                        <div class="lg:col-span-3 rounded-3xl bg-white dark:bg-slate-850 border border-slate-200/80 dark:border-slate-800 p-4 shadow-sm space-y-3">
-                            <div class="flex items-center justify-between pb-2 border-b border-slate-100 dark:border-slate-800">
-                                <div class="flex items-center gap-2 text-xs font-black uppercase text-slate-700 dark:text-slate-300">
-                                    <i class="fa-solid fa-list-check text-purple-600"></i>
-                                    <span>Danh sách từ (${total})</span>
-                                </div>
-                                <span class="px-2 py-0.5 rounded-full bg-purple-100 text-purple-700 text-[10px] font-extrabold">${this.currentTopicTitle}</span>
+                        <!-- CỘT TRÁI: WORD RAIL NAVIGATOR -->
+                        <div class="lg:col-span-3 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200/80 dark:border-slate-800 p-3.5 shadow-2xs space-y-2.5">
+                            <div class="flex items-center justify-between px-1 pb-2 border-b border-slate-100 dark:border-slate-800">
+                                <span class="text-[11px] font-bold uppercase tracking-wider text-slate-500 dark:text-slate-400">Danh sách từ (${total})</span>
+                                <span class="text-[11px] font-semibold text-slate-400 tabular-nums">${this.currentWords.filter(item => this.masteredWordsMap[item.id]).length}/${total} thuộc</span>
                             </div>
 
-                            <!-- List words cuộn dọc trên desktop, cuộn ngang trên mobile -->
-                            <div class="flex lg:flex-col gap-1.5 overflow-x-auto lg:overflow-y-auto max-h-[500px] p-0.5 custom-scrollbar">
+                            <!-- List words: vertical rail on desktop, horizontal chips on mobile -->
+                            <div class="grid grid-flow-col auto-cols-[minmax(145px,1fr)] lg:grid-flow-row lg:auto-cols-auto lg:grid-cols-1 gap-1 overflow-x-auto lg:overflow-y-auto lg:max-h-[480px] pr-0.5 custom-scrollbar">
                                 ${this.currentWords.map((item, i) => {
                                     const isActive = i === idx;
                                     const isItemMastered = !!this.masteredWordsMap[item.id];
-                                    let btnClass = 'bg-slate-50 dark:bg-slate-800 border-slate-200/80 dark:border-slate-700 text-slate-700 dark:text-slate-200 hover:bg-purple-50 hover:border-purple-300';
-                                    let circleClass = 'bg-slate-200 dark:bg-slate-700 text-slate-700 dark:text-slate-300';
-
-                                    if (isActive) {
-                                        btnClass = 'bg-purple-50 dark:bg-purple-950/60 border-2 border-purple-600 text-purple-950 dark:text-purple-200 font-black shadow-xs';
-                                        circleClass = 'bg-purple-600 text-white';
-                                    }
+                                    const rowCls = isActive
+                                        ? 'bg-slate-900 text-white border-slate-900 dark:bg-indigo-600 dark:border-indigo-600 shadow-2xs'
+                                        : 'bg-transparent border-transparent text-slate-600 dark:text-slate-300 hover:bg-slate-50 dark:hover:bg-slate-800/70 hover:text-slate-900';
+                                    const numCls = isActive
+                                        ? 'bg-white/15 text-white'
+                                        : 'bg-slate-100 dark:bg-slate-800 text-slate-500 dark:text-slate-400';
 
                                     return `
-                                        <button onclick="VocabularyEngine.jumpToWord(${i})" class="w-full text-left p-2.5 rounded-2xl border transition flex items-center justify-between gap-2 shrink-0 lg:shrink ${btnClass}">
-                                            <div class="flex items-center gap-2.5 truncate">
-                                                <span class="w-6 h-6 rounded-full flex items-center justify-center text-[10px] font-extrabold shrink-0 ${circleClass}">
+                                        <button onclick="VocabularyEngine.jumpToWord(${i})" class="w-full text-left px-2.5 py-2 rounded-xl border transition flex items-center justify-between gap-2 cursor-pointer ${rowCls}">
+                                            <div class="flex items-center gap-2 min-w-0">
+                                                <span class="w-5 h-5 rounded-md flex items-center justify-center text-[10px] font-bold shrink-0 tabular-nums ${numCls}">
                                                     ${i + 1}
                                                 </span>
-                                                <span class="text-xs truncate font-bold">${item.word}</span>
+                                                <span class="text-xs truncate ${isActive ? 'font-bold' : 'font-medium'}">${item.word}</span>
                                             </div>
-                                            ${isItemMastered ? '<span class="w-4 h-4 rounded-full bg-emerald-100 text-emerald-700 flex items-center justify-center text-[9px] shrink-0 font-bold" title="Đã thuộc">✔</span>' : ''}
+                                            ${isItemMastered ? `<i class="fa-solid fa-check text-[10px] shrink-0 ${isActive ? 'text-emerald-300' : 'text-emerald-600'}"></i>` : ''}
                                         </button>
                                     `;
                                 }).join('')}
                             </div>
                         </div>
 
-                        <!-- ============================================== -->
-                        <!-- CỘT PHẢI: 5-TAB LEARNING WORKSPACE (9 CỘT / 75%)-->
-                        <!-- ============================================== -->
-                        <div class="lg:col-span-9 space-y-4">
-                            <!-- 5 Tabs Navigation Bar -->
-                            <div class="glass-panel rounded-2xl p-1.5 border border-white/60 dark:border-slate-800 shadow-xs flex items-center gap-1 overflow-x-auto">
-                                <button onclick="VocabularyEngine.switchStudyTab('word')" class="flex-1 py-2 px-3 rounded-xl text-xs font-extrabold flex items-center justify-center gap-1.5 transition shrink-0 ${this.activeStudyTab === 'word' ? 'bg-purple-600 text-white shadow-sm' : 'text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800'}">
-                                    <span>🎴 Từ</span>
+                        <!-- CỘT PHẢI: 5-TAB LEARNING WORKSPACE -->
+                        <div class="lg:col-span-9 space-y-3.5">
+                            <!-- Minimalist Segmented Control Bar -->
+                            <div class="bg-slate-100/90 dark:bg-slate-800/80 rounded-xl p-1 border border-slate-200/70 dark:border-slate-700/70 flex items-center gap-1 overflow-x-auto">
+                                <button onclick="VocabularyEngine.switchStudyTab('word')" class="flex-1 py-1.5 px-3 rounded-lg text-xs font-semibold flex items-center justify-center gap-1.5 transition shrink-0 cursor-pointer ${this.activeStudyTab === 'word' ? 'bg-white dark:bg-slate-900 text-slate-900 dark:text-white shadow-2xs' : 'text-slate-500 dark:text-slate-400 hover:text-slate-800 dark:hover:text-slate-200'}">
+                                    <i class="fa-regular fa-clone text-[11px]"></i>
+                                    <span>Thẻ từ</span>
                                 </button>
-                                <button onclick="VocabularyEngine.switchStudyTab('lesson')" class="flex-1 py-2 px-3 rounded-xl text-xs font-extrabold flex items-center justify-center gap-1.5 transition shrink-0 ${this.activeStudyTab === 'lesson' ? 'bg-purple-600 text-white shadow-sm' : 'text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800'}">
-                                    <span>📘 Bài học</span>
+                                <button onclick="VocabularyEngine.switchStudyTab('lesson')" class="flex-1 py-1.5 px-3 rounded-lg text-xs font-semibold flex items-center justify-center gap-1.5 transition shrink-0 cursor-pointer ${this.activeStudyTab === 'lesson' ? 'bg-white dark:bg-slate-900 text-slate-900 dark:text-white shadow-2xs' : 'text-slate-500 dark:text-slate-400 hover:text-slate-800 dark:hover:text-slate-200'}">
+                                    <i class="fa-solid fa-book-open text-[11px]"></i>
+                                    <span>Bài học</span>
                                 </button>
-                                <button onclick="VocabularyEngine.switchStudyTab('quiz')" class="flex-1 py-2 px-3 rounded-xl text-xs font-extrabold flex items-center justify-center gap-1.5 transition shrink-0 ${this.activeStudyTab === 'quiz' ? 'bg-purple-600 text-white shadow-sm' : 'text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800'}">
-                                    <span>📝 Quiz</span>
+                                <button onclick="VocabularyEngine.switchStudyTab('quiz')" class="flex-1 py-1.5 px-3 rounded-lg text-xs font-semibold flex items-center justify-center gap-1.5 transition shrink-0 cursor-pointer ${this.activeStudyTab === 'quiz' ? 'bg-white dark:bg-slate-900 text-slate-900 dark:text-white shadow-2xs' : 'text-slate-500 dark:text-slate-400 hover:text-slate-800 dark:hover:text-slate-200'}">
+                                    <i class="fa-regular fa-circle-check text-[11px]"></i>
+                                    <span>Quiz</span>
                                 </button>
-                                <button onclick="VocabularyEngine.switchStudyTab('spelling')" class="flex-1 py-2 px-3 rounded-xl text-xs font-extrabold flex items-center justify-center gap-1.5 transition shrink-0 ${this.activeStudyTab === 'spelling' ? 'bg-purple-600 text-white shadow-sm' : 'text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800'}">
-                                    <span>⌨️ Gõ chính tả</span>
+                                <button onclick="VocabularyEngine.switchStudyTab('spelling')" class="flex-1 py-1.5 px-3 rounded-lg text-xs font-semibold flex items-center justify-center gap-1.5 transition shrink-0 cursor-pointer ${this.activeStudyTab === 'spelling' ? 'bg-white dark:bg-slate-900 text-slate-900 dark:text-white shadow-2xs' : 'text-slate-500 dark:text-slate-400 hover:text-slate-800 dark:hover:text-slate-200'}">
+                                    <i class="fa-regular fa-keyboard text-[11px]"></i>
+                                    <span>Chính tả</span>
                                 </button>
-                                <button onclick="VocabularyEngine.switchStudyTab('srs')" class="flex-1 py-2 px-3 rounded-xl text-xs font-extrabold flex items-center justify-center gap-1.5 transition shrink-0 ${this.activeStudyTab === 'srs' ? 'bg-purple-600 text-white shadow-sm' : 'text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800'}">
-                                    <span>📊 Đánh giá</span>
+                                <button onclick="VocabularyEngine.switchStudyTab('srs')" class="flex-1 py-1.5 px-3 rounded-lg text-xs font-semibold flex items-center justify-center gap-1.5 transition shrink-0 cursor-pointer ${this.activeStudyTab === 'srs' ? 'bg-white dark:bg-slate-900 text-slate-900 dark:text-white shadow-2xs' : 'text-slate-500 dark:text-slate-400 hover:text-slate-800 dark:hover:text-slate-200'}">
+                                    <i class="fa-solid fa-chart-simple text-[11px]"></i>
+                                    <span>Đánh giá</span>
                                 </button>
                             </div>
 
                             <!-- TAB CONTENT CONTAINER -->
-                            <div class="rounded-3xl bg-white dark:bg-slate-850 border border-slate-200/80 dark:border-slate-800 p-6 sm:p-8 shadow-sm min-h-[460px]">
+                            <div class="rounded-2xl bg-white dark:bg-slate-900 border border-slate-200/80 dark:border-slate-800 p-5 sm:p-7 shadow-2xs min-h-[430px]">
                                 ${this.renderActiveStudyTabContent(w)}
                             </div>
 
                             <!-- 4.4. BOTTOM ACTION FOOTER BAR -->
-                            <div class="glass-panel rounded-3xl p-4 sm:p-5 border border-white/70 dark:border-slate-800 shadow-sm flex flex-wrap items-center justify-between gap-3">
-                                <div class="flex items-center gap-2">
-                                    <button onclick="showToast('🚩 Đã ghi nhận báo lỗi nội dung từ vựng!')" class="px-3 py-1.5 rounded-xl bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 hover:text-rose-600 text-xs font-bold transition flex items-center gap-1">
+                            <div class="bg-white/95 dark:bg-slate-900/95 rounded-2xl px-4 py-3 border border-slate-200/80 dark:border-slate-800 shadow-2xs flex flex-wrap items-center justify-between gap-3">
+                                <div class="flex items-center gap-1.5">
+                                    <button onclick="showToast('Đã ghi nhận báo lỗi nội dung từ vựng!')" class="px-2.5 py-1.5 rounded-lg text-slate-400 hover:text-rose-600 hover:bg-slate-50 dark:hover:bg-slate-800 text-xs font-medium transition flex items-center gap-1.5 cursor-pointer">
                                         <i class="fa-regular fa-flag text-[11px]"></i>
                                         <span>Báo lỗi</span>
                                     </button>
-                                    <button onclick="showToast('💬 Cảm ơn bạn đã đóng góp ý kiến nâng cấp từ vựng!')" class="px-3 py-1.5 rounded-xl bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 hover:text-purple-600 text-xs font-bold transition flex items-center gap-1">
+                                    <button onclick="showToast('Cảm ơn bạn đã đóng góp ý kiến nâng cấp từ vựng!')" class="px-2.5 py-1.5 rounded-lg text-slate-400 hover:text-slate-700 hover:bg-slate-50 dark:hover:bg-slate-800 text-xs font-medium transition flex items-center gap-1.5 cursor-pointer">
                                         <i class="fa-regular fa-comment-dots text-[11px]"></i>
                                         <span>Góp ý</span>
                                     </button>
                                 </div>
 
-                                <div class="flex items-center gap-2 sm:gap-3 flex-wrap">
-                                    <button onclick="VocabularyEngine.skipWord()" class="px-3.5 py-2 rounded-xl text-xs font-bold text-slate-500 hover:text-slate-800 dark:hover:text-white transition">
-                                        ⚪ Đã biết từ này, bỏ qua
+                                <div class="flex items-center gap-2 flex-wrap">
+                                    <button onclick="VocabularyEngine.skipWord()" class="px-3 py-2 rounded-xl text-xs font-medium text-slate-500 hover:text-slate-900 dark:hover:text-white hover:bg-slate-100 dark:hover:bg-slate-800 transition cursor-pointer">
+                                        Bỏ qua
                                     </button>
-
-                                    <button onclick="VocabularyEngine.markUnmastered()" class="px-4 py-2.5 rounded-2xl bg-rose-50 dark:bg-rose-950/40 text-rose-700 dark:text-rose-300 border border-rose-200 dark:border-rose-900 font-extrabold text-xs hover:bg-rose-100 transition flex items-center gap-1.5">
-                                        <span>❌ Chưa thuộc</span>
+                                    <button onclick="VocabularyEngine.markUnmastered()" class="px-3.5 py-2 rounded-xl bg-rose-50 dark:bg-rose-950/40 text-rose-700 dark:text-rose-300 border border-rose-200/80 dark:border-rose-900 font-semibold text-xs hover:bg-rose-100 transition flex items-center gap-1.5 cursor-pointer">
+                                        <i class="fa-solid fa-xmark text-[11px]"></i>
+                                        <span>Chưa thuộc</span>
                                     </button>
-
-                                    <button onclick="VocabularyEngine.markMastered()" class="px-5 py-2.5 rounded-2xl bg-gradient-to-r from-emerald-600 to-teal-600 hover:from-emerald-700 hover:to-teal-700 text-white font-extrabold text-xs shadow-md shadow-emerald-500/25 flex items-center gap-1.5 hover:scale-105 active:scale-95 transition">
-                                        <i class="fa-solid fa-check"></i>
-                                        <span>Đã thuộc (+5 XP)</span>
+                                    <button onclick="VocabularyEngine.markMastered()" class="px-4 py-2 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-semibold text-xs shadow-2xs flex items-center gap-1.5 transition active:scale-95 cursor-pointer">
+                                        <i class="fa-solid fa-check text-[11px]"></i>
+                                        <span>Đã thuộc</span>
                                     </button>
                                 </div>
                             </div>
@@ -1258,125 +1352,115 @@
             }
         },
 
-        // TAB 1: 3D FLASHCARD (LẬT THẺ TRỰC QUAN - TRUE GPU 3D ACCELERATED)
+        // TAB 1: 3D FLASHCARD (MINIMALIST STUDIO CARD)
         renderTabWordHtml(w) {
             const isFlipped = this.isFlipped;
             const primaryExample = (w.examples && w.examples[0]) ? w.examples[0] : { en: 'This term is widely used in business communication.', vi: 'Thuật ngữ này được dùng phổ biến trong giao tiếp công sở.' };
+            const cleanIpaUS = String(w.ipaUS || '').replace(/^US\s*/i, '').trim();
+            const cleanIpaUK = String(w.ipaUK || '').replace(/^UK\s*/i, '').trim();
 
             return `
-                <!-- Flashcard 3D Perspective Stage -->
-                <div class="flex flex-col items-center justify-center min-h-[440px] max-w-xl mx-auto" style="perspective: 1200px; -webkit-perspective: 1200px;">
-                    <!-- 3D Card Flipper Object -->
-                    <div id="flashcard3DFlipper" 
-                        class="w-full relative cursor-pointer select-none"
-                        style="min-height: 440px; transform-style: preserve-3d; -webkit-transform-style: preserve-3d; transition: transform 0.5s cubic-bezier(0.34, 1.4, 0.64, 1); will-change: transform; transform: ${isFlipped ? 'rotateY(180deg)' : 'rotateY(0deg)'};"
+                <div class="flashcard-3d-stage flex flex-col items-center justify-center min-h-[410px] max-w-xl mx-auto">
+                    <div class="flashcard-3d-shadow" aria-hidden="true"></div>
+                    <div id="flashcard3DFlipper"
+                        role="button"
+                        tabindex="0"
+                        aria-pressed="${isFlipped ? 'true' : 'false'}"
+                        aria-label="Lật thẻ từ vựng ${w.word}"
+                        class="flashcard-3d-flipper w-full cursor-pointer select-none ${isFlipped ? 'is-flipped' : ''}"
+                        onkeydown="if(event.key==='Enter' && event.target===this){ event.preventDefault(); VocabularyEngine.flipCard(); }"
                         onclick="VocabularyEngine.flipCard()">
-                        
-                        <!-- ============================================== -->
-                        <!-- 1. MẶT TRƯỚC (FRONT FACE - ENGLISH & AUDIO)    -->
-                        <!-- ============================================== -->
-                        <div class="absolute inset-0 w-full h-full rounded-3xl border-2 border-indigo-100 dark:border-slate-800 bg-gradient-to-br from-white via-slate-50/50 to-indigo-50/30 dark:from-slate-900 dark:via-slate-850 dark:to-slate-900 p-7 sm:p-9 shadow-xl flex flex-col justify-between"
-                            style="backface-visibility: hidden; -webkit-backface-visibility: hidden; transform: rotateY(0deg);">
-                            
-                            <!-- Front Header -->
-                            <div class="flex items-center justify-between pb-2 border-b border-slate-100 dark:border-slate-800">
+
+                        <!-- MẶT TRƯỚC -->
+                        <div class="flashcard-face flashcard-face-front absolute inset-0 w-full h-full rounded-2xl border border-slate-200/90 dark:border-slate-700 bg-slate-50/75 dark:bg-slate-800/75 p-6 sm:p-8 flex flex-col justify-between">
+                            <div class="flashcard-face-sheen" aria-hidden="true"></div>
+
+                            <div class="flex items-center justify-between pb-3 border-b border-slate-200/70 dark:border-slate-700/70 relative z-[1]">
                                 <div class="flex items-center gap-2">
-                                    <span class="px-3 py-1 rounded-full bg-indigo-50 text-indigo-700 dark:bg-indigo-950/60 dark:text-indigo-300 font-extrabold text-[11px] uppercase tracking-wider border border-indigo-200/80 dark:border-indigo-800">
+                                    <span class="px-2.5 py-0.5 rounded-md bg-slate-900 text-white dark:bg-slate-700 text-[10.5px] font-bold uppercase tracking-wider">
                                         ${w.type || 'Word'}
                                     </span>
-                                    <span class="px-2.5 py-0.5 rounded-full bg-slate-100 text-slate-600 dark:bg-slate-800 dark:text-slate-400 font-bold text-[10px]">
-                                        ETS 2026 Core
+                                    <span class="text-[11px] font-medium text-slate-400">
+                                        ${this.currentTopicTitle || 'Core Vocabulary'}
                                     </span>
                                 </div>
-                                <span class="text-xs text-indigo-600 dark:text-indigo-400 font-bold flex items-center gap-1.5 animate-pulse">
-                                    <i class="fa-solid fa-arrows-rotate text-[11px]"></i>
+                                <span class="text-[11px] text-slate-400 font-medium flex items-center gap-1.5">
+                                    <i class="fa-solid fa-arrows-rotate text-[10px]"></i>
                                     <span>Chạm để lật</span>
                                 </span>
                             </div>
 
-                            <!-- Front Core: Headword & IPA -->
-                            <div class="py-6 text-center my-auto space-y-3">
-                                <h2 class="text-3xl sm:text-4xl lg:text-5xl font-black text-slate-900 dark:text-white tracking-tight drop-shadow-xs">
+                            <div class="py-6 text-center my-auto space-y-4 relative z-[1]">
+                                <h2 class="text-3xl sm:text-4xl lg:text-5xl font-bold text-slate-900 dark:text-white tracking-tight">
                                     ${w.word}
                                 </h2>
-                                <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-slate-100/80 dark:bg-slate-800/80 border border-slate-200 dark:border-slate-700 text-xs font-semibold text-slate-600 dark:text-slate-300">
-                                    <span>🇺🇸 US ${w.ipaUS || ''}</span>
-                                    <span class="text-slate-300 dark:text-slate-600">•</span>
-                                    <span>🇬🇧 UK ${w.ipaUK || ''}</span>
-                                </div>
+                                ${(cleanIpaUS || cleanIpaUK) ? `
+                                    <div class="inline-flex items-center gap-2.5 px-3.5 py-1 rounded-full bg-white dark:bg-slate-900 border border-slate-200/80 dark:border-slate-700 text-xs font-mono text-slate-500 dark:text-slate-300">
+                                        ${cleanIpaUS ? `<span><strong class="font-sans text-[10px] uppercase text-slate-400 mr-1">US</strong>${cleanIpaUS}</span>` : ''}
+                                        ${(cleanIpaUS && cleanIpaUK) ? '<span class="text-slate-300 dark:text-slate-600">·</span>' : ''}
+                                        ${cleanIpaUK ? `<span><strong class="font-sans text-[10px] uppercase text-slate-400 mr-1">UK</strong>${cleanIpaUK}</span>` : ''}
+                                    </div>
+                                ` : ''}
 
-                                <!-- Audio Pronunciation Buttons -->
-                                <div class="flex items-center justify-center gap-3 pt-2" onclick="event.stopPropagation()">
-                                    <button type="button" onclick="VocabularyEngine.speakWord('${w.word}', 'US')" class="px-4 py-2 rounded-xl bg-indigo-50 hover:bg-indigo-100 text-indigo-700 dark:bg-slate-800 dark:hover:bg-slate-750 dark:text-indigo-300 border border-indigo-200 dark:border-slate-700 text-xs font-bold flex items-center gap-2 transition active:scale-95 shadow-2xs">
-                                        <i class="fa-solid fa-volume-high text-xs text-indigo-600 dark:text-indigo-400"></i>
-                                        <span>🇺🇸 US (Mỹ)</span>
+                                <div class="flex items-center justify-center gap-2.5 pt-1" onclick="event.stopPropagation()">
+                                    <button type="button" onclick="VocabularyEngine.speakWord('${w.word}', 'US')" class="px-3.5 py-1.5 rounded-xl bg-white hover:bg-slate-100 text-slate-700 dark:bg-slate-900 dark:hover:bg-slate-800 dark:text-slate-200 border border-slate-200 dark:border-slate-700 text-xs font-semibold flex items-center gap-1.5 transition active:scale-95 cursor-pointer">
+                                        <i class="fa-solid fa-volume-high text-[11px] text-slate-500"></i>
+                                        <span>US · Mỹ</span>
                                     </button>
-                                    <button type="button" onclick="VocabularyEngine.speakWord('${w.word}', 'UK')" class="px-4 py-2 rounded-xl bg-indigo-50 hover:bg-indigo-100 text-indigo-700 dark:bg-slate-800 dark:hover:bg-slate-750 dark:text-indigo-300 border border-indigo-200 dark:border-slate-700 text-xs font-bold flex items-center gap-2 transition active:scale-95 shadow-2xs">
-                                        <i class="fa-solid fa-volume-high text-xs text-indigo-600 dark:text-indigo-400"></i>
-                                        <span>🇬🇧 UK (Anh)</span>
+                                    <button type="button" onclick="VocabularyEngine.speakWord('${w.word}', 'UK')" class="px-3.5 py-1.5 rounded-xl bg-white hover:bg-slate-100 text-slate-700 dark:bg-slate-900 dark:hover:bg-slate-800 dark:text-slate-200 border border-slate-200 dark:border-slate-700 text-xs font-semibold flex items-center gap-1.5 transition active:scale-95 cursor-pointer">
+                                        <i class="fa-solid fa-volume-high text-[11px] text-slate-500"></i>
+                                        <span>UK · Anh</span>
                                     </button>
                                 </div>
                             </div>
 
-                            <!-- Front Footer: Tip & Action Button -->
-                            <div class="pt-2 border-t border-slate-100 dark:border-slate-800 flex flex-col items-center gap-3">
-                                <div class="text-[11px] font-medium text-slate-400 flex items-center gap-1.5">
-                                    <img src="/assets/mascot/may_reading.png" alt="Sói Mây" class="w-4 h-4 object-contain">
-                                    <span>Sói Mây: Ghi nhớ phát âm trước khi lật xem nghĩa tiếng Việt</span>
-                                </div>
-                                <button type="button" onclick="VocabularyEngine.flipCard()" class="px-6 py-2.5 rounded-2xl bg-gradient-to-r from-indigo-600 via-purple-600 to-indigo-600 hover:opacity-95 text-white font-extrabold text-xs shadow-md shadow-indigo-500/25 flex items-center gap-2 transition active:scale-95 cursor-pointer">
-                                    <i class="fa-solid fa-repeat"></i>
-                                    <span>Lật thẻ xem nghĩa (Phím Space)</span>
+                            <div class="pt-3 border-t border-slate-200/70 dark:border-slate-700/70 flex items-center justify-between gap-3 relative z-[1]">
+                                <span class="text-[11px] text-slate-400">Nghe phát âm trước khi lật nghĩa</span>
+                                <button type="button" onclick="event.stopPropagation(); VocabularyEngine.flipCard()" class="px-4 py-2 rounded-xl bg-slate-900 hover:bg-slate-800 dark:bg-indigo-600 dark:hover:bg-indigo-700 text-white font-semibold text-xs flex items-center gap-1.5 transition active:scale-95 cursor-pointer">
+                                    <i class="fa-solid fa-repeat text-[10px]"></i>
+                                    <span>Lật thẻ (Space)</span>
                                 </button>
                             </div>
                         </div>
 
-                        <!-- ============================================== -->
-                        <!-- 2. MẶT SAU (BACK FACE - MEANING, EX & HOOK)    -->
-                        <!-- ============================================== -->
-                        <div class="absolute inset-0 w-full h-full rounded-3xl border-2 border-indigo-200 dark:border-indigo-900 bg-gradient-to-br from-indigo-50/95 via-white to-purple-50/90 dark:from-slate-900 dark:via-slate-850 dark:to-indigo-950/40 p-6 sm:p-8 shadow-xl flex flex-col justify-between overflow-y-auto custom-scrollbar"
-                            style="backface-visibility: hidden; -webkit-backface-visibility: hidden; transform: rotateY(180deg);">
-                            
-                            <!-- Back Header -->
-                            <div class="flex items-center justify-between pb-2 border-b border-indigo-100 dark:border-slate-800">
-                                <div class="flex items-center gap-2">
-                                    <span class="text-sm font-black text-indigo-900 dark:text-indigo-300 uppercase tracking-wider">${w.word}</span>
-                                    <span class="text-xs text-slate-400">${w.type ? '(' + w.type + ')' : ''}</span>
+                        <!-- MẶT SAU -->
+                        <div class="flashcard-face flashcard-face-back absolute inset-0 w-full h-full rounded-2xl border border-slate-200/90 dark:border-slate-700 bg-white dark:bg-slate-900 p-6 sm:p-8 flex flex-col justify-between">
+                            <div class="flashcard-face-sheen" aria-hidden="true"></div>
+
+                            <div class="flex items-center justify-between pb-3 border-b border-slate-200/70 dark:border-slate-800 gap-2 relative z-[1] shrink-0">
+                                <div class="flex items-center gap-2 min-w-0">
+                                    <span class="text-base font-bold text-slate-900 dark:text-white tracking-tight truncate">${w.word}</span>
+                                    <span class="text-xs text-slate-400 shrink-0">${w.type ? '(' + w.type + ')' : ''}</span>
                                 </div>
-                                <span class="px-3.5 py-1 rounded-full bg-emerald-500 text-white text-xs font-black shadow-xs">
+                                <span class="px-3 py-1 rounded-lg bg-emerald-50 dark:bg-emerald-950/50 border border-emerald-200 dark:border-emerald-800 text-emerald-800 dark:text-emerald-200 text-xs font-bold shrink-0">
                                     ${w.vietnameseMeaning}
                                 </span>
                             </div>
 
-                            <!-- Back Content Blocks -->
-                            <div class="space-y-3 py-3 text-left">
-                                <!-- Định nghĩa chuẩn -->
-                                <div class="p-3 rounded-2xl bg-white/90 dark:bg-slate-800/90 border border-indigo-100 dark:border-slate-700/80 shadow-2xs space-y-1">
-                                    <div class="text-[10.5px] font-black uppercase text-indigo-700 dark:text-indigo-300 tracking-wider">Định nghĩa Cambridge:</div>
-                                    <p class="text-xs text-slate-700 dark:text-slate-300 italic leading-relaxed">${w.englishDefinition}</p>
+                            <div class="flex-1 min-h-0 overflow-y-auto custom-scrollbar space-y-3 py-4 text-left my-auto pr-0.5 relative z-[1]">
+                                <div class="p-3.5 rounded-xl bg-slate-50 dark:bg-slate-800/60 border border-slate-200/70 dark:border-slate-700/70 space-y-1">
+                                    <div class="text-[10px] font-bold uppercase tracking-wider text-slate-400">Định nghĩa</div>
+                                    <p class="text-xs text-slate-700 dark:text-slate-200 leading-relaxed">${w.englishDefinition}</p>
                                 </div>
 
-                                <!-- Ví dụ ngữ cảnh ETS -->
-                                <div class="p-3 rounded-2xl bg-white/90 dark:bg-slate-800/90 border border-emerald-100 dark:border-slate-700/80 shadow-2xs space-y-1">
-                                    <div class="text-[10.5px] font-black uppercase text-emerald-700 dark:text-emerald-300 tracking-wider">Ví dụ ngữ cảnh công sở:</div>
-                                    <p class="text-xs font-bold text-slate-800 dark:text-white leading-relaxed">${primaryExample.en}</p>
-                                    <p class="text-[11.5px] text-slate-600 dark:text-slate-400">${primaryExample.vi}</p>
+                                <div class="p-3.5 rounded-xl bg-slate-50 dark:bg-slate-800/60 border-l-2 border-l-emerald-500 border-y border-r border-slate-200/70 dark:border-slate-700/70 space-y-1">
+                                    <div class="text-[10px] font-bold uppercase tracking-wider text-emerald-700 dark:text-emerald-400">Ví dụ ngữ cảnh</div>
+                                    <p class="text-xs font-semibold text-slate-900 dark:text-white leading-relaxed">${primaryExample.en}</p>
+                                    <p class="text-[11.5px] text-slate-500 dark:text-slate-400">${primaryExample.vi}</p>
                                 </div>
 
-                                <!-- Mẹo ghi nhớ Mnemonic Hook -->
-                                <div class="p-2.5 rounded-2xl bg-amber-50/90 dark:bg-slate-800/90 border border-amber-200/70 dark:border-slate-700 text-xs text-amber-900 dark:text-amber-300 font-semibold flex items-start gap-2 shadow-2xs">
-                                    <span class="text-amber-500 text-sm shrink-0">💡</span>
+                                <div class="p-3 rounded-xl bg-amber-50/60 dark:bg-amber-950/20 border border-amber-200/70 dark:border-amber-900/50 text-xs text-amber-900 dark:text-amber-200 flex items-start gap-2">
+                                    <i class="fa-regular fa-lightbulb text-amber-600 dark:text-amber-400 text-xs mt-0.5 shrink-0"></i>
                                     <div class="leading-relaxed">
-                                        <strong class="font-bold text-amber-800 dark:text-amber-200">Mẹo ghi nhớ liên tưởng:</strong> ${w.memoryHook || 'Liên hệ từ vựng với văn cảnh hợp đồng và công việc hàng ngày.'}
+                                        <span class="font-semibold">Mẹo nhớ:</span> ${w.memoryHook || 'Liên hệ từ vựng với văn cảnh giao tiếp và công việc hàng ngày.'}
                                     </div>
                                 </div>
                             </div>
 
-                            <!-- Back Footer: Flip Back Button -->
-                            <div class="pt-2 border-t border-indigo-100 dark:border-slate-800 text-center" onclick="event.stopPropagation()">
-                                <button type="button" onclick="VocabularyEngine.flipCard()" class="px-5 py-2 rounded-xl bg-slate-200 hover:bg-slate-300 dark:bg-slate-750 dark:hover:bg-slate-700 text-slate-800 dark:text-slate-200 font-extrabold text-xs inline-flex items-center gap-1.5 transition active:scale-95 cursor-pointer">
-                                    <i class="fa-solid fa-arrow-rotate-left"></i>
-                                    <span>Lật lại mặt trước (Space)</span>
+                            <div class="pt-3 border-t border-slate-200/70 dark:border-slate-800 flex justify-end relative z-[1] shrink-0" onclick="event.stopPropagation()">
+                                <button type="button" onclick="VocabularyEngine.flipCard()" class="px-4 py-1.5 rounded-xl bg-slate-100 hover:bg-slate-200 dark:bg-slate-800 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-200 font-semibold text-xs inline-flex items-center gap-1.5 transition active:scale-95 cursor-pointer">
+                                    <i class="fa-solid fa-arrow-rotate-left text-[10px]"></i>
+                                    <span>Mặt trước (Space)</span>
                                 </button>
                             </div>
                         </div>
@@ -1589,17 +1673,35 @@
                 fb.className = isCorrect ? 'p-4 rounded-2xl bg-emerald-50 dark:bg-emerald-950/50 border border-emerald-200 space-y-1' : 'p-4 rounded-2xl bg-rose-50 dark:bg-rose-950/50 border border-rose-200 space-y-1';
                 fb.innerHTML = `
                     <div class="text-xs font-black ${isCorrect ? 'text-emerald-800 dark:text-emerald-300' : 'text-rose-800 dark:text-rose-300'} flex items-center gap-1.5">
-                        <span>${isCorrect ? '✔ Chính xác (+5 XP)' : '✕ Chưa chính xác'}</span>
+                        <span>${isCorrect ? '✔ Chính xác' : '✕ Chưa chính xác'}</span>
                     </div>
                     <p class="text-xs text-slate-700 dark:text-slate-300">${selected.explanation}</p>
                 `;
             }
 
             this.playFeedbackAudio(isCorrect);
-            if (isCorrect && window.state) {
-                window.state.xp = (window.state.xp || 0) + 5;
-                if (typeof updateDashboardMetrics === 'function') updateDashboardMetrics();
+            if (isCorrect) {
+                this.recordVocabRecallWord(w);
+                this.saveMasteredWordToken(w);
+                if (window.state) {
+                    window.state.xp = (window.state.xp || 0) + 5;
+                    if (typeof updateDashboardMetrics === 'function') updateDashboardMetrics();
+                }
+                if (window.PersonalizedRoadmapEngine && typeof window.PersonalizedRoadmapEngine.syncCefrCredits === 'function') {
+                    window.PersonalizedRoadmapEngine.syncCefrCredits();
+                }
             }
+        },
+
+        recordVocabRecallWord(w) {
+            try {
+                const token = String(w?.word || '').trim().toLowerCase();
+                if (!token) return;
+                const list = JSON.parse(localStorage.getItem('vocab_recall_words_v1') || '[]') || [];
+                const set = new Set(Array.isArray(list) ? list : []);
+                set.add(token);
+                localStorage.setItem('vocab_recall_words_v1', JSON.stringify(Array.from(set)));
+            } catch (e) {}
         },
 
         // TAB 4: GÕ CHÍNH TẢ & PHÁT ÂM (DICTATION)
@@ -1654,9 +1756,16 @@
 
             fb.classList.remove('hidden');
             if (val === target) {
+                this.masteredWordsMap[w.id] = true;
+                this.saveMasteredWordToken(w);
+                this.recordVocabRecallWord(w);
+                this.saveState();
                 fb.className = 'p-3.5 rounded-2xl bg-emerald-50 text-emerald-800 border border-emerald-200 font-extrabold';
                 fb.innerHTML = '🎉 Chính xác 100%! Bạn đã nắm chắc chính tả từ này.';
                 this.playFeedbackAudio(true);
+                if (window.PersonalizedRoadmapEngine && typeof window.PersonalizedRoadmapEngine.syncCefrCredits === 'function') {
+                    window.PersonalizedRoadmapEngine.syncCefrCredits();
+                }
             } else {
                 fb.className = 'p-3.5 rounded-2xl bg-rose-50 text-rose-800 border border-rose-200 font-bold animate-shake';
                 fb.innerHTML = `Chưa đúng rồi! Từ chính xác là: <strong class="underline">${w.word}</strong>. Hãy thử lại nhé!`;
@@ -1754,6 +1863,32 @@
             let startY = 0;
             let currentDx = 0;
             let isDragging = false;
+            let tiltRaf = null;
+
+            // Interactive 3D parallax pointer tilt on fine desktop cursors
+            const canHoverTilt = window.matchMedia && window.matchMedia('(hover: hover) and (pointer: fine)').matches;
+            if (canHoverTilt) {
+                flipper.addEventListener('pointermove', (e) => {
+                    if (isDragging || e.pointerType === 'touch' || flipper.classList.contains('is-flipping')) return;
+                    const rect = flipper.getBoundingClientRect();
+                    if (!rect.width || !rect.height) return;
+                    const nx = ((e.clientX - rect.left) / rect.width - 0.5) * 2;
+                    const ny = ((e.clientY - rect.top) / rect.height - 0.5) * 2;
+                    const dir = this.isFlipped ? -1 : 1;
+                    const rx = (-ny * 5.5).toFixed(2) + 'deg';
+                    const ry = (nx * 7.5 * dir).toFixed(2) + 'deg';
+                    if (tiltRaf) cancelAnimationFrame(tiltRaf);
+                    tiltRaf = requestAnimationFrame(() => {
+                        flipper.style.setProperty('--card-rx', rx);
+                        flipper.style.setProperty('--card-ry', ry);
+                    });
+                });
+                flipper.addEventListener('pointerleave', () => {
+                    if (tiltRaf) cancelAnimationFrame(tiltRaf);
+                    flipper.style.setProperty('--card-rx', '0deg');
+                    flipper.style.setProperty('--card-ry', '0deg');
+                });
+            }
 
             flipper.addEventListener('touchstart', (e) => {
                 if (e.touches.length !== 1) return;
@@ -1785,7 +1920,7 @@
             flipper.addEventListener('touchend', (e) => {
                 if (!isDragging) return;
                 isDragging = false;
-                flipper.style.transition = 'transform 0.45s cubic-bezier(0.34, 1.4, 0.64, 1)';
+                flipper.style.transition = '';
 
                 const baseRot = this.isFlipped ? 'rotateY(180deg)' : 'rotateY(0deg)';
                 const now = Date.now();
@@ -1793,6 +1928,7 @@
                 // 1. Double Tap Detection (Chạm đúp lật mặt thẻ 3D + Phát âm)
                 if (Math.abs(currentDx) < 10) {
                     if (now - lastTapTime < 280) {
+                        flipper.style.transform = '';
                         this.flipCard();
                         if ('vibrate' in navigator) navigator.vibrate(15);
                         lastTapTime = 0;
@@ -1819,8 +1955,8 @@
                         this.markUnmastered();
                     }, 200);
                 } else {
-                    // Trả về vị trí cân bằng
-                    flipper.style.transform = baseRot;
+                    // Trả về vị trí cân bằng dựa theo class .is-flipped chuẩn CSS
+                    flipper.style.transform = '';
                 }
             });
         },
@@ -1829,7 +1965,19 @@
             this.isFlipped = !this.isFlipped;
             const flipper = document.getElementById('flashcard3DFlipper');
             if (flipper) {
-                flipper.style.transform = this.isFlipped ? 'rotateY(180deg)' : 'rotateY(0deg)';
+                flipper.style.transition = '';
+                flipper.style.transform = '';
+                flipper.style.setProperty('--card-rx', '0deg');
+                flipper.style.setProperty('--card-ry', '0deg');
+                flipper.setAttribute('aria-pressed', this.isFlipped ? 'true' : 'false');
+                flipper.classList.remove('is-flipping');
+                void flipper.offsetWidth;
+                flipper.classList.toggle('is-flipped', this.isFlipped);
+                flipper.classList.add('is-flipping');
+                clearTimeout(this._flipAnimTimer);
+                const finishFlip = () => flipper.classList.remove('is-flipping');
+                const reduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+                this._flipAnimTimer = setTimeout(finishFlip, reduced ? 400 : 720);
             } else {
                 this.renderStudyWorkspace();
             }
@@ -1851,6 +1999,22 @@
             }
         },
 
+        advanceRoadmapDeck(delayMs = 600) {
+            const q = window._roadmapVocabQueue;
+            const decks = Array.isArray(q?.decks) ? q.decks : [];
+            if (decks.length <= 1 || !window.PersonalizedRoadmapEngine) return false;
+            const rm = window.PersonalizedRoadmapEngine;
+            const curIdx = decks.findIndex(d => d === this.currentTopicTitle);
+            const candidates = [...decks.slice(curIdx + 1), ...decks.slice(0, Math.max(0, curIdx))];
+            const nextDeck = candidates.find(d => d !== this.currentTopicTitle && !rm._isVocabDeckDone(d, !!q.recall));
+            if (!nextDeck) return false;
+            if (typeof showToast === 'function') showToast(`🎉 Xong "${this.currentTopicTitle}"! Đang chuyển tiếp sang "${nextDeck}"...`);
+            setTimeout(() => {
+                rm.openVocabDeck(nextDeck, { tab: q.recall ? 'quiz' : this.activeStudyTab || 'word', queue: q });
+            }, delayMs);
+            return true;
+        },
+
         nextWord() {
             if (this.currentWordIndex < this.currentWords.length - 1) {
                 this.currentWordIndex++;
@@ -1861,6 +2025,7 @@
                     if (w) this.speakWord(w.word, 'US');
                 }
             } else {
+                if (this.advanceRoadmapDeck(600)) return;
                 showToast('🎉 Chúc mừng! Bạn đã hoàn thành toàn bộ danh sách từ của chủ đề này!');
             }
         },
@@ -1878,9 +2043,20 @@
             this.nextWord();
         },
 
+        saveMasteredWordToken(w) {
+            try {
+                if (!w || !w.word) return;
+                const key = 'vocab_mastered_words_v1';
+                const set = new Set(JSON.parse(localStorage.getItem(key) || '[]') || []);
+                set.add(String(w.word).trim().toLowerCase());
+                localStorage.setItem(key, JSON.stringify(Array.from(set)));
+            } catch (e) {}
+        },
+
         markMastered() {
             const w = this.currentWords[this.currentWordIndex];
             this.masteredWordsMap[w.id] = true;
+            this.saveMasteredWordToken(w);
             this.saveState();
             this.playFeedbackAudio(true);
 
@@ -1891,13 +2067,16 @@
             }
 
             if (window.SoiMayCompanion) {
-                window.SoiMayCompanion.celebrate(`Tuyệt vời! Thuộc từ "${w.word}" (+5 XP)!`);
+                window.SoiMayCompanion.celebrate(`Tuyệt vời! Thuộc từ "${w.word}"!`);
             } else if (typeof showToast === 'function') {
-                showToast(`✨ Đã ghi nhận thuộc từ: "${w.word}" (+5 XP)`);
+                showToast(`✨ Đã ghi nhận thuộc từ: "${w.word}"`);
             }
 
             if (window.EtsAdaptiveScorer && typeof window.EtsAdaptiveScorer.renderDashboardWidget === 'function') {
                 window.EtsAdaptiveScorer.renderDashboardWidget();
+            }
+            if (window.PersonalizedRoadmapEngine && typeof window.PersonalizedRoadmapEngine.syncCefrCredits === 'function') {
+                window.PersonalizedRoadmapEngine.syncCefrCredits();
             }
 
             setTimeout(() => this.nextWord(), 400);
@@ -1989,111 +2168,102 @@
             const isAllCompleted = this.matchedItemIds.length === this.matchCurrentItems.length && this.matchCurrentItems.length > 0;
 
             container.innerHTML = `
-                <div class="space-y-5 pb-20 max-w-5xl mx-auto">
-                    <!-- 5.2. HEADER ARENA & TOOLBAR -->
-                    <div class="glass-panel rounded-3xl p-5 sm:p-6 border border-white/70 dark:border-slate-800 shadow-sm space-y-4">
+                <div class="space-y-4 pb-32 max-w-5xl mx-auto">
+                    <!-- 5.2. MINIMALIST MATCH ARENA HEADER -->
+                    <div class="bg-white/95 dark:bg-slate-900/95 rounded-2xl p-4 sm:p-5 border border-slate-200/80 dark:border-slate-800 shadow-2xs space-y-3.5">
                         <div class="flex flex-wrap items-center justify-between gap-3">
                             <div class="flex items-center gap-3">
-                                <button onclick="VocabularyEngine.navigateToHub()" class="w-9 h-9 rounded-2xl bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-slate-700 dark:text-slate-200 hover:bg-purple-50 hover:text-purple-600 flex items-center justify-center transition shadow-xs" title="Quay lại">
+                                <button onclick="VocabularyEngine.navigateToHub()" class="w-8 h-8 rounded-xl bg-slate-50 dark:bg-slate-800 border border-slate-200/80 dark:border-slate-700 text-slate-600 dark:text-slate-300 hover:text-slate-900 hover:bg-slate-100 flex items-center justify-center transition cursor-pointer" title="Quay lại">
                                     <i class="fa-solid fa-arrow-left text-xs"></i>
                                 </button>
                                 <div>
-                                    <span class="px-2.5 py-0.5 rounded-full bg-indigo-100 text-indigo-800 text-[10.5px] font-black uppercase tracking-wider">Trò chơi tương tác</span>
-                                    <h1 class="text-lg sm:text-xl font-black text-slate-900 dark:text-white mt-1">
-                                        Ghép cụm từ & Collocation TOEIC Gamified
+                                    <span class="text-[10.5px] font-bold uppercase tracking-wider text-slate-400">Ghép cụm từ · Collocation</span>
+                                    <h1 class="text-base sm:text-lg font-bold text-slate-900 dark:text-white tracking-tight">
+                                        Đấu trường Ghép cụm từ TOEIC
                                     </h1>
-                                    <p class="text-xs text-slate-500">Chọn 1 cụm từ tiếng Anh bên trái và ghép với nghĩa tiếng Việt tương ứng bên phải.</p>
                                 </div>
                             </div>
 
-                            <!-- Right Toolset: Combo Streak, Timer & Reset -->
-                            <div class="flex items-center gap-2 sm:gap-3 flex-wrap">
-                                <!-- Combo Badge -->
-                                <div class="px-3 py-1.5 rounded-2xl bg-gradient-to-r from-orange-500 to-amber-500 text-white font-black text-xs shadow-md flex items-center gap-1.5">
-                                    <span class="text-base animate-pulse">🔥</span>
-                                    <span>Combo x${this.matchComboStreak}!</span>
+                            <div class="flex items-center gap-2 flex-wrap">
+                                <div class="px-3 py-1.5 rounded-xl bg-amber-50 dark:bg-amber-950/50 border border-amber-200/80 text-amber-800 dark:text-amber-300 font-bold text-xs flex items-center gap-1.5 tabular-nums">
+                                    <i class="fa-solid fa-bolt text-[11px] text-amber-500"></i>
+                                    <span>Combo x${this.matchComboStreak}</span>
                                 </div>
 
-                                <!-- Timer -->
-                                <div class="px-3.5 py-1.5 rounded-2xl bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-200 font-mono text-xs font-black border border-slate-200 dark:border-slate-700 flex items-center gap-1.5">
-                                    <i class="fa-regular fa-clock text-purple-600"></i>
+                                <div class="px-3 py-1.5 rounded-xl bg-slate-50 dark:bg-slate-800 text-slate-700 dark:text-slate-200 font-mono text-xs font-semibold border border-slate-200/80 dark:border-slate-700 flex items-center gap-1.5">
+                                    <i class="fa-regular fa-clock text-slate-500"></i>
                                     <span id="matchTimerDisplay">00:00</span>
                                 </div>
 
-                                <!-- Reset Button -->
-                                <button onclick="VocabularyEngine.startMatchGame(VocabularyEngine.matchLevelFilter)" class="px-3.5 py-1.5 rounded-2xl bg-purple-600 hover:bg-purple-700 text-white text-xs font-bold flex items-center gap-1.5 shadow-sm transition">
-                                    <i class="fa-solid fa-rotate"></i>
+                                <button onclick="VocabularyEngine.startMatchGame(VocabularyEngine.matchLevelFilter)" class="px-3.5 py-1.5 rounded-xl bg-slate-900 hover:bg-slate-800 dark:bg-indigo-600 text-white text-xs font-semibold flex items-center gap-1.5 transition cursor-pointer">
+                                    <i class="fa-solid fa-rotate text-[11px]"></i>
                                     <span>Đổi bộ mới</span>
                                 </button>
                             </div>
                         </div>
 
-                        <!-- Level Filter Segmented Bar -->
-                        <div class="flex flex-wrap items-center gap-2 pt-2 border-t border-slate-100 dark:border-slate-800 text-xs">
-                            <span class="font-bold text-slate-400 mr-1">Lọc cấp độ:</span>
-                            <button onclick="VocabularyEngine.startMatchGame('ALL')" class="px-3 py-1 rounded-xl font-bold transition ${this.matchLevelFilter === 'ALL' ? 'bg-purple-600 text-white shadow-xs' : 'bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300'}">
+                        <div class="flex flex-wrap items-center gap-1.5 pt-2.5 border-t border-slate-100 dark:border-slate-800 text-xs">
+                            <span class="font-medium text-slate-400 mr-1">Cấp độ:</span>
+                            <button onclick="VocabularyEngine.startMatchGame('ALL')" class="px-2.5 py-1 rounded-lg font-semibold transition cursor-pointer ${this.matchLevelFilter === 'ALL' ? 'bg-slate-900 text-white dark:bg-indigo-600' : 'bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300'}">
                                 Tất cả
                             </button>
-                            <button onclick="VocabularyEngine.startMatchGame('0-500')" class="px-3 py-1 rounded-xl font-bold transition ${this.matchLevelFilter === '0-500' ? 'bg-emerald-600 text-white shadow-xs' : 'bg-emerald-50 text-emerald-800 border border-emerald-200'}">
-                                🌱 0-500: Căn bản
+                            <button onclick="VocabularyEngine.startMatchGame('0-500')" class="px-2.5 py-1 rounded-lg font-semibold transition cursor-pointer ${this.matchLevelFilter === '0-500' ? 'bg-emerald-600 text-white' : 'bg-slate-50 text-slate-600 border border-slate-200/80'}">
+                                0–500 Căn bản
                             </button>
-                            <button onclick="VocabularyEngine.startMatchGame('600+')" class="px-3 py-1 rounded-xl font-bold transition ${this.matchLevelFilter === '600+' ? 'bg-indigo-600 text-white shadow-xs' : 'bg-indigo-50 text-indigo-800 border border-indigo-200'}">
-                                🚀 600+: Ra trường
+                            <button onclick="VocabularyEngine.startMatchGame('600+')" class="px-2.5 py-1 rounded-lg font-semibold transition cursor-pointer ${this.matchLevelFilter === '600+' ? 'bg-indigo-600 text-white' : 'bg-slate-50 text-slate-600 border border-slate-200/80'}">
+                                600+ Cốt lõi
                             </button>
-                            <button onclick="VocabularyEngine.startMatchGame('800+')" class="px-3 py-1 rounded-xl font-bold transition ${this.matchLevelFilter === '800+' ? 'bg-amber-600 text-white shadow-xs' : 'bg-amber-50 text-amber-800 border border-amber-200'}">
-                                👑 800+: Nâng cao
+                            <button onclick="VocabularyEngine.startMatchGame('800+')" class="px-2.5 py-1 rounded-lg font-semibold transition cursor-pointer ${this.matchLevelFilter === '800+' ? 'bg-amber-600 text-white' : 'bg-slate-50 text-slate-600 border border-slate-200/80'}">
+                                800+ Nâng cao
                             </button>
                         </div>
                     </div>
 
                     <!-- 5.3. INTERACTIVE 2-COLUMN MATCH BOARD -->
                     <div class="relative">
-                        <!-- Popover câu ví dụ 2 giây khi ghép đúng -->
-                        <div id="matchSentencePopover" class="hidden absolute top-2 left-1/2 -translate-x-1/2 z-30 max-w-md w-full bg-white dark:bg-slate-900 border-2 border-emerald-500 rounded-2xl p-4 shadow-2xl text-center space-y-1 transition-all duration-300"></div>
+                        <div id="matchSentencePopover" class="hidden absolute top-2 left-1/2 -translate-x-1/2 z-30 max-w-md w-full bg-white dark:bg-slate-900 border border-emerald-400 rounded-2xl p-4 shadow-xl text-center space-y-1 transition-all duration-300"></div>
 
-                        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 sm:gap-6">
-                            <!-- Cột Trái: 5 Cụm Tiếng Anh -->
-                            <div class="space-y-3">
-                                <div class="text-xs font-black uppercase text-purple-700 dark:text-purple-300 flex items-center gap-1.5 pb-1">
-                                    <span>🇬🇧 Cụm từ Tiếng Anh</span>
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 sm:gap-5">
+                            <div class="space-y-2.5">
+                                <div class="text-[11px] font-bold uppercase tracking-wider text-slate-400 pb-1">
+                                    Cụm từ Tiếng Anh
                                 </div>
                                 ${this.matchLeftItems.map(item => {
                                     const isMatched = this.matchedItemIds.includes(item.id);
                                     const isSelected = this.selectedLeftId === item.id;
-                                    let cls = 'bg-white dark:bg-slate-850 border-slate-200 dark:border-slate-800 hover:border-indigo-400 cursor-pointer shadow-xs';
+                                    let cls = 'bg-white dark:bg-slate-900 border-slate-200/90 dark:border-slate-800 hover:border-slate-400 cursor-pointer';
                                     
                                     if (isMatched) {
-                                        cls = 'bg-emerald-50/70 dark:bg-emerald-950/40 border-2 border-emerald-500 text-emerald-900 dark:text-emerald-200 opacity-60 pointer-events-none';
+                                        cls = 'bg-emerald-50/70 dark:bg-emerald-950/40 border-emerald-400 text-emerald-900 dark:text-emerald-200 opacity-60 pointer-events-none';
                                     } else if (isSelected) {
-                                        cls = 'ring-2 ring-indigo-500 shadow-lg bg-indigo-50/80 dark:bg-indigo-950/50 border-indigo-400 match-glow-selected';
+                                        cls = 'ring-2 ring-slate-900 dark:ring-indigo-500 bg-slate-50 dark:bg-indigo-950/50 border-slate-900';
                                     }
 
                                     return `
-                                        <div id="match-card-left-${item.id}" onclick="VocabularyEngine.handleSelectMatchLeft('${item.id}')" class="p-4 rounded-2xl border transition-all duration-200 flex items-center justify-between gap-3 ${cls}">
-                                            <span class="text-xs sm:text-sm font-bold text-slate-800 dark:text-slate-100">${item.english}</span>
-                                            <i class="fa-solid fa-link text-xs text-indigo-500 ${isSelected ? 'fa-spin' : ''}"></i>
+                                        <div id="match-card-left-${item.id}" onclick="VocabularyEngine.handleSelectMatchLeft('${item.id}')" class="px-4 py-3 rounded-xl border transition flex items-center justify-between gap-3 ${cls}">
+                                            <span class="text-xs sm:text-sm font-semibold text-slate-800 dark:text-slate-100">${item.english}</span>
+                                            <i class="fa-solid fa-link text-[11px] ${isSelected ? 'text-slate-900' : 'text-slate-300'}"></i>
                                         </div>
                                     `;
                                 }).join('')}
                             </div>
 
-                            <!-- Cột Phải: 5 Nghĩa Tiếng Việt -->
-                            <div class="space-y-3">
-                                <div class="text-xs font-black uppercase text-emerald-700 dark:text-emerald-300 flex items-center gap-1.5 pb-1">
-                                    <span>🇻🇳 Bản dịch Tiếng Việt</span>
+                            <div class="space-y-2.5">
+                                <div class="text-[11px] font-bold uppercase tracking-wider text-slate-400 pb-1">
+                                    Nghĩa Tiếng Việt
                                 </div>
                                 ${this.matchRightItems.map(item => {
                                     const isMatched = this.matchedItemIds.includes(item.id);
-                                    let cls = 'bg-white dark:bg-slate-850 border-slate-200 dark:border-slate-800 hover:border-indigo-400 cursor-pointer shadow-xs';
+                                    let cls = 'bg-white dark:bg-slate-900 border-slate-200/90 dark:border-slate-800 hover:border-slate-400 cursor-pointer';
 
                                     if (isMatched) {
-                                        cls = 'bg-emerald-50/70 dark:bg-emerald-950/40 border-2 border-emerald-500 text-emerald-900 dark:text-emerald-200 opacity-60 pointer-events-none';
+                                        cls = 'bg-emerald-50/70 dark:bg-emerald-950/40 border-emerald-400 text-emerald-900 dark:text-emerald-200 opacity-60 pointer-events-none';
                                     }
 
                                     return `
-                                        <div id="match-card-right-${item.id}" onclick="VocabularyEngine.handleSelectMatchRight('${item.id}')" class="p-4 rounded-2xl border transition-all duration-200 flex items-center justify-between gap-3 ${cls}">
-                                            <span class="text-xs sm:text-sm font-semibold text-slate-700 dark:text-slate-200">${item.vietnamese}</span>
-                                            ${isMatched ? '<span class="text-emerald-600 font-bold text-xs">✔</span>' : '<span class="text-slate-300">○</span>'}
+                                        <div id="match-card-right-${item.id}" onclick="VocabularyEngine.handleSelectMatchRight('${item.id}')" class="px-4 py-3 rounded-xl border transition flex items-center justify-between gap-3 ${cls}">
+                                            <span class="text-xs sm:text-sm font-medium text-slate-700 dark:text-slate-200">${item.vietnamese}</span>
+                                            ${isMatched ? '<i class="fa-solid fa-check text-emerald-600 text-xs"></i>' : '<span class="w-3 h-3 rounded-full border border-slate-200"></span>'}
                                         </div>
                                     `;
                                 }).join('')}
@@ -2101,22 +2271,23 @@
                         </div>
                     </div>
 
-                    <!-- VICTORY MODAL / BANNER KHI HOÀN THÀNH CẢ 5 CẶP -->
                     ${isAllCompleted ? `
-                        <div class="glass-panel rounded-3xl p-6 sm:p-8 border-2 border-emerald-400 text-center space-y-4 shadow-xl bg-gradient-to-br from-emerald-50/90 via-teal-50/80 to-white dark:from-slate-800 dark:to-slate-850 animate-bounce-short">
-                            <div class="text-4xl">🎉 🏆 ✨</div>
-                            <h2 class="text-xl sm:text-2xl font-black text-emerald-900 dark:text-emerald-200">
-                                Xuất sắc! Bạn đã hoàn thành Đấu trường Ghép cụm từ!
+                        <div class="bg-white dark:bg-slate-900 rounded-2xl p-6 border border-emerald-300 text-center space-y-3 shadow-2xs">
+                            <div class="w-10 h-10 rounded-xl bg-emerald-50 text-emerald-600 flex items-center justify-center mx-auto">
+                                <i class="fa-solid fa-trophy"></i>
+                            </div>
+                            <h2 class="text-base sm:text-lg font-bold text-slate-900 dark:text-white">
+                                Hoàn thành Đấu trường Ghép cụm từ
                             </h2>
-                            <p class="text-xs text-slate-600 dark:text-slate-300 max-w-md mx-auto">
-                                Thời gian hoàn thành: <strong>${this.matchTimerSeconds}s</strong> • Nhận thưởng: <strong class="text-purple-600 font-black">+${this.matchEarnedXP || 50} XP</strong>
+                            <p class="text-xs text-slate-500">
+                                Thời gian hoàn thành: <strong class="text-slate-900 dark:text-white">${this.matchTimerSeconds}s</strong>
                             </p>
-                            <div class="flex items-center justify-center gap-3 pt-2">
-                                <button onclick="VocabularyEngine.startMatchGame(VocabularyEngine.matchLevelFilter)" class="px-6 py-2.5 rounded-2xl bg-gradient-to-r from-emerald-600 to-teal-600 text-white font-extrabold text-xs shadow-md shadow-emerald-500/25 hover:scale-105 active:scale-95 transition">
-                                    Chơi tiếp bộ khác ➔
+                            <div class="flex items-center justify-center gap-2.5 pt-1">
+                                <button onclick="VocabularyEngine.startMatchGame(VocabularyEngine.matchLevelFilter)" class="px-4 py-2 rounded-xl bg-slate-900 hover:bg-slate-800 text-white font-semibold text-xs transition cursor-pointer">
+                                    Chơi bộ khác →
                                 </button>
-                                <button onclick="VocabularyEngine.navigateToHub()" class="px-4 py-2.5 rounded-2xl bg-slate-100 hover:bg-slate-200 dark:bg-slate-700 text-slate-700 dark:text-slate-200 font-bold text-xs transition">
-                                    Quay về Trung tâm từ vựng
+                                <button onclick="VocabularyEngine.navigateToHub()" class="px-4 py-2 rounded-xl bg-slate-100 hover:bg-slate-200 dark:bg-slate-800 text-slate-700 dark:text-slate-200 font-semibold text-xs transition cursor-pointer">
+                                    Quay về Từ vựng
                                 </button>
                             </div>
                         </div>
@@ -2260,22 +2431,14 @@
         },
 
         speakWord(text, accent = 'US') {
-            if (typeof window.speechSynthesis !== 'undefined') {
-                window.speechSynthesis.cancel();
-                const ut = new SpeechSynthesisUtterance(text);
-                ut.lang = accent === 'UK' ? 'en-GB' : 'en-US';
-                ut.rate = 0.9;
-                window.speechSynthesis.speak(ut);
+            if (window.AudioService && typeof window.AudioService.playWord === 'function') {
+                window.AudioService.playWord(text, accent, { rate: 0.9 });
             }
         },
 
         speakText(text) {
-            if (typeof window.speechSynthesis !== 'undefined') {
-                window.speechSynthesis.cancel();
-                const ut = new SpeechSynthesisUtterance(text);
-                ut.lang = 'en-US';
-                ut.rate = 0.95;
-                window.speechSynthesis.speak(ut);
+            if (window.AudioService && typeof window.AudioService.playWord === 'function') {
+                window.AudioService.playWord(text, 'US', { rate: 0.95 });
             }
         }
     };

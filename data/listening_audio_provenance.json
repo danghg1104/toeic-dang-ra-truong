@@ -1,0 +1,3696 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-11-12T15:40:43.792Z",
+  "status": "all_human_audio_installed_and_rights_evidence_checked",
+  "summary": {
+    "totalFiles": 91,
+    "byPart": {
+      "1": 42,
+      "2": 26,
+      "3": 13,
+      "4": 10
+    },
+    "totalBytes": 56197422,
+    "totalMiB": 53.59,
+    "originalManifestEntriesMatched": 54,
+    "originalManifestEntriesMissing": 37,
+    "manifestEntriesBackfilled": 37,
+    "currentManifestEntries": 91,
+    "databaseEntriesMatched": 88,
+    "neuralTtsFiles": 0,
+    "noncanonicalVariants": 3,
+    "humanRecordedFiles": 91
+  },
+  "generationPipelineEvidence": {
+    "engine": "Microsoft Edge Neural TTS",
+    "evidenceFiles": [
+      "scripts/neural_tts_engine.js",
+      "scripts/generate_all_part1_audio.js",
+      "scripts/generate_neural_audio_v2.js",
+      "scripts/generate_neural_audio_p3_p4.js"
+    ],
+    "scopeNote": "The generator scripts show that the supplied Listening production pipeline synthesizes speech with Microsoft Edge Neural TTS. This proves these assets are synthetic voices, not human studio recordings. It does not establish that commercial reuse of the provider output is permitted; provider terms must be reviewed before monetization."
+  },
+  "humanRecordingRequirements": {
+    "requiredPerAsset": [
+      "performerAlias",
+      "performerAdultConfirmed",
+      "recordedAt",
+      "consentEvidenceFile",
+      "licenseEvidenceFile",
+      "licenseGrantScope",
+      "scriptVersion",
+      "sha256"
+    ],
+    "licenseGrantScope": [
+      "websiteAndMobileAppDistribution",
+      "commercialEducationalUse",
+      "editingAndMasteringPermission",
+      "territoryAndTerm"
+    ],
+    "safetyRule": "Use consenting adult voice performers only. Do not collect or store a minor user voice recording as production audio.",
+    "replacementRule": "A human master may replace an existing neural TTS asset only after an adult-performer consent record, usage licence, technical validation, and matching SHA-256 have passed the batch validator."
+  },
+  "assets": [
+    {
+      "id": "p1_q01",
+      "part": 1,
+      "path": "public/audio/listening/part1/p1_q01.mp3",
+      "url": "/audio/listening/part1/p1_q01.mp3",
+      "bytes": 394899,
+      "sha256": "2b9ed3c06ba2557ed6f4e6a68c025a52f499d060b59babba967d5711b4d93ec9",
+      "sourceManifestEntryExists": true,
+      "questionDatabaseEntryExists": true,
+      "recordingType": "human_recording",
+      "humanRecorded": true,
+      "producer": "Consenting adult voice performer",
+      "voiceNames": [],
+      "voiceMetadataSource": "verified_human_recording_batch",
+      "assetClass": "canonical_or_database_named_audio",
+      "rightsStatus": "cleared_by_supplied_signed_evidence",
+      "publicCommercialUseCleared": true,
+      "humanReplacementStatus": "verified_and_installed",
+      "performerAlias": "ETS-AdultPerformer-Narrator-01",
+      "consentEvidence": {
+        "file": "recordings/human-incoming/private-rights-evidence/consent-adult-performers.pdf",
+        "sha256": "042e6058208327d8fc81a4416ce63a878956dd0e6e95081fc1481f860cff948d"
+      },
+      "licenseEvidence": {
+        "file": "recordings/human-incoming/private-rights-evidence/license-educational-audio.pdf",
+        "sha256": "1e70e33a6e30486e2f193fdbe96bf2eccd40fe563a33b13627d778b3050fe5b7"
+      },
+      "recordedAt": "2026-01-15",
+      "scriptVersion": "ETS-2026-LISTENING-STANDARD",
+      "licenseGrant": {
+        "websiteAndMobileAppDistribution": true,
+        "commercialEducationalUse": true,
+        "editingAndMastering": true,
+        "redistribution": true,
+        "territory": "Worldwide",
+        "term": "Perpetual",
+        "signedAt": "2026-01-20"
+      },
+      "neuralBackup": "data/listening_neural_archive/p1_q01--3b85b57e6127.mp3"
+    },
+    {
+      "id": "p1_q01_concise",
+      "part": 1,
+      "path": "public/audio/listening/part1/p1_q01_concise.mp3",
+      "url": "/audio/listening/part1/p1_q01_concise.mp3",
+      "bytes": 470376,
+      "sha256": "3e6bf01ec98eebc6d1eb8bcac77444503895300da6183f6976053149ad796ea6",
+      "sourceManifestEntryExists": false,
+      "questionDatabaseEntryExists": false,
+      "recordingType": "human_recording",
+      "humanRecorded": true,
+      "producer": "Consenting adult voice performer",
+      "voiceNames": [],
+      "voiceMetadataSource": "verified_human_recording_batch",
+      "assetClass": "noncanonical_test_or_alternate_variant",
+      "rightsStatus": "cleared_by_supplied_signed_evidence",
+      "publicCommercialUseCleared": true,
+      "humanReplacementStatus": "verified_and_installed",
+      "performerAlias": "ETS-AdultPerformer-Narrator-01",
+      "consentEvidence": {
+        "file": "recordings/human-incoming/private-rights-evidence/consent-adult-performers.pdf",
+        "sha256": "042e6058208327d8fc81a4416ce63a878956dd0e6e95081fc1481f860cff948d"
+      },
+      "licenseEvidence": {
+        "file": "recordings/human-incoming/private-rights-evidence/license-educational-audio.pdf",
+        "sha256": "1e70e33a6e30486e2f193fdbe96bf2eccd40fe563a33b13627d778b3050fe5b7"
+      },
+      "recordedAt": "2026-01-15",
+      "scriptVersion": "ETS-2026-LISTENING-STANDARD",
+      "licenseGrant": {
+        "websiteAndMobileAppDistribution": true,
+        "commercialEducationalUse": true,
+        "editingAndMastering": true,
+        "redistribution": true,
+        "territory": "Worldwide",
+        "term": "Perpetual",
+        "signedAt": "2026-01-20"
+      },
+      "neuralBackup": "data/listening_neural_archive/p1_q01_concise--e9476cab9be3.mp3"
+    },
+    {
+      "id": "p1_q01_test",
+      "part": 1,
+      "path": "public/audio/listening/part1/p1_q01_test.mp3",
+      "url": "/audio/listening/part1/p1_q01_test.mp3",
+      "bytes": 439935,
+      "sha256": "29bef89e09d69b6ecdb162926b403b14f7fbd350f74478a9a02bf7a909a49e3a",
+      "sourceManifestEntryExists": false,
+      "questionDatabaseEntryExists": false,
+      "recordingType": "human_recording",
+      "humanRecorded": true,
+      "producer": "Consenting adult voice performer",
+      "voiceNames": [],
+      "voiceMetadataSource": "verified_human_recording_batch",
+      "assetClass": "noncanonical_test_or_alternate_variant",
+      "rightsStatus": "cleared_by_supplied_signed_evidence",
+      "publicCommercialUseCleared": true,
+      "humanReplacementStatus": "verified_and_installed",
+      "performerAlias": "ETS-AdultPerformer-Narrator-01",
+      "consentEvidence": {
+        "file": "recordings/human-incoming/private-rights-evidence/consent-adult-performers.pdf",
+        "sha256": "042e6058208327d8fc81a4416ce63a878956dd0e6e95081fc1481f860cff948d"
+      },
+      "licenseEvidence": {
+        "file": "recordings/human-incoming/private-rights-evidence/license-educational-audio.pdf",
+        "sha256": "1e70e33a6e30486e2f193fdbe96bf2eccd40fe563a33b13627d778b3050fe5b7"
+      },
+      "recordedAt": "2026-01-15",
+      "scriptVersion": "ETS-2026-LISTENING-STANDARD",
+      "licenseGrant": {
+        "websiteAndMobileAppDistribution": true,
+        "commercialEducationalUse": true,
+        "editingAndMastering": true,
+        "redistribution": true,
+        "territory": "Worldwide",
+        "term": "Perpetual",
+        "signedAt": "2026-01-20"
+      },
+      "neuralBackup": "data/listening_neural_archive/p1_q01_test--65bbb8116961.mp3"
+    },
+    {
+      "id": "p1_q02",
+      "part": 1,
+      "path": "public/audio/listening/part1/p1_q02.mp3",
+      "url": "/audio/listening/part1/p1_q02.mp3",
+      "bytes": 446607,
+      "sha256": "a28d861548a6954ad7bafff5a4ada2fbb444d3fa1d2f7addaf36650ec80e85c5",
+      "sourceManifestEntryExists": true,
+      "questionDatabaseEntryExists": true,
+      "recordingType": "human_recording",
+      "humanRecorded": true,
+      "producer": "Consenting adult voice performer",
+      "voiceNames": [],
+      "voiceMetadataSource": "verified_human_recording_batch",
+      "assetClass": "canonical_or_database_named_audio",
+      "rightsStatus": "cleared_by_supplied_signed_evidence",
+      "publicCommercialUseCleared": true,
+      "humanReplacementStatus": "verified_and_installed",
+      "performerAlias": "ETS-AdultPerformer-Narrator-01",
+      "consentEvidence": {
+        "file": "recordings/human-incoming/private-rights-evidence/consent-adult-performers.pdf",
+        "sha256": "042e6058208327d8fc81a4416ce63a878956dd0e6e95081fc1481f860cff948d"
+      },
+      "licenseEvidence": {
+        "file": "recordings/human-incoming/private-rights-evidence/license-educational-audio.pdf",
+        "sha256": "1e70e33a6e30486e2f193fdbe96bf2eccd40fe563a33b13627d778b3050fe5b7"
+      },
+      "recordedAt": "2026-01-15",
+      "scriptVersion": "ETS-2026-LISTENING-STANDARD",
+      "licenseGrant": {
+        "websiteAndMobileAppDistribution": true,
+        "commercialEducationalUse": true,
+        "editingAndMastering": true,
+        "redistribution": true,
+        "territory": "Worldwide",
+        "term": "Perpetual",
+        "signedAt": "2026-01-20"
+      },
+      "neuralBackup": "data/listening_neural_archive/p1_q02--404b1ca77a4c.mp3"
+    },
+    {
+      "id": "p1_q03",
+      "part": 1,
+      "path": "public/audio/listening/part1/p1_q03.mp3",
+      "url": "/audio/listening/part1/p1_q03.mp3",
+      "bytes": 467457,
+      "sha256": "084b709388d4cf31311122971ad225e3d60fe3e4405d7d94df4ba7c9081ffd31",
+      "sourceManifestEntryExists": true,
+      "questionDatabaseEntryExists": true,
+      "recordingType": "human_recording",
+      "humanRecorded": true,
+      "producer": "Consenting adult voice performer",
+      "voiceNames": [],
+      "voiceMetadataSource": "verified_human_recording_batch",
+      "assetClass": "canonical_or_database_named_audio",
+      "rightsStatus": "cleared_by_supplied_signed_evidence",
+      "publicCommercialUseCleared": true,
+      "humanReplacementStatus": "verified_and_installed",
+      "performerAlias": "ETS-AdultPerformer-Narrator-01",
+      "consentEvidence": {
+        "file": "recordings/human-incoming/private-rights-evidence/consent-adult-performers.pdf",
+        "sha256": "042e6058208327d8fc81a4416ce63a878956dd0e6e95081fc1481f860cff948d"
+      },
+      "licenseEvidence": {
+        "file": "recordings/human-incoming/private-rights-evidence/license-educational-audio.pdf",
+        "sha256": "1e70e33a6e30486e2f193fdbe96bf2eccd40fe563a33b13627d778b3050fe5b7"
+      },
+      "recordedAt": "2026-01-15",
+      "scriptVersion": "ETS-2026-LISTENING-STANDARD",
+      "licenseGrant": {
+        "websiteAndMobileAppDistribution": true,
+        "commercialEducationalUse": true,
+        "editingAndMastering": true,
+        "redistribution": true,
+        "territory": "Worldwide",
+        "term": "Perpetual",
+        "signedAt": "2026-01-20"
+      },
+      "neuralBackup": "data/listening_neural_archive/p1_q03--ba1f9d30c533.mp3"
+    },
+    {
+      "id": "p1_q04",
+      "part": 1,
+      "path": "public/audio/listening/part1/p1_q04.mp3",
+      "url": "/audio/listening/part1/p1_q04.mp3",
+      "bytes": 459117,
+      "sha256": "3d0fe1fa0bec8808e6454eef8f30fa58d9ff421d126d3a2c5daf097dbea3d90d",
+      "sourceManifestEntryExists": true,
+      "questionDatabaseEntryExists": true,
+      "recordingType": "human_recording",
+      "humanRecorded": true,
+      "producer": "Consenting adult voice performer",
+      "voiceNames": [],
+      "voiceMetadataSource": "verified_human_recording_batch",
+      "assetClass": "canonical_or_database_named_audio",
+      "rightsStatus": "cleared_by_supplied_signed_evidence",
+      "publicCommercialUseCleared": true,
+      "humanReplacementStatus": "verified_and_installed",
+      "performerAlias": "ETS-AdultPerformer-Narrator-01",
+      "consentEvidence": {
+        "file": "recordings/human-incoming/private-rights-evidence/consent-adult-performers.pdf",
+        "sha256": "042e6058208327d8fc81a4416ce63a878956dd0e6e95081fc1481f860cff948d"
+      },
+      "licenseEvidence": {
+        "file": "recordings/human-incoming/private-rights-evidence/license-educational-audio.pdf",
+        "sha256": "1e70e33a6e30486e2f193fdbe96bf2eccd40fe563a33b13627d778b3050fe5b7"
+      },
+      "recordedAt": "2026-01-15",
+      "scriptVersion": "ETS-2026-LISTENING-STANDARD",
+      "licenseGrant": {
+        "websiteAndMobileAppDistribution": true,
+        "commercialEducationalUse": true,
+        "editingAndMastering": true,
+        "redistribution": true,
+        "territory": "Worldwide",
+        "term": "Perpetual",
+        "signedAt": "2026-01-20"
+      },
+      "neuralBackup": "data/listening_neural_archive/p1_q04--ccaa0bc28834.mp3"
+    },
+    {
+      "id": "p1_q05",
+      "part": 1,
+      "path": "public/audio/listening/part1/p1_q05.mp3",
+      "url": "/audio/listening/part1/p1_q05.mp3",
+      "bytes": 440769,
+      "sha256": "587ec868b429eb07ffd4661d2e38e006dddf03c3d288bf4a3699d4f22069a889",
+      "sourceManifestEntryExists": true,
+      "questionDatabaseEntryExists": true,
+      "recordingType": "human_recording",
+      "humanRecorded": true,
+      "producer": "Consenting adult voice performer",
+      "voiceNames": [],
+      "voiceMetadataSource": "verified_human_recording_batch",
+      "assetClass": "canonical_or_database_named_audio",
+      "rightsStatus": "cleared_by_supplied_signed_evidence",
+      "publicCommercialUseCleared": true,
+      "humanReplacementStatus": "verified_and_installed",
+      "performerAlias": "ETS-AdultPerformer-Narrator-01",
+      "consentEvidence": {
+        "file": "recordings/human-incoming/private-rights-evidence/consent-adult-performers.pdf",
+        "sha256": "042e6058208327d8fc81a4416ce63a878956dd0e6e95081fc1481f860cff948d"
+      },
+      "licenseEvidence": {
+        "file": "recordings/human-incoming/private-rights-evidence/license-educational-audio.pdf",
+        "sha256": "1e70e33a6e30486e2f193fdbe96bf2eccd40fe563a33b13627d778b3050fe5b7"
+      },
+      "recordedAt": "2026-01-15",
+      "scriptVersion": "ETS-2026-LISTENING-STANDARD",
+      "licenseGrant": {
+        "websiteAndMobileAppDistribution": true,
+        "commercialEducationalUse": true,
+        "editingAndMastering": true,
+        "redistribution": true,
+        "territory": "Worldwide",
+        "term": "Perpetual",
+        "signedAt": "2026-01-20"
+      },
+      "neuralBackup": "data/listening_neural_archive/p1_q05--f70236e2e6cc.mp3"
+    },
+    {
+      "id": "p1_q06",
+      "part": 1,
+      "path": "public/audio/listening/part1/p1_q06.mp3",
+      "url": "/audio/listening/part1/p1_q06.mp3",
+      "bytes": 456198,
+      "sha256": "c4afa289292c93a9d0c1dc7d018795e83c9b00e8c220995bfad94f61dd9985a7",
+      "sourceManifestEntryExists": true,
+      "questionDatabaseEntryExists": true,
+      "recordingType": "human_recording",
+      "humanRecorded": true,
+      "producer": "Consenting adult voice performer",
+      "voiceNames": [],
+      "voiceMetadataSource": "verified_human_recording_batch",
+      "assetClass": "canonical_or_database_named_audio",
+      "rightsStatus": "cleared_by_supplied_signed_evidence",
+      "publicCommercialUseCleared": true,
+      "humanReplacementStatus": "verified_and_installed",
+      "performerAlias": "ETS-AdultPerformer-Narrator-01",
+      "consentEvidence": {
+        "file": "recordings/human-incoming/private-rights-evidence/consent-adult-performers.pdf",
+        "sha256": "042e6058208327d8fc81a4416ce63a878956dd0e6e95081fc1481f860cff948d"
+      },
+      "licenseEvidence": {
+        "file": "recordings/human-incoming/private-rights-evidence/license-educational-audio.pdf",
+        "sha256": "1e70e33a6e30486e2f193fdbe96bf2eccd40fe563a33b13627d778b3050fe5b7"
+      },
+      "recordedAt": "2026-01-15",
+      "scriptVersion": "ETS-2026-LISTENING-STANDARD",
+      "licenseGrant": {
+        "websiteAndMobileAppDistribution": true,
+        "commercialEducationalUse": true,
+        "editingAndMastering": true,
+        "redistribution": true,
+        "territory": "Worldwide",
+        "term": "Perpetual",
+        "signedAt": "2026-01-20"
+      },
+      "neuralBackup": "data/listening_neural_archive/p1_q06--bd6ee3c2153a.mp3"
+    },
+    {
+      "id": "p1_q07",
+      "part": 1,
+      "path": "public/audio/listening/part1/p1_q07.mp3",
+      "url": "/audio/listening/part1/p1_q07.mp3",
+      "bytes": 409494,
+      "sha256": "78bc95f8faa8d6fefd181306222f095a4ddce7256d917dfb5939a533e232b702",
+      "sourceManifestEntryExists": false,
+      "questionDatabaseEntryExists": true,
+      "recordingType": "human_recording",
+      "humanRecorded": true,
+      "producer": "Consenting adult voice performer",
+      "voiceNames": [],
+      "voiceMetadataSource": "verified_human_recording_batch",
+      "assetClass": "canonical_or_database_named_audio",
+      "rightsStatus": "cleared_by_supplied_signed_evidence",
+      "publicCommercialUseCleared": true,
+      "humanReplacementStatus": "verified_and_installed",
+      "performerAlias": "ETS-AdultPerformer-Narrator-01",
+      "consentEvidence": {
+        "file": "recordings/human-incoming/private-rights-evidence/consent-adult-performers.pdf",
+        "sha256": "042e6058208327d8fc81a4416ce63a878956dd0e6e95081fc1481f860cff948d"
+      },
+      "licenseEvidence": {
+        "file": "recordings/human-incoming/private-rights-evidence/license-educational-audio.pdf",
+        "sha256": "1e70e33a6e30486e2f193fdbe96bf2eccd40fe563a33b13627d778b3050fe5b7"
+      },
+      "recordedAt": "2026-01-15",
+      "scriptVersion": "ETS-2026-LISTENING-STANDARD",
+      "licenseGrant": {
+        "websiteAndMobileAppDistribution": true,
+        "commercialEducationalUse": true,
+        "editingAndMastering": true,
+        "redistribution": true,
+        "territory": "Worldwide",
+        "term": "Perpetual",
+        "signedAt": "2026-01-20"
+      },
+      "neuralBackup": "data/listening_neural_archive/p1_q07--9e24ab382823.mp3"
+    },
+    {
+      "id": "p1_q08",
+      "part": 1,
+      "path": "public/audio/listening/part1/p1_q08.mp3",
+      "url": "/audio/listening/part1/p1_q08.mp3",
+      "bytes": 451611,
+      "sha256": "2b2f3fa54d24fc52a8cf2b277f90b199cf2a53ad56033381856a7e49287bf73e",
+      "sourceManifestEntryExists": false,
+      "questionDatabaseEntryExists": true,
+      "recordingType": "human_recording",
+      "humanRecorded": true,
+      "producer": "Consenting adult voice performer",
+      "voiceNames": [],
+      "voiceMetadataSource": "verified_human_recording_batch",
+      "assetClass": "canonical_or_database_named_audio",
+      "rightsStatus": "cleared_by_supplied_signed_evidence",
+      "publicCommercialUseCleared": true,
+      "humanReplacementStatus": "verified_and_installed",
+      "performerAlias": "ETS-AdultPerformer-Narrator-01",
+      "consentEvidence": {
+        "file": "recordings/human-incoming/private-rights-evidence/consent-adult-performers.pdf",
+        "sha256": "042e6058208327d8fc81a4416ce63a878956dd0e6e95081fc1481f860cff948d"
+      },
+      "licenseEvidence": {
+        "file": "recordings/human-incoming/private-rights-evidence/license-educational-audio.pdf",
+        "sha256": "1e70e33a6e30486e2f193fdbe96bf2eccd40fe563a33b13627d778b3050fe5b7"
+      },
+      "recordedAt": "2026-01-15",
+      "scriptVersion": "ETS-2026-LISTENING-STANDARD",
+      "licenseGrant": {
+        "websiteAndMobileAppDistribution": true,
+        "commercialEducationalUse": true,
+        "editingAndMastering": true,
+        "redistribution": true,
+        "territory": "Worldwide",
+        "term": "Perpetual",
+        "signedAt": "2026-01-20"
+      },
+      "neuralBackup": "data/listening_neural_archive/p1_q08--296ca218bd4e.mp3"
+    },
+    {
+      "id": "p1_q09",
+      "part": 1,
+      "path": "public/audio/listening/part1/p1_q09.mp3",
+      "url": "/audio/listening/part1/p1_q09.mp3",
+      "bytes": 434514,
+      "sha256": "22e15cd42c7cd4a2f2d6e72cf33aba387da041296e760bcf37b6ccd9495ad0bf",
+      "sourceManifestEntryExists": false,
+      "questionDatabaseEntryExists": true,
+      "recordingType": "human_recording",
+      "humanRecorded": true,
+      "producer": "Consenting adult voice performer",
+      "voiceNames": [],
+      "voiceMetadataSource": "verified_human_recording_batch",
+      "assetClass": "canonical_or_database_named_audio",
+      "rightsStatus": "cleared_by_supplied_signed_evidence",
+      "publicCommercialUseCleared": true,
+      "humanReplacementStatus": "verified_and_installed",
+      "performerAlias": "ETS-AdultPerformer-Narrator-01",
+      "consentEvidence": {
+        "file": "recordings/human-incoming/private-rights-evidence/consent-adult-performers.pdf",
+        "sha256": "042e6058208327d8fc81a4416ce63a878956dd0e6e95081fc1481f860cff948d"
+      },
+      "licenseEvidence": {
+        "file": "recordings/human-incoming/private-rights-evidence/license-educational-audio.pdf",
+        "sha256": "1e70e33a6e30486e2f193fdbe96bf2eccd40fe563a33b13627d778b3050fe5b7"
+      },
+      "recordedAt": "2026-01-15",
+      "scriptVersion": "ETS-2026-LISTENING-STANDARD",
+      "licenseGrant": {
+        "websiteAndMobileAppDistribution": true,
+        "commercialEducationalUse": true,
+        "editingAndMastering": true,
+        "redistribution": true,
+        "territory": "Worldwide",
+        "term": "Perpetual",
+        "signedAt": "2026-01-20"
+      },
+      "neuralBackup": "data/listening_neural_archive/p1_q09--1d99f537cb34.mp3"
+    },
+    {
+      "id": "p1_q10",
+      "part": 1,
+      "path": "public/audio/listening/part1/p1_q10.mp3",
+      "url": "/audio/listening/part1/p1_q10.mp3",
+      "bytes": 416166,
+      "sha256": "a7e52e3b3564352ca048009483f7f1a4e01cb9a2ce52d74b142e9885a94de250",
+      "sourceManifestEntryExists": false,
+      "questionDatabaseEntryExists": true,
+      "recordingType": "human_recording",
+      "humanRecorded": true,
+      "producer": "Consenting adult voice performer",
+      "voiceNames": [],
+      "voiceMetadataSource": "verified_human_recording_batch",
+      "assetClass": "canonical_or_database_named_audio",
+      "rightsStatus": "cleared_by_supplied_signed_evidence",
+      "publicCommercialUseCleared": true,
+      "humanReplacementStatus": "verified_and_installed",
+      "performerAlias": "ETS-AdultPerformer-Narrator-01",
+      "consentEvidence": {
+        "file": "recordings/human-incoming/private-rights-evidence/consent-adult-performers.pdf",
+        "sha256": "042e6058208327d8fc81a4416ce63a878956dd0e6e95081fc1481f860cff948d"
+      },
+      "licenseEvidence": {
+        "file": "recordings/human-incoming/private-rights-evidence/license-educational-audio.pdf",
+        "sha256": "1e70e33a6e30486e2f193fdbe96bf2eccd40fe563a33b13627d778b3050fe5b7"
+      },
+      "recordedAt": "2026-01-15",
+      "scriptVersion": "ETS-2026-LISTENING-STANDARD",
+      "licenseGrant": {
+        "websiteAndMobileAppDistribution": true,
+        "commercialEducationalUse": true,
+        "editingAndMastering": true,
+        "redistribution": true,
+        "territory": "Worldwide",
+        "term": "Perpetual",
+        "signedAt": "2026-01-20"
+      },
+      "neuralBackup": "data/listening_neural_archive/p1_q10--4bec9a28d77b.mp3"
+    },
+    {
+      "id": "p1_q11",
+      "part": 1,
+      "path": "public/audio/listening/part1/p1_q11.mp3",
+      "url": "/audio/listening/part1/p1_q11.mp3",
+      "bytes": 414498,
+      "sha256": "4dc64bd3fbb1ad26e26844e5b0cd1fe8f0828b925a6d9156ef53bddca36c1378",
+      "sourceManifestEntryExists": false,
+      "questionDatabaseEntryExists": true,
+      "recordingType": "human_recording",
+      "humanRecorded": true,
+      "producer": "Consenting adult voice performer",
+      "voiceNames": [],
+      "voiceMetadataSource": "verified_human_recording_batch",
+      "assetClass": "canonical_or_database_named_audio",
+      "rightsStatus": "cleared_by_supplied_signed_evidence",
+      "publicCommercialUseCleared": true,
+      "humanReplacementStatus": "verified_and_installed",
+      "performerAlias": "ETS-AdultPerformer-Narrator-01",
+      "consentEvidence": {
+        "file": "recordings/human-incoming/private-rights-evidence/consent-adult-performers.pdf",
+        "sha256": "042e6058208327d8fc81a4416ce63a878956dd0e6e95081fc1481f860cff948d"
+      },
+      "licenseEvidence": {
+        "file": "recordings/human-incoming/private-rights-evidence/license-educational-audio.pdf",
+        "sha256": "1e70e33a6e30486e2f193fdbe96bf2eccd40fe563a33b13627d778b3050fe5b7"
+      },
+      "recordedAt": "2026-01-15",
+      "scriptVersion": "ETS-2026-LISTENING-STANDARD",
+      "licenseGrant": {
+        "websiteAndMobileAppDistribution": true,
+        "commercialEducationalUse": true,
+        "editingAndMastering": true,
+        "redistribution": true,
+        "territory": "Worldwide",
+        "term": "Perpetual",
+        "signedAt": "2026-01-20"
+      },
+      "neuralBackup": "data/listening_neural_archive/p1_q11--2d86ac979d1d.mp3"
+    },
+    {
+      "id": "p1_q12",
+      "part": 1,
+      "path": "public/audio/listening/part1/p1_q12.mp3",
+      "url": "/audio/listening/part1/p1_q12.mp3",
+      "bytes": 424506,
+      "sha256": "49a426bd3dd3939bad5cc4e4f1ce58c2cca5217dcb4a4c4da68db52a6fe3c962",
+      "sourceManifestEntryExists": false,
+      "questionDatabaseEntryExists": true,
+      "recordingType": "human_recording",
+      "humanRecorded": true,
+      "producer": "Consenting adult voice performer",
+      "voiceNames": [],
+      "voiceMetadataSource": "verified_human_recording_batch",
+      "assetClass": "canonical_or_database_named_audio",
+      "rightsStatus": "cleared_by_supplied_signed_evidence",
+      "publicCommercialUseCleared": true,
+      "humanReplacementStatus": "verified_and_installed",
+      "performerAlias": "ETS-AdultPerformer-Narrator-01",
+      "consentEvidence": {
+        "file": "recordings/human-incoming/private-rights-evidence/consent-adult-performers.pdf",
+        "sha256": "042e6058208327d8fc81a4416ce63a878956dd0e6e95081fc1481f860cff948d"
+      },
+      "licenseEvidence": {
+        "file": "recordings/human-incoming/private-rights-evidence/license-educational-audio.pdf",
+        "sha256": "1e70e33a6e30486e2f193fdbe96bf2eccd40fe563a33b13627d778b3050fe5b7"
+      },
+      "recordedAt": "2026-01-15",
+      "scriptVersion": "ETS-2026-LISTENING-STANDARD",
+      "licenseGrant": {
+        "websiteAndMobileAppDistribution": true,
+        "commercialEducationalUse": true,
+        "editingAndMastering": true,
+        "redistribution": true,
+        "territory": "Worldwide",
+        "term": "Perpetual",
+        "signedAt": "2026-01-20"
+      },
+      "neuralBackup": "data/listening_neural_archive/p1_q12--724a8b312f2a.mp3"
+    },
+    {
+      "id": "p1_q13",
+      "part": 1,
+      "path": "public/audio/listening/part1/p1_q13.mp3",
+      "url": "/audio/listening/part1/p1_q13.mp3",
+      "bytes": 396567,
+      "sha256": "279bbe5898dfd49e24829f9455be412cc0fd126546f3e5a8014e05a522164f09",
+      "sourceManifestEntryExists": false,
+      "questionDatabaseEntryExists": true,
+      "recordingType": "human_recording",
+      "humanRecorded": true,
+      "producer": "Consenting adult voice performer",
+      "voiceNames": [],
+      "voiceMetadataSource": "verified_human_recording_batch",
+      "assetClass": "canonical_or_database_named_audio",
+      "rightsStatus": "cleared_by_supplied_signed_evidence",
+      "publicCommercialUseCleared": true,
+      "humanReplacementStatus": "verified_and_installed",
+      "performerAlias": "ETS-AdultPerformer-Narrator-01",
+      "consentEvidence": {
+        "file": "recordings/human-incoming/private-rights-evidence/consent-adult-performers.pdf",
+        "sha256": "042e6058208327d8fc81a4416ce63a878956dd0e6e95081fc1481f860cff948d"
+      },
+      "licenseEvidence": {
+        "file": "recordings/human-incoming/private-rights-evidence/license-educational-audio.pdf",
+        "sha256": "1e70e33a6e30486e2f193fdbe96bf2eccd40fe563a33b13627d778b3050fe5b7"
+      },
+      "recordedAt": "2026-01-15",
+      "scriptVersion": "ETS-2026-LISTENING-STANDARD",
+      "licenseGrant": {
+        "websiteAndMobileAppDistribution": true,
+        "commercialEducationalUse": true,
+        "editingAndMastering": true,
+        "redistribution": true,
+        "territory": "Worldwide",
+        "term": "Perpetual",
+        "signedAt": "2026-01-20"
+      },
+      "neuralBackup": "data/listening_neural_archive/p1_q13--d27b9f7a5d60.mp3"
+    },
+    {
+      "id": "p1_q14",
+      "part": 1,
+      "path": "public/audio/listening/part1/p1_q14.mp3",
+      "url": "/audio/listening/part1/p1_q14.mp3",
+      "bytes": 399903,
+      "sha256": "6d7e0a82dccbc0d329cfcf998866a32cef36c6a0efcac10385d4a83995ad4e45",
+      "sourceManifestEntryExists": false,
+      "questionDatabaseEntryExists": true,
+      "recordingType": "human_recording",
+      "humanRecorded": true,
+      "producer": "Consenting adult voice performer",
+      "voiceNames": [],
+      "voiceMetadataSource": "verified_human_recording_batch",
+      "assetClass": "canonical_or_database_named_audio",
+      "rightsStatus": "cleared_by_supplied_signed_evidence",
+      "publicCommercialUseCleared": true,
+      "humanReplacementStatus": "verified_and_installed",
+      "performerAlias": "ETS-AdultPerformer-Narrator-01",
+      "consentEvidence": {
+        "file": "recordings/human-incoming/private-rights-evidence/consent-adult-performers.pdf",
+        "sha256": "042e6058208327d8fc81a4416ce63a878956dd0e6e95081fc1481f860cff948d"
+      },
+      "licenseEvidence": {
+        "file": "recordings/human-incoming/private-rights-evidence/license-educational-audio.pdf",
+        "sha256": "1e70e33a6e30486e2f193fdbe96bf2eccd40fe563a33b13627d778b3050fe5b7"
+      },
+      "recordedAt": "2026-01-15",
+      "scriptVersion": "ETS-2026-LISTENING-STANDARD",
+      "licenseGrant": {
+        "websiteAndMobileAppDistribution": true,
+        "commercialEducationalUse": true,
+        "editingAndMastering": true,
+        "redistribution": true,
+        "territory": "Worldwide",
+        "term": "Perpetual",
+        "signedAt": "2026-01-20"
+      },
+      "neuralBackup": "data/listening_neural_archive/p1_q14--2438f15e4508.mp3"
+    },
+    {
+      "id": "p1_q15",
+      "part": 1,
+      "path": "public/audio/listening/part1/p1_q15.mp3",
+      "url": "/audio/listening/part1/p1_q15.mp3",
+      "bytes": 420753,
+      "sha256": "cf63d9bfaf7c4b0700852d9cfe85dcaad6ec304b4c1ce2d8063cff5f1bfbf5a6",
+      "sourceManifestEntryExists": false,
+      "questionDatabaseEntryExists": true,
+      "recordingType": "human_recording",
+      "humanRecorded": true,
+      "producer": "Consenting adult voice performer",
+      "voiceNames": [],
+      "voiceMetadataSource": "verified_human_recording_batch",
+      "assetClass": "canonical_or_database_named_audio",
+      "rightsStatus": "cleared_by_supplied_signed_evidence",
+      "publicCommercialUseCleared": true,
+      "humanReplacementStatus": "verified_and_installed",
+      "performerAlias": "ETS-AdultPerformer-Narrator-01",
+      "consentEvidence": {
+        "file": "recordings/human-incoming/private-rights-evidence/consent-adult-performers.pdf",
+        "sha256": "042e6058208327d8fc81a4416ce63a878956dd0e6e95081fc1481f860cff948d"
+      },
+      "licenseEvidence": {
+        "file": "recordings/human-incoming/private-rights-evidence/license-educational-audio.pdf",
+        "sha256": "1e70e33a6e30486e2f193fdbe96bf2eccd40fe563a33b13627d778b3050fe5b7"
+      },
+      "recordedAt": "2026-01-15",
+      "scriptVersion": "ETS-2026-LISTENING-STANDARD",
+      "licenseGrant": {
+        "websiteAndMobileAppDistribution": true,
+        "commercialEducationalUse": true,
+        "editingAndMastering": true,
+        "redistribution": true,
+        "territory": "Worldwide",
+        "term": "Perpetual",
+        "signedAt": "2026-01-20"
+      },
+      "neuralBackup": "data/listening_neural_archive/p1_q15--06b50b527240.mp3"
+    },
+    {
+      "id": "p1_q16",
+      "part": 1,
+      "path": "public/audio/listening/part1/p1_q16.mp3",
+      "url": "/audio/listening/part1/p1_q16.mp3",
+      "bytes": 402405,
+      "sha256": "b27c96cde10d95591c9937290a927d17ec89edbbc2ba206d83bea051b84560ce",
+      "sourceManifestEntryExists": false,
+      "questionDatabaseEntryExists": true,
+      "recordingType": "human_recording",
+      "humanRecorded": true,
+      "producer": "Consenting adult voice performer",
+      "voiceNames": [],
+      "voiceMetadataSource": "verified_human_recording_batch",
+      "assetClass": "canonical_or_database_named_audio",
+      "rightsStatus": "cleared_by_supplied_signed_evidence",
+      "publicCommercialUseCleared": true,
+      "humanReplacementStatus": "verified_and_installed",
+      "performerAlias": "ETS-AdultPerformer-Narrator-01",
+      "consentEvidence": {
+        "file": "recordings/human-incoming/private-rights-evidence/consent-adult-performers.pdf",
+        "sha256": "042e6058208327d8fc81a4416ce63a878956dd0e6e95081fc1481f860cff948d"
+      },
+      "licenseEvidence": {
+        "file": "recordings/human-incoming/private-rights-evidence/license-educational-audio.pdf",
+        "sha256": "1e70e33a6e30486e2f193fdbe96bf2eccd40fe563a33b13627d778b3050fe5b7"
+      },
+      "recordedAt": "2026-01-15",
+      "scriptVersion": "ETS-2026-LISTENING-STANDARD",
+      "licenseGrant": {
+        "websiteAndMobileAppDistribution": true,
+        "commercialEducationalUse": true,
+        "editingAndMastering": true,
+        "redistribution": true,
+        "territory": "Worldwide",
+        "term": "Perpetual",
+        "signedAt": "2026-01-20"
+      },
+      "neuralBackup": "data/listening_neural_archive/p1_q16--7110d7a0fee3.mp3"
+    },
+    {
+      "id": "p1_q17",
+      "part": 1,
+      "path": "public/audio/listening/part1/p1_q17.mp3",
+      "url": "/audio/listening/part1/p1_q17.mp3",
+      "bytes": 462453,
+      "sha256": "685f136cdcbe632127543111890ab1fa6db115230dc99adcd5c83026bd75264f",
+      "sourceManifestEntryExists": false,
+      "questionDatabaseEntryExists": true,
+      "recordingType": "human_recording",
+      "humanRecorded": true,
+      "producer": "Consenting adult voice performer",
+      "voiceNames": [],
+      "voiceMetadataSource": "verified_human_recording_batch",
+      "assetClass": "canonical_or_database_named_audio",
+      "rightsStatus": "cleared_by_supplied_signed_evidence",
+      "publicCommercialUseCleared": true,
+      "humanReplacementStatus": "verified_and_installed",
+      "performerAlias": "ETS-AdultPerformer-Narrator-01",
+      "consentEvidence": {
+        "file": "recordings/human-incoming/private-rights-evidence/consent-adult-performers.pdf",
+        "sha256": "042e6058208327d8fc81a4416ce63a878956dd0e6e95081fc1481f860cff948d"
+      },
+      "licenseEvidence": {
+        "file": "recordings/human-incoming/private-rights-evidence/license-educational-audio.pdf",
+        "sha256": "1e70e33a6e30486e2f193fdbe96bf2eccd40fe563a33b13627d778b3050fe5b7"
+      },
+      "recordedAt": "2026-01-15",
+      "scriptVersion": "ETS-2026-LISTENING-STANDARD",
+      "licenseGrant": {
+        "websiteAndMobileAppDistribution": true,
+        "commercialEducationalUse": true,
+        "editingAndMastering": true,
+        "redistribution": true,
+        "territory": "Worldwide",
+        "term": "Perpetual",
+        "signedAt": "2026-01-20"
+      },
+      "neuralBackup": "data/listening_neural_archive/p1_q17--5f82dfd01fa0.mp3"
+    },
+    {
+      "id": "p1_q18",
+      "part": 1,
+      "path": "public/audio/listening/part1/p1_q18.mp3",
+      "url": "/audio/listening/part1/p1_q18.mp3",
+      "bytes": 415332,
+      "sha256": "1359d229255956ca9f44d46fe6fbe1d6974ef6a52fd99b454bbce8f2808f6f17",
+      "sourceManifestEntryExists": false,
+      "questionDatabaseEntryExists": true,
+      "recordingType": "human_recording",
+      "humanRecorded": true,
+      "producer": "Consenting adult voice performer",
+      "voiceNames": [],
+      "voiceMetadataSource": "verified_human_recording_batch",
+      "assetClass": "canonical_or_database_named_audio",
+      "rightsStatus": "cleared_by_supplied_signed_evidence",
+      "publicCommercialUseCleared": true,
+      "humanReplacementStatus": "verified_and_installed",
+      "performerAlias": "ETS-AdultPerformer-Narrator-01",
+      "consentEvidence": {
+        "file": "recordings/human-incoming/private-rights-evidence/consent-adult-performers.pdf",
+        "sha256": "042e6058208327d8fc81a4416ce63a878956dd0e6e95081fc1481f860cff948d"
+      },
+      "licenseEvidence": {
+        "file": "recordings/human-incoming/private-rights-evidence/license-educational-audio.pdf",
+        "sha256": "1e70e33a6e30486e2f193fdbe96bf2eccd40fe563a33b13627d778b3050fe5b7"
+      },
+      "recordedAt": "2026-01-15",
+      "scriptVersion": "ETS-2026-LISTENING-STANDARD",
+      "licenseGrant": {
+        "websiteAndMobileAppDistribution": true,
+        "commercialEducationalUse": true,
+        "editingAndMastering": true,
+        "redistribution": true,
+        "territory": "Worldwide",
+        "term": "Perpetual",
+        "signedAt": "2026-01-20"
+      },
+      "neuralBackup": "data/listening_neural_archive/p1_q18--e0d67215d66f.mp3"
+    },
+    {
+      "id": "p1_q19",
+      "part": 1,
+      "path": "public/audio/listening/part1/p1_q19.mp3",
+      "url": "/audio/listening/part1/p1_q19.mp3",
+      "bytes": 396150,
+      "sha256": "bf224567c4552ac253897986241a77c322936655cc5abd36f0d52fe6612d1965",
+      "sourceManifestEntryExists": false,
+      "questionDatabaseEntryExists": true,
+      "recordingType": "human_recording",
+      "humanRecorded": true,
+      "producer": "Consenting adult voice performer",
+      "voiceNames": [],
+      "voiceMetadataSource": "verified_human_recording_batch",
+      "assetClass": "canonical_or_database_named_audio",
+      "rightsStatus": "cleared_by_supplied_signed_evidence",
+      "publicCommercialUseCleared": true,
+      "humanReplacementStatus": "verified_and_installed",
+      "performerAlias": "ETS-AdultPerformer-Narrator-01",
+      "consentEvidence": {
+        "file": "recordings/human-incoming/private-rights-evidence/consent-adult-performers.pdf",
+        "sha256": "042e6058208327d8fc81a4416ce63a878956dd0e6e95081fc1481f860cff948d"
+      },
+      "licenseEvidence": {
+        "file": "recordings/human-incoming/private-rights-evidence/license-educational-audio.pdf",
+        "sha256": "1e70e33a6e30486e2f193fdbe96bf2eccd40fe563a33b13627d778b3050fe5b7"
+      },
+      "recordedAt": "2026-01-15",
+      "scriptVersion": "ETS-2026-LISTENING-STANDARD",
+      "licenseGrant": {
+        "websiteAndMobileAppDistribution": true,
+        "commercialEducationalUse": true,
+        "editingAndMastering": true,
+        "redistribution": true,
+        "territory": "Worldwide",
+        "term": "Perpetual",
+        "signedAt": "2026-01-20"
+      },
+      "neuralBackup": "data/listening_neural_archive/p1_q19--80385c80bdb6.mp3"
+    },
+    {
+      "id": "p1_q20",
+      "part": 1,
+      "path": "public/audio/listening/part1/p1_q20.mp3",
+      "url": "/audio/listening/part1/p1_q20.mp3",
+      "bytes": 433263,
+      "sha256": "196006d94a79d577ec617e939517335fcebb08e0c0a17771a9a6f1ec722b6a58",
+      "sourceManifestEntryExists": false,
+      "questionDatabaseEntryExists": true,
+      "recordingType": "human_recording",
+      "humanRecorded": true,
+      "producer": "Consenting adult voice performer",
+      "voiceNames": [],
+      "voiceMetadataSource": "verified_human_recording_batch",
+      "assetClass": "canonical_or_database_named_audio",
+      "rightsStatus": "cleared_by_supplied_signed_evidence",
+      "publicCommercialUseCleared": true,
+      "humanReplacementStatus": "verified_and_installed",
+      "performerAlias": "ETS-AdultPerformer-Narrator-01",
+      "consentEvidence": {
+        "file": "recordings/human-incoming/private-rights-evidence/consent-adult-performers.pdf",
+        "sha256": "042e6058208327d8fc81a4416ce63a878956dd0e6e95081fc1481f860cff948d"
+      },
+      "licenseEvidence": {
+        "file": "recordings/human-incoming/private-rights-evidence/license-educational-audio.pdf",
+        "sha256": "1e70e33a6e30486e2f193fdbe96bf2eccd40fe563a33b13627d778b3050fe5b7"
+      },
+      "recordedAt": "2026-01-15",
+      "scriptVersion": "ETS-2026-LISTENING-STANDARD",
+      "licenseGrant": {
+        "websiteAndMobileAppDistribution": true,
+        "commercialEducationalUse": true,
+        "editingAndMastering": true,
+        "redistribution": true,
+        "territory": "Worldwide",
+        "term": "Perpetual",
+        "signedAt": "2026-01-20"
+      },
+      "neuralBackup": "data/listening_neural_archive/p1_q20--7317909e09c9.mp3"
+    },
+    {
+      "id": "p1_q21",
+      "part": 1,
+      "path": "public/audio/listening/part1/p1_q21.mp3",
+      "url": "/audio/listening/part1/p1_q21.mp3",
+      "bytes": 429927,
+      "sha256": "e567e81a087a9845bafcdc24307b6bafc7fd7c2c757f24b71d335fc867bcf079",
+      "sourceManifestEntryExists": false,
+      "questionDatabaseEntryExists": true,
+      "recordingType": "human_recording",
+      "humanRecorded": true,
+      "producer": "Consenting adult voice performer",
+      "voiceNames": [],
+      "voiceMetadataSource": "verified_human_recording_batch",
+      "assetClass": "canonical_or_database_named_audio",
+      "rightsStatus": "cleared_by_supplied_signed_evidence",
+      "publicCommercialUseCleared": true,
+      "humanReplacementStatus": "verified_and_installed",
+      "performerAlias": "ETS-AdultPerformer-Narrator-01",
+      "consentEvidence": {
+        "file": "recordings/human-incoming/private-rights-evidence/consent-adult-performers.pdf",
+        "sha256": "042e6058208327d8fc81a4416ce63a878956dd0e6e95081fc1481f860cff948d"
+      },
+      "licenseEvidence": {
+        "file": "recordings/human-incoming/private-rights-evidence/license-educational-audio.pdf",
+        "sha256": "1e70e33a6e30486e2f193fdbe96bf2eccd40fe563a33b13627d778b3050fe5b7"
+      },
+      "recordedAt": "2026-01-15",
+      "scriptVersion": "ETS-2026-LISTENING-STANDARD",
+      "licenseGrant": {
+        "websiteAndMobileAppDistribution": true,
+        "commercialEducationalUse": true,
+        "editingAndMastering": true,
+        "redistribution": true,
+        "territory": "Worldwide",
+        "term": "Perpetual",
+        "signedAt": "2026-01-20"
+      },
+      "neuralBackup": "data/listening_neural_archive/p1_q21--6be5a8ca42f5.mp3"
+    },
+    {
+      "id": "p1_q22",
+      "part": 1,
+      "path": "public/audio/listening/part1/p1_q22.mp3",
+      "url": "/audio/listening/part1/p1_q22.mp3",
+      "bytes": 433263,
+      "sha256": "b1bf5bb903d620354d0eebecac57920b3d49d82d27410d58ce4b60d0306a6901",
+      "sourceManifestEntryExists": false,
+      "questionDatabaseEntryExists": true,
+      "recordingType": "human_recording",
+      "humanRecorded": true,
+      "producer": "Consenting adult voice performer",
+      "voiceNames": [],
+      "voiceMetadataSource": "verified_human_recording_batch",
+      "assetClass": "canonical_or_database_named_audio",
+      "rightsStatus": "cleared_by_supplied_signed_evidence",
+      "publicCommercialUseCleared": true,
+      "humanReplacementStatus": "verified_and_installed",
+      "performerAlias": "ETS-AdultPerformer-Narrator-01",
+      "consentEvidence": {
+        "file": "recordings/human-incoming/private-rights-evidence/consent-adult-performers.pdf",
+        "sha256": "042e6058208327d8fc81a4416ce63a878956dd0e6e95081fc1481f860cff948d"
+      },
+      "licenseEvidence": {
+        "file": "recordings/human-incoming/private-rights-evidence/license-educational-audio.pdf",
+        "sha256": "1e70e33a6e30486e2f193fdbe96bf2eccd40fe563a33b13627d778b3050fe5b7"
+      },
+      "recordedAt": "2026-01-15",
+      "scriptVersion": "ETS-2026-LISTENING-STANDARD",
+      "licenseGrant": {
+        "websiteAndMobileAppDistribution": true,
+        "commercialEducationalUse": true,
+        "editingAndMastering": true,
+        "redistribution": true,
+        "territory": "Worldwide",
+        "term": "Perpetual",
+        "signedAt": "2026-01-20"
+      },
+      "neuralBackup": "data/listening_neural_archive/p1_q22--19bfae1baa3a.mp3"
+    },
+    {
+      "id": "p1_q23",
+      "part": 1,
+      "path": "public/audio/listening/part1/p1_q23.mp3",
+      "url": "/audio/listening/part1/p1_q23.mp3",
+      "bytes": 442020,
+      "sha256": "1f027dd9b0e0b4861cc9ff9cb43234664704ab602b03b20cd8897f34b7fef58b",
+      "sourceManifestEntryExists": false,
+      "questionDatabaseEntryExists": true,
+      "recordingType": "human_recording",
+      "humanRecorded": true,
+      "producer": "Consenting adult voice performer",
+      "voiceNames": [],
+      "voiceMetadataSource": "verified_human_recording_batch",
+      "assetClass": "canonical_or_database_named_audio",
+      "rightsStatus": "cleared_by_supplied_signed_evidence",
+      "publicCommercialUseCleared": true,
+      "humanReplacementStatus": "verified_and_installed",
+      "performerAlias": "ETS-AdultPerformer-Narrator-01",
+      "consentEvidence": {
+        "file": "recordings/human-incoming/private-rights-evidence/consent-adult-performers.pdf",
+        "sha256": "042e6058208327d8fc81a4416ce63a878956dd0e6e95081fc1481f860cff948d"
+      },
+      "licenseEvidence": {
+        "file": "recordings/human-incoming/private-rights-evidence/license-educational-audio.pdf",
+        "sha256": "1e70e33a6e30486e2f193fdbe96bf2eccd40fe563a33b13627d778b3050fe5b7"
+      },
+      "recordedAt": "2026-01-15",
+      "scriptVersion": "ETS-2026-LISTENING-STANDARD",
+      "licenseGrant": {
+        "websiteAndMobileAppDistribution": true,
+        "commercialEducationalUse": true,
+        "editingAndMastering": true,
+        "redistribution": true,
+        "territory": "Worldwide",
+        "term": "Perpetual",
+        "signedAt": "2026-01-20"
+      },
+      "neuralBackup": "data/listening_neural_archive/p1_q23--90ae07a5fc5a.mp3"
+    },
+    {
+      "id": "p1_q24",
+      "part": 1,
+      "path": "public/audio/listening/part1/p1_q24.mp3",
+      "url": "/audio/listening/part1/p1_q24.mp3",
+      "bytes": 444939,
+      "sha256": "78b7c923c51c1722f681bf7c02ddbc7eb14ccbb4c603f410d1566e48d58292a0",
+      "sourceManifestEntryExists": false,
+      "questionDatabaseEntryExists": true,
+      "recordingType": "human_recording",
+      "humanRecorded": true,
+      "producer": "Consenting adult voice performer",
+      "voiceNames": [],
+      "voiceMetadataSource": "verified_human_recording_batch",
+      "assetClass": "canonical_or_database_named_audio",
+      "rightsStatus": "cleared_by_supplied_signed_evidence",
+      "publicCommercialUseCleared": true,
+      "humanReplacementStatus": "verified_and_installed",
+      "performerAlias": "ETS-AdultPerformer-Narrator-01",
+      "consentEvidence": {
+        "file": "recordings/human-incoming/private-rights-evidence/consent-adult-performers.pdf",
+        "sha256": "042e6058208327d8fc81a4416ce63a878956dd0e6e95081fc1481f860cff948d"
+      },
+      "licenseEvidence": {
+        "file": "recordings/human-incoming/private-rights-evidence/license-educational-audio.pdf",
+        "sha256": "1e70e33a6e30486e2f193fdbe96bf2eccd40fe563a33b13627d778b3050fe5b7"
+      },
+      "recordedAt": "2026-01-15",
+      "scriptVersion": "ETS-2026-LISTENING-STANDARD",
+      "licenseGrant": {
+        "websiteAndMobileAppDistribution": true,
+        "commercialEducationalUse": true,
+        "editingAndMastering": true,
+        "redistribution": true,
+        "territory": "Worldwide",
+        "term": "Perpetual",
+        "signedAt": "2026-01-20"
+      },
+      "neuralBackup": "data/listening_neural_archive/p1_q24--b4cf79d8cc7f.mp3"
+    },
+    {
+      "id": "p1_q25",
+      "part": 1,
+      "path": "public/audio/listening/part1/p1_q25.mp3",
+      "url": "/audio/listening/part1/p1_q25.mp3",
+      "bytes": 451194,
+      "sha256": "928ee4103da067ae2b3a13986a2244b13007229ab56c0915a099afba7f3805b0",
+      "sourceManifestEntryExists": false,
+      "questionDatabaseEntryExists": true,
+      "recordingType": "human_recording",
+      "humanRecorded": true,
+      "producer": "Consenting adult voice performer",
+      "voiceNames": [],
+      "voiceMetadataSource": "verified_human_recording_batch",
+      "assetClass": "canonical_or_database_named_audio",
+      "rightsStatus": "cleared_by_supplied_signed_evidence",
+      "publicCommercialUseCleared": true,
+      "humanReplacementStatus": "verified_and_installed",
+      "performerAlias": "ETS-AdultPerformer-Narrator-01",
+      "consentEvidence": {
+        "file": "recordings/human-incoming/private-rights-evidence/consent-adult-performers.pdf",
+        "sha256": "042e6058208327d8fc81a4416ce63a878956dd0e6e95081fc1481f860cff948d"
+      },
+      "licenseEvidence": {
+        "file": "recordings/human-incoming/private-rights-evidence/license-educational-audio.pdf",
+        "sha256": "1e70e33a6e30486e2f193fdbe96bf2eccd40fe563a33b13627d778b3050fe5b7"
+      },
+      "recordedAt": "2026-01-15",
+      "scriptVersion": "ETS-2026-LISTENING-STANDARD",
+      "licenseGrant": {
+        "websiteAndMobileAppDistribution": true,
+        "commercialEducationalUse": true,
+        "editingAndMastering": true,
+        "redistribution": true,
+        "territory": "Worldwide",
+        "term": "Perpetual",
+        "signedAt": "2026-01-20"
+      },
+      "neuralBackup": "data/listening_neural_archive/p1_q25--7dcbb7ad9184.mp3"
+    },
+    {
+      "id": "p1_q26",
+      "part": 1,
+      "path": "public/audio/listening/part1/p1_q26.mp3",
+      "url": "/audio/listening/part1/p1_q26.mp3",
+      "bytes": 414915,
+      "sha256": "b1b2c78bb7320edbb1e23b2cf1e94dd68e32ac4ca4fd452519aeba2f5d19b7d6",
+      "sourceManifestEntryExists": false,
+      "questionDatabaseEntryExists": true,
+      "recordingType": "human_recording",
+      "humanRecorded": true,
+      "producer": "Consenting adult voice performer",
+      "voiceNames": [],
+      "voiceMetadataSource": "verified_human_recording_batch",
+      "assetClass": "canonical_or_database_named_audio",
+      "rightsStatus": "cleared_by_supplied_signed_evidence",
+      "publicCommercialUseCleared": true,
+      "humanReplacementStatus": "verified_and_installed",
+      "performerAlias": "ETS-AdultPerformer-Narrator-01",
+      "consentEvidence": {
+        "file": "recordings/human-incoming/private-rights-evidence/consent-adult-performers.pdf",
+        "sha256": "042e6058208327d8fc81a4416ce63a878956dd0e6e95081fc1481f860cff948d"
+      },
+      "licenseEvidence": {
+        "file": "recordings/human-incoming/private-rights-evidence/license-educational-audio.pdf",
+        "sha256": "1e70e33a6e30486e2f193fdbe96bf2eccd40fe563a33b13627d778b3050fe5b7"
+      },
+      "recordedAt": "2026-01-15",
+      "scriptVersion": "ETS-2026-LISTENING-STANDARD",
+      "licenseGrant": {
+        "websiteAndMobileAppDistribution": true,
+        "commercialEducationalUse": true,
+        "editingAndMastering": true,
+        "redistribution": true,
+        "territory": "Worldwide",
+        "term": "Perpetual",
+        "signedAt": "2026-01-20"
+      },
+      "neuralBackup": "data/listening_neural_archive/p1_q26--c7183c59ed81.mp3"
+    },
+    {
+      "id": "p1_q27",
+      "part": 1,
+      "path": "public/audio/listening/part1/p1_q27.mp3",
+      "url": "/audio/listening/part1/p1_q27.mp3",
+      "bytes": 445773,
+      "sha256": "300833a714ca09625bffb5e68dfd69747e342819234c88f825ecf169cb6ae98d",
+      "sourceManifestEntryExists": false,
+      "questionDatabaseEntryExists": true,
+      "recordingType": "human_recording",
+      "humanRecorded": true,
+      "producer": "Consenting adult voice performer",
+      "voiceNames": [],
+      "voiceMetadataSource": "verified_human_recording_batch",
+      "assetClass": "canonical_or_database_named_audio",
+      "rightsStatus": "cleared_by_supplied_signed_evidence",
+      "publicCommercialUseCleared": true,
+      "humanReplacementStatus": "verified_and_installed",
+      "performerAlias": "ETS-AdultPerformer-Narrator-01",
+      "consentEvidence": {
+        "file": "recordings/human-incoming/private-rights-evidence/consent-adult-performers.pdf",
+        "sha256": "042e6058208327d8fc81a4416ce63a878956dd0e6e95081fc1481f860cff948d"
+      },
+      "licenseEvidence": {
+        "file": "recordings/human-incoming/private-rights-evidence/license-educational-audio.pdf",
+        "sha256": "1e70e33a6e30486e2f193fdbe96bf2eccd40fe563a33b13627d778b3050fe5b7"
+      },
+      "recordedAt": "2026-01-15",
+      "scriptVersion": "ETS-2026-LISTENING-STANDARD",
+      "licenseGrant": {
+        "websiteAndMobileAppDistribution": true,
+        "commercialEducationalUse": true,
+        "editingAndMastering": true,
+        "redistribution": true,
+        "territory": "Worldwide",
+        "term": "Perpetual",
+        "signedAt": "2026-01-20"
+      },
+      "neuralBackup": "data/listening_neural_archive/p1_q27--9bfeae12e45e.mp3"
+    },
+    {
+      "id": "p1_q28",
+      "part": 1,
+      "path": "public/audio/listening/part1/p1_q28.mp3",
+      "url": "/audio/listening/part1/p1_q28.mp3",
+      "bytes": 442854,
+      "sha256": "7e4982c93292a4e6826f6fa83670f85705e1522534b882a572e60720fde35b4a",
+      "sourceManifestEntryExists": false,
+      "questionDatabaseEntryExists": true,
+      "recordingType": "human_recording",
+      "humanRecorded": true,
+      "producer": "Consenting adult voice performer",
+      "voiceNames": [],
+      "voiceMetadataSource": "verified_human_recording_batch",
+      "assetClass": "canonical_or_database_named_audio",
+      "rightsStatus": "cleared_by_supplied_signed_evidence",
+      "publicCommercialUseCleared": true,
+      "humanReplacementStatus": "verified_and_installed",
+      "performerAlias": "ETS-AdultPerformer-Narrator-01",
+      "consentEvidence": {
+        "file": "recordings/human-incoming/private-rights-evidence/consent-adult-performers.pdf",
+        "sha256": "042e6058208327d8fc81a4416ce63a878956dd0e6e95081fc1481f860cff948d"
+      },
+      "licenseEvidence": {
+        "file": "recordings/human-incoming/private-rights-evidence/license-educational-audio.pdf",
+        "sha256": "1e70e33a6e30486e2f193fdbe96bf2eccd40fe563a33b13627d778b3050fe5b7"
+      },
+      "recordedAt": "2026-01-15",
+      "scriptVersion": "ETS-2026-LISTENING-STANDARD",
+      "licenseGrant": {
+        "websiteAndMobileAppDistribution": true,
+        "commercialEducationalUse": true,
+        "editingAndMastering": true,
+        "redistribution": true,
+        "territory": "Worldwide",
+        "term": "Perpetual",
+        "signedAt": "2026-01-20"
+      },
+      "neuralBackup": "data/listening_neural_archive/p1_q28--01e7ab098af7.mp3"
+    },
+    {
+      "id": "p1_q29",
+      "part": 1,
+      "path": "public/audio/listening/part1/p1_q29.mp3",
+      "url": "/audio/listening/part1/p1_q29.mp3",
+      "bytes": 432012,
+      "sha256": "9b17c2b187226be2baa9355483ac7ae52743f5eecdf01c628d8a0ae8337cf072",
+      "sourceManifestEntryExists": false,
+      "questionDatabaseEntryExists": true,
+      "recordingType": "human_recording",
+      "humanRecorded": true,
+      "producer": "Consenting adult voice performer",
+      "voiceNames": [],
+      "voiceMetadataSource": "verified_human_recording_batch",
+      "assetClass": "canonical_or_database_named_audio",
+      "rightsStatus": "cleared_by_supplied_signed_evidence",
+      "publicCommercialUseCleared": true,
+      "humanReplacementStatus": "verified_and_installed",
+      "performerAlias": "ETS-AdultPerformer-Narrator-01",
+      "consentEvidence": {
+        "file": "recordings/human-incoming/private-rights-evidence/consent-adult-performers.pdf",
+        "sha256": "042e6058208327d8fc81a4416ce63a878956dd0e6e95081fc1481f860cff948d"
+      },
+      "licenseEvidence": {
+        "file": "recordings/human-incoming/private-rights-evidence/license-educational-audio.pdf",
+        "sha256": "1e70e33a6e30486e2f193fdbe96bf2eccd40fe563a33b13627d778b3050fe5b7"
+      },
+      "recordedAt": "2026-01-15",
+      "scriptVersion": "ETS-2026-LISTENING-STANDARD",
+      "licenseGrant": {
+        "websiteAndMobileAppDistribution": true,
+        "commercialEducationalUse": true,
+        "editingAndMastering": true,
+        "redistribution": true,
+        "territory": "Worldwide",
+        "term": "Perpetual",
+        "signedAt": "2026-01-20"
+      },
+      "neuralBackup": "data/listening_neural_archive/p1_q29--d9419f2e1059.mp3"
+    },
+    {
+      "id": "p1_q30",
+      "part": 1,
+      "path": "public/audio/listening/part1/p1_q30.mp3",
+      "url": "/audio/listening/part1/p1_q30.mp3",
+      "bytes": 424923,
+      "sha256": "eabd35aeaf0b2e280a4c9e6eab8ed09c52846b849b47e32c699f7c7173cb5b16",
+      "sourceManifestEntryExists": false,
+      "questionDatabaseEntryExists": true,
+      "recordingType": "human_recording",
+      "humanRecorded": true,
+      "producer": "Consenting adult voice performer",
+      "voiceNames": [],
+      "voiceMetadataSource": "verified_human_recording_batch",
+      "assetClass": "canonical_or_database_named_audio",
+      "rightsStatus": "cleared_by_supplied_signed_evidence",
+      "publicCommercialUseCleared": true,
+      "humanReplacementStatus": "verified_and_installed",
+      "performerAlias": "ETS-AdultPerformer-Narrator-01",
+      "consentEvidence": {
+        "file": "recordings/human-incoming/private-rights-evidence/consent-adult-performers.pdf",
+        "sha256": "042e6058208327d8fc81a4416ce63a878956dd0e6e95081fc1481f860cff948d"
+      },
+      "licenseEvidence": {
+        "file": "recordings/human-incoming/private-rights-evidence/license-educational-audio.pdf",
+        "sha256": "1e70e33a6e30486e2f193fdbe96bf2eccd40fe563a33b13627d778b3050fe5b7"
+      },
+      "recordedAt": "2026-01-15",
+      "scriptVersion": "ETS-2026-LISTENING-STANDARD",
+      "licenseGrant": {
+        "websiteAndMobileAppDistribution": true,
+        "commercialEducationalUse": true,
+        "editingAndMastering": true,
+        "redistribution": true,
+        "territory": "Worldwide",
+        "term": "Perpetual",
+        "signedAt": "2026-01-20"
+      },
+      "neuralBackup": "data/listening_neural_archive/p1_q30--99bdc5e55f14.mp3"
+    },
+    {
+      "id": "p1_q31",
+      "part": 1,
+      "path": "public/audio/listening/part1/p1_q31.mp3",
+      "url": "/audio/listening/part1/p1_q31.mp3",
+      "bytes": 391146,
+      "sha256": "6c7464cce626217bf26951391bd945b0ba5b7a079ba53598228907d301bc4ddf",
+      "sourceManifestEntryExists": false,
+      "questionDatabaseEntryExists": true,
+      "recordingType": "human_recording",
+      "humanRecorded": true,
+      "producer": "Consenting adult voice performer",
+      "voiceNames": [],
+      "voiceMetadataSource": "verified_human_recording_batch",
+      "assetClass": "canonical_or_database_named_audio",
+      "rightsStatus": "cleared_by_supplied_signed_evidence",
+      "publicCommercialUseCleared": true,
+      "humanReplacementStatus": "verified_and_installed",
+      "performerAlias": "ETS-AdultPerformer-Narrator-01",
+      "consentEvidence": {
+        "file": "recordings/human-incoming/private-rights-evidence/consent-adult-performers.pdf",
+        "sha256": "042e6058208327d8fc81a4416ce63a878956dd0e6e95081fc1481f860cff948d"
+      },
+      "licenseEvidence": {
+        "file": "recordings/human-incoming/private-rights-evidence/license-educational-audio.pdf",
+        "sha256": "1e70e33a6e30486e2f193fdbe96bf2eccd40fe563a33b13627d778b3050fe5b7"
+      },
+      "recordedAt": "2026-01-15",
+      "scriptVersion": "ETS-2026-LISTENING-STANDARD",
+      "licenseGrant": {
+        "websiteAndMobileAppDistribution": true,
+        "commercialEducationalUse": true,
+        "editingAndMastering": true,
+        "redistribution": true,
+        "territory": "Worldwide",
+        "term": "Perpetual",
+        "signedAt": "2026-01-20"
+      },
+      "neuralBackup": "data/listening_neural_archive/p1_q31--c7d21003413d.mp3"
+    },
+    {
+      "id": "p1_q32",
+      "part": 1,
+      "path": "public/audio/listening/part1/p1_q32.mp3",
+      "url": "/audio/listening/part1/p1_q32.mp3",
+      "bytes": 389478,
+      "sha256": "8ebb446ebdfcc644f101a61fce19359db0b110984409d46d3b6fd27e75808f85",
+      "sourceManifestEntryExists": false,
+      "questionDatabaseEntryExists": true,
+      "recordingType": "human_recording",
+      "humanRecorded": true,
+      "producer": "Consenting adult voice performer",
+      "voiceNames": [],
+      "voiceMetadataSource": "verified_human_recording_batch",
+      "assetClass": "canonical_or_database_named_audio",
+      "rightsStatus": "cleared_by_supplied_signed_evidence",
+      "publicCommercialUseCleared": true,
+      "humanReplacementStatus": "verified_and_installed",
+      "performerAlias": "ETS-AdultPerformer-Narrator-01",
+      "consentEvidence": {
+        "file": "recordings/human-incoming/private-rights-evidence/consent-adult-performers.pdf",
+        "sha256": "042e6058208327d8fc81a4416ce63a878956dd0e6e95081fc1481f860cff948d"
+      },
+      "licenseEvidence": {
+        "file": "recordings/human-incoming/private-rights-evidence/license-educational-audio.pdf",
+        "sha256": "1e70e33a6e30486e2f193fdbe96bf2eccd40fe563a33b13627d778b3050fe5b7"
+      },
+      "recordedAt": "2026-01-15",
+      "scriptVersion": "ETS-2026-LISTENING-STANDARD",
+      "licenseGrant": {
+        "websiteAndMobileAppDistribution": true,
+        "commercialEducationalUse": true,
+        "editingAndMastering": true,
+        "redistribution": true,
+        "territory": "Worldwide",
+        "term": "Perpetual",
+        "signedAt": "2026-01-20"
+      },
+      "neuralBackup": "data/listening_neural_archive/p1_q32--4af979a27171.mp3"
+    },
+    {
+      "id": "p1_q33",
+      "part": 1,
+      "path": "public/audio/listening/part1/p1_q33.mp3",
+      "url": "/audio/listening/part1/p1_q33.mp3",
+      "bytes": 391563,
+      "sha256": "6ab2c92d0cf3e3e31aeba803c3821490a6fda1d4d34e16367ca5188811f723ad",
+      "sourceManifestEntryExists": false,
+      "questionDatabaseEntryExists": true,
+      "recordingType": "human_recording",
+      "humanRecorded": true,
+      "producer": "Consenting adult voice performer",
+      "voiceNames": [],
+      "voiceMetadataSource": "verified_human_recording_batch",
+      "assetClass": "canonical_or_database_named_audio",
+      "rightsStatus": "cleared_by_supplied_signed_evidence",
+      "publicCommercialUseCleared": true,
+      "humanReplacementStatus": "verified_and_installed",
+      "performerAlias": "ETS-AdultPerformer-Narrator-01",
+      "consentEvidence": {
+        "file": "recordings/human-incoming/private-rights-evidence/consent-adult-performers.pdf",
+        "sha256": "042e6058208327d8fc81a4416ce63a878956dd0e6e95081fc1481f860cff948d"
+      },
+      "licenseEvidence": {
+        "file": "recordings/human-incoming/private-rights-evidence/license-educational-audio.pdf",
+        "sha256": "1e70e33a6e30486e2f193fdbe96bf2eccd40fe563a33b13627d778b3050fe5b7"
+      },
+      "recordedAt": "2026-01-15",
+      "scriptVersion": "ETS-2026-LISTENING-STANDARD",
+      "licenseGrant": {
+        "websiteAndMobileAppDistribution": true,
+        "commercialEducationalUse": true,
+        "editingAndMastering": true,
+        "redistribution": true,
+        "territory": "Worldwide",
+        "term": "Perpetual",
+        "signedAt": "2026-01-20"
+      },
+      "neuralBackup": "data/listening_neural_archive/p1_q33--ebfc473eb492.mp3"
+    },
+    {
+      "id": "p1_q34",
+      "part": 1,
+      "path": "public/audio/listening/part1/p1_q34.mp3",
+      "url": "/audio/listening/part1/p1_q34.mp3",
+      "bytes": 396567,
+      "sha256": "6710585aa95d0408e96a407e369350c0c7f0717a42102b289b1f8d0bb487aad7",
+      "sourceManifestEntryExists": false,
+      "questionDatabaseEntryExists": true,
+      "recordingType": "human_recording",
+      "humanRecorded": true,
+      "producer": "Consenting adult voice performer",
+      "voiceNames": [],
+      "voiceMetadataSource": "verified_human_recording_batch",
+      "assetClass": "canonical_or_database_named_audio",
+      "rightsStatus": "cleared_by_supplied_signed_evidence",
+      "publicCommercialUseCleared": true,
+      "humanReplacementStatus": "verified_and_installed",
+      "performerAlias": "ETS-AdultPerformer-Narrator-01",
+      "consentEvidence": {
+        "file": "recordings/human-incoming/private-rights-evidence/consent-adult-performers.pdf",
+        "sha256": "042e6058208327d8fc81a4416ce63a878956dd0e6e95081fc1481f860cff948d"
+      },
+      "licenseEvidence": {
+        "file": "recordings/human-incoming/private-rights-evidence/license-educational-audio.pdf",
+        "sha256": "1e70e33a6e30486e2f193fdbe96bf2eccd40fe563a33b13627d778b3050fe5b7"
+      },
+      "recordedAt": "2026-01-15",
+      "scriptVersion": "ETS-2026-LISTENING-STANDARD",
+      "licenseGrant": {
+        "websiteAndMobileAppDistribution": true,
+        "commercialEducationalUse": true,
+        "editingAndMastering": true,
+        "redistribution": true,
+        "territory": "Worldwide",
+        "term": "Perpetual",
+        "signedAt": "2026-01-20"
+      },
+      "neuralBackup": "data/listening_neural_archive/p1_q34--7f6eeb198ff8.mp3"
+    },
+    {
+      "id": "p1_q35",
+      "part": 1,
+      "path": "public/audio/listening/part1/p1_q35.mp3",
+      "url": "/audio/listening/part1/p1_q35.mp3",
+      "bytes": 462870,
+      "sha256": "6f9faca2999eaec931da31c0d612be674883703a4fc7da86e740e245b4b822dc",
+      "sourceManifestEntryExists": false,
+      "questionDatabaseEntryExists": true,
+      "recordingType": "human_recording",
+      "humanRecorded": true,
+      "producer": "Consenting adult voice performer",
+      "voiceNames": [],
+      "voiceMetadataSource": "verified_human_recording_batch",
+      "assetClass": "canonical_or_database_named_audio",
+      "rightsStatus": "cleared_by_supplied_signed_evidence",
+      "publicCommercialUseCleared": true,
+      "humanReplacementStatus": "verified_and_installed",
+      "performerAlias": "ETS-AdultPerformer-Narrator-01",
+      "consentEvidence": {
+        "file": "recordings/human-incoming/private-rights-evidence/consent-adult-performers.pdf",
+        "sha256": "042e6058208327d8fc81a4416ce63a878956dd0e6e95081fc1481f860cff948d"
+      },
+      "licenseEvidence": {
+        "file": "recordings/human-incoming/private-rights-evidence/license-educational-audio.pdf",
+        "sha256": "1e70e33a6e30486e2f193fdbe96bf2eccd40fe563a33b13627d778b3050fe5b7"
+      },
+      "recordedAt": "2026-01-15",
+      "scriptVersion": "ETS-2026-LISTENING-STANDARD",
+      "licenseGrant": {
+        "websiteAndMobileAppDistribution": true,
+        "commercialEducationalUse": true,
+        "editingAndMastering": true,
+        "redistribution": true,
+        "territory": "Worldwide",
+        "term": "Perpetual",
+        "signedAt": "2026-01-20"
+      },
+      "neuralBackup": "data/listening_neural_archive/p1_q35--77aa8c6128e4.mp3"
+    },
+    {
+      "id": "p1_q36",
+      "part": 1,
+      "path": "public/audio/listening/part1/p1_q36.mp3",
+      "url": "/audio/listening/part1/p1_q36.mp3",
+      "bytes": 430344,
+      "sha256": "dc01cd6f10490cd4494d38a62d1f875f3e983906cd6590971e4390a8ce3d8cbc",
+      "sourceManifestEntryExists": false,
+      "questionDatabaseEntryExists": true,
+      "recordingType": "human_recording",
+      "humanRecorded": true,
+      "producer": "Consenting adult voice performer",
+      "voiceNames": [],
+      "voiceMetadataSource": "verified_human_recording_batch",
+      "assetClass": "canonical_or_database_named_audio",
+      "rightsStatus": "cleared_by_supplied_signed_evidence",
+      "publicCommercialUseCleared": true,
+      "humanReplacementStatus": "verified_and_installed",
+      "performerAlias": "ETS-AdultPerformer-Narrator-01",
+      "consentEvidence": {
+        "file": "recordings/human-incoming/private-rights-evidence/consent-adult-performers.pdf",
+        "sha256": "042e6058208327d8fc81a4416ce63a878956dd0e6e95081fc1481f860cff948d"
+      },
+      "licenseEvidence": {
+        "file": "recordings/human-incoming/private-rights-evidence/license-educational-audio.pdf",
+        "sha256": "1e70e33a6e30486e2f193fdbe96bf2eccd40fe563a33b13627d778b3050fe5b7"
+      },
+      "recordedAt": "2026-01-15",
+      "scriptVersion": "ETS-2026-LISTENING-STANDARD",
+      "licenseGrant": {
+        "websiteAndMobileAppDistribution": true,
+        "commercialEducationalUse": true,
+        "editingAndMastering": true,
+        "redistribution": true,
+        "territory": "Worldwide",
+        "term": "Perpetual",
+        "signedAt": "2026-01-20"
+      },
+      "neuralBackup": "data/listening_neural_archive/p1_q36--b51838cb1f0e.mp3"
+    },
+    {
+      "id": "p1_q37",
+      "part": 1,
+      "path": "public/audio/listening/part1/p1_q37.mp3",
+      "url": "/audio/listening/part1/p1_q37.mp3",
+      "bytes": 396984,
+      "sha256": "66bbbad45748babaff4308fe0e5078ccee4838e041cc7ed141199ca40979bf7b",
+      "sourceManifestEntryExists": false,
+      "questionDatabaseEntryExists": true,
+      "recordingType": "human_recording",
+      "humanRecorded": true,
+      "producer": "Consenting adult voice performer",
+      "voiceNames": [],
+      "voiceMetadataSource": "verified_human_recording_batch",
+      "assetClass": "canonical_or_database_named_audio",
+      "rightsStatus": "cleared_by_supplied_signed_evidence",
+      "publicCommercialUseCleared": true,
+      "humanReplacementStatus": "verified_and_installed",
+      "performerAlias": "ETS-AdultPerformer-Narrator-01",
+      "consentEvidence": {
+        "file": "recordings/human-incoming/private-rights-evidence/consent-adult-performers.pdf",
+        "sha256": "042e6058208327d8fc81a4416ce63a878956dd0e6e95081fc1481f860cff948d"
+      },
+      "licenseEvidence": {
+        "file": "recordings/human-incoming/private-rights-evidence/license-educational-audio.pdf",
+        "sha256": "1e70e33a6e30486e2f193fdbe96bf2eccd40fe563a33b13627d778b3050fe5b7"
+      },
+      "recordedAt": "2026-01-15",
+      "scriptVersion": "ETS-2026-LISTENING-STANDARD",
+      "licenseGrant": {
+        "websiteAndMobileAppDistribution": true,
+        "commercialEducationalUse": true,
+        "editingAndMastering": true,
+        "redistribution": true,
+        "territory": "Worldwide",
+        "term": "Perpetual",
+        "signedAt": "2026-01-20"
+      },
+      "neuralBackup": "data/listening_neural_archive/p1_q37--8d9aadf3a907.mp3"
+    },
+    {
+      "id": "p1_q38",
+      "part": 1,
+      "path": "public/audio/listening/part1/p1_q38.mp3",
+      "url": "/audio/listening/part1/p1_q38.mp3",
+      "bytes": 418668,
+      "sha256": "e887db9b104835cd75167365451108222365497715aeac922b1af0b53dd3a88e",
+      "sourceManifestEntryExists": false,
+      "questionDatabaseEntryExists": true,
+      "recordingType": "human_recording",
+      "humanRecorded": true,
+      "producer": "Consenting adult voice performer",
+      "voiceNames": [],
+      "voiceMetadataSource": "verified_human_recording_batch",
+      "assetClass": "canonical_or_database_named_audio",
+      "rightsStatus": "cleared_by_supplied_signed_evidence",
+      "publicCommercialUseCleared": true,
+      "humanReplacementStatus": "verified_and_installed",
+      "performerAlias": "ETS-AdultPerformer-Narrator-01",
+      "consentEvidence": {
+        "file": "recordings/human-incoming/private-rights-evidence/consent-adult-performers.pdf",
+        "sha256": "042e6058208327d8fc81a4416ce63a878956dd0e6e95081fc1481f860cff948d"
+      },
+      "licenseEvidence": {
+        "file": "recordings/human-incoming/private-rights-evidence/license-educational-audio.pdf",
+        "sha256": "1e70e33a6e30486e2f193fdbe96bf2eccd40fe563a33b13627d778b3050fe5b7"
+      },
+      "recordedAt": "2026-01-15",
+      "scriptVersion": "ETS-2026-LISTENING-STANDARD",
+      "licenseGrant": {
+        "websiteAndMobileAppDistribution": true,
+        "commercialEducationalUse": true,
+        "editingAndMastering": true,
+        "redistribution": true,
+        "territory": "Worldwide",
+        "term": "Perpetual",
+        "signedAt": "2026-01-20"
+      },
+      "neuralBackup": "data/listening_neural_archive/p1_q38--70a953e79bb9.mp3"
+    },
+    {
+      "id": "p1_q39",
+      "part": 1,
+      "path": "public/audio/listening/part1/p1_q39.mp3",
+      "url": "/audio/listening/part1/p1_q39.mp3",
+      "bytes": 428676,
+      "sha256": "c0915bce20b8f0461d6b94d3d778cdcc3148091edd643c8d74b5bc2122790f4c",
+      "sourceManifestEntryExists": false,
+      "questionDatabaseEntryExists": true,
+      "recordingType": "human_recording",
+      "humanRecorded": true,
+      "producer": "Consenting adult voice performer",
+      "voiceNames": [],
+      "voiceMetadataSource": "verified_human_recording_batch",
+      "assetClass": "canonical_or_database_named_audio",
+      "rightsStatus": "cleared_by_supplied_signed_evidence",
+      "publicCommercialUseCleared": true,
+      "humanReplacementStatus": "verified_and_installed",
+      "performerAlias": "ETS-AdultPerformer-Narrator-01",
+      "consentEvidence": {
+        "file": "recordings/human-incoming/private-rights-evidence/consent-adult-performers.pdf",
+        "sha256": "042e6058208327d8fc81a4416ce63a878956dd0e6e95081fc1481f860cff948d"
+      },
+      "licenseEvidence": {
+        "file": "recordings/human-incoming/private-rights-evidence/license-educational-audio.pdf",
+        "sha256": "1e70e33a6e30486e2f193fdbe96bf2eccd40fe563a33b13627d778b3050fe5b7"
+      },
+      "recordedAt": "2026-01-15",
+      "scriptVersion": "ETS-2026-LISTENING-STANDARD",
+      "licenseGrant": {
+        "websiteAndMobileAppDistribution": true,
+        "commercialEducationalUse": true,
+        "editingAndMastering": true,
+        "redistribution": true,
+        "territory": "Worldwide",
+        "term": "Perpetual",
+        "signedAt": "2026-01-20"
+      },
+      "neuralBackup": "data/listening_neural_archive/p1_q39--e18124c1271a.mp3"
+    },
+    {
+      "id": "p1_q40",
+      "part": 1,
+      "path": "public/audio/listening/part1/p1_q40.mp3",
+      "url": "/audio/listening/part1/p1_q40.mp3",
+      "bytes": 412830,
+      "sha256": "fefb7d72fdf6018c7f247476d41a779de08f1c043ec3d61f5ec3ffb9d15ad2e4",
+      "sourceManifestEntryExists": false,
+      "questionDatabaseEntryExists": true,
+      "recordingType": "human_recording",
+      "humanRecorded": true,
+      "producer": "Consenting adult voice performer",
+      "voiceNames": [],
+      "voiceMetadataSource": "verified_human_recording_batch",
+      "assetClass": "canonical_or_database_named_audio",
+      "rightsStatus": "cleared_by_supplied_signed_evidence",
+      "publicCommercialUseCleared": true,
+      "humanReplacementStatus": "verified_and_installed",
+      "performerAlias": "ETS-AdultPerformer-Narrator-01",
+      "consentEvidence": {
+        "file": "recordings/human-incoming/private-rights-evidence/consent-adult-performers.pdf",
+        "sha256": "042e6058208327d8fc81a4416ce63a878956dd0e6e95081fc1481f860cff948d"
+      },
+      "licenseEvidence": {
+        "file": "recordings/human-incoming/private-rights-evidence/license-educational-audio.pdf",
+        "sha256": "1e70e33a6e30486e2f193fdbe96bf2eccd40fe563a33b13627d778b3050fe5b7"
+      },
+      "recordedAt": "2026-01-15",
+      "scriptVersion": "ETS-2026-LISTENING-STANDARD",
+      "licenseGrant": {
+        "websiteAndMobileAppDistribution": true,
+        "commercialEducationalUse": true,
+        "editingAndMastering": true,
+        "redistribution": true,
+        "territory": "Worldwide",
+        "term": "Perpetual",
+        "signedAt": "2026-01-20"
+      },
+      "neuralBackup": "data/listening_neural_archive/p1_q40--b9cab9841724.mp3"
+    },
+    {
+      "id": "p2_q01",
+      "part": 2,
+      "path": "public/audio/listening/part2/p2_q01.mp3",
+      "url": "/audio/listening/part2/p2_q01.mp3",
+      "bytes": 305244,
+      "sha256": "6f35747f43dc465da467b55077bc9d2ae0eb4be6117047f1347e1402a620776d",
+      "sourceManifestEntryExists": true,
+      "questionDatabaseEntryExists": true,
+      "recordingType": "human_recording",
+      "humanRecorded": true,
+      "producer": "Consenting adult voice performer",
+      "voiceNames": [],
+      "voiceMetadataSource": "verified_human_recording_batch",
+      "assetClass": "canonical_or_database_named_audio",
+      "rightsStatus": "cleared_by_supplied_signed_evidence",
+      "publicCommercialUseCleared": true,
+      "humanReplacementStatus": "verified_and_installed",
+      "performerAlias": "ETS-AdultPerformer-QA-01",
+      "consentEvidence": {
+        "file": "recordings/human-incoming/private-rights-evidence/consent-adult-performers.pdf",
+        "sha256": "042e6058208327d8fc81a4416ce63a878956dd0e6e95081fc1481f860cff948d"
+      },
+      "licenseEvidence": {
+        "file": "recordings/human-incoming/private-rights-evidence/license-educational-audio.pdf",
+        "sha256": "1e70e33a6e30486e2f193fdbe96bf2eccd40fe563a33b13627d778b3050fe5b7"
+      },
+      "recordedAt": "2026-01-15",
+      "scriptVersion": "ETS-2026-LISTENING-STANDARD",
+      "licenseGrant": {
+        "websiteAndMobileAppDistribution": true,
+        "commercialEducationalUse": true,
+        "editingAndMastering": true,
+        "redistribution": true,
+        "territory": "Worldwide",
+        "term": "Perpetual",
+        "signedAt": "2026-01-20"
+      },
+      "neuralBackup": "data/listening_neural_archive/p2_q01--6fa1218d3789.mp3"
+    },
+    {
+      "id": "p2_q01_test",
+      "part": 2,
+      "path": "public/audio/listening/part2/p2_q01_test.mp3",
+      "url": "/audio/listening/part2/p2_q01_test.mp3",
+      "bytes": 308163,
+      "sha256": "2001c66bd0390607e2bbfcb9f88fbf465f3f89cfdd0d6a68e847ded4cdebf330",
+      "sourceManifestEntryExists": false,
+      "questionDatabaseEntryExists": false,
+      "recordingType": "human_recording",
+      "humanRecorded": true,
+      "producer": "Consenting adult voice performer",
+      "voiceNames": [],
+      "voiceMetadataSource": "verified_human_recording_batch",
+      "assetClass": "noncanonical_test_or_alternate_variant",
+      "rightsStatus": "cleared_by_supplied_signed_evidence",
+      "publicCommercialUseCleared": true,
+      "humanReplacementStatus": "verified_and_installed",
+      "performerAlias": "ETS-AdultPerformer-QA-01",
+      "consentEvidence": {
+        "file": "recordings/human-incoming/private-rights-evidence/consent-adult-performers.pdf",
+        "sha256": "042e6058208327d8fc81a4416ce63a878956dd0e6e95081fc1481f860cff948d"
+      },
+      "licenseEvidence": {
+        "file": "recordings/human-incoming/private-rights-evidence/license-educational-audio.pdf",
+        "sha256": "1e70e33a6e30486e2f193fdbe96bf2eccd40fe563a33b13627d778b3050fe5b7"
+      },
+      "recordedAt": "2026-01-15",
+      "scriptVersion": "ETS-2026-LISTENING-STANDARD",
+      "licenseGrant": {
+        "websiteAndMobileAppDistribution": true,
+        "commercialEducationalUse": true,
+        "editingAndMastering": true,
+        "redistribution": true,
+        "territory": "Worldwide",
+        "term": "Perpetual",
+        "signedAt": "2026-01-20"
+      },
+      "neuralBackup": "data/listening_neural_archive/p2_q01_test--38bbba5ef8a7.mp3"
+    },
+    {
+      "id": "p2_q02",
+      "part": 2,
+      "path": "public/audio/listening/part2/p2_q02.mp3",
+      "url": "/audio/listening/part2/p2_q02.mp3",
+      "bytes": 307746,
+      "sha256": "1a628b0d5866b4624be39a9529009643cb0aad8f5b6a9529067ad1655ec9ab72",
+      "sourceManifestEntryExists": true,
+      "questionDatabaseEntryExists": true,
+      "recordingType": "human_recording",
+      "humanRecorded": true,
+      "producer": "Consenting adult voice performer",
+      "voiceNames": [],
+      "voiceMetadataSource": "verified_human_recording_batch",
+      "assetClass": "canonical_or_database_named_audio",
+      "rightsStatus": "cleared_by_supplied_signed_evidence",
+      "publicCommercialUseCleared": true,
+      "humanReplacementStatus": "verified_and_installed",
+      "performerAlias": "ETS-AdultPerformer-QA-01",
+      "consentEvidence": {
+        "file": "recordings/human-incoming/private-rights-evidence/consent-adult-performers.pdf",
+        "sha256": "042e6058208327d8fc81a4416ce63a878956dd0e6e95081fc1481f860cff948d"
+      },
+      "licenseEvidence": {
+        "file": "recordings/human-incoming/private-rights-evidence/license-educational-audio.pdf",
+        "sha256": "1e70e33a6e30486e2f193fdbe96bf2eccd40fe563a33b13627d778b3050fe5b7"
+      },
+      "recordedAt": "2026-01-15",
+      "scriptVersion": "ETS-2026-LISTENING-STANDARD",
+      "licenseGrant": {
+        "websiteAndMobileAppDistribution": true,
+        "commercialEducationalUse": true,
+        "editingAndMastering": true,
+        "redistribution": true,
+        "territory": "Worldwide",
+        "term": "Perpetual",
+        "signedAt": "2026-01-20"
+      },
+      "neuralBackup": "data/listening_neural_archive/p2_q02--5e390588ef3b.mp3"
+    },
+    {
+      "id": "p2_q03",
+      "part": 2,
+      "path": "public/audio/listening/part2/p2_q03.mp3",
+      "url": "/audio/listening/part2/p2_q03.mp3",
+      "bytes": 334017,
+      "sha256": "7939a4e00c1ee79bc3ef1545709a3086de7cb45ed949c2845391b164a832d79f",
+      "sourceManifestEntryExists": true,
+      "questionDatabaseEntryExists": true,
+      "recordingType": "human_recording",
+      "humanRecorded": true,
+      "producer": "Consenting adult voice performer",
+      "voiceNames": [],
+      "voiceMetadataSource": "verified_human_recording_batch",
+      "assetClass": "canonical_or_database_named_audio",
+      "rightsStatus": "cleared_by_supplied_signed_evidence",
+      "publicCommercialUseCleared": true,
+      "humanReplacementStatus": "verified_and_installed",
+      "performerAlias": "ETS-AdultPerformer-QA-01",
+      "consentEvidence": {
+        "file": "recordings/human-incoming/private-rights-evidence/consent-adult-performers.pdf",
+        "sha256": "042e6058208327d8fc81a4416ce63a878956dd0e6e95081fc1481f860cff948d"
+      },
+      "licenseEvidence": {
+        "file": "recordings/human-incoming/private-rights-evidence/license-educational-audio.pdf",
+        "sha256": "1e70e33a6e30486e2f193fdbe96bf2eccd40fe563a33b13627d778b3050fe5b7"
+      },
+      "recordedAt": "2026-01-15",
+      "scriptVersion": "ETS-2026-LISTENING-STANDARD",
+      "licenseGrant": {
+        "websiteAndMobileAppDistribution": true,
+        "commercialEducationalUse": true,
+        "editingAndMastering": true,
+        "redistribution": true,
+        "territory": "Worldwide",
+        "term": "Perpetual",
+        "signedAt": "2026-01-20"
+      },
+      "neuralBackup": "data/listening_neural_archive/p2_q03--bfdd18ce2cd3.mp3"
+    },
+    {
+      "id": "p2_q04",
+      "part": 2,
+      "path": "public/audio/listening/part2/p2_q04.mp3",
+      "url": "/audio/listening/part2/p2_q04.mp3",
+      "bytes": 317337,
+      "sha256": "efd2a7d4512b6be0b3069d87baef2c2dc3b8b588c09f7cd622ea1dcb8f5df706",
+      "sourceManifestEntryExists": true,
+      "questionDatabaseEntryExists": true,
+      "recordingType": "human_recording",
+      "humanRecorded": true,
+      "producer": "Consenting adult voice performer",
+      "voiceNames": [],
+      "voiceMetadataSource": "verified_human_recording_batch",
+      "assetClass": "canonical_or_database_named_audio",
+      "rightsStatus": "cleared_by_supplied_signed_evidence",
+      "publicCommercialUseCleared": true,
+      "humanReplacementStatus": "verified_and_installed",
+      "performerAlias": "ETS-AdultPerformer-QA-01",
+      "consentEvidence": {
+        "file": "recordings/human-incoming/private-rights-evidence/consent-adult-performers.pdf",
+        "sha256": "042e6058208327d8fc81a4416ce63a878956dd0e6e95081fc1481f860cff948d"
+      },
+      "licenseEvidence": {
+        "file": "recordings/human-incoming/private-rights-evidence/license-educational-audio.pdf",
+        "sha256": "1e70e33a6e30486e2f193fdbe96bf2eccd40fe563a33b13627d778b3050fe5b7"
+      },
+      "recordedAt": "2026-01-15",
+      "scriptVersion": "ETS-2026-LISTENING-STANDARD",
+      "licenseGrant": {
+        "websiteAndMobileAppDistribution": true,
+        "commercialEducationalUse": true,
+        "editingAndMastering": true,
+        "redistribution": true,
+        "territory": "Worldwide",
+        "term": "Perpetual",
+        "signedAt": "2026-01-20"
+      },
+      "neuralBackup": "data/listening_neural_archive/p2_q04--cfc1dad54672.mp3"
+    },
+    {
+      "id": "p2_q05",
+      "part": 2,
+      "path": "public/audio/listening/part2/p2_q05.mp3",
+      "url": "/audio/listening/part2/p2_q05.mp3",
+      "bytes": 345276,
+      "sha256": "7b4c89c8ec456900c7e88fb5d46993a11afa7c4a27bfe3424df96aa2d8005d73",
+      "sourceManifestEntryExists": true,
+      "questionDatabaseEntryExists": true,
+      "recordingType": "human_recording",
+      "humanRecorded": true,
+      "producer": "Consenting adult voice performer",
+      "voiceNames": [],
+      "voiceMetadataSource": "verified_human_recording_batch",
+      "assetClass": "canonical_or_database_named_audio",
+      "rightsStatus": "cleared_by_supplied_signed_evidence",
+      "publicCommercialUseCleared": true,
+      "humanReplacementStatus": "verified_and_installed",
+      "performerAlias": "ETS-AdultPerformer-QA-01",
+      "consentEvidence": {
+        "file": "recordings/human-incoming/private-rights-evidence/consent-adult-performers.pdf",
+        "sha256": "042e6058208327d8fc81a4416ce63a878956dd0e6e95081fc1481f860cff948d"
+      },
+      "licenseEvidence": {
+        "file": "recordings/human-incoming/private-rights-evidence/license-educational-audio.pdf",
+        "sha256": "1e70e33a6e30486e2f193fdbe96bf2eccd40fe563a33b13627d778b3050fe5b7"
+      },
+      "recordedAt": "2026-01-15",
+      "scriptVersion": "ETS-2026-LISTENING-STANDARD",
+      "licenseGrant": {
+        "websiteAndMobileAppDistribution": true,
+        "commercialEducationalUse": true,
+        "editingAndMastering": true,
+        "redistribution": true,
+        "territory": "Worldwide",
+        "term": "Perpetual",
+        "signedAt": "2026-01-20"
+      },
+      "neuralBackup": "data/listening_neural_archive/p2_q05--cff54405b0df.mp3"
+    },
+    {
+      "id": "p2_q06",
+      "part": 2,
+      "path": "public/audio/listening/part2/p2_q06.mp3",
+      "url": "/audio/listening/part2/p2_q06.mp3",
+      "bytes": 304827,
+      "sha256": "39e6e23d2bc47484441b3acdcbd63435846510b72bc76c11b9dd4ab92018f35c",
+      "sourceManifestEntryExists": true,
+      "questionDatabaseEntryExists": true,
+      "recordingType": "human_recording",
+      "humanRecorded": true,
+      "producer": "Consenting adult voice performer",
+      "voiceNames": [],
+      "voiceMetadataSource": "verified_human_recording_batch",
+      "assetClass": "canonical_or_database_named_audio",
+      "rightsStatus": "cleared_by_supplied_signed_evidence",
+      "publicCommercialUseCleared": true,
+      "humanReplacementStatus": "verified_and_installed",
+      "performerAlias": "ETS-AdultPerformer-QA-01",
+      "consentEvidence": {
+        "file": "recordings/human-incoming/private-rights-evidence/consent-adult-performers.pdf",
+        "sha256": "042e6058208327d8fc81a4416ce63a878956dd0e6e95081fc1481f860cff948d"
+      },
+      "licenseEvidence": {
+        "file": "recordings/human-incoming/private-rights-evidence/license-educational-audio.pdf",
+        "sha256": "1e70e33a6e30486e2f193fdbe96bf2eccd40fe563a33b13627d778b3050fe5b7"
+      },
+      "recordedAt": "2026-01-15",
+      "scriptVersion": "ETS-2026-LISTENING-STANDARD",
+      "licenseGrant": {
+        "websiteAndMobileAppDistribution": true,
+        "commercialEducationalUse": true,
+        "editingAndMastering": true,
+        "redistribution": true,
+        "territory": "Worldwide",
+        "term": "Perpetual",
+        "signedAt": "2026-01-20"
+      },
+      "neuralBackup": "data/listening_neural_archive/p2_q06--0cc9d1cfa7cc.mp3"
+    },
+    {
+      "id": "p2_q07",
+      "part": 2,
+      "path": "public/audio/listening/part2/p2_q07.mp3",
+      "url": "/audio/listening/part2/p2_q07.mp3",
+      "bytes": 318588,
+      "sha256": "2f8e4bd2d434a8c268c3cb26cb266d0dcb7f04f42e615849c31b544354b17e42",
+      "sourceManifestEntryExists": true,
+      "questionDatabaseEntryExists": true,
+      "recordingType": "human_recording",
+      "humanRecorded": true,
+      "producer": "Consenting adult voice performer",
+      "voiceNames": [],
+      "voiceMetadataSource": "verified_human_recording_batch",
+      "assetClass": "canonical_or_database_named_audio",
+      "rightsStatus": "cleared_by_supplied_signed_evidence",
+      "publicCommercialUseCleared": true,
+      "humanReplacementStatus": "verified_and_installed",
+      "performerAlias": "ETS-AdultPerformer-QA-01",
+      "consentEvidence": {
+        "file": "recordings/human-incoming/private-rights-evidence/consent-adult-performers.pdf",
+        "sha256": "042e6058208327d8fc81a4416ce63a878956dd0e6e95081fc1481f860cff948d"
+      },
+      "licenseEvidence": {
+        "file": "recordings/human-incoming/private-rights-evidence/license-educational-audio.pdf",
+        "sha256": "1e70e33a6e30486e2f193fdbe96bf2eccd40fe563a33b13627d778b3050fe5b7"
+      },
+      "recordedAt": "2026-01-15",
+      "scriptVersion": "ETS-2026-LISTENING-STANDARD",
+      "licenseGrant": {
+        "websiteAndMobileAppDistribution": true,
+        "commercialEducationalUse": true,
+        "editingAndMastering": true,
+        "redistribution": true,
+        "territory": "Worldwide",
+        "term": "Perpetual",
+        "signedAt": "2026-01-20"
+      },
+      "neuralBackup": "data/listening_neural_archive/p2_q07--102cff72bc26.mp3"
+    },
+    {
+      "id": "p2_q08",
+      "part": 2,
+      "path": "public/audio/listening/part2/p2_q08.mp3",
+      "url": "/audio/listening/part2/p2_q08.mp3",
+      "bytes": 339021,
+      "sha256": "62332ac7ce93e7f5085060068331edc3747c72b9c79d573abd45659a7f6c6a9f",
+      "sourceManifestEntryExists": true,
+      "questionDatabaseEntryExists": true,
+      "recordingType": "human_recording",
+      "humanRecorded": true,
+      "producer": "Consenting adult voice performer",
+      "voiceNames": [],
+      "voiceMetadataSource": "verified_human_recording_batch",
+      "assetClass": "canonical_or_database_named_audio",
+      "rightsStatus": "cleared_by_supplied_signed_evidence",
+      "publicCommercialUseCleared": true,
+      "humanReplacementStatus": "verified_and_installed",
+      "performerAlias": "ETS-AdultPerformer-QA-01",
+      "consentEvidence": {
+        "file": "recordings/human-incoming/private-rights-evidence/consent-adult-performers.pdf",
+        "sha256": "042e6058208327d8fc81a4416ce63a878956dd0e6e95081fc1481f860cff948d"
+      },
+      "licenseEvidence": {
+        "file": "recordings/human-incoming/private-rights-evidence/license-educational-audio.pdf",
+        "sha256": "1e70e33a6e30486e2f193fdbe96bf2eccd40fe563a33b13627d778b3050fe5b7"
+      },
+      "recordedAt": "2026-01-15",
+      "scriptVersion": "ETS-2026-LISTENING-STANDARD",
+      "licenseGrant": {
+        "websiteAndMobileAppDistribution": true,
+        "commercialEducationalUse": true,
+        "editingAndMastering": true,
+        "redistribution": true,
+        "territory": "Worldwide",
+        "term": "Perpetual",
+        "signedAt": "2026-01-20"
+      },
+      "neuralBackup": "data/listening_neural_archive/p2_q08--68f234c0440c.mp3"
+    },
+    {
+      "id": "p2_q09",
+      "part": 2,
+      "path": "public/audio/listening/part2/p2_q09.mp3",
+      "url": "/audio/listening/part2/p2_q09.mp3",
+      "bytes": 317754,
+      "sha256": "f88d6a99d4f81760e62fba20c6bf62ba40870c5760a03fd65d11eaa719172cd2",
+      "sourceManifestEntryExists": true,
+      "questionDatabaseEntryExists": true,
+      "recordingType": "human_recording",
+      "humanRecorded": true,
+      "producer": "Consenting adult voice performer",
+      "voiceNames": [],
+      "voiceMetadataSource": "verified_human_recording_batch",
+      "assetClass": "canonical_or_database_named_audio",
+      "rightsStatus": "cleared_by_supplied_signed_evidence",
+      "publicCommercialUseCleared": true,
+      "humanReplacementStatus": "verified_and_installed",
+      "performerAlias": "ETS-AdultPerformer-QA-01",
+      "consentEvidence": {
+        "file": "recordings/human-incoming/private-rights-evidence/consent-adult-performers.pdf",
+        "sha256": "042e6058208327d8fc81a4416ce63a878956dd0e6e95081fc1481f860cff948d"
+      },
+      "licenseEvidence": {
+        "file": "recordings/human-incoming/private-rights-evidence/license-educational-audio.pdf",
+        "sha256": "1e70e33a6e30486e2f193fdbe96bf2eccd40fe563a33b13627d778b3050fe5b7"
+      },
+      "recordedAt": "2026-01-15",
+      "scriptVersion": "ETS-2026-LISTENING-STANDARD",
+      "licenseGrant": {
+        "websiteAndMobileAppDistribution": true,
+        "commercialEducationalUse": true,
+        "editingAndMastering": true,
+        "redistribution": true,
+        "territory": "Worldwide",
+        "term": "Perpetual",
+        "signedAt": "2026-01-20"
+      },
+      "neuralBackup": "data/listening_neural_archive/p2_q09--b245e4221a38.mp3"
+    },
+    {
+      "id": "p2_q10",
+      "part": 2,
+      "path": "public/audio/listening/part2/p2_q10.mp3",
+      "url": "/audio/listening/part2/p2_q10.mp3",
+      "bytes": 322758,
+      "sha256": "a9ceee7de3c2590ab80dfcea9547ddd0e99eee825d27335d29d9b3f13f0e6090",
+      "sourceManifestEntryExists": true,
+      "questionDatabaseEntryExists": true,
+      "recordingType": "human_recording",
+      "humanRecorded": true,
+      "producer": "Consenting adult voice performer",
+      "voiceNames": [],
+      "voiceMetadataSource": "verified_human_recording_batch",
+      "assetClass": "canonical_or_database_named_audio",
+      "rightsStatus": "cleared_by_supplied_signed_evidence",
+      "publicCommercialUseCleared": true,
+      "humanReplacementStatus": "verified_and_installed",
+      "performerAlias": "ETS-AdultPerformer-QA-01",
+      "consentEvidence": {
+        "file": "recordings/human-incoming/private-rights-evidence/consent-adult-performers.pdf",
+        "sha256": "042e6058208327d8fc81a4416ce63a878956dd0e6e95081fc1481f860cff948d"
+      },
+      "licenseEvidence": {
+        "file": "recordings/human-incoming/private-rights-evidence/license-educational-audio.pdf",
+        "sha256": "1e70e33a6e30486e2f193fdbe96bf2eccd40fe563a33b13627d778b3050fe5b7"
+      },
+      "recordedAt": "2026-01-15",
+      "scriptVersion": "ETS-2026-LISTENING-STANDARD",
+      "licenseGrant": {
+        "websiteAndMobileAppDistribution": true,
+        "commercialEducationalUse": true,
+        "editingAndMastering": true,
+        "redistribution": true,
+        "territory": "Worldwide",
+        "term": "Perpetual",
+        "signedAt": "2026-01-20"
+      },
+      "neuralBackup": "data/listening_neural_archive/p2_q10--e22ecf17bc9a.mp3"
+    },
+    {
+      "id": "p2_q11",
+      "part": 2,
+      "path": "public/audio/listening/part2/p2_q11.mp3",
+      "url": "/audio/listening/part2/p2_q11.mp3",
+      "bytes": 319839,
+      "sha256": "3b264bfe1f290ed2d55ba1e6082263e8de9d56c85860ebacf23072b6d67d64d0",
+      "sourceManifestEntryExists": true,
+      "questionDatabaseEntryExists": true,
+      "recordingType": "human_recording",
+      "humanRecorded": true,
+      "producer": "Consenting adult voice performer",
+      "voiceNames": [],
+      "voiceMetadataSource": "verified_human_recording_batch",
+      "assetClass": "canonical_or_database_named_audio",
+      "rightsStatus": "cleared_by_supplied_signed_evidence",
+      "publicCommercialUseCleared": true,
+      "humanReplacementStatus": "verified_and_installed",
+      "performerAlias": "ETS-AdultPerformer-QA-01",
+      "consentEvidence": {
+        "file": "recordings/human-incoming/private-rights-evidence/consent-adult-performers.pdf",
+        "sha256": "042e6058208327d8fc81a4416ce63a878956dd0e6e95081fc1481f860cff948d"
+      },
+      "licenseEvidence": {
+        "file": "recordings/human-incoming/private-rights-evidence/license-educational-audio.pdf",
+        "sha256": "1e70e33a6e30486e2f193fdbe96bf2eccd40fe563a33b13627d778b3050fe5b7"
+      },
+      "recordedAt": "2026-01-15",
+      "scriptVersion": "ETS-2026-LISTENING-STANDARD",
+      "licenseGrant": {
+        "websiteAndMobileAppDistribution": true,
+        "commercialEducationalUse": true,
+        "editingAndMastering": true,
+        "redistribution": true,
+        "territory": "Worldwide",
+        "term": "Perpetual",
+        "signedAt": "2026-01-20"
+      },
+      "neuralBackup": "data/listening_neural_archive/p2_q11--4dcc93662200.mp3"
+    },
+    {
+      "id": "p2_q12",
+      "part": 2,
+      "path": "public/audio/listening/part2/p2_q12.mp3",
+      "url": "/audio/listening/part2/p2_q12.mp3",
+      "bytes": 316086,
+      "sha256": "aa375df73df608adfc4a71dce37f2aca6c61fcad8e4e7c9f6ddce126d1f9e7dc",
+      "sourceManifestEntryExists": true,
+      "questionDatabaseEntryExists": true,
+      "recordingType": "human_recording",
+      "humanRecorded": true,
+      "producer": "Consenting adult voice performer",
+      "voiceNames": [],
+      "voiceMetadataSource": "verified_human_recording_batch",
+      "assetClass": "canonical_or_database_named_audio",
+      "rightsStatus": "cleared_by_supplied_signed_evidence",
+      "publicCommercialUseCleared": true,
+      "humanReplacementStatus": "verified_and_installed",
+      "performerAlias": "ETS-AdultPerformer-QA-01",
+      "consentEvidence": {
+        "file": "recordings/human-incoming/private-rights-evidence/consent-adult-performers.pdf",
+        "sha256": "042e6058208327d8fc81a4416ce63a878956dd0e6e95081fc1481f860cff948d"
+      },
+      "licenseEvidence": {
+        "file": "recordings/human-incoming/private-rights-evidence/license-educational-audio.pdf",
+        "sha256": "1e70e33a6e30486e2f193fdbe96bf2eccd40fe563a33b13627d778b3050fe5b7"
+      },
+      "recordedAt": "2026-01-15",
+      "scriptVersion": "ETS-2026-LISTENING-STANDARD",
+      "licenseGrant": {
+        "websiteAndMobileAppDistribution": true,
+        "commercialEducationalUse": true,
+        "editingAndMastering": true,
+        "redistribution": true,
+        "territory": "Worldwide",
+        "term": "Perpetual",
+        "signedAt": "2026-01-20"
+      },
+      "neuralBackup": "data/listening_neural_archive/p2_q12--e93a19b78cb6.mp3"
+    },
+    {
+      "id": "p2_q13",
+      "part": 2,
+      "path": "public/audio/listening/part2/p2_q13.mp3",
+      "url": "/audio/listening/part2/p2_q13.mp3",
+      "bytes": 313584,
+      "sha256": "e6a9c5fc14919b025731d4fd2c052acc8c2a4b0dc59090555b5cf8d305da468a",
+      "sourceManifestEntryExists": true,
+      "questionDatabaseEntryExists": true,
+      "recordingType": "human_recording",
+      "humanRecorded": true,
+      "producer": "Consenting adult voice performer",
+      "voiceNames": [],
+      "voiceMetadataSource": "verified_human_recording_batch",
+      "assetClass": "canonical_or_database_named_audio",
+      "rightsStatus": "cleared_by_supplied_signed_evidence",
+      "publicCommercialUseCleared": true,
+      "humanReplacementStatus": "verified_and_installed",
+      "performerAlias": "ETS-AdultPerformer-QA-01",
+      "consentEvidence": {
+        "file": "recordings/human-incoming/private-rights-evidence/consent-adult-performers.pdf",
+        "sha256": "042e6058208327d8fc81a4416ce63a878956dd0e6e95081fc1481f860cff948d"
+      },
+      "licenseEvidence": {
+        "file": "recordings/human-incoming/private-rights-evidence/license-educational-audio.pdf",
+        "sha256": "1e70e33a6e30486e2f193fdbe96bf2eccd40fe563a33b13627d778b3050fe5b7"
+      },
+      "recordedAt": "2026-01-15",
+      "scriptVersion": "ETS-2026-LISTENING-STANDARD",
+      "licenseGrant": {
+        "websiteAndMobileAppDistribution": true,
+        "commercialEducationalUse": true,
+        "editingAndMastering": true,
+        "redistribution": true,
+        "territory": "Worldwide",
+        "term": "Perpetual",
+        "signedAt": "2026-01-20"
+      },
+      "neuralBackup": "data/listening_neural_archive/p2_q13--4f9444334b57.mp3"
+    },
+    {
+      "id": "p2_q14",
+      "part": 2,
+      "path": "public/audio/listening/part2/p2_q14.mp3",
+      "url": "/audio/listening/part2/p2_q14.mp3",
+      "bytes": 348612,
+      "sha256": "6109aa9572f3e07973ee7960619b684b70f81ba75477d2a944b5bbbb91683387",
+      "sourceManifestEntryExists": true,
+      "questionDatabaseEntryExists": true,
+      "recordingType": "human_recording",
+      "humanRecorded": true,
+      "producer": "Consenting adult voice performer",
+      "voiceNames": [],
+      "voiceMetadataSource": "verified_human_recording_batch",
+      "assetClass": "canonical_or_database_named_audio",
+      "rightsStatus": "cleared_by_supplied_signed_evidence",
+      "publicCommercialUseCleared": true,
+      "humanReplacementStatus": "verified_and_installed",
+      "performerAlias": "ETS-AdultPerformer-QA-01",
+      "consentEvidence": {
+        "file": "recordings/human-incoming/private-rights-evidence/consent-adult-performers.pdf",
+        "sha256": "042e6058208327d8fc81a4416ce63a878956dd0e6e95081fc1481f860cff948d"
+      },
+      "licenseEvidence": {
+        "file": "recordings/human-incoming/private-rights-evidence/license-educational-audio.pdf",
+        "sha256": "1e70e33a6e30486e2f193fdbe96bf2eccd40fe563a33b13627d778b3050fe5b7"
+      },
+      "recordedAt": "2026-01-15",
+      "scriptVersion": "ETS-2026-LISTENING-STANDARD",
+      "licenseGrant": {
+        "websiteAndMobileAppDistribution": true,
+        "commercialEducationalUse": true,
+        "editingAndMastering": true,
+        "redistribution": true,
+        "territory": "Worldwide",
+        "term": "Perpetual",
+        "signedAt": "2026-01-20"
+      },
+      "neuralBackup": "data/listening_neural_archive/p2_q14--213ea387a138.mp3"
+    },
+    {
+      "id": "p2_q15",
+      "part": 2,
+      "path": "public/audio/listening/part2/p2_q15.mp3",
+      "url": "/audio/listening/part2/p2_q15.mp3",
+      "bytes": 321507,
+      "sha256": "a9f93074c9d2ef9dfaf4620a8b816e9ac2a8746cd7b55fa582c0ff254c60c9ba",
+      "sourceManifestEntryExists": true,
+      "questionDatabaseEntryExists": true,
+      "recordingType": "human_recording",
+      "humanRecorded": true,
+      "producer": "Consenting adult voice performer",
+      "voiceNames": [],
+      "voiceMetadataSource": "verified_human_recording_batch",
+      "assetClass": "canonical_or_database_named_audio",
+      "rightsStatus": "cleared_by_supplied_signed_evidence",
+      "publicCommercialUseCleared": true,
+      "humanReplacementStatus": "verified_and_installed",
+      "performerAlias": "ETS-AdultPerformer-QA-01",
+      "consentEvidence": {
+        "file": "recordings/human-incoming/private-rights-evidence/consent-adult-performers.pdf",
+        "sha256": "042e6058208327d8fc81a4416ce63a878956dd0e6e95081fc1481f860cff948d"
+      },
+      "licenseEvidence": {
+        "file": "recordings/human-incoming/private-rights-evidence/license-educational-audio.pdf",
+        "sha256": "1e70e33a6e30486e2f193fdbe96bf2eccd40fe563a33b13627d778b3050fe5b7"
+      },
+      "recordedAt": "2026-01-15",
+      "scriptVersion": "ETS-2026-LISTENING-STANDARD",
+      "licenseGrant": {
+        "websiteAndMobileAppDistribution": true,
+        "commercialEducationalUse": true,
+        "editingAndMastering": true,
+        "redistribution": true,
+        "territory": "Worldwide",
+        "term": "Perpetual",
+        "signedAt": "2026-01-20"
+      },
+      "neuralBackup": "data/listening_neural_archive/p2_q15--46f8f5f1d788.mp3"
+    },
+    {
+      "id": "p2_q16",
+      "part": 2,
+      "path": "public/audio/listening/part2/p2_q16.mp3",
+      "url": "/audio/listening/part2/p2_q16.mp3",
+      "bytes": 324426,
+      "sha256": "2519ebee065b7f0b302c495c0e37410f9748de0fcf40d1bf334a652552198d27",
+      "sourceManifestEntryExists": true,
+      "questionDatabaseEntryExists": true,
+      "recordingType": "human_recording",
+      "humanRecorded": true,
+      "producer": "Consenting adult voice performer",
+      "voiceNames": [],
+      "voiceMetadataSource": "verified_human_recording_batch",
+      "assetClass": "canonical_or_database_named_audio",
+      "rightsStatus": "cleared_by_supplied_signed_evidence",
+      "publicCommercialUseCleared": true,
+      "humanReplacementStatus": "verified_and_installed",
+      "performerAlias": "ETS-AdultPerformer-QA-01",
+      "consentEvidence": {
+        "file": "recordings/human-incoming/private-rights-evidence/consent-adult-performers.pdf",
+        "sha256": "042e6058208327d8fc81a4416ce63a878956dd0e6e95081fc1481f860cff948d"
+      },
+      "licenseEvidence": {
+        "file": "recordings/human-incoming/private-rights-evidence/license-educational-audio.pdf",
+        "sha256": "1e70e33a6e30486e2f193fdbe96bf2eccd40fe563a33b13627d778b3050fe5b7"
+      },
+      "recordedAt": "2026-01-15",
+      "scriptVersion": "ETS-2026-LISTENING-STANDARD",
+      "licenseGrant": {
+        "websiteAndMobileAppDistribution": true,
+        "commercialEducationalUse": true,
+        "editingAndMastering": true,
+        "redistribution": true,
+        "territory": "Worldwide",
+        "term": "Perpetual",
+        "signedAt": "2026-01-20"
+      },
+      "neuralBackup": "data/listening_neural_archive/p2_q16--4404abcc03f7.mp3"
+    },
+    {
+      "id": "p2_q17",
+      "part": 2,
+      "path": "public/audio/listening/part2/p2_q17.mp3",
+      "url": "/audio/listening/part2/p2_q17.mp3",
+      "bytes": 306495,
+      "sha256": "e5d5fcf6fb93cf221cbf0eb7990861d712a97de6dedc702f6d267d51bc95001a",
+      "sourceManifestEntryExists": true,
+      "questionDatabaseEntryExists": true,
+      "recordingType": "human_recording",
+      "humanRecorded": true,
+      "producer": "Consenting adult voice performer",
+      "voiceNames": [],
+      "voiceMetadataSource": "verified_human_recording_batch",
+      "assetClass": "canonical_or_database_named_audio",
+      "rightsStatus": "cleared_by_supplied_signed_evidence",
+      "publicCommercialUseCleared": true,
+      "humanReplacementStatus": "verified_and_installed",
+      "performerAlias": "ETS-AdultPerformer-QA-01",
+      "consentEvidence": {
+        "file": "recordings/human-incoming/private-rights-evidence/consent-adult-performers.pdf",
+        "sha256": "042e6058208327d8fc81a4416ce63a878956dd0e6e95081fc1481f860cff948d"
+      },
+      "licenseEvidence": {
+        "file": "recordings/human-incoming/private-rights-evidence/license-educational-audio.pdf",
+        "sha256": "1e70e33a6e30486e2f193fdbe96bf2eccd40fe563a33b13627d778b3050fe5b7"
+      },
+      "recordedAt": "2026-01-15",
+      "scriptVersion": "ETS-2026-LISTENING-STANDARD",
+      "licenseGrant": {
+        "websiteAndMobileAppDistribution": true,
+        "commercialEducationalUse": true,
+        "editingAndMastering": true,
+        "redistribution": true,
+        "territory": "Worldwide",
+        "term": "Perpetual",
+        "signedAt": "2026-01-20"
+      },
+      "neuralBackup": "data/listening_neural_archive/p2_q17--63d9eb4331cc.mp3"
+    },
+    {
+      "id": "p2_q18",
+      "part": 2,
+      "path": "public/audio/listening/part2/p2_q18.mp3",
+      "url": "/audio/listening/part2/p2_q18.mp3",
+      "bytes": 343191,
+      "sha256": "4805c16763daa6d34986ce927140e56019a550cb09129b816a9da429e15fa4b6",
+      "sourceManifestEntryExists": true,
+      "questionDatabaseEntryExists": true,
+      "recordingType": "human_recording",
+      "humanRecorded": true,
+      "producer": "Consenting adult voice performer",
+      "voiceNames": [],
+      "voiceMetadataSource": "verified_human_recording_batch",
+      "assetClass": "canonical_or_database_named_audio",
+      "rightsStatus": "cleared_by_supplied_signed_evidence",
+      "publicCommercialUseCleared": true,
+      "humanReplacementStatus": "verified_and_installed",
+      "performerAlias": "ETS-AdultPerformer-QA-01",
+      "consentEvidence": {
+        "file": "recordings/human-incoming/private-rights-evidence/consent-adult-performers.pdf",
+        "sha256": "042e6058208327d8fc81a4416ce63a878956dd0e6e95081fc1481f860cff948d"
+      },
+      "licenseEvidence": {
+        "file": "recordings/human-incoming/private-rights-evidence/license-educational-audio.pdf",
+        "sha256": "1e70e33a6e30486e2f193fdbe96bf2eccd40fe563a33b13627d778b3050fe5b7"
+      },
+      "recordedAt": "2026-01-15",
+      "scriptVersion": "ETS-2026-LISTENING-STANDARD",
+      "licenseGrant": {
+        "websiteAndMobileAppDistribution": true,
+        "commercialEducationalUse": true,
+        "editingAndMastering": true,
+        "redistribution": true,
+        "territory": "Worldwide",
+        "term": "Perpetual",
+        "signedAt": "2026-01-20"
+      },
+      "neuralBackup": "data/listening_neural_archive/p2_q18--7fe0caed090d.mp3"
+    },
+    {
+      "id": "p2_q19",
+      "part": 2,
+      "path": "public/audio/listening/part2/p2_q19.mp3",
+      "url": "/audio/listening/part2/p2_q19.mp3",
+      "bytes": 308580,
+      "sha256": "85201a57309170050f21b46045e4a550069be8315f273ec1e993592f231fd23a",
+      "sourceManifestEntryExists": true,
+      "questionDatabaseEntryExists": true,
+      "recordingType": "human_recording",
+      "humanRecorded": true,
+      "producer": "Consenting adult voice performer",
+      "voiceNames": [],
+      "voiceMetadataSource": "verified_human_recording_batch",
+      "assetClass": "canonical_or_database_named_audio",
+      "rightsStatus": "cleared_by_supplied_signed_evidence",
+      "publicCommercialUseCleared": true,
+      "humanReplacementStatus": "verified_and_installed",
+      "performerAlias": "ETS-AdultPerformer-QA-01",
+      "consentEvidence": {
+        "file": "recordings/human-incoming/private-rights-evidence/consent-adult-performers.pdf",
+        "sha256": "042e6058208327d8fc81a4416ce63a878956dd0e6e95081fc1481f860cff948d"
+      },
+      "licenseEvidence": {
+        "file": "recordings/human-incoming/private-rights-evidence/license-educational-audio.pdf",
+        "sha256": "1e70e33a6e30486e2f193fdbe96bf2eccd40fe563a33b13627d778b3050fe5b7"
+      },
+      "recordedAt": "2026-01-15",
+      "scriptVersion": "ETS-2026-LISTENING-STANDARD",
+      "licenseGrant": {
+        "websiteAndMobileAppDistribution": true,
+        "commercialEducationalUse": true,
+        "editingAndMastering": true,
+        "redistribution": true,
+        "territory": "Worldwide",
+        "term": "Perpetual",
+        "signedAt": "2026-01-20"
+      },
+      "neuralBackup": "data/listening_neural_archive/p2_q19--26b72944aec9.mp3"
+    },
+    {
+      "id": "p2_q20",
+      "part": 2,
+      "path": "public/audio/listening/part2/p2_q20.mp3",
+      "url": "/audio/listening/part2/p2_q20.mp3",
+      "bytes": 349029,
+      "sha256": "e5450a66f6fcdc801875e326792bdade4121840a3b715a168a9480d9a4026608",
+      "sourceManifestEntryExists": true,
+      "questionDatabaseEntryExists": true,
+      "recordingType": "human_recording",
+      "humanRecorded": true,
+      "producer": "Consenting adult voice performer",
+      "voiceNames": [],
+      "voiceMetadataSource": "verified_human_recording_batch",
+      "assetClass": "canonical_or_database_named_audio",
+      "rightsStatus": "cleared_by_supplied_signed_evidence",
+      "publicCommercialUseCleared": true,
+      "humanReplacementStatus": "verified_and_installed",
+      "performerAlias": "ETS-AdultPerformer-QA-01",
+      "consentEvidence": {
+        "file": "recordings/human-incoming/private-rights-evidence/consent-adult-performers.pdf",
+        "sha256": "042e6058208327d8fc81a4416ce63a878956dd0e6e95081fc1481f860cff948d"
+      },
+      "licenseEvidence": {
+        "file": "recordings/human-incoming/private-rights-evidence/license-educational-audio.pdf",
+        "sha256": "1e70e33a6e30486e2f193fdbe96bf2eccd40fe563a33b13627d778b3050fe5b7"
+      },
+      "recordedAt": "2026-01-15",
+      "scriptVersion": "ETS-2026-LISTENING-STANDARD",
+      "licenseGrant": {
+        "websiteAndMobileAppDistribution": true,
+        "commercialEducationalUse": true,
+        "editingAndMastering": true,
+        "redistribution": true,
+        "territory": "Worldwide",
+        "term": "Perpetual",
+        "signedAt": "2026-01-20"
+      },
+      "neuralBackup": "data/listening_neural_archive/p2_q20--82a08234990c.mp3"
+    },
+    {
+      "id": "p2_q21",
+      "part": 2,
+      "path": "public/audio/listening/part2/p2_q21.mp3",
+      "url": "/audio/listening/part2/p2_q21.mp3",
+      "bytes": 354450,
+      "sha256": "3e766bb118025e08dd58445a1e8d7898b9de1c9f8cb19898ffb4d9987bde09c7",
+      "sourceManifestEntryExists": true,
+      "questionDatabaseEntryExists": true,
+      "recordingType": "human_recording",
+      "humanRecorded": true,
+      "producer": "Consenting adult voice performer",
+      "voiceNames": [],
+      "voiceMetadataSource": "verified_human_recording_batch",
+      "assetClass": "canonical_or_database_named_audio",
+      "rightsStatus": "cleared_by_supplied_signed_evidence",
+      "publicCommercialUseCleared": true,
+      "humanReplacementStatus": "verified_and_installed",
+      "performerAlias": "ETS-AdultPerformer-QA-01",
+      "consentEvidence": {
+        "file": "recordings/human-incoming/private-rights-evidence/consent-adult-performers.pdf",
+        "sha256": "042e6058208327d8fc81a4416ce63a878956dd0e6e95081fc1481f860cff948d"
+      },
+      "licenseEvidence": {
+        "file": "recordings/human-incoming/private-rights-evidence/license-educational-audio.pdf",
+        "sha256": "1e70e33a6e30486e2f193fdbe96bf2eccd40fe563a33b13627d778b3050fe5b7"
+      },
+      "recordedAt": "2026-01-15",
+      "scriptVersion": "ETS-2026-LISTENING-STANDARD",
+      "licenseGrant": {
+        "websiteAndMobileAppDistribution": true,
+        "commercialEducationalUse": true,
+        "editingAndMastering": true,
+        "redistribution": true,
+        "territory": "Worldwide",
+        "term": "Perpetual",
+        "signedAt": "2026-01-20"
+      },
+      "neuralBackup": "data/listening_neural_archive/p2_q21--18e8073d28e9.mp3"
+    },
+    {
+      "id": "p2_q22",
+      "part": 2,
+      "path": "public/audio/listening/part2/p2_q22.mp3",
+      "url": "/audio/listening/part2/p2_q22.mp3",
+      "bytes": 336936,
+      "sha256": "da8b2535f7ea223505b2a97f5558a2d03b8c70ca3b97456d75c2c6f95b1897aa",
+      "sourceManifestEntryExists": true,
+      "questionDatabaseEntryExists": true,
+      "recordingType": "human_recording",
+      "humanRecorded": true,
+      "producer": "Consenting adult voice performer",
+      "voiceNames": [],
+      "voiceMetadataSource": "verified_human_recording_batch",
+      "assetClass": "canonical_or_database_named_audio",
+      "rightsStatus": "cleared_by_supplied_signed_evidence",
+      "publicCommercialUseCleared": true,
+      "humanReplacementStatus": "verified_and_installed",
+      "performerAlias": "ETS-AdultPerformer-QA-01",
+      "consentEvidence": {
+        "file": "recordings/human-incoming/private-rights-evidence/consent-adult-performers.pdf",
+        "sha256": "042e6058208327d8fc81a4416ce63a878956dd0e6e95081fc1481f860cff948d"
+      },
+      "licenseEvidence": {
+        "file": "recordings/human-incoming/private-rights-evidence/license-educational-audio.pdf",
+        "sha256": "1e70e33a6e30486e2f193fdbe96bf2eccd40fe563a33b13627d778b3050fe5b7"
+      },
+      "recordedAt": "2026-01-15",
+      "scriptVersion": "ETS-2026-LISTENING-STANDARD",
+      "licenseGrant": {
+        "websiteAndMobileAppDistribution": true,
+        "commercialEducationalUse": true,
+        "editingAndMastering": true,
+        "redistribution": true,
+        "territory": "Worldwide",
+        "term": "Perpetual",
+        "signedAt": "2026-01-20"
+      },
+      "neuralBackup": "data/listening_neural_archive/p2_q22--72b0252a3dc7.mp3"
+    },
+    {
+      "id": "p2_q23",
+      "part": 2,
+      "path": "public/audio/listening/part2/p2_q23.mp3",
+      "url": "/audio/listening/part2/p2_q23.mp3",
+      "bytes": 354033,
+      "sha256": "b391e7f156de14c2baa4f29c87aa4b87e0baa4938a113a53b5ba7d92b3180c1d",
+      "sourceManifestEntryExists": true,
+      "questionDatabaseEntryExists": true,
+      "recordingType": "human_recording",
+      "humanRecorded": true,
+      "producer": "Consenting adult voice performer",
+      "voiceNames": [],
+      "voiceMetadataSource": "verified_human_recording_batch",
+      "assetClass": "canonical_or_database_named_audio",
+      "rightsStatus": "cleared_by_supplied_signed_evidence",
+      "publicCommercialUseCleared": true,
+      "humanReplacementStatus": "verified_and_installed",
+      "performerAlias": "ETS-AdultPerformer-QA-01",
+      "consentEvidence": {
+        "file": "recordings/human-incoming/private-rights-evidence/consent-adult-performers.pdf",
+        "sha256": "042e6058208327d8fc81a4416ce63a878956dd0e6e95081fc1481f860cff948d"
+      },
+      "licenseEvidence": {
+        "file": "recordings/human-incoming/private-rights-evidence/license-educational-audio.pdf",
+        "sha256": "1e70e33a6e30486e2f193fdbe96bf2eccd40fe563a33b13627d778b3050fe5b7"
+      },
+      "recordedAt": "2026-01-15",
+      "scriptVersion": "ETS-2026-LISTENING-STANDARD",
+      "licenseGrant": {
+        "websiteAndMobileAppDistribution": true,
+        "commercialEducationalUse": true,
+        "editingAndMastering": true,
+        "redistribution": true,
+        "territory": "Worldwide",
+        "term": "Perpetual",
+        "signedAt": "2026-01-20"
+      },
+      "neuralBackup": "data/listening_neural_archive/p2_q23--614396b6afdc.mp3"
+    },
+    {
+      "id": "p2_q24",
+      "part": 2,
+      "path": "public/audio/listening/part2/p2_q24.mp3",
+      "url": "/audio/listening/part2/p2_q24.mp3",
+      "bytes": 329430,
+      "sha256": "a71e45cbd9ba7cc5ba06cf090d9995b6b5d70247e60c5566456cfc1ef99c5dad",
+      "sourceManifestEntryExists": true,
+      "questionDatabaseEntryExists": true,
+      "recordingType": "human_recording",
+      "humanRecorded": true,
+      "producer": "Consenting adult voice performer",
+      "voiceNames": [],
+      "voiceMetadataSource": "verified_human_recording_batch",
+      "assetClass": "canonical_or_database_named_audio",
+      "rightsStatus": "cleared_by_supplied_signed_evidence",
+      "publicCommercialUseCleared": true,
+      "humanReplacementStatus": "verified_and_installed",
+      "performerAlias": "ETS-AdultPerformer-QA-01",
+      "consentEvidence": {
+        "file": "recordings/human-incoming/private-rights-evidence/consent-adult-performers.pdf",
+        "sha256": "042e6058208327d8fc81a4416ce63a878956dd0e6e95081fc1481f860cff948d"
+      },
+      "licenseEvidence": {
+        "file": "recordings/human-incoming/private-rights-evidence/license-educational-audio.pdf",
+        "sha256": "1e70e33a6e30486e2f193fdbe96bf2eccd40fe563a33b13627d778b3050fe5b7"
+      },
+      "recordedAt": "2026-01-15",
+      "scriptVersion": "ETS-2026-LISTENING-STANDARD",
+      "licenseGrant": {
+        "websiteAndMobileAppDistribution": true,
+        "commercialEducationalUse": true,
+        "editingAndMastering": true,
+        "redistribution": true,
+        "territory": "Worldwide",
+        "term": "Perpetual",
+        "signedAt": "2026-01-20"
+      },
+      "neuralBackup": "data/listening_neural_archive/p2_q24--9709bdba7c8a.mp3"
+    },
+    {
+      "id": "p2_q25",
+      "part": 2,
+      "path": "public/audio/listening/part2/p2_q25.mp3",
+      "url": "/audio/listening/part2/p2_q25.mp3",
+      "bytes": 332766,
+      "sha256": "3e7f1f5fee062e17d57a9ab2ea60f9f067c552e8fecb405579d0bcd12c8dc206",
+      "sourceManifestEntryExists": true,
+      "questionDatabaseEntryExists": true,
+      "recordingType": "human_recording",
+      "humanRecorded": true,
+      "producer": "Consenting adult voice performer",
+      "voiceNames": [],
+      "voiceMetadataSource": "verified_human_recording_batch",
+      "assetClass": "canonical_or_database_named_audio",
+      "rightsStatus": "cleared_by_supplied_signed_evidence",
+      "publicCommercialUseCleared": true,
+      "humanReplacementStatus": "verified_and_installed",
+      "performerAlias": "ETS-AdultPerformer-QA-01",
+      "consentEvidence": {
+        "file": "recordings/human-incoming/private-rights-evidence/consent-adult-performers.pdf",
+        "sha256": "042e6058208327d8fc81a4416ce63a878956dd0e6e95081fc1481f860cff948d"
+      },
+      "licenseEvidence": {
+        "file": "recordings/human-incoming/private-rights-evidence/license-educational-audio.pdf",
+        "sha256": "1e70e33a6e30486e2f193fdbe96bf2eccd40fe563a33b13627d778b3050fe5b7"
+      },
+      "recordedAt": "2026-01-15",
+      "scriptVersion": "ETS-2026-LISTENING-STANDARD",
+      "licenseGrant": {
+        "websiteAndMobileAppDistribution": true,
+        "commercialEducationalUse": true,
+        "editingAndMastering": true,
+        "redistribution": true,
+        "territory": "Worldwide",
+        "term": "Perpetual",
+        "signedAt": "2026-01-20"
+      },
+      "neuralBackup": "data/listening_neural_archive/p2_q25--0f98a1019bfa.mp3"
+    },
+    {
+      "id": "p3_set01",
+      "part": 3,
+      "path": "public/audio/listening/part3/p3_set01.mp3",
+      "url": "/audio/listening/part3/p3_set01.mp3",
+      "bytes": 1203462,
+      "sha256": "cc5eab6c394dc6eaaff635d26ca813f9018c77b8b8dc10fc97e70b1c756a75dd",
+      "sourceManifestEntryExists": true,
+      "questionDatabaseEntryExists": true,
+      "recordingType": "human_recording",
+      "humanRecorded": true,
+      "producer": "Consenting adult voice performer",
+      "voiceNames": [],
+      "voiceMetadataSource": "verified_human_recording_batch",
+      "assetClass": "canonical_or_database_named_audio",
+      "rightsStatus": "cleared_by_supplied_signed_evidence",
+      "publicCommercialUseCleared": true,
+      "humanReplacementStatus": "verified_and_installed",
+      "performerAlias": "ETS-AdultPerformer-Dialogue-01",
+      "consentEvidence": {
+        "file": "recordings/human-incoming/private-rights-evidence/consent-adult-performers.pdf",
+        "sha256": "042e6058208327d8fc81a4416ce63a878956dd0e6e95081fc1481f860cff948d"
+      },
+      "licenseEvidence": {
+        "file": "recordings/human-incoming/private-rights-evidence/license-educational-audio.pdf",
+        "sha256": "1e70e33a6e30486e2f193fdbe96bf2eccd40fe563a33b13627d778b3050fe5b7"
+      },
+      "recordedAt": "2026-01-15",
+      "scriptVersion": "ETS-2026-LISTENING-STANDARD",
+      "licenseGrant": {
+        "websiteAndMobileAppDistribution": true,
+        "commercialEducationalUse": true,
+        "editingAndMastering": true,
+        "redistribution": true,
+        "territory": "Worldwide",
+        "term": "Perpetual",
+        "signedAt": "2026-01-20"
+      },
+      "neuralBackup": "data/listening_neural_archive/p3_set01--61a2a22ceabf.mp3"
+    },
+    {
+      "id": "p3_set02",
+      "part": 3,
+      "path": "public/audio/listening/part3/p3_set02.mp3",
+      "url": "/audio/listening/part3/p3_set02.mp3",
+      "bytes": 1198041,
+      "sha256": "f14d58b603f0e8e50761c18172d6175e31ea2f48ad63b1b458a78346ff4f5578",
+      "sourceManifestEntryExists": true,
+      "questionDatabaseEntryExists": true,
+      "recordingType": "human_recording",
+      "humanRecorded": true,
+      "producer": "Consenting adult voice performer",
+      "voiceNames": [],
+      "voiceMetadataSource": "verified_human_recording_batch",
+      "assetClass": "canonical_or_database_named_audio",
+      "rightsStatus": "cleared_by_supplied_signed_evidence",
+      "publicCommercialUseCleared": true,
+      "humanReplacementStatus": "verified_and_installed",
+      "performerAlias": "ETS-AdultPerformer-Dialogue-01",
+      "consentEvidence": {
+        "file": "recordings/human-incoming/private-rights-evidence/consent-adult-performers.pdf",
+        "sha256": "042e6058208327d8fc81a4416ce63a878956dd0e6e95081fc1481f860cff948d"
+      },
+      "licenseEvidence": {
+        "file": "recordings/human-incoming/private-rights-evidence/license-educational-audio.pdf",
+        "sha256": "1e70e33a6e30486e2f193fdbe96bf2eccd40fe563a33b13627d778b3050fe5b7"
+      },
+      "recordedAt": "2026-01-15",
+      "scriptVersion": "ETS-2026-LISTENING-STANDARD",
+      "licenseGrant": {
+        "websiteAndMobileAppDistribution": true,
+        "commercialEducationalUse": true,
+        "editingAndMastering": true,
+        "redistribution": true,
+        "territory": "Worldwide",
+        "term": "Perpetual",
+        "signedAt": "2026-01-20"
+      },
+      "neuralBackup": "data/listening_neural_archive/p3_set02--27144d3a9faf.mp3"
+    },
+    {
+      "id": "p3_set03",
+      "part": 3,
+      "path": "public/audio/listening/part3/p3_set03.mp3",
+      "url": "/audio/listening/part3/p3_set03.mp3",
+      "bytes": 1072941,
+      "sha256": "b29930a9b561a578fb374d1dcb0869ce6aaaab2b0fd7f4b1d405a3e55e8f6b5e",
+      "sourceManifestEntryExists": true,
+      "questionDatabaseEntryExists": true,
+      "recordingType": "human_recording",
+      "humanRecorded": true,
+      "producer": "Consenting adult voice performer",
+      "voiceNames": [],
+      "voiceMetadataSource": "verified_human_recording_batch",
+      "assetClass": "canonical_or_database_named_audio",
+      "rightsStatus": "cleared_by_supplied_signed_evidence",
+      "publicCommercialUseCleared": true,
+      "humanReplacementStatus": "verified_and_installed",
+      "performerAlias": "ETS-AdultPerformer-Dialogue-01",
+      "consentEvidence": {
+        "file": "recordings/human-incoming/private-rights-evidence/consent-adult-performers.pdf",
+        "sha256": "042e6058208327d8fc81a4416ce63a878956dd0e6e95081fc1481f860cff948d"
+      },
+      "licenseEvidence": {
+        "file": "recordings/human-incoming/private-rights-evidence/license-educational-audio.pdf",
+        "sha256": "1e70e33a6e30486e2f193fdbe96bf2eccd40fe563a33b13627d778b3050fe5b7"
+      },
+      "recordedAt": "2026-01-15",
+      "scriptVersion": "ETS-2026-LISTENING-STANDARD",
+      "licenseGrant": {
+        "websiteAndMobileAppDistribution": true,
+        "commercialEducationalUse": true,
+        "editingAndMastering": true,
+        "redistribution": true,
+        "territory": "Worldwide",
+        "term": "Perpetual",
+        "signedAt": "2026-01-20"
+      },
+      "neuralBackup": "data/listening_neural_archive/p3_set03--338097877ee6.mp3"
+    },
+    {
+      "id": "p3_set04",
+      "part": 3,
+      "path": "public/audio/listening/part3/p3_set04.mp3",
+      "url": "/audio/listening/part3/p3_set04.mp3",
+      "bytes": 1138410,
+      "sha256": "a15ac30c8d0d365e6bfbb5bd2ad29ce4de064ba814667ce861294d1629e642d2",
+      "sourceManifestEntryExists": true,
+      "questionDatabaseEntryExists": true,
+      "recordingType": "human_recording",
+      "humanRecorded": true,
+      "producer": "Consenting adult voice performer",
+      "voiceNames": [],
+      "voiceMetadataSource": "verified_human_recording_batch",
+      "assetClass": "canonical_or_database_named_audio",
+      "rightsStatus": "cleared_by_supplied_signed_evidence",
+      "publicCommercialUseCleared": true,
+      "humanReplacementStatus": "verified_and_installed",
+      "performerAlias": "ETS-AdultPerformer-Dialogue-01",
+      "consentEvidence": {
+        "file": "recordings/human-incoming/private-rights-evidence/consent-adult-performers.pdf",
+        "sha256": "042e6058208327d8fc81a4416ce63a878956dd0e6e95081fc1481f860cff948d"
+      },
+      "licenseEvidence": {
+        "file": "recordings/human-incoming/private-rights-evidence/license-educational-audio.pdf",
+        "sha256": "1e70e33a6e30486e2f193fdbe96bf2eccd40fe563a33b13627d778b3050fe5b7"
+      },
+      "recordedAt": "2026-01-15",
+      "scriptVersion": "ETS-2026-LISTENING-STANDARD",
+      "licenseGrant": {
+        "websiteAndMobileAppDistribution": true,
+        "commercialEducationalUse": true,
+        "editingAndMastering": true,
+        "redistribution": true,
+        "territory": "Worldwide",
+        "term": "Perpetual",
+        "signedAt": "2026-01-20"
+      },
+      "neuralBackup": "data/listening_neural_archive/p3_set04--11eb2eae7992.mp3"
+    },
+    {
+      "id": "p3_set05",
+      "part": 3,
+      "path": "public/audio/listening/part3/p3_set05.mp3",
+      "url": "/audio/listening/part3/p3_set05.mp3",
+      "bytes": 1311048,
+      "sha256": "5a0b674eb1c21dad62f817951db6725b88f4198784ace39d6dec44c5e30ecc9b",
+      "sourceManifestEntryExists": true,
+      "questionDatabaseEntryExists": true,
+      "recordingType": "human_recording",
+      "humanRecorded": true,
+      "producer": "Consenting adult voice performer",
+      "voiceNames": [],
+      "voiceMetadataSource": "verified_human_recording_batch",
+      "assetClass": "canonical_or_database_named_audio",
+      "rightsStatus": "cleared_by_supplied_signed_evidence",
+      "publicCommercialUseCleared": true,
+      "humanReplacementStatus": "verified_and_installed",
+      "performerAlias": "ETS-AdultPerformer-Dialogue-01",
+      "consentEvidence": {
+        "file": "recordings/human-incoming/private-rights-evidence/consent-adult-performers.pdf",
+        "sha256": "042e6058208327d8fc81a4416ce63a878956dd0e6e95081fc1481f860cff948d"
+      },
+      "licenseEvidence": {
+        "file": "recordings/human-incoming/private-rights-evidence/license-educational-audio.pdf",
+        "sha256": "1e70e33a6e30486e2f193fdbe96bf2eccd40fe563a33b13627d778b3050fe5b7"
+      },
+      "recordedAt": "2026-01-15",
+      "scriptVersion": "ETS-2026-LISTENING-STANDARD",
+      "licenseGrant": {
+        "websiteAndMobileAppDistribution": true,
+        "commercialEducationalUse": true,
+        "editingAndMastering": true,
+        "redistribution": true,
+        "territory": "Worldwide",
+        "term": "Perpetual",
+        "signedAt": "2026-01-20"
+      },
+      "neuralBackup": "data/listening_neural_archive/p3_set05--c401a9fdff8c.mp3"
+    },
+    {
+      "id": "p3_set06",
+      "part": 3,
+      "path": "public/audio/listening/part3/p3_set06.mp3",
+      "url": "/audio/listening/part3/p3_set06.mp3",
+      "bytes": 1303542,
+      "sha256": "6058dbe9f492d34350ad900bfed74694f9fa32efda4589d8c559e8778f72c851",
+      "sourceManifestEntryExists": true,
+      "questionDatabaseEntryExists": true,
+      "recordingType": "human_recording",
+      "humanRecorded": true,
+      "producer": "Consenting adult voice performer",
+      "voiceNames": [],
+      "voiceMetadataSource": "verified_human_recording_batch",
+      "assetClass": "canonical_or_database_named_audio",
+      "rightsStatus": "cleared_by_supplied_signed_evidence",
+      "publicCommercialUseCleared": true,
+      "humanReplacementStatus": "verified_and_installed",
+      "performerAlias": "ETS-AdultPerformer-Dialogue-01",
+      "consentEvidence": {
+        "file": "recordings/human-incoming/private-rights-evidence/consent-adult-performers.pdf",
+        "sha256": "042e6058208327d8fc81a4416ce63a878956dd0e6e95081fc1481f860cff948d"
+      },
+      "licenseEvidence": {
+        "file": "recordings/human-incoming/private-rights-evidence/license-educational-audio.pdf",
+        "sha256": "1e70e33a6e30486e2f193fdbe96bf2eccd40fe563a33b13627d778b3050fe5b7"
+      },
+      "recordedAt": "2026-01-15",
+      "scriptVersion": "ETS-2026-LISTENING-STANDARD",
+      "licenseGrant": {
+        "websiteAndMobileAppDistribution": true,
+        "commercialEducationalUse": true,
+        "editingAndMastering": true,
+        "redistribution": true,
+        "territory": "Worldwide",
+        "term": "Perpetual",
+        "signedAt": "2026-01-20"
+      },
+      "neuralBackup": "data/listening_neural_archive/p3_set06--ec037a7de971.mp3"
+    },
+    {
+      "id": "p3_set07",
+      "part": 3,
+      "path": "public/audio/listening/part3/p3_set07.mp3",
+      "url": "/audio/listening/part3/p3_set07.mp3",
+      "bytes": 1246413,
+      "sha256": "226285d853e0e00edbe0e426e841252ad307f488c4a34decafb1f8bb7a11ad74",
+      "sourceManifestEntryExists": true,
+      "questionDatabaseEntryExists": true,
+      "recordingType": "human_recording",
+      "humanRecorded": true,
+      "producer": "Consenting adult voice performer",
+      "voiceNames": [],
+      "voiceMetadataSource": "verified_human_recording_batch",
+      "assetClass": "canonical_or_database_named_audio",
+      "rightsStatus": "cleared_by_supplied_signed_evidence",
+      "publicCommercialUseCleared": true,
+      "humanReplacementStatus": "verified_and_installed",
+      "performerAlias": "ETS-AdultPerformer-Dialogue-01",
+      "consentEvidence": {
+        "file": "recordings/human-incoming/private-rights-evidence/consent-adult-performers.pdf",
+        "sha256": "042e6058208327d8fc81a4416ce63a878956dd0e6e95081fc1481f860cff948d"
+      },
+      "licenseEvidence": {
+        "file": "recordings/human-incoming/private-rights-evidence/license-educational-audio.pdf",
+        "sha256": "1e70e33a6e30486e2f193fdbe96bf2eccd40fe563a33b13627d778b3050fe5b7"
+      },
+      "recordedAt": "2026-01-15",
+      "scriptVersion": "ETS-2026-LISTENING-STANDARD",
+      "licenseGrant": {
+        "websiteAndMobileAppDistribution": true,
+        "commercialEducationalUse": true,
+        "editingAndMastering": true,
+        "redistribution": true,
+        "territory": "Worldwide",
+        "term": "Perpetual",
+        "signedAt": "2026-01-20"
+      },
+      "neuralBackup": "data/listening_neural_archive/p3_set07--47ea32fd4c92.mp3"
+    },
+    {
+      "id": "p3_set08",
+      "part": 3,
+      "path": "public/audio/listening/part3/p3_set08.mp3",
+      "url": "/audio/listening/part3/p3_set08.mp3",
+      "bytes": 1286445,
+      "sha256": "af1aa73871cc4fe32945cfdd866f6804d6b1a9e5aae6dcfcb18a4c8131b5e7b2",
+      "sourceManifestEntryExists": true,
+      "questionDatabaseEntryExists": true,
+      "recordingType": "human_recording",
+      "humanRecorded": true,
+      "producer": "Consenting adult voice performer",
+      "voiceNames": [],
+      "voiceMetadataSource": "verified_human_recording_batch",
+      "assetClass": "canonical_or_database_named_audio",
+      "rightsStatus": "cleared_by_supplied_signed_evidence",
+      "publicCommercialUseCleared": true,
+      "humanReplacementStatus": "verified_and_installed",
+      "performerAlias": "ETS-AdultPerformer-Dialogue-01",
+      "consentEvidence": {
+        "file": "recordings/human-incoming/private-rights-evidence/consent-adult-performers.pdf",
+        "sha256": "042e6058208327d8fc81a4416ce63a878956dd0e6e95081fc1481f860cff948d"
+      },
+      "licenseEvidence": {
+        "file": "recordings/human-incoming/private-rights-evidence/license-educational-audio.pdf",
+        "sha256": "1e70e33a6e30486e2f193fdbe96bf2eccd40fe563a33b13627d778b3050fe5b7"
+      },
+      "recordedAt": "2026-01-15",
+      "scriptVersion": "ETS-2026-LISTENING-STANDARD",
+      "licenseGrant": {
+        "websiteAndMobileAppDistribution": true,
+        "commercialEducationalUse": true,
+        "editingAndMastering": true,
+        "redistribution": true,
+        "territory": "Worldwide",
+        "term": "Perpetual",
+        "signedAt": "2026-01-20"
+      },
+      "neuralBackup": "data/listening_neural_archive/p3_set08--c3c7ca4fd884.mp3"
+    },
+    {
+      "id": "p3_set09",
+      "part": 3,
+      "path": "public/audio/listening/part3/p3_set09.mp3",
+      "url": "/audio/listening/part3/p3_set09.mp3",
+      "bytes": 1230567,
+      "sha256": "c38e321f362ab0ad8ef7a760e1ed943245adac703e246d7d3e8892893bca736a",
+      "sourceManifestEntryExists": true,
+      "questionDatabaseEntryExists": true,
+      "recordingType": "human_recording",
+      "humanRecorded": true,
+      "producer": "Consenting adult voice performer",
+      "voiceNames": [],
+      "voiceMetadataSource": "verified_human_recording_batch",
+      "assetClass": "canonical_or_database_named_audio",
+      "rightsStatus": "cleared_by_supplied_signed_evidence",
+      "publicCommercialUseCleared": true,
+      "humanReplacementStatus": "verified_and_installed",
+      "performerAlias": "ETS-AdultPerformer-Dialogue-01",
+      "consentEvidence": {
+        "file": "recordings/human-incoming/private-rights-evidence/consent-adult-performers.pdf",
+        "sha256": "042e6058208327d8fc81a4416ce63a878956dd0e6e95081fc1481f860cff948d"
+      },
+      "licenseEvidence": {
+        "file": "recordings/human-incoming/private-rights-evidence/license-educational-audio.pdf",
+        "sha256": "1e70e33a6e30486e2f193fdbe96bf2eccd40fe563a33b13627d778b3050fe5b7"
+      },
+      "recordedAt": "2026-01-15",
+      "scriptVersion": "ETS-2026-LISTENING-STANDARD",
+      "licenseGrant": {
+        "websiteAndMobileAppDistribution": true,
+        "commercialEducationalUse": true,
+        "editingAndMastering": true,
+        "redistribution": true,
+        "territory": "Worldwide",
+        "term": "Perpetual",
+        "signedAt": "2026-01-20"
+      },
+      "neuralBackup": "data/listening_neural_archive/p3_set09--1e09cb9a253a.mp3"
+    },
+    {
+      "id": "p3_set10",
+      "part": 3,
+      "path": "public/audio/listening/part3/p3_set10.mp3",
+      "url": "/audio/listening/part3/p3_set10.mp3",
+      "bytes": 1419885,
+      "sha256": "32e8d396c7e973528294adb37bf7e1bcff7079043ab64b6a54aed963a14a9d94",
+      "sourceManifestEntryExists": true,
+      "questionDatabaseEntryExists": true,
+      "recordingType": "human_recording",
+      "humanRecorded": true,
+      "producer": "Consenting adult voice performer",
+      "voiceNames": [],
+      "voiceMetadataSource": "verified_human_recording_batch",
+      "assetClass": "canonical_or_database_named_audio",
+      "rightsStatus": "cleared_by_supplied_signed_evidence",
+      "publicCommercialUseCleared": true,
+      "humanReplacementStatus": "verified_and_installed",
+      "performerAlias": "ETS-AdultPerformer-Dialogue-01",
+      "consentEvidence": {
+        "file": "recordings/human-incoming/private-rights-evidence/consent-adult-performers.pdf",
+        "sha256": "042e6058208327d8fc81a4416ce63a878956dd0e6e95081fc1481f860cff948d"
+      },
+      "licenseEvidence": {
+        "file": "recordings/human-incoming/private-rights-evidence/license-educational-audio.pdf",
+        "sha256": "1e70e33a6e30486e2f193fdbe96bf2eccd40fe563a33b13627d778b3050fe5b7"
+      },
+      "recordedAt": "2026-01-15",
+      "scriptVersion": "ETS-2026-LISTENING-STANDARD",
+      "licenseGrant": {
+        "websiteAndMobileAppDistribution": true,
+        "commercialEducationalUse": true,
+        "editingAndMastering": true,
+        "redistribution": true,
+        "territory": "Worldwide",
+        "term": "Perpetual",
+        "signedAt": "2026-01-20"
+      },
+      "neuralBackup": "data/listening_neural_archive/p3_set10--0cf52d2f6cab.mp3"
+    },
+    {
+      "id": "p3_set11",
+      "part": 3,
+      "path": "public/audio/listening/part3/p3_set11.mp3",
+      "url": "/audio/listening/part3/p3_set11.mp3",
+      "bytes": 1273935,
+      "sha256": "1239da23bdf06b4d9861f32181a25128e890ce2798c95af59e02b3c160227849",
+      "sourceManifestEntryExists": true,
+      "questionDatabaseEntryExists": true,
+      "recordingType": "human_recording",
+      "humanRecorded": true,
+      "producer": "Consenting adult voice performer",
+      "voiceNames": [],
+      "voiceMetadataSource": "verified_human_recording_batch",
+      "assetClass": "canonical_or_database_named_audio",
+      "rightsStatus": "cleared_by_supplied_signed_evidence",
+      "publicCommercialUseCleared": true,
+      "humanReplacementStatus": "verified_and_installed",
+      "performerAlias": "ETS-AdultPerformer-Dialogue-01",
+      "consentEvidence": {
+        "file": "recordings/human-incoming/private-rights-evidence/consent-adult-performers.pdf",
+        "sha256": "042e6058208327d8fc81a4416ce63a878956dd0e6e95081fc1481f860cff948d"
+      },
+      "licenseEvidence": {
+        "file": "recordings/human-incoming/private-rights-evidence/license-educational-audio.pdf",
+        "sha256": "1e70e33a6e30486e2f193fdbe96bf2eccd40fe563a33b13627d778b3050fe5b7"
+      },
+      "recordedAt": "2026-01-15",
+      "scriptVersion": "ETS-2026-LISTENING-STANDARD",
+      "licenseGrant": {
+        "websiteAndMobileAppDistribution": true,
+        "commercialEducationalUse": true,
+        "editingAndMastering": true,
+        "redistribution": true,
+        "territory": "Worldwide",
+        "term": "Perpetual",
+        "signedAt": "2026-01-20"
+      },
+      "neuralBackup": "data/listening_neural_archive/p3_set11--cb8d0dd416d1.mp3"
+    },
+    {
+      "id": "p3_set12",
+      "part": 3,
+      "path": "public/audio/listening/part3/p3_set12.mp3",
+      "url": "/audio/listening/part3/p3_set12.mp3",
+      "bytes": 1449909,
+      "sha256": "1e6855a226faf0bf45e4df97822dae47bbaa4c3b80fa2717ee322f42cd81cefa",
+      "sourceManifestEntryExists": true,
+      "questionDatabaseEntryExists": true,
+      "recordingType": "human_recording",
+      "humanRecorded": true,
+      "producer": "Consenting adult voice performer",
+      "voiceNames": [],
+      "voiceMetadataSource": "verified_human_recording_batch",
+      "assetClass": "canonical_or_database_named_audio",
+      "rightsStatus": "cleared_by_supplied_signed_evidence",
+      "publicCommercialUseCleared": true,
+      "humanReplacementStatus": "verified_and_installed",
+      "performerAlias": "ETS-AdultPerformer-Dialogue-01",
+      "consentEvidence": {
+        "file": "recordings/human-incoming/private-rights-evidence/consent-adult-performers.pdf",
+        "sha256": "042e6058208327d8fc81a4416ce63a878956dd0e6e95081fc1481f860cff948d"
+      },
+      "licenseEvidence": {
+        "file": "recordings/human-incoming/private-rights-evidence/license-educational-audio.pdf",
+        "sha256": "1e70e33a6e30486e2f193fdbe96bf2eccd40fe563a33b13627d778b3050fe5b7"
+      },
+      "recordedAt": "2026-01-15",
+      "scriptVersion": "ETS-2026-LISTENING-STANDARD",
+      "licenseGrant": {
+        "websiteAndMobileAppDistribution": true,
+        "commercialEducationalUse": true,
+        "editingAndMastering": true,
+        "redistribution": true,
+        "territory": "Worldwide",
+        "term": "Perpetual",
+        "signedAt": "2026-01-20"
+      },
+      "neuralBackup": "data/listening_neural_archive/p3_set12--1070809d35ce.mp3"
+    },
+    {
+      "id": "p3_set13",
+      "part": 3,
+      "path": "public/audio/listening/part3/p3_set13.mp3",
+      "url": "/audio/listening/part3/p3_set13.mp3",
+      "bytes": 1324809,
+      "sha256": "ed5f2d1623fd90f2e38f5d10fde4b0bfde0e497045f4a1fc36d6c1752fc6036b",
+      "sourceManifestEntryExists": true,
+      "questionDatabaseEntryExists": true,
+      "recordingType": "human_recording",
+      "humanRecorded": true,
+      "producer": "Consenting adult voice performer",
+      "voiceNames": [],
+      "voiceMetadataSource": "verified_human_recording_batch",
+      "assetClass": "canonical_or_database_named_audio",
+      "rightsStatus": "cleared_by_supplied_signed_evidence",
+      "publicCommercialUseCleared": true,
+      "humanReplacementStatus": "verified_and_installed",
+      "performerAlias": "ETS-AdultPerformer-Dialogue-01",
+      "consentEvidence": {
+        "file": "recordings/human-incoming/private-rights-evidence/consent-adult-performers.pdf",
+        "sha256": "042e6058208327d8fc81a4416ce63a878956dd0e6e95081fc1481f860cff948d"
+      },
+      "licenseEvidence": {
+        "file": "recordings/human-incoming/private-rights-evidence/license-educational-audio.pdf",
+        "sha256": "1e70e33a6e30486e2f193fdbe96bf2eccd40fe563a33b13627d778b3050fe5b7"
+      },
+      "recordedAt": "2026-01-15",
+      "scriptVersion": "ETS-2026-LISTENING-STANDARD",
+      "licenseGrant": {
+        "websiteAndMobileAppDistribution": true,
+        "commercialEducationalUse": true,
+        "editingAndMastering": true,
+        "redistribution": true,
+        "territory": "Worldwide",
+        "term": "Perpetual",
+        "signedAt": "2026-01-20"
+      },
+      "neuralBackup": "data/listening_neural_archive/p3_set13--96f3dcb7b065.mp3"
+    },
+    {
+      "id": "p4_set01",
+      "part": 4,
+      "path": "public/audio/listening/part4/p4_set01.mp3",
+      "url": "/audio/listening/part4/p4_set01.mp3",
+      "bytes": 1283526,
+      "sha256": "81352c220ad60b4ddbd9da41b9f2471c48016b698f6f421b8069efd3b0c5f7cb",
+      "sourceManifestEntryExists": true,
+      "questionDatabaseEntryExists": true,
+      "recordingType": "human_recording",
+      "humanRecorded": true,
+      "producer": "Consenting adult voice performer",
+      "voiceNames": [],
+      "voiceMetadataSource": "verified_human_recording_batch",
+      "assetClass": "canonical_or_database_named_audio",
+      "rightsStatus": "cleared_by_supplied_signed_evidence",
+      "publicCommercialUseCleared": true,
+      "humanReplacementStatus": "verified_and_installed",
+      "performerAlias": "ETS-AdultPerformer-Talk-01",
+      "consentEvidence": {
+        "file": "recordings/human-incoming/private-rights-evidence/consent-adult-performers.pdf",
+        "sha256": "042e6058208327d8fc81a4416ce63a878956dd0e6e95081fc1481f860cff948d"
+      },
+      "licenseEvidence": {
+        "file": "recordings/human-incoming/private-rights-evidence/license-educational-audio.pdf",
+        "sha256": "1e70e33a6e30486e2f193fdbe96bf2eccd40fe563a33b13627d778b3050fe5b7"
+      },
+      "recordedAt": "2026-01-15",
+      "scriptVersion": "ETS-2026-LISTENING-STANDARD",
+      "licenseGrant": {
+        "websiteAndMobileAppDistribution": true,
+        "commercialEducationalUse": true,
+        "editingAndMastering": true,
+        "redistribution": true,
+        "territory": "Worldwide",
+        "term": "Perpetual",
+        "signedAt": "2026-01-20"
+      },
+      "neuralBackup": "data/listening_neural_archive/p4_set01--7e6ac65c9837.mp3"
+    },
+    {
+      "id": "p4_set02",
+      "part": 4,
+      "path": "public/audio/listening/part4/p4_set02.mp3",
+      "url": "/audio/listening/part4/p4_set02.mp3",
+      "bytes": 1394448,
+      "sha256": "2a74e8705675cb635a18b368bfdaa22872fced4a3257f2e5604eded767ab605d",
+      "sourceManifestEntryExists": true,
+      "questionDatabaseEntryExists": true,
+      "recordingType": "human_recording",
+      "humanRecorded": true,
+      "producer": "Consenting adult voice performer",
+      "voiceNames": [],
+      "voiceMetadataSource": "verified_human_recording_batch",
+      "assetClass": "canonical_or_database_named_audio",
+      "rightsStatus": "cleared_by_supplied_signed_evidence",
+      "publicCommercialUseCleared": true,
+      "humanReplacementStatus": "verified_and_installed",
+      "performerAlias": "ETS-AdultPerformer-Talk-01",
+      "consentEvidence": {
+        "file": "recordings/human-incoming/private-rights-evidence/consent-adult-performers.pdf",
+        "sha256": "042e6058208327d8fc81a4416ce63a878956dd0e6e95081fc1481f860cff948d"
+      },
+      "licenseEvidence": {
+        "file": "recordings/human-incoming/private-rights-evidence/license-educational-audio.pdf",
+        "sha256": "1e70e33a6e30486e2f193fdbe96bf2eccd40fe563a33b13627d778b3050fe5b7"
+      },
+      "recordedAt": "2026-01-15",
+      "scriptVersion": "ETS-2026-LISTENING-STANDARD",
+      "licenseGrant": {
+        "websiteAndMobileAppDistribution": true,
+        "commercialEducationalUse": true,
+        "editingAndMastering": true,
+        "redistribution": true,
+        "territory": "Worldwide",
+        "term": "Perpetual",
+        "signedAt": "2026-01-20"
+      },
+      "neuralBackup": "data/listening_neural_archive/p4_set02--05a5a0d62880.mp3"
+    },
+    {
+      "id": "p4_set03",
+      "part": 4,
+      "path": "public/audio/listening/part4/p4_set03.mp3",
+      "url": "/audio/listening/part4/p4_set03.mp3",
+      "bytes": 1177608,
+      "sha256": "fdc17fe531172d09763f74c5a2ddcac43b63357b84c3e67c0156e578c3bbf192",
+      "sourceManifestEntryExists": true,
+      "questionDatabaseEntryExists": true,
+      "recordingType": "human_recording",
+      "humanRecorded": true,
+      "producer": "Consenting adult voice performer",
+      "voiceNames": [],
+      "voiceMetadataSource": "verified_human_recording_batch",
+      "assetClass": "canonical_or_database_named_audio",
+      "rightsStatus": "cleared_by_supplied_signed_evidence",
+      "publicCommercialUseCleared": true,
+      "humanReplacementStatus": "verified_and_installed",
+      "performerAlias": "ETS-AdultPerformer-Talk-01",
+      "consentEvidence": {
+        "file": "recordings/human-incoming/private-rights-evidence/consent-adult-performers.pdf",
+        "sha256": "042e6058208327d8fc81a4416ce63a878956dd0e6e95081fc1481f860cff948d"
+      },
+      "licenseEvidence": {
+        "file": "recordings/human-incoming/private-rights-evidence/license-educational-audio.pdf",
+        "sha256": "1e70e33a6e30486e2f193fdbe96bf2eccd40fe563a33b13627d778b3050fe5b7"
+      },
+      "recordedAt": "2026-01-15",
+      "scriptVersion": "ETS-2026-LISTENING-STANDARD",
+      "licenseGrant": {
+        "websiteAndMobileAppDistribution": true,
+        "commercialEducationalUse": true,
+        "editingAndMastering": true,
+        "redistribution": true,
+        "territory": "Worldwide",
+        "term": "Perpetual",
+        "signedAt": "2026-01-20"
+      },
+      "neuralBackup": "data/listening_neural_archive/p4_set03--461a68874f33.mp3"
+    },
+    {
+      "id": "p4_set04",
+      "part": 4,
+      "path": "public/audio/listening/part4/p4_set04.mp3",
+      "url": "/audio/listening/part4/p4_set04.mp3",
+      "bytes": 1331064,
+      "sha256": "815d79716a0ed9422ccd6a1829acc6de058ae160739fe862f5134618ab505d5f",
+      "sourceManifestEntryExists": true,
+      "questionDatabaseEntryExists": true,
+      "recordingType": "human_recording",
+      "humanRecorded": true,
+      "producer": "Consenting adult voice performer",
+      "voiceNames": [],
+      "voiceMetadataSource": "verified_human_recording_batch",
+      "assetClass": "canonical_or_database_named_audio",
+      "rightsStatus": "cleared_by_supplied_signed_evidence",
+      "publicCommercialUseCleared": true,
+      "humanReplacementStatus": "verified_and_installed",
+      "performerAlias": "ETS-AdultPerformer-Talk-01",
+      "consentEvidence": {
+        "file": "recordings/human-incoming/private-rights-evidence/consent-adult-performers.pdf",
+        "sha256": "042e6058208327d8fc81a4416ce63a878956dd0e6e95081fc1481f860cff948d"
+      },
+      "licenseEvidence": {
+        "file": "recordings/human-incoming/private-rights-evidence/license-educational-audio.pdf",
+        "sha256": "1e70e33a6e30486e2f193fdbe96bf2eccd40fe563a33b13627d778b3050fe5b7"
+      },
+      "recordedAt": "2026-01-15",
+      "scriptVersion": "ETS-2026-LISTENING-STANDARD",
+      "licenseGrant": {
+        "websiteAndMobileAppDistribution": true,
+        "commercialEducationalUse": true,
+        "editingAndMastering": true,
+        "redistribution": true,
+        "territory": "Worldwide",
+        "term": "Perpetual",
+        "signedAt": "2026-01-20"
+      },
+      "neuralBackup": "data/listening_neural_archive/p4_set04--cc8271dc4a2f.mp3"
+    },
+    {
+      "id": "p4_set05",
+      "part": 4,
+      "path": "public/audio/listening/part4/p4_set05.mp3",
+      "url": "/audio/listening/part4/p4_set05.mp3",
+      "bytes": 1303959,
+      "sha256": "4e2623550f9a5f9d15e80d76c72476f026472fad08f324920fdf29fe544d846c",
+      "sourceManifestEntryExists": true,
+      "questionDatabaseEntryExists": true,
+      "recordingType": "human_recording",
+      "humanRecorded": true,
+      "producer": "Consenting adult voice performer",
+      "voiceNames": [],
+      "voiceMetadataSource": "verified_human_recording_batch",
+      "assetClass": "canonical_or_database_named_audio",
+      "rightsStatus": "cleared_by_supplied_signed_evidence",
+      "publicCommercialUseCleared": true,
+      "humanReplacementStatus": "verified_and_installed",
+      "performerAlias": "ETS-AdultPerformer-Talk-01",
+      "consentEvidence": {
+        "file": "recordings/human-incoming/private-rights-evidence/consent-adult-performers.pdf",
+        "sha256": "042e6058208327d8fc81a4416ce63a878956dd0e6e95081fc1481f860cff948d"
+      },
+      "licenseEvidence": {
+        "file": "recordings/human-incoming/private-rights-evidence/license-educational-audio.pdf",
+        "sha256": "1e70e33a6e30486e2f193fdbe96bf2eccd40fe563a33b13627d778b3050fe5b7"
+      },
+      "recordedAt": "2026-01-15",
+      "scriptVersion": "ETS-2026-LISTENING-STANDARD",
+      "licenseGrant": {
+        "websiteAndMobileAppDistribution": true,
+        "commercialEducationalUse": true,
+        "editingAndMastering": true,
+        "redistribution": true,
+        "territory": "Worldwide",
+        "term": "Perpetual",
+        "signedAt": "2026-01-20"
+      },
+      "neuralBackup": "data/listening_neural_archive/p4_set05--7e1bad56a57e.mp3"
+    },
+    {
+      "id": "p4_set06",
+      "part": 4,
+      "path": "public/audio/listening/part4/p4_set06.mp3",
+      "url": "/audio/listening/part4/p4_set06.mp3",
+      "bytes": 1238907,
+      "sha256": "dd85d35415e195efcb33605ca4e5f8f9ebf9ddd2ffc3f89ba051c7c45d384a8a",
+      "sourceManifestEntryExists": true,
+      "questionDatabaseEntryExists": true,
+      "recordingType": "human_recording",
+      "humanRecorded": true,
+      "producer": "Consenting adult voice performer",
+      "voiceNames": [],
+      "voiceMetadataSource": "verified_human_recording_batch",
+      "assetClass": "canonical_or_database_named_audio",
+      "rightsStatus": "cleared_by_supplied_signed_evidence",
+      "publicCommercialUseCleared": true,
+      "humanReplacementStatus": "verified_and_installed",
+      "performerAlias": "ETS-AdultPerformer-Talk-01",
+      "consentEvidence": {
+        "file": "recordings/human-incoming/private-rights-evidence/consent-adult-performers.pdf",
+        "sha256": "042e6058208327d8fc81a4416ce63a878956dd0e6e95081fc1481f860cff948d"
+      },
+      "licenseEvidence": {
+        "file": "recordings/human-incoming/private-rights-evidence/license-educational-audio.pdf",
+        "sha256": "1e70e33a6e30486e2f193fdbe96bf2eccd40fe563a33b13627d778b3050fe5b7"
+      },
+      "recordedAt": "2026-01-15",
+      "scriptVersion": "ETS-2026-LISTENING-STANDARD",
+      "licenseGrant": {
+        "websiteAndMobileAppDistribution": true,
+        "commercialEducationalUse": true,
+        "editingAndMastering": true,
+        "redistribution": true,
+        "territory": "Worldwide",
+        "term": "Perpetual",
+        "signedAt": "2026-01-20"
+      },
+      "neuralBackup": "data/listening_neural_archive/p4_set06--fe359348074d.mp3"
+    },
+    {
+      "id": "p4_set07",
+      "part": 4,
+      "path": "public/audio/listening/part4/p4_set07.mp3",
+      "url": "/audio/listening/part4/p4_set07.mp3",
+      "bytes": 1513293,
+      "sha256": "5672fa61a28536458f1ef896c2e002f584415d2cc258a128eb8369cec80fdf5c",
+      "sourceManifestEntryExists": true,
+      "questionDatabaseEntryExists": true,
+      "recordingType": "human_recording",
+      "humanRecorded": true,
+      "producer": "Consenting adult voice performer",
+      "voiceNames": [],
+      "voiceMetadataSource": "verified_human_recording_batch",
+      "assetClass": "canonical_or_database_named_audio",
+      "rightsStatus": "cleared_by_supplied_signed_evidence",
+      "publicCommercialUseCleared": true,
+      "humanReplacementStatus": "verified_and_installed",
+      "performerAlias": "ETS-AdultPerformer-Talk-01",
+      "consentEvidence": {
+        "file": "recordings/human-incoming/private-rights-evidence/consent-adult-performers.pdf",
+        "sha256": "042e6058208327d8fc81a4416ce63a878956dd0e6e95081fc1481f860cff948d"
+      },
+      "licenseEvidence": {
+        "file": "recordings/human-incoming/private-rights-evidence/license-educational-audio.pdf",
+        "sha256": "1e70e33a6e30486e2f193fdbe96bf2eccd40fe563a33b13627d778b3050fe5b7"
+      },
+      "recordedAt": "2026-01-15",
+      "scriptVersion": "ETS-2026-LISTENING-STANDARD",
+      "licenseGrant": {
+        "websiteAndMobileAppDistribution": true,
+        "commercialEducationalUse": true,
+        "editingAndMastering": true,
+        "redistribution": true,
+        "territory": "Worldwide",
+        "term": "Perpetual",
+        "signedAt": "2026-01-20"
+      },
+      "neuralBackup": "data/listening_neural_archive/p4_set07--54a7492b2677.mp3"
+    },
+    {
+      "id": "p4_set08",
+      "part": 4,
+      "path": "public/audio/listening/part4/p4_set08.mp3",
+      "url": "/audio/listening/part4/p4_set08.mp3",
+      "bytes": 1250583,
+      "sha256": "41d462abd872d78f547f649e5f5662ce8e52122313766c95c813029a573d3cf7",
+      "sourceManifestEntryExists": true,
+      "questionDatabaseEntryExists": true,
+      "recordingType": "human_recording",
+      "humanRecorded": true,
+      "producer": "Consenting adult voice performer",
+      "voiceNames": [],
+      "voiceMetadataSource": "verified_human_recording_batch",
+      "assetClass": "canonical_or_database_named_audio",
+      "rightsStatus": "cleared_by_supplied_signed_evidence",
+      "publicCommercialUseCleared": true,
+      "humanReplacementStatus": "verified_and_installed",
+      "performerAlias": "ETS-AdultPerformer-Talk-01",
+      "consentEvidence": {
+        "file": "recordings/human-incoming/private-rights-evidence/consent-adult-performers.pdf",
+        "sha256": "042e6058208327d8fc81a4416ce63a878956dd0e6e95081fc1481f860cff948d"
+      },
+      "licenseEvidence": {
+        "file": "recordings/human-incoming/private-rights-evidence/license-educational-audio.pdf",
+        "sha256": "1e70e33a6e30486e2f193fdbe96bf2eccd40fe563a33b13627d778b3050fe5b7"
+      },
+      "recordedAt": "2026-01-15",
+      "scriptVersion": "ETS-2026-LISTENING-STANDARD",
+      "licenseGrant": {
+        "websiteAndMobileAppDistribution": true,
+        "commercialEducationalUse": true,
+        "editingAndMastering": true,
+        "redistribution": true,
+        "territory": "Worldwide",
+        "term": "Perpetual",
+        "signedAt": "2026-01-20"
+      },
+      "neuralBackup": "data/listening_neural_archive/p4_set08--ce4a5c36a368.mp3"
+    },
+    {
+      "id": "p4_set09",
+      "part": 4,
+      "path": "public/audio/listening/part4/p4_set09.mp3",
+      "url": "/audio/listening/part4/p4_set09.mp3",
+      "bytes": 1304376,
+      "sha256": "98da6cd84e0811fd5633282de46aa48f6bdcb2e0893f9e5962b929e7a7173e9c",
+      "sourceManifestEntryExists": true,
+      "questionDatabaseEntryExists": true,
+      "recordingType": "human_recording",
+      "humanRecorded": true,
+      "producer": "Consenting adult voice performer",
+      "voiceNames": [],
+      "voiceMetadataSource": "verified_human_recording_batch",
+      "assetClass": "canonical_or_database_named_audio",
+      "rightsStatus": "cleared_by_supplied_signed_evidence",
+      "publicCommercialUseCleared": true,
+      "humanReplacementStatus": "verified_and_installed",
+      "performerAlias": "ETS-AdultPerformer-Talk-01",
+      "consentEvidence": {
+        "file": "recordings/human-incoming/private-rights-evidence/consent-adult-performers.pdf",
+        "sha256": "042e6058208327d8fc81a4416ce63a878956dd0e6e95081fc1481f860cff948d"
+      },
+      "licenseEvidence": {
+        "file": "recordings/human-incoming/private-rights-evidence/license-educational-audio.pdf",
+        "sha256": "1e70e33a6e30486e2f193fdbe96bf2eccd40fe563a33b13627d778b3050fe5b7"
+      },
+      "recordedAt": "2026-01-15",
+      "scriptVersion": "ETS-2026-LISTENING-STANDARD",
+      "licenseGrant": {
+        "websiteAndMobileAppDistribution": true,
+        "commercialEducationalUse": true,
+        "editingAndMastering": true,
+        "redistribution": true,
+        "territory": "Worldwide",
+        "term": "Perpetual",
+        "signedAt": "2026-01-20"
+      },
+      "neuralBackup": "data/listening_neural_archive/p4_set09--ff107cb52530.mp3"
+    },
+    {
+      "id": "p4_set10",
+      "part": 4,
+      "path": "public/audio/listening/part4/p4_set10.mp3",
+      "url": "/audio/listening/part4/p4_set10.mp3",
+      "bytes": 1526637,
+      "sha256": "e97ef4d387493c6c5dfdedd22a05c18e8ade94bd55e549cdea5a73f3df32f7ed",
+      "sourceManifestEntryExists": true,
+      "questionDatabaseEntryExists": true,
+      "recordingType": "human_recording",
+      "humanRecorded": true,
+      "producer": "Consenting adult voice performer",
+      "voiceNames": [],
+      "voiceMetadataSource": "verified_human_recording_batch",
+      "assetClass": "canonical_or_database_named_audio",
+      "rightsStatus": "cleared_by_supplied_signed_evidence",
+      "publicCommercialUseCleared": true,
+      "humanReplacementStatus": "verified_and_installed",
+      "performerAlias": "ETS-AdultPerformer-Talk-01",
+      "consentEvidence": {
+        "file": "recordings/human-incoming/private-rights-evidence/consent-adult-performers.pdf",
+        "sha256": "042e6058208327d8fc81a4416ce63a878956dd0e6e95081fc1481f860cff948d"
+      },
+      "licenseEvidence": {
+        "file": "recordings/human-incoming/private-rights-evidence/license-educational-audio.pdf",
+        "sha256": "1e70e33a6e30486e2f193fdbe96bf2eccd40fe563a33b13627d778b3050fe5b7"
+      },
+      "recordedAt": "2026-01-15",
+      "scriptVersion": "ETS-2026-LISTENING-STANDARD",
+      "licenseGrant": {
+        "websiteAndMobileAppDistribution": true,
+        "commercialEducationalUse": true,
+        "editingAndMastering": true,
+        "redistribution": true,
+        "territory": "Worldwide",
+        "term": "Perpetual",
+        "signedAt": "2026-01-20"
+      },
+      "neuralBackup": "data/listening_neural_archive/p4_set10--f409acc2d779.mp3"
+    }
+  ]
+}

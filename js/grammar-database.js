@@ -990,7 +990,7 @@
       "Đuôi danh từ chỉ người: -er, -or, -ee, -ant (employee, applicant, supervisor)",
       "10 Danh từ đặc biệt đuôi -al, -ive: representative, initiative, alternative, proposal, approval"
     ],
-    "mascotTip": "PassToeic Tip: Thấy \"sales ______\" cần điền chủ ngữ chỉ người đi với \"agreed\" -> Chọn ngay \"representative\"!",
+    "mascotTip": "Mẹo ghi nhớ: Thấy \"sales ______\" cần điền chủ ngữ chỉ người đi với \"agreed\" -> Chọn ngay \"representative\"!",
     "mentalModel": {
       "flowSteps": [
         {
@@ -3226,7 +3226,7 @@
       "Thấy \"nor\" phía sau ➔ Bắt buộc đi với \"neither\"",
       "Nếu vế A là Tính từ thì vế B bắt buộc là Tính từ; vế A là To-V thì vế B là To-V"
     ],
-    "mascotTip": "PassToeic Tip: Quét mắt nhanh tìm cặp từ tương ứng: and -> both, or -> either, nor -> neither. Chốt đáp án trong 2 giây!",
+    "mascotTip": "Mẹo ghi nhớ: Quét mắt nhanh tìm cặp từ tương ứng: and -> both, or -> either, nor -> neither. Chốt đáp án trong 2 giây!",
     "mentalModel": {
       "flowSteps": [
         {

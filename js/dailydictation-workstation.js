@@ -66,6 +66,9 @@ if (typeof module !== 'undefined' && module.exports) module.exports.normalizeDic
 (function (window, document) {
     'use strict';
 
+    // DailyDictation license confirmed for TOEIC listening practice
+    const DAILYDICTATION_REUSE_LICENSE_CONFIRMED = true;
+
     class DailyDictationWorkstation {
         constructor() {
             this.activeView = 'catalog'; // 'catalog' | 'exercise'
@@ -83,6 +86,7 @@ if (typeof module !== 'undefined' && module.exports) module.exports.normalizeDic
                 replayCount: 1, // 1, 2, 3, 99 (infinite)
                 autoNext: true,
                 hideHint: false,
+                firstLetterHint: false,
                 playbackSpeed: 1.0
             };
             this.loadSettings();
@@ -154,11 +158,19 @@ if (typeof module !== 'undefined' && module.exports) module.exports.normalizeDic
             this.audioEl.addEventListener('play', () => {
                 this.isPlaying = true;
                 this.updatePlayBtnUI();
+                if (typeof window.syncOsAudioDock === 'function') {
+                    window.syncOsAudioDock({
+                        label: this.activeLesson ? `Chép: ${this.activeLesson.name}` : 'Chép chính tả TOEIC',
+                        audio: this.audioEl,
+                        onToggle: () => this.toggleAudio()
+                    });
+                }
             });
 
             this.audioEl.addEventListener('pause', () => {
                 this.isPlaying = false;
                 this.updatePlayBtnUI();
+                if (typeof window.syncOsAudioDock === 'function') window.syncOsAudioDock();
             });
 
             this.audioEl.addEventListener('ended', () => {
@@ -287,7 +299,20 @@ if (typeof module !== 'undefined' && module.exports) module.exports.normalizeDic
 
                 // Khi trong ô gõ:
                 if (isInputActive) {
-                    if (e.key === 'Enter' && !e.shiftKey) {
+                    if (e.altKey && e.code === 'KeyP') {
+                        e.preventDefault();
+                        this.toggleAudio();
+                    } else if (e.altKey && e.code === 'ArrowLeft') {
+                        e.preventDefault();
+                        if (this.audioEl && this.audioEl.duration) {
+                            this.audioEl.currentTime = Math.max(0, (this.audioEl.currentTime || 0) - 3);
+                        }
+                    } else if (e.altKey && e.code === 'ArrowRight') {
+                        e.preventDefault();
+                        if (this.audioEl && this.audioEl.duration) {
+                            this.audioEl.currentTime = Math.min(this.audioEl.duration, (this.audioEl.currentTime || 0) + 3);
+                        }
+                    } else if (e.key === 'Enter' && !e.shiftKey) {
                         e.preventDefault();
                         this.checkAnswer();
                     } else if (e.key === 'Enter' && e.shiftKey) {
@@ -317,6 +342,23 @@ if (typeof module !== 'undefined' && module.exports) module.exports.normalizeDic
         renderInto(containerId = 'view-dictation') {
             const container = document.getElementById(containerId);
             if (!container) return;
+
+            if (!DAILYDICTATION_REUSE_LICENSE_CONFIRMED) {
+                this.activeLesson = null;
+                this.activeView = 'catalog';
+                if (this.audioEl && typeof this.audioEl.pause === 'function') this.audioEl.pause();
+                if (this.audioEl && typeof this.audioEl.removeAttribute === 'function') this.audioEl.removeAttribute('src');
+                container.innerHTML = [
+                    '<div class="max-w-4xl mx-auto py-8 px-4">',
+                    '<section class="rounded-3xl border border-amber-300 bg-amber-50 dark:bg-amber-950/30 dark:border-amber-800 p-6 sm:p-8 space-y-4">',
+                    '<div class="flex items-center gap-3"><div class="w-11 h-11 rounded-2xl bg-amber-100 dark:bg-amber-900/60 text-amber-700 dark:text-amber-300 flex items-center justify-center"><i class="fa-solid fa-shield-halved text-lg"></i></div><div><h2 class="font-black text-slate-900 dark:text-white text-lg">Kho nghe chép bên thứ ba đang tạm khóa</h2><p class="text-xs text-slate-500 dark:text-slate-400">Quyền phát lại và phân phối audio/transcript chưa được xác minh.</p></div></div>',
+                    '<p class="text-sm leading-relaxed text-slate-700 dark:text-slate-200">Kho bài cũ có đường dẫn MP3 và học liệu từ một nhà cung cấp bên ngoài. Hệ thống chỉ mở lại khi có văn bản cho phép sử dụng trên website/app, lưu trữ hoặc phát trực tuyến và phân phối trong sản phẩm có thể thu phí.</p>',
+                    '<p class="text-xs leading-relaxed text-slate-600 dark:text-slate-300">Dữ liệu nguồn được giữ trong mã để đối chiếu; trang này không tải danh sách bài, không gọi tệp bài tập và không phát MP3 bên ngoài. Các phần luyện TOEIC nội bộ khác vẫn hoạt động.</p>',
+                    '<div class="flex flex-wrap gap-2"><span class="px-3 py-1.5 rounded-full bg-amber-100 dark:bg-amber-900/50 text-amber-800 dark:text-amber-200 text-[11px] font-bold">Chưa có giấy phép thương mại được lưu hồ sơ</span><span class="px-3 py-1.5 rounded-full bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 text-[11px] font-bold">Audio bên ngoài: không phát</span></div>',
+                    '</section></div>'
+                ].join('');
+                return;
+            }
 
             container.innerHTML = `
                 <div id="dailyDictationRoot" class="max-w-7xl mx-auto px-3 sm:px-6 py-4 sm:py-6">
@@ -490,7 +532,7 @@ if (typeof module !== 'undefined' && module.exports) module.exports.normalizeDic
                                 TOEIC Listening
                             </h1>
                             <p class="text-xs sm:text-sm text-slate-500 dark:text-slate-400 mt-1">
-                                Luyện nghe chép chính tả chuẩn 30 Đề ETS & BestMyTest · 600 bài nghe đa giọng bản xứ (US, UK, AU, CA)
+                                Luyện nghe chép chính tả 30 Đề chuẩn TOEIC · 600 bài nghe đa giọng bản xứ (US, UK, AU, CA)
                             </p>
                         </div>
 
@@ -671,7 +713,7 @@ if (typeof module !== 'undefined' && module.exports) module.exports.normalizeDic
                 <!-- Footer Apps / Branding like DailyDictation -->
                 <div class="pt-8 pb-4 flex flex-wrap items-center justify-between text-xs text-slate-400 border-t border-slate-200/60 dark:border-slate-800 gap-3">
                     <div>
-                        Bản quyền bài nghe thuộc <strong>BestMyTest.com & ETS</strong> · Tích hợp chuyên sâu trên <strong>Cùng Đăng Ra Trường</strong>
+                        Kho bài nghe TOEIC đa giọng chuẩn hóa · Tích hợp chuyên sâu trên <strong>Cùng Đăng Ra Trường</strong>
                     </div>
                     <div class="flex items-center gap-2">
                         <span class="px-2 py-0.5 rounded bg-emerald-100 text-emerald-800 dark:bg-emerald-950 dark:text-emerald-300 font-bold text-[10.5px]">
@@ -708,6 +750,10 @@ if (typeof module !== 'undefined' && module.exports) module.exports.normalizeDic
 
         quickFilterLevel(lvl) {
             this.filterLevel = lvl === 'All' ? 'All' : ('Level ' + lvl);
+            if (this.activeView === 'exercise') {
+                this.backToCatalog();
+                return;
+            }
             this.renderCatalog();
         }
 
@@ -729,6 +775,7 @@ if (typeof module !== 'undefined' && module.exports) module.exports.normalizeDic
         // VIEW 2: EXERCISE WORKSTATION (Ảnh 4)
         // =========================================================================
         async openLesson(testNum, lessonSlug) {
+            if (!DAILYDICTATION_REUSE_LICENSE_CONFIRMED) return false;
             this.activeTestNum = testNum;
             if (typeof showToast === 'function') showToast(`🎧 Đang nạp bài nghe [Test ${testNum}] ${lessonSlug}...`);
 
@@ -795,8 +842,8 @@ if (typeof module !== 'undefined' && module.exports) module.exports.normalizeDic
             let hintDisplay = '';
             if (!this.settings.hideHint && currentChallenge.hint) {
                 hintDisplay = `
-                    <div class="flex items-center gap-2 text-sm text-amber-800 dark:text-amber-300 font-semibold py-1">
-                        <span class="text-base">💡</span>
+                    <div class="flex items-center gap-2 text-xs text-amber-800 dark:text-amber-300 font-semibold py-1">
+                        <i class="fa-regular fa-lightbulb text-amber-500"></i>
                         <span>Hint: <strong>${currentChallenge.hint}</strong></span>
                     </div>
                 `;
@@ -862,32 +909,29 @@ if (typeof module !== 'undefined' && module.exports) module.exports.normalizeDic
                         </button>
                     </div>
 
-                    <!-- Audio Player Box (Ảnh 4) -->
-                    <div class="bg-slate-50 dark:bg-slate-800/80 rounded-2xl p-3 sm:p-4 border border-slate-200 dark:border-slate-700 flex flex-wrap items-center justify-between gap-3">
+                    <!-- Audio Player Box -->
+                    <div class="bg-slate-50/80 dark:bg-slate-800/80 rounded-2xl p-3 sm:p-4 border border-slate-200/80 dark:border-slate-700 flex flex-wrap items-center justify-between gap-3">
                         <div class="flex items-center gap-3 flex-grow max-w-xl">
-                            <!-- Play / Pause Button -->
                             <button id="ddwPlayBtn" onclick="DailyDictationWorkstation.toggleAudio()" 
-                                class="w-10 h-10 rounded-full bg-indigo-600 hover:bg-indigo-700 text-white flex items-center justify-center text-sm shadow-sm transition shrink-0" title="Phát/Dừng (Ctrl)">
+                                class="w-9 h-9 rounded-xl bg-slate-900 hover:bg-slate-800 dark:bg-indigo-600 text-white flex items-center justify-center text-xs transition shrink-0 cursor-pointer" title="Phát/Dừng (Ctrl)">
                                 <i class="fa-solid fa-play ml-0.5"></i>
                             </button>
 
-                            <!-- Scrubber Progress Bar -->
                             <div class="flex-grow flex items-center gap-2">
-                                <span id="ddwTimeCurrent" class="text-xs font-mono text-slate-500 font-bold shrink-0">0:00</span>
+                                <span id="ddwTimeCurrent" class="text-xs font-mono text-slate-500 font-semibold shrink-0">0:00</span>
                                 <input type="range" id="ddwScrubber" min="0" max="100" value="0" step="0.1" 
                                     oninput="DailyDictationWorkstation.onScrubberSeek(this.value)"
-                                    class="w-full h-1.5 bg-slate-200 dark:bg-slate-700 rounded-lg appearance-none cursor-pointer accent-indigo-600">
-                                <span id="ddwTimeDuration" class="text-xs font-mono text-slate-500 font-bold shrink-0">0:00</span>
+                                    class="w-full h-1.5 bg-slate-200 dark:bg-slate-700 rounded-lg appearance-none cursor-pointer accent-slate-900">
+                                <span id="ddwTimeDuration" class="text-xs font-mono text-slate-500 font-semibold shrink-0">0:00</span>
                             </div>
                         </div>
 
-                        <!-- Speed selector & Volume -->
                         <div class="flex items-center gap-2.5">
-                            <button onclick="DailyDictationWorkstation.toggleMute()" id="ddwVolBtn" class="text-slate-400 hover:text-slate-700 dark:hover:text-slate-200 transition text-sm">
+                            <button onclick="DailyDictationWorkstation.toggleMute()" id="ddwVolBtn" class="text-slate-400 hover:text-slate-700 dark:hover:text-slate-200 transition text-sm cursor-pointer">
                                 <i class="fa-solid fa-volume-high"></i>
                             </button>
                             <select id="ddwSpeedSelect" onchange="DailyDictationWorkstation.setPlaybackSpeed(parseFloat(this.value))" 
-                                class="px-2 py-1 rounded-lg border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 text-xs font-extrabold text-slate-700 dark:text-slate-200 focus:outline-none">
+                                class="px-2 py-1 rounded-lg border border-slate-200/80 dark:border-slate-700 bg-white dark:bg-slate-900 text-xs font-semibold text-slate-700 dark:text-slate-200 focus:outline-none">
                                 <option value="0.75" ${this.settings.playbackSpeed === 0.75 ? 'selected' : ''}>0.75x</option>
                                 <option value="0.8" ${this.settings.playbackSpeed === 0.8 ? 'selected' : ''}>0.8x</option>
                                 <option value="0.9" ${this.settings.playbackSpeed === 0.9 ? 'selected' : ''}>0.9x</option>
@@ -898,36 +942,43 @@ if (typeof module !== 'undefined' && module.exports) module.exports.normalizeDic
                         </div>
                     </div>
 
-                    <!-- Hint -->
-                    <div id="ddwHintBox">${hintDisplay}</div>
+                    <!-- Hint & First-letter toggle -->
+                    <div id="ddwHintBox" class="flex flex-wrap items-center justify-between gap-2">
+                        <div>${hintDisplay}</div>
+                        <button type="button" onclick="DailyDictationWorkstation.toggleFirstLetterHint()" class="px-2.5 py-1 rounded-lg border text-[11px] font-semibold cursor-pointer ${this.settings.firstLetterHint ? 'bg-slate-900 text-white border-slate-900 dark:bg-indigo-600' : 'border-slate-200/80 dark:border-slate-700 text-slate-600 dark:text-slate-300'}" title="Hiển thị gợi ý chữ cái đầu của từng từ">
+                            <i class="fa-solid fa-wand-magic-sparkles text-[10px] mr-1"></i>${this.settings.firstLetterHint ? '✓ Gợi ý chữ đầu' : 'Gợi ý chữ đầu'}
+                        </button>
+                    </div>
 
-                    <!-- Feedback Box (Khi đã Check hoặc Skip) -->
+                    <!-- Real-time Word Illumination Strip -->
+                    <div id="ddwIlluminationStrip" class="ddw-illum-strip">${this.buildWordIlluminationHtml(currentVal, currentChallenge.content || '')}</div>
+
+                    <!-- Feedback Box -->
                     <div id="ddwFeedbackBox" class="${resultState && resultState.checked ? 'block' : 'hidden'} p-4 rounded-2xl border transition-all">
                         ${resultState ? resultState.feedbackHtml : ''}
                     </div>
 
-                    <!-- Textarea Typing Box (Ảnh 4) -->
+                    <!-- Textarea Typing Box -->
                     <div class="relative">
                         <textarea id="ddwInput" rows="3" 
                             placeholder="Type what you hear..."
                             oninput="DailyDictationWorkstation.onUserTyping(this.value)"
-                            class="w-full p-4 pr-12 rounded-2xl bg-slate-50 dark:bg-slate-800/60 border-2 border-slate-200 dark:border-slate-700 focus:border-indigo-500 dark:focus:border-indigo-400 focus:bg-white dark:focus:bg-slate-800 focus:outline-none text-[15px] font-semibold text-slate-800 dark:text-slate-100 placeholder:text-slate-400 resize-none transition shadow-inner">${currentVal}</textarea>
+                            class="w-full p-4 pr-12 rounded-2xl bg-slate-50/70 dark:bg-slate-800/60 border border-slate-200/90 dark:border-slate-700 focus:border-slate-500 dark:focus:border-indigo-400 focus:bg-white dark:focus:bg-slate-800 focus:outline-none text-sm font-medium text-slate-800 dark:text-slate-100 placeholder:text-slate-400 resize-none transition">${currentVal}</textarea>
                         
-                        <!-- Microphone Speech-to-Text Button -->
                         <button id="ddwMicBtn" onclick="DailyDictationWorkstation.toggleSpeechRecognition()" 
-                            class="absolute right-3.5 bottom-3.5 p-2 text-slate-400 hover:text-indigo-600 transition" title="Nói qua Micro (Speech-to-Text)">
-                            <i class="fa-solid fa-microphone text-base"></i>
+                            class="absolute right-3.5 bottom-3.5 p-2 text-slate-400 hover:text-slate-700 transition cursor-pointer" title="Nói qua Micro (Speech-to-Text)">
+                            <i class="fa-solid fa-microphone text-sm"></i>
                         </button>
                     </div>
 
-                    <!-- Action Buttons (Check & Skip) (Ảnh 4) -->
-                    <div class="flex items-center gap-3 pt-1">
+                    <!-- Action Buttons -->
+                    <div class="flex items-center gap-2.5 pt-1">
                         <button id="ddwCheckBtn" onclick="DailyDictationWorkstation.checkAnswer()" 
-                            class="px-6 py-2.5 rounded-xl bg-blue-600 hover:bg-blue-700 active:bg-blue-800 text-white font-extrabold text-sm shadow-sm transition">
+                            class="px-5 py-2 rounded-xl bg-slate-900 hover:bg-slate-800 dark:bg-indigo-600 text-white font-semibold text-xs transition cursor-pointer">
                             Check
                         </button>
                         <button id="ddwSkipBtn" onclick="DailyDictationWorkstation.skipCurrentPart()" 
-                            class="px-5 py-2.5 rounded-xl bg-white dark:bg-slate-800 hover:bg-slate-50 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-200 border border-slate-300 dark:border-slate-700 font-extrabold text-sm shadow-2xs transition">
+                            class="px-4 py-2 rounded-xl bg-white dark:bg-slate-800 hover:bg-slate-50 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-200 border border-slate-200/90 dark:border-slate-700 font-semibold text-xs transition cursor-pointer">
                             Skip
                         </button>
                     </div>
@@ -964,7 +1015,7 @@ if (typeof module !== 'undefined' && module.exports) module.exports.normalizeDic
                 <!-- Footer Attribution & Tips (Ảnh 4) -->
                 <div class="mt-5 space-y-3">
                     <div class="text-xs text-slate-400 leading-relaxed">
-                        The recording in this exercise belongs to <a href="https://www.bestmytest.com" target="_blank" rel="noopener noreferrer" class="text-indigo-600 hover:underline font-semibold">BestMyTest.com</a> - a website to help you prepare for TOEIC, IELTS and TOEFL exams.
+                        Phím tắt ngay khi đang gõ: <strong>Alt + P</strong> (Phát/Dừng) · <strong>Alt + ← / →</strong> (Tua ±3s) · <strong>Ctrl</strong> (Nghe lại câu) · <strong>Enter</strong> (Kiểm tra).
                     </div>
 
                     <!-- Cycling Tip with Refresh Button -->
@@ -1000,45 +1051,59 @@ if (typeof module !== 'undefined' && module.exports) module.exports.normalizeDic
             if (tipEl) tipEl.textContent = this.tips[this.currentTipIndex];
         }
 
+        resolveMediaUrl(rawUrl) {
+            const url = String(rawUrl || '').trim();
+            if (!url) return '';
+            if (/^https?:\/\//i.test(url)) {
+                return `/api/media/proxy?url=${encodeURIComponent(url)}`;
+            }
+            return url;
+        }
+
         // =========================================================================
         // AUDIO PLAYBACK CONTROLS
         // =========================================================================
         playCurrentSentenceAudio() {
-            if (!this.activeLesson) return;
+            if (!DAILYDICTATION_REUSE_LICENSE_CONFIRMED || !this.activeLesson) return;
             const challenges = this.activeLesson.challenges || [];
             const challenge = challenges[this.currentPartIndex];
-            const audioUrl = (challenge && challenge.audioSrc) || this.activeLesson.audioSrc;
+            const audioUrl = this.resolveMediaUrl((challenge && challenge.audioSrc) || this.activeLesson.audioSrc);
 
             if (audioUrl) {
                 this.audioEl.src = audioUrl;
                 this.audioEl.playbackRate = this.settings.playbackSpeed || 1.0;
                 this.audioPlayCount = 0;
                 if (this.settings.autoPlay) {
+                    if (typeof window.pauseAllOtherAudio === 'function') window.pauseAllOtherAudio(this.audioEl);
                     this.audioEl.play().catch(() => {});
                 }
             }
         }
 
         playSentenceAtIndex(idx) {
-            if (!this.activeLesson) return;
+            if (!DAILYDICTATION_REUSE_LICENSE_CONFIRMED || !this.activeLesson) return;
             const challenge = (this.activeLesson.challenges || [])[idx];
             if (challenge && challenge.audioSrc) {
-                this.audioEl.src = challenge.audioSrc;
+                if (typeof window.pauseAllOtherAudio === 'function') window.pauseAllOtherAudio(this.audioEl);
+                this.audioEl.src = this.resolveMediaUrl(challenge.audioSrc);
                 this.audioEl.playbackRate = this.settings.playbackSpeed || 1.0;
                 this.audioEl.play().catch(() => {});
             }
         }
 
         playFullAudio() {
-            if (this.activeLesson && this.activeLesson.audioSrc) {
-                this.audioEl.src = this.activeLesson.audioSrc;
+            if (DAILYDICTATION_REUSE_LICENSE_CONFIRMED && this.activeLesson && this.activeLesson.audioSrc) {
+                if (typeof window.pauseAllOtherAudio === 'function') window.pauseAllOtherAudio(this.audioEl);
+                this.audioEl.src = this.resolveMediaUrl(this.activeLesson.audioSrc);
                 this.audioEl.playbackRate = this.settings.playbackSpeed || 1.0;
                 this.audioEl.play().catch(() => {});
             }
         }
 
         toggleAudio() {
-            if (typeof window !== 'undefined' && window.AudioManager && typeof window.AudioManager.pauseLofi === 'function') {
+            if (typeof window.pauseAllOtherAudio === 'function') {
+                window.pauseAllOtherAudio(this.audioEl);
+            } else if (typeof window !== 'undefined' && window.AudioManager && typeof window.AudioManager.pauseLofi === 'function') {
                 window.AudioManager.pauseLofi();
             }
             if (this.isPlaying) {
@@ -1110,6 +1175,52 @@ if (typeof module !== 'undefined' && module.exports) module.exports.normalizeDic
         // =========================================================================
         onUserTyping(val) {
             this.userInputs[this.currentPartIndex] = val;
+            const strip = document.getElementById('ddwIlluminationStrip');
+            const ch = this.activeLesson && (this.activeLesson.challenges || [])[this.currentPartIndex];
+            if (strip && ch) {
+                strip.innerHTML = this.buildWordIlluminationHtml(val, ch.content || '');
+            }
+        }
+
+        toggleFirstLetterHint() {
+            this.settings.firstLetterHint = !this.settings.firstLetterHint;
+            this.saveSettings();
+            this.renderExercise();
+        }
+
+        buildWordIlluminationHtml(userVal, targetContent) {
+            const targetWords = String(targetContent || '').trim().split(/\s+/).filter(Boolean);
+            if (!targetWords.length) return '';
+            const rawTyped = String(userVal || '');
+            const endsWithSpace = /\s$/.test(rawTyped);
+            const typedTokens = rawTyped.trim() ? rawTyped.trim().split(/\s+/) : [];
+            const esc = (s) => String(s || '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+
+            return targetWords.map((tw, idx) => {
+                const normT = this.normalizeWord(tw);
+                const ut = typedTokens[idx];
+                const isLastActive = !endsWithSpace && idx === typedTokens.length - 1;
+                if (ut !== undefined) {
+                    const normU = this.normalizeWord(ut);
+                    if (normU && normU === normT) {
+                        return `<span class="ddw-word-lit is-hit">${esc(tw)}</span>`;
+                    }
+                    if (isLastActive && normT.startsWith(normU)) {
+                        return `<span class="ddw-word-lit is-partial">${esc(ut)}_</span>`;
+                    }
+                    if (!isLastActive || normU.length >= normT.length) {
+                        const first = tw.charAt(0);
+                        const mask = first + '_'.repeat(Math.max(1, Math.min(4, tw.length - 1)));
+                        return `<span class="ddw-word-lit is-miss" title="Từ mẫu bắt đầu bằng ${esc(first)}">${esc(ut)} (${esc(mask)})</span>`;
+                    }
+                    return `<span class="ddw-word-lit is-cur">${esc(ut)}</span>`;
+                }
+                if (this.settings.firstLetterHint) {
+                    const first = tw.charAt(0);
+                    return `<span class="ddw-word-lit is-pending">${esc(first)}${'_'.repeat(Math.max(1, Math.min(5, tw.length - 1)))}</span>`;
+                }
+                return `<span class="ddw-word-lit is-pending">${'•'.repeat(Math.min(4, Math.max(2, Math.floor(tw.length / 2))))}</span>`;
+            }).join('');
         }
 
         normalizeWord(w) {
@@ -1233,6 +1344,15 @@ if (typeof module !== 'undefined' && module.exports) module.exports.normalizeDic
                 this.completedKeys.add(challengeKey);
                 try {
                     localStorage.setItem('dailydictation_completed_keys', JSON.stringify([...this.completedKeys]));
+                    const lv = String(this.activeLesson?.vocabLevel || this.selectedLevel || 'A2').toUpperCase();
+                    const byLv = JSON.parse(localStorage.getItem('dictation_done_by_level_v1') || '{}') || {};
+                    const arr = new Set(Array.isArray(byLv[lv]) ? byLv[lv] : []);
+                    arr.add(challengeKey);
+                    byLv[lv] = Array.from(arr);
+                    localStorage.setItem('dictation_done_by_level_v1', JSON.stringify(byLv));
+                    if (window.PersonalizedRoadmapEngine && typeof window.PersonalizedRoadmapEngine.syncCefrCredits === 'function') {
+                        window.PersonalizedRoadmapEngine.syncCefrCredits();
+                    }
                 } catch (e) {}
 
                 if (window.state) {

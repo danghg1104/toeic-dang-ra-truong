@@ -1,0 +1,654 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-11-12T19:31:32.124Z",
+  "method": "Microsoft Edge HTMLMediaElement metadata load, decoder readiness, and playback-time advance for each asset",
+  "result": "PASS",
+  "summary": {
+    "filesFound": 91,
+    "filesDecodedAndPlayed": 91,
+    "failedFiles": 0,
+    "totalBytes": 56197422,
+    "totalMiB": 53.59,
+    "totalDurationSeconds": 3512.334
+  },
+  "failures": [],
+  "assets": [
+    {
+      "id": "p1_q01",
+      "bytes": 394899,
+      "durationSeconds": 24.681,
+      "playbackAdvanceSeconds": 0.44,
+      "decodedAndPlaying": true
+    },
+    {
+      "id": "p1_q01_concise",
+      "bytes": 470376,
+      "durationSeconds": 29.398,
+      "playbackAdvanceSeconds": 0.41,
+      "decodedAndPlaying": true
+    },
+    {
+      "id": "p1_q01_test",
+      "bytes": 439935,
+      "durationSeconds": 27.496,
+      "playbackAdvanceSeconds": 0.41,
+      "decodedAndPlaying": true
+    },
+    {
+      "id": "p1_q02",
+      "bytes": 446607,
+      "durationSeconds": 27.913,
+      "playbackAdvanceSeconds": 0.408,
+      "decodedAndPlaying": true
+    },
+    {
+      "id": "p1_q03",
+      "bytes": 467457,
+      "durationSeconds": 29.216,
+      "playbackAdvanceSeconds": 0.41,
+      "decodedAndPlaying": true
+    },
+    {
+      "id": "p1_q04",
+      "bytes": 459117,
+      "durationSeconds": 28.695,
+      "playbackAdvanceSeconds": 0.41,
+      "decodedAndPlaying": true
+    },
+    {
+      "id": "p1_q05",
+      "bytes": 440769,
+      "durationSeconds": 27.548,
+      "playbackAdvanceSeconds": 0.412,
+      "decodedAndPlaying": true
+    },
+    {
+      "id": "p1_q06",
+      "bytes": 456198,
+      "durationSeconds": 28.512,
+      "playbackAdvanceSeconds": 0.412,
+      "decodedAndPlaying": true
+    },
+    {
+      "id": "p1_q07",
+      "bytes": 409494,
+      "durationSeconds": 25.593,
+      "playbackAdvanceSeconds": 0.34,
+      "decodedAndPlaying": true
+    },
+    {
+      "id": "p1_q08",
+      "bytes": 451611,
+      "durationSeconds": 28.226,
+      "playbackAdvanceSeconds": 0.407,
+      "decodedAndPlaying": true
+    },
+    {
+      "id": "p1_q09",
+      "bytes": 434514,
+      "durationSeconds": 27.157,
+      "playbackAdvanceSeconds": 0.41,
+      "decodedAndPlaying": true
+    },
+    {
+      "id": "p1_q10",
+      "bytes": 416166,
+      "durationSeconds": 26.01,
+      "playbackAdvanceSeconds": 0.41,
+      "decodedAndPlaying": true
+    },
+    {
+      "id": "p1_q11",
+      "bytes": 414498,
+      "durationSeconds": 25.906,
+      "playbackAdvanceSeconds": 0.409,
+      "decodedAndPlaying": true
+    },
+    {
+      "id": "p1_q12",
+      "bytes": 424506,
+      "durationSeconds": 26.532,
+      "playbackAdvanceSeconds": 0.411,
+      "decodedAndPlaying": true
+    },
+    {
+      "id": "p1_q13",
+      "bytes": 396567,
+      "durationSeconds": 24.785,
+      "playbackAdvanceSeconds": 0.411,
+      "decodedAndPlaying": true
+    },
+    {
+      "id": "p1_q14",
+      "bytes": 399903,
+      "durationSeconds": 24.994,
+      "playbackAdvanceSeconds": 0.408,
+      "decodedAndPlaying": true
+    },
+    {
+      "id": "p1_q15",
+      "bytes": 420753,
+      "durationSeconds": 26.297,
+      "playbackAdvanceSeconds": 0.41,
+      "decodedAndPlaying": true
+    },
+    {
+      "id": "p1_q16",
+      "bytes": 402405,
+      "durationSeconds": 25.15,
+      "playbackAdvanceSeconds": 0.4,
+      "decodedAndPlaying": true
+    },
+    {
+      "id": "p1_q17",
+      "bytes": 462453,
+      "durationSeconds": 28.903,
+      "playbackAdvanceSeconds": 0.411,
+      "decodedAndPlaying": true
+    },
+    {
+      "id": "p1_q18",
+      "bytes": 415332,
+      "durationSeconds": 25.958,
+      "playbackAdvanceSeconds": 0.34,
+      "decodedAndPlaying": true
+    },
+    {
+      "id": "p1_q19",
+      "bytes": 396150,
+      "durationSeconds": 24.759,
+      "playbackAdvanceSeconds": 0.412,
+      "decodedAndPlaying": true
+    },
+    {
+      "id": "p1_q20",
+      "bytes": 433263,
+      "durationSeconds": 27.079,
+      "playbackAdvanceSeconds": 0.39,
+      "decodedAndPlaying": true
+    },
+    {
+      "id": "p1_q21",
+      "bytes": 429927,
+      "durationSeconds": 26.87,
+      "playbackAdvanceSeconds": 0.408,
+      "decodedAndPlaying": true
+    },
+    {
+      "id": "p1_q22",
+      "bytes": 433263,
+      "durationSeconds": 27.079,
+      "playbackAdvanceSeconds": 0.415,
+      "decodedAndPlaying": true
+    },
+    {
+      "id": "p1_q23",
+      "bytes": 442020,
+      "durationSeconds": 27.626,
+      "playbackAdvanceSeconds": 0.412,
+      "decodedAndPlaying": true
+    },
+    {
+      "id": "p1_q24",
+      "bytes": 444939,
+      "durationSeconds": 27.809,
+      "playbackAdvanceSeconds": 0.41,
+      "decodedAndPlaying": true
+    },
+    {
+      "id": "p1_q25",
+      "bytes": 451194,
+      "durationSeconds": 28.2,
+      "playbackAdvanceSeconds": 0.41,
+      "decodedAndPlaying": true
+    },
+    {
+      "id": "p1_q26",
+      "bytes": 414915,
+      "durationSeconds": 25.932,
+      "playbackAdvanceSeconds": 0.416,
+      "decodedAndPlaying": true
+    },
+    {
+      "id": "p1_q27",
+      "bytes": 445773,
+      "durationSeconds": 27.861,
+      "playbackAdvanceSeconds": 0.41,
+      "decodedAndPlaying": true
+    },
+    {
+      "id": "p1_q28",
+      "bytes": 442854,
+      "durationSeconds": 27.678,
+      "playbackAdvanceSeconds": 0.409,
+      "decodedAndPlaying": true
+    },
+    {
+      "id": "p1_q29",
+      "bytes": 432012,
+      "durationSeconds": 27.001,
+      "playbackAdvanceSeconds": 0.41,
+      "decodedAndPlaying": true
+    },
+    {
+      "id": "p1_q30",
+      "bytes": 424923,
+      "durationSeconds": 26.558,
+      "playbackAdvanceSeconds": 0.407,
+      "decodedAndPlaying": true
+    },
+    {
+      "id": "p1_q31",
+      "bytes": 391146,
+      "durationSeconds": 24.447,
+      "playbackAdvanceSeconds": 0.41,
+      "decodedAndPlaying": true
+    },
+    {
+      "id": "p1_q32",
+      "bytes": 389478,
+      "durationSeconds": 24.342,
+      "playbackAdvanceSeconds": 0.411,
+      "decodedAndPlaying": true
+    },
+    {
+      "id": "p1_q33",
+      "bytes": 391563,
+      "durationSeconds": 24.473,
+      "playbackAdvanceSeconds": 0.407,
+      "decodedAndPlaying": true
+    },
+    {
+      "id": "p1_q34",
+      "bytes": 396567,
+      "durationSeconds": 24.785,
+      "playbackAdvanceSeconds": 0.41,
+      "decodedAndPlaying": true
+    },
+    {
+      "id": "p1_q35",
+      "bytes": 462870,
+      "durationSeconds": 28.929,
+      "playbackAdvanceSeconds": 0.411,
+      "decodedAndPlaying": true
+    },
+    {
+      "id": "p1_q36",
+      "bytes": 430344,
+      "durationSeconds": 26.896,
+      "playbackAdvanceSeconds": 0.411,
+      "decodedAndPlaying": true
+    },
+    {
+      "id": "p1_q37",
+      "bytes": 396984,
+      "durationSeconds": 24.811,
+      "playbackAdvanceSeconds": 0.21,
+      "decodedAndPlaying": true
+    },
+    {
+      "id": "p1_q38",
+      "bytes": 418668,
+      "durationSeconds": 26.167,
+      "playbackAdvanceSeconds": 0.411,
+      "decodedAndPlaying": true
+    },
+    {
+      "id": "p1_q39",
+      "bytes": 428676,
+      "durationSeconds": 26.792,
+      "playbackAdvanceSeconds": 0.406,
+      "decodedAndPlaying": true
+    },
+    {
+      "id": "p1_q40",
+      "bytes": 412830,
+      "durationSeconds": 25.802,
+      "playbackAdvanceSeconds": 0.408,
+      "decodedAndPlaying": true
+    },
+    {
+      "id": "p2_q01",
+      "bytes": 305244,
+      "durationSeconds": 19.078,
+      "playbackAdvanceSeconds": 0.41,
+      "decodedAndPlaying": true
+    },
+    {
+      "id": "p2_q01_test",
+      "bytes": 308163,
+      "durationSeconds": 19.26,
+      "playbackAdvanceSeconds": 0.406,
+      "decodedAndPlaying": true
+    },
+    {
+      "id": "p2_q02",
+      "bytes": 307746,
+      "durationSeconds": 19.234,
+      "playbackAdvanceSeconds": 0.41,
+      "decodedAndPlaying": true
+    },
+    {
+      "id": "p2_q03",
+      "bytes": 334017,
+      "durationSeconds": 20.876,
+      "playbackAdvanceSeconds": 0.411,
+      "decodedAndPlaying": true
+    },
+    {
+      "id": "p2_q04",
+      "bytes": 317337,
+      "durationSeconds": 19.834,
+      "playbackAdvanceSeconds": 0.409,
+      "decodedAndPlaying": true
+    },
+    {
+      "id": "p2_q05",
+      "bytes": 345276,
+      "durationSeconds": 21.58,
+      "playbackAdvanceSeconds": 0.41,
+      "decodedAndPlaying": true
+    },
+    {
+      "id": "p2_q06",
+      "bytes": 304827,
+      "durationSeconds": 19.052,
+      "playbackAdvanceSeconds": 0.403,
+      "decodedAndPlaying": true
+    },
+    {
+      "id": "p2_q07",
+      "bytes": 318588,
+      "durationSeconds": 19.912,
+      "playbackAdvanceSeconds": 0.41,
+      "decodedAndPlaying": true
+    },
+    {
+      "id": "p2_q08",
+      "bytes": 339021,
+      "durationSeconds": 21.189,
+      "playbackAdvanceSeconds": 0.414,
+      "decodedAndPlaying": true
+    },
+    {
+      "id": "p2_q09",
+      "bytes": 317754,
+      "durationSeconds": 19.86,
+      "playbackAdvanceSeconds": 0.41,
+      "decodedAndPlaying": true
+    },
+    {
+      "id": "p2_q10",
+      "bytes": 322758,
+      "durationSeconds": 20.172,
+      "playbackAdvanceSeconds": 0.411,
+      "decodedAndPlaying": true
+    },
+    {
+      "id": "p2_q11",
+      "bytes": 319839,
+      "durationSeconds": 19.99,
+      "playbackAdvanceSeconds": 0.371,
+      "decodedAndPlaying": true
+    },
+    {
+      "id": "p2_q12",
+      "bytes": 316086,
+      "durationSeconds": 19.755,
+      "playbackAdvanceSeconds": 0.408,
+      "decodedAndPlaying": true
+    },
+    {
+      "id": "p2_q13",
+      "bytes": 313584,
+      "durationSeconds": 19.599,
+      "playbackAdvanceSeconds": 0.41,
+      "decodedAndPlaying": true
+    },
+    {
+      "id": "p2_q14",
+      "bytes": 348612,
+      "durationSeconds": 21.788,
+      "playbackAdvanceSeconds": 0.408,
+      "decodedAndPlaying": true
+    },
+    {
+      "id": "p2_q15",
+      "bytes": 321507,
+      "durationSeconds": 20.094,
+      "playbackAdvanceSeconds": 0.409,
+      "decodedAndPlaying": true
+    },
+    {
+      "id": "p2_q16",
+      "bytes": 324426,
+      "durationSeconds": 20.277,
+      "playbackAdvanceSeconds": 0.412,
+      "decodedAndPlaying": true
+    },
+    {
+      "id": "p2_q17",
+      "bytes": 306495,
+      "durationSeconds": 19.156,
+      "playbackAdvanceSeconds": 0.41,
+      "decodedAndPlaying": true
+    },
+    {
+      "id": "p2_q18",
+      "bytes": 343191,
+      "durationSeconds": 21.449,
+      "playbackAdvanceSeconds": 0.41,
+      "decodedAndPlaying": true
+    },
+    {
+      "id": "p2_q19",
+      "bytes": 308580,
+      "durationSeconds": 19.286,
+      "playbackAdvanceSeconds": 0.41,
+      "decodedAndPlaying": true
+    },
+    {
+      "id": "p2_q20",
+      "bytes": 349029,
+      "durationSeconds": 21.814,
+      "playbackAdvanceSeconds": 0.41,
+      "decodedAndPlaying": true
+    },
+    {
+      "id": "p2_q21",
+      "bytes": 354450,
+      "durationSeconds": 22.153,
+      "playbackAdvanceSeconds": 0.413,
+      "decodedAndPlaying": true
+    },
+    {
+      "id": "p2_q22",
+      "bytes": 336936,
+      "durationSeconds": 21.058,
+      "playbackAdvanceSeconds": 0.408,
+      "decodedAndPlaying": true
+    },
+    {
+      "id": "p2_q23",
+      "bytes": 354033,
+      "durationSeconds": 22.127,
+      "playbackAdvanceSeconds": 0.411,
+      "decodedAndPlaying": true
+    },
+    {
+      "id": "p2_q24",
+      "bytes": 329430,
+      "durationSeconds": 20.589,
+      "playbackAdvanceSeconds": 0.417,
+      "decodedAndPlaying": true
+    },
+    {
+      "id": "p2_q25",
+      "bytes": 332766,
+      "durationSeconds": 20.798,
+      "playbackAdvanceSeconds": 0.41,
+      "decodedAndPlaying": true
+    },
+    {
+      "id": "p3_set01",
+      "bytes": 1203462,
+      "durationSeconds": 75.216,
+      "playbackAdvanceSeconds": 0.407,
+      "decodedAndPlaying": true
+    },
+    {
+      "id": "p3_set02",
+      "bytes": 1198041,
+      "durationSeconds": 74.878,
+      "playbackAdvanceSeconds": 0.411,
+      "decodedAndPlaying": true
+    },
+    {
+      "id": "p3_set03",
+      "bytes": 1072941,
+      "durationSeconds": 67.059,
+      "playbackAdvanceSeconds": 0.41,
+      "decodedAndPlaying": true
+    },
+    {
+      "id": "p3_set04",
+      "bytes": 1138410,
+      "durationSeconds": 71.151,
+      "playbackAdvanceSeconds": 0.406,
+      "decodedAndPlaying": true
+    },
+    {
+      "id": "p3_set05",
+      "bytes": 1311048,
+      "durationSeconds": 81.941,
+      "playbackAdvanceSeconds": 0.41,
+      "decodedAndPlaying": true
+    },
+    {
+      "id": "p3_set06",
+      "bytes": 1303542,
+      "durationSeconds": 81.471,
+      "playbackAdvanceSeconds": 0.41,
+      "decodedAndPlaying": true
+    },
+    {
+      "id": "p3_set07",
+      "bytes": 1246413,
+      "durationSeconds": 77.901,
+      "playbackAdvanceSeconds": 0.411,
+      "decodedAndPlaying": true
+    },
+    {
+      "id": "p3_set08",
+      "bytes": 1286445,
+      "durationSeconds": 80.403,
+      "playbackAdvanceSeconds": 0.417,
+      "decodedAndPlaying": true
+    },
+    {
+      "id": "p3_set09",
+      "bytes": 1230567,
+      "durationSeconds": 76.91,
+      "playbackAdvanceSeconds": 0.411,
+      "decodedAndPlaying": true
+    },
+    {
+      "id": "p3_set10",
+      "bytes": 1419885,
+      "durationSeconds": 88.743,
+      "playbackAdvanceSeconds": 0.408,
+      "decodedAndPlaying": true
+    },
+    {
+      "id": "p3_set11",
+      "bytes": 1273935,
+      "durationSeconds": 79.621,
+      "playbackAdvanceSeconds": 0.409,
+      "decodedAndPlaying": true
+    },
+    {
+      "id": "p3_set12",
+      "bytes": 1449909,
+      "durationSeconds": 90.619,
+      "playbackAdvanceSeconds": 0.409,
+      "decodedAndPlaying": true
+    },
+    {
+      "id": "p3_set13",
+      "bytes": 1324809,
+      "durationSeconds": 82.801,
+      "playbackAdvanceSeconds": 0.409,
+      "decodedAndPlaying": true
+    },
+    {
+      "id": "p4_set01",
+      "bytes": 1283526,
+      "durationSeconds": 80.22,
+      "playbackAdvanceSeconds": 0.411,
+      "decodedAndPlaying": true
+    },
+    {
+      "id": "p4_set02",
+      "bytes": 1394448,
+      "durationSeconds": 87.153,
+      "playbackAdvanceSeconds": 0.409,
+      "decodedAndPlaying": true
+    },
+    {
+      "id": "p4_set03",
+      "bytes": 1177608,
+      "durationSeconds": 73.6,
+      "playbackAdvanceSeconds": 0.4,
+      "decodedAndPlaying": true
+    },
+    {
+      "id": "p4_set04",
+      "bytes": 1331064,
+      "durationSeconds": 83.192,
+      "playbackAdvanceSeconds": 0.407,
+      "decodedAndPlaying": true
+    },
+    {
+      "id": "p4_set05",
+      "bytes": 1303959,
+      "durationSeconds": 81.497,
+      "playbackAdvanceSeconds": 0.396,
+      "decodedAndPlaying": true
+    },
+    {
+      "id": "p4_set06",
+      "bytes": 1238907,
+      "durationSeconds": 77.432,
+      "playbackAdvanceSeconds": 0.41,
+      "decodedAndPlaying": true
+    },
+    {
+      "id": "p4_set07",
+      "bytes": 1513293,
+      "durationSeconds": 94.581,
+      "playbackAdvanceSeconds": 0.41,
+      "decodedAndPlaying": true
+    },
+    {
+      "id": "p4_set08",
+      "bytes": 1250583,
+      "durationSeconds": 78.161,
+      "playbackAdvanceSeconds": 0.412,
+      "decodedAndPlaying": true
+    },
+    {
+      "id": "p4_set09",
+      "bytes": 1304376,
+      "durationSeconds": 81.523,
+      "playbackAdvanceSeconds": 0.41,
+      "decodedAndPlaying": true
+    },
+    {
+      "id": "p4_set10",
+      "bytes": 1526637,
+      "durationSeconds": 95.415,
+      "playbackAdvanceSeconds": 0.411,
+      "decodedAndPlaying": true
+    }
+  ]
+}

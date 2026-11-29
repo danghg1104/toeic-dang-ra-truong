@@ -1086,46 +1086,12 @@ VP of Human Resources, Vanguard Tech`,
             }
         }
 
-        playWithTts(text, accent) {
-            const lang = accent || 'en-US';
-            const ttsUrl = `/api/tts?text=${encodeURIComponent(text)}&lang=${lang}`;
-            const fallbackDialogue = () => {
-                if (window.AudioManager && typeof window.AudioManager.speakDialogue === 'function') {
-                    window.AudioManager.speakDialogue(text, { lang, rate: this.audioSpeed }, () => {
-                        this.isPlayingAudio = false;
-                        this.updateAudioControlsUI();
-                    });
-                } else if (window.UniversalAudioEngine && typeof window.UniversalAudioEngine.speak === 'function') {
-                    window.UniversalAudioEngine.speak(text, { rate: this.audioSpeed, volume: this.audioVolume });
-                } else if ('speechSynthesis' in window) {
-                    const u = new SpeechSynthesisUtterance(text);
-                    u.lang = lang;
-                    u.rate = this.audioSpeed;
-                    window.speechSynthesis.speak(u);
-                }
-            };
-
-            this.audioElement = new Audio(ttsUrl);
-            this.audioElement.playbackRate = this.audioSpeed;
-            this.audioElement.volume = this.audioVolume;
-            this.audioElement.ontimeupdate = () => {
-                const fill = document.getElementById('tdwSeekbarFill');
-                if (fill && this.audioElement && this.audioElement.duration > 0) {
-                    fill.style.width = `${Math.min(100, (this.audioElement.currentTime / this.audioElement.duration) * 100)}%`;
-                }
-            };
-            this.audioElement.onended = () => {
-                this.isPlayingAudio = false;
-                if (this.isLooping && this.isOpen) {
-                    setTimeout(() => this.playAudio(), 600);
-                } else {
-                    this.updateAudioControlsUI();
-                }
-            };
-            this.audioElement.onerror = fallbackDialogue;
-            this.audioElement.play().catch(fallbackDialogue);
-            this.isPlayingAudio = true;
+        playWithTts(_text, _accent) {
+            this.isPlayingAudio = false;
             this.updateAudioControlsUI();
+            if (typeof window.showToast === 'function') {
+                window.showToast('🔇 Mục này chưa có file thu âm người thật (đã tắt 100% giọng AI).');
+            }
         }
 
         stopAudio() {
@@ -1138,9 +1104,6 @@ VP of Human Resources, Vanguard Tech`,
             if (fill) fill.style.width = '0%';
             if (window.UniversalAudioEngine && typeof window.UniversalAudioEngine.stop === 'function') {
                 window.UniversalAudioEngine.stop();
-            }
-            if ('speechSynthesis' in window) {
-                window.speechSynthesis.cancel();
             }
             this.isPlayingAudio = false;
             this.updateAudioControlsUI();

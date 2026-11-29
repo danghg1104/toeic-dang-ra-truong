@@ -417,8 +417,11 @@ for test_num in range(1, 11):
     out_db = {
         "test_info": {
             "test_number": test_num,
-            "title": f"ETS 2026 TOEIC Full Test {str(test_num).zfill(2)} (Official ETS)",
-            "source": "ETS 2026 Public Collection",
+            "title": f"TOEIC-format Practice Test {str(test_num).zfill(2)}",
+            "source": "Google Drive PDF key pack; original source and redistribution permission not verified",
+            "source_rights_status": "UNVERIFIED",
+            "official_ets_status": "NOT_VERIFIED",
+            "redistribution_status": "DO_NOT_DISTRIBUTE_UNTIL_PERMISSION_CONFIRMED",
             "total_listening": total_lc,
             "total_reading": total_rc,
             "total_questions": total_lc + total_rc,
@@ -452,7 +455,10 @@ for test_num in range(1, 11):
         "total_questions": total_q,
         "listening": total_lc,
         "reading": total_rc,
-        "size_bytes": sz
+        "size_bytes": sz,
+        "source_rights_status": "UNVERIFIED",
+        "official_ets_status": "NOT_VERIFIED",
+        "redistribution_status": "DO_NOT_DISTRIBUTE_UNTIL_PERMISSION_CONFIRMED"
     })
 
 # Save tests index
@@ -460,6 +466,9 @@ index_path = os.path.join(out_dir, 'tests_index.json')
 with open(index_path, 'w', encoding='utf-8') as f:
     json.dump({
         "total_tests": len(test_summary),
+        "source_rights_status": "UNVERIFIED",
+        "official_ets_status": "NOT_VERIFIED",
+        "redistribution_status": "DO_NOT_DISTRIBUTE_UNTIL_PERMISSION_CONFIRMED",
         "tests": test_summary
     }, f, ensure_ascii=False, indent=2)
 

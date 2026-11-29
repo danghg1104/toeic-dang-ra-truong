@@ -93,6 +93,72 @@ window.grammarQuizBank = {
             ],
             "ans": "A. signs",
             "explain": "Bước 1: Phó từ tần suất 'rarely' (hiếm khi) đi với Hiện tại đơn. Bước 2: Chủ ngữ 'The legal department' là danh từ số ít. Bước 3: Chọn A. signs."
+        },
+        {
+            "q": "Water _______ at 100 degrees Celsius under standard atmospheric pressure.",
+            "options": [
+                "A. boils",
+                "B. is boiling",
+                "C. boiled",
+                "D. has boiled"
+            ],
+            "ans": "A. boils",
+            "explain": "Đúng: A (boils) diễn tả chân lý khoa học luôn đúng. Loại B (is boiling chỉ hành động ngay lúc nói), loại C/D (sai mốc thời gian)."
+        },
+        {
+            "q": "Shh! Keep your voice down because the candidates _______ their listening test in the next room.",
+            "options": [
+                "A. take",
+                "B. are taking",
+                "C. took",
+                "D. have taken"
+            ],
+            "ans": "B. are taking",
+            "explain": "Đúng: B (are taking) vì từ cảm thán 'Shh!' báo hiệu sự việc đang diễn ra ngay tại thời điểm nói. Loại A (thói quen), C (quá khứ), D (hoàn thành)."
+        },
+        {
+            "q": "Why _______ Mr. Chen always _______ his receipts immediately after returning from business trips?",
+            "options": [
+                "A. does / submit",
+                "B. is / submitting",
+                "C. has / submitted",
+                "D. did / submit"
+            ],
+            "ans": "A. does / submit",
+            "explain": "Đúng: A (does / submit) đi với trạng từ tần suất 'always' hỏi về thói quen lặp lại. Loại B (chỉ dùng phàn nàn hoặc hiện tại tiếp diễn), C/D (sai thì)."
+        },
+        {
+            "q": "Tìm lỗi sai (THPT): Neither of the two new interns (A) understand why the weekly (B) meeting always (C) starts at 7:30 A.M. (D) on Mondays.",
+            "options": [
+                "A. understand",
+                "B. meeting",
+                "C. starts",
+                "D. on Mondays"
+            ],
+            "ans": "A. understand",
+            "explain": "Đúng: A (sửa 'understand' -> 'understands'). Vì chủ ngữ 'Neither of + N số nhiều' luôn chia động từ số ít. B, C, D đều đúng ngữ pháp."
+        },
+        {
+            "q": "These fresh coffee beans _______ wonderful as soon as you open the sealed foil bag.",
+            "options": [
+                "A. smells",
+                "B. smell",
+                "C. are smelling",
+                "D. smelled"
+            ],
+            "ans": "B. smell",
+            "explain": "Đúng: B (smell). Động từ tri giác (smell, taste, seem) mô tả tính chất không chia tiếp diễn (-ing) -> loại C; chủ ngữ số nhiều 'beans' -> loại A; diễn tả sự thật chung -> loại D."
+        },
+        {
+            "q": "The shuttle bus to Terminal 2 _______ every twenty minutes from 5:00 A.M. until midnight.",
+            "options": [
+                "A. depart",
+                "B. departs",
+                "C. is departing",
+                "D. departed"
+            ],
+            "ans": "B. departs",
+            "explain": "Đúng: B (departs). Lịch trình tàu xe cố định luôn chia Hiện tại đơn bất kể nghĩa tương lai; chủ ngữ số ít 'The shuttle bus' -> thêm -s (loại A, C, D)."
         }
     ],
     "Các thì quá khứ": [
@@ -378,6 +444,50 @@ window.grammarQuizBank = {
             ],
             "ans": "A. rise",
             "explain": "Bước 1: Sau mạo từ 'The' và tính từ 'sudden' cần một Danh từ. Bước 2: 'Rise' vừa là động từ vừa là danh từ mang nghĩa 'sự gia tăng'. Bước 3: Chọn A. rise."
+        },
+        {
+            "q": "Before starting the coastal survey, volunteers packed basic medical _______ and clean water.",
+            "options": [
+                "A. supply",
+                "B. supplies",
+                "C. supplying",
+                "D. supplied"
+            ],
+            "ans": "B. supplies",
+            "explain": "Đúng: B (supplies — vật tư thiết yếu, thường dùng số nhiều). Loại A (số ít thiếu mạo từ), C/D (động từ)."
+        },
+        {
+            "q": "Tìm lỗi sai (THPT): The inspector offered us several useful (A) advices about reducing (B) kitchen electricity (C) waste (D).",
+            "options": [
+                "A. advices",
+                "B. reducing",
+                "C. electricity",
+                "D. waste"
+            ],
+            "ans": "A. advices",
+            "explain": "Đúng: A (sửa 'advices' -> 'advice' hoặc 'pieces of advice'). 'Advice' là danh từ KHÔNG ĐẾM ĐƯỢC, không thêm -s và không đi với 'several'."
+        },
+        {
+            "q": "With over ten years of acoustic design _______, Hannah led the renovation of City Hall.",
+            "options": [
+                "A. experience",
+                "B. experiences",
+                "C. experienced",
+                "D. experiencing"
+            ],
+            "ans": "A. experience",
+            "explain": "Đúng: A (experience — kinh nghiệm nói chung là danh từ không đếm được). Loại B (chỉ dùng cho trải nghiệm cá nhân đếm được), C/D (tính/động từ)."
+        },
+        {
+            "q": "Prompt _______ to customer inquiries builds long-term trust for small family businesses.",
+            "options": [
+                "A. respond",
+                "B. responsive",
+                "C. responsiveness",
+                "D. responsibly"
+            ],
+            "ans": "C. responsiveness",
+            "explain": "Đúng: C (responsiveness — danh từ làm chủ ngữ sau tính từ 'Prompt'). Loại A (V), B (adj), D (adv)."
         }
     ],
     "Đại từ (Pronouns: Phản thân, Sở hữu)": [
@@ -1296,5 +1406,51 @@ window.grammarQuizBank = {
             "ans": "B. delivering",
             "explain": "Bước 1: Cấu trúc song hành (Parallelism) kết nối bởi 'and': 'in data analysis (N), software coding (N/Gerund), and [______]'. Bước 2: Phía sau có tân ngữ 'effective client presentations' -> bắt buộc dùng Danh động từ 'delivering' để song hành và mang tân ngữ. Bước 3: Chọn B. delivering."
         }
+    ],
+    "So sánh bằng, So sánh hơn & So sánh nhất": [
+        { "q": "This year's electric train route is nearly twice as _______ as the older diesel line.", "options": ["A. fast", "B. faster", "C. fastest", "D. fastly"], "ans": "A. fast", "explain": "Đúng: A (fast). Cấu trúc so sánh bằng / bội số dùng 'as + adj nguyên mẫu + as' -> loại B (hơn), C (nhất), D (không tồn tại từ fastly)." },
+        { "q": "Among all three seasonal interns, Minh proved the _______ at debugging audio scripts.", "options": ["A. more reliable", "B. most reliable", "C. reliable", "D. reliably"], "ans": "B. most reliable", "explain": "Đúng: B (most reliable). So sánh nhất trong nhóm từ 3 đối tượng trở lên dùng 'the most + tính từ dài'. Loại A (chỉ dùng cho 2 đối tượng), C/D (sai cấu trúc)." },
+        { "q": "The coastal highway becomes far _______ during November monsoon evenings.", "options": ["A. slippery", "B. more slippery", "C. most slippery", "D. slipperiest"], "ans": "B. more slippery", "explain": "Đúng: B (more slippery). Trạng từ nhấn mạnh 'far' đi trước so sánh hơn (trở nên trơn trượt hơn hẳn trước đây). Loại A (thiếu so sánh), C/D (không có mạo từ the)." },
+        { "q": "Tìm lỗi sai (THPT): No other public park in this district is (A) as larger and well-maintained (B) as the Botanical Garden (C) near the river (D).", "options": ["A. as larger", "B. well-maintained", "C. near", "D. river"], "ans": "A. as larger", "explain": "Đúng: A (sửa 'as larger' -> 'as large'). Sau 'as' trong so sánh bằng phải dùng tính từ nguyên thể, không thêm -er." },
+        { "q": "Your updated budget draft is slightly _______ than the proposal submitted last Tuesday.", "options": ["A. concise", "B. more concise", "C. most concise", "D. concisest"], "ans": "B. more concise", "explain": "Đúng: B (more concise). Có từ 'than' và trạng từ mức độ 'slightly' -> bắt buộc dùng so sánh hơn. Loại A, C, D." },
+        { "q": "Viết lại câu (THPT): No student in Class 12A solves geometry proofs faster than Hung.", "options": ["A. Hung solves geometry proofs the fastest of all students in Class 12A.", "B. Hung solves geometry proofs as fast as any student in Class 12A.", "C. Other students in Class 12A solve geometry proofs faster than Hung.", "D. Hung is less quick at geometry proofs than Class 12A."], "ans": "A. Hung solves geometry proofs the fastest of all students in Class 12A.", "explain": "Đúng: A. Không ai nhanh hơn Hùng = Hùng giải nhanh nhất lớp 12A. Loại B (chỉ bằng), C/D (ngược nghĩa)." }
+    ],
+    "Rút gọn mệnh đề quan hệ (V-ing / V3-ed / To-V)": [
+        { "q": "All parcels _______ after 4:00 P.M. will be dispatched on the morning train.", "options": ["A. receiving", "B. received", "C. receive", "D. to receive"], "ans": "B. received", "explain": "Đúng: B (received). Rút gọn mệnh đề quan hệ mang nghĩa bị động ('which are received') dùng V3/ed. Loại A (chủ động), C (động từ chia thì gây lỗi hai động từ chính), D (sai mục đích)." },
+        { "q": "Ms. Lin was the first marine engineer _______ a zero-emission battery barge here.", "options": ["A. designing", "B. designed", "C. to design", "D. design"], "ans": "C. to design", "explain": "Đúng: C (to design). Sau số thứ tự 'the first / second / last / only' rút gọn mệnh đề quan hệ chủ động bằng To-V. Loại A, B, D." },
+        { "q": "Candidates _______ at least three years of audit experience will be invited to interview.", "options": ["A. possess", "B. possessed", "C. possessing", "D. to possessing"], "ans": "C. possessing", "explain": "Đúng: C (possessing). Rút gọn mệnh đề quan hệ chủ động ('who possess') dùng V-ing. Loại A (trùng động từ chính với will be invited), B (bị động), D (sai ngữ pháp)." },
+        { "q": "The safety handbook _______ on the reception counter outlines emergency exit routes.", "options": ["A. placed", "B. placing", "C. places", "D. place"], "ans": "A. placed", "explain": "Đúng: A (placed). Cuốn sổ tay 'được đặt' trên quầy -> rút gọn bị động dùng V3/ed. Loại B (chủ động), C/D (sai vai trò vị ngữ)." },
+        { "q": "Tìm lỗi sai (THPT): The scientist (A) won the national ecology prize last month (B) has just published (C) a book for young readers (D).", "options": ["A. won", "B. last month", "C. has just published", "D. readers"], "ans": "A. won", "explain": "Đúng: A (sửa 'won' -> 'who won' hoặc rút gọn 'winning'). Câu đã có động từ chính 'has just published' nên mệnh đề định ngữ phải rút gọn chủ động V-ing hoặc giữ đại từ quan hệ." }
+    ],
+    "Câu chẻ nhấn mạnh (Cleft Sentences)": [
+        { "q": "It was regular dictation practice _______ finally fixed her ending-sound mistakes.", "options": ["A. who", "B. whom", "C. that", "D. where"], "ans": "C. that", "explain": "Đúng: C (that). Cấu trúc câu chẻ 'It is/was + [thành phần nhấn mạnh] + that + ...' dùng 'that' cho sự vật/hành động. Loại A/B (chỉ người), D (trạng ngữ)." },
+        { "q": "It was in the downtown laboratory _______ Dr. Patel discovered the cooling flaw.", "options": ["A. which", "B. where", "C. that", "D. what"], "ans": "C. that", "explain": "Đúng: C (that). Nhấn mạnh cụm giới từ chỉ nơi chốn ('in the downtown laboratory') trong câu chẻ luôn dùng 'that', KHÔNG dùng 'where' hay 'which'." },
+        { "q": "Viết lại câu (THPT): The heavy coastal fog delayed our morning ferry by three hours.", "options": ["A. It was the heavy coastal fog that delayed our morning ferry by three hours.", "B. It is our morning ferry which delayed the heavy coastal fog.", "C. It was by three hours when the coastal fog delayed our ferry.", "D. What the coastal fog was delayed our morning ferry."], "ans": "A. It was the heavy coastal fog that delayed our morning ferry by three hours.", "explain": "Đúng: A. Giữ đúng thì quá khứ ('It was... that...') để nhấn mạnh nguyên nhân. Loại B (đảo ngược chủ-tân và sai thì), C (dùng when sai cấu trúc), D (sai ngữ pháp)." },
+        { "q": "It is only through active self-testing _______ students move from B2 to C1.", "options": ["A. which", "B. what", "C. that", "D. whom"], "ans": "C. that", "explain": "Đúng: C (that). Câu chẻ nhấn mạnh cụm giới từ phương tiện luôn dùng 'that'. Loại A, B, D." }
+    ],
+    "Đảo ngữ Phủ định (Never, Seldom, Hardly)": [
+        { "q": "Never before _______ such a sharp drop in winter electricity outages.", "options": ["A. have city engineers recorded", "B. city engineers have recorded", "C. did city engineers recorded", "D. recorded city engineers"], "ans": "A. have city engineers recorded", "explain": "Đúng: A. 'Never before' đứng đầu câu đòi hỏi đảo trợ động từ 'have' lên trước chủ ngữ. Loại B (không đảo), C (did + V3 sai), D (sai trật tự)." },
+        { "q": "Hardly had the train pulled out of the station _______ heavy rain began to pour.", "options": ["A. than", "B. when", "C. that", "D. as"], "ans": "B. when", "explain": "Đúng: B (when). Cấu trúc cố định: 'Hardly/Scarcely + had + S + V3 + when + S + V2' (vừa mới... thì...). Loại A (dùng cho No sooner... than), C/D." },
+        { "q": "No sooner had the keynote speech ended _______ attendees crowded around the stage.", "options": ["A. when", "B. than", "C. that", "D. before"], "ans": "B. than", "explain": "Đúng: B (than). 'No sooner... than...' luôn đi theo cặp với 'than'. Loại A, C, D." },
+        { "q": "Not only _______ free grammar guides, but the portal also records every error in SRS.", "options": ["A. does it provide", "B. it provides", "C. provides it", "D. it does provide"], "ans": "A. does it provide", "explain": "Đúng: A. 'Not only' đứng đầu câu đảo ngữ ở vế đầu ('does + S + V'), vế sau 'but... also' giữ trật tự bình thường. Loại B, C, D." },
+        { "q": "Tìm lỗi sai (THPT): Little (A) the new committee realized (B) how costly (C) the port upgrade would become (D).", "options": ["A. the new committee realized", "B. how costly", "C. port upgrade", "D. would become"], "ans": "A. the new committee realized", "explain": "Đúng: A (sửa thành 'did the new committee realize'). Trạng từ phủ định 'Little' đứng đầu câu bắt buộc đảo trợ động từ 'did' lên trước chủ ngữ." }
+    ],
+    "Mệnh đề Nhượng bộ & Mục đích nâng cao": [
+        { "q": "_______ tired the volunteers felt after the storm, they finished clearing every blocked road.", "options": ["A. Although", "B. Despite", "C. However", "D. Because"], "ans": "C. However", "explain": "Đúng: C (However). Cấu trúc đảo tính từ nhượng bộ: 'However + adj/adv + S + V' (= No matter how tired...). Although không đứng ngay trước tính từ đơn độc; Despite + N; Because sai nghĩa." },
+        { "q": "Poor _______ the early test scores seemed, steady daily revision raised her band above 750.", "options": ["A. though", "B. despite", "C. because", "D. unless"], "ans": "A. though", "explain": "Đúng: A (though). Cấu trúc 'Adj/Adv + as/though + S + V' mang nghĩa 'Mặc dù... nhưng...'. Loại B, C, D." },
+        { "q": "Review your flagged passages carefully _______ you overlook a critical exception in Part 7.", "options": ["A. so that", "B. lest", "C. in order to", "D. owing to"], "ans": "B. lest", "explain": "Đúng: B (lest = kẻo, đề phòng việc không mong muốn xảy ra, theo sau là S + (should) + V-bare). Loại A (ngược nghĩa mục đích), C (+ V-bare), D (+ N)." },
+        { "q": "The audit team kept detailed logs _______ external reviewers could verify every calculation.", "options": ["A. so that", "B. in order to", "C. despite", "D. in case of"], "ans": "A. so that", "explain": "Đúng: A (so that + mệnh đề đầy đủ chỉ mục đích). Loại B (+ V nguyên mẫu), C/D (+ danh từ)." }
+    ],
+    "Câu gián tiếp & Động từ tường thuật biến đổi": [
+        { "q": "The safety inspector warned visitors _______ the wet maintenance staircase.", "options": ["A. not use", "B. not to use", "C. don't use", "D. not using"], "ans": "B. not to use", "explain": "Đúng: B (not to use). Cấu trúc tường thuật: 'warn someone (not) to + V'. Loại A, C, D." },
+        { "q": "She denied _______ any confidential draft before the official board release.", "options": ["A. to leak", "B. leak", "C. having leaked", "D. leaked"], "ans": "C. having leaked", "explain": "Đúng: C (having leaked). Động từ tường thuật 'deny + V-ing / having + V3' (phủ nhận đã làm gì). Loại A, B, D." },
+        { "q": "The mentor suggested _______ fifteen tricky collocations before moving on to C1 passages.", "options": ["A. to master", "B. mastering", "C. mastered", "D. master to"], "ans": "B. mastering", "explain": "Đúng: B (mastering). 'Suggest + V-ing' (khi không có chủ ngữ sau that). Loại A, C, D." },
+        { "q": "Our supervisor congratulated me _______ passing the B2 capstone exam on the first attempt.", "options": ["A. for", "B. on", "C. about", "D. with"], "ans": "B. on", "explain": "Đúng: B (on). Cấu trúc cố định: 'congratulate someone ON + V-ing/N'. Loại A, C, D." }
+    ],
+    "Động từ nối (Linking Verbs + Adjective)": [
+        { "q": "After the cooling unit was cleaned, the server room remained noticeably _______ all afternoon.", "options": ["A. quietly", "B. quiet", "C. quietness", "D. quieten"], "ans": "B. quiet", "explain": "Đúng: B (quiet). Động từ nối 'remain' (vẫn giữ trạng thái) đi trực tiếp với Tính từ, bất chấp trạng từ 'noticeably' đứng bổ nghĩa cho tính từ đó. Loại A (trạng từ), C (N), D (V)." },
+        { "q": "The preliminary lab figures looked _______, yet auditors still checked every invoice.", "options": ["A. promising", "B. promisingly", "C. promise", "D. promisedly"], "ans": "A. promising", "explain": "Đúng: A (promising — đầy hứa hẹn). Sau linking verb 'look' (trông có vẻ) cần Tính từ. Loại B, C, D." },
+        { "q": "Milk left outside the refrigerator turns _______ within hours on humid summer days.", "options": ["A. sourly", "B. sour", "C. sourness", "D. souredly"], "ans": "B. sour", "explain": "Đúng: B (sour). 'Turn + adj' diễn tả sự chuyển đổi trạng thái (trở nên chua). Loại A, C, D." },
+        { "q": "Even under tight deadlines, the operations lead stayed _______ and focused.", "options": ["A. calmly", "B. calm", "C. calmness", "D. calmest of"], "ans": "B. calm", "explain": "Đúng: B (calm). 'Stay' là linking verb giữ nguyên trạng thái nên song hành hai tính từ 'calm and focused'. Loại A, C, D." }
     ]
 };

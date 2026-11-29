@@ -20,21 +20,33 @@
             return !!this.testsCache[parseInt(testNum, 10)];
         },
 
+        precacheTestOffline(testNum = 1) {
+            const num = parseInt(testNum, 10) || 1;
+            try {
+                if (typeof navigator !== 'undefined' && navigator.serviceWorker && navigator.serviceWorker.controller) {
+                    navigator.serviceWorker.controller.postMessage({ type: 'PRECACHE_ETS_TEST', testNum: num });
+                }
+            } catch (e) {}
+        },
+
         async loadTest(testNum) {
             const num = parseInt(testNum, 10) || 1;
             if (this.testsCache[num]) return this.testsCache[num];
-            try {
-                const res = await fetch('/api/ets2026/test/' + num);
-                if (!res.ok) throw new Error('HTTP ' + res.status);
-                const json = await res.json();
-                const actual = (json && json.data) ? json.data : json;
-                if (actual && (actual.listening || actual.test_info)) {
-                    this.testsCache[num] = actual;
-                    return actual;
-                }
-            } catch (err) {
-                console.warn('Could not fetch ETS 2026 test ' + num + ':', err);
+            const pad = String(num).padStart(2, '0');
+            for (const url of ['/api/ets2026/test/' + num, `/data/ets2026/test${pad}_full.json`]) {
+                try {
+                    const res = await fetch(url);
+                    if (!res.ok) continue;
+                    const json = await res.json();
+                    const actual = (json && json.data) ? json.data : json;
+                    if (actual && (actual.listening || actual.test_info)) {
+                        this.testsCache[num] = actual;
+                        this.precacheTestOffline(num);
+                        return actual;
+                    }
+                } catch (err) {}
             }
+            console.warn('Could not fetch ETS 2026 test ' + num);
             return this.testsCache[1];
         },
 
@@ -210,9 +222,10 @@
             this.loadTest(num);
         },
 
-        async startPractice(partNum, testNum = null) {
+        async startPractice(partNum, testNum = null, options = {}) {
             const num = testNum !== null ? (parseInt(testNum, 10) || 1) : this.currentTestNum;
             const pStr = String(partNum).toLowerCase();
+            const opts = (options && typeof options === 'object') ? options : {};
 
             // Ensure test is loaded
             if (!this.hasTest(num)) {
@@ -223,14 +236,15 @@
             if (pStr === 'full_lc' || pStr === 'lc' || pStr === '100' || pStr === 'listening') {
                 if (window.ToeicListeningWorkstation) {
                     window.ToeicListeningWorkstation.open({
+                        ...opts,
                         isEts2026: true,
                         testNumber: num,
                         type: 'ets2026_full_lc',
-                        title: `ETS 2026 - Test ${num} - Full Listening (100 câu)`,
-                        count: 100
+                        title: opts.title || `ETS 2026 - Test ${num} - Full Listening (100 câu)`,
+                        count: opts.count || 100
                     });
                 } else if (typeof window.startQuickQuiz === 'function') {
-                    window.startQuickQuiz(`ets2026_t${num}_lc`, `ETS 2026 Test ${num} - Full Listening`, 100);
+                    window.startQuickQuiz(`ets2026_t${num}_lc`, opts.title || `ETS 2026 Test ${num} - Full Listening`, opts.count || 100, { ...opts, testNum: num });
                 }
                 return;
             }
@@ -238,7 +252,7 @@
             // Full Reading (100 câu)
             if (pStr === 'full_rc' || pStr === 'rc' || pStr === 'reading') {
                 if (typeof window.startQuickQuiz === 'function') {
-                    window.startQuickQuiz(`ets2026_t${num}_rc`, `ETS 2026 Test ${num} - Full Reading (100 câu)`, 100);
+                    window.startQuickQuiz(`ets2026_t${num}_rc`, opts.title || `ETS 2026 Test ${num} - Full Reading (100 câu)`, opts.count || 100, { ...opts, testNum: num });
                 }
                 return;
             }
@@ -246,7 +260,7 @@
             // Full Test 200 câu (100 LC + 100 RC)
             if (pStr === 'full' || pStr === 'full_test' || pStr === 'exam' || pStr === '200') {
                 if (typeof window.startQuickQuiz === 'function') {
-                    window.startQuickQuiz(`ets2026_t${num}_full`, `ETS 2026 Test ${num} - Full Exam 200 Câu (LC + RC)`, 200);
+                    window.startQuickQuiz(`ets2026_t${num}_full`, opts.title || `ETS 2026 Test ${num} - Full Exam 200 Câu (LC + RC)`, opts.count || 200, { ...opts, testNum: num });
                 }
                 return;
             }
@@ -255,20 +269,21 @@
             if (p >= 1 && p <= 4) {
                 if (window.ToeicListeningWorkstation) {
                     window.ToeicListeningWorkstation.open({
+                        ...opts,
                         isEts2026: true,
                         testNumber: num,
                         part: p,
                         type: `ets2026_t${num}_p${p}`,
-                        title: `ETS 2026 - Test ${num} - Part ${p}`,
-                        count: p === 1 ? 6 : p === 2 ? 25 : p === 3 ? 39 : 30
+                        title: opts.title || `ETS 2026 - Test ${num} - Part ${p}`,
+                        count: opts.count || (p === 1 ? 6 : p === 2 ? 25 : p === 3 ? 39 : 30)
                     });
                 } else if (typeof window.startQuickQuiz === 'function') {
-                    window.startQuickQuiz(`ets2026_t${num}_p${p}`, `ETS 2026 Test ${num} - Part ${p}`);
+                    window.startQuickQuiz(`ets2026_t${num}_p${p}`, opts.title || `ETS 2026 Test ${num} - Part ${p}`, opts.count, { ...opts, testNum: num });
                 }
             } else if (p >= 5 && p <= 7) {
                 if (typeof window.startQuickQuiz === 'function') {
-                    const count = p === 5 ? 30 : p === 6 ? 16 : 54;
-                    window.startQuickQuiz(`ets2026_t${num}_p${p}`, `ETS 2026 Test ${num} - Part ${p}`, count);
+                    const count = opts.count || (p === 5 ? 30 : p === 6 ? 16 : 54);
+                    window.startQuickQuiz(`ets2026_t${num}_p${p}`, opts.title || `ETS 2026 Test ${num} - Part ${p}`, count, { ...opts, testNum: num });
                 }
             }
         }

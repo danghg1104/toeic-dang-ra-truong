@@ -11,6 +11,8 @@
  * - Part 7: Full 20 câu (Đọc hiểu văn bản đơn, email, thông báo, hóa đơn, A, B, C, D)
  */
 
+// Rights hold: source/license provenance for this Full Part collection has not been documented.
+const FULL_PART_PRACTICE_SOURCE_VERIFIED = false;
 window.FullPartPracticeEngine = {
     currentPart: 1,
     activeQuestions: [],
@@ -26,7 +28,7 @@ window.FullPartPracticeEngine = {
             title: "Part 1: Photographs (Mô tả hình ảnh)",
             totalQuestions: 4,
             timeLimitMinutes: 4,
-            badge: "Listening · 4 câu mẫu chuẩn ETS",
+            badge: "Listening · 4 câu mẫu theo định dạng TOEIC",
             optionsCount: 4,
             questions: [
                 {
@@ -635,17 +637,29 @@ window.FullPartPracticeEngine = {
     // Khởi động bài luyện trọn vẹn cả Part hoặc Thi thử Mock Test
     startPart(partNumber, chosenMode = 'practice') {
         this.currentPart = isNaN(parseInt(partNumber, 10)) ? partNumber : parseInt(partNumber, 10);
+        // Prefer the independently authored V2 bank for Listening (Parts 1–4 and V2 mocks).
+        // Parts 5–7 inside this module have no verified independent data and remain gated.
+        const isListeningV2Mode = [1, 2, 3, 4, 25, 100, 'mock_mini', 'mock_full', 'adaptive'].includes(this.currentPart);
+        const hasIndependentListeningBank = Boolean(
+            isListeningV2Mode &&
+            window.ListeningDatabaseV2 &&
+            typeof window.ListeningDatabaseV2.getFlattenedQuestions === 'function'
+        );
+        if (!hasIndependentListeningBank && !FULL_PART_PRACTICE_SOURCE_VERIFIED) {
+            if (typeof showToast === 'function') showToast('Kho câu hỏi cũ đang tạm khóa để xác minh quyền sử dụng.');
+            return false;
+        }
         this.mode = chosenMode === 'exam' ? 'exam' : 'practice';
         this.flagged = {};
 
-        // Nạp ngân hàng câu hỏi chuẩn ETS 2026 từ ListeningDatabaseV2
+        // Source/provenance is not verified; the runtime gate above prevents unverified datasets from being loaded.
         if (window.ListeningDatabaseV2) {
             if (this.currentPart === 'mock_full' || this.currentPart === 100) {
                 this.partDatasets['mock_full'] = {
-                    title: "Thi Thử Luyện Nghe Toàn Diện (Full Mock Test - 100 Câu Chuẩn ETS)",
+                    title: "Thi thử Listening TOEIC toàn diện (100 câu · 45 phút)",
                     totalQuestions: 100,
                     timeLimitMinutes: 45,
-                    badge: "ETS Mock Test · 100 câu · 45 phút",
+                    badge: "Listening Mock · 100 câu · 45 phút",
                     optionsCount: 4,
                     questions: window.ListeningDatabaseV2.getAllMockTestQuestions()
                 };
@@ -654,7 +668,7 @@ window.FullPartPracticeEngine = {
                     title: "Thi Thử Nhanh (Mini Mock Test - 25 Câu Rút Gọn)",
                     totalQuestions: 25,
                     timeLimitMinutes: 12,
-                    badge: "ETS Mini Test · 25 câu · 12 phút",
+                    badge: "Listening Mini Test · 25 câu · 12 phút",
                     optionsCount: 4,
                     questions: window.ListeningDatabaseV2.getMiniTestQuestions()
                 };
@@ -672,7 +686,7 @@ window.FullPartPracticeEngine = {
                     title: "Part 1: Photographs (Mô tả hình ảnh)",
                     totalQuestions: 6,
                     timeLimitMinutes: 6,
-                    badge: "Listening · 6 câu chuẩn ETS",
+                    badge: "Listening · 6 câu theo định dạng TOEIC",
                     optionsCount: 4,
                     questions: window.ListeningDatabaseV2.getFlattenedQuestions(1).slice(0, 6)
                 };
@@ -681,7 +695,7 @@ window.FullPartPracticeEngine = {
                     title: "Part 2: Question-Response (Hỏi & Đáp)",
                     totalQuestions: 25,
                     timeLimitMinutes: 12,
-                    badge: "Listening · 25 câu chuẩn ETS (3 đáp án)",
+                    badge: "Listening · 25 câu theo định dạng TOEIC (3 đáp án)",
                     optionsCount: 3,
                     questions: window.ListeningDatabaseV2.getFlattenedQuestions(2).slice(0, 25)
                 };
@@ -690,7 +704,7 @@ window.FullPartPracticeEngine = {
                     title: "Part 3: Conversations (Đoạn hội thoại đa giọng)",
                     totalQuestions: 39,
                     timeLimitMinutes: 18,
-                    badge: "Listening · 39 câu (13 hội thoại) chuẩn ETS",
+                    badge: "Listening · 39 câu (13 hội thoại) theo định dạng TOEIC",
                     optionsCount: 4,
                     questions: window.ListeningDatabaseV2.getFlattenedQuestions(3).slice(0, 39)
                 };
@@ -699,14 +713,18 @@ window.FullPartPracticeEngine = {
                     title: "Part 4: Short Talks (Bài nói ngắn độc thoại)",
                     totalQuestions: 30,
                     timeLimitMinutes: 15,
-                    badge: "Listening · 30 câu (10 bài nói) chuẩn ETS",
+                    badge: "Listening · 30 câu (10 bài nói) theo định dạng TOEIC",
                     optionsCount: 4,
                     questions: window.ListeningDatabaseV2.getFlattenedQuestions(4).slice(0, 30)
                 };
             }
         }
 
-        const dataset = this.partDatasets[this.currentPart] || this.partDatasets[1];
+        const dataset = this.partDatasets[this.currentPart];
+        if (!dataset || !Array.isArray(dataset.questions) || dataset.questions.length === 0) {
+            if (typeof showToast === 'function') showToast('Kho câu hỏi cũ đang tạm khóa để xác minh quyền sử dụng.');
+            return false;
+        }
         this.activeQuestions = dataset.questions.slice(0, dataset.totalQuestions || dataset.questions.length);
         if (window.SoiMayCompanion && typeof window.SoiMayCompanion.hideFloating === 'function') {
             window.SoiMayCompanion.hideFloating();
@@ -768,7 +786,7 @@ window.FullPartPracticeEngine = {
                     <div class="space-y-0.5">
                         <div class="flex items-center gap-2">
                             <span class="px-2.5 py-0.5 rounded-full bg-white/20 text-[10.5px] font-black uppercase tracking-wider">
-                                ⚡ LUYỆN TOÀN PART CHUẨN ETS
+                                ⚡ LUYỆN TOÀN PART THEO ĐỊNH DẠNG TOEIC
                             </span>
                             <span class="text-[11px] font-bold text-white/90 hidden sm:inline">${dataset.badge}</span>
                         </div>
@@ -1181,14 +1199,10 @@ window.FullPartPracticeEngine = {
             this.player.togglePlay();
             return;
         }
-        if (window.UniversalAudioEngine) {
+        if (window.AudioService) {
+            window.AudioService.playWord(text, 'US', { rate: 0.95 });
+        } else if (window.UniversalAudioEngine) {
             window.UniversalAudioEngine.speak(text, { rate: 0.95 });
-        } else if ('speechSynthesis' in window) {
-            window.speechSynthesis.cancel();
-            const utterance = new SpeechSynthesisUtterance(text);
-            utterance.lang = 'en-US';
-            utterance.rate = 0.95;
-            window.speechSynthesis.speak(utterance);
         }
     },
 
@@ -1239,7 +1253,7 @@ window.FullPartPracticeEngine = {
         }
     },
 
-    // Chấm điểm bài thi và hiện tổng kết chuẩn ETS
+    // Chấm điểm và hiển thị tổng kết bài luyện nội bộ
     submitPart() {
         if (this.isSubmitted) return;
         if (this.timerInterval) clearInterval(this.timerInterval);
@@ -1309,18 +1323,18 @@ window.FullPartPracticeEngine = {
                 </div>
 
                 <div class="space-y-1">
-                    <span class="text-xs font-bold uppercase tracking-wider text-slate-500">TỔNG KẾT PART ${this.currentPart} (CHUẨN ETS)</span>
+                    <span class="text-xs font-bold uppercase tracking-wider text-slate-500">TỔNG KẾT PART ${this.currentPart} (BÀI LUYỆN)</span>
                     <h3 class="text-2xl font-black text-slate-900 dark:text-white">
                         Đạt ${correct} / ${total} câu đúng
                     </h3>
                     <p class="text-xs font-semibold ${isGood ? 'text-emerald-600' : 'text-amber-600'}">
-                        Tỷ lệ chính xác: ${percentage}% • +${correct * 10} XP
+                        Tỷ lệ chính xác: ${percentage}%
                     </p>
                 </div>
 
                 ${scoreEstimate ? `
                     <div class="p-3.5 rounded-2xl bg-gradient-to-r from-teal-500/10 via-sky-500/10 to-indigo-500/10 border border-teal-200 dark:border-slate-700 text-left space-y-1">
-                        <div class="text-[11px] font-bold text-slate-500 uppercase tracking-wide">Ước tính điểm Listening ETS (5-495)</div>
+                        <div class="text-[11px] font-bold text-slate-500 uppercase tracking-wide">Điểm quy đổi tham khảo (không phải điểm thi chính thức)</div>
                         <div class="text-xl font-black text-teal-700 dark:text-teal-300 flex items-center justify-between">
                             <span>${scoreEstimate.scaledScore} / 495 điểm</span>
                             <span class="text-xs px-2.5 py-0.5 rounded-full bg-teal-100 text-teal-800 dark:bg-teal-900/40 dark:text-teal-200 font-bold">${scoreEstimate.cefr}</span>
@@ -1372,10 +1386,13 @@ window.openFullPartPracticeModal = function(partNumber, mode = 'practice') {
                 7: 'Part 7 - Reading Comprehension (Full 20 câu)'
             };
             window.ToeicReadingWorkstation.open({ part: p, count: counts[p] || 30, title: titles[p] });
-            return;
+            return true;
         }
+        if (typeof showToast === 'function') showToast('Kho câu hỏi cũ đang tạm khóa để xác minh quyền sử dụng.');
+        return false;
     }
     if (window.FullPartPracticeEngine) {
-        window.FullPartPracticeEngine.startPart(partNumber, mode);
+        return window.FullPartPracticeEngine.startPart(partNumber, mode);
     }
+    return false;
 };

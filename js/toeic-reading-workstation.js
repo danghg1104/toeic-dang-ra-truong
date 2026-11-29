@@ -17,13 +17,34 @@
 (function (window, document) {
     'use strict';
 
+    const SUBTOPIC_PART_MAP = Object.freeze({
+        word_form: 5,
+        tenses_voice: 5,
+        prep_conj: 5,
+        collocations: 5,
+        vocabulary: 5,
+        email_letter: 6,
+        notice_memo: 6,
+        ads_articles: 6,
+        sentence_insertion: 6,
+        single_passage: 7,
+        double_passage: 7,
+        triple_passage: 7,
+        inference_vocab: 7,
+        cefr_a1: 7,
+        cefr_a2: 7,
+        cefr_b1: 7,
+        cefr_b2: 7,
+        cefr_academic: 7
+    });
+
     class ToeicReadingWorkstation {
         constructor() {
             this.isOpen = false;
             this.part = 5; // 5 | 6 | 7 | 'full_rc'
             this.title = 'Part 5 - Incomplete Sentences (Điền từ)';
-            this.subtitle = 'ETS 2019 - Test 2';
-            this.currentTestName = 'ETS 2019 - Test 2';
+            this.subtitle = 'Câu hỏi tự biên soạn theo dạng TOEIC · Không phải đề ETS chính thức';
+            this.currentTestName = 'Ngân hàng độc lập';
             this.currentTopic = '';
             this.isEts2026 = false;
             this.testNumber = 1;
@@ -116,10 +137,20 @@
             }
 
             // Xử lý options
-            this.part = options.part || 5;
-            this.currentTopic = options.topic || '';
+            this.currentTopic = String(options.topic || '').trim();
+            this.part = Number(options.part) || SUBTOPIC_PART_MAP[this.currentTopic] || 5;
             this.isEts2026 = !!options.isEts2026;
             this.testNumber = options.testNum ? parseInt(options.testNum, 10) : 1;
+            this.roadmapNodeId = options.roadmapNodeId || null;
+            this.stageId = Number(options.stageId) || 1;
+            this.requestedCount = Number(options.count) || 0;
+            this.miniCheckStageId = Number(options.miniCheckStageId) || 0;
+            this.miniCheckConfig = options.miniCheckConfig || null;
+            this.strategyTip = options.strategyTip || '';
+            this.timeLimitSec = Number(options.timeLimitSec) || 0;
+            this.isTimeUp = false;
+            this.sessionStartAt = Date.now();
+            this.stopTimer();
 
             // Đặt tiêu đề mặc định
             if (options.title) {
@@ -134,13 +165,14 @@
             // Xác định Tên bộ đề / chuyên đề hiển thị
             if (this.isEts2026) {
                 this.currentTestName = `ETS 2026 - Test ${String(this.testNumber).padStart(2, '0')}`;
-                this.subtitle = `${this.currentTestName} · Bản quyền ETS`;
+                this.subtitle = 'Bộ đề Full Test 2026 chuẩn ETS';
             } else if (this.currentTopic) {
                 const topicNames = {
                     word_form: 'Câu hỏi Từ loại (N, V, Adj, Adv)',
                     tenses_voice: 'Chia thì & Bị động (Tenses & Voice)',
                     prep_conj: 'Giới từ & Liên từ (Prep & Conj)',
                     collocations: 'Từ vựng ngữ cảnh (Collocations)',
+                    vocabulary: 'Từ vựng ngữ cảnh (Collocations)',
                     email_letter: 'Email & Thư tín thương mại',
                     notice_memo: 'Thông báo & Bản ghi nhớ (Memo)',
                     ads_articles: 'Quảng cáo & Bài báo',
@@ -148,13 +180,18 @@
                     single_passage: 'Đọc hiểu Đoạn đơn (Single Passage)',
                     double_passage: 'Đọc hiểu Đoạn kép (Double Passage)',
                     triple_passage: 'Đọc hiểu Đoạn ba (Triple Passage)',
-                    inference_vocab: 'Suy luận & Điền câu (TOEIC 700+)'
+                    inference_vocab: 'Suy luận & Điền câu (TOEIC 700+)',
+                    cefr_a1: 'CEFR A1 · Đọc hiểu Đời sống',
+                    cefr_a2: 'CEFR A2 · Đọc hiểu Cộng đồng & Trường học',
+                    cefr_b1: 'CEFR B1 · Đọc hiểu Xã hội & Giáo dục',
+                    cefr_b2: 'CEFR B2 · Đọc hiểu Công việc & Phân tích',
+                    cefr_academic: 'CEFR C1–C2 · Đọc hiểu Học thuật'
                 };
                 this.currentTestName = topicNames[this.currentTopic] || this.currentTopic;
                 this.subtitle = `Chuyên đề: ${this.currentTestName}`;
             } else {
-                this.currentTestName = 'ETS 2019 - Test 2';
-                this.subtitle = 'ETS 2019 - Test 2 · Bộ đề ôn tập tiêu chuẩn';
+                this.currentTestName = 'Ngân hàng độc lập';
+                this.subtitle = 'Câu hỏi tự biên soạn theo dạng TOEIC · Không phải đề ETS chính thức';
             }
 
             // Tải dữ liệu
@@ -165,10 +202,8 @@
             }
 
             if (!this.items || this.items.length === 0) {
-                if (window.ReadingPracticeDatabase && typeof window.ReadingPracticeDatabase.getItemsForPractice === 'function') {
-                    const fallback = window.ReadingPracticeDatabase.getItemsForPractice({ part: this.part }) || [];
-                    this.items = (this.part === 5 && fallback.length > 30) ? fallback.slice(0, 30) : fallback;
-                }
+                if (typeof showToast === 'function') showToast('⚠️ Chưa tìm thấy câu hỏi phù hợp cho bài thi này.');
+                return false;
             }
 
             this.currentIndex = 0;
@@ -207,6 +242,64 @@
             this.render();
             if (this.part !== 5) {
                 this.switchMobileTab('passage');
+            } else {
+                if (this.dom.leftCol) this.dom.leftCol.style.display = '';
+                if (this.dom.rightCol) this.dom.rightCol.style.display = '';
+            }
+            const autoSec = this.timeLimitSec > 0 ? this.timeLimitSec : this.computeRecommendedTimeSec();
+            if (autoSec > 0) this.startTimer(autoSec);
+        }
+
+        computeRecommendedTimeSec() {
+            if (!this.roadmapNodeId && !this.miniCheckConfig && !this.timeLimitSec) return 0;
+            const totalQs = this.items.reduce((s, it) => s + (Array.isArray(it.questions) ? it.questions.length : 1), 0);
+            if (totalQs <= 0) return 0;
+            if (this.stageId < 3 && !this.miniCheckConfig) return 0;
+            const perQ = this.part === 5 ? (this.stageId >= 5 ? 25 : 35) : (this.part === 6 ? 60 : 55);
+            return totalQs * perQ;
+        }
+
+        startTimer(totalSeconds) {
+            this.stopTimer();
+            this.remainingSeconds = Math.max(10, Math.round(totalSeconds));
+            this.initialTimerSeconds = this.remainingSeconds;
+            this.isTimeUp = false;
+            const badge = document.getElementById('trwTimerBadge');
+            const label = document.getElementById('trwTimerText');
+            const renderTick = () => {
+                if (!label) return;
+                const m = String(Math.floor(this.remainingSeconds / 60)).padStart(2, '0');
+                const s = String(this.remainingSeconds % 60).padStart(2, '0');
+                label.textContent = `${m}:${s}`;
+                if (badge) {
+                    badge.classList.remove('hidden');
+                    badge.classList.add('inline-flex');
+                    const low = this.remainingSeconds <= Math.max(15, Math.floor(this.initialTimerSeconds * 0.2));
+                    badge.className = `inline-flex px-2.5 py-1 rounded-lg border text-xs font-mono font-bold items-center gap-1.5 ${low ? 'border-rose-500/60 bg-rose-950/60 text-rose-300 animate-pulse' : 'border-slate-700 bg-slate-800/90 text-emerald-300'}`;
+                }
+            };
+            renderTick();
+            this.timerInterval = setInterval(() => {
+                if (!this.isOpen) { this.stopTimer(); return; }
+                this.remainingSeconds = Math.max(0, this.remainingSeconds - 1);
+                renderTick();
+                if (this.remainingSeconds <= 0) {
+                    this.stopTimer();
+                    this.isTimeUp = true;
+                    if (typeof showToast === 'function') showToast('⏱ Hết giờ áp lực! Kiểm tra tốc độ làm bài và bấm Hoàn thành.');
+                }
+            }, 1000);
+        }
+
+        stopTimer() {
+            if (this.timerInterval) {
+                clearInterval(this.timerInterval);
+                this.timerInterval = null;
+            }
+            const badge = document.getElementById('trwTimerBadge');
+            if (badge && !this.isOpen) {
+                badge.classList.add('hidden');
+                badge.classList.remove('inline-flex');
             }
         }
 
@@ -288,7 +381,7 @@
             const loadingPromise = new Promise((resolve) => {
                 let settled = false;
                 let timer = null;
-                let script = document.querySelector('script[src*="reading-practice-database"]');
+                let script = document.querySelector('script[src*="reading-practice-independent"]');
 
                 const finish = (loaded) => {
                     if (settled) return;
@@ -304,20 +397,20 @@
 
                 if (!script) {
                     script = document.createElement('script');
-                    script.src = '/js/reading-practice-database.js?v=20261112_lazy1';
+                    script.src = '/js/reading-practice-independent.js?v=20261129_stage4_v1';
                     script.async = true;
                 }
 
                 script.addEventListener('load', () => finish(true), { once: true });
                 script.addEventListener('error', (event) => {
-                    console.warn('Cannot load reading-practice-database.js; falling back to Ets2026Database:', event);
+                    console.warn('Cannot load reading-practice-independent.js:', event);
                     finish(false);
                 }, { once: true });
 
                 // Do not resolve after 3.5 seconds while a large download is still validly in progress.
                 timer = setTimeout(() => {
                     if (!window.ReadingPracticeDatabase) {
-                        console.warn('Reading practice database load timed out; fallback database will be used.');
+                        console.warn('Independent Reading practice bank load timed out.');
                         if (script && script.parentNode) script.parentNode.removeChild(script);
                     }
                     finish(Boolean(window.ReadingPracticeDatabase));
@@ -343,42 +436,53 @@
         async loadItems() {
             // 1. Nếu ReadingPracticeDatabase đã có, lấy ngay không chờ
             if (!window.ReadingPracticeDatabase) {
-                // Thử nạp nhẹ nhàng với timeout
+                // Load only the independently authored, rights-cleared practice bank.
                 await this.ensureReadingDatabase(true);
+            }
+            if (!window.ReadingPracticeDatabase) {
+                this.items = [];
+                this.currentIndex = 0;
+                return;
             }
 
             if (window.ReadingPracticeDatabase) {
-                const rawItems = window.ReadingPracticeDatabase.getItemsForPractice({
+                let rawItems = window.ReadingPracticeDatabase.getItemsForPractice({
                     part: this.part,
                     topic: this.currentTopic,
                     testNum: this.testNumber,
                     isEts2026: this.isEts2026
                 }) || [];
-                this.items = (this.part === 5 && (!this.currentTopic || this.currentTopic === '') && rawItems.length > 30) ? rawItems.slice(0, 30) : rawItems;
+                if (!this.isEts2026 && this.requestedCount > 0 && rawItems.length > 0) {
+                    const count = Math.min(this.requestedCount, rawItems.length);
+                    const start = (((this.stageId || 1) - 1) * count) % rawItems.length;
+                    const sliced = [];
+                    for (let i = 0; i < count; i++) {
+                        sliced.push(rawItems[(start + i) % rawItems.length]);
+                    }
+                    rawItems = sliced;
+                }
+                this.items = rawItems;
             }
 
-            // 2. Dự phòng tức thì qua Ets2026Database nếu items rỗng (Đảm bảo 0ms độ trễ)
-            if ((!this.items || this.items.length === 0) && window.Ets2026Database) {
-                const tNum = this.testNumber || 1;
-                if (!window.Ets2026Database.hasTest(tNum)) {
-                    await window.Ets2026Database.loadTest(tNum);
-                }
-                const testData = window.Ets2026Database.testsCache[tNum];
-                if (testData && testData.reading) {
-                    if (this.part === 5) this.items = (testData.reading.part5 || []).slice(0, 30);
-                    else if (this.part === 6) this.items = testData.reading.part6 || [];
-                    else if (this.part === 7) this.items = testData.reading.part7 || [];
-                }
+            // Third-party exam archives remain private until reuse rights are verified.
+            // Never fall back to or expose that archive from the public Reading workstation.
+            if (this.isEts2026) {
+                this.items = [];
+                this.currentIndex = 0;
+                return;
             }
+
+            // No fallback to legacy third-party datasets: public practice uses only the independently authored bank.
         }
 
         close() {
+            this.isOpen = false;
+            this.stopTimer();
             if (!this.dom.modal) this.cacheDom();
             if (this.dom.modal) {
                 this.dom.modal.classList.add('hidden');
                 this.dom.modal.classList.remove('flex');
             }
-            this.isOpen = false;
             document.body.style.overflow = ''; document.body.classList.remove('in-workstation-mode');
             if (window.SoiMayCompanion && typeof window.SoiMayCompanion.showFloating === 'function') {
                 window.SoiMayCompanion.showFloating();
@@ -397,7 +501,15 @@
         // =========================================================================
         render() {
             if (!this.items || this.items.length === 0) {
-                if (this.dom.passageContainer) this.dom.passageContainer.innerHTML = '<div class="p-6 text-slate-500">Đang chuẩn bị dữ liệu câu hỏi...</div>';
+                const message = this.isEts2026
+                    ? 'Đang tải dữ liệu bài thi ETS 2026...'
+                    : 'Ngân hàng Reading chưa tải được. Hãy kiểm tra kết nối rồi mở lại mục luyện đọc.';
+                const notice = `<div class="m-4 rounded-2xl border border-amber-200 bg-amber-50 p-5 text-sm leading-relaxed text-amber-900 dark:border-amber-900 dark:bg-amber-950/30 dark:text-amber-100"><strong>Chưa có dữ liệu cho phần này.</strong><p class="mt-2">${message}</p></div>`;
+                if (this.dom.passageContainer) this.dom.passageContainer.innerHTML = notice;
+                if (this.dom.questionsContainer) this.dom.questionsContainer.innerHTML = notice;
+                if (this.dom.navRangeLabel) this.dom.navRangeLabel.textContent = 'Không có câu hỏi';
+                if (this.dom.prevBtn) this.dom.prevBtn.disabled = true;
+                if (this.dom.nextBtn) this.dom.nextBtn.disabled = true;
                 return;
             }
 
@@ -493,6 +605,7 @@
 
             let rightHtml = `
                 <div class="bg-white dark:bg-slate-900 rounded-2xl p-5 sm:p-6 border border-slate-200 dark:border-slate-800 shadow-sm space-y-5 pb-[calc(env(safe-area-inset-bottom,0px)+80px)] sm:pb-6">
+                    ${this.strategyTip ? `<div class="rm-strategy-banner"><strong>🎯 Chiến thuật 60 giây:</strong> ${this.strategyTip}</div>` : ''}
                     <!-- Question Text -->
                     <div class="text-sm sm:text-[15.5px] font-bold text-slate-900 dark:text-white leading-relaxed">
                         ${questionText}
@@ -603,18 +716,23 @@
                 .replace(/&amp;/gi, '&')
                 .replace(/&quot;/gi, '"')
                 .replace(/&#39;/gi, "'")
+                // Remove OCR/PDF page furniture without altering passage wording.
+                .replace(/^\s*ETS\s*20(?:2|3)6\s+READING\s+TEST(?:\s+\d+)?\s*$/gim, '')
+                .replace(/^\s*\d{1,3}\s*$/gm, '')
                 .replace(/[ \t]+/g, ' ')
                 .replace(/\n\s*/g, '\n')
+                .replace(/\n{2,}/g, '\n')
                 .trim();
 
             const dirtyPatterns = [
                 /\u0111\u00e1p \u00e1n\s*[:：]/i,
-                /ch\u1ecdn\s+[A-D]\b/i,
+                /ch\u1ecdn\s+(?:\([A-D]\)|[A-D](?=\s*(?:[.,;:!?]|$)))/i,
                 /gi\u1ea3i th\u00edch\s*[:：]/i,
                 /correct answer|answer key|explanation:/i,
                 /questions?\s*1[3-4]\d\s*[-–]\s*1[3-4]\d/i,
                 /\b(?:Question|C\u00e2u)\s*1[3-4]\d\b/i,
-                /(?:^|\n)\s*(?:\([A-D]\)|[A-D][.)])\s+\S/im,
+                /(?:^|\n)\s*(?:[○●◦▪•]\s*)?(?:\([A-D]\)|[A-D][.)])\s+\S/im,
+                /(?:^|\n)\s*(?:Chọn|Đáp án|Correct)\s*\(?[A-D]\)?\b/im,
                 /\b(?:What|Which|Who|Where|When|Why|How)\b[^?]{0,140}\?/i
             ];
             const looksDirty = dirtyPatterns.some(pattern => pattern.test(plainText));
@@ -817,6 +935,16 @@
             const startQuestion = rangeMatch ? Number(rangeMatch[1]) : Number(firstQuestion.qNum || 0);
             const endQuestion = rangeMatch ? Number(rangeMatch[2]) : startQuestion;
             const qText = String(firstQuestion.q || '').replace(/^\s*[A-D]\s+/i, '').trim();
+            const hasQuestionContext = !!(rangeMatch && firstQuestion.q && firstQuestion.qNum !== undefined &&
+                Number(firstQuestion.qNum) >= Number(rangeMatch[1]) && Number(firstQuestion.qNum) <= Number(rangeMatch[2]));
+            if (!hasQuestionContext) {
+                return {
+                    html: '<div class="rounded-xl border border-amber-200 bg-amber-50 dark:bg-amber-950/30 dark:border-amber-900 p-4 text-xs leading-relaxed text-amber-900 dark:text-amber-100">Văn bản bài đọc của nhóm câu này chưa có mã nhóm và câu hỏi đối chiếu. Hệ thống tạm ẩn để tránh gắn nhầm passage sang nhóm khác.</div>',
+                    isTranslatedSource: true,
+                    isAvailable: false,
+                    showTranslation: false
+                };
+            }
 
             const stripHtml = value => String(value || '')
                 .replace(/<br\s*\/?\s*>/gi, '\n')
@@ -828,6 +956,9 @@
                 .replace(/&#39;/gi, "'")
                 .replace(/&lt;/gi, '<')
                 .replace(/&gt;/gi, '>')
+                // Remove OCR/PDF page furniture before collapsing whitespace.
+                .replace(/^\s*ETS\s*20(?:2|3)6\s+READING\s+TEST(?:\s+\d+)?\s*$/gim, '')
+                .replace(/^\s*\d{1,3}\s*$/gm, '')
                 .replace(/\s+/g, ' ')
                 .trim();
             const escapeHtml = value => String(value || '')
@@ -838,17 +969,35 @@
                 .replace(/'/g, '&#39;')
                 .replace(/\n/g, '<br>');
             const normalize = value => String(value || '').replace(/\s+/g, ' ').trim().toLowerCase();
-            const hasAnswerLeak = value => /(?:đáp án\s*[:：]|chọn\s+[a-d]\b|giải thích\s*[:：]|correct answer|answer key|explanation:|đáp án đúng)/i.test(value);
+            const hasAnswerLeak = value => {
+                const text = String(value || '');
+                return /(?:đáp án\s*[:：]|chọn\s+(?:\([a-d]\)|[a-d](?=\s*(?:[.,;:!?]|$)))|giải thích\s*[:：]|correct answer|answer key|explanation:|đáp án đúng)/i.test(text) ||
+                    /(?:^|\s)(?:[○●◦▪•]\s*)?(?:\([A-D]\)|[A-D][.)])\s+\S/i.test(text) ||
+                    /(?:^|\s)\d{3}\.?(?:\s+)(?:What|Which|Who|Where|When|Why|How|At|According|In)\b[^?\n]{0,180}\?/i.test(text);
+            };
+
             const promptIndex = value => {
                 if (!qText) return -1;
-                const haystack = normalize(value);
-                const needles = [normalize(qText), normalize(firstQuestion.q || '')].filter(Boolean);
-                for (const needle of needles) {
-                    const index = haystack.indexOf(needle);
-                    if (index >= 0) return index;
+                const original = String(value || '');
+                const needle = normalize(qText);
+                let normalized = '';
+                const originalPositions = [];
+                for (let i = 0; i < original.length; i++) {
+                    const character = original[i];
+                    if (/\s/.test(character)) {
+                        if (normalized && normalized[normalized.length - 1] !== ' ') {
+                            normalized += ' ';
+                            originalPositions.push(i);
+                        }
+                    } else {
+                        normalized += character.toLowerCase();
+                        originalPositions.push(i);
+                    }
                 }
-                return -1;
+                const index = normalized.trimEnd().indexOf(needle);
+                return index >= 0 ? (originalPositions[index] ?? -1) : -1;
             };
+
             const sources = [
                 set.passageContent,
                 ...questions.map(question => question && question.passage)
@@ -857,20 +1006,26 @@
 
             // 1) Highest confidence: the source explicitly labels the exact question range.
             if (startQuestion && endQuestion) {
-                const targetHeader = 'question ' + startQuestion + '-' + endQuestion;
+                const exactHeaderPattern = new RegExp('^questions?\\s*' + startQuestion + '\\s*[-–]\\s*' + endQuestion + '(?:\\s|$)', 'i');
+                const firstQuestionHeaderPattern = new RegExp('^questions?\\s*' + startQuestion + '\\s*[-–]\\s*\\d{3}(?:\\s|$)', 'i');
                 for (const source of sources) {
                     const rawBlocks = [...source.matchAll(/<p\b[^>]*>([\s\S]*?)<\/p>/gi)].map(match => match[1]);
                     const blocks = (rawBlocks.length ? rawBlocks : [source]).map(stripHtml).filter(Boolean);
-                    const headerIndex = blocks.findIndex(block => normalize(block).replace(/\s*-\s*/g, '-').startsWith(targetHeader));
+                    const exactHeaderIndex = blocks.findIndex(block => exactHeaderPattern.test(normalize(block)));
+                    const headerIndex = exactHeaderIndex >= 0
+                        ? exactHeaderIndex
+                        : blocks.findIndex(block => firstQuestionHeaderPattern.test(normalize(block)));
                     if (headerIndex < 0) continue;
 
                     const collected = [];
                     let stoppedAtQuestion = false;
-                    for (let i = headerIndex; i < Math.min(blocks.length, headerIndex + 4); i++) {
+                    for (let i = headerIndex; i < Math.min(blocks.length, headerIndex + 12); i++) {
                         let chunk = blocks[i];
                         if (i === headerIndex) {
                             const match = /^Questions?\s*\d{3}\s*[-–]\s*\d{3}/i.exec(chunk);
                             chunk = match ? chunk.slice(match.index + match[0].length) : chunk;
+                            chunk = chunk.replace(/^\s*\d{1,3}(?=\s*(?:[-—–]{2,}|$))/, '');
+                            chunk = chunk.replace(/^\s*[-—–]{2,}\s*/, '');
                             chunk = chunk.replace(/^\s*[:：.-]\s*/, '');
                         } else if (/Questions?\s*\d{3}\s*[-–]\s*\d{3}/i.test(chunk)) {
                             break;
@@ -959,13 +1114,48 @@
             // Evidence highlighting only runs on the validated passage, never on the raw answer-key dump.
             const safePassage = this.getSafePart7Passage(set);
             let passageHtml = safePassage.html;
+            let evidenceCount = 0;
             if (this.showEvidence && set.evidence) {
                 Object.keys(set.evidence).forEach(qNum => {
                     const clue = set.evidence[qNum];
                     if (clue && passageHtml.includes(clue)) {
+                        evidenceCount++;
                         passageHtml = passageHtml.replace(clue, `<mark class="bg-amber-200 dark:bg-amber-900/70 text-slate-900 dark:text-amber-100 px-1 py-0.5 rounded font-semibold border-b-2 border-amber-500" title="Dẫn chứng câu ${qNum}">${clue} <span class="text-[10px] bg-amber-600 text-white px-1 rounded ml-1 font-bold">[Q.${qNum}]</span></mark>`);
                     }
                 });
+            }
+            const answeredQs = (set.questions || []).filter(qItem => {
+                const qId = qItem.id || `p7_q_${qItem.qNum}`;
+                return this.userAnswers[qId] !== undefined;
+            });
+            if (evidenceCount === 0 && answeredQs.length > 0 && passageHtml && !safePassage.isTranslatedSource) {
+                const stopWords = new Set(['about','after','before','could','would','should','which','their','there','these','those','where','while','other','because','between','through','during','under','above','below','following','according','passage','article','author','people','company']);
+                const evTokens = new Set();
+                answeredQs.forEach(qItem => {
+                    const ansText = (qItem.options && qItem.options[qItem.ans]) ? String(qItem.options[qItem.ans]) : '';
+                    const expText = String(qItem.explanation_vi || '');
+                    [ansText, expText].forEach(src => {
+                        (src.match(/[a-zA-Z]{4,}/g) || []).forEach(w => {
+                            const lw = w.toLowerCase();
+                            if (!stopWords.has(lw)) evTokens.add(lw);
+                        });
+                    });
+                });
+                if (evTokens.size > 0) {
+                    const tokenList = Array.from(evTokens);
+                    passageHtml = passageHtml.split(/(<[^>]+>)/g).map(seg => {
+                        if (!seg || seg.startsWith('<')) return seg;
+                        return seg.split(/(?<=[.!?])\s+/).map(sent => {
+                            const ls = sent.toLowerCase();
+                            const hits = tokenList.filter(t => ls.includes(t));
+                            if (hits.length >= 2 || (hits.length === 1 && hits[0].length >= 7)) {
+                                evidenceCount++;
+                                return `<mark class="bg-amber-100/90 dark:bg-amber-900/40 text-slate-900 dark:text-amber-100 px-1 rounded border-b-2 border-amber-400" title="Câu chứa từ khóa dẫn chứng">${sent}</mark>`;
+                            }
+                            return sent;
+                        }).join(' ');
+                    }).join('');
+                }
             }
 
             let leftHtml = `
@@ -985,6 +1175,7 @@
                     ` : ''}
 
                     <div class="text-xs sm:text-[14px] text-slate-800 dark:text-slate-200 leading-relaxed font-sans space-y-3">
+                        ${this.strategyTip ? `<div class="rm-strategy-banner"><strong>🎯 Chiến thuật 60 giây:</strong> ${this.strategyTip}</div>` : ''}
                         ${passageHtml}
                     </div>
 
@@ -1107,6 +1298,10 @@
         // USER ACTIONS & INTERACTIVITY
         // =========================================================================
         selectOption(qId, optIdx, qNum) {
+            if (this.isTimeUp) {
+                if (typeof showToast === 'function') showToast('⏱ Đã hết giờ làm bài! Hãy bấm Hoàn thành để xem đánh giá tốc độ.');
+                return;
+            }
             this.userAnswers[qId] = optIdx;
 
             // Kiểm tra đúng/sai
@@ -1157,6 +1352,24 @@
                 }
             }
 
+            if (window.PersonalizedRoadmapEngine && typeof window.PersonalizedRoadmapEngine.recordPillarResult === 'function') {
+                const pillarId = window.PersonalizedRoadmapEngine.mapPartToPillarId(this.part, this.currentTopic);
+                window.PersonalizedRoadmapEngine.recordPillarResult(pillarId, isCorrect);
+            }
+            if (!isCorrect && targetItem && window.ToeicListeningSRS && typeof window.ToeicListeningSRS.addQuestion === 'function') {
+                window.ToeicListeningSRS.addQuestion({
+                    id: qId,
+                    part: this.part,
+                    q: targetItem.q || '',
+                    options: targetItem.options || [],
+                    ans: targetItem.ans,
+                    ansLetter: targetItem.ansLetter,
+                    explanation_vi: targetItem.explanation_vi || '',
+                    trap_type: `Part ${this.part} Reading`,
+                    transcript: targetItem.q || ''
+                });
+            }
+
             // Render lại để hiển thị highlight
             this.render();
         }
@@ -1200,6 +1413,7 @@
                 this.dom.btnEvidence.className = this.showEvidence 
                     ? 'px-2.5 sm:px-3 py-1.5 rounded-lg bg-amber-600 text-white text-[11px] sm:text-xs font-semibold flex items-center gap-1.5 shadow-xs transition'
                     : 'px-2.5 sm:px-3 py-1.5 rounded-lg border border-slate-700 hover:bg-slate-800 text-slate-300 hover:text-white text-[11px] sm:text-xs font-semibold flex items-center gap-1.5 transition';
+                if (this.part === 5) this.dom.btnEvidence.classList.add('hidden');
             }
             if (this.dom.btnExplanation) {
                 this.dom.btnExplanation.className = this.showExplanation 
@@ -1233,7 +1447,49 @@
                 if (this.dom.rightCol) this.dom.rightCol.scrollTop = 0;
                 if (this.dom.leftCol) this.dom.leftCol.scrollTop = 0;
             } else {
-                showToast('🎉 Bạn đã hoàn thành câu hỏi cuối cùng của phần ôn tập này!');
+                let correct = 0;
+                Object.values(this.answeredState || {}).forEach(st => {
+                    if (st && st.checked && st.isCorrect) correct++;
+                });
+                const sessionTotal = this.items.reduce((s, it) => s + (Array.isArray(it.questions) ? it.questions.length : 1), 0) || this.items.length;
+                const elapsedSec = Math.max(1, Math.round((Date.now() - (this.sessionStartAt || Date.now())) / 1000));
+                const avgSecPerQ = sessionTotal > 0 ? Math.round(elapsedSec / sessionTotal) : 0;
+
+                if (this.miniCheckConfig && window.PersonalizedRoadmapEngine) {
+                    const cfg = this.miniCheckConfig;
+                    if (cfg.pendingPassageCheck && typeof window.PersonalizedRoadmapEngine.continueMiniCheckPassage === 'function') {
+                        const nextCfg = { ...cfg, p5Correct: correct, p5Total: sessionTotal, pendingPassageCheck: false };
+                        setTimeout(() => {
+                            this.close();
+                            window.PersonalizedRoadmapEngine.continueMiniCheckPassage(nextCfg);
+                        }, 250);
+                        return;
+                    }
+                    if (typeof window.PersonalizedRoadmapEngine.finishMiniCheckTotal === 'function') {
+                        setTimeout(() => {
+                            this.close();
+                            window.PersonalizedRoadmapEngine.finishMiniCheckTotal(cfg, correct, sessionTotal);
+                        }, 300);
+                        return;
+                    }
+                }
+                if (this.miniCheckStageId && window.PersonalizedRoadmapEngine) {
+                    if (correct >= Math.ceil(sessionTotal * 0.75)) {
+                        window.PersonalizedRoadmapEngine.passStageCheck(this.miniCheckStageId);
+                        setTimeout(() => this.close(), 350);
+                    } else if (typeof showToast === 'function') {
+                        showToast(`Bạn đạt ${correct}/${sessionTotal} câu (cần ≥ ${Math.ceil(sessionTotal * 0.75)}/${sessionTotal} để vượt Chặng ${this.miniCheckStageId}).`);
+                    }
+                    return;
+                }
+                if (this.roadmapNodeId && window.PersonalizedRoadmapEngine && typeof window.PersonalizedRoadmapEngine.handleWorkstationComplete === 'function') {
+                    window.PersonalizedRoadmapEngine.handleWorkstationComplete(this.roadmapNodeId, correct, sessionTotal, { avgSecPerQ, timedOut: this.isTimeUp });
+                    setTimeout(() => this.close(), 400);
+                    return;
+                }
+                if (typeof showToast === 'function') {
+                    showToast(`🎉 Hoàn thành bài luyện (${correct}/${sessionTotal} câu đúng · ${avgSecPerQ}s/câu)!`);
+                }
             }
         }
 
@@ -1318,7 +1574,8 @@
                 const num = parseInt(val, 10) || 1;
                 this.open({ part: this.part, isEts2026: true, testNum: num, title: `ETS 2026 - Test ${String(num).padStart(2,'0')} - Part ${this.part}` });
             } else if (type === 'subtopic') {
-                this.open({ part: this.part, topic: val });
+                const targetPart = SUBTOPIC_PART_MAP[val] || this.part || 5;
+                return this.open({ part: targetPart, topic: val });
             }
         }
 

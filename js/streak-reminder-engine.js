@@ -137,7 +137,7 @@
                             </div>
                             <div>
                                 <h4 class="text-xs font-bold text-slate-900 dark:text-white">Nhắc học giữ Streak hàng ngày</h4>
-                                <p class="text-[11px] text-slate-500 dark:text-slate-400">Tự động báo giờ để không quên tích lũy XP</p>
+                                <p class="text-[11px] text-slate-500 dark:text-slate-400">Tự động báo giờ để duy trì chuỗi học mỗi ngày</p>
                             </div>
                         </div>
                         <label class="relative inline-flex items-center cursor-pointer">

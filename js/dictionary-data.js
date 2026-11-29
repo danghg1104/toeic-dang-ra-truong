@@ -1259,7 +1259,7 @@ window.lookupWordOnlineAsync = async function(inputWord) {
 
         if (!clean.includes(' ')) {
             try {
-                const dRes = await fetch(`https://api.dictionaryapi.dev/api/v2/entries/en/${encodeURIComponent(clean)}`);
+                const dRes = await fetch(`/api/dictionary/free?word=${encodeURIComponent(clean)}`);
                 if (dRes.ok) {
                     const dJson = await dRes.json();
                     if (Array.isArray(dJson) && dJson.length > 0) {
@@ -1332,8 +1332,8 @@ Object.assign(window.dictionaryData, {
       "uk": "/ˈkjʊə.ri.əʊ/"
     },
     "audio": {
-      "us": "/api/tts?text=curio&accent=US&lang=en-US",
-      "uk": "/api/tts?text=curio&accent=UK&lang=en-GB"
+      "us": "",
+      "uk": ""
     },
     "partOfSpeech": "Noun",
     "vi": "đồ cổ hiếm, vật hiếm có lạ mắt, cổ vật kỳ thú (thường dùng trang trí)",
@@ -1406,20 +1406,20 @@ Object.assign(window.dictionaryData, {
     "idioms": [],
     "phrasalVerbs": [],
     "lists": [
-      "Oxford / Cambridge Core"
+      "Từ vựng Cốt lõi A1 - C2"
     ],
-    "examTag": "Oxford / Cambridge Core",
+    "examTag": "Từ vựng Cốt lõi A1 - C2",
     "toeicNote": "💡 Ghi chú: 'curio' là danh từ đếm được, số nhiều là 'curios' (thêm -s bình thường). Rất hay gặp trong ngữ cảnh bài đọc về sở thích sưu tầm, đấu giá nghệ thuật.",
     "sources": [
       {
-        "name": "Oxford Picture Dictionary & Cambridge",
+        "name": "Kho Ngữ liệu Thực chiến",
         "license": "Educational Reference",
-        "url": "https://dictionary.cambridge.org"
+        "url": "#tu-dien"
       },
       {
-        "name": "Wiktionary & DOL English",
+        "name": "Kho Phân tích Ngữ nghĩa",
         "license": "CC BY-SA 3.0",
-        "url": "https://vi.wiktionary.org"
+        "url": "#tu-dien"
       }
     ],
     "flags": {
@@ -1439,8 +1439,8 @@ Object.assign(window.dictionaryData, {
       "uk": "/ˈkjʊə.ri.əʊz/"
     },
     "audio": {
-      "us": "/api/tts?text=curios&accent=US&lang=en-US",
-      "uk": "/api/tts?text=curios&accent=UK&lang=en-GB"
+      "us": "",
+      "uk": ""
     },
     "partOfSpeech": "Noun",
     "vi": "những món đồ cổ hiếm, đồ vật lạ mắt kỳ thú (dạng số nhiều của 'curio')",
@@ -1500,20 +1500,20 @@ Object.assign(window.dictionaryData, {
     "idioms": [],
     "phrasalVerbs": [],
     "lists": [
-      "Oxford / Cambridge Core"
+      "Từ vựng Cốt lõi A1 - C2"
     ],
-    "examTag": "Oxford / Cambridge Core",
+    "examTag": "Từ vựng Cốt lõi A1 - C2",
     "toeicNote": "💡 Lưu ý: \"curios\" là từ vựng quan trọng thường xuất hiện trong giao tiếp và đề thi TOEIC / VSTEP.",
     "sources": [
       {
-        "name": "Oxford Picture Dictionary & Cambridge",
+        "name": "Kho Ngữ liệu Thực chiến",
         "license": "Educational Reference",
-        "url": "https://dictionary.cambridge.org"
+        "url": "#tu-dien"
       },
       {
-        "name": "Wiktionary & DOL English",
+        "name": "Kho Phân tích Ngữ nghĩa",
         "license": "CC BY-SA 3.0",
-        "url": "https://vi.wiktionary.org"
+        "url": "#tu-dien"
       }
     ],
     "flags": {
@@ -1533,8 +1533,8 @@ Object.assign(window.dictionaryData, {
       "uk": "/ˈkjʊə.ri.əs/"
     },
     "audio": {
-      "us": "/api/tts?text=curious&accent=US&lang=en-US",
-      "uk": "/api/tts?text=curious&accent=UK&lang=en-GB"
+      "us": "",
+      "uk": ""
     },
     "partOfSpeech": "Adjective",
     "vi": "tò mò, hiếu kỳ, muốn tìm hiểu; kỳ lạ, khác thường",
@@ -1609,20 +1609,20 @@ Object.assign(window.dictionaryData, {
     "idioms": [],
     "phrasalVerbs": [],
     "lists": [
-      "Oxford / Cambridge Core"
+      "Từ vựng Cốt lõi A1 - C2"
     ],
-    "examTag": "Oxford / Cambridge Core",
+    "examTag": "Từ vựng Cốt lõi A1 - C2",
     "toeicNote": "💡 Phân biệt cấu trúc: 'be curious about + Noun/V-ing' (tò mò về...). Điểm thi TOEIC Part 5 thường kiểm tra giới từ 'about' đi sau curious!",
     "sources": [
       {
-        "name": "Oxford Picture Dictionary & Cambridge",
+        "name": "Kho Ngữ liệu Thực chiến",
         "license": "Educational Reference",
-        "url": "https://dictionary.cambridge.org"
+        "url": "#tu-dien"
       },
       {
-        "name": "Wiktionary & DOL English",
+        "name": "Kho Phân tích Ngữ nghĩa",
         "license": "CC BY-SA 3.0",
-        "url": "https://vi.wiktionary.org"
+        "url": "#tu-dien"
       }
     ],
     "flags": {
@@ -1642,8 +1642,8 @@ Object.assign(window.dictionaryData, {
       "uk": "/ˌkjʊə.riˈɒs.ə.ti/"
     },
     "audio": {
-      "us": "/api/tts?text=curiosity&accent=US&lang=en-US",
-      "uk": "/api/tts?text=curiosity&accent=UK&lang=en-GB"
+      "us": "",
+      "uk": ""
     },
     "partOfSpeech": "Noun",
     "vi": "sự tò mò, lòng hiếu kỳ; điều kỳ lạ, vật hiếm có",
@@ -1719,20 +1719,20 @@ Object.assign(window.dictionaryData, {
     ],
     "phrasalVerbs": [],
     "lists": [
-      "Oxford / Cambridge Core"
+      "Từ vựng Cốt lõi A1 - C2"
     ],
-    "examTag": "Oxford / Cambridge Core",
+    "examTag": "Từ vựng Cốt lõi A1 - C2",
     "toeicNote": "💡 Lưu ý: \"curiosity\" là từ vựng quan trọng thường xuất hiện trong giao tiếp và đề thi TOEIC / VSTEP.",
     "sources": [
       {
-        "name": "Oxford Picture Dictionary & Cambridge",
+        "name": "Kho Ngữ liệu Thực chiến",
         "license": "Educational Reference",
-        "url": "https://dictionary.cambridge.org"
+        "url": "#tu-dien"
       },
       {
-        "name": "Wiktionary & DOL English",
+        "name": "Kho Phân tích Ngữ nghĩa",
         "license": "CC BY-SA 3.0",
-        "url": "https://vi.wiktionary.org"
+        "url": "#tu-dien"
       }
     ],
     "flags": {
@@ -1752,8 +1752,8 @@ Object.assign(window.dictionaryData, {
       "uk": "/ˈkjʊə.ri.əs.li/"
     },
     "audio": {
-      "us": "/api/tts?text=curiously&accent=US&lang=en-US",
-      "uk": "/api/tts?text=curiously&accent=UK&lang=en-GB"
+      "us": "",
+      "uk": ""
     },
     "partOfSpeech": "Adverb",
     "vi": "một cách tò mò, hiếu kỳ; kỳ lạ thay, điều đáng ngạc nhiên là",
@@ -1813,20 +1813,20 @@ Object.assign(window.dictionaryData, {
     "idioms": [],
     "phrasalVerbs": [],
     "lists": [
-      "Oxford / Cambridge Core"
+      "Từ vựng Cốt lõi A1 - C2"
     ],
-    "examTag": "Oxford / Cambridge Core",
+    "examTag": "Từ vựng Cốt lõi A1 - C2",
     "toeicNote": "💡 Lưu ý: \"curiously\" là từ vựng quan trọng thường xuất hiện trong giao tiếp và đề thi TOEIC / VSTEP.",
     "sources": [
       {
-        "name": "Oxford Picture Dictionary & Cambridge",
+        "name": "Kho Ngữ liệu Thực chiến",
         "license": "Educational Reference",
-        "url": "https://dictionary.cambridge.org"
+        "url": "#tu-dien"
       },
       {
-        "name": "Wiktionary & DOL English",
+        "name": "Kho Phân tích Ngữ nghĩa",
         "license": "CC BY-SA 3.0",
-        "url": "https://vi.wiktionary.org"
+        "url": "#tu-dien"
       }
     ],
     "flags": {
@@ -1846,8 +1846,8 @@ Object.assign(window.dictionaryData, {
       "uk": "/suːˈpriːm ˈliː.dər/"
     },
     "audio": {
-      "us": "/api/tts?text=supreme%20leader&accent=US&lang=en-US",
-      "uk": "/api/tts?text=supreme%20leader&accent=UK&lang=en-GB"
+      "us": "",
+      "uk": ""
     },
     "partOfSpeech": "Noun",
     "vi": "nhà lãnh đạo tối cao, nguyên thủ tối cao",
@@ -1918,14 +1918,14 @@ Object.assign(window.dictionaryData, {
     "toeicNote": "💡 Lưu ý: \"supreme leader\" là từ vựng quan trọng thường xuất hiện trong giao tiếp và đề thi TOEIC / VSTEP.",
     "sources": [
       {
-        "name": "Oxford Picture Dictionary & Cambridge",
+        "name": "Kho Ngữ liệu Thực chiến",
         "license": "Educational Reference",
-        "url": "https://dictionary.cambridge.org"
+        "url": "#tu-dien"
       },
       {
-        "name": "Wiktionary & DOL English",
+        "name": "Kho Phân tích Ngữ nghĩa",
         "license": "CC BY-SA 3.0",
-        "url": "https://vi.wiktionary.org"
+        "url": "#tu-dien"
       }
     ],
     "flags": {
@@ -1945,8 +1945,8 @@ Object.assign(window.dictionaryData, {
       "uk": "/suːˈpriːm ˈliː.dərz/"
     },
     "audio": {
-      "us": "/api/tts?text=supreme%20leaders&accent=US&lang=en-US",
-      "uk": "/api/tts?text=supreme%20leaders&accent=UK&lang=en-GB"
+      "us": "",
+      "uk": ""
     },
     "partOfSpeech": "Noun",
     "vi": "các nhà lãnh đạo tối cao (dạng số nhiều của 'supreme leader')",
@@ -1978,20 +1978,20 @@ Object.assign(window.dictionaryData, {
     "idioms": [],
     "phrasalVerbs": [],
     "lists": [
-      "Oxford / Cambridge Core"
+      "Từ vựng Cốt lõi A1 - C2"
     ],
-    "examTag": "Oxford / Cambridge Core",
+    "examTag": "Từ vựng Cốt lõi A1 - C2",
     "toeicNote": "💡 Lưu ý: \"supreme leaders\" là từ vựng quan trọng thường xuất hiện trong giao tiếp và đề thi TOEIC / VSTEP.",
     "sources": [
       {
-        "name": "Oxford Picture Dictionary & Cambridge",
+        "name": "Kho Ngữ liệu Thực chiến",
         "license": "Educational Reference",
-        "url": "https://dictionary.cambridge.org"
+        "url": "#tu-dien"
       },
       {
-        "name": "Wiktionary & DOL English",
+        "name": "Kho Phân tích Ngữ nghĩa",
         "license": "CC BY-SA 3.0",
-        "url": "https://vi.wiktionary.org"
+        "url": "#tu-dien"
       }
     ],
     "flags": {
@@ -2012,8 +2012,8 @@ Object.assign(window.dictionaryData, {
       "uk": "/ˌhed əv ˈsteɪt/"
     },
     "audio": {
-      "us": "/api/tts?text=head%20of%20state&lang=en-US",
-      "uk": "/api/tts?text=head%20of%20state&lang=en-GB"
+      "us": "",
+      "uk": ""
     },
     "partOfSpeech": "Compound Noun / Phrase",
     "pos": "compound noun / phrase",
@@ -2103,7 +2103,7 @@ Object.assign(window.dictionaryData, {
     ],
     "sources": [
       {
-        "name": "Wiktionary / AI Lexicographer",
+        "name": "Kho Từ vựng Thực chiến",
         "license": "CC BY-SA 3.0",
         "url": "https://noblefranklin.edu.vn"
       }
@@ -2126,8 +2126,8 @@ Object.assign(window.dictionaryData, {
       "uk": "/ˌhed əv ˈsteɪt ˈmiː.tɪŋ/"
     },
     "audio": {
-      "us": "/api/tts?text=head%20of%20state%20meeting&accent=US&lang=en-US",
-      "uk": "/api/tts?text=head%20of%20state%20meeting&accent=UK&lang=en-GB"
+      "us": "",
+      "uk": ""
     },
     "partOfSpeech": "Noun",
     "vi": "cuộc họp thượng đỉnh nguyên thủ quốc gia, hội nghị cấp cao nguyên thủ",
@@ -2173,20 +2173,20 @@ Object.assign(window.dictionaryData, {
     "idioms": [],
     "phrasalVerbs": [],
     "lists": [
-      "Oxford / Cambridge Core"
+      "Từ vựng Cốt lõi A1 - C2"
     ],
-    "examTag": "Oxford / Cambridge Core",
+    "examTag": "Từ vựng Cốt lõi A1 - C2",
     "toeicNote": "💡 Lưu ý: \"head of state meeting\" là từ vựng quan trọng thường xuất hiện trong giao tiếp và đề thi TOEIC / VSTEP.",
     "sources": [
       {
-        "name": "Oxford Picture Dictionary & Cambridge",
+        "name": "Kho Ngữ liệu Thực chiến",
         "license": "Educational Reference",
-        "url": "https://dictionary.cambridge.org"
+        "url": "#tu-dien"
       },
       {
-        "name": "Wiktionary & DOL English",
+        "name": "Kho Phân tích Ngữ nghĩa",
         "license": "CC BY-SA 3.0",
-        "url": "https://vi.wiktionary.org"
+        "url": "#tu-dien"
       }
     ],
     "flags": {
@@ -2206,8 +2206,8 @@ Object.assign(window.dictionaryData, {
       "uk": "/ˌhed əv ˈɡʌv.n.mənt/"
     },
     "audio": {
-      "us": "/api/tts?text=head%20of%20government&accent=US&lang=en-US",
-      "uk": "/api/tts?text=head%20of%20government&accent=UK&lang=en-GB"
+      "us": "",
+      "uk": ""
     },
     "partOfSpeech": "Noun",
     "vi": "người đứng đầu chính phủ, thủ tướng (lãnh đạo nhánh hành pháp)",
@@ -2248,20 +2248,20 @@ Object.assign(window.dictionaryData, {
     "idioms": [],
     "phrasalVerbs": [],
     "lists": [
-      "Oxford / Cambridge Core"
+      "Từ vựng Cốt lõi A1 - C2"
     ],
-    "examTag": "Oxford / Cambridge Core",
+    "examTag": "Từ vựng Cốt lõi A1 - C2",
     "toeicNote": "💡 Lưu ý: \"head of government\" là từ vựng quan trọng thường xuất hiện trong giao tiếp và đề thi TOEIC / VSTEP.",
     "sources": [
       {
-        "name": "Oxford Picture Dictionary & Cambridge",
+        "name": "Kho Ngữ liệu Thực chiến",
         "license": "Educational Reference",
-        "url": "https://dictionary.cambridge.org"
+        "url": "#tu-dien"
       },
       {
-        "name": "Wiktionary & DOL English",
+        "name": "Kho Phân tích Ngữ nghĩa",
         "license": "CC BY-SA 3.0",
-        "url": "https://vi.wiktionary.org"
+        "url": "#tu-dien"
       }
     ],
     "flags": {
@@ -2281,8 +2281,8 @@ Object.assign(window.dictionaryData, {
       "uk": "/liːs/"
     },
     "audio": {
-      "us": "/api/tts?text=lease&accent=US&lang=en-US",
-      "uk": "/api/tts?text=lease&accent=UK&lang=en-GB"
+      "us": "",
+      "uk": ""
     },
     "partOfSpeech": "Noun / Verb",
     "vi": "hợp đồng thuê tài sản; cho thuê hoặc đi thuê theo hợp đồng dài hạn (nhà đất, xe cộ, thiết bị)",
@@ -2369,20 +2369,20 @@ Object.assign(window.dictionaryData, {
     ],
     "phrasalVerbs": [],
     "lists": [
-      "Oxford / Cambridge Core"
+      "Từ vựng Cốt lõi A1 - C2"
     ],
-    "examTag": "Oxford / Cambridge Core",
+    "examTag": "Từ vựng Cốt lõi A1 - C2",
     "toeicNote": "⚠️ TỪ KHÓA BẮT BUỘC ĐỀ THI TOEIC: 'lease' xuất hiện liên tục trong Part 5, 6, 7 về thuê mặt bằng văn phòng, thuê máy photo (office equipment lease), gia hạn hợp đồng (renew a lease) và hết hạn (lease expires).",
     "sources": [
       {
-        "name": "Oxford Picture Dictionary & Cambridge",
+        "name": "Kho Ngữ liệu Thực chiến",
         "license": "Educational Reference",
-        "url": "https://dictionary.cambridge.org"
+        "url": "#tu-dien"
       },
       {
-        "name": "Wiktionary & DOL English",
+        "name": "Kho Phân tích Ngữ nghĩa",
         "license": "CC BY-SA 3.0",
-        "url": "https://vi.wiktionary.org"
+        "url": "#tu-dien"
       }
     ],
     "flags": {
@@ -2402,8 +2402,8 @@ Object.assign(window.dictionaryData, {
       "uk": "/ˈliː.sɪŋ/"
     },
     "audio": {
-      "us": "/api/tts?text=leasing&accent=US&lang=en-US",
-      "uk": "/api/tts?text=leasing&accent=UK&lang=en-GB"
+      "us": "",
+      "uk": ""
     },
     "partOfSpeech": "Noun",
     "vi": "hoạt động cho thuê tài chính, nghiệp vụ cho thuê tài sản dài hạn",
@@ -2464,20 +2464,20 @@ Object.assign(window.dictionaryData, {
     "idioms": [],
     "phrasalVerbs": [],
     "lists": [
-      "Oxford / Cambridge Core"
+      "Từ vựng Cốt lõi A1 - C2"
     ],
-    "examTag": "Oxford / Cambridge Core",
+    "examTag": "Từ vựng Cốt lõi A1 - C2",
     "toeicNote": "💡 Lưu ý: \"leasing\" là từ vựng quan trọng thường xuất hiện trong giao tiếp và đề thi TOEIC / VSTEP.",
     "sources": [
       {
-        "name": "Oxford Picture Dictionary & Cambridge",
+        "name": "Kho Ngữ liệu Thực chiến",
         "license": "Educational Reference",
-        "url": "https://dictionary.cambridge.org"
+        "url": "#tu-dien"
       },
       {
-        "name": "Wiktionary & DOL English",
+        "name": "Kho Phân tích Ngữ nghĩa",
         "license": "CC BY-SA 3.0",
-        "url": "https://vi.wiktionary.org"
+        "url": "#tu-dien"
       }
     ],
     "flags": {
@@ -2497,8 +2497,8 @@ Object.assign(window.dictionaryData, {
       "uk": "/ˈles.ɔːr/"
     },
     "audio": {
-      "us": "/api/tts?text=lessor&accent=US&lang=en-US",
-      "uk": "/api/tts?text=lessor&accent=UK&lang=en-GB"
+      "us": "",
+      "uk": ""
     },
     "partOfSpeech": "Noun",
     "vi": "bên cho thuê tài sản (chủ sở hữu tài sản trong hợp đồng thuê)",
@@ -2537,20 +2537,20 @@ Object.assign(window.dictionaryData, {
     "idioms": [],
     "phrasalVerbs": [],
     "lists": [
-      "Oxford / Cambridge Core"
+      "Từ vựng Cốt lõi A1 - C2"
     ],
-    "examTag": "Oxford / Cambridge Core",
+    "examTag": "Từ vựng Cốt lõi A1 - C2",
     "toeicNote": "💡 Lưu ý: \"lessor\" là từ vựng quan trọng thường xuất hiện trong giao tiếp và đề thi TOEIC / VSTEP.",
     "sources": [
       {
-        "name": "Oxford Picture Dictionary & Cambridge",
+        "name": "Kho Ngữ liệu Thực chiến",
         "license": "Educational Reference",
-        "url": "https://dictionary.cambridge.org"
+        "url": "#tu-dien"
       },
       {
-        "name": "Wiktionary & DOL English",
+        "name": "Kho Phân tích Ngữ nghĩa",
         "license": "CC BY-SA 3.0",
-        "url": "https://vi.wiktionary.org"
+        "url": "#tu-dien"
       }
     ],
     "flags": {
@@ -2570,8 +2570,8 @@ Object.assign(window.dictionaryData, {
       "uk": "/leˈsiː/"
     },
     "audio": {
-      "us": "/api/tts?text=lessee&accent=US&lang=en-US",
-      "uk": "/api/tts?text=lessee&accent=UK&lang=en-GB"
+      "us": "",
+      "uk": ""
     },
     "partOfSpeech": "Noun",
     "vi": "bên đi thuê tài sản (người sử dụng tài sản theo hợp đồng)",
@@ -2610,20 +2610,20 @@ Object.assign(window.dictionaryData, {
     "idioms": [],
     "phrasalVerbs": [],
     "lists": [
-      "Oxford / Cambridge Core"
+      "Từ vựng Cốt lõi A1 - C2"
     ],
-    "examTag": "Oxford / Cambridge Core",
+    "examTag": "Từ vựng Cốt lõi A1 - C2",
     "toeicNote": "💡 Lưu ý: \"lessee\" là từ vựng quan trọng thường xuất hiện trong giao tiếp và đề thi TOEIC / VSTEP.",
     "sources": [
       {
-        "name": "Oxford Picture Dictionary & Cambridge",
+        "name": "Kho Ngữ liệu Thực chiến",
         "license": "Educational Reference",
-        "url": "https://dictionary.cambridge.org"
+        "url": "#tu-dien"
       },
       {
-        "name": "Wiktionary & DOL English",
+        "name": "Kho Phân tích Ngữ nghĩa",
         "license": "CC BY-SA 3.0",
-        "url": "https://vi.wiktionary.org"
+        "url": "#tu-dien"
       }
     ],
     "flags": {

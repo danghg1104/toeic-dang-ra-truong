@@ -594,40 +594,76 @@
         // Update the header avatar with the active rank frame
         updateHeaderAvatar(user) {
             const u = user || window.currentUserAccount || (typeof window.getCurrentUser === 'function' ? window.getCurrentUser() : null);
-            const rank = this.getUserActiveRank(u);
-            const avatarUrl = u?.avatar || '/assets/mascot/may_avatar.png';
-            
-            const sanhAvatar = document.getElementById('sanhMemberAvatar');
-            if (sanhAvatar) {
-                // Clear and render frame
-                sanhAvatar.className = 'relative flex items-center justify-center shrink-0 cursor-pointer';
-                sanhAvatar.style.width = '42px';
-                sanhAvatar.style.height = '42px';
-                sanhAvatar.innerHTML = this.getSvg(rank, avatarUrl, { size: 42 });
-                sanhAvatar.title = `Chiến Tướng: ${this.RANKS[rank]?.name || rank} · Bấm để xem hồ sơ`;
-            }
+            if (!u) return;
+            const rawAvatar = typeof u.avatar === 'string' ? u.avatar.trim() : '';
+            const displayName = (u.name || u.displayName || '').trim() || 'Ảnh đại diện';
+            const initial = (u.name || u.displayName || 'U').trim().charAt(0).toUpperCase() || 'U';
+            const avatarColor = (typeof u.avatarColor === 'string' && /^bg-[a-z0-9-]+$/.test(u.avatarColor.trim()))
+                ? u.avatarColor.trim()
+                : 'bg-blue-600';
+            const isImg = Boolean(rawAvatar && (
+                rawAvatar.startsWith('data:image/') ||
+                rawAvatar.startsWith('http://') ||
+                rawAvatar.startsWith('https://') ||
+                rawAvatar.startsWith('/') ||
+                /\.(png|jpe?g|webp|svg)(\?.*)?$/i.test(rawAvatar)
+            ));
+            const isEmoji = Boolean(!isImg && rawAvatar && rawAvatar.length <= 12 && /\p{Extended_Pictographic}/u.test(rawAvatar) && !/[A-Za-z0-9/\\]/.test(rawAvatar));
 
-            const dropdownAvatar = document.getElementById('sanhMemberDropdownAvatar');
-            if (dropdownAvatar) {
-                dropdownAvatar.className = 'relative flex items-center justify-center shrink-0';
-                dropdownAvatar.style.width = '34px';
-                dropdownAvatar.style.height = '34px';
-                dropdownAvatar.innerHTML = this.getSvg(rank, avatarUrl, { size: 34 });
-            }
+            const renderPlainAvatar = (id, size) => {
+                const el = document.getElementById(id);
+                if (!el) return;
+                // Keep host classes (e.g. cursor-pointer, hidden) intact; only clear stale bg/gradient classes.
+                Array.from(el.classList)
+                    .filter(c => /^(?:[a-z-]+:)?(?:bg|from|via|to)-/.test(c))
+                    .forEach(c => el.classList.remove(c));
+                el.classList.add('relative', 'flex', 'items-center', 'justify-center', 'shrink-0', 'rounded-full', 'overflow-hidden');
+                el.style.width = size + 'px';
+                el.style.height = size + 'px';
+                el.style.padding = '0';
+                el.replaceChildren();
 
-            const mobileTopAvatar = document.getElementById('mobileTopAvatar');
-            if (mobileTopAvatar) {
-                mobileTopAvatar.className = 'w-9 h-9 relative flex items-center justify-center cursor-pointer shrink-0';
-                mobileTopAvatar.innerHTML = this.getSvg(rank, avatarUrl, { size: 38 });
-            }
+                const renderInitial = () => {
+                    el.replaceChildren();
+                    el.classList.add(avatarColor);
+                    const span = document.createElement('span');
+                    span.className = 'select-none font-black text-white leading-none drop-shadow-xs';
+                    span.style.fontSize = Math.max(12, Math.round(size * 0.42)) + 'px';
+                    span.textContent = initial;
+                    el.appendChild(span);
+                };
 
-            const preview = document.getElementById('profileAvatarPreview');
-            if (preview) {
-                preview.className = 'w-24 h-24 relative flex items-center justify-center shrink-0 cursor-pointer';
-                preview.innerHTML = this.getSvg(rank, avatarUrl, { size: 92 });
-            }
+                if (isImg) {
+                    const img = document.createElement('img');
+                    img.src = rawAvatar;
+                    img.alt = displayName;
+                    img.draggable = false;
+                    img.referrerPolicy = 'no-referrer';
+                    img.className = 'w-full h-full rounded-full object-cover';
+                    img.onerror = () => {
+                        img.onerror = null;
+                        img.remove();
+                        renderInitial();
+                    };
+                    el.appendChild(img);
+                } else if (isEmoji) {
+                    el.classList.add(avatarColor);
+                    const span = document.createElement('span');
+                    span.className = 'select-none leading-none';
+                    span.style.fontSize = Math.max(14, Math.round(size * 0.48)) + 'px';
+                    span.textContent = rawAvatar;
+                    el.appendChild(span);
+                } else {
+                    renderInitial();
+                }
+            };
+            // Rank frames are reserved for the PvP 1v1 arena.
+            renderPlainAvatar('sanhMemberAvatar', 36);
+            renderPlainAvatar('sanhMemberDropdownAvatar', 34);
+            renderPlainAvatar('topUserAvatar', 36);
+            renderPlainAvatar('mobileTopAvatar', 38);
+            renderPlainAvatar('profileAvatarPreview', 92);
         },
-
         // Equip a rank frame
         equipRankFrame(rankKey) {
             const normalized = this.normalizeRank(rankKey);

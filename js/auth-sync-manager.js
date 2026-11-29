@@ -19,6 +19,13 @@
         lastActivityTimestamp: Date.now(),
         isSyncing: false,
         evtSource: null,
+        tabId: (() => {
+            try {
+                let id = sessionStorage.getItem('asm_tab_id');
+                if (!id) { id = 'tab_' + Math.random().toString(36).slice(2, 10); sessionStorage.setItem('asm_tab_id', id); }
+                return id;
+            } catch (e) { return 'tab_' + Math.random().toString(36).slice(2, 10); }
+        })(),
 
         // ---------------------------------------------------------------------
         // 1. NAMESPACE & STORAGE KEYS
@@ -190,6 +197,43 @@
             window.savedVocabItems = Array.isArray(ld.savedVocabItems) ? [...ld.savedVocabItems] : [];
             window.savedGrammarNotes = Array.isArray(ld.savedGrammarNotes) ? [...ld.savedGrammarNotes] : [];
 
+            if (ld.cefrTelemetry && typeof ld.cefrTelemetry === 'object') {
+                const mergeArr = (k, inc) => {
+                    if (!Array.isArray(inc) || !inc.length) return;
+                    try {
+                        const cur = JSON.parse(localStorage.getItem(k) || '[]');
+                        const merged = Array.from(new Set([...(Array.isArray(cur) ? cur : []), ...inc]));
+                        localStorage.setItem(k, JSON.stringify(merged));
+                    } catch (e) {}
+                };
+                mergeArr('cefr_completed_steps_v1', ld.cefrTelemetry.completedSteps);
+                mergeArr('cefr_passed_checks_v1', ld.cefrTelemetry.passedChecks);
+                mergeArr('vocab_mastered_words_v1', ld.cefrTelemetry.vocabMastered);
+                try {
+                    const gmInc = ld.cefrTelemetry.grammarMastered;
+                    if (gmInc && typeof gmInc === 'object') {
+                        const gmCur = JSON.parse(localStorage.getItem('grammar_mastered_topics_v1') || '{}') || {};
+                        Object.keys(gmInc).forEach(slug => {
+                            const best = Math.max(Number(gmCur[slug]?.bestPct || 0), Number(gmInc[slug]?.bestPct || 0));
+                            gmCur[slug] = { ...(gmInc[slug] || {}), ...(gmCur[slug] || {}), bestPct: best, passed: best >= 75 };
+                        });
+                        localStorage.setItem('grammar_mastered_topics_v1', JSON.stringify(gmCur));
+                    }
+                } catch (e) {}
+                const mergeMapArr = (k, inc) => {
+                    if (!inc || typeof inc !== 'object') return;
+                    try {
+                        const cur = JSON.parse(localStorage.getItem(k) || '{}') || {};
+                        Object.keys(inc).forEach(lv => {
+                            cur[lv] = Array.from(new Set([...(Array.isArray(cur[lv]) ? cur[lv] : []), ...(Array.isArray(inc[lv]) ? inc[lv] : [])]));
+                        });
+                        localStorage.setItem(k, JSON.stringify(cur));
+                    } catch (e) {}
+                };
+                mergeMapArr('cefr_audio_done_v1', ld.cefrTelemetry.audioDone);
+                mergeMapArr('dictation_done_by_level_v1', ld.cefrTelemetry.dictationDone);
+            }
+
             if (Array.isArray(ld.takeNotesList) && ld.takeNotesList.length > 0) {
                 window.takeNotesList = [...ld.takeNotesList];
                 window.activeNoteId = ld.takeNotesList[0].id;
@@ -342,7 +386,15 @@
                     savedVocabItems: Array.isArray(window.savedVocabItems) ? window.savedVocabItems : [],
                     takeNotesList: Array.isArray(window.takeNotesList) ? window.takeNotesList : [],
                     savedGrammarNotes: Array.isArray(window.savedGrammarNotes) ? window.savedGrammarNotes : [],
-                    savedWords: Array.isArray(window.state?.savedWords) ? window.state.savedWords : []
+                    savedWords: Array.isArray(window.state?.savedWords) ? window.state.savedWords : [],
+                    cefrTelemetry: {
+                        completedSteps: (() => { try { return JSON.parse(localStorage.getItem('cefr_completed_steps_v1') || '[]'); } catch (e) { return []; } })(),
+                        passedChecks: (() => { try { return JSON.parse(localStorage.getItem('cefr_passed_checks_v1') || '[]'); } catch (e) { return []; } })(),
+                        vocabMastered: (() => { try { return JSON.parse(localStorage.getItem('vocab_mastered_words_v1') || '[]'); } catch (e) { return []; } })(),
+                        grammarMastered: (() => { try { return JSON.parse(localStorage.getItem('grammar_mastered_topics_v1') || '{}'); } catch (e) { return {}; } })(),
+                        audioDone: (() => { try { return JSON.parse(localStorage.getItem('cefr_audio_done_v1') || '{}'); } catch (e) { return {}; } })(),
+                        dictationDone: (() => { try { return JSON.parse(localStorage.getItem('dictation_done_by_level_v1') || '{}'); } catch (e) { return {}; } })()
+                    }
                 },
                 lastUpdated: Date.now()
             };
@@ -395,6 +447,7 @@
             try {
                 const snapshot = this.collectCurrentSnapshot();
                 const payload = {
+                    deviceId: this.tabId,
                     userId: uid,
                     state: snapshot.stats,
                     learnedVocabItems: snapshot.learningData.learnedVocabItems,
@@ -515,6 +568,9 @@
                     try {
                         const payload = JSON.parse(e.data);
                         if (payload.type === 'SYNC_UPDATE' && payload.userId === uid && payload.data) {
+                            if (payload.senderDeviceId && (payload.senderDeviceId === this.tabId || payload.senderDeviceId === window.StudySync?.deviceId)) {
+                                return;
+                            }
                             console.log('🔄 [AuthSyncManager] Nhận cập nhật Realtime từ thiết bị khác.');
                             this.applyDataToState({
                                 stats: payload.data.state,

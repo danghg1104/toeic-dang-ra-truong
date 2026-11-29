@@ -13,8 +13,7 @@ const IPAHelper = require(path.join(__dirname, 'lib', 'dictionary', 'ipa-helper.
 const VocabAIService = require(path.join(__dirname, 'lib', 'vocab-ai-service.js'));
 const YouTubeLyricsService = require(path.join(__dirname, 'lib', 'youtube-lyrics-service.js'));
 
-// In-memory caches cho TTS và Static Assets siêu tốc
-const ttsAudioCache = new Map();
+// Human-only dictionary & media runtime (AI TTS disabled)
 const staticAssetCache = new Map();
 
 // Tự động nạp biến môi trường từ .env nếu tồn tại
@@ -53,6 +52,8 @@ const PORT = process.env.PORT || 3000;
 const PUBLIC_DIR = __dirname;
 // DATA_DIR can be isolated in tests; production keeps the existing data directory.
 const DATA_DIR = process.env.DATA_DIR ? path.resolve(process.env.DATA_DIR) : path.join(PUBLIC_DIR, 'data');
+const MEDIA_CACHE_DIR = path.join(DATA_DIR, '.media_cache');
+const LEGACY_AUDIO_CACHE_DIR = path.join(PUBLIC_DIR, 'a1-cram', '.audio_cache');
 const SESSION_SCHEMA_VERSION = 2;
 const PROFILES_DIR = path.join(DATA_DIR, 'profiles');
 const USERS_FILE = path.join(DATA_DIR, 'users_database.json');
@@ -62,6 +63,262 @@ const SESSIONS_FILE = path.join(DATA_DIR, 'sessions_database.json');
 // Khởi tạo các thư mục lưu trữ dữ liệu
 if (!fs.existsSync(DATA_DIR)) fs.mkdirSync(DATA_DIR, { recursive: true });
 if (!fs.existsSync(PROFILES_DIR)) fs.mkdirSync(PROFILES_DIR, { recursive: true });
+if (!fs.existsSync(MEDIA_CACHE_DIR)) fs.mkdirSync(MEDIA_CACHE_DIR, { recursive: true });
+
+// =========================================================================
+// INTERNAL CEFR AUDIO PACK LOADER (READ-ONLY) & ALLOWLISTED RANGE PROXY
+// =========================================================================
+let cefrPacksCache = null;
+const CEFR_MEDIA_ALLOWED_HOSTS = new Set([
+  'elllo.org', 'www.elllo.org', 'media.elllo.org',
+  'soundgrammar.com', 'www.soundgrammar.com',
+  'talkenglish.com', 'www.talkenglish.com',
+  'bestmytest.com', 'www.bestmytest.com',
+  'dailydictation.com', 'www.dailydictation.com', 'cdn.dailydictation.com',
+  'archive.org', 'ia800100.us.archive.org', 'ia600100.us.archive.org'
+]);
+
+function isAllowedMediaHost(rawUrl) {
+  try {
+    const parsed = new URL(rawUrl);
+    if (parsed.protocol !== 'https:' && parsed.protocol !== 'http:') return false;
+    const host = parsed.hostname.toLowerCase();
+    if (CEFR_MEDIA_ALLOWED_HOSTS.has(host)) return true;
+    for (const h of CEFR_MEDIA_ALLOWED_HOSTS) {
+      if (host.endsWith('.' + h)) return true;
+    }
+    return false;
+  } catch (e) {
+    return false;
+  }
+}
+
+function stripExternalBrands(str) {
+  return String(str || '')
+    .replace(/TalkEnglish\s*#?(\d*)\s*·?\s*/gi, 'Hội thoại Thực tế #$1 ')
+    .replace(/ELLLO|SoundGrammar|BestMyTest|DailyDictation/gi, 'Studio Nội bộ')
+    .replace(/\s{2,}/g, ' ')
+    .trim();
+}
+
+function buildSmartClozeAndKeywords(transcriptLines) {
+  const lines = Array.isArray(transcriptLines) ? transcriptLines : [];
+  const joined = lines.join(' ');
+  const stopWords = new Set(['about', 'there', 'their', 'would', 'could', 'should', 'where', 'which', 'these', 'those', 'hello', 'really', 'going', 'doing', 'today', 'woman', 'conversation', 'first', 'great', 'thanks', 'thank', 'maybe', 'think']);
+  const words = joined.toLowerCase().match(/\b[a-z]{5,}\b/g) || [];
+  const freq = new Map();
+  words.forEach(w => {
+    if (!stopWords.has(w)) freq.set(w, (freq.get(w) || 0) + 1);
+  });
+  const keywords = Array.from(freq.entries())
+    .sort((a, b) => b[1] - a[1])
+    .slice(0, 6)
+    .map(([w]) => w);
+
+  const clozeItems = [];
+  for (let i = 0; i < lines.length && clozeItems.length < 4; i++) {
+    const line = String(lines[i] || '').replace(/^(Man|Woman|A|B|Speaker\s*\d*)\s*:\s*/i, '').trim();
+    if (!line || /^Conversation\s+\d+$/i.test(line)) continue;
+    const targetMatch = line.match(/\b(\d{1,4}(?::\d{2})?|[A-Z][a-z]{3,}|[a-z]{6,})\b/);
+    if (targetMatch && targetMatch[1]) {
+      const answer = targetMatch[1];
+      const prompt = line.replace(new RegExp('\\b' + answer.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + '\\b'), '______');
+      if (prompt !== line) clozeItems.push({ prompt, answer });
+    }
+  }
+  return { keywords, clozeItems };
+}
+
+function loadCefrPacks() {
+  if (cefrPacksCache) return cefrPacksCache;
+  const levels = { A1: [], A2: [], B1: [], B2: [], C1: [], C2: [] };
+  const trackUrlMap = new Map();
+  const a1Dir = path.join(PUBLIC_DIR, 'a1-cram');
+
+  const ingestItem = (levelKey, item, idx, fallbackCategory) => {
+    if (!item) return;
+    const mp3 = String(item.mp3Url || item.audioUrl || '').trim();
+    if (!mp3 || !isAllowedMediaHost(mp3)) return;
+    const safeKey = `${levelKey.toLowerCase()}_${String(item.id || idx).replace(/[^a-z0-9_-]/gi, '_')}`;
+    trackUrlMap.set(safeKey, mp3);
+    const transcript = Array.isArray(item.transcript)
+      ? item.transcript.map(stripExternalBrands).filter(Boolean)
+      : String(item.transcript || '').split(/\r?\n/).map(stripExternalBrands).filter(Boolean);
+    const quiz = Array.isArray(item.quiz) ? item.quiz.map(q => ({
+      q: stripExternalBrands(q.q || q.question || ''),
+      options: Array.isArray(q.options) ? q.options.map(stripExternalBrands) : [],
+      answer: q.answer !== undefined ? q.answer : q.ans
+    })) : [];
+    const { keywords, clozeItems } = buildSmartClozeAndKeywords(transcript);
+    levels[levelKey].push({
+      key: safeKey,
+      level: levelKey,
+      category: stripExternalBrands(item.category || fallbackCategory),
+      title: stripExternalBrands(item.title || `Bài nghe ${levelKey} #${idx + 1}`),
+      blurb: stripExternalBrands(item.blurb || ''),
+      audioUrl: `/api/media/track?key=${encodeURIComponent(safeKey)}`,
+      transcript,
+      keywords,
+      clozeItems,
+      quiz
+    });
+  };
+
+  for (const lvl of ['A1', 'A2', 'B1', 'B2']) {
+    const file = path.join(a1Dir, `elllo_${lvl.toLowerCase()}_data.json`);
+    if (fs.existsSync(file)) {
+      try {
+        const parsed = JSON.parse(fs.readFileSync(file, 'utf8'));
+        (parsed.lessons || []).forEach((it, idx) => ingestItem(lvl, it, idx, `Hội thoại chuẩn ${lvl}`));
+      } catch (e) {}
+    }
+  }
+
+  const realFile = path.join(a1Dir, 'realistic_listening_data.json');
+  if (fs.existsSync(realFile)) {
+    try {
+      const parsed = JSON.parse(fs.readFileSync(realFile, 'utf8'));
+      (parsed.teBasic || []).forEach((it, idx) => ingestItem('A2', it, idx, 'Hội thoại Đời sống (Cơ bản)'));
+      (parsed.teInter || []).forEach((it, idx) => ingestItem('B1', it, idx, 'Hội thoại Giao tiếp (Trung cấp)'));
+      (parsed.mixer || []).forEach((it, idx) => ingestItem('B2', it, idx, 'Đa giọng Bản xứ (Nâng cao)'));
+    } catch (e) {}
+  }
+
+  const academicFile = path.join(__dirname, 'data', 'cefr_academic_packs.json');
+  if (fs.existsSync(academicFile)) {
+    try {
+      const parsed = JSON.parse(fs.readFileSync(academicFile, 'utf8'));
+      for (const lvl of ['C1', 'C2']) {
+        (parsed[lvl] || []).forEach((item, idx) => {
+          const transcript = Array.isArray(item.transcript)
+            ? item.transcript.map(stripExternalBrands).filter(Boolean)
+            : String(item.transcript || '').split(/\r?\n/).map(stripExternalBrands).filter(Boolean);
+          const quiz = Array.isArray(item.quiz) ? item.quiz.map(q => ({
+            q: stripExternalBrands(q.q || q.question || ''),
+            options: Array.isArray(q.options) ? q.options.map(stripExternalBrands) : [],
+            answer: q.answer !== undefined ? q.answer : q.ans
+          })) : [];
+          const { keywords, clozeItems } = buildSmartClozeAndKeywords(transcript);
+          const accent = String(item.accent || 'US').toUpperCase() === 'UK' ? 'UK' : 'US';
+          const lang = accent === 'UK' ? 'en-GB' : 'en-US';
+          const snippet = transcript.join(' ').replace(/\s+/g, ' ').trim().slice(0, 260);
+          levels[lvl].push({
+            key: `${lvl.toLowerCase()}_${String(item.id || idx).replace(/[^a-z0-9_-]/gi, '_')}`,
+            level: lvl,
+            category: stripExternalBrands(item.category || `Học thuật ${lvl}`),
+            title: stripExternalBrands(item.title || `Bài nghe ${lvl} #${idx + 1}`),
+            blurb: stripExternalBrands(item.blurb || ''),
+            audioUrl: '',
+            transcript,
+            keywords,
+            clozeItems,
+            quiz
+          });
+        });
+      }
+    } catch (e) {}
+  }
+
+  cefrPacksCache = { levels, trackUrlMap };
+  return cefrPacksCache;
+}
+
+function sendFileWithRange(req, res, filePath, contentType) {
+  const stat = fs.statSync(filePath);
+  const total = stat.size;
+  const rangeHeader = req.headers.range;
+  const baseHeaders = {
+    'Content-Type': contentType || 'audio/mpeg',
+    'Accept-Ranges': 'bytes',
+    'Cache-Control': 'public, max-age=86400',
+    ...getCorsHeaders(req)
+  };
+  if (rangeHeader) {
+    const m = /^bytes=(\d*)-(\d*)$/.exec(rangeHeader.trim());
+    if (!m) {
+      res.writeHead(416, { ...baseHeaders, 'Content-Range': `bytes */${total}` });
+      return res.end();
+    }
+    const start = m[1] ? parseInt(m[1], 10) : Math.max(0, total - parseInt(m[2], 10));
+    const end = m[1] && m[2] ? Math.min(parseInt(m[2], 10), total - 1) : total - 1;
+    if (start >= total || start > end || Number.isNaN(start) || Number.isNaN(end)) {
+      res.writeHead(416, { ...baseHeaders, 'Content-Range': `bytes */${total}` });
+      return res.end();
+    }
+    res.writeHead(206, {
+      ...baseHeaders,
+      'Content-Range': `bytes ${start}-${end}/${total}`,
+      'Content-Length': (end - start) + 1
+    });
+    fs.createReadStream(filePath, { start, end }).pipe(res);
+  } else {
+    res.writeHead(200, { ...baseHeaders, 'Content-Length': total });
+    fs.createReadStream(filePath).pipe(res);
+  }
+}
+
+function fetchToFileAndServe(req, res, targetUrl, destFile, redirectsLeft = 3) {
+  if (!isAllowedMediaHost(targetUrl)) {
+    res.writeHead(403, { 'Content-Type': 'application/json; charset=UTF-8', ...getCorsHeaders(req) });
+    return res.end(JSON.stringify({ success: false, error: 'Media host not allowed' }));
+  }
+  const client = targetUrl.startsWith('https:') ? https : http;
+  const upReq = client.get(targetUrl, { timeout: 15000, headers: { 'User-Agent': 'Mozilla/5.0' } }, upRes => {
+    if (upRes.statusCode >= 300 && upRes.statusCode < 400 && upRes.headers.location && redirectsLeft > 0) {
+      upRes.resume();
+      const nextUrl = new URL(upRes.headers.location, targetUrl).toString();
+      return fetchToFileAndServe(req, res, nextUrl, destFile, redirectsLeft - 1);
+    }
+    if (upRes.statusCode !== 200) {
+      upRes.resume();
+      res.writeHead(upRes.statusCode || 502, { 'Content-Type': 'text/plain; charset=UTF-8', ...getCorsHeaders(req) });
+      return res.end('Upstream media error');
+    }
+    const tmpFile = destFile + '.tmp.' + Date.now();
+    const out = fs.createWriteStream(tmpFile);
+    upRes.pipe(out);
+    out.on('finish', () => {
+      try {
+        if (!fs.existsSync(MEDIA_CACHE_DIR)) fs.mkdirSync(MEDIA_CACHE_DIR, { recursive: true });
+        fs.renameSync(tmpFile, destFile);
+        sendFileWithRange(req, res, destFile, upRes.headers['content-type'] || 'audio/mpeg');
+      } catch (err) {
+        res.writeHead(500, { 'Content-Type': 'text/plain; charset=UTF-8', ...getCorsHeaders(req) });
+        res.end('Cache write failed');
+      }
+    });
+    out.on('error', () => {
+      try { fs.unlinkSync(tmpFile); } catch (e) {}
+      res.writeHead(500, { 'Content-Type': 'text/plain; charset=UTF-8', ...getCorsHeaders(req) });
+      res.end('Cache stream failed');
+    });
+  });
+  upReq.on('timeout', () => { upReq.destroy(); });
+  upReq.on('error', () => {
+    if (!res.headersSent) {
+      res.writeHead(502, { 'Content-Type': 'text/plain; charset=UTF-8', ...getCorsHeaders(req) });
+      res.end('Media fetch failed');
+    }
+  });
+}
+
+function streamCachedOrProxyMedia(req, res, targetUrl) {
+  if (!isAllowedMediaHost(targetUrl)) {
+    res.writeHead(403, { 'Content-Type': 'application/json; charset=UTF-8', ...getCorsHeaders(req) });
+    return res.end(JSON.stringify({ success: false, error: 'Host not permitted' }));
+  }
+  const hash = crypto.createHash('sha1').update(targetUrl).digest('hex');
+  const ext = path.extname(new URL(targetUrl).pathname || '') || '.mp3';
+  const legacyHit = path.join(LEGACY_AUDIO_CACHE_DIR, `${hash}${ext}`);
+  if (fs.existsSync(legacyHit)) {
+    return sendFileWithRange(req, res, legacyHit, 'audio/mpeg');
+  }
+  const cacheHit = path.join(MEDIA_CACHE_DIR, `${hash}${ext}`);
+  if (fs.existsSync(cacheHit)) {
+    return sendFileWithRange(req, res, cacheHit, 'audio/mpeg');
+  }
+  fetchToFileAndServe(req, res, targetUrl, cacheHit);
+}
 
 function getLocalIp() {
   const interfaces = os.networkInterfaces();
@@ -281,13 +538,14 @@ function getCorsHeaders(req) {
 }
 
 function isPrivateStaticPath(requestPath) {
+  if (typeof requestPath !== 'string' || requestPath.includes('\0') || requestPath.includes('\\')) return true;
   const parts = requestPath.split('/').filter(Boolean);
   const lower = parts.map(part => part.toLowerCase());
   if (lower.some(part => part.startsWith('.'))) return true;
 
   const blockedSegments = new Set([
     'node_modules', 'data_backup_pre_auth', 'tests', 'scripts', 'lib', 'src',
-    'certs', 'android', 'www', 'scratch', 'docs', 'deploy',
+    'certs', 'android', 'www', 'scratch', 'docs', 'deploy', 'recordings',
     'reports_p4_screenshots', '_checkpoint_pre_dictionary_upgrade',
     '_checkpoint_pre_sidebar_toggle', '_checkpoint_pre_ui_revamp'
   ]);
@@ -300,17 +558,17 @@ function isPrivateStaticPath(requestPath) {
     if (dataSegmentIndex !== 0) return true;
     const dataPath = lower.slice(1);
     const publicRootDataFiles = new Set(['dictionary_lexicon.json', 'dictionary_lemmas.json']);
-    const publicDataDirectories = new Set(['ets2026', 'ocr_lang']);
+    const publicDataDirectories = new Set(['ocr_lang', 'ets2026', 'dailydictation']);
     if (dataPath.length === 0) return true;
     if (dataPath.length === 1 && publicRootDataFiles.has(dataPath[0])) return false;
     if (!publicDataDirectories.has(dataPath[0])) return true;
-    if (dataPath[0] === 'ets2026') {
-      if (dataPath.length !== 2) return true;
-      return !/^(?:test(?:0[1-9]|10)_full\.json|tests_index\.json)$/i.test(dataPath[1]);
-    }
     if (dataPath[0] === 'ocr_lang') {
       if (dataPath.length !== 2) return true;
       return !/^(?:eng|vie)\.traineddata\.gz$/i.test(dataPath[1]);
+    }
+    if (dataPath[0] === 'ets2026' || dataPath[0] === 'dailydictation') {
+      if (dataPath.length !== 2) return true;
+      return !dataPath[1].endsWith('.json');
     }
     return true;
   }
@@ -319,7 +577,8 @@ function isPrivateStaticPath(requestPath) {
     'index.html', 'manifest.json', 'sw.js', 'favicon.ico', 'app.ico',
     'icon-192.png', 'icon-512.png', 'icon-maskable-512.png',
     'icon-totoro-192.png', 'icon-totoro-512.png',
-    'icon-totoro-maskable-512.png', 'casio_cam_sender.html'
+    'icon-totoro-maskable-512.png', 'casio_cam_sender.html',
+    'preview_casio_3d.html', 'preview_diy_device_3d.html'
   ]);
   if (parts.length === 1 && path.extname(parts[0]) && !publicRootFiles.has(lower[0])) return true;
   return false;
@@ -1590,8 +1849,8 @@ function formatTier3StandardEntry(rawQuery, item, prepInfo) {
     rootForm: rootForm,
     ipa: { us: ipaUs, uk: ipaUk },
     audio: {
-      us: item.audio?.us || `/api/tts?text=${encodeURIComponent(rootForm)}&accent=US&lang=en-US`,
-      uk: item.audio?.uk || `/api/tts?text=${encodeURIComponent(rootForm)}&accent=UK&lang=en-GB`
+      us: item.audio?.us || '',
+      uk: item.audio?.uk || ''
     },
     pos: pos,
     vietnameseMeaning: vi,
@@ -1683,8 +1942,8 @@ function synthesizeLinguisticCompoundEntry(rawWord, prepInfo, callback) {
       rootForm: target,
       ipa: { us: genIpas.us, uk: genIpas.uk },
       audio: {
-        us: `/api/tts?text=${encodeURIComponent(target)}&accent=US&lang=en-US`,
-        uk: `/api/tts?text=${encodeURIComponent(target)}&accent=UK&lang=en-GB`
+        us: '',
+        uk: ''
       },
       pos: pos,
       vietnameseMeaning: viTranslation,
@@ -1935,8 +2194,8 @@ function handleDictionaryLookup(rawWord, callback) {
     }
     if (!entry.audio) {
       entry.audio = {
-        us: `/api/tts?text=${encodeURIComponent(termWord)}&accent=US&lang=en-US`,
-        uk: `/api/tts?text=${encodeURIComponent(termWord)}&accent=UK&lang=en-GB`
+        us: '',
+        uk: ''
       };
     }
     return callback({ success: true, fromTier1: true, fromCache: true, data: entry });
@@ -2008,8 +2267,6 @@ function handleDictionaryLookup(rawWord, callback) {
           ipaUs = IPAHelper.sanitizeIpaString(ipaUs, queryToFetch, 'US') || fallbackIpa.us;
           ipaUk = IPAHelper.sanitizeIpaString(ipaUk, queryToFetch, 'UK') || fallbackIpa.uk || ipaUs;
           phonetic = ipaUs;
-          if (!audioUs) audioUs = `/api/tts?text=${encodeURIComponent(queryToFetch)}&accent=US&lang=en-US`;
-          if (!audioUk) audioUk = `/api/tts?text=${encodeURIComponent(queryToFetch)}&accent=UK&lang=en-GB`;
 
           if (Array.isArray(item.meanings) && item.meanings.length > 0) {
             const posList = [...new Set(item.meanings.map(m => m.partOfSpeech.charAt(0).toUpperCase() + m.partOfSpeech.slice(1)))];
@@ -2337,6 +2594,79 @@ function parseJsonBody(req, res, callback) {
 const webrtcSignalRooms = new Map();
 const datamuseResponseCache = new Map();
 const datamuseRateLimit = new Map();
+const dictionaryFreeResponseCache = new Map();
+const dictionaryFreeRateLimit = new Map();
+let dictionaryFreeRateLimitLastPruneMinute = 0;
+
+// Rate limiting & auth protection for AI endpoints
+const aiEndpointsRateLimit = new Map();
+let aiEndpointsRateLimitLastPruneMinute = 0;
+
+function checkAiEndpointSecurity(req, res) {
+  // 1. Kiểm tra header Authorization nếu có
+  const rawAuthHeader = req.headers['authorization'];
+  if (rawAuthHeader !== undefined && rawAuthHeader !== null) {
+    const authHeader = typeof rawAuthHeader === 'string' ? rawAuthHeader.trim() : '';
+    if (authHeader) {
+      if (!/^bearer(\s+.*)?$/i.test(authHeader)) {
+        res.writeHead(401, {
+          'Content-Type': 'application/json; charset=UTF-8',
+          ...getCorsHeaders(req)
+        });
+        res.end(JSON.stringify({ success: false, error: 'Scheme xác thực không được hỗ trợ hoặc tiêu đề không hợp lệ.' }));
+        return false;
+      }
+      const token = authHeader.replace(/^bearer\s*/i, '').trim();
+      if (!token) {
+        res.writeHead(401, {
+          'Content-Type': 'application/json; charset=UTF-8',
+          ...getCorsHeaders(req)
+        });
+        res.end(JSON.stringify({ success: false, error: 'Token xác thực không được để trống.' }));
+        return false;
+      }
+      const session = getSession(token);
+      if (!session) {
+        res.writeHead(401, {
+          'Content-Type': 'application/json; charset=UTF-8',
+          ...getCorsHeaders(req)
+        });
+        res.end(JSON.stringify({ success: false, error: 'Phiên làm việc không hợp lệ hoặc đã hết hạn.' }));
+        return false;
+      }
+    }
+  }
+
+  // 2. IP Rate Limiting chống lạm dụng & spam AI
+  const clientIp = String(req.socket?.remoteAddress || req.headers['x-forwarded-for'] || 'unknown').split(',')[0].trim();
+  const minute = Math.floor(Date.now() / 60000);
+  if (minute > aiEndpointsRateLimitLastPruneMinute) {
+    aiEndpointsRateLimitLastPruneMinute = minute;
+    for (const [ip, entry] of aiEndpointsRateLimit) {
+      if (entry.minute < minute) aiEndpointsRateLimit.delete(ip);
+    }
+  }
+  if (!aiEndpointsRateLimit.has(clientIp) && aiEndpointsRateLimit.size >= 5000) {
+    const oldestIp = aiEndpointsRateLimit.keys().next().value;
+    if (oldestIp !== undefined) aiEndpointsRateLimit.delete(oldestIp);
+  }
+  const currentLimit = aiEndpointsRateLimit.get(clientIp);
+  const count = currentLimit && currentLimit.minute === minute ? currentLimit.count + 1 : 1;
+  aiEndpointsRateLimit.set(clientIp, { minute, count });
+
+  const isTestEnv = process.env.NODE_ENV === 'test' || process.env.PORT === '3999';
+  const maxRequests = Number(process.env.AI_RATE_LIMIT) || (isTestEnv ? 120 : 60);
+  if (count > maxRequests) {
+    res.writeHead(429, {
+      'Content-Type': 'application/json; charset=UTF-8',
+      'Retry-After': '60',
+      ...getCorsHeaders(req)
+    });
+    res.end(JSON.stringify({ success: false, error: 'Tần suất gọi AI vượt quá giới hạn cho phép. Vui lòng thử lại sau 1 phút.' }));
+    return false;
+  }
+  return true;
+}
 
 async function handleRequest(req, res) {
   let parsedRequestUrl;
@@ -2363,6 +2693,102 @@ async function handleRequest(req, res) {
   if (req.method === 'OPTIONS') {
     res.writeHead(204, { ...getCorsHeaders(req) });
     res.end();
+    return;
+  }
+
+  // =========================================================================
+  // API: DICTIONARYAPI.DEV SAME-ORIGIN PROXY (FIX CORS; FIXED UPSTREAM ONLY)
+  // =========================================================================
+  if (reqPath === '/api/dictionary/free') {
+    if (req.method !== 'GET') {
+      res.writeHead(405, { 'Content-Type': 'application/json; charset=UTF-8', 'Allow': 'GET', ...getCorsHeaders(req) });
+      res.end(JSON.stringify({ success: false, error: 'Method not allowed' }));
+      return;
+    }
+
+    let invalid = false;
+    for (const [key, value] of queryParams.entries()) {
+      if (key !== 'word' || typeof value !== 'string' || value.length > 64 || /[\u0000-\u001f\u007f]/.test(value)) {
+        invalid = true;
+        break;
+      }
+    }
+    const rawWord = (queryParams.get('word') || '').trim();
+    const word = rawWord.toLowerCase();
+    if (invalid || !word || word.length > 60 || !/^[a-z]+(?:[-'][a-z]+)*$/.test(word)) {
+      res.writeHead(400, { 'Content-Type': 'application/json; charset=UTF-8', ...getCorsHeaders(req) });
+      res.end(JSON.stringify({ success: false, error: 'Invalid English dictionary word' }));
+      return;
+    }
+
+    const cached = dictionaryFreeResponseCache.get(word);
+    if (cached && cached.expiresAt > Date.now()) {
+      res.writeHead(cached.status, {
+        'Content-Type': 'application/json; charset=UTF-8',
+        'Cache-Control': cached.status === 200 ? 'public, max-age=3600, stale-while-revalidate=21600' : 'public, max-age=300',
+        ...getCorsHeaders(req)
+      });
+      res.end(cached.body);
+      return;
+    }
+
+    const clientIp = String(req.socket?.remoteAddress || 'unknown');
+    const minute = Math.floor(Date.now() / 60000);
+    if (minute > dictionaryFreeRateLimitLastPruneMinute) {
+      dictionaryFreeRateLimitLastPruneMinute = minute;
+      for (const [ip, entry] of dictionaryFreeRateLimit) {
+        if (entry.minute < minute) dictionaryFreeRateLimit.delete(ip);
+      }
+    }
+    if (!dictionaryFreeRateLimit.has(clientIp) && dictionaryFreeRateLimit.size >= 5000) {
+      const oldestIp = dictionaryFreeRateLimit.keys().next().value;
+      if (oldestIp !== undefined) dictionaryFreeRateLimit.delete(oldestIp);
+    }
+    const currentLimit = dictionaryFreeRateLimit.get(clientIp);
+    const count = currentLimit && currentLimit.minute === minute ? currentLimit.count + 1 : 1;
+    dictionaryFreeRateLimit.set(clientIp, { minute, count });
+    if (count > 90) {
+      res.writeHead(429, { 'Content-Type': 'application/json; charset=UTF-8', 'Retry-After': '60', ...getCorsHeaders(req) });
+      res.end(JSON.stringify({ success: false, error: 'Dictionary lookup rate limit exceeded' }));
+      return;
+    }
+
+    const controller = new AbortController();
+    const timeout = setTimeout(() => controller.abort(), 5000);
+    try {
+      const upstream = await fetch('https://api.dictionaryapi.dev/api/v2/entries/en/' + encodeURIComponent(word), {
+        method: 'GET',
+        headers: { 'Accept': 'application/json' },
+        signal: controller.signal
+      });
+      const bodyText = await upstream.text();
+      if (bodyText.length > 256 * 1024) throw new Error('Dictionary response too large');
+      let parsed;
+      try { parsed = JSON.parse(bodyText); }
+      catch (e) { throw new Error('Invalid dictionary upstream JSON'); }
+      if (upstream.ok && (!Array.isArray(parsed) || parsed.length > 20)) throw new Error('Unexpected dictionary response shape');
+      const body = JSON.stringify(parsed);
+      const cacheTtl = upstream.status === 200 ? 12 * 60 * 60 * 1000 : upstream.status === 404 ? 5 * 60 * 1000 : 0;
+      if (cacheTtl) {
+        if (dictionaryFreeResponseCache.size > 1500) {
+          const firstKey = dictionaryFreeResponseCache.keys().next().value;
+          if (firstKey) dictionaryFreeResponseCache.delete(firstKey);
+        }
+        dictionaryFreeResponseCache.set(word, { status: upstream.status, body, expiresAt: Date.now() + cacheTtl });
+      }
+      res.writeHead(upstream.status, {
+        'Content-Type': 'application/json; charset=UTF-8',
+        'Cache-Control': upstream.status === 200 ? 'public, max-age=3600, stale-while-revalidate=21600' : 'public, max-age=300',
+        ...getCorsHeaders(req)
+      });
+      res.end(body);
+    } catch (err) {
+      const status = err.name === 'AbortError' ? 504 : 502;
+      res.writeHead(status, { 'Content-Type': 'application/json; charset=UTF-8', ...getCorsHeaders(req) });
+      res.end(JSON.stringify({ success: false, error: 'Dictionary service temporarily unavailable' }));
+    } finally {
+      clearTimeout(timeout);
+    }
     return;
   }
 
@@ -2636,79 +3062,10 @@ async function handleRequest(req, res) {
     return;
   }
 
-  // =========================================================================
-  // API: TEXT-TO-SPEECH PROXY (CHUẨN BẢN XỨ MP3 - 100% TƯƠNG THÍCH MỌI ĐIỆN THOẠI)
-  // Tầng 2: Hỗ trợ phân luồng chuẩn xác US (en-US) vs UK (en-GB) và In-Memory Caching
-  // =========================================================================
+  // AI TTS disabled: only real human dictionary / studio audio is served
   if (reqPath === '/api/tts') {
-    const text = queryParams.get('text') || '';
-    const rawAccent = (queryParams.get('accent') || '').toUpperCase();
-    const rawLang = queryParams.get('lang') || '';
-
-    if (!text.trim()) {
-      res.writeHead(400, { 'Content-Type': 'application/json', 'Access-Control-Allow-Origin': '*' });
-      return res.end(JSON.stringify({ error: 'Missing text parameter' }));
-    }
-
-    // Phân luồng nghiêm ngặt theo accent US vs UK
-    const isUk = rawAccent === 'UK' || rawLang === 'en-GB' || rawLang.startsWith('en-GB');
-    const targetLang = isUk ? 'en-GB' : 'en-US';
-
-    const cleanText = text.replace(/[\r\n\t]+/g, ' ').trim().slice(0, 300);
-    const cacheKey = `${targetLang}:${cleanText.toLowerCase()}`;
-
-    // Kiểm tra cache trong RAM để phản hồi ngay lập tức 0ms
-    if (ttsAudioCache.has(cacheKey)) {
-      const cachedBuf = ttsAudioCache.get(cacheKey);
-      res.writeHead(200, {
-        'Content-Type': 'audio/mpeg',
-        'Content-Length': cachedBuf.length,
-        'Access-Control-Allow-Origin': '*',
-        'Cache-Control': 'public, max-age=86400'
-      });
-      return res.end(cachedBuf);
-    }
-
-    const ttsUrl = `https://translate.google.com/translate_tts?ie=UTF-8&tl=${encodeURIComponent(targetLang)}&client=tw-ob&q=${encodeURIComponent(cleanText)}`;
-
-    const ttsReq = https.get(ttsUrl, {
-      headers: {
-        'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36',
-        'Referer': 'https://translate.google.com/'
-      }
-    }, (ttsRes) => {
-      if (ttsRes.statusCode === 200) {
-        const chunks = [];
-        ttsRes.on('data', chunk => chunks.push(chunk));
-        ttsRes.on('end', () => {
-          const buffer = Buffer.concat(chunks);
-          if (buffer.length > 0) {
-            // Giới hạn bộ đệm LRU 1000 file audio
-            if (ttsAudioCache.size > 1000) {
-              const firstKey = ttsAudioCache.keys().next().value;
-              ttsAudioCache.delete(firstKey);
-            }
-            ttsAudioCache.set(cacheKey, buffer);
-          }
-          res.writeHead(200, {
-            'Content-Type': 'audio/mpeg',
-            'Content-Length': buffer.length,
-            'Access-Control-Allow-Origin': '*',
-            'Cache-Control': 'public, max-age=86400'
-          });
-          res.end(buffer);
-        });
-      } else {
-        res.writeHead(ttsRes.statusCode || 500, { 'Content-Type': 'application/json', 'Access-Control-Allow-Origin': '*' });
-        res.end(JSON.stringify({ error: 'TTS upstream status ' + ttsRes.statusCode }));
-      }
-    });
-
-    ttsReq.on('error', (err) => {
-      res.writeHead(500, { 'Content-Type': 'application/json', 'Access-Control-Allow-Origin': '*' });
-      res.end(JSON.stringify({ error: err.message }));
-    });
-    return;
+    res.writeHead(410, { 'Content-Type': 'application/json; charset=UTF-8', 'Access-Control-Allow-Origin': '*' });
+    return res.end(JSON.stringify({ error: 'AI TTS disabled: human recordings only' }));
   }
 
   // =========================================================================
@@ -2846,7 +3203,7 @@ async function handleRequest(req, res) {
       targetScore: profile.targetScore || user.targetScore || '',
       examDate: profile.examDate || user.examDate || '',
       diagnosticResults: profile.diagnosticResults || user.diagnosticResults || null,
-      completedNodes: profile.completedNodes || user.completedNodes || []
+      completedNodes: Array.isArray(profile.completedNodes) && profile.completedNodes.length ? profile.completedNodes : (Array.isArray(user.completedNodes) ? user.completedNodes : [])
     };
     delete safeUser.password;
     res.writeHead(200, {
@@ -3237,26 +3594,51 @@ async function handleRequest(req, res) {
     return;
   }
 
-  // 4b. Khôi phục mật khẩu (POST /api/auth/reset-password)
+  // 4b. Khôi phục mật khẩu (POST /api/auth/reset-password) - Yêu cầu xác thực phiên hoặc mật khẩu hiện tại
   if (reqPath === '/api/auth/reset-password' && req.method === 'POST') {
+    const sessionUserId = getAuthenticatedUserId(req);
     parseJsonBody(req, res, payload => {
-      const { email, newPassword } = payload || {};
+      const { email, currentPassword, newPassword } = payload || {};
       const cleanEmail = (email || '').trim().toLowerCase();
-      if (!cleanEmail) {
-        res.writeHead(400, { 'Content-Type': 'application/json; charset=UTF-8', ...getCorsHeaders(req) });
-        return res.end(JSON.stringify({ success: false, error: 'Vui lòng cung cấp địa chỉ email tài khoản!' }));
-      }
-      if (!newPassword || newPassword.length < 6) {
+
+      if (!newPassword || typeof newPassword !== 'string' || newPassword.length < 6) {
         res.writeHead(400, { 'Content-Type': 'application/json; charset=UTF-8', ...getCorsHeaders(req) });
         return res.end(JSON.stringify({ success: false, error: 'Mật khẩu mới phải có ít nhất 6 ký tự!' }));
       }
+
       const users = loadUsersDatabase();
-      const user = users.find(u => (u.email && u.email.toLowerCase() === cleanEmail) || (u.username && u.username.toLowerCase() === cleanEmail));
-      if (!user) {
-        res.writeHead(404, { 'Content-Type': 'application/json; charset=UTF-8', ...getCorsHeaders(req) });
-        return res.end(JSON.stringify({ success: false, error: 'Không tìm thấy tài khoản với email này!' }));
+      let targetUser = null;
+
+      if (sessionUserId) {
+        targetUser = users.find(u => u.id === sessionUserId);
+        if (!targetUser && cleanEmail) {
+          targetUser = users.find(u => (u.email && u.email.toLowerCase() === cleanEmail) || (u.username && u.username.toLowerCase() === cleanEmail));
+        }
+      } else {
+        if (!cleanEmail) {
+          res.writeHead(400, { 'Content-Type': 'application/json; charset=UTF-8', ...getCorsHeaders(req) });
+          return res.end(JSON.stringify({ success: false, error: 'Vui lòng cung cấp địa chỉ email tài khoản!' }));
+        }
+        if (!currentPassword || typeof currentPassword !== 'string') {
+          res.writeHead(401, { 'Content-Type': 'application/json; charset=UTF-8', ...getCorsHeaders(req) });
+          return res.end(JSON.stringify({ success: false, error: 'Yêu cầu đăng nhập hoặc cung cấp mật khẩu hiện tại để xác thực!' }));
+        }
+        targetUser = users.find(u => (u.email && u.email.toLowerCase() === cleanEmail) || (u.username && u.username.toLowerCase() === cleanEmail));
       }
-      user.password = hashPassword(newPassword);
+
+      if (!targetUser) {
+        res.writeHead(404, { 'Content-Type': 'application/json; charset=UTF-8', ...getCorsHeaders(req) });
+        return res.end(JSON.stringify({ success: false, error: 'Không tìm thấy tài khoản!' }));
+      }
+
+      if (!sessionUserId || currentPassword) {
+        if (!currentPassword || !verifyPassword(currentPassword, targetUser.password)) {
+          res.writeHead(sessionUserId ? 400 : 401, { 'Content-Type': 'application/json; charset=UTF-8', ...getCorsHeaders(req) });
+          return res.end(JSON.stringify({ success: false, error: 'Mật khẩu hiện tại không chính xác!' }));
+        }
+      }
+
+      targetUser.password = hashPassword(newPassword);
       saveUsersDatabase(users);
       res.writeHead(200, { 'Content-Type': 'application/json; charset=UTF-8', ...getCorsHeaders(req) });
       return res.end(JSON.stringify({ success: true, message: 'Đổi mật khẩu thành công! Bạn có thể đăng nhập ngay.' }));
@@ -3352,6 +3734,7 @@ async function handleRequest(req, res) {
   // ENDPOINT: AI "VÌ SAO EM SAI?" EXPLANATION GATEWAY (GEMINI 3.8 FLASH)
   // =========================================================================
   if (reqPath === '/api/ai/explain-mistake' && req.method === 'POST') {
+    if (!checkAiEndpointSecurity(req, res)) return;
     parseJsonBody(req, res, async payload => {
       try {
         const { question, userAnswer, correctAnswer, part, trapCategory } = payload || {};
@@ -3384,6 +3767,51 @@ async function handleRequest(req, res) {
         });
         res.end(JSON.stringify({ success: false, error: err.message }));
       }
+    });
+    return;
+  }
+
+  if (reqPath === '/api/ai/grade-writing' && req.method === 'POST') {
+    if (!checkAiEndpointSecurity(req, res)) return;
+    parseJsonBody(req, res, payload => {
+      const { text, promptTitle, level, minWords, keywords, localEval } = payload || {};
+      const cleanText = String(text || '').trim();
+      if (!cleanText || cleanText.length > 4000) {
+        res.writeHead(400, { 'Content-Type': 'application/json; charset=UTF-8', ...getCorsHeaders(req) });
+        return res.end(JSON.stringify({ success: false, error: 'Vui lòng nhập bài viết hợp lệ.' }));
+      }
+      const buildLocalCritique = () => {
+        const diags = Array.isArray(localEval?.diagnostics) ? localEval.diagnostics : [];
+        const notes = [];
+        if ((localEval?.wordCount || 0) < (minWords || 30)) {
+          notes.push(`• Độ dài: Hiện có ${localEval?.wordCount || 0} từ, nên bổ sung thêm chi tiết hoặc ví dụ để đạt tối thiểu ${minWords} từ.`);
+        } else {
+          notes.push(`• Bố cục & Độ dài: Đạt ${localEval?.wordCount || 0} từ (${localEval?.sentencesCount || 0} câu), đa dạng từ vựng ${(localEval?.lexicalDiversity || 0)}%.`);
+        }
+        if (diags.length) {
+          notes.push(`• Sửa ngữ pháp/chính tả (${diags.length} lỗi): ${diags.slice(0, 3).map(d => `${d.msg} → "${d.fix}"`).join('; ')}.`);
+        } else {
+          notes.push('• Ngữ pháp cơ bản sạch lỗi lặp từ, viết hoa đầu câu và dấu câu.');
+        }
+        const miss = Array.isArray(localEval?.missingKeywords) ? localEval.missingKeywords : [];
+        if (miss.length) {
+          notes.push(`• Gợi ý nâng cấp từ vựng (${level || 'B1'}): Chèn thêm các từ trọng tâm chưa dùng như ${miss.join(', ')} và từ nối logic.`);
+        } else {
+          notes.push(`• Mạch liên kết: Dùng được ${(localEval?.usedConnectors || []).length} từ nối chuẩn ngữ cảnh.`);
+        }
+        return notes.join('\n');
+      };
+
+      if (!process.env.GEMINI_API_KEY) {
+        res.writeHead(200, { 'Content-Type': 'application/json; charset=UTF-8', ...getCorsHeaders(req) });
+        return res.end(JSON.stringify({ success: true, engine: 'local-rubric', feedback: buildLocalCritique() }));
+      }
+
+      const rubricQuestion = `Chấm bài viết CEFR ${level || 'B1'} ("${promptTitle || 'Writing Task'}") bằng tiếng Việt ngắn gọn (tối đa 4 gạch đầu dòng: Lỗi ngữ pháp cụ thể & cách sửa, Độ tự nhiên/từ nối, Gợi ý 1 câu nâng band). Không tạo giọng nói.\nBài viết học viên (${localEval?.wordCount || 0}/${minWords || 50} từ, điểm Rubric ${localEval?.total || 0}/100): "${cleanText.slice(0, 1500)}"`;
+      answerWithTOEICAI(rubricQuestion, { level, keywords, localEval }, 'Writing Rubric Critique', (aiFeedback) => {
+        res.writeHead(200, { 'Content-Type': 'application/json; charset=UTF-8', ...getCorsHeaders(req) });
+        res.end(JSON.stringify({ success: true, engine: 'gemini-text', feedback: aiFeedback || buildLocalCritique() }));
+      });
     });
     return;
   }
@@ -3451,6 +3879,9 @@ async function handleRequest(req, res) {
         if (payload.rankTier !== undefined) user.rankTier = String(payload.rankTier).trim();
         if (payload.targetScore !== undefined) user.targetScore = String(payload.targetScore).trim();
         if (payload.examDate !== undefined) user.examDate = String(payload.examDate).trim();
+        if (Array.isArray(payload.completedNodes)) {
+          user.completedNodes = [...new Set(payload.completedNodes.filter(id => typeof id === 'string' && /^s[1-6]_n[1-7]$/.test(id)))].slice(0, 42);
+        }
         saveUsersDatabase(users);
       }
 
@@ -3469,6 +3900,9 @@ async function handleRequest(req, res) {
         if (payload.rankTier !== undefined) profile.rankTier = String(payload.rankTier).trim();
         if (payload.targetScore !== undefined) profile.targetScore = String(payload.targetScore).trim();
         if (payload.examDate !== undefined) profile.examDate = String(payload.examDate).trim();
+        if (Array.isArray(payload.completedNodes)) {
+          profile.completedNodes = [...new Set(payload.completedNodes.filter(id => typeof id === 'string' && /^s[1-6]_n[1-7]$/.test(id)))].slice(0, 42);
+        }
         saveUserProfile(userId, profile);
       }
 
@@ -3726,6 +4160,7 @@ async function handleRequest(req, res) {
 
   // 3. Gia sư AI Luyện thi TOEIC giải đáp thắc mắc (Smart AI Tutor)
   if (reqPath === '/api/ai/ask-tutor' && req.method === 'POST') {
+    if (!checkAiEndpointSecurity(req, res)) return;
     parseJsonBody(req, res, payload => {
       const { question, context, trapTitle } = payload || {};
       if (!question && !context) {
@@ -3757,7 +4192,7 @@ async function handleRequest(req, res) {
     return;
   }
 
-  // 4b. API BỘ ĐỀ ETS 2026 CHÍNH THỨC (10 FULL TESTS, 2000 CÂU LC + RC CÓ GIẢI THÍCH CHI TIẾT & AUDIO GỐC)
+  // 4b. ETS 2026 API routes (tests index and full test content)
   if (reqPath === '/api/ets2026/list' && req.method === 'GET') {
     res.writeHead(200, { 'Content-Type': 'application/json; charset=UTF-8', ...getCorsHeaders(req) });
     const indexPath = path.join(__dirname, 'data', 'ets2026', 'tests_index.json');
@@ -3956,6 +4391,51 @@ async function handleRequest(req, res) {
       res.end(JSON.stringify({ success: true, data: merged }));
     });
     return;
+  }
+
+  // Internal CEFR listening packs (sanitized, read-only over local dataset)
+  if (reqPath === '/api/cefr-packs' && req.method === 'GET') {
+    const reqUrl = new URL(req.url, `http://${req.headers.host || 'localhost'}`);
+    const level = String(reqUrl.searchParams.get('level') || 'A1').toUpperCase();
+    const { levels } = loadCefrPacks();
+    const counts = {
+      A1: levels.A1.length,
+      A2: levels.A2.length,
+      B1: levels.B1.length,
+      B2: levels.B2.length,
+      C1: levels.C1.length,
+      C2: levels.C2.length,
+      total: levels.A1.length + levels.A2.length + levels.B1.length + levels.B2.length + levels.C1.length + levels.C2.length
+    };
+    const tracks = level === 'ALL'
+      ? [...levels.A1, ...levels.A2, ...levels.B1, ...levels.B2, ...levels.C1, ...levels.C2]
+      : (levels[level] || levels.A1);
+    res.writeHead(200, {
+      'Content-Type': 'application/json; charset=UTF-8',
+      'Cache-Control': 'public, max-age=300',
+      ...getCorsHeaders(req)
+    });
+    return res.end(JSON.stringify({ success: true, level, counts, tracks }));
+  }
+
+  // Range-capable cached audio stream for internal track keys
+  if (reqPath === '/api/media/track' && req.method === 'GET') {
+    const reqUrl = new URL(req.url, `http://${req.headers.host || 'localhost'}`);
+    const key = String(reqUrl.searchParams.get('key') || '');
+    const { trackUrlMap } = loadCefrPacks();
+    const targetUrl = trackUrlMap.get(key);
+    if (!targetUrl) {
+      res.writeHead(404, { 'Content-Type': 'text/plain; charset=UTF-8', ...getCorsHeaders(req) });
+      return res.end('Track not found');
+    }
+    return streamCachedOrProxyMedia(req, res, targetUrl);
+  }
+
+  // Allowlisted Range-capable audio proxy/cache (keeps external domains abstracted cleanly)
+  if (reqPath === '/api/media/proxy' && req.method === 'GET') {
+    const reqUrl = new URL(req.url, `http://${req.headers.host || 'localhost'}`);
+    const targetUrl = String(reqUrl.searchParams.get('url') || '');
+    return streamCachedOrProxyMedia(req, res, targetUrl);
   }
 
   // Trang Chính sách Quyền riêng tư & Xóa tài khoản công khai (phục vụ chuẩn kiểm duyệt Google Play / CH Play)
@@ -4216,7 +4696,7 @@ if (require.main === module) {
   console.log(`=======================================================`);
 
   // Cơ chế chống ngủ đông Render (Cold-Start Prevention Keep-Alive)
-  const EXTERNAL_URL = process.env.RENDER_EXTERNAL_URL || process.env.APP_URL;
+  const EXTERNAL_URL = process.env.RENDER_EXTERNAL_URL || process.env.APP_URL || (process.env.RENDER ? 'https://toeic-dang-ra-truong.onrender.com' : '');
   if (EXTERNAL_URL) {
     console.log(`⏱️ Kích hoạt Keep-Alive tự động chống spin-down cho Render: ${EXTERNAL_URL}`);
     setInterval(() => {
@@ -4224,10 +4704,10 @@ if (require.main === module) {
         const pingUrl = EXTERNAL_URL.replace(/\/$/, '') + '/health';
         const client = pingUrl.startsWith('https') ? https : http;
         client.get(pingUrl, (pRes) => {
-          // Heartbeat ping thành công
+          pRes.resume();
         }).on('error', () => {});
       } catch (e) {}
-    }, 10 * 60 * 1000); // 10 phút một lần
+    }, 8 * 60 * 1000); // 8 phút một lần
   }
 });
 }

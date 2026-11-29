@@ -1704,17 +1704,10 @@
 
         speakWord(word) {
             if (!word) return;
-            if (window.UniversalAudioEngine && typeof window.UniversalAudioEngine.speak === 'function') {
+            if (window.AudioService && typeof window.AudioService.playWord === 'function') {
+                window.AudioService.playWord(word, 'US', { rate: 0.92 });
+            } else if (window.UniversalAudioEngine && typeof window.UniversalAudioEngine.speak === 'function') {
                 window.UniversalAudioEngine.speak(word, { accent: 'US', rate: 0.92 });
-                return;
-            }
-            if ('speechSynthesis' in window) {
-                window.speechSynthesis.cancel();
-                const utter = new SpeechSynthesisUtterance(word);
-                utter.lang = 'en-US';
-                utter.rate = 0.92;
-                utter.pitch = 1.01;
-                window.speechSynthesis.speak(utter);
             }
         }
 

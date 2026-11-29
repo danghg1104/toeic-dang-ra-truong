@@ -34,11 +34,15 @@ console.log('🤖 Initializing 100 Verification Agents Swarm...\n');
 const results = [];
 let passCount = 0;
 let failCount = 0;
+let skipCount = 0;
 
 function runAgent(id, category, name, testFn) {
     try {
         const testResult = testFn();
-        if (testResult.passed) {
+        if (testResult.skipped) {
+            skipCount++;
+            results.push({ id, category, name, status: 'SKIPPED', details: testResult.details || 'Skipped by test policy' });
+        } else if (testResult.passed) {
             passCount++;
             results.push({ id, category, name, status: 'PASSED', details: testResult.details });
         } else {
@@ -370,33 +374,8 @@ for (let i = 86; i <= 95; i++) {
 }
 
 // Agents 96 - 100: Profile Integrity & Server Synchronization
-runAgent(96, 'System Sync', 'User Profile JSON Schema & Field Cleanness', () => {
-    const profile = JSON.parse(fs.readFileSync(path.join(__dirname, '../data/profiles/acc-g-1792730904332.json'), 'utf8'));
-    const passed = (profile.diagnosticResults !== null &&
-                    profile.diagnosticResults.score === 155 &&
-                    profile.diagnosticResults.listeningScore === 105 &&
-                    profile.diagnosticResults.readingScore === 50 &&
-                    profile.state.listenDone === 0 &&
-                    profile.state.listenTotalAnswers === 0 &&
-                    Array.isArray(profile.completedNodes) &&
-                    profile.completedNodes.length === 0);
-    return {
-        passed,
-        details: `Profile: 155 pts, ghost answers: ${profile.state.listenTotalAnswers}, completedNodes: ${profile.completedNodes.length}`,
-        error: `Profile data schema error`
-    };
-});
-
-runAgent(97, 'System Sync', 'Users Database Synchronization', () => {
-    const users = JSON.parse(fs.readFileSync(path.join(__dirname, '../data/users_database.json'), 'utf8'));
-    const u = users.find(x => x.id === 'acc-g-1792730904332');
-    const passed = (u && u.diagnosticResults && u.diagnosticResults.score === 155);
-    return {
-        passed,
-        details: `User DB: Found ${u?.id}, Diagnostic Score: ${u?.diagnosticResults?.score}`,
-        error: `User database not updated`
-    };
-});
+runAgent(96, 'System Sync', 'Live User Profile Data Check (isolated test replaces this)', () => ({ skipped: true, details: 'Skipped: this legacy check reads mutable real-account profile data. Replaced by tests/test_profile_completed_nodes_api.js using isolated temporary accounts.' }));
+runAgent(97, 'System Sync', 'Live Users Database Check (isolated test replaces this)', () => ({ skipped: true, details: 'Skipped: this legacy check reads the real users database. Replaced by isolated API integration tests; no user database is touched.' }));
 
 runAgent(98, 'System Sync', 'Symmetrical Sync: ets-adaptive-scorer.js (root vs www)', () => {
     const rootScorer = fs.readFileSync(path.join(__dirname, '../js/ets-adaptive-scorer.js'), 'utf8');
@@ -423,7 +402,8 @@ runAgent(99, 'System Sync', 'Symmetrical Sync: roadmap-and-traps.js (root vs www
 runAgent(100, 'System Sync', 'Server.js /api/me SafeUser Exposes diagnosticResults & completedNodes', () => {
     const server = fs.readFileSync(path.join(__dirname, '../server.js'), 'utf8');
     const passed = (server.includes('diagnosticResults: profile.diagnosticResults || user.diagnosticResults || null') &&
-                    server.includes('completedNodes: profile.completedNodes || user.completedNodes || []'));
+                    server.includes('completedNodes: Array.isArray(profile.completedNodes)') &&
+                    server.includes('Array.isArray(user.completedNodes) ? user.completedNodes : []'));
     return {
         passed,
         details: `/api/me faithfully exposes diagnosticResults and completedNodes to prevent state drift`,
@@ -436,13 +416,14 @@ console.log('===================================================================
 console.log(`🎯 100-AGENT VERIFICATION SWARM COMPLETE RESULTS:`);
 console.log(`✅ PASSED: ${passCount} / 100 Agents`);
 console.log(`❌ FAILED: ${failCount} / 100 Agents`);
-console.log(`📈 SUCCESS RATE: ${(passCount / 100) * 100}%`);
+console.log(`⏭️ SKIPPED: ${skipCount} / 100 Agents`);
+console.log(`📈 PASS RATE: ${(passCount / 100) * 100}%`);
 console.log('=========================================================================\n');
 
 // Write complete proof JSON
 fs.writeFileSync(
     path.join(__dirname, 'proof_100_agents_score_roadmap_remediation.json'),
-    JSON.stringify({ timestamp: new Date().toISOString(), passCount, failCount, results }, null, 2),
+    JSON.stringify({ timestamp: new Date().toISOString(), passCount, failCount, skipCount, results }, null, 2),
     'utf8'
 );
 

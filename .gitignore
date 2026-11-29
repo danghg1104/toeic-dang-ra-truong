@@ -37,3 +37,26 @@ android/keystore.properties
 tests/*.png
 scripts/update_pvp_client_renderinto.js
 data/profiles/test-user-*.json
+
+# Sensitive Databases, Credentials & User State
+data/sessions_database.json
+data/sessions_database.json.tmp.*
+data/users_database.json
+data/users_database.json.tmp.*
+data/profiles/
+data/credentials/
+data/.media_cache/
+a1-cram/.audio_cache/
+a1-cram/.tts_cache/
+a1-cram/.dict_cache.json
+a1-cram/.human_phrase_cache.json
+.agent/
+.swarm/
+.theme-assets/
+mock-gps-app/
+recordings/
+STATE.md
+*.pem
+*.key
+*.cert
+*.crt

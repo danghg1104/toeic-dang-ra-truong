@@ -1464,10 +1464,8 @@
         speakWord(word, accent = 'US') {
             if (window.DictionaryEngine && typeof window.DictionaryEngine.speak === 'function') {
                 window.DictionaryEngine.speak(word, accent === 'UK' ? 'en-GB' : 'en-US');
-            } else {
-                const u = new SpeechSynthesisUtterance(word);
-                u.lang = accent === 'UK' ? 'en-GB' : 'en-US';
-                window.speechSynthesis.speak(u);
+            } else if (window.AudioService && typeof window.AudioService.playWord === 'function') {
+                window.AudioService.playWord(word, accent);
             }
         }
 

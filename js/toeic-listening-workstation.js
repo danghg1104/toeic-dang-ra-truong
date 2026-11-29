@@ -26,6 +26,12 @@
             this.duration = 0;
             this.playbackRate = 1.0;
             this.isLooping = false;
+            this.loopA = null;
+            this.loopB = null;
+            this.examPlaysCount = 0;
+            this.roadmapNodeId = null;
+            this.stageId = 1;
+            this.strategyTip = '';
             try {
                 const savedVol = localStorage.getItem('tlw_user_volume');
                 this.volume = savedVol !== null ? parseFloat(savedVol) : 0.9;
@@ -39,6 +45,7 @@
             this.showBilingual = false;
             this.showEvidence = false;
             this.showExplanation = false;
+            this.showStressCoach = false;
 
             this.initAudioEvents();
             this.initKeyboardShortcuts();
@@ -54,6 +61,9 @@
             this.audio.webkitPreservesPitch = true;
 
             this.audio.addEventListener('timeupdate', () => {
+                if (this.loopA !== null && this.loopB !== null && this.loopB > this.loopA && this.audio.currentTime >= this.loopB) {
+                    this.audio.currentTime = this.loopA;
+                }
                 this.currentTime = this.audio.currentTime;
                 this.duration = this.audio.duration || 0;
                 this.updateWaveformProgress();
@@ -69,20 +79,30 @@
             this.audio.addEventListener('play', () => {
                 this.isPlaying = true;
                 this.updatePlayPauseButton();
+                if (typeof window.syncOsAudioDock === 'function') {
+                    window.syncOsAudioDock({
+                        label: this.title || `Listening Part ${this.part}`,
+                        audio: this.audio,
+                        onToggle: () => this.togglePlay()
+                    });
+                }
             });
 
             this.audio.addEventListener('pause', () => {
                 this.isPlaying = false;
                 this.updatePlayPauseButton();
+                if (typeof window.syncOsAudioDock === 'function') window.syncOsAudioDock();
             });
 
             this.audio.addEventListener('ended', () => {
-                if (this.isLooping) {
+                if (this.mode === 'exam') this.examPlaysCount++;
+                if (this.isLooping && this.mode !== 'exam') {
                     this.audio.currentTime = 0;
                     this.audio.play();
                 } else {
                     this.isPlaying = false;
                     this.updatePlayPauseButton();
+                    if (typeof window.syncOsAudioDock === 'function') window.syncOsAudioDock();
                 }
             });
         }
@@ -197,6 +217,14 @@
             this.showBilingual = false;
             this.showEvidence = false;
             this.showExplanation = false;
+            this.loopA = null;
+            this.loopB = null;
+            this.examPlaysCount = 0;
+            this.mode = config.mode === 'exam' ? 'exam' : 'practice';
+            this.roadmapNodeId = config.roadmapNodeId || null;
+            this.stageId = Number(config.stageId) || 1;
+            this.strategyTip = config.strategyTip || '';
+            this.miniCheckConfig = config.miniCheckConfig || null;
 
             const el = document.getElementById('toeicListeningWorkstation');
             if (el) {
@@ -206,6 +234,9 @@
             }
 
             this.isOpen = true;
+            this.setSpeed(Number(config.playbackRate) || 1.0);
+            this.updateModeUI();
+            this.updateABBarUI();
             this.renderCurrentQuestion();
         }
 
@@ -243,6 +274,10 @@
                     else if (this.part === 3) this.items = window.Ets2026Database.getPart(3, tNum);
                     else if (this.part === 4) this.items = window.Ets2026Database.getPart(4, tNum);
                     if (this.items && this.items.length > 0) {
+                        if (!type.includes('full') && !cleanTitle.includes('full') && count && (count < this.items.length || config.offset)) {
+                            const off = Math.max(0, Number(config.offset) || 0);
+                            this.items = this.items.slice(off, off + count);
+                        }
                         return;
                     }
                 }
@@ -339,7 +374,15 @@
             }
 
             if (count && count < this.items.length) {
-                this.items = this.items.slice(0, count);
+                if (config.stageId && config.stageId > 1) {
+                    const n = Math.min(count, this.items.length);
+                    const start = ((Number(config.stageId) - 1) * n) % this.items.length;
+                    const sliced = [];
+                    for (let i = 0; i < n; i++) sliced.push(this.items[(start + i) % this.items.length]);
+                    this.items = sliced;
+                } else {
+                    this.items = this.items.slice(0, count);
+                }
             }
         }
 
@@ -384,24 +427,23 @@
 
             if (titleEl) titleEl.textContent = partName;
 
-            const tNum = this.testNumber || (item.test || 1);
             let questionNumberText = '';
             if (this.part === 1) {
                 const qNum = item.qNum || (this.currentIndex + 1);
-                questionNumberText = `ETS 2026 (Test ${tNum}) · Câu ${qNum} (${this.currentIndex + 1} / ${this.items.length})`;
+                questionNumberText = `Ngân hàng độc lập · Câu ${qNum} (${this.currentIndex + 1} / ${this.items.length})`;
             } else if (this.part === 2) {
                 const qNum = item.qNum || (7 + this.currentIndex);
-                questionNumberText = `ETS 2026 (Test ${tNum}) · Câu ${qNum} (${this.currentIndex + 1} / ${this.items.length})`;
+                questionNumberText = `Ngân hàng độc lập · Câu ${qNum} (${this.currentIndex + 1} / ${this.items.length})`;
             } else if (this.part === 3) {
                 const qRange = item.qRange || `${32 + this.currentIndex * 3}-${34 + this.currentIndex * 3}`;
-                questionNumberText = `ETS 2026 (Test ${tNum}) · Câu ${qRange} (Set ${this.currentIndex + 1} / ${this.items.length})`;
+                questionNumberText = `Ngân hàng độc lập · Câu ${qRange} (Set ${this.currentIndex + 1} / ${this.items.length})`;
             } else if (this.part === 4) {
                 const qRange = item.qRange || `${71 + this.currentIndex * 3}-${73 + this.currentIndex * 3}`;
-                questionNumberText = `ETS 2026 (Test ${tNum}) · Câu ${qRange} (Set ${this.currentIndex + 1} / ${this.items.length})`;
+                questionNumberText = `Ngân hàng độc lập · Câu ${qRange} (Set ${this.currentIndex + 1} / ${this.items.length})`;
             }
 
-            if (subtitleEl) subtitleEl.textContent = questionNumberText;
-            if (badgeEl) badgeEl.textContent = `ETS 2026 · Test ${String(tNum).padStart(2, '0')}`;
+            if (subtitleEl) subtitleEl.textContent = `Audio Giọng Người Thật · ${questionNumberText}`;
+            if (badgeEl) badgeEl.textContent = `Ngân hàng độc lập · Part ${this.part}`;
         }
 
         updateLeftColumn(item) {
@@ -419,26 +461,51 @@
             if (!visualContainer) return;
             visualContainer.innerHTML = '';
 
+            if (this.strategyTip) {
+                const sb = document.createElement('div');
+                sb.className = 'rm-strategy-banner';
+                sb.innerHTML = `<strong><i class="fa-solid fa-crosshairs text-indigo-600 mr-1"></i>Chiến thuật 60 giây:</strong> ${this.strategyTip}`;
+                visualContainer.appendChild(sb);
+            }
+
+            // Pre-listening 15s cue strip (keywords / question cues before Play)
+            const vocabCues = (item.key_vocab || []).slice(0, 4).map(v => typeof v === 'string' ? v : v.word).filter(Boolean);
+            const fallbackQ = (item.questions && item.questions.length)
+                ? item.questions.map(q => q.q).slice(0, 2).join(' · ')
+                : (item.topic ? `Chủ điểm: ${item.topic}` : 'Chú ý động từ hành động & từ khóa chuyển ý');
+            const prepStrip = document.createElement('div');
+            prepStrip.className = 'ws-prep-strip bg-white/95 dark:bg-slate-900/80 border border-slate-200/80 dark:border-slate-700 flex flex-wrap items-center justify-between gap-2';
+            prepStrip.innerHTML = `
+                <div>
+                    <span class="font-bold text-[11px] uppercase tracking-wider text-slate-500 dark:text-slate-400"><i class="fa-regular fa-clock mr-1"></i>Khởi động 15s:</span>
+                    <span class="text-slate-700 dark:text-slate-300 ml-1">${vocabCues.length ? vocabCues.map(w => `<b>${w}</b>`).join(' · ') : fallbackQ}</span>
+                </div>
+                <button type="button" onclick="ToeicListeningWorkstation.toggleStressCoach()" class="px-2.5 py-0.5 rounded-lg border text-[11px] font-semibold cursor-pointer ${this.showStressCoach ? 'bg-slate-900 text-white border-slate-900 dark:bg-amber-500 dark:border-amber-500' : 'border-slate-200 dark:border-slate-700 text-slate-600 dark:text-slate-300'}" title="Hiển thị nhịp ngắt hơi / và từ khóa nhấn giọng trong Transcript">
+                    ${this.showStressCoach ? '✓ Nhịp nhấn /' : 'Nhịp nhấn /'}
+                </button>
+            `;
+            visualContainer.appendChild(prepStrip);
+
             // Part 1: Ảnh chụp
             if (this.part === 1 && item.image) {
                 const imgWrap = document.createElement('div');
-                imgWrap.className = 'rounded-2xl overflow-hidden border border-slate-200 dark:border-slate-800 bg-slate-100 dark:bg-slate-900 shadow-sm max-w-xl mx-auto';
+                imgWrap.className = 'rounded-2xl overflow-hidden border border-slate-200/80 dark:border-slate-800 bg-slate-50 dark:bg-slate-900 max-w-xl mx-auto';
                 imgWrap.innerHTML = `
                     <img src="${item.image}" alt="${item.alt_text || 'Part 1 Photograph'}" class="w-full h-auto max-h-[460px] object-cover cursor-zoom-in" onclick="window.open(this.src, '_blank')" onerror="this.onerror=null; this.src='assets/listening/part1/p1_sample_01_person.webp';">
                 `;
                 visualContainer.appendChild(imgWrap);
             }
 
-            // Part 2: Không có ảnh, hiển thị khung tập trung âm thanh
+            // Part 2: Không có ảnh, hiển thị khung tập trung âm thanh tối giản
             if (this.part === 2) {
                 const focusBox = document.createElement('div');
-                focusBox.className = 'p-6 rounded-2xl bg-fuchsia-50/40 dark:bg-slate-900/60 border border-fuchsia-100 dark:border-slate-800 text-center space-y-2';
+                focusBox.className = 'p-6 rounded-2xl bg-slate-50/70 dark:bg-slate-900/60 border border-slate-200/80 dark:border-slate-800 text-center space-y-2';
                 focusBox.innerHTML = `
-                    <div class="w-12 h-12 rounded-2xl bg-fuchsia-100 dark:bg-fuchsia-950/80 text-fuchsia-600 dark:text-fuchsia-300 flex items-center justify-center mx-auto text-xl shadow-xs">
-                        <i class="fa-solid fa-ear-listen animate-pulse"></i>
+                    <div class="w-11 h-11 rounded-xl bg-slate-900 dark:bg-slate-800 text-white flex items-center justify-center mx-auto text-base">
+                        <i class="fa-solid fa-ear-listen"></i>
                     </div>
-                    <div class="font-extrabold text-sm text-slate-800 dark:text-slate-200">Lắng nghe câu hỏi và 3 lựa chọn phản hồi</div>
-                    <p class="text-xs text-slate-500 max-w-sm mx-auto">Chọn câu trả lời logic và tự nhiên nhất. Hãy chú ý bẫy từ đồng âm và thì ngữ pháp.</p>
+                    <div class="font-bold text-sm text-slate-800 dark:text-slate-200">Lắng nghe câu hỏi và 3 lựa chọn phản hồi</div>
+                    <p class="text-xs text-slate-500 max-w-sm mx-auto">Chọn câu trả lời logic nhất. Chú ý bẫy từ đồng âm và thì ngữ pháp.</p>
                 `;
                 visualContainer.appendChild(focusBox);
             }
@@ -447,15 +514,15 @@
             if ((this.part === 3 || this.part === 4) && item.graphic) {
                 const g = item.graphic;
                 const gBox = document.createElement('div');
-                gBox.className = 'p-4 rounded-2xl bg-teal-50/50 dark:bg-slate-800/60 border border-teal-200 dark:border-slate-700 space-y-2.5 shadow-sm';
+                gBox.className = 'p-4 rounded-2xl bg-slate-50/70 dark:bg-slate-800/60 border border-slate-200/80 dark:border-slate-700 space-y-2.5';
                 gBox.innerHTML = `
-                    <div class="text-xs font-bold text-teal-900 dark:text-teal-300 flex items-center gap-2">
-                        <i class="fa-solid fa-table-cells text-teal-600"></i>
+                    <div class="text-xs font-bold text-slate-800 dark:text-slate-200 flex items-center gap-2">
+                        <i class="fa-solid fa-table-cells text-slate-500"></i>
                         <span>${g.title || 'Bảng biểu đính kèm'}</span>
                     </div>
-                    <div class="overflow-x-auto rounded-xl border border-teal-200/80 dark:border-slate-700 bg-white dark:bg-slate-900">
+                    <div class="overflow-x-auto rounded-xl border border-slate-200/80 dark:border-slate-700 bg-white dark:bg-slate-900">
                         <table class="w-full text-xs text-left">
-                            <thead class="bg-teal-100/70 dark:bg-slate-800 text-teal-950 dark:text-teal-200 uppercase text-[10.5px] font-bold">
+                            <thead class="bg-slate-100/80 dark:bg-slate-800 text-slate-700 dark:text-slate-200 uppercase text-[10.5px] font-bold">
                                 <tr>
                                     ${g.columns.map(c => `<th class="px-3.5 py-2">${c}</th>`).join('')}
                                 </tr>
@@ -491,10 +558,14 @@
                 const pLinesHtml = linesArr.map((l, idx) => {
                     const ts = (lineTimestamps && lineTimestamps[idx]) ? lineTimestamps[idx] : null;
                     const tsAttr = ts && Number.isFinite(ts.start) ? `data-start="${ts.start}" data-end="${ts.end ?? (ts.start + 4)}"` : '';
+                    const tsPill = ts && Number.isFinite(ts.start) ? `<span class="ws-ts-pill">${this.formatTime(ts.start)}</span>` : '';
+                    const lineDecorated = this.showStressCoach
+                        ? l.replace(/,\s+/g, '<span class="ws-stress-slash">/</span> ').replace(/\b([A-Za-z]{6,})\b/g, '<strong>$1</strong>')
+                        : l;
                     return `
-                        <button type="button" onclick="ToeicListeningWorkstation.speakTranscriptLine(${idx})" class="tlw-transcript-line group w-full text-left flex items-start gap-2 px-2.5 py-1.5 rounded-xl hover:bg-indigo-50/80 dark:hover:bg-slate-800/80 transition-colors font-medium text-slate-800 dark:text-slate-100 text-[13px] leading-relaxed cursor-pointer" data-line-index="${idx}" data-speech-text="${escAttr(l)}" ${tsAttr} title="Bấm vào câu này để nghe đọc lại">
+                        <button type="button" onclick="ToeicListeningWorkstation.speakTranscriptLine(${idx})" ondblclick="ToeicListeningWorkstation.lookupSelectionWord(event)" class="tlw-transcript-line group w-full text-left flex items-start gap-2 px-2.5 py-1.5 rounded-xl hover:bg-indigo-50/80 dark:hover:bg-slate-800/80 transition-colors font-medium text-slate-800 dark:text-slate-100 text-[13px] leading-relaxed cursor-pointer" data-line-index="${idx}" data-speech-text="${escAttr(l)}" ${tsAttr} title="Bấm để nghe / đúp chuột để tra từ">
                             <i class="fa-solid fa-volume-high text-[10px] text-indigo-500 mt-1 opacity-60 group-hover:opacity-100 shrink-0"></i>
-                            <span class="flex-1">${l}</span>
+                            <span class="flex-1">${tsPill}${lineDecorated}</span>
                         </button>
                     `;
                 }).join('');
@@ -542,12 +613,16 @@
                     const viSub = (this.showBilingual && viLines[idx]) ? `<div class="text-[11.5px] text-slate-500 dark:text-slate-400 pl-4 border-l-2 border-slate-300 dark:border-slate-700 italic mt-0.5">${viLines[idx].trim()}</div>` : '';
                     const ts = (lineTimestamps && lineTimestamps[idx]) ? lineTimestamps[idx] : null;
                     const tsAttr = ts && Number.isFinite(ts.start) ? `data-start="${ts.start}" data-end="${ts.end ?? (ts.start + 5)}"` : '';
+                    const tsPill = ts && Number.isFinite(ts.start) ? `<span class="ws-ts-pill">${this.formatTime(ts.start)}</span>` : '';
+                    const finalContent = this.showStressCoach
+                        ? lineContent.replace(/,\s+/g, '<span class="ws-stress-slash">/</span> ').replace(/\b([A-Za-z]{6,})\b/g, '<strong>$1</strong>')
+                        : lineContent;
 
                     return `
-                        <button type="button" onclick="ToeicListeningWorkstation.speakTranscriptLine(${idx})" class="tlw-transcript-line group w-full text-left block px-2.5 py-1.5 rounded-xl hover:bg-indigo-50/80 dark:hover:bg-slate-800/80 transition-colors cursor-pointer" data-line-index="${idx}" data-speech-text="${escAttr(trimmed)}" ${tsAttr} title="Bấm vào câu thoại để nghe đọc lại">
+                        <button type="button" onclick="ToeicListeningWorkstation.speakTranscriptLine(${idx})" ondblclick="ToeicListeningWorkstation.lookupSelectionWord(event)" class="tlw-transcript-line group w-full text-left block px-2.5 py-1.5 rounded-xl hover:bg-indigo-50/80 dark:hover:bg-slate-800/80 transition-colors cursor-pointer" data-line-index="${idx}" data-speech-text="${escAttr(trimmed)}" ${tsAttr} title="Bấm để nghe / đúp chuột để tra từ">
                             <div class="font-semibold text-[12.5px] text-slate-800 dark:text-slate-200 flex items-start gap-2">
                                 <i class="fa-solid fa-volume-high text-[10px] text-indigo-500 mt-1 opacity-60 group-hover:opacity-100 shrink-0"></i>
-                                <span class="flex-1">${speakerPrefix}${lineContent}</span>
+                                <span class="flex-1">${tsPill}${speakerPrefix}${finalContent}</span>
                             </div>
                             ${viSub}
                         </button>
@@ -596,7 +671,7 @@
                     ${item.exam_tip ? `
                         <div class="p-2.5 rounded-xl bg-amber-50 dark:bg-slate-800 border border-amber-200/80 dark:border-slate-700 text-[11.5px] text-amber-950 dark:text-amber-200 flex items-start gap-2">
                             <i class="fa-solid fa-lightbulb text-amber-600 mt-0.5"></i>
-                            <div><strong>Mẹo thi ETS:</strong> ${item.exam_tip}</div>
+                            <div><strong>Mẹo làm bài:</strong> ${item.exam_tip}</div>
                         </div>
                     ` : ''}
                     ${item.key_vocab && item.key_vocab.length ? `
@@ -641,7 +716,21 @@
                 `;
             }
 
-            explanationBox.innerHTML = explHtml;
+            const paraPairs = [];
+            if (window.ToeicListeningSync && window.ToeicListeningSync.synonymDict && scriptText) {
+                const lowerScript = scriptText.toLowerCase();
+                for (const [k, syns] of Object.entries(window.ToeicListeningSync.synonymDict)) {
+                    if (paraPairs.length >= 4) break;
+                    if (lowerScript.includes(k.toLowerCase()) && Array.isArray(syns) && syns.length) {
+                        paraPairs.push(`<strong>${k}</strong> ⇄ <span class="text-indigo-600 dark:text-indigo-400 font-semibold">${syns.slice(0, 2).join(', ')}</span>`);
+                    }
+                }
+            }
+            const paraHtml = paraPairs.length
+                ? `<div class="ws-paraphrase-card bg-white/80 dark:bg-slate-800/80 mt-2"><div class="text-[11px] font-extrabold uppercase text-indigo-600 dark:text-indigo-400 mb-1">🔄 Từ khóa Paraphrase bắt gặp trong băng</div><div class="flex flex-wrap gap-x-4 gap-y-1 text-xs">${paraPairs.join(' · ')}</div></div>`
+                : '';
+
+            explanationBox.innerHTML = explHtml + paraHtml;
             visualContainer.appendChild(explanationBox);
         }
 
@@ -792,6 +881,11 @@
                 }
             }
 
+            if (window.PersonalizedRoadmapEngine && typeof window.PersonalizedRoadmapEngine.recordPillarResult === 'function') {
+                const pillarId = window.PersonalizedRoadmapEngine.mapPartToPillarId(this.part);
+                window.PersonalizedRoadmapEngine.recordPillarResult(pillarId, isCorrect);
+            }
+
             // Cập nhật lại UI câu hỏi để hiện màu xanh/đỏ và lời thoại
             const currentItem = this.items[this.currentIndex];
             this.updateRightColumn(currentItem);
@@ -875,8 +969,19 @@
                 if (this.answeredState[qId].isCorrect) correctCount++;
             }
 
-            if (typeof showToast === 'function') {
-                showToast(`🎉 Chúc mừng bạn đã hoàn thành bài thi với ${correctCount}/${totalCount} câu đúng!`);
+            const sessionTotal = this.items.reduce((s, it) => s + (Array.isArray(it.questions) ? it.questions.length : 1), 0) || this.items.length;
+
+            if (this.miniCheckConfig && window.PersonalizedRoadmapEngine && typeof window.PersonalizedRoadmapEngine.continueMiniCheckReading === 'function') {
+                const cfg = { ...this.miniCheckConfig, listenCorrect: correctCount, listenTotal: sessionTotal };
+                this.close();
+                window.PersonalizedRoadmapEngine.continueMiniCheckReading(cfg);
+                return;
+            }
+
+            if (this.roadmapNodeId && window.PersonalizedRoadmapEngine && typeof window.PersonalizedRoadmapEngine.handleWorkstationComplete === 'function') {
+                window.PersonalizedRoadmapEngine.handleWorkstationComplete(this.roadmapNodeId, correctCount, sessionTotal);
+            } else if (typeof showToast === 'function') {
+                showToast(`🎉 Chúc mừng bạn đã hoàn thành bài thi với ${correctCount}/${sessionTotal} câu đúng!`);
             }
 
             // Cập nhật lên server nếu hàm tồn tại
@@ -891,11 +996,17 @@
         // AUDIO PLAYER CONTROLS & WAVEFORM
         // =========================================================================
         loadAudioForItem(item) {
+            this.loopA = null;
+            this.loopB = null;
+            this.examPlaysCount = 0;
+            this.updateABBarUI();
             const url = item.audio_url || (item.questions && item.questions[0]?.audio_url);
             if (url) {
                 if (this.audio.src !== url && !this.audio.src.endsWith(url)) {
                     this.pause();
                     this.audio.src = url;
+                    this.audio.defaultPlaybackRate = this.playbackRate || 1.0;
+                    this.audio.playbackRate = this.playbackRate || 1.0;
                     this.currentTime = 0;
                     this.duration = 0;
                     this.generateWaveformData();
@@ -914,6 +1025,13 @@
 
         play() {
             if (!this.audio.src) return;
+            if (this.mode === 'exam' && this.examPlaysCount >= 1 && this.currentTime === 0) {
+                if (typeof showToast === 'function') showToast('🔒 Chế độ Phòng thi thật chỉ cho phép nghe 1 lượt.');
+                return;
+            }
+            if (typeof window.pauseAllOtherAudio === 'function') {
+                window.pauseAllOtherAudio(this.audio);
+            }
             if (typeof window !== 'undefined' && window.AudioManager && typeof window.AudioManager.pauseLofi === 'function') {
                 window.AudioManager.pauseLofi();
             }
@@ -940,6 +1058,7 @@
 
         setSpeed(rate) {
             this.playbackRate = rate;
+            this.audio.defaultPlaybackRate = rate;
             this.audio.playbackRate = rate;
             // Highlight active speed pill
             document.querySelectorAll('.tlw-speed-pill').forEach(btn => {
@@ -1098,33 +1217,106 @@
             const targetEl = box.querySelector(`.tlw-transcript-line[data-line-index="${idx}"]`);
             if (!targetEl) return;
 
-            const rawText = targetEl.dataset.speechText || targetEl.textContent || '';
-            if (!rawText.trim()) return;
+            const startTs = parseFloat(targetEl.dataset.start);
+            if (!Number.isNaN(startTs) && this.mode !== 'exam' && this.audio && this.audio.src && this.duration > 0) {
+                this.seekTo(startTs);
+                this.play();
+                this.setTranscriptActiveLine(idx);
+                return;
+            }
 
-            // Tạm dừng audio chính và Lofi để phát âm câu thoại sạch sẽ, không chồng tiếng
-            this.pause();
-            const currentItem = this.items[this.currentIndex] || {};
-            const accent = (currentItem.accent || 'en-US').includes('GB') ? 'en-GB' : 'en-US';
+            if (this.audio && this.audio.src && this.duration > 0) {
+                if (this.mode !== 'exam') {
+                    this.seekTo(Math.max(0, Number.isNaN(startTs) ? 0 : startTs));
+                    this.play();
+                    this.setTranscriptActiveLine(idx);
+                }
+                return;
+            }
+            if (typeof window !== 'undefined' && typeof window.showToast === 'function') {
+                window.showToast('🔇 Đoạn này chưa có mốc tua file thu âm người thật (0% giọng AI).');
+            }
+        }
 
-            if (typeof window !== 'undefined' && window.AudioManager && typeof window.AudioManager.speakDialogue === 'function') {
-                window.AudioManager.speakDialogue(rawText, {
-                    lang: accent,
-                    rate: this.playbackRate || 0.95,
-                    onTurnStart: () => this.setTranscriptActiveLine(idx),
-                    onBoundary: () => this.setTranscriptActiveLine(idx),
-                    onTurnEnd: () => this.setTranscriptActiveLine(-1)
-                }, () => this.setTranscriptActiveLine(-1));
-            } else if ('speechSynthesis' in window) {
-                try { window.speechSynthesis.cancel(); } catch (e) {}
-                const cleanSpeech = rawText.replace(/^(Man|Woman|Female|Male|M|W|Speaker\s*\d*|Person\s*[A-B]):\s*/i, '');
-                const u = new SpeechSynthesisUtterance(cleanSpeech);
-                u.lang = accent;
-                u.rate = this.playbackRate || 0.95;
-                u.onstart = () => this.setTranscriptActiveLine(idx);
-                u.onboundary = () => this.setTranscriptActiveLine(idx);
-                u.onend = () => this.setTranscriptActiveLine(-1);
-                u.onerror = () => this.setTranscriptActiveLine(-1);
-                window.speechSynthesis.speak(u);
+        setLoopPointA() {
+            if (this.mode === 'exam') return;
+            this.loopA = Math.max(0, this.audio.currentTime || 0);
+            if (this.loopB !== null && this.loopB <= this.loopA) this.loopB = null;
+            this.updateABBarUI();
+        }
+
+        setLoopPointB() {
+            if (this.mode === 'exam') return;
+            const cur = this.audio.currentTime || 0;
+            if (this.loopA === null) this.loopA = Math.max(0, cur - 3);
+            this.loopB = Math.max(this.loopA + 0.5, cur);
+            this.audio.currentTime = this.loopA;
+            if (!this.isPlaying) this.play();
+            this.updateABBarUI();
+        }
+
+        clearLoopAB() {
+            this.loopA = null;
+            this.loopB = null;
+            this.updateABBarUI();
+        }
+
+        updateABBarUI() {
+            const label = document.getElementById('tlwABStatus');
+            if (!label) return;
+            if (this.loopA !== null && this.loopB !== null) {
+                label.textContent = `A-B: ${this.formatTime(this.loopA)} → ${this.formatTime(this.loopB)}`;
+            } else if (this.loopA !== null) {
+                label.textContent = `Điểm A: ${this.formatTime(this.loopA)} (bấm B để chốt)`;
+            } else {
+                label.textContent = 'Lặp đoạn A-B';
+            }
+        }
+
+        toggleExamMode() {
+            this.mode = this.mode === 'exam' ? 'practice' : 'exam';
+            if (this.mode === 'exam') {
+                this.clearLoopAB();
+                this.showTranscript = false;
+                this.showBilingual = false;
+                this.showEvidence = false;
+                this.setSpeed(1.0);
+            }
+            this.updateModeUI();
+            this.renderCurrentQuestion();
+        }
+
+        updateModeUI() {
+            const btn = document.getElementById('tlwModeBtn');
+            if (btn) {
+                btn.textContent = this.mode === 'exam' ? '🔒 Chế độ Thi Thật' : '🎧 Luyện Sâu';
+                btn.classList.toggle('bg-rose-600', this.mode === 'exam');
+                btn.classList.toggle('text-white', this.mode === 'exam');
+            }
+            const abBar = document.getElementById('tlwABBar');
+            if (abBar) abBar.classList.toggle('hidden', this.mode === 'exam');
+        }
+
+        toggleStressCoach() {
+            this.showStressCoach = !this.showStressCoach;
+            if (!this.showTranscript) this.showTranscript = true;
+            const currentItem = this.items[this.currentIndex];
+            if (currentItem) this.updateLeftColumn(currentItem);
+        }
+
+        lookupSelectionWord(ev) {
+            const sel = (window.getSelection ? window.getSelection().toString() : '').trim().replace(/[^a-zA-Z'-]/g, '');
+            if (!sel || sel.length < 2) return;
+            ev.preventDefault();
+            ev.stopPropagation();
+            if (typeof window.quickLookupDictionaryWord === 'function') {
+                window.quickLookupDictionaryWord(sel);
+            } else if (window.DictionaryEngine && typeof window.DictionaryEngine.lookupWord === 'function') {
+                window.DictionaryEngine.lookupWord(sel).then(res => {
+                    if (res && typeof showToast === 'function') {
+                        showToast(`📖 ${res.headword || sel} ${res.ipa?.us ? `/${res.ipa.us}/` : ''}: ${res.mainMeaning || res.vi || ''}`);
+                    }
+                }).catch(() => {});
             }
         }
 
@@ -1233,7 +1425,7 @@
                 if (curItem) {
                     qNum = curItem.qNum || (curItem.part === 2 ? 7 + this.currentIndex : this.currentIndex + 1);
                 }
-                const testName = this.testTitle || (this.testNum ? `ETS ${this.testNum}` : 'ETS TOEIC');
+                const testName = this.testTitle || this.title || 'Ngân hàng độc lập';
                 const snippet = qNum ? `<strong>[Ghi chú Listening Part ${this.part} - Câu ${qNum} · ${testName}]:</strong><br>` : '';
                 window.FloatingTakeNote.open({ snippet });
             } else if (typeof openTakeNoteDrawer === 'function') {

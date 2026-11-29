@@ -128,7 +128,7 @@
 
         _applyThemeClasses() {
             const root = document.documentElement;
-            if (this._isEditorial) {
+            if (this._isEditorial && !root.classList.contains('dark')) {
                 root.classList.add('editorial');
             } else {
                 root.classList.remove('editorial');

@@ -52,6 +52,9 @@
         saveItems(items) {
             try {
                 localStorage.setItem(SRS_STORAGE_KEY, JSON.stringify(items));
+                if (window.PersonalizedRoadmapEngine && typeof window.PersonalizedRoadmapEngine.syncToeicCredits === 'function') {
+                    window.PersonalizedRoadmapEngine.syncToeicCredits();
+                }
             } catch (e) {
                 console.error('Failed to save SRS items:', e);
             }

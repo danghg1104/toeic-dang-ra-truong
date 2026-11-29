@@ -479,6 +479,11 @@
             this.flashcardIsFlipped = false;
             this.flashcardTitle = 'Ôn tập Flashcard';
 
+            // Combo & Fever Mode Mechanics (Benchmark Sec 3.3 & 4.3)
+            this.streak = 0;
+            this.maxStreak = 0;
+            this._onVisualViewportChange = null;
+
             // Khởi tạo và khôi phục tài liệu của tài khoản
             this.loadSavedScannedFiles();
             this.restoreLastActiveScannedFile();
@@ -500,7 +505,7 @@
             }
         }
 
-        // Focus Study Reflex Chime (Web Audio API - C6/E6 Harmonic Chime)
+        // Correct Answer Chime: High sine wave frequency sweep (880 Hz to 1320 Hz over 120ms with exponential decay)
         playShootSound() {
             if (!this.soundEnabled) return;
             try {
@@ -508,31 +513,25 @@
                 if (!this.audioCtx) return;
                 const now = this.audioCtx.currentTime;
 
-                const osc1 = this.audioCtx.createOscillator();
-                const osc2 = this.audioCtx.createOscillator();
+                const osc = this.audioCtx.createOscillator();
                 const gain = this.audioCtx.createGain();
 
-                osc1.type = 'sine';
-                osc2.type = 'sine';
-                osc1.frequency.setValueAtTime(523.25, now);
-                osc1.frequency.exponentialRampToValueAtTime(1046.5, now + 0.1);
-                osc2.frequency.setValueAtTime(659.25, now);
-                osc2.frequency.exponentialRampToValueAtTime(1318.5, now + 0.1);
+                osc.type = 'sine';
+                osc.frequency.setValueAtTime(880, now);
+                osc.frequency.exponentialRampToValueAtTime(1320, now + 0.12);
 
                 gain.gain.setValueAtTime(0.18, now);
-                gain.gain.exponentialRampToValueAtTime(0.001, now + 0.32);
+                gain.gain.exponentialRampToValueAtTime(0.001, now + 0.16);
 
-                osc1.connect(gain);
-                osc2.connect(gain);
+                osc.connect(gain);
                 gain.connect(this.audioCtx.destination);
 
-                osc1.start(now);
-                osc2.start(now);
-                osc1.stop(now + 0.32);
-                osc2.stop(now + 0.32);
+                osc.start(now);
+                osc.stop(now + 0.16);
             } catch(e) {}
         }
 
+        // Incorrect Answer Thud: Low-frequency triangular wave (180 Hz dropping to 90 Hz over 180ms with low-pass filter at 300 Hz)
         playWrongSound() {
             if (!this.soundEnabled) return;
             try {
@@ -540,23 +539,61 @@
                 if (!this.audioCtx) return;
                 const now = this.audioCtx.currentTime;
                 const osc = this.audioCtx.createOscillator();
+                const filter = this.audioCtx.createBiquadFilter();
                 const gain = this.audioCtx.createGain();
 
-                osc.type = 'sawtooth';
-                osc.frequency.setValueAtTime(140, now);
-                osc.frequency.linearRampToValueAtTime(80, now + 0.18);
+                osc.type = 'triangle';
+                osc.frequency.setValueAtTime(180, now);
+                osc.frequency.exponentialRampToValueAtTime(90, now + 0.18);
 
-                gain.gain.setValueAtTime(0.22, now);
-                gain.gain.exponentialRampToValueAtTime(0.01, now + 0.18);
+                filter.type = 'lowpass';
+                filter.frequency.setValueAtTime(300, now);
 
-                osc.connect(gain);
+                gain.gain.setValueAtTime(0.24, now);
+                gain.gain.exponentialRampToValueAtTime(0.001, now + 0.18);
+
+                osc.connect(filter);
+                filter.connect(gain);
                 gain.connect(this.audioCtx.destination);
+
                 osc.start(now);
                 osc.stop(now + 0.18);
             } catch(e) {}
         }
 
+        // Word Completed Harmonized Chime (880 Hz -> 1320 Hz & 1046.5 Hz -> 1760 Hz)
         playSuccessChime() {
+            if (!this.soundEnabled) return;
+            try {
+                this.initAudio();
+                if (!this.audioCtx) return;
+                const now = this.audioCtx.currentTime;
+                const osc1 = this.audioCtx.createOscillator();
+                const osc2 = this.audioCtx.createOscillator();
+                const gain = this.audioCtx.createGain();
+
+                osc1.type = 'sine';
+                osc1.frequency.setValueAtTime(880, now);
+                osc1.frequency.exponentialRampToValueAtTime(1320, now + 0.12);
+                osc2.frequency.setValueAtTime(1046.5, now);
+                osc2.frequency.exponentialRampToValueAtTime(1760, now + 0.15);
+
+                gain.gain.setValueAtTime(0.20, now);
+                gain.gain.exponentialRampToValueAtTime(0.001, now + 0.35);
+
+                osc1.connect(gain);
+                osc2.connect(gain);
+                gain.connect(this.audioCtx.destination);
+
+                osc1.start(now);
+                osc2.start(now);
+                osc1.stop(now + 0.35);
+                osc2.stop(now + 0.35);
+            } catch(e) {}
+        }
+
+        // Streak / Fever Mode Fanfare: Synthesized arpeggio (C5 - 523.25 Hz, E5 - 659.25 Hz, G5 - 783.99 Hz, C6 - 1046.50 Hz)
+        playStreakFanfare(streakCount = 5) {
             if (!this.soundEnabled) return;
             try {
                 this.initAudio();
@@ -566,16 +603,17 @@
                 notes.forEach((freq, idx) => {
                     const osc = this.audioCtx.createOscillator();
                     const gain = this.audioCtx.createGain();
-                    const noteStart = now + idx * 0.06;
+                    const noteStart = now + idx * 0.055;
 
                     osc.type = 'sine';
                     osc.frequency.setValueAtTime(freq, noteStart);
 
-                    gain.gain.setValueAtTime(0.18, noteStart);
+                    gain.gain.setValueAtTime(0.22, noteStart);
                     gain.gain.exponentialRampToValueAtTime(0.001, noteStart + 0.28);
 
                     osc.connect(gain);
                     gain.connect(this.audioCtx.destination);
+
                     osc.start(noteStart);
                     osc.stop(noteStart + 0.28);
                 });
@@ -583,33 +621,15 @@
         }
 
         // =========================================================================
-        // PHÁT ÂM TIẾNG ANH CHUẨN (Web Speech API / Server TTS)
+        // PHÁT ÂM TIẾNG ANH THU ÂM NGƯỜI THẬT (0% GIỌNG AI)
         // =========================================================================
         speakWord(word, lang = 'en-US') {
             if (!word) return;
             const clean = word.trim();
             const accent = (lang === 'en-GB' || lang === 'UK') ? 'UK' : 'US';
-            const effLang = accent === 'UK' ? 'en-GB' : 'en-US';
-
-            // Ưu tiên 1: AudioService nếu có nguồn phát âm chuẩn
-            if (window.AudioService && typeof window.AudioService.speakWord === 'function') {
-                window.AudioService.speakWord(clean, accent);
-                return;
+            if (window.AudioService && typeof window.AudioService.playWord === 'function') {
+                window.AudioService.playWord(clean, accent, { lang: accent === 'UK' ? 'en-GB' : 'en-US', rate: 0.9 });
             }
-
-            // Ưu tiên 2: Web Speech API chuẩn giọng US / UK
-            if ('speechSynthesis' in window) {
-                window.speechSynthesis.cancel();
-                const utter = new SpeechSynthesisUtterance(clean);
-                utter.lang = effLang;
-                utter.rate = 0.9;
-                utter.pitch = 1.0;
-                window.speechSynthesis.speak(utter);
-                return;
-            }
-
-            const audio = new Audio(`/api/tts?text=${encodeURIComponent(clean)}&accent=${accent}&lang=${effLang}`);
-            audio.play().catch(() => {});
         }
 
         // =========================================================================
@@ -1076,7 +1096,7 @@
         closeFlashcardModal() {
             const modal = document.getElementById('vgFlashcardModalRoot');
             if (modal) modal.remove();
-            if ('speechSynthesis' in window) window.speechSynthesis.cancel();
+            if (window.AudioService && typeof window.AudioService.stop === 'function') window.AudioService.stop();
         }
 
         flipFlashcard() {
@@ -1524,9 +1544,16 @@
         // ĐIỀU HƯỚNG & RENDER CHÍNH
         // =========================================================================
         renderInto(containerId = 'view-hoc-tu-vung') {
-            this.containerId = containerId;
-            const container = document.getElementById(containerId);
+            let container = document.getElementById(containerId);
+            if (!container) {
+                container = document.getElementById('vocabGameContainer') || document.getElementById('view-hoc-tu-vung');
+            }
+            if (container && container.id === 'view-hoc-tu-vung') {
+                const sub = document.getElementById('vocabGameContainer');
+                if (sub && container.contains(sub)) container = sub;
+            }
             if (!container) return;
+            this.containerId = container.id;
 
             const searchInput = document.getElementById('vgFileSearchInput');
             const wasSearchFocused = (document.activeElement === searchInput);
@@ -1642,7 +1669,7 @@
                                 Studio Từ Vựng TOEIC & ETS 2026 — Phân Tích CEFR & Luyện Phản Xạ
                             </h2>
                             <p class="text-xs sm:text-sm text-slate-300 leading-relaxed max-w-3xl">
-                                Không gian mở rộng vốn từ học thuật với thuật toán lặp lại ngắt quãng (Spaced Repetition), phân tích văn bản tự động theo khung chuẩn Châu Âu A1–C2 và luyện nghe phát âm chuẩn Oxford / Cambridge.
+                                Không gian mở rộng vốn từ học thuật với thuật toán lặp lại ngắt quãng (Spaced Repetition), phân tích văn bản tự động theo khung chuẩn Châu Âu A1–C2 và luyện nghe phát âm chuẩn bản xứ Anh – Mỹ.
                             </p>
                         </div>
                     </div>
@@ -2217,9 +2244,9 @@
                 return;
             }
             const names = {
-                oxford3000: 'Oxford Core 3,000 Từ vựng (A1 - C2)',
+                oxford3000: '3,000 Từ vựng Cốt lõi Chuẩn hóa (A1 - C2)',
                 toeic1000: 'TOEIC 990 Điểm Thiết Yếu (Kinh tế & Hợp đồng)',
-                vstepAcademic: 'VSTEP B1-B2 Học Thuật (Nghiên cứu & Xã hội)'
+                vstepAcademic: 'Học Thuật B1-B2 (Nghiên cứu & Xã hội)'
             };
             const startTime = performance.now();
             this.uploadedFileWords = JSON.parse(JSON.stringify(list));
@@ -3391,25 +3418,32 @@ resilience - khả năng phục hồi`;
                         </button>
                     </div>
 
-                    <!-- Word Grid Preview -->
-                    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3">
-                        ${this.wordList.map((item, idx) => `
-                            <div class="p-4 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-2xs hover:border-cyan-400 transition flex items-start justify-between gap-2">
-                                <div class="space-y-1">
-                                    <div class="flex items-center gap-2">
-                                        <span class="text-xs font-black text-cyan-600 dark:text-cyan-400">#${idx + 1}</span>
-                                        <span class="font-extrabold text-sm sm:text-base text-slate-900 dark:text-white">${item.word}</span>
-                                        <span class="px-1.5 py-0.5 rounded-md text-[9px] font-bold bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300">${item.level || this.selectedLevel}</span>
+                    <!-- Word Grid Preview (Bento Grid) -->
+                    <div>
+                        ${(typeof DynamicTopicVocabEngine !== 'undefined' && typeof DynamicTopicVocabEngine.renderBentoGrid === 'function')
+                            ? DynamicTopicVocabEngine.renderBentoGrid(this.wordList, { topic: this.selectedTopic, level: this.selectedLevel })
+                            : `
+                            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3">
+                                ${this.wordList.map((item, idx) => `
+                                    <div class="p-4 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-2xs hover:border-cyan-400 transition flex items-start justify-between gap-2">
+                                        <div class="space-y-1">
+                                            <div class="flex items-center gap-2">
+                                                <span class="text-xs font-black text-cyan-600 dark:text-cyan-400">#${idx + 1}</span>
+                                                <span class="font-extrabold text-sm sm:text-base text-slate-900 dark:text-white">${item.word}</span>
+                                                <span class="px-1.5 py-0.5 rounded-md text-[9px] font-bold bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300">${item.level || this.selectedLevel}</span>
+                                            </div>
+                                            <div class="text-[11px] font-mono text-slate-400">${item.phonetic || ''}</div>
+                                            <div class="text-xs font-semibold text-slate-700 dark:text-slate-300">${item.meaning}</div>
+                                        </div>
+                                        <button onclick="VocabGameWorkstation.speakWord('${item.word}')" 
+                                            class="w-8 h-8 rounded-full bg-slate-100 hover:bg-cyan-100 text-slate-500 hover:text-cyan-700 dark:bg-slate-800 dark:hover:bg-cyan-950/80 dark:text-slate-300 flex items-center justify-center transition cursor-pointer shrink-0">
+                                            <i class="fa-solid fa-volume-high text-xs"></i>
+                                        </button>
                                     </div>
-                                    <div class="text-[11px] font-mono text-slate-400">${item.phonetic || ''}</div>
-                                    <div class="text-xs font-semibold text-slate-700 dark:text-slate-300">${item.meaning}</div>
-                                </div>
-                                <button onclick="VocabGameWorkstation.speakWord('${item.word}')" 
-                                    class="w-8 h-8 rounded-full bg-slate-100 hover:bg-cyan-100 text-slate-500 hover:text-cyan-700 dark:bg-slate-800 dark:hover:bg-cyan-950/80 dark:text-slate-300 flex items-center justify-center transition cursor-pointer shrink-0">
-                                    <i class="fa-solid fa-volume-high text-xs"></i>
-                                </button>
+                                `).join('')}
                             </div>
-                        `).join('')}
+                            `
+                        }
                     </div>
 
                     <!-- Bottom Action Button -->
@@ -3471,17 +3505,26 @@ resilience - khả năng phục hồi`;
                         </div>
                     </div>
 
-                    <!-- Game Arena Viewport (MỞ RỘNG RỘNG RÃI TO HƠN - ẢNH 4) -->
+                    <!-- Game Arena Viewport (Fluid full-width container - Benchmark Sec 3.3 & 4.3) -->
                     <div id="vgArenaContainer" 
                         onclick="VocabGameWorkstation.focusMobileInput()"
-                        class="w-full rounded-2xl sm:rounded-3xl relative overflow-hidden shadow-2xl select-none transition-all duration-200 cursor-pointer"
-                        style="height: clamp(380px, 60vh, 680px); min-height: 340px; max-height: 82vh; background: radial-gradient(circle at 50% 25%, #0f172a 0%, #090d16 55%, #020408 100%);">
+                        class="w-full rounded-2xl sm:rounded-3xl relative overflow-hidden shadow-2xl select-none transition-all duration-300 cursor-pointer border-2 border-transparent"
+                        style="height: min(720px, calc(100vh - 140px)); min-height: 440px; background: radial-gradient(circle at 50% 25%, #0f172a 0%, #090d16 55%, #020408 100%);">
                         
                         <!-- Mobile Hidden Typing Input Bridge (Bàn phím ảo iOS / Android) -->
                         <input type="text" id="vgMobileInput" 
                             autocomplete="off" autocorrect="off" autocapitalize="none" spellcheck="false"
                             inputmode="text" enterkeyhint="next"
                             style="position: absolute; top: 0; left: 0; width: 1px; height: 1px; opacity: 0; pointer-events: auto; z-index: 10;" />
+
+                        <!-- Visual Combo / Fever Mode HUD Badge (Benchmark Sec 3.3 & 4.3) -->
+                        <div id="vgFeverHudBadge" 
+                            class="absolute top-4 left-1/2 -translate-x-1/2 z-20 pointer-events-none transition-all duration-300 opacity-0 scale-90 flex items-center gap-2 px-4 py-1.5 rounded-full bg-slate-900/90 border border-amber-500/50 shadow-[0_0_20px_rgba(245,158,11,0.5)]">
+                            <span class="text-xs font-black text-amber-400 tracking-wider font-mono flex items-center gap-1.5">
+                                <i class="fa-solid fa-fire text-amber-400 animate-pulse"></i>
+                                <span id="vgFeverText">COMBO x5</span>
+                            </span>
+                        </div>
                         
                         <!-- Focus Studio Background HUD & Ambient Stars -->
                         <div class="absolute inset-0 pointer-events-none opacity-40">
@@ -3674,6 +3717,7 @@ resilience - khả năng phục hồi`;
             this.correctCount = 0;
             this.mistakeCount = 0;
             this.mistakeWords = [];
+            this.streak = 0;
             this.fallProgress = 10;
             this.isFallingPaused = false;
             this.cardThemeIndex = 0;
@@ -3686,6 +3730,7 @@ resilience - khả năng phục hồi`;
 
             this.activeView = 'playing';
             this.renderInto();
+            this.setupVisualViewportHandler();
         }
 
 
@@ -3742,9 +3787,41 @@ resilience - khả năng phục hồi`;
             this.processKeyInput(key.toLowerCase());
         }
 
+        setupVisualViewportHandler() {
+            this.teardownVisualViewportHandler();
+            if (typeof window !== 'undefined' && window.visualViewport) {
+                this._onVisualViewportChange = () => {
+                    const arena = document.getElementById('vgArenaContainer');
+                    if (!arena) return;
+                    const vv = window.visualViewport;
+                    const isKeyboardOpen = vv.height < window.innerHeight * 0.75;
+                    if (isKeyboardOpen) {
+                        const targetHeight = Math.max(300, Math.min(480, vv.height - 100));
+                        arena.style.height = `${targetHeight}px`;
+                        arena.style.minHeight = '280px';
+                    } else {
+                        arena.style.height = 'min(720px, calc(100vh - 140px))';
+                        arena.style.minHeight = '440px';
+                    }
+                    this.initGameCanvas();
+                };
+                window.visualViewport.addEventListener('resize', this._onVisualViewportChange);
+                window.visualViewport.addEventListener('scroll', this._onVisualViewportChange);
+            }
+        }
+
+        teardownVisualViewportHandler() {
+            if (typeof window !== 'undefined' && window.visualViewport && this._onVisualViewportChange) {
+                window.visualViewport.removeEventListener('resize', this._onVisualViewportChange);
+                window.visualViewport.removeEventListener('scroll', this._onVisualViewportChange);
+                this._onVisualViewportChange = null;
+            }
+        }
+
         exitToConfig() {
             this.stopGameLoop();
             this.detachGlobalKeydown();
+            this.teardownVisualViewportHandler();
             this.activeView = 'config';
             this.renderInto();
         }
@@ -3758,8 +3835,79 @@ resilience - khả năng phục hồi`;
             const canvas = document.getElementById('vgParticleCanvas');
             const arena = document.getElementById('vgArenaContainer');
             if (canvas && arena) {
-                canvas.width = arena.clientWidth;
-                canvas.height = arena.clientHeight;
+                const rect = arena.getBoundingClientRect();
+                const dpr = Math.min(window.devicePixelRatio || 1, 2);
+                const w = Math.floor(rect.width * dpr) || Math.floor((arena.clientWidth || arena.offsetWidth || 800) * dpr);
+                const h = Math.floor(rect.height * dpr) || Math.floor((arena.clientHeight || arena.offsetHeight || 500) * dpr);
+                canvas.width = w;
+                canvas.height = h;
+                canvas.style.width = `${rect.width || arena.clientWidth || arena.offsetWidth || 800}px`;
+                canvas.style.height = `${rect.height || arena.clientHeight || arena.offsetHeight || 500}px`;
+            }
+        }
+
+        updateFeverBorder() {
+            const arena = document.getElementById('vgArenaContainer');
+            const badge = document.getElementById('vgFeverHudBadge');
+            const feverText = document.getElementById('vgFeverText');
+            if (!arena) return;
+
+            arena.classList.remove('fever-level-1', 'fever-level-2', 'fever-level-3');
+
+            if (this.streak >= 15) {
+                arena.classList.add('fever-level-3');
+                arena.style.borderColor = '#d946ef';
+                arena.style.boxShadow = '0 0 35px rgba(217, 70, 239, 0.6), inset 0 0 25px rgba(217, 70, 239, 0.2)';
+            } else if (this.streak >= 10) {
+                arena.classList.add('fever-level-2');
+                arena.style.borderColor = '#f59e0b';
+                arena.style.boxShadow = '0 0 28px rgba(245, 158, 11, 0.5), inset 0 0 20px rgba(245, 158, 11, 0.15)';
+            } else if (this.streak >= 5) {
+                arena.classList.add('fever-level-1');
+                arena.style.borderColor = '#06b6d4';
+                arena.style.boxShadow = '0 0 20px rgba(6, 182, 212, 0.4), inset 0 0 15px rgba(6, 182, 212, 0.1)';
+            } else {
+                arena.style.borderColor = 'transparent';
+                arena.style.boxShadow = '';
+            }
+
+            if (badge && feverText) {
+                if (this.streak >= 5) {
+                    badge.style.opacity = '1';
+                    badge.style.transform = 'translateX(-50%) scale(1)';
+                    const multiplier = this.streak >= 15 ? 'x3 FEVER' : (this.streak >= 10 ? 'x2.5' : 'x2');
+                    feverText.textContent = `COMBO ${this.streak} 🔥 ${multiplier}`;
+                } else {
+                    badge.style.opacity = '0';
+                    badge.style.transform = 'translateX(-50%) scale(0.9)';
+                }
+            }
+        }
+
+        spawnFeverBurst(streakCount = 5) {
+            const canvas = document.getElementById('vgParticleCanvas');
+            if (!canvas) return;
+            const rect = canvas.getBoundingClientRect();
+            const centerX = rect.width / 2;
+            const centerY = rect.height / 2;
+
+            const colors = streakCount >= 15 
+                ? ['#d946ef', '#f43f5e', '#a855f7', '#ffffff'] 
+                : (streakCount >= 10 ? ['#f59e0b', '#fbbf24', '#f97316', '#ffffff'] : ['#00e5ff', '#38bdf8', '#4ade80', '#ffffff']);
+
+            for (let i = 0; i < 48; i++) {
+                const angle = Math.random() * Math.PI * 2;
+                const speed = 3 + Math.random() * 8;
+                this.particles.push({
+                    x: centerX,
+                    y: centerY,
+                    vx: Math.cos(angle) * speed,
+                    vy: Math.sin(angle) * speed,
+                    radius: 3 + Math.random() * 4,
+                    color: colors[Math.floor(Math.random() * colors.length)],
+                    alpha: 1,
+                    decay: 0.02 + Math.random() * 0.02
+                });
             }
         }
 
@@ -4071,6 +4219,8 @@ resilience - khả năng phục hồi`;
                 this.isMistake = true;
                 this.mistakeHint = expectedChar;
                 this.mistakeCount++;
+                this.streak = 0;
+                this.updateFeverBorder();
 
                 if (!this.mistakeWords.some(w => w.word === this.currentWord.word)) {
                     this.mistakeWords.push(this.currentWord);
@@ -4159,9 +4309,24 @@ resilience - khả năng phục hồi`;
         // =========================================================================
         // HOÀN THÀNH TỪ: LƯU VÀO SỔ TAY TỪ VỰNG & NỔ NĂNG LƯỢNG
         // =========================================================================
-        handleWordCleared() {
+        handleWordCleared(isMissed = false) {
             this.isFallingPaused = true;
-            this.playSuccessChime();
+
+            if (isMissed) {
+                this.streak = 0;
+                this.updateFeverBorder();
+            } else {
+                this.playSuccessChime();
+                this.streak = (this.streak || 0) + 1;
+                if (this.streak > (this.maxStreak || 0)) {
+                    this.maxStreak = this.streak;
+                }
+                this.updateFeverBorder();
+                if (this.streak >= 5 && this.streak % 5 === 0) {
+                    this.playStreakFanfare(this.streak);
+                    this.spawnFeverBurst(this.streak);
+                }
+            }
 
             // 1. TỰ ĐỘNG THÊM VÀO SỔ TAY TỪ VỰNG TRONG TAB "TỪ VỰNG"
             this.saveWordToNotebook(this.currentWord);
@@ -4224,7 +4389,7 @@ resilience - khả năng phục hồi`;
             if (!this.mistakeWords.some(w => w.word === this.currentWord.word)) {
                 this.mistakeWords.push(this.currentWord);
             }
-            this.handleWordCleared();
+            this.handleWordCleared(true);
         }
 
         moveToNextWord() {
@@ -4263,6 +4428,7 @@ resilience - khả năng phục hồi`;
         finishGame() {
             this.stopGameLoop();
             this.detachGlobalKeydown();
+            this.teardownVisualViewportHandler();
 
             const total = this.wordList.length;
             const mastered = Math.max(total - this.mistakeWords.length, 0);
@@ -4272,13 +4438,8 @@ resilience - khả năng phục hồi`;
                 window.state.xp = (window.state.xp || 0) + this.earnedXP;
                 window.state.vocabLearned = (window.state.vocabLearned || 0) + mastered;
 
-                const xpEl = document.getElementById('headerXP');
-                if (xpEl) xpEl.textContent = `${window.state.xp} XP`;
-                const userXpBadge = document.getElementById('userXpBadge');
-                if (userXpBadge) userXpBadge.textContent = `${window.state.xp} XP`;
-
                 if (typeof showToast === 'function') {
-                    showToast(`🎉 +${this.earnedXP} XP! Đã học xong ${mastered} từ vựng mới cùng Trợ lý Mây!`);
+                    showToast(`🎉 Tuyệt vời! Đã học xong ${mastered} từ vựng mới cùng Trợ lý Mây!`);
                 }
             }
 
@@ -4292,10 +4453,17 @@ resilience - khả năng phục hồi`;
         renderParticles() {
             const canvas = document.getElementById('vgParticleCanvas');
             if (!canvas) return;
+            if (canvas.width === 0 || canvas.height === 0) {
+                this.initGameCanvas();
+            }
             const ctx = canvas.getContext('2d');
             if (!ctx) return;
 
+            const dpr = Math.min(window.devicePixelRatio || 1, 2);
+            ctx.save();
+            ctx.setTransform(1, 0, 0, 1, 0, 0);
             ctx.clearRect(0, 0, canvas.width, canvas.height);
+            ctx.scale(dpr, dpr);
 
             // 1. Vẽ Luồng Sáng Phản Xạ từ Sói Mây
             for (let i = this.projectiles.length - 1; i >= 0; i--) {
@@ -4404,6 +4572,8 @@ resilience - khả năng phục hồi`;
                 ctx.fill();
                 ctx.restore();
             }
+
+            ctx.restore();
         }
 
         // =========================================================================
@@ -4437,7 +4607,7 @@ resilience - khả năng phục hồi`;
                         </div>
 
                         <!-- Stats Box -->
-                        <div class="grid grid-cols-3 gap-3 p-4 rounded-2xl bg-slate-50 dark:bg-slate-800/60 border border-slate-200/80 dark:border-slate-700">
+                        <div class="grid grid-cols-2 gap-3 p-4 rounded-2xl bg-slate-50 dark:bg-slate-800/60 border border-slate-200/80 dark:border-slate-700">
                             <div>
                                 <div class="text-2xl font-black text-cyan-600 dark:text-cyan-400">${mastered}/${total}</div>
                                 <div class="text-[11px] font-bold text-slate-500">Thuộc trọn vẹn</div>
@@ -4445,10 +4615,6 @@ resilience - khả năng phục hồi`;
                             <div>
                                 <div class="text-2xl font-black text-amber-500">${accuracy}%</div>
                                 <div class="text-[11px] font-bold text-slate-500">Độ chính xác</div>
-                            </div>
-                            <div>
-                                <div class="text-2xl font-black text-purple-600 dark:text-purple-400">+${this.earnedXP}</div>
-                                <div class="text-[11px] font-bold text-slate-500">XP Thưởng</div>
                             </div>
                         </div>
 

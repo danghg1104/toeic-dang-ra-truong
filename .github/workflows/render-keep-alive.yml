@@ -1,0 +1,15 @@
+name: Render Keep-Alive
+
+on:
+  schedule:
+    - cron: '*/10 * * * *'
+  workflow_dispatch:
+
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Ping Render Healthcheck
+        run: |
+          curl -fsS --max-time 30 https://toeic-dang-ra-truong.onrender.com/health
+          echo ""

@@ -40,7 +40,7 @@
 
             this.celebrationQuotes = [
                 'Chuẩn xác! Bắt trọn keyword đỉnh cao! 🎯',
-                'Tuyệt vời! Phản xạ xuất sắc +5 XP! ⚡',
+                'Tuyệt vời! Phản xạ xuất sắc! ⚡',
                 'Rất mượt mà! Cứ giữ vững phong độ này nhé! ✨',
                 'Bứt phá ngoạn mục! Tiến gần hơn tới mốc điểm 600+! 🏆'
             ];
@@ -242,7 +242,7 @@
 
         // Lời chào mở màn khi vào Dashboard (Cá nhân hóa theo tài khoản thực tế)
         greetOnLoad() {
-            const heroBubbleText = document.getElementById('heroSoiMayBubbleText');
+            const heroBubbleText = document.getElementById('heroMascotSpeechText') || document.getElementById('heroSoiMayBubbleText');
             if (heroBubbleText) {
                 const hour = new Date().getHours();
                 const currentAcc = window.currentUserAccount || (typeof currentUserAccount !== 'undefined' ? currentUserAccount : null);
@@ -250,58 +250,19 @@
                     ? (currentAcc.name || currentAcc.displayName).trim().split(' ').pop()
                     : 'bạn';
 
-                let timeGreeting = `Chào ${userName}! 🎯`;
-                if (hour >= 5 && hour < 12) timeGreeting = `Chào buổi sáng ${userName}! 🌅`;
-                else if (hour >= 12 && hour < 18) timeGreeting = `Chào buổi chiều ${userName}! ☕`;
-                else timeGreeting = `Chào buổi tối ${userName}! 🌙`;
+                let timeGreeting = `Chào ${userName}!`;
+                if (hour >= 5 && hour < 12) timeGreeting = `Chào buổi sáng ${userName}!`;
+                else if (hour >= 12 && hour < 18) timeGreeting = `Chào buổi chiều ${userName}!`;
+                else timeGreeting = `Chào buổi tối ${userName}!`;
 
-                if (currentAcc && currentAcc.diagnosticResults) {
-                    heroBubbleText.textContent = `${timeGreeting} Cùng Sói Mây tiếp tục lộ trình học nhé! ✨`;
-                } else {
-                    heroBubbleText.textContent = `${timeGreeting} Cùng Sói Mây làm bài test 25 phút để xác định trình độ và mở khóa lộ trình nhé! 🎯`;
-                }
+                heroBubbleText.textContent = `${timeGreeting} Cùng tiếp tục lộ trình học nhé!`;
             }
         }
 
-        // Tạo Widget Bạn học Sói Mây nổi ở góc màn hình (Floating Live Companion)
+        // Floating companion đã bỏ theo yêu cầu thiết kế macOS Dock tối giản
         createFloatingCompanion() {
-            if (document.getElementById('soiMayFloatingDock')) return;
-
-            const dock = document.createElement('div');
-            dock.id = 'soiMayFloatingDock';
-            dock.className = 'group cursor-pointer select-none';
-            dock.innerHTML = `
-                <!-- Mini Speech Bubble khi hover -->
-                <div id="floatingSoiMayTip" class="hidden sm:flex items-center gap-2 px-3.5 py-1.5 rounded-2xl bg-white/95 dark:bg-slate-900/95 border border-sky-300 dark:border-sky-700 shadow-lg text-xs font-bold text-slate-800 dark:text-slate-200 transition-all duration-300 opacity-0 group-hover:opacity-100 pointer-events-none">
-                    <span class="text-sky-500">🐺</span>
-                    <span id="floatingSoiMayTipText">Sói Mây luôn ở đây để giúp bạn!</span>
-                </div>
-
-                <!-- Avatar Mascot có nhịp thở và vòng sáng -->
-                <div class="relative w-14 h-14 rounded-2xl bg-gradient-to-tr from-sky-400 via-indigo-500 to-purple-600 p-0.5 shadow-xl hover:shadow-2xl transition-all">
-                    <div class="w-full h-full rounded-[14px] bg-white dark:bg-slate-900 flex items-center justify-center p-1 overflow-hidden relative">
-                        <img id="floatingMascotImg" src="/assets/mascot/may_avatar.png" alt="Sói Mây AI" class="soi-may-breathing w-10 h-10 object-contain drop-shadow transition-transform group-hover:scale-115">
-                        <span class="absolute bottom-1 right-1 w-2.5 h-2.5 rounded-full bg-emerald-500 border-2 border-white dark:border-slate-900"></span>
-                    </div>
-                </div>
-            `;
-
-            dock.onclick = (e) => {
-                e.stopPropagation();
-                this.interactFloating();
-            };
-
-            const attachDock = () => {
-                if (document.body && !document.getElementById('soiMayFloatingDock')) {
-                    document.body.appendChild(dock);
-                }
-            };
-
-            if (document.body) {
-                attachDock();
-            } else {
-                document.addEventListener('DOMContentLoaded', attachDock);
-            }
+            const existing = document.getElementById('soiMayFloatingDock');
+            if (existing) existing.remove();
         }
 
         hideFloating() {

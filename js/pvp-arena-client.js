@@ -56,6 +56,33 @@
             } catch (e) {}
         }
 
+        getAuthenticatedUser() {
+            let user = window.currentUserAccount || null;
+            if (!user && typeof window.getCurrentUser === 'function') {
+                try { user = window.getCurrentUser(); } catch (e) {}
+            }
+            if (!user) {
+                try {
+                    const saved = localStorage.getItem('cung_dang_session_user');
+                    if (saved) user = JSON.parse(saved);
+                } catch (e) {}
+            }
+            const id = String(user && user.id || '');
+            if (!id || (user && user.isGuest) || /^guest(?:[-_]|$)/i.test(id)) return null;
+            return user;
+        }
+
+        requireAuthenticatedUser(actionLabel = 'đấu online') {
+            if (this.getAuthenticatedUser()) return true;
+            if (typeof showToast === 'function') {
+                showToast('🔐 Đăng nhập để ' + actionLabel + ' với người chơi khác.');
+            }
+            if (typeof window.openAuthModal === 'function') {
+                window.openAuthModal('login');
+            }
+            return false;
+        }
+
         ensureStyles() {
             if (document.getElementById('pvpArenaStyles')) return;
             const style = document.createElement('style');
@@ -231,7 +258,7 @@
 
         close() {
             if (this.state === 'QUEUE' || this.state === 'PLAYING') {
-                if (this.ws && this.currentMatch) {
+                if (this.ws && this.ws.readyState === WebSocket.OPEN && this.currentMatch) {
                     try {
                         this.ws.send(JSON.stringify({ type: 'LEAVE_MATCH', matchId: this.currentMatch.matchId }));
                     } catch (e) {}
@@ -247,6 +274,18 @@
         }
 
         async loadFriendsList() {
+            // Friend lists are private. Do not issue an unauthenticated request on
+            // every public page load; the server remains the authority for the session.
+            let currentUser = window.currentUserAccount || null;
+            if (!currentUser && typeof window.getCurrentUser === 'function') {
+                currentUser = window.getCurrentUser();
+            }
+            if (!currentUser || !currentUser.id) {
+                this.friendsList = [];
+                this.myFriendCode = '';
+                return;
+            }
+
             try {
                 const res = await fetch('/api/user/friends', { credentials: 'include' });
                 if (res.ok) {
@@ -322,13 +361,19 @@
 
         setLobbyTab(tab) {
             this.currentTab = tab;
+            if (tab === 'friends' && !this.requireAuthenticatedUser('xem danh sách bạn bè')) {
+                this.renderIdleView();
+                return;
+            }
             if (tab === 'friends') {
                 this.loadFriendsList().then(() => this.renderIdleView());
             }
-            if (!this.ws || this.ws.readyState !== WebSocket.OPEN) {
-                this.connectWebSocket();
-            } else if (tab === 'friends') {
-                this.ws.send(JSON.stringify({ type: 'GET_ONLINE_USERS' }));
+            if (this.getAuthenticatedUser()) {
+                if (!this.ws || this.ws.readyState !== WebSocket.OPEN) {
+                    this.connectWebSocket();
+                } else if (tab === 'friends') {
+                    this.ws.send(JSON.stringify({ type: 'GET_ONLINE_USERS' }));
+                }
             }
             this.renderIdleView();
         }
@@ -367,22 +412,12 @@
             const body = this.getBodyContainer();
             if (!body) return;
 
-            // Đảm bảo WS được kết nối để đồng bộ trạng thái trực tuyến
-            if (!this.ws || this.ws.readyState !== WebSocket.OPEN) {
+            const authenticatedUser = this.getAuthenticatedUser();
+            // Guests may inspect the lobby, but must not open a protected socket.
+            if (authenticatedUser && (!this.ws || this.ws.readyState !== WebSocket.OPEN)) {
                 this.connectWebSocket();
             }
-
-            let user = window.currentUserAccount;
-            if (!user && typeof window.getCurrentUser === 'function') {
-                user = window.getCurrentUser();
-            }
-            if (!user) {
-                try {
-                    const saved = localStorage.getItem('cung_dang_session_user');
-                    if (saved) user = JSON.parse(saved);
-                } catch(e) {}
-            }
-            user = user || {};
+            const user = authenticatedUser || { name: 'Khách', isGuest: true };
             const username = user.name || (user.isGuest ? 'Khách' : 'Người chơi');
             const initial = (username.trim()[0] || 'K').toUpperCase();
             const avatar = user.avatar || '/assets/mascot/may_avatar.png';
@@ -411,8 +446,24 @@
                     <!-- TAB 1: QUICK MATCH (SÀN ĐẤU ĐỐI KHÁNG 1V1 SIÊU CHUYÊN NGHIỆP) -->
                     ${this.currentTab === 'quick' ? `
                         <div class="space-y-4 sm:space-y-5 py-1">
+                            ${!authenticatedUser ? `
+                                <div class="px-4 py-3 rounded-2xl bg-amber-500/15 border border-amber-400/40 text-amber-200 text-xs flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3 shadow-sm">
+                                    <div class="flex items-center gap-2.5">
+                                        <div class="w-7 h-7 rounded-lg bg-amber-500/20 text-amber-400 flex items-center justify-center shrink-0">
+                                            <i class="fa-solid fa-user-shield text-sm"></i>
+                                        </div>
+                                        <p class="text-xs text-amber-200 leading-relaxed">
+                                            Bạn đang ở chế độ <strong>Khách</strong>. Vui lòng đăng nhập tài khoản để ghép cặp Realtime, leo Rank & lưu điểm số!
+                                        </p>
+                                    </div>
+                                    <button onclick="window.openAuthModal && window.openAuthModal('login')" class="px-3.5 py-1.5 rounded-xl bg-gradient-to-r from-amber-400 to-orange-500 hover:from-amber-300 hover:to-orange-400 text-slate-950 font-black text-xs transition shadow-sm active:scale-95 cursor-pointer whitespace-nowrap">
+                                        Đăng nhập ngay
+                                    </button>
+                                </div>
+                            ` : ''}
+
                             <!-- Real-time Online Network Ribbon -->
-                            <div class="flex flex-wrap items-center justify-between gap-2.5 px-4 py-2.5 rounded-2xl bg-slate-900/60 backdrop-blur-md border border-indigo-400/35 text-xs shadow-sm">
+                            <div class="pvp-network-ribbon flex flex-wrap items-center justify-between gap-2.5 px-4 py-2.5 rounded-2xl bg-slate-900/60 backdrop-blur-md border border-indigo-400/35 text-xs shadow-sm">
                                 <div class="flex items-center gap-2">
                                     <span class="relative flex h-2.5 w-2.5">
                                         <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75"></span>
@@ -420,7 +471,7 @@
                                     </span>
                                     <span class="text-slate-300 font-bold">Máy chủ PvP Realtime:</span>
                                     <span class="text-emerald-400 font-extrabold flex items-center gap-1">
-                                        Đang hoạt động · Sẵn sàng đấu online
+                                        ${authenticatedUser ? `Đang trực tuyến (${Math.max(1, this.onlineUsersList.length)} người chơi)` : 'Trạng thái online sẽ hiển thị sau khi đăng nhập'}
                                     </span>
                                 </div>
                                 <div class="flex items-center gap-2 ml-auto">
@@ -432,13 +483,13 @@
                             </div>
 
                             <!-- Versus Arena Stage (Sàn Đấu Đối Kháng 1v1 Luminous Sapphire) -->
-                            <div class="relative p-3.5 sm:p-6 rounded-3xl bg-gradient-to-b from-[#112455]/85 via-[#162c66]/75 to-[#1c387c]/80 border border-indigo-400/40 shadow-2xl overflow-hidden">
+                            <div class="pvp-sapphire-stage relative p-3.5 sm:p-6 rounded-3xl bg-gradient-to-b from-[#112455]/85 via-[#162c66]/75 to-[#1c387c]/80 border border-indigo-400/40 shadow-2xl overflow-hidden">
                                 <div class="absolute -top-20 -left-20 w-48 h-48 bg-amber-500/10 rounded-full blur-3xl pointer-events-none"></div>
                                 <div class="absolute -bottom-20 -right-20 w-48 h-48 bg-cyan-400/15 rounded-full blur-3xl pointer-events-none"></div>
 
                                 <div class="relative grid grid-cols-7 md:grid-cols-11 gap-1.5 sm:gap-4 items-center">
                                     <!-- Player 1 Card (Bạn) -->
-                                    <div class="col-span-3 md:col-span-5 p-2.5 sm:p-4 rounded-2xl bg-[#14285c]/85 border border-amber-400/50 flex flex-col items-center text-center shadow-lg relative group hover:border-amber-400/80 transition">
+                                    <div class="pvp-player-card col-span-3 md:col-span-5 p-2.5 sm:p-4 rounded-2xl bg-[#14285c]/85 border border-amber-400/50 flex flex-col items-center text-center shadow-lg relative group hover:border-amber-400/80 transition">
                                         <div class="px-2 py-0.5 rounded-full bg-amber-500/20 text-amber-300 text-[9px] sm:text-[10px] font-black uppercase tracking-wider border border-amber-500/30 mb-1">
                                             Player 1 (Bạn)
                                         </div>
@@ -501,7 +552,7 @@
                                     </div>
 
                                     <!-- Player 2 Card (Đối thủ slot) -->
-                                    <div class="col-span-3 md:col-span-5 p-2.5 sm:p-4 rounded-2xl bg-[#14285c]/85 border border-indigo-400/45 flex flex-col items-center text-center shadow-lg relative group hover:border-indigo-400/80 transition">
+                                    <div class="pvp-player-card col-span-3 md:col-span-5 p-2.5 sm:p-4 rounded-2xl bg-[#14285c]/85 border border-indigo-400/45 flex flex-col items-center text-center shadow-lg relative group hover:border-indigo-400/80 transition">
                                         <div class="px-2 py-0.5 rounded-full bg-indigo-500/20 text-indigo-300 text-[9px] sm:text-[10px] font-black uppercase tracking-wider border border-indigo-500/30 mb-1">
                                             Player 2 (Đối thủ)
                                         </div>
@@ -532,7 +583,7 @@
 
                             <!-- 3 Value Cards (Format Rules & Rewards - Lighter Sapphire Glass) -->
                             <div class="grid grid-cols-1 sm:grid-cols-3 gap-2 sm:gap-2.5">
-                                <div class="p-3 sm:p-3.5 rounded-2xl bg-[#14285c]/65 border border-indigo-400/30 flex items-start gap-2.5 sm:gap-3 backdrop-blur-md">
+                                <div class="pvp-value-card p-3 sm:p-3.5 rounded-2xl bg-[#14285c]/65 border border-indigo-400/30 flex items-start gap-2.5 sm:gap-3 backdrop-blur-md">
                                     <div class="w-8 sm:w-9 h-8 sm:h-9 rounded-xl bg-amber-500/20 text-amber-400 flex items-center justify-center text-xs sm:text-sm font-black shrink-0 border border-amber-400/30">
                                         <i class="fa-solid fa-stopwatch"></i>
                                     </div>
@@ -541,7 +592,7 @@
                                         <p class="text-[11px] text-slate-300 leading-tight mt-0.5">Tốc độ cao, đúng liên tiếp kích hoạt Combo x2, x3 để nhân đôi điểm số!</p>
                                     </div>
                                 </div>
-                                <div class="p-3 sm:p-3.5 rounded-2xl bg-[#14285c]/65 border border-indigo-400/30 flex items-start gap-2.5 sm:gap-3 backdrop-blur-md">
+                                <div class="pvp-value-card p-3 sm:p-3.5 rounded-2xl bg-[#14285c]/65 border border-indigo-400/30 flex items-start gap-2.5 sm:gap-3 backdrop-blur-md">
                                     <div class="w-8 sm:w-9 h-8 sm:h-9 rounded-xl bg-indigo-500/20 text-indigo-400 flex items-center justify-center text-xs sm:text-sm font-black shrink-0 border border-indigo-400/30">
                                         <i class="fa-solid fa-book-sparkles"></i>
                                     </div>
@@ -550,13 +601,13 @@
                                         <p class="text-[11px] text-slate-300 leading-tight mt-0.5">Trích chọn từ ngân hàng đề thi chuẩn, 4 phương án phản xạ từ loại và ngữ nghĩa.</p>
                                     </div>
                                 </div>
-                                <div class="p-3 sm:p-3.5 rounded-2xl bg-[#14285c]/65 border border-indigo-400/30 flex items-start gap-2.5 sm:gap-3 backdrop-blur-md">
+                                <div class="pvp-value-card p-3 sm:p-3.5 rounded-2xl bg-[#14285c]/65 border border-indigo-400/30 flex items-start gap-2.5 sm:gap-3 backdrop-blur-md">
                                     <div class="w-8 sm:w-9 h-8 sm:h-9 rounded-xl bg-emerald-500/20 text-emerald-400 flex items-center justify-center text-xs sm:text-sm font-black shrink-0 border border-emerald-400/30">
                                         <i class="fa-solid fa-trophy"></i>
                                     </div>
                                     <div>
                                         <h6 class="text-xs font-black text-white">Rank & AI Soi Lỗi</h6>
-                                        <p class="text-[11px] text-slate-300 leading-tight mt-0.5">Thắng nhận +25 Rank & +50 XP. Mọi từ làm sai được kích hoạt giải thích AI tức thì.</p>
+                                        <p class="text-[11px] text-slate-300 leading-tight mt-0.5">Thắng nhận +25 Rank. Mọi từ làm sai được kích hoạt giải thích AI tức thì.</p>
                                     </div>
                                 </div>
                             </div>
@@ -782,7 +833,8 @@
         }
 
         createRoom() {
-            const user = window.currentUserAccount || {};
+            if (!this.requireAuthenticatedUser('tạo phòng riêng')) return false;
+            const user = this.getAuthenticatedUser() || {};
             if (!this.ws || this.ws.readyState !== WebSocket.OPEN) {
                 this._pendingWsAction = 'CREATE_ROOM';
                 this.connectWebSocket();
@@ -797,12 +849,13 @@
         }
 
         joinRoom(code) {
+            if (!this.requireAuthenticatedUser('tham gia phòng riêng')) return false;
             if (!code || !code.trim()) {
                 alert('Vui lòng nhập mã phòng hợp lệ!');
                 return;
             }
             const cleanCode = code.trim().toUpperCase();
-            const user = window.currentUserAccount || {};
+            const user = this.getAuthenticatedUser() || {};
             if (!this.ws || this.ws.readyState !== WebSocket.OPEN) {
                 this._pendingWsAction = { type: 'JOIN_ROOM', roomCode: cleanCode };
                 this.connectWebSocket();
@@ -818,7 +871,7 @@
         }
 
         cancelRoom() {
-            if (this.ws && this.currentRoomCode) {
+            if (this.ws && this.ws.readyState === WebSocket.OPEN && this.currentRoomCode) {
                 this.ws.send(JSON.stringify({
                     type: 'CANCEL_ROOM',
                     roomCode: this.currentRoomCode
@@ -864,19 +917,15 @@
         }
 
         inviteUser(targetUserId, targetUsername, targetFriendCode = '') {
+            if (!this.requireAuthenticatedUser('mời bạn đấu')) return false;
+            const action = { type: 'INVITE_FRIEND', targetUserId, targetFriendCode };
             if (!this.ws || this.ws.readyState !== WebSocket.OPEN) {
+                this._pendingWsAction = action;
                 this.connectWebSocket();
-                setTimeout(() => this.inviteUser(targetUserId, targetUsername, targetFriendCode), 600);
                 return;
             }
-            this.ws.send(JSON.stringify({
-                type: 'INVITE_FRIEND',
-                targetUserId,
-                targetFriendCode
-            }));
-            if (typeof showToast === 'function') {
-                showToast('⚔️ Đang gửi lời thách đấu tới ' + targetUsername + '...');
-            }
+            this.ws.send(JSON.stringify(action));
+            if (typeof showToast === 'function') showToast('Đang gửi lời thách đấu tới ' + targetUsername + '...');
         }
 
         showIncomingInvite(data) {
@@ -965,9 +1014,16 @@
         }
 
         startMatchmaking() {
+            if (!this.requireAuthenticatedUser('ghép trận 1v1')) return false;
             this.state = 'QUEUE';
             this.renderQueueView();
-            this.connectWebSocket();
+            if (this.ws && this.ws.readyState === WebSocket.OPEN) {
+                this.ws.send(JSON.stringify({ type: 'JOIN_QUEUE' }));
+                this._pendingWsAction = null;
+            } else {
+                this._pendingWsAction = 'QUEUE';
+                this.connectWebSocket();
+            }
         }
 
         renderQueueView() {
@@ -998,33 +1054,44 @@
         }
 
         connectWebSocket() {
+            // The realtime server authorizes the HttpOnly session cookie; a cached
+            // profile or guest ID is not sufficient to access the protected socket.
+            if (!this.getAuthenticatedUser()) return false;
+            // Prevent duplicate sockets while the current connection is still opening.
+            if (this.ws && (this.ws.readyState === WebSocket.CONNECTING || this.ws.readyState === WebSocket.OPEN)) {
+                return;
+            }
             const protocol = location.protocol === 'https:' ? 'wss:' : 'ws:';
-            const wsUrl = `${protocol}//${location.host}/ws/pvp`;
+            const wsUrl = protocol + '//' + location.host + '/ws/pvp';
 
             try {
-                this.ws = new WebSocket(wsUrl);
+                const socket = new WebSocket(wsUrl);
+                this.ws = socket;
 
-                this.ws.onopen = () => {
+                socket.onopen = () => {
+                    if (this.ws !== socket) {
+                        try { socket.close(); } catch (e) {}
+                        return;
+                    }
                     // Server authenticates the account from the HttpOnly session cookie.
-                    this.ws.send(JSON.stringify({ type: 'REGISTER_USER' }));
-                    this.ws.send(JSON.stringify({ type: 'GET_ONLINE_USERS' }));
+                    socket.send(JSON.stringify({ type: 'REGISTER_USER' }));
+                    socket.send(JSON.stringify({ type: 'GET_ONLINE_USERS' }));
 
-                    if (this._pendingWsAction === 'QUEUE') {
-                        this.ws.send(JSON.stringify({ type: 'JOIN_QUEUE' }));
-                        this._pendingWsAction = null;
-                    } else if (this._pendingWsAction === 'CREATE_ROOM') {
-                        this.ws.send(JSON.stringify({ type: 'CREATE_ROOM' }));
-                        this._pendingWsAction = null;
-                    } else if (this._pendingWsAction && this._pendingWsAction.type === 'JOIN_ROOM') {
-                        this.ws.send(JSON.stringify({
-                            type: 'JOIN_ROOM',
-                            roomCode: this._pendingWsAction.roomCode
-                        }));
-                        this._pendingWsAction = null;
+                    const action = this._pendingWsAction;
+                    this._pendingWsAction = null;
+                    if (action === 'QUEUE') {
+                        socket.send(JSON.stringify({ type: 'JOIN_QUEUE' }));
+                    } else if (action === 'CREATE_ROOM') {
+                        socket.send(JSON.stringify({ type: 'CREATE_ROOM' }));
+                    } else if (action && action.type === 'JOIN_ROOM') {
+                        socket.send(JSON.stringify({ type: 'JOIN_ROOM', roomCode: action.roomCode }));
+                    } else if (action && action.type === 'INVITE_FRIEND') {
+                        socket.send(JSON.stringify(action));
                     }
                 };
 
-                this.ws.onmessage = (event) => {
+                socket.onmessage = (event) => {
+                    if (this.ws !== socket) return;
                     try {
                         const data = JSON.parse(event.data);
                         this.handleServerMessage(data);
@@ -1033,14 +1100,13 @@
                     }
                 };
 
-                this.ws.onerror = () => {
-                    this.fallbackLocalBotMatch();
+                socket.onerror = () => {
+                    if (this.ws === socket) this.fallbackLocalBotMatch();
                 };
 
-                this.ws.onclose = () => {
-                    if (this.state === 'PLAYING') {
-                        console.warn('[PvP Client] WS Closed during game.');
-                    }
+                socket.onclose = () => {
+                    if (this.ws === socket) this.ws = null;
+                    if (this.state === 'PLAYING') console.warn('[PvP Client] WS Closed during game.');
                 };
             } catch (err) {
                 console.warn('[PvP Client] WS connection failed, using fallback bot:', err.message);
@@ -1108,6 +1174,9 @@
                 case 'TICK_SYNC':
                     this.onTickSync(data.remainingSeconds);
                     break;
+                case 'ANSWER_FEEDBACK':
+                    this.onAnswerFeedback(data);
+                    break;
                 case 'SCORE_UPDATE':
                     this.onScoreUpdate(data);
                     break;
@@ -1116,6 +1185,31 @@
                     break;
                 default:
                     break;
+            }
+        }
+
+        onAnswerFeedback(data) {
+            if (!this.currentMatch || !Number.isInteger(data?.wordIndex)) return;
+            const word = this.currentMatch.words?.[data.wordIndex];
+            if (!word || !Number.isInteger(data.correctIndex)) return;
+            word.correctIndex = data.correctIndex;
+            if (!data.isCorrect && !this.missedWords.some(item => item.wordIndex === data.wordIndex)) {
+                this.missedWords.push({ wordIndex: data.wordIndex, word: word.word, phonetic: word.phonetic || '', userChoice: word.options?.[data.selectedIndex] || 'Lựa chọn sai', correctChoice: data.correctAnswer || word.options?.[data.correctIndex] || '', trap: 'Bẫy từ vựng cốt lõi TOEIC' });
+            }
+            if (data.isCorrect && this.soundEnabled && window.WebAudioMicroEngine && typeof window.WebAudioMicroEngine.playDing === 'function') window.WebAudioMicroEngine.playDing();
+            if (this.currentQuestionIndex === data.wordIndex) {
+                document.querySelectorAll('.pvp-opt-btn').forEach((btn, idx) => {
+                    btn.disabled = true;
+                    btn.classList.remove('bg-indigo-600', 'border-indigo-400');
+                    if (idx === data.correctIndex) btn.classList.add('bg-emerald-600', 'border-emerald-400', 'text-white');
+                    else if (!data.isCorrect && idx === data.selectedIndex) btn.classList.add('bg-rose-600', 'border-rose-400', 'text-white', 'animate-shake');
+                });
+            }
+            if (this.pendingAnswerFeedbackIndex === data.wordIndex) {
+                if (this.answerFeedbackTimeout) clearTimeout(this.answerFeedbackTimeout);
+                this.answerFeedbackTimeout = null;
+                this.pendingAnswerFeedbackIndex = null;
+                this.advanceAfterAnswer(450, data.wordIndex);
             }
         }
 
@@ -1129,6 +1223,9 @@
             this.opponentCombo = 0;
             this.remainingSeconds = data.duration || 60;
             this.missedWords = []; // Reset danh sách từ làm sai cho trận mới
+            this.pendingAnswerFeedbackIndex = null;
+            if (this.answerFeedbackTimeout) clearTimeout(this.answerFeedbackTimeout);
+            this.answerFeedbackTimeout = null;
 
             const body = this.getBodyContainer();
             if (!body) return;
@@ -1264,11 +1361,8 @@
         }
 
         speakWord(word) {
-            if ('speechSynthesis' in window) {
-                const utterance = new SpeechSynthesisUtterance(word);
-                utterance.lang = 'en-US';
-                utterance.rate = 0.95;
-                window.speechSynthesis.speak(utterance);
+            if (window.AudioService && typeof window.AudioService.playWord === 'function') {
+                window.AudioService.playWord(word, 'US', { rate: 0.95 });
             }
         }
 
@@ -1276,17 +1370,28 @@
             if (this.state !== 'PLAYING') return;
 
             const responseTimeMs = Date.now() - this.questionStartTime;
-            const currentWord = this.currentMatch.words[this.currentQuestionIndex];
-            const isCorrect = (selectedIndex === currentWord.correctIndex);
+            const currentWord = this.currentMatch?.words?.[this.currentQuestionIndex];
+            if (!currentWord || !Number.isInteger(selectedIndex) || selectedIndex < 0 || selectedIndex >= (currentWord.options || []).length) return;
+
+            const serverAuthoritative = !!(this.ws && this.ws.readyState === WebSocket.OPEN);
+            const localSimulation = String(this.currentMatch?.matchId || '').startsWith('local_bot_');
+            // Never fabricate a result for a real human match after the WebSocket drops.
+            if (!serverAuthoritative && !localSimulation) {
+                if (typeof showToast === 'function') showToast('Mất kết nối máy chủ. Câu trả lời chưa được gửi; hãy kết nối lại trước khi tiếp tục.');
+                return;
+            }
+            const isCorrect = localSimulation ? selectedIndex === currentWord.correctIndex : null;
 
             // Highlight buttons
             const btns = document.querySelectorAll('.pvp-opt-btn');
             btns.forEach((btn, idx) => {
                 btn.disabled = true;
-                if (idx === currentWord.correctIndex) {
+                if (Number.isInteger(currentWord.correctIndex) && idx === currentWord.correctIndex) {
                     btn.classList.add('bg-emerald-600', 'border-emerald-400', 'text-white');
-                } else if (idx === selectedIndex) {
+                } else if (idx === selectedIndex && isCorrect === false) {
                     btn.classList.add('bg-rose-600', 'border-rose-400', 'text-white', 'animate-shake');
+                } else if (idx === selectedIndex) {
+                    btn.classList.add('bg-indigo-600', 'border-indigo-400', 'text-white');
                 }
             });
 
@@ -1312,8 +1417,8 @@
                         }
                     } catch (e) {}
                 }
-            } else {
-                // Thu thập từ làm sai để phân tích qua AI "Vì sao em sai?" (T3.18)
+            } else if (isCorrect === false) {
+                // Local simulation only; online mistakes are recorded after ANSWER_FEEDBACK.
                 this.missedWords.push({
                     word: currentWord.word,
                     phonetic: currentWord.phonetic || '',
@@ -1332,8 +1437,8 @@
                     answer: selectedIndex,
                     responseTimeMs
                 }));
-            } else {
-                // Client simulation fallback
+            } else if (localSimulation) {
+                // The local practice bot has a bundled answer key; online human matches never do.
                 if (isCorrect) {
                     this.myCombo++;
                     this.myScore += 100 + Math.max(0, 50 - Math.round(responseTimeMs / 200));
@@ -1342,15 +1447,28 @@
                 }
             }
 
-            // Chuyển sang câu tiếp theo sau 450ms
+            // Online matches wait for the authoritative server feedback before advancing.
+            if (serverAuthoritative) {
+                const pendingIndex = this.currentQuestionIndex;
+                this.pendingAnswerFeedbackIndex = pendingIndex;
+                if (this.answerFeedbackTimeout) clearTimeout(this.answerFeedbackTimeout);
+                this.answerFeedbackTimeout = setTimeout(() => {
+                    if (this.pendingAnswerFeedbackIndex === pendingIndex && this.state === 'PLAYING' && typeof showToast === 'function') {
+                        showToast('Chưa nhận được phản hồi từ máy chủ. Câu trả lời chưa được xác nhận.');
+                    }
+                }, 6000);
+                return;
+            }
+            this.advanceAfterAnswer(450, this.currentQuestionIndex);
+        }
+
+        advanceAfterAnswer(delayMs = 450, expectedIndex = this.currentQuestionIndex) {
             setTimeout(() => {
+                if (this.state !== 'PLAYING' || this.currentQuestionIndex !== expectedIndex) return;
                 this.currentQuestionIndex++;
-                if (this.currentQuestionIndex < 10) {
-                    this.renderGameView();
-                } else {
-                    this.renderWaitingOpponent();
-                }
-            }, 450);
+                if (this.currentQuestionIndex < 10) this.renderGameView();
+                else this.renderWaitingOpponent();
+            }, delayMs);
         }
 
         renderWaitingOpponent() {
@@ -1475,6 +1593,9 @@
 
         onMatchEnd(data) {
             this.state = 'RESULT';
+            if (this.answerFeedbackTimeout) clearTimeout(this.answerFeedbackTimeout);
+            this.answerFeedbackTimeout = null;
+            this.pendingAnswerFeedbackIndex = null;
             const body = this.getBodyContainer();
             if (!body) return;
 
@@ -1553,9 +1674,6 @@
                     <div class="flex items-center justify-center gap-4 text-xs font-bold">
                         <span class="px-3.5 py-1.5 rounded-xl bg-amber-500/20 text-amber-300 border border-amber-500/30">
                             🏅 Điểm Rank: ${data.rankDelta >= 0 ? '+' : ''}${data.rankDelta || 25}
-                        </span>
-                        <span class="px-3.5 py-1.5 rounded-xl bg-emerald-500/20 text-emerald-300 border border-emerald-500/30">
-                            ⚡ Thưởng: +${data.xpEarned || 50} XP
                         </span>
                     </div>
 

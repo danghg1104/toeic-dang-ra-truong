@@ -87,7 +87,7 @@ html.editorial body {
     border-right: 2px dashed rgba(217, 119, 6, 0.45);
     box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
     z-index: 10;
-    pointer-events-none;
+    pointer-events: none;
 }
 
 html.dark #heroActionCardContainer {
@@ -151,7 +151,7 @@ html.dark .artisan-mini-musicbox {
     font-size: 18px;
     filter: drop-shadow(0 0 8px rgba(245, 158, 11, 0.8));
     animation: starlightTwinkle 3s ease-in-out infinite;
-    pointer-events-none;
+    pointer-events: none;
 }
 
 /* 4. LUYỆN NGHE: SÓNG MÂY CỔ ĐIỂN & ĐĨA THAN AQUA TURNTABLE */
@@ -357,7 +357,7 @@ html.dark .sidebar-gradient {
     transform-origin: top right;
     transition: transform 0.6s cubic-bezier(0.2, 0.8, 0.2, 1);
     transform: rotate(-25deg);
-    pointer-events-none;
+    pointer-events: none;
     z-index: 10;
 }
 .artisan-tonearm.is-active,
@@ -432,7 +432,7 @@ html.dark .artisan-polaroid {
     border-right: 2px dashed rgba(217, 119, 6, 0.4);
     box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
     z-index: 15;
-    pointer-events-none;
+    pointer-events: none;
 }
 
 /* 16. RETRO CAMERA STICKER (Ảnh 3) */
@@ -468,4 +468,57 @@ html.dark .artisan-polaroid {
 @keyframes starlightTwinkle {
     0%, 100% { opacity: 0.6; transform: scale(0.9); }
     50% { opacity: 1; transform: scale(1.2); }
+}
+
+/* =========================================================================
+ * MILESTONE 5: KEY UI/UX OVERHAUL (Ảnh 3, Ảnh 4, Ảnh 5) DESIGN TOKENS & FX
+ * ========================================================================= */
+:root {
+    --cefr-a1: #94A3B8;
+    --cefr-a2: #22C55E;
+    --cefr-b1: #0EA5E9;
+    --cefr-b2: #6366F1;
+    --cefr-c1: #A855F7;
+    --cefr-c2: #F59E0B;
+}
+
+/* CEFR Badges */
+.badge-cefr-a1 { background: rgba(148, 163, 184, 0.15); color: #64748b; border: 1px solid rgba(148, 163, 184, 0.4); }
+.badge-cefr-a2 { background: rgba(34, 197, 94, 0.15); color: #16a34a; border: 1px solid rgba(34, 197, 94, 0.4); }
+.badge-cefr-b1 { background: rgba(14, 165, 233, 0.15); color: #0284c7; border: 1px solid rgba(14, 165, 233, 0.4); }
+.badge-cefr-b2 { background: rgba(99, 102, 241, 0.15); color: #4f46e5; border: 1px solid rgba(99, 102, 241, 0.4); }
+.badge-cefr-c1 { background: rgba(168, 85, 247, 0.15); color: #9333ea; border: 1px solid rgba(168, 85, 247, 0.4); }
+.badge-cefr-c2 { background: rgba(245, 158, 11, 0.15); color: #d97706; border: 1px solid rgba(245, 158, 11, 0.4); }
+
+html.dark .badge-cefr-a1 { background: rgba(148, 163, 184, 0.2); color: #cbd5e1; }
+html.dark .badge-cefr-a2 { background: rgba(34, 197, 94, 0.2); color: #4ade80; }
+html.dark .badge-cefr-b1 { background: rgba(14, 165, 233, 0.2); color: #38bdf8; }
+html.dark .badge-cefr-b2 { background: rgba(99, 102, 241, 0.2); color: #818cf8; }
+html.dark .badge-cefr-c1 { background: rgba(168, 85, 247, 0.2); color: #c084fc; }
+html.dark .badge-cefr-c2 { background: rgba(245, 158, 11, 0.2); color: #fbbf24; }
+
+/* Bento Grid Waveform Animation */
+@keyframes bentoWave {
+    0%, 100% { height: 4px; }
+    50% { height: 16px; }
+}
+.bento-wave-bar {
+    animation: bentoWave 1.2s ease-in-out infinite;
+}
+
+/* Đấu trường từ vựng (Ảnh 5) Arena & Fever Glow FX */
+#vgArenaContainer {
+    transition: border-color 0.3s ease, box-shadow 0.3s ease, height 0.25s ease;
+}
+#vgArenaContainer.fever-level-1 {
+    border-color: #06b6d4 !important;
+    box-shadow: 0 0 20px rgba(6, 182, 212, 0.4), inset 0 0 15px rgba(6, 182, 212, 0.1) !important;
+}
+#vgArenaContainer.fever-level-2 {
+    border-color: #f59e0b !important;
+    box-shadow: 0 0 28px rgba(245, 158, 11, 0.5), inset 0 0 20px rgba(245, 158, 11, 0.15) !important;
+}
+#vgArenaContainer.fever-level-3 {
+    border-color: #d946ef !important;
+    box-shadow: 0 0 35px rgba(217, 70, 239, 0.6), inset 0 0 25px rgba(217, 70, 239, 0.2) !important;
 }
