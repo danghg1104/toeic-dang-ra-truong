@@ -1715,18 +1715,97 @@
             <!-- ========================================== -->
             <!-- VIEW 1: HÔM NAY (MINIMALIST WORKSPACE)     -->
             <!-- ========================================== -->
-            <section id="view-hom-nay" class="space-y-4 pb-28">
+            <section id="view-hom-nay" class="viet-home-section space-y-5 pb-28">
 
-                <!-- 1. NEXT ACTION CARD (Synced 100% with Active Roadmap Node) -->
-                <article id="heroActionCardContainer" class="rounded-2xl bg-white dark:bg-slate-900 border border-slate-200/85 dark:border-slate-800 p-5 sm:p-6 shadow-2xs">
-                    <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-5">
-                        <!-- Left: Current Track/Stage + Real Lesson Title -->
+                <!-- BACKGROUND VIBE: SÔNG NÚI MÂY ĐÔNG SƠN & HOA SEN NÉT MẢNH (CHỈ HIỆN Ở TRANG CHỦ) -->
+                <div class="viet-page-decor" aria-hidden="true">
+                    <!-- Bottom-left: Sóng nước Đông Sơn, dãy núi & mây trời -->
+                    <svg class="viet-decor-left" viewBox="0 0 360 210" fill="none">
+                        <path d="M-10 175 L45 112 L96 154 L152 86 L218 148 L272 118 L340 175" stroke="currentColor" stroke-width="1.35" stroke-linejoin="round"/>
+                        <path d="M18 175 L72 132 L120 162 L182 115 L245 166" stroke="currentColor" stroke-width="0.9" opacity="0.7"/>
+                        <path d="M36 74 Q54 62 72 72 Q86 64 100 74 Q112 70 120 78" stroke="currentColor" stroke-width="1.1" stroke-linecap="round"/>
+                        <path d="M196 58 Q214 48 230 57 Q242 50 256 60" stroke="currentColor" stroke-width="1" stroke-linecap="round" opacity="0.8"/>
+                        <g stroke="currentColor" stroke-width="1.15">
+                            <path d="M-10 210 A46 46 0 0 1 82 210"/><path d="M2 210 A34 34 0 0 1 70 210"/><path d="M14 210 A22 22 0 0 1 58 210"/>
+                            <path d="M58 210 A44 44 0 0 1 146 210"/><path d="M70 210 A32 32 0 0 1 134 210"/><path d="M82 210 A20 20 0 0 1 122 210"/>
+                            <path d="M126 210 A42 42 0 0 1 210 210"/><path d="M138 210 A30 30 0 0 1 198 210"/>
+                            <path d="M22 178 A36 36 0 0 1 94 178"/><path d="M34 178 A24 24 0 0 1 82 178"/>
+                            <path d="M86 184 A34 34 0 0 1 154 184"/><path d="M98 184 A22 22 0 0 1 142 184"/>
+                        </g>
+                    </svg>
+
+                    <!-- Bottom-right: Hoa sen nét mảnh & gợn sóng nhẹ -->
+                    <svg class="viet-decor-right" viewBox="0 0 320 220" fill="none">
+                        <g stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M214 198 C196 154, 198 110, 214 78 C230 110, 232 154, 214 198 Z"/>
+                            <path d="M214 198 C182 164, 174 126, 186 96 C202 116, 208 156, 214 198 Z"/>
+                            <path d="M214 198 C246 164, 254 126, 242 96 C226 116, 220 156, 214 198 Z"/>
+                            <path d="M214 198 C164 180, 144 150, 148 122 C172 132, 192 162, 214 198 Z"/>
+                            <path d="M214 198 C264 180, 284 150, 280 122 C256 132, 236 162, 214 198 Z"/>
+                            <path d="M214 198 C150 196, 120 176, 114 154 C144 156, 176 174, 214 198 Z"/>
+                            <path d="M214 198 C278 196, 308 176, 314 154 C284 156, 252 174, 214 198 Z"/>
+                            <path d="M214 192 L214 96" opacity="0.5"/>
+                            <path d="M208 188 Q194 148 189 112" opacity="0.45"/>
+                            <path d="M220 188 Q234 148 239 112" opacity="0.45"/>
+                            <path d="M88 206 Q150 198 214 206 Q278 214 328 205" opacity="0.7"/>
+                            <path d="M122 216 Q180 210 242 216" opacity="0.55"/>
+                        </g>
+                    </svg>
+                </div>
+
+                <!-- 1. CHỮ MỖI NGÀY (CA DAO & TỤC NGỮ VIỆT - ANH) -->
+                <article id="dailyProverbCard" class="viet-proverb-card relative overflow-hidden">
+                    <div class="flex flex-wrap items-center justify-between gap-2 mb-2.5">
+                        <span class="viet-proverb-label">Chữ mỗi ngày</span>
+                        <div class="flex items-center gap-2">
+                            <span id="dailyProverbType" class="px-2.5 py-0.5 rounded-full text-[11px] font-semibold">Ca dao Việt Nam</span>
+                            <button type="button" onclick="window.openProverbVaultModal()" class="viet-proverb-icon-btn" title="Mở kho 1.097 câu ca dao, tục ngữ" aria-label="Mở kho ca dao tục ngữ">
+                                <i class="fa-solid fa-book-open text-[10px]"></i>
+                            </button>
+                            <button type="button" onclick="window.speakDailyProverbEn()" class="viet-proverb-icon-btn" title="Nghe phát âm tiếng Anh" aria-label="Nghe phát âm tiếng Anh">
+                                <i class="fa-solid fa-volume-high text-[10px]"></i>
+                            </button>
+                            <button type="button" onclick="window.nextDailyProverb()" class="viet-proverb-icon-btn" title="Đổi câu khác" aria-label="Đổi câu khác">
+                                <i class="fa-solid fa-rotate text-[10px]"></i>
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="text-center space-y-2 py-2">
+                        <p id="dailyProverbVi">
+                            Một cây làm chẳng nên non,<br>Ba cây chụm lại nên hòn núi cao.
+                        </p>
+                        <p id="dailyProverbEn">
+                            One tree alone cannot make a mountain,<br>Three trees gathered together form a lofty peak.
+                        </p>
+                    </div>
+
+                    <div class="mt-2.5 flex items-center justify-center text-[11.5px]">
+                        <button type="button" onclick="window.toggleDailyProverbMeaning()" class="font-semibold text-[#7A6648] dark:text-slate-400 hover:text-[#1F4E68] dark:hover:text-amber-300 transition cursor-pointer">
+                            Xem ý nghĩa →
+                        </button>
+                    </div>
+
+                    <div id="dailyProverbMeaningWrap" class="hidden mt-3 pt-3 border-t border-[#C89B4B]/25 dark:border-slate-800 text-center">
+                        <p id="dailyProverbMeaning" class="text-xs sm:text-[13px] text-[#5C5346] dark:text-slate-300 leading-relaxed max-w-2xl mx-auto"></p>
+                    </div>
+                </article>
+
+                <!-- 2. LỘ TRÌNH HIỆN TẠI (Synced 100% with Active Roadmap Node) -->
+                <article id="heroActionCardContainer" class="viet-hero-card relative overflow-hidden">
+                    <svg class="pointer-events-none select-none" style="position:absolute; right:-8px; bottom:-8px; width:240px; height:120px; color:rgba(166, 134, 82, 0.16);" viewBox="0 0 240 120" fill="none" aria-hidden="true">
+                        <path d="M10 110 C55 82, 85 55, 130 72 C165 86, 195 36, 235 45" stroke="currentColor" stroke-width="1.5"/>
+                        <path d="M28 118 C72 90, 102 65, 146 82 C180 95, 208 48, 240 56" stroke="currentColor" stroke-width="1.15"/>
+                        <path d="M52 122 C92 98, 120 76, 162 92 C192 103, 218 62, 244 70" stroke="currentColor" stroke-width="0.95"/>
+                    </svg>
+
+                    <div class="relative z-10 flex flex-col md:flex-row md:items-center md:justify-between gap-5">
                         <div class="space-y-2 min-w-0 flex-1">
                             <div class="flex flex-wrap items-center gap-2.5 text-xs">
-                                <span id="heroLessonBadge" class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-md bg-blue-50 dark:bg-blue-950/50 text-blue-700 dark:text-blue-300 font-bold uppercase tracking-wide text-[11px]">
+                                <span id="heroLessonBadge" class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-md bg-[#EBF2F6] dark:bg-sky-950/50 text-[#1F4E68] dark:text-sky-300 font-bold uppercase tracking-wide text-[11px]">
                                     <span id="heroLessonBadgeText">CHẶNG 1 / 10 · LỘ TRÌNH</span>
                                 </span>
-                                <button type="button" id="heroTargetTracker" onclick="openTargetModal()" class="inline-flex items-center gap-1 text-xs font-medium text-slate-500 hover:text-blue-600 dark:text-slate-400 transition cursor-pointer" title="Thiết lập mục tiêu điểm & ngày thi">
+                                <button type="button" id="heroTargetTracker" onclick="openTargetModal()" class="inline-flex items-center gap-1 text-xs font-medium text-[#6B6255] hover:text-[#1F4E68] dark:text-slate-400 transition cursor-pointer" title="Thiết lập mục tiêu điểm & ngày thi">
                                     <span>Mục tiêu <span id="memberTargetScore">600</span></span>
                                     <span>·</span>
                                     <span id="memberExamDate">Đặt ngày thi</span>
@@ -1735,80 +1814,38 @@
                                 <span id="heroLessonTag" class="hidden"></span>
                             </div>
 
-                            <h2 id="heroLessonTitle" class="text-xl sm:text-2xl font-extrabold text-slate-900 dark:text-white tracking-tight leading-snug">
+                            <h2 id="heroLessonTitle" class="text-xl sm:text-2xl font-extrabold text-[#1E242B] dark:text-white tracking-tight leading-snug">
                                 Chọn lộ trình học để bắt đầu
                             </h2>
 
-                            <p id="heroLessonDesc" class="text-xs sm:text-sm text-slate-500 dark:text-slate-400 leading-relaxed">
+                            <p id="heroLessonDesc" class="text-xs sm:text-sm text-[#6B6255] dark:text-slate-400 leading-relaxed">
                                 <span id="heroLessonCount">Đồng bộ trực tiếp với Lộ trình cá nhân</span>
                                 <span id="heroLessonTimeWrap" class="hidden"> · <span id="heroLessonTime"></span></span>
                             </p>
                         </div>
 
-                        <!-- Right: Real Roadmap Progress + Single Clean CTA -->
-                        <div class="shrink-0 flex flex-col sm:flex-row md:flex-col md:items-end justify-between gap-3 md:min-w-[260px] pt-3 md:pt-0 border-t md:border-t-0 border-slate-100 dark:border-slate-800">
+                        <div class="shrink-0 flex flex-col sm:flex-row md:flex-col md:items-end justify-between gap-3 md:min-w-[240px] pt-3 md:pt-0 border-t md:border-t-0 border-[#EFE6D4] dark:border-slate-800">
                             <div class="w-full md:text-right space-y-1.5">
-                                <div class="flex items-center justify-between md:justify-end gap-2 text-xs font-semibold text-slate-600 dark:text-slate-300 tabular-nums">
-                                    <span id="heroRoadmapTrackLabel" class="text-slate-400 dark:text-slate-500 font-medium">Tiến độ</span>
+                                <div class="flex items-center justify-between md:justify-end gap-2 text-xs font-semibold text-[#4E463B] dark:text-slate-300 tabular-nums">
+                                    <span id="heroRoadmapTrackLabel" class="text-[#8B8070] dark:text-slate-500 font-medium">Tiến độ</span>
                                     <span id="heroRoadmapProgressVal">0 / 240 bài (0%)</span>
                                 </div>
-                                <div class="w-full h-1.5 rounded-full bg-slate-100 dark:bg-slate-800 overflow-hidden">
-                                    <div id="heroRoadmapProgressBar" class="h-full rounded-full bg-blue-600 transition-all duration-300" style="width: 0%"></div>
+                                <div class="w-full h-1.5 rounded-full bg-[#EFE6D4] dark:bg-slate-800 overflow-hidden">
+                                    <div id="heroRoadmapProgressBar" class="h-full rounded-full bg-[#1F4E68] dark:bg-sky-500 transition-all duration-300" style="width: 0%"></div>
                                 </div>
                             </div>
 
                             <div class="flex items-center gap-3 shrink-0">
-                                <button type="button" onclick="if(window.PersonalizedRoadmapEngine){ PersonalizedRoadmapEngine.resetTrackChoice(); } switchTab('lo-trinh');" class="whitespace-nowrap text-xs font-semibold text-slate-500 hover:text-slate-900 dark:text-slate-400 dark:hover:text-white transition cursor-pointer">
+                                <button type="button" onclick="if(window.PersonalizedRoadmapEngine){ PersonalizedRoadmapEngine.resetTrackChoice(); } switchTab('lo-trinh');" class="whitespace-nowrap text-xs font-semibold text-[#6B6255] hover:text-[#1E242B] dark:text-slate-400 dark:hover:text-white transition cursor-pointer">
                                     Đổi lộ trình
                                 </button>
-                                <button type="button" id="heroPrimaryCtaBtn" onclick="window.startHeroNextLesson()" class="whitespace-nowrap px-4 py-2 rounded-xl bg-blue-600 hover:bg-blue-700 text-white font-bold text-xs inline-flex items-center gap-1.5 transition cursor-pointer shrink-0">
-                                    <span id="heroPrimaryCtaText">Học tiếp →</span>
+                                <button type="button" id="heroPrimaryCtaBtn" onclick="window.startHeroNextLesson()" class="whitespace-nowrap font-bold text-xs inline-flex items-center gap-1.5 transition cursor-pointer shrink-0 shadow-xs">
+                                    <span id="heroPrimaryCtaText">Tiếp tục học →</span>
                                 </button>
                             </div>
                         </div>
                     </div>
                 </article>
-
-                <!-- 2. TWO-COLUMN MINIMAL DECK: LEFT DAILY TASKS (INTERACTIVE) + RIGHT WEEKLY STATS -->
-                <div class="grid grid-cols-1 lg:grid-cols-12 gap-4 items-start">
-                    <!-- Left: Interactive 5 Daily Tasks -->
-                    <section class="lg:col-span-7 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200/85 dark:border-slate-800 p-4 sm:p-5 space-y-3 shadow-2xs">
-                        <div class="flex items-center justify-between gap-2 pb-2 border-b border-slate-100 dark:border-slate-800">
-                            <div>
-                                <h3 class="text-sm font-extrabold text-slate-900 dark:text-white">Nhiệm vụ hôm nay</h3>
-                                <p class="text-[11.5px] text-slate-500 dark:text-slate-400">Bấm trực tiếp từng dòng để vào luyện ngay</p>
-                            </div>
-                            <span id="memberTasksSubtitle" class="whitespace-nowrap shrink-0 px-2.5 py-1 rounded-lg bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-200 text-xs font-bold tabular-nums">0/5 đã xong</span>
-                        </div>
-                        <div id="dailyTasksContainer" class="space-y-2">
-                            <!-- Populated cleanly by DailyTaskManager.render() -->
-                        </div>
-                    </section>
-
-                    <!-- Right: Weekly Streak, Time Today & Vocab Count -->
-                    <aside class="lg:col-span-5 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200/85 dark:border-slate-800 p-4 sm:p-5 space-y-4 shadow-2xs">
-                        <div>
-                            <div class="flex items-center justify-between gap-2">
-                                <span class="text-xs font-bold uppercase tracking-wider text-slate-400">Chuỗi tuần này</span>
-                                <span id="sanhMemberStreakTitle" class="text-xs font-extrabold text-slate-900 dark:text-white tabular-nums">0 ngày liên tiếp</span>
-                            </div>
-                            <div id="memberStreakDaysRow" class="grid grid-cols-7 gap-1.5 pt-2.5 text-center w-full">
-                                <!-- Populated dynamically by renderStreakWeekDays -->
-                            </div>
-                        </div>
-
-                        <div class="pt-3 border-t border-slate-100 dark:border-slate-800 divide-y divide-slate-100 dark:divide-slate-800">
-                            <div class="pb-3 flex items-center justify-between gap-2">
-                                <span class="text-xs font-medium text-slate-500 dark:text-slate-400" id="memberStudyTimeSub">Thời gian học hôm nay</span>
-                                <strong id="memberStudyTime" class="text-sm font-extrabold text-slate-900 dark:text-white tabular-nums">0 phút</strong>
-                            </div>
-                            <button type="button" onclick="switchTab('tu-vung')" class="pt-3 w-full flex items-center justify-between gap-2 text-left hover:text-blue-600 transition cursor-pointer">
-                                <span class="text-xs font-medium text-slate-500 dark:text-slate-400" id="memberVocabSub">Từ mới tuần này</span>
-                                <strong class="text-sm font-extrabold text-slate-900 dark:text-white tabular-nums"><span id="memberVocabCount">0</span> từ →</strong>
-                            </button>
-                        </div>
-                    </aside>
-                </div>
 
             </section>
 
@@ -7819,7 +7856,29 @@
     </div>
 
     <!-- Application Core Logic & Workstation Controllers (Extracted for Caching & Speed) -->
+    <!-- MODAL: KHO 1.098 CA DAO & TỤC NGỮ VIỆT - ANH -->
+    <div id="proverbVaultModal" class="hidden fixed inset-0 bg-slate-950/60 backdrop-blur-xs flex items-center justify-center p-3 sm:p-6" style="z-index: 9999;" onclick="if(event.target===this) window.closeProverbVaultModal()">
+        <div class="w-full max-w-3xl flex flex-col rounded-2xl bg-[#FFFDF8] dark:bg-slate-900 border border-[#DFC99B] dark:border-slate-700 shadow-2xl overflow-hidden" style="max-height: 86vh;">
+            <div class="px-5 py-4 border-b border-[#EFE6D4] dark:border-slate-800 flex items-center justify-between gap-3 bg-[#FBF7EE] dark:bg-slate-900">
+                <div>
+                    <h3 class="text-base font-extrabold text-[#1E242B] dark:text-white">Kho Ca Dao &amp; Tục Ngữ Việt – Anh</h3>
+                    <p id="proverbVaultCount" class="text-xs text-[#7A6648] dark:text-slate-400">Đang tải...</p>
+                </div>
+                <button type="button" onclick="window.closeProverbVaultModal()" class="w-8 h-8 rounded-full border border-[#E6DAC3] dark:border-slate-700 text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 inline-flex items-center justify-center cursor-pointer" aria-label="Đóng">
+                    <i class="fa-solid fa-xmark"></i>
+                </button>
+            </div>
+            <div class="px-5 py-3 border-b border-[#EFE6D4] dark:border-slate-800">
+                <input id="proverbVaultSearch" type="text" placeholder="Tìm theo câu tiếng Việt, tiếng Anh hoặc ý nghĩa..." class="w-full px-3.5 py-2 rounded-xl border border-[#DFC99B] dark:border-slate-700 bg-white dark:bg-slate-800 text-sm text-[#1E242B] dark:text-white focus:outline-none focus:border-[#1F4E68]" />
+            </div>
+            <div id="proverbVaultList" class="flex-1 overflow-y-auto p-4 sm:p-5 space-y-3">
+                <div class="py-10 text-center text-sm text-slate-500">Đang tải kho ca dao tục ngữ...</div>
+            </div>
+        </div>
+    </div>
+
     <script src="/js/app-core.bundle.js?v=20261129_stage4_v1"></script>
+    <script src="/js/viet-proverbs-ui.js?v=20261130_v2"></script>
     <!-- Cloud Multi-User Realtime Sync (Firestore) -->
     <script type="module" src="/js/cloud-realtime-sync.js?v=studystudio_phase4_cloud"></script>
     <script>

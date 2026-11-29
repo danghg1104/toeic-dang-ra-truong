@@ -2626,25 +2626,25 @@ html.dark .mac-dock-divider {
     transition: box-shadow 140ms ease;
 }
 
-/* Explicit macOS Dock App Icon Palettes */
-.mac-dock-icon--home    { background: linear-gradient(180deg, #EEF2FF 0%, #DCE4FC 100%) !important; color: #2547A8 !important; }
-.mac-dock-icon--roadmap { background: linear-gradient(180deg, #ECFDF5 0%, #D5EFE4 100%) !important; color: #167255 !important; }
-.mac-dock-icon--listen  { background: linear-gradient(180deg, #ECFDF5 0%, #D5EFE4 100%) !important; color: #167255 !important; }
-.mac-dock-icon--read    { background: linear-gradient(180deg, #ECFDF5 0%, #D5EFE4 100%) !important; color: #167255 !important; }
-.mac-dock-icon--grammar { background: linear-gradient(180deg, #349B7A 0%, #24785D 100%) !important; color: #FFFFFF !important; border: none !important; font-weight: 900 !important; font-size: 17px !important; letter-spacing: -0.02em; }
-.mac-dock-icon--vocab   { background: linear-gradient(180deg, #FFFFFF 0%, #F5EEFF 100%) !important; color: #7E22CE !important; }
-.mac-dock-icon--pvp     { background: linear-gradient(180deg, #27272A 0%, #09090B 100%) !important; color: #FBBF24 !important; box-shadow: 0 6px 16px rgba(11, 11, 11, 0.3) !important; }
-.mac-dock-icon--mock    { background: linear-gradient(180deg, #FEF6DB 0%, #FDE69E 100%) !important; color: #D97706 !important; }
-.mac-dock-icon--traps   { background: linear-gradient(180deg, #FEE2E2 0%, #FECACA 100%) !important; color: #DC2626 !important; }
-html.dark .mac-dock-icon--home    { background: rgba(37, 99, 235, 0.28) !important; color: #93C5FD !important; border: 1px solid rgba(96, 165, 250, 0.24) !important; }
-html.dark .mac-dock-icon--roadmap { background: rgba(16, 185, 129, 0.24) !important; color: #5EEAD4 !important; border: 1px solid rgba(45, 212, 191, 0.22) !important; }
-html.dark .mac-dock-icon--listen  { background: rgba(16, 185, 129, 0.24) !important; color: #6EE7B7 !important; border: 1px solid rgba(52, 211, 153, 0.22) !important; }
-html.dark .mac-dock-icon--read    { background: rgba(20, 184, 166, 0.24) !important; color: #5EEAD4 !important; border: 1px solid rgba(94, 234, 212, 0.22) !important; }
-html.dark .mac-dock-icon--grammar { background: linear-gradient(180deg, #27272A 0%, #18181B 100%) !important; color: #34D399 !important; border: 1px solid #3F3F46 !important; }
-html.dark .mac-dock-icon--vocab   { background: rgba(147, 51, 234, 0.28) !important; color: #D8B4FE !important; border: 1px solid rgba(192, 132, 252, 0.24) !important; }
+/* Unified Giấy Dó - Men Gốm - Vàng Đồng Dock Palettes */
+.mac-dock-icon--home    { background: linear-gradient(180deg, #1F4E68 0%, #163A4E 100%) !important; color: #FFFDF8 !important; }
+.mac-dock-icon--roadmap { background: linear-gradient(180deg, #FFFDF8 0%, #F3EAD6 100%) !important; color: #1F4E68 !important; border: 1px solid #DFC99B !important; }
+.mac-dock-icon--listen  { background: linear-gradient(180deg, #FFFDF8 0%, #F3EAD6 100%) !important; color: #1F4E68 !important; border: 1px solid #DFC99B !important; }
+.mac-dock-icon--read    { background: linear-gradient(180deg, #FFFDF8 0%, #F3EAD6 100%) !important; color: #1F4E68 !important; border: 1px solid #DFC99B !important; }
+.mac-dock-icon--grammar { background: linear-gradient(180deg, #FFFDF8 0%, #F3EAD6 100%) !important; color: #1F4E68 !important; border: 1px solid #DFC99B !important; font-weight: 900 !important; font-size: 17px !important; letter-spacing: -0.02em; }
+.mac-dock-icon--vocab   { background: linear-gradient(180deg, #FFFDF8 0%, #F3EAD6 100%) !important; color: #1F4E68 !important; border: 1px solid #DFC99B !important; }
+.mac-dock-icon--pvp     { background: linear-gradient(180deg, #2B241A 0%, #18130D 100%) !important; color: #F5C451 !important; border: 1px solid rgba(196, 139, 40, 0.45) !important; box-shadow: 0 6px 16px rgba(24, 19, 13, 0.28) !important; }
+.mac-dock-icon--mock    { background: linear-gradient(180deg, #FBF2DC 0%, #F2DFB3 100%) !important; color: #9A6B21 !important; border: 1px solid #DFC99B !important; }
+.mac-dock-icon--traps   { background: linear-gradient(180deg, #FBF2DC 0%, #F2DFB3 100%) !important; color: #9A3412 !important; border: 1px solid #DFC99B !important; }
+html.dark .mac-dock-icon--home    { background: linear-gradient(180deg, #1F4E68 0%, #15374A 100%) !important; color: #F8FAFC !important; border: 1px solid rgba(125, 211, 252, 0.3) !important; }
+html.dark .mac-dock-icon--roadmap { background: rgba(30, 41, 59, 0.72) !important; color: #CBD5E1 !important; border: 1px solid rgba(255, 255, 255, 0.1) !important; }
+html.dark .mac-dock-icon--listen  { background: rgba(30, 41, 59, 0.72) !important; color: #CBD5E1 !important; border: 1px solid rgba(255, 255, 255, 0.1) !important; }
+html.dark .mac-dock-icon--read    { background: rgba(30, 41, 59, 0.72) !important; color: #CBD5E1 !important; border: 1px solid rgba(255, 255, 255, 0.1) !important; }
+html.dark .mac-dock-icon--grammar { background: rgba(30, 41, 59, 0.72) !important; color: #E2E8F0 !important; border: 1px solid rgba(255, 255, 255, 0.1) !important; }
+html.dark .mac-dock-icon--vocab   { background: rgba(30, 41, 59, 0.72) !important; color: #CBD5E1 !important; border: 1px solid rgba(255, 255, 255, 0.1) !important; }
 html.dark .mac-dock-icon--pvp     { background: linear-gradient(180deg, #27272A 0%, #09090B 100%) !important; color: #FBBF24 !important; border: 1px solid rgba(251, 191, 36, 0.35) !important; }
-html.dark .mac-dock-icon--mock    { background: rgba(217, 119, 6, 0.28) !important; color: #FCD34D !important; border: 1px solid rgba(251, 191, 36, 0.24) !important; }
-html.dark .mac-dock-icon--traps   { background: rgba(220, 38, 38, 0.28) !important; color: #FCA5A5 !important; border: 1px solid rgba(248, 113, 113, 0.24) !important; }
+html.dark .mac-dock-icon--mock    { background: rgba(180, 130, 40, 0.2) !important; color: #FCD34D !important; border: 1px solid rgba(251, 191, 36, 0.22) !important; }
+html.dark .mac-dock-icon--traps   { background: rgba(180, 130, 40, 0.2) !important; color: #FCA5A5 !important; border: 1px solid rgba(248, 113, 113, 0.22) !important; }
 
 .mac-dock-item:active .mac-dock-icon {
     transform: translate3d(0, calc((var(--dock-s, 1) - 1) * -14px), 0) scale(calc(var(--dock-s, 1) * 0.92));
@@ -4398,4 +4398,215 @@ html.dark #macosFloatingDock {
     background: rgba(22, 27, 34, 0.88) !important;
     border-color: #2A313C !important;
     box-shadow: 0 18px 42px rgba(0, 0, 0, 0.52) !important;
+}
+
+/* ========================================================================== */
+/* VIETNAMESE CULTURAL HOME UI (GIẤY DÓ - MEN GỐM - VÀNG ĐỒNG - CHUẨN ẢNH 2)  */
+/* ========================================================================== */
+html:not(.dark) body {
+    background-color: #FBF7EE !important;
+    background-image:
+        radial-gradient(rgba(164, 132, 82, 0.055) 1px, transparent 0),
+        radial-gradient(rgba(164, 132, 82, 0.04) 1px, transparent 0) !important;
+    background-size: 36px 36px, 23px 23px !important;
+    background-position: 0 0, 14px 11px !important;
+}
+
+#view-hom-nay {
+    position: relative;
+    z-index: 1;
+    width: 100%;
+    margin-inline: auto;
+}
+
+.viet-page-decor {
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    z-index: 0;
+    overflow: hidden;
+}
+#view-hom-nay.hidden .viet-page-decor {
+    display: none !important;
+}
+.viet-decor-left {
+    position: absolute;
+    left: -16px;
+    bottom: -10px;
+    width: clamp(220px, 28vw, 380px);
+    height: auto;
+    color: rgba(145, 118, 76, 0.19);
+}
+.viet-decor-right {
+    position: absolute;
+    right: -14px;
+    bottom: -12px;
+    width: clamp(200px, 24vw, 330px);
+    height: auto;
+    color: rgba(145, 118, 76, 0.19);
+}
+html.dark .viet-decor-left,
+html.dark .viet-decor-right {
+    color: rgba(212, 162, 76, 0.11);
+}
+
+.viet-proverb-card {
+    background: linear-gradient(180deg, #FBF4E1 0%, #F7EED7 100%) !important;
+    border: 1px solid #C89B4B !important;
+    border-radius: 16px !important;
+    padding: 18px 24px 18px !important;
+    box-shadow: 0 4px 18px rgba(154, 107, 33, 0.06) !important;
+}
+.viet-proverb-label {
+    color: #A67524 !important;
+    font-weight: 700;
+    font-size: 13px;
+}
+#dailyProverbType {
+    background: rgba(223, 208, 174, 0.55) !important;
+    color: #5E4B2C !important;
+}
+.viet-proverb-icon-btn {
+    width: 28px;
+    height: 28px;
+    border-radius: 9999px;
+    border: 1px solid rgba(200, 155, 75, 0.45);
+    background: rgba(255, 253, 248, 0.72);
+    color: #1F4E68;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.18s ease;
+    cursor: pointer;
+}
+.viet-proverb-icon-btn:hover {
+    background: #1F4E68;
+    border-color: #1F4E68;
+    color: #FFFFFF;
+}
+#dailyProverbVi {
+    font-family: 'Noto Serif', 'Times New Roman', serif !important;
+    font-weight: 500 !important;
+    font-size: clamp(22px, 2.5vw, 29px) !important;
+    line-height: 1.38 !important;
+    color: #1E242B !important;
+    letter-spacing: -0.01em;
+}
+#view-hom-nay > section.viet-mood-section,
+html.dark #view-hom-nay > section.viet-mood-section {
+    background: transparent !important;
+    border: none !important;
+    box-shadow: none !important;
+    padding: 0 !important;
+}
+#dailyProverbEn {
+    color: #364B59 !important;
+    font-size: 14.5px !important;
+    line-height: 1.5 !important;
+}
+
+.viet-hero-card {
+    background: #FFFDF8 !important;
+    border: 1px solid #DED4C0 !important;
+    border-radius: 16px !important;
+    padding: 22px 26px !important;
+    box-shadow: 0 3px 14px rgba(30, 36, 43, 0.035) !important;
+}
+.viet-mood-heading {
+    font-size: 18px !important;
+    font-weight: 800 !important;
+    color: #1E242B !important;
+    letter-spacing: -0.015em;
+}
+.viet-mood-card {
+    background: #FFFDF8 !important;
+    border: 1px solid #DED4C0 !important;
+    border-radius: 14px !important;
+    padding: 16px 18px !important;
+    box-shadow: 0 2px 10px rgba(30, 36, 43, 0.03) !important;
+    transition: transform 0.18s ease, border-color 0.18s ease, box-shadow 0.18s ease;
+}
+.viet-mood-card:hover {
+    transform: translateY(-2px);
+    border-color: #1F4E68 !important;
+    box-shadow: 0 8px 20px rgba(31, 78, 104, 0.09) !important;
+}
+#heroPrimaryCtaBtn {
+    background: #1F4E68 !important;
+    color: #FFFFFF !important;
+    border-radius: 9999px !important;
+    padding: 9px 18px !important;
+}
+#heroPrimaryCtaBtn:hover {
+    background: #173B4F !important;
+}
+#proverbVaultModal {
+    background: rgba(15, 23, 42, 0.56) !important;
+    backdrop-filter: blur(6px);
+    -webkit-backdrop-filter: blur(6px);
+}
+#proverbVaultModal > div {
+    background: #FFFDF8 !important;
+    border: 1px solid #DFC99B !important;
+}
+#proverbVaultModal > div > div:first-child {
+    background: #FBF7EE !important;
+    border-bottom-color: #EFE6D4 !important;
+}
+#proverbVaultList > div {
+    background: #FBF7EE !important;
+    border: 1px solid #E6DAC3 !important;
+}
+
+html.dark .viet-proverb-card {
+    background: linear-gradient(180deg, #191E24 0%, #14191F 100%) !important;
+    border-color: rgba(212, 162, 76, 0.42) !important;
+}
+html.dark .viet-proverb-label {
+    color: #F5C451 !important;
+}
+html.dark #dailyProverbType {
+    background: #232B35 !important;
+    color: #FCD34D !important;
+}
+html.dark .viet-proverb-icon-btn {
+    background: rgba(30, 41, 59, 0.8);
+    border-color: rgba(212, 162, 76, 0.35);
+    color: #93C5FD;
+}
+html.dark #dailyProverbVi {
+    color: #FEF3C7 !important;
+}
+html.dark #dailyProverbEn {
+    color: #93C5FD !important;
+}
+html.dark .viet-hero-card,
+html.dark .viet-mood-card {
+    background: #151B22 !important;
+    border-color: #27313D !important;
+}
+html.dark .viet-mood-heading {
+    color: #F8FAFC !important;
+}
+html.dark .viet-mood-card:hover {
+    border-color: #38BDF8 !important;
+}
+html.dark #heroPrimaryCtaBtn {
+    background: #1F4E68 !important;
+    color: #F8FAFC !important;
+}
+html.dark #heroPrimaryCtaBtn:hover {
+    background: #256384 !important;
+}
+html.dark #proverbVaultModal > div {
+    background: #0F172A !important;
+    border-color: #334155 !important;
+}
+html.dark #proverbVaultModal > div > div:first-child {
+    background: #151E2E !important;
+    border-bottom-color: #1E293B !important;
+}
+html.dark #proverbVaultList > div {
+    background: #1E293B !important;
+    border-color: #334155 !important;
 }

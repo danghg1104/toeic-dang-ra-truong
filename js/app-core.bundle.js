@@ -7652,7 +7652,7 @@ if (typeof module !== 'undefined' && module.exports) module.exports.normalizeDic
                 setTxt('memberExamDate', (guestTarget && guestTarget.examDate) ? `Thi: ${guestTarget.examDate}` : 'Bấm để thiết lập ngày thi');
             }
             setTxt('memberVocabCount', vLearned);
-            setTxt('memberVocabSub', vLearned > 0 ? `Đã học ${vLearned} từ mới tuần này` : 'Chưa học từ nào tuần này');
+            setTxt('memberVocabSub', vLearned > 0 ? `Đã học ${vLearned} từ mới tuần này` : 'Mỗi ngày một chút · Giữ nhịp nhé');
 
             if (state.totalAnswers && state.totalAnswers > 0) {
                 const acc = Math.round((state.correctAnswers / state.totalAnswers) * 100);
@@ -7667,8 +7667,8 @@ if (typeof module !== 'undefined' && module.exports) module.exports.normalizeDic
                 setTxt('memberStudyTime', `${sMinutes} phút`);
                 setTxt('memberStudyTimeSub', 'Thời gian học hôm nay');
             } else {
-                setTxt('memberStudyTime', 'Chưa học');
-                setTxt('memberStudyTimeSub', 'Hôm nay: 0 phút');
+                setTxt('memberStudyTime', 'Sẵn sàng');
+                setTxt('memberStudyTimeSub', 'Hôm nay ghé học');
             }
 
             setTxt('sanhMemberStreakVal', `${currentStreak} ngày`);
