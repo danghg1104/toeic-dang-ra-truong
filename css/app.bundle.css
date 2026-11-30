@@ -2953,8 +2953,8 @@ html.dark .mac-dock-dot {
         overflow-y: hidden;
         scrollbar-width: none;
         -ms-overflow-style: none;
-        gap: 8px;
-        padding: 8px 14px 10px;
+        gap: 7px;
+        padding: 8px 12px 10px;
         border-radius: 22px;
         justify-content: flex-start;
         -webkit-mask-image: linear-gradient(to right, #000 0, #000 calc(100% - 22px), rgba(0, 0, 0, 0.2) 100%);
@@ -2968,13 +2968,13 @@ html.dark .mac-dock-dot {
         display: none;
     }
     .mac-dock-item {
-        --dock-base: 44px;
+        --dock-base: 40px;
     }
     .mac-dock-icon {
-        width: 44px;
-        height: 44px;
-        border-radius: 13px;
-        font-size: 18px;
+        width: 40px;
+        height: 40px;
+        border-radius: 12px;
+        font-size: 16px;
         transform: none !important;
     }
     .mac-dock-item:active .mac-dock-icon {
@@ -4479,10 +4479,12 @@ html.dark .viet-decor-right {
     transition: all 0.18s ease;
     cursor: pointer;
 }
-.viet-proverb-icon-btn:hover {
-    background: #1F4E68;
-    border-color: #1F4E68;
-    color: #FFFFFF;
+@media (hover: hover) {
+    .viet-proverb-icon-btn:hover {
+        background: #1F4E68;
+        border-color: #1F4E68;
+        color: #FFFFFF;
+    }
 }
 #dailyProverbVi {
     font-family: 'Noto Serif', 'Times New Roman', serif !important;
