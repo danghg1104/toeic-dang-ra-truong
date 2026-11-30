@@ -2271,6 +2271,7 @@ window.PersonalizedRoadmapEngine = {
         const metaText = prog ? (node.duration || '15 phút') : `${node.questionsCount || 15} câu · ${node.duration || '15 phút'}`;
         return `
             <div class="rm-lesson-row ${isCurrent ? 'is-current' : ''} ${isLocked ? 'is-locked' : ''}" data-node-id="${node.id}">
+                ${isCurrent ? '<span class="rm-bookmark-ribbon" title="Bài đang học" aria-hidden="true"></span>' : ''}
                 <div id="node-circle-${node.id}" class="roadmap-node-circle rm-node-dot ${dotClass}" onclick="PersonalizedRoadmapEngine.selectNode('${node.id}')" style="cursor:pointer" title="Chọn bài học">
                     ${dotContent}
                 </div>
@@ -2287,6 +2288,29 @@ window.PersonalizedRoadmapEngine = {
                 </div>
                 <div class="rm-lesson-cta">
                     ${ctaHtml}
+                </div>
+            </div>
+        `;
+    },
+
+    getScholarSeal(pct) {
+        const p = Math.max(0, Math.min(100, Number(pct) || 0));
+        const tiers = [
+            { min: 0,  max: 9,   short: 'KHỞI\nSỰ',     name: 'Khởi Sự',     next: 'Tú Tài (10%)' },
+            { min: 10, max: 24,  short: 'TÚ\nTÀI',      name: 'Tú Tài',      next: 'Cử Nhân (25%)' },
+            { min: 25, max: 44,  short: 'CỬ\nNHÂN',     name: 'Cử Nhân',     next: 'Tiến Sĩ (45%)' },
+            { min: 45, max: 64,  short: 'TIẾN\nSĨ',     name: 'Tiến Sĩ',     next: 'Bảng Nhãn (65%)' },
+            { min: 65, max: 84,  short: 'BẢNG\nNHÃN',   name: 'Bảng Nhãn',   next: 'Trạng Nguyên (85%)' },
+            { min: 85, max: 100, short: 'TRẠNG\nNGUYÊN', name: 'Trạng Nguyên', next: 'Đỉnh cao học thuật' }
+        ];
+        const cur = tiers.find(t => p >= t.min && p <= t.max) || tiers[0];
+        const tierIdx = tiers.indexOf(cur) + 1;
+        return `
+            <div class="viet-seal-strip" title="Dấu Triện học tập · Cấp ${tierIdx}/6">
+                <div class="viet-seal-stamp" aria-hidden="true">${cur.short.replace('\n', '<br>')}</div>
+                <div class="viet-seal-info">
+                    <div class="viet-seal-title">Ấn Triện: <strong>${cur.name}</strong> <span class="viet-seal-tier">Bậc ${tierIdx}/6</span></div>
+                    <div class="viet-seal-sub">${tierIdx < 6 ? `Mốc tiếp theo: ${cur.next}` : 'Đã chạm đỉnh Trạng Nguyên — Xuất sắc!'}</div>
                 </div>
             </div>
         `;
@@ -2445,6 +2469,7 @@ window.PersonalizedRoadmapEngine = {
                                 </div>
                             </div>
                         </div>
+                        ${this.getScholarSeal(cefrPct)}
                     </div>
 
                     <div class="rm-card">
@@ -2559,6 +2584,7 @@ window.PersonalizedRoadmapEngine = {
                                                             }
                                                             return `
                                                                 <div class="rm-lesson-row ${isCurrent ? 'is-current' : ''} ${isStepLocked ? 'is-locked' : ''}">
+                                                                    ${isCurrent ? '<span class="rm-bookmark-ribbon" title="Bài đang học" aria-hidden="true"></span>' : ''}
                                                                     <div class="rm-node-dot ${isDone ? 'is-done' : isCurrent ? 'is-current' : ''}">
                                                                         ${isDone ? '<i class="fa-solid fa-check" style="font-size:10px"></i>' : isStepLocked ? '<i class="fa-solid fa-lock" style="font-size:9px"></i>' : st.level}
                                                                     </div>
@@ -2706,6 +2732,7 @@ window.PersonalizedRoadmapEngine = {
                             </div>
                         </div>
                     </div>
+                    ${this.getScholarSeal(overallPct)}
                 </div>
 
                 <!-- 3. LINEAR MULTI-STAGE CURRICULUM STEPPER -->

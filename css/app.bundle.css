@@ -5260,7 +5260,7 @@ html.dark .gms-next-btn { background: #1E293B; border-color: rgba(212, 175, 55, 
     font-family: 'Lora', Georgia, serif;
     font-size: clamp(19px, 2.4vw, 24px);
     font-weight: 700;
-    line-height: 1.45;
+    line-height: 1.58;
     color: #1C1917;
     margin: 2px 0;
 }
@@ -5464,4 +5464,138 @@ html.dark #grammarNotebookPanel,
 html.dark #grammarAllGroupsContainer > div {
     background: #161B22 !important;
     border-color: rgba(212, 175, 55, 0.22) !important;
+}
+
+/* ========================================================================== */
+/* PHASE 4: DẤU TRIỆN ĐỎ SON (6 CẤP), BOOKMARK RIBBON & ZEN MODE (TĨNH TÂM)   */
+/* ========================================================================== */
+.viet-seal-strip {
+    margin-top: 14px;
+    padding-top: 12px;
+    border-top: 1px dashed #DFC99B;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+html.dark .viet-seal-strip {
+    border-top-color: rgba(212, 175, 55, 0.22);
+}
+.viet-seal-stamp {
+    width: 48px;
+    height: 48px;
+    border: 2.5px solid #A83822;
+    outline: 1px solid rgba(168, 56, 34, 0.35);
+    outline-offset: -5px;
+    border-radius: 9px;
+    background: rgba(168, 56, 34, 0.06);
+    color: #A83822;
+    font-family: 'Lora', Georgia, serif;
+    font-size: 9.5px;
+    font-weight: 900;
+    line-height: 1.15;
+    letter-spacing: 0.04em;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    transform: rotate(-4deg);
+    flex-shrink: 0;
+    user-select: none;
+}
+html.dark .viet-seal-stamp {
+    border-color: #F87171;
+    outline-color: rgba(248, 113, 113, 0.35);
+    background: rgba(168, 56, 34, 0.18);
+    color: #FCA5A5;
+}
+.viet-seal-info {
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+}
+.viet-seal-title {
+    font-size: 13px;
+    color: #44403C;
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 6px;
+}
+.viet-seal-title strong {
+    font-family: 'Lora', Georgia, serif;
+    color: #A83822;
+    font-weight: 800;
+}
+html.dark .viet-seal-title { color: #CBD5E1; }
+html.dark .viet-seal-title strong { color: #FCA5A5; }
+.viet-seal-tier {
+    font-size: 10.5px;
+    font-weight: 700;
+    padding: 1px 7px;
+    border-radius: 9999px;
+    background: #EFE6D2;
+    color: #6E542B;
+}
+html.dark .viet-seal-tier { background: #232B35; color: #FCD34D; }
+.viet-seal-sub {
+    font-size: 11.5px;
+    color: #7A6648;
+}
+html.dark .viet-seal-sub { color: #94A3B8; }
+
+/* Bookmark Ribbon on active roadmap lesson row */
+.rm-lesson-row.is-current {
+    position: relative;
+}
+.rm-bookmark-ribbon {
+    position: absolute;
+    top: -1px;
+    right: 16px;
+    width: 14px;
+    height: 22px;
+    background: linear-gradient(180deg, #B83D24 0%, #962E19 100%);
+    clip-path: polygon(0 0, 100% 0, 100% 100%, 50% 74%, 0 100%);
+    box-shadow: 0 2px 6px rgba(168, 56, 34, 0.25);
+    pointer-events: none;
+}
+html.dark .rm-bookmark-ribbon {
+    background: linear-gradient(180deg, #E11D48 0%, #9F1239 100%);
+}
+
+/* Zen Mode (Chế độ Tĩnh tâm) */
+.viet-zen-exit-btn {
+    display: none;
+    position: fixed;
+    right: 18px;
+    bottom: 18px;
+    z-index: 9990;
+    align-items: center;
+    gap: 7px;
+    padding: 8px 14px;
+    border-radius: 9999px;
+    background: #1F4E68;
+    color: #FFFDF8;
+    border: 1px solid rgba(217, 188, 132, 0.55);
+    font-size: 12px;
+    font-weight: 700;
+    box-shadow: 0 8px 22px rgba(28, 25, 23, 0.22);
+    cursor: pointer;
+}
+.viet-zen-exit-btn:hover { background: #163B50; }
+html.dark .viet-zen-exit-btn {
+    background: #1E293B;
+    color: #FCD34D;
+    border-color: rgba(212, 175, 55, 0.45);
+}
+html.viet-zen-mode .viet-zen-exit-btn {
+    display: inline-flex;
+}
+html.viet-zen-mode #macosFloatingDock,
+html.viet-zen-mode #sanhTopHeaderBar,
+html.viet-zen-mode .viet-decor-art {
+    display: none !important;
+}
+html.viet-zen-mode #mainWorkspace {
+    padding-bottom: 32px !important;
 }

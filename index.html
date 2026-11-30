@@ -1654,6 +1654,9 @@
                             <i class="fa-regular fa-sun text-xs dark:hidden"></i>
                             <i class="fa-regular fa-moon text-xs hidden dark:inline"></i>
                         </button>
+                        <button type="button" id="btnZenModeToggle" onclick="window.toggleVietZenMode && window.toggleVietZenMode()" class="w-8 h-8 rounded-full bg-stone-100 hover:bg-stone-200 dark:bg-slate-800 dark:hover:bg-slate-700 text-slate-600 dark:text-slate-300 flex items-center justify-center transition cursor-pointer shrink-0" title="Chế độ Tĩnh tâm — ẩn thanh Dock & chi tiết phụ (Shift+Z)" aria-label="Chế độ Tĩnh tâm">
+                            <i class="fa-solid fa-leaf text-xs"></i>
+                        </button>
 
                         <!-- Notification Bell -->
                         <button type="button" onclick="window.toggleNotificationCenter && window.toggleNotificationCenter()" class="w-8 h-8 rounded-full bg-stone-100 hover:bg-stone-200 dark:bg-slate-800 dark:hover:bg-slate-700 text-slate-600 dark:text-slate-300 flex items-center justify-center transition cursor-pointer relative shrink-0" title="Thông báo tiến độ" aria-label="Thông báo tiến độ">
@@ -8104,6 +8107,32 @@
                     }
                 }, 1000);
             };
+        })();
+    </script>
+    <!-- Phase 4: Zen Mode (Chế độ Tĩnh tâm) -->
+    <button type="button" id="vietZenExitBtn" onclick="window.toggleVietZenMode(false)" class="viet-zen-exit-btn" title="Thoát chế độ Tĩnh tâm (Esc)">
+        <i class="fa-solid fa-leaf text-xs"></i>
+        <span>Thoát Tĩnh tâm</span>
+        <i class="fa-solid fa-xmark text-xs opacity-75"></i>
+    </button>
+    <script>
+        (function () {
+            window.toggleVietZenMode = function (force) {
+                const on = typeof force === 'boolean' ? force : !document.documentElement.classList.contains('viet-zen-mode');
+                document.documentElement.classList.toggle('viet-zen-mode', on);
+                const btn = document.getElementById('btnZenModeToggle');
+                if (btn) btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+            };
+            document.addEventListener('keydown', function (e) {
+                const tag = (document.activeElement?.tagName || '').toUpperCase();
+                if (tag === 'INPUT' || tag === 'TEXTAREA' || tag === 'SELECT') return;
+                if (e.shiftKey && (e.key === 'Z' || e.key === 'z')) {
+                    e.preventDefault();
+                    window.toggleVietZenMode();
+                } else if (e.key === 'Escape' && document.documentElement.classList.contains('viet-zen-mode')) {
+                    window.toggleVietZenMode(false);
+                }
+            });
         })();
     </script>
 </body>
