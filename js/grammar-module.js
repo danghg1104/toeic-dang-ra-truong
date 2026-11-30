@@ -12,6 +12,22 @@
  */
 
 (function () {
+    function renderFormulaChips(formula) {
+        const raw = String(formula || '').trim();
+        if (!raw || !raw.includes('+')) return `<span>${raw}</span>`;
+        const esc = (t) => t.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+        return raw.split(/\s*\+\s*/).map((part, i) => {
+            const p = part.trim();
+            const low = p.toLowerCase();
+            let role = 'o';
+            if (/^(s|chủ ngữ|subject)\b/.test(low)) role = 's';
+            else if (/^(v|am|is|are|was|were|be|been|have|has|had|will|would|can|could|must|should|modal|do|does|did)\b/.test(low)) role = 'v';
+            else if (/^(adj|adv|tính từ|trạng từ|more|most|less)\b/.test(low)) role = 'adj';
+            else if (/^(if|although|despite|in spite|prep|giới từ|which|who|that|where|when|to|by|in|on|at|for)\b/.test(low)) role = 'prep';
+            return `${i > 0 ? '<span class="opacity-45 text-[10px] font-bold">+</span>' : ''}<span class="gms-chip gms-chip--sm gms-chip--${role}">${esc(p)}</span>`;
+        }).join('');
+    }
+
     /**
      * Bộ lọc làm sạch công thức ngữ pháp: Loại bỏ hoàn toàn ký hiệu LaTeX ($...$, \text{}, \mathbf{}, v.v.)
      * Hiển thị chuẩn xác công thức tiếng Anh rõ nét, thanh lịch theo đúng EdTech UI.
@@ -882,8 +898,8 @@
                                             const isSaved = GrammarEngine.savedBookmarks.formulas.includes(f.id);
                                             return `
                                                 <div class="px-3 py-2 rounded-xl bg-slate-50 dark:bg-slate-800 border border-slate-200/70 dark:border-slate-700 text-xs font-bold text-slate-900 dark:text-slate-100 flex items-center justify-between gap-2">
-                                                    <span>${f.formula}</span>
-                                                    <button onclick="GrammarEngine.toggleFormulaBookmark('${f.id}')" class="text-slate-400 hover:text-slate-900 cursor-pointer" title="Lưu công thức">
+                                                    <div class="flex flex-wrap items-center gap-1 min-w-0">${renderFormulaChips(f.formula)}</div>
+                                                    <button onclick="GrammarEngine.toggleFormulaBookmark('${f.id}')" class="text-slate-400 hover:text-slate-900 cursor-pointer shrink-0" title="Lưu công thức">
                                                         <i class="${isSaved ? 'fa-solid text-indigo-600' : 'fa-regular'} fa-bookmark text-[11px]"></i>
                                                     </button>
                                                 </div>

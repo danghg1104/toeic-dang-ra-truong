@@ -2293,6 +2293,25 @@ window.PersonalizedRoadmapEngine = {
         `;
     },
 
+    renderHomeSeal() {
+        const slot = document.getElementById('homeScholarSealSlot');
+        if (!slot) return;
+        let pct = 0;
+        try {
+            const track = this.getActiveTrack();
+            if (track === 'cefr') {
+                const total = this.cefrStages.reduce((s, st) => s + st.steps.length, 0) || 1;
+                const done = (this.calculateCefrUnlockState().doneSteps || []).length;
+                pct = Math.round((done / total) * 100);
+            } else {
+                const total = this.roadmapStages.reduce((s, st) => s + (st.nodes ? st.nodes.length : 0), 0) || 1;
+                const done = Object.values(this.calculateNodeStates().nodeStates || {}).filter(s => s && (s.status === 'completed' || s.status === 'exempted')).length;
+                pct = Math.round((done / total) * 100);
+            }
+        } catch (e) {}
+        slot.innerHTML = this.getScholarSeal(pct);
+    },
+
     getScholarSeal(pct) {
         const p = Math.max(0, Math.min(100, Number(pct) || 0));
         const tiers = [
@@ -2318,6 +2337,7 @@ window.PersonalizedRoadmapEngine = {
 
     // Khởi tạo và render toàn bộ giao diện Lộ Trình Cá Nhân (Minimalist Modern Linear UI)
     renderRoadmapView() {
+        this.renderHomeSeal();
         const container = document.getElementById('view-lo-trinh');
         if (!container) return;
 

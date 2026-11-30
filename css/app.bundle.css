@@ -5599,3 +5599,34 @@ html.viet-zen-mode .viet-decor-art {
 html.viet-zen-mode #mainWorkspace {
     padding-bottom: 32px !important;
 }
+
+/* Complete polish: Dark Mode .rm-btn--ghost contrast, Theory compact chips, ToD paper tint & Rain audio active */
+html.dark #view-lo-trinh .rm-btn--ghost,
+html.dark #view-lo-trinh .rm-btn--subtle {
+    background: #1E293B !important;
+    color: #E2E8F0 !important;
+    border-color: rgba(212, 175, 55, 0.3) !important;
+}
+html.dark #view-lo-trinh .rm-btn--ghost:hover,
+html.dark #view-lo-trinh .rm-btn--subtle:hover {
+    background: #283548 !important;
+    color: #FFFFFF !important;
+}
+.gms-chip--sm {
+    padding: 2px 7px;
+    border-radius: 7px;
+    font-size: 11px;
+    line-height: 1.35;
+}
+html[data-viet-tod="morning"]:not(.dark) body { background-color: #FAF5E8 !important; }
+html[data-viet-tod="afternoon"]:not(.dark) body { background-color: #F7EFE0 !important; }
+html[data-viet-tod="evening"]:not(.dark) body { background-color: #F4EAD6 !important; }
+#btnVietRainAudio.is-playing {
+    background: #1F4E68 !important;
+    color: #FFFDF8 !important;
+    box-shadow: 0 0 0 2px rgba(31, 78, 104, 0.28);
+}
+html.dark #btnVietRainAudio.is-playing {
+    background: #0284C7 !important;
+    color: #FFFFFF !important;
+}
