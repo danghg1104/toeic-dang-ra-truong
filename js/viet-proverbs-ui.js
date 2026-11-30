@@ -163,11 +163,154 @@
         }
     };
 
+    let quizMode = false;
+    let activeQuiz = null;
+    const STOP_WORDS = new Set(['the','and','for','with','that','this','from','have','will','your','they','them','their','into','when','what','where','which','who','how','not','but','are','was','were','been','being','has','had','does','did','can','could','should','would','may','might','must','than','then','only','even','also','just','very','much','more','most','some','any','each','every','one','two','all','our','its','his','her','you','she','him']);
+
+    function buildProverbQuiz(list) {
+        const candidates = list.filter(x => x.en && x.en.length >= 18 && x.en.length <= 130);
+        if (candidates.length < 10) return null;
+        for (let tries = 0; tries < 20; tries++) {
+            const item = candidates[Math.floor(Math.random() * candidates.length)];
+            const tokens = item.en.match(/[A-Za-z]{4,}/g) || [];
+            const keywords = tokens.filter(w => !STOP_WORDS.has(w.toLowerCase()));
+            if (!keywords.length) continue;
+            const target = keywords[Math.floor(Math.random() * keywords.length)];
+            const distractors = new Set();
+            let guard = 0;
+            while (distractors.size < 3 && guard < 80) {
+                guard++;
+                const other = candidates[Math.floor(Math.random() * candidates.length)];
+                const oTokens = (other.en.match(/[A-Za-z]{4,}/g) || []).filter(w => !STOP_WORDS.has(w.toLowerCase()) && w.toLowerCase() !== target.toLowerCase());
+                if (oTokens.length) distractors.add(oTokens[Math.floor(Math.random() * oTokens.length)].toLowerCase());
+            }
+            if (distractors.size < 3) continue;
+            const choices = [target.toLowerCase(), ...Array.from(distractors)].sort(() => Math.random() - 0.5);
+            const maskedEn = item.en.replace(new RegExp('\\b' + target.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + '\\b'), '_____');
+            return { item, answer: target.toLowerCase(), choices, maskedEn, answered: false };
+        }
+        return null;
+    }
+
+    function renderProverbQuiz() {
+        const area = document.getElementById('proverbVaultQuizArea');
+        if (!area || !activeQuiz) return;
+        const { item, maskedEn, choices } = activeQuiz;
+        area.innerHTML = `
+            <div class="max-w-xl mx-auto space-y-5 py-2">
+                <div class="rounded-2xl border border-[#DFC99B] dark:border-slate-700 bg-[#FBF4E1] dark:bg-slate-800/70 p-5 text-center space-y-2.5">
+                    <span class="inline-block px-2.5 py-0.5 rounded-full bg-[#EFE6D2] dark:bg-slate-700 text-[#6E542B] dark:text-amber-300 text-[11px] font-bold">Đoán vui 1 phút · Không tính điểm</span>
+                    <p style="font-family: 'Noto Serif', 'Times New Roman', serif;" class="text-xl sm:text-2xl font-medium text-[#1E242B] dark:text-amber-50 leading-snug">${formatMultilineHtml(item.vi)}</p>
+                    <p id="proverbQuizEnText" class="text-sm sm:text-[15px] font-semibold text-[#1F4E68] dark:text-sky-200 leading-relaxed">${formatMultilineHtml(maskedEn)}</p>
+                </div>
+                <div id="proverbQuizChoices" class="grid grid-cols-2 gap-2.5">
+                    ${choices.map((c, idx) => `
+                        <button type="button" data-quiz-idx="${idx}" onclick="window.answerProverbQuiz(${idx})" class="px-4 py-3 rounded-xl border border-[#DFC99B] dark:border-slate-700 bg-white dark:bg-slate-800 hover:border-[#1F4E68] text-sm font-bold text-[#1E242B] dark:text-slate-100 transition cursor-pointer">
+                            ${escapeHtml(c)}
+                        </button>
+                    `).join('')}
+                </div>
+                <div id="proverbQuizFeedback" class="hidden rounded-xl border border-[#E6DAC3] dark:border-slate-700 bg-[#FBF7EE] dark:bg-slate-800/60 p-4 text-center space-y-2"></div>
+            </div>
+        `;
+    }
+
+    window.answerProverbQuiz = function (idx) {
+        if (!activeQuiz || activeQuiz.answered) return;
+        activeQuiz.answered = true;
+        const chosen = activeQuiz.choices[idx];
+        const isRight = chosen === activeQuiz.answer;
+        const enText = document.getElementById('proverbQuizEnText');
+        if (enText) enText.innerHTML = formatMultilineHtml(activeQuiz.item.en);
+        document.querySelectorAll('#proverbQuizChoices button').forEach((btn, i) => {
+            btn.disabled = true;
+            const c = activeQuiz.choices[i];
+            if (c === activeQuiz.answer) {
+                btn.style.background = '#ECFDF5';
+                btn.style.borderColor = '#10B981';
+                btn.style.color = '#065F46';
+            } else if (i === idx && !isRight) {
+                btn.style.background = '#FEF2F2';
+                btn.style.borderColor = '#EF4444';
+                btn.style.color = '#991B1B';
+            }
+        });
+        const fb = document.getElementById('proverbQuizFeedback');
+        if (fb) {
+            fb.classList.remove('hidden');
+            fb.innerHTML = `
+                <div class="text-sm font-extrabold ${isRight ? 'text-emerald-700 dark:text-emerald-400' : 'text-amber-700 dark:text-amber-300'}">${isRight ? '✓ Chính xác! Thấm chữ rồi đó' : `Đáp án là: "${escapeHtml(activeQuiz.answer)}"`}</div>
+                ${activeQuiz.item.meaning_vi ? `<p class="text-xs text-slate-600 dark:text-slate-300">${escapeHtml(activeQuiz.item.meaning_vi)}</p>` : ''}
+                <div class="pt-1">
+                    <button type="button" onclick="window.nextProverbQuiz()" style="background:#1F4E68;color:#FFFFFF;" class="px-4 py-2 rounded-full text-xs font-bold cursor-pointer">Câu khác ↻</button>
+                </div>
+            `;
+        }
+    };
+
+    window.nextProverbQuiz = async function () {
+        const list = await loadProverbs();
+        activeQuiz = buildProverbQuiz(list);
+        renderProverbQuiz();
+    };
+
+    window.toggleProverbQuizMode = async function () {
+        const searchWrap = document.getElementById('proverbVaultSearchWrap');
+        const listEl = document.getElementById('proverbVaultList');
+        const quizEl = document.getElementById('proverbVaultQuizArea');
+        const toggleBtn = document.getElementById('proverbVaultQuizToggleBtn');
+        if (!quizEl || !listEl) return;
+        quizMode = !quizMode;
+        if (quizMode) {
+            if (searchWrap) searchWrap.classList.add('hidden');
+            listEl.classList.add('hidden');
+            quizEl.classList.remove('hidden');
+            if (toggleBtn) toggleBtn.textContent = '← Về kho câu';
+            await window.nextProverbQuiz();
+        } else {
+            if (searchWrap) searchWrap.classList.remove('hidden');
+            listEl.classList.remove('hidden');
+            quizEl.classList.add('hidden');
+            if (toggleBtn) toggleBtn.textContent = 'Đoán vui 1 phút';
+        }
+    };
+
     window.closeProverbVaultModal = function () {
         const modal = document.getElementById('proverbVaultModal');
         if (modal) modal.classList.add('hidden');
         document.body.classList.remove('overflow-hidden');
+        if (quizMode) {
+            quizMode = false;
+            const searchWrap = document.getElementById('proverbVaultSearchWrap');
+            const listEl = document.getElementById('proverbVaultList');
+            const quizEl = document.getElementById('proverbVaultQuizArea');
+            const toggleBtn = document.getElementById('proverbVaultQuizToggleBtn');
+            if (searchWrap) searchWrap.classList.remove('hidden');
+            if (listEl) listEl.classList.remove('hidden');
+            if (quizEl) quizEl.classList.add('hidden');
+            if (toggleBtn) toggleBtn.textContent = 'Đoán vui 1 phút';
+        }
     };
+
+    window.closeMobileDockDrawer = function () {
+        const d = document.getElementById('macDockMobileDrawer');
+        if (d) d.classList.add('hidden');
+    };
+
+    window.toggleMobileDockDrawer = function (e) {
+        if (e && e.stopPropagation) e.stopPropagation();
+        const d = document.getElementById('macDockMobileDrawer');
+        if (d) d.classList.toggle('hidden');
+    };
+
+    document.addEventListener('click', (e) => {
+        const d = document.getElementById('macDockMobileDrawer');
+        const btn = document.getElementById('macDockMobileMoreBtn');
+        if (!d || d.classList.contains('hidden')) return;
+        if (!d.contains(e.target) && (!btn || !btn.contains(e.target))) {
+            d.classList.add('hidden');
+        }
+    });
 
     function escapeHtml(s) {
         return String(s || '')
