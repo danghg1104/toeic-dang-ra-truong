@@ -119,7 +119,7 @@
     <link rel="stylesheet" href="/css/vn-portfolio-3d.css?v=20261129_vn3d_v1">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@400;500;600;700&family=Be+Vietnam+Pro:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,500;0,600;0,700;1,400&family=Be+Vietnam+Pro:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
     <!-- Google Identity Services (Chính thức) -->
     <script src="https://accounts.google.com/gsi/client" async defer onload="if(typeof initGoogleIdentityServices==='function') initGoogleIdentityServices();"></script>
@@ -1646,6 +1646,15 @@
                             <span>Tải App</span>
                         </button>
 
+                        <!-- Compact Search & Theme Controls (Merged from top system bar) -->
+                        <button type="button" onclick="window.openMacosSpotlight && window.openMacosSpotlight()" class="w-8 h-8 rounded-full bg-stone-100 hover:bg-stone-200 dark:bg-slate-800 dark:hover:bg-slate-700 text-slate-600 dark:text-slate-300 flex items-center justify-center transition cursor-pointer shrink-0" title="Tìm nhanh mọi tính năng (Ctrl+K)" aria-label="Tìm nhanh">
+                            <i class="fa-solid fa-magnifying-glass text-xs"></i>
+                        </button>
+                        <button type="button" onclick="typeof toggleDarkMode === 'function' && toggleDarkMode()" class="w-8 h-8 rounded-full bg-stone-100 hover:bg-stone-200 dark:bg-slate-800 dark:hover:bg-slate-700 text-amber-600 dark:text-amber-300 flex items-center justify-center transition cursor-pointer shrink-0" title="Đổi chế độ Sáng / Tối" aria-label="Đổi giao diện Sáng Tối">
+                            <i class="fa-regular fa-sun text-xs dark:hidden"></i>
+                            <i class="fa-regular fa-moon text-xs hidden dark:inline"></i>
+                        </button>
+
                         <!-- Notification Bell -->
                         <button type="button" onclick="window.toggleNotificationCenter && window.toggleNotificationCenter()" class="w-8 h-8 rounded-full bg-stone-100 hover:bg-stone-200 dark:bg-slate-800 dark:hover:bg-slate-700 text-slate-600 dark:text-slate-300 flex items-center justify-center transition cursor-pointer relative shrink-0" title="Thông báo tiến độ" aria-label="Thông báo tiến độ">
                             <i class="fa-regular fa-bell text-xs"></i>
@@ -1717,40 +1726,10 @@
             <!-- ========================================== -->
             <section id="view-hom-nay" class="viet-home-section space-y-5 pb-28">
 
-                <!-- BACKGROUND VIBE: SÔNG NÚI MÂY ĐÔNG SƠN & HOA SEN NÉT MẢNH (CHỈ HIỆN Ở TRANG CHỦ) -->
+                <!-- BACKGROUND VIBE: TRANH NÉT BÚT LÔNG SƠN THỦY MÂY LÝ-TRẦN & HOA SEN VẼ LỤA -->
                 <div class="viet-page-decor" aria-hidden="true">
-                    <!-- Bottom-left: Sóng nước Đông Sơn, dãy núi & mây trời -->
-                    <svg class="viet-decor-left" viewBox="0 0 360 210" fill="none">
-                        <path d="M-10 175 L45 112 L96 154 L152 86 L218 148 L272 118 L340 175" stroke="currentColor" stroke-width="1.35" stroke-linejoin="round"/>
-                        <path d="M18 175 L72 132 L120 162 L182 115 L245 166" stroke="currentColor" stroke-width="0.9" opacity="0.7"/>
-                        <path d="M36 74 Q54 62 72 72 Q86 64 100 74 Q112 70 120 78" stroke="currentColor" stroke-width="1.1" stroke-linecap="round"/>
-                        <path d="M196 58 Q214 48 230 57 Q242 50 256 60" stroke="currentColor" stroke-width="1" stroke-linecap="round" opacity="0.8"/>
-                        <g stroke="currentColor" stroke-width="1.15">
-                            <path d="M-10 210 A46 46 0 0 1 82 210"/><path d="M2 210 A34 34 0 0 1 70 210"/><path d="M14 210 A22 22 0 0 1 58 210"/>
-                            <path d="M58 210 A44 44 0 0 1 146 210"/><path d="M70 210 A32 32 0 0 1 134 210"/><path d="M82 210 A20 20 0 0 1 122 210"/>
-                            <path d="M126 210 A42 42 0 0 1 210 210"/><path d="M138 210 A30 30 0 0 1 198 210"/>
-                            <path d="M22 178 A36 36 0 0 1 94 178"/><path d="M34 178 A24 24 0 0 1 82 178"/>
-                            <path d="M86 184 A34 34 0 0 1 154 184"/><path d="M98 184 A22 22 0 0 1 142 184"/>
-                        </g>
-                    </svg>
-
-                    <!-- Bottom-right: Hoa sen nét mảnh & gợn sóng nhẹ -->
-                    <svg class="viet-decor-right" viewBox="0 0 320 220" fill="none">
-                        <g stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round">
-                            <path d="M214 198 C196 154, 198 110, 214 78 C230 110, 232 154, 214 198 Z"/>
-                            <path d="M214 198 C182 164, 174 126, 186 96 C202 116, 208 156, 214 198 Z"/>
-                            <path d="M214 198 C246 164, 254 126, 242 96 C226 116, 220 156, 214 198 Z"/>
-                            <path d="M214 198 C164 180, 144 150, 148 122 C172 132, 192 162, 214 198 Z"/>
-                            <path d="M214 198 C264 180, 284 150, 280 122 C256 132, 236 162, 214 198 Z"/>
-                            <path d="M214 198 C150 196, 120 176, 114 154 C144 156, 176 174, 214 198 Z"/>
-                            <path d="M214 198 C278 196, 308 176, 314 154 C284 156, 252 174, 214 198 Z"/>
-                            <path d="M214 192 L214 96" opacity="0.5"/>
-                            <path d="M208 188 Q194 148 189 112" opacity="0.45"/>
-                            <path d="M220 188 Q234 148 239 112" opacity="0.45"/>
-                            <path d="M88 206 Q150 198 214 206 Q278 214 328 205" opacity="0.7"/>
-                            <path d="M122 216 Q180 210 242 216" opacity="0.55"/>
-                        </g>
-                    </svg>
+                    <img src="/assets/vn-art/son-thuy-may.jpg?v=1" alt="" class="viet-decor-art viet-decor-art--left" loading="eager" decoding="async">
+                    <img src="/assets/vn-art/sen-lua.jpg?v=1" alt="" class="viet-decor-art viet-decor-art--right" loading="eager" decoding="async">
                 </div>
 
                 <!-- 1. CHỮ MỖI NGÀY (CA DAO & TỤC NGỮ VIỆT - ANH) -->
@@ -1793,11 +1772,6 @@
 
                 <!-- 2. LỘ TRÌNH HIỆN TẠI (Synced 100% with Active Roadmap Node) -->
                 <article id="heroActionCardContainer" class="viet-hero-card relative overflow-hidden">
-                    <svg class="pointer-events-none select-none" style="position:absolute; right:-8px; bottom:-8px; width:240px; height:120px; color:rgba(166, 134, 82, 0.16);" viewBox="0 0 240 120" fill="none" aria-hidden="true">
-                        <path d="M10 110 C55 82, 85 55, 130 72 C165 86, 195 36, 235 45" stroke="currentColor" stroke-width="1.5"/>
-                        <path d="M28 118 C72 90, 102 65, 146 82 C180 95, 208 48, 240 56" stroke="currentColor" stroke-width="1.15"/>
-                        <path d="M52 122 C92 98, 120 76, 162 92 C192 103, 218 62, 244 70" stroke="currentColor" stroke-width="0.95"/>
-                    </svg>
 
                     <div class="relative z-10 flex flex-col md:flex-row md:items-center md:justify-between gap-5">
                         <div class="space-y-2 min-w-0 flex-1">
