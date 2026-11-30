@@ -47,7 +47,7 @@
                     <div class="vn3d-brand">
                         <img src="/assets/vn/logo-vietnam.png" alt="Biểu tượng TOEIC Việt Nam" class="vn3d-brand-logo">
                         <div class="min-w-0">
-                            <div class="vn3d-brand-title">TOEIC &amp; CEFR Việt Nam</div>
+                            <div class="vn3d-brand-title">VieNT-U · Việt Nam</div>
                             <div class="vn3d-brand-sub">Học thuật Tự chủ · 0% API Phụ thuộc</div>
                         </div>
                     </div>

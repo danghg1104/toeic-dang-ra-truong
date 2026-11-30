@@ -55,8 +55,8 @@ function buildToeicV2Stages() {
                 'Học phần 4 · Recall Từ vựng ≥ 80%, Dọn SRS & Tổng ôn Chặng 1'
             ],
             nodes: [
-                tv(1, 't1_v1', 'Từ Vựng Văn Phòng, Thời Gian & Địa Điểm (100 từ)', 'Nắm mặt chữ & IPA nhóm từ làm việc căn bản.', ['Office Procedures', 'A1 · Numbers, Time & Calendar', 'A1 · Jobs & Occupations', 'A1 · City Places & Directions']),
-                tv(1, 't1_v2', 'Từ Vựng Con Người, Trường Lớp & Động Từ Gốc (75 từ)', 'Ghi nhớ 75 động từ & danh từ sinh hoạt tần suất cao.', ['A1 · Family, Friends & People', 'A1 · School & Classroom Basics', 'A1 · Essential Action Verbs']),
+                tv(1, 't1_v1', 'Từ Vựng Thời Gian, Nghề Nghiệp, Địa Điểm & Sinh Hoạt A1 (100 từ)', 'Nắm mặt chữ & IPA 4 bộ từ vựng A1 thuần căn bản nhất.', ['Daily Routines & Home (A1)', 'A1 · Numbers, Time & Calendar', 'A1 · Jobs & Occupations', 'A1 · City Places & Directions']),
+                tv(1, 't1_v2', 'Từ Vựng Con Người, Trường Lớp & Động Từ Gốc A1 (75 từ)', 'Ghi nhớ 75 động từ & danh từ sinh hoạt tần suất cao chuẩn A1.', ['A1 · Family, Friends & People', 'A1 · School & Classroom Basics', 'A1 · Essential Action Verbs']),
                 tg(1, 't1_g1', 'nouns-and-noun-phrases', 'Danh từ', 'Ngữ pháp 1: Danh từ & Cụm danh từ', 'Nhận diện hậu tố & vị trí danh từ (≥ 80%).'),
                 tg(1, 't1_g2', 'pronouns-reflexive-possessive', 'Đại từ', 'Ngữ pháp 2: Đại từ Nhân xưng & Sở hữu', 'Phân biệt chủ ngữ, tân ngữ và sở hữu (≥ 80%).'),
                 tg(1, 't1_g3', 'articles-and-quantifiers', 'Mạo từ', 'Ngữ pháp 3: Mạo từ A / An / The & Lượng từ', 'Dùng chuẩn mạo từ và số lượng căn bản (≥ 80%).'),
@@ -76,7 +76,7 @@ function buildToeicV2Stages() {
                 tr(3, 't1_r3', 6, 2, 'Part 6: Thông Báo Nội Bộ Ngắn (2 đoạn)', 'Đọc hiểu mạch thông báo & thư nhắn công sở.', { topic: 'notice_memo' }),
                 tr(3, 't1_r4', 7, 3, 'Part 7: Đọc Hiểu Đời Sống A1 · Đợt 1 (3 bài)', 'Quét tìm giờ giấc, tên riêng và mục đích văn bản.', { topic: 'cefr_a1' }),
 
-                tv(4, 't1_v3_rec', 'Kiểm Tra Recall Từ Vựng · Bộ 1 (≥ 80%)', 'Phải vượt tab Quiz hoặc Gõ chính tả ≥ 80% 4 bộ đầu.', ['Office Procedures', 'A1 · Numbers, Time & Calendar', 'A1 · Jobs & Occupations', 'A1 · City Places & Directions'], true),
+                tv(4, 't1_v3_rec', 'Kiểm Tra Recall Từ Vựng A1 · Bộ 1 (≥ 80%)', 'Phải vượt tab Quiz hoặc Gõ chính tả ≥ 80% 4 bộ A1 đầu.', ['Daily Routines & Home (A1)', 'A1 · Numbers, Time & Calendar', 'A1 · Jobs & Occupations', 'A1 · City Places & Directions'], true),
                 tv(4, 't1_v4_rec', 'Kiểm Tra Recall Từ Vựng · Bộ 2 (≥ 80%)', 'Kiểm tra nhớ mặt chữ 3 bộ A1 còn lại.', ['A1 · Family, Friends & People', 'A1 · School & Classroom Basics', 'A1 · Essential Action Verbs'], true),
                 tl(4, 't1_l6', 2, 10, 'Part 2: Câu Hỏi Yes/No Trực Tiếp', 'Loại ngay phương án lặp âm hoặc sai chủ ngữ.', { duration: '12 phút' }),
                 tr(4, 't1_r5', 5, 15, 'Part 5: Cụm Từ Công Sở Nền (15 câu)', 'Luyện chọn collocation câu đơn Part 5.', { topic: 'collocations' }),
@@ -97,8 +97,8 @@ function buildToeicV2Stages() {
                 'Học phần 4 · Recall Từ vựng, ETS Test 1 & Dọn 0 nợ SRS'
             ],
             nodes: [
-                tv(1, 't2_v1', 'Từ Vựng Công Nghệ, Thư Tín & Cuộc Họp (100 từ)', 'Chinh phục từ khóa email, điện thoại và lịch họp văn phòng.', ['Office Technology', 'Correspondence', 'A2 · Phone Calls & Messaging', 'A2 · Workplace Meetings & Schedules']),
-                tv(1, 't2_v2', 'Từ Vựng Mua Sắm, Ngân Hàng & Lưu Trú (125 từ)', 'Nắm trọn vốn từ đặt hàng, thanh toán, bưu điện và nhà hàng.', ['Shopping & Ordering Supplies', 'Hotels & Accommodations', 'Eating Out & Restaurants', 'A2 · Banking, Cash & Payments', 'A2 · Post Office & Delivery']),
+                tv(1, 't2_v1', 'Từ Vựng Gọi Điện, Lịch Họp & Giao Tiếp Công Sở A2 (100 từ)', 'Chinh phục từ khóa nhắn tin, gọi điện, lịch họp và phản hồi đơn hàng chuẩn A2.', ['A2 · Phone Calls & Messaging', 'A2 · Workplace Meetings & Schedules', 'A2 · Internet, Apps & Online Safety', 'A2 · Complaints, Returns & Refunds']),
+                tv(1, 't2_v2', 'Từ Vựng Thanh Toán, Bưu Điện, Từ Nối & Phrasal A2 (100 từ)', 'Nắm trọn vốn từ thanh toán, gửi hàng, từ nối và cụm động từ thiết yếu chuẩn A2.', ['A2 · Banking, Cash & Payments', 'A2 · Post Office & Delivery', 'A2 · Connectors, Time & Frequency', 'A2 · Everyday Phrasal & Action Verbs']),
                 tg(1, 't2_g1', 'past-tenses', 'Thì Quá khứ', 'Ngữ pháp 1: Thì Quá khứ đơn & Tiếp diễn', 'Nhận diện mốc thời gian quá khứ trong Part 5 (≥ 80%).'),
                 tg(1, 't2_g2', 'future-tenses', 'Thì Tương lai', 'Ngữ pháp 2: Thì Tương lai & Kế hoạch', 'Dùng đúng will / be going to / thì tương lai (≥ 80%).'),
                 tg(1, 't2_g3', 'adjectives-ing-ed', 'Tính từ V-ing/ed', 'Ngữ pháp 3: Tính từ V-ing & V-ed', 'Phân biệt tính từ chỉ bản chất vs cảm xúc (≥ 80%).'),
@@ -119,7 +119,7 @@ function buildToeicV2Stages() {
                 tr(3, 't2_r3', 6, 3, 'Part 6: Email & Thư Thương Mại (3 đoạn)', 'Đọc mượt cấu trúc mở đầu/kết thúc email công việc.', { topic: 'email_letter' }),
                 tr(3, 't2_r4', 7, 4, 'Part 7: Đọc Hiểu Giao Tiếp A2 (4 bài)', 'Tìm nhanh thông tin dịch vụ, hoàn tiền và lịch hẹn.', { topic: 'cefr_a2' }),
 
-                tv(4, 't2_v3_rec', 'Kiểm Tra Recall Từ Vựng Chặng 2 (≥ 80%)', 'Khẳng định nhớ chủ động 5 bộ từ khóa giao dịch.', ['Office Technology', 'Correspondence', 'Shopping & Ordering Supplies', 'A2 · Phone Calls & Messaging', 'A2 · Workplace Meetings & Schedules'], true),
+                tv(4, 't2_v3_rec', 'Kiểm Tra Recall Từ Vựng A2 Chặng 2 (≥ 80%)', 'Khẳng định nhớ chủ động 5 bộ từ khóa giao dịch & giao tiếp A2.', ['A2 · Phone Calls & Messaging', 'A2 · Workplace Meetings & Schedules', 'A2 · Banking, Cash & Payments', 'A2 · Post Office & Delivery', 'A2 · Complaints, Returns & Refunds'], true),
                 tr(4, 't2_r5', 6, 8, 'Part 6: ETS 2026 Test 1 · 2 Đoạn Đầu (8 câu)', 'Thực hành điền từ và câu vào văn cảnh đề thật ETS.', { etsTestNum: 1, etsOffset: 0 }),
                 tl(4, 't2_l6', 2, 15, 'Part 2: Phản Xạ Tổng Hợp 4 Dạng Câu Hỏi (15 câu)', 'Kiểm tra tốc độ xử lý trước câu hỏi dài.', { duration: '15 phút' }),
                 tr(4, 't2_r6', 5, 15, 'Part 5: Từ Vựng Ngữ Cảnh Nền (15 câu)', 'Luyện chọn đúng nghĩa danh/động/tính từ sát ngữ cảnh.', { topic: 'vocabulary' }),
@@ -139,8 +139,8 @@ function buildToeicV2Stages() {
                 'Học phần 4 · Recall Từ vựng, Dọn SRS & ETS Full Test #1'
             ],
             nodes: [
-                tv(1, 't3_v1', 'Từ Vựng Dịch Vụ Khách Hàng & Di Chuyển (125 từ)', 'Làm chủ bảo hành, tàu xe, sân bay và thuê xe.', ['Customer Service', 'Warranties', 'Trains & Public Transit', 'Airlines & Airports', 'Car Rentals']),
-                tv(1, 't3_v2', 'Từ Vựng Khiếu Nại, Bán Lẻ & Email Công Sở (175 từ)', 'Mở rộng vốn từ khuyến mãi, trưng bày cửa hàng và email lịch sự.', ['A2 · Complaints, Returns & Refunds', 'A2 · Weekend Trips & Sightseeing', 'B1 · Hospitality, Events & Catering', 'B1 · Public Transit, Commutes & Roads', 'B1 · Consumer Rights, Quality & Services', 'B1 · Retail, Promotions & Store Displays', 'B1 · Workplace Emails & Polite Requests']),
+                tv(1, 't3_v1', 'Từ Vựng Quy Trình Văn Phòng, Thư Tín & Dịch Vụ (150 từ)', 'Làm chủ thủ tục văn phòng, công nghệ, thư tín, chăm sóc khách hàng và đặt mua vật tư.', ['Office Procedures', 'Office Technology', 'Correspondence', 'Customer Service', 'Warranties', 'Shopping & Ordering Supplies']),
+                tv(1, 't3_v2', 'Từ Vựng Di Chuyển, Lưu Trú, Ẩm Thực & Email Công Sở (175 từ)', 'Mở rộng vốn từ tàu xe, sân bay, khách sạn, nhà hàng và email lịch sự Band 350–450.', ['Trains & Public Transit', 'Airlines & Airports', 'Hotels & Accommodations', 'Car Rentals', 'Eating Out & Restaurants', 'B1 · Retail, Promotions & Store Displays', 'B1 · Workplace Emails & Polite Requests']),
                 tg(1, 't3_g1', 'perfect-tenses', 'Thì Hoàn thành', 'Ngữ pháp 1: Thì Hiện tại & Quá khứ Hoàn thành', 'Phân biệt for/since và hành động xảy ra trước một mốc (≥ 80%).'),
                 tg(1, 't3_g2', 'passive-voice', 'Câu Bị động', 'Ngữ pháp 2: Câu Bị động & Tác nhân', 'Nhận diện cấu trúc be + V3/ed không có tân ngữ sau (≥ 80%).'),
                 tg(1, 't3_g3', 'modal-verbs', 'Động từ khuyết thiếu', 'Ngữ pháp 3: Modal Verbs & Dự đoán', 'Phân biệt must/should/may + V-bare (≥ 80%).'),
@@ -161,7 +161,7 @@ function buildToeicV2Stages() {
                 tr(3, 't3_r4', 7, 29, 'Part 7: ETS 2026 Test 1 · Đoạn Đơn (29 câu)', 'Chinh phục toàn bộ Single Passages ETS Test 1.', { etsTestNum: 1, etsOffset: 0, duration: '30 phút' }),
                 tr(3, 't3_r5', 6, 3, 'Part 6: Quảng Cáo & Bài Báo Ngắn (3 đoạn)', 'Nhận diện thì và liên từ chuyển đoạn tự nhiên.', { topic: 'ads_articles' }),
 
-                tv(4, 't3_v3_rec', 'Kiểm Tra Recall Từ Vựng Chặng 3 (≥ 80%)', 'Recall trọn 5 bộ trọng tâm dịch vụ & hàng không.', ['Customer Service', 'Warranties', 'Airlines & Airports', 'B1 · Retail, Promotions & Store Displays', 'B1 · Workplace Emails & Polite Requests'], true),
+                tv(4, 't3_v3_rec', 'Kiểm Tra Recall Từ Vựng Văn Phòng & Dịch Vụ Chặng 3 (≥ 80%)', 'Recall trọn 6 bộ trọng tâm văn phòng, thư tín & dịch vụ khách hàng.', ['Office Procedures', 'Office Technology', 'Correspondence', 'Customer Service', 'Airlines & Airports', 'B1 · Workplace Emails & Polite Requests'], true),
                 tr(4, 't3_r6', 5, 15, 'Part 5: Tổng Ôn Thì & Bị Động (15 câu)', 'Chuẩn hóa tốc độ chọn đúng động từ dưới 20s/câu.', { topic: 'tenses_voice' }),
                 tl(4, 't3_l5', 3, 3, 'Part 3: Hội Thoại Mua Sắm & Đặt Hàng (3 cụm)', 'Phân biệt thông tin giá cũ vs giá ưu đãi.', { duration: '12 phút' }),
                 tsrs(4, 't3_srs', 'Dọn Sạch Nợ SRS Chặng 3', 'Xóa sạch câu từng sai trước kỳ thi Full Test đầu tiên.'),
@@ -349,7 +349,7 @@ function buildToeicV2Stages() {
                 'Học phần 4 · Recall C1, Dọn SRS & Bộ đôi ETS Full Test #7–#8'
             ],
             nodes: [
-                tv(1, 't8_v1', 'Từ Vựng Truyền Thông, Y Tế & Collocations B2+ (125 từ)', 'Làm chủ từ vựng báo chí, bảo hiểm sức khỏe & nghiên cứu học thuật.', ['Media & Press', 'Health Insurance', 'Hospitals & Pharmacy', 'Academic & Research Collocations (B2+)', 'Advanced Phrasal Verbs II (C1)']),
+                tv(1, 't8_v1', 'Từ Vựng Truyền Thông, Đàm Phán & Collocations B2+ (125 từ)', 'Làm chủ từ vựng báo chí, bảo hiểm, thương lượng, học thuật và cụm động từ C1.', ['Media & Press', 'Health Insurance', 'B2 · Negotiations, Tenders & Bids', 'Academic & Research Collocations (B2+)', 'Advanced Phrasal Verbs II (C1)']),
                 tv(1, 't8_v2', 'Từ Vựng Kinh Tế Vĩ Mô, AI & Quản Trị C1 (125 từ)', 'Nạp trọn bộ ngôn ngữ ngân hàng trung ương, dữ liệu và tuân thủ pháp chế.', ['C1 · Macroeconomics & Central Banking', 'C1 · Academic Research & Empirical Methods', 'C1 · Artificial Intelligence & Data Ethics', 'C1 · Corporate Governance & Compliance', 'C1 · Precision Verbs & Formal Collocations I']),
                 tg(1, 't8_g1', 'conditional-inversion', 'Đảo ngữ Điều kiện', 'Ngữ pháp 1: Đảo Ngữ Câu Điều Kiện (Should / Were / Had)', 'Bắt ngay cấu trúc đảo ngữ bỏ "If" trong Part 5 (≥ 80%).'),
                 tg(1, 't8_g2', 'negative-inversion', 'Đảo ngữ Phủ định', 'Ngữ pháp 2: Đảo Ngữ Với Từ Phủ Định (Never / Seldom)', 'Xử lý đúng trợ động từ đảo lên trước chủ ngữ (≥ 80%).'),
@@ -391,8 +391,8 @@ function buildToeicV2Stages() {
                 'Học phần 4 · Recall C1–C2, Dọn SRS & ETS Full Test #9 (≥ 850–930đ)'
             ],
             nodes: [
-                tv(1, 't9_v1', 'Từ Vựng Chính Sách, Nhận Thức & Khí Hậu C1 (150 từ)', 'Mở rộng vốn từ chính sách công, đô thị, tâm lý hành vi và chuyển đổi xanh.', ['C1 · Public Policy & Civic Debate', 'C1 · Urban Planning & Architecture Theory', 'C1 · Behavioral Psychology & Cognition', 'C1 · Biomedical Frontiers & Genetics', 'C1 · Climate Science & Carbon Systems', 'C1 · Academic Hedging & Logical Transitions']),
-                tv(1, 't9_v2', 'Từ Vựng Luật Hiến Pháp, Rủi Ro & Thành Ngữ C2 (125 từ)', 'Làm chủ ngôn ngữ hợp đồng cấp cao, khủng hoảng tài chính & từ hiếm.', ['C2 · Constitutional & Regulatory Law', 'C2 · Financial Crisis & Systemic Risk', 'C2 · High-Level Judicial & Contract Nuance', 'C2 · Rare Verbs & Lexical Precision II', 'C2 Idioms, Nuance & Rhetoric']),
+                tv(1, 't9_v1', 'Từ Vựng Chính Sách, Đô Thị, Quản Trị & Hedging C1 (125 từ)', 'Mở rộng vốn từ chính sách công, quy hoạch đô thị, tâm lý tiêu dùng và từ nối học thuật.', ['C1 · Public Policy & Civic Debate', 'C1 · Urban Planning & Architecture Theory', 'C1 · Behavioral Psychology & Cognition', 'C1 · Climate Science & Carbon Systems', 'C1 · Academic Hedging & Logical Transitions']),
+                tv(1, 't9_v2', 'Từ Vựng Luật Quy Định, Rủi Ro Tài Chính & Sắc Thái Hợp Đồng (125 từ)', 'Làm chủ ngôn ngữ hợp đồng cấp cao, khủng hoảng tài chính & động từ phân hóa Band 900.', ['C2 · Constitutional & Regulatory Law', 'C2 · Financial Crisis & Systemic Risk', 'C2 · High-Level Judicial & Contract Nuance', 'C2 · Rare Verbs & Lexical Precision II', 'C2 Idioms, Nuance & Rhetoric']),
                 tg(1, 't9_g1', 'inversion-and-parallelism', 'Đảo ngữ–Song hành', 'Ngữ pháp 1: Đảo Ngữ & Cấu Trúc Song Hành (Parallelism)', 'Chuẩn hóa cấu trúc liệt kê song song và đảo ngữ trang trọng (≥ 80%).'),
                 tg(1, 't9_g2', 'cleft-sentences', 'Câu chẻ Cleft', 'Ngữ pháp 2: Câu Chẻ Nhấn Mạnh (It is... that / What...)', 'Phân biệt chủ ngữ nhấn mạnh trong văn bản tranh luận (≥ 80%).'),
                 tg(1, 't9_g3', 'advanced-toeic-prepositions', 'Speed Giới từ 5s', 'Speed Drill: Giới Từ Phân Hóa Cao trong 5s', 'Phản xạ đúng cặp từ đi với giới từ hiếm gặp (≥ 80%).', true),
@@ -433,8 +433,8 @@ function buildToeicV2Stages() {
                 'Học phần 4 · Recall Toàn Diện C2, Dọn 0 Nợ SRS & Tốt Nghiệp ETS #10'
             ],
             nodes: [
-                tv(1, 't10_v1', 'Từ Vựng Địa Chính Trị, Ngôn Ngữ Học & Tu Từ C2 (125 từ)', 'Đọc hiểu tự nhiên văn bản tranh luận, y khoa và ẩn dụ bậc C2.', ['C2 · Geopolitics & Diplomatic Discourse', 'C2 · Sociolinguistics & Discourse Pragmatics', 'C2 · Advanced Medical & Epidemiological Terms', 'C2 · Persuasive Rhetoric & Debate Framing', 'C2 · Metaphor, Irony & Stylistic Registers']),
-                tv(1, 't10_v2', 'Từ Vựng Văn Học, Triết Học & Sắc Thái Hợp Đồng C2 (100 từ)', 'Hoàn tất 100% kho từ vựng nâng cao không sót thuật ngữ lạ.', ['C2 · Literary Style & Classical Allusions', 'C2 · Philosophy, Ethics & Epistemology', 'C2 · High-Level Judicial & Contract Nuance', 'C2 · Rare Verbs & Lexical Precision II']),
+                tv(1, 't10_v1', 'Từ Vựng Tranh Biện, Sắc Thái Hợp Đồng & Động Từ Hiếm 990 (125 từ)', 'Xử lý chính xác sắc thái từ, điều khoản pháp chế, lập luận và động từ hiếm gặp trong đề 950+.', ['C2 · High-Level Judicial & Contract Nuance', 'C2 · Rare Verbs & Lexical Precision II', 'C2 · Persuasive Rhetoric & Debate Framing', 'C2 Idioms, Nuance & Rhetoric', 'C2 · Financial Crisis & Systemic Risk']),
+                tv(1, 't10_v2', 'Từ Vựng Dễ Nhầm, Collocations Thương Mại & Giới Từ Chuẩn 990 (100 từ)', 'Chốt sạch nhóm cặp từ dễ nhầm (False Friends), collocation thương mại và giới từ phân hóa tuyệt đối.', ['B2 · Confusable Pairs & False Friends (B2)', 'B2 · Verb-Noun Business Collocations', 'B2 · Adjective-Preposition Precision Pairs', 'C1 · Precision Verbs & Formal Collocations I']),
                 tg(1, 't10_g1', 'cleft-sentences', 'Speed Câu chẻ 5s', 'Speed Drill: Quét Câu Chẻ trong 5s', 'Phân biệt nhanh cấu trúc nhấn mạnh không bẫy thừa từ (≥ 80%).', true),
                 tg(1, 't10_g2', 'negative-inversion', 'Speed Đảo ngữ 5s', 'Speed Drill: Quét Đảo Ngữ Phủ Định trong 5s', 'Chọn chính xác trợ động từ đảo trong bài tốc độ (≥ 80%).', true),
                 tg(1, 't10_g3', 'inversion-and-parallelism', 'Speed Song hành 5s', 'Speed Drill: Quét Song Hành C2 trong 5s', 'Chuẩn hóa độ chính xác 100% các câu liệt kê phức tạp (≥ 80%).', true),
@@ -453,7 +453,7 @@ function buildToeicV2Stages() {
                 tr(3, 't10_r4', 7, 54, 'Part 7: ETS 2026 Test 10 · Trọn 54 Câu (Đơn/Đôi/Ba)', 'Chinh phục 54/54 câu Part 7 ETS Test 10.', { etsTestNum: 10, etsOffset: 0, duration: '45 phút' }),
                 tr(3, 't10_r5', 'full_rc', 100, 'Marathon Reading Test 10: 100 Câu trong 70 Phút (Dư 5 Phút Soát Bài)', 'Kiểm soát hoàn toàn đồng hồ 70 phút cho 100 câu RC.', { etsTestNum: 10, durationMinutes: 70, duration: '70 phút' }),
 
-                tv(4, 't10_v3_rec', 'Kiểm Tra Recall Từ Vựng C2 Đỉnh Cao (≥ 80%)', 'Khẳng định nhớ chủ động 6 bộ sắc thái ngôn ngữ C2.', ['C2 · Geopolitics & Diplomatic Discourse', 'C2 · Sociolinguistics & Discourse Pragmatics', 'C2 · Persuasive Rhetoric & Debate Framing', 'C2 · Metaphor, Irony & Stylistic Registers', 'C2 · Literary Style & Classical Allusions', 'C2 · Philosophy, Ethics & Epistemology'], true),
+                tv(4, 't10_v3_rec', 'Kiểm Tra Recall Từ Vựng Phân Hóa 950–990 (≥ 80%)', 'Khẳng định nhớ chủ động 5 bộ sắc thái hợp đồng, từ hiếm & cặp từ dễ nhầm Band 990.', ['C2 · High-Level Judicial & Contract Nuance', 'C2 · Rare Verbs & Lexical Precision II', 'C2 · Persuasive Rhetoric & Debate Framing', 'C2 Idioms, Nuance & Rhetoric', 'B2 · Confusable Pairs & False Friends (B2)'], true),
                 tl(4, 't10_l5', 'full_lc', 100, 'Full Listening ETS Test 10 (100 Câu Liên Tục · 1 Lượt)', 'Chạy liền mạch 100 câu Listening ETS Test 10 không ngắt quãng.', { etsTestNum: 10, duration: '45 phút' }),
                 tl(4, 't10_l6', 4, 4, 'Part 4: Bản Tin Tổng Hợp Tốc Độ Cao (4 cụm)', 'Giữ tập trung cao độ tới phút cuối cùng phần Nghe.', { duration: '15 phút' }),
                 tr(4, 't10_r6', 6, 3, 'Part 6: Chèn Câu Tốc Độ Siêu Chuẩn (3 đoạn)', 'Đạt 100% các câu điền cả câu theo mạch logic.', { topic: 'sentence_insertion' }),
@@ -513,13 +513,13 @@ function buildCefrStages() {
 
     return [
         mk('A1', 1, 'Chương 1 · A1 — Sinh tồn & Âm thanh gốc',
-            '4 Học phần · 26 bài rèn sâu (450 từ · 5 Ngữ pháp ≥ 19 câu · 6 Đọc · Viết & Nói Micro)',
-            'Lấy lại gốc từ con số 0 qua 4 học phần liên hoàn: 450 từ vựng cốt lõi (18 bộ), tách âm cuối, 5 chuyên đề ngữ pháp nền và 6 bài đọc hiểu đời sống.',
-            ['Học phần 1 · 450 Từ vựng & Âm thanh nền', 'Học phần 2 · 5 Chuyên đề Ngữ pháp Nền (≥ 80%)', 'Học phần 3 · Nghe sâu, Chép & 6 Bài Đọc A1', 'Học phần 4 · Recall Từ vựng, SRS & Capstone 25 câu'],
+            '4 Học phần · 26 bài rèn sâu (325 từ A1 thuần · 5 Ngữ pháp ≥ 19 câu · 6 Đọc · Viết & Nói Micro)',
+            'Lấy lại gốc từ con số 0 qua 4 học phần liên hoàn: 325 từ vựng A1 thuần (13 bộ cơ bản), tách âm cuối, 5 chuyên đề ngữ pháp nền và 6 bài đọc hiểu đời sống.',
+            ['Học phần 1 · 325 Từ vựng A1 Thuần & Âm thanh nền', 'Học phần 2 · 5 Chuyên đề Ngữ pháp Nền (≥ 80%)', 'Học phần 3 · Nghe sâu, Chép & 6 Bài Đọc A1', 'Học phần 4 · Recall Từ vựng A1, SRS & Capstone 25 câu'],
             [
-                v(1, 'cefr_a1_vocab', 'Từ Vựng Gia Đình, Thời Gian & Công Sở A1 (150 từ)', 'Học IPA, nghĩa và ví dụ 6 bộ từ nền tảng thiết yếu mỗi ngày.', ['Office Procedures', 'Trains & Public Transit', 'A1 · Family, Friends & People', 'A1 · Numbers, Time & Calendar', 'A1 · School & Classroom Basics', 'A1 · Jobs & Occupations']),
-                v(1, 'cefr_a1_vocab2', 'Từ Vựng Sinh Hoạt, Nhà Cửa & Ẩm Thực A1 (150 từ)', 'Mở rộng vốn từ ăn uống, đồ đạc, quần áo và đường phố quanh bạn.', ['Eating Out & Restaurants', 'Daily Routines & Home (A1)', 'A1 · Food, Drinks & Groceries', 'A1 · Clothes, Colors & Appearance', 'A1 · House, Rooms & Furniture', 'A1 · City Places & Directions']),
-                v(1, 'cefr_a1_vocab3', 'Từ Vựng Giải Trí, Thiên Nhiên & Động Từ Gốc (150 từ)', 'Hoàn tất trọn bộ 450 từ vựng cơ bản CEFR A1 qua thẻ + ví dụ.', ['Cinema & Theater', 'Museums & Art', 'A1 · Hobbies, Sports & Free Time', 'A1 · Animals, Plants & Nature', 'A1 · Feelings & Everyday Adjectives', 'A1 · Essential Action Verbs']),
+                v(1, 'cefr_a1_vocab', 'Từ Vựng Gia Đình, Thời Gian, Trường Học & Nghề Nghiệp A1 (100 từ)', 'Học IPA, nghĩa và ví dụ 4 bộ từ A1 thuần nền tảng thiết yếu mỗi ngày.', ['A1 · Family, Friends & People', 'A1 · Numbers, Time & Calendar', 'A1 · School & Classroom Basics', 'A1 · Jobs & Occupations']),
+                v(1, 'cefr_a1_vocab2', 'Từ Vựng Sinh Hoạt, Nhà Cửa, Ẩm Thực & Đường Phố A1 (125 từ)', 'Mở rộng vốn từ ăn uống, đồ đạc, quần áo, nếp sinh hoạt và đường phố quanh bạn.', ['Daily Routines & Home (A1)', 'A1 · Food, Drinks & Groceries', 'A1 · Clothes, Colors & Appearance', 'A1 · House, Rooms & Furniture', 'A1 · City Places & Directions']),
+                v(1, 'cefr_a1_vocab3', 'Từ Vựng Sở Thích, Thiên Nhiên, Cảm Xúc & Động Từ Gốc A1 (100 từ)', 'Hoàn tất trọn bộ 325 từ vựng cơ bản CEFR A1 thuần qua thẻ + ví dụ.', ['A1 · Hobbies, Sports & Free Time', 'A1 · Animals, Plants & Nature', 'A1 · Feelings & Everyday Adjectives', 'A1 · Essential Action Verbs']),
                 a(1, 'cefr_a1_audio', 'Audio Studio A1 · Đợt 1 (8 bài chậm 0.8x)', 'Nghe tách âm bản xứ chậm rõ và làm Smart Cloze + Quiz.', 8),
                 d(1, 'cefr_a1_listen', 'Chép Chính Tả Sửa Âm Cuối · Đợt 1 (10 câu)', 'Chép sáng chữ để khắc phục lỗi mất âm gió /s/, /ed/.', 10),
                 lp(1, 'cefr_a1_listen_p1', 1, 6, 'Nghe Mô Tả Tranh Cơ Bản (Part 1)', 'Nhận diện chủ thể và hành động cơ bản trong 6 tranh chuẩn.', 6),
@@ -541,21 +541,21 @@ function buildCefrStages() {
                 wr(3, 'cefr_a1_write', 'Luyện Viết Câu Ngắn & Thói Quen A1 (Rubric)', 'Viết đoạn 25–55 từ giới thiệu bản thân / hẹn đồng nghiệp (≥ 65 điểm).'),
                 sp(3, 'cefr_a1_speak', 'Luyện Nói Bật Âm Cuối & Số Đếm A1 (Micro)', 'Thu âm qua Micro thật các câu ngắn & nghe lại tự chỉnh âm (0% AI).'),
 
-                v(4, 'cefr_a1_recall1', 'Kiểm Tra Recall Từ Vựng A1 · Vòng 1 (≥ 80%)', 'Phải đạt qua tab Quiz hoặc Gõ chính tả cho 9 bộ từ đầu tiên.', ['Office Procedures', 'Trains & Public Transit', 'Eating Out & Restaurants', 'A1 · Family, Friends & People', 'A1 · Numbers, Time & Calendar', 'A1 · School & Classroom Basics', 'A1 · Food, Drinks & Groceries', 'A1 · Jobs & Occupations', 'A1 · City Places & Directions'], true),
-                v(4, 'cefr_a1_recall2', 'Kiểm Tra Recall Từ Vựng A1 · Vòng 2 (≥ 80%)', 'Kiểm tra nhớ mặt chữ và ngữ cảnh qua Quiz / Chính tả cho 9 bộ từ còn lại.', ['Daily Routines & Home (A1)', 'Cinema & Theater', 'Museums & Art', 'A1 · Clothes, Colors & Appearance', 'A1 · House, Rooms & Furniture', 'A1 · Hobbies, Sports & Free Time', 'A1 · Animals, Plants & Nature', 'A1 · Feelings & Everyday Adjectives', 'A1 · Essential Action Verbs'], true),
+                v(4, 'cefr_a1_recall1', 'Kiểm Tra Recall Từ Vựng A1 · Vòng 1 (≥ 80%)', 'Phải đạt qua tab Quiz hoặc Gõ chính tả cho 7 bộ từ A1 đầu tiên.', ['A1 · Family, Friends & People', 'A1 · Numbers, Time & Calendar', 'A1 · School & Classroom Basics', 'A1 · Jobs & Occupations', 'Daily Routines & Home (A1)', 'A1 · Food, Drinks & Groceries', 'A1 · City Places & Directions'], true),
+                v(4, 'cefr_a1_recall2', 'Kiểm Tra Recall Từ Vựng A1 · Vòng 2 (≥ 80%)', 'Kiểm tra nhớ mặt chữ và ngữ cảnh qua Quiz / Chính tả cho 6 bộ từ A1 còn lại.', ['A1 · Clothes, Colors & Appearance', 'A1 · House, Rooms & Furniture', 'A1 · Hobbies, Sports & Free Time', 'A1 · Animals, Plants & Nature', 'A1 · Feelings & Everyday Adjectives', 'A1 · Essential Action Verbs'], true),
                 rd(4, 'cefr_a1_read_p6', 6, 'notice_memo', 1, 1, 'Đọc đoạn ngắn', 'Đọc Hiểu Thông Báo Nội Bộ Ngắn (Part 6)', 'Hoàn thành 1 thông báo ngắn chuẩn cấu trúc câu A1.'),
                 srs(4, 'cefr_a1_srs', 'Dọn Sạch Câu Sai SRS Chương A1', 'Ôn lại toàn bộ câu nghe/đọc từng làm sai trước khi thi tốt nghiệp bậc.'),
                 cap(4, 'cefr_a1_capstone', 'Capstone · 25 câu', 'Thi Tốt Nghiệp Chương A1 → Mở Bậc A2', 'Đề tổng hợp 25 câu (Nghe + Ngữ pháp + Đọc hiểu · 25 phút · đạt ≥ 75%).')
             ]),
 
         mk('A2', 2, 'Chương 2 · A2 — Giao tiếp Đời sống & Nối âm',
-            '4 Học phần · 26 bài rèn sâu (+650 từ → 1.100 từ · 6 Ngữ pháp · 8 Đọc · Viết & Nói A2)',
-            'Nhận diện nối âm tự nhiên, làm chủ 650 từ giao tiếp mở rộng (lũy kế 1.100 từ A1–A2), thì quá khứ/tương lai/so sánh và 8 bài đọc đời sống.',
-            ['Học phần 1 · 650 Từ vựng Dịch vụ & Nghe Nối âm', 'Học phần 2 · 6 Chuyên đề Ngữ pháp A2 (≥ 80%)', 'Học phần 3 · Nghe 40, Chép 60 & 8 Bài Đọc A2', 'Học phần 4 · Recall 650 Từ, SRS & Capstone 25 câu'],
+            '4 Học phần · 26 bài rèn sâu (+505 từ A2 thuần → 830 từ · 6 Ngữ pháp · 8 Đọc · Viết & Nói A2)',
+            'Nhận diện nối âm tự nhiên, làm chủ 505 từ giao tiếp A2 thuần (20 bộ), thì quá khứ/tương lai/so sánh và 8 bài đọc đời sống.',
+            ['Học phần 1 · 505 Từ vựng A2 Thuần & Nghe Nối âm', 'Học phần 2 · 6 Chuyên đề Ngữ pháp A2 (≥ 80%)', 'Học phần 3 · Nghe 40, Chép 60 & 8 Bài Đọc A2', 'Học phần 4 · Recall 505 Từ A2, SRS & Capstone 25 câu'],
             [
-                v(1, 'cefr_a2_vocab', 'Từ Vựng Giao Tiếp, Ngân Hàng, Thư Tín & Bưu Điện (200 từ)', 'Làm chủ công nghệ văn phòng, gọi điện, thư từ, thanh toán và gửi hàng.', ['Office Technology', 'Correspondence', 'A2 · Phone Calls & Messaging', 'A2 · Banking, Cash & Payments', 'A2 · Post Office & Delivery', 'A2 · Workplace Meetings & Schedules', 'A2 · Internet, Apps & Online Safety', 'A2 · Complaints, Returns & Refunds']),
-                v(1, 'cefr_a2_vocab2', 'Từ Vựng Sức Khỏe, Bếp Núc, Mua Sắm & Cộng Đồng (225 từ)', 'Mở rộng vốn từ y tế, thời tiết, nấu ăn, thể thao, môi trường và mua sắm.', ['Weather, Health & Body (A2)', 'Shopping & Ordering Supplies', 'A2 · Cooking & Kitchen Tools', 'A2 · Fitness & Healthy Living', 'A2 · Household Chores & Repairs', 'A2 · Community & Neighborhood', 'A2 · Fashion, Sizes & Materials', 'A2 · Environment & Recycling Basics', 'A2 · Holidays, Seasons & Events']),
-                v(1, 'cefr_a2_vocab3', 'Từ Vựng Du Lịch, Học Tập, Tính Cách & Cụm Động Từ (225 từ)', 'Chinh phục cụm động từ thường nhật, từ nối và giao tiếp khách sạn/sân bay.', ['Hotels & Accommodations', 'Car Rentals', 'Airlines & Airports', 'A2 · Study Skills & Examinations', 'A2 · Weekend Trips & Sightseeing', 'A2 · Music, Books & Media', 'A2 · Personality & Personal Skills', 'A2 · Connectors, Time & Frequency', 'A2 · Everyday Phrasal & Action Verbs']),
+                v(1, 'cefr_a2_vocab', 'Từ Vựng Giao Tiếp, Thanh Toán, Bưu Điện & Lịch Hẹn A2 (150 từ)', 'Làm chủ gọi điện, thanh toán, gửi hàng, lịch họp cơ bản và phản hồi đơn hàng.', ['A2 · Phone Calls & Messaging', 'A2 · Banking, Cash & Payments', 'A2 · Post Office & Delivery', 'A2 · Workplace Meetings & Schedules', 'A2 · Internet, Apps & Online Safety', 'A2 · Complaints, Returns & Refunds']),
+                v(1, 'cefr_a2_vocab2', 'Từ Vựng Sức Khỏe, Bếp Núc, Thời Trang & Cộng Đồng A2 (175 từ)', 'Mở rộng vốn từ thời tiết, y tế, nấu ăn, việc nhà, thời trang và môi trường.', ['Weather, Health & Body (A2)', 'A2 · Cooking & Kitchen Tools', 'A2 · Fitness & Healthy Living', 'A2 · Household Chores & Repairs', 'A2 · Community & Neighborhood', 'A2 · Fashion, Sizes & Materials', 'A2 · Environment & Recycling Basics']),
+                v(1, 'cefr_a2_vocab3', 'Từ Vựng Du Lịch, Học Tập, Tính Cách & Cụm Động Từ A2 (180 từ)', 'Chinh phục lễ hội, dã ngoại, học tập, từ nối cơ bản và cụm động từ thường nhật.', ['A2 · Holidays, Seasons & Events', 'A2 · Weekend Trips & Sightseeing', 'A2 · Study Skills & Examinations', 'A2 · Music, Books & Media', 'A2 · Personality & Personal Skills', 'A2 · Connectors, Time & Frequency', 'A2 · Everyday Phrasal & Action Verbs']),
                 a(1, 'cefr_a2_audio', 'Audio Studio A2 · Đợt 1 (12 bài nối âm)', 'Nghe bắt số liệu, giờ hẹn và hội thoại đời sống tốc độ vừa.', 12),
                 d(1, 'cefr_a2_listen', 'Chép Chính Tả Nối Âm · Đợt 1 (15 câu)', 'Gõ lại câu nối âm tự nhiên và kiểm tra lỗi từng ký tự.', 15),
                 lp(1, 'cefr_a2_listen_p1', 1, 6, 'Nghe Tranh Tĩnh & Động Nâng Cao (Part 1)', 'Phân biệt trạng thái being và hành động chủ động.', 6),
@@ -577,8 +577,8 @@ function buildCefrStages() {
                 wr(3, 'cefr_a2_write', 'Luyện Viết Email & Phản Hồi Dịch Vụ A2 (Rubric)', 'Viết email 45–85 từ xin dời lịch họp hoặc báo thiếu hàng (≥ 65 điểm).'),
                 sp(3, 'cefr_a2_speak', 'Luyện Nói Nối Âm & Ngữ Điệu Hỏi A2 (Micro)', 'Thu âm Micro luyện nối cụm âm & lên/xuống giọng tự nhiên (0% AI).'),
 
-                v(4, 'cefr_a2_recall1', 'Kiểm Tra Recall Từ Vựng A2 · Vòng 1 (≥ 80%)', 'Vượt bài Quiz hoặc Chính tả cho 13 bộ Văn phòng, Gọi điện, Bếp, Sức khỏe.', ['Office Technology', 'Correspondence', 'Weather, Health & Body (A2)', 'A2 · Phone Calls & Messaging', 'A2 · Banking, Cash & Payments', 'A2 · Post Office & Delivery', 'A2 · Cooking & Kitchen Tools', 'A2 · Fitness & Healthy Living', 'A2 · Holidays, Seasons & Events', 'A2 · Household Chores & Repairs', 'A2 · Community & Neighborhood', 'A2 · Internet, Apps & Online Safety', 'A2 · Workplace Meetings & Schedules'], true),
-                v(4, 'cefr_a2_recall2', 'Kiểm Tra Recall Từ Vựng A2 · Vòng 2 (≥ 80%)', 'Vượt bài Quiz hoặc Chính tả cho 13 bộ Dịch vụ, Du lịch, Học tập & Phrasal.', ['Shopping & Ordering Supplies', 'Hotels & Accommodations', 'Car Rentals', 'Airlines & Airports', 'A2 · Study Skills & Examinations', 'A2 · Weekend Trips & Sightseeing', 'A2 · Complaints, Returns & Refunds', 'A2 · Fashion, Sizes & Materials', 'A2 · Music, Books & Media', 'A2 · Environment & Recycling Basics', 'A2 · Personality & Personal Skills', 'A2 · Connectors, Time & Frequency', 'A2 · Everyday Phrasal & Action Verbs'], true),
+                v(4, 'cefr_a2_recall1', 'Kiểm Tra Recall Từ Vựng A2 · Vòng 1 (≥ 80%)', 'Vượt bài Quiz hoặc Chính tả cho 10 bộ Giao tiếp, Thanh toán, Bếp & Sức khỏe A2.', ['Weather, Health & Body (A2)', 'A2 · Phone Calls & Messaging', 'A2 · Banking, Cash & Payments', 'A2 · Post Office & Delivery', 'A2 · Cooking & Kitchen Tools', 'A2 · Fitness & Healthy Living', 'A2 · Household Chores & Repairs', 'A2 · Community & Neighborhood', 'A2 · Internet, Apps & Online Safety', 'A2 · Workplace Meetings & Schedules'], true),
+                v(4, 'cefr_a2_recall2', 'Kiểm Tra Recall Từ Vựng A2 · Vòng 2 (≥ 80%)', 'Vượt bài Quiz hoặc Chính tả cho 10 bộ Du lịch, Học tập, Thời trang & Phrasal A2.', ['A2 · Holidays, Seasons & Events', 'A2 · Study Skills & Examinations', 'A2 · Weekend Trips & Sightseeing', 'A2 · Complaints, Returns & Refunds', 'A2 · Fashion, Sizes & Materials', 'A2 · Music, Books & Media', 'A2 · Environment & Recycling Basics', 'A2 · Personality & Personal Skills', 'A2 · Connectors, Time & Frequency', 'A2 · Everyday Phrasal & Action Verbs'], true),
                 rd(4, 'cefr_a2_read_p6', 6, 'email_letter', 2, 2, 'Email · Part 6', 'Đọc Hiểu Email Thương Mại A2 (2 đoạn)', 'Hoàn thành thư trao đổi đặt hàng và lịch hẹn.'),
                 srs(4, 'cefr_a2_srs', 'Dọn Sạch Câu Sai SRS Chương A2', 'Xử lý sạch các câu nghe/đọc sai tích lũy trong Chương 2.'),
                 cap(4, 'cefr_a2_capstone', 'Capstone · 25 câu', 'Thi Tốt Nghiệp Chương A2 → Mở Bậc B1', 'Đề tổng hợp 25 câu (Nghe + Ngữ pháp + Đọc hiểu · 25 phút · đạt ≥ 75%).')
@@ -669,14 +669,14 @@ function buildCefrStages() {
             ]),
 
         mk('C1', 5, 'Chương 5 · C1 — Học thuật, Tài chính & Suy luận',
-            '4 Học phần · 30 bài rèn sâu (550 từ C1 · 5 Ngữ pháp + Lỗi sai · 6 Đọc Học thuật · Viết & Nói C1)',
-            'Nâng cấp lên văn phong học thuật & tài chính: 550 từ C1 chuyên sâu, rút gọn mệnh đề, thức giả định, bài giảng C1 và đọc nghiên cứu khoa học.',
-            ['Học phần 1 · 550 Từ vựng C1 (22 bộ Học thuật & Tài chính)', 'Học phần 2 · 5 Chuyên đề C1 + Tìm lỗi sai (≥ 80%)', 'Học phần 3 · Nghe Suy luận, Chép 80 & 6 Đọc Học thuật', 'Học phần 4 · Recall 22 bộ C1, SRS & Capstone 40 câu'],
+            '4 Học phần · 30 bài rèn sâu (425 từ C1 chuẩn · 5 Ngữ pháp + Lỗi sai · 6 Đọc Học thuật · Viết & Nói C1)',
+            'Nâng cấp lên văn phong học thuật & tài chính: 425 từ C1 chuyên sâu (17 bộ chuẩn C1/học thuật), rút gọn mệnh đề, thức giả định, bài giảng C1 và đọc nghiên cứu khoa học.',
+            ['Học phần 1 · 425 Từ vựng C1 (17 bộ Học thuật & Tài chính)', 'Học phần 2 · 5 Chuyên đề C1 + Tìm lỗi sai (≥ 80%)', 'Học phần 3 · Nghe Suy luận, Chép 80 & 6 Đọc Học thuật', 'Học phần 4 · Recall 17 bộ C1, SRS & Capstone 40 câu'],
             [
-                v(1, 'cefr_c1_vocab', 'Môi Trường, Khí Hậu, Công Nghệ & Dữ Liệu (5 bộ · 125 từ)', 'Collocations biến đổi khí hậu, AI đạo đức dữ liệu và phương pháp nghiên cứu.', ['VSTEP Environment & Climate', 'VSTEP Education & Technology', 'C1 · Macroeconomics & Central Banking', 'C1 · Academic Research & Empirical Methods', 'C1 · Climate Science & Carbon Systems']),
-                v(1, 'cefr_c1_vocab2', 'Đầu Tư, Báo Cáo Tài Chính & Quản Trị (6 bộ · 150 từ)', 'Vốn từ định giá cổ phiếu, báo cáo lợi nhuận, tuân thủ và chính sách công.', ['Investments', 'Financial Statements', 'C1 · Artificial Intelligence & Data Ethics', 'C1 · Corporate Governance & Compliance', 'C1 · Public Policy & Civic Debate', 'C1 · Urban Planning & Architecture Theory']),
-                v(1, 'cefr_c1_vocab3', 'Cụm Động Từ C1, Báo Chí & Tâm Lý Nhận Thức (5 bộ · 125 từ)', 'Cụm động từ C1, truyền thông, tâm lý học hành vi và y sinh di truyền.', ['Advanced Phrasal Verbs II (C1)', 'Media & Press', 'C1 · Behavioral Psychology & Cognition', 'C1 · Biomedical Frontiers & Genetics', 'C1 · Precision Verbs & Formal Collocations I']),
-                v(1, 'cefr_c1_vocab4', 'Phúc Lợi, Hội Thảo, Y Khoa & Hedging C1 (6 bộ · 150 từ)', 'Mở rộng vốn từ đa lĩnh vực chuẩn C1 kèm từ nối rào đón học thuật.', ['Salaries & Benefits', 'Promotions & Awards', 'Conferences', 'Doctor’s Office & Dentistry', 'Health Insurance', 'C1 · Academic Hedging & Logical Transitions']),
+                v(1, 'cefr_c1_vocab', 'Môi Trường, Khí Hậu, Công Nghệ & Dữ Liệu C1 (5 bộ · 125 từ)', 'Collocations biến đổi khí hậu, AI đạo đức dữ liệu và phương pháp nghiên cứu.', ['VSTEP Environment & Climate', 'VSTEP Education & Technology', 'C1 · Macroeconomics & Central Banking', 'C1 · Academic Research & Empirical Methods', 'C1 · Climate Science & Carbon Systems']),
+                v(1, 'cefr_c1_vocab2', 'Đầu Tư, Báo Cáo Tài Chính & Quản Trị C1 (4 bộ · 100 từ)', 'Vốn từ định giá cổ phiếu, báo cáo lợi nhuận, quản trị doanh nghiệp và chính sách công.', ['Investments', 'Financial Statements', 'C1 · Artificial Intelligence & Data Ethics', 'C1 · Corporate Governance & Compliance']),
+                v(1, 'cefr_c1_vocab3', 'Chính Sách, Đô Thị, Tâm Lý & Y Sinh C1 (4 bộ · 100 từ)', 'Tranh luận chính sách công, quy hoạch đô thị, tâm lý học hành vi và y sinh di truyền.', ['C1 · Public Policy & Civic Debate', 'C1 · Urban Planning & Architecture Theory', 'C1 · Behavioral Psychology & Cognition', 'C1 · Biomedical Frontiers & Genetics']),
+                v(1, 'cefr_c1_vocab4', 'Cụm Động Từ, Báo Chí, Động Từ Chuẩn Xác & Hedging C1 (4 bộ · 100 từ)', 'Cụm động từ C1, truyền thông, động từ trang trọng và từ nối rào đón học thuật.', ['Advanced Phrasal Verbs II (C1)', 'Media & Press', 'C1 · Precision Verbs & Formal Collocations I', 'C1 · Academic Hedging & Logical Transitions']),
                 a(1, 'cefr_c1_audio', 'Audio Studio C1 · Đợt 1 (3 bài giảng học thuật)', 'Nghe bài giảng kinh tế hành vi, kiến trúc đô thị & chuỗi cung ứng.', 3),
                 d(1, 'cefr_c1_listen', 'Chép Chính Tả C1 Đa Giọng · Đợt 1 (25 câu)', 'Rèn gõ chuẩn từng cụm từ tốc độ học thuật tự nhiên.', 25),
                 lp(1, 'cefr_c1_listen_p4', 4, 3, 'Nghe Độc Thoại Phân Tích C1 (Part 4 · 1 lượt)', 'Chế độ phòng thi nghe 1 lần duy nhất.', 3),
@@ -701,22 +701,22 @@ function buildCefrStages() {
                 wr(3, 'cefr_c1_write', 'Luyện Viết Chính Sách & Học Thuật C1 (Rubric)', 'Viết 140–210 từ rào đón học thuật & phản biện dữ liệu (≥ 65 điểm Rubric).'),
                 sp(3, 'cefr_c1_speak', 'Luyện Nói Bài Giảng Học Thuật C1 (Micro)', 'Thu âm Micro shadowing lập luận học thuật đa âm tiết (0% AI).'),
 
-                v(4, 'cefr_c1_recall1', 'Kiểm Tra Recall Từ Vựng C1 · Vòng 1 (11 bộ · ≥ 80%)', 'Pass ≥ 80% Quiz/Chính tả 11 bộ Môi trường, Vĩ mô, AI, Quản trị & Chính sách.', ['VSTEP Environment & Climate', 'VSTEP Education & Technology', 'Investments', 'Financial Statements', 'C1 · Macroeconomics & Central Banking', 'C1 · Academic Research & Empirical Methods', 'C1 · Climate Science & Carbon Systems', 'C1 · Artificial Intelligence & Data Ethics', 'C1 · Corporate Governance & Compliance', 'C1 · Public Policy & Civic Debate', 'C1 · Urban Planning & Architecture Theory'], true),
-                v(4, 'cefr_c1_recall2', 'Kiểm Tra Recall Từ Vựng C1 · Vòng 2 (11 bộ · ≥ 80%)', 'Pass ≥ 80% Quiz/Chính tả 11 bộ Phrasal II, Tâm lý, Y sinh & Hedging C1.', ['Advanced Phrasal Verbs II (C1)', 'Media & Press', 'Salaries & Benefits', 'Promotions & Awards', 'Conferences', 'Doctor’s Office & Dentistry', 'Health Insurance', 'C1 · Behavioral Psychology & Cognition', 'C1 · Biomedical Frontiers & Genetics', 'C1 · Precision Verbs & Formal Collocations I', 'C1 · Academic Hedging & Logical Transitions'], true),
+                v(4, 'cefr_c1_recall1', 'Kiểm Tra Recall Từ Vựng C1 · Vòng 1 (9 bộ · ≥ 80%)', 'Pass ≥ 80% Quiz/Chính tả 9 bộ Môi trường, Vĩ mô, Tài chính, AI & Quản trị C1.', ['VSTEP Environment & Climate', 'VSTEP Education & Technology', 'Investments', 'Financial Statements', 'C1 · Macroeconomics & Central Banking', 'C1 · Academic Research & Empirical Methods', 'C1 · Climate Science & Carbon Systems', 'C1 · Artificial Intelligence & Data Ethics', 'C1 · Corporate Governance & Compliance'], true),
+                v(4, 'cefr_c1_recall2', 'Kiểm Tra Recall Từ Vựng C1 · Vòng 2 (8 bộ · ≥ 80%)', 'Pass ≥ 80% Quiz/Chính tả 8 bộ Chính sách, Đô thị, Tâm lý, Y sinh & Hedging C1.', ['C1 · Public Policy & Civic Debate', 'C1 · Urban Planning & Architecture Theory', 'C1 · Behavioral Psychology & Cognition', 'C1 · Biomedical Frontiers & Genetics', 'Advanced Phrasal Verbs II (C1)', 'Media & Press', 'C1 · Precision Verbs & Formal Collocations I', 'C1 · Academic Hedging & Logical Transitions'], true),
                 rd(4, 'cefr_c1_read_trp', 7, 'triple_passage', 4, 5, 'Triple · 4 bộ', 'Đọc Đối Chiếu 3 Văn Bản Chuẩn C1 (4 bộ)', 'Kết nối dữ liệu 3 nguồn văn bản (≥ 80%).'),
                 srs(4, 'cefr_c1_srs', 'Dọn Sạch Câu Sai SRS Chương C1', 'Bắt buộc trả sạch toàn bộ câu sai C1 trong sổ SRS trước Capstone.'),
                 cap(4, 'cefr_c1_capstone', 'Capstone · 40 câu', 'Thi Tốt Nghiệp Chương C1 → Mở Đỉnh C2', 'Đề tổng hợp 40 câu (Nghe 1 lượt + Part 5 + Đọc học thuật · 40 phút · đạt ≥ 80%).')
             ]),
 
         mk('C2', 6, 'Chương 6 · C2 — Tinh thông & Phản xạ Cao cấp',
-            '4 Học phần · 32 bài rèn sâu (550 từ C2 · 4 Đảo ngữ hiếm · 6 Đọc C2 · Viết & Nói Tinh Thông)',
-            'Chinh phục đỉnh cao 1.100 từ nâng cao C1–C2, đảo ngữ hiếm, câu chẻ, nghe luyến láy 1.15x và đọc chính sách chuyên sâu C2.',
-            ['Học phần 1 · 550 Từ vựng C2 (22 bộ Tinh thông & Tu từ)', 'Học phần 2 · 4 Đảo ngữ hiếm + Tìm lỗi sai & Speed 5s (≥ 80%)', 'Học phần 3 · Nghe Tranh biện C2, Chép 80 & 6 Đọc C2', 'Học phần 4 · Recall 22 bộ C2, SRS & Tốt nghiệp 40 câu'],
+            '4 Học phần · 32 bài rèn sâu (300 từ C2 thuần · 4 Đảo ngữ hiếm · 6 Đọc C2 · Viết & Nói Tinh Thông)',
+            'Chinh phục đỉnh cao 12 bộ từ vựng C2 thuần (300 từ học thuật, pháp lý, tu từ), đảo ngữ hiếm, câu chẻ, nghe luyến láy 1.15x và đọc chính sách chuyên sâu C2.',
+            ['Học phần 1 · 300 Từ vựng C2 Thuần (12 bộ Tinh thông & Tu từ)', 'Học phần 2 · 4 Đảo ngữ hiếm + Tìm lỗi sai & Speed 5s (≥ 80%)', 'Học phần 3 · Nghe Tranh biện C2, Chép 80 & 6 Đọc C2', 'Học phần 4 · Recall 12 bộ C2, SRS & Tốt nghiệp 40 câu'],
             [
-                v(1, 'cefr_c2_vocab', 'Xã Hội, Hiến Pháp, Văn Chương & Triết Học C2 (5 bộ · 125 từ)', 'Sắc thái ngôn ngữ cao trong xã hội học, luật hiến pháp và nhận thức luận.', ['VSTEP Social & Culture', 'Property & Real Estate', 'C2 · Constitutional & Regulatory Law', 'C2 · Literary Style & Classical Allusions', 'C2 · Philosophy, Ethics & Epistemology']),
-                v(1, 'cefr_c2_vocab2', 'Kiểm Toán, Địa Chính Trị & Khủng Hoảng Hệ Thống C2 (6 bộ · 150 từ)', 'Quản trị hội đồng, tuân thủ thuế, ngoại giao và rủi ro tài chính vĩ mô.', ['Taxes & Auditing', 'Board Meetings', 'C2 · Geopolitics & Diplomatic Discourse', 'C2 · Financial Crisis & Systemic Risk', 'C2 · Sociolinguistics & Discourse Pragmatics', 'C2 · Advanced Medical & Epidemiological Terms']),
-                v(1, 'cefr_c2_vocab3', 'Ngân Hàng, Hợp Đồng Cao Cấp & Động Từ Hiếm II (5 bộ · 125 từ)', 'Thuật ngữ tài chính, sắc thái hợp đồng cấp cao và độ chuẩn xác động từ C2.', ['Banking & Loans', 'Accounting', 'Cost Reduction', 'C2 · High-Level Judicial & Contract Nuance', 'C2 · Rare Verbs & Lexical Precision II']),
-                v(1, 'cefr_c2_vocab4', 'Thành Ngữ C2, Tranh Biện, Y Tế & Phong Thái Ngôn Từ (6 bộ · 150 từ)', 'Thành ngữ C2, khung lập luận tranh biện, ẩn dụ và thanh điệu tu từ đỉnh cao.', ['C2 Idioms, Nuance & Rhetoric', 'Hospitals & Pharmacy', 'Pensions & Retirement', 'Workplace Safety', 'C2 · Persuasive Rhetoric & Debate Framing', 'C2 · Metaphor, Irony & Stylistic Registers']),
+                v(1, 'cefr_c2_vocab', 'Hiến Pháp, Văn Chương & Triết Học C2 (3 bộ · 75 từ)', 'Sắc thái ngôn ngữ cao trong luật hiến pháp, văn chương cổ điển và nhận thức luận.', ['C2 · Constitutional & Regulatory Law', 'C2 · Literary Style & Classical Allusions', 'C2 · Philosophy, Ethics & Epistemology']),
+                v(1, 'cefr_c2_vocab2', 'Địa Chính Trị, Khủng Hoảng Hệ Thống & Ngôn Ngữ Học C2 (3 bộ · 75 từ)', 'Ngoại giao quốc tế, rủi ro tài chính vĩ mô và dụng học diễn ngôn.', ['C2 · Geopolitics & Diplomatic Discourse', 'C2 · Financial Crisis & Systemic Risk', 'C2 · Sociolinguistics & Discourse Pragmatics']),
+                v(1, 'cefr_c2_vocab3', 'Dịch Tễ, Hợp Đồng Cao Cấp & Động Từ Hiếm C2 (3 bộ · 75 từ)', 'Thuật ngữ y khoa dịch tễ, sắc thái hợp đồng cấp cao và động từ chính xác C2.', ['C2 · Advanced Medical & Epidemiological Terms', 'C2 · High-Level Judicial & Contract Nuance', 'C2 · Rare Verbs & Lexical Precision II']),
+                v(1, 'cefr_c2_vocab4', 'Thành Ngữ, Tranh Biện & Phong Thái Tu Từ C2 (3 bộ · 75 từ)', 'Thành ngữ C2, khung lập luận tranh biện, ẩn dụ và sắc thái tu từ đỉnh cao.', ['C2 Idioms, Nuance & Rhetoric', 'C2 · Persuasive Rhetoric & Debate Framing', 'C2 · Metaphor, Irony & Stylistic Registers']),
                 a(1, 'cefr_c2_audio', 'Audio Studio C2 · Đợt 1 (3 bài diễn ngôn & tranh biện)', 'Nghe phản biện chính sách, luật định và triết lý nghiên cứu C2.', 3),
                 d(1, 'cefr_c2_listen', 'Chép Chính Tả Luyến Láy 1.15x · Đợt 1 (25 câu)', 'Gõ lại nguyên văn đoạn nói luyến âm tốc độ cao.', 25),
                 lp(1, 'cefr_c2_listen_p3', 3, 4, 'Nghe Đàm Phán & Suy Luận Thái Độ (Part 3 · 1 lượt)', 'Bắt ẩn ý châm biếm, giọng địa phương và bẫy nhiễu.', 4),
@@ -742,8 +742,8 @@ function buildCefrStages() {
                 wr(3, 'cefr_c2_write', 'Luyện Viết Phản Biện & Tu Từ C2 (Rubric)', 'Viết 160–240 từ văn phong pháp lý/tu từ chính xác C2 (≥ 65 điểm Rubric).'),
                 sp(3, 'cefr_c2_speak', 'Luyện Nói Tranh Biện & Đảo Ngữ C2 (Micro)', 'Thu âm Micro luyện nhịp câu đảo ngữ & sắc thái ngụ ý C2 (0% AI).'),
 
-                v(4, 'cefr_c2_recall1', 'Kiểm Tra Recall Từ Vựng C2 · Vòng 1 (11 bộ · ≥ 80%)', 'Pass ≥ 80% Quiz/Chính tả 11 bộ Hiến pháp, Triết học, Ngoại giao & Khủng hoảng.', ['VSTEP Social & Culture', 'Property & Real Estate', 'Taxes & Auditing', 'Board Meetings', 'C2 · Constitutional & Regulatory Law', 'C2 · Literary Style & Classical Allusions', 'C2 · Philosophy, Ethics & Epistemology', 'C2 · Geopolitics & Diplomatic Discourse', 'C2 · Financial Crisis & Systemic Risk', 'C2 · Sociolinguistics & Discourse Pragmatics', 'C2 · Advanced Medical & Epidemiological Terms'], true),
-                v(4, 'cefr_c2_recall2', 'Kiểm Tra Recall Từ Vựng C2 · Vòng 2 (11 bộ · ≥ 80%)', 'Pass ≥ 80% Quiz/Chính tả 11 bộ Hợp đồng cấp cao, Thành ngữ C2 & Tranh biện.', ['Banking & Loans', 'Accounting', 'Cost Reduction', 'C2 Idioms, Nuance & Rhetoric', 'Hospitals & Pharmacy', 'Pensions & Retirement', 'Workplace Safety', 'C2 · High-Level Judicial & Contract Nuance', 'C2 · Rare Verbs & Lexical Precision II', 'C2 · Persuasive Rhetoric & Debate Framing', 'C2 · Metaphor, Irony & Stylistic Registers'], true),
+                v(4, 'cefr_c2_recall1', 'Kiểm Tra Recall Từ Vựng C2 · Vòng 1 (6 bộ · ≥ 80%)', 'Pass ≥ 80% Quiz/Chính tả 6 bộ Hiến pháp, Văn chương, Triết học, Ngoại giao & Khủng hoảng C2.', ['C2 · Constitutional & Regulatory Law', 'C2 · Literary Style & Classical Allusions', 'C2 · Philosophy, Ethics & Epistemology', 'C2 · Geopolitics & Diplomatic Discourse', 'C2 · Financial Crisis & Systemic Risk', 'C2 · Sociolinguistics & Discourse Pragmatics'], true),
+                v(4, 'cefr_c2_recall2', 'Kiểm Tra Recall Từ Vựng C2 · Vòng 2 (6 bộ · ≥ 80%)', 'Pass ≥ 80% Quiz/Chính tả 6 bộ Dịch tễ, Hợp đồng cấp cao, Thành ngữ & Tu từ C2.', ['C2 · Advanced Medical & Epidemiological Terms', 'C2 · High-Level Judicial & Contract Nuance', 'C2 · Rare Verbs & Lexical Precision II', 'C2 Idioms, Nuance & Rhetoric', 'C2 · Persuasive Rhetoric & Debate Framing', 'C2 · Metaphor, Irony & Stylistic Registers'], true),
                 rd(4, 'cefr_c2_read_dbl', 7, 'double_passage', 4, 6, 'Double · C2', 'Tổng Hợp 2 Văn Bản Tốc Độ Cực Đại (4 bộ)', 'Xử lý nhanh biểu đồ và văn bản đối chiếu (≥ 80%).'),
                 rd(4, 'cefr_c2_read_p6', 6, 'sentence_insertion', 4, 6, 'Part 6 · C2', 'Chèn Câu Chính Xác Tuyệt Đối (4 đoạn)', 'Hoàn thành 100% mạch văn chuyên nghiệp (≥ 80%).'),
                 srs(4, 'cefr_c2_srs', 'Dọn Sạch Nợ SRS Toàn Chương C2', 'Đưa số câu sai tồn đọng trong SRS về 0 trước khi thi Tốt nghiệp C2.'),
@@ -962,7 +962,7 @@ window.PersonalizedRoadmapEngine = {
 
     toeicStageFoundations: {
         1: {
-            decks: ['Office Procedures', 'Trains & Public Transit', 'Eating Out & Restaurants'],
+            decks: ['Daily Routines & Home (A1)', 'A1 · Numbers, Time & Calendar', 'A1 · Jobs & Occupations'],
             grammarSlugs: [
                 { slug: 'nouns-and-noun-phrases', label: 'Danh từ & Cụm N' },
                 { slug: 'present-tenses', label: 'Thì hiện tại' },
@@ -973,7 +973,7 @@ window.PersonalizedRoadmapEngine = {
             trapLabel: 'Bẫy Part 1: Being vs Been'
         },
         2: {
-            decks: ['Office Technology', 'Customer Service', 'Applying & Interviewing'],
+            decks: ['A2 · Phone Calls & Messaging', 'A2 · Workplace Meetings & Schedules', 'A2 · Banking, Cash & Payments'],
             grammarSlugs: [
                 { slug: 'past-tenses', label: 'Thì quá khứ' },
                 { slug: 'passive-voice', label: 'Bị động' },
@@ -1374,12 +1374,40 @@ window.PersonalizedRoadmapEngine = {
         return false;
     },
 
+    getCefrStepStates() {
+        const { unlockedMaxStage, doneSteps } = this.calculateCefrUnlockState();
+        const states = {};
+        let foundCurrent = false;
+        for (const st of this.cefrStages) {
+            const stageOpen = st.stageNum <= unlockedMaxStage;
+            for (const step of st.steps) {
+                const prog = this.getCefrStepProgress(step, st);
+                const isExplicitDone = doneSteps.includes(step.id);
+                const isDone = isExplicitDone || (stageOpen && !foundCurrent && prog.met);
+                if (isDone) {
+                    states[step.id] = { status: 'completed', prog };
+                } else if (stageOpen && !foundCurrent) {
+                    states[step.id] = { status: 'current', prog };
+                    foundCurrent = true;
+                } else {
+                    states[step.id] = { status: 'locked', prog };
+                }
+            }
+        }
+        return states;
+    },
+
     startCefrStep(stepId) {
+        const stepStatus = this.getCefrStepStates()[stepId]?.status;
+        if (stepStatus === 'locked') {
+            if (typeof showToast === 'function') showToast('🔒 Hoàn thành bài trước để mở khóa bài này theo đúng lộ trình.');
+            return;
+        }
         for (const st of this.cefrStages) {
             const step = st.steps.find(x => x.id === stepId);
             if (!step) continue;
             if (step.action === 'vocab') {
-                const decks = step.decks || ['Office Procedures'];
+                const decks = step.decks || ['A1 · Family, Friends & People'];
                 const nextDeck = this._pickNextVocabDeck(decks, !!step.recall);
                 this.openVocabDeck(nextDeck, {
                     tab: step.recall ? 'quiz' : 'word',
@@ -1732,9 +1760,9 @@ window.PersonalizedRoadmapEngine = {
                             foundCurrent = true;
                         } else {
                             nodeStates[node.id] = {
-                                status: 'unlocked',
+                                status: 'locked',
                                 progressPct: 0,
-                                note: isWeakest ? '⚠️ Lỗ hổng cần chú ý' : 'Sẵn sàng học',
+                                note: 'Hoàn thành bài trước để mở khóa',
                                 isWeakest: isWeakest
                             };
                         }
@@ -1815,7 +1843,7 @@ window.PersonalizedRoadmapEngine = {
         const st = states.nodeStates[nodeId]?.status;
 
         if (st === 'locked') {
-            if (typeof showToast === 'function') showToast('🔒 Hoàn thành chặng trước hoặc vượt Mini-Check đủ kỹ năng để mở khóa chặng này.');
+            if (typeof showToast === 'function') showToast('🔒 Hoàn thành bài trước để mở khóa bài này theo đúng lộ trình.');
             return;
         }
 
@@ -1826,7 +1854,7 @@ window.PersonalizedRoadmapEngine = {
         const ct = node.creditType;
 
         if (ct === 'vocab') {
-            const decks = node.decks || ['Office Procedures'];
+            const decks = node.decks || ['A1 · Family, Friends & People'];
             const nextDeck = this._pickNextVocabDeck(decks, !!node.recall);
             this.openVocabDeck(nextDeck, {
                 tab: node.recall ? 'quiz' : 'word',
@@ -2194,15 +2222,15 @@ window.PersonalizedRoadmapEngine = {
         }
 
         let subPills = '';
-        if (isStageUnlocked && Array.isArray(node.decks) && node.decks.length) {
+        if (!isLocked && Array.isArray(node.decks) && node.decks.length) {
             subPills = `<div class="rm-chip-strip">${node.decks.map(d => {
                 const doneD = this._isVocabDeckDone(d, !!node.recall);
                 const qArg = JSON.stringify({ id: node.id, decks: node.decks, recall: !!node.recall, title: node.title }).replace(/"/g, '&quot;');
                 return `<button type="button" onclick="PersonalizedRoadmapEngine.openVocabDeck('${d.replace(/'/g, "\\'")}', { tab: '${node.recall ? 'quiz' : 'word'}', queue: ${qArg} })" class="rm-link-pill">${doneD ? '✓ ' : ''}${d}</button>`;
             }).join('')}</div>`;
-        } else if (isStageUnlocked && Array.isArray(node.topics) && node.topics.length) {
+        } else if (!isLocked && Array.isArray(node.topics) && node.topics.length) {
             subPills = `<div class="rm-chip-strip">${node.topics.map(tp => `<button type="button" onclick="PersonalizedRoadmapEngine.openGrammarSlug('${tp.slug}', ${!!node.speedDrill})" class="rm-link-pill">${tp.label}</button>`).join('')}</div>`;
-        } else if (isStageUnlocked && Array.isArray(node.trapIds) && node.trapIds.length) {
+        } else if (!isLocked && Array.isArray(node.trapIds) && node.trapIds.length) {
             let tMap = {};
             try { tMap = JSON.parse(localStorage.getItem('toeic_traps_mastered_v1') || '{}') || {}; } catch (e) {}
             subPills = `<div class="rm-chip-strip">${node.trapIds.map(tid => {
@@ -2240,7 +2268,7 @@ window.PersonalizedRoadmapEngine = {
             `;
         }
 
-        const metaText = prog ? prog.label : `${node.questionsCount || 15} câu · ${node.duration || '15 phút'}`;
+        const metaText = prog ? (node.duration || '15 phút') : `${node.questionsCount || 15} câu · ${node.duration || '15 phút'}`;
         return `
             <div class="rm-lesson-row ${isCurrent ? 'is-current' : ''} ${isLocked ? 'is-locked' : ''}" data-node-id="${node.id}">
                 <div id="node-circle-${node.id}" class="roadmap-node-circle rm-node-dot ${dotClass}" onclick="PersonalizedRoadmapEngine.selectNode('${node.id}')" style="cursor:pointer" title="Chọn bài học">
@@ -2367,6 +2395,7 @@ window.PersonalizedRoadmapEngine = {
 
         if (activeTrack === 'cefr') {
             const { unlockedMaxStage: cefrUnlockedMax, doneSteps, passed: cefrPassed } = this.calculateCefrUnlockState();
+            const cefrStepStates = this.getCefrStepStates();
             const totalCefr = this.cefrStages.reduce((s, st) => s + st.steps.length, 0);
             const doneCefrCount = this.cefrStages.reduce((s, st) => s + st.steps.filter(x => doneSteps.includes(x.id)).length, 0);
             const cefrPct = totalCefr > 0 ? Math.round((doneCefrCount / totalCefr) * 100) : 0;
@@ -2449,6 +2478,25 @@ window.PersonalizedRoadmapEngine = {
                                     ? `<span class="rm-pill rm-pill--cobalt">${stDone}/${st.steps.length} bước</span>`
                                     : '<span class="rm-pill"><i class="fa-solid fa-lock" style="font-size:10px"></i> Khóa</span>';
 
+                            if (!isUnlocked) {
+                                return `
+                                    <div class="rm-stage rm-stage--t${st.stageNum} is-locked" id="cefr-stage-${st.level}" style="opacity:0.72">
+                                        <div class="rm-stage-summary" style="cursor:default">
+                                            <div class="rm-stage-left">
+                                                <div class="rm-stage-num"><i class="fa-solid fa-lock" style="font-size:11px"></i></div>
+                                                <div class="rm-stage-info">
+                                                    <div class="rm-stage-title-row">
+                                                        <h4 class="rm-stage-title">${st.title}</h4>
+                                                        <span class="rm-sec-meta">${st.steps.length} bài</span>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <div class="rm-stage-right">${cefrPill}</div>
+                                        </div>
+                                    </div>
+                                `;
+                            }
+
                             return `
                                 <details class="rm-stage rm-stage--t${st.stageNum} ${isActive ? 'is-active-stage' : ''}" id="cefr-stage-${st.level}" ${this._isDetailsOpen(`cefr-stage-${st.level}`, st.stageNum === cefrUnlockedMax) ? 'open' : ''}>
                                     <summary class="rm-stage-summary">
@@ -2476,6 +2524,15 @@ window.PersonalizedRoadmapEngine = {
                                             const modDone = modSteps.filter(x => doneSteps.includes(x.id) || this.getCefrStepProgress(x, st).met).length;
                                             const firstUnfinishedMod = ([1, 2, 3, 4].find(m => st.steps.filter(s => (s.moduleNum || 1) === m).some(x => !doneSteps.includes(x.id))) || 1);
                                             const modTitle = (st.modules && st.modules[modNum - 1]) || `Học phần ${modNum}`;
+                                            const modAllLocked = modSteps.every(step => (cefrStepStates[step.id]?.status || 'locked') === 'locked');
+                                            if (modAllLocked) {
+                                                return `
+                                                    <div id="cefr-mod-${st.level}-${modNum}" class="rounded-xl border border-slate-200/70 dark:border-slate-800 bg-slate-50/40 dark:bg-slate-900/30 px-3.5 py-2.5 flex items-center justify-between gap-2 text-xs text-slate-500 dark:text-slate-400">
+                                                        <span class="font-semibold"><i class="fa-solid fa-lock text-[10px] mr-1.5 opacity-70"></i>${modTitle}</span>
+                                                        <span class="text-[11px] font-medium shrink-0">Chưa mở · ${modSteps.length} bài</span>
+                                                    </div>
+                                                `;
+                                            }
                                             return `
                                                 <details id="cefr-mod-${st.level}-${modNum}" class="rounded-xl border border-slate-200/80 dark:border-slate-800 bg-slate-50/40 dark:bg-slate-900/40" ${this._isDetailsOpen(`cefr-mod-${st.level}-${modNum}`, modNum === firstUnfinishedMod) ? 'open' : ''}>
                                                     <summary class="px-3.5 py-2.5 flex items-center justify-between gap-2 cursor-pointer select-none text-xs font-bold text-slate-800 dark:text-slate-200">
@@ -2484,27 +2541,31 @@ window.PersonalizedRoadmapEngine = {
                                                     </summary>
                                                     <div class="px-2.5 pb-2.5 space-y-1.5">
                                                         ${modSteps.map(step => {
-                                                            const prog = this.getCefrStepProgress(step, st);
-                                                            const isDone = doneSteps.includes(step.id) || prog.met;
+                                                            const stObj = cefrStepStates[step.id] || { status: 'locked', prog: this.getCefrStepProgress(step, st) };
+                                                            const prog = stObj.prog;
+                                                            const isDone = stObj.status === 'completed';
+                                                            const isCurrent = stObj.status === 'current';
+                                                            const isStepLocked = stObj.status === 'locked';
                                                             const skillCls = `rm-part-tag--${step.skill || 'vocab'}`;
                                                             let subPills = '';
-                                                            if (step.decks && step.decks.length && isUnlocked) {
+                                                            if (step.decks && step.decks.length && !isStepLocked) {
                                                                 subPills = `<div class="rm-chip-strip">${step.decks.map(d => {
                                                                     const doneD = this._isVocabDeckDone(d, !!step.recall);
                                                                     const qArg = JSON.stringify({ id: step.id, decks: step.decks, recall: !!step.recall, title: step.title }).replace(/"/g, '&quot;');
                                                                     return `<button type="button" onclick="PersonalizedRoadmapEngine.openVocabDeck('${d.replace(/'/g, "\\'")}', { tab: '${step.recall ? 'quiz' : 'word'}', queue: ${qArg} })" class="rm-link-pill">${doneD ? '✓ ' : ''}${d}</button>`;
                                                                 }).join('')}</div>`;
-                                                            } else if (step.topics && step.topics.length && isUnlocked) {
+                                                            } else if (step.topics && step.topics.length && !isStepLocked) {
                                                                 subPills = `<div class="rm-chip-strip">${step.topics.map(tp => `<button type="button" onclick="PersonalizedRoadmapEngine.openGrammarSlug('${tp.slug}', ${!!step.speedDrill})" class="rm-link-pill">${tp.label}</button>`).join('')}</div>`;
                                                             }
                                                             return `
-                                                                <div class="rm-lesson-row ${isDone ? '' : isUnlocked ? 'is-current' : 'is-locked'}">
-                                                                    <div class="rm-node-dot ${isDone ? 'is-done' : isUnlocked ? 'is-current' : ''}">
-                                                                        ${isDone ? '<i class="fa-solid fa-check" style="font-size:10px"></i>' : !isUnlocked ? '<i class="fa-solid fa-lock" style="font-size:9px"></i>' : st.level}
+                                                                <div class="rm-lesson-row ${isCurrent ? 'is-current' : ''} ${isStepLocked ? 'is-locked' : ''}">
+                                                                    <div class="rm-node-dot ${isDone ? 'is-done' : isCurrent ? 'is-current' : ''}">
+                                                                        ${isDone ? '<i class="fa-solid fa-check" style="font-size:10px"></i>' : isStepLocked ? '<i class="fa-solid fa-lock" style="font-size:9px"></i>' : st.level}
                                                                     </div>
                                                                     <div class="rm-lesson-body">
                                                                         <div class="rm-lesson-top">
                                                                             <span class="rm-part-tag ${skillCls}">${step.tag}</span>
+                                                                            ${isCurrent ? '<span class="rm-pill rm-pill--cobalt" style="padding:1px 8px;font-size:10.5px">Đang học</span>' : ''}
                                                                             <span class="rm-sec-meta" style="font-weight:600">${isDone ? '✓ ' + prog.label : prog.label}</span>
                                                                         </div>
                                                                         <h5 class="rm-lesson-title">${step.title}</h5>
@@ -2512,8 +2573,8 @@ window.PersonalizedRoadmapEngine = {
                                                                         ${subPills}
                                                                     </div>
                                                                     <div class="rm-lesson-cta">
-                                                                        ${!isUnlocked ? '<span class="rm-sec-meta">Chưa mở</span>' : `
-                                                                            <button type="button" onclick="PersonalizedRoadmapEngine.startCefrStep('${step.id}')" class="rm-btn rm-btn--primary" style="height:30px;padding:0 12px;font-size:11.5px">${step.action === 'capstone' ? 'Thi Capstone →' : step.action === 'srs-clear' ? 'Mở SRS →' : isDone ? 'Ôn lại →' : 'Học ngay →'}</button>
+                                                                        ${isStepLocked ? '<span class="rm-sec-meta">Chưa mở</span>' : `
+                                                                            <button type="button" onclick="PersonalizedRoadmapEngine.startCefrStep('${step.id}')" class="rm-btn ${isCurrent ? 'rm-btn--primary' : 'rm-btn--subtle'}" style="height:30px;padding:0 12px;font-size:11.5px">${step.action === 'capstone' ? 'Thi Capstone →' : step.action === 'srs-clear' ? 'Mở SRS →' : isDone ? 'Ôn lại →' : 'Học ngay →'}</button>
                                                                         `}
                                                                     </div>
                                                                 </div>
@@ -2720,6 +2781,25 @@ window.PersonalizedRoadmapEngine = {
                                 </div>
                             ` : '';
 
+                            if (!isStageUnlocked) {
+                                return `
+                                    <div class="rm-stage rm-stage--t${stage.stageId} is-locked" id="roadmap-stage-${stage.stageId}" style="opacity:0.72">
+                                        <div class="rm-stage-summary" style="cursor:default">
+                                            <div class="rm-stage-left">
+                                                <div class="rm-stage-num"><i class="fa-solid fa-lock" style="font-size:11px"></i></div>
+                                                <div class="rm-stage-info">
+                                                    <div class="rm-stage-title-row">
+                                                        <h4 class="rm-stage-title">Chặng ${stage.stageId} · ${stage.bandMin}–${stage.bandMax} điểm</h4>
+                                                        <span class="rm-sec-meta">${stageTotal} bài</span>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <div class="rm-stage-right">${statusPill}</div>
+                                        </div>
+                                    </div>
+                                `;
+                            }
+
                             let bodyHtml = '';
                             if (Array.isArray(stage.modules) && stage.modules.length) {
                                 const firstUnfinishedMod = [1, 2, 3, 4].find(m => stage.nodes.some(n => (n.moduleNum || 1) === m && !['completed', 'exempted'].includes(nodeStates[n.id]?.status))) || 1;
@@ -2728,6 +2808,15 @@ window.PersonalizedRoadmapEngine = {
                                     if (!modNodes.length) return '';
                                     const modDone = modNodes.filter(n => ['completed', 'exempted'].includes(nodeStates[n.id]?.status)).length;
                                     const modTitle = stage.modules[modNum - 1] || `Học phần ${modNum}`;
+                                    const modAllLocked = modNodes.every(n => (nodeStates[n.id]?.status || 'locked') === 'locked');
+                                    if (modAllLocked) {
+                                        return `
+                                            <div id="toeic-mod-${stage.stageId}-${modNum}" class="rounded-xl border border-slate-200/70 dark:border-slate-800 bg-slate-50/40 dark:bg-slate-900/30 px-3.5 py-2.5 flex items-center justify-between gap-2 text-xs text-slate-500 dark:text-slate-400">
+                                                <span class="font-semibold"><i class="fa-solid fa-lock text-[10px] mr-1.5 opacity-70"></i>${modTitle}</span>
+                                                <span class="text-[11px] font-medium shrink-0">Chưa mở · ${modNodes.length} bài</span>
+                                            </div>
+                                        `;
+                                    }
                                     return `
                                         <details id="toeic-mod-${stage.stageId}-${modNum}" class="rounded-xl border border-slate-200/80 dark:border-slate-800 bg-slate-50/40 dark:bg-slate-900/40" ${this._isDetailsOpen(`toeic-mod-${stage.stageId}-${modNum}`, modNum === firstUnfinishedMod) ? 'open' : ''}>
                                             <summary class="px-3.5 py-2.5 flex items-center justify-between gap-2 cursor-pointer select-none text-xs font-bold text-slate-800 dark:text-slate-200">
