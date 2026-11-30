@@ -55,6 +55,9 @@
                 /* Ẩn triệt để các thành phần ngoại vi gây mất tập trung */
                 body.zen-focus-active #sidebarContainer,
                 body.zen-focus-active #mobileBottomNav,
+                body.zen-focus-active #sanhTopHeaderBar,
+                body.zen-focus-active #macosFloatingDock,
+                body.zen-focus-active .viet-decor-art,
                 body.zen-focus-active .lg\\:hidden.sticky,
                 body.zen-focus-active #sanh-member > div.flex.items-center.justify-between,
                 body.zen-focus-active #sanh-member .banner-grammar,
@@ -63,21 +66,31 @@
                 }
 
                 /* Mở rộng khung nội dung chính ra giữa màn hình chuẩn Studio */
-                body.zen-focus-active #mainContent {
+                body.zen-focus-active #mainContent,
+                body.zen-focus-active #mainWorkspace {
                     margin: 0 auto !important;
                     max-width: 1320px !important;
                     width: 100% !important;
-                    padding-top: 5rem !important;
+                    padding-top: 4.5rem !important;
+                    padding-bottom: 1.5rem !important;
                     padding-left: 1rem !important;
                     padding-right: 1rem !important;
-                    transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+                    transition: all 0.35s cubic-bezier(0.16, 1, 0.3, 1);
                 }
 
-                /* Tinh chỉnh màu nền thẻ bài tập trong Zen Mode */
+                /* Tinh chỉnh màu nền thẻ bài tập trong Zen Mode (Sơn Mài Khảm Vàng) */
                 body.zen-focus-active .glass-panel,
-                body.zen-focus-active .bg-white {
+                body.zen-focus-active .bg-white,
+                body.zen-focus-active .bg-white\\/95 {
                     background-color: #131b2e !important;
-                    border-color: rgba(255, 255, 255, 0.08) !important;
+                    border-color: rgba(212, 175, 55, 0.22) !important;
+                    color: #e2e8f0 !important;
+                }
+                body.zen-focus-active .bg-slate-50,
+                body.zen-focus-active .bg-slate-100,
+                body.zen-focus-active .bg-slate-100\\/90 {
+                    background-color: #1e293b !important;
+                    border-color: rgba(255, 255, 255, 0.1) !important;
                     color: #e2e8f0 !important;
                 }
 
@@ -85,6 +98,7 @@
                     color: #f8fafc !important;
                 }
 
+                body.zen-focus-active .text-slate-500,
                 body.zen-focus-active .text-slate-600,
                 body.zen-focus-active .text-slate-700 {
                     color: #cbd5e1 !important;

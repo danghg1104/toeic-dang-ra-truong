@@ -5630,3 +5630,52 @@ html.dark #btnVietRainAudio.is-playing {
     background: #0284C7 !important;
     color: #FFFFFF !important;
 }
+
+/* ========================================================================== */
+/* VOCAB STUDY ROOM (/vocabulary/.../study): 1-SCREEN VIEWPORT & RAIL SCROLL  */
+/* ========================================================================== */
+.vs-study-grid {
+    padding-bottom: 108px;
+}
+body.zen-focus-active .vs-study-grid,
+html.viet-zen-mode .vs-study-grid {
+    padding-bottom: 24px;
+}
+.vs-study-stage {
+    min-height: 320px;
+}
+@media (max-width: 1023px) {
+    .vs-word-rail-list {
+        display: flex !important;
+        flex-direction: row !important;
+        flex-wrap: nowrap !important;
+        overflow-x: auto !important;
+        overflow-y: hidden !important;
+        gap: 6px !important;
+        padding-bottom: 4px;
+    }
+    .vs-word-rail-list > button {
+        width: auto !important;
+        flex: 0 0 auto !important;
+        min-width: 118px;
+    }
+}
+@media (min-width: 1024px) {
+    .vs-word-rail-card {
+        position: sticky;
+        top: 12px;
+    }
+    .vs-word-rail-list {
+        max-height: calc(100dvh - 305px);
+        min-height: 260px;
+        overflow-y: auto !important;
+        overflow-x: hidden !important;
+        overscroll-behavior: contain;
+        scrollbar-width: thin;
+        scrollbar-color: rgba(180, 145, 85, 0.45) transparent;
+    }
+    body.zen-focus-active .vs-word-rail-list,
+    html.viet-zen-mode .vs-word-rail-list {
+        max-height: calc(100dvh - 195px);
+    }
+}

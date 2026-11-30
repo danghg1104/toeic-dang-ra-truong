@@ -1145,11 +1145,14 @@
         },
 
         guessPosType(word, meaning) {
-            if (word.includes(' ')) return 'PHRASE';
-            if (meaning.startsWith('sự ') || meaning.startsWith('người ') || meaning.startsWith('hợp đồng') || meaning.startsWith('bên ')) return 'NOUN';
-            if (meaning.startsWith('thuộc ') || meaning.startsWith('có tính ')) return 'ADJECTIVE';
-            if (meaning.endsWith('ly') || meaning.startsWith('một cách ')) return 'ADVERB';
-            return 'VERB';
+            const w = String(word || '').trim().toLowerCase();
+            const m = String(meaning || '').trim().toLowerCase();
+            if (w.includes(' ')) return 'PHRASE';
+            const lyNouns = new Set(['family', 'reply', 'supply', 'ally', 'fly', 'butterfly', 'assembly', 'jelly', 'belly', 'italy', 'july', 'monopoly', 'anomaly']);
+            if ((w.endsWith('ly') && w.length > 4 && !lyNouns.has(w)) || m.startsWith('một cách ') || /^(luôn|thường xuyên|hiếm khi|ngay lập tức)\b/.test(m)) return 'ADVERB';
+            if (m.startsWith('thuộc ') || m.startsWith('có tính ') || /^(rất |khá |đáng |dễ |khó |quan trọng|chính xác|hiệu quả|an toàn|nguy hiểm|cần thiết|hữu ích|tốt|xấu|đẹp|lớn|nhỏ|cao|thấp|nhanh|chậm|mới|cũ|nóng|lạnh|vui|buồn|bận|rảnh|sẵn sàng)\b/.test(m) || /(ful|less|ous|ive|able|ible)$/.test(w)) return 'ADJECTIVE';
+            if (/^(làm |đi |ăn |uống |nói |viết |đọc |học |chạy |mua |bán |giữ |gửi |nhận |tạo |xây |mở |đóng |bắt đầu|kết thúc|tăng |giảm |chọn |thay đổi|duyệt |phê duyệt|xác nhận|đề xuất|kiểm tra|quản lý|sử dụng|tham gia|tổ chức|hoàn thành|cung cấp|đạt |giải quyết|đồng ý|từ chối|hủy |ký |trả |thuê |mang |đặt |tìm |gặp |xem |nghe |hiểu |biết |nghĩ |muốn |cần |thích |yêu |giúp |dạy |chơi |ngủ |sống |đứng |ngồi |lấy |đưa |chuyển |chia sẻ|cải thiện|phát triển|hỗ trợ|chuẩn bị|đăng ký|thanh toán|giao |rời |đến |trở |bảo vệ|tiết kiệm|tập trung|nhớ |quên )/.test(m) || /(ize|ise|ify)$/.test(w)) return 'VERB';
+            return 'NOUN';
         },
 
         updateHubCounters() {
@@ -1232,21 +1235,21 @@
                     </div>
 
                     <!-- 4.2 & 4.3. TWO-COLUMN SPLIT WORKSPACE -->
-                    <div class="grid grid-cols-1 lg:grid-cols-12 gap-5 items-start">
+                    <div class="vs-study-grid grid grid-cols-1 lg:grid-cols-12 gap-5 items-start">
                         <!-- CỘT TRÁI: WORD RAIL NAVIGATOR -->
-                        <div class="lg:col-span-3 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200/80 dark:border-slate-800 p-3.5 shadow-2xs space-y-2.5">
+                        <div class="vs-word-rail-card lg:col-span-3 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200/80 dark:border-slate-800 p-3.5 shadow-2xs space-y-2.5">
                             <div class="flex items-center justify-between px-1 pb-2 border-b border-slate-100 dark:border-slate-800">
                                 <span class="text-[11px] font-bold uppercase tracking-wider text-slate-500 dark:text-slate-400">Danh sách từ (${total})</span>
                                 <span class="text-[11px] font-semibold text-slate-400 tabular-nums">${this.currentWords.filter(item => this.masteredWordsMap[item.id]).length}/${total} thuộc</span>
                             </div>
 
                             <!-- List words: vertical rail on desktop, horizontal chips on mobile -->
-                            <div class="grid grid-flow-col auto-cols-[minmax(145px,1fr)] lg:grid-flow-row lg:auto-cols-auto lg:grid-cols-1 gap-1 overflow-x-auto lg:overflow-y-auto lg:max-h-[480px] pr-0.5 custom-scrollbar">
+                            <div id="vocabWordRailList" class="vs-word-rail-list grid grid-flow-col auto-cols-[minmax(145px,1fr)] lg:grid-flow-row lg:auto-cols-auto lg:grid-cols-1 gap-1 overflow-x-auto pr-0.5 custom-scrollbar">
                                 ${this.currentWords.map((item, i) => {
                                     const isActive = i === idx;
                                     const isItemMastered = !!this.masteredWordsMap[item.id];
                                     const rowCls = isActive
-                                        ? 'bg-slate-900 text-white border-slate-900 dark:bg-indigo-600 dark:border-indigo-600 shadow-2xs'
+                                        ? 'is-active-word bg-slate-900 text-white border-slate-900 dark:bg-indigo-600 dark:border-indigo-600 shadow-2xs'
                                         : 'bg-transparent border-transparent text-slate-600 dark:text-slate-300 hover:bg-slate-50 dark:hover:bg-slate-800/70 hover:text-slate-900';
                                     const numCls = isActive
                                         ? 'bg-white/15 text-white'
@@ -1294,7 +1297,7 @@
                             </div>
 
                             <!-- TAB CONTENT CONTAINER -->
-                            <div class="rounded-2xl bg-white dark:bg-slate-900 border border-slate-200/80 dark:border-slate-800 p-5 sm:p-7 shadow-2xs min-h-[430px]">
+                            <div class="vs-study-stage rounded-2xl bg-white dark:bg-slate-900 border border-slate-200/80 dark:border-slate-800 p-4 sm:p-6 shadow-2xs">
                                 ${this.renderActiveStudyTabContent(w)}
                             </div>
 
@@ -1330,6 +1333,10 @@
                 </div>
             `;
         
+            const activeWordEl = document.querySelector('#vocabWordRailList .is-active-word');
+            if (activeWordEl) {
+                try { activeWordEl.scrollIntoView({ block: 'nearest', inline: 'nearest' }); } catch (e) {}
+            }
             if (this.activeStudyTab === 'word') {
                 setTimeout(() => this.attachTouchSwipeListener(), 50);
             }
