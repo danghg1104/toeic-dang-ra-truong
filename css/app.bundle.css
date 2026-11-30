@@ -4791,3 +4791,373 @@ html.dark #heroTargetTracker,
 html.dark #heroActionCardContainer button:not(#heroPrimaryCtaBtn) {
     color: #CBD5E1 !important;
 }
+
+/* ========================================================================== */
+/* PHASE 2: VOCABULARY INSTANT STUDIO (GIẤY DÓ - MEN GỐM - DẤU TRIỆN ĐỎ SON)  */
+/* ========================================================================== */
+.vis-shell {
+    background: linear-gradient(180deg, #FBF6E8 0%, #F7EED7 100%);
+    border: 1px solid #D9BC84;
+    border-radius: 20px;
+    padding: 18px 20px;
+    box-shadow: 0 6px 22px rgba(154, 107, 33, 0.06);
+}
+html.dark .vis-shell {
+    background: #161B22;
+    border-color: rgba(212, 175, 55, 0.28);
+    box-shadow: 0 10px 28px rgba(0, 0, 0, 0.4);
+}
+.vis-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 14px;
+}
+.vis-top-left {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    min-width: 0;
+}
+.vis-top-right {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    flex-shrink: 0;
+}
+.vis-counter {
+    font-size: 12px;
+    font-weight: 700;
+    color: #7A6648;
+    font-variant-numeric: tabular-nums;
+    flex-shrink: 0;
+}
+html.dark .vis-counter {
+    color: #94A3B8;
+}
+.vis-deck-pill {
+    display: inline-block;
+    padding: 4px 12px;
+    border-radius: 9999px;
+    background: #EFE6D2;
+    color: #6E542B;
+    font-size: 12px;
+    font-weight: 700;
+    max-width: 480px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+@media (max-width: 640px) {
+    .vis-deck-pill {
+        max-width: 220px;
+    }
+    .vis-dots {
+        gap: 4px;
+    }
+    .vis-dot {
+        width: 6px;
+        height: 6px;
+    }
+    .vis-dot.is-now {
+        width: 14px;
+    }
+}
+html.dark .vis-deck-pill {
+    background: #232B35;
+    color: #FCD34D;
+}
+.vis-dots {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+.vis-dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 9999px;
+    background: rgba(154, 107, 33, 0.22);
+    transition: all 0.2s ease;
+}
+.vis-dot.is-now {
+    width: 18px;
+    background: #1F4E68;
+}
+.vis-dot.is-done {
+    background: #166534;
+}
+.vis-dot.is-retry {
+    background: #C89B4B;
+}
+html.dark .vis-dot { background: rgba(255, 255, 255, 0.16); }
+html.dark .vis-dot.is-now { background: #38BDF8; }
+html.dark .vis-dot.is-done { background: #34D399; }
+
+.vis-switch-btn {
+    padding: 5px 11px;
+    border-radius: 9999px;
+    border: 1px solid #D9BC84;
+    background: #FFFDF8;
+    color: #1F4E68;
+    font-size: 11.5px;
+    font-weight: 700;
+    cursor: pointer;
+}
+html.dark .vis-switch-btn {
+    background: #1E293B;
+    border-color: rgba(212, 175, 55, 0.3);
+    color: #CBD5E1;
+}
+
+.vis-card {
+    background: #FFFDF8;
+    border: 1px solid #E6DAC3;
+    border-radius: 16px;
+    min-height: 210px;
+    padding: 26px 22px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    cursor: pointer;
+    transition: transform 0.16s ease, border-color 0.2s ease, background 0.2s ease;
+    user-select: none;
+}
+.vis-card:hover {
+    border-color: #1F4E68;
+}
+.vis-card.is-flash-ok {
+    border-color: #10B981 !important;
+    background: #ECFDF5 !important;
+}
+.vis-card.is-flash-retry {
+    border-color: #D97706 !important;
+    background: #FFFBEB !important;
+}
+html.dark .vis-card {
+    background: #11151B;
+    border-color: #2A323D;
+}
+html.dark .vis-card.is-flash-ok { background: rgba(16, 185, 129, 0.14) !important; }
+html.dark .vis-card.is-flash-retry { background: rgba(217, 119, 6, 0.14) !important; }
+
+.vis-face {
+    width: 100%;
+    max-width: 580px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+}
+.vis-word-row {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+.vis-word {
+    font-family: 'Lora', Georgia, serif;
+    font-size: clamp(28px, 4.5vw, 40px);
+    font-weight: 600;
+    color: #1E242B;
+    line-height: 1.2;
+}
+html.dark .vis-word { color: #FEF3C7; }
+.vis-ipa, .vis-ipa-sm {
+    font-size: 14px;
+    color: #7A6648;
+    font-weight: 500;
+}
+html.dark .vis-ipa, html.dark .vis-ipa-sm { color: #94A3B8; }
+.vis-audio-btn {
+    width: 34px;
+    height: 34px;
+    border-radius: 9999px;
+    border: 1px solid #DFC99B;
+    background: #FBF7EE;
+    color: #1F4E68;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    font-size: 13px;
+}
+.vis-audio-btn--sm { width: 28px; height: 28px; font-size: 11px; }
+html.dark .vis-audio-btn { background: #1E293B; border-color: #334155; color: #93C5FD; }
+.vis-context {
+    font-size: 14px;
+    font-style: italic;
+    color: #5C5346;
+    line-height: 1.55;
+    margin-top: 4px;
+}
+html.dark .vis-context { color: #94A3B8; }
+.vis-hint {
+    margin-top: 10px;
+    font-size: 11.5px;
+    color: #8B8070;
+}
+.vis-hint kbd, .vis-rate-btn kbd {
+    padding: 1px 6px;
+    border-radius: 6px;
+    border: 1px solid #DFC99B;
+    background: #FBF7EE;
+    font-size: 10.5px;
+    font-family: monospace;
+    color: #5E4B2C;
+}
+html.dark .vis-hint kbd, html.dark .vis-rate-btn kbd {
+    background: #1E293B;
+    border-color: #334155;
+    color: #CBD5E1;
+}
+
+.vis-back-head {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+.vis-back-word {
+    font-family: 'Lora', Georgia, serif;
+    font-size: 20px;
+    font-weight: 600;
+    color: #1E242B;
+}
+html.dark .vis-back-word { color: #FEF3C7; }
+.vis-meaning {
+    font-size: 19px;
+    font-weight: 800;
+    color: #1F4E68;
+    line-height: 1.35;
+}
+html.dark .vis-meaning { color: #7DD3FC; }
+.vis-colloc {
+    font-size: 12.5px;
+    color: #6E542B;
+    background: #FBF4E1;
+    border: 1px solid #E6DAC3;
+    padding: 4px 12px;
+    border-radius: 9999px;
+}
+html.dark .vis-colloc { background: #1E293B; border-color: #334155; color: #FDE68A; }
+.vis-example-box {
+    width: 100%;
+    padding: 10px 14px;
+    border-radius: 12px;
+    background: #FBF7EE;
+    border: 1px solid #EFE6D4;
+    margin-top: 4px;
+}
+html.dark .vis-example-box { background: #161B22; border-color: #27313D; }
+.vis-ex-en { font-size: 13.5px; font-weight: 600; color: #1E242B; }
+.vis-ex-vi { font-size: 12.5px; color: #6B6255; margin-top: 2px; }
+html.dark .vis-ex-en { color: #E2E8F0; }
+html.dark .vis-ex-vi { color: #94A3B8; }
+.vis-tip { font-size: 12px; color: #7A6648; margin-top: 2px; }
+html.dark .vis-tip { color: #CBD5E1; }
+
+.vis-actions {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 8px;
+    margin-top: 12px;
+}
+.vis-rate-btn {
+    padding: 10px 12px;
+    border-radius: 12px;
+    border: 1px solid #E6DAC3;
+    background: #FFFDF8;
+    font-size: 12.5px;
+    font-weight: 700;
+    color: #1E242B;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    cursor: pointer;
+    transition: all 0.16s ease;
+}
+.vis-rate-btn--again:hover { border-color: #D97706; background: #FFFBEB; color: #92400E; }
+.vis-rate-btn--hard:hover  { border-color: #1F4E68; background: #EBF2F6; color: #1F4E68; }
+.vis-rate-btn--easy {
+    background: #1F4E68;
+    border-color: #1F4E68;
+    color: #FFFFFF;
+}
+.vis-rate-btn--easy:hover { background: #163A4E; }
+.vis-rate-btn--easy kbd { background: rgba(255,255,255,0.18); border-color: rgba(255,255,255,0.3); color: #FFFFFF; }
+html.dark .vis-rate-btn:not(.vis-rate-btn--easy) { background: #1E293B; border-color: #334155; color: #E2E8F0; }
+
+/* Dấu Triện Đỏ Son khi hoàn thành phiên 10 từ */
+.vis-complete {
+    background: #FFFDF8;
+    border: 1px solid #E6DAC3;
+    border-radius: 16px;
+    padding: 28px 20px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+}
+html.dark .vis-complete { background: #11151B; border-color: rgba(212, 175, 55, 0.25); }
+.vis-seal {
+    width: 64px;
+    height: 64px;
+    border-radius: 10px;
+    border: 2.5px solid #A83822;
+    color: #A83822;
+    background: rgba(168, 56, 34, 0.06);
+    font-family: 'Lora', serif;
+    font-size: 13px;
+    font-weight: 700;
+    line-height: 1.2;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transform: rotate(-5deg);
+    letter-spacing: 0.04em;
+}
+html.dark .vis-seal { border-color: #EF4444; color: #FCA5A5; background: rgba(239, 68, 68, 0.1); }
+.vis-complete-title { font-family: 'Lora', serif; font-size: 20px; font-weight: 700; color: #1E242B; }
+html.dark .vis-complete-title { color: #FEF3C7; }
+.vis-complete-sub { font-size: 13px; color: #6B6255; }
+html.dark .vis-complete-sub { color: #94A3B8; }
+.vis-complete-actions { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; margin-top: 6px; }
+.vis-btn-primary {
+    padding: 9px 18px;
+    border-radius: 9999px;
+    background: #1F4E68;
+    color: #FFFFFF;
+    font-size: 12.5px;
+    font-weight: 700;
+    cursor: pointer;
+}
+.vis-btn-ghost {
+    padding: 9px 16px;
+    border-radius: 9999px;
+    border: 1px solid #DFC99B;
+    background: #FBF7EE;
+    color: #5E4B2C;
+    font-size: 12.5px;
+    font-weight: 700;
+    cursor: pointer;
+}
+html.dark .vis-btn-ghost { background: #1E293B; border-color: #334155; color: #CBD5E1; }
+
+/* Harmonize #view-tu-vung panels with Giấy Dó – Men Gốm */
+html:not(.dark) #view-tu-vung .viet-vocab-panel,
+html:not(.dark) #view-tu-vung > div.bg-white\/95 {
+    background: #FFFDF8 !important;
+    border-color: #E6DAC3 !important;
+}
+html.dark #view-tu-vung .viet-vocab-panel,
+html.dark #view-tu-vung > div.bg-white\/95 {
+    background: #161B22 !important;
+    border-color: rgba(212, 175, 55, 0.22) !important;
+}
