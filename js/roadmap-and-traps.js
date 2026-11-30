@@ -1141,8 +1141,8 @@ window.PersonalizedRoadmapEngine = {
         });
         const reqRatio = recall ? 0.8 : 0.7;
         const reqW = totalW > 0 ? Math.max(1, Math.ceil(totalW * reqRatio)) : 1;
-        const unitTxt = recall ? 'từ recall' : 'từ cần thuộc';
-        return { current: doneW, target: reqW, totalPool: totalW, unit: 'từ', met: totalW > 0 && doneW >= reqW, label: `${doneW}/${reqW} ${unitTxt}` };
+        const suffix = recall ? `recall ≥ ${reqW}` : `đạt ≥ ${reqW}`;
+        return { current: doneW, target: reqW, totalPool: totalW, unit: 'từ', met: totalW > 0 && doneW >= reqW, label: `${doneW}/${totalW} từ (${suffix})` };
     },
 
     _evalGrammarProgress(topics) {

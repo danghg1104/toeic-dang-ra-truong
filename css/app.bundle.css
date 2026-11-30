@@ -2627,7 +2627,7 @@ html.dark .mac-dock-divider {
 }
 
 /* Unified Giấy Dó - Men Gốm - Vàng Đồng Dock Palettes */
-.mac-dock-icon--home    { background: linear-gradient(180deg, #1F4E68 0%, #163A4E 100%) !important; color: #FFFDF8 !important; }
+.mac-dock-icon--home    { background: linear-gradient(180deg, #FFFDF8 0%, #F3EAD6 100%) !important; color: #1F4E68 !important; border: 1px solid #DFC99B !important; }
 .mac-dock-icon--roadmap { background: linear-gradient(180deg, #FFFDF8 0%, #F3EAD6 100%) !important; color: #1F4E68 !important; border: 1px solid #DFC99B !important; }
 .mac-dock-icon--listen  { background: linear-gradient(180deg, #FFFDF8 0%, #F3EAD6 100%) !important; color: #1F4E68 !important; border: 1px solid #DFC99B !important; }
 .mac-dock-icon--read    { background: linear-gradient(180deg, #FFFDF8 0%, #F3EAD6 100%) !important; color: #1F4E68 !important; border: 1px solid #DFC99B !important; }
@@ -2636,7 +2636,9 @@ html.dark .mac-dock-divider {
 .mac-dock-icon--pvp     { background: linear-gradient(180deg, #2B241A 0%, #18130D 100%) !important; color: #F5C451 !important; border: 1px solid rgba(196, 139, 40, 0.45) !important; box-shadow: 0 6px 16px rgba(24, 19, 13, 0.28) !important; }
 .mac-dock-icon--mock    { background: linear-gradient(180deg, #FBF2DC 0%, #F2DFB3 100%) !important; color: #9A6B21 !important; border: 1px solid #DFC99B !important; }
 .mac-dock-icon--traps   { background: linear-gradient(180deg, #FBF2DC 0%, #F2DFB3 100%) !important; color: #9A3412 !important; border: 1px solid #DFC99B !important; }
-html.dark .mac-dock-icon--home    { background: linear-gradient(180deg, #1F4E68 0%, #15374A 100%) !important; color: #F8FAFC !important; border: 1px solid rgba(125, 211, 252, 0.3) !important; }
+.mac-dock-item.is-active .mac-dock-icon { background: linear-gradient(180deg, #1F4E68 0%, #163A4E 100%) !important; color: #FFFDF8 !important; border: 1px solid #163A4E !important; }
+html.dark .mac-dock-icon--home    { background: rgba(30, 41, 59, 0.72) !important; color: #CBD5E1 !important; border: 1px solid rgba(255, 255, 255, 0.1) !important; }
+html.dark .mac-dock-item.is-active .mac-dock-icon { background: linear-gradient(180deg, #1F4E68 0%, #15374A 100%) !important; color: #F8FAFC !important; border: 1px solid rgba(125, 211, 252, 0.35) !important; }
 html.dark .mac-dock-icon--roadmap { background: rgba(30, 41, 59, 0.72) !important; color: #CBD5E1 !important; border: 1px solid rgba(255, 255, 255, 0.1) !important; }
 html.dark .mac-dock-icon--listen  { background: rgba(30, 41, 59, 0.72) !important; color: #CBD5E1 !important; border: 1px solid rgba(255, 255, 255, 0.1) !important; }
 html.dark .mac-dock-icon--read    { background: rgba(30, 41, 59, 0.72) !important; color: #CBD5E1 !important; border: 1px solid rgba(255, 255, 255, 0.1) !important; }
@@ -4681,4 +4683,34 @@ html.dark .mac-drawer-btn {
     #macosFloatingDock .mac-dock-item[data-tab="bay-de-thi"] {
         display: none !important;
     }
+}
+
+/* Harmonize Roadmap (#view-lo-trinh) with Giấy Dó – Men Gốm – Vàng Đồng */
+html:not(.dark) #view-lo-trinh .rm-card,
+html:not(.dark) #view-lo-trinh .rm-stage {
+    background: #FFFDF8 !important;
+    border-color: #E6DAC3 !important;
+}
+html:not(.dark) #view-lo-trinh .rm-stage.is-active-stage {
+    border-color: #C89B4B !important;
+    box-shadow: 0 4px 18px rgba(154, 107, 33, 0.08) !important;
+}
+html:not(.dark) #view-lo-trinh .rm-btn--primary,
+html:not(.dark) #view-lo-trinh .rm-node-dot.is-current,
+html:not(.dark) #view-lo-trinh .rm-stage-num.is-current {
+    background: #1F4E68 !important;
+    border-color: #1F4E68 !important;
+    color: #FFFDF8 !important;
+}
+html:not(.dark) #view-lo-trinh .rm-btn--primary:hover {
+    background: #163A4E !important;
+}
+html:not(.dark) #view-lo-trinh .rm-lesson-row.is-current {
+    background: #FBF7EE !important;
+    border-color: #DFC99B !important;
+}
+html:not(.dark) #view-lo-trinh .rm-pill--cobalt {
+    background: #EBF2F6 !important;
+    color: #1F4E68 !important;
+    border-color: #C5DAE6 !important;
 }

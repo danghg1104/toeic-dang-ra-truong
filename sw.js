@@ -1,5 +1,5 @@
 ﻿// Service Worker cho ứng dụng TOEIC Việt Nam (Study Studio 2026) - Offline Audio & Dynamic Caching
-const CACHE_NAME = 'study-studio-cache-v54-phase2-contrast-fix';
+const CACHE_NAME = 'study-studio-cache-v55-consistency-fix';
 const AUDIO_CACHE_NAME = 'study-studio-audio-offline-v1';
 
 const ASSETS_TO_CACHE = [
