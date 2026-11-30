@@ -5161,3 +5161,307 @@ html.dark #view-tu-vung > div.bg-white\/95 {
     background: #161B22 !important;
     border-color: rgba(212, 175, 55, 0.22) !important;
 }
+
+/* ========================================================================== */
+/* PHASE 3: GRAMMAR MICRO-HOOK & VISUAL CHIP STUDIO (SPLIT BOOK VIEW)         */
+/* ========================================================================== */
+.gms-book {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 14px;
+    background: linear-gradient(180deg, #FBF6E8 0%, #F6ECD4 100%);
+    border: 1px solid #D9BC84;
+    border-radius: 20px;
+    padding: 18px 20px;
+    box-shadow: 0 6px 22px rgba(154, 107, 33, 0.06);
+}
+@media (min-width: 900px) {
+    .gms-book {
+        grid-template-columns: 1.15fr 0.85fr;
+        gap: 18px;
+        align-items: stretch;
+    }
+}
+html.dark .gms-book {
+    background: #161B22;
+    border-color: rgba(212, 175, 55, 0.28);
+    box-shadow: 0 10px 28px rgba(0, 0, 0, 0.4);
+}
+.gms-col {
+    background: #FFFDF8;
+    border: 1px solid #E6DAC3;
+    border-radius: 15px;
+    padding: 16px 18px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+html.dark .gms-col {
+    background: #11151B;
+    border-color: #2A323D;
+}
+.gms-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+.gms-head-left, .gms-head-right {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 6px;
+}
+.gms-pill {
+    padding: 3px 9px;
+    border-radius: 9999px;
+    background: #A83822;
+    color: #FFFDF8;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 0.02em;
+}
+.gms-topic-tag {
+    padding: 3px 10px;
+    border-radius: 9999px;
+    background: #EFE6D2;
+    color: #5E4B2C;
+    font-size: 11.5px;
+    font-weight: 700;
+}
+.gms-level-tag {
+    font-size: 11px;
+    font-weight: 600;
+    color: #7A6648;
+}
+html.dark .gms-topic-tag { background: #232B35; color: #FCD34D; }
+html.dark .gms-level-tag { color: #94A3B8; }
+.gms-counter {
+    font-size: 11.5px;
+    font-weight: 700;
+    color: #7A6648;
+    font-variant-numeric: tabular-nums;
+}
+html.dark .gms-counter { color: #94A3B8; }
+.gms-next-btn {
+    padding: 4px 10px;
+    border-radius: 9999px;
+    border: 1px solid #D9BC84;
+    background: #FBF7EE;
+    color: #1F4E68;
+    font-size: 11.5px;
+    font-weight: 700;
+    cursor: pointer;
+}
+html.dark .gms-next-btn { background: #1E293B; border-color: rgba(212, 175, 55, 0.3); color: #CBD5E1; }
+
+.gms-question {
+    font-family: 'Lora', Georgia, serif;
+    font-size: clamp(19px, 2.4vw, 24px);
+    font-weight: 700;
+    line-height: 1.45;
+    color: #1C1917;
+    margin: 2px 0;
+}
+html.dark .gms-question { color: #F8FAFC; }
+.gms-blank {
+    display: inline-block;
+    padding: 0 8px;
+    margin: 0 2px;
+    border-bottom: 2.5px dashed #1F4E68;
+    color: #1F4E68;
+    font-weight: 800;
+}
+.gms-blank.is-ok { border-bottom-style: solid; border-color: #166534; color: #166534; background: #ECFDF5; border-radius: 6px; }
+.gms-blank.is-fix { border-bottom-style: solid; border-color: #A83822; color: #A83822; background: #FEF2F2; border-radius: 6px; }
+html.dark .gms-blank { border-color: #38BDF8; color: #38BDF8; }
+html.dark .gms-blank.is-ok { border-color: #34D399; color: #6EE7B7; background: rgba(16, 185, 129, 0.14); }
+html.dark .gms-blank.is-fix { border-color: #F87171; color: #FCA5A5; background: rgba(239, 68, 68, 0.16); }
+
+.gms-options {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+.gms-opt {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 9px 14px;
+    border-radius: 12px;
+    border: 1px solid #DFC99B;
+    background: #FBF7EE;
+    color: #1C1917;
+    font-size: 13.5px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.16s ease;
+}
+.gms-opt:hover:not(:disabled) {
+    border-color: #1F4E68;
+    background: #F3EAD6;
+    transform: translateY(-1px);
+}
+.gms-opt-key {
+    width: 20px;
+    height: 20px;
+    border-radius: 6px;
+    background: #EFE6D2;
+    color: #5E4B2C;
+    font-size: 11px;
+    font-weight: 800;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+.gms-opt.is-correct { background: #ECFDF5 !important; border-color: #10B981 !important; color: #065F46 !important; }
+.gms-opt.is-wrong { background: #FEF2F2 !important; border-color: #DC2626 !important; color: #991B1B !important; }
+.gms-opt.is-dim { opacity: 0.55; }
+html.dark .gms-opt { background: #1B222C; border-color: #334155; color: #F1F5F9; }
+html.dark .gms-opt:hover:not(:disabled) { border-color: #38BDF8; background: #222C38; }
+html.dark .gms-opt-key { background: #293342; color: #FCD34D; }
+html.dark .gms-opt.is-correct { background: rgba(16, 185, 129, 0.16) !important; border-color: #34D399 !important; color: #6EE7B7 !important; }
+html.dark .gms-opt.is-wrong { background: rgba(239, 68, 68, 0.18) !important; border-color: #F87171 !important; color: #FCA5A5 !important; }
+
+.gms-subhint {
+    font-size: 12px;
+    color: #7A6648;
+    margin: 0;
+}
+html.dark .gms-subhint { color: #94A3B8; }
+
+.gms-feedback {
+    border-radius: 12px;
+    padding: 11px 13px;
+    border: 1px solid #E6DAC3;
+    background: #FBF7EE;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+.gms-feedback.is-ok { border-color: #86EFAC; background: #F0FDF4; }
+.gms-feedback.is-wrong { border-color: #FCA5A5; background: #FEF2F2; }
+html.dark .gms-feedback.is-ok { background: rgba(16, 185, 129, 0.12); border-color: rgba(52, 211, 153, 0.35); }
+html.dark .gms-feedback.is-wrong { background: rgba(239, 68, 68, 0.12); border-color: rgba(248, 113, 113, 0.35); }
+.gms-feedback-title { font-size: 13px; font-weight: 800; color: #1C1917; }
+html.dark .gms-feedback-title { color: #F8FAFC; }
+.gms-feedback-why { font-size: 12.5px; line-height: 1.5; color: #44403C; margin: 0; }
+html.dark .gms-feedback-why { color: #CBD5E1; }
+.gms-feedback-actions { display: flex; flex-wrap: wrap; gap: 7px; padding-top: 2px; }
+.gms-cta-primary {
+    padding: 7px 13px;
+    border-radius: 9999px;
+    background: #1F4E68;
+    color: #FFFFFF;
+    font-size: 12px;
+    font-weight: 700;
+    cursor: pointer;
+}
+.gms-cta-ghost {
+    padding: 7px 12px;
+    border-radius: 9999px;
+    border: 1px solid #D9BC84;
+    background: #FFFDF8;
+    color: #5E4B2C;
+    font-size: 12px;
+    font-weight: 700;
+    cursor: pointer;
+}
+html.dark .gms-cta-ghost { background: #1E293B; border-color: #334155; color: #CBD5E1; }
+
+/* Right column: Visual Sentence Chips + 1-line Bí Kíp + VN Trap */
+.gms-guide-label {
+    font-size: 11px;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: #7A6648;
+}
+html.dark .gms-guide-label { color: #94A3B8; }
+.gms-chips-wrap {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 7px;
+}
+.gms-chip {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    padding: 4px 9px;
+    border-radius: 10px;
+    font-size: 12.5px;
+    font-weight: 700;
+    border: 1px solid transparent;
+}
+.gms-chip-tag {
+    font-size: 10px;
+    font-weight: 800;
+    padding: 1px 5px;
+    border-radius: 5px;
+    letter-spacing: 0.02em;
+}
+.gms-chip--s { background: #EFF6FF; border-color: #BFDBFE; color: #1E3A8A; }
+.gms-chip--s .gms-chip-tag { background: #2563EB; color: #FFFFFF; }
+.gms-chip--v { background: #FEF2F2; border-color: #FECACA; color: #991B1B; }
+.gms-chip--v .gms-chip-tag { background: #A83822; color: #FFFFFF; }
+.gms-chip--adj { background: #ECFDF5; border-color: #A7F3D0; color: #065F46; }
+.gms-chip--adj .gms-chip-tag { background: #059669; color: #FFFFFF; }
+.gms-chip--prep { background: #FFFBEB; border-color: #FDE68A; color: #92400E; }
+.gms-chip--prep .gms-chip-tag { background: #D97706; color: #FFFFFF; }
+.gms-chip--o { background: #F5F3FF; border-color: #DDD6FE; color: #4C1D95; }
+.gms-chip--o .gms-chip-tag { background: #6D28D9; color: #FFFFFF; }
+
+html.dark .gms-chip--s { background: rgba(37, 99, 235, 0.16); border-color: rgba(96, 165, 250, 0.35); color: #BFDBFE; }
+html.dark .gms-chip--v { background: rgba(168, 56, 34, 0.2); border-color: rgba(248, 113, 113, 0.35); color: #FECACA; }
+html.dark .gms-chip--adj { background: rgba(5, 150, 105, 0.16); border-color: rgba(52, 211, 153, 0.35); color: #A7F3D0; }
+html.dark .gms-chip--prep { background: rgba(217, 119, 6, 0.18); border-color: rgba(251, 191, 36, 0.35); color: #FDE68A; }
+html.dark .gms-chip--o { background: rgba(109, 40, 217, 0.18); border-color: rgba(167, 139, 250, 0.35); color: #DDD6FE; }
+
+.gms-formula-box {
+    background: #FBF7EE;
+    border: 1px dashed #D9BC84;
+    border-radius: 11px;
+    padding: 9px 12px;
+    font-size: 12.5px;
+    line-height: 1.45;
+    color: #1C1917;
+}
+html.dark .gms-formula-box { background: #161E29; border-color: rgba(212, 175, 55, 0.32); color: #F1F5F9; }
+.gms-formula-k { font-weight: 800; color: #1F4E68; margin-right: 4px; }
+html.dark .gms-formula-k { color: #38BDF8; }
+.gms-formula-v { font-weight: 600; }
+
+.gms-trap-box {
+    border-left: 3.5px solid #A83822;
+    background: #FFF9F5;
+    border-radius: 0 11px 11px 0;
+    padding: 9px 12px;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+html.dark .gms-trap-box { background: rgba(168, 56, 34, 0.12); border-left-color: #F87171; }
+.gms-trap-title { font-size: 11.5px; font-weight: 800; color: #A83822; text-transform: uppercase; letter-spacing: 0.03em; }
+html.dark .gms-trap-title { color: #FCA5A5; }
+.gms-trap-row { display: flex; gap: 6px; font-size: 12px; line-height: 1.4; }
+.gms-trap-row.is-bad { color: #991B1B; }
+.gms-trap-row.is-good { color: #166534; font-weight: 600; }
+html.dark .gms-trap-row.is-bad { color: #FCA5A5; }
+html.dark .gms-trap-row.is-good { color: #6EE7B7; }
+
+/* Harmonize #view-ngu-phap panels with Giấy Dó – Men Gốm & Sơn Mài Dark */
+html:not(.dark) #view-ngu-phap .viet-grammar-panel,
+html:not(.dark) #view-ngu-phap > div.bg-white\/95,
+html:not(.dark) #grammarNotebookPanel,
+html:not(.dark) #grammarAllGroupsContainer > div {
+    background: #FFFDF8 !important;
+    border-color: #E6DAC3 !important;
+}
+html.dark #view-ngu-phap .viet-grammar-panel,
+html.dark #view-ngu-phap > div.bg-white\/95,
+html.dark #grammarNotebookPanel,
+html.dark #grammarAllGroupsContainer > div {
+    background: #161B22 !important;
+    border-color: rgba(212, 175, 55, 0.22) !important;
+}
