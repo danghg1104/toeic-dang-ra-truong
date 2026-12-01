@@ -1738,6 +1738,7 @@
 
                 <!-- 1. CHỮ MỖI NGÀY (CA DAO & TỤC NGỮ VIỆT - ANH) -->
                 <article id="dailyProverbCard" class="viet-proverb-card relative overflow-hidden">
+                    <span class="viet-margin-tag" aria-hidden="true">THƯ PHÒNG</span>
                     <div class="flex flex-wrap items-center justify-between gap-2 mb-2.5">
                         <span class="viet-proverb-label">Chữ mỗi ngày</span>
                         <div class="flex items-center gap-2">
@@ -1776,6 +1777,7 @@
 
                 <!-- 2. LỘ TRÌNH HIỆN TẠI (Synced 100% with Active Roadmap Node) -->
                 <article id="heroActionCardContainer" class="viet-hero-card relative overflow-hidden">
+                    <span class="viet-margin-tag" aria-hidden="true">KHOA BẢNG</span>
 
                     <div class="relative z-10 flex flex-col md:flex-row md:items-center md:justify-between gap-5">
                         <div class="space-y-2 min-w-0 flex-1">
@@ -3520,6 +3522,24 @@
             <!-- VIEW ĐẤU TRƯỜNG PVP 1V1 (WEBSOCKET ARENA) -->
             <!-- ========================================== -->
             <section id="view-pvp-arena" class="hidden space-y-4 min-h-[700px]">
+                <!-- Stage 5: Bia Tiến Sĩ & Mùa Giải Thi Hương · Thi Hội · Thi Đình -->
+                <div id="vietPvpScholarBanner" class="vsf-card">
+                    <div class="vsf-head">
+                        <div class="vsf-identity">
+                            <div class="viet-seal-stamp" aria-hidden="true">THI<br>ĐÌNH</div>
+                            <div class="min-w-0">
+                                <div class="vsf-kicker">Trường Thi Khoa Bảng · Đấu Trường 1v1</div>
+                                <h2 class="vsf-name">Bia Tiến Sĩ — <span>Thi Hương · Thi Hội · Thi Đình</span></h2>
+                                <p class="vsf-sub">Đấu trí từ vựng trực tiếp theo tinh thần khoa bảng — giữ chuỗi thắng để khắc tên lên Bảng Vàng.</p>
+                            </div>
+                        </div>
+                        <div class="vsf-ladder">
+                            <span class="vsf-tier-pill is-done">Thi Hương · Khởi đầu</span>
+                            <span class="vsf-tier-pill is-now">● Thi Hội · Tranh tài</span>
+                            <span class="vsf-tier-pill">Thi Đình · Bảng Vàng</span>
+                        </div>
+                    </div>
+                </div>
                 <div id="pvpArenaInlineContainer" class="w-full"></div>
             </section>
 
@@ -3724,6 +3744,8 @@
             <!-- VIEW 9: QUYỂN SỔ TAKE NOTE (DIGITAL NOTE)  -->
             <!-- ========================================== -->
             <section id="view-take-note" class="hidden space-y-4" ondragover="handleNoteDragOver(event)" ondragleave="handleNoteDragLeave(event)" ondrop="handleNoteFileDrop(event)">
+                <!-- Stage 4: Tập Bút Ký Tổng Hợp 1 chỗ -->
+                <div id="vietUnifiedNotebookSlot"></div>
                 <!-- Hidden Universal File Input -->
                 <input id="takeNoteUniversalFileInput" type="file" multiple onchange="handleNoteFileSelect(event)" class="hidden" accept=".docx,.doc,.pdf,.xlsx,.xls,.csv,.txt,.md,.json,.html,.srt,.png,.jpg,.jpeg,.webp,.gif,.svg,.mp3,.wav,.mp4">
 
@@ -4178,6 +4200,9 @@
                         <span>Tài khoản</span>
                     </button>
                 </div>
+
+                <!-- Stage 4: Tờ Sớ Học Bạ & Giấy Chứng Nhận Đỗ Chặng -->
+                <div id="vietScholarFolioSlot"></div>
 
                 <!-- Main White Profile Card (Exact match to Image 3 + Avatar Customization) -->
                 <div class="bg-white dark:bg-slate-900 rounded-[26px] p-6 md:p-8 shadow-sm border border-slate-100 dark:border-slate-800 max-w-5xl">
@@ -7890,6 +7915,7 @@
     <script src="/js/vocab-instant-studio.js?v=20261201_v1"></script>
     <script src="/js/grammar-micro-studio.js?v=20261201_v1"></script>
     <script src="/js/announcements-center.js?v=20261201_v1"></script>
+    <script src="/js/viet-scholar-folio.js?v=20261201_v1"></script>
     <!-- Cloud Multi-User Realtime Sync (Firestore) -->
     <script type="module" src="/js/cloud-realtime-sync.js?v=studystudio_phase4_cloud"></script>
     <script>
@@ -8120,9 +8146,18 @@
     </button>
     <script>
         (function () {
-            // Sắc giấy theo khung giờ (Sáng – Chiều – Đêm)
+            // Sắc giấy theo khung giờ (Sáng – Chiều – Đêm) & Lời chào có chất thơ
             const hr = new Date().getHours();
             document.documentElement.dataset.vietTod = (hr >= 5 && hr < 12) ? 'morning' : (hr >= 12 && hr < 18) ? 'afternoon' : 'evening';
+            const applyPoeticGreeting = function () {
+                const gEl = document.getElementById('sanhGreetingPrefix');
+                if (gEl) {
+                    gEl.textContent = (hr >= 5 && hr < 11) ? 'Sớm mai thanh tĩnh,' : (hr >= 11 && hr < 18) ? 'Nắng chiều dịu nhẹ,' : 'Đêm tĩnh chong đèn,';
+                }
+            };
+            applyPoeticGreeting();
+            setTimeout(applyPoeticGreeting, 500);
+            setTimeout(applyPoeticGreeting, 1600);
 
             // Đồng bộ Dấu Triện Đỏ Son trên Trang chủ
             setTimeout(function () {

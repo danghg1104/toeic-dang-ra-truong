@@ -6122,3 +6122,596 @@ html.dark .viet-ann-item-summary { color: #CBD5E1; }
 html.dark .viet-ann-item-details { border-top-color: #334155; color: #E2E8F0; }
 .viet-ann-item-more { margin-top: 6px; font-size: 11px; font-weight: 700; color: #1F4E68; }
 html.dark .viet-ann-item-more { color: #38BDF8; }
+
+/* ========================================================================== */
+/* STAGE 1: THƯ PHÒNG KHOA BẢNG ĐƯƠNG ĐẠI — PURE CSS FOUNDATION               */
+/* ========================================================================== */
+:root {
+    --vn-paper-base: #F5EFE1;
+    --vn-paper-card: #FFFDF8;
+    --vn-paper-raised: #FFFFFF;
+    --vn-gold: #D9BC84;
+    --vn-gold-deep: #9A6B21;
+    --vn-ink: #1C1917;
+    --vn-skill-vocab: #1F4E68;
+    --vn-skill-grammar: #6E4F32;
+    --vn-skill-listen: #266150;
+    --vn-skill-read: #9A6B21;
+    --vn-skill-exam: #A83822;
+}
+
+/* 1. Tactile Paper Grain (Light) & Warm Reading-Lamp Vignette (Dark Sơn Mài) */
+body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    z-index: 0;
+    pointer-events: none;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.032'/%3E%3C/svg%3E");
+}
+html.dark body::before {
+    background-image: radial-gradient(ellipse 72% 54% at 50% 28%, rgba(212, 175, 55, 0.048), transparent 72%);
+}
+
+/* 2. Giấy Điệp Text Selection & Antique-Gold Thin Scrollbar */
+::selection {
+    background: #F3E2B8;
+    color: #1C1917;
+}
+html.dark ::selection {
+    background: rgba(212, 175, 55, 0.30);
+    color: #FFFDF8;
+}
+html {
+    scrollbar-width: thin;
+    scrollbar-color: rgba(180, 145, 85, 0.42) transparent;
+}
+::-webkit-scrollbar { width: 6px; height: 6px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb {
+    background: rgba(180, 145, 85, 0.38);
+    border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover { background: rgba(154, 107, 33, 0.62); }
+
+/* 3. Quiet Page-Turn & Mist-Fade Micro-Motion */
+@keyframes vietPageTurn {
+    from { opacity: 0; transform: translateY(5px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+@keyframes vietMistFade {
+    from { opacity: 0; }
+    to { opacity: 0.52; }
+}
+@media (prefers-reduced-motion: no-preference) {
+    main > section:not(.hidden) {
+        animation: vietPageTurn 0.2s ease-out;
+    }
+    .viet-decor-art {
+        animation: vietMistFade 0.55s ease-out;
+    }
+}
+
+/* 4. Floating Dock: Khay Giấy Dó Viền Đôi & Chỉ Đỏ Son (Light) / Sơn Mài (Dark) */
+html:not(.dark) #macosFloatingDock {
+    background: rgba(255, 253, 248, 0.94) !important;
+    border: 1px solid #DFC99B !important;
+    box-shadow: inset 0 0 0 1px rgba(255, 253, 248, 0.85), 0 10px 28px rgba(92, 70, 38, 0.12) !important;
+}
+html.dark #macosFloatingDock {
+    background: rgba(15, 20, 28, 0.94) !important;
+    border: 1px solid rgba(212, 175, 55, 0.30) !important;
+    box-shadow: 0 12px 32px rgba(0, 0, 0, 0.55) !important;
+}
+#macosFloatingDock .mac-dock-item.is-active .mac-dock-dot {
+    width: 14px !important;
+    height: 3px !important;
+    border-radius: 9999px !important;
+    background: #A83822 !important;
+}
+html.dark #macosFloatingDock .mac-dock-item.is-active .mac-dock-dot {
+    background: #FCD34D !important;
+}
+html.dark #dailyProverbCard button:not(.viet-proverb-icon-btn),
+html.dark #heroTargetTracker,
+html.dark #heroActionCardContainer button:not(#heroPrimaryCtaBtn) {
+    color: #E2E8F0 !important;
+}
+
+/* 5. Quiet Single Header & Cinnabar Streak Pill */
+html:not(.dark) #sanhTopHeaderBar {
+    background: rgba(255, 253, 248, 0.92) !important;
+    backdrop-filter: blur(10px);
+    border-color: #E6DAC3 !important;
+    box-shadow: 0 4px 16px rgba(120, 90, 45, 0.06) !important;
+}
+html:not(.dark) #sanhTopHeaderBar .hdr-pill--streak {
+    background: #FBF4E1 !important;
+    color: #8C3B1F !important;
+    border: 1px solid #DFC99B !important;
+}
+html:not(.dark) #sanhTopHeaderBar .hdr-pill--streak i {
+    color: #A83822 !important;
+}
+
+/* 6. Giấy Dó Toast Notification with Left Accent Strip */
+html:not(.dark) #toastBox {
+    background: #FFFDF8 !important;
+    color: #1C1917 !important;
+    border: 1px solid #DFC99B !important;
+    border-left: 3.5px solid #1F4E68 !important;
+    box-shadow: 0 10px 28px rgba(92, 70, 38, 0.16) !important;
+}
+html.dark #toastBox {
+    background: #161B22 !important;
+    color: #F8FAFC !important;
+    border: 1px solid rgba(212, 175, 55, 0.28) !important;
+    border-left: 3.5px solid #FCD34D !important;
+    box-shadow: 0 12px 32px rgba(0, 0, 0, 0.55) !important;
+}
+
+/* 7. Calligraphic Men Gốm → Ngọc Bích Progress Bars */
+#heroRoadmapProgressBar,
+#grammarTotalBar {
+    background: linear-gradient(90deg, #1F4E68 0%, #266150 100%) !important;
+}
+html.dark #heroRoadmapProgressBar,
+html.dark #grammarTotalBar {
+    background: linear-gradient(90deg, #38BDF8 0%, #34D399 100%) !important;
+}
+
+/* ========================================================================== */
+/* STAGE 2: ALL-ROOMS GIẤY DÓ/SƠN MÀI HARMONY, BOOK CRAFT & UNIFIED MODALS    */
+/* ========================================================================== */
+
+/* 1. Harmonize all remaining rooms (Nghe, Đọc, Thi Thử, Từ Điển, Sổ Tay, Bẫy, Cài Đặt, Hồ Sơ, Lý Thuyết) */
+html:not(.dark) :is(#view-nghe, #view-doc, #view-thi-thu, #view-bay-de-thi, #view-tu-dien, #view-nghe-chinh-ta, #view-boc-bang-audio, #view-take-note, #view-tai-khoan, #view-cai-dat, #view-noi-viet, #view-grammar-theory, #view-grammar-practice) :is(.bg-white, .bg-white\/95, .bg-white\/90) {
+    background-color: #FFFDF8 !important;
+    border-color: #E6DAC3 !important;
+}
+html.dark :is(#view-nghe, #view-doc, #view-thi-thu, #view-bay-de-thi, #view-tu-dien, #view-nghe-chinh-ta, #view-boc-bang-audio, #view-take-note, #view-tai-khoan, #view-cai-dat, #view-noi-viet, #view-grammar-theory, #view-grammar-practice) :is(.bg-white, .bg-white\/95, .bg-white\/90, .dark\:bg-slate-900, .dark\:bg-slate-900\/95) {
+    background-color: #161B22 !important;
+    border-color: rgba(212, 175, 55, 0.22) !important;
+}
+
+/* 2. Unified Giấy Dó / Sơn Mài Modal Shell across Auth, Target, Proverb Vault, Mobile Connect */
+html:not(.dark) :is(#authModal, #targetModal, #proverbVaultModal, #mobileConnectModal) > div {
+    background-color: #FFFDF8 !important;
+    border-color: #DFC99B !important;
+    box-shadow: 0 24px 56px rgba(92, 70, 38, 0.18) !important;
+}
+html.dark :is(#authModal, #targetModal, #proverbVaultModal, #mobileConnectModal) > div {
+    background-color: #161B22 !important;
+    border-color: rgba(212, 175, 55, 0.28) !important;
+}
+
+/* 3. Delicate 4-Corner Woodblock Frame Hairlines on Signature Cards */
+.viet-proverb-card,
+.viet-hero-card,
+.viet-ann-card {
+    background-image:
+        linear-gradient(to right, rgba(201, 164, 92, 0.45) 12px, transparent 12px),
+        linear-gradient(to bottom, rgba(201, 164, 92, 0.45) 12px, transparent 12px),
+        linear-gradient(to left, rgba(201, 164, 92, 0.45) 12px, transparent 12px),
+        linear-gradient(to bottom, rgba(201, 164, 92, 0.45) 12px, transparent 12px),
+        linear-gradient(to right, rgba(201, 164, 92, 0.45) 12px, transparent 12px),
+        linear-gradient(to top, rgba(201, 164, 92, 0.45) 12px, transparent 12px),
+        linear-gradient(to left, rgba(201, 164, 92, 0.45) 12px, transparent 12px),
+        linear-gradient(to top, rgba(201, 164, 92, 0.45) 12px, transparent 12px);
+    background-position:
+        8px 8px, 8px 8px,
+        calc(100% - 8px) 8px, calc(100% - 8px) 8px,
+        8px calc(100% - 8px), 8px calc(100% - 8px),
+        calc(100% - 8px) calc(100% - 8px), calc(100% - 8px) calc(100% - 8px);
+    background-size: 12px 1px, 1px 12px;
+    background-repeat: no-repeat;
+}
+
+/* 4. Subtle Book Spine Crease in Split Book View (Grammar 2-col Desktop) */
+@media (min-width: 900px) {
+    .gms-book {
+        background-image:
+            linear-gradient(90deg, transparent 56.5%, rgba(154, 107, 33, 0.09) 57.5%, transparent 58.5%),
+            linear-gradient(180deg, #FBF6E8 0%, #F6ECD4 100%);
+    }
+    html.dark .gms-book {
+        background-image:
+            linear-gradient(90deg, transparent 56.5%, rgba(212, 175, 55, 0.12) 57.5%, transparent 58.5%);
+    }
+}
+
+/* 5. Vertical Margin Editorial Tag (writing-mode: vertical-rl) */
+.viet-margin-tag {
+    display: none;
+}
+@media (min-width: 768px) {
+    .viet-margin-tag {
+        display: block;
+        position: absolute;
+        right: 10px;
+        top: 50%;
+        transform: translateY(-50%);
+        writing-mode: vertical-rl;
+        font-family: 'Lora', Georgia, serif;
+        font-size: 9.5px;
+        font-weight: 700;
+        letter-spacing: 0.22em;
+        color: rgba(154, 107, 33, 0.42);
+        pointer-events: none;
+        user-select: none;
+        z-index: 2;
+    }
+    html.dark .viet-margin-tag {
+        color: rgba(212, 175, 55, 0.28);
+    }
+}
+
+/* 6. Editorial Lora Stat Numbers */
+#grammarDoneStat,
+#grammarTotalPct,
+#vocabHeaderMastered,
+#vocabHeaderLearned,
+.rm-kpi-val {
+    font-family: 'Lora', Georgia, serif;
+    font-variant-numeric: tabular-nums;
+}
+
+/* 7. Bookmarked Folded-Corner Indicator */
+.is-bookmarked-corner {
+    position: relative;
+}
+.is-bookmarked-corner::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 14px;
+    height: 14px;
+    background: linear-gradient(225deg, #D9BC84 48%, transparent 50%);
+    border-top-right-radius: 10px;
+    pointer-events: none;
+}
+
+/* ========================================================================== */
+/* STAGE 3: SEPIA SILK-WASH CORNER ORNAMENTS FOR ALL 7 REMAINING ROOMS        */
+/* ========================================================================== */
+#view-lo-trinh,
+#view-nghe,
+#view-nghe-chinh-ta,
+#view-doc,
+#view-thi-thu,
+#view-bay-de-thi,
+#view-tu-dien,
+#view-take-note,
+#view-pvp-arena,
+#authModal > div {
+    position: relative;
+}
+#view-lo-trinh::after,
+#view-nghe::after,
+#view-nghe-chinh-ta::after,
+#view-doc::after,
+#view-thi-thu::after,
+#view-bay-de-thi::after,
+#view-tu-dien::after,
+#view-take-note::after,
+#view-pvp-arena::after,
+#authModal > div::after {
+    content: "";
+    position: fixed;
+    right: 0;
+    bottom: 0;
+    width: clamp(220px, 28vw, 380px);
+    height: clamp(220px, 28vw, 380px);
+    z-index: 0;
+    pointer-events: none;
+    user-select: none;
+    background-repeat: no-repeat;
+    background-size: contain;
+    background-position: bottom right;
+    mix-blend-mode: multiply;
+    opacity: 0.44;
+    -webkit-mask-image: radial-gradient(ellipse 85% 82% at 88% 88%, #000 36%, transparent 78%);
+    mask-image: radial-gradient(ellipse 85% 82% at 88% 88%, #000 36%, transparent 78%);
+}
+#authModal > div {
+    overflow: hidden;
+}
+#authModal > div > * {
+    position: relative;
+    z-index: 1;
+}
+#authModal > div::after {
+    position: absolute;
+    width: clamp(160px, 24vw, 240px);
+    height: clamp(160px, 24vw, 240px);
+    opacity: 0.30;
+}
+
+/* Map each room to its own monochrome sepia Vietnamese artwork */
+#view-lo-trinh::after { background-image: url('/assets/vn-art/thuyen-nan-suong.jpg'); }
+#view-nghe::after,
+#view-nghe-chinh-ta::after { background-image: url('/assets/vn-art/sao-truc-song-nuoc.jpg'); }
+#view-doc::after { background-image: url('/assets/vn-art/den-dau-trang-sach.jpg'); }
+#view-thi-thu::after,
+#view-bay-de-thi::after { background-image: url('/assets/vn-art/trong-dong-but-long.jpg'); }
+#view-tu-dien::after,
+#view-take-note::after { background-image: url('/assets/vn-art/cuon-thu-hoa-cuc.jpg'); }
+#view-pvp-arena::after,
+#authModal > div::after { background-image: url('/assets/vn-art/tam-quan-suong.jpg'); }
+
+/* Dark Mode (Sơn Mài Khảm Vàng): subtle antique-gold silk wash */
+html.dark #view-lo-trinh::after,
+html.dark #view-nghe::after,
+html.dark #view-nghe-chinh-ta::after,
+html.dark #view-doc::after,
+html.dark #view-thi-thu::after,
+html.dark #view-bay-de-thi::after,
+html.dark #view-tu-dien::after,
+html.dark #view-take-note::after,
+html.dark #view-pvp-arena::after,
+html.dark #authModal > div::after {
+    mix-blend-mode: screen;
+    filter: invert(1) sepia(0.55) hue-rotate(8deg) saturate(1.1);
+    opacity: 0.14;
+}
+
+/* Mobile gentle sizing */
+@media (max-width: 767px) {
+    #view-lo-trinh::after,
+    #view-nghe::after,
+    #view-nghe-chinh-ta::after,
+    #view-doc::after,
+    #view-thi-thu::after,
+    #view-bay-de-thi::after,
+    #view-tu-dien::after,
+    #view-take-note::after,
+    #view-pvp-arena::after {
+        width: 190px;
+        height: 190px;
+        opacity: 0.26;
+    }
+    html.dark #view-lo-trinh::after,
+    html.dark #view-nghe::after,
+    html.dark #view-nghe-chinh-ta::after,
+    html.dark #view-doc::after,
+    html.dark #view-thi-thu::after,
+    html.dark #view-bay-de-thi::after,
+    html.dark #view-tu-dien::after,
+    html.dark #view-take-note::after,
+    html.dark #view-pvp-arena::after {
+        opacity: 0.10;
+    }
+}
+
+/* Hide in Focus / Zen Mode */
+body.zen-focus-active #view-lo-trinh::after,
+body.zen-focus-active #view-nghe::after,
+body.zen-focus-active #view-nghe-chinh-ta::after,
+body.zen-focus-active #view-doc::after,
+body.zen-focus-active #view-thi-thu::after,
+body.zen-focus-active #view-bay-de-thi::after,
+body.zen-focus-active #view-tu-dien::after,
+body.zen-focus-active #view-take-note::after,
+body.zen-focus-active #view-pvp-arena::after,
+html.viet-zen-mode #view-lo-trinh::after,
+html.viet-zen-mode #view-nghe::after,
+html.viet-zen-mode #view-nghe-chinh-ta::after,
+html.viet-zen-mode #view-doc::after,
+html.viet-zen-mode #view-thi-thu::after,
+html.viet-zen-mode #view-bay-de-thi::after,
+html.viet-zen-mode #view-tu-dien::after,
+html.viet-zen-mode #view-take-note::after,
+html.viet-zen-mode #view-pvp-arena::after {
+    display: none !important;
+}
+
+/* ========================================================================== */
+/* STAGE 4: TỜ SỚ HỌC BẠ, LỊCH ĐỐT TRE & TẬP BÚT KÝ TỔNG HỢP                  */
+/* ========================================================================== */
+.vsf-card,
+.vsf-notebook-bar {
+    background: linear-gradient(180deg, #FBF6E8 0%, #F6ECD4 100%);
+    border: 1px solid #D9BC84;
+    border-radius: 20px;
+    padding: 18px 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+html.dark .vsf-card,
+html.dark .vsf-notebook-bar {
+    background: #161B22;
+    border-color: rgba(212, 175, 55, 0.28);
+}
+.vsf-head,
+.vsf-nb-top {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+}
+.vsf-identity {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    min-width: 0;
+}
+.vsf-kicker {
+    font-size: 10.5px;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: #9A6B21;
+}
+.vsf-name {
+    font-family: 'Lora', Georgia, serif;
+    font-size: 18px;
+    font-weight: 800;
+    color: #1C1917;
+    margin: 2px 0 0;
+}
+.vsf-name span { color: #A83822; }
+.vsf-sub { font-size: 12px; color: #6E542B; margin: 2px 0 0; }
+html.dark .vsf-kicker { color: #FCD34D; }
+html.dark .vsf-name { color: #F8FAFC; }
+html.dark .vsf-name span { color: #FCA5A5; }
+html.dark .vsf-sub { color: #94A3B8; }
+
+.vsf-cert-btn,
+.vsf-quick-rev-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    padding: 8px 14px;
+    border-radius: 9999px;
+    background: #1F4E68;
+    color: #FFFDF8;
+    font-size: 12px;
+    font-weight: 700;
+    cursor: pointer;
+    flex-shrink: 0;
+}
+.vsf-cert-btn:hover,
+.vsf-quick-rev-btn:hover { background: #163B50; }
+.vsf-ladder {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+}
+.vsf-tier-pill {
+    padding: 3px 10px;
+    border-radius: 9999px;
+    font-size: 11px;
+    font-weight: 700;
+    background: #FFFDF8;
+    border: 1px solid #E6DAC3;
+    color: #8A7759;
+}
+.vsf-tier-pill.is-now {
+    background: #A83822;
+    border-color: #A83822;
+    color: #FFFDF8;
+}
+.vsf-tier-pill.is-done {
+    background: #ECFDF5;
+    border-color: #86EFAC;
+    color: #166534;
+}
+html.dark .vsf-tier-pill { background: #11151B; border-color: #2A323D; color: #94A3B8; }
+html.dark .vsf-tier-pill.is-now { background: #A83822; border-color: #F87171; color: #FFFDF8; }
+
+.vsf-heat-row {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    padding-top: 10px;
+    border-top: 1px dashed #DFC99B;
+}
+html.dark .vsf-heat-row { border-top-color: rgba(212, 175, 55, 0.22); }
+.vsf-heat-label { font-size: 11.5px; font-weight: 700; color: #6E542B; }
+html.dark .vsf-heat-label { color: #94A3B8; }
+.vsf-heat-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 4px;
+}
+.vsf-day-cell {
+    width: 12px;
+    height: 12px;
+    border-radius: 3px;
+    background: rgba(154, 107, 33, 0.16);
+}
+.vsf-day-cell.is-on {
+    background: linear-gradient(135deg, #1F4E68 0%, #266150 100%);
+}
+html.dark .vsf-day-cell { background: rgba(255, 255, 255, 0.10); }
+html.dark .vsf-day-cell.is-on { background: #34D399; }
+
+/* Tập Bút Ký */
+.vsf-nb-title {
+    font-family: 'Lora', Georgia, serif;
+    font-size: 14.5px;
+    font-weight: 800;
+    color: #1C1917;
+}
+html.dark .vsf-nb-title { color: #F8FAFC; }
+.vsf-nb-tabs { display: flex; flex-wrap: wrap; gap: 6px; }
+.vsf-nb-tab {
+    padding: 4px 11px;
+    border-radius: 9999px;
+    border: 1px solid #DFC99B;
+    background: #FFFDF8;
+    color: #5E4B2C;
+    font-size: 11.5px;
+    font-weight: 700;
+    cursor: pointer;
+}
+.vsf-nb-tab.is-active { background: #1F4E68; border-color: #1F4E68; color: #FFFDF8; }
+html.dark .vsf-nb-tab { background: #11151B; border-color: #2A323D; color: #CBD5E1; }
+html.dark .vsf-nb-tab.is-active { background: #0284C7; border-color: #38BDF8; color: #FFFFFF; }
+.vsf-chip-list { display: flex; flex-wrap: wrap; gap: 6px; }
+.vsf-saved-chip {
+    padding: 4px 10px;
+    border-radius: 9px;
+    background: #FFFDF8;
+    border: 1px solid #E6DAC3;
+    color: #1F4E68;
+    font-size: 12px;
+    font-weight: 700;
+}
+html.dark .vsf-saved-chip { background: #11151B; border-color: #2A323D; color: #FCD34D; }
+.vsf-empty { font-size: 12px; font-style: italic; color: #7A6648; margin: 0; }
+html.dark .vsf-empty { color: #94A3B8; }
+.vsf-idiom-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 8px;
+}
+.vsf-idiom-mini {
+    background: #FFFDF8;
+    border: 1px solid #E6DAC3;
+    border-radius: 11px;
+    padding: 9px 11px;
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    font-size: 12px;
+}
+.vsf-idiom-mini strong { color: #1C1917; }
+.vsf-idiom-mini span { color: #1F4E68; font-weight: 600; }
+html.dark .vsf-idiom-mini { background: #11151B; border-color: #2A323D; }
+html.dark .vsf-idiom-mini strong { color: #F8FAFC; }
+html.dark .vsf-idiom-mini span { color: #38BDF8; }
+#sanhTopHeaderBar { position: relative; z-index: 60 !important; }
+
+/* Final Heritage Polish: Ink-Check Motion, Bamboo Segmented Progress & Ink Spinner */
+@keyframes vietInkCheck {
+    0% { opacity: 0; transform: scale(0.5) rotate(-12deg); }
+    70% { opacity: 1; transform: scale(1.12) rotate(2deg); }
+    100% { opacity: 1; transform: scale(1) rotate(0); }
+}
+.rm-node-dot.is-done i {
+    animation: vietInkCheck 0.28s ease-out;
+}
+#heroRoadmapProgressBar,
+#grammarTotalBar {
+    background:
+        repeating-linear-gradient(90deg, transparent 0 18px, rgba(255, 253, 248, 0.45) 18px 20px),
+        linear-gradient(90deg, #1F4E68 0%, #266150 100%) !important;
+}
+html.dark #heroRoadmapProgressBar,
+html.dark #grammarTotalBar {
+    background:
+        repeating-linear-gradient(90deg, transparent 0 18px, rgba(17, 21, 27, 0.5) 18px 20px),
+        linear-gradient(90deg, #38BDF8 0%, #34D399 100%) !important;
+}
+html:not(.dark) .fa-spinner {
+    color: #1F4E68 !important;
+}
+html.dark .fa-spinner {
+    color: #FCD34D !important;
+}

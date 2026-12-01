@@ -49,6 +49,17 @@
         dot.classList.toggle('hidden', unreadCount === 0);
     }
 
+    function isAdminUser() {
+        try {
+            const emailEl = document.getElementById('sanhMemberDropdownEmail');
+            const email = String(window.currentUserAccount?.email || emailEl?.textContent || '').trim().toLowerCase();
+            const uid = String(window.currentUserAccount?.id || '').trim();
+            return uid === 'acc-dang' || email === 'neveralonevp@gmail.com';
+        } catch (e) {
+            return false;
+        }
+    }
+
     function ensureModal() {
         let modal = document.getElementById('vietAnnouncementsModal');
         if (modal) return modal;
@@ -68,12 +79,25 @@
                         </div>
                     </div>
                     <div class="flex items-center gap-1.5 shrink-0">
+                        <button type="button" id="vietAnnComposeToggle" class="hidden viet-ann-mark-btn" title="Đăng thông báo mới (Quản trị)">+ Đăng tin</button>
                         <button type="button" id="vietAnnMarkAllBtn" class="viet-ann-mark-btn">Đã đọc hết</button>
                         <button type="button" id="vietAnnCloseBtn" class="viet-ann-close-btn" aria-label="Đóng">
                             <i class="fa-solid fa-xmark text-xs"></i>
                         </button>
                     </div>
                 </div>
+                <form id="vietAnnComposeForm" class="hidden p-4 border-b border-[#E6DAC3] dark:border-slate-800 space-y-2.5 bg-[#FBF4E1] dark:bg-[#11151B]">
+                    <div class="flex gap-2">
+                        <input id="vietAnnInTitle" type="text" maxlength="140" required placeholder="Tiêu đề thông báo..." class="flex-1 px-3 py-1.5 rounded-lg border border-[#DFC99B] dark:border-slate-700 bg-white dark:bg-slate-900 text-xs font-semibold text-slate-900 dark:text-slate-100">
+                        <input id="vietAnnInTag" type="text" maxlength="30" value="Cập nhật" class="w-24 px-2.5 py-1.5 rounded-lg border border-[#DFC99B] dark:border-slate-700 bg-white dark:bg-slate-900 text-xs font-semibold text-slate-900 dark:text-slate-100">
+                    </div>
+                    <input id="vietAnnInSummary" type="text" maxlength="240" required placeholder="Tóm tắt ngắn (1–2 dòng)..." class="w-full px-3 py-1.5 rounded-lg border border-[#DFC99B] dark:border-slate-700 bg-white dark:bg-slate-900 text-xs text-slate-900 dark:text-slate-100">
+                    <textarea id="vietAnnInDetails" rows="2" maxlength="1000" placeholder="Nội dung chi tiết (tùy chọn)..." class="w-full px-3 py-1.5 rounded-lg border border-[#DFC99B] dark:border-slate-700 bg-white dark:bg-slate-900 text-xs text-slate-900 dark:text-slate-100"></textarea>
+                    <div class="flex justify-end gap-2">
+                        <button type="button" id="vietAnnCancelCompose" class="viet-ann-mark-btn">Hủy</button>
+                        <button type="submit" class="px-3.5 py-1.5 rounded-full bg-[#A83822] text-white text-xs font-bold cursor-pointer">Đăng Cáo Thị</button>
+                    </div>
+                </form>
                 <div id="vietAnnList" class="viet-ann-list"></div>
             </div>
         `;
@@ -82,6 +106,38 @@
         });
         document.body.appendChild(modal);
         modal.querySelector('#vietAnnCloseBtn').addEventListener('click', closeModal);
+        const composeBtn = modal.querySelector('#vietAnnComposeToggle');
+        const composeForm = modal.querySelector('#vietAnnComposeForm');
+        composeBtn.addEventListener('click', () => composeForm.classList.toggle('hidden'));
+        modal.querySelector('#vietAnnCancelCompose').addEventListener('click', () => composeForm.classList.add('hidden'));
+        composeForm.addEventListener('submit', async (e) => {
+            e.preventDefault();
+            const payload = {
+                title: modal.querySelector('#vietAnnInTitle').value.trim(),
+                tag: modal.querySelector('#vietAnnInTag').value.trim(),
+                summary: modal.querySelector('#vietAnnInSummary').value.trim(),
+                details: modal.querySelector('#vietAnnInDetails').value.trim()
+            };
+            try {
+                const res = await fetch('/api/announcements', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify(payload)
+                });
+                const json = await res.json();
+                if (!res.ok || !json.ok) throw new Error(json.error || 'Không thể đăng tin.');
+                cache = null;
+                composeForm.reset();
+                composeForm.classList.add('hidden');
+                const list = await loadAnnouncements();
+                expandedId = json.item ? json.item.id : null;
+                syncUnreadDot(list);
+                renderList(list);
+                if (typeof window.showToast === 'function') window.showToast('Đã đăng Cáo Thị mới tới toàn bộ học viên.');
+            } catch (err) {
+                if (typeof window.showToast === 'function') window.showToast(err.message || 'Lỗi khi đăng Cáo Thị.');
+            }
+        });
         modal.querySelector('#vietAnnMarkAllBtn').addEventListener('click', async () => {
             const list = await loadAnnouncements();
             const read = getReadSet();
@@ -154,6 +210,8 @@
             return;
         }
         modal.classList.remove('hidden');
+        const composeBtn = document.getElementById('vietAnnComposeToggle');
+        if (composeBtn) composeBtn.classList.toggle('hidden', !isAdminUser());
         const list = await loadAnnouncements();
         if (!expandedId && list[0]) expandedId = list[0].id;
         syncUnreadDot(list);

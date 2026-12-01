@@ -3215,6 +3215,72 @@ async function handleRequest(req, res) {
     return;
   }
 
+  // 0a. Đăng Cáo Thị / Thông báo cập nhật toàn web (POST /api/announcements — chỉ Admin)
+  if (reqPath === '/api/announcements' && req.method === 'POST') {
+    const authUserId = getAuthenticatedUserId(req);
+    if (!authUserId) {
+      res.writeHead(401, { 'Content-Type': 'application/json; charset=utf-8' });
+      res.end(JSON.stringify({ ok: false, error: 'Vui lòng đăng nhập tài khoản Quản trị.' }));
+      return;
+    }
+    try {
+      const usersDb = typeof loadUsersDatabase === 'function' ? loadUsersDatabase() : {};
+      const acc = usersDb[authUserId] || Object.values(usersDb).find(u => u && u.id === authUserId);
+      const email = String(acc?.email || '').trim().toLowerCase();
+      const adminEmail = String(process.env.ADMIN_EMAIL || 'neveralonevp@gmail.com').trim().toLowerCase();
+      const isAdmin = authUserId === 'acc-dang' || (email && email === adminEmail);
+      if (!isAdmin) {
+        res.writeHead(403, { 'Content-Type': 'application/json; charset=utf-8' });
+        res.end(JSON.stringify({ ok: false, error: 'Chỉ tài khoản Quản trị mới có quyền đăng Cáo Thị.' }));
+        return;
+      }
+      let rawBody = '';
+      req.on('data', chunk => { rawBody += chunk; if (rawBody.length > 32768) req.destroy(); });
+      req.on('end', () => {
+        try {
+          const body = JSON.parse(rawBody || '{}');
+          const title = String(body.title || '').trim().slice(0, 140);
+          const summary = String(body.summary || '').trim().slice(0, 240);
+          const details = String(body.details || '').trim().slice(0, 1000);
+          const tag = String(body.tag || 'Cập nhật').trim().slice(0, 30) || 'Cập nhật';
+          if (!title || !summary) {
+            res.writeHead(400, { 'Content-Type': 'application/json; charset=utf-8' });
+            res.end(JSON.stringify({ ok: false, error: 'Cần nhập đầy đủ Tiêu đề và Tóm tắt.' }));
+            return;
+          }
+          const now = new Date();
+          const pad = n => String(n).padStart(2, '0');
+          const dateStr = `${pad(now.getDate())}/${pad(now.getMonth() + 1)}/${now.getFullYear()}`;
+          const item = {
+            id: 'ann-' + Date.now(),
+            date: dateStr,
+            tag,
+            title,
+            summary,
+            details: details || summary
+          };
+          const annPath = path.join(__dirname, 'data', 'announcements.json');
+          let list = [];
+          try {
+            const parsed = JSON.parse(fs.readFileSync(annPath, 'utf8'));
+            if (Array.isArray(parsed)) list = parsed;
+          } catch (e) {}
+          list.unshift(item);
+          fs.writeFileSync(annPath, JSON.stringify(list.slice(0, 50), null, 2), 'utf8');
+          res.writeHead(201, { 'Content-Type': 'application/json; charset=utf-8' });
+          res.end(JSON.stringify({ ok: true, item }));
+        } catch (err) {
+          res.writeHead(400, { 'Content-Type': 'application/json; charset=utf-8' });
+          res.end(JSON.stringify({ ok: false, error: 'Dữ liệu gửi lên không hợp lệ.' }));
+        }
+      });
+    } catch (err) {
+      res.writeHead(500, { 'Content-Type': 'application/json; charset=utf-8' });
+      res.end(JSON.stringify({ ok: false, error: 'Lỗi máy chủ khi lưu Cáo Thị.' }));
+    }
+    return;
+  }
+
   // 0b. Cấu hình xác thực công khai cho Frontend (GET /api/auth/config & GET /api/config)
   if ((reqPath === '/api/auth/config' || reqPath === '/api/config') && req.method === 'GET') {
     res.writeHead(200, {

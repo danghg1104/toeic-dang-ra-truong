@@ -7455,7 +7455,7 @@ if (typeof module !== 'undefined' && module.exports) module.exports.normalizeDic
             const rm = (typeof PersonalizedRoadmapEngine !== 'undefined') ? PersonalizedRoadmapEngine : null;
             const user = rm ? rm.getActiveUser() : currentUserAccount;
             const hour = new Date().getHours();
-            const greeting = (hour >= 4 && hour < 12) ? 'Chào buổi sáng' : (hour >= 12 && hour < 18) ? 'Chào buổi chiều' : 'Chào buổi tối';
+            const greeting = (hour >= 4 && hour < 11) ? 'Sớm mai thanh tĩnh' : (hour >= 11 && hour < 18) ? 'Nắng chiều dịu nhẹ' : 'Đêm tĩnh chong đèn';
 
             const prefixEl = document.getElementById('sanhGreetingPrefix');
             if (prefixEl) prefixEl.textContent = `${greeting},`;

@@ -512,7 +512,7 @@ function buildCefrStages() {
     });
 
     return [
-        mk('A1', 1, 'Chương 1 · A1 — Sinh tồn & Âm thanh gốc',
+        mk('A1', 1, 'Chương I · A1 — Sinh tồn & Âm thanh gốc',
             '4 Học phần · 26 bài rèn sâu (325 từ A1 thuần · 5 Ngữ pháp ≥ 19 câu · 6 Đọc · Viết & Nói Micro)',
             'Lấy lại gốc từ con số 0 qua 4 học phần liên hoàn: 325 từ vựng A1 thuần (13 bộ cơ bản), tách âm cuối, 5 chuyên đề ngữ pháp nền và 6 bài đọc hiểu đời sống.',
             ['Học phần 1 · 325 Từ vựng A1 Thuần & Âm thanh nền', 'Học phần 2 · 5 Chuyên đề Ngữ pháp Nền (≥ 80%)', 'Học phần 3 · Nghe sâu, Chép & 6 Bài Đọc A1', 'Học phần 4 · Recall Từ vựng A1, SRS & Capstone 25 câu'],
@@ -548,7 +548,7 @@ function buildCefrStages() {
                 cap(4, 'cefr_a1_capstone', 'Capstone · 25 câu', 'Thi Tốt Nghiệp Chương A1 → Mở Bậc A2', 'Đề tổng hợp 25 câu (Nghe + Ngữ pháp + Đọc hiểu · 25 phút · đạt ≥ 75%).')
             ]),
 
-        mk('A2', 2, 'Chương 2 · A2 — Giao tiếp Đời sống & Nối âm',
+        mk('A2', 2, 'Chương II · A2 — Giao tiếp Đời sống & Nối âm',
             '4 Học phần · 26 bài rèn sâu (+505 từ A2 thuần → 830 từ · 6 Ngữ pháp · 8 Đọc · Viết & Nói A2)',
             'Nhận diện nối âm tự nhiên, làm chủ 505 từ giao tiếp A2 thuần (20 bộ), thì quá khứ/tương lai/so sánh và 8 bài đọc đời sống.',
             ['Học phần 1 · 505 Từ vựng A2 Thuần & Nghe Nối âm', 'Học phần 2 · 6 Chuyên đề Ngữ pháp A2 (≥ 80%)', 'Học phần 3 · Nghe 40, Chép 60 & 8 Bài Đọc A2', 'Học phần 4 · Recall 505 Từ A2, SRS & Capstone 25 câu'],
@@ -584,7 +584,7 @@ function buildCefrStages() {
                 cap(4, 'cefr_a2_capstone', 'Capstone · 25 câu', 'Thi Tốt Nghiệp Chương A2 → Mở Bậc B1', 'Đề tổng hợp 25 câu (Nghe + Ngữ pháp + Đọc hiểu · 25 phút · đạt ≥ 75%).')
             ]),
 
-        mk('B1', 3, 'Chương 3 · B1 — Công việc, Mệnh đề & Paraphrase',
+        mk('B1', 3, 'Chương III · B1 — Công việc, Mệnh đề & Paraphrase',
             '4 Học phần · 31 bài rèn sâu (900 từ B1 · 7 Ngữ pháp + Lỗi sai · 8 Đọc · Viết & Nói B1)',
             'Thành thạo 900 từ cốt lõi B1, 7 chuyên đề động từ/bị động/hòa hợp S–V + Tìm lỗi sai, nghe 45 bài và 8 bài đọc hiểu B1.',
             ['Học phần 1 · 900 Từ vựng B1 (36 bộ từ & Collocations)', 'Học phần 2 · 7 Chuyên đề Ngữ pháp B1 + Tìm lỗi sai (≥ 80%)', 'Học phần 3 · Nghe 45 Audio, Chép 80 & 8 Đọc B1', 'Học phần 4 · Recall 36 bộ B1, SRS & Capstone 30 câu'],
@@ -625,7 +625,7 @@ function buildCefrStages() {
                 cap(4, 'cefr_b1_capstone', 'Capstone · 30 câu', 'Thi Tốt Nghiệp Chương B1 → Mở Bậc B2', 'Đề tổng hợp 30 câu (Nghe Part 3 + Part 5 + Đọc hiểu · 30 phút · đạt ≥ 75%).')
             ]),
 
-        mk('B2', 4, 'Chương 4 · B2 — Thảo luận Tốc độ thực & Câu phức',
+        mk('B2', 4, 'Chương IV · B2 — Thảo luận Tốc độ thực & Câu phức',
             '4 Học phần · 33 bài rèn sâu (1.020 từ B2 · 8 Ngữ pháp + Lỗi sai · 10 Đọc B2 + Viết & Nói B2)',
             'Hoàn tất mốc 3.000+ từ vựng cốt lõi A1–B2, làm chủ 8 chuyên đề mệnh đề/điều kiện/cầu khiến + Tìm lỗi sai và 10 bài đọc B2.',
             ['Học phần 1 · 1.020 Từ vựng B2 (40 bộ chuyên sâu)', 'Học phần 2 · 8 Chuyên đề B2 + Tìm lỗi sai (≥ 80%)', 'Học phần 3 · Nghe 45 Audio 1.15x, 10 Đọc B2 & Đọc Đôi', 'Học phần 4 · Recall 40 bộ B2, SRS & Capstone 35 câu'],
@@ -668,7 +668,7 @@ function buildCefrStages() {
                 cap(4, 'cefr_b2_capstone', 'Capstone · 35 câu', 'Thi Tốt Nghiệp Chương B2 → Mở Bậc C1', 'Đề tổng hợp 35 câu (Nghe 1 lượt + Part 5 + Double Passage · 35 phút · đạt ≥ 75%).')
             ]),
 
-        mk('C1', 5, 'Chương 5 · C1 — Học thuật, Tài chính & Suy luận',
+        mk('C1', 5, 'Chương V · C1 — Học thuật, Tài chính & Suy luận',
             '4 Học phần · 30 bài rèn sâu (425 từ C1 chuẩn · 5 Ngữ pháp + Lỗi sai · 6 Đọc Học thuật · Viết & Nói C1)',
             'Nâng cấp lên văn phong học thuật & tài chính: 425 từ C1 chuyên sâu (17 bộ chuẩn C1/học thuật), rút gọn mệnh đề, thức giả định, bài giảng C1 và đọc nghiên cứu khoa học.',
             ['Học phần 1 · 425 Từ vựng C1 (17 bộ Học thuật & Tài chính)', 'Học phần 2 · 5 Chuyên đề C1 + Tìm lỗi sai (≥ 80%)', 'Học phần 3 · Nghe Suy luận, Chép 80 & 6 Đọc Học thuật', 'Học phần 4 · Recall 17 bộ C1, SRS & Capstone 40 câu'],
@@ -708,7 +708,7 @@ function buildCefrStages() {
                 cap(4, 'cefr_c1_capstone', 'Capstone · 40 câu', 'Thi Tốt Nghiệp Chương C1 → Mở Đỉnh C2', 'Đề tổng hợp 40 câu (Nghe 1 lượt + Part 5 + Đọc học thuật · 40 phút · đạt ≥ 80%).')
             ]),
 
-        mk('C2', 6, 'Chương 6 · C2 — Tinh thông & Phản xạ Cao cấp',
+        mk('C2', 6, 'Chương VI · C2 — Tinh thông & Phản xạ Cao cấp',
             '4 Học phần · 32 bài rèn sâu (300 từ C2 thuần · 4 Đảo ngữ hiếm · 6 Đọc C2 · Viết & Nói Tinh Thông)',
             'Chinh phục đỉnh cao 12 bộ từ vựng C2 thuần (300 từ học thuật, pháp lý, tu từ), đảo ngữ hiếm, câu chẻ, nghe luyến láy 1.15x và đọc chính sách chuyên sâu C2.',
             ['Học phần 1 · 300 Từ vựng C2 Thuần (12 bộ Tinh thông & Tu từ)', 'Học phần 2 · 4 Đảo ngữ hiếm + Tìm lỗi sai & Speed 5s (≥ 80%)', 'Học phần 3 · Nghe Tranh biện C2, Chép 80 & 6 Đọc C2', 'Học phần 4 · Recall 12 bộ C2, SRS & Tốt nghiệp 40 câu'],
