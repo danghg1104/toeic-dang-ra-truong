@@ -4,6 +4,71 @@
     const PROVERB_URL = '/data/ca_dao_tuc_ngu_vi_en.json';
     let proverbsCache = null;
     let currentProverb = null;
+    let vaultSourceMode = 'idioms'; // 'idioms' | 'all'
+
+    // 60 câu Tục ngữ / Thành ngữ Việt Nam ↔ Idiom & Collocation chuẩn bản xứ 100%
+    const IDIOM_CURATED = [
+        { id: 'id-1', vi: 'Nhập gia tùy tục', en: 'When in Rome, do as the Romans do.', collocation: 'follow local customs', meaning_vi: 'Đến môi trường hay vùng đất mới thì tôn trọng và thích nghi với nếp sống ở đó.' },
+        { id: 'id-2', vi: 'Có công mài sắt, có ngày nên kim', en: "Rome wasn't built in a day.", collocation: 'steady perseverance · pay off', meaning_vi: 'Kiên trì bền bỉ từng ngày chắc chắn sẽ gặt hái thành quả lớn.' },
+        { id: 'id-3', vi: 'Trời sập đã có đất đỡ', en: "We'll cross that bridge when we come to it.", collocation: 'take things in stride', meaning_vi: 'Đừng quá lo xa trước những chuyện chưa xảy ra; đến đâu sẽ có cách gỡ đến đó.' },
+        { id: 'id-4', vi: 'Yêu cho roi vọt, ghét cho ngọt bùi', en: 'Spare the rod and spoil the child.', collocation: 'tough love · strict discipline', meaning_vi: 'Thương thật lòng thì nghiêm khắc dạy dỗ cho nên người, không nuông chiều.' },
+        { id: 'id-5', vi: 'Mỗi cây mỗi hoa, mỗi nhà mỗi cảnh', en: 'Different strokes for different folks.', collocation: 'to each their own', meaning_vi: 'Mỗi người một hoàn cảnh, cá tính và lựa chọn riêng; cần tôn trọng sự khác biệt.' },
+        { id: 'id-6', vi: 'Đèn nhà ai nhà nấy rạng', en: 'Mind your own business.', collocation: 'stay in your own lane', meaning_vi: 'Tập trung lo tốt việc của mình thay vì soi mói chuyện người khác.' },
+        { id: 'id-7', vi: 'Thất bại là mẹ thành công', en: 'Failure is the stepping stone to success.', collocation: 'learn from setbacks', meaning_vi: 'Mỗi lần vấp ngã là một bài học quý giúp mình trưởng thành và tiến gần thành công.' },
+        { id: 'id-8', vi: 'Lửa thử vàng, gian nan thử sức', en: 'A smooth sea never made a skilled sailor.', collocation: 'rise to the occasion', meaning_vi: 'Chính khó khăn và thử thách mới tôi luyện bản lĩnh và năng lực thực sự.' },
+        { id: 'id-9', vi: 'Đi một ngày đàng, học một sàng khôn', en: 'Travel broadens the mind.', collocation: 'gain firsthand experience', meaning_vi: 'Ra ngoài trải nghiệm thực tế giúp mở mang tầm nhìn và khôn ngoan hơn rất nhiều.' },
+        { id: 'id-10', vi: 'Học ăn, học nói, học gói, học mở', en: 'Manners maketh man.', collocation: 'social etiquette · soft skills', meaning_vi: 'Lời ăn tiếng nói và cách ứng xử tinh tế tạo nên giá trị của một con người.' },
+        { id: 'id-11', vi: 'Một cây làm chẳng nên non, ba cây chụm lại nên hòn núi cao', en: 'Many hands make light work.', collocation: 'team effort · join forces', meaning_vi: 'Đoàn kết và hợp sức cùng nhau sẽ làm được những việc lớn lao.' },
+        { id: 'id-12', vi: 'Cẩn tắc vô áy náy', en: 'Better safe than sorry.', collocation: 'take precautions · play it safe', meaning_vi: 'Làm việc cẩn trọng ngay từ đầu sẽ tránh được rủi ro và hối tiếc về sau.' },
+        { id: 'id-13', vi: 'Phòng bệnh hơn chữa bệnh', en: 'Prevention is better than cure.', collocation: 'preventive measures', meaning_vi: 'Chủ động ngăn ngừa rủi ro từ sớm luôn dễ và ít tốn kém hơn xử lý hậu quả.' },
+        { id: 'id-14', vi: 'Trăm nghe không bằng một thấy', en: 'Seeing is believing.', collocation: 'firsthand evidence', meaning_vi: 'Nghe kể nhiều lần không thuyết phục bằng tự mắt chứng kiến.' },
+        { id: 'id-15', vi: 'Nói dễ hơn làm', en: 'Easier said than done.', collocation: 'put into practice', meaning_vi: 'Lên kế hoạch hay nói suông thì dễ, bắt tay vào làm mới thấy khó.' },
+        { id: 'id-16', vi: 'Hành động mạnh hơn lời nói', en: 'Actions speak louder than words.', collocation: 'walk the talk', meaning_vi: 'Đánh giá con người qua việc họ làm thực tế, không chỉ qua lời hứa.' },
+        { id: 'id-17', vi: 'Thời gian là vàng bạc', en: 'Time is money.', collocation: 'make the most of your time', meaning_vi: 'Quỹ thời gian vô cùng quý giá, cần sử dụng hiệu quả từng phút.' },
+        { id: 'id-18', vi: 'Nước chảy đá mòn', en: 'Slow and steady wins the race.', collocation: 'consistent effort', meaning_vi: 'Duy trì nhịp độ đều đặn mỗi ngày sẽ chinh phục được mục tiêu dài hạn.' },
+        { id: 'id-19', vi: 'Gần mực thì đen, gần đèn thì sáng', en: 'Birds of a feather flock together.', collocation: 'keep good company', meaning_vi: 'Môi trường và bạn bè xung quanh ảnh hưởng trực tiếp tới thói quen của ta.' },
+        { id: 'id-20', vi: 'Uống nước nhớ nguồn', en: 'Never bite the hand that feeds you.', collocation: 'show deep gratitude', meaning_vi: 'Luôn ghi nhớ và biết ơn những người đã giúp đỡ, nuôi dưỡng mình.' },
+        { id: 'id-21', vi: 'Đứng núi này trông núi nọ', en: 'The grass is always greener on the other side.', collocation: 'second-guess your choice', meaning_vi: 'Hay so sánh và thấy thứ người khác có luôn hấp dẫn hơn thứ mình đang nắm giữ.' },
+        { id: 'id-22', vi: 'Dục tốc bất đạt', en: 'Haste makes waste.', collocation: 'rush into decisions', meaning_vi: 'Vội vàng hấp tấp chỉ dễ sinh sai sót và hỏng việc.' },
+        { id: 'id-23', vi: 'Không có lửa làm sao có khói', en: "Where there's smoke, there's fire.", collocation: 'underlying cause', meaning_vi: 'Mọi tin đồn hay hiện tượng đều có nguyên nhân gốc rễ phía sau.' },
+        { id: 'id-24', vi: 'Đừng trông mặt mà bắt hình dong', en: "Don't judge a book by its cover.", collocation: 'first impression · look beneath the surface', meaning_vi: 'Không nên đánh giá bản chất ai đó chỉ qua vẻ bề ngoài.' },
+        { id: 'id-25', vi: 'Mất bò mới lo làm chuồng', en: 'Lock the barn door after the horse has bolted.', collocation: 'too little, too late', meaning_vi: 'Chỉ lo khắc phục sau khi thiệt hại đã xảy ra là quá muộn.' },
+        { id: 'id-26', vi: 'Việc hôm nay chớ để ngày mai', en: "Don't put off until tomorrow what you can do today.", collocation: 'beat procrastination', meaning_vi: 'Tránh trì hoãn; hoàn thành việc cần làm ngay trong ngày.' },
+        { id: 'id-27', vi: 'Một mũi tên trúng hai đích', en: 'Kill two birds with one stone.', collocation: 'hit two goals at once', meaning_vi: 'Làm một việc nhưng đạt được đồng thời hai lợi ích.' },
+        { id: 'id-28', vi: 'Gieo nhân nào gặt quả nấy', en: 'You reap what you sow.', collocation: 'face the consequences', meaning_vi: 'Kết quả tương lai phản ánh chính xác những gì bạn gieo trồng hôm nay.' },
+        { id: 'id-29', vi: 'Trong cái rủi có cái may', en: 'Every cloud has a silver lining.', collocation: 'a blessing in disguise', meaning_vi: 'Ngay trong tình huống khó khăn vẫn ẩn chứa cơ hội và điều tích cực.' },
+        { id: 'id-30', vi: 'Vạn sự khởi đầu nan', en: 'The first step is always the hardest.', collocation: 'get off the ground', meaning_vi: 'Bắt đầu bất kỳ hành trình mới nào cũng khó nhất; qua được bước đầu sẽ nhẹ nhàng hơn.' },
+        { id: 'id-31', vi: 'Đầu xuôi đuôi lọt', en: 'Well begun is half done.', collocation: 'get off to a strong start', meaning_vi: 'Khởi đầu thuận lợi và đúng hướng coi như đã nắm chắc một nửa thành công.' },
+        { id: 'id-32', vi: 'Học thầy không tày học bạn', en: 'Two heads are better than one.', collocation: 'peer learning · bounce ideas off', meaning_vi: 'Học hỏi, trao đổi cùng bạn bè đồng hành giúp mở ra nhiều góc nhìn thực tế.' },
+        { id: 'id-33', vi: 'Biết người biết ta, trăm trận trăm thắng', en: 'Know your strengths and weaknesses.', collocation: 'strategic advantage', meaning_vi: 'Hiểu rõ năng lực bản thân và bối cảnh xung quanh giúp luôn chủ động.' },
+        { id: 'id-34', vi: 'Có thực mới vực được đạo', en: 'An army marches on its stomach.', collocation: 'basic necessities first', meaning_vi: 'Phải đảm bảo sức khỏe và nền tảng thiết yếu trước khi theo đuổi mục tiêu lớn.' },
+        { id: 'id-35', vi: 'Cái khó ló cái khôn', en: 'Necessity is the mother of invention.', collocation: 'think outside the box', meaning_vi: 'Hoàn cảnh ngặt nghèo thúc đẩy con người tìm ra giải pháp sáng tạo.' },
+        { id: 'id-36', vi: 'Chậm mà chắc', en: 'Make haste slowly.', collocation: 'steady progress', meaning_vi: 'Làm từng bước chắc chắn, nắm rõ gốc rễ thay vì chạy theo số lượng.' },
+        { id: 'id-37', vi: 'Tích tiểu thành đại', en: 'Little strokes fell great oaks.', collocation: 'compound growth · small daily habits', meaning_vi: 'Góp nhặt từng thói quen nhỏ mỗi ngày sẽ tạo nên thay đổi to lớn.' },
+        { id: 'id-38', vi: 'Liệu cơm gắp mắm', en: 'Cut your coat according to your cloth.', collocation: 'live within your means', meaning_vi: 'Lập kế hoạch và chi tiêu phù hợp với nguồn lực thực tế của bản thân.' },
+        { id: 'id-39', vi: 'Ăn quả nhớ kẻ trồng cây', en: 'Give credit where credit is due.', collocation: 'express appreciation', meaning_vi: 'Hưởng thành quả thì trân trọng công sức của người đi trước.' },
+        { id: 'id-40', vi: 'Tốt gỗ hơn tốt nước sơn', en: 'Beauty is only skin deep.', collocation: 'substance over style', meaning_vi: 'Giá trị cốt lõi và năng lực bên trong quan trọng hơn hình thức hào nhoáng.' },
+        { id: 'id-41', vi: 'Lời nói chẳng mất tiền mua, lựa lời mà nói cho vừa lòng nhau', en: 'You catch more flies with honey than with vinegar.', collocation: 'tactful communication', meaning_vi: 'Giao tiếp tử tế, khéo léo luôn dễ nhận được sự hợp tác và thiện cảm.' },
+        { id: 'id-42', vi: 'Ở hiền gặp lành', en: 'What goes around comes around.', collocation: 'goodwill pays off', meaning_vi: 'Sống tử tế và chân thành sẽ nhận lại những điều tốt đẹp.' },
+        { id: 'id-43', vi: 'Một giọt máu đào hơn ao nước lã', en: 'Blood is thicker than water.', collocation: 'family ties', meaning_vi: 'Tình cảm gia đình, ruột thịt luôn bền chặt và sâu nặng.' },
+        { id: 'id-44', vi: 'Lá lành đùm lá rách', en: 'Lend a helping hand.', collocation: 'support one another', meaning_vi: 'Người may mắn hơn sẵn sàng sẻ chia, nâng đỡ người đang gặp khó khăn.' },
+        { id: 'id-45', vi: 'Nước đến chân mới nhảy', en: 'Leave things to the last minute.', collocation: 'cram at the eleventh hour', meaning_vi: 'Thói quen đợi sát hạn chót mới cuống cuồng làm việc.' },
+        { id: 'id-46', vi: 'Muốn biết phải hỏi, muốn giỏi phải học', en: 'There is no shortcut to mastery.', collocation: 'curious mindset · lifelong learning', meaning_vi: 'Chủ động đặt câu hỏi và rèn luyện bài bản là con đường duy nhất để giỏi.' },
+        { id: 'id-47', vi: 'Trăm hay không bằng tay quen', en: 'Practice makes perfect.', collocation: 'hands-on practice', meaning_vi: 'Lý thuyết nhiều không bằng thực hành lặp lại đến khi thành phản xạ tự nhiên.' },
+        { id: 'id-48', vi: 'Đánh rắn động cỏ', en: 'Tip your hand too early.', collocation: 'give the game away', meaning_vi: 'Hành động thiếu kín đáo khiến đối phương cảnh giác trước khi kịp xử lý.' },
+        { id: 'id-49', vi: 'Thả con săn sắt, bắt con cá rô', en: 'Spend a penny to earn a pound.', collocation: 'calculated investment', meaning_vi: 'Chấp nhận bỏ chi phí hay công sức nhỏ ban đầu để đổi lấy giá trị lớn hơn.' },
+        { id: 'id-50', vi: 'Đường dài mới biết ngựa hay', en: 'Time will tell.', collocation: 'stand the test of time', meaning_vi: 'Phải qua thử thách dài lâu mới thấy rõ bản lĩnh và chất lượng thật sự.' },
+        { id: 'id-51', vi: 'Một lần bất tín, vạn lần bất tin', en: 'Trust takes years to build and seconds to break.', collocation: 'keep your word', meaning_vi: 'Chữ tín cực kỳ quý giá; chỉ một lần thất hứa sẽ rất khó lấy lại niềm tin.' },
+        { id: 'id-52', vi: 'Bán anh em xa, mua láng giềng gần', en: 'A good neighbor is better than a distant relative.', collocation: 'build community ties', meaning_vi: 'Mối quan hệ gắn bó với người sống quanh mình luôn hữu ích lúc cần.' },
+        { id: 'id-53', vi: 'Không vào hang cọp sao bắt được cọp con', en: 'Nothing ventured, nothing gained.', collocation: 'step out of your comfort zone', meaning_vi: 'Không dám thử sức và chấp nhận rủi ro hợp lý thì khó đạt thành tựu lớn.' },
+        { id: 'id-54', vi: 'Sai một ly, đi một dặm', en: 'A miss is as good as a mile.', collocation: 'attention to detail', meaning_vi: 'Chỉ một sai sót nhỏ ở bước nền cũng có thể kéo lệch cả kết quả cuối.' },
+        { id: 'id-55', vi: 'Thuyền theo lái, gái theo chồng — Thuận vợ thuận chồng tát biển Đông cũng cạn', en: 'United we stand, divided we fall.', collocation: 'pull in the same direction', meaning_vi: 'Đồng lòng nhất trí sẽ vượt qua mọi trở ngại tưởng chừng bất khả thi.' },
+        { id: 'id-56', vi: 'Có chí thì nên', en: "Where there's a will, there's a way.", collocation: 'strong determination', meaning_vi: 'Có quyết tâm thật sự thì luôn tìm ra con đường để thực hiện.' },
+        { id: 'id-57', vi: 'Biết đủ là đủ', en: 'Enough is as good as a feast.', collocation: 'find contentment', meaning_vi: 'Biết hài lòng với điều vừa vặn giúp tâm trí thanh thản và vững vàng.' },
+        { id: 'id-58', vi: 'Mưa dầm thấm lâu', en: 'Constant dripping wears away the stone.', collocation: 'daily immersion', meaning_vi: 'Học ngoại ngữ mỗi ngày một ít nhưng đều đặn sẽ ngấm sâu bền vững.' },
+        { id: 'id-59', vi: 'Nhất cử lưỡng tiện', en: 'Get the best of both worlds.', collocation: 'win-win approach', meaning_vi: 'Một giải pháp thông minh mang lại lợi ích trọn vẹn ở cả hai phía.' },
+        { id: 'id-60', vi: 'Học đi đôi với hành', en: 'Knowledge without practice is useless.', collocation: 'apply what you learn', meaning_vi: 'Học kiến thức phải gắn liền với vận dụng thực tế mới thực sự làm chủ.' }
+    ];
 
     function getTodaySeed() {
         const d = new Intl.DateTimeFormat('en-CA', { timeZone: 'Asia/Ho_Chi_Minh' }).format(new Date());
@@ -42,37 +107,39 @@
         const meaningWrap = document.getElementById('dailyProverbMeaningWrap');
 
         if (viEl) viEl.innerHTML = formatMultilineHtml(item.vi);
-        if (enEl) enEl.innerHTML = formatMultilineHtml(item.en);
+        if (enEl) {
+            const collocHtml = item.collocation
+                ? `<div class="mt-2 inline-flex flex-wrap items-center justify-center gap-1.5 px-2.5 py-0.5 rounded-full bg-[#EFE6D2] dark:bg-slate-800 text-[#6E542B] dark:text-amber-300 text-[11px] font-bold"><span>Collocation:</span><span>${escapeHtml(item.collocation)}</span></div>`
+                : '';
+            enEl.innerHTML = `<div>${formatMultilineHtml(item.en)}</div>${collocHtml}`;
+        }
         if (typeEl) {
-            typeEl.textContent = item.type === 'ca dao' ? 'Ca dao Việt Nam' : 'Tục ngữ Việt Nam';
+            typeEl.textContent = item.collocation ? 'Idiom & Collocation' : (item.type === 'ca dao' ? 'Ca dao Việt Nam' : 'Tục ngữ Việt Nam');
         }
         if (meaningEl) meaningEl.textContent = item.meaning_vi || '';
         if (meaningWrap) meaningWrap.classList.add('hidden');
     }
 
     async function initDailyProverb() {
+        const idx = getTodaySeed() % IDIOM_CURATED.length;
+        renderProverb(IDIOM_CURATED[idx]);
         try {
             const list = await loadProverbs();
-            if (!list.length) return;
-            const idx = getTodaySeed() % list.length;
-            renderProverb(list[idx]);
             const vaultBtnLabel = document.getElementById('dailyProverbVaultCountLabel');
-            if (vaultBtnLabel) vaultBtnLabel.textContent = `Kho ${list.length.toLocaleString('vi-VN')} câu`;
+            if (vaultBtnLabel) vaultBtnLabel.textContent = `Kho ${IDIOM_CURATED.length} Idiom · ${list.length.toLocaleString('vi-VN')} câu`;
         } catch (err) {
-            console.warn('[VietProverbs] Load failed:', err && err.message);
+            console.warn('[VietProverbs] Vault preload note:', err && err.message);
         }
     }
 
     window.nextDailyProverb = async function () {
-        try {
-            const list = await loadProverbs();
-            if (!list.length) return;
-            let idx = Math.floor(Math.random() * list.length);
-            if (currentProverb && list.length > 1 && list[idx].id === currentProverb.id) {
-                idx = (idx + 1) % list.length;
-            }
-            renderProverb(list[idx]);
-        } catch (e) {}
+        const list = IDIOM_CURATED;
+        if (!list.length) return;
+        let idx = Math.floor(Math.random() * list.length);
+        if (currentProverb && list.length > 1 && list[idx].id === currentProverb.id) {
+            idx = (idx + 1) % list.length;
+        }
+        renderProverb(list[idx]);
     };
 
     window.toggleDailyProverbMeaning = function () {
@@ -102,38 +169,48 @@
         document.body.classList.add('overflow-hidden');
 
         try {
-            const list = await loadProverbs();
-            if (countEl) countEl.textContent = `${list.length.toLocaleString('vi-VN')} câu`;
+            const fullList = await loadProverbs().catch(() => []);
 
             const renderFiltered = (q) => {
+                const activeList = vaultSourceMode === 'all' ? fullList : IDIOM_CURATED;
                 const kw = (q || '').trim().toLowerCase();
                 const filtered = kw
-                    ? list.filter(x =>
+                    ? activeList.filter(x =>
                         (x.vi && x.vi.toLowerCase().includes(kw)) ||
                         (x.en && x.en.toLowerCase().includes(kw)) ||
+                        (x.collocation && x.collocation.toLowerCase().includes(kw)) ||
                         (x.meaning_vi && x.meaning_vi.toLowerCase().includes(kw))
                     )
-                    : list;
+                    : activeList;
                 const slice = filtered.slice(0, 60);
                 if (countEl) {
                     countEl.textContent = kw
                         ? `${filtered.length.toLocaleString('vi-VN')} kết quả`
-                        : `${list.length.toLocaleString('vi-VN')} câu (hiện 60 câu đầu — gõ để tìm)`;
+                        : vaultSourceMode === 'all'
+                            ? `${fullList.length.toLocaleString('vi-VN')} câu văn học (hiện 60 câu đầu — gõ để tìm)`
+                            : `${IDIOM_CURATED.length} Idiom & Collocation chuẩn bản xứ`;
                 }
+                const modeTabsHtml = `
+                    <div class="flex flex-wrap items-center gap-2 pb-2">
+                        <button type="button" data-vault-mode="idioms" style="background:${vaultSourceMode === 'idioms' ? '#1F4E68' : '#FBF4E1'};color:${vaultSourceMode === 'idioms' ? '#FFFDF8' : '#5E4B2C'};border:1px solid #D9BC84;" class="px-3 py-1.5 rounded-full text-xs font-bold cursor-pointer">Idiom &amp; Collocation chuẩn (${IDIOM_CURATED.length})</button>
+                        <button type="button" data-vault-mode="all" style="background:${vaultSourceMode === 'all' ? '#1F4E68' : '#FBF4E1'};color:${vaultSourceMode === 'all' ? '#FFFDF8' : '#5E4B2C'};border:1px solid #D9BC84;" class="px-3 py-1.5 rounded-full text-xs font-bold cursor-pointer">Kho văn học (${fullList.length.toLocaleString('vi-VN')})</button>
+                    </div>
+                `;
                 if (!slice.length) {
-                    listEl.innerHTML = '<div class="py-10 text-center text-sm text-slate-500 dark:text-slate-400">Không tìm thấy câu phù hợp.</div>';
+                    listEl.innerHTML = modeTabsHtml + '<div class="py-10 text-center text-sm text-slate-500 dark:text-slate-400">Không tìm thấy câu phù hợp.</div>';
                     return;
                 }
-                listEl.innerHTML = slice.map(item => `
+                listEl.innerHTML = modeTabsHtml + slice.map(item => `
                     <div class="p-4 rounded-xl border border-[#E6DAC3] dark:border-slate-700/80 bg-[#FBF7EE]/70 dark:bg-slate-800/50 space-y-1.5">
                         <div class="flex items-center justify-between gap-2">
-                            <span class="text-[11px] font-bold uppercase tracking-wide text-[#9A6B21] dark:text-amber-400">${item.type === 'ca dao' ? 'Ca dao' : 'Tục ngữ'}</span>
+                            <span class="text-[11px] font-bold uppercase tracking-wide text-[#9A6B21] dark:text-amber-400">${item.collocation ? 'Idiom bản xứ' : (item.type === 'ca dao' ? 'Ca dao · Dịch văn học' : 'Tục ngữ · Dịch văn học')}</span>
                             <button type="button" data-proverb-speak="${encodeURIComponent(item.en)}" class="text-xs font-semibold text-[#1F4E68] dark:text-sky-300 hover:underline cursor-pointer">
                                 <i class="fa-solid fa-volume-high mr-1"></i>Nghe
                             </button>
                         </div>
                         <p class="text-[15px] font-bold text-[#1E242B] dark:text-slate-100 leading-snug">${formatMultilineHtml(item.vi)}</p>
-                        <p class="text-[13.5px] font-medium text-[#1F4E68] dark:text-sky-200 leading-snug">${formatMultilineHtml(item.en)}</p>
+                        <p class="text-[13.5px] font-semibold text-[#1F4E68] dark:text-sky-200 leading-snug">${formatMultilineHtml(item.en)}</p>
+                        ${item.collocation ? `<p class="text-xs font-semibold text-[#9A6B21] dark:text-amber-300">Collocation: ${escapeHtml(item.collocation)}</p>` : ''}
                         ${item.meaning_vi ? `<p class="text-xs text-slate-500 dark:text-slate-400 pt-0.5">${escapeHtml(item.meaning_vi)}</p>` : ''}
                     </div>
                 `).join('');
@@ -147,6 +224,12 @@
             if (!listEl.dataset.bound) {
                 listEl.dataset.bound = '1';
                 listEl.addEventListener('click', (e) => {
+                    const modeBtn = e.target.closest('[data-vault-mode]');
+                    if (modeBtn) {
+                        vaultSourceMode = modeBtn.getAttribute('data-vault-mode') || 'idioms';
+                        renderFiltered(searchEl ? searchEl.value : '');
+                        return;
+                    }
                     const btn = e.target.closest('[data-proverb-speak]');
                     if (!btn || !('speechSynthesis' in window)) return;
                     const text = decodeURIComponent(btn.getAttribute('data-proverb-speak') || '');

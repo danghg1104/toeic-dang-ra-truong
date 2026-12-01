@@ -1096,7 +1096,7 @@
                     id,
                     topicSlug,
                     word: targetWord,
-                    type: item.pos || this.guessPosType(targetWord, item.meaning),
+                    type: item.pos || this.guessPosType(targetWord, item.meaning, cleanExEn),
                     ipaUS: item.phonetic || '/.../',
                     ipaUK: item.phonetic || '/.../',
                     vietnameseMeaning: item.meaning || '',
@@ -1114,7 +1114,7 @@
                     synonyms: derivedSynonyms,
                     antonyms: Array.isArray(item.antonyms) && item.antonyms.length ? item.antonyms : [`tránh nhầm với ${pickedDistractors[0].word}`],
                     wordFamily: [
-                        { word: targetWord, pos: item.pos || this.guessPosType(targetWord, item.meaning), meaning: item.meaning }
+                        { word: targetWord, pos: item.pos || this.guessPosType(targetWord, item.meaning, cleanExEn), meaning: item.meaning }
                     ],
                     trapAndMistake: {
                         incorrect: `Tránh nhầm "${targetWord}" với "${pickedDistractors[0].word}" (${pickedDistractors[0].meaning}).`,
@@ -1144,14 +1144,100 @@
             }
         },
 
-        guessPosType(word, meaning) {
+        guessPosType(word, meaning, example) {
             const w = String(word || '').trim().toLowerCase();
             const m = String(meaning || '').trim().toLowerCase();
+            const ex = String(example || '').trim().toLowerCase();
+            if (!w) return 'NOUN';
             if (w.includes(' ')) return 'PHRASE';
-            const lyNouns = new Set(['family', 'reply', 'supply', 'ally', 'fly', 'butterfly', 'assembly', 'jelly', 'belly', 'italy', 'july', 'monopoly', 'anomaly']);
-            if ((w.endsWith('ly') && w.length > 4 && !lyNouns.has(w)) || m.startsWith('một cách ') || /^(luôn|thường xuyên|hiếm khi|ngay lập tức)\b/.test(m)) return 'ADVERB';
-            if (m.startsWith('thuộc ') || m.startsWith('có tính ') || /^(rất |khá |đáng |dễ |khó |quan trọng|chính xác|hiệu quả|an toàn|nguy hiểm|cần thiết|hữu ích|tốt|xấu|đẹp|lớn|nhỏ|cao|thấp|nhanh|chậm|mới|cũ|nóng|lạnh|vui|buồn|bận|rảnh|sẵn sàng)\b/.test(m) || /(ful|less|ous|ive|able|ible)$/.test(w)) return 'ADJECTIVE';
-            if (/^(làm |đi |ăn |uống |nói |viết |đọc |học |chạy |mua |bán |giữ |gửi |nhận |tạo |xây |mở |đóng |bắt đầu|kết thúc|tăng |giảm |chọn |thay đổi|duyệt |phê duyệt|xác nhận|đề xuất|kiểm tra|quản lý|sử dụng|tham gia|tổ chức|hoàn thành|cung cấp|đạt |giải quyết|đồng ý|từ chối|hủy |ký |trả |thuê |mang |đặt |tìm |gặp |xem |nghe |hiểu |biết |nghĩ |muốn |cần |thích |yêu |giúp |dạy |chơi |ngủ |sống |đứng |ngồi |lấy |đưa |chuyển |chia sẻ|cải thiện|phát triển|hỗ trợ|chuẩn bị|đăng ký|thanh toán|giao |rời |đến |trở |bảo vệ|tiết kiệm|tập trung|nhớ |quên )/.test(m) || /(ize|ise|ify)$/.test(w)) return 'VERB';
+
+            // 1. High-accuracy lexicon for common irregular/short verbs & adjectives
+            const knownVerbs = new Set([
+                'give','take','make','get','go','come','see','look','know','think','want','need','like','love','hate',
+                'call','ask','tell','say','talk','speak','listen','hear','visit','stay','wait','walk','run','eat','drink',
+                'sleep','wake','work','play','study','learn','teach','read','write','buy','sell','pay','cost','spend',
+                'save','send','bring','carry','hold','keep','put','set','open','close','start','begin','finish','stop',
+                'try','help','show','find','lose','win','meet','join','leave','arrive','return','follow','choose','decide',
+                'check','fix','clean','wash','cook','drive','fly','ride','sit','stand','live','die','grow','feel','seem',
+                'become','happen','remember','forget','understand','believe','hope','wish','agree','refuse','accept',
+                'offer','prefer','expect','explain','describe','discuss','compare','confirm','cancel','approve','submit',
+                'deliver','provide','support','improve','develop','create','build','design','manage','organize','prepare',
+                'prevent','protect','reduce','increase','require','include','contain','depend','exist','appear','remain',
+                'continue','change','move','turn','pull','push','cut','break','fall','rise','raise','lift','drop','reach',
+                'pass','catch','throw','touch','smile','laugh','cry','worry','thank','invite','borrow','lend','rent','hire',
+                'sign','reply','imply','apply','comply','rely','sully','offset','underscore','reconcile','supplant',
+                'relegate','precipitate','circumscribe','mitigate','alleviate','exacerbate','corroborate','bolster',
+                'foster','curb','deter','waive','defer','concur','dispel','garner','revoke','rescind','abide','forgo',
+                'yield','strive','thrive','emerge','evolve','exceed','ensure','enable','enforce','enhance','endure',
+                'engage','entail','equip','evaluate','execute','expand','expose','extend','extract','facilitate',
+                'fluctuate','formulate','fulfill','generate','guarantee','handle','highlight','identify','illustrate',
+                'implement','indicate','influence','initiate','inspect','install','integrate','intend','interact',
+                'interpret','intervene','introduce','invest','investigate','involve','justify','launch','maintain',
+                'maximize','measure','minimize','modify','monitor','motivate','negotiate','notify','obtain','occur',
+                'operate','optimize','overcome','oversee','participate','perceive','perform','persist','persuade',
+                'postpone','predict','preserve','prioritize','proceed','produce','prohibit','promote','propose','prove',
+                'publish','purchase','pursue','qualify','quantify','react','realize','reassure','recall','receive',
+                'recognize','recommend','recover','recruit','rectify','refer','refine','reflect','reform','regain',
+                'register','regulate','reinforce','reject','relate','release','relieve','reimburse','relocate','remove',
+                'renew','renovate','repair','repeat','replace','represent','reserve','reside','resign','resist','resolve',
+                'respond','restore','restrict','retain','retire','retrieve','reveal','revise','satisfy','seek','select',
+                'separate','serve','settle','share','shrink','simplify','solve','specify','stabilize','stimulate',
+                'strengthen','streamline','stretch','succeed','suffer','suggest','summarize','supervise','sustain',
+                'tackle','terminate','testify','tolerate','translate','transmit','treat','undergo','undermine','undertake',
+                'unify','update','upgrade','uphold','utilize','validate','vary','verify','violate','warn','weigh',
+                'withdraw','withstand','engender','impugn','propitiate','extricate','buttress','preclude','inculcate',
+                'abrogate','coalesce','abjure','obviate','arrogate','desiccate','foment','gambol','attenuate',
+                'ameliorate','disseminate','equivocate','exculpate','extrapolate','obfuscate','perpetuate','prevaricate',
+                'proliferate','repudiate','substantiate','venerate','vindicate','capitulate','castigate','corrugate',
+                'denigrate','disparage','eschew','espy','exhort','expunge','glean','harangue','impede','inveigh',
+                'lampoon','malign','mollify','oscillate','palliate','placate','proscribe','quell','rail','rebuke',
+                'recant','redress','refute','reprove','spurn','stymie','subvert','supersede','tout','truncate','usurp',
+                'vacillate','vilify','vitiate','malinger','quibble','winnow','gainsay'
+            ]);
+            const knownAdjs = new Set([
+                'big','small','large','tiny','huge','tall','short','long','wide','narrow','thick','thin','heavy','light',
+                'fast','slow','quick','late','new','old','young','fresh','stale','hot','warm','cool','cold','dry','wet',
+                'dirty','bright','dark','loud','quiet','soft','hard','smooth','rough','sharp','dull','sweet','sour',
+                'bitter','salty','spicy','good','bad','great','nice','fine','poor','rich','cheap','expensive','free',
+                'busy','full','empty','closed','safe','dangerous','easy','difficult','simple','complex','clear','vague',
+                'true','false','right','wrong','real','fake','happy','sad','glad','angry','mad','afraid','scared',
+                'tired','sleepy','hungry','thirsty','sick','ill','healthy','fit','strong','weak','brave','shy','proud',
+                'kind','polite','rude','honest','smart','clever','wise','silly','funny','serious','calm','nervous',
+                'anxious','excited','bored','surprised','worried','confused','friendly','orderly','user-friendly',
+                'lovely','lonely','ugly','lively','costly','timely','likely','unlikely','deadly','elderly','daily',
+                'weekly','monthly','yearly','annual','local','global','public','private','common','rare','modern',
+                'ancient','main','major','minor','ready','able','aware','sure','certain','strict','fair','equal',
+                'exact','brief','raw','vital','crucial','prime','valid','agile','adept','astute','lucid','candid',
+                'robust','scarce','subtle','tacit','viable','arid','bleak','brisk','crisp','dense','inert','lax',
+                'meager','muted','overt','placid','rigid','stark','steep','stern','stiff','swift','terse','vivid'
+            ]);
+            const lyNouns = new Set(['family','supply','ally','fly','butterfly','assembly','jelly','belly','italy','july','monopoly','anomaly']);
+
+            if (knownVerbs.has(w)) return 'VERB';
+            if (knownAdjs.has(w)) return 'ADJECTIVE';
+            if (lyNouns.has(w)) return 'NOUN';
+
+            // 2. Adverbs (-ly not in noun/adj/verb sets, or clear Vietnamese adverb meaning)
+            if ((w.endsWith('ly') && w.length > 4) || m.startsWith('một cách ') || /^(luôn|thường xuyên|hiếm khi|ngay lập tức|đột nhiên|cuối cùng|đặc biệt là|gần đây|dần dần|ngược lại|sau đó)\b/.test(m)) {
+                return 'ADVERB';
+            }
+
+            // 3. Example-sentence syntactic context (very high precision)
+            if (ex) {
+                const escW = w.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+                if (new RegExp(`\\b(to|must|can|will|should|would|may|might|could|don't|doesn't|didn't)\\s+${escW}\\b`).test(ex)) return 'VERB';
+                if (new RegExp(`\\b(a|an|the|my|your|his|her|our|their|this|that|each|every|many|several)\\s+${escW}\\b`).test(ex)) return 'NOUN';
+                if (new RegExp(`\\b(is|are|was|were|be|been|very|quite|too|so|more|most|feels?|looks?|seems?|remains?)\\s+${escW}\\b`).test(ex)) return 'ADJECTIVE';
+            }
+
+            // 4. Morphology & Vietnamese meaning cues
+            if (/(ful|less|ous|able|ible|ive|ic|al)$/.test(w) && w.length > 5 && !/(festival|hospital|capital|animal|signal|journal|manual|arrival|approval|proposal|removal|renewal|survival|trial|metal|medal|pedal|canal|panel|tunnel|material|official|individual|professional|executive|representative|objective|alternative|initiative|narrative|directive|perspective|archive|olive|motive|detective|relative|native|traffic|music|clinic|topic|public|republic|critic|mechanic|panic|picnic|fabric|plastic|classic|logic|magic|statistic|characteristic)$/.test(w)) {
+                return 'ADJECTIVE';
+            }
+            if (m.startsWith('thuộc ') || m.startsWith('có tính ') || /^(đáng |dễ |khó |quan trọng|chính xác|hiệu quả|an toàn|nguy hiểm|cần thiết|hữu ích|sẵn sàng)\b/.test(m)) return 'ADJECTIVE';
+            if (/(ize|ise|ify)$/.test(w) || /^(làm |đi |ăn |uống |nói |viết |đọc |học |chạy |mua |bán |giữ |gửi |nhận |tạo |xây |mở |đóng |bắt đầu|kết thúc|tăng |giảm |chọn |thay đổi|thay thế|duyệt |phê duyệt|xác nhận|đề xuất|kiểm tra|quản lý|sử dụng|tham gia|tổ chức|hoàn thành|cung cấp|đạt |giải quyết|đồng ý|từ chối|hủy |ký |trả |thuê |mang |đặt |tìm |gặp |xem |nghe |hiểu |biết|nghĩ|suy nghĩ|muốn|cần |thích|yêu |giúp |dạy |chơi |ngủ |sống |đứng |ngồi |lấy|đưa |chuyển |chia sẻ|cải thiện|phát triển|hỗ trợ|chuẩn bị|đăng ký|thanh toán|giao |rời |đến |trở |bảo vệ|tiết kiệm|tập trung|nhớ |quên |nhấn mạnh|bù đắp|đẩy |thăm |gọi |hỏi |kể |nhìn |dung hòa|khoanh vùng)/.test(m)) {
+                return 'VERB';
+            }
             return 'NOUN';
         },
 
@@ -1224,6 +1310,10 @@
                                 <i class="fa-solid fa-volume-high text-[11px]"></i>
                                 <span class="hidden sm:inline">Tự phát âm</span>
                             </button>
+                            <button id="btnVocabHandsFree" type="button" onclick="VocabularyEngine.toggleHandsFree()" class="px-2.5 py-1.5 rounded-xl border text-xs font-semibold flex items-center gap-1.5 transition cursor-pointer ${this.handsFreeActive ? 'bg-emerald-700 text-white border-emerald-700' : 'bg-slate-50 dark:bg-slate-800 text-slate-600 dark:text-slate-300 border-slate-200/80 dark:border-slate-700 hover:bg-slate-100'}" title="Tự động đọc, lật nghĩa và chuyển từ rảnh tay">
+                                <i class="fa-solid ${this.handsFreeActive ? 'fa-pause' : 'fa-headphones'} text-[11px]"></i>
+                                <span class="hidden sm:inline">${this.handsFreeActive ? 'Đang chạy' : 'Nghe tự động'}</span>
+                            </button>
                             <button onclick="VocabularyEngine.toggleFastStudy()" class="px-2.5 py-1.5 rounded-xl border text-xs font-semibold flex items-center gap-1.5 transition cursor-pointer ${this.fastStudyMode ? 'bg-amber-500 text-white border-amber-500' : 'bg-slate-50 dark:bg-slate-800 text-slate-600 dark:text-slate-300 border-slate-200/80 dark:border-slate-700 hover:bg-slate-100'}">
                                 <i class="fa-solid fa-bolt text-[11px]"></i>
                                 <span class="hidden sm:inline">Học nhanh</span>
@@ -1243,54 +1333,72 @@
                                 <span class="text-[11px] font-semibold text-slate-400 tabular-nums">${this.currentWords.filter(item => this.masteredWordsMap[item.id]).length}/${total} thuộc</span>
                             </div>
 
+                            <div class="vs-rail-filters" role="group" aria-label="Lọc danh sách từ">
+                                <button type="button" onclick="VocabularyEngine.setWordFilter('all')" class="vs-rail-filter-btn ${(this.wordFilter || 'all') === 'all' ? 'is-active' : ''}">Tất cả</button>
+                                <button type="button" onclick="VocabularyEngine.setWordFilter('unmastered')" class="vs-rail-filter-btn ${this.wordFilter === 'unmastered' ? 'is-active' : ''}">Chưa thuộc</button>
+                                <button type="button" onclick="VocabularyEngine.setWordFilter('mastered')" class="vs-rail-filter-btn ${this.wordFilter === 'mastered' ? 'is-active' : ''}">Đã thuộc</button>
+                            </div>
+
                             <!-- List words: vertical rail on desktop, horizontal chips on mobile -->
                             <div id="vocabWordRailList" class="vs-word-rail-list grid grid-flow-col auto-cols-[minmax(145px,1fr)] lg:grid-flow-row lg:auto-cols-auto lg:grid-cols-1 gap-1 overflow-x-auto pr-0.5 custom-scrollbar">
-                                ${this.currentWords.map((item, i) => {
-                                    const isActive = i === idx;
-                                    const isItemMastered = !!this.masteredWordsMap[item.id];
-                                    const rowCls = isActive
-                                        ? 'is-active-word bg-slate-900 text-white border-slate-900 dark:bg-indigo-600 dark:border-indigo-600 shadow-2xs'
-                                        : 'bg-transparent border-transparent text-slate-600 dark:text-slate-300 hover:bg-slate-50 dark:hover:bg-slate-800/70 hover:text-slate-900';
-                                    const numCls = isActive
-                                        ? 'bg-white/15 text-white'
-                                        : 'bg-slate-100 dark:bg-slate-800 text-slate-500 dark:text-slate-400';
+                                ${(() => {
+                                    const fMode = this.wordFilter || 'all';
+                                    const filtered = this.currentWords.map((item, i) => ({ item, i })).filter(({ item }) => {
+                                        const done = !!this.masteredWordsMap[item.id];
+                                        if (fMode === 'unmastered') return !done;
+                                        if (fMode === 'mastered') return done;
+                                        return true;
+                                    });
+                                    if (!filtered.length) {
+                                        return `<div class="text-[11px] text-center py-4 px-2 text-slate-400">${fMode === 'unmastered' ? 'Tuyệt vời! Bạn đã thuộc hết bộ này.' : 'Chưa có từ nào trong mục này.'}</div>`;
+                                    }
+                                    return filtered.map(({ item, i }) => {
+                                        const isActive = i === idx;
+                                        const isItemMastered = !!this.masteredWordsMap[item.id];
+                                        const rowCls = isActive
+                                            ? 'is-active-word bg-slate-900 text-white border-slate-900 dark:bg-indigo-600 dark:border-indigo-600 shadow-2xs'
+                                            : 'bg-transparent border-transparent text-slate-600 dark:text-slate-300 hover:bg-slate-50 dark:hover:bg-slate-800/70 hover:text-slate-900';
+                                        const numCls = isActive
+                                            ? 'bg-white/15 text-white'
+                                            : 'bg-slate-100 dark:bg-slate-800 text-slate-500 dark:text-slate-400';
 
-                                    return `
-                                        <button onclick="VocabularyEngine.jumpToWord(${i})" class="w-full text-left px-2.5 py-2 rounded-xl border transition flex items-center justify-between gap-2 cursor-pointer ${rowCls}">
-                                            <div class="flex items-center gap-2 min-w-0">
-                                                <span class="w-5 h-5 rounded-md flex items-center justify-center text-[10px] font-bold shrink-0 tabular-nums ${numCls}">
-                                                    ${i + 1}
-                                                </span>
-                                                <span class="text-xs truncate ${isActive ? 'font-bold' : 'font-medium'}">${item.word}</span>
-                                            </div>
-                                            ${isItemMastered ? `<i class="fa-solid fa-check text-[10px] shrink-0 ${isActive ? 'text-emerald-300' : 'text-emerald-600'}"></i>` : ''}
-                                        </button>
-                                    `;
-                                }).join('')}
+                                        return `
+                                            <button onclick="VocabularyEngine.jumpToWord(${i})" class="w-full text-left px-2.5 py-2 rounded-xl border transition flex items-center justify-between gap-2 cursor-pointer ${rowCls}">
+                                                <div class="flex items-center gap-2 min-w-0">
+                                                    <span class="w-5 h-5 rounded-md flex items-center justify-center text-[10px] font-bold shrink-0 tabular-nums ${numCls}">
+                                                        ${i + 1}
+                                                    </span>
+                                                    <span class="text-xs truncate ${isActive ? 'font-bold' : 'font-medium'}">${item.word}</span>
+                                                </div>
+                                                ${isItemMastered ? `<i class="fa-solid fa-check text-[10px] shrink-0 ${isActive ? 'text-emerald-300' : 'text-emerald-600'}"></i>` : ''}
+                                            </button>
+                                        `;
+                                    }).join('');
+                                })()}
                             </div>
                         </div>
 
                         <!-- CỘT PHẢI: 5-TAB LEARNING WORKSPACE -->
                         <div class="lg:col-span-9 space-y-3.5">
-                            <!-- Minimalist Segmented Control Bar -->
-                            <div class="bg-slate-100/90 dark:bg-slate-800/80 rounded-xl p-1 border border-slate-200/70 dark:border-slate-700/70 flex items-center gap-1 overflow-x-auto">
-                                <button onclick="VocabularyEngine.switchStudyTab('word')" class="flex-1 py-1.5 px-3 rounded-lg text-xs font-semibold flex items-center justify-center gap-1.5 transition shrink-0 cursor-pointer ${this.activeStudyTab === 'word' ? 'bg-white dark:bg-slate-900 text-slate-900 dark:text-white shadow-2xs' : 'text-slate-500 dark:text-slate-400 hover:text-slate-800 dark:hover:text-slate-200'}">
+                            <!-- Minimalist Underline Tab Bar -->
+                            <div class="vs-underline-tabs flex items-center gap-1 overflow-x-auto">
+                                <button onclick="VocabularyEngine.switchStudyTab('word')" class="vs-tab-btn ${this.activeStudyTab === 'word' ? 'is-active' : ''}">
                                     <i class="fa-regular fa-clone text-[11px]"></i>
                                     <span>Thẻ từ</span>
                                 </button>
-                                <button onclick="VocabularyEngine.switchStudyTab('lesson')" class="flex-1 py-1.5 px-3 rounded-lg text-xs font-semibold flex items-center justify-center gap-1.5 transition shrink-0 cursor-pointer ${this.activeStudyTab === 'lesson' ? 'bg-white dark:bg-slate-900 text-slate-900 dark:text-white shadow-2xs' : 'text-slate-500 dark:text-slate-400 hover:text-slate-800 dark:hover:text-slate-200'}">
+                                <button onclick="VocabularyEngine.switchStudyTab('lesson')" class="vs-tab-btn ${this.activeStudyTab === 'lesson' ? 'is-active' : ''}">
                                     <i class="fa-solid fa-book-open text-[11px]"></i>
                                     <span>Bài học</span>
                                 </button>
-                                <button onclick="VocabularyEngine.switchStudyTab('quiz')" class="flex-1 py-1.5 px-3 rounded-lg text-xs font-semibold flex items-center justify-center gap-1.5 transition shrink-0 cursor-pointer ${this.activeStudyTab === 'quiz' ? 'bg-white dark:bg-slate-900 text-slate-900 dark:text-white shadow-2xs' : 'text-slate-500 dark:text-slate-400 hover:text-slate-800 dark:hover:text-slate-200'}">
+                                <button onclick="VocabularyEngine.switchStudyTab('quiz')" class="vs-tab-btn ${this.activeStudyTab === 'quiz' ? 'is-active' : ''}">
                                     <i class="fa-regular fa-circle-check text-[11px]"></i>
                                     <span>Quiz</span>
                                 </button>
-                                <button onclick="VocabularyEngine.switchStudyTab('spelling')" class="flex-1 py-1.5 px-3 rounded-lg text-xs font-semibold flex items-center justify-center gap-1.5 transition shrink-0 cursor-pointer ${this.activeStudyTab === 'spelling' ? 'bg-white dark:bg-slate-900 text-slate-900 dark:text-white shadow-2xs' : 'text-slate-500 dark:text-slate-400 hover:text-slate-800 dark:hover:text-slate-200'}">
+                                <button onclick="VocabularyEngine.switchStudyTab('spelling')" class="vs-tab-btn ${this.activeStudyTab === 'spelling' ? 'is-active' : ''}">
                                     <i class="fa-regular fa-keyboard text-[11px]"></i>
                                     <span>Chính tả</span>
                                 </button>
-                                <button onclick="VocabularyEngine.switchStudyTab('srs')" class="flex-1 py-1.5 px-3 rounded-lg text-xs font-semibold flex items-center justify-center gap-1.5 transition shrink-0 cursor-pointer ${this.activeStudyTab === 'srs' ? 'bg-white dark:bg-slate-900 text-slate-900 dark:text-white shadow-2xs' : 'text-slate-500 dark:text-slate-400 hover:text-slate-800 dark:hover:text-slate-200'}">
+                                <button onclick="VocabularyEngine.switchStudyTab('srs')" class="vs-tab-btn ${this.activeStudyTab === 'srs' ? 'is-active' : ''}">
                                     <i class="fa-solid fa-chart-simple text-[11px]"></i>
                                     <span>Đánh giá</span>
                                 </button>
@@ -1397,8 +1505,8 @@
                                 </span>
                             </div>
 
-                            <div class="py-6 text-center my-auto space-y-4 relative z-[1]">
-                                <h2 class="text-3xl sm:text-4xl lg:text-5xl font-bold text-slate-900 dark:text-white tracking-tight">
+                            <div class="py-5 text-center my-auto space-y-3.5 relative z-[1]">
+                                <h2 class="vs-card-word-lora text-3xl sm:text-4xl lg:text-5xl font-bold text-slate-900 dark:text-white tracking-tight">
                                     ${w.word}
                                 </h2>
                                 ${(cleanIpaUS || cleanIpaUK) ? `
@@ -1419,6 +1527,9 @@
                                         <span>UK · Anh</span>
                                     </button>
                                 </div>
+                                ${primaryExample && primaryExample.en ? `
+                                    <p class="vs-card-cloze">“${primaryExample.en.replace(new RegExp(String(w.word || '').replace(/[.*+?^${}()|[\]\\]/g, '\\$&'), 'ig'), '_____')}”</p>
+                                ` : ''}
                             </div>
 
                             <div class="pt-3 border-t border-slate-200/70 dark:border-slate-700/70 flex items-center justify-between gap-3 relative z-[1]">
@@ -1445,9 +1556,12 @@
                             </div>
 
                             <div class="flex-1 min-h-0 overflow-y-auto custom-scrollbar space-y-3 py-4 text-left my-auto pr-0.5 relative z-[1]">
-                                <div class="p-3.5 rounded-xl bg-slate-50 dark:bg-slate-800/60 border border-slate-200/70 dark:border-slate-700/70 space-y-1">
-                                    <div class="text-[10px] font-bold uppercase tracking-wider text-slate-400">Định nghĩa</div>
-                                    <p class="text-xs text-slate-700 dark:text-slate-200 leading-relaxed">${w.englishDefinition}</p>
+                                <div class="p-3.5 rounded-xl bg-slate-50 dark:bg-slate-800/60 border border-slate-200/70 dark:border-slate-700/70 space-y-1.5">
+                                    <div class="text-[10px] font-bold uppercase tracking-wider text-slate-400">Nghĩa tiếng Việt</div>
+                                    <p class="text-sm font-bold text-slate-900 dark:text-white leading-relaxed">${w.vietnameseMeaning || 'Đang cập nhật nghĩa tiếng Việt'}</p>
+                                    ${(w.collocations && w.collocations[0] && w.collocations[0].phrase) ? `
+                                        <p class="text-[11.5px] text-slate-600 dark:text-slate-300">Cụm hay gặp: <strong class="text-slate-800 dark:text-slate-100">${w.collocations[0].phrase}</strong>${w.collocations[0].meaning && w.collocations[0].meaning !== w.vietnameseMeaning ? ` (${w.collocations[0].meaning})` : ''}</p>
+                                    ` : ''}
                                 </div>
 
                                 <div class="p-3.5 rounded-xl bg-slate-50 dark:bg-slate-800/60 border-l-2 border-l-emerald-500 border-y border-r border-slate-200/70 dark:border-slate-700/70 space-y-1">
@@ -1459,7 +1573,7 @@
                                 <div class="p-3 rounded-xl bg-amber-50/60 dark:bg-amber-950/20 border border-amber-200/70 dark:border-amber-900/50 text-xs text-amber-900 dark:text-amber-200 flex items-start gap-2">
                                     <i class="fa-regular fa-lightbulb text-amber-600 dark:text-amber-400 text-xs mt-0.5 shrink-0"></i>
                                     <div class="leading-relaxed">
-                                        <span class="font-semibold">Mẹo nhớ:</span> ${w.memoryHook || 'Liên hệ từ vựng với văn cảnh giao tiếp và công việc hàng ngày.'}
+                                        <span class="font-semibold">Mẹo nhớ:</span> ${String(w.memoryHook || 'Liên hệ từ vựng với văn cảnh giao tiếp và công việc hàng ngày.').replace(/^mẹo nhớ\s*:\s*/i, '')}
                                     </div>
                                 </div>
                             </div>
@@ -1992,6 +2106,7 @@
         },
 
         switchStudyTab(tabName) {
+            if (tabName !== 'word') this.stopHandsFree();
             this.activeStudyTab = tabName;
             this.renderStudyWorkspace();
         },
@@ -2060,6 +2175,56 @@
             } catch (e) {}
         },
 
+        setWordFilter(mode) {
+            this.wordFilter = mode || 'all';
+            this.renderStudyWorkspace();
+        },
+
+        stopHandsFree() {
+            this.handsFreeActive = false;
+            if (this._hfTimer1) { clearTimeout(this._hfTimer1); this._hfTimer1 = null; }
+            if (this._hfTimer2) { clearTimeout(this._hfTimer2); this._hfTimer2 = null; }
+        },
+
+        toggleHandsFree() {
+            if (this.handsFreeActive) {
+                this.stopHandsFree();
+                this.renderStudyWorkspace();
+                if (typeof showToast === 'function') showToast('Đã tắt chế độ Nghe tự động.');
+                return;
+            }
+            this.activeStudyTab = 'word';
+            this.handsFreeActive = true;
+            this.isFlipped = false;
+            this.renderStudyWorkspace();
+            if (typeof showToast === 'function') showToast('🎧 Đang chạy Nghe tự động (đọc → lật nghĩa → chuyển từ).');
+            this._runHandsFreeStep();
+        },
+
+        _runHandsFreeStep() {
+            if (!this.handsFreeActive) return;
+            const w = this.currentWords[this.currentWordIndex];
+            if (!w) { this.stopHandsFree(); this.renderStudyWorkspace(); return; }
+            this.speakWord(w.word, 'US');
+            this._hfTimer1 = setTimeout(() => {
+                if (!this.handsFreeActive) return;
+                if (!this.isFlipped) this.flipCard();
+                this._hfTimer2 = setTimeout(() => {
+                    if (!this.handsFreeActive) return;
+                    if (this.currentWordIndex < this.currentWords.length - 1) {
+                        this.currentWordIndex++;
+                        this.isFlipped = false;
+                        this.renderStudyWorkspace();
+                        this._runHandsFreeStep();
+                    } else {
+                        this.stopHandsFree();
+                        this.renderStudyWorkspace();
+                        if (typeof showToast === 'function') showToast('🎉 Đã nghe xong toàn bộ chủ đề này!');
+                    }
+                }, 2200);
+            }, 1600);
+        },
+
         markMastered() {
             const w = this.currentWords[this.currentWordIndex];
             this.masteredWordsMap[w.id] = true;
@@ -2067,13 +2232,34 @@
             this.saveState();
             this.playFeedbackAudio(true);
 
+            // Ấn Triện Đỏ Son mini "THUỘC" trên sân khấu thẻ
+            const stage = document.querySelector('#view-vocab-study .vs-study-stage') || document.getElementById('flashcard3DFlipper');
+            if (stage) {
+                const oldStamp = stage.querySelector('.vs-master-seal');
+                if (oldStamp) oldStamp.remove();
+                const stamp = document.createElement('div');
+                stamp.className = 'vs-master-seal';
+                stamp.textContent = 'THUỘC';
+                stage.appendChild(stamp);
+            }
+
+            this._sessionMasteredStreak = (this._sessionMasteredStreak || 0) + 1;
+            const streak = this._sessionMasteredStreak;
+
             if (window.state) {
                 window.state.xp = (window.state.xp || 0) + 5;
                 window.state.vocabLearned = (window.state.vocabLearned || 0) + 1;
                 if (typeof updateDashboardMetrics === 'function') updateDashboardMetrics();
             }
 
-            if (window.SoiMayCompanion) {
+            if (streak % 5 === 0 && typeof showToast === 'function') {
+                const sayings = [
+                    `🏮 Tích tiểu thành đại — Đã thuộc liên tiếp ${streak} từ!`,
+                    `🏮 Nước chảy đá mòn — Chuỗi ${streak} từ thuộc chắc!`,
+                    `🏮 Có công mài sắt — ${streak} từ liên tiếp gọn gàng!`
+                ];
+                showToast(sayings[Math.floor((streak / 5) - 1) % sayings.length]);
+            } else if (window.SoiMayCompanion) {
                 window.SoiMayCompanion.celebrate(`Tuyệt vời! Thuộc từ "${w.word}"!`);
             } else if (typeof showToast === 'function') {
                 showToast(`✨ Đã ghi nhận thuộc từ: "${w.word}"`);
@@ -2086,7 +2272,7 @@
                 window.PersonalizedRoadmapEngine.syncCefrCredits();
             }
 
-            setTimeout(() => this.nextWord(), 400);
+            setTimeout(() => this.nextWord(), 420);
         },
 
         markUnmastered() {

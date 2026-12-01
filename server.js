@@ -557,7 +557,7 @@ function isPrivateStaticPath(requestPath) {
     // consumed by the browser are public; /public/data and other nested data paths stay private.
     if (dataSegmentIndex !== 0) return true;
     const dataPath = lower.slice(1);
-    const publicRootDataFiles = new Set(['dictionary_lexicon.json', 'dictionary_lemmas.json', 'ca_dao_tuc_ngu_vi_en.json']);
+    const publicRootDataFiles = new Set(['dictionary_lexicon.json', 'dictionary_lemmas.json', 'ca_dao_tuc_ngu_vi_en.json', 'announcements.json']);
     const publicDataDirectories = new Set(['ocr_lang', 'ets2026', 'dailydictation']);
     if (dataPath.length === 0) return true;
     if (dataPath.length === 1 && publicRootDataFiles.has(dataPath[0])) return false;

@@ -5820,3 +5820,305 @@ html.viet-zen-mode .gms-book::after,
 html.viet-zen-mode .gms-col--guide::before {
     display: none !important;
 }
+
+/* ========================================================================== */
+/* PHASE 3 VOCAB STUDY ROOM: GIẤY DÓ, UNDERLINE TABS, RAIL FILTER & SEAL      */
+/* ========================================================================== */
+html:not(.dark) #view-vocabulary-study .vs-word-rail-card,
+html:not(.dark) #view-vocabulary-study .vs-study-stage,
+html:not(.dark) #view-vocabulary-study .bg-white\/95 {
+    background: #FFFDF8 !important;
+    border-color: #E6DAC3 !important;
+}
+html:not(.dark) #view-vocabulary-study .flashcard-face-front,
+html:not(.dark) #view-vocabulary-study .flashcard-face-back {
+    background: linear-gradient(180deg, #FFFDF8 0%, #FBF5E6 100%) !important;
+    border-color: #DFC99B !important;
+}
+html.dark #view-vocabulary-study .vs-word-rail-card,
+html.dark #view-vocabulary-study .vs-study-stage,
+html.dark #view-vocabulary-study .bg-white\/95 {
+    background: #161B22 !important;
+    border-color: rgba(212, 175, 55, 0.22) !important;
+}
+html.dark #view-vocabulary-study .flashcard-face-front,
+html.dark #view-vocabulary-study .flashcard-face-back {
+    background: #11151B !important;
+    border-color: rgba(212, 175, 55, 0.26) !important;
+}
+html.dark .flashcard-face-back [class*="bg-amber-50"],
+body.zen-focus-active .flashcard-face-back [class*="bg-amber-50"] {
+    background: rgba(217, 119, 6, 0.16) !important;
+    border-color: rgba(251, 191, 36, 0.3) !important;
+    color: #FDE68A !important;
+}
+
+/* Rail mini filter pills */
+.vs-rail-filters {
+    display: flex;
+    gap: 4px;
+    padding: 2px;
+    border-radius: 10px;
+    background: #F4ECDC;
+}
+html.dark .vs-rail-filters,
+body.zen-focus-active .vs-rail-filters {
+    background: #1E293B;
+}
+.vs-rail-filter-btn {
+    flex: 1;
+    padding: 4px 6px;
+    border-radius: 8px;
+    font-size: 11px;
+    font-weight: 700;
+    color: #6E542B;
+    background: transparent;
+    cursor: pointer;
+    transition: all 0.15s ease;
+    white-space: nowrap;
+}
+.vs-rail-filter-btn.is-active {
+    background: #FFFDF8;
+    color: #1F4E68;
+    box-shadow: 0 1px 3px rgba(28, 25, 23, 0.08);
+}
+html.dark .vs-rail-filter-btn,
+body.zen-focus-active .vs-rail-filter-btn { color: #94A3B8; }
+html.dark .vs-rail-filter-btn.is-active,
+body.zen-focus-active .vs-rail-filter-btn.is-active {
+    background: #0F172A;
+    color: #FCD34D;
+}
+
+/* Active word highlight: Men Gốm + left crimson accent */
+html:not(.dark) #vocabWordRailList .is-active-word {
+    background: #1F4E68 !important;
+    border-color: #1F4E68 !important;
+    color: #FFFDF8 !important;
+    box-shadow: inset 3px 0 0 #A83822;
+}
+
+/* Minimalist Underline Tab Bar */
+.vs-underline-tabs {
+    border-bottom: 1.5px solid #E6DAC3;
+    padding: 0 4px;
+}
+html.dark .vs-underline-tabs,
+body.zen-focus-active .vs-underline-tabs {
+    border-bottom-color: rgba(212, 175, 55, 0.2);
+}
+.vs-tab-btn {
+    flex: 1;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    padding: 9px 12px;
+    font-size: 12.5px;
+    font-weight: 700;
+    color: #7A6648;
+    background: transparent;
+    border-bottom: 2.5px solid transparent;
+    margin-bottom: -1.5px;
+    white-space: nowrap;
+    flex-shrink: 0;
+    cursor: pointer;
+    transition: color 0.16s ease, border-color 0.16s ease;
+}
+.vs-tab-btn:hover { color: #1F4E68; }
+.vs-tab-btn.is-active {
+    color: #1F4E68;
+    border-bottom-color: #1F4E68;
+}
+html.dark .vs-tab-btn,
+body.zen-focus-active .vs-tab-btn { color: #94A3B8; }
+html.dark .vs-tab-btn.is-active,
+body.zen-focus-active .vs-tab-btn.is-active {
+    color: #FCD34D;
+    border-bottom-color: #FCD34D;
+}
+
+/* Flashcard Lora typography & cloaked context sentence */
+.vs-card-word-lora {
+    font-family: 'Lora', Georgia, serif !important;
+}
+.vs-card-cloze {
+    font-size: 12.5px;
+    font-style: italic;
+    color: #7A6648;
+    max-width: 440px;
+    margin: 4px auto 0;
+    line-height: 1.5;
+}
+html.dark .vs-card-cloze,
+body.zen-focus-active .vs-card-cloze { color: #94A3B8; }
+
+/* Ấn Triện Đỏ Son mini "THUỘC" animation */
+.vs-master-seal {
+    position: absolute;
+    top: 18px;
+    right: 20px;
+    z-index: 30;
+    padding: 5px 11px;
+    border: 2.5px solid #A83822;
+    outline: 1px solid rgba(168, 56, 34, 0.35);
+    outline-offset: -4px;
+    border-radius: 7px;
+    background: rgba(255, 253, 248, 0.92);
+    color: #A83822;
+    font-family: 'Lora', Georgia, serif;
+    font-size: 13px;
+    font-weight: 900;
+    letter-spacing: 0.08em;
+    pointer-events: none;
+    animation: vsSealStamp 0.36s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+@keyframes vsSealStamp {
+    0% { opacity: 0; transform: scale(1.7) rotate(-14deg); }
+    60% { opacity: 1; transform: scale(0.95) rotate(-6deg); }
+    100% { opacity: 1; transform: scale(1) rotate(-6deg); }
+}
+
+/* Account dropdown Tải App item override (overrides legacy red pill) */
+#sanhMemberProfileMenu #btnPwaHeaderInstall {
+    display: flex !important;
+    width: 100% !important;
+    background: transparent !important;
+    color: #1E293B !important;
+    box-shadow: none !important;
+    padding: 8px 12px !important;
+    border-radius: 12px !important;
+    min-height: 0 !important;
+    font-size: 12px !important;
+}
+#sanhMemberProfileMenu #btnPwaHeaderInstall:hover {
+    background: #F1F5F9 !important;
+}
+html.dark #sanhMemberProfileMenu #btnPwaHeaderInstall {
+    color: #E2E8F0 !important;
+}
+html.dark #sanhMemberProfileMenu #btnPwaHeaderInstall:hover {
+    background: #1E293B !important;
+}
+
+/* Announcements Center (Bảng Cáo Thị & Cập Nhật) — solid Giấy Dó & Sơn Mài surfaces */
+.viet-ann-backdrop {
+    position: fixed;
+    inset: 0;
+    z-index: 9995;
+    background: rgba(15, 23, 42, 0.52);
+    backdrop-filter: blur(4px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 14px;
+}
+.viet-ann-backdrop.hidden { display: none !important; }
+.viet-ann-card {
+    width: 100%;
+    max-width: 520px;
+    max-height: 84vh;
+    display: flex;
+    flex-direction: column;
+    border-radius: 18px;
+    border: 1px solid #DFC99B;
+    background: #FFFDF8;
+    box-shadow: 0 24px 56px rgba(28, 25, 23, 0.25);
+    overflow: hidden;
+}
+html.dark .viet-ann-card { background: #161B22; border-color: rgba(212, 175, 55, 0.28); }
+.viet-ann-head {
+    flex-shrink: 0;
+    padding: 14px 18px;
+    border-bottom: 1px solid #E6DAC3;
+    background: #FBF6E8;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+}
+html.dark .viet-ann-head { background: #11151B; border-bottom-color: #2A323D; }
+.viet-ann-icon {
+    width: 32px;
+    height: 32px;
+    border-radius: 10px;
+    background: #A83822;
+    color: #FFFDF8;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 12px;
+    flex-shrink: 0;
+}
+.viet-ann-title {
+    font-family: 'Lora', Georgia, serif;
+    font-size: 15px;
+    font-weight: 800;
+    color: #1C1917;
+    margin: 0;
+}
+.viet-ann-sub { font-size: 11px; color: #7A6648; margin: 1px 0 0; }
+html.dark .viet-ann-title { color: #F8FAFC; }
+html.dark .viet-ann-sub { color: #94A3B8; }
+.viet-ann-mark-btn {
+    padding: 5px 10px;
+    border-radius: 8px;
+    font-size: 11px;
+    font-weight: 700;
+    color: #1F4E68;
+    background: transparent;
+    cursor: pointer;
+}
+.viet-ann-mark-btn:hover { background: #EFE6D2; }
+html.dark .viet-ann-mark-btn { color: #38BDF8; }
+html.dark .viet-ann-mark-btn:hover { background: #1E293B; }
+.viet-ann-close-btn {
+    width: 30px;
+    height: 30px;
+    border-radius: 9px;
+    border: 1px solid #DFC99B;
+    color: #5E4B2C;
+    background: #FFFDF8;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+}
+html.dark .viet-ann-close-btn { background: #1E293B; border-color: #334155; color: #CBD5E1; }
+.viet-ann-list {
+    flex: 1;
+    overflow-y: auto;
+    padding: 14px 16px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    background: #FFFDF8;
+}
+html.dark .viet-ann-list { background: #161B22; }
+.viet-ann-item {
+    width: 100%;
+    text-align: left;
+    padding: 13px 14px;
+    border-radius: 13px;
+    border: 1px solid #E6DAC3;
+    background: #FFFFFF;
+    cursor: pointer;
+    transition: border-color 0.15s ease, background 0.15s ease;
+}
+.viet-ann-item:hover { border-color: #C9A45C; }
+.viet-ann-item.is-open { border-color: #1F4E68; background: #FBF4E1; }
+html.dark .viet-ann-item { background: #11151B; border-color: #2A323D; }
+html.dark .viet-ann-item.is-open { background: #1E293B; border-color: rgba(252, 211, 77, 0.45); }
+.viet-ann-dot { width: 8px; height: 8px; border-radius: 9999px; background: #A83822; flex-shrink: 0; }
+.viet-ann-tag { padding: 2px 8px; border-radius: 9999px; font-size: 10px; font-weight: 800; background: #EFE6D2; color: #6E542B; }
+html.dark .viet-ann-tag { background: #232B35; color: #FCD34D; }
+.viet-ann-date { font-size: 11px; font-weight: 600; color: #7A6648; font-variant-numeric: tabular-nums; flex-shrink: 0; }
+html.dark .viet-ann-date { color: #94A3B8; }
+.viet-ann-item-title { font-size: 13.5px; font-weight: 800; color: #1C1917; line-height: 1.35; }
+html.dark .viet-ann-item-title { color: #F8FAFC; }
+.viet-ann-item-summary { font-size: 12px; color: #5E4B2C; margin: 4px 0 0; line-height: 1.5; }
+html.dark .viet-ann-item-summary { color: #CBD5E1; }
+.viet-ann-item-details { margin-top: 10px; padding-top: 10px; border-top: 1px dashed #DFC99B; font-size: 12px; color: #3F372C; line-height: 1.55; }
+html.dark .viet-ann-item-details { border-top-color: #334155; color: #E2E8F0; }
+.viet-ann-item-more { margin-top: 6px; font-size: 11px; font-weight: 700; color: #1F4E68; }
+html.dark .viet-ann-item-more { color: #38BDF8; }

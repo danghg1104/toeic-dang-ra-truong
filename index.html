@@ -1640,12 +1640,6 @@
 
                     <!-- Actions & Account Cluster -->
                     <div id="sanhAccountCluster" class="flex items-center gap-1.5 shrink-0">
-                        <!-- Red Tải App Button (Matches Image 1) -->
-                        <button type="button" id="btnPwaHeaderInstall" onclick="window.triggerPwaInstallPrompt && window.triggerPwaInstallPrompt()" class="inline-flex px-3.5 py-1.5 rounded-full text-white text-xs font-extrabold items-center gap-1.5 transition active:scale-95 cursor-pointer shrink-0" title="Tải App & Mở trên điện thoại">
-                            <i class="fa-solid fa-cloud-arrow-down text-xs"></i>
-                            <span>Tải App</span>
-                        </button>
-
                         <!-- Compact Search & Theme Controls (Merged from top system bar) -->
                         <button type="button" onclick="window.openMacosSpotlight && window.openMacosSpotlight()" class="w-8 h-8 rounded-full bg-stone-100 hover:bg-stone-200 dark:bg-slate-800 dark:hover:bg-slate-700 text-slate-600 dark:text-slate-300 flex items-center justify-center transition cursor-pointer shrink-0" title="Tìm nhanh mọi tính năng (Ctrl+K)" aria-label="Tìm nhanh">
                             <i class="fa-solid fa-magnifying-glass text-xs"></i>
@@ -1711,6 +1705,10 @@
                                     <button type="button" onclick="toggleDarkMode()" class="w-full flex items-center gap-2.5 px-3 py-2 rounded-xl hover:bg-slate-100 dark:hover:bg-slate-800 text-slate-800 dark:text-slate-200 text-xs font-bold transition text-left cursor-pointer">
                                         <i id="themeIcon" class="fa-regular fa-sun text-amber-500 text-xs w-4 text-center"></i>
                                         <span>Đổi giao diện Sáng / Tối</span>
+                                    </button>
+                                    <button type="button" id="btnPwaHeaderInstall" onclick="window.triggerPwaInstallPrompt && window.triggerPwaInstallPrompt(); toggleMemberProfileDropdown();" class="w-full flex items-center gap-2.5 px-3 py-2 rounded-xl hover:bg-slate-100 dark:hover:bg-slate-800 text-slate-800 dark:text-slate-200 text-xs font-bold transition text-left cursor-pointer" title="Tải App & Mở trên điện thoại">
+                                        <i class="fa-solid fa-cloud-arrow-down text-[#A83822] dark:text-rose-400 text-xs w-4 text-center"></i>
+                                        <span>Tải App về máy</span>
                                     </button>
                                     <button type="button" onclick="openAccountSettingsView()" class="w-full flex items-center gap-2.5 px-3 py-2 rounded-xl hover:bg-slate-100 dark:hover:bg-slate-800 text-slate-800 dark:text-slate-200 text-xs font-bold transition text-left cursor-pointer">
                                         <i class="fa-solid fa-sliders text-emerald-500 text-xs w-4 text-center"></i>
@@ -7891,6 +7889,7 @@
     <script src="/js/viet-proverbs-ui.js?v=20261130_v3"></script>
     <script src="/js/vocab-instant-studio.js?v=20261201_v1"></script>
     <script src="/js/grammar-micro-studio.js?v=20261201_v1"></script>
+    <script src="/js/announcements-center.js?v=20261201_v1"></script>
     <!-- Cloud Multi-User Realtime Sync (Firestore) -->
     <script type="module" src="/js/cloud-realtime-sync.js?v=studystudio_phase4_cloud"></script>
     <script>

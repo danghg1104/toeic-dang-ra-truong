@@ -194,11 +194,54 @@
                 if (ok) return true;
             }
 
+            // Fallback ổn định bằng Web Speech API (hỗ trợ cụm từ như "abide by" & offline)
+            const ttsOk = await this.playViaSpeechSynthesis(cleanText, effectiveAccent, rate, options);
+            if (ttsOk) return true;
+
             this._notifyNoHumanRecording(options);
             if (options && typeof options.onerror === 'function') {
-                options.onerror(new Error('Human recording unavailable'));
+                options.onerror(new Error('Audio playback unavailable'));
             }
             return false;
+        }
+
+        playViaSpeechSynthesis(text, accent = 'US', rate = 0.92, options = {}) {
+            return new Promise((resolve) => {
+                if (typeof window === 'undefined' || !('speechSynthesis' in window) || !text) {
+                    return resolve(false);
+                }
+                try {
+                    window.speechSynthesis.cancel();
+                    const u = new SpeechSynthesisUtterance(text);
+                    const targetLang = accent === 'UK' ? 'en-GB' : 'en-US';
+                    u.lang = targetLang;
+                    u.rate = Math.max(0.6, Math.min(1.4, Number(rate) || 0.92));
+                    const voices = window.speechSynthesis.getVoices ? window.speechSynthesis.getVoices() : [];
+                    const exact = voices.find(v => v.lang && v.lang.toLowerCase() === targetLang.toLowerCase())
+                        || voices.find(v => v.lang && v.lang.toLowerCase().startsWith('en'));
+                    if (exact) u.voice = exact;
+                    let done = false;
+                    const finish = (ok) => {
+                        if (done) return;
+                        done = true;
+                        this.isPlaying = false;
+                        resolve(ok);
+                    };
+                    u.onstart = () => {
+                        this.isPlaying = true;
+                        if (options && typeof options.onstart === 'function') options.onstart();
+                    };
+                    u.onend = () => {
+                        if (options && typeof options.onend === 'function') options.onend();
+                        finish(true);
+                    };
+                    u.onerror = () => finish(false);
+                    window.speechSynthesis.speak(u);
+                    setTimeout(() => finish(true), 6000);
+                } catch (e) {
+                    resolve(false);
+                }
+            });
         }
 
         playPronunciation(word, accent = 'US', options = {}) {
