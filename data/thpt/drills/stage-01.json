@@ -1,0 +1,1001 @@
+{
+  "stageNum": 1,
+  "difficultyTarget": "easy",
+  "primaryFormats": [
+    "announcement_cloze"
+  ],
+  "spiralMix": "100% nền tảng",
+  "unitCount": 5,
+  "units": [
+    {
+      "unitId": "thpt-2025-12_s1-announcement_cloze",
+      "sourceExamId": "thpt-2025-12",
+      "sourceTitle": "Đề Chuẩn Cấu Trúc GDPT 2018 — Bộ Mẫu Số 01",
+      "difficultyBand": "easy",
+      "questionType": "announcement_cloze",
+      "instruction": "Read the following advertisement and mark the letter A, B, C, or D on your answer sheet to indicate the option that best fits each of the numbered blanks from 1 to 6.",
+      "passageText": "FEELING STRESSED?\nHave you ever felt tired and even stressed? Diao Chan therapy and retreat\nhelps you with (1) ___. What you need is just 30 minutes (2) ___ a day. You get (3) ___\nif you need 15 minutes of foot massage. Our service is (4) ___ is convenient for\nbusinessmen. Free hot drinks are also (5) ___. From now on you must remember this\naddress: 123 Lu Bu Street, downtown area. You can (6) ___ a call at 0983850619 in\nadvance.",
+      "questions": [
+        {
+          "num": 1,
+          "stem": "",
+          "options": [
+            "relaxation",
+            "relax",
+            "relaxed",
+            "relaxing"
+          ],
+          "answerIndex": 0,
+          "subSkill": "word_formation",
+          "evidenceQuote": "Diao Chan therapy and retreat helps you with (1) ___.",
+          "explanationVi": "Chọn A (relaxation). Kiểm tra vị trí cấu trúc (sau mạo từ/tính từ cần danh từ, trước danh từ cần tính từ, bổ nghĩa động từ cần trạng từ) để chia đúng từ loại. Ngữ cảnh tại chỗ trống (1): \"Diao Chan therapy and retreat helps you with (1) ___.\". Đối chiếu từ vựng: Nhiễu D (relaxing): mang tính thư giãn.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Bẫy word_formation",
+              "noteVi": "B (relax) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy word_formation",
+              "noteVi": "C (relaxed) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "D (relaxing): mang tính thư giãn"
+            }
+          ]
+        },
+        {
+          "num": 2,
+          "stem": "",
+          "options": [
+            "massage total body",
+            "total massage body",
+            "total body massage",
+            "body massage total"
+          ],
+          "answerIndex": 2,
+          "subSkill": "word_order_or_collocation",
+          "evidenceQuote": "What you need is just 30 minutes (2) ___ a day.",
+          "explanationVi": "Chọn C (total body massage). Áp dụng trật tự cụm danh từ / tính từ tự nhiên (OSASCOMP) và ngữ pháp câu. Ngữ cảnh tại chỗ trống (2): \"What you need is just 30 minutes (2) ___ a day.\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy word_order_or_collocation",
+              "noteVi": "A (massage total body) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy word_order_or_collocation",
+              "noteVi": "B (total massage body) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_order_or_collocation",
+              "noteVi": "D (body massage total) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 3,
+          "stem": "",
+          "options": [
+            "freedom",
+            "duty-free",
+            "free of charge",
+            "feeling free"
+          ],
+          "answerIndex": 2,
+          "subSkill": "word_order_or_collocation",
+          "evidenceQuote": "You get (3) ___ if you need 15 minutes of foot massage.",
+          "explanationVi": "Chọn C (free of charge). Áp dụng trật tự cụm danh từ / tính từ tự nhiên (OSASCOMP) và ngữ pháp câu. Ngữ cảnh tại chỗ trống (3): \"You get (3) ___ if you need 15 minutes of foot massage.\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy word_order_or_collocation",
+              "noteVi": "A (freedom) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy word_order_or_collocation",
+              "noteVi": "B (duty-free) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_order_or_collocation",
+              "noteVi": "D (feeling free) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 4,
+          "stem": "",
+          "options": [
+            "available 24/7 which",
+            "available 24/7, which",
+            "available 24/7",
+            "available 24/7 that"
+          ],
+          "answerIndex": 1,
+          "subSkill": "word_order_or_collocation",
+          "evidenceQuote": "Our service is (4) ___ is convenient for businessmen.",
+          "explanationVi": "Chọn B (available 24/7, which). Áp dụng trật tự cụm danh từ / tính từ tự nhiên (OSASCOMP) và ngữ pháp câu. Ngữ cảnh tại chỗ trống (4): \"Our service is (4) ___ is convenient for businessmen.\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy word_order_or_collocation",
+              "noteVi": "A (available 24/7 which) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy word_order_or_collocation",
+              "noteVi": "C (available 24/7) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_order_or_collocation",
+              "noteVi": "D (available 24/7 that) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 5,
+          "stem": "",
+          "options": [
+            "composing",
+            "including",
+            "composed",
+            "included"
+          ],
+          "answerIndex": 3,
+          "subSkill": "verb_tense_or_reduced",
+          "evidenceQuote": "Free hot drinks are also (5) ___.",
+          "explanationVi": "Chọn D (included). Xét thì động từ hoặc rút gọn mệnh đề quan hệ (V-ing chủ động / V-ed bị động / to-V mục đích). Ngữ cảnh tại chỗ trống (5): \"Free hot drinks are also (5) ___.\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy verb_tense_or_reduced",
+              "noteVi": "A (composing) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy verb_tense_or_reduced",
+              "noteVi": "B (including) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy verb_tense_or_reduced",
+              "noteVi": "C (composed) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 6,
+          "stem": "",
+          "options": [
+            "do",
+            "change",
+            "make",
+            "dial"
+          ],
+          "answerIndex": 2,
+          "subSkill": "word_choice",
+          "evidenceQuote": "You can (6) ___ a call at 0983850619 in advance.",
+          "explanationVi": "Chọn C (make). Đối chiếu sắc thái nghĩa của 4 từ cùng từ loại để chọn từ khớp nhất với chủ đề đoạn. Ngữ cảnh tại chỗ trống (6): \"You can (6) ___ a call at 0983850619 in advance.\". Đối chiếu từ vựng: Nhiễu B (change): tiền thối lại, thay đổi | Nhiễu D (dial): bấm số gọi.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy word_choice",
+              "noteVi": "A (do) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "B (change): tiền thối lại, thay đổi"
+            },
+            {
+              "idx": 3,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "D (dial): bấm số gọi"
+            }
+          ]
+        }
+      ],
+      "spiralRole": "primary_70"
+    },
+    {
+      "unitId": "thpt-2025-13_s1-announcement_cloze",
+      "sourceExamId": "thpt-2025-13",
+      "sourceTitle": "Đề Chuẩn Cấu Trúc GDPT 2018 — Bộ Mẫu Số 02",
+      "difficultyBand": "easy",
+      "questionType": "announcement_cloze",
+      "instruction": "Read the following advertisement and mark the letter A, B, C, or D on your answer sheet to indicate the option that best fits each of the numbered blanks from 1 to 6.",
+      "passageText": "JOIN OUR CREATIVE WRITING WORKSHOP!\nDo you have a passion for (1) ____? Are you between 16 and 25 years old? Join our (2) ____.\n• (3) ____ experience required\n• Exciting weekly sessions\n• Opportunity to publish your work\n• Meet and learn from (4) ____ authors. Register now (5) ____ information.\n• Email: writershub@literature.com\n• Phone: 555-0234\n• Address: 22 Inspiration Drive, Noveltown.\n\nYou’ll get to find great literature, meet fellow scribblers and build a writing habit, (6) ____ your writing journey\nto the next level. Why wait? Enroll in our writing workshop today!",
+      "questions": [
+        {
+          "num": 1,
+          "stem": "",
+          "options": [
+            "storyteller",
+            "telling story",
+            "storytelling",
+            "teller of a story"
+          ],
+          "answerIndex": 2,
+          "subSkill": "word_order_or_collocation",
+          "evidenceQuote": "Do you have a passion for (1) ____?",
+          "explanationVi": "Chọn C (storytelling). Áp dụng trật tự cụm danh từ / tính từ tự nhiên (OSASCOMP) và ngữ pháp câu. Ngữ cảnh tại chỗ trống (1): \"Do you have a passion for (1) ____?\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy word_order_or_collocation",
+              "noteVi": "A (storyteller) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy word_order_or_collocation",
+              "noteVi": "B (telling story) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_order_or_collocation",
+              "noteVi": "D (teller of a story) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 2,
+          "stem": "",
+          "options": [
+            "Creative Writing Workshop",
+            "Writing Creative Workshop",
+            "Workshop Creative Writing",
+            "Workshop Writing Creative"
+          ],
+          "answerIndex": 0,
+          "subSkill": "word_order_or_collocation",
+          "evidenceQuote": "JOIN OUR CREATIVE WRITING WORKSHOP!",
+          "explanationVi": "Chọn A (Creative Writing Workshop). Áp dụng trật tự cụm danh từ / tính từ tự nhiên (OSASCOMP) và ngữ pháp câu. Ngữ cảnh tại chỗ trống (2): \"JOIN OUR CREATIVE WRITING WORKSHOP!\".",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Bẫy word_order_or_collocation",
+              "noteVi": "B (Writing Creative Workshop) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy word_order_or_collocation",
+              "noteVi": "C (Workshop Creative Writing) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_order_or_collocation",
+              "noteVi": "D (Workshop Writing Creative) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 3,
+          "stem": "",
+          "options": [
+            "Never",
+            "Not",
+            "Neither",
+            "No"
+          ],
+          "answerIndex": 3,
+          "subSkill": "word_choice",
+          "evidenceQuote": "• (3) ____ experience required • Exciting weekly sessions • Opportunity to publish your work • Meet and learn from (4) ____ authors.",
+          "explanationVi": "Chọn D (No). Đối chiếu sắc thái nghĩa của 4 từ cùng từ loại để chọn từ khớp nhất với chủ đề đoạn. Ngữ cảnh tại chỗ trống (3): \"• (3) ____ experience required • Exciting weekly sessions • Opportunity to publish your work • Meet and learn from (4) ____ authors.\". Đối chiếu từ vựng: Nhiễu A (Never): không bao giờ.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "A (Never): không bao giờ"
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy word_choice",
+              "noteVi": "B (Not) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy word_choice",
+              "noteVi": "C (Neither) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 4,
+          "stem": "",
+          "options": [
+            "renownedly",
+            "renown",
+            "renowned",
+            "renowning"
+          ],
+          "answerIndex": 2,
+          "subSkill": "word_formation",
+          "evidenceQuote": "• (3) ____ experience required • Exciting weekly sessions • Opportunity to publish your work • Meet and learn from (4) ____ authors.",
+          "explanationVi": "Chọn C (renowned). Kiểm tra vị trí cấu trúc (sau mạo từ/tính từ cần danh từ, trước danh từ cần tính từ, bổ nghĩa động từ cần trạng từ) để chia đúng từ loại. Ngữ cảnh tại chỗ trống (4): \"• (3) ____ experience required • Exciting weekly sessions • Opportunity to publish your work • Meet and learn from (4) ____ authors.\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy word_formation",
+              "noteVi": "A (renownedly) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy word_formation",
+              "noteVi": "B (renown) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_formation",
+              "noteVi": "D (renowning) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 5,
+          "stem": "",
+          "options": [
+            "or more",
+            "no more",
+            "for more",
+            "with more"
+          ],
+          "answerIndex": 2,
+          "subSkill": "word_choice",
+          "evidenceQuote": "Register now (5) ____ information.",
+          "explanationVi": "Chọn C (for more). Đối chiếu sắc thái nghĩa của 4 từ cùng từ loại để chọn từ khớp nhất với chủ đề đoạn. Ngữ cảnh tại chỗ trống (5): \"Register now (5) ____ information.\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy word_choice",
+              "noteVi": "A (or more) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy word_choice",
+              "noteVi": "B (no more) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_choice",
+              "noteVi": "D (with more) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 6,
+          "stem": "",
+          "options": [
+            "that take",
+            "that takes",
+            "which takes",
+            "which take"
+          ],
+          "answerIndex": 2,
+          "subSkill": "word_choice",
+          "evidenceQuote": "You’ll get to find great literature, meet fellow scribblers and build a writing habit, (6) ____ your writing journey to the next level.",
+          "explanationVi": "Chọn C (which takes). Đối chiếu sắc thái nghĩa của 4 từ cùng từ loại để chọn từ khớp nhất với chủ đề đoạn. Ngữ cảnh tại chỗ trống (6): \"You’ll get to find great literature, meet fellow scribblers and build a writing habit, (6) ____ your writing journey to the next level.\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy word_choice",
+              "noteVi": "A (that take) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy word_choice",
+              "noteVi": "B (that takes) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_choice",
+              "noteVi": "D (which take) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        }
+      ],
+      "spiralRole": "primary_70"
+    },
+    {
+      "unitId": "thpt-2025-14_s1-announcement_cloze",
+      "sourceExamId": "thpt-2025-14",
+      "sourceTitle": "Đề Chuẩn Cấu Trúc GDPT 2018 — Bộ Mẫu Số 03",
+      "difficultyBand": "easy",
+      "questionType": "announcement_cloze",
+      "instruction": "Read the following advertisement and mark the letter A, B, C, or D on your answer sheet to indicate the option that best fits each of the numbered blanks from 1 to 6.",
+      "passageText": "133 TUITION\nDo you love children? We need some tutors (1) ___ students aged 6 and 9 at 133 Duong Ba Trac, Ward 1,\nDistrict 8 this summer.\n● You will work with children full of (2) ___.\n● Good appearance is needed. Don't worry (3) ___ you have tutored before.\n● (4) ___.\nHow (5) ___? Our tutors must provide (6) ___ IDs and criminal records, and they must pass our rigorous\napplication process. If you want to know more about our process, please visit us at www.hcmctutoring.vn.",
+      "questions": [
+        {
+          "num": 1,
+          "stem": "",
+          "options": [
+            "who to assist",
+            "able to assist",
+            "who is able to assist",
+            "be able to assist"
+          ],
+          "answerIndex": 1,
+          "subSkill": "phrasal_or_collocation",
+          "evidenceQuote": "We need some tutors (1) ___ students aged 6 and 9 at 133 Duong Ba Trac, Ward 1, District 8 this summer.",
+          "explanationVi": "Chọn B (able to assist). Kiểm tra cụm động từ (phrasal verb) hoặc collocation cố định hợp ngữ cảnh. Ngữ cảnh tại chỗ trống (1): \"We need some tutors (1) ___ students aged 6 and 9 at 133 Duong Ba Trac, Ward 1, District 8 this summer.\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy phrasal_or_collocation",
+              "noteVi": "A (who to assist) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy phrasal_or_collocation",
+              "noteVi": "C (who is able to assist) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy phrasal_or_collocation",
+              "noteVi": "D (be able to assist) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 2,
+          "stem": "",
+          "options": [
+            "energizer",
+            "energetic",
+            "energy",
+            "energetically"
+          ],
+          "answerIndex": 2,
+          "subSkill": "word_formation",
+          "evidenceQuote": "● You will work with children full of (2) ___.",
+          "explanationVi": "Chọn C (energy). Kiểm tra vị trí cấu trúc (sau mạo từ/tính từ cần danh từ, trước danh từ cần tính từ, bổ nghĩa động từ cần trạng từ) để chia đúng từ loại. Ngữ cảnh tại chỗ trống (2): \"● You will work with children full of (2) ___.\". Đối chiếu từ vựng: Đúng C (energy): năng lượng, sức sống.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy word_formation",
+              "noteVi": "A (energizer) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy word_formation",
+              "noteVi": "B (energetic) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_formation",
+              "noteVi": "D (energetically) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 3,
+          "stem": "",
+          "options": [
+            "about",
+            "that",
+            "unless",
+            "if"
+          ],
+          "answerIndex": 2,
+          "subSkill": "word_choice",
+          "evidenceQuote": "Don't worry (3) ___ you have tutored before.",
+          "explanationVi": "Chọn C (unless). Đối chiếu sắc thái nghĩa của 4 từ cùng từ loại để chọn từ khớp nhất với chủ đề đoạn. Ngữ cảnh tại chỗ trống (3): \"Don't worry (3) ___ you have tutored before.\". Đối chiếu từ vựng: Đúng C (unless): trừ khi (= if ... not) | Nhiễu B (that): kia, người kia.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy word_choice",
+              "noteVi": "A (about) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "B (that): kia, người kia"
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_choice",
+              "noteVi": "D (if) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 4,
+          "stem": "",
+          "options": [
+            "Flexible working hours",
+            "Working flexible hours",
+            "Working hours flexibility",
+            "Flexibly working hours"
+          ],
+          "answerIndex": 0,
+          "subSkill": "word_order_or_collocation",
+          "evidenceQuote": "133 TUITION Do you love children?",
+          "explanationVi": "Chọn A (Flexible working hours). Áp dụng trật tự cụm danh từ / tính từ tự nhiên (OSASCOMP) và ngữ pháp câu. Ngữ cảnh tại chỗ trống (4): \"133 TUITION Do you love children?\".",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Bẫy word_order_or_collocation",
+              "noteVi": "B (Working flexible hours) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy word_order_or_collocation",
+              "noteVi": "C (Working hours flexibility) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_order_or_collocation",
+              "noteVi": "D (Flexibly working hours) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 5,
+          "stem": "",
+          "options": [
+            "you’re applying",
+            "will apply",
+            "you apply",
+            "to apply"
+          ],
+          "answerIndex": 3,
+          "subSkill": "word_choice",
+          "evidenceQuote": "Our tutors must provide (6) ___ IDs and criminal records, and they must pass our rigorous application process.",
+          "explanationVi": "Chọn D (to apply). Đối chiếu sắc thái nghĩa của 4 từ cùng từ loại để chọn từ khớp nhất với chủ đề đoạn. Ngữ cảnh tại chỗ trống (5): \"Our tutors must provide (6) ___ IDs and criminal records, and they must pass our rigorous application process.\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy word_choice",
+              "noteVi": "A (you’re applying) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy word_choice",
+              "noteVi": "B (will apply) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy word_choice",
+              "noteVi": "C (you apply) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 6,
+          "stem": "",
+          "options": [
+            "with us",
+            "us with",
+            "for us",
+            "us for"
+          ],
+          "answerIndex": 1,
+          "subSkill": "phrasal_or_collocation",
+          "evidenceQuote": "Our tutors must provide (6) ___ IDs and criminal records, and they must pass our rigorous application process.",
+          "explanationVi": "Chọn B (us with). Kiểm tra cụm động từ (phrasal verb) hoặc collocation cố định hợp ngữ cảnh. Ngữ cảnh tại chỗ trống (6): \"Our tutors must provide (6) ___ IDs and criminal records, and they must pass our rigorous application process.\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy phrasal_or_collocation",
+              "noteVi": "A (with us) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy phrasal_or_collocation",
+              "noteVi": "C (for us) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy phrasal_or_collocation",
+              "noteVi": "D (us for) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        }
+      ],
+      "spiralRole": "primary_70"
+    },
+    {
+      "unitId": "thpt-2025-15_s1-announcement_cloze",
+      "sourceExamId": "thpt-2025-15",
+      "sourceTitle": "Đề Chuẩn Cấu Trúc GDPT 2018 — Bộ Mẫu Số 06",
+      "difficultyBand": "easy",
+      "questionType": "announcement_cloze",
+      "instruction": "Read the following advertisement and mark the letter A, B, C or D on your answer sheet to indicate the option that best fits each of the numbered blanks from 1 to 6.",
+      "passageText": "MAKE MEMORIES WITH CUSTOM PHOTO BOOKS\nAre you tired of digital photos sitting on your phone or computer? Turn them into beautiful custom photo books with\nour easy-to-use platform. Our service (1) _____ you to upload, organize, and design your own photo book, creating a\nunique keepsake to treasure forever. You can (2) _____ between different layouts, themes, and covers to make your book\ntruly special. With our high-quality printing, your memories will (3) _____ vibrant and long-lasting. Plus, our photo\nbooks make great gifts for family and friends. Don't (4) _____ your memories – capture them in a book you'll love to (5)\n_____ for years to come. Start designing today and (6) _____ 20% off your first order!",
+      "questions": [
+        {
+          "num": 1,
+          "stem": "",
+          "options": [
+            "offers",
+            "allows",
+            "tells",
+            "provides"
+          ],
+          "answerIndex": 1,
+          "subSkill": "word_choice",
+          "evidenceQuote": "Our service (1) _____ you to upload, organize, and design your own photo book, creating a unique keepsake to treasure forever.",
+          "explanationVi": "Chọn B (allows). Đối chiếu sắc thái nghĩa của 4 từ cùng từ loại để chọn từ khớp nhất với chủ đề đoạn. Ngữ cảnh tại chỗ trống (1): \"Our service (1) _____ you to upload, organize, and design your own photo book, creating a unique keepsake to treasure forever.\". Đối chiếu từ vựng: Nhiễu A (offers): lời mời làm việc chính thức | Nhiễu C (tells): trình bày thông tin.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "A (offers): lời mời làm việc chính thức"
+            },
+            {
+              "idx": 2,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "C (tells): trình bày thông tin"
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_choice",
+              "noteVi": "D (provides) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 2,
+          "stem": "",
+          "options": [
+            "pick",
+            "show",
+            "decide",
+            "select"
+          ],
+          "answerIndex": 3,
+          "subSkill": "word_choice",
+          "evidenceQuote": "You can (2) _____ between different layouts, themes, and covers to make your book truly special.",
+          "explanationVi": "Chọn D (select). Đối chiếu sắc thái nghĩa của 4 từ cùng từ loại để chọn từ khớp nhất với chủ đề đoạn. Ngữ cảnh tại chỗ trống (2): \"You can (2) _____ between different layouts, themes, and covers to make your book truly special.\". Đối chiếu từ vựng: Nhiễu B (show): thể hiện năng lực | Nhiễu C (decide): Quyết định, định đoạt.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy word_choice",
+              "noteVi": "A (pick) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "B (show): thể hiện năng lực"
+            },
+            {
+              "idx": 2,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "C (decide): Quyết định, định đoạt"
+            }
+          ]
+        },
+        {
+          "num": 3,
+          "stem": "",
+          "options": [
+            "look",
+            "say",
+            "ignore",
+            "negotiate"
+          ],
+          "answerIndex": 0,
+          "subSkill": "word_choice",
+          "evidenceQuote": "With our high-quality printing, your memories will (3) _____ vibrant and long-lasting.",
+          "explanationVi": "Chọn A (look). Đối chiếu sắc thái nghĩa của 4 từ cùng từ loại để chọn từ khớp nhất với chủ đề đoạn. Ngữ cảnh tại chỗ trống (3): \"With our high-quality printing, your memories will (3) _____ vibrant and long-lasting.\". Đối chiếu từ vựng: Đúng A (look): nhìn ngắm | Nhiễu D (negotiate): Đàm phán, thương lượng.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Bẫy word_choice",
+              "noteVi": "B (say) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy word_choice",
+              "noteVi": "C (ignore) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "D (negotiate): Đàm phán, thương lượng"
+            }
+          ]
+        },
+        {
+          "num": 4,
+          "stem": "",
+          "options": [
+            "regret",
+            "keep",
+            "miss",
+            "erase"
+          ],
+          "answerIndex": 2,
+          "subSkill": "word_choice",
+          "evidenceQuote": "Don't (4) _____ your memories – capture them in a book you'll love to (5) _____ for years to come.",
+          "explanationVi": "Chọn C (miss). Đối chiếu sắc thái nghĩa của 4 từ cùng từ loại để chọn từ khớp nhất với chủ đề đoạn. Ngữ cảnh tại chỗ trống (4): \"Don't (4) _____ your memories – capture them in a book you'll love to (5) _____ for years to come.\". Đối chiếu từ vựng: Nhiễu A (regret): lấy làm tiếc (từ chối lịch sự trong thư).",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "A (regret): lấy làm tiếc (từ chối lịch sự trong thư)"
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy word_choice",
+              "noteVi": "B (keep) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_choice",
+              "noteVi": "D (erase) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 5,
+          "stem": "",
+          "options": [
+            "check",
+            "browse",
+            "flip",
+            "keep"
+          ],
+          "answerIndex": 2,
+          "subSkill": "word_choice",
+          "evidenceQuote": "Don't (4) _____ your memories – capture them in a book you'll love to (5) _____ for years to come.",
+          "explanationVi": "Chọn C (flip). Đối chiếu sắc thái nghĩa của 4 từ cùng từ loại để chọn từ khớp nhất với chủ đề đoạn. Ngữ cảnh tại chỗ trống (5): \"Don't (4) _____ your memories – capture them in a book you'll love to (5) _____ for years to come.\". Đối chiếu từ vựng: Nhiễu A (check): kiểm tra, xem lại.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "A (check): kiểm tra, xem lại"
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy word_choice",
+              "noteVi": "B (browse) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_choice",
+              "noteVi": "D (keep) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 6,
+          "stem": "",
+          "options": [
+            "receive",
+            "offer",
+            "buy",
+            "convince"
+          ],
+          "answerIndex": 0,
+          "subSkill": "word_choice",
+          "evidenceQuote": "Start designing today and (6) _____ 20% off your first order!",
+          "explanationVi": "Chọn A (receive). Đối chiếu sắc thái nghĩa của 4 từ cùng từ loại để chọn từ khớp nhất với chủ đề đoạn. Ngữ cảnh tại chỗ trống (6): \"Start designing today and (6) _____ 20% off your first order!\". Đối chiếu từ vựng: Đúng A (receive): Nhận, tiếp nhận (thư từ, thanh toán, giải thưởng, cuộc gọi) | Nhiễu B (offer): lời mời làm việc chính thức | Nhiễu C (buy): mua sắm hàng hóa | Nhiễu D (convince): thuyết phục đối tác mua hàng.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "B (offer): lời mời làm việc chính thức"
+            },
+            {
+              "idx": 2,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "C (buy): mua sắm hàng hóa"
+            },
+            {
+              "idx": 3,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "D (convince): thuyết phục đối tác mua hàng"
+            }
+          ]
+        }
+      ],
+      "spiralRole": "primary_70"
+    },
+    {
+      "unitId": "thpt-2025-16_s1-announcement_cloze",
+      "sourceExamId": "thpt-2025-16",
+      "sourceTitle": "Đề Chuẩn Cấu Trúc GDPT 2018 — Bộ Mẫu Số 07",
+      "difficultyBand": "easy",
+      "questionType": "announcement_cloze",
+      "instruction": "Read the following advertisement and mark the letter A, B, C or D on your answer sheet to indicate the option that best fits each of the numbered blanks from 1 to 6:",
+      "passageText": "DISCOVER HEALTHY EATING\nWant to eat better but don’t know where to start? Our healthy eating app (1)_____ you with recipes, meal\nplans, and shopping lists that are easy to follow. Whether you’re (2)_____ to lose weight, gain muscle, or just\nimprove your overall well-being, we’ve got you covered. You can customize your meals based on your dietary\npreferences, and all our recipes (3)_____ natural, whole foods. Start today and see how (4)_____ a few small\nchanges can make a big difference. Sign (5)_____ for free, and gain access to hundreds of healthy recipes.\nEating well has never been (6)_____!",
+      "questions": [
+        {
+          "num": 1,
+          "stem": "",
+          "options": [
+            "guides",
+            "guided",
+            "had guided",
+            "has guided"
+          ],
+          "answerIndex": 0,
+          "subSkill": "word_choice",
+          "evidenceQuote": "Our healthy eating app (1)_____ you with recipes, meal plans, and shopping lists that are easy to follow.",
+          "explanationVi": "Chọn A (guides). Đối chiếu sắc thái nghĩa của 4 từ cùng từ loại để chọn từ khớp nhất với chủ đề đoạn. Ngữ cảnh tại chỗ trống (1): \"Our healthy eating app (1)_____ you with recipes, meal plans, and shopping lists that are easy to follow.\". Đối chiếu từ vựng: Đúng A (guides): hướng dẫn chỉ dẫn thao tác.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Bẫy word_choice",
+              "noteVi": "B (guided) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy word_choice",
+              "noteVi": "C (had guided) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_choice",
+              "noteVi": "D (has guided) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 2,
+          "stem": "",
+          "options": [
+            "teaching",
+            "being",
+            "kissing",
+            "hoping"
+          ],
+          "answerIndex": 3,
+          "subSkill": "verb_tense_or_reduced",
+          "evidenceQuote": "Whether you’re (2)_____ to lose weight, gain muscle, or just improve your overall well-being, we’ve got you covered.",
+          "explanationVi": "Chọn D (hoping). Xét thì động từ hoặc rút gọn mệnh đề quan hệ (V-ing chủ động / V-ed bị động / to-V mục đích). Ngữ cảnh tại chỗ trống (2): \"Whether you’re (2)_____ to lose weight, gain muscle, or just improve your overall well-being, we’ve got you covered.\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy verb_tense_or_reduced",
+              "noteVi": "A (teaching) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy verb_tense_or_reduced",
+              "noteVi": "B (being) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy verb_tense_or_reduced",
+              "noteVi": "C (kissing) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 3,
+          "stem": "",
+          "options": [
+            "uses",
+            "using",
+            "use",
+            "used"
+          ],
+          "answerIndex": 2,
+          "subSkill": "word_choice",
+          "evidenceQuote": "You can customize your meals based on your dietary preferences, and all our recipes (3)_____ natural, whole foods.",
+          "explanationVi": "Chọn C (use). Đối chiếu sắc thái nghĩa của 4 từ cùng từ loại để chọn từ khớp nhất với chủ đề đoạn. Ngữ cảnh tại chỗ trống (3): \"You can customize your meals based on your dietary preferences, and all our recipes (3)_____ natural, whole foods.\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy word_choice",
+              "noteVi": "A (uses) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy word_choice",
+              "noteVi": "B (using) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_choice",
+              "noteVi": "D (used) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 4,
+          "stem": "",
+          "options": [
+            "exciting",
+            "confusing",
+            "easy",
+            "difficult"
+          ],
+          "answerIndex": 2,
+          "subSkill": "word_choice",
+          "evidenceQuote": "Start today and see how (4)_____ a few small changes can make a big difference.",
+          "explanationVi": "Chọn C (easy). Đối chiếu sắc thái nghĩa của 4 từ cùng từ loại để chọn từ khớp nhất với chủ đề đoạn. Ngữ cảnh tại chỗ trống (4): \"Start today and see how (4)_____ a few small changes can make a big difference.\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy word_choice",
+              "noteVi": "A (exciting) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy word_choice",
+              "noteVi": "B (confusing) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_choice",
+              "noteVi": "D (difficult) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 5,
+          "stem": "",
+          "options": [
+            "off",
+            "with",
+            "up",
+            "on"
+          ],
+          "answerIndex": 2,
+          "subSkill": "word_choice",
+          "evidenceQuote": "Sign (5)_____ for free, and gain access to hundreds of healthy recipes.",
+          "explanationVi": "Chọn C (up). Đối chiếu sắc thái nghĩa của 4 từ cùng từ loại để chọn từ khớp nhất với chủ đề đoạn. Ngữ cảnh tại chỗ trống (5): \"Sign (5)_____ for free, and gain access to hundreds of healthy recipes.\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy word_choice",
+              "noteVi": "A (off) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy word_choice",
+              "noteVi": "B (with) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_choice",
+              "noteVi": "D (on) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 6,
+          "stem": "",
+          "options": [
+            "simple",
+            "simplest",
+            "simpler",
+            "more simple"
+          ],
+          "answerIndex": 2,
+          "subSkill": "word_choice",
+          "evidenceQuote": "Eating well has never been (6)_____!",
+          "explanationVi": "Chọn C (simpler). Đối chiếu sắc thái nghĩa của 4 từ cùng từ loại để chọn từ khớp nhất với chủ đề đoạn. Ngữ cảnh tại chỗ trống (6): \"Eating well has never been (6)_____!\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy word_choice",
+              "noteVi": "A (simple) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy word_choice",
+              "noteVi": "B (simplest) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_choice",
+              "noteVi": "D (more simple) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        }
+      ],
+      "spiralRole": "primary_70"
+    }
+  ]
+}

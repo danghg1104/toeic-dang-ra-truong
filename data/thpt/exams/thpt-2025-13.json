@@ -1,0 +1,1325 @@
+{
+  "examId": "thpt-2025-13",
+  "title": "Đề Chuẩn Cấu Trúc GDPT 2018 — Bộ Mẫu Số 02",
+  "year": 2025,
+  "sourceType": "de_chuan_2025",
+  "difficultyBand": "easy",
+  "durationMinutes": 50,
+  "totalQuestions": 40,
+  "fingerprint": "ee1258c5f45c",
+  "sections": [
+    {
+      "sectionId": "s1-announcement_cloze",
+      "questionType": "announcement_cloze",
+      "questionRange": [
+        1,
+        6
+      ],
+      "instruction": "Read the following advertisement and mark the letter A, B, C, or D on your answer sheet to indicate the option that best fits each of the numbered blanks from 1 to 6.",
+      "passageText": "JOIN OUR CREATIVE WRITING WORKSHOP!\nDo you have a passion for (1) ____? Are you between 16 and 25 years old? Join our (2) ____.\n• (3) ____ experience required\n• Exciting weekly sessions\n• Opportunity to publish your work\n• Meet and learn from (4) ____ authors. Register now (5) ____ information.\n• Email: writershub@literature.com\n• Phone: 555-0234\n• Address: 22 Inspiration Drive, Noveltown.\n\nYou’ll get to find great literature, meet fellow scribblers and build a writing habit, (6) ____ your writing journey\nto the next level. Why wait? Enroll in our writing workshop today!",
+      "questions": [
+        {
+          "num": 1,
+          "stem": "",
+          "options": [
+            "storyteller",
+            "telling story",
+            "storytelling",
+            "teller of a story"
+          ],
+          "answerIndex": 2,
+          "subSkill": "word_order_or_collocation",
+          "evidenceQuote": "Do you have a passion for (1) ____?",
+          "explanationVi": "Chọn C (storytelling). Áp dụng trật tự cụm danh từ / tính từ tự nhiên (OSASCOMP) và ngữ pháp câu. Ngữ cảnh tại chỗ trống (1): \"Do you have a passion for (1) ____?\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy word_order_or_collocation",
+              "noteVi": "A (storyteller) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy word_order_or_collocation",
+              "noteVi": "B (telling story) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_order_or_collocation",
+              "noteVi": "D (teller of a story) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 2,
+          "stem": "",
+          "options": [
+            "Creative Writing Workshop",
+            "Writing Creative Workshop",
+            "Workshop Creative Writing",
+            "Workshop Writing Creative"
+          ],
+          "answerIndex": 0,
+          "subSkill": "word_order_or_collocation",
+          "evidenceQuote": "JOIN OUR CREATIVE WRITING WORKSHOP!",
+          "explanationVi": "Chọn A (Creative Writing Workshop). Áp dụng trật tự cụm danh từ / tính từ tự nhiên (OSASCOMP) và ngữ pháp câu. Ngữ cảnh tại chỗ trống (2): \"JOIN OUR CREATIVE WRITING WORKSHOP!\".",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Bẫy word_order_or_collocation",
+              "noteVi": "B (Writing Creative Workshop) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy word_order_or_collocation",
+              "noteVi": "C (Workshop Creative Writing) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_order_or_collocation",
+              "noteVi": "D (Workshop Writing Creative) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 3,
+          "stem": "",
+          "options": [
+            "Never",
+            "Not",
+            "Neither",
+            "No"
+          ],
+          "answerIndex": 3,
+          "subSkill": "word_choice",
+          "evidenceQuote": "• (3) ____ experience required • Exciting weekly sessions • Opportunity to publish your work • Meet and learn from (4) ____ authors.",
+          "explanationVi": "Chọn D (No). Đối chiếu sắc thái nghĩa của 4 từ cùng từ loại để chọn từ khớp nhất với chủ đề đoạn. Ngữ cảnh tại chỗ trống (3): \"• (3) ____ experience required • Exciting weekly sessions • Opportunity to publish your work • Meet and learn from (4) ____ authors.\". Đối chiếu từ vựng: Nhiễu A (Never): không bao giờ.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "A (Never): không bao giờ"
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy word_choice",
+              "noteVi": "B (Not) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy word_choice",
+              "noteVi": "C (Neither) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 4,
+          "stem": "",
+          "options": [
+            "renownedly",
+            "renown",
+            "renowned",
+            "renowning"
+          ],
+          "answerIndex": 2,
+          "subSkill": "word_formation",
+          "evidenceQuote": "• (3) ____ experience required • Exciting weekly sessions • Opportunity to publish your work • Meet and learn from (4) ____ authors.",
+          "explanationVi": "Chọn C (renowned). Kiểm tra vị trí cấu trúc (sau mạo từ/tính từ cần danh từ, trước danh từ cần tính từ, bổ nghĩa động từ cần trạng từ) để chia đúng từ loại. Ngữ cảnh tại chỗ trống (4): \"• (3) ____ experience required • Exciting weekly sessions • Opportunity to publish your work • Meet and learn from (4) ____ authors.\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy word_formation",
+              "noteVi": "A (renownedly) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy word_formation",
+              "noteVi": "B (renown) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_formation",
+              "noteVi": "D (renowning) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 5,
+          "stem": "",
+          "options": [
+            "or more",
+            "no more",
+            "for more",
+            "with more"
+          ],
+          "answerIndex": 2,
+          "subSkill": "word_choice",
+          "evidenceQuote": "Register now (5) ____ information.",
+          "explanationVi": "Chọn C (for more). Đối chiếu sắc thái nghĩa của 4 từ cùng từ loại để chọn từ khớp nhất với chủ đề đoạn. Ngữ cảnh tại chỗ trống (5): \"Register now (5) ____ information.\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy word_choice",
+              "noteVi": "A (or more) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy word_choice",
+              "noteVi": "B (no more) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_choice",
+              "noteVi": "D (with more) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 6,
+          "stem": "",
+          "options": [
+            "that take",
+            "that takes",
+            "which takes",
+            "which take"
+          ],
+          "answerIndex": 2,
+          "subSkill": "word_choice",
+          "evidenceQuote": "You’ll get to find great literature, meet fellow scribblers and build a writing habit, (6) ____ your writing journey to the next level.",
+          "explanationVi": "Chọn C (which takes). Đối chiếu sắc thái nghĩa của 4 từ cùng từ loại để chọn từ khớp nhất với chủ đề đoạn. Ngữ cảnh tại chỗ trống (6): \"You’ll get to find great literature, meet fellow scribblers and build a writing habit, (6) ____ your writing journey to the next level.\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy word_choice",
+              "noteVi": "A (that take) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy word_choice",
+              "noteVi": "B (that takes) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_choice",
+              "noteVi": "D (which take) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sectionId": "s2-leaflet_cloze",
+      "questionType": "leaflet_cloze",
+      "questionRange": [
+        7,
+        12
+      ],
+      "instruction": "Read the following leaflet and mark the letter A, B, C, or D on your answer sheet to indicate the option that best fits each of the numbered blanks from 7 to 12.",
+      "passageText": "ANNOUNCEMENT OF SCHOOL SPORTS DAY\nThe School Athletics Department is pleased (7) ___:\n● All athletes (8) ___ to report at the school field by 08:00 AM on June 10.\n● Each team must prepare and submit their entry list for each event. Each athlete is allowed to participate (9) ___ three\nevents.\n● The school will (10) ___ trophies and medals for the winners in each category.\n● (11) ___ you have any inquiries regarding the event schedule or rules, please contact the Athletics Department.\nTypically, all the sports (12) ___ are concluded by an award ceremony. After finishing all the activities, custom\nawards, incentives, and more should be given to appreciate the competitors and encourage them to improve.",
+      "questions": [
+        {
+          "num": 7,
+          "stem": "",
+          "options": [
+            "announcing",
+            "to announce",
+            "to be announced",
+            "be announcing"
+          ],
+          "answerIndex": 1,
+          "subSkill": "verb_tense_or_reduced",
+          "evidenceQuote": "ANNOUNCEMENT OF SCHOOL SPORTS DAY The School Athletics Department is pleased (7) ___: ● All athletes (8) ___ to report at the school field by 08:00 AM on June 10.",
+          "explanationVi": "Chọn B (to announce). Xét thì động từ hoặc rút gọn mệnh đề quan hệ (V-ing chủ động / V-ed bị động / to-V mục đích). Ngữ cảnh tại chỗ trống (7): \"ANNOUNCEMENT OF SCHOOL SPORTS DAY The School Athletics Department is pleased (7) ___: ● All athletes (8) ___ to report at the school field by 08:00 AM on June 10.\". Đối chiếu từ vựng: Nhiễu A (announcing): Thông báo, tuyên bố, công bố (tin tức, quyết định, việc sáp nhập).",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "A (announcing): Thông báo, tuyên bố, công bố (tin tức, quyết định, việc sáp nhập)"
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy verb_tense_or_reduced",
+              "noteVi": "C (to be announced) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy verb_tense_or_reduced",
+              "noteVi": "D (be announcing) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 8,
+          "stem": "",
+          "options": [
+            "who expected",
+            "who are expected",
+            "are expected",
+            "expected"
+          ],
+          "answerIndex": 2,
+          "subSkill": "word_order_or_collocation",
+          "evidenceQuote": "ANNOUNCEMENT OF SCHOOL SPORTS DAY The School Athletics Department is pleased (7) ___: ● All athletes (8) ___ to report at the school field by 08:00 AM on June 10.",
+          "explanationVi": "Chọn C (are expected). Áp dụng trật tự cụm danh từ / tính từ tự nhiên (OSASCOMP) và ngữ pháp câu. Ngữ cảnh tại chỗ trống (8): \"ANNOUNCEMENT OF SCHOOL SPORTS DAY The School Athletics Department is pleased (7) ___: ● All athletes (8) ___ to report at the school field by 08:00 AM on June 10.\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy word_order_or_collocation",
+              "noteVi": "A (who expected) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy word_order_or_collocation",
+              "noteVi": "B (who are expected) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_order_or_collocation",
+              "noteVi": "D (expected) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 9,
+          "stem": "",
+          "options": [
+            "in maximum of",
+            "in a maximum of",
+            "in a maximum with",
+            "in maximum"
+          ],
+          "answerIndex": 1,
+          "subSkill": "word_order_or_collocation",
+          "evidenceQuote": "Each athlete is allowed to participate (9) ___ three events.",
+          "explanationVi": "Chọn B (in a maximum of). Áp dụng trật tự cụm danh từ / tính từ tự nhiên (OSASCOMP) và ngữ pháp câu. Ngữ cảnh tại chỗ trống (9): \"Each athlete is allowed to participate (9) ___ three events.\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy word_order_or_collocation",
+              "noteVi": "A (in maximum of) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy word_order_or_collocation",
+              "noteVi": "C (in a maximum with) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_order_or_collocation",
+              "noteVi": "D (in maximum) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 10,
+          "stem": "",
+          "options": [
+            "distribute",
+            "conduct",
+            "organize",
+            "execute"
+          ],
+          "answerIndex": 0,
+          "subSkill": "word_choice",
+          "evidenceQuote": "● The school will (10) ___ trophies and medals for the winners in each category.",
+          "explanationVi": "Chọn A (distribute). Đối chiếu sắc thái nghĩa của 4 từ cùng từ loại để chọn từ khớp nhất với chủ đề đoạn. Ngữ cảnh tại chỗ trống (10): \"● The school will (10) ___ trophies and medals for the winners in each category.\". Đối chiếu từ vựng: Nhiễu B (conduct): tiến hành (cuộc phỏng vấn | Nhiễu C (organize): sắp xếp phân loại hồ sơ | Nhiễu D (execute): thực thi câu lệnh phần mềm.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "B (conduct): tiến hành (cuộc phỏng vấn"
+            },
+            {
+              "idx": 2,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "C (organize): sắp xếp phân loại hồ sơ"
+            },
+            {
+              "idx": 3,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "D (execute): thực thi câu lệnh phần mềm"
+            }
+          ]
+        },
+        {
+          "num": 11,
+          "stem": "",
+          "options": [
+            "Unless",
+            "Whenever",
+            "If",
+            "As"
+          ],
+          "answerIndex": 2,
+          "subSkill": "word_choice",
+          "evidenceQuote": "● (11) ___ you have any inquiries regarding the event schedule or rules, please contact the Athletics Department.",
+          "explanationVi": "Chọn C (If). Đối chiếu sắc thái nghĩa của 4 từ cùng từ loại để chọn từ khớp nhất với chủ đề đoạn. Ngữ cảnh tại chỗ trống (11): \"● (11) ___ you have any inquiries regarding the event schedule or rules, please contact the Athletics Department.\". Đối chiếu từ vựng: Nhiễu A (Unless): trừ khi (= if ... not).",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "A (Unless): trừ khi (= if ... not)"
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy word_choice",
+              "noteVi": "B (Whenever) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_choice",
+              "noteVi": "D (As) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 12,
+          "stem": "",
+          "options": [
+            "which you take part",
+            "you take part",
+            "you take part in",
+            "that you take part"
+          ],
+          "answerIndex": 2,
+          "subSkill": "word_order_or_collocation",
+          "evidenceQuote": "Typically, all the sports (12) ___ are concluded by an award ceremony.",
+          "explanationVi": "Chọn C (you take part in). Áp dụng trật tự cụm danh từ / tính từ tự nhiên (OSASCOMP) và ngữ pháp câu. Ngữ cảnh tại chỗ trống (12): \"Typically, all the sports (12) ___ are concluded by an award ceremony.\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy word_order_or_collocation",
+              "noteVi": "A (which you take part) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy word_order_or_collocation",
+              "noteVi": "B (you take part) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_order_or_collocation",
+              "noteVi": "D (that you take part) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sectionId": "s3-arrangement",
+      "questionType": "arrangement",
+      "questionRange": [
+        13,
+        17
+      ],
+      "instruction": "Mark the letter A, B, C, or D on your answer sheet to indicate the best arrangement of utterances or sentences to make a meaningful exchange or text in each of the following questions from 13 to 17",
+      "passageText": "",
+      "questions": [
+        {
+          "num": 13,
+          "stem": "a. Also, volunteering makes students aware of the needs around them.\nb. Finally, doing volunteer work helps students feel good about supporting others.\nc. It is thought that high school students benefit from doing voluntary work in many ways.\nd. Additionally, students develop such important skills as teamwork and communication.\ne. It should be true. Firstly, students who do voluntary work gain valuable real-world experience.",
+          "options": [
+            "e-c-a-b-d",
+            "e-a-c-b-d",
+            "c-a-b-d-e",
+            "c-e-a-d-b"
+          ],
+          "answerIndex": 3,
+          "subSkill": "paragraph_order",
+          "evidenceQuote": "",
+          "explanationVi": "Đáp án đúng là D (c-e-a-d-b). Câu 'c' đứng đầu vì có cụm/đại từ hồi chỉ quy chiếu về danh từ vừa nêu; nối tiếp theo e. (cụm/đại từ hồi chỉ quy chiếu về danh từ vừa nêu) → a. (từ nối bổ sung luận điểm tiếp theo). Loại các phương án mở bằng (e) vì không phù hợp làm câu dẫn đầu đoạn.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "A đặt 'e.' lên đầu trong khi câu này mang cụm/đại từ hồi chỉ quy chiếu về danh từ vừa nêu."
+            },
+            {
+              "idx": 1,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "B đặt 'e.' lên đầu trong khi câu này mang cụm/đại từ hồi chỉ quy chiếu về danh từ vừa nêu."
+            },
+            {
+              "idx": 2,
+              "tag": "Đứt mạch liên kết",
+              "noteVi": "C đảo sai trật tự chuyển ý sau câu 'c'."
+            }
+          ]
+        },
+        {
+          "num": 14,
+          "stem": "a. Engaging in hobbies and personal interests can have a profound impact on overall well-being.\nb. These activities provide a much-needed break from the routine of daily life.\nc. Dear Sam, I've been reflecting on our discussion about balancing work and personal life.\nd. Hobbies also allow for personal growth and skill development.\ne. Gardening, painting, or playing a musical instrument can foster creativity and boost self -esteem.",
+          "options": [
+            "c-a-b-d-e",
+            "c-b-d-a-e",
+            "c-e-b-d-a",
+            "c-d-e-b-a"
+          ],
+          "answerIndex": 2,
+          "subSkill": "paragraph_order",
+          "evidenceQuote": "",
+          "explanationVi": "Đáp án đúng là C (c-e-b-d-a). Câu 'c' đứng đầu vì có lời chào / câu hỏi mở đầu tự nhiên; nối tiếp theo e. (câu triển khai chi tiết mạch ý liền trước) → b. (cụm/đại từ hồi chỉ quy chiếu về danh từ vừa nêu). Các phương án còn lại làm đứt quy chiếu giữa câu trước và câu sau.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Đứt mạch liên kết",
+              "noteVi": "A đảo sai trật tự chuyển ý sau câu 'c'."
+            },
+            {
+              "idx": 1,
+              "tag": "Đứt mạch liên kết",
+              "noteVi": "B đảo sai trật tự chuyển ý sau câu 'c'."
+            },
+            {
+              "idx": 3,
+              "tag": "Đứt mạch liên kết",
+              "noteVi": "D đảo sai trật tự chuyển ý sau câu 'c'."
+            }
+          ]
+        },
+        {
+          "num": 15,
+          "stem": "To whom it may concern,\na. I look forward to your reply and a resolution to my problem.\nb. I will wait until Apr 30 before I contact a consumer protection agency or get other help.\nc. Please contact me by phone at 0983850609.\nd. On Apr 1, I bought an electric rice cooker at your store on Van Kiep St.\ne. Unfortunately, your product has not performed well so far. My rice always smells burnt.\nf. To resolve the problem, I would like an exchange of a new cooker. I have enclosed the copies of my receipt.",
+          "options": [
+            "c-a-b-f-d-e",
+            "d-f-e-a-c-b",
+            "d-e-f-b-c-a",
+            "f-e-d-c-a-b Sincerely, CYAH"
+          ],
+          "answerIndex": 2,
+          "subSkill": "paragraph_order",
+          "evidenceQuote": "",
+          "explanationVi": "Đáp án đúng là C (d-e-f-b-c-a). Câu 'd' đứng đầu vì có câu giới thiệu chủ đề / bối cảnh mở đầu; nối tiếp theo e. (câu triển khai chi tiết mạch ý liền trước) → f. (câu triển khai chi tiết mạch ý liền trước). Loại các phương án mở bằng (c, f) vì không phù hợp làm câu dẫn đầu đoạn.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "A đặt 'c.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            },
+            {
+              "idx": 1,
+              "tag": "Đứt mạch liên kết",
+              "noteVi": "B đảo sai trật tự chuyển ý sau câu 'd'."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "D đặt 'f.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            }
+          ]
+        },
+        {
+          "num": 16,
+          "stem": "a. Natasha: Do you speak English?\nb. Celine: 2 months.\nc. Natasha: Excuse me, are you American?\nd. Celine: A little, but not very well.\ne. Natasha: How long have you been here?\nf. Celine: No. I’m a French.",
+          "options": [
+            "c-a-b-f-d-e",
+            "d-f-e-a-c-b",
+            "c-f-a-d-e-b",
+            "f-e-d-c-a-b"
+          ],
+          "answerIndex": 2,
+          "subSkill": "dialogue_order",
+          "evidenceQuote": "",
+          "explanationVi": "Đáp án đúng là C (c-f-a-d-e-b). Câu 'c' đứng đầu vì có lời chào / câu hỏi mở đầu tự nhiên; nối tiếp theo f. (câu triển khai chi tiết mạch ý liền trước) → a. (lời chào / câu hỏi mở đầu tự nhiên). Loại các phương án mở bằng (d, f) vì không phù hợp làm câu dẫn đầu đoạn.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Đứt mạch liên kết",
+              "noteVi": "A đảo sai trật tự chuyển ý sau câu 'c'."
+            },
+            {
+              "idx": 1,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "B đặt 'd.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "D đặt 'f.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            }
+          ]
+        },
+        {
+          "num": 17,
+          "stem": "a. No, sorry. I don’t know.\nb. I think I can take the subway to the airport. Do you know where the subway is?\nc. I’m looking for the airport. Can you tell me how to get there?\nd. Hi Michael.\ne. Oh, I see it now. Thanks.\nf. No problem.\ng. Hi Amy. What’s up?\nh. Across the street.",
+          "options": [
+            "a-b-c-d-f-e-h-g",
+            "d-g-c-a-b-h-e-f",
+            "d-g-c-f-e-a-h-b",
+            "b-a-c-h-f-e-g-d"
+          ],
+          "answerIndex": 1,
+          "subSkill": "paragraph_order",
+          "evidenceQuote": "",
+          "explanationVi": "Đáp án đúng là B (d-g-c-a-b-h-e-f). Câu 'd' đứng đầu vì có lời chào / câu hỏi mở đầu tự nhiên; nối tiếp theo c. (lời chào / câu hỏi mở đầu tự nhiên) → a. (câu triển khai chi tiết mạch ý liền trước). Loại các phương án mở bằng (a, b) vì không phù hợp làm câu dẫn đầu đoạn.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "A đặt 'a.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            },
+            {
+              "idx": 2,
+              "tag": "Đứt mạch liên kết",
+              "noteVi": "C đảo sai trật tự chuyển ý sau câu 'd'."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "D đặt 'b.' lên đầu trong khi câu này mang lời chào / câu hỏi mở đầu tự nhiên."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sectionId": "s4-information_filling",
+      "questionType": "information_filling",
+      "questionRange": [
+        18,
+        22
+      ],
+      "instruction": "Read the following passage about reading skill and mark the letter A, B, C or D on your answer sheet to indicate the option that best fits each of the numbered blanks from 18 to 22",
+      "passageText": "Reading is an essential skill that enhances our cognitive abilities in many ways. Firstly, it improves our\nlanguage skills. When we read, we learn new words and understand how they are used in context, (18)\n____________. This helps in expanding our vocabulary and improving our communication skills. Secondly,\nreading boosts our imagination and creativity. (19) , it takes us to different worlds and situations we might not\nexperience in real life. This stimulates our creativity and helps us think outside the box. Thirdly, regular reading\nenhances our concentration and focus. It requires us to pay attention to details and follow complex narratives, (20)\n. Additionally, reading provides us with knowledge about various subjects and cultures. It allows us to gain\ninsights into (21) . This broadens our perspective and helps us become more empathetic and understanding.\nFinally, reading is a great way to relax and de-stress. It can be a form of escapism, where we can lose ourselves in\na story and forget about our daily worries, which provides a much-needed break for us. In conclusion, reading is\nnot just a leisure activity. It plays a significant role in our cognitive development, helping us to (22) .\nTherefore, it's important to cultivate a habit of reading from a young age.",
+      "questions": [
+        {
+          "num": 18,
+          "stem": "",
+          "options": [
+            "makes it easier to improve our language",
+            "which improve our language skills",
+            "improving our language skills",
+            "it improves our language skills"
+          ],
+          "answerIndex": 2,
+          "subSkill": "clause_coherence",
+          "evidenceQuote": "When we read, we learn new words and understand how they are used in context, (18) ____________.",
+          "explanationVi": "Chọn C (improving our language skills). Chọn mệnh đề giữ nguyên chủ ngữ logic và nối mạch nguyên nhân – hệ quả trực tiếp với câu trước/sau chỗ trống. Ngữ cảnh tại chỗ trống (18): \"When we read, we learn new words and understand how they are used in context, (18) ____________.\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "A (makes it easier to improve our language) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "B (which improve our language skills) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "D (it improves our language skills) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 19,
+          "stem": "",
+          "options": [
+            "When we read interesting stories",
+            "Reads interesting stories",
+            "To read interesting stories",
+            "Having read interesting stories"
+          ],
+          "answerIndex": 0,
+          "subSkill": "adverbial_or_connector_clause",
+          "evidenceQuote": "(19) , it takes us to different worlds and situations we might not experience in real life.",
+          "explanationVi": "Chọn A (When we read interesting stories). Xác định mệnh đề trạng ngữ chỉ điều kiện/nhượng bộ/thời gian nối mạch ý với câu liền kề. Ngữ cảnh tại chỗ trống (19): \"(19) , it takes us to different worlds and situations we might not experience in real life.\".",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Bẫy adverbial_or_connector_clause",
+              "noteVi": "B (Reads interesting stories) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy adverbial_or_connector_clause",
+              "noteVi": "C (To read interesting stories) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy adverbial_or_connector_clause",
+              "noteVi": "D (Having read interesting stories) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 20,
+          "stem": "",
+          "options": [
+            "to keep our minds sharp",
+            "keeping our minds sharp",
+            "keeps our minds sharp",
+            "keep our minds sharp"
+          ],
+          "answerIndex": 1,
+          "subSkill": "clause_coherence",
+          "evidenceQuote": "It requires us to pay attention to details and follow complex narratives, (20) .",
+          "explanationVi": "Chọn B (keeping our minds sharp). Chọn mệnh đề giữ nguyên chủ ngữ logic và nối mạch nguyên nhân – hệ quả trực tiếp với câu trước/sau chỗ trống. Ngữ cảnh tại chỗ trống (20): \"It requires us to pay attention to details and follow complex narratives, (20) .\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "A (to keep our minds sharp) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "C (keeps our minds sharp) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "D (keep our minds sharp) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 21,
+          "stem": "",
+          "options": [
+            "the lives and experiences of people from diverse backgrounds",
+            "diverse backgrounds of people's lives and experiences",
+            "people from diverse backgrounds and their experiences",
+            "experiences and lives of people from diverse backgrounds"
+          ],
+          "answerIndex": 0,
+          "subSkill": "clause_coherence",
+          "evidenceQuote": "It allows us to gain insights into (21) .",
+          "explanationVi": "Chọn A (the lives and experiences of people from diverse backgrounds). Chọn mệnh đề giữ nguyên chủ ngữ logic và nối mạch nguyên nhân – hệ quả trực tiếp với câu trước/sau chỗ trống. Ngữ cảnh tại chỗ trống (21): \"It allows us to gain insights into (21) .\".",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "B (diverse backgrounds of people's lives and experiences) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "C (people from diverse backgrounds and their experiences) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "D (experiences and lives of people from diverse backgrounds) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 22,
+          "stem": "",
+          "options": [
+            "improve mentally and emotionally",
+            "mentally and emotionally improve",
+            "be improved mentally and emotionally",
+            "improving mentally and emotionally"
+          ],
+          "answerIndex": 0,
+          "subSkill": "clause_coherence",
+          "evidenceQuote": "It plays a significant role in our cognitive development, helping us to (22) .",
+          "explanationVi": "Chọn A (improve mentally and emotionally). Chọn mệnh đề giữ nguyên chủ ngữ logic và nối mạch nguyên nhân – hệ quả trực tiếp với câu trước/sau chỗ trống. Ngữ cảnh tại chỗ trống (22): \"It plays a significant role in our cognitive development, helping us to (22) .\".",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "B (mentally and emotionally improve) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "C (be improved mentally and emotionally) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "D (improving mentally and emotionally) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sectionId": "s5-reading_8",
+      "questionType": "reading_8",
+      "questionRange": [
+        23,
+        30
+      ],
+      "instruction": "Read the following passage about human life expectancy and mark the letter A, B, C or D on your answer sheet to indicate the best answer to each of the following questions from 23 to 30.",
+      "passageText": "Nomophobia, short for \"no-mobile-phone phobia,\" is a modern phenomenon that affects many people in today's\ndigital age.\nWhat is nomophobia? It is the irrational fear of being without one's mobile phone or being unable to use it. This\ncondition can cause anxiety and distress, and it highlights the profound impact mobile devices have on our lives. The\nfear of losing or being separated from one's phone is a growing concern. Some common situations that trigger\nnomophobia include misplacing one's phone, running out of battery, or losing network signal. The fear intensifies when\npeople imagine not having their phones to contact friends and family, access the internet, or use GPS for navigation.\nWho easily suffers from nomophobia? Nomophobia is not limited to any age group and can affect individuals of\nall backgrounds. It often becomes evident when people experience panic or anxiety when they forget their phones at\nhome or are unable to use them temporarily. Symptoms may include restlessness, rapid heartbeat, sweating, and a sense\nof insecurity.\nThe roots of nomophobia lie in the convenience and connectedness that mobile phones provide. These devices\nhave become integral to our daily lives, serving as not just communication tools but also cameras, entertainment hubs,\npersonal organizers, and more. This dependence on mobile phones can lead to a feeling of vulnerability when separated\nfrom them.",
+      "questions": [
+        {
+          "num": 23,
+          "stem": "Which of the following is not mentioned as nomophobia?",
+          "options": [
+            "The irrational fear of not bringing along at least a mobile phone.",
+            "The irrational fear of being unable to afford a mobile phone.",
+            "The irrational fear of being unable to operate a mobile phone.",
+            "The irrational fear of not being with a mobile phone."
+          ],
+          "answerIndex": 1,
+          "subSkill": "negative_fact",
+          "evidenceQuote": "It is the irrational fear of being without one's mobile phone or being unable to use it.",
+          "explanationVi": "Đáp án đúng là B (The irrational fear of being unable to afford a mobile phone.). Dẫn chứng: \"It is the irrational fear of being without one's mobile phone or being unable to use it.\". Phân tích bẫy loại trừ: A: Có nhắc trong bài (bị loại vì đề hỏi NOT/EXCEPT) · C: Có nhắc trong bài (bị loại vì đề hỏi NOT/EXCEPT) · D: Có nhắc trong bài (bị loại vì đề hỏi NOT/EXCEPT).",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Có nhắc trong bài (bị loại vì đề hỏi NOT/EXCEPT)",
+              "noteVi": "A chứa thông tin đã đề cập (irrational, mobile, phone) nên loại."
+            },
+            {
+              "idx": 2,
+              "tag": "Có nhắc trong bài (bị loại vì đề hỏi NOT/EXCEPT)",
+              "noteVi": "C chứa thông tin đã đề cập (irrational, being, unable) nên loại."
+            },
+            {
+              "idx": 3,
+              "tag": "Có nhắc trong bài (bị loại vì đề hỏi NOT/EXCEPT)",
+              "noteVi": "D chứa thông tin đã đề cập (irrational, being, mobile) nên loại."
+            }
+          ]
+        },
+        {
+          "num": 24,
+          "stem": "The word “anxiety” is OPPOSITE in paragraph 2 in meaning to _____.",
+          "options": [
+            "fearlessness",
+            "carelessness",
+            "uselessness",
+            "meaninglessness"
+          ],
+          "answerIndex": 0,
+          "subSkill": "opposite_meaning",
+          "evidenceQuote": "This condition can cause anxiety and distress, and it highlights the profound impact mobile devices have on our lives.",
+          "explanationVi": "Đáp án đúng là A (fearlessness). Từ gốc \"anxiety\". Câu gốc: \"This condition can cause anxiety and distress, and it highlights the profound impact mobile devices have on our lives.\".",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Đồng nghĩa / Lệch nghĩa (bẫy ngược đề)",
+              "noteVi": "B (carelessness) không trái nghĩa với \"anxiety\" trong ngữ cảnh."
+            },
+            {
+              "idx": 2,
+              "tag": "Đồng nghĩa / Lệch nghĩa (bẫy ngược đề)",
+              "noteVi": "C (uselessness) không trái nghĩa với \"anxiety\" trong ngữ cảnh."
+            },
+            {
+              "idx": 3,
+              "tag": "Đồng nghĩa / Lệch nghĩa (bẫy ngược đề)",
+              "noteVi": "D (meaninglessness) không trái nghĩa với \"anxiety\" trong ngữ cảnh."
+            }
+          ]
+        },
+        {
+          "num": 25,
+          "stem": "The pronoun “it” in paragraph 2 refers to ______.",
+          "options": [
+            "the mobile phone",
+            "the irrational fear",
+            "the digital age",
+            "distress"
+          ],
+          "answerIndex": 1,
+          "subSkill": "reference",
+          "evidenceQuote": "It is the irrational fear of being without one's mobile phone or being unable to use it.",
+          "explanationVi": "Đáp án đúng là B (the irrational fear). Dẫn chứng: \"It is the irrational fear of being without one's mobile phone or being unable to use it.\". Phân tích bẫy loại trừ: A: Sai lệch / Đảo cực chi tiết · C: Suy diễn ngoài phạm vi bài · D: Suy diễn ngoài phạm vi bài.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "A lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 2,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "C đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 3,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "D đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            }
+          ]
+        },
+        {
+          "num": 26,
+          "stem": "The word “vulnerability” in paragraph 4 is closest in meaning to ______.",
+          "options": [
+            "weaknesses",
+            "sickness",
+            "loss",
+            "depression"
+          ],
+          "answerIndex": 3,
+          "subSkill": "closest_meaning",
+          "evidenceQuote": "This dependence on mobile phones can lead to a feeling of vulnerability when separated from them.",
+          "explanationVi": "Đáp án đúng là D (depression). Từ gốc \"vulnerability\" (lỗ hổng bảo mật tiềm tàng). Câu gốc: \"This dependence on mobile phones can lead to a feeling of vulnerability when separated from them.\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Trái nghĩa / Lệch sắc thái",
+              "noteVi": "A (weaknesses) không đồng nghĩa với \"vulnerability\" trong ngữ cảnh."
+            },
+            {
+              "idx": 1,
+              "tag": "Trái nghĩa / Lệch sắc thái",
+              "noteVi": "B (sickness) không đồng nghĩa với \"vulnerability\" trong ngữ cảnh."
+            },
+            {
+              "idx": 2,
+              "tag": "Trái nghĩa / Lệch sắc thái",
+              "noteVi": "C (loss): sự thua lỗ hao hụt"
+            }
+          ]
+        },
+        {
+          "num": 27,
+          "stem": "Which of the following best paraphrases the underlined sentence in paragraph 3.",
+          "options": [
+            "Only some people can avoid nomophobia while others easily get stuck in it.",
+            "Naturally, everyone is easily immune to nomophobia.",
+            "Hardly anyone remains unaffected by nomophobia.",
+            "Nomophobia affects everyone in the world, but some people can easily get over it."
+          ],
+          "answerIndex": 2,
+          "subSkill": "paraphrase_sentence",
+          "evidenceQuote": "Who easily suffers from nomophobia?",
+          "explanationVi": "Đáp án đúng là C (Hardly anyone remains unaffected by nomophobia.). Dẫn chứng: \"Who easily suffers from nomophobia?\". Phân tích bẫy loại trừ: A: Bẫy tuyệt đối hóa (Extreme) · B: Sai lệch / Đảo cực chi tiết · D: Sai lệch / Đảo cực chi tiết.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy tuyệt đối hóa (Extreme)",
+              "noteVi": "A dùng từ khẳng định tuyệt đối (only/always/never/all...) vượt mức đoạn văn."
+            },
+            {
+              "idx": 1,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "B lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 28,
+          "stem": "Which of the following is TRUE according to paragraph 2?",
+          "options": [
+            "People in today's cyberworld shouldn’t bring along a mobile phone to avoid nomophobia.",
+            "Before the first mobile phone was invented, human beings had not been affected by nomophobia.",
+            "People do not use their phones to contact others, access the internet, or use GPS for navigation.",
+            "Nomophobia is so dangerous that people should stop using mobile phones to avoid it."
+          ],
+          "answerIndex": 1,
+          "subSkill": "detail_comprehension",
+          "evidenceQuote": "Some common situations that trigger nomophobia include misplacing one's phone, running out of battery, or losing network signal.",
+          "explanationVi": "Đáp án đúng là B (Before the first mobile phone was invented, human beings had not been affected by nomophobia.). Dẫn chứng: \"Some common situations that trigger nomophobia include misplacing one's phone, running out of battery, or losing network signal.\". Phân tích bẫy loại trừ: A: Sai lệch / Đảo cực chi tiết · C: Sai lệch / Đảo cực chi tiết · D: Sai lệch / Đảo cực chi tiết.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "A lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "C lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 29,
+          "stem": "In which paragraph does the writer mention the cause of nomophobia?",
+          "options": [
+            "Paragraph 1",
+            "Paragraph 2",
+            "Paragraph 3",
+            "Paragraph 4"
+          ],
+          "answerIndex": 3,
+          "subSkill": "detail_comprehension",
+          "evidenceQuote": "Nomophobia, short for \"no-mobile-phone phobia,\" is a modern phenomenon that affects many people in today's digital age.",
+          "explanationVi": "Đáp án đúng là D (Paragraph 4). Dẫn chứng: \"Nomophobia, short for \"no-mobile-phone phobia,\" is a modern phenomenon that affects many people in today's digital age.\". Phân tích bẫy loại trừ: A: Suy diễn ngoài phạm vi bài · B: Suy diễn ngoài phạm vi bài · C: Suy diễn ngoài phạm vi bài.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "A đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 1,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "B đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 2,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "C đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            }
+          ]
+        },
+        {
+          "num": 30,
+          "stem": "In which paragraph does the writer mention the fear of being without mobile phones?",
+          "options": [
+            "Paragraph 1",
+            "Paragraph 2",
+            "Paragraph 3",
+            "Paragraph 4"
+          ],
+          "answerIndex": 1,
+          "subSkill": "detail_comprehension",
+          "evidenceQuote": "It is the irrational fear of being without one's mobile phone or being unable to use it.",
+          "explanationVi": "Đáp án đúng là B (Paragraph 2). Dẫn chứng: \"It is the irrational fear of being without one's mobile phone or being unable to use it.\". Phân tích bẫy loại trừ: A: Suy diễn ngoài phạm vi bài · C: Suy diễn ngoài phạm vi bài · D: Suy diễn ngoài phạm vi bài.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "A đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 2,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "C đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 3,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "D đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sectionId": "s6-reading_10",
+      "questionType": "reading_10",
+      "questionRange": [
+        31,
+        40
+      ],
+      "instruction": "Read the following passage about education in Nepal and mark the letter A, B, C or D on your answer sheet to indicate the best answer to each of the following questions from 31 to 40.",
+      "passageText": "Fashion in the 1960s reflected the cultural and political upheaval of the time. The hippie and counterculture\nmovement gave rise to accessories like Pocahontas-style headbands and medallions worn around the neck. Hippies wore\nlong, loosely fitting clothing, often in natural fabrics. Hemlines rose as Mary Quant popularized the miniskirt and hot\npants in her lines for JC Penney. And mod fashion, with brightly colored space-age geometric patterns, shift dresses and\ncolored tights became the mainstream. Both miniskirts and mod-shift dresses were worn with knee-high go-go boots.\n[A] During the 1970s, the loose-fitting hippie clothes of the prior decade gave way to exotic fabrics and bell-\nbottom jeans for men and women. Hemlines continued to rise and hot pants continued their popularity, reflecting the\nflashy style of the decade. However, the 1970s also saw the popularity of a longer hemline, from mid -calf to ankle-\nlength. [B] Women wore peasant-style clothing, especially blouses with off-the-shoulder necklines and lace trim, with\ntheir jeans or skirts. [C] Disco fashion emerged, featuring bright patterns and tightly fitting clothing meant to show off\nthe body. Platform shoes elevated their wearer, male or female, anywhere from two to four inches or more. [D]\nThe 1980s saw another fashion upheaval. Angst-ridden punks wore Dr. Marten and steel-toed army boots,\nchains, tartan patterns, and bondage pants. Punks focused more on their hair during this period, dying, teasing and\nchopping their hair into asymmetric styles that seemed to defy gravity. Women—and men—experimented with heavy\neyeliner in a variety of colors. Women wore neon colors, jelly shoes, tight jeans, leggings, leg warmers and oversized\nsweatshirts. Menswear-inspired looks also became popular for both sexes. Men wore ‘power suits,’ named so for their\nprice, which made these suits a reflection of the wealth of the wearer. Women’s jackets featured big shoulder pads that\nmade the shoulders appear higher and larger, similar to the male silhouette.\n1990’s fashion was far more subdued than the garish, wild styles of the 1980s. Bands like Nirvana influenced the\ngrunge look, which featured rock-concert tee shirts under plaid flannel shirts, jeans and long, greasy hair. Overalls were\nworn by both sexes, either with one or both shoulder straps unhooked. The punk style of the 1870s and 1980s evolved\ninto the goth fashion trend, which featured black clothing, black boots and studded bracelets in the style of bands like\nNine Inch Nails and Marilyn Manson.",
+      "questions": [
+        {
+          "num": 31,
+          "stem": "Which of the following does the passage mainly discuss?",
+          "options": [
+            "Fashion trends over four decades",
+            "The greatest fashion models of all times",
+            "The influences of fashion on young people",
+            "Projected fashion trends in the next decades"
+          ],
+          "answerIndex": 0,
+          "subSkill": "detail_comprehension",
+          "evidenceQuote": "Fashion in the 1960s reflected the cultural and political upheaval of the time.",
+          "explanationVi": "Đáp án đúng là A (Fashion trends over four decades). Dẫn chứng: \"Fashion in the 1960s reflected the cultural and political upheaval of the time.\". Phân tích bẫy loại trừ: B: Bẫy tuyệt đối hóa (Extreme) · C: Sai lệch / Đảo cực chi tiết · D: Sai lệch / Đảo cực chi tiết.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Bẫy tuyệt đối hóa (Extreme)",
+              "noteVi": "B dùng từ khẳng định tuyệt đối (only/always/never/all...) vượt mức đoạn văn."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "C lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 32,
+          "stem": "The phrase “gave rise to” in paragraph 1 mostly means ______.",
+          "options": [
+            "caused the appearance of",
+            "made up for",
+            "provided budget for",
+            "drew the attention to"
+          ],
+          "answerIndex": 0,
+          "subSkill": "detail_comprehension",
+          "evidenceQuote": "The hippie and counterculture movement gave rise to accessories like Pocahontas-style headbands and medallions worn around the neck.",
+          "explanationVi": "Đáp án đúng là A (caused the appearance of). Dẫn chứng: \"The hippie and counterculture movement gave rise to accessories like Pocahontas-style headbands and medallions worn around the neck.\". Phân tích bẫy loại trừ: B: Suy diễn ngoài phạm vi bài · C: Suy diễn ngoài phạm vi bài · D: Suy diễn ngoài phạm vi bài.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "B đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 2,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "C đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 3,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "D đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            }
+          ]
+        },
+        {
+          "num": 33,
+          "stem": "The word “their” in paragraph 2 refers to ______.",
+          "options": [
+            "hot pants’",
+            "hemlines’",
+            "fabrics’",
+            "bell-bottom jeans’"
+          ],
+          "answerIndex": 0,
+          "subSkill": "reference",
+          "evidenceQuote": "Punks focused more on their hair during this period, dying, teasing and chopping their hair into asymmetric styles that seemed to defy gravity.",
+          "explanationVi": "Đáp án đúng là A (hot pants’). Dẫn chứng: \"Punks focused more on their hair during this period, dying, teasing and chopping their hair into asymmetric styles that seemed to defy gravity.\". Phân tích bẫy loại trừ: B: Suy diễn ngoài phạm vi bài · C: Suy diễn ngoài phạm vi bài · D: Sai lệch / Đảo cực chi tiết.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "B đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 2,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "C đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 34,
+          "stem": "The word “elevated” in paragraph 2 mostly means ______.",
+          "options": [
+            "lifted",
+            "beautified",
+            "supported",
+            "enlightened"
+          ],
+          "answerIndex": 0,
+          "subSkill": "detail_comprehension",
+          "evidenceQuote": "Platform shoes elevated their wearer, male or female, anywhere from two to four inches or more.",
+          "explanationVi": "Đáp án đúng là A (lifted). Dẫn chứng: \"Platform shoes elevated their wearer, male or female, anywhere from two to four inches or more.\". Phân tích bẫy loại trừ: B: Suy diễn ngoài phạm vi bài · C: Suy diễn ngoài phạm vi bài · D: Suy diễn ngoài phạm vi bài.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "B đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 2,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "C đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 3,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "D đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            }
+          ]
+        },
+        {
+          "num": 35,
+          "stem": "Where does the following sentence best fit?\nEmbroidered clothing became especially popular with this trend.",
+          "options": [
+            "[A]",
+            "[B]",
+            "[C]",
+            "[D]"
+          ],
+          "answerIndex": 2,
+          "subSkill": "sentence_insertion",
+          "evidenceQuote": "[B] Women wore peasant-style clothing, especially blouses with off-the-shoulder necklines and lace trim, with their jeans or skirts.",
+          "explanationVi": "Đáp án đúng là C ([C]). Dẫn chứng: \"[B] Women wore peasant-style clothing, especially blouses with off-the-shoulder necklines and lace trim, with their jeans or skirts.\". Phân tích bẫy loại trừ: A: Suy diễn ngoài phạm vi bài · B: Suy diễn ngoài phạm vi bài · D: Suy diễn ngoài phạm vi bài.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "A đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 1,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "B đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 3,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "D đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            }
+          ]
+        },
+        {
+          "num": 36,
+          "stem": "Which of the following best expresses the essential information in the underlined sentence in paragraph 3?",
+          "options": [
+            "Women and men were inspired to wear the popular clothing of the opposite sex.",
+            "Both men and women liked to wear clothes that drew inspiration from menswear.",
+            "Men had so great inspiration to the popular clothes of women that both sexes share the same kind of garments.",
+            "Such was the popularity of menswear that both sexes were inspired to make themselves look exactly the same."
+          ],
+          "answerIndex": 1,
+          "subSkill": "paraphrase_sentence",
+          "evidenceQuote": "Overalls were worn by both sexes, either with one or both shoulder straps unhooked.",
+          "explanationVi": "Đáp án đúng là B (Both men and women liked to wear clothes that drew inspiration from menswear.). Dẫn chứng: \"Overalls were worn by both sexes, either with one or both shoulder straps unhooked.\". Phân tích bẫy loại trừ: A: Sai lệch / Đảo cực chi tiết · C: Sai lệch / Đảo cực chi tiết · D: Sai lệch / Đảo cực chi tiết.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "A lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "C lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 37,
+          "stem": "Which of the following is best supported by the author of the passage?",
+          "options": [
+            "Fashion in each decade reflected major changes in culture and politics of that corresponding time period.",
+            "The more developed society becomes, the more simplified fashion gets.",
+            "The more modern the society is, the more similar to each other menswear and womenswear become.",
+            "The more civilized society is, the more wilderness-oriented fashion styles become."
+          ],
+          "answerIndex": 0,
+          "subSkill": "detail_comprehension",
+          "evidenceQuote": "Fashion in the 1960s reflected the cultural and political upheaval of the time.",
+          "explanationVi": "Đáp án đúng là A (Fashion in each decade reflected major changes in culture and politics of that corresponding time period.). Dẫn chứng: \"Fashion in the 1960s reflected the cultural and political upheaval of the time.\". Phân tích bẫy loại trừ: B: Sai lệch / Đảo cực chi tiết · C: Sai lệch / Đảo cực chi tiết · D: Sai lệch / Đảo cực chi tiết.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "B lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "C lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 38,
+          "stem": "Which of the following is NOT TRUE of “power suits”?",
+          "options": [
+            "They were worn by both genders.",
+            "They were very costly.",
+            "They represented the wealth of the wearers.",
+            "Their price reflects the status of the wearers."
+          ],
+          "answerIndex": 0,
+          "subSkill": "negative_fact",
+          "evidenceQuote": "Men wore ‘power suits,’ named so for their price, which made these suits a reflection of the wealth of the wearer.",
+          "explanationVi": "Đáp án đúng là A (They were worn by both genders.). Dẫn chứng: \"Men wore ‘power suits,’ named so for their price, which made these suits a reflection of the wealth of the wearer.\". Phân tích bẫy loại trừ: B: Thông tin xuất hiện trong đoạn văn · C: Thông tin xuất hiện trong đoạn văn · D: Có nhắc trong bài (bị loại vì đề hỏi NOT/EXCEPT).",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Thông tin xuất hiện trong đoạn văn",
+              "noteVi": "B thuộc nhóm chi tiết có căn cứ trong bài đọc."
+            },
+            {
+              "idx": 2,
+              "tag": "Thông tin xuất hiện trong đoạn văn",
+              "noteVi": "C thuộc nhóm chi tiết có căn cứ trong bài đọc."
+            },
+            {
+              "idx": 3,
+              "tag": "Có nhắc trong bài (bị loại vì đề hỏi NOT/EXCEPT)",
+              "noteVi": "D chứa thông tin đã đề cập (their, price) nên loại."
+            }
+          ]
+        },
+        {
+          "num": 39,
+          "stem": "What can be inferred from accessories like Pocahontas-style headbands?",
+          "options": [
+            "They were not popular at that time.",
+            "They were not aligned with the cultural convention at the time.",
+            "They were prepared by the Indian Americans.",
+            "They remained popular until the 1980s."
+          ],
+          "answerIndex": 1,
+          "subSkill": "inference",
+          "evidenceQuote": "The hippie and counterculture movement gave rise to accessories like Pocahontas-style headbands and medallions worn around the neck.",
+          "explanationVi": "Đáp án đúng là B (They were not aligned with the cultural convention at the time.). Dẫn chứng: \"The hippie and counterculture movement gave rise to accessories like Pocahontas-style headbands and medallions worn around the neck.\". Phân tích bẫy loại trừ: A: Suy diễn ngoài phạm vi bài · C: Suy diễn ngoài phạm vi bài · D: Suy diễn ngoài phạm vi bài.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "A đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 2,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "C đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 3,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "D đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            }
+          ]
+        },
+        {
+          "num": 40,
+          "stem": "Which of the following is TRUE according to the passage?",
+          "options": [
+            "Fashion in the 1990’s was generally gentler and quieter than that of the 1980’s.",
+            "Fashion in the 1960’s was dominated by unisex exotic fabrics and bell-bottom jeans.",
+            "Punks in the 1970s adopted asymmetric hair styles that seemed to defy gravity.",
+            "Punk in the 1870s and 1980s adopted goth fashion trend featuring black clothing, black boots."
+          ],
+          "answerIndex": 0,
+          "subSkill": "detail_comprehension",
+          "evidenceQuote": "1990’s fashion was far more subdued than the garish, wild styles of the 1980s.",
+          "explanationVi": "Đáp án đúng là A (Fashion in the 1990’s was generally gentler and quieter than that of the 1980’s.). Dẫn chứng: \"1990’s fashion was far more subdued than the garish, wild styles of the 1980s.\". Phân tích bẫy loại trừ: B: Sai lệch / Đảo cực chi tiết · C: Sai lệch / Đảo cực chi tiết · D: Sai lệch / Đảo cực chi tiết.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "B lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "C lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "pool": "drill"
+}

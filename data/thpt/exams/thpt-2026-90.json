@@ -1,0 +1,1325 @@
+{
+  "examId": "thpt-2026-90",
+  "title": "Mục Tiêu 9+ 2026 — Đề VIP Số 08",
+  "year": 2026,
+  "sourceType": "bo_minh_hoa",
+  "pool": "mock",
+  "difficultyBand": "hard",
+  "durationMinutes": 50,
+  "totalQuestions": 40,
+  "fingerprint": "7f545bf6c22c",
+  "sections": [
+    {
+      "sectionId": "s1-announcement_cloze",
+      "questionType": "announcement_cloze",
+      "questionRange": [
+        1,
+        6
+      ],
+      "instruction": "Read the following advertisement and mark the letter A, B, C or D on your answer sheet to indicate the option that best fits each of the numbered blanks from 1 to 6.",
+      "passageText": "STELLAR VOYAGES— Your Gateway to the Stars\nNPAT > || Are you ready for the ultimate adventure beyond Earth's atmosphere this year?\nEF oo > Stellar Voyages proudly offers the most (1) ______ space tourism\n. f*\n4 , . . . - . .\nre f experiences available in 2025! Our highly trained astronauts, (2) ______ have\nSPECIAL LIMITED OFFER completed over 500 successful missions, will guide you through every step of your\n“ ‘ ra wo incredible journey.\nCall 1-800-SPACE-NOW\n> (3) ______ our exclusive program today and join thousands of brave\nadventurers reaching for the stars! The state-of-the-art spacecraft (4) ______ by world-leading\nengineers ensures maximum safety and comfort during your unforgettable flight.\n> From your premium window seat, you will (5) ______ the curvature of the Earth—a breathtaking\nmoment that changes lives forever and always. (6) ______ of our satisfied customers describe this\nexperience as the absolute highlight of their entire lifetime!\n“ Special Limited Offer: Book before January 2026 and receive these benefits:\nY 20% discount on all suborbital flights\nVsFree pre-flight training worth over $10,000\n¥ Commemorative custom space suit\nJV Professional HD photo package\n“ Don't just dream about exploring space—make it your reality today!\nY_ Call 1-800-SPACE-NOW immediately\nJV Visit www:stellarvoyages.com now\n\nYour incredible adventure begins right here!",
+      "questions": [
+        {
+          "num": 1,
+          "stem": "",
+          "options": [
+            "affordable",
+            "affordability",
+            "affordably",
+            "afford"
+          ],
+          "answerIndex": 0,
+          "subSkill": "word_formation",
+          "evidenceQuote": "EF oo > Stellar Voyages proudly offers the most (1) ______ space tourism .",
+          "explanationVi": "affordable - ĐÚNG — “Affordable” là tính từ, có nghĩa là “có giá cả phải chăng”. Trong câu, chỗ đứng sau “the most” và đứng trước cụm danh từ “space tourism experiences”. Theo cấu trúc ngữ pháp chuẩn, “the most + adjective + noun” là dùng để tạo so sánh nhất cho tính từ. Vì vay, “affordable” hoàn toàn phù hợp cả về từ loại lẫn ý nghĩa, diễn tả rằng các trải nghiệm du lịch không gian này có mức giá dễ tiếp cận hơn so với các lựa chọn khác trên thị trường.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Bẫy word_formation",
+              "noteVi": "B (affordability) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy word_formation",
+              "noteVi": "C (affordably) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "D (afford): đủ khả năng chi trả"
+            }
+          ]
+        },
+        {
+          "num": 2,
+          "stem": "",
+          "options": [
+            "which",
+            "whom",
+            "who",
+            "whose"
+          ],
+          "answerIndex": 2,
+          "subSkill": "relative_pronoun",
+          "evidenceQuote": "Our highly trained astronauts, (2) ______ have SPECIAL LIMITED OFFER completed over 500 successful missions, will guide you through every step of your “ ‘ ra wo incredible journey.",
+          "explanationVi": "who - DUNG — “Who” là đại từ quan hệ dùng cho người và có thể đóng vai trò chủ ngữ trong mệnh đề quan hệ. Trong câu này, “who have completed over 500 successful missions” là mệnh đề quan hệ không xác định, được ngăn cách bằng dấu phay và bé sung thông tin cho “astronauts”. Việc dùng “who” vừa đúng về đối tượng, vừa đúng về chức năng ngữ pháp, lại phù hợp với văn phong trang trọng của bài quảng bá.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy relative_pronoun",
+              "noteVi": "A (which) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy relative_pronoun",
+              "noteVi": "B (whom) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy relative_pronoun",
+              "noteVi": "D (whose) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 3,
+          "stem": "",
+          "options": [
+            "Get in on",
+            "Sign up for",
+            "Take part in",
+            "Opt in for"
+          ],
+          "answerIndex": 1,
+          "subSkill": "phrasal_or_collocation",
+          "evidenceQuote": "Call 1-800-SPACE-NOW > (3) ______ our exclusive program today and join thousands of brave adventurers reaching for the stars!",
+          "explanationVi": "Sign up for - DUNG - “Sign up for” là cụm động từ chuẩn dùng đề chỉ hành động đăng ký tham gia một khóa học, chương trình hoặc dịch vụ. Đây là cách diễn đạt phổ biến và chính xác trong văn cảnh quảng cáo, marketing và hành chính. Cum này nhấn mạnh tính chính thức và chủ động của người tham gia. Khi kết hop với “program”, “sign up for” tạo ra một lời kêu gọi hành đông rõ ràng, tự nhiên và đúng chuẩn tiếng Anh.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy phrasal_or_collocation",
+              "noteVi": "A (Get in on) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy phrasal_or_collocation",
+              "noteVi": "C (Take part in) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy phrasal_or_collocation",
+              "noteVi": "D (Opt in for) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 4,
+          "stem": "",
+          "options": [
+            "designed",
+            "which designed",
+            "had designed",
+            "designing"
+          ],
+          "answerIndex": 0,
+          "subSkill": "word_choice",
+          "evidenceQuote": "The state-of-the-art spacecraft (4) ______ by world-leading engineers ensures maximum safety and comfort during your unforgettable flight.",
+          "explanationVi": "designed — DUNG — “Designed” là phân từ qua khứ, được dùng để rút gọn mệnh đề quan hệ bị động. Câu đây đủ có thể là: The state-of-the-art spacecraft which is designed by world-leading engineers ensures maximum safety and comfort. Khi rút gon, ta bỏ “which is” và giữ lai “designed”. Cách viết nay vừa đúng ngữ pháp, vừa súc tích, thường được sử dung trong văn phong quảng cáo và mô tả kỹ thuật đề nhấn mạnh đặc điểm của danh từ mà không làm câu trở nên đài dòng.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Bẫy word_choice",
+              "noteVi": "B (which designed) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy word_choice",
+              "noteVi": "C (had designed) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_choice",
+              "noteVi": "D (designing) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 5,
+          "stem": "",
+          "options": [
+            "observe",
+            "experience",
+            "perceive",
+            "witness"
+          ],
+          "answerIndex": 3,
+          "subSkill": "word_choice",
+          "evidenceQuote": "> From your premium window seat, you will (5) ______ the curvature of the Earth—a breathtaking moment that changes lives forever and always.",
+          "explanationVi": "witness - ĐÚNG — “Witness” có nghĩa là trực tiếp chứng kiến một sự kiện hoặc khoảnh khắc quan trọng, thường mang sắc thái trang trọng và cảm xúc mạnh. Từ này rất phù hợp khi nói đến những trải nghiệm hiểm trở, mang tính thay đổi cuộc đời. “Witness the curvature of the Earth” nhấn mạnh việc tận mắt nhìn thấy một cảnh tượng vĩ đại và đáng nhớ, hoàn toàn phù hợp với cảnh quay quảng bá du lịch không gian cao cấp. Tạm dịch: From your premium window seat, you will witness the curvature of the Earth—a breathtaking moment that changes lives forever and always. (“Từ chỗ ngồi bên cửa số hạng sang, bạn sẽ được tận mắt chứng kiến độ cong của Trái Đất—một khoảnh khắc ngoạn mục có thể thay đổi cuộc đời mãi mãi.”)",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy word_choice",
+              "noteVi": "A (observe) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "B (experience): kinh nghiệm thực tế"
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy word_choice",
+              "noteVi": "C (perceive) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 6,
+          "stem": "",
+          "options": [
+            "Some",
+            "Each",
+            "Most",
+            "Any"
+          ],
+          "answerIndex": 2,
+          "subSkill": "articles_determiners",
+          "evidenceQuote": "(6) ______ of our satisfied customers describe this experience as the absolute highlight of their entire lifetime!",
+          "explanationVi": "Most - ĐÚNG - “Most” dùng để chỉ phần lớn trong một tập hợp, tạo cảm giác đáng tin cậy và thuyết phục. Cụm “most of our satisfied customers” vừa đúng ngữ pháp, vừa phù hợp với văn phong quảng cáo, vì nó nhấn mạnh mức độ hài lòng cao nhưng vẫn giữ được tính thực tế. Đây là lựa chọn thường thấy trong các bài giới thiệu dịch vụ nhắm xây dựng uy tín mà không quá tuyệt đối hóa.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy articles_determiners",
+              "noteVi": "A (Some) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy articles_determiners",
+              "noteVi": "B (Each) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy articles_determiners",
+              "noteVi": "D (Any) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sectionId": "s2-leaflet_cloze",
+      "questionType": "leaflet_cloze",
+      "questionRange": [
+        7,
+        12
+      ],
+      "instruction": "Read of the following leaflet and mark the letter A, B, C or D on your answer sheet to indicate the option that best fits each of the numbered blanks from 7 to 12.",
+      "passageText": "SMARTPHONE SMART USE: Protect Your Brain Today\n¢ Are You Using Your Phone Too Much?\n> Smartphones are very popular, but they can harm your brain. Excessive phone\nuse plays havoc (7) ______ your brain, making it weaker and weaker. The\nProblems:\n> Sleep Problems: (8) ______ smartphones have bright blue light. your sleep\nwill be worse and harder to fix. The (9) ______ patterns that your body needs every night are\ndisrupted when you use your phone before bed.\n> Brain Damage: Research shows that mental (10) ______ develops when you use your phone too\nmuch. Additionally, studies indicate that brain (11) ______ changes happen with excessive phone use.\nSome studies say phones make your brain worse, but others say the problem is about bad habits instead.\n> Social Skills: Teenagers and children need face-to-face time with friends. Without this, their social skills\ndo not grow well. (12) ______ important thing to remember is that phones can cause addiction-like\nbehaviors.\n* What You Can Do:\nJV Stop using your phone 1 hour before bed\n\nVv Use your phone only 2-3 hours per day\nY_ Do offline activities: read, walk, talk to friends\nVv Turn off notifications\n“ Your brain is important. Use your smartphone wisely!",
+      "questions": [
+        {
+          "num": 7,
+          "stem": "",
+          "options": [
+            "about",
+            "for",
+            "to",
+            "with"
+          ],
+          "answerIndex": 3,
+          "subSkill": "preposition",
+          "evidenceQuote": "Excessive phone use plays havoc (7) ______ your brain, making it weaker and weaker.",
+          "explanationVi": "with - ĐÚNG — “Play havoc with” là một cụm có định trong tiếng Anh, có nghĩa là gây ra loạn nghiêm trọng hoặc làm hư hại nặng nề một thứ gì đó. Việc dùng “with” ở đây hoàn toàn chính xác cả về ngữ pháp lẫn ý nghĩa. Cụm này thường được dùng trong văn viết để nhấn mạnh tác động tiêu cực mạnh mẽ, rất phù hợp khi nói về ảnh hưởng xấu của việc sử dụng điện thoại quá mức lên não bộ. Tạm dịch: Excessive phone use plays havoc with your brain, making it weaker and weaker. (“Việc sử dụng điện thoại quá mức gây tổn thương nghiêm trọng đến não bộ của bạn, khiến nó ngày càng yếu đi.”)",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy preposition",
+              "noteVi": "A (about) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy preposition",
+              "noteVi": "B (for) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy preposition",
+              "noteVi": "C (to) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 8,
+          "stem": "",
+          "options": [
+            "Despite",
+            "Because",
+            "If",
+            "Although"
+          ],
+          "answerIndex": 1,
+          "subSkill": "conjunction_connector",
+          "evidenceQuote": "The Problems: > Sleep Problems: (8) ______ smartphones have bright blue light.",
+          "explanationVi": "because - ĐÚNG — “Because” là liên từ chỉ nguyên nhân, dùng để nối hai mệnh đề và diễn đạt mối quan hệ nhân quả rõ ràng. Trong câu này, việc điện thoại có ánh sáng xanh là nguyên nhân trực tiếp dẫn đến giấc ngủ kém hơn. “Because” giúp câu logic, mạch lạc và đúng với nội dung khoa học được trình bày trong đoạn văn, đồng thời rất phù hợp với văn phong Giải thích nguyên nhân — hậu quả.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "A (Despite): bất chấp, mặc cho (+ N/V-ing)"
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy conjunction_connector",
+              "noteVi": "C (If) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "D (Although): mặc dù (nhượng bộ)"
+            }
+          ]
+        },
+        {
+          "num": 9,
+          "stem": "",
+          "options": [
+            "cycle good sleep",
+            "good cycle sleep",
+            "good sleep cycle",
+            "sleep good cycle"
+          ],
+          "answerIndex": 2,
+          "subSkill": "word_order_or_collocation",
+          "evidenceQuote": "The (9) ______ patterns that your body needs every night are disrupted when you use your phone before bed.",
+          "explanationVi": "good sleep cycle — ĐÚNG - “Sleep cycle” là một collocation quen thuộc trong lĩnh vực sức khỏe, chỉ chu kỳ giấc ngủ tự nhiên của cơ thể. “Good” là tính từ đứng trước cụm danh từ để bề nghĩa cho toàn bộ cụm. Trật tự này tuân đúng quy tắc: tính từ + danh từ bề nghĩa + danh từ chính. Cụm này vừa đúng ngữ pháp, vừa đúng về mặt thuật ngữ khoa học.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy word_order_or_collocation",
+              "noteVi": "A (cycle good sleep) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy word_order_or_collocation",
+              "noteVi": "B (good cycle sleep) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_order_or_collocation",
+              "noteVi": "D (sleep good cycle) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 10,
+          "stem": "",
+          "options": [
+            "laziness",
+            "clarity",
+            "fatigue",
+            "decline"
+          ],
+          "answerIndex": 0,
+          "subSkill": "word_choice",
+          "evidenceQuote": "> Brain Damage: Research shows that mental (10) ______ develops when you use your phone too much.",
+          "explanationVi": "laziness — ĐÚNG — “Laziness” là danh từ chỉ trạng thái lười biếng, thiếu động lực tinh thần hoặc thé chất. Trong ngữ cảnh này, cum “mental laziness” được dùng đề mô tả sự trì trệ của não bộ khi con người lạm dụng điện thoại, không còn chủ động suy nghĩ sâu hay tập trung lâu dài. Cách dùng này phù hợp với các nghiên cứu tâm lý học phô thông, nơi người ta cho rằng việc tiếp nhận thông tin nhanh, ngắn và liên tục làm giảm kha năng tư duy chủ động, từ đó hình thành sự lười biếng về mặt tinh thần.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Bẫy word_choice",
+              "noteVi": "B (clarity) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy word_choice",
+              "noteVi": "C (fatigue) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_choice",
+              "noteVi": "D (decline) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 11,
+          "stem": "",
+          "options": [
+            "activity",
+            "function",
+            "waves",
+            "chemistry"
+          ],
+          "answerIndex": 3,
+          "subSkill": "word_choice",
+          "evidenceQuote": "Additionally, studies indicate that brain (11) ______ changes happen with excessive phone use.",
+          "explanationVi": "chemistry - DUNG - “Brain chemistry” là cụm từ quen thuộc, dùng đề chỉ các chất dẫn truyền than kinh và quá trình hóa học trong não. Cụm “brain chemistry changes” thường được sử dụng trong các bài viết phô thông về tâm lý và sức khỏe tinh thần dé Giải thích tác động của thói quen xấu lên não bộ. Cách dùng nay vừa chính xác về mặt khoa học, vừa dé hiểu và phù hợp với văn phong cảnh báo của đoạn văn. Tạm dịch : Additionally, studies indicate that brain chemistry changes happen with excessive phone use. (Ngoài ra, các nghiên cứu cho thay những thay đổi về hóa học não bộ xây ra khi việc sử dụng điện thoại tro nên quá mức. ”)",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "A (activity): hoạt động vui chơi"
+            },
+            {
+              "idx": 1,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "B (function): hàm xử lý trong mã"
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy word_choice",
+              "noteVi": "C (waves) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 12,
+          "stem": "",
+          "options": [
+            "Other",
+            "Another",
+            "The others",
+            "Others"
+          ],
+          "answerIndex": 1,
+          "subSkill": "articles_determiners",
+          "evidenceQuote": "(12) ______ important thing to remember is that phones can cause addiction-like behaviors.",
+          "explanationVi": "another - ĐÚNG — “Another” được dùng để chỉ thêm một đối tượng nữa trong một nhóm đã được nhắc đến trước đó. Trong câu này, tác giả đang bù sung thêm một điểm quan trọng khác bên cạnh các vấn đề đã liệt kê trước đó. “Another important thing to remember” là cấu trúc hoàn toàn chuẩn, vừa đúng ngữ pháp, vừa phù hợp với máy lập luận liệt kê thông tin trong đoạn văn.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy articles_determiners",
+              "noteVi": "A (Other) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy articles_determiners",
+              "noteVi": "C (The others) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy articles_determiners",
+              "noteVi": "D (Others) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sectionId": "s3-arrangement",
+      "questionType": "arrangement",
+      "questionRange": [
+        13,
+        17
+      ],
+      "instruction": "Mark the letter A, B, C or D on your answer sheet to indicate the best arrangement of utterances or sentences to make a meaningful exchange or text in each of the following questions from 13 to 17.",
+      "passageText": "",
+      "questions": [
+        {
+          "num": 13,
+          "stem": "a. Anna: Good morning. Tom! Do you take the train every day?\nb. Tom: Yes, I go to the city for work. It's one hour. I sleep on the train!\nc. Anna: Me too! I read my book. Look, the train is here. Let's sit together!",
+          "options": [
+            "c-b-a",
+            "b-a-c",
+            "a-b-c",
+            "a-c-b"
+          ],
+          "answerIndex": 2,
+          "subSkill": "dialogue_order",
+          "evidenceQuote": "",
+          "explanationVi": "Giải thích: Kiến thức về sắp xếp câu tao thành đoạn hội thoại a. Anna mở đầu cuộc trò chuyện bang lời chảo và một câu hoi: “Good moming, Tom! Do you take the train every day?” Day là cách bắt dau tự nhiên, đúng ngữ cảnh khi hai người gap nhau ở ga tau. b. Tom trả lời trực tiếp câu hỏi của Anna: “Yes, I go to the city for work. It's one hour. I sleep on the train!” Câu này hợp lý vì cung cấp thông tin về thói quen di tàu hang ngày. c. Anna tiếp nỗi bang sự đồng cảm và lời rủ ngôi cùng nhau: “Me too! I read my book. Look, the train is here. Let's sit together!” Câu này kết thúc đoạn hội thoại tự nhiên và logic.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "A đặt 'c.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            },
+            {
+              "idx": 1,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "B đặt 'b.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            },
+            {
+              "idx": 3,
+              "tag": "Đứt mạch liên kết",
+              "noteVi": "D đảo sai trật tự chuyển ý sau câu 'a'."
+            }
+          ]
+        },
+        {
+          "num": 14,
+          "stem": "a. Mark: I have an idea because this 1s a big problem! We need a time plan, and everyone gets five minutes.\nb. Lisa: We have a meeting now, but everyone talks too much. What can we do?\nc. Lisa: Perfect! We start the meeting at 10 o'clock, and we finish at 11 o'clock. Now everyone is happy\nbecause the meeting is short!\nd. Lisa: That's good, and we can write the important things on the board. People remember better when\nthey see the words!\ne. Mark: Yes, but we need one person to watch the time. Sarah is good at this because she has a nice watch.",
+          "options": [
+            "a-e-d-c-b",
+            "b-a-d-e-c",
+            "c-a-d-e-b",
+            "e-b-d-a-c"
+          ],
+          "answerIndex": 1,
+          "subSkill": "dialogue_order",
+          "evidenceQuote": "",
+          "explanationVi": "Giải thích: Kiến thức về sắp xếp câu thành đoạn hội thoại b. Lisa mở đầu bằng việc nêu vấn đề trong cuộc họp: mọi người nói quá nhiều và hỏi cách giải quyết. Đây là câu giới thiệu tình huống. a. Mark đưa ra Ý tưởng giải quyết: lập kế hoạch thời gian và mỗi người chỉ có năm phút. Câu này phản hồi trực tiếp câu hỏi của Lisa. d. Lisa đồng tình và bù sung thêm giải pháp viết ý chính lên bảng để mọi người để nhớ, giúp cuộc họp hiệu quả hơn. e. Mark tiếp tục hoàn thiện kế hoạch bằng việc đề xuất một người theo dõi thời gian, làm cho giải pháp trở nên thực tế. c. Lisa kết thúc bằng việc tổng kết kế hoạch hoàn chỉnh và kết quả tích cực, khép lại đoạn hội thoại hợp lý.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "A đặt 'a.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "C đặt 'c.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "D đặt 'e.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            }
+          ]
+        },
+        {
+          "num": 15,
+          "stem": "Dear Mrs. Johnson,\na. Please come next Monday if you want to try this new treatment because we have time at 9 o'clock.\nb. The computer tells us which medicine works best for you because every person's body is different from\nothers.\nc. I write to you because we have a new computer system that helps sick people get better quickly.\nd. This smart computer looks at your body when you come to our hospital, and it sees very small parts that\nnormal doctors cannot see.\ne. When we use this special computer, patients feel better faster than before, and some people get well in\njust one week.\nBest wishes.\nDr. TC",
+          "options": [
+            "e-b-d-c-a",
+            "d-a-e-b-c",
+            "c-d-b-e-a",
+            "b-c-e-d-a"
+          ],
+          "answerIndex": 2,
+          "subSkill": "paragraph_order",
+          "evidenceQuote": "",
+          "explanationVi": "Giải thích: Kiến thức về sap xếp tao thành bức thư c. Mở đâu thư bang lý do viết thư: giới thiệu hệ thong máy tinh mới giúp bệnh nhân hỏi phục nhanh hơn. Đây là cách mở thư trang trọng, đúng chuẩn. d. Tiếp theo là mô ta chi tiết về chức năng của máy tính thông minh, giúp người đọc hiểu rõ hơn về công nghệ mới. b. Câu này Giải thích cách máy tính lựa chọn thuốc phù hợp cho từng người, phát triển logic từ câu trước. e. Sau đó là kết quả tích cực khi sử dụng hệ thống này, nhấn mạnh lợi ích cho bệnh nhân. a. Kết thư bang lời mời cu thể về thời gian đến bệnh viên, phù hợp với cách kết thúc một bức thư y tế.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "A đặt 'e.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            },
+            {
+              "idx": 1,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "B đặt 'd.' lên đầu trong khi câu này mang cụm/đại từ hồi chỉ quy chiếu về danh từ vừa nêu."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "D đặt 'b.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            }
+          ]
+        },
+        {
+          "num": 16,
+          "stem": "a. When you use these tools, you answer simple questions about what you like to do, and the computer\nremembers everything that you tell it.\nb. Career tools are special computer programs that ask you questions about yourself, and they help you\nunderstand your skills when you answer them carefully.\nc. These tools help you find the right career path, so you can be successful when you work, and you will\nenjoy going there every day.\nd. Many young people don't know which job to choose because there are so many different options, and\nthey feel confused about their future.\ne. The computer looks at all your answers, and it shows you jobs that match your interests because it\nknows which careers make you happy.",
+          "options": [
+            "b-e-d-a-c",
+            "a-d-e-b-c",
+            "e-b-a-d-c",
+            "d-b-a-e-c"
+          ],
+          "answerIndex": 3,
+          "subSkill": "paragraph_order",
+          "evidenceQuote": "",
+          "explanationVi": "Giải thích: Kiến thức về sap xếp tao thành đoạn van d. Mở đoạn bằng việc nêu vấn đề chung của nhiều người trẻ là cảm thấy bố: rối khi chọn nghề, phù hợp đề dẫn dat chủ đề. b. Giới thiệu khái niệm công cụ nghệ nghiệp, trả lời trực tiếp cho van đề được nêu ở câu mở đâu. a. Câu này mô tả cách sử dụng các công cụ đó, phát triển nội dung một cách logic. e. Tiếp theo là kết quả xử lý của máy tinh, cho thấy lợi ích cụ thé của công cụ. c. Kết đoạn bang ý nghĩa tổng quát, nhấn mạnh lợi ích lâu dài của việc sử dung các công cụ nghề nghiệp.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "A đặt 'b.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            },
+            {
+              "idx": 1,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "B đặt 'a.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "C đặt 'e.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            }
+          ]
+        },
+        {
+          "num": 17,
+          "stem": "a. Big cities need a lot of energy because millions of people live there, and they use electricity when they\nwork or stay at home.\nb. When cities grow bigger, they need more power stations that make electricity, so the government must\nbuild them before the population increases too much.\nc. Solar panels and wind turbines are new energy sources that help cities, and they are better because they\ndon't pollute the air we breathe.\nd. If cities use green energy, they can grow faster because clean air attracts more people who want to live in\nhealthy places with families.\ne. Smart cities save energy when they turn off streetlights automatically, and this helps them grow while\nthey protect the environment for future generations.",
+          "options": [
+            "a-b-c-d-e",
+            "a-e-d-b-c",
+            "a-c-e-d-b",
+            "a-d-b-c-e"
+          ],
+          "answerIndex": 0,
+          "subSkill": "paragraph_order",
+          "evidenceQuote": "",
+          "explanationVi": "Giải thích: Kiến thức về sắp xếp tạo thành đoạn văn a. Mở dau đoạn bang việc nêu nhu câu năng lượng lớn của các thành phó lớn, giới thiệu chủ dé chung. b. Phát triển Ý bang cách Giải thích hệ quả của việc thành phố phát triển là cẩn thêm nha máy điện. c. Giới thiệu giải pháp năng lượng mới, liên kết trực tiếp với nhu câu điện năng đã nêu. d. Câu này phân tích lợi ích lâu dài của năng lượng xanh đối với sự phát triển đô thị. e. Kết đoạn bằng vi du cụ thể về thành phế thông minh, tổng hợp ý bảo vệ môi trường và phát triển bên vững.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Đứt mạch liên kết",
+              "noteVi": "B đảo sai trật tự chuyển ý sau câu 'a'."
+            },
+            {
+              "idx": 2,
+              "tag": "Đứt mạch liên kết",
+              "noteVi": "C đảo sai trật tự chuyển ý sau câu 'a'."
+            },
+            {
+              "idx": 3,
+              "tag": "Đứt mạch liên kết",
+              "noteVi": "D đảo sai trật tự chuyển ý sau câu 'a'."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sectionId": "s4-information_filling",
+      "questionType": "information_filling",
+      "questionRange": [
+        18,
+        22
+      ],
+      "instruction": "Read the following passage about A New Era for Digital Competition and mark the letter A, B, C or D on your answer sheet to indicate the option that best fits each of the numbered blanks from 18 to 22.",
+      "passageText": "In July 2024, the International Olympic Committee made an important decision that changed the world\nof competitive gaming forever. The creation of the Olympic Esports Games (18) ______ and planning\nwith gaming organizations. This new tournament will be a separate competition with many different game\ntitles that connect to traditional Olympic sports in some way.\n\nThe IOC had been watching esports grow for several years (19) ______ . If they had not made this\ndecision now, they would have lost the chance to connect with millions of young gaming fans. The new\nGames build on earlier events like the Olympic Virtual Series in 2021 and the Esports Week that took place\nin Singapore in 2023.\n\nThe committee believes that working with game publishers is essential: (20) ______ . These\nstandards will help them choose which games can be included in the official program of the competition.\nSports federations that want to participate in the digital world now have a clear path to follow through this\nnew platform.\n\n(21) ______ : fequires careful planning and cooperation from everyone involved. The organization\nunderstands that younger people spend more time playing video games than watching traditional sports on\ntelevision. By creating this new competition, the Olympic Movement shows it can change with the times\nwhile keeping its core values, (22) ______ , alive for future generations to enjoy and respect.",
+      "questions": [
+        {
+          "num": 18,
+          "stem": "",
+          "options": [
+            "that developed new recipes for traditional dishes using artificial intelligence technology",
+            "was officially approved by the IOC after many years of discussion",
+            "which caused severe flooding in coastal areas during monsoon season regularly",
+            "having discovered ancient fossils beneath the Arctic ice sheets last winter"
+          ],
+          "answerIndex": 1,
+          "subSkill": "clause_coherence",
+          "evidenceQuote": "The creation of the Olympic Esports Games (18) ______ and planning with gaming organizations.",
+          "explanationVi": "was officially approved by the IOC after many years of discussion - ĐÚNG -Đáp án B có hình thức là một mệnh đề bị động hoàn chỉnh, không bắt đầu bằng đại từ quan hệ như “which” hay “that”. Tuy nhiên, trong ngữ cảnh này, nó hoạt động như một mệnh đề quan hệ rút gọn hoặc một mệnh đề bổ nghĩa cho danh từ “The creation of the Olympic Esports Games”. Về mặt ngữ pháp, cấu trúc “The creation of ... was officially approved ...” tạo thành một câu hoàn chỉnh, trong đó “was officially approved” là vị ngữ mô tả trực tiếp trạng thái và quá trình hình thành của “creation”. Về ngữ nghĩa, nội dung hoàn toàn phù hợp với bối cảnh: Ủy ban Olympic Quốc tế đưa ra một quyết định quan trọng, và sự ra đời của Olympic Esports Games là kết quả của nhiều năm thảo luận,",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "A (that developed new recipes for traditional dishes using artificial intelligence technology) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "C (which caused severe flooding in coastal areas during monsoon season regularly) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "D (having discovered ancient fossils beneath the Arctic ice sheets last winter) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 19,
+          "stem": "",
+          "options": [
+            "but forgot why they had started targeting older demographics instead",
+            "so they decided to stop all marketing efforts toward teenagers",
+            "and realized they needed to act quickly to reach younger audiences",
+            "yet continued ignoring the importance of connecting with young consumers"
+          ],
+          "answerIndex": 2,
+          "subSkill": "clause_coherence",
+          "evidenceQuote": "The IOC had been watching esports grow for several years (19) ______ .",
+          "explanationVi": "and realized they needed to act quickly to reach younger audiences - ĐÚNG -Đáp án C sử dụng liên từ “and” để nối hai mệnh đề độc lập có quan hệ bù sung, tạo thành một chuỗi logic tự nhiên: quan sát sự phát triển của esports trong nhiều năm và từ đó nhận ra sự cần thiết phải hành động nhanh chóng. Về mặt ngữ pháp, cấu trúc “and + realized” hoàn toàn chính xác, giữ được sự song song về thì và chủ ngữ với mệnh đề trước. Về ngữ nghĩa, nội dung đáp án này liên kết chặt chẽ với cả câu trước lẫn câu sau. Nó Giải thích vì sao IOC đưa ra quyết định vào thời điểm hiện tại và làm cầu nối logic cho câu điều kiện “If they had not made this decision now...”. Cụm “reach younger audiences” trực tiếp bám sát chủ đề xuyên suốt của đoạn văn là việc kết nối vớ",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "A (but forgot why they had started targeting older demographics instead) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "B (so they decided to stop all marketing efforts toward teenagers) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "D (yet continued ignoring the importance of connecting with young consumers) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 20,
+          "stem": "",
+          "options": [
+            "however, they must ensure all selected games match Olympic values and principles",
+            "therefore, massive volcanic eruptions destroyed ancient Roman cities beneath hot lava",
+            "meanwhile, tropical rainforest ecosystems contain diverse wildlife species around equator",
+            "moreover, medieval knights protected royal castles during violent European warfare"
+          ],
+          "answerIndex": 0,
+          "subSkill": "adverbial_or_connector_clause",
+          "evidenceQuote": "The committee believes that working with game publishers is essential: (20) ______ .",
+          "explanationVi": "however, they must ensure all selected games match Olympic values and principles — ĐÚNG - Về mặt cấu trúc câu, đáp án A phù hợp hoàn toàn với vị trí sau dấu chấm phẩy trong câu gốc. Trước dấu chấm phẩy là một mệnh đề độc lập hoàn chỉnh: “The committee believes that working with game publishers is essential”. Sau dấu chấm phẩy, tiếng Anh học thuật thường cho phép xuất hiện một mệnh đề độc lập khác, đặc biệt là mệnh đề mở đầu bằng trạng từ liên kết như “however”, “therefore”, “moreover”. Việc sử dụng “however” được dùng để thể hiện quan hệ nhượng bộ hoặc đối lập nhẹ về mặt lập luận: dù việc hợp tác với các nhà phát hành game là rất quan trọng, ủy ban vẫn phải đặt ra các tiêu chuẩn nghiêm ngặt. Về ngữ nghĩa, nội dung của mệnh đề “they must e",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Bẫy adverbial_or_connector_clause",
+              "noteVi": "B (therefore, massive volcanic eruptions destroyed ancient Roman cities beneath hot lava) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy adverbial_or_connector_clause",
+              "noteVi": "C (meanwhile, tropical rainforest ecosystems contain diverse wildlife species around equator) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy adverbial_or_connector_clause",
+              "noteVi": "D (moreover, medieval knights protected royal castles during violent European warfare) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 21,
+          "stem": "",
+          "options": [
+            "How tropical storms develop rapidly, which threatens coastal communities throughout Pacific island",
+            "What the IOC wants to achieve. which 1s bringing traditional sports and esports together",
+            "Where ancient volcanoes erupted violently, which destroyed entire civilizations beneath burning lava",
+            "Why medieval knights fought battles, which protected royal kingdoms during violent European warfare"
+          ],
+          "answerIndex": 1,
+          "subSkill": "clause_coherence",
+          "evidenceQuote": "(21) ______ : fequires careful planning and cooperation from everyone involved.",
+          "explanationVi": "What the IOC wants to achieve, which is bringing traditional sports and esports together - ĐÚNG -Đáp án B thể hiện rất rõ cấu trúc mệnh đề danh ngữ, với “What the IOC wants to achieve” đóng vai trò là chủ ngữ của toàn bộ câu. Về mặt ngữ pháp, mệnh đề bắt đầu bằng “What” có khả năng thay thế cho một danh từ hoặc cụm danh từ, và trong trường hợp này, nó phù hợp hoàn toàn với động từ “requires”. Nội dung “requires careful planning and cooperation from everyone involved” mô tả đúng bản chất của một mục tiêu chiến lược lớn, đặc biệt là mục tiêu kết nối thể thao truyền thống với esports. Mệnh đề quan hệ “which is bringing traditional sports and esports together” có chức năng Giải thích, làm rõ nội dung của “what the IOC wants to achieve”, gi",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "A (How tropical storms develop rapidly, which threatens coastal communities throughout Pacific island) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "C (Where ancient volcanoes erupted violently, which destroyed entire civilizations beneath burning lava) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "D (Why medieval knights fought battles, which protected royal kingdoms during violent European warfare) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 22,
+          "stem": "",
+          "options": [
+            "will damage marine wildlife across Pacific Ocean tomorrow",
+            "were studying volcanic eruptions inside dangerous crater zones",
+            "which destroyed ancient forest ecosystems near tropical regions yesterday",
+            "which have inspired countless athletes from all nations for decades"
+          ],
+          "answerIndex": 3,
+          "subSkill": "clause_coherence",
+          "evidenceQuote": "By creating this new competition, the Olympic Movement shows it can change with the times while keeping its core values, (22) ______ , alive for future generations to enjoy and respect.",
+          "explanationVi": "which have inspired countless athletes from all nations for decades - ĐÚNG -Đáp án D sử dụng mệnh đề quan hệ không xác định với “which”, có chức năng bù nghĩa trực tiếp cho danh từ “its core values”. Về mặt ngữ pháp, cấu trúc này hoàn toàn phù hợp: “core values, which have inspired...” là cách diễn đạt rất phổ biến trong văn bản học thuật và báo chí để bù nghĩa Giải thích. Về mặt ngữ nghĩa, nội dung “have inspired countless athletes from all nations for decades” gắn chặt với tinh thần Olympic, nhấn mạnh tính lịch sử, tính toàn cầu và giá trị nhân văn lâu dài của phong trào này. Cụm “for decades” còn tương phản tích cực với “future generations’, tạo ra một trục thời gian quá khứ — hiện tại — tương lai rất mạch lạc. Khi ghép vào, câu,",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "A (will damage marine wildlife across Pacific Ocean tomorrow) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "B (were studying volcanic eruptions inside dangerous crater zones) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "C (which destroyed ancient forest ecosystems near tropical regions yesterday) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sectionId": "s5-reading_8",
+      "questionType": "reading_8",
+      "questionRange": [
+        23,
+        30
+      ],
+      "instruction": "Read the following passage about New Method to Fight Malaria Using Modified Mosquitoes and mark the letter A, B, C or D on your answer sheet to indicate the best answer to each of the following",
+      "passageText": "questions from 23 to 30.\n\nAn important article in Malaria Journal presents new ways to fight malaria using genetically changed\nmosquitoes. This two-year project involved several research groups, including Target Malaria, Transmission\nZero, UCMI, and FNIH. The researchers developed \"low-threshold” gene drive systems that can spread\nuseful features through Anopheles mosquito populations. The idea is that modified mosquitoes with special\ngenetic changes would slowly enter wild populations, reducing their ability to spread the disease that affects\nmillions of people every year in Africa.\n\nThe planned process follows a clear pathway starting with controlled releases in chosen areas. First,\nsmall pilot tests would check basic things like how fast the genetic changes spread before moving to bigger\ntrials. This step-by-step method is similar to successful examples in malaria prevention, especially how\ninsecticide-treated bed nets were developed. These nets were first tested in small experimental huts before\nbeing used in whole communities. This careful planning helps ensure both scientific accuracy and public\nsafety during the experiments.\n\nScientists plan to combine early studies into larger cluster randomised controlled trials that directly\nmeasure effects on disease spread. These advanced designs would help researchers collect strong proof about\nhow well the method works while following ethical rules. The plan addresses concerns from regulators by\ncreating clear steps for each stage. from small releases to possible large-scale treatments that could change\nmalaria control in affected areas.\n\nThis project represents a major change in mosquito control, bringing hope to places where\ntraditional methods don't work well. By providing clear guidelines for field trials. this collaboration helps\nthe responsible development of genetic technologies. The complete plan helps regulators, researchers, and\n\nhealth officials prepare evidence-based programs that could eventually change malaria prevention methods in\naffected countries worldwide.",
+      "questions": [
+        {
+          "num": 23,
+          "stem": "According to the passage. which of the following is not mentioned about the genetically\nmodified mosquito project?",
+          "options": [
+            "The project involved collaboration between Target Malaria and other research groups.",
+            "The modified mosquitoes would reduce the ability to spread disease in Africa.",
+            "The project received funding of 50 million dollars from international health organizations.",
+            "The research plan includes clear guidelines for field trials and regulatory approval."
+          ],
+          "answerIndex": 0,
+          "subSkill": "negative_fact",
+          "evidenceQuote": "This two-year project involved several research groups, including Target Malaria, Transmission Zero, UCMI, and FNIH.",
+          "explanationVi": "Placing satellites in lower orbits or better locations - ĐÚNG - Phương án này phù hợp với thông tin được nêu rõ ngay trong đoạn mở đầu của bài đọc. Tác giả viết rằng đây là “a two-year project involved several research groups, including Target Malaria, Transmission Zero, UCMI, and FNIH.” Về mặt ngữ nghĩa, cụm “involved several research groups” trực tiếp tương đương với “collaboration between Target Malaria and other research groups.” Về mạch luận, chi tiết này được dùng để nhấn mạnh tính hợp tác và quy mô khoa học của dự án, cho thấy đây không phải nỗ lực đơn lẻ mà là một liên minh nghiên cứu. Về ngữ pháp, thì quá khứ đơn “involved” khớp với mô tả dự án đã được thực hiện trong hai năm. Do đó, phươn",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Có nhắc trong bài (bị loại vì đề hỏi NOT/EXCEPT)",
+              "noteVi": "B chứa thông tin đã đề cập (modified, mosquitoes, would) nên loại."
+            },
+            {
+              "idx": 2,
+              "tag": "Có nhắc trong bài (bị loại vì đề hỏi NOT/EXCEPT)",
+              "noteVi": "C chứa thông tin đã đề cập (project, million, health) nên loại."
+            },
+            {
+              "idx": 3,
+              "tag": "Có nhắc trong bài (bị loại vì đề hỏi NOT/EXCEPT)",
+              "noteVi": "D chứa thông tin đã đề cập (research, clear, guidelines) nên loại."
+            }
+          ]
+        },
+        {
+          "num": 24,
+          "stem": "The word “their” in paragraph 1 refers to .",
+          "options": [
+            "wild populations",
+            "modified mosquitoes",
+            "genetic changes",
+            "research groups"
+          ],
+          "answerIndex": 0,
+          "subSkill": "reference",
+          "evidenceQuote": "The idea is that modified mosquitoes with special genetic changes would slowly enter wild populations, reducing their ability to spread the disease that affects millions of people every year in Africa.",
+          "explanationVi": "wild populations — DUNG - Về mặt cấu trúc câu, đại từ “their” xuất hiện trong mệnh đề “reducing their ability to spread the disease” ngay sau cum “would slowly enter wild populations”, khién “wild populations” trở thành danh từ số nhiều gần nhất và nôi bật nhất đẻ đại từ quy chiếu tới. Về mặt cú pháp, trong tiếng Anh học thuật, đại từ thường quay lại danh từ gân nhất nếu không có dau hiệu rõ ràng cho sự chuyển chủ thể, và ở đây không có mệnh đề mới hay dau ngắt mạnh đề thay đôi đối tượng quy chiều. Về mạch luận, đoạn văn đang nói đến tác động của việc muỗi biển đôi gen xâm nhập vào quân thể tự nhiên, qua đó làm giảm khả năng truyền bệnh trong các quan thé đó, tức là giảm mức độ lây truyền ở môi trường tự nhiên nơi bệnh tồn tại. Cách hiểu. n",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "B lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "C lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 25,
+          "stem": "The word “insecticide-treated” in paragraph 2 is OPPOSITE in meaning to .",
+          "options": [
+            "contaminated",
+            "enhanced",
+            "reinforced",
+            "pesticide-free"
+          ],
+          "answerIndex": 3,
+          "subSkill": "opposite_meaning",
+          "evidenceQuote": "This step-by-step method is similar to successful examples in malaria prevention, especially how insecticide-treated bed nets were developed.",
+          "explanationVi": "pesticide-free - ĐÚNG - Phương án này là đối lập trực tiếp và rõ ràng nhất với “insecticide-treated”. Về ngữ nghĩa, “insecticide-treated” nghĩa là đã được xử lý bằng thuốc diệt côn trùng, còn “pesticide-free” nghĩa là không có hoặc không sử dụng bất kỳ loại thuốc trừ sâu hay thuốc diệt côn trùng nào. Hai cụm này phủ định lẫn nhau về sự hiện diện của hóa chất. Về mạch luận, việc so sánh các biện pháp phòng chống sốt rét dựa trên xử lý hóa học hay không xử lý hóa học là hoàn toàn logic trong ngữ cảnh bài đọc. Do đó, phương án D thể hiện đúng mối quan hệ trái nghĩa cân trái.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Đồng nghĩa / Lệch nghĩa (bẫy ngược đề)",
+              "noteVi": "A (contaminated) không trái nghĩa với \"insecticide-treated\" trong ngữ cảnh."
+            },
+            {
+              "idx": 1,
+              "tag": "Đồng nghĩa / Lệch nghĩa (bẫy ngược đề)",
+              "noteVi": "B (enhanced) không trái nghĩa với \"insecticide-treated\" trong ngữ cảnh."
+            },
+            {
+              "idx": 2,
+              "tag": "Đồng nghĩa / Lệch nghĩa (bẫy ngược đề)",
+              "noteVi": "C (reinforced) không trái nghĩa với \"insecticide-treated\" trong ngữ cảnh."
+            }
+          ]
+        },
+        {
+          "num": 26,
+          "stem": "The word “cluster” in paragraph 3 could be best replaced by .",
+          "options": [
+            "scattered",
+            "grouped",
+            "isolated",
+            "random"
+          ],
+          "answerIndex": 1,
+          "subSkill": "closest_meaning",
+          "evidenceQuote": "Scientists plan to combine early studies into larger cluster randomised controlled trials that directly measure effects on disease spread.",
+          "explanationVi": "grouped —- DUNG - Phương án này phù hợp nhất về cả ngữ nghĩa lẫn ngữ cảnh học thuật. “Cluster” trong cum “cluster randomised controlled trials” dùng dé chi các nhóm công đông hoặc khu vực được gộp lai và phân ngẫu nhiên như một đơn vị. “Grouped” truyền tải chính xác ¥ tưởng các đối tượng được tập hợp lại thành nhóm. Về mặt ngữ pháp, “grouped” là dạng phân từ phù hợp dé thay thé về mặt ý nghĩa, dù không nhất thiết giữ nguyên cầu trúc câu. Về mạch luận, nó phản ánh đúng cách thiết kế nghiên cứu nhăm đo lường tác động trên các nhóm thay vì cá nhân riêng lẻ. Vì vậy, đây là phương án thay thé chính xác nhất.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Trái nghĩa / Lệch sắc thái",
+              "noteVi": "A (scattered) không đồng nghĩa với \"cluster\" trong ngữ cảnh."
+            },
+            {
+              "idx": 2,
+              "tag": "Trái nghĩa / Lệch sắc thái",
+              "noteVi": "C (isolated) không đồng nghĩa với \"cluster\" trong ngữ cảnh."
+            },
+            {
+              "idx": 3,
+              "tag": "Trái nghĩa / Lệch sắc thái",
+              "noteVi": "D (random) không đồng nghĩa với \"cluster\" trong ngữ cảnh."
+            }
+          ]
+        },
+        {
+          "num": 27,
+          "stem": "Which of the following best paraphrases the underlined sentence in paragraph 4?",
+          "options": [
+            "This work creates new pest control possibilities for areas with failing standard treatments.",
+            "This study offers advanced disease prevention solutions for regions lacking effective approaches.",
+            "This initiative marks a breakthrough in mosquito management for areas where conventional methods fail.",
+            "This research provides innovative insect control strategies for places with unsuccessful traditional techniques."
+          ],
+          "answerIndex": 2,
+          "subSkill": "paraphrase_sentence",
+          "evidenceQuote": "from small releases to possible large-scale treatments that could change malaria control in affected areas.",
+          "explanationVi": "This initiative marks a breakthrough in mosquito management for areas where conventional methods fail. — ĐÚNG - Phương án này bảo toàn gan như đây đủ mọi yếu tố cốt lõi của câu gốc. Về ngữ nghĩa, “marks a breakthrough” tương đương trực tiếp với “represents a major change”, giữ nguyên sắc thái đột phá. “Mosquito management” phù hợp chính xác “mosquito control” mà không mở rộng hay thu hẹp phạm vi. Cụm “areas where conventional methods fail” diễn đạt đúng ý “places where traditional methods don’t work well”, cả về logic lẫn mức độ thất bại của biện pháp cũ. Về mạch luận, phương án này giữ nguyên tâm là ý nghĩa chiến lược của dự án đối với những khu vực khó kiểm soát sốt rét. Do đó, đây là phương án paraphrase tốt nhất.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "A lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 1,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "B lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 28,
+          "stem": "Which of the following is TRUE according to the passage?",
+          "options": [
+            "The development approach mirrors the successful testing strategy used for insecticide-treated bed nets in malaria prevention.",
+            "The genetically modified mosquitoes will rapidly replace entire wild populations across all affected African regions.",
+            "The two-year research project has already completed large-scale field trials in multiple African communities.",
+            "The gene drive systems require high-threshold mechanisms to effectively spread through wild mosquito populations."
+          ],
+          "answerIndex": 0,
+          "subSkill": "detail_comprehension",
+          "evidenceQuote": "This step-by-step method is similar to successful examples in malaria prevention, especially how insecticide-treated bed nets were developed.",
+          "explanationVi": "The development approach mirrors the successful testing strategy used for insecticide-treated bed nets in malaria prevention. - DUNG — Phương án này phan ánh chính xác nội dung đoạn 2 của bài đọc. Tac giả nêu rõ rang phương pháp từng bước của dự án mudi biến đôi gen “is similar to successful examples in malaria prevention, especially how insecticide-treated bed nets were developed.” Về mặt ngữ nghĩa, “mirrors the successful testing strategy” là cách diễn dat lại hợp lý của “similar to successful examples”, không làm thay đôi trọng tâm ý nghĩa. Về mạch luận, chi tiết nay được dùng để tăng độ tin cậy cho dự án mới bang cách so sánh với một biện pháp đã được chứng minh hiệu quả trong thực tế. Do đó, phương án A là thông tin đúng, có căn cứ trự",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Bẫy tuyệt đối hóa (Extreme)",
+              "noteVi": "B dùng từ khẳng định tuyệt đối (only/always/never/all...) vượt mức đoạn văn."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "C lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 29,
+          "stem": "In which paragraph does the writer mention what was tested in experimental huts first?",
+          "options": [
+            "Paragraph 1",
+            "Paragraph 2",
+            "Paragraph 3",
+            "Paragraph 4"
+          ],
+          "answerIndex": 1,
+          "subSkill": "detail_comprehension",
+          "evidenceQuote": "These nets were first tested in small experimental huts before being used in whole communities.",
+          "explanationVi": "Paragraph 2 - DUNG - Đoạn 2 trực tiếp nhac đến vi dụ “insecticide-treated bed nets” và nêu rõ răng chúng “were first tested in small experimental huts before being used in whole communities.” Về mặt ngữ nghĩa, đây là câu duy nhất trong bai chứa cum “experimental huts”, đúng với nội dung câu hỏi. Về mach luận, tác gia dùng ví dụ nay để so sánh và minh họa cho cách tiếp cận thận trọng, từng bước của dự án muỗi biến đổi gen. Do đó, đoạn 2 là nơi thông tin được hỏi xuất hiện rõ rang và trực tiếp.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "A đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 2,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "C đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 3,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "D đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            }
+          ]
+        },
+        {
+          "num": 30,
+          "stem": "In which paragraph does the writer mention what larger trials would measure effects on?",
+          "options": [
+            "Paragraph 1",
+            "Paragraph 2",
+            "Paragraph 3",
+            "Paragraph 4"
+          ],
+          "answerIndex": 2,
+          "subSkill": "detail_comprehension",
+          "evidenceQuote": "Scientists plan to combine early studies into larger cluster randomised controlled trials that directly measure effects on disease spread.",
+          "explanationVi": "Paragraph 3 — ĐÚNG — Đoạn 3 nêu rõ rang các nghiên cứu sẽ được mé rộng thành “larger cluster randomised controlled trials that directly measure effects on disease spread.” Vé mặt ngữ nghĩa, cum “measure effects on disease spread” trả lời trực tiếp cho câu hỏi “measure effects on what”. Về mạch luận, đoạn này đánh đầu bước chuyền từ thử nghiệm ban dau sang đánh giá tác động thực sự lên sự lây truyền bệnh trong cộng đồng. Do đó, paragraph 3 là vị trí chính xác của thông tin được hỏi. English Tiếng Việt lột bài báo quan trọng trên tạp chi Malaria Journal ; \"¬ - trình bảy những cách thức mới đề chống lại bệnh sót| An important article in Malaria Journal presents new ¬ ¬ x. `. mm lrét băng cách su dụng muoi đã được biện đôi gen. ways to fight ma",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "A đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 1,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "B đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 3,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "D đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sectionId": "s6-reading_10",
+      "questionType": "reading_10",
+      "questionRange": [
+        31,
+        40
+      ],
+      "instruction": "Read the following passage about the WhatsApp and Harmful Content Spread and mark the letter A, B, C or D on your answer sheet to indicate the best answer to each of the following questions from 31",
+      "passageText": "WhatsApp 1s a tough nut to crack for technology companies worldwide today. Billions of users send\nsecret messages every day. Fake information, hate speech, and political messages spread quickly through\nprivate groups. The encryption protects people's privacy, but it makes finding dangerous content very\ndifficult for the police and government. [I] Understanding how bad information moves across WhatsApp 1s\nnow very important for keeping digital safety and social stability strong in our connected world. This\nproblem needs immediate attention. We need to find new and creative solutions to solve it.\n\nResearchers studied over five million messages from about six thousand public WhatsApp groups in\nIndia. They used a special method called \"cascade mapping” to see how posts were shared among users. [II]\nBy looking at forwarding patterns carefully, they found which messages reached the most people\nsuccessfully. The research gave useful information about how messages spread across different user groups\nand areas worldwide. These findings show important progress in understanding how people communicate\nonline.\n\nResults showed that harmful messages spread faster and wider than normal messages. Images and videos\nspread much more than text messages. However, researchers found something important: the type of content\nalone cannot fully explain why this happens. The way messages are forwarded 1s also very important in\ndeciding if information spreads widely around the world. [TIT] Pictures and videos have a strong visual effect\nthat makes people share them more. This structural element is very important and deserves careful attention\nfrom researchers and technology companies.\n\nTraditional ways to control content do not work on platforms like WhatsApp with secret messages.\nTherefore. researchers suggest focusing on changing how people forward messages. [[V] Stopping people\nfrom forwarding the same message many times could reduce how fast messages spread. These findings\nshow that even \"private\" platforms make it easy for dangerous content to spread widely. This creates serious\nproblems for government rules and protection systems. Platforms need new and creative solutions\nimmediately. Future plans must directly stop the ways people forward messages to each other.",
+      "questions": [
+        {
+          "num": 31,
+          "stem": "The phrase “a tough nut to crack” in paragraph 1 has the closest meaning to .",
+          "options": [
+            "deal with",
+            "give up on",
+            "look into",
+            "break down"
+          ],
+          "answerIndex": 0,
+          "subSkill": "closest_meaning",
+          "evidenceQuote": "WhatsApp 1s a tough nut to crack for technology companies worldwide today.",
+          "explanationVi": "deal with - ĐÚNG - Cụm “a tough nut to crack” là một thành ngữ phổ biến trong tiếng Anh, mang nghĩa một vấn đề khó xử lý hoặc khó giải quyết. Trong đoạn 1, tác giả nói rằng WhatsApp là “a tough nut to crack” đối với các công ty công nghệ vì tảng này vừa có mã hóa bảo mật, vừa là nơi lan truyền thông tin độc hại nhanh chóng. Ngữ cảnh này nhấn mạnh tính phức tạp và khó khăn trong việc xử lý, kiểm soát WhatsApp chứ không phải hành động phá hủy hay từ bỏ. Về mặt ngữ nghĩa, “deal with” mang nghĩa đối phó, xử lý một vấn đề phức tạp, hoàn toàn tương thích với nội dung đoạn văn. Về mạch luận, câu văn tiếp theo nói về những thách thức đối với cảnh sát và chính phủ, củng cố lại đây là vấn đề khó giải quyết chứ không phải vấn đề bị bỏ qua.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Trái nghĩa / Lệch sắc thái",
+              "noteVi": "B (give up on) không đồng nghĩa với \"a tough nut to crack\" trong ngữ cảnh."
+            },
+            {
+              "idx": 2,
+              "tag": "Trái nghĩa / Lệch sắc thái",
+              "noteVi": "C (look into) không đồng nghĩa với \"a tough nut to crack\" trong ngữ cảnh."
+            },
+            {
+              "idx": 3,
+              "tag": "Trái nghĩa / Lệch sắc thái",
+              "noteVi": "D (break down) không đồng nghĩa với \"a tough nut to crack\" trong ngữ cảnh."
+            }
+          ]
+        },
+        {
+          "num": 32,
+          "stem": "Which is NOT mentioned as bad content?",
+          "options": [
+            "Fake information",
+            "Hate speech",
+            "Commercial spam",
+            "Political messages"
+          ],
+          "answerIndex": 0,
+          "subSkill": "negative_fact",
+          "evidenceQuote": "Fake information, hate speech, and political messages spread quickly through private groups.",
+          "explanationVi": "Fake information — DUNG — “Fake information” được nhắc trực tiếp trong đoạn 1 của bai đọc với cum “Fake information, hate speech, and political messages spread quickly through private groups.” Về mặt ngữ nghĩa, “fake information” tương đương với “false information” hoặc “misinformation”, là một dạng nội dung độc hại phô biển trong môi trường số. Về mạch luận, tác giả sử dụng ví dụ này để nhấn mạnh mức độ nguy hiểm của WhatsApp khi các thông tin sai lệch có thể lan truyền nhanh trong các nhóm riêng tư mà không dé bị kiểm soát. Sự xuất hiện rõ ràng, không suy diễn của cụm từ này trong văn bản khiến đáp án A chắc chăn là nội dung đã được dé cập, do đó không thé là đáp án cho câu hỏi “NOT mentioned”.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Thông tin xuất hiện trong đoạn văn",
+              "noteVi": "B thuộc nhóm chi tiết có căn cứ trong bài đọc."
+            },
+            {
+              "idx": 2,
+              "tag": "Thông tin xuất hiện trong đoạn văn",
+              "noteVi": "C thuộc nhóm chi tiết có căn cứ trong bài đọc."
+            },
+            {
+              "idx": 3,
+              "tag": "Có nhắc trong bài (bị loại vì đề hỏi NOT/EXCEPT)",
+              "noteVi": "D chứa thông tin đã đề cập (political, messages) nên loại."
+            }
+          ]
+        },
+        {
+          "num": 33,
+          "stem": "Where in the paragraph does the following sentence best fit?\nThis method helped scientists understand how far and fast each message traveled through networks.",
+          "options": [
+            "[I]",
+            "[II]",
+            "[II]",
+            "[IV]"
+          ],
+          "answerIndex": 1,
+          "subSkill": "sentence_insertion",
+          "evidenceQuote": "[II] By looking at forwarding patterns carefully, they found which messages reached the most people successfully.",
+          "explanationVi": "[II] - ĐÚNG - Vị trí [IT] nằm ngay sau câu giới thiệu phương pháp “cascade mapping”, đây chính là “this method” được nhắc đến trong câu chèn. Về mặt ngữ nghĩa, câu bù sung chức năng của phương pháp này, Giải thích rõ nó giúp các nhà khoa học hiểu được phạm vi và tốc độ lan truyền của mỗi thông điệp như thế nào. Về mặt mạch luận, trình tự là hoàn toàn hợp lý: giới thiệu phương pháp trước, sau đó Giải thích tác dụng của phương pháp, rồi mới tiếp tục nói đến kết quả phân tích forwarding patterns. Sự liên kết tham chiếu giữa “this method” và “cascade mapping” rất rõ ràng, khiến đoạn văn trở nên trôi chảy và logic.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "A đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 2,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "C đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 3,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "D đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            }
+          ]
+        },
+        {
+          "num": 34,
+          "stem": "The word “They” in paragraph 2 refers to .",
+          "options": [
+            "The WhatsApp groups",
+            "The messages",
+            "The technology companies",
+            "Researchers"
+          ],
+          "answerIndex": 3,
+          "subSkill": "reference",
+          "evidenceQuote": "They used a special method called \"cascade mapping” to see how posts were shared among users.",
+          "explanationVi": "Researchers — ĐÚNG — Về mặt ngữ pháp, “Researchers” là danh từ số nhiều, phù hợp hoàn toàn với đại từ “They”. Về mặt ngữ nghĩa, chỉ các nhà nghiên cứu mới có kha năng “use a special method”, “analyze forwarding patterns” và rút ra kết luận khoa học. Về mạch luận, đoạn 2 được xây dựng xoay quanh quá trình nghiên cứu: thu thập dé liệu, áp dụng phương pháp cascade mapping, và phân tích kết qua. Đại từ “They” được dùng đề tránh lặp từ “Researchers” nhưng vẫn duy trì sự liên kết mạch ý. Do đó, đáp án này là lựa chọn phù hợp nhất cả về ngữ pháp, ý nghĩa và tính mach lạc của đoạn văn.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "A lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 1,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "B đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "C lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 35,
+          "stem": "Which of the following best summarises paragraph 3?",
+          "options": [
+            "Harmful messages spread faster due to visual elements, yet forwarding patterns and distribution networks significantly influence how information travels widely through private messaging communities.",
+            "Images and videos propagate more effectively than text because their powerful visual characteristics naturally encourage users to share and forward them immediately without hesitation.",
+            "The primary reason dangerous messages spread rapidly is that harmful content inherently possesses characteristics making it more shareable than ordinary messages across all communication platforms.",
+            "Message distribution relies entirely on forwarding behavior and network structures rather than the actual content characteristics, which means controlling sharing patterns is the only effective solution."
+          ],
+          "answerIndex": 0,
+          "subSkill": "main_idea_summary",
+          "evidenceQuote": "They used a special method called \"cascade mapping” to see how posts were shared among users.",
+          "explanationVi": "Harmful messages spread faster due to visual elements, yet forwarding patterns and distribution networks significantly influence how information travels widely through private messaging communities. —- DUNG — Đáp án nay phan ánh đây đủ và cân bằng nội dung đoạn 3. Doan van nêu hai ý chính song song: thứ nhát, các thông điệp độc hại, đặc biệt là hình ảnh và video, lan truyền nhanh và rộng hơn; thứ hai, loại nội dung không phải yếu tố duy nhất, mà cách thức chuyển tiếp và cầu trúc lan truyền cũng đóng vai trò quyết định. Về mặt ngữ nghĩa, đáp án A kết hợp cả yếu tô nội dung (visual elements) và yếu tố cấu trúc (forwarding patterns, distribution networks), đúng với lập luận “content alone cannot fully explain why this happens”. Về mach luận, đ",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "B lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy tuyệt đối hóa (Extreme)",
+              "noteVi": "C dùng từ khẳng định tuyệt đối (only/always/never/all...) vượt mức đoạn văn."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy tuyệt đối hóa (Extreme)",
+              "noteVi": "D dùng từ khẳng định tuyệt đối (only/always/never/all...) vượt mức đoạn văn."
+            }
+          ]
+        },
+        {
+          "num": 36,
+          "stem": "The word “forwarded” in paragraph 3 is OPPOSITE in meaning to .",
+          "options": [
+            "retained",
+            "deleted",
+            "blocked",
+            "withheld"
+          ],
+          "answerIndex": 3,
+          "subSkill": "opposite_meaning",
+          "evidenceQuote": "The way messages are forwarded 1s also very important in deciding if information spreads widely around the world.",
+          "explanationVi": "withheld - DUNG — “Withheld” mang nghĩa cé tinh giữ lại, không chia sẻ hoặc không cho thông tin được lan truyền. Về mặt ngữ nghĩa, đây là đối lập trực tiếp với “forwarded”, vén nhấn mạnh hành động chủ động chuyên tiếp thông tin đến người khác. Trong ngữ cảnh đoạn 3, nơi tác gia phân tích việc thông tin lan rộng nhờ hành vi chuyển tiếp, “withheld” biểu thị hành vi ngược lại, tức ngăn thông tin lan ra khỏi phạm vi cá nhân. Về mạch luận, cặp đối lập forwarded và withheld phản ánh rõ hai thái cực trong hành vì người dùng: chia sẻ để mở rộng mạng lưới thông tin hoặc giữ lại đề hạn chế sự lan truyền. Do đó, đáp án này phù hợp nhất.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Đồng nghĩa / Lệch nghĩa (bẫy ngược đề)",
+              "noteVi": "A (retained) không trái nghĩa với \"forwarded\" trong ngữ cảnh."
+            },
+            {
+              "idx": 1,
+              "tag": "Đồng nghĩa / Lệch nghĩa (bẫy ngược đề)",
+              "noteVi": "B (deleted) không trái nghĩa với \"forwarded\" trong ngữ cảnh."
+            },
+            {
+              "idx": 2,
+              "tag": "Đồng nghĩa / Lệch nghĩa (bẫy ngược đề)",
+              "noteVi": "C (blocked) không trái nghĩa với \"forwarded\" trong ngữ cảnh."
+            }
+          ]
+        },
+        {
+          "num": 37,
+          "stem": "Which of the following best paraphrases the underlined sentence in paragraph 4?",
+          "options": [
+            "Limiting message forwarding could slow down information spreading speed.",
+            "Preventing repeated forwarding might decrease how quickly content circulates.",
+            "Restricting repeated message forwarding could reduce the speed of information spread.",
+            "Reducing frequent message forwarding would minimize content distribution velocity."
+          ],
+          "answerIndex": 2,
+          "subSkill": "paraphrase_sentence",
+          "evidenceQuote": "The research gave useful information about how messages spread across different user groups and areas worldwide.",
+          "explanationVi": "Restricting repeated message forwarding could reduce the speed of information spread. — ĐÚNG — Đáp án này giữ nguyên day đủ các yếu tố then chốt của câu gốc: hành động hạn chế, đối tượng là việc chuyển tiếp lặp lại, và kết quả là giảm tốc độ lan truyền thông tin. Về mặt ngữ nghĩa, các từ “restricting”, “repeated message forwarding” và “reduce the speed of information spread” tương đương trực tiếp với cầu trúc và ý nghĩa của câu gốc. Về mạch luận, đáp án này phù hợp với giọng văn học thuật, mang tính đề xuất giải pháp rõ rang, nhất quán với lập luận của đoạn 4 về việc can thiệp vào hành vi chuyển tiếp thay vì nội dung. Đây là bản paraphrase chính xác và cân bằng nhất.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "A lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 1,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "B lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 38,
+          "stem": "Which of the following is TRUE according to the passage?",
+          "options": [
+            "Images spread faster than videos because they require less bandwidth for users to download and share.",
+            "The manner in which users forward messages significantly contributes to content spread beyond just the type of content itself.",
+            "Researchers discovered that text messages spread equally fast as images through WhatsApp groups in India.",
+            "Traditional content control methods work effectively on WhatsApp because encryption helps identify dangerous information quickly."
+          ],
+          "answerIndex": 1,
+          "subSkill": "detail_comprehension",
+          "evidenceQuote": "The way messages are forwarded 1s also very important in deciding if information spreads widely around the world.",
+          "explanationVi": "The manner in which users forward messages significantly contributes to content spread beyond just the type of content itself. — DUNG — Đáp án nay phản ánh trực tiếp luận điểm trung tâm của đoạn 3. Van bản nêu rõ răng “the type of content alone cannot fully explain why this happens” và nhan mạnh “the way messages are forwarded is also very important”. Về mặt ngữ nghĩa, đáp án B tái diễn dat chính xác môi quan hệ giữa nội dung và hành vi chuyên tiếp, cho thầy cách thức chia sẻ đóng vai trò quyết định trong việc mở rộng phạm vi lan truyền. Về mach luận, đây là một kết luận then chốt liên kết phan kết quả nghiên cứu. với các dé xuất giải pháp ở đoạn sau, nên hoàn toàn phù hợp với nội dung bài đọc.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "A lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "C lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 39,
+          "stem": "Which of the following can be inferred from the passage?",
+          "options": [
+            "Government agencies require cascade mapping technology to successfully monitor and control content distribution across WhatsApp groups operating in different countries.",
+            "Platforms may need to restrict forwarding capabilities rather than solely focusing on detecting harmful content to effectively manage information spread online.",
+            "Researchers discovered that traditional content control methods have become more effective when combined with advanced encryption technology on messaging apps.",
+            "The spread of visual content through WhatsApp groups poses greater challenges to law enforcement than harmful messages spread through alternative communication platforms."
+          ],
+          "answerIndex": 1,
+          "subSkill": "inference",
+          "evidenceQuote": "These findings show that even \"private\" platforms make it easy for dangerous content to spread widely.",
+          "explanationVi": "Platforms may need to restrict forwarding capabilities rather than solely focusing on detecting harmful content to effectively manage information spread online. — DUNG — Đáp án nay là suy luận hop lý và nhất quán với toàn bộ lập luận của bài. Đoạn 4 khẳng định rằng các phương pháp kiểm soát nội dung truyền thông không hiệu quả trên nên tảng mã hóa, và các nhà nghiên cứu đề xuất tập trung vào việc thay đôi cách người dùng chuyên tiếp thông điệp. Về mặt ngữ nghĩa, “may need to restrict forwarding capabilities” phản ánh chính xác đề xuất “stopping people from forwarding the same message many times”. Về mach luận, suy luận nay kết nối kết quả nghiên cứu với hàm ý chính sách và thiết kế nên tảng, mà không thêm yếu tố ngoài văn ban. Đây là infere",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "A lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "C lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 40,
+          "stem": "Which of the following best summarises the passage?",
+          "options": [
+            "Images and videos are always more dangerous than text messages, so all visual content should be removed immediately from the platform.",
+            "The encryption system on WhatsApp prevents researchers from knowing which messages are harmful or harmless to different user communities.",
+            "Message spread depends not only on what is shared but also on how users forward content through networks, making behavior modification necessary.",
+            "Traditional regulation methods work well on public platforms but government agencies lack the authority to enforce rules on private messaging applications."
+          ],
+          "answerIndex": 2,
+          "subSkill": "main_idea_summary",
+          "evidenceQuote": "The way messages are forwarded 1s also very important in deciding if information spreads widely around the world.",
+          "explanationVi": "Message spread depends not only on what is shared but also on how users forward content through networks, making behavior modification necessary. - ĐÚNG - Đáp án này tóm tắt chính xác và đáp đủ luận điểm trung tâm của toàn bài. Về mặt ngữ nghĩa, nó bao quát cả hai yếu tố then chốt: nội dung thông điệp và cách thức chuyển tiếp trong mạng lưới người dùng. Về mạch luận, đáp án này phản ánh trình tự lập luận của bài: từ việc nêu vấn đề kiểm soát nội dung trên nền tảng mã hóa, đến kết quả nghiên cứu về tốc độ và phạm vi lan truyền, và cuối cùng là đề xuất tập trung vào thay đổi hành vi chuyên tiếp. Câu này không sa vào chỉ tiết cụ thể, cũng không mở rộng vượt quá phạm vi bài đọc, nên là bản summary phù hợp nhất.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy tuyệt đối hóa (Extreme)",
+              "noteVi": "A dùng từ khẳng định tuyệt đối (only/always/never/all...) vượt mức đoạn văn."
+            },
+            {
+              "idx": 1,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "B lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -12,9 +12,9 @@ function buildToeicV2Stages() {
         id, stageId: Number(id.match(/^t(\d+)_/)?.[1] || 1), moduleNum, creditType: 'vocab',
         decks, recall, title, objective, duration
     });
-    const tg = (moduleNum, id, slug, label, title, objective, speedDrill = false) => ({
+    const tg = (moduleNum, id, slug, label, title, objective, speedDrill = false, extraTopics = []) => ({
         id, stageId: Number(id.match(/^t(\d+)_/)?.[1] || 1), moduleNum, creditType: 'grammar',
-        topics: [{ slug, label }], speedDrill, title, objective, duration: speedDrill ? '10 phút' : '15 phút'
+        topics: [{ slug, label }, ...(Array.isArray(extraTopics) ? extraTopics : [])], speedDrill, title, objective, duration: speedDrill ? '10 phút' : '15 phút'
     });
     const td = (moduleNum, id, fromT, toT, targetCount, title, objective) => ({
         id, stageId: Number(id.match(/^t(\d+)_/)?.[1] || 1), moduleNum, creditType: 'dictation',
@@ -47,9 +47,9 @@ function buildToeicV2Stages() {
             bandMin: 0,
             bandMax: 250,
             subtitle: 'Band 0 – 250 · Gốc âm, Tranh tĩnh & Câu đơn',
-            description: 'Xây nền 162 từ vựng công sở/A1, 4 điểm ngữ pháp gốc, nghe tách âm chậm và 40 câu chép Test 1–2.',
+            description: 'Xây nền 162 từ vựng công sở/A1, 6 điểm ngữ pháp gốc, nghe tách âm chậm và 40 câu chép Test 1–2.',
             modules: [
-                'Học phần 1 · Từ vựng A1 Công sở & 4 Ngữ pháp gốc',
+                'Học phần 1 · Từ vựng A1 Công sở & 6 Ngữ pháp gốc',
                 'Học phần 2 · Nghe chậm Part 1–2, Chép Test 1–2 & Bẫy nền',
                 'Học phần 3 · Đọc câu đơn, Thông báo ngắn & ETS Test 1 mở đầu',
                 'Học phần 4 · Recall Từ vựng ≥ 80%, Dọn SRS & Tổng ôn Chặng 1'
@@ -58,9 +58,11 @@ function buildToeicV2Stages() {
                 tv(1, 't1_v1', 'Từ Vựng Thời Gian, Nghề Nghiệp, Địa Điểm & Sinh Hoạt A1 (100 từ)', 'Nắm mặt chữ & IPA 4 bộ từ vựng A1 thuần căn bản nhất.', ['Daily Routines & Home (A1)', 'A1 · Numbers, Time & Calendar', 'A1 · Jobs & Occupations', 'A1 · City Places & Directions']),
                 tv(1, 't1_v2', 'Từ Vựng Con Người, Trường Lớp & Động Từ Gốc A1 (75 từ)', 'Ghi nhớ 75 động từ & danh từ sinh hoạt tần suất cao chuẩn A1.', ['A1 · Family, Friends & People', 'A1 · School & Classroom Basics', 'A1 · Essential Action Verbs']),
                 tg(1, 't1_g1', 'nouns-and-noun-phrases', 'Danh từ', 'Ngữ pháp 1: Danh từ & Cụm danh từ', 'Nhận diện hậu tố & vị trí danh từ (≥ 80%).'),
-                tg(1, 't1_g2', 'pronouns-reflexive-possessive', 'Đại từ', 'Ngữ pháp 2: Đại từ Nhân xưng & Sở hữu', 'Phân biệt chủ ngữ, tân ngữ và sở hữu (≥ 80%).'),
-                tg(1, 't1_g3', 'articles-and-quantifiers', 'Mạo từ', 'Ngữ pháp 3: Mạo từ A / An / The & Lượng từ', 'Dùng chuẩn mạo từ và số lượng căn bản (≥ 80%).'),
-                tg(1, 't1_g4', 'present-tenses', 'Thì Hiện tại', 'Ngữ pháp 4: Thì Hiện tại đơn & Tiếp diễn', 'Chia đúng V-s/es và V-ing theo chủ ngữ (≥ 80%).'),
+                tg(1, 't1_g1b', 'possessive-nouns', 'Sở hữu cách (\'s)', 'Ngữ pháp 2: Sở hữu cách (\'s / s\' / of)', 'Phân biệt sở hữu cách với người/vật, danh từ ghép & sở hữu kép (≥ 80%).'),
+                tg(1, 't1_g2', 'pronouns-reflexive-possessive', 'Đại từ', 'Ngữ pháp 3: Đại từ Nhân xưng & Sở hữu', 'Phân biệt chủ ngữ, tân ngữ và sở hữu (≥ 80%).'),
+                tg(1, 't1_g3', 'articles-and-quantifiers', 'Mạo từ', 'Ngữ pháp 4: Mạo từ A / An / The & Lượng từ', 'Dùng chuẩn mạo từ và số lượng căn bản (≥ 80%).'),
+                tg(1, 't1_g4', 'present-tenses', 'Thì Hiện tại', 'Ngữ pháp 5: Thì Hiện tại đơn & Tiếp diễn', 'Chia đúng V-s/es và V-ing theo chủ ngữ (≥ 80%).'),
+                tg(1, 't1_g5', 'spelling-pronunciation-endings', 'Đuôi -s/-ed/-ing', 'Ngữ pháp 6: Quy tắc thêm đuôi -s/-es/-ed/-ing & Phát âm', 'Chốt chuẩn chính tả nhân đôi phụ âm, y→ies và cách đọc /s/–/ed/ (≥ 80%).'),
 
                 tl(2, 't1_l1', 1, 10, 'Part 1: Tranh Tả Người Đơn Giản', 'Nghe động từ hành động tay/chân trong tranh người thật.', { duration: '12 phút' }),
                 tl(2, 't1_l2', 1, 10, 'Part 1: Tranh Tả Vật & Bối Cảnh', 'Phân biệt cấu trúc bị động be V3/ed trong tranh không người.', { duration: '12 phút' }),
@@ -89,9 +91,9 @@ function buildToeicV2Stages() {
             bandMin: 250,
             bandMax: 350,
             subtitle: 'Band 250 – 350 · Nối âm, Yes/No–Or & Từ loại Part 5',
-            description: 'Mở rộng 195 từ dịch vụ/văn phòng, 5 ngữ pháp A2, nối âm Part 1–2, chép 60 câu Test 3–5 và phá 3 bẫy đầu.',
+            description: 'Mở rộng 195 từ dịch vụ/văn phòng, 8 ngữ pháp A2, nối âm Part 1–2, chép 60 câu Test 3–5 và phá 3 bẫy đầu.',
             modules: [
-                'Học phần 1 · 195 Từ vựng Dịch vụ & 5 Ngữ pháp A2',
+                'Học phần 1 · 195 Từ vựng Dịch vụ & 8 Ngữ pháp A2',
                 'Học phần 2 · Nghe nối âm, Chép Test 3–5 & 3 Bẫy cốt lõi',
                 'Học phần 3 · Luyện sâu Part 3–4–5–6 & Đọc hiểu A2',
                 'Học phần 4 · Recall Từ vựng, ETS Test 1 & Dọn 0 nợ SRS'
@@ -103,7 +105,10 @@ function buildToeicV2Stages() {
                 tg(1, 't2_g2', 'future-tenses', 'Thì Tương lai', 'Ngữ pháp 2: Thì Tương lai & Kế hoạch', 'Dùng đúng will / be going to / thì tương lai (≥ 80%).'),
                 tg(1, 't2_g3', 'adjectives-ing-ed', 'Tính từ V-ing/ed', 'Ngữ pháp 3: Tính từ V-ing & V-ed', 'Phân biệt tính từ chỉ bản chất vs cảm xúc (≥ 80%).'),
                 tg(1, 't2_g4', 'adverbs-and-positions', 'Trạng từ', 'Ngữ pháp 4: Trạng từ & Vị trí trong câu', 'Đặt đúng trạng từ bổ nghĩa cho động/tính từ (≥ 80%).'),
-                tg(1, 't2_g5', 'prepositions-time-place', 'Giới từ in/on/at', 'Ngữ pháp 5: Giới từ Thời gian & Nơi chốn', 'Phân biệt in / on / at / by / until (≥ 80%).'),
+                tg(1, 't2_g4b', 'word-formations-and-forms', 'Word Forms', 'Ngữ pháp 5: Cấu tạo từ & Word Forms (Part 5)', 'Ghép đúng hậu tố Danh/Động/Tính/Trạng và tiền tố phủ định (≥ 80%).'),
+                tg(1, 't2_g5', 'prepositions-time-place', 'Giới từ in/on/at', 'Ngữ pháp 6: Giới từ Thời gian & Nơi chốn', 'Phân biệt in / on / at / by / until (≥ 80%).'),
+                tg(1, 't2_g6', 'sentence-types-exclamations', 'Loại câu & Cảm thán', 'Ngữ pháp 7: Các loại Câu, Mệnh lệnh, Cảm thán & Trật tự từ', 'Nắm trật tự S-V-O, câu mệnh lệnh công sở & What/How (≥ 80%).'),
+                tg(1, 't2_g7', 'verb-types-and-transitivity', 'Nội/Ngoại động từ', 'Ngữ pháp 8: Phân loại Động từ & Nội/Ngoại động từ', 'Phân biệt động từ có/không tân ngữ làm nền cho To-V & Bị động (≥ 80%).'),
 
                 tl(2, 't2_l1', 1, 10, 'Part 1: Tranh Tương Tác Người & Vật', 'Nghe rõ giới từ chỉ vị trí đồ vật xung quanh người.', { duration: '12 phút' }),
                 tl(2, 't2_l2', 2, 10, 'Part 2: Câu Hỏi Lựa Chọn "Or" & Đề Nghị', 'Tránh trả lời Yes/No cho câu hỏi lựa chọn A or B.', { duration: '12 phút' }),
@@ -131,9 +136,9 @@ function buildToeicV2Stages() {
             bandMin: 350,
             bandMax: 450,
             subtitle: 'Band 350 – 450 · Bẫy Being/Been, Chia Thì–Bị Động & ETS Test #1',
-            description: 'Nạp 235 từ dịch vụ/vận chuyển, 5 ngữ pháp động từ–so sánh, chép 60 câu Test 6–8 và hoàn tất Full Test ETS #1.',
+            description: 'Nạp 235 từ dịch vụ/vận chuyển, 6 ngữ pháp động từ–so sánh, chép 60 câu Test 6–8 và hoàn tất Full Test ETS #1.',
             modules: [
-                'Học phần 1 · 235 Từ vựng Dịch vụ–Du lịch & 5 Ngữ pháp Động từ',
+                'Học phần 1 · 235 Từ vựng Dịch vụ–Du lịch & 6 Ngữ pháp Động từ',
                 'Học phần 2 · Thoát bẫy Bị động/Chủ ngữ & Chép Test 6–8',
                 'Học phần 3 · Thực chiến ETS Test 1 (Part 3–4–5–6–7 Đơn)',
                 'Học phần 4 · Recall Từ vựng, Dọn SRS & ETS Full Test #1'
@@ -142,10 +147,11 @@ function buildToeicV2Stages() {
                 tv(1, 't3_v1', 'Từ Vựng Quy Trình Văn Phòng, Thư Tín & Dịch Vụ (150 từ)', 'Làm chủ thủ tục văn phòng, công nghệ, thư tín, chăm sóc khách hàng và đặt mua vật tư.', ['Office Procedures', 'Office Technology', 'Correspondence', 'Customer Service', 'Warranties', 'Shopping & Ordering Supplies']),
                 tv(1, 't3_v2', 'Từ Vựng Di Chuyển, Lưu Trú, Ẩm Thực & Email Công Sở (175 từ)', 'Mở rộng vốn từ tàu xe, sân bay, khách sạn, nhà hàng và email lịch sự Band 350–450.', ['Trains & Public Transit', 'Airlines & Airports', 'Hotels & Accommodations', 'Car Rentals', 'Eating Out & Restaurants', 'B1 · Retail, Promotions & Store Displays', 'B1 · Workplace Emails & Polite Requests']),
                 tg(1, 't3_g1', 'perfect-tenses', 'Thì Hoàn thành', 'Ngữ pháp 1: Thì Hiện tại & Quá khứ Hoàn thành', 'Phân biệt for/since và hành động xảy ra trước một mốc (≥ 80%).'),
-                tg(1, 't3_g2', 'passive-voice', 'Câu Bị động', 'Ngữ pháp 2: Câu Bị động & Tác nhân', 'Nhận diện cấu trúc be + V3/ed không có tân ngữ sau (≥ 80%).'),
-                tg(1, 't3_g3', 'modal-verbs', 'Động từ khuyết thiếu', 'Ngữ pháp 3: Modal Verbs & Dự đoán', 'Phân biệt must/should/may + V-bare (≥ 80%).'),
-                tg(1, 't3_g4', 'to-infinitive-and-bare-v', 'To-V & V-bare', 'Ngữ pháp 4: To-Infinitive & Nguyên mẫu', 'Nắm cụm động từ đi với to-V chỉ mục đích (≥ 80%).'),
-                tg(1, 't3_g5', 'comparisons-equal-higher-superlative', 'Câu So sánh', 'Ngữ pháp 5: So sánh Bằng, Hơn & Nhất', 'Bắt dấu hiệu than / as...as / the + -est/most (≥ 80%).'),
+                tg(1, 't3_g1b', 'past-perfect-tenses', 'QK Hoàn thành', 'Ngữ pháp 2: Quá khứ Hoàn thành & QK Hoàn thành Tiếp diễn', 'Nắm chính xác thứ tự hai hành động quá khứ & had been V-ing (≥ 80%).'),
+                tg(1, 't3_g2', 'passive-voice', 'Câu Bị động', 'Ngữ pháp 3: Câu Bị động & Tác nhân', 'Nhận diện cấu trúc be + V3/ed không có tân ngữ sau (≥ 80%).'),
+                tg(1, 't3_g3', 'modal-verbs', 'Động từ khuyết thiếu', 'Ngữ pháp 4: Modal Verbs & Dự đoán', 'Phân biệt must/should/may + V-bare (≥ 80%).'),
+                tg(1, 't3_g4', 'to-infinitive-and-bare-v', 'To-V & V-bare', 'Ngữ pháp 5: To-Infinitive & Nguyên mẫu', 'Nắm cụm động từ đi với to-V chỉ mục đích (≥ 80%).'),
+                tg(1, 't3_g5', 'comparisons-equal-higher-superlative', 'Câu So sánh', 'Ngữ pháp 6: So sánh Bằng, Hơn & Nhất', 'Bắt dấu hiệu than / as...as / the + -est/most (≥ 80%).'),
 
                 tl(2, 't3_l1', 1, 6, 'Part 1: ETS 2026 Test 2 (6 câu)', 'Giải trọn 6 tranh đề thật ETS 2026 Test 2.', { etsTestNum: 2, etsOffset: 0 }),
                 tl(2, 't3_l2', 2, 15, 'Part 2: ETS 2026 Test 2 · Nửa đầu (15 câu)', 'Nâng độ chuẩn câu hỏi phủ định và đuôi.', { etsTestNum: 2, etsOffset: 0 }),
@@ -173,9 +179,9 @@ function buildToeicV2Stages() {
             bandMin: 450,
             bandMax: 550,
             subtitle: 'Band 450 – 550 · Câu Gián Tiếp, Mạch Part 6 & ETS Test #2',
-            description: 'Nạp 222 từ nhân sự–vận hành, 5 ngữ pháp B1, chép 80 câu Test 9–12, phá 4 bẫy suy luận và chốt ETS Full Test #2.',
+            description: 'Nạp 222 từ nhân sự–vận hành, 9 ngữ pháp B1, chép 80 câu Test 9–12, phá 4 bẫy suy luận và chốt ETS Full Test #2.',
             modules: [
-                'Học phần 1 · 222 Từ vựng Nhân sự–Vận hành & 5 Ngữ pháp B1',
+                'Học phần 1 · 222 Từ vựng Nhân sự–Vận hành & 9 Ngữ pháp B1',
                 'Học phần 2 · Câu Gián tiếp Part 2, Chép Test 9–12 & 4 Bẫy ETS',
                 'Học phần 3 · ETS Test 2 Trọn Phần (Part 3–7 Email & Điền câu)',
                 'Học phần 4 · Recall Nhân sự, Dọn SRS & ETS Full Test #2 (≥ 450–550đ)'
@@ -184,10 +190,14 @@ function buildToeicV2Stages() {
                 tv(1, 't4_v1', 'Từ Vựng Tuyển Dụng, Phỏng Vấn & Lương Thưởng (150 từ)', 'Chinh phục từ khóa hồ sơ, đào tạo và chính sách công ty.', ['Job Advertising & Recruiting', 'Applying & Interviewing', 'Hiring & Training', 'Salaries & Benefits', 'Promotions & Awards', 'Company Regulations']),
                 tv(1, 't4_v2', 'Từ Vựng Vận Hành, Phrasal Verbs & Collocations (175 từ)', 'Làm chủ làm việc nhóm, an toàn lao động, làm việc từ xa & make/do/take.', ['Workplace Safety', 'Team Collaboration', 'B1 · Career Growth, Skills & Networking', 'B1 · Workplace Productivity & Remote Tools', 'B1 · Technology, Gadgets & Digital Habits', 'Core Phrasal Verbs I (B1)', 'B1 · Collocations: Make, Do & Take']),
                 tg(1, 't4_g1', 'gerunds-v-ing', 'Danh động từ', 'Ngữ pháp 1: Danh động từ (V-ing) & Giới từ', 'Phân biệt V-ing làm chủ ngữ/tân ngữ và cụm giới từ + V-ing (≥ 80%).'),
-                tg(1, 't4_g2', 'subject-verb-agreement', 'Hòa hợp S–V', 'Ngữ pháp 2: Hòa hợp Chủ ngữ – Động từ', 'Xử lý chủ ngữ ghép, mỗi/mọi, phân số và cụm giới từ chen giữa (≥ 80%).'),
-                tg(1, 't4_g3', 'sequence-of-tenses', 'Phối hợp Thì', 'Ngữ pháp 3: Sự Phối Hợp Thì (Sequence)', 'Chia chuẩn mệnh đề thời gian before/after/by the time (≥ 80%).'),
-                tg(1, 't4_g4', 'coordinating-correlative-conjunctions', 'Liên từ Kết hợp', 'Ngữ pháp 4: Liên từ Kết hợp & Tương quan', 'Bắt cặp chuẩn both...and, either...or, not only...but also (≥ 80%).'),
-                tg(1, 't4_g5', 'subordinating-conjunctions', 'Liên từ Phụ thuộc', 'Ngữ pháp 5: Liên từ Phụ thuộc Chỉ Lý Do & Nhượng Bộ', 'Phân biệt although/despite, because/because of (≥ 80%).'),
+                tg(1, 't4_g1b', 'future-perfect-continuous-tenses', 'TL Tiếp diễn & HT', 'Ngữ pháp 2: Tương lai Tiếp diễn, TL Hoàn thành & TL HTTD', 'Xử lý mốc by the time / at this time tomorrow với will have V3 (≥ 80%).'),
+                tg(1, 't4_g2', 'subject-verb-agreement', 'Hòa hợp S–V', 'Ngữ pháp 3: Hòa hợp Chủ ngữ – Động từ', 'Xử lý chủ ngữ ghép, mỗi/mọi, phân số và cụm giới từ chen giữa (≥ 80%).'),
+                tg(1, 't4_g2b', 'expressions-of-quantity', 'Số lượng (Ch.8)', 'Ngữ pháp 4: Sự diễn tả về Số lượng (Some/Any, Few/Little, Each/Every)', 'Chốt bẫy a number of vs the number of, a great deal of & neither/none (≥ 80%).'),
+                tg(1, 't4_g3', 'sequence-of-tenses', 'Phối hợp Thì', 'Ngữ pháp 5: Sự Phối Hợp Thì (Sequence)', 'Chia chuẩn mệnh đề thời gian before/after/by the time (≥ 80%).'),
+                tg(1, 't4_g3b', 'prepositions-after-words', 'Giới từ sau Adj/N/V', 'Ngữ pháp 6: Giới từ theo sau Tính từ, Danh từ & Động từ', 'Làm chủ collocation giới từ: comply with, proficient in, solution to (≥ 80%).'),
+                tg(1, 't4_g4', 'coordinating-correlative-conjunctions', 'Liên từ Kết hợp', 'Ngữ pháp 7: Liên từ Kết hợp & Tương quan', 'Bắt cặp chuẩn both...and, either...or, not only...but also (≥ 80%).'),
+                tg(1, 't4_g5', 'subordinating-conjunctions', 'Liên từ Phụ thuộc', 'Ngữ pháp 8: Liên từ Phụ thuộc Chỉ Lý Do & Nhượng Bộ', 'Phân biệt although/despite, because/because of (≥ 80%).'),
+                tg(1, 't4_g6', 'tag-questions', 'Câu hỏi đuôi', 'Ngữ pháp 9: Câu hỏi đuôi & 14 Ngoại lệ (Tag Questions)', 'Nắm chắc đuôi I am → aren\'t I, Let\'s → shall we & phủ định ẩn (≥ 80%).'),
 
                 tl(2, 't4_l1', 2, 10, 'Part 2: ETS 2026 Test 2 · Nửa sau (10 câu)', 'Xử lý dứt điểm câu trả lời gián tiếp "I haven\'t checked yet".', { etsTestNum: 2, etsOffset: 15 }),
                 tl(2, 't4_l2', 3, 5, 'Part 3: Hội Thoại Nhân Sự & Dự Án (5 cụm)', 'Nắm chuỗi yêu cầu hành động tiếp theo của nhân viên.', { duration: '15 phút' }),
@@ -215,9 +225,9 @@ function buildToeicV2Stages() {
             bandMin: 550,
             bandMax: 625,
             subtitle: 'Band 550 – 625 · Mốc Ra Trường: Paraphrase & Double Passage',
-            description: 'Tích lũy 222 từ chuỗi cung ứng–quản trị B1–B2, 5 ngữ pháp mệnh đề, chép 60 câu Test 13–15, luyện Đoạn Đôi & vượt ETS Full Test #3.',
+            description: 'Tích lũy 222 từ chuỗi cung ứng–quản trị B1–B2, 6 ngữ pháp mệnh đề, chép 60 câu Test 13–15, luyện Đoạn Đôi & vượt ETS Full Test #3.',
             modules: [
-                'Học phần 1 · 222 Từ vựng Vận hành B1–B2 & 5 Ngữ pháp Mệnh đề',
+                'Học phần 1 · 222 Từ vựng Vận hành B1–B2 & 6 Ngữ pháp Mệnh đề',
                 'Học phần 2 · Bắt Paraphrase Part 3–4, Chép Test 13–15 & 4 Bẫy Mốc 600',
                 'Học phần 3 · Đọc Hiểu Đoạn Đôi (Double Passage) & ETS Test 3',
                 'Học phần 4 · Recall B1–B2, Dọn SRS & Chốt Mốc Ra Trường ETS #3'
@@ -229,7 +239,8 @@ function buildToeicV2Stages() {
                 tg(1, 't5_g2', 'linking-verbs', 'Động từ nối', 'Ngữ pháp 2: Động từ Nối (Linking Verbs)', 'Nhận diện remain/become/seem/appear + Tính từ (≥ 80%).'),
                 tg(1, 't5_g3', 'noun-clauses', 'Mệnh đề danh từ', 'Ngữ pháp 3: Mệnh đề Danh từ (That/Whether/Wh-)', 'Phân biệt what và that làm chủ ngữ/tân ngữ (≥ 80%).'),
                 tg(1, 't5_g4', 'adverbial-clauses', 'Mệnh đề trạng ngữ', 'Ngữ pháp 4: Mệnh đề Trạng ngữ Thời gian & Điều kiện', 'Nắm quy tắc chia thì hiện tại thay tương lai sau when/if (≥ 80%).'),
-                tg(1, 't5_g5', 'concession-purpose-clauses', 'Nhượng bộ–Mục đích', 'Ngữ pháp 5: Nhượng bộ & Mục đích (So that / Provided)', 'Phân biệt so that, in order to, whereas, even though (≥ 80%).'),
+                tg(1, 't5_g5', 'clauses-purpose-reason-result', 'Mục đích–Kết quả–Lý do', 'Ngữ pháp 5: Mục đích, Kết quả & Nguyên nhân (So/Such, Too/Enough, Due to)', 'Phân biệt so...that vs such...that, too/enough & because of/due to (≥ 80%).'),
+                tg(1, 't5_g6', 'phrasal-verbs', 'Cụm động từ', 'Ngữ pháp 6: Cụm Động từ Thiết yếu (Phrasal Verbs)', 'Phân biệt carry out, put off, call off, look forward to + V-ing (≥ 80%).'),
 
                 tl(2, 't5_l1', 2, 15, 'Part 2: ETS 2026 Test 3 · Câu Gián Tiếp & Phủ Định (15 câu)', 'Giữ tập trung cao trước câu hỏi tag & negative.', { etsTestNum: 3, etsOffset: 0 }),
                 tl(2, 't5_l2', 3, 7, 'Part 3: ETS 2026 Test 1 · Nửa sau Paraphrase (7 cụm)', 'Hoàn tất trọn 13/13 cụm Part 3 của ETS Test 1.', { etsTestNum: 1, etsOffset: 6, duration: '20 phút' }),
@@ -269,8 +280,9 @@ function buildToeicV2Stages() {
                 tv(1, 't6_v2', 'Từ Vựng Đàm Phán, Pháp Lý & Kỹ Thuật B2 (150 từ)', 'Xây vốn từ đấu thầu, an ninh mạng, kiểm định kỹ thuật và bất động sản.', ['B2 · Negotiations, Tenders & Bids', 'B2 · Corporate Law & Ethics', 'B2 · Brand Strategy & Advertising', 'B2 · Remote Operations & Cybersecurity', 'B2 · Engineering, Specs & Testing', 'B2 · Real Estate, Leases & Valuation']),
                 tg(1, 't6_g1', 'reduced-relative-clauses', 'Rút gọn MĐQH', 'Ngữ pháp 1: Rút Gọn Mệnh Đề Quan Hệ (V-ing / V3)', 'Phân biệt chủ động V-ing, bị động V3/ed và to-V (≥ 80%).'),
                 tg(1, 't6_g2', 'conditional-sentences', 'Câu điều kiện', 'Ngữ pháp 2: Câu Điều Kiện Loại 1, 2, 3 & Hỗn Hợp', 'Nắm cấu trúc had / were / should ở đầu câu điều kiện (≥ 80%).'),
-                tg(1, 't6_g3', 'causative-structures', 'Câu cầu khiến', 'Ngữ pháp 3: Cấu Trúc Cầu Khiến (Have / Get / Make)', 'Phân biệt have + O + V-bare vs V3/ed (≥ 80%).'),
-                tg(1, 't6_g4', 'double-comparisons-and-multiples', 'So sánh kép', 'Ngữ pháp 4: So Sánh Kép & Bội Số (The more...)', 'Xử lý nhanh câu có hai mệnh đề biến thiên (≥ 80%).'),
+                tg(1, 't6_g2b', 'wish-if-only-would-rather', 'Wish / As if / Would rather', 'Ngữ pháp 3: Câu ước (Wish / If only) & As if / Would rather', 'Phân biệt lùi thì điều kiện không thật ở hiện tại vs quá khứ (≥ 80%).'),
+                tg(1, 't6_g3', 'causative-structures', 'Câu cầu khiến', 'Ngữ pháp 4: Cấu Trúc Cầu Khiến (Have / Get / Make)', 'Phân biệt have + O + V-bare vs V3/ed (≥ 80%).'),
+                tg(1, 't6_g4', 'double-comparisons-and-multiples', 'So sánh kép', 'Ngữ pháp 5: So Sánh Kép & Bội Số (The more...)', 'Xử lý nhanh câu có hai mệnh đề biến thiên (≥ 80%).'),
                 tg(1, 't6_g5', 'passive-voice', 'Speed Bị động 5s', 'Speed Drill: Nhận Diện Bị Động Phức Hợp trong 5s', 'Phản xạ nhìn đuôi giới từ chia ngay V3/ed (≥ 80%).', true),
 
                 tl(2, 't6_l1', 1, 6, 'Part 1: ETS 2026 Test 4 · Chế độ Thi 1 Lượt (6 câu)', 'Nghe dứt khoát 1 lượt không tua lại trên toàn Chặng 6+.', { etsTestNum: 4, etsOffset: 0 }),
@@ -299,9 +311,9 @@ function buildToeicV2Stages() {
             bandMin: 700,
             bandMax: 780,
             subtitle: 'Band 700 – 780 · Hội Thoại 3 Người, Biểu Đồ & Triple Passage',
-            description: 'Nạp 271 từ tài chính–luật–chuỗi cung ứng, 4 ngữ pháp nâng cao, chép 80 câu Test 19–22, luyện Triple Passage và chốt ETS Test #6.',
+            description: 'Nạp 271 từ tài chính–luật–chuỗi cung ứng, 5 ngữ pháp nâng cao, chép 80 câu Test 19–22, luyện Triple Passage và chốt ETS Test #6.',
             modules: [
-                'Học phần 1 · 271 Từ vựng Tài chính–Kiểm toán & 4 Ngữ pháp Band 750',
+                'Học phần 1 · 271 Từ vựng Tài chính–Kiểm toán & 5 Ngữ pháp Band 750',
                 'Học phần 2 · Chép Test 19–22 (80 câu) & 3 Bẫy Nghe Hàm Ý/Biểu Đồ',
                 'Học phần 3 · Trọn ETS Test 5 & Trọng tâm Đoạn Ba (Triple Passage)',
                 'Học phần 4 · Recall Tài chính, Dọn SRS & ETS Full Test #6 (≥ 700–780đ)'
@@ -312,6 +324,7 @@ function buildToeicV2Stages() {
                 tg(1, 't7_g1', 'subjunctive-mood', 'Thức giả định', 'Ngữ pháp 1: Thức Giả Định (Subjunctive Mood)', 'Nắm câu recommend/insist/essential that S + (not) V-bare (≥ 80%).'),
                 tg(1, 't7_g2', 'advanced-toeic-prepositions', 'Giới từ nâng cao', 'Ngữ pháp 2: Giới Từ Nâng Cao & Cụm Cố Định', 'Phân biệt notwithstanding, prior to, on behalf of, regardless of (≥ 80%).'),
                 tg(1, 't7_g3', 'reported-speech-variants', 'Tường thuật', 'Ngữ pháp 3: Câu Tường Thuật & Đổi Trạng Từ', 'Lùi thì và đảo trật tự mệnh đề gián tiếp (≥ 80%).'),
+                tg(1, 't7_g3b', 'concession-purpose-clauses', 'Nhượng bộ–Mục đích', 'Ngữ pháp 4: Mệnh đề Nhượng bộ & Mục đích Nâng cao (Concession & Purpose)', 'Xử lý chuẩn Adj/Adv + as/though + S + V, lest & in order that (≥ 80%).'),
                 tg(1, 't7_g4', 'relative-clauses', 'Speed MĐQH 5s', 'Speed Drill: Xử Lý Mệnh Đề Quan Hệ Kèm Giới Từ trong 5s', 'Phản xạ nhận diện preposition + whom/which (≥ 80%).', true),
 
                 tl(2, 't7_l1', 1, 6, 'Part 1: ETS 2026 Test 5 (6 câu · 1 lượt)', 'Bắt chi tiết hậu cảnh và giới từ không gian khó.', { etsTestNum: 5, etsOffset: 0 }),
@@ -395,6 +408,7 @@ function buildToeicV2Stages() {
                 tv(1, 't9_v2', 'Từ Vựng Luật Quy Định, Rủi Ro Tài Chính & Sắc Thái Hợp Đồng (125 từ)', 'Làm chủ ngôn ngữ hợp đồng cấp cao, khủng hoảng tài chính & động từ phân hóa Band 900.', ['C2 · Constitutional & Regulatory Law', 'C2 · Financial Crisis & Systemic Risk', 'C2 · High-Level Judicial & Contract Nuance', 'C2 · Rare Verbs & Lexical Precision II', 'C2 Idioms, Nuance & Rhetoric']),
                 tg(1, 't9_g1', 'inversion-and-parallelism', 'Đảo ngữ–Song hành', 'Ngữ pháp 1: Đảo Ngữ & Cấu Trúc Song Hành (Parallelism)', 'Chuẩn hóa cấu trúc liệt kê song song và đảo ngữ trang trọng (≥ 80%).'),
                 tg(1, 't9_g2', 'cleft-sentences', 'Câu chẻ Cleft', 'Ngữ pháp 2: Câu Chẻ Nhấn Mạnh (It is... that / What...)', 'Phân biệt chủ ngữ nhấn mạnh trong văn bản tranh luận (≥ 80%).'),
+                tg(1, 't9_g2b', 'idioms-styles-and-irregular-verbs', 'Thành ngữ–Văn phong–Bất quy tắc', 'Ngữ pháp 3: Thành ngữ, Văn phong, Anh–Mỹ & Động từ Bất quy tắc', 'Phân biệt văn phong trang trọng/thân mật, từ Anh–Mỹ & 3 cột BQT (≥ 80%).'),
                 tg(1, 't9_g3', 'advanced-toeic-prepositions', 'Speed Giới từ 5s', 'Speed Drill: Giới Từ Phân Hóa Cao trong 5s', 'Phản xạ đúng cặp từ đi với giới từ hiếm gặp (≥ 80%).', true),
                 tg(1, 't9_g4', 'conditional-inversion', 'Speed Đảo ngữ 5s', 'Speed Drill: Đảo Ngữ Điều Kiện C1 trong 5s', 'Nhận diện Had/Were/Should trong bài báo học thuật (≥ 80%).', true),
 
@@ -475,10 +489,10 @@ function buildCefrStages() {
         tag: recall ? 'Recall ≥ 80%' : 'Từ vựng',
         title, desc, decks, recall
     });
-    const g = (moduleNum, id, slug, label, title, desc, speedDrill = false) => ({
+    const g = (moduleNum, id, slug, label, title, desc, speedDrill = false, extraTopics = []) => ({
         id, moduleNum, skill: 'grammar', action: 'grammar-group',
         tag: speedDrill ? 'Ngữ pháp · 5s' : 'Ngữ pháp · ≥ 80%',
-        title, desc, topics: [{ slug, label }], speedDrill
+        title, desc, topics: [{ slug, label }, ...(Array.isArray(extraTopics) ? extraTopics : [])], speedDrill
     });
     const a = (moduleNum, id, title, desc, targetCount) => ({
         id, moduleNum, skill: 'listen', action: 'audio-and-dict',
@@ -497,10 +511,10 @@ function buildCefrStages() {
         readCfg: { part, topic, count, stageId, roadmapNodeId: id, title }
     });
     const wr = (moduleNum, id, title, desc) => ({
-        id, moduleNum, skill: 'read', action: 'writing', tag: 'Luyện Viết · Rubric', title, desc
+        id, moduleNum, skill: 'read', action: 'writing', tag: 'Luyện Viết · 3 bài Rubric', title, desc
     });
     const sp = (moduleNum, id, title, desc) => ({
-        id, moduleNum, skill: 'listen', action: 'speaking', tag: 'Luyện Nói · Micro thật', title, desc
+        id, moduleNum, skill: 'listen', action: 'speaking', tag: 'Luyện Nói · 3 bài Micro', title, desc
     });
     const srs = (moduleNum, id, title, desc) => ({
         id, moduleNum, skill: 'gate', action: 'srs-clear',
@@ -513,9 +527,9 @@ function buildCefrStages() {
 
     return [
         mk('A1', 1, 'Chương I · A1 — Sinh tồn & Âm thanh gốc',
-            '4 Học phần · 26 bài rèn sâu (325 từ A1 thuần · 5 Ngữ pháp ≥ 19 câu · 6 Đọc · Viết & Nói Micro)',
-            'Lấy lại gốc từ con số 0 qua 4 học phần liên hoàn: 325 từ vựng A1 thuần (13 bộ cơ bản), tách âm cuối, 5 chuyên đề ngữ pháp nền và 6 bài đọc hiểu đời sống.',
-            ['Học phần 1 · 325 Từ vựng A1 Thuần & Âm thanh nền', 'Học phần 2 · 5 Chuyên đề Ngữ pháp Nền (≥ 80%)', 'Học phần 3 · Nghe sâu, Chép & 6 Bài Đọc A1', 'Học phần 4 · Recall Từ vựng A1, SRS & Capstone 25 câu'],
+            '4 Học phần · 28 bài rèn sâu (325 từ A1 thuần · 7 Ngữ pháp ≥ 80% · 6 Đọc · Viết & Nói Micro)',
+            'Lấy lại gốc từ con số 0 qua 4 học phần liên hoàn: 325 từ vựng A1 thuần (13 bộ cơ bản), tách âm cuối, 7 chuyên đề ngữ pháp nền và 6 bài đọc hiểu đời sống.',
+            ['Học phần 1 · 325 Từ vựng A1 Thuần & Âm thanh nền', 'Học phần 2 · 7 Chuyên đề Ngữ pháp Nền (≥ 80%)', 'Học phần 3 · Nghe sâu, Chép & 6 Bài Đọc A1', 'Học phần 4 · Recall Từ vựng A1, SRS & Capstone 25 câu'],
             [
                 v(1, 'cefr_a1_vocab', 'Từ Vựng Gia Đình, Thời Gian, Trường Học & Nghề Nghiệp A1 (100 từ)', 'Học IPA, nghĩa và ví dụ 4 bộ từ A1 thuần nền tảng thiết yếu mỗi ngày.', ['A1 · Family, Friends & People', 'A1 · Numbers, Time & Calendar', 'A1 · School & Classroom Basics', 'A1 · Jobs & Occupations']),
                 v(1, 'cefr_a1_vocab2', 'Từ Vựng Sinh Hoạt, Nhà Cửa, Ẩm Thực & Đường Phố A1 (125 từ)', 'Mở rộng vốn từ ăn uống, đồ đạc, quần áo, nếp sinh hoạt và đường phố quanh bạn.', ['Daily Routines & Home (A1)', 'A1 · Food, Drinks & Groceries', 'A1 · Clothes, Colors & Appearance', 'A1 · House, Rooms & Furniture', 'A1 · City Places & Directions']),
@@ -525,11 +539,13 @@ function buildCefrStages() {
                 lp(1, 'cefr_a1_listen_p1', 1, 6, 'Nghe Mô Tả Tranh Cơ Bản (Part 1)', 'Nhận diện chủ thể và hành động cơ bản trong 6 tranh chuẩn.', 6),
 
                 g(2, 'cefr_a1_gram', 'nouns-and-noun-phrases', 'Danh từ & Cụm N', 'Chuyên đề 1: Danh từ & Cụm danh từ', 'Phân biệt danh từ đếm được, không đếm được và hậu tố danh từ (≥ 80%).'),
-                g(2, 'cefr_a1_gram_pron', 'pronouns-reflexive-possessive', 'Đại từ', 'Chuyên đề 2: Đại từ Nhân xưng, Sở hữu & Phản thân', 'Dùng chính xác chủ ngữ, tân ngữ và đại từ phản thân (≥ 80%).'),
-                g(2, 'cefr_a1_gram_art', 'articles-and-quantifiers', 'Mạo từ & Lượng từ', 'Chuyên đề 3: Mạo từ A / An / The & Lượng từ', 'Nắm quy tắc xác định và lượng từ cơ bản (≥ 80%).'),
-                g(2, 'cefr_a1_gram_pres', 'present-tenses', 'Thì hiện tại', 'Chuyên đề 4: Thì Hiện tại đơn & Tiếp diễn', 'Chia động từ chuẩn theo chủ ngữ và dấu hiệu thời gian (≥ 80%).'),
-                g(2, 'cefr_a1_gram_prep', 'prepositions-time-place', 'Giới từ in/on/at', 'Chuyên đề 5: Giới từ Thời gian & Nơi chốn (in/on/at/by)', 'Phân biệt in / on / at trong văn cảnh đời sống và công sở (≥ 80%).'),
-                rd(2, 'cefr_a1_gram_mix', 5, 'word_form', 10, 1, 'Part 5 · 10 câu', 'Luyện Nhanh Nhận Diện Từ Loại Nền (10 câu)', 'Áp dụng ngay kiến thức 5 chuyên đề vào câu hỏi Part 5.'),
+                g(2, 'cefr_a1_gram_poss', 'possessive-nouns', 'Sở hữu cách (\'s)', 'Chuyên đề 2: Sở hữu cách (\'s / s\' / of)', 'Làm chủ quy tắc đặt \'s hay dấu phẩy và cấu trúc sở hữu kép (≥ 80%).'),
+                g(2, 'cefr_a1_gram_pron', 'pronouns-reflexive-possessive', 'Đại từ', 'Chuyên đề 3: Đại từ Nhân xưng, Sở hữu & Phản thân', 'Dùng chính xác chủ ngữ, tân ngữ và đại từ phản thân (≥ 80%).'),
+                g(2, 'cefr_a1_gram_art', 'articles-and-quantifiers', 'Mạo từ & Lượng từ', 'Chuyên đề 4: Mạo từ A / An / The & Lượng từ', 'Nắm quy tắc xác định và lượng từ cơ bản (≥ 80%).'),
+                g(2, 'cefr_a1_gram_pres', 'present-tenses', 'Thì hiện tại', 'Chuyên đề 5: Thì Hiện tại đơn & Tiếp diễn', 'Chia động từ chuẩn theo chủ ngữ và dấu hiệu thời gian (≥ 80%).'),
+                g(2, 'cefr_a1_gram_end', 'spelling-pronunciation-endings', 'Đuôi -s/-ed/-ing', 'Chuyên đề 6: Quy tắc thêm đuôi -s/-es/-ed/-ing & Phát âm', 'Chốt chuẩn chính tả và phát âm /s/-/z/-/ɪz/ và /t/-/d/-/ɪd/ (≥ 80%).'),
+                g(2, 'cefr_a1_gram_prep', 'prepositions-time-place', 'Giới từ in/on/at', 'Chuyên đề 7: Giới từ Thời gian & Nơi chốn (in/on/at/by)', 'Phân biệt in / on / at trong văn cảnh đời sống và công sở (≥ 80%).'),
+                rd(2, 'cefr_a1_gram_mix', 5, 'word_form', 10, 1, 'Part 5 · 10 câu', 'Luyện Nhanh Nhận Diện Từ Loại Nền (10 câu)', 'Áp dụng ngay kiến thức 7 chuyên đề vào câu hỏi Part 5.'),
 
                 a(3, 'cefr_a1_audio2', 'Audio Studio A1 · Đợt 2 (16 bài tích lũy)', 'Tăng phản xạ nghe hội thoại ngắn theo ngữ cảnh đời sống.', 16),
                 d(3, 'cefr_a1_listen2', 'Chép Chính Tả Sửa Âm Cuối · Đợt 2 (25 câu)', 'Gõ lại câu ngắn nghe được không sót mạo từ và đuôi động từ.', 25),
@@ -549,9 +565,9 @@ function buildCefrStages() {
             ]),
 
         mk('A2', 2, 'Chương II · A2 — Giao tiếp Đời sống & Nối âm',
-            '4 Học phần · 26 bài rèn sâu (+505 từ A2 thuần → 830 từ · 6 Ngữ pháp · 8 Đọc · Viết & Nói A2)',
-            'Nhận diện nối âm tự nhiên, làm chủ 505 từ giao tiếp A2 thuần (20 bộ), thì quá khứ/tương lai/so sánh và 8 bài đọc đời sống.',
-            ['Học phần 1 · 505 Từ vựng A2 Thuần & Nghe Nối âm', 'Học phần 2 · 6 Chuyên đề Ngữ pháp A2 (≥ 80%)', 'Học phần 3 · Nghe 40, Chép 60 & 8 Bài Đọc A2', 'Học phần 4 · Recall 505 Từ A2, SRS & Capstone 25 câu'],
+            '4 Học phần · 29 bài rèn sâu (+505 từ A2 thuần → 830 từ · 9 Ngữ pháp · 8 Đọc · Viết & Nói A2)',
+            'Nhận diện nối âm tự nhiên, làm chủ 505 từ giao tiếp A2 thuần (20 bộ), thì quá khứ/tương lai/so sánh, 9 chuyên đề ngữ pháp A2 và 8 bài đọc đời sống.',
+            ['Học phần 1 · 505 Từ vựng A2 Thuần & Nghe Nối âm', 'Học phần 2 · 9 Chuyên đề Ngữ pháp A2 (≥ 80%)', 'Học phần 3 · Nghe 40, Chép 60 & 8 Bài Đọc A2', 'Học phần 4 · Recall 505 Từ A2, SRS & Capstone 25 câu'],
             [
                 v(1, 'cefr_a2_vocab', 'Từ Vựng Giao Tiếp, Thanh Toán, Bưu Điện & Lịch Hẹn A2 (150 từ)', 'Làm chủ gọi điện, thanh toán, gửi hàng, lịch họp cơ bản và phản hồi đơn hàng.', ['A2 · Phone Calls & Messaging', 'A2 · Banking, Cash & Payments', 'A2 · Post Office & Delivery', 'A2 · Workplace Meetings & Schedules', 'A2 · Internet, Apps & Online Safety', 'A2 · Complaints, Returns & Refunds']),
                 v(1, 'cefr_a2_vocab2', 'Từ Vựng Sức Khỏe, Bếp Núc, Thời Trang & Cộng Đồng A2 (175 từ)', 'Mở rộng vốn từ thời tiết, y tế, nấu ăn, việc nhà, thời trang và môi trường.', ['Weather, Health & Body (A2)', 'A2 · Cooking & Kitchen Tools', 'A2 · Fitness & Healthy Living', 'A2 · Household Chores & Repairs', 'A2 · Community & Neighborhood', 'A2 · Fashion, Sizes & Materials', 'A2 · Environment & Recycling Basics']),
@@ -564,8 +580,11 @@ function buildCefrStages() {
                 g(2, 'cefr_a2_gram_fut', 'future-tenses', 'Thì tương lai', 'Chuyên đề 2: Tương lai đơn & Tương lai gần', 'Diễn đạt kế hoạch, lịch trình và lời hứa trong công việc (≥ 80%).'),
                 g(2, 'cefr_a2_gram_adj', 'adjectives-ing-ed', 'Tính từ -ing/-ed', 'Chuyên đề 3: Tính từ & Phân từ đuôi -ing / -ed', 'Tránh bẫy tính từ chỉ cảm xúc vs bản chất sự vật (≥ 80%).'),
                 g(2, 'cefr_a2_gram_adv', 'adverbs-and-positions', 'Trạng từ', 'Chuyên đề 4: Trạng từ & 4 Vị trí đứng chuẩn', 'Đặt đúng trạng từ bổ nghĩa cho động từ và tính từ (≥ 80%).'),
-                g(2, 'cefr_a2_gram_mod', 'modal-verbs', 'Modal Verbs', 'Chuyên đề 5: Động từ khuyết thiếu (can/must/should/may)', 'Nắm sắc thái bắt buộc, đề nghị và dự đoán (≥ 80%).'),
-                g(2, 'cefr_a2_gram_comp', 'comparisons-equal-higher-superlative', 'So sánh', 'Chuyên đề 6: So sánh bằng, hơn & nhất', 'Chốt nhanh dấu hiệu than, as...as, the -est (≥ 80%).'),
+                g(2, 'cefr_a2_gram_wf', 'word-formations-and-forms', 'Word Forms', 'Chuyên đề 5: Cấu tạo từ & Hình thức của Từ (Word Forms)', 'Nhận diện hậu tố Danh/Động/Tính/Trạng và tiền tố phủ định (≥ 80%).'),
+                g(2, 'cefr_a2_gram_mod', 'modal-verbs', 'Modal Verbs', 'Chuyên đề 6: Động từ khuyết thiếu (can/must/should/may)', 'Nắm sắc thái bắt buộc, đề nghị và dự đoán (≥ 80%).'),
+                g(2, 'cefr_a2_gram_comp', 'comparisons-equal-higher-superlative', 'So sánh', 'Chuyên đề 7: So sánh bằng, hơn & nhất', 'Chốt nhanh dấu hiệu than, as...as, the -est (≥ 80%).'),
+                g(2, 'cefr_a2_gram_sent', 'sentence-types-exclamations', 'Loại câu & Cảm thán', 'Chuyên đề 8: Các loại Câu, Mệnh lệnh, Cảm thán & Trật tự từ', 'Nắm câu mệnh lệnh, cảm thán What/How và trật tự từ chuẩn (≥ 80%).'),
+                g(2, 'cefr_a2_gram_vtype', 'verb-types-and-transitivity', 'Nội/Ngoại động từ', 'Chuyên đề 9: Phân loại Động từ & Nội/Ngoại động từ', 'Phân biệt động từ có/không tân ngữ trước khi học To-V và Câu bị động (≥ 80%).'),
                 rd(2, 'cefr_a2_gram_mix', 5, 'prep_conj', 10, 2, 'Part 5 · 10 câu', 'Luyện Nhanh Giới Từ & So Sánh Part 5 (10 câu)', 'Thực hành kết hợp câu 10 câu chọn nhanh.'),
 
                 a(3, 'cefr_a2_audio2', 'Audio Studio A2 · Đợt 2 (26 bài tích lũy)', 'Luyện bắt ý chính đoạn hội thoại giao tiếp dài hơn.', 26),
@@ -585,9 +604,9 @@ function buildCefrStages() {
             ]),
 
         mk('B1', 3, 'Chương III · B1 — Công việc, Mệnh đề & Paraphrase',
-            '4 Học phần · 31 bài rèn sâu (900 từ B1 · 7 Ngữ pháp + Lỗi sai · 8 Đọc · Viết & Nói B1)',
-            'Thành thạo 900 từ cốt lõi B1, 7 chuyên đề động từ/bị động/hòa hợp S–V + Tìm lỗi sai, nghe 45 bài và 8 bài đọc hiểu B1.',
-            ['Học phần 1 · 900 Từ vựng B1 (36 bộ từ & Collocations)', 'Học phần 2 · 7 Chuyên đề Ngữ pháp B1 + Tìm lỗi sai (≥ 80%)', 'Học phần 3 · Nghe 45 Audio, Chép 80 & 8 Đọc B1', 'Học phần 4 · Recall 36 bộ B1, SRS & Capstone 30 câu'],
+            '4 Học phần · 36 bài rèn sâu (900 từ B1 · 12 Ngữ pháp + Lỗi sai · 8 Đọc · Viết & Nói B1)',
+            'Thành thạo 900 từ cốt lõi B1, 12 chuyên đề động từ/bị động/hoàn thành/hòa hợp S–V + Tìm lỗi sai, nghe 45 bài và 8 bài đọc hiểu B1.',
+            ['Học phần 1 · 900 Từ vựng B1 (36 bộ từ & Collocations)', 'Học phần 2 · 12 Chuyên đề Ngữ pháp B1 + Tìm lỗi sai (≥ 80%)', 'Học phần 3 · Nghe 45 Audio, Chép 80 & 8 Đọc B1', 'Học phần 4 · Recall 36 bộ B1, SRS & Capstone 30 câu'],
             [
                 v(1, 'cefr_b1_vocab', 'Nhân Sự, Tuyển Dụng & Phrasal Verbs I (6 bộ · 150 từ)', 'Hệ thống từ khóa tuyển dụng, đào tạo, làm việc nhóm và cụm động từ B1.', ['Job Advertising & Recruiting', 'Applying & Interviewing', 'Hiring & Training', 'Team Collaboration', 'Customer Service', 'Core Phrasal Verbs I (B1)']),
                 v(1, 'cefr_b1_vocab_hr', 'Học Đường, Tài Chính, Y Tế & Nhà Ở B1 (6 bộ · 150 từ)', 'Từ vựng đời sống trưởng thành B1, môi trường, đồng nghĩa THPT và sức khỏe.', ['Environment & Community Life (B1)', 'High-School Synonyms & Word Choice (B1+)', 'B1 · Academic & University Campus', 'B1 · Personal Finance & Consumer Decisions', 'B1 · Health, Nutrition & Medicine', 'B1 · Housing, Renting & Utilities']),
@@ -602,10 +621,15 @@ function buildCefrStages() {
                 g(2, 'cefr_b1_gram', 'to-infinitive-and-bare-v', 'To-V / Bare-V', 'Chuyên đề 1: Động từ nguyên mẫu (To-V & Bare-V)', 'Phân biệt To-V vs Bare-V + bài Tìm lỗi sai (≥ 80%).'),
                 g(2, 'cefr_b1_gram_ger', 'gerunds-v-ing', 'Gerund V-ing', 'Chuyên đề 2: Danh động từ (Gerund V-ing)', 'Làm chủ V-ing sau động từ/giới từ + Tìm lỗi sai (≥ 80%).'),
                 g(2, 'cefr_b1_gram_perf', 'perfect-tenses', 'Thì hoàn thành', 'Chuyên đề 3: Các thì Hoàn thành', 'Phân biệt HTHT/QKHT/TLHT + Tìm lỗi sai (≥ 80%).'),
-                g(2, 'cefr_b1_gram_pas', 'passive-voice', 'Câu bị động', 'Chuyên đề 4: Câu Bị động (Passive Voice)', 'Chốt nhanh be + V3/ed mọi thì + Tìm lỗi sai (≥ 80%).'),
-                g(2, 'cefr_b1_gram_sva', 'subject-verb-agreement', 'Hòa hợp S–V', 'Chuyên đề 5: Hòa hợp Chủ ngữ & Động từ', 'Chống bẫy cụm giới từ xen giữa + Tìm lỗi sai (≥ 80%).'),
-                g(2, 'cefr_b1_gram_cconj', 'coordinating-correlative-conjunctions', 'Liên từ song hành', 'Chuyên đề 6: Liên từ Kết hợp & Tương quan', 'Dùng chuẩn both...and, neither...nor + Tìm lỗi sai (≥ 80%).'),
-                g(2, 'cefr_b1_gram_sconj', 'subordinating-conjunctions', 'Liên từ phụ thuộc', 'Chuyên đề 7: Liên từ Phụ thuộc vs Giới từ', 'Phân biệt Although/Despite + Tìm lỗi sai (≥ 80%).', true),
+                g(2, 'cefr_b1_gram_pperf', 'past-perfect-tenses', 'QK Hoàn thành', 'Chuyên đề 4: Quá khứ Hoàn thành & QK Hoàn thành Tiếp diễn', 'Làm chủ had V3 / had been V-ing trước một mốc quá khứ (≥ 80%).'),
+                g(2, 'cefr_b1_gram_fperf', 'future-perfect-continuous-tenses', 'TL Tiếp diễn & HT', 'Chuyên đề 5: Tương lai Tiếp diễn, TL Hoàn thành & TL HTTD', 'Chia đúng will be V-ing / will have V3 theo mốc tương lai (≥ 80%).'),
+                g(2, 'cefr_b1_gram_pas', 'passive-voice', 'Câu bị động', 'Chuyên đề 6: Câu Bị động (Passive Voice)', 'Chốt nhanh be + V3/ed mọi thì + Tìm lỗi sai (≥ 80%).'),
+                g(2, 'cefr_b1_gram_sva', 'subject-verb-agreement', 'Hòa hợp S–V', 'Chuyên đề 7: Hòa hợp Chủ ngữ & Động từ', 'Chống bẫy cụm giới từ xen giữa + Tìm lỗi sai (≥ 80%).'),
+                g(2, 'cefr_b1_gram_qty', 'expressions-of-quantity', 'Số lượng (Ch.8)', 'Chuyên đề 8: Sự diễn tả về Số lượng (Some/Any, Few/Little, Each/Every)', 'Xử lý bẫy a number of vs the number of, a great deal of & neither/none (≥ 80%).'),
+                g(2, 'cefr_b1_gram_prep', 'prepositions-after-words', 'Giới từ sau Adj/N/V', 'Chuyên đề 9: Giới từ theo sau Tính từ, Danh từ & Động từ', 'Thuộc lòng collocation giới từ chuẩn xác: comply with, proficient in (≥ 80%).'),
+                g(2, 'cefr_b1_gram_cconj', 'coordinating-correlative-conjunctions', 'Liên từ song hành', 'Chuyên đề 10: Liên từ Kết hợp & Tương quan', 'Dùng chuẩn both...and, neither...nor + Tìm lỗi sai (≥ 80%).'),
+                g(2, 'cefr_b1_gram_sconj', 'subordinating-conjunctions', 'Liên từ phụ thuộc', 'Chuyên đề 11: Liên từ Phụ thuộc vs Giới từ', 'Phân biệt Although/Despite + Tìm lỗi sai (≥ 80%).', true),
+                g(2, 'cefr_b1_gram_tag', 'tag-questions', 'Câu hỏi đuôi', 'Chuyên đề 12: Câu hỏi đuôi & 14 Ngoại lệ (Tag Questions)', 'Xử lý chuẩn Let\'s, I am, phủ định ẩn và đảo trợ động từ (≥ 80%).'),
                 rd(2, 'cefr_b1_gram_mix', 5, 'tenses_voice', 12, 3, 'Part 5 · 12 câu', 'Tổng Ôn Ngữ Pháp B1 Tốc Độ (12 câu)', 'Kiểm tra hỗn hợp chia thì, bị động và hòa hợp S–V.'),
 
                 a(3, 'cefr_b1_audio2', 'Audio Studio B1 · Đợt 2 (30 bài tích lũy)', 'Luyện nghe không tua liên tục các đoạn trao đổi đa chủ đề.', 30),
@@ -626,9 +650,9 @@ function buildCefrStages() {
             ]),
 
         mk('B2', 4, 'Chương IV · B2 — Thảo luận Tốc độ thực & Câu phức',
-            '4 Học phần · 33 bài rèn sâu (1.020 từ B2 · 8 Ngữ pháp + Lỗi sai · 10 Đọc B2 + Viết & Nói B2)',
-            'Hoàn tất mốc 3.000+ từ vựng cốt lõi A1–B2, làm chủ 8 chuyên đề mệnh đề/điều kiện/cầu khiến + Tìm lỗi sai và 10 bài đọc B2.',
-            ['Học phần 1 · 1.020 Từ vựng B2 (40 bộ chuyên sâu)', 'Học phần 2 · 8 Chuyên đề B2 + Tìm lỗi sai (≥ 80%)', 'Học phần 3 · Nghe 45 Audio 1.15x, 10 Đọc B2 & Đọc Đôi', 'Học phần 4 · Recall 40 bộ B2, SRS & Capstone 35 câu'],
+            '4 Học phần · 36 bài rèn sâu (1.020 từ B2 · 11 Ngữ pháp + Lỗi sai · 10 Đọc B2 + Viết & Nói B2)',
+            'Hoàn tất mốc 3.000+ từ vựng cốt lõi A1–B2, làm chủ 11 chuyên đề mệnh đề/điều kiện/cầu khiến + Tìm lỗi sai và 10 bài đọc B2.',
+            ['Học phần 1 · 1.020 Từ vựng B2 (40 bộ chuyên sâu)', 'Học phần 2 · 11 Chuyên đề B2 + Tìm lỗi sai (≥ 80%)', 'Học phần 3 · Nghe 45 Audio 1.15x, 10 Đọc B2 & Đọc Đôi', 'Học phần 4 · Recall 40 bộ B2, SRS & Capstone 35 câu'],
             [
                 v(1, 'cefr_b2_vocab', 'Hợp Đồng, Tiếp Thị, Giao Nhận & R&D (6 bộ · 150 từ)', 'Từ vựng điều khoản thỏa thuận, tiếp thị, giao nhận và phát triển sản phẩm.', ['Contracts', 'Marketing', 'Business Planning', 'Shipping & Receiving', 'Invoices & Billing', 'Product Development']),
                 v(1, 'cefr_b2_vocab2', 'Sản Xuất, Kiểm Định, Kho Vận & Quy Chế (7 bộ · 175 từ)', 'Vận hành nhà máy, QA/QC, kho vận, collocations B2+ và điều khoản bảo hành.', ['Manufacturing', 'Quality Control', 'Warehouse Operations', 'Inventory Management', 'Academic & Research Collocations (B2+)', 'Company Regulations', 'Warranties']),
@@ -644,10 +668,13 @@ function buildCefrStages() {
                 g(2, 'cefr_b2_gram_rel', 'relative-clauses', 'Mệnh đề quan hệ', 'Chuyên đề 2: Mệnh đề Quan hệ (Who/Which/Whose/Where)', 'Phân biệt dấu phẩy, giới từ + Tìm lỗi sai (≥ 80%).'),
                 g(2, 'cefr_b2_gram_noun', 'noun-clauses', 'Mệnh đề danh ngữ', 'Chuyên đề 3: Mệnh đề Danh ngữ (What/Whether/That)', 'Nhận diện mệnh đề làm chủ-vị + Tìm lỗi sai (≥ 80%).'),
                 g(2, 'cefr_b2_gram_advc', 'adverbial-clauses', 'Mệnh đề trạng ngữ', 'Chuyên đề 4: Mệnh đề Trạng ngữ nâng cao', 'Xử lý sắc thái nhượng bộ, điều kiện, mục đích + Tìm lỗi sai (≥ 80%).'),
-                g(2, 'cefr_b2_gram2', 'conditional-sentences', 'Câu điều kiện', 'Chuyên đề 5: Câu Điều kiện Loại 1–2–3 & Hỗn hợp', 'Cấu trúc điều kiện đảo ngữ & hỗn hợp + Tìm lỗi sai (≥ 80%).', true),
-                g(2, 'cefr_b2_gram_aprep', 'advanced-toeic-prepositions', 'Giới từ nâng cao', 'Chuyên đề 6: Giới từ Thương mại & Học thuật', 'Phân biệt prior to, regarding, despite + Tìm lỗi sai (≥ 80%).', true),
-                g(2, 'cefr_b2_gram_caus', 'causative-structures', 'Cấu trúc cầu khiến', 'Chuyên đề 7: Cấu trúc Cầu khiến (Have/Get sth done)', 'Phân biệt chủ động (have sb do) vs bị động + Tìm lỗi sai (≥ 80%).'),
-                g(2, 'cefr_b2_gram_link', 'linking-verbs', 'Linking Verbs', 'Chuyên đề 8: Động từ nối + Tính từ', 'Tránh bẫy trạng từ sau linking verbs + Tìm lỗi sai (≥ 80%).'),
+                g(2, 'cefr_b2_gram_prr', 'clauses-purpose-reason-result', 'Mục đích–Kết quả–Lý do', 'Chuyên đề 5: Mục đích, Kết quả & Nguyên nhân (So/Such, Too/Enough)', 'Phân biệt so...that vs such...that, too/enough & due to (≥ 80%).'),
+                g(2, 'cefr_b2_gram2', 'conditional-sentences', 'Câu điều kiện', 'Chuyên đề 6: Câu Điều kiện Loại 1–2–3 & Hỗn hợp', 'Cấu trúc điều kiện đảo ngữ & hỗn hợp + Tìm lỗi sai (≥ 80%).', true),
+                g(2, 'cefr_b2_gram_wish', 'wish-if-only-would-rather', 'Wish / As if / Would rather', 'Chuyên đề 7: Câu ước (Wish / If only), As if & Would rather', 'Phân biệt câu ước hiện tại/quá khứ và cấu trúc giả định mong muốn (≥ 80%).'),
+                g(2, 'cefr_b2_gram_aprep', 'advanced-toeic-prepositions', 'Giới từ nâng cao', 'Chuyên đề 8: Giới từ Thương mại & Học thuật', 'Phân biệt prior to, regarding, despite + Tìm lỗi sai (≥ 80%).', true),
+                g(2, 'cefr_b2_gram_pv', 'phrasal-verbs', 'Cụm động từ', 'Chuyên đề 9: Cụm Động từ Thiết yếu (Phrasal Verbs)', 'Làm chủ sắc thái và tân ngữ tách/không tách của phrasal verbs (≥ 80%).'),
+                g(2, 'cefr_b2_gram_caus', 'causative-structures', 'Cấu trúc cầu khiến', 'Chuyên đề 10: Cấu trúc Cầu khiến (Have/Get sth done)', 'Phân biệt chủ động (have sb do) vs bị động + Tìm lỗi sai (≥ 80%).'),
+                g(2, 'cefr_b2_gram_link', 'linking-verbs', 'Linking Verbs', 'Chuyên đề 11: Động từ nối + Tính từ', 'Tránh bẫy trạng từ sau linking verbs + Tìm lỗi sai (≥ 80%).'),
                 rd(2, 'cefr_b2_gram_mix', 5, 'prep_conj', 15, 4, 'Part 5 · 15 câu', 'Đua Tốc Độ 15 Câu Phức & Giới Từ B2', 'Áp lực đồng hồ giới hạn giờ chuẩn B2.'),
 
                 a(3, 'cefr_b2_audio2', 'Audio Studio B2 · Đợt 2 (30 bài tích lũy)', 'Luyện nghe đa giọng US/UK/AU ở tốc độ 1.15x.', 30),
@@ -677,7 +704,7 @@ function buildCefrStages() {
                 v(1, 'cefr_c1_vocab2', 'Đầu Tư, Báo Cáo Tài Chính & Quản Trị C1 (4 bộ · 100 từ)', 'Vốn từ định giá cổ phiếu, báo cáo lợi nhuận, quản trị doanh nghiệp và chính sách công.', ['Investments', 'Financial Statements', 'C1 · Artificial Intelligence & Data Ethics', 'C1 · Corporate Governance & Compliance']),
                 v(1, 'cefr_c1_vocab3', 'Chính Sách, Đô Thị, Tâm Lý & Y Sinh C1 (4 bộ · 100 từ)', 'Tranh luận chính sách công, quy hoạch đô thị, tâm lý học hành vi và y sinh di truyền.', ['C1 · Public Policy & Civic Debate', 'C1 · Urban Planning & Architecture Theory', 'C1 · Behavioral Psychology & Cognition', 'C1 · Biomedical Frontiers & Genetics']),
                 v(1, 'cefr_c1_vocab4', 'Cụm Động Từ, Báo Chí, Động Từ Chuẩn Xác & Hedging C1 (4 bộ · 100 từ)', 'Cụm động từ C1, truyền thông, động từ trang trọng và từ nối rào đón học thuật.', ['Advanced Phrasal Verbs II (C1)', 'Media & Press', 'C1 · Precision Verbs & Formal Collocations I', 'C1 · Academic Hedging & Logical Transitions']),
-                a(1, 'cefr_c1_audio', 'Audio Studio C1 · Đợt 1 (3 bài giảng học thuật)', 'Nghe bài giảng kinh tế hành vi, kiến trúc đô thị & chuỗi cung ứng.', 3),
+                a(1, 'cefr_c1_audio', 'Audio Studio C1 · Đợt 1 (7 bài giảng học thuật)', 'Nghe 7 bài giảng kinh tế, đô thị, công nghệ, tài chính & nghiên cứu C1.', 7),
                 d(1, 'cefr_c1_listen', 'Chép Chính Tả C1 Đa Giọng · Đợt 1 (25 câu)', 'Rèn gõ chuẩn từng cụm từ tốc độ học thuật tự nhiên.', 25),
                 lp(1, 'cefr_c1_listen_p4', 4, 3, 'Nghe Độc Thoại Phân Tích C1 (Part 4 · 1 lượt)', 'Chế độ phòng thi nghe 1 lần duy nhất.', 3),
 
@@ -689,7 +716,7 @@ function buildCefrStages() {
                 rd(2, 'cefr_c1_gram_mix1', 5, 'word_form', 15, 5, 'Speed · 15 câu', 'Tốc Độ Từ Loại & Biến Thể Học Thuật (15 câu)', 'Giới hạn thời gian phòng thi.'),
                 rd(2, 'cefr_c1_gram_mix2', 5, 'tenses_voice', 15, 5, 'Speed · 15 câu', 'Tốc Độ Thức Giả Định & Bị Động C1 (15 câu)', 'Xử lý bẫy ngữ pháp C1 dưới áp lực giờ.'),
 
-                a(3, 'cefr_c1_audio2', 'Audio Studio C1 · Đợt 2 (Trọn bộ 6 bài C1)', 'Hoàn tất 6 bài giảng học thuật C1 kèm Smart Cloze & Quiz.', 6),
+                a(3, 'cefr_c1_audio2', 'Audio Studio C1 · Đợt 2 (Trọn bộ 15 bài C1)', 'Hoàn tất trọn bộ 15 bài giảng học thuật C1 kèm Smart Cloze & Quiz suy luận.', 15),
                 d(3, 'cefr_c1_listen2', 'Chép Chính Tả C1 Đa Giọng · Đợt 2 (55 câu)', 'Nâng ngưỡng chuẩn chính tả đoạn nói nhanh đa giọng.', 55),
                 d(3, 'cefr_c1_listen3', 'Chép Chính Tả C1 Đa Giọng · Đợt 3 (80 câu)', 'Hoàn thành 80 câu chép đa giọng C1.', 80),
                 lp(3, 'cefr_c1_listen_p3', 3, 4, 'Nghe Tranh Luận Đa Người Nói (Part 3 Exam)', 'Bắt ý kiến trái chiều và ngụ ý người nói trong 1 lượt.', 4),
@@ -709,15 +736,15 @@ function buildCefrStages() {
             ]),
 
         mk('C2', 6, 'Chương VI · C2 — Tinh thông & Phản xạ Cao cấp',
-            '4 Học phần · 32 bài rèn sâu (300 từ C2 thuần · 4 Đảo ngữ hiếm · 6 Đọc C2 · Viết & Nói Tinh Thông)',
-            'Chinh phục đỉnh cao 12 bộ từ vựng C2 thuần (300 từ học thuật, pháp lý, tu từ), đảo ngữ hiếm, câu chẻ, nghe luyến láy 1.15x và đọc chính sách chuyên sâu C2.',
-            ['Học phần 1 · 300 Từ vựng C2 Thuần (12 bộ Tinh thông & Tu từ)', 'Học phần 2 · 4 Đảo ngữ hiếm + Tìm lỗi sai & Speed 5s (≥ 80%)', 'Học phần 3 · Nghe Tranh biện C2, Chép 80 & 6 Đọc C2', 'Học phần 4 · Recall 12 bộ C2, SRS & Tốt nghiệp 40 câu'],
+            '4 Học phần · 33 bài rèn sâu (300 từ C2 thuần · 5 Chuyên đề C2 · 6 Đọc C2 · Viết & Nói Tinh Thông)',
+            'Chinh phục đỉnh cao 12 bộ từ vựng C2 thuần (300 từ học thuật, pháp lý, tu từ), đảo ngữ hiếm, câu chẻ, thành ngữ/văn phong, nghe luyến láy 1.15x và đọc chính sách chuyên sâu C2.',
+            ['Học phần 1 · 300 Từ vựng C2 Thuần (12 bộ Tinh thông & Tu từ)', 'Học phần 2 · 5 Chuyên đề C2 + Tìm lỗi sai & Speed 5s (≥ 80%)', 'Học phần 3 · Nghe Tranh biện C2, Chép 80 & 6 Đọc C2', 'Học phần 4 · Recall 12 bộ C2, SRS & Tốt nghiệp 40 câu'],
             [
                 v(1, 'cefr_c2_vocab', 'Hiến Pháp, Văn Chương & Triết Học C2 (3 bộ · 75 từ)', 'Sắc thái ngôn ngữ cao trong luật hiến pháp, văn chương cổ điển và nhận thức luận.', ['C2 · Constitutional & Regulatory Law', 'C2 · Literary Style & Classical Allusions', 'C2 · Philosophy, Ethics & Epistemology']),
                 v(1, 'cefr_c2_vocab2', 'Địa Chính Trị, Khủng Hoảng Hệ Thống & Ngôn Ngữ Học C2 (3 bộ · 75 từ)', 'Ngoại giao quốc tế, rủi ro tài chính vĩ mô và dụng học diễn ngôn.', ['C2 · Geopolitics & Diplomatic Discourse', 'C2 · Financial Crisis & Systemic Risk', 'C2 · Sociolinguistics & Discourse Pragmatics']),
                 v(1, 'cefr_c2_vocab3', 'Dịch Tễ, Hợp Đồng Cao Cấp & Động Từ Hiếm C2 (3 bộ · 75 từ)', 'Thuật ngữ y khoa dịch tễ, sắc thái hợp đồng cấp cao và động từ chính xác C2.', ['C2 · Advanced Medical & Epidemiological Terms', 'C2 · High-Level Judicial & Contract Nuance', 'C2 · Rare Verbs & Lexical Precision II']),
                 v(1, 'cefr_c2_vocab4', 'Thành Ngữ, Tranh Biện & Phong Thái Tu Từ C2 (3 bộ · 75 từ)', 'Thành ngữ C2, khung lập luận tranh biện, ẩn dụ và sắc thái tu từ đỉnh cao.', ['C2 Idioms, Nuance & Rhetoric', 'C2 · Persuasive Rhetoric & Debate Framing', 'C2 · Metaphor, Irony & Stylistic Registers']),
-                a(1, 'cefr_c2_audio', 'Audio Studio C2 · Đợt 1 (3 bài diễn ngôn & tranh biện)', 'Nghe phản biện chính sách, luật định và triết lý nghiên cứu C2.', 3),
+                a(1, 'cefr_c2_audio', 'Audio Studio C2 · Đợt 1 (7 bài diễn ngôn & tranh biện)', 'Nghe 7 bài phản biện chính sách, luật định, kinh tế vĩ mô & khoa học C2.', 7),
                 d(1, 'cefr_c2_listen', 'Chép Chính Tả Luyến Láy 1.15x · Đợt 1 (25 câu)', 'Gõ lại nguyên văn đoạn nói luyến âm tốc độ cao.', 25),
                 lp(1, 'cefr_c2_listen_p3', 3, 4, 'Nghe Đàm Phán & Suy Luận Thái Độ (Part 3 · 1 lượt)', 'Bắt ẩn ý châm biếm, giọng địa phương và bẫy nhiễu.', 4),
                 lp(1, 'cefr_c2_listen_p4', 4, 4, 'Nghe Báo Cáo Điều Hành Cấp Cao (Part 4 · 1 lượt)', 'Suy luận quyết định quản trị từ độc thoại dài.', 4),
@@ -726,11 +753,12 @@ function buildCefrStages() {
                 g(2, 'cefr_c2_gram_par', 'inversion-and-parallelism', 'Song hành & Đảo ngữ', 'Chuyên đề 2: Cấu trúc Song hành & Đảo ngữ Giới từ', 'Đối xứng cấu trúc phức + Tìm lỗi sai (≥ 80%).', true),
                 g(2, 'cefr_c2_gram2', 'cleft-sentences', 'Câu chẻ Cleft', 'Chuyên đề 3: Câu Chẻ Nhấn Mạnh (It is... that / What... is)', 'Nhận diện thành phần nhấn mạnh + Tìm lỗi sai (≥ 80%).', true),
                 g(2, 'cefr_c2_gram_neg', 'negative-inversion', 'Đảo ngữ Phủ định', 'Chuyên đề 4: Đảo ngữ Phủ định (Seldom/Never/Not until)', 'Đảo trợ động từ phủ định + Tìm lỗi sai (≥ 80%).', true),
+                g(2, 'cefr_c2_gram_idiom', 'idioms-styles-and-irregular-verbs', 'Thành ngữ–Văn phong–Bất quy tắc', 'Chuyên đề 5: Thành ngữ, Văn phong, Anh–Mỹ & Động từ Bất quy tắc', 'Làm chủ sắc thái trang trọng/học thuật, đối chiếu Anh–Mỹ & 3 cột BQT (≥ 80%).'),
                 rd(2, 'cefr_c2_gram_s1', 5, 'word_form', 15, 6, 'Speed · 15 câu', 'Đua Tốc Độ Từ Loại Tinh Thông (15 câu)', 'Giới hạn thời gian chặt chuẩn C2.'),
                 rd(2, 'cefr_c2_gram_s2', 5, 'tenses_voice', 15, 6, 'Speed · 15 câu', 'Đua Tốc Độ Đảo Ngữ & Giả Định (15 câu)', 'Kiểm tra phản xạ cấu trúc hiếm.'),
                 rd(2, 'cefr_c2_gram_s3', 5, 'prep_conj', 15, 6, 'Speed · 15 câu', 'Đua Tốc Độ Giới Từ & Liên Từ C2 (15 câu)', 'Xử lý cặp liên từ học thuật tinh vi.'),
 
-                a(3, 'cefr_c2_audio2', 'Audio Studio C2 · Đợt 2 (Trọn bộ 5 bài C2)', 'Hoàn thành toàn bộ 5 bài tranh biện học thuật C2 + Smart Cloze.', 5),
+                a(3, 'cefr_c2_audio2', 'Audio Studio C2 · Đợt 2 (Trọn bộ 15 bài C2)', 'Hoàn thành trọn bộ 15 bài tranh biện & diễn ngôn học thuật C2 + Smart Cloze.', 15),
                 d(3, 'cefr_c2_listen2', 'Chép Chính Tả Luyến Láy 1.15x · Đợt 2 (55 câu)', 'Nâng độ chuẩn xác câu dài nhiều mệnh đề chen giữa.', 55),
                 d(3, 'cefr_c2_listen3', 'Chép Chính Tả Luyến Láy 1.15x · Đợt 3 (80 câu)', 'Hoàn thành 80 câu chép tốc độ luyến láy C2.', 80),
                 lp(3, 'cefr_c2_listen_p3b', 3, 5, 'Nghe Tranh Biện Đa Người Nói Nâng Cao (Part 3 · 5 cụm)', 'Tăng sức bền nghe tập trung 15 câu liên tiếp.', 5),
@@ -750,6 +778,356 @@ function buildCefrStages() {
                 cap(4, 'cefr_c2_capstone', 'Tốt nghiệp C2 · 40 câu', 'Kỳ Thi Tốt Nghiệp Đỉnh Cao C2', 'Đề 40 câu tổng lực 3 kỹ năng (Nghe 1 lượt + Part 5 + Đọc 3 đoạn · 40 phút · đạt ≥ 80%).')
             ])
     ];
+}
+
+function buildThptStages() {
+    const pad2 = n => String(n).padStart(2, '0');
+    const specs = [
+        {
+            stageNum: 1,
+            bandMin: 0.0,
+            bandMax: 4.5,
+            minPassPct: 75,
+            title: 'Chặng 1 · Tái Thiết Nền Móng & Khai Thông Đọc Hiểu',
+            subtitle: 'Band 0.0 → 4.5 · 36 bước (Leaflet Dễ · SGK + B1+)',
+            description: 'Xây lại gốc Từ loại, 3 thì cốt lõi và ghép cụm danh từ qua bài Tờ rơi / Thông báo 6 chỗ trống tầng Dễ để người mất gốc không bị ngộp.',
+            focusFormat: 'Leaflet / Thông báo 6 chỗ trống',
+            pillarId: 'thpt-leaflet',
+            thptPrimaryType: 'announcement_cloze',
+            thptFormats: ['announcement_cloze'],
+            vocab1: ['THPT · SGK Lớp 10 (Nền tảng)', 'A2 · Study Skills & Examinations'],
+            vocab2: ['High-School Synonyms & Word Choice (B1+)', 'THPT · SGK Lớp 11 (B1–B2)'],
+            grammarTopics: [
+                { slug: 'present-tenses', label: 'Thì hiện tại' },
+                { slug: 'past-tenses', label: 'Thì quá khứ' },
+                { slug: 'future-tenses', label: 'Thì tương lai' },
+                { slug: 'nouns-and-noun-phrases', label: 'Danh từ & Cụm N' },
+                { slug: 'word-formations-and-forms', label: 'Từ loại (Word Form)' }
+            ],
+            trapNote: 'Nhầm lẫn đuôi -tion/-ment/-ive và trật tự cụm danh từ cơ bản',
+            mockCount: 14,
+            mockMins: 15
+        },
+        {
+            stageNum: 2,
+            bandMin: 4.5,
+            bandMax: 5.5,
+            minPassPct: 75,
+            title: 'Chặng 2 · Động Từ, Mệnh Đề & Tờ Rơi Quảng Cáo Chuẩn',
+            subtitle: 'Band 4.5 → 5.5 · 36 bước (Leaflet Vừa/Khó + Trộn 30%)',
+            description: 'Làm chủ Bị động, To-V / V-ing, Hòa hợp S–V và cặp Tính–Giới từ chính xác trong Thông báo/Tờ rơi, kết hợp ôn trộn 30% Từ loại Chặng 1.',
+            focusFormat: 'Quảng cáo / Tờ rơi chuẩn Bộ',
+            pillarId: 'thpt-leaflet',
+            thptPrimaryType: 'leaflet_cloze',
+            thptFormats: ['leaflet_cloze', 'announcement_cloze'],
+            vocab1: ['THPT · SGK Lớp 11 (B1–B2)', 'Core Phrasal Verbs I (B1)'],
+            vocab2: ['B2 · Adjective-Preposition Precision Pairs', 'THPT · Word-Choice Bẫy 4 Đáp Án (22 Cụm)'],
+            grammarTopics: [
+                { slug: 'perfect-tenses', label: 'Thì hoàn thành' },
+                { slug: 'sequence-of-tenses', label: 'Phối hợp thì' },
+                { slug: 'passive-voice', label: 'Câu bị động' },
+                { slug: 'subject-verb-agreement', label: 'Hòa hợp S–V' },
+                { slug: 'to-infinitive-and-bare-v', label: 'To-V & V-bare' },
+                { slug: 'gerunds-v-ing', label: 'Danh động từ V-ing' }
+            ],
+            trapNote: 'Bẫy chủ động vs bị động giữa V-ing và V3/ed trong Tờ rơi 6 chỗ trống',
+            mockCount: 16,
+            mockMins: 18
+        },
+        {
+            stageNum: 3,
+            bandMin: 5.5,
+            bandMax: 6.5,
+            minPassPct: 78,
+            title: 'Chặng 3 · Liên Kết Mạch Văn & Sắp Xếp Hội Thoại / Thư',
+            subtitle: 'Band 5.5 → 6.5 · 36 bước (Sắp xếp 3–5 câu + Trộn 30%)',
+            description: 'Nắm chắc liên từ đẳng lập/phụ thuộc và đại từ quy chiếu để xử lý gọn câu hỏi sắp xếp Hội thoại 3 câu, 5 câu và Thư tín thương mại.',
+            focusFormat: 'Sắp xếp Hội thoại & Thư (a–e)',
+            pillarId: 'thpt-arrangement',
+            thptPrimaryType: 'arrangement',
+            thptFormats: ['arrangement'],
+            vocab1: ['THPT · SGK Lớp 12 (Ôn Thi 9+)', 'B2 · Academic Argument & Logic Connectors'],
+            vocab2: ['B1 · Phrasal Verbs & Prepositional Pairs II', 'B1 · Collocations: Make, Do & Take'],
+            grammarTopics: [
+                { slug: 'coordinating-correlative-conjunctions', label: 'Liên từ kết hợp' },
+                { slug: 'subordinating-conjunctions', label: 'Liên từ phụ thuộc' },
+                { slug: 'adverbs-and-positions', label: 'Trạng từ & Vị trí' },
+                { slug: 'pronouns-reflexive-possessive', label: 'Đại từ quy chiếu' }
+            ],
+            trapNote: 'Bẫy nhảy cóc lượt lời chào–hỏi–kết trong sắp xếp Hội thoại & Thư tay',
+            mockCount: 20,
+            mockMins: 22
+        },
+        {
+            stageNum: 4,
+            bandMin: 6.5,
+            bandMax: 7.0,
+            minPassPct: 80,
+            title: 'Chặng 4 · Sắp Xếp Đoạn Văn Học Thuật & Đại Từ Quy Chiếu',
+            subtitle: 'Band 6.5 → 7.0 · 36 bước (Sắp xếp đoạn 5 câu Khó + Trộn 30%)',
+            description: 'Tăng mật độ từ vựng B2 Giáo dục – Truyền thông và săn từ nối hồi chỉ (this, such, however, consequently) để phá bẫy đảo trật tự đoạn văn học thuật.',
+            focusFormat: 'Sắp xếp Đoạn văn Học thuật (a–e)',
+            pillarId: 'thpt-arrangement',
+            thptPrimaryType: 'arrangement',
+            thptFormats: ['arrangement', 'information_filling'],
+            vocab1: ['THPT · Killer Vocab #1 (Tần suất cao B2)', 'B2 · Media Analysis & Critical Reading'],
+            vocab2: ['B2 · Education Research & Evaluation', 'THPT · SGK Lớp 12 (Ôn Thi 9+)'],
+            grammarTopics: [
+                { slug: 'relative-clauses', label: 'Mệnh đề quan hệ' },
+                { slug: 'reduced-relative-clauses', label: 'Rút gọn MĐQH' },
+                { slug: 'articles-and-quantifiers', label: 'Mạo từ & Lượng từ' },
+                { slug: 'adjectives-ing-ed', label: 'Tính từ -ing / -ed' }
+            ],
+            trapNote: 'Bẫy từ quy chiếu this/these/such đứng đầu câu dễ gây nhầm vị trí mở đoạn',
+            mockCount: 22,
+            mockMins: 25
+        },
+        {
+            stageNum: 5,
+            bandMin: 7.0,
+            bandMax: 7.5,
+            minPassPct: 80,
+            title: 'Chặng 5 · Điền Khuyết Mệnh Đề & Cấu Trúc Song Song',
+            subtitle: 'Band 7.0 → 7.5 · 36 bước (Điền mệnh đề 5 chỗ + Trộn 30%)',
+            description: 'Giải quyết dạng bài "câu 18–22" kinh điển: điền trọn mệnh đề / cụm phân từ vào chỗ trống đoạn văn dài qua Mệnh đề danh ngữ, trạng ngữ và song hành.',
+            focusFormat: 'Điền khuyết Mệnh đề (5 chỗ trống)',
+            pillarId: 'thpt-infofill',
+            thptPrimaryType: 'information_filling',
+            thptFormats: ['information_filling'],
+            vocab1: ['THPT · Killer Vocab #2 (Đọc hiểu & Mệnh đề B2)', 'B2 · Urban Infrastructure & Transit Systems'],
+            vocab2: ['B2 · Environmental Science & Policy', 'Academic & Research Collocations (B2+)'],
+            grammarTopics: [
+                { slug: 'noun-clauses', label: 'Mệnh đề danh ngữ' },
+                { slug: 'adverbial-clauses', label: 'Mệnh đề trạng ngữ' },
+                { slug: 'cleft-sentences', label: 'Câu chẻ nhấn mạnh' },
+                { slug: 'inversion-and-parallelism', label: 'Song hành & Đảo ngữ' },
+                { slug: 'linking-verbs', label: 'Động từ nối' }
+            ],
+            trapNote: 'Bẫy chọn mệnh đề đúng ngữ pháp nhưng sai chủ ngữ ẩn ở cụm phân từ (Dangling Participle)',
+            mockCount: 26,
+            mockMins: 30
+        },
+        {
+            stageNum: 6,
+            bandMin: 7.5,
+            bandMax: 8.0,
+            minPassPct: 82,
+            title: 'Chặng 6 · Cụm Từ Siêu Khó, Giới Từ & Từ Dễ Nhầm (B2+)',
+            subtitle: 'Band 7.5 → 8.0 · 36 bước (Word Choice & Phrasal Verbs)',
+            description: 'Ép ghi nhớ từ dễ nhầm, thành ngữ đa từ, giới từ học thuật (prior to, in light of) và Phrasal Verbs C1 chuyên đánh rớt điểm 8 trong các đề Sở.',
+            focusFormat: 'Sát hạch Word Choice & Collocation B2–C1',
+            pillarId: 'thpt-infofill',
+            thptPrimaryType: 'leaflet_cloze',
+            thptFormats: ['leaflet_cloze', 'information_filling'],
+            vocab1: ['B2 · Confusable Pairs & False Friends (B2)', 'THPT · Word-Choice Bẫy 4 Đáp Án (22 Cụm)'],
+            vocab2: ['THPT · Killer Vocab #3 (Sở & Minh họa B2+)', 'Advanced Phrasal Verbs II (C1)'],
+            grammarTopics: [
+                { slug: 'advanced-toeic-prepositions', label: 'Giới từ học thuật' },
+                { slug: 'prepositions-time-place', label: 'Giới từ Thời gian/Nơi chốn' },
+                { slug: 'prepositions-after-words', label: 'Giới từ sau Adj/N/V' },
+                { slug: 'verb-types-and-transitivity', label: 'Nội/Ngoại động từ' },
+                { slug: 'comparisons-equal-higher-superlative', label: 'Cấp so sánh' }
+            ],
+            trapNote: 'Bẫy 4 từ cùng trường nghĩa tiếng Việt nhưng khác giới từ & collocation bắt buộc',
+            mockCount: 30,
+            mockMins: 35
+        },
+        {
+            stageNum: 7,
+            bandMin: 8.0,
+            bandMax: 8.5,
+            minPassPct: 82,
+            title: 'Chặng 7 · Đọc Hiểu 8 Câu & Kỹ Thuật Đọc Paraphrase',
+            subtitle: 'Band 8.0 → 8.5 · 36 bước (Bài Đọc 8 câu + Paraphrase Map)',
+            description: 'Làm chủ bài đọc 8 câu với 4 câu chốt điểm: NOT MENTIONED, Closest/Opposite Meaning, Quy chiếu đại từ và Câu diễn đạt lại sát nghĩa (Paraphrase).',
+            focusFormat: 'Bài Đọc Hiểu 8 Câu & Paraphrase',
+            pillarId: 'thpt-reading8',
+            thptPrimaryType: 'reading_8',
+            thptFormats: ['reading_8'],
+            vocab1: ['THPT · Paraphrase Map Đọc Hiểu (100 Cặp)', 'B2 · Public Health & Hospital Systems'],
+            vocab2: ['B2 · Science Discovery & Space Observation', 'B2 · Energy Transition & Grid Storage'],
+            grammarTopics: [
+                { slug: 'concession-purpose-clauses', label: 'Nhượng bộ & Mục đích' },
+                { slug: 'clauses-purpose-reason-result', label: 'Nguyên nhân – Kết quả' },
+                { slug: 'modal-verbs', label: 'Động từ khuyết thiếu' },
+                { slug: 'reported-speech-variants', label: 'Tường thuật biến đổi' },
+                { slug: 'double-comparisons-and-multiples', label: 'So sánh kép & Bội số' }
+            ],
+            trapNote: 'Bẫy câu hỏi Paraphrase đổi ngược chủ-bị động hoặc đảo cực phủ định kép',
+            mockCount: 34,
+            mockMins: 40
+        },
+        {
+            stageNum: 8,
+            bandMin: 8.5,
+            bandMax: 9.0,
+            minPassPct: 85,
+            title: 'Chặng 8 · Đọc Hiểu Chuyên Sâu 10 Câu & Câu Chèn [I][II][III][IV]',
+            subtitle: 'Band 8.5 → 9.0 · 36 bước (Bài Đọc 10 câu C1 + Full-Mock #1)',
+            description: 'Nâng tải lên từ vựng C1 (Khí hậu, AI, Tâm lý nhận thức) cùng kỹ thuật giải 10 câu đọc sâu: Câu chèn đoạn [I][II][III][IV], Suy luận ngầm và Tóm tắt ý chính.',
+            focusFormat: 'Bài Đọc 10 Câu & Câu Chèn [I–IV]',
+            pillarId: 'thpt-reading10',
+            thptPrimaryType: 'reading_10',
+            thptFormats: ['reading_10'],
+            vocab1: ['THPT · Killer Vocab #4 (Phân hóa C1 #1)', 'C1 · Climate Science & Carbon Systems'],
+            vocab2: ['C1 · Artificial Intelligence & Data Ethics', 'C1 · Precision Verbs & Formal Collocations I'],
+            grammarTopics: [
+                { slug: 'conditional-sentences', label: 'Câu điều kiện' },
+                { slug: 'conditional-inversion', label: 'Đảo ngữ Điều kiện' },
+                { slug: 'subjunctive-mood', label: 'Thức giả định' },
+                { slug: 'negative-inversion', label: 'Đảo ngữ phủ định' },
+                { slug: 'causative-structures', label: 'Cấu trúc cầu khiến' }
+            ],
+            trapNote: 'Bẫy đặt câu chèn [I][II][III][IV] dính từ lặp giống nhưng đứt mạch quy chiếu',
+            mockCount: 40,
+            mockMins: 50
+        },
+        {
+            stageNum: 9,
+            bandMin: 9.0,
+            bandMax: 9.5,
+            minPassPct: 88,
+            title: 'Chặng 9 · Khoan Thủng Từ Vựng C1–C2 & Đề Sở Chuyên Toàn Quốc',
+            subtitle: 'Band 9.0 → 9.5 · 36 bước (C1–C2 Heavy + Full-Mock #2/#3)',
+            description: 'Tấn công trực diện từ vựng hàn lâm C1–C2 (Kinh tế vĩ mô, Y sinh, Tu từ học thuật) và tốc độ xử lý combo Đọc 8 + Đọc 10 + Điền mệnh đề độ khó Sở chuyên.',
+            focusFormat: 'Combo Đề Sở Chuyên Phân Hóa 9+',
+            pillarId: 'thpt-reading10',
+            thptPrimaryType: 'reading_10',
+            thptFormats: ['reading_10', 'reading_8'],
+            vocab1: ['THPT · Killer Vocab #5 (Siêu phân hóa C1–C2)', 'C1 · Academic Research & Empirical Methods'],
+            vocab2: ['C1 · Macroeconomics & Central Banking', 'C2 · Rare Verbs & Lexical Precision II'],
+            grammarTopics: [
+                { slug: 'wish-if-only-would-rather', label: 'Wish / As if / Would rather' },
+                { slug: 'phrasal-verbs', label: 'Cụm động từ' },
+                { slug: 'tag-questions', label: 'Câu hỏi đuôi' },
+                { slug: 'sentence-types-exclamations', label: 'Câu cảm thán & Loại câu' },
+                { slug: 'idioms-styles-and-irregular-verbs', label: 'Thành ngữ & Văn phong' }
+            ],
+            trapNote: 'Bẫy Inference suy diễn quá đà ngoài phạm vi bằng chứng của bài đọc học thuật C1–C2',
+            mockCount: 40,
+            mockMins: 50
+        },
+        {
+            stageNum: 10,
+            bandMin: 9.5,
+            bandMax: 10.0,
+            minPassPct: 90,
+            title: 'Chặng 10 · Nước Rút Thực Chiến & Săn Điểm Tuyệt Đối',
+            subtitle: 'Band 9.5 → 10.0 · 36 bước (C2 Capstone + Chuỗi Đề 40 Câu/50 Phút)',
+            description: 'Ép chiến thuật phân bổ 5–10–15–20 phút qua chuỗi 4 Full-Mock 40 câu liên tiếp, khóa sạch FSRS về 0 và rà nốt các chuyên đề tinh vi dễ mất điểm oan.',
+            focusFormat: 'Full-Mock 40 Câu Thực Chiến (50 phút)',
+            pillarId: 'thpt-reading10',
+            thptPrimaryType: 'reading_10',
+            thptFormats: ['reading_10', 'information_filling', 'arrangement'],
+            vocab1: ['THPT · Paraphrase Map Đọc Hiểu (100 Cặp)', 'C2 · Sociolinguistics & Discourse Pragmatics'],
+            vocab2: ['THPT · Killer Vocab #5 (Siêu phân hóa C1–C2)', 'C2 · Persuasive Rhetoric & Debate Framing', 'C2 Idioms, Nuance & Rhetoric'],
+            grammarTopics: [
+                { slug: 'possessive-nouns', label: 'Sở hữu cách' },
+                { slug: 'spelling-pronunciation-endings', label: 'Đuôi -s / -ed / -ing' },
+                { slug: 'expressions-of-quantity', label: 'Cấu trúc Lượng từ' },
+                { slug: 'past-perfect-tenses', label: 'Quá khứ hoàn thành' },
+                { slug: 'future-perfect-continuous-tenses', label: 'Tương lai HT / TD' }
+            ],
+            trapNote: 'Bẫy chủ quan phân tâm ở 10 phút cuối khi kiểm tra lại 5 câu đánh dấu Flag',
+            mockCount: 40,
+            mockMins: 50
+        }
+    ];
+
+    return specs.map(spec => {
+        const sNum = spec.stageNum;
+        const prefix = `thpt_s${pad2(sNum)}`;
+        const g0 = spec.grammarTopics[0] || { slug: 'present-tenses', label: 'Ngữ pháp' };
+        const g1 = spec.grammarTopics[1] || g0;
+        const g2 = spec.grammarTopics[2] || g0;
+        const gRest = spec.grammarTopics.slice(2);
+        const spiralText = sNum === 1 ? 'Củng cố 100% Chặng 1' : `70% Chặng ${sNum} + 30% Ôn Chặng 1–${sNum - 1}`;
+
+        const mkStep = (idx, moduleNum, action, skill, tag, title, desc, extra = {}) => ({
+            id: `${prefix}_${pad2(idx)}`,
+            stageNum: sNum,
+            moduleNum,
+            action,
+            skill,
+            tag,
+            title,
+            desc,
+            pillarId: spec.pillarId,
+            ...extra
+        });
+
+        const steps = [
+            // HỌC PHẦN 1 (8 bước): Từ vựng 4 Pha THPT (Context -> Word-Choice -> Paraphrase -> Recall >= 85%)
+            mkStep(1, 1, 'vocab', 'vocab', 'Từ vựng · Pha 1', 'Nạp Từ vựng Học thuật Đợt 1 (Context + Word Family)', `Học sâu từ vựng & họ từ trong ngữ cảnh câu chuẩn đề THPT (${spec.vocab1.length} bộ).`, { decks: spec.vocab1, recall: false, studyTab: 'word', duration: '12 phút' }),
+            mkStep(2, 1, 'vocab', 'vocab', 'Từ vựng · Pha 1', 'Nạp Từ vựng Nâng cao Đợt 2 (Collocation)', `Mở rộng cụm cố định & giới từ đi kèm trọng tâm Band ${spec.bandMin}–${spec.bandMax}.`, { decks: spec.vocab2, recall: false, studyTab: 'word', duration: '12 phút' }),
+            mkStep(3, 1, 'vocab', 'vocab', 'Từ vựng · Pha 2', 'Tách Từ Dễ Nhầm (Word-Choice Cloze) Đợt 1', 'Phân biệt sắc thái nghĩa và chọn 4 đáp án A–B–C–D trong câu ngữ cảnh THPT.', { decks: spec.vocab1, recall: false, studyTab: 'quiz', duration: '10 phút' }),
+            mkStep(4, 1, 'vocab', 'vocab', 'Từ vựng · Pha 3', 'Paraphrase & Cụm Cố Định Chuyên Đề', 'Ghép cặp Paraphrase / đồng nghĩa đề đọc hiểu & Phrasal Verb trọng tâm.', { decks: spec.vocab2, recall: false, studyTab: 'para-match', duration: '10 phút' }),
+            mkStep(5, 1, 'vocab', 'vocab', 'Recall · ≥ 85%', 'Kiểm Tra Recall Blitz Đợt 1 (Không gợi ý)', 'Bắt buộc nhớ nghĩa + mặt chữ ≥ 85% để khóa nền trước khi sang luyện câu.', { decks: spec.vocab1, recall: true, studyTab: 'spelling', minRecallPct: 85, duration: '8 phút' }),
+            mkStep(6, 1, 'vocab', 'vocab', 'Recall · ≥ 85%', 'Kiểm Tra Recall Blitz Đợt 2 (Collocation)', 'Vượt ngưỡng Recall ≥ 85% cho toàn bộ Collocation & Phrasal Verbs của Chặng.', { decks: spec.vocab2, recall: true, studyTab: 'spelling', minRecallPct: 85, duration: '8 phút' }),
+            mkStep(7, 1, 'thpt-reading', 'vocab', 'Cloze Ngữ cảnh', 'Đục Lỗ Word-Choice & Từ Loại Trong Câu #1 (12 câu)', 'Đưa từ vựng vừa học vào câu đơn 1 dòng & trắc nghiệm chọn 4 đáp án chuẩn đề THPT.', { thptMode: 'micro_drill', thptSubSkill: sNum >= 8 ? 'word_choice_c1c2' : 'word_formation', count: 12, tier: sNum >= 8 ? 'hard' : 'medium', duration: '10 phút' }),
+            mkStep(8, 1, 'thpt-reading', 'vocab', 'Cloze Ngữ cảnh', 'Đục Lỗ Collocation & Phrasal Verb Chuẩn Đề #2 (12 câu)', 'Rèn tốc độ loại đáp án nhiễu B2–C1 trong micro-drill THPT thật.', { thptMode: 'micro_drill', thptSubSkill: sNum >= 8 ? 'word_choice_c1c2' : 'collocation_phrasal', count: 12, tier: 'hard', duration: '10 phút' }),
+
+            // HỌC PHẦN 2 (8 bước): Lõi Ngữ Pháp & Săn Bẫy
+            mkStep(9, 2, 'grammar-group', 'grammar', 'Ngữ pháp X-Ray', `Lõi Ngữ Pháp Nhóm A · ${g0.label} & ${g1.label}`, `Nắm bản chất và dấu hiệu nhận biết nhanh 10 giây cho ${g0.label}, ${g1.label} (≥ 80%).`, { topics: [g0, g1], speedDrill: false, duration: '15 phút' }),
+            mkStep(10, 2, 'grammar-group', 'grammar', 'Ngữ pháp X-Ray', `Lõi Ngữ Pháp Nhóm B · ${gRest.map(t => t.label).join(', ')}`, 'Hoàn thiện trọn bộ chuyên đề ngữ pháp bắt buộc của Chặng (≥ 80%).', { topics: gRest.length ? gRest : [g0], speedDrill: false, duration: '15 phút' }),
+            mkStep(11, 2, 'grammar-group', 'grammar', 'Tầng Dễ · 10s', `Tầng Dễ · Nhận Diện Nhanh ${g0.label}`, 'Khoanh vùng câu đơn, đọc đáp án trước để bắt quy luật hình thức trong 10 giây.', { topics: [g0], speedDrill: true, tier: 'easy', duration: '8 phút' }),
+            mkStep(12, 2, 'grammar-group', 'grammar', 'Tầng Vừa · Ghép', `Tầng Vừa · Biến Đổi Cấu Trúc ${g1.label}`, 'Chuyển đổi câu chủ–bị động, nối mệnh đề và loại bẫy sai thì.', { topics: [g1], speedDrill: true, tier: 'medium', duration: '10 phút' }),
+            mkStep(13, 2, 'thpt-reading', 'grammar', 'Tầng Khó · Đoạn', 'Tầng Khó · Bắt Ngữ Pháp Lồng Trong Đoạn Văn 6 Chỗ', 'Giải cấu trúc ngữ pháp ẩn bên trong văn bản thông báo/tờ rơi liên hoàn của đề THPT.', { thptMode: 'stage_primary', questionType: sNum === 1 ? 'announcement_cloze' : 'leaflet_cloze', unitCursor: 0, count: 1, tier: 'hard', duration: '10 phút' }),
+            mkStep(14, 2, 'grammar-group', 'grammar', 'Săn Bẫy THPT', `Săn Bẫy Độc Quyền · ${g2.label}`, spec.trapNote, { topics: [g2], speedDrill: true, tier: 'hard', duration: '10 phút' }),
+            mkStep(15, 2, 'thpt-reading', 'grammar', 'Bẫy Hỗn hợp', 'Phản Xạ Bẫy Ngữ Pháp Hỗn Hợp (12 câu · ≥ 80%)', 'Trộn lẫn bẫy Thì, Rút gọn mệnh đề, Đảo ngữ & Giới từ trong micro-drill THPT.', { thptMode: 'micro_drill', thptSubSkill: 'grammar_trap', count: 12, tier: 'hard', duration: '8 phút' }),
+            mkStep(16, 2, 'grammar-group', 'grammar', 'Speed Drill', `Speed Drill Tổng Hợp Chặng ${sNum} (15 câu / 7 phút)`, `Hoàn tất bài kiểm tra phản xạ ngữ pháp toàn Chặng đạt chuẩn ≥ ${spec.minPassPct}%.`, { topics: spec.grammarTopics, speedDrill: true, tier: 'hard', duration: '7 phút' }),
+
+            // HỌC PHẦN 3 (14 bước): Dạng Bài 3 Tầng + Xoắn Ốc 70/30 Chống Quên
+            mkStep(17, 3, 'thpt-reading', 'read', 'Tầng Dễ · 1/4', `Tầng Dễ #1 · Nhập Môn ${spec.focusFormat}`, 'Làm quen cấu trúc chuẩn THPT với đoạn ngắn & mật độ từ vựng vừa sức (không ngộp).', { thptMode: 'stage_primary', questionType: spec.thptPrimaryType, unitCursor: 0, count: 1, tier: 'easy', duration: '10 phút' }),
+            mkStep(18, 3, 'thpt-reading', 'read', 'Tầng Dễ · 2/4', `Tầng Dễ #2 · Đọc Tách Mạch & Bắt Từ Khóa`, 'Gạch chân tín hiệu dẫn ý ngay trong bài trước khi đọc 4 đáp án.', { thptMode: 'stage_primary', questionType: spec.thptPrimaryType, unitCursor: 1, count: 1, tier: 'easy', duration: '10 phút' }),
+            mkStep(19, 3, 'thpt-reading', 'read', 'Tầng Dễ · 3/4', `Tầng Dễ #3 · Loại Đáp Án Nhiễu Cơ Bản`, 'Nhận diện 2 đáp án sai hiển nhiên do lệch chủ ngữ hoặc sai thì.', { thptMode: 'stage_primary', questionType: spec.thptPrimaryType, unitCursor: 2, count: 2, tier: 'easy', duration: '12 phút' }),
+            mkStep(20, 3, 'thpt-reading', 'read', 'Tầng Dễ · Chốt', `Tầng Dễ #4 · Chốt Nền ${spec.focusFormat} (≥ ${spec.minPassPct}%)`, 'Đạt chuẩn độ chính xác tầng Dễ trước khi tăng độ dài & từ vựng B2–C1.', { thptMode: 'stage_primary', questionType: spec.thptPrimaryType, unitCursor: 3, count: 2, tier: 'easy', duration: '12 phút' }),
+
+            mkStep(21, 3, 'thpt-reading', 'read', 'Tầng Vừa · 1/4', `Tầng Vừa #1 · Chuẩn Độ Dài Đề Minh Họa (Đợt 1)`, 'Tăng mật độ từ vựng học thuật 60–70% chuẩn đề tham khảo Bộ GD&ĐT.', { thptMode: 'stage_primary', questionType: spec.thptPrimaryType, unitCursor: 4, count: 2, tier: 'medium', duration: '14 phút' }),
+            mkStep(22, 3, 'thpt-reading', 'read', 'Tầng Vừa · 2/4', 'Tầng Vừa #2 · Săn Đại Từ Quy Chiếu & Từ Nối Ẩn', 'Bắt chính xác mạch logic between-sentences không rơi vào bẫy dịch thô.', { thptMode: 'stage_primary', questionType: spec.thptFormats[1] || spec.thptPrimaryType, unitCursor: 0, count: 2, tier: 'medium', duration: '14 phút' }),
+            mkStep(23, 3, 'thpt-reading', 'read', 'Tầng Vừa · 3/4', `Tầng Vừa #3 · Chuẩn Độ Dài Đề Sở (Đợt 2)`, 'Rèn phân bổ nhịp đọc < 65 giây/câu mà không sót chi tiết loại trừ.', { thptMode: 'stage_primary', questionType: spec.thptFormats[1] || spec.thptPrimaryType, unitCursor: 1, count: 2, tier: 'medium', duration: '14 phút' }),
+            mkStep(24, 3, 'thpt-reading', 'read', 'Tầng Vừa · Chốt', `Tầng Vừa #4 · Kiểm Định Tốc Độ & Chuẩn Bộ (≥ ${spec.minPassPct}%)`, 'Hoàn thành cụm bài chuẩn Bộ GD&ĐT dưới áp lực đồng hồ.', { thptMode: 'stage_primary', questionType: spec.thptPrimaryType, unitCursor: 2, count: 2, tier: 'medium', duration: '15 phút' }),
+
+            mkStep(25, 3, 'thpt-reading', 'read', 'Tầng Khó · 1/3', 'Tầng Khó #1 · Đề Sở Chuyên & Bẫy Paraphrase Tầng Sâu', 'Đối chiếu cụm câu gốc trong văn bản với câu diễn đạt lại mức C1–C2.', { thptMode: 'stage_primary', questionType: sNum >= 7 ? 'reading_10' : spec.thptPrimaryType, differentiatorCluster: sNum >= 8 ? 'paraphrase_inference' : '', unitCursor: 3, count: 2, tier: 'hard', duration: '16 phút' }),
+            mkStep(26, 3, 'thpt-reading', 'read', 'Tầng Khó · 2/3', 'Tầng Khó #2 · Suy Luận Ngầm & Bẫy Đảo Cực NOT / EXCEPT', 'Kiểm chứng từng đáp án bằng bằng chứng trích trực tiếp, không đoán cảm tính.', { thptMode: 'stage_primary', questionType: sNum >= 7 ? 'reading_10' : spec.thptPrimaryType, differentiatorCluster: sNum >= 8 ? 'insertion_neg_summary' : '', unitCursor: 4, count: 2, tier: 'hard', duration: '16 phút' }),
+            mkStep(27, 3, 'thpt-reading', 'read', 'Tầng Khó · Chốt', `Tầng Khó #3 · Sát Hạch Phân Hóa 9+ (${spec.focusFormat})`, 'Vượt ngưỡng câu phân hóa cao nhất của dạng bài trong Chặng.', { thptMode: 'stage_primary', questionType: sNum >= 7 ? 'reading_10' : (spec.thptFormats[spec.thptFormats.length - 1] || spec.thptPrimaryType), differentiatorCluster: sNum >= 8 ? 'full_9plus' : '', unitCursor: 0, count: 2, tier: 'hard', duration: '18 phút' }),
+
+            mkStep(28, 3, 'thpt-spiral', 'read', 'Xoắn Ốc 70/30', `Ôn Trộn Xoắn Ốc Vòng 1 · ${spiralText}`, 'Nạp trực tiếp từ stage-' + pad2(sNum) + '.json: 70% dạng mới của Chặng kết hợp 30% ôn dạng của các Chặng trước.', { thptMode: 'stage_spiral', unitCursor: 0, count: 3, spiralMix: spiralText, duration: '15 phút' }),
+            mkStep(29, 3, 'thpt-spiral', 'read', 'Xoắn Ốc 70/30', `Ôn Trộn Xoắn Ốc Vòng 2 · Đổi Tốc Độ & Bẫy Nhiễu`, '70/30 hỗn hợp đa dạng THPT thật, rút ngắn thời gian đọc lại 15%.', { thptMode: 'stage_spiral', unitCursor: 1, count: 3, spiralMix: spiralText, duration: '14 phút' }),
+            mkStep(30, 3, 'thpt-spiral', 'read', 'Xoắn Ốc 70/30', `Ôn Trộn Xoắn Ốc Vòng 3 · Khóa Phản Xạ Chống Quên`, 'Trộn 70% micro-drill Chặng mới + 30% micro-drill các Chặng trước để khóa chống quên.', { thptMode: 'micro_drill', thptSubSkill: 'spiral_mix', count: 15, spiralMix: spiralText, duration: '12 phút' }),
+
+            // HỌC PHẦN 4 (6 bước): FSRS Săn Câu Sai + Mini/Full Mock Chặng
+            mkStep(31, 4, 'thpt-rematch', 'srs', 'Rematch #1', 'Tái Đấu (Rematch) Câu Sai Chặng · Lần 1', 'Hệ thống gom câu sai Ngữ pháp & Đọc hiểu THPT trong Chặng để giải lại sạch lỗi.', { round: 1, duration: '10 phút' }),
+            mkStep(32, 4, 'thpt-rematch', 'srs', 'Rematch #2', 'Tái Đấu (Rematch) Từ Dễ Nhầm & Câu Phân Vân · Lần 2', 'Khóa chắc các câu từng băn khoăn 50/50 trước khi làm đề kiểm tra Chặng.', { round: 2, duration: '10 phút' }),
+            mkStep(33, 4, 'srs-clear', 'srs', 'FSRS · 0 Nợ', `Dọn Sạch Nợ FSRS Ngữ Pháp & Từ Vựng Chặng ${sNum}`, 'Bắt buộc đưa hàng đợi ôn sai FSRS (Ngữ pháp + Từ vựng B2–C2) về 0 mục tồn đọng.', { duration: '10 phút' }),
+            mkStep(34, 4, 'thpt-paraphrase', 'vocab', 'Paraphrase Map', 'Paraphrase Speed Drill · Nối 15 Cặp Text ↔ Câu Hỏi', 'Luyện phản xạ bắt từ đồng nghĩa B2–C1 giữa đoạn đọc hiểu THPT và 4 phương án.', { thptMode: 'paraphrase_drill', questionType: sNum >= 8 ? 'reading_10' : 'reading_8', count: 2, duration: '10 phút' }),
+            mkStep(35, 4, 'thpt-mock', 'mock', `Mock · ${spec.mockCount} câu`, `Đề Kiểm Tra Chặng ${sNum} (${spec.mockCount} câu / ${spec.mockMins} phút · ≥ ${spec.minPassPct}%)`, `Thi thử bấm giờ nghiêm ngặt ${spec.mockCount} câu từ kho đề THPT nguyên bản để đo điểm Band ${spec.bandMax}.`, { thptMode: 'stage_mock', questionsCount: spec.mockCount, durationMinutes: spec.mockMins, duration: `${spec.mockMins} phút` }),
+            mkStep(36, 4, 'thpt-postmortem', 'srs', 'Chốt Chặng', `Post-Mortem Take Note & Mở Khóa ${sNum < 10 ? `Chặng ${sNum + 1}` : 'Tốt Nghiệp THPT'}`, 'Ghi chú tổng kết bẫy sai của Chặng vào Sổ tay Take Note và chính thức thăng hạng Band.', { duration: '5 phút' })
+        ];
+
+        return {
+            stageNum: sNum,
+            bandMin: spec.bandMin,
+            bandMax: spec.bandMax,
+            minPassPct: spec.minPassPct,
+            title: spec.title,
+            subtitle: spec.subtitle,
+            description: spec.description,
+            focusFormat: spec.focusFormat,
+            pillarId: spec.pillarId,
+            thptPrimaryType: spec.thptPrimaryType,
+            thptFormats: spec.thptFormats,
+            vocabDecks: [...spec.vocab1, ...spec.vocab2],
+            grammarTopics: spec.grammarTopics,
+            modules: [
+                `Học phần 1 · Từ vựng Siêu Khó B2–C2 (${spec.vocab1.length + spec.vocab2.length} bộ · 8 bước)`,
+                `Học phần 2 · Lõi Ngữ pháp (${spec.grammarTopics.length} chuyên đề) & Săn bẫy (8 bước)`,
+                `Học phần 3 · ${spec.focusFormat} 3 Tầng + Xoắn ốc 70/30 (14 bước)`,
+                `Học phần 4 · Rematch Săn Lỗi + FSRS Clear + Mock ${spec.mockCount} câu (6 bước)`
+            ],
+            steps
+        };
+    });
 }
 
 window.PersonalizedRoadmapEngine = {
@@ -926,7 +1304,7 @@ window.PersonalizedRoadmapEngine = {
     hasChosenTrack() {
         try {
             const saved = localStorage.getItem('roadmap_active_track_v1');
-            return saved === 'toeic' || saved === 'cefr';
+            return saved === 'toeic' || saved === 'cefr' || saved === 'thpt';
         } catch (e) {
             return false;
         }
@@ -935,38 +1313,545 @@ window.PersonalizedRoadmapEngine = {
     getActiveTrack() {
         try {
             const saved = localStorage.getItem('roadmap_active_track_v1');
-            return saved === 'cefr' ? 'cefr' : 'toeic';
+            if (saved === 'cefr') return 'cefr';
+            if (saved === 'thpt') return 'thpt';
+            return 'toeic';
         } catch (e) {
             return 'toeic';
         }
     },
 
+    _syncBodyTrackAttr(trackVal) {
+        try {
+            const active = trackVal || (this.hasChosenTrack() ? this.getActiveTrack() : '');
+            if (typeof document !== 'undefined' && document.body) {
+                if (active) document.body.setAttribute('data-active-track', active);
+                else document.body.removeAttribute('data-active-track');
+            }
+            if (typeof window !== 'undefined' && typeof window.syncTrackAdaptiveUI === 'function') {
+                window.syncTrackAdaptiveUI(active);
+            }
+        } catch (e) {}
+    },
+
     switchTrack(track) {
-        const next = track === 'cefr' ? 'cefr' : 'toeic';
+        const next = track === 'cefr' ? 'cefr' : track === 'thpt' ? 'thpt' : 'toeic';
         try { localStorage.setItem('roadmap_active_track_v1', next); } catch (e) {}
+        this._syncBodyTrackAttr(next);
         this.renderRoadmapView();
         if (typeof window.updateDashboardStudioHero === 'function') {
             window.updateDashboardStudioHero();
+        }
+        if (window.DailyTaskManager && typeof window.DailyTaskManager.render === 'function') {
+            window.DailyTaskManager.render();
         }
     },
 
     resetTrackChoice() {
         try { localStorage.removeItem('roadmap_active_track_v1'); } catch (e) {}
+        this._syncBodyTrackAttr('');
         this.renderRoadmapView();
         if (typeof window.updateDashboardStudioHero === 'function') {
             window.updateDashboardStudioHero();
         }
+        if (window.DailyTaskManager && typeof window.DailyTaskManager.render === 'function') {
+            window.DailyTaskManager.render();
+        }
     },
 
     cefrStages: buildCefrStages(),
+    thptStages: buildThptStages(),
+
+    thptPillars: [
+        { id: 'thpt-leaflet', label: '1. Leaflet / Tờ rơi (6 câu)', tone: 'listen' },
+        { id: 'thpt-arrangement', label: '2. Sắp xếp (5 câu a–e)', tone: 'read' },
+        { id: 'thpt-infofill', label: '3. Điền mệnh đề (5 câu)', tone: 'write' },
+        { id: 'thpt-reading8', label: '4. Đọc hiểu 8 câu', tone: 'speak' },
+        { id: 'thpt-reading10', label: '5. Đọc sâu 10 câu [I–IV]', tone: 'read' }
+    ],
+
+    getThptTargetScore() {
+        const user = this.getActiveUser();
+        const raw = Number(user?.thptTargetScore);
+        if (Number.isFinite(raw) && raw >= 1 && raw <= 10) return raw;
+        try {
+            const guestGoal = JSON.parse(localStorage.getItem('cung_dang_guest_goal_v1') || '{}') || {};
+            const gRaw = Number(guestGoal.thptTargetScore);
+            if (Number.isFinite(gRaw) && gRaw >= 1 && gRaw <= 10) return gRaw;
+        } catch (e) {}
+        return 8.5;
+    },
+
+    getThptCompletedSteps() {
+        try {
+            const key = this._scopedKey('thpt_completed_steps_v1');
+            const raw = JSON.parse(localStorage.getItem(key) || '[]');
+            const list = Array.isArray(raw) ? Array.from(new Set(raw)) : [];
+            if (!this._checkingThptSrsSteps && Array.isArray(this.thptStages) && list.length > 0) {
+                this._checkingThptSrsSteps = true;
+                try {
+                    const set = new Set(list);
+                    let changed = false;
+                    this.thptStages.forEach(st => {
+                        const srsStep = (st.steps || []).find(s => s.action === 'srs-clear');
+                        if (srsStep && set.has(srsStep.id) && !this.getThptStepProgress(srsStep, st).met) {
+                            set.delete(srsStep.id);
+                            changed = true;
+                        }
+                    });
+                    if (changed) {
+                        const cleaned = Array.from(set);
+                        try { localStorage.setItem(key, JSON.stringify(cleaned)); } catch (e) {}
+                        return cleaned;
+                    }
+                } finally {
+                    this._checkingThptSrsSteps = false;
+                }
+            }
+            return list;
+        } catch (e) { return []; }
+    },
+
+    getPassedThptChecks() {
+        try {
+            const uid = this.getActiveUser()?.id || 'guest';
+            const maxS = Math.max(10, this.thptStages?.length || 10);
+            const raw = JSON.parse(localStorage.getItem(`roadmap_thpt_checks_${uid}`) || '[]');
+            return Array.isArray(raw) ? raw.map(Number).filter(n => n >= 1 && n <= maxS) : [];
+        } catch (e) { return []; }
+    },
+
+    calculateThptUnlockState() {
+        const doneSteps = this.getThptCompletedSteps();
+        const passed = this.getPassedThptChecks();
+        const maxStage = this.thptStages?.length || 10;
+        let unlockedMaxStage = 1;
+        while (unlockedMaxStage < maxStage) {
+            const stObj = this.thptStages.find(s => s.stageNum === unlockedMaxStage);
+            const allStepsDone = !!stObj && stObj.steps.every(x => doneSteps.includes(x.id));
+            if (allStepsDone || passed.includes(unlockedMaxStage)) {
+                unlockedMaxStage++;
+            } else {
+                break;
+            }
+        }
+        return { unlockedMaxStage, doneSteps, passed };
+    },
+
+    getThptFormatStats(doneStepsInput) {
+        const doneSet = new Set(Array.isArray(doneStepsInput) ? doneStepsInput : this.getThptCompletedSteps());
+        const buckets = {};
+        (this.thptPillars || []).forEach(p => {
+            buckets[p.id] = { id: p.id, label: p.label, tone: p.tone, done: 0, total: 0, pct: 0 };
+        });
+        (this.thptStages || []).forEach(st => {
+            (st.steps || []).forEach(step => {
+                const b = buckets[step.pillarId];
+                if (!b) return;
+                b.total += 1;
+                if (doneSet.has(step.id)) b.done += 1;
+            });
+        });
+        Object.values(buckets).forEach(b => {
+            b.pct = b.total > 0 ? Math.round((b.done / b.total) * 100) : 0;
+        });
+        return buckets;
+    },
+
+    getThptStepProgress(step, stage) {
+        const minReq = Number(stage?.minPassPct) || 75;
+        if (step.action === 'vocab' && Array.isArray(step.decks)) {
+            const ratio = step.minRecallPct ? Number(step.minRecallPct) / 100 : null;
+            return this._evalVocabProgress(step.decks, !!step.recall, ratio);
+        }
+        if (step.action === 'grammar-group' && Array.isArray(step.topics)) {
+            return this._evalGrammarProgress(step.topics);
+        }
+        if (step.action === 'thpt-rematch') {
+            const doneSteps = this.getThptCompletedSteps();
+            const isExplicit = doneSteps.includes(step.id);
+            const debt = this.getMultiSkillSrsDebt(stage);
+            const wrongCount = Number(debt.thptWrongDebt) || 0;
+            const openDebt = wrongCount + (debt.grammarDebt || 0) + (debt.vocabDebt || 0);
+            const met = isExplicit && openDebt === 0;
+            return {
+                current: met ? 1 : 0,
+                target: 1,
+                totalPool: 1,
+                unit: 'Rematch',
+                met,
+                label: met ? '0 lỗi Rematch ✓' : openDebt > 0 ? `Còn ${openDebt} câu sai` : 'Sẵn sàng chốt Rematch'
+            };
+        }
+        if (step.action === 'srs-clear') {
+            const doneSteps = this.getThptCompletedSteps();
+            const doneNonGate = (stage?.steps || []).filter(s =>
+                s.action !== 'srs-clear' && s.action !== 'thpt-postmortem' && s.action !== 'thpt-mock' &&
+                (doneSteps.includes(s.id) || this.getThptStepProgress(s, stage).met)
+            ).length;
+            const debt = this.getMultiSkillSrsDebt(stage);
+            const thptDebt = (debt.grammarDebt || 0) + (debt.vocabDebt || 0);
+            if (doneNonGate < 4) {
+                return {
+                    current: doneNonGate,
+                    target: 4,
+                    totalPool: 4,
+                    unit: 'bài',
+                    met: false,
+                    label: `Học ≥ 4 bước để mở SRS (${doneNonGate}/4)`
+                };
+            }
+            const met = thptDebt === 0;
+            const parts = [];
+            if (debt.grammarDebt > 0) parts.push(`${debt.grammarDebt} Ngữ pháp`);
+            if (debt.vocabDebt > 0) parts.push(`${debt.vocabDebt} Từ vựng`);
+            return {
+                current: met ? 1 : 0,
+                target: 1,
+                totalPool: 1,
+                unit: 'SRS',
+                met,
+                label: met ? '0 nợ FSRS (NP · TV) ✓' : `Còn ${thptDebt} nợ (${parts.join(' · ')})`
+            };
+        }
+        if (step.action === 'thpt-postmortem') {
+            const doneSteps = this.getThptCompletedSteps();
+            const isDone = doneSteps.includes(step.id);
+            const mockStep = (stage?.steps || []).find(s => s.action === 'thpt-mock');
+            const mockDone = mockStep ? (doneSteps.includes(mockStep.id) || Number(this.getNodeScoresMap()[mockStep.id] || 0) >= minReq) : true;
+            return {
+                current: isDone ? 1 : 0,
+                target: 1,
+                totalPool: 1,
+                unit: 'chốt',
+                met: isDone,
+                label: isDone ? '✓ Đã chốt Chặng' : mockDone ? 'Sẵn sàng chốt Take Note' : `Qua Mock Chặng ≥ ${minReq}% trước`
+            };
+        }
+        const bestAcc = Number(this.getNodeScoresMap()[step.id] || 0);
+        return {
+            current: bestAcc,
+            target: minReq,
+            totalPool: 100,
+            unit: '%',
+            met: bestAcc >= minReq,
+            label: bestAcc > 0 ? `Cao nhất ${bestAcc}% / ${minReq}%` : `Chuẩn ≥ ${minReq}%`
+        };
+    },
+
+    findThptStep(stepId) {
+        for (const st of (this.thptStages || [])) {
+            const step = st.steps.find(x => x.id === stepId);
+            if (step) return { step, stage: st };
+        }
+        return null;
+    },
+
+    _triggerThptCloudSync(action = 'THPT_ROADMAP_PROGRESS') {
+        try {
+            if (window.AuthSyncManager && typeof window.AuthSyncManager.saveUserData === 'function') {
+                window.AuthSyncManager.saveUserData({ action });
+            }
+            if (typeof window.syncAccountToCloud === 'function' && window.currentUserAccount && window.currentUserAccount.id !== 'acc-guest-tested') {
+                window.syncAccountToCloud(window.currentUserAccount);
+            }
+        } catch (e) {}
+    },
+
+    markThptStepDone(stepId) {
+        const list = new Set(this.getThptCompletedSteps());
+        list.add(stepId);
+        try { localStorage.setItem(this._scopedKey('thpt_completed_steps_v1'), JSON.stringify(Array.from(list))); } catch (e) {}
+        this._triggerThptCloudSync('THPT_STEP_DONE');
+        this.renderRoadmapView();
+        if (typeof window.updateDashboardStudioHero === 'function') window.updateDashboardStudioHero();
+    },
+
+    syncThptCredits() {
+        if (!Array.isArray(this.thptStages)) return [];
+        const list = new Set(this.getThptCompletedSteps());
+        let changed = false;
+        this.thptStages.forEach(st => {
+            st.steps.forEach(step => {
+                if (step.action === 'thpt-rematch' || step.action === 'thpt-postmortem') return;
+                const prog = this.getThptStepProgress(step, st);
+                if (prog.met && !list.has(step.id)) {
+                    list.add(step.id);
+                    changed = true;
+                } else if (step.action === 'srs-clear' && !prog.met && list.has(step.id)) {
+                    list.delete(step.id);
+                    changed = true;
+                }
+            });
+        });
+        if (changed) {
+            try { localStorage.setItem(this._scopedKey('thpt_completed_steps_v1'), JSON.stringify(Array.from(list))); } catch (e) {}
+        }
+        if (this.getActiveTrack() === 'thpt') {
+            this.renderRoadmapView();
+        }
+        return Array.from(list);
+    },
+
+    getThptStepStates() {
+        const { unlockedMaxStage, doneSteps } = this.calculateThptUnlockState();
+        const states = {};
+        let foundCurrent = false;
+        for (const st of (this.thptStages || [])) {
+            const stageOpen = st.stageNum <= unlockedMaxStage;
+            for (const step of st.steps) {
+                const prog = this.getThptStepProgress(step, st);
+                const isExplicitDone = doneSteps.includes(step.id);
+                const isDone = isExplicitDone || (stageOpen && !foundCurrent && prog.met);
+                if (isDone) {
+                    states[step.id] = { status: 'completed', prog };
+                } else if (stageOpen && !foundCurrent) {
+                    states[step.id] = { status: 'current', prog };
+                    foundCurrent = true;
+                } else {
+                    states[step.id] = { status: 'locked', prog };
+                }
+            }
+        }
+        return states;
+    },
+
+    async _withLoadingBtn(btn, loadingText, fn) {
+        const el = (btn && typeof btn === 'object' && 'innerHTML' in btn) ? btn : null;
+        const origHtml = el ? el.innerHTML : '';
+        if (el) {
+            if (el.dataset.rmLoading === '1') return;
+            el.dataset.rmLoading = '1';
+            el.disabled = true;
+            el.setAttribute('aria-busy', 'true');
+            el.innerHTML = `<i class="fa-solid fa-spinner fa-spin" style="font-size:10px"></i> <span>${loadingText || 'Đang nạp bài...'}</span>`;
+        }
+        try {
+            return await fn();
+        } finally {
+            if (el) {
+                el.dataset.rmLoading = '';
+                el.disabled = false;
+                el.removeAttribute('aria-busy');
+                el.innerHTML = origHtml;
+            }
+        }
+    },
+
+    async startThptStep(stepId, triggerBtn = null) {
+        const stepStatus = this.getThptStepStates()[stepId]?.status;
+        if (stepStatus === 'locked') {
+            if (typeof showToast === 'function') showToast('🔒 Hoàn thành bước trước theo đúng trình tự xoắn ốc THPT để mở khóa bước này.');
+            return;
+        }
+        const found = this.findThptStep(stepId);
+        if (!found) return;
+        const { step, stage: st } = found;
+        const minPct = Number(st.minPassPct) || 75;
+
+        if (step.action === 'vocab') {
+            return this._withLoadingBtn(triggerBtn, 'Đang nạp bộ từ...', async () => {
+                if (window.DocumentToolkit && typeof window.DocumentToolkit.ensureThptVocabBanks === 'function') {
+                    await window.DocumentToolkit.ensureThptVocabBanks().catch(() => {});
+                }
+                const decks = step.decks || ['THPT · SGK Lớp 10 (Nền tảng)'];
+                const nextDeck = this._pickNextVocabDeck(decks, !!step.recall);
+                await this.openVocabDeck(nextDeck, {
+                    tab: step.studyTab || (step.recall ? 'spelling' : 'word'),
+                    queue: {
+                        id: step.id,
+                        track: 'thpt',
+                        decks,
+                        recall: !!step.recall,
+                        minRecallPct: Number(step.minRecallPct) || 85,
+                        title: step.title
+                    }
+                });
+            });
+        }
+        if (step.action === 'grammar-group') {
+            return this._withLoadingBtn(triggerBtn, 'Đang mở ngữ pháp...', async () => {
+                await this.openGrammarSlug((step.topics && step.topics[0]?.slug) || 'present-tenses', !!step.speedDrill);
+            });
+        }
+        if (step.action === 'thpt-rematch') {
+            const debt = this.getMultiSkillSrsDebt(st);
+            const wrongQs = this.getThptWrongQuestions(st.stageNum);
+            if (wrongQs.length > 0 && window.DocumentToolkit && typeof window.DocumentToolkit.ensureThptWorkstation === 'function') {
+                return this._withLoadingBtn(triggerBtn, 'Đang mở Rematch...', async () => {
+                    const ws = await window.DocumentToolkit.ensureThptWorkstation();
+                    if (ws && typeof ws.open === 'function') {
+                        await ws.open({
+                            isThpt: true,
+                            thptStageNum: st.stageNum,
+                            thptMode: 'rematch_wrong',
+                            wrongItems: wrongQs,
+                            title: `Rematch Lần ${step.round || 1} · ${wrongQs.length} câu THPT từng sai (Chặng ${st.stageNum})`,
+                            roadmapNodeId: step.id,
+                            stageId: st.stageNum,
+                            strategyTip: `Giải lại ${wrongQs.length} câu từng sai trong Chặng ${st.stageNum} đạt 100% để xóa sạch Rematch.`
+                        });
+                    }
+                });
+            } else if (debt.grammarDebt > 0 && debt.firstGrammarSlug) {
+                if (typeof showToast === 'function') showToast(`🎯 Mở lại ${debt.grammarDebt} câu Ngữ pháp sai trong Chặng ${st.stageNum}!`);
+                this.openGrammarSlug(debt.firstGrammarSlug, true);
+            } else if (debt.vocabDebt > 0 && debt.firstVocabDeck) {
+                if (typeof showToast === 'function') showToast(`🗂️ Mở lại ${debt.vocabDebt} thẻ Từ vựng B2–C2 cần ôn!`);
+                this.openVocabDeck(debt.firstVocabDeck, { tab: 'srs' });
+            } else {
+                this.markThptStepDone(step.id);
+                if (typeof showToast === 'function') showToast(`✅ Sạch câu sai Rematch Lần ${step.round || 1} — Đã ghi nhận Chặng ${st.stageNum}!`);
+            }
+            return;
+        }
+        if (step.action === 'srs-clear') {
+            const doneSteps = this.getThptCompletedSteps();
+            const doneNonGate = (st?.steps || []).filter(s =>
+                s.action !== 'srs-clear' && s.action !== 'thpt-postmortem' && s.action !== 'thpt-mock' &&
+                (doneSteps.includes(s.id) || this.getThptStepProgress(s, st).met)
+            ).length;
+            const debt = this.getMultiSkillSrsDebt(st);
+            if (debt.grammarDebt > 0 && debt.firstGrammarSlug) {
+                if (typeof showToast === 'function') showToast(`📘 Mở Ngữ pháp để vá ${debt.grammarDebt} câu sai tồn đọng!`);
+                this.openGrammarSlug(debt.firstGrammarSlug, true);
+            } else if (debt.vocabDebt > 0 && debt.firstVocabDeck) {
+                if (typeof showToast === 'function') showToast(`🗂️ Mở Từ vựng (${debt.firstVocabDeck}) để dọn ${debt.vocabDebt} thẻ FSRS!`);
+                this.openVocabDeck(debt.firstVocabDeck, { tab: 'srs' });
+            } else if (doneNonGate < 4) {
+                if (typeof showToast === 'function') showToast(`📚 Cần hoàn tất ít nhất 4 bước trước khi chốt FSRS Clear Chặng ${st.stageNum} (${doneNonGate}/4).`);
+            } else {
+                this.markThptStepDone(step.id);
+                if (typeof showToast === 'function') showToast(`✓ FSRS Chặng ${st.stageNum} đạt chuẩn 0 nợ!`);
+            }
+            return;
+        }
+        if (step.action === 'thpt-postmortem') {
+            const mockStep = (st.steps || []).find(s => s.action === 'thpt-mock');
+            const doneSteps = this.getThptCompletedSteps();
+            const mockDone = mockStep ? (doneSteps.includes(mockStep.id) || Number(this.getNodeScoresMap()[mockStep.id] || 0) >= minPct) : true;
+            if (!mockDone) {
+                if (typeof showToast === 'function') showToast(`🔒 Hãy vượt qua Đề Kiểm Tra Chặng ${st.stageNum} (≥ ${minPct}%) trước khi chốt Take Note Chặng!`);
+                return;
+            }
+            if (typeof window.appendSnippetToTakeNote === 'function') {
+                try {
+                    window.appendSnippetToTakeNote(
+                        `[THPT Chặng ${st.stageNum}] ${st.focusFormat}`,
+                        'THPT Quốc gia',
+                        `<p><strong>Tổng kết Chặng ${st.stageNum} (${st.bandMin}–${st.bandMax}):</strong> ${st.description}</p><p><strong>Trọng tâm bẫy cần tránh:</strong> ${st.grammarTopics.map(g => g.label).join(' · ')}</p><hr>`
+                    );
+                } catch (e) {}
+            }
+            this.markThptStepDone(step.id);
+            if (st.stageNum < (this.thptStages?.length || 10)) {
+                this.passStageCheck(st.stageNum, 'thpt');
+            } else if (typeof showToast === 'function') {
+                showToast('🏆 Chúc mừng! Bạn đã hoàn tất toàn bộ 10 Chặng THPT (360 bước)!');
+            }
+            return;
+        }
+        // thpt-reading / thpt-spiral / thpt-paraphrase / thpt-mock -> launch lazy THPT Split-Screen Workstation (0 KB boot)
+        if (window.DocumentToolkit && typeof window.DocumentToolkit.ensureThptWorkstation === 'function') {
+            return this._withLoadingBtn(triggerBtn, 'Đang mở Phòng Thi THPT...', async () => {
+                const isMock = step.action === 'thpt-mock';
+                const ws = await window.DocumentToolkit.ensureThptWorkstation();
+                if (ws && typeof ws.open === 'function') {
+                    await ws.open({
+                        isThpt: true,
+                        thptStageNum: st.stageNum,
+                        thptMode: step.thptMode || (isMock ? 'stage_mock' : step.action === 'thpt-spiral' ? 'stage_spiral' : step.action === 'thpt-paraphrase' ? 'paraphrase_drill' : 'stage_primary'),
+                        questionType: step.questionType || st.thptPrimaryType || 'announcement_cloze',
+                        thptSubSkill: step.thptSubSkill || '',
+                        differentiatorCluster: step.differentiatorCluster || '',
+                        unitCursor: Number(step.unitCursor) || 0,
+                        tier: step.tier || '',
+                        spiralMix: step.spiralMix || '',
+                        title: `THPT Chặng ${st.stageNum} · ${step.title}`,
+                        count: Number(step.count) || 2,
+                        questionsCount: Number(step.questionsCount) || 0,
+                        mode: isMock || st.stageNum >= 6 ? 'exam' : 'practice',
+                        timeLimitSec: step.durationMinutes ? Number(step.durationMinutes) * 60 : 0,
+                        durationMinutes: step.durationMinutes || undefined,
+                        roadmapNodeId: step.id,
+                        stageId: st.stageNum,
+                        strategyTip: `THPT Band ${st.bandMin}–${st.bandMax} (${step.spiralMix || step.tag}) · Đạt ≥ ${minPct}% để mở bước tiếp theo.`
+                    });
+                }
+            });
+        } else if (typeof window.switchTab === 'function') {
+            window.switchTab('doc');
+        }
+    },
+
+    async openThptMockLibrary(triggerBtn = null) {
+        if (!window.DocumentToolkit || typeof window.DocumentToolkit.ensureThptWorkstation !== 'function') return;
+        return this._withLoadingBtn(triggerBtn, 'Đang mở Kho Đề Mock...', async () => {
+            const ws = await window.DocumentToolkit.ensureThptWorkstation();
+            if (ws && typeof ws.openLibrary === 'function') {
+                await ws.openLibrary();
+            }
+        });
+    },
+
+    getThptWrongQuestions(stageNum = 0) {
+        try {
+            const raw = JSON.parse(localStorage.getItem(this._scopedKey('thpt_wrong_questions_v1')) || '[]');
+            const list = Array.isArray(raw) ? raw : [];
+            return stageNum ? list.filter(x => Number(x.stageNum) === Number(stageNum)) : list;
+        } catch (e) {
+            return [];
+        }
+    },
+
+    updateThptWrongQuestions(stageNum, wrongItems = [], clearedIds = []) {
+        try {
+            const key = this._scopedKey('thpt_wrong_questions_v1');
+            const clearedKey = this._scopedKey('thpt_cleared_wrong_ids_v1');
+            const raw = JSON.parse(localStorage.getItem(key) || '[]');
+            const map = new Map();
+            (Array.isArray(raw) ? raw : []).forEach(item => {
+                if (item && item.qId) map.set(item.qId, item);
+            });
+            const clearedSet = new Set(JSON.parse(localStorage.getItem(clearedKey) || '[]') || []);
+            (Array.isArray(clearedIds) ? clearedIds : []).forEach(id => {
+                if (!id) return;
+                map.delete(id);
+                clearedSet.add(id);
+            });
+            (Array.isArray(wrongItems) ? wrongItems : []).forEach(w => {
+                if (!w || !w.qId) return;
+                clearedSet.delete(w.qId);
+                map.set(w.qId, Object.assign({}, w, { stageNum: Number(stageNum) || 1 }));
+            });
+            localStorage.setItem(key, JSON.stringify(Array.from(map.values()).slice(-120)));
+            localStorage.setItem(clearedKey, JSON.stringify(Array.from(clearedSet).slice(-200)));
+
+            // Mở lại cổng Rematch của chặng nếu vừa phát sinh câu sai mới
+            if (Array.isArray(wrongItems) && wrongItems.length > 0 && stageNum) {
+                const stObj = (this.thptStages || []).find(s => Number(s.stageNum) === Number(stageNum));
+                const rematchIds = (stObj?.steps || []).filter(s => s.action === 'thpt-rematch').map(s => s.id);
+                if (rematchIds.length > 0) {
+                    const doneKey = this._scopedKey('thpt_completed_steps_v1');
+                    const doneArr = JSON.parse(localStorage.getItem(doneKey) || '[]') || [];
+                    const filtered = doneArr.filter(id => !rematchIds.includes(id));
+                    if (filtered.length !== doneArr.length) {
+                        localStorage.setItem(doneKey, JSON.stringify(filtered));
+                    }
+                }
+            }
+        } catch (e) {}
+    },
 
     toeicStageFoundations: {
         1: {
             decks: ['Daily Routines & Home (A1)', 'A1 · Numbers, Time & Calendar', 'A1 · Jobs & Occupations'],
             grammarSlugs: [
                 { slug: 'nouns-and-noun-phrases', label: 'Danh từ & Cụm N' },
+                { slug: 'possessive-nouns', label: 'Sở hữu cách (\'s)' },
                 { slug: 'present-tenses', label: 'Thì hiện tại' },
-                { slug: 'pronouns-reflexive-possessive', label: 'Đại từ' }
+                { slug: 'pronouns-reflexive-possessive', label: 'Đại từ' },
+                { slug: 'spelling-pronunciation-endings', label: 'Đuôi -s/-ed/-ing' }
             ],
             dictationLevel: 'A1',
             trapId: 'trap-p1-being',
@@ -976,8 +1861,10 @@ window.PersonalizedRoadmapEngine = {
             decks: ['A2 · Phone Calls & Messaging', 'A2 · Workplace Meetings & Schedules', 'A2 · Banking, Cash & Payments'],
             grammarSlugs: [
                 { slug: 'past-tenses', label: 'Thì quá khứ' },
-                { slug: 'passive-voice', label: 'Bị động' },
-                { slug: 'adjectives-ing-ed', label: 'Tính từ -ing/-ed' }
+                { slug: 'adjectives-ing-ed', label: 'Tính từ -ing/-ed' },
+                { slug: 'word-formations-and-forms', label: 'Word Forms' },
+                { slug: 'sentence-types-exclamations', label: 'Loại câu & Cảm thán' },
+                { slug: 'verb-types-and-transitivity', label: 'Nội/Ngoại động từ' }
             ],
             dictationLevel: 'A2',
             trapId: 'trap-p2-indirect',
@@ -986,9 +1873,10 @@ window.PersonalizedRoadmapEngine = {
         3: {
             decks: ['Contracts', 'Shipping & Receiving', 'Team Collaboration'],
             grammarSlugs: [
-                { slug: 'to-infinitive-and-bare-v', label: 'To-V' },
-                { slug: 'gerunds-v-ing', label: 'Gerund V-ing' },
-                { slug: 'subordinating-conjunctions', label: 'Liên từ phụ thuộc' }
+                { slug: 'perfect-tenses', label: 'Thì hoàn thành' },
+                { slug: 'past-perfect-tenses', label: 'QK Hoàn thành' },
+                { slug: 'passive-voice', label: 'Bị động' },
+                { slug: 'to-infinitive-and-bare-v', label: 'To-V' }
             ],
             dictationLevel: 'B1',
             trapId: 'trap-p3-paraphrase',
@@ -997,9 +1885,12 @@ window.PersonalizedRoadmapEngine = {
         4: {
             decks: ['Marketing', 'Inventory Management', 'Invoices & Billing'],
             grammarSlugs: [
-                { slug: 'relative-clauses', label: 'Mệnh đề quan hệ' },
-                { slug: 'subjunctive-mood', label: 'Thức giả định' },
-                { slug: 'conditional-sentences', label: 'Câu điều kiện' }
+                { slug: 'gerunds-v-ing', label: 'Gerund V-ing' },
+                { slug: 'future-perfect-continuous-tenses', label: 'TL Tiếp diễn & HT' },
+                { slug: 'subject-verb-agreement', label: 'Hòa hợp S–V' },
+                { slug: 'expressions-of-quantity', label: 'Số lượng (Ch.8)' },
+                { slug: 'prepositions-after-words', label: 'Giới từ sau Adj/N/V' },
+                { slug: 'tag-questions', label: 'Câu hỏi đuôi' }
             ],
             dictationLevel: 'B2',
             trapId: 'trap-p5-reduced-rel',
@@ -1008,8 +1899,11 @@ window.PersonalizedRoadmapEngine = {
         5: {
             decks: ['Banking & Loans', 'Financial Statements', 'Investments'],
             grammarSlugs: [
-                { slug: 'reduced-relative-clauses', label: 'Rút gọn nâng cao' },
-                { slug: 'negative-inversion', label: 'Đảo ngữ phủ định' },
+                { slug: 'relative-clauses', label: 'Mệnh đề quan hệ' },
+                { slug: 'clauses-purpose-reason-result', label: 'Mục đích–Kết quả–Lý do' },
+                { slug: 'phrasal-verbs', label: 'Cụm động từ' },
+                { slug: 'conditional-sentences', label: 'Câu điều kiện' },
+                { slug: 'wish-if-only-would-rather', label: 'Wish / As if' },
                 { slug: 'advanced-toeic-prepositions', label: 'Giới từ TOEIC' }
             ],
             dictationLevel: 'C1',
@@ -1019,9 +1913,13 @@ window.PersonalizedRoadmapEngine = {
         6: {
             decks: ['Taxes & Auditing', 'Board Meetings', 'Cost Reduction'],
             grammarSlugs: [
+                { slug: 'reduced-relative-clauses', label: 'Rút gọn nâng cao' },
+                { slug: 'subjunctive-mood', label: 'Thức giả định' },
+                { slug: 'negative-inversion', label: 'Đảo ngữ phủ định' },
                 { slug: 'conditional-inversion', label: 'Đảo ngữ điều kiện' },
                 { slug: 'inversion-and-parallelism', label: 'Song hành' },
-                { slug: 'cleft-sentences', label: 'Câu chẻ' }
+                { slug: 'cleft-sentences', label: 'Câu chẻ' },
+                { slug: 'idioms-styles-and-irregular-verbs', label: 'Thành ngữ & Văn phong' }
             ],
             dictationLevel: 'C2',
             trapId: 'trap-p7-negative-fact',
@@ -1039,48 +1937,113 @@ window.PersonalizedRoadmapEngine = {
         return list.find(d => !this._isVocabDeckDone(d, recall)) || list[0] || '';
     },
 
-    openVocabDeck(deckName, opts = {}) {
+    async openVocabDeck(deckName, opts = {}) {
         if (opts && opts.queue) {
             window._roadmapVocabQueue = opts.queue;
         }
-        if (typeof window.switchTab === 'function') window.switchTab('tu-vung');
-        const slug = String(deckName || 'contracts').toLowerCase().replace(/[^a-z0-9]+/g, '-');
-        const targetTab = (opts && opts.tab) || null;
-        setTimeout(() => {
+        const isThptTarget = /^THPT\s*·/i.test(String(deckName || '')) || opts?.queue?.track === 'thpt';
+        const runOpen = async () => {
+            if (isThptTarget && window.DocumentToolkit && typeof window.DocumentToolkit.ensureThptVocabBanks === 'function') {
+                await window.DocumentToolkit.ensureThptVocabBanks().catch(() => {});
+            } else if (window.DocumentToolkit && typeof window.DocumentToolkit.ensureVocabBank === 'function') {
+                const loadedCards = window.vocabDecksDatabase && window.vocabDecksDatabase[deckName];
+                const needsBank = !Array.isArray(loadedCards) || loadedCards.length === 0 || (/^(?:B2|C1|C2)\s*·|vstep/i.test(String(deckName)) && loadedCards.length < 20);
+                if (needsBank) {
+                    const scope = /^B2\s*·/i.test(String(deckName)) ? 'b2' : 'all';
+                    await window.DocumentToolkit.ensureVocabBank(scope).catch(() => {});
+                } else if (typeof window.DocumentToolkit.ensureBundle === 'function') {
+                    await window.DocumentToolkit.ensureBundle('vocab-dict').catch(() => {});
+                }
+            }
+            if (typeof window.switchTab === 'function') await window.switchTab('tu-vung', true);
+            const slug = String(deckName || 'contracts').toLowerCase().replace(/[^a-z0-9]+/g, '-');
+            const targetTab = (opts && opts.tab) || null;
             if (window.VocabularyEngine && typeof window.VocabularyEngine.navigateToStudy === 'function') {
-                window.VocabularyEngine.navigateToStudy(slug, 0, targetTab);
+                await window.VocabularyEngine.navigateToStudy(slug, 0, targetTab);
             } else if (typeof window.openFlashcardModal === 'function') {
                 window.openFlashcardModal(deckName);
             }
-        }, 160);
+        };
+        if (opts && opts.triggerBtn) {
+            return this._withLoadingBtn(opts.triggerBtn, 'Đang nạp bộ từ...', runOpen);
+        }
+        return runOpen();
     },
 
-    openGrammarSlug(slug, isSpeedDrill) {
-        if (typeof window.switchTab === 'function') window.switchTab('ngu-phap');
-        setTimeout(() => {
-            if (!window.GrammarEngine) return;
-            window.GrammarEngine.speedDrillMode = !!isSpeedDrill;
-            if (isSpeedDrill && typeof window.GrammarEngine.navigateToPractice === 'function') {
-                window.GrammarEngine.navigateToPractice(slug);
-            } else if (typeof window.GrammarEngine.navigateToTheory === 'function') {
-                window.GrammarEngine.navigateToTheory(slug);
-            }
-        }, 150);
+    async openGrammarSlug(slug, isSpeedDrill) {
+        if (typeof window.switchTab === 'function') await window.switchTab('ngu-phap', true);
+        if (!window.GrammarEngine && window.DocumentToolkit && typeof window.DocumentToolkit.ensureBundle === 'function') {
+            await window.DocumentToolkit.ensureBundle('grammar').catch(() => {});
+        }
+        if (!window.GrammarEngine) return;
+        window.GrammarEngine.speedDrillMode = !!isSpeedDrill;
+        if (isSpeedDrill && typeof window.GrammarEngine.navigateToPractice === 'function') {
+            window.GrammarEngine.navigateToPractice(slug);
+        } else if (typeof window.GrammarEngine.navigateToTheory === 'function') {
+            window.GrammarEngine.navigateToTheory(slug);
+        }
     },
 
     openDictationLevel(level) {
         if (typeof window.switchTab === 'function') window.switchTab('nghe-chinh-ta');
-        setTimeout(() => {
+        const applyLevel = () => {
             if (window.DailyDictationWorkstation && typeof window.DailyDictationWorkstation.quickFilterLevel === 'function') {
                 window.DailyDictationWorkstation.quickFilterLevel(level || 'All');
             }
-        }, 150);
+        };
+        if (window.DailyDictationWorkstation) {
+            setTimeout(applyLevel, 150);
+        } else if (window.DocumentToolkit && typeof window.DocumentToolkit.ensureDailyDictation === 'function') {
+            window.DocumentToolkit.ensureDailyDictation().then(() => setTimeout(applyLevel, 80)).catch(() => {});
+        }
+    },
+
+    _scopedKey(baseKey) {
+        const rawId = this.getActiveUser()?.id || 'guest';
+        if (window.ScopedStorage && typeof window.ScopedStorage.getKey === 'function') {
+            return window.ScopedStorage.getKey(baseKey, rawId);
+        }
+        const uid = String(rawId).replace(/[^a-zA-Z0-9_-]/g, '_') || 'guest';
+        const scoped = `${baseKey}_${uid}`;
+        try {
+            if (localStorage.getItem(scoped) === null) {
+                const legacy = localStorage.getItem(baseKey);
+                if (legacy !== null) {
+                    localStorage.setItem(scoped, legacy);
+                    localStorage.removeItem(baseKey);
+                }
+            }
+        } catch (e) {}
+        return scoped;
     },
 
     getCefrCompletedSteps() {
         try {
-            const raw = JSON.parse(localStorage.getItem('cefr_completed_steps_v1') || '[]');
-            return Array.isArray(raw) ? raw : [];
+            const key = this._scopedKey('cefr_completed_steps_v1');
+            const raw = JSON.parse(localStorage.getItem(key) || '[]');
+            const list = Array.isArray(raw) ? Array.from(new Set(raw)) : [];
+            if (!this._checkingSrsSteps && Array.isArray(this.cefrStages) && list.length > 0) {
+                this._checkingSrsSteps = true;
+                try {
+                    const set = new Set(list);
+                    let changed = false;
+                    this.cefrStages.forEach(st => {
+                        const srsStep = (st.steps || []).find(s => s.action === 'srs-clear');
+                        if (srsStep && set.has(srsStep.id) && !this.getCefrStepProgress(srsStep, st).met) {
+                            set.delete(srsStep.id);
+                            changed = true;
+                        }
+                    });
+                    if (changed) {
+                        const cleaned = Array.from(set);
+                        try { localStorage.setItem(key, JSON.stringify(cleaned)); } catch (e) {}
+                        return cleaned;
+                    }
+                } finally {
+                    this._checkingSrsSteps = false;
+                }
+            }
+            return list;
         } catch (e) { return []; }
     },
 
@@ -1108,18 +2071,18 @@ window.PersonalizedRoadmapEngine = {
         return { unlockedMaxStage, doneSteps, passed };
     },
 
-    _evalVocabProgress(decks, recall = false) {
+    _evalVocabProgress(decks, recall = false, minRecallRatio = null) {
         const list = Array.isArray(decks) ? decks : [];
         let masteredWordSet = new Set();
         let masteredIdMap = {};
         let recallWordSet = new Set();
         try {
-            const wList = JSON.parse(localStorage.getItem('vocab_mastered_words_v1') || '[]') || [];
+            const wList = JSON.parse(localStorage.getItem(this._scopedKey('vocab_mastered_words_v1')) || '[]') || [];
             masteredWordSet = new Set(wList.map(x => String(x || '').toLowerCase()));
-            const vState = JSON.parse(localStorage.getItem('cung_dang_vocab_state') || '{}') || {};
+            const vState = JSON.parse(localStorage.getItem(this._scopedKey('cung_dang_vocab_state')) || '{}') || {};
             masteredIdMap = vState.masteredWordsMap || {};
             if (recall) {
-                const rList = JSON.parse(localStorage.getItem('vocab_recall_words_v1') || '[]') || [];
+                const rList = JSON.parse(localStorage.getItem(this._scopedKey('vocab_recall_words_v1')) || '[]') || [];
                 recallWordSet = new Set(rList.map(x => String(x || '').toLowerCase()));
             }
         } catch (e) {}
@@ -1139,19 +2102,203 @@ window.PersonalizedRoadmapEngine = {
                 }
             });
         });
-        const reqRatio = recall ? 0.8 : 0.7;
+        const reqRatio = recall ? (Number(minRecallRatio) || 0.8) : 0.7;
         const reqW = totalW > 0 ? Math.max(1, Math.ceil(totalW * reqRatio)) : 1;
         const suffix = recall ? `recall ≥ ${reqW}` : `đạt ≥ ${reqW}`;
-        return { current: doneW, target: reqW, totalPool: totalW, unit: 'từ', met: totalW > 0 && doneW >= reqW, label: `${doneW}/${totalW} từ (${suffix})` };
+        return {
+            current: doneW,
+            target: reqW,
+            totalPool: totalW,
+            unit: 'từ',
+            met: totalW > 0 && doneW >= reqW,
+            label: totalW > 0 ? `${doneW}/${totalW} từ (${suffix})` : (recall ? 'Recall ≥ 85% (bấm Học ngay)' : 'Bấm Học ngay để nạp bộ từ')
+        };
     },
 
     _evalGrammarProgress(topics) {
         const list = Array.isArray(topics) ? topics : [];
         let gMap = {};
-        try { gMap = JSON.parse(localStorage.getItem('grammar_mastered_topics_v1') || '{}') || {}; } catch (e) {}
-        const totalT = list.length;
-        const doneT = list.filter(tp => Number(gMap[tp.slug]?.bestPct || 0) >= 80 || (gMap[tp.slug]?.passed && gMap[tp.slug]?.bestPct === undefined)).length;
-        return { current: doneT, target: totalT, totalPool: totalT, unit: 'chuyên đề', met: totalT > 0 && doneT >= totalT, label: `${doneT}/${totalT} chuyên đề ≥80%` };
+        try { gMap = JSON.parse(localStorage.getItem(this._scopedKey('grammar_mastered_topics_v1')) || '{}') || {}; } catch (e) {}
+        const isDone = tp => Number(gMap[tp.slug]?.bestPct || 0) >= 80 || (gMap[tp.slug]?.passed && gMap[tp.slug]?.bestPct === undefined);
+        const core = list.filter(tp => !tp.optional);
+        const evalList = core.length > 0 ? core : list;
+        const totalCore = evalList.length;
+        const doneCore = evalList.filter(isDone).length;
+        const doneAll = list.filter(isDone).length;
+        const extraDone = Math.max(0, doneAll - doneCore);
+        const met = totalCore > 0 && doneCore >= totalCore;
+        const label = list.length > totalCore
+            ? `${doneCore}/${totalCore} chính${extraDone > 0 ? ` (+${extraDone} mở rộng)` : ''} ≥80%`
+            : `${doneCore}/${totalCore} chuyên đề ≥80%`;
+        return { current: doneCore, target: totalCore, totalPool: list.length, extraDone, unit: 'chuyên đề', met, label };
+    },
+
+    getMultiSkillSrsDebt(stage) {
+        const rawId = this.getActiveUser()?.id || 'guest';
+        const uid = (window.ScopedStorage && typeof window.ScopedStorage.sanitizeUid === 'function')
+            ? window.ScopedStorage.sanitizeUid(rawId)
+            : (String(rawId).replace(/[^a-zA-Z0-9_-]/g, '_') || 'guest');
+        const listenDebt = (window.ToeicListeningSRS && typeof window.ToeicListeningSRS.getItems === 'function')
+            ? window.ToeicListeningSRS.getItems().length : 0;
+
+        let grammarDebt = 0;
+        let firstGrammarSlug = null;
+        const grammarSlugs = new Set();
+        (stage?.steps || []).forEach(s => {
+            if (s.action === 'grammar-group') {
+                if (s.slug) grammarSlugs.add(s.slug);
+                if (Array.isArray(s.slugs)) s.slugs.forEach(sl => { if (sl) grammarSlugs.add(sl); });
+                if (Array.isArray(s.topics)) s.topics.forEach(t => { if (t?.slug) grammarSlugs.add(t.slug); });
+            }
+        });
+        (stage?.nodes || []).forEach(n => {
+            if (n.creditType === 'grammar') {
+                if (n.slug) grammarSlugs.add(n.slug);
+                if (Array.isArray(n.slugs)) n.slugs.forEach(sl => { if (sl) grammarSlugs.add(sl); });
+                if (Array.isArray(n.topics)) n.topics.forEach(t => { if (t?.slug) grammarSlugs.add(t.slug); });
+            }
+        });
+        grammarSlugs.forEach(slug => {
+            try {
+                const raw = localStorage.getItem(`grammar_progress_${uid}_${slug}`);
+                if (!raw) return;
+                const parsed = JSON.parse(raw);
+                const statusMap = parsed?.questionStatusMap;
+                if (!statusMap || typeof statusMap !== 'object') return;
+                let count = 0;
+                for (const val of Object.values(statusMap)) {
+                    if (val === 'incorrect') count++;
+                }
+                if (count > 0) {
+                    grammarDebt += count;
+                    if (!firstGrammarSlug) firstGrammarSlug = slug;
+                }
+            } catch (_) {}
+        });
+
+        let vocabDebt = 0;
+        let firstVocabDeck = null;
+        const vocabDecks = new Set();
+        (stage?.steps || []).forEach(s => {
+            if (s.action === 'vocab') {
+                if (s.deck) vocabDecks.add(s.deck);
+                if (Array.isArray(s.decks)) s.decks.forEach(d => { if (d) vocabDecks.add(d); });
+            }
+        });
+        (stage?.nodes || []).forEach(n => {
+            if (n.creditType === 'vocab') {
+                if (n.deck) vocabDecks.add(n.deck);
+                if (Array.isArray(n.decks)) n.decks.forEach(d => { if (d) vocabDecks.add(d); });
+            }
+        });
+        if (vocabDecks.size > 0) {
+            try {
+                const raw = localStorage.getItem(this._scopedKey('cung_dang_vocab_state'));
+                if (raw) {
+                    const parsed = JSON.parse(raw);
+                    const sched = parsed?.srsScheduleMap;
+                    if (sched && typeof sched === 'object') {
+                        const now = Date.now();
+                        const isVocabDue = (rec) => {
+                            if (!rec || typeof rec !== 'object') return false;
+                            if (rec.stage === 'Cần ôn gấp' || rec.stage === 'Chưa thuộc' || rec.intervalDays === 0) return true;
+                            if (rec.nextReview && Number(rec.nextReview) <= now) return true;
+                            if (rec.lastReviewed && typeof rec.intervalDays === 'number' && rec.intervalDays > 0) {
+                                const dueAt = Date.parse(rec.lastReviewed) + rec.intervalDays * 86400000;
+                                if (!Number.isNaN(dueAt) && dueAt <= now) return true;
+                            }
+                            return false;
+                        };
+                        vocabDecks.forEach(deckName => {
+                            const keySlug = String(deckName).toLowerCase().replace(/[^a-z0-9]+/g, '-');
+                            const prefix = `${keySlug}-`;
+                            let deckDue = 0;
+                            const seenKeys = new Set();
+                            const cards = window.vocabDecksDatabase?.[deckName];
+                            if (Array.isArray(cards)) {
+                                cards.forEach((card, idx) => {
+                                    const k1 = `${prefix}${idx + 1}`;
+                                    const rec = sched[k1] || (card?.id ? sched[card.id] : null);
+                                    if (rec) {
+                                        seenKeys.add(k1);
+                                        if (card?.id) seenKeys.add(card.id);
+                                        if (isVocabDue(rec)) deckDue++;
+                                    }
+                                });
+                            }
+                            for (const [k, rec] of Object.entries(sched)) {
+                                if (!seenKeys.has(k) && k.startsWith(prefix) && isVocabDue(rec)) deckDue++;
+                            }
+                            if (deckDue > 0) {
+                                vocabDebt += deckDue;
+                                if (!firstVocabDeck) firstVocabDeck = deckName;
+                            }
+                        });
+                    }
+                }
+            } catch (_) {}
+
+            // Isolated FSRS v5 track:'thpt' due queue check
+            const isThptStage = String(stage?.steps?.[0]?.id || '').startsWith('thpt_') || this.getActiveTrack?.() === 'thpt';
+            if (isThptStage && window.FSRS5Engine && typeof window.FSRS5Engine.getTrackDueCards === 'function') {
+                try {
+                    const fsrsDue = window.FSRS5Engine.getTrackDueCards('thpt', 100) || [];
+                    const stageDue = fsrsDue.filter(c => !c.deckName || vocabDecks.has(c.deckName));
+                    if (stageDue.length > vocabDebt) {
+                        vocabDebt = stageDue.length;
+                        if (!firstVocabDeck) {
+                            firstVocabDeck = stageDue[0]?.deckName || Array.from(vocabDecks)[0] || null;
+                        }
+                    }
+                } catch (_) {}
+            }
+        }
+
+        const isThptStage = String(stage?.steps?.[0]?.id || '').startsWith('thpt_') || this.getActiveTrack?.() === 'thpt';
+        const thptWrongDebt = isThptStage && stage?.stageNum ? this.getThptWrongQuestions(stage.stageNum).length : 0;
+
+        return {
+            listenDebt,
+            grammarDebt,
+            vocabDebt,
+            thptWrongDebt,
+            totalDebt: listenDebt + grammarDebt + vocabDebt + thptWrongDebt,
+            firstGrammarSlug,
+            firstVocabDeck
+        };
+    },
+
+    getCefrFourSkillStats(stage, doneSteps) {
+        const doneSet = new Set(Array.isArray(doneSteps) ? doneSteps : this.getCefrCompletedSteps());
+        const buckets = {
+            listen: { label: 'Nghe', done: 0, total: 0 },
+            read: { label: 'Đọc & Nền', done: 0, total: 0 },
+            write: { label: 'Viết', done: 0, total: 0 },
+            speak: { label: 'Nói', done: 0, total: 0 }
+        };
+        const actionToBucket = {
+            'audio-and-dict': 'listen',
+            'dictation-and-talk': 'listen',
+            'listening-part': 'listen',
+            'vocab': 'read',
+            'grammar-group': 'read',
+            'reading': 'read',
+            'writing': 'write',
+            'speaking': 'speak'
+        };
+        // Only count learning actions here so srs-clear and capstone gates cannot trigger recursion.
+        (stage?.steps || []).forEach(step => {
+            const key = actionToBucket[step.action];
+            if (!key) return;
+            buckets[key].total += 1;
+            const prog = this.getCefrStepProgress(step, stage);
+            if (doneSet.has(step.id) || prog.met) buckets[key].done += 1;
+        });
+        for (const key of Object.keys(buckets)) {
+            const b = buckets[key];
+            b.pct = b.total > 0 ? Math.round((b.done / b.total) * 100) : 0;
+        }
+        return buckets;
     },
 
     getCefrStepProgress(step, stage) {
@@ -1167,7 +2314,7 @@ window.PersonalizedRoadmapEngine = {
 
         if (step.action === 'audio-and-dict') {
             let aMap = {};
-            try { aMap = JSON.parse(localStorage.getItem('cefr_audio_done_v1') || '{}') || {}; } catch (e) {}
+            try { aMap = JSON.parse(localStorage.getItem(this._scopedKey('cefr_audio_done_v1')) || '{}') || {}; } catch (e) {}
             const doneA = Array.isArray(aMap[step.level]) ? aMap[step.level].length : 0;
             const reqA = Number(step.targetCount) || 5;
             return { current: Math.min(doneA, reqA), target: reqA, totalPool: reqA, unit: 'bài nghe', met: doneA >= reqA, label: `${Math.min(doneA, reqA)}/${reqA} bài nghe` };
@@ -1175,7 +2322,7 @@ window.PersonalizedRoadmapEngine = {
 
         if (step.action === 'dictation-and-talk') {
             let dMap = {};
-            try { dMap = JSON.parse(localStorage.getItem('dictation_done_by_level_v1') || '{}') || {}; } catch (e) {}
+            try { dMap = JSON.parse(localStorage.getItem(this._scopedKey('dictation_done_by_level_v1')) || '{}') || {}; } catch (e) {}
             const doneD = Array.isArray(dMap[step.level]) ? dMap[step.level].length : 0;
             const reqD = Number(step.targetCount) || 5;
             return { current: Math.min(doneD, reqD), target: reqD, totalPool: reqD, unit: 'câu chép', met: doneD >= reqD, label: `${Math.min(doneD, reqD)}/${reqD} câu chép` };
@@ -1183,23 +2330,48 @@ window.PersonalizedRoadmapEngine = {
 
         if (step.action === 'writing') {
             let wMap = {};
-            try { wMap = JSON.parse(localStorage.getItem('cefr_writing_done_v1') || '{}') || {}; } catch (e) {}
+            try { wMap = JSON.parse(localStorage.getItem(this._scopedKey('cefr_writing_done_v1')) || '{}') || {}; } catch (e) {}
             const doneW = Array.isArray(wMap[step.level]) ? wMap[step.level].length : 0;
-            return { current: Math.min(doneW, 1), target: 1, totalPool: 2, unit: 'bài viết', met: doneW >= 1, label: doneW >= 1 ? `${doneW}/2 bài viết ✓` : '0/1 bài viết ≥ 65đ' };
+            return { current: Math.min(doneW, 3), target: 3, totalPool: 6, unit: 'bài viết', met: doneW >= 3, label: doneW >= 3 ? `${doneW}/6 bài viết ✓` : `${doneW}/3 bài viết ≥ 65đ` };
         }
 
         if (step.action === 'speaking') {
             let sMap = {};
-            try { sMap = JSON.parse(localStorage.getItem('cefr_speaking_done_v1') || '{}') || {}; } catch (e) {}
+            try { sMap = JSON.parse(localStorage.getItem(this._scopedKey('cefr_speaking_done_v1')) || '{}') || {}; } catch (e) {}
             const doneS = Array.isArray(sMap[step.level]) ? sMap[step.level].length : 0;
-            return { current: Math.min(doneS, 1), target: 1, totalPool: 2, unit: 'bài nói', met: doneS >= 1, label: doneS >= 1 ? `${doneS}/2 bài nói ✓` : '0/1 bài thu âm' };
+            return { current: Math.min(doneS, 3), target: 3, totalPool: 6, unit: 'bài nói', met: doneS >= 3, label: doneS >= 3 ? `${doneS}/6 bài nói ✓` : `${doneS}/3 bài nói (≥ 65đ / thu âm)` };
         }
 
         if (step.action === 'srs-clear') {
-            const pending = window.ToeicListeningSRS && typeof window.ToeicListeningSRS.getItems === 'function'
-                ? window.ToeicListeningSRS.getItems().length : 0;
-            const met = pending === 0;
-            return { current: met ? 1 : 0, target: 1, totalPool: 1, unit: 'SRS', met, label: met ? '0 câu nợ · Sạch SRS' : `Còn ${pending} câu sai SRS` };
+            const doneSteps = this.getCefrCompletedSteps();
+            const doneNonGate = (stage?.steps || []).filter(s =>
+                s.action !== 'srs-clear' && s.action !== 'capstone' &&
+                (doneSteps.includes(s.id) || this.getCefrStepProgress(s, stage).met)
+            ).length;
+            const debt = this.getMultiSkillSrsDebt(stage);
+            if (doneNonGate < 3) {
+                return {
+                    current: doneNonGate,
+                    target: 3,
+                    totalPool: 3,
+                    unit: 'bài',
+                    met: false,
+                    label: `Học ≥ 3 bài để mở SRS (${doneNonGate}/3)`
+                };
+            }
+            const met = debt.totalDebt === 0;
+            const parts = [];
+            if (debt.listenDebt > 0) parts.push(`${debt.listenDebt} Nghe`);
+            if (debt.grammarDebt > 0) parts.push(`${debt.grammarDebt} NP`);
+            if (debt.vocabDebt > 0) parts.push(`${debt.vocabDebt} TV`);
+            return {
+                current: met ? 1 : 0,
+                target: 1,
+                totalPool: 1,
+                unit: 'SRS',
+                met,
+                label: met ? '0 nợ SRS (Nghe·NP·TV)' : `Còn ${debt.totalDebt} nợ (${parts.join(' · ')})`
+            };
         }
 
         if (step.action === 'listening-part' || step.action === 'reading') {
@@ -1226,17 +2398,23 @@ window.PersonalizedRoadmapEngine = {
                 if (prog.met && !list.has(step.id)) {
                     list.add(step.id);
                     changed = true;
+                } else if (step.action === 'srs-clear' && !prog.met && list.has(step.id)) {
+                    list.delete(step.id);
+                    changed = true;
                 }
             });
         });
         if (changed) {
-            try { localStorage.setItem('cefr_completed_steps_v1', JSON.stringify(Array.from(list))); } catch (e) {}
+            try { localStorage.setItem(this._scopedKey('cefr_completed_steps_v1'), JSON.stringify(Array.from(list))); } catch (e) {}
         }
         if (this.getActiveTrack() === 'cefr') {
             this.renderRoadmapView();
         }
         if (typeof this.syncToeicCredits === 'function') {
             this.syncToeicCredits();
+        }
+        if (typeof this.syncThptCredits === 'function') {
+            this.syncThptCredits();
         }
         return Array.from(list);
     },
@@ -1251,7 +2429,7 @@ window.PersonalizedRoadmapEngine = {
         }
         if (ct === 'dictation') {
             let keys = [];
-            try { keys = JSON.parse(localStorage.getItem('dailydictation_completed_keys') || '[]') || []; } catch (e) {}
+            try { keys = JSON.parse(localStorage.getItem(this._scopedKey('dailydictation_completed_keys')) || '[]') || []; } catch (e) {}
             const [fromT, toT] = Array.isArray(node.testRange) ? node.testRange : [1, 30];
             const matched = keys.filter(k => {
                 const m = String(k).match(/^(\d+)_/) || String(k).match(/test-(\d+)-/i) || String(k).match(/^t(\d+)_/i);
@@ -1262,7 +2440,7 @@ window.PersonalizedRoadmapEngine = {
         }
         if (ct === 'trap') {
             let tMap = {};
-            try { tMap = JSON.parse(localStorage.getItem('toeic_traps_mastered_v1') || '{}') || {}; } catch (e) {}
+            try { tMap = JSON.parse(localStorage.getItem(this._scopedKey('toeic_traps_mastered_v1')) || '{}') || {}; } catch (e) {}
             const trapList = Array.isArray(node.trapIds) ? node.trapIds : (node.trapId ? [node.trapId] : []);
             const done = trapList.filter(tid => Number(tMap[tid]?.bestPct || 0) >= 70).length;
             const req = Math.max(1, trapList.length);
@@ -1359,7 +2537,7 @@ window.PersonalizedRoadmapEngine = {
     markCefrStepDone(stepId) {
         const list = new Set(this.getCefrCompletedSteps());
         list.add(stepId);
-        try { localStorage.setItem('cefr_completed_steps_v1', JSON.stringify(Array.from(list))); } catch (e) {}
+        try { localStorage.setItem(this._scopedKey('cefr_completed_steps_v1'), JSON.stringify(Array.from(list))); } catch (e) {}
         this.renderRoadmapView();
     },
 
@@ -1444,19 +2622,39 @@ window.PersonalizedRoadmapEngine = {
             if (step.action === 'writing' || step.action === 'speaking') {
                 if (window.SpeakingWritingWorkstation && typeof window.SpeakingWritingWorkstation.open === 'function') {
                     window.SpeakingWritingWorkstation.open({ mode: step.action, level: step.level });
+                } else if (window.DocumentToolkit && typeof window.DocumentToolkit.ensureSpeakingWriting === 'function') {
+                    window.DocumentToolkit.ensureSpeakingWriting().then(ws => {
+                        if (ws && typeof ws.open === 'function') {
+                            ws.open({ mode: step.action, level: step.level });
+                        } else if (typeof window.switchTab === 'function') {
+                            window.switchTab('noi-viet');
+                        }
+                    }).catch(() => {});
                 } else if (typeof window.switchTab === 'function') {
                     window.switchTab('noi-viet');
                 }
                 return;
             }
             if (step.action === 'srs-clear') {
-                const pending = window.ToeicListeningSRS && typeof window.ToeicListeningSRS.getItems === 'function'
-                    ? window.ToeicListeningSRS.getItems().length : 0;
-                if (pending === 0) {
-                    if (typeof showToast === 'function') showToast('✓ Hiện tại bạn không còn câu sai SRS tồn đọng!');
-                    this.syncCefrCredits();
-                } else if (window.ToeicListeningSRS && typeof window.ToeicListeningSRS.openReviewModal === 'function') {
+                const doneSteps = this.getCefrCompletedSteps();
+                const doneNonGate = (st?.steps || []).filter(s =>
+                    s.action !== 'srs-clear' && s.action !== 'capstone' &&
+                    (doneSteps.includes(s.id) || this.getCefrStepProgress(s, st).met)
+                ).length;
+                const debt = this.getMultiSkillSrsDebt(st);
+                if (debt.listenDebt > 0 && window.ToeicListeningSRS && typeof window.ToeicListeningSRS.openReviewModal === 'function') {
                     window.ToeicListeningSRS.openReviewModal();
+                } else if (debt.grammarDebt > 0 && debt.firstGrammarSlug) {
+                    if (typeof showToast === 'function') showToast(`📘 Mở Ngữ pháp để ôn lại ${debt.grammarDebt} câu sai tồn đọng!`);
+                    this.openGrammarSlug(debt.firstGrammarSlug, true);
+                } else if (debt.vocabDebt > 0 && debt.firstVocabDeck) {
+                    if (typeof showToast === 'function') showToast(`🗂️ Mở Từ vựng (${debt.firstVocabDeck}) để ôn ${debt.vocabDebt} thẻ SRS đến hạn!`);
+                    this.openVocabDeck(debt.firstVocabDeck, { tab: 'srs' });
+                } else if (doneNonGate < 3) {
+                    if (typeof showToast === 'function') showToast(`📚 Hãy hoàn thành ít nhất 3 bài học ở ${st.level} (${doneNonGate}/3) trước khi chốt 0 nợ SRS.`);
+                } else {
+                    if (typeof showToast === 'function') showToast(`✓ Sạch nợ SRS đa kỹ năng ở ${st.level} (Nghe · Ngữ pháp · Từ vựng)!`);
+                    this.syncCefrCredits();
                 }
                 return;
             }
@@ -1518,14 +2716,198 @@ window.PersonalizedRoadmapEngine = {
     passStageCheck(stageId, track = 'toeic') {
         const uid = this.getActiveUser()?.id || 'guest';
         const isCefr = track === 'cefr';
-        const key = isCefr ? `roadmap_cefr_checks_${uid}` : `roadmap_passed_checks_${uid}`;
-        const cur = new Set(isCefr ? this.getPassedCefrChecks() : this.getPassedStageChecks());
+        const isThpt = track === 'thpt';
+        const key = isCefr ? `roadmap_cefr_checks_${uid}` : isThpt ? `roadmap_thpt_checks_${uid}` : `roadmap_passed_checks_${uid}`;
+        const cur = new Set(isCefr ? this.getPassedCefrChecks() : isThpt ? this.getPassedThptChecks() : this.getPassedStageChecks());
         cur.add(Number(stageId));
         try { localStorage.setItem(key, JSON.stringify(Array.from(cur))); } catch (e) {}
+        if (isThpt) this._triggerThptCloudSync('THPT_STAGE_PASS');
         this.renderRoadmapView();
-        const maxS = isCefr ? (this.cefrStages?.length || 6) : (this.roadmapStages?.length || 10);
-        const nextLabel = isCefr ? (this.cefrStages.find(s => s.stageNum === Math.min(maxS, Number(stageId) + 1))?.level || 'tiếp theo') : `Chặng ${Math.min(maxS, Number(stageId) + 1)}`;
-        if (typeof showToast === 'function') showToast(`🎉 Đạt Mini-Check 2 kỹ năng! Đã mở khóa ${nextLabel}.`);
+        const maxS = isCefr ? (this.cefrStages?.length || 6) : isThpt ? (this.thptStages?.length || 10) : (this.roadmapStages?.length || 10);
+        const nextLabel = isCefr
+            ? (this.cefrStages.find(s => s.stageNum === Math.min(maxS, Number(stageId) + 1))?.level || 'tiếp theo')
+            : isThpt
+                ? `THPT Chặng ${Math.min(maxS, Number(stageId) + 1)}`
+                : `Chặng ${Math.min(maxS, Number(stageId) + 1)}`;
+        if (typeof showToast === 'function') showToast(`🎉 Đạt chuẩn kiểm tra! Đã mở khóa ${nextLabel}.`);
+    },
+
+    getCefrCapstoneScores() {
+        const uid = this.getActiveUser()?.id || 'guest';
+        try {
+            const raw = JSON.parse(localStorage.getItem(`cefr_capstone_scores_${uid}`) || '{}');
+            return raw && typeof raw === 'object' ? raw : {};
+        } catch (e) {
+            return {};
+        }
+    },
+
+    saveCefrCapstoneScore(stageNum, acc) {
+        const uid = this.getActiveUser()?.id || 'guest';
+        const score = Number(acc);
+        if (Number.isNaN(score)) return;
+        const map = this.getCefrCapstoneScores();
+        const key = String(Number(stageNum));
+        const prev = map[key] && typeof map[key] === 'object' ? map[key] : {};
+        map[key] = {
+            bestAcc: Math.max(Number(prev.bestAcc) || 0, score),
+            lastAcc: score,
+            ts: Date.now()
+        };
+        try {
+            localStorage.setItem(`cefr_capstone_scores_${uid}`, JSON.stringify(map));
+        } catch (e) {}
+    },
+
+    buildCefrPromotionSummary(stageNum, capstoneScore = null) {
+        const st = (this.cefrStages || []).find(s => s.stageNum === Number(stageNum));
+        if (!st) return null;
+        const nextStage = (this.cefrStages || []).find(s => s.stageNum === Number(stageNum) + 1) || null;
+        const deckSet = new Set();
+        (st.steps || []).forEach(s => {
+            if (s.action === 'vocab' && Array.isArray(s.decks)) {
+                s.decks.forEach(d => { if (d) deckSet.add(d); });
+            }
+        });
+        const vocabEval = this._evalVocabProgress(Array.from(deckSet), true);
+        const fourSkills = this.getCefrFourSkillStats(st);
+
+        let wDone = {};
+        let sDone = {};
+        let swwHist = {};
+        try { wDone = JSON.parse(localStorage.getItem(this._scopedKey('cefr_writing_done_v1')) || '{}') || {}; } catch (e) {}
+        try { sDone = JSON.parse(localStorage.getItem(this._scopedKey('cefr_speaking_done_v1')) || '{}') || {}; } catch (e) {}
+        try { swwHist = JSON.parse(localStorage.getItem(this._scopedKey('cefr_sww_history_v1')) || '{}') || {}; } catch (e) {}
+
+        const lvLower = st.level.toLowerCase();
+        const wrPrefix = `wr_${lvLower}_`;
+        const spPrefix = `sp_${lvLower}_`;
+        const writingDoneCount = Array.isArray(wDone[st.level]) ? wDone[st.level].length : 0;
+        const speakingDoneCount = Array.isArray(sDone[st.level]) ? sDone[st.level].length : 0;
+
+        const maxByPrefix = (obj, prefix) => {
+            if (!obj || typeof obj !== 'object') return null;
+            let max = null;
+            for (const [k, v] of Object.entries(obj)) {
+                if (k.startsWith(prefix) && typeof Number(v) === 'number' && !Number.isNaN(Number(v))) {
+                    max = max === null ? Number(v) : Math.max(max, Number(v));
+                }
+            }
+            return max;
+        };
+
+        const writingBestScore = maxByPrefix(swwHist.bestWriting, wrPrefix);
+        const speakingBestScore = maxByPrefix(swwHist.bestSpeaking, spPrefix);
+        const debt = this.getMultiSkillSrsDebt(st);
+        const storedBest = this.getCefrCapstoneScores()[String(st.stageNum)]?.bestAcc ?? null;
+        const capstoneBest = capstoneScore !== null && capstoneScore !== undefined ? Number(capstoneScore) : storedBest;
+
+        return {
+            stageNum: st.stageNum,
+            level: st.level,
+            title: st.title,
+            nextLevel: nextStage ? nextStage.level : null,
+            vocabRecallDone: vocabEval.current,
+            vocabTotal: vocabEval.totalPool,
+            fourSkills,
+            writingDoneCount,
+            writingBestScore,
+            speakingDoneCount,
+            speakingBestScore,
+            srsDebt: debt.totalDebt,
+            capstoneBest,
+            passed: this.getPassedCefrChecks().includes(st.stageNum),
+            minPassPct: this.getStageMinPassPct(st.stageNum)
+        };
+    },
+
+    closeCefrPromotionReport() {
+        const existing = document.getElementById('cefrPromotionModal');
+        if (existing) existing.remove();
+        if (this._promoEscHandler && typeof document.removeEventListener === 'function') {
+            document.removeEventListener('keydown', this._promoEscHandler);
+            this._promoEscHandler = null;
+        }
+    },
+
+    openCefrPromotionReport(stageNum, capstoneScore = null) {
+        const s = this.buildCefrPromotionSummary(stageNum, capstoneScore);
+        if (!s || typeof document === 'undefined' || !document.body) return s;
+        this.closeCefrPromotionReport();
+
+        const esc = str => String(str ?? '').replace(/[&<>"']/g, ch => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[ch]));
+        const modal = document.createElement('div');
+        modal.id = 'cefrPromotionModal';
+        modal.className = 'cefr-promo-overlay';
+        modal.setAttribute('role', 'dialog');
+        modal.setAttribute('aria-modal', 'true');
+        modal.setAttribute('aria-labelledby', 'cefrPromoTitle');
+
+        const headingBadge = s.passed
+            ? `🎉 Thăng hạng ${s.level}${s.nextLevel ? ` → ${s.nextLevel}` : ' Hoàn tất'}`
+            : `Báo cáo năng lực Chương ${s.level}`;
+        const capPill = s.capstoneBest !== null
+            ? `Capstone: ${s.capstoneBest}%`
+            : `Chuẩn qua môn: ≥ ${s.minPassPct}%`;
+
+        modal.innerHTML = `
+            <div class="cefr-promo-dialog">
+                <div class="cefr-promo-head">
+                    <div>
+                        <span class="cefr-promo-badge ${s.passed ? 'is-passed' : ''}">${esc(headingBadge)}</span>
+                        <h3 id="cefrPromoTitle" class="cefr-promo-title">${esc(s.title)}</h3>
+                    </div>
+                    <div class="cefr-promo-head-right">
+                        <span class="cefr-promo-cap ${s.capstoneBest !== null && s.capstoneBest >= s.minPassPct ? 'is-passed' : ''}">${esc(capPill)}</span>
+                        <button type="button" class="cefr-promo-close" aria-label="Đóng báo cáo" onclick="PersonalizedRoadmapEngine.closeCefrPromotionReport()">✕</button>
+                    </div>
+                </div>
+                <div class="cefr-promo-grid">
+                    <div class="cefr-promo-stat">
+                        <div class="cefr-promo-stat-lbl">Từ vựng Recall ≥ 80%</div>
+                        <div class="cefr-promo-stat-val">${s.vocabRecallDone}/${s.vocabTotal} từ</div>
+                    </div>
+                    <div class="cefr-promo-stat">
+                        <div class="cefr-promo-stat-lbl">Nghe (${s.fourSkills.listen.pct}%)</div>
+                        <div class="cefr-promo-stat-val">${s.fourSkills.listen.done}/${s.fourSkills.listen.total} bài</div>
+                    </div>
+                    <div class="cefr-promo-stat">
+                        <div class="cefr-promo-stat-lbl">Đọc &amp; Nền (${s.fourSkills.read.pct}%)</div>
+                        <div class="cefr-promo-stat-val">${s.fourSkills.read.done}/${s.fourSkills.read.total} bài</div>
+                    </div>
+                    <div class="cefr-promo-stat">
+                        <div class="cefr-promo-stat-lbl">Viết Rubric</div>
+                        <div class="cefr-promo-stat-val">${s.writingDoneCount}/6 bài đạt${s.writingBestScore !== null ? ` · Cao nhất ${s.writingBestScore}/100` : ''}</div>
+                    </div>
+                    <div class="cefr-promo-stat">
+                        <div class="cefr-promo-stat-lbl">Nói Micro &amp; Phản xạ</div>
+                        <div class="cefr-promo-stat-val">${s.speakingDoneCount}/6 bài đạt${s.speakingBestScore !== null ? ` · Cao nhất ${s.speakingBestScore}/100` : ''}</div>
+                    </div>
+                </div>
+                <div class="cefr-promo-srs ${s.srsDebt === 0 ? 'is-clean' : 'is-debt'}">
+                    ${s.srsDebt === 0 ? '✓ 0 mục nợ SRS đa kỹ năng (Nghe · Ngữ pháp · Từ vựng)' : `⚠️ Còn ${s.srsDebt} mục nợ SRS đa kỹ năng cần ôn sạch`}
+                </div>
+                <div class="cefr-promo-foot">
+                    <button type="button" class="rm-btn rm-btn--ghost" onclick="PersonalizedRoadmapEngine.closeCefrPromotionReport()">Đóng</button>
+                    ${s.passed && s.nextLevel ? `
+                        <button type="button" class="rm-btn rm-btn--primary" onclick="PersonalizedRoadmapEngine.closeCefrPromotionReport(); document.getElementById('cefr-stage-${esc(s.nextLevel)}')?.scrollIntoView({behavior:'smooth',block:'start'})">
+                            Chuyển sang Chương ${esc(s.nextLevel)} →
+                        </button>
+                    ` : ''}
+                </div>
+            </div>
+        `;
+        modal.addEventListener('click', (ev) => {
+            if (ev.target === modal) this.closeCefrPromotionReport();
+        });
+        document.body.appendChild(modal);
+        if (typeof document.addEventListener === 'function') {
+            this._promoEscHandler = (ev) => {
+                if (ev.key === 'Escape') this.closeCefrPromotionReport();
+            };
+            document.addEventListener('keydown', this._promoEscHandler);
+        }
+        return s;
     },
 
     getToeicV2Stages_1_5() {
@@ -1613,7 +2995,7 @@ window.PersonalizedRoadmapEngine = {
     selectedNodeId: null,
 
     // =========================================================================
-    // HỆ THỐNG 10 CHẶNG LỘ TRÌNH DỌC (VERTICAL ROADMAP) & 240 BÀI HỌC (0 -> 990 TOEIC)
+    // HỆ THỐNG 10 CHẶNG LỘ TRÌNH DỌC (VERTICAL ROADMAP) & 254 BÀI HỌC (0 -> 990 TOEIC)
     // Phân tầng từ 0 -> 990 điểm · Mỗi chặng chia 4 Học phần liên hoàn
     // =========================================================================
     roadmapStages: buildToeicV2Stages(),
@@ -1858,7 +3240,8 @@ window.PersonalizedRoadmapEngine = {
             const nextDeck = this._pickNextVocabDeck(decks, !!node.recall);
             this.openVocabDeck(nextDeck, {
                 tab: node.recall ? 'quiz' : 'word',
-                queue: { id: node.id, decks, recall: !!node.recall, title: node.title }
+                queue: { id: node.id, decks, recall: !!node.recall, title: node.title },
+                triggerBtn: arguments[1] || null
             });
             return;
         }
@@ -1867,38 +3250,53 @@ window.PersonalizedRoadmapEngine = {
             return;
         }
         if (ct === 'dictation') {
-            if (Array.isArray(node.testRange) && window.DailyDictationDatabase && window.DailyDictationWorkstation && typeof window.DailyDictationWorkstation.openLesson === 'function') {
-                const [fromT, toT] = node.testRange;
-                const summary = typeof window.DailyDictationDatabase.getSummary === 'function' ? window.DailyDictationDatabase.getSummary() : [];
-                const rangeTests = summary.filter(t => t.testNum >= fromT && t.testNum <= toT && Array.isArray(t.lessons) && t.lessons.length);
-                let doneKeys = [];
-                try { doneKeys = JSON.parse(localStorage.getItem('dailydictation_completed_keys') || '[]') || []; } catch (e) {}
-                let pickTestNum = rangeTests[0]?.testNum;
-                let pickSlug = rangeTests[0]?.lessons?.[0]?.slug;
-                outer: for (const t of rangeTests) {
-                    for (const l of t.lessons) {
-                        const lDone = doneKeys.filter(k => String(k).startsWith(`${t.testNum}_${l.lessonId}_`) || String(k).startsWith(`${t.testNum}_${l.slug}_`)).length;
-                        if (lDone < (Number(l.partsCount) || 1)) {
-                            pickTestNum = t.testNum;
-                            pickSlug = l.slug;
-                            break outer;
+            if (Array.isArray(node.testRange)) {
+                const launchRangeLesson = () => {
+                    if (!window.DailyDictationDatabase || !window.DailyDictationWorkstation || typeof window.DailyDictationWorkstation.openLesson !== 'function') {
+                        this.openDictationLevel(node.dictationLevel || 'All');
+                        return;
+                    }
+                    const [fromT, toT] = node.testRange;
+                    const summary = typeof window.DailyDictationDatabase.getSummary === 'function' ? window.DailyDictationDatabase.getSummary() : [];
+                    const rangeTests = summary.filter(t => t.testNum >= fromT && t.testNum <= toT && Array.isArray(t.lessons) && t.lessons.length);
+                    let doneKeys = [];
+                    try { doneKeys = JSON.parse(localStorage.getItem(this._scopedKey('dailydictation_completed_keys')) || '[]') || []; } catch (e) {}
+                    let pickTestNum = rangeTests[0]?.testNum;
+                    let pickSlug = rangeTests[0]?.lessons?.[0]?.slug;
+                    outer: for (const t of rangeTests) {
+                        for (const l of t.lessons) {
+                            const lDone = doneKeys.filter(k => String(k).startsWith(`${t.testNum}_${l.lessonId}_`) || String(k).startsWith(`${t.testNum}_${l.slug}_`)).length;
+                            if (lDone < (Number(l.partsCount) || 1)) {
+                                pickTestNum = t.testNum;
+                                pickSlug = l.slug;
+                                break outer;
+                            }
                         }
                     }
+                    if (pickTestNum && pickSlug) {
+                        if (typeof window.switchTab === 'function') window.switchTab('nghe-chinh-ta');
+                        setTimeout(() => {
+                            window.DailyDictationWorkstation.openLesson(pickTestNum, pickSlug);
+                        }, 150);
+                        return;
+                    }
+                    this.openDictationLevel(node.dictationLevel || 'All');
+                };
+                if (window.DailyDictationDatabase && window.DailyDictationWorkstation) {
+                    launchRangeLesson();
+                } else if (window.DocumentToolkit && typeof window.DocumentToolkit.ensureDailyDictation === 'function') {
+                    window.DocumentToolkit.ensureDailyDictation().then(launchRangeLesson).catch(() => this.openDictationLevel(node.dictationLevel || 'All'));
+                } else {
+                    this.openDictationLevel(node.dictationLevel || 'All');
                 }
-                if (pickTestNum && pickSlug) {
-                    if (typeof window.switchTab === 'function') window.switchTab('nghe-chinh-ta');
-                    setTimeout(() => {
-                        window.DailyDictationWorkstation.openLesson(pickTestNum, pickSlug);
-                    }, 150);
-                    return;
-                }
+                return;
             }
             this.openDictationLevel(node.dictationLevel || 'All');
             return;
         }
         if (ct === 'trap') {
             let tMap = {};
-            try { tMap = JSON.parse(localStorage.getItem('toeic_traps_mastered_v1') || '{}') || {}; } catch (e) {}
+            try { tMap = JSON.parse(localStorage.getItem(this._scopedKey('toeic_traps_mastered_v1')) || '{}') || {}; } catch (e) {}
             const nextTrap = Array.isArray(node.trapIds) ? node.trapIds.find(tid => Number(tMap[tid]?.bestPct || 0) < 70) : null;
             this.fixGap(nextTrap || node.trapIds?.[0] || node.trapId || 'trap-p1-being');
             return;
@@ -1984,31 +3382,82 @@ window.PersonalizedRoadmapEngine = {
     startMiniCheck(stageId, track = 'toeic') {
         const stNum = Number(stageId) || 1;
         const isCefr = track === 'cefr';
-        const minPct = this.getStageMinPassPct(stNum);
+        const isThpt = track === 'thpt';
+        const minPct = isThpt ? (this.thptStages?.find(s => s.stageNum === stNum)?.minPassPct || 80) : this.getStageMinPassPct(stNum);
+
+        if (isThpt) {
+            const stObj = (this.thptStages || []).find(s => s.stageNum === stNum);
+            const doneSteps = this.getThptCompletedSteps();
+            const totalInStage = stObj ? stObj.steps.length : 36;
+            const doneInStage = stObj ? stObj.steps.filter(x => doneSteps.includes(x.id)).length : 0;
+            const minStepsReq = Math.max(12, Math.ceil(totalInStage * 0.65));
+            if (doneInStage < minStepsReq) {
+                if (typeof showToast === 'function') {
+                    showToast(`🔒 Mới hoàn thành ${doneInStage}/${totalInStage} bước THPT Chặng ${stNum}. Cần đạt tối thiểu ${minStepsReq}/${totalInStage} bước (≥ 65%) trước khi thi vượt Chặng!`);
+                }
+                return false;
+            }
+            const debt = this.getMultiSkillSrsDebt(stObj);
+            const thptDebt = (debt.grammarDebt || 0) + (debt.vocabDebt || 0);
+            if (thptDebt > 0) {
+                if (typeof showToast === 'function') {
+                    showToast(`🔒 Còn ${thptDebt} nợ FSRS (${debt.grammarDebt} Ngữ pháp · ${debt.vocabDebt} Từ vựng). Hãy dọn về 0 trước khi thi chốt THPT Chặng ${stNum}!`);
+                }
+                if (debt.grammarDebt > 0 && debt.firstGrammarSlug) {
+                    this.openGrammarSlug(debt.firstGrammarSlug, true);
+                } else if (debt.vocabDebt > 0 && debt.firstVocabDeck) {
+                    this.openVocabDeck(debt.firstVocabDeck, { tab: 'srs' });
+                }
+                return false;
+            }
+            // THPT has 0% Listening -> jump straight to Reading + Passage Mini-Check!
+            this.continueMiniCheckReading({
+                track: 'thpt',
+                stageId: stNum,
+                listenCorrect: 0,
+                listenTotal: 0,
+                p5Correct: 0,
+                p5Total: 0,
+                pendingPassageCheck: true,
+                minPct
+            });
+            return true;
+        }
 
         if (isCefr) {
             const stObj = this.cefrStages.find(s => s.stageNum === stNum);
             const doneSteps = this.getCefrCompletedSteps();
             const totalInStage = stObj ? stObj.steps.length : 24;
             const doneInStage = stObj ? stObj.steps.filter(x => doneSteps.includes(x.id)).length : 0;
-            const minStepsReq = Math.max(5, Math.ceil(totalInStage * 0.65));
+            const minStepsReq = Math.max(5, Math.ceil(totalInStage * 0.70));
             if (doneInStage < minStepsReq) {
                 if (typeof showToast === 'function') {
-                    showToast(`🔒 Mới hoàn thành ${doneInStage}/${totalInStage} bài ở ${stObj?.level || stNum}. Cần hoàn tất ít nhất ${minStepsReq}/${totalInStage} bài trước khi thi Tốt nghiệp!`);
+                    showToast(`🔒 Mới hoàn thành ${doneInStage}/${totalInStage} bài ở ${stObj?.level || stNum}. Cần hoàn tất ít nhất ${minStepsReq}/${totalInStage} bài (≥ 70%) trước khi thi Capstone!`);
                 }
                 return false;
             }
-            if (stNum >= 4 && window.ToeicListeningSRS && typeof window.ToeicListeningSRS.getItems === 'function') {
-                const srsDebt = window.ToeicListeningSRS.getItems().length;
-                if (srsDebt > 0) {
-                    if (typeof showToast === 'function') {
-                        showToast(`🔒 Còn ${srsDebt} câu sai trong sổ SRS. Hãy dọn sạch nợ SRS trước khi thi Capstone ${stObj?.level}!`);
-                    }
-                    if (typeof window.ToeicListeningSRS.openReviewModal === 'function') {
-                        window.ToeicListeningSRS.openReviewModal();
-                    }
-                    return false;
+            const writeSpeakSteps = (stObj?.steps || []).filter(x => x.action === 'writing' || x.action === 'speaking');
+            const missingWS = writeSpeakSteps.filter(x => !doneSteps.includes(x.id) && !this.getCefrStepProgress(x, stObj).met);
+            if (missingWS.length > 0) {
+                const missingLabels = [...new Set(missingWS.map(x => x.action === 'writing' ? 'Viết' : 'Nói'))].join(' & ');
+                if (typeof showToast === 'function') {
+                    showToast(`🔒 Cần hoàn thành phần ${missingLabels} của chương ${stObj?.level} trước khi thi Capstone!`);
                 }
+                return false;
+            }
+            const debt = this.getMultiSkillSrsDebt(stObj);
+            if (debt.totalDebt > 0) {
+                if (typeof showToast === 'function') {
+                    showToast(`🔒 Còn ${debt.totalDebt} mục nợ SRS (${debt.listenDebt} Nghe · ${debt.grammarDebt} NP · ${debt.vocabDebt} TV). Hãy dọn sạch trước khi thi Capstone ${stObj?.level}!`);
+                }
+                if (debt.listenDebt > 0 && window.ToeicListeningSRS && typeof window.ToeicListeningSRS.openReviewModal === 'function') {
+                    window.ToeicListeningSRS.openReviewModal();
+                } else if (debt.grammarDebt > 0 && debt.firstGrammarSlug) {
+                    this.openGrammarSlug(debt.firstGrammarSlug, true);
+                } else if (debt.vocabDebt > 0 && debt.firstVocabDeck) {
+                    this.openVocabDeck(debt.firstVocabDeck, { tab: 'srs' });
+                }
+                return false;
             }
         } else {
             const stObj = this.roadmapStages.find(s => s.stageId === stNum);
@@ -2058,12 +3507,33 @@ window.PersonalizedRoadmapEngine = {
         return true;
     },
 
-    continueMiniCheckReading(cfg) {
+    async continueMiniCheckReading(cfg) {
         const stNum = Number(cfg?.stageId) || 1;
         const isCefr = cfg?.track === 'cefr';
+        const isThpt = cfg?.track === 'thpt';
         const topic = stNum <= 2 ? 'word_form' : stNum <= 4 ? 'tenses_voice' : 'prep_conj';
-        const p5Count = isCefr ? (stNum <= 2 ? 12 : stNum === 3 ? 14 : stNum === 4 ? 15 : 16) : 4;
+        const p5Count = isThpt ? Math.min(18, 10 + stNum) : isCefr ? (stNum <= 2 ? 12 : stNum === 3 ? 14 : stNum === 4 ? 15 : 16) : 4;
+        if (isThpt && window.DocumentToolkit && typeof window.DocumentToolkit.ensureThptWorkstation === 'function') {
+            const ws = await window.DocumentToolkit.ensureThptWorkstation();
+            if (ws && typeof ws.open === 'function') {
+                await ws.open({
+                    isThpt: true,
+                    thptStageNum: stNum,
+                    thptMode: 'micro_drill',
+                    thptSubSkill: 'spiral_mix',
+                    title: `Vượt Chặng THPT #${stNum} · Phần 1/2: ${p5Count} câu Từ vựng B2–C2 & Ngữ pháp THPT`,
+                    count: p5Count,
+                    stageId: stNum,
+                    miniCheckConfig: { ...cfg, pendingPassageCheck: true },
+                    strategyTip: `Bài thi vượt Chặng THPT (0% Nghe): hoàn thành ${p5Count} câu THPT thực chiến rồi chuyển thẳng sang phần Đoạn văn/Đọc hiểu (tổng ≥ ${cfg.minPct || 80}%).`
+                });
+                return;
+            }
+        }
         if (window.ToeicReadingWorkstation && typeof window.ToeicReadingWorkstation.open === 'function') {
+            if (!document.getElementById('toeicReadingWorkstation') && typeof window.ensureHostPartialLoaded === 'function') {
+                await Promise.resolve(window.ensureHostPartialLoaded('lazyWorkstationsHost', '/partials/workstation-reading.html?v=20261202_g27', 'toeicReadingWorkstation')).catch(() => {});
+            }
             window.ToeicReadingWorkstation.open({
                 part: 5,
                 topic,
@@ -2078,16 +3548,36 @@ window.PersonalizedRoadmapEngine = {
         }
     },
 
-    continueMiniCheckPassage(cfg) {
+    async continueMiniCheckPassage(cfg) {
         const stNum = Number(cfg?.stageId) || 1;
         const isCefr = cfg?.track === 'cefr';
+        const isThpt = cfg?.track === 'thpt';
         const part = stNum <= 3 ? 6 : 7;
-        const passCount = isCefr ? (stNum >= 5 ? 3 : 2) : 1;
+        const passCount = isThpt ? (stNum >= 8 ? 3 : 2) : isCefr ? (stNum >= 5 ? 3 : 2) : 1;
         const topic = isCefr
             ? (stNum <= 2 ? 'email_letter' : stNum === 3 ? 'cefr_b1' : stNum === 4 ? 'double_passage' : 'cefr_academic')
             : (part === 6 ? 'email_letter' : (stNum >= 5 ? 'triple_passage' : 'double_passage'));
         const realPart = (isCefr && stNum === 3) ? 7 : part;
+        if (isThpt && window.DocumentToolkit && typeof window.DocumentToolkit.ensureThptWorkstation === 'function') {
+            const ws = await window.DocumentToolkit.ensureThptWorkstation();
+            if (ws && typeof ws.open === 'function') {
+                await ws.open({
+                    isThpt: true,
+                    thptStageNum: stNum,
+                    thptMode: 'stage_spiral',
+                    title: `Vượt Chặng THPT #${stNum} · Phần 2/2: Xoắn Ốc 70/30 Đọc hiểu THPT (${passCount} bài)`,
+                    count: passCount,
+                    stageId: stNum,
+                    miniCheckConfig: { ...cfg, pendingPassageCheck: false },
+                    strategyTip: `Phần 1 đã đạt ${cfg.p5Correct || 0}/${cfg.p5Total || 0}. Hoàn thành ${passCount} bài THPT 70/30 để mở khóa Chặng ${Math.min(10, stNum + 1)}.`
+                });
+                return;
+            }
+        }
         if (window.ToeicReadingWorkstation && typeof window.ToeicReadingWorkstation.open === 'function') {
+            if (!document.getElementById('toeicReadingWorkstation') && typeof window.ensureHostPartialLoaded === 'function') {
+                await Promise.resolve(window.ensureHostPartialLoaded('lazyWorkstationsHost', '/partials/workstation-reading.html?v=20261202_g27', 'toeicReadingWorkstation')).catch(() => {});
+            }
             window.ToeicReadingWorkstation.open({
                 part: realPart,
                 topic,
@@ -2109,7 +3599,13 @@ window.PersonalizedRoadmapEngine = {
         const acc = totalQ > 0 ? Math.round((totalOk / totalQ) * 100) : 0;
         const passed = totalQ > 0 && acc >= minPct;
         if (passed) {
+            if (cfg?.track === 'cefr') {
+                this.saveCefrCapstoneScore(cfg.stageId, acc);
+            }
             this.passStageCheck(cfg.stageId, cfg.track);
+            if (cfg?.track === 'cefr') {
+                this.openCefrPromotionReport(cfg.stageId, acc);
+            }
         } else if (typeof showToast === 'function') {
             showToast(`⚠️ Mini-Check chưa đạt (${totalOk}/${totalQ} · ${acc}% < chuẩn ${minPct}%). Hãy luyện kỹ hơn ở các bài trong chặng.`);
         }
@@ -2117,6 +3613,33 @@ window.PersonalizedRoadmapEngine = {
 
     async handleWorkstationComplete(nodeId, correct, total, meta = {}) {
         if (!nodeId) return false;
+        if (String(nodeId).startsWith('thpt_')) {
+            const found = this.findThptStep(nodeId);
+            const stageNum = found?.stage?.stageNum || 1;
+            const minPct = Number(found?.stage?.minPassPct) || 75;
+            const acc = total > 0 ? Math.round((correct / total) * 100) : 0;
+            this.updateThptWrongQuestions(stageNum, meta?.wrongItems || [], meta?.clearedIds || []);
+            this.saveNodeScore(nodeId, acc);
+            const remainingWrong = this.getThptWrongQuestions(stageNum).length;
+            const isRematchStep = found?.step?.action === 'thpt-rematch';
+            if (isRematchStep && (acc < 100 || remainingWrong > 0)) {
+                if (typeof showToast === 'function') showToast(`🔁 Vẫn còn ${remainingWrong} câu THPT sai trong Chặng ${stageNum}. Hãy bấm "Làm lại ngay" cho tới khi sạch 0 lỗi!`);
+                this._triggerThptCloudSync('THPT_REMATCH_PARTIAL');
+                this.renderRoadmapView();
+                return false;
+            }
+            if (acc < minPct) {
+                if (typeof showToast === 'function') showToast(`⚠️ Chưa đạt chuẩn THPT Chặng ${stageNum}: ${correct}/${total} (${acc}% < ${minPct}%). Các câu sai đã vào Rematch!`);
+                this._triggerThptCloudSync('THPT_DRILL_RETRY');
+                this.renderRoadmapView();
+                return false;
+            }
+            this.markThptStepDone(nodeId);
+            if (typeof showToast === 'function') showToast(isRematchStep
+                ? `🎉 Sạch 0 lỗi Rematch Chặng ${stageNum}!`
+                : `✅ Hoàn thành bước THPT Chặng ${stageNum} (${correct}/${total} · ${acc}%)!`);
+            return true;
+        }
         if (String(nodeId).startsWith('cefr_')) {
             const found = this.findCefrStep(nodeId);
             const stageNum = found?.stage?.stageNum || 1;
@@ -2232,7 +3755,7 @@ window.PersonalizedRoadmapEngine = {
             subPills = `<div class="rm-chip-strip">${node.topics.map(tp => `<button type="button" onclick="PersonalizedRoadmapEngine.openGrammarSlug('${tp.slug}', ${!!node.speedDrill})" class="rm-link-pill">${tp.label}</button>`).join('')}</div>`;
         } else if (!isLocked && Array.isArray(node.trapIds) && node.trapIds.length) {
             let tMap = {};
-            try { tMap = JSON.parse(localStorage.getItem('toeic_traps_mastered_v1') || '{}') || {}; } catch (e) {}
+            try { tMap = JSON.parse(localStorage.getItem(this._scopedKey('toeic_traps_mastered_v1')) || '{}') || {}; } catch (e) {}
             subPills = `<div class="rm-chip-strip">${node.trapIds.map(tid => {
                 const tInfo = (window.TOEIC_TRAPS_DATA || []).find(t => t.id === tid);
                 const tDone = Number(tMap[tid]?.bestPct || 0) >= 70;
@@ -2253,7 +3776,7 @@ window.PersonalizedRoadmapEngine = {
         } else if (isExempted) {
             ctaHtml = `
                 <span class="rm-pill">Được miễn</span>
-                <button type="button" onclick="PersonalizedRoadmapEngine.startLesson('${node.id}')" class="rm-btn rm-btn--subtle">Luyện thêm</button>
+                <button type="button" onclick="PersonalizedRoadmapEngine.startLesson('${node.id}', this)" class="rm-btn rm-btn--subtle">Luyện thêm</button>
             `;
         } else {
             const reqText = prog ? prog.label : `≥ ${minReq}%`;
@@ -2261,7 +3784,7 @@ window.PersonalizedRoadmapEngine = {
             const btnCls = isCurrent ? 'rm-btn--primary' : 'rm-btn--ghost';
             ctaHtml = `
                 <span class="rm-sec-meta" title="${prog ? prog.label : `Làm bài đạt tối thiểu ${minReq}% để qua`}">${isCurrent && !prog ? `Chuẩn ${reqText}` : reqText}</span>
-                <button type="button" onclick="PersonalizedRoadmapEngine.startLesson('${node.id}')" class="rm-btn ${btnCls}" style="height:32px;padding:0 12px;font-size:12px">
+                <button type="button" onclick="PersonalizedRoadmapEngine.startLesson('${node.id}', this)" class="rm-btn ${btnCls}" style="height:32px;padding:0 12px;font-size:12px">
                     <span>${btnLabel}</span>
                     ${isCurrent && !ct ? '<i class="fa-solid fa-arrow-right" style="font-size:10px"></i>' : ''}
                 </button>
@@ -2299,7 +3822,11 @@ window.PersonalizedRoadmapEngine = {
         let pct = 0;
         try {
             const track = this.getActiveTrack();
-            if (track === 'cefr') {
+            if (track === 'thpt') {
+                const total = (this.thptStages || []).reduce((s, st) => s + (st.steps ? st.steps.length : 0), 0) || 1;
+                const done = (this.calculateThptUnlockState().doneSteps || []).length;
+                pct = Math.round((done / total) * 100);
+            } else if (track === 'cefr') {
                 const total = this.cefrStages.reduce((s, st) => s + st.steps.length, 0) || 1;
                 const done = (this.calculateCefrUnlockState().doneSteps || []).length;
                 pct = Math.round((done / total) * 100);
@@ -2367,28 +3894,34 @@ window.PersonalizedRoadmapEngine = {
         const toeicTotalStages = this.roadmapStages.length || 6;
         const toeicTotalLessons = this.roadmapStages.reduce((s, st) => s + (st.nodes ? st.nodes.length : 0), 0) || 42;
         const totalCefr = this.cefrStages.reduce((s, st) => s + st.steps.length, 0);
+        const totalThptStages = (this.thptStages || []).length || 10;
+        const totalThpt = (this.thptStages || []).reduce((s, st) => s + (st.steps ? st.steps.length : 0), 0) || 360;
 
-        // If user has not explicitly picked a track yet, show clean 2-option chooser (1. TOEIC / 2. CEFR)
+        // If user has not explicitly picked a track yet, show clean 3-option chooser (1. TOEIC / 2. CEFR / 3. THPT)
         if (!this.hasChosenTrack()) {
+            this._syncBodyTrackAttr('');
             const toeicDoneN = Object.values(this.calculateNodeStates().nodeStates || {}).filter(s => s && (s.status === 'completed' || s.status === 'exempted')).length;
             const cefrDoneN = (this.calculateCefrUnlockState().doneSteps || []).length;
+            const thptDoneN = (this.calculateThptUnlockState().doneSteps || []).length;
             container.innerHTML = `
                 <div class="rm-shell">
                     <div class="rm-card p-6 sm:p-8 space-y-6">
-                        <div class="max-w-2xl space-y-1.5">
-                            <span class="rm-pill rm-pill--cobalt">Lộ trình học tập cá nhân</span>
+                        <div class="max-w-3xl space-y-1.5">
+                            <span class="rm-pill rm-pill--cobalt">Hệ thống 3 Trục Đào Tạo Độc Lập</span>
                             <h2 class="text-xl sm:text-2xl font-extrabold text-slate-900 dark:text-white tracking-tight">Chọn lộ trình bạn muốn theo học</h2>
-                            <p class="text-xs sm:text-sm text-slate-500 dark:text-slate-400">Chọn 1 trong 2 hệ đào tạo độc lập dưới đây. Bạn có thể chuyển đổi qua lại bất cứ lúc nào.</p>
+                            <p class="text-xs sm:text-sm text-slate-500 dark:text-slate-400">Mỗi hệ có kho bài tập, từ vựng và cách tính tiến độ riêng. Bạn có thể chuyển đổi qua lại bất cứ lúc nào.</p>
                         </div>
-                        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
-                            <button type="button" data-pick-track="toeic" onclick="PersonalizedRoadmapEngine.switchTrack('toeic')" class="group text-left p-5 sm:p-6 rounded-2xl border border-slate-200 dark:border-slate-700 bg-slate-50/70 dark:bg-slate-800/60 hover:border-blue-600 dark:hover:border-blue-500 hover:bg-white dark:hover:bg-slate-800 transition space-y-3 cursor-pointer">
-                                <div class="flex items-center justify-between gap-2">
-                                    <span class="px-2.5 py-0.5 rounded-md bg-blue-50 dark:bg-blue-950/60 text-blue-700 dark:text-blue-300 text-xs font-bold">Lựa chọn 1 · TOEIC</span>
-                                    <span class="text-xs font-semibold text-slate-400 tabular-nums">${toeicDoneN}/${toeicTotalLessons} bài</span>
-                                </div>
-                                <div>
-                                    <h3 class="text-lg font-extrabold text-slate-900 dark:text-white group-hover:text-blue-600 transition">Lộ trình TOEIC Thực chiến (0 → 990)</h3>
-                                    <p class="text-xs text-slate-600 dark:text-slate-300 mt-1 leading-relaxed">${toeicTotalStages} chặng từ gốc âm đến Band 990 · ${toeicTotalLessons} bài Part 1–7, 10 đề ETS 2026 Offline &amp; 30 Bẫy kinh điển.</p>
+                        <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+                            <button type="button" data-pick-track="toeic" onclick="PersonalizedRoadmapEngine.switchTrack('toeic')" class="group text-left p-5 rounded-2xl border border-slate-200 dark:border-slate-700 bg-slate-50/70 dark:bg-slate-800/60 hover:border-blue-600 dark:hover:border-blue-500 hover:bg-white dark:hover:bg-slate-800 transition space-y-3 cursor-pointer flex flex-col justify-between">
+                                <div class="space-y-2.5">
+                                    <div class="flex items-center justify-between gap-2">
+                                        <span class="px-2.5 py-0.5 rounded-md bg-blue-50 dark:bg-blue-950/60 text-blue-700 dark:text-blue-300 text-xs font-bold">Lựa chọn 1 · TOEIC</span>
+                                        <span class="text-xs font-semibold text-slate-400 tabular-nums">${toeicDoneN}/${toeicTotalLessons}</span>
+                                    </div>
+                                    <div>
+                                        <h3 class="text-base sm:text-lg font-extrabold text-slate-900 dark:text-white group-hover:text-blue-600 transition">TOEIC Thực chiến (0 → 990)</h3>
+                                        <p class="text-xs text-slate-600 dark:text-slate-300 mt-1 leading-relaxed">${toeicTotalStages} chặng Part 1–7, 10 đề ETS 2026 Offline &amp; 30 Bẫy kinh điển (${toeicTotalLessons} bài).</p>
+                                    </div>
                                 </div>
                                 <div class="pt-1 text-xs font-bold text-blue-600 dark:text-blue-400 inline-flex items-center gap-1.5">
                                     <span>Vào lộ trình TOEIC</span>
@@ -2396,17 +3929,36 @@ window.PersonalizedRoadmapEngine = {
                                 </div>
                             </button>
 
-                            <button type="button" data-pick-track="cefr" onclick="PersonalizedRoadmapEngine.switchTrack('cefr')" class="group text-left p-5 sm:p-6 rounded-2xl border border-slate-200 dark:border-slate-700 bg-slate-50/70 dark:bg-slate-800/60 hover:border-emerald-600 dark:hover:border-emerald-500 hover:bg-white dark:hover:bg-slate-800 transition space-y-3 cursor-pointer">
-                                <div class="flex items-center justify-between gap-2">
-                                    <span class="px-2.5 py-0.5 rounded-md bg-emerald-50 dark:bg-emerald-950/60 text-emerald-700 dark:text-emerald-300 text-xs font-bold">Lựa chọn 2 · CEFR</span>
-                                    <span class="text-xs font-semibold text-slate-400 tabular-nums">${cefrDoneN}/${totalCefr} bước</span>
-                                </div>
-                                <div>
-                                    <h3 class="text-lg font-extrabold text-slate-900 dark:text-white group-hover:text-emerald-600 transition">Lộ trình Xây gốc CEFR (A1 → C2)</h3>
-                                    <p class="text-xs text-slate-600 dark:text-slate-300 mt-1 leading-relaxed">6 chặng nền tảng 4 kỹ năng (${totalCefr} bài) · Nghe bản xứ, Ngữ pháp X-Ray, Tự chấm Nói &amp; Viết cục bộ 0% API.</p>
+                            <button type="button" data-pick-track="cefr" onclick="PersonalizedRoadmapEngine.switchTrack('cefr')" class="group text-left p-5 rounded-2xl border border-slate-200 dark:border-slate-700 bg-slate-50/70 dark:bg-slate-800/60 hover:border-emerald-600 dark:hover:border-emerald-500 hover:bg-white dark:hover:bg-slate-800 transition space-y-3 cursor-pointer flex flex-col justify-between">
+                                <div class="space-y-2.5">
+                                    <div class="flex items-center justify-between gap-2">
+                                        <span class="px-2.5 py-0.5 rounded-md bg-emerald-50 dark:bg-emerald-950/60 text-emerald-700 dark:text-emerald-300 text-xs font-bold">Lựa chọn 2 · CEFR</span>
+                                        <span class="text-xs font-semibold text-slate-400 tabular-nums">${cefrDoneN}/${totalCefr}</span>
+                                    </div>
+                                    <div>
+                                        <h3 class="text-base sm:text-lg font-extrabold text-slate-900 dark:text-white group-hover:text-emerald-600 transition">Xây gốc CEFR (A1 → C2)</h3>
+                                        <p class="text-xs text-slate-600 dark:text-slate-300 mt-1 leading-relaxed">6 chặng nền tảng 4 kỹ năng (${totalCefr} bước) · Nghe bản xứ, Ngữ pháp X-Ray, Tự chấm Nói &amp; Viết cục bộ.</p>
+                                    </div>
                                 </div>
                                 <div class="pt-1 text-xs font-bold text-emerald-600 dark:text-emerald-400 inline-flex items-center gap-1.5">
                                     <span>Vào lộ trình CEFR</span>
+                                    <i class="fa-solid fa-arrow-right text-[10px]"></i>
+                                </div>
+                            </button>
+
+                            <button type="button" data-pick-track="thpt" onclick="PersonalizedRoadmapEngine.switchTrack('thpt')" class="group text-left p-5 rounded-2xl border border-rose-200/90 dark:border-rose-900/60 bg-rose-50/40 dark:bg-rose-950/20 hover:border-rose-600 dark:hover:border-rose-500 hover:bg-white dark:hover:bg-slate-800 transition space-y-3 cursor-pointer flex flex-col justify-between">
+                                <div class="space-y-2.5">
+                                    <div class="flex items-center justify-between gap-2">
+                                        <span class="px-2.5 py-0.5 rounded-md bg-rose-100 dark:bg-rose-950/80 text-rose-700 dark:text-rose-300 text-xs font-bold">Lựa chọn 3 · THPT QG</span>
+                                        <span class="text-xs font-semibold text-slate-400 tabular-nums">${thptDoneN}/${totalThpt}</span>
+                                    </div>
+                                    <div>
+                                        <h3 class="text-base sm:text-lg font-extrabold text-slate-900 dark:text-white group-hover:text-rose-600 transition">Tốt nghiệp THPT (0.0 → 10.0)</h3>
+                                        <p class="text-xs text-slate-600 dark:text-slate-300 mt-1 leading-relaxed">${totalThptStages} chặng lặp xoắn ốc 70/30 (${totalThpt} bước) · Từ vựng B2–C2 siêu khó &amp; Form 40 câu / 50 phút (0% Nghe).</p>
+                                    </div>
+                                </div>
+                                <div class="pt-1 text-xs font-bold text-rose-600 dark:text-rose-400 inline-flex items-center gap-1.5">
+                                    <span>Vào lộ trình THPT</span>
                                     <i class="fa-solid fa-arrow-right text-[10px]"></i>
                                 </div>
                             </button>
@@ -2418,31 +3970,300 @@ window.PersonalizedRoadmapEngine = {
         }
 
         const activeTrack = this.getActiveTrack();
+        this._syncBodyTrackAttr(activeTrack);
+        const trackMetaMap = {
+            cefr: '6 chặng A1–C2 · Đủ Từ vựng · Ngữ pháp X-Ray · Nghe & Đọc',
+            toeic: `${toeicTotalStages} chặng 0–990 · Nền Từ vựng/Ngữ pháp + ${toeicTotalLessons} bài Part 1–7`,
+            thpt: `${totalThptStages} chặng 0.0–10.0 · ${totalThpt} bước lặp xoắn ốc 70/30 · Từ vựng B2–C2`
+        };
         const trackSwitchHtml = `
             <div class="rm-card" style="padding:14px 18px">
                 <div style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px">
                     <div class="rm-track-switch" role="tablist" aria-label="Chọn hệ lộ trình học">
                         <button type="button" onclick="PersonalizedRoadmapEngine.switchTrack('cefr')" class="rm-track-btn ${activeTrack === 'cefr' ? 'is-active' : ''}">
-                            Luồng A: Xây Gốc CEFR (A1 → C2)
+                            Luồng A: CEFR (A1 → C2)
                         </button>
                         <button type="button" onclick="PersonalizedRoadmapEngine.switchTrack('toeic')" class="rm-track-btn ${activeTrack === 'toeic' ? 'is-active' : ''}">
-                            Luồng B: Thực Chiến TOEIC (0 → 990)
+                            Luồng B: TOEIC (0 → 990)
+                        </button>
+                        <button type="button" onclick="PersonalizedRoadmapEngine.switchTrack('thpt')" class="rm-track-btn ${activeTrack === 'thpt' ? 'is-active' : ''}">
+                            Luồng C: THPT QG (0 → 10.0)
                         </button>
                     </div>
                     <div class="flex items-center gap-3 flex-wrap">
-                        <span class="rm-sec-meta">${activeTrack === 'cefr' ? '6 chặng A1–C2 · Đủ Từ vựng · Ngữ pháp X-Ray · Nghe & Đọc' : `${toeicTotalStages} chặng 0–990 · Nền Từ vựng/Ngữ pháp + ${toeicTotalLessons} bài Part 1–7`}</span>
+                        <span class="rm-sec-meta">${trackMetaMap[activeTrack] || trackMetaMap.toeic}</span>
                         <button type="button" onclick="PersonalizedRoadmapEngine.resetTrackChoice()" class="text-xs font-semibold text-slate-500 hover:text-blue-600 transition cursor-pointer">Đổi lựa chọn</button>
                     </div>
                 </div>
             </div>
         `;
 
+        if (activeTrack === 'thpt') {
+            const { unlockedMaxStage: thptUnlockedMax, doneSteps: thptDoneSteps, passed: thptPassed } = this.calculateThptUnlockState();
+            if (!this._lazyThptVocabTriggered && window.DocumentToolkit && typeof window.DocumentToolkit.ensureThptVocabBanks === 'function') {
+                this._lazyThptVocabTriggered = true;
+                window.DocumentToolkit.ensureThptVocabBanks()
+                    .then(() => {
+                        if (this.getActiveTrack() === 'thpt') this.renderRoadmapView();
+                    })
+                    .catch(() => {});
+            } else if (!this._lazyVocabTriggered && window.DocumentToolkit && typeof window.DocumentToolkit.ensureVocabBank === 'function') {
+                this._lazyVocabTriggered = true;
+                window.DocumentToolkit.ensureVocabBank(thptUnlockedMax >= 6 ? 'all' : 'b2').catch(() => {});
+            }
+            const thptStepStates = this.getThptStepStates();
+            const thptDoneCount = (this.thptStages || []).reduce((s, st) => s + st.steps.filter(x => thptDoneSteps.includes(x.id)).length, 0);
+            const thptPct = totalThpt > 0 ? Math.round((thptDoneCount / totalThpt) * 100) : 0;
+            const thptGoal = this.getThptTargetScore();
+            const curThptSt = (this.thptStages || []).find(s => s.stageNum === thptUnlockedMax) || this.thptStages[0];
+            const nextThptStep = (curThptSt?.steps || []).find(x => thptStepStates[x.id]?.status === 'current') || curThptSt?.steps?.[0];
+            const formatStats = this.getThptFormatStats(thptDoneSteps);
+
+            container.innerHTML = `
+                <div class="rm-shell">
+                    ${trackSwitchHtml}
+                    <div class="rm-card artisan-voyage-banner" style="padding:16px 18px">
+                        <div class="rm-hero-grid">
+                            <div>
+                                <div class="rm-eyebrow-row">
+                                    <span class="rm-pill rm-pill--rose">LUỒNG C · THPT QUỐC GIA 2025+ (0% NGHE)</span>
+                                    <span class="rm-pill">Chặng ${thptUnlockedMax}/${totalThptStages}</span>
+                                    <span class="rm-pill">${thptDoneCount}/${totalThpt} bước</span>
+                                </div>
+                                <h2 class="rm-title" style="font-size:19px">
+                                    Mục tiêu <span class="rm-title-accent">${thptGoal}+ / 10.0 THPT</span> · Cày Lặp Xoắn Ốc
+                                </h2>
+                                <p class="rm-subtitle">
+                                    Lộ trình <strong>${totalThptStages} Chặng · ${totalThpt} bước</strong>: Từ vựng cực khó B2–C1–C2 (Recall ≥ 85%) · Lõi Ngữ pháp THPT · 5 Dạng Bài Dễ → Vừa → Khó · Trộn <strong>70/30 chống quên</strong> &amp; Rematch 0 lỗi FSRS.
+                                </p>
+                                <div class="rm-actions-row">
+                                    ${nextThptStep ? `
+                                        <button type="button" onclick="PersonalizedRoadmapEngine.startThptStep('${nextThptStep.id}', this)" class="rm-btn rm-btn--primary">
+                                            <i class="fa-solid fa-play text-[11px]"></i>
+                                            <span>Học tiếp · Chặng ${thptUnlockedMax}</span>
+                                        </button>
+                                    ` : ''}
+                                    <button type="button" onclick="PersonalizedRoadmapEngine.openThptMockLibrary(this)" class="rm-btn rm-btn--ghost">
+                                        <i class="fa-solid fa-layer-group text-[11px]"></i>
+                                        <span>Kho Đề Mock THPT</span>
+                                    </button>
+                                    <button type="button" onclick="PersonalizedRoadmapEngine.openEditGoalModal()" class="rm-btn rm-btn--ghost">
+                                        <i class="fa-solid fa-sliders text-[11px]"></i>
+                                        <span>Đặt mục tiêu (0–10.0) &amp; Ngày thi</span>
+                                    </button>
+                                </div>
+                            </div>
+                            <div class="rm-kpis">
+                                <div class="rm-kpi-col">
+                                    <span class="rm-kpi-label">Còn lại</span>
+                                    <span class="rm-kpi-val">${daysRemaining !== null ? daysRemaining : '—'}</span>
+                                    <span class="rm-kpi-sub">${daysRemaining !== null ? 'ngày thi' : 'Chưa đặt ngày'}</span>
+                                </div>
+                                <div class="rm-kpi-col">
+                                    <span class="rm-kpi-label">Mục tiêu</span>
+                                    <span class="rm-kpi-val">${thptGoal}</span>
+                                    <span class="rm-kpi-sub">/ 10.0 điểm</span>
+                                </div>
+                                <div class="rm-kpi-col">
+                                    <span class="rm-kpi-label">Tiến độ</span>
+                                    <span class="rm-kpi-val">${thptPct}%</span>
+                                    <span class="rm-kpi-sub">${thptDoneCount}/${totalThpt} bước</span>
+                                </div>
+                            </div>
+                        </div>
+                        ${this.getScholarSeal(thptPct)}
+                    </div>
+
+                    <div class="rm-card" style="padding:14px 16px">
+                        <div class="rm-sec-head" style="margin-bottom:10px">
+                            <h3 class="rm-sec-title">Thang Phản Xạ 5 Dạng Đề THPT (Form 40 câu / 50 phút)</h3>
+                            <span class="rm-sec-meta">Theo dõi độ phủ từng dạng bài qua 10 Chặng</span>
+                        </div>
+                        <div class="rm-cefr-4skills" style="grid-template-columns:repeat(auto-fit,minmax(160px,1fr))" aria-label="Tiến độ 5 dạng bài THPT">
+                            ${(this.thptPillars || []).map(p => {
+                                const b = formatStats[p.id] || { done: 0, total: 0, pct: 0 };
+                                return `
+                                    <div class="rm-cefr-skill-item is-${p.tone}">
+                                        <div class="rm-cefr-skill-top">
+                                            <span class="rm-cefr-skill-name">${p.label}</span>
+                                            <span class="rm-cefr-skill-val">${b.done}/${b.total} (${b.pct}%)</span>
+                                        </div>
+                                        <div class="rm-cefr-skill-track"><div class="rm-cefr-skill-fill" style="width:${b.pct}%"></div></div>
+                                    </div>
+                                `;
+                            }).join('')}
+                        </div>
+                    </div>
+
+                    <div class="rm-card">
+                        <div class="rm-sec-head" style="margin-bottom:10px">
+                            <h3 class="rm-sec-title">10 Chặng THPT Quốc Gia (Band 0.0 → 10.0) · Tổng ${totalThpt} bước</h3>
+                            <span class="rm-sec-meta">Mỗi Chặng khóa cứng 4 Học phần (36 bước/Chặng)</span>
+                        </div>
+                        <div class="rm-stage-nav" style="margin-bottom:14px">
+                            ${(this.thptStages || []).map(st => {
+                                const doneInSt = st.steps.filter(x => thptDoneSteps.includes(x.id)).length;
+                                const isDoneSt = doneInSt === st.steps.length || thptPassed.includes(st.stageNum);
+                                const isCurSt = st.stageNum === thptUnlockedMax && !isDoneSt;
+                                return `
+                                    <button type="button" onclick="const d=document.getElementById('thpt-stage-${st.stageNum}');if(d){d.open=true;PersonalizedRoadmapEngine._loadDetailsState()['thpt-stage-${st.stageNum}']=true;PersonalizedRoadmapEngine._saveDetailsState();d.scrollIntoView({behavior:'smooth',block:'nearest'});}" class="rm-stage-chip rm-stage--t${st.stageNum} ${isCurSt ? 'is-current' : ''}">
+                                        <span>${isDoneSt ? '✓' : isCurSt ? '●' : st.stageNum <= thptUnlockedMax ? '○' : '<i class="fa-solid fa-lock text-[9px] opacity-70"></i>'} Chặng ${st.stageNum}</span>
+                                        <span style="opacity:0.75">${st.bandMin}–${st.bandMax}</span>
+                                    </button>
+                                `;
+                            }).join('')}
+                        </div>
+                        <div class="rm-stages-stack">
+                        ${(this.thptStages || []).map(st => {
+                            const stDone = st.steps.filter(x => thptDoneSteps.includes(x.id)).length;
+                            const isUnlocked = st.stageNum <= thptUnlockedMax;
+                            const isDoneAll = stDone === st.steps.length || thptPassed.includes(st.stageNum);
+                            const isActive = st.stageNum === thptUnlockedMax && !isDoneAll;
+
+                            const stPill = isDoneAll
+                                ? '<span class="rm-pill rm-pill--emerald">✓ Đã vượt qua</span>'
+                                : isUnlocked
+                                    ? `<span class="rm-pill rm-pill--cobalt">${stDone}/${st.steps.length} bước</span>`
+                                    : '<span class="rm-pill"><i class="fa-solid fa-lock" style="font-size:10px"></i> Khóa</span>';
+
+                            if (!isUnlocked) {
+                                return `
+                                    <div class="rm-stage rm-stage--t${st.stageNum} is-locked" id="thpt-stage-${st.stageNum}" style="opacity:0.72">
+                                        <div class="rm-stage-summary" style="cursor:default">
+                                            <div class="rm-stage-left">
+                                                <div class="rm-stage-num"><i class="fa-solid fa-lock" style="font-size:11px"></i></div>
+                                                <div class="rm-stage-info">
+                                                    <div class="rm-stage-title-row">
+                                                        <h4 class="rm-stage-title">${st.title}</h4>
+                                                        <span class="rm-sec-meta">${st.steps.length} bước</span>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <div class="rm-stage-right">${stPill}</div>
+                                        </div>
+                                    </div>
+                                `;
+                            }
+
+                            return `
+                                <details class="rm-stage rm-stage--t${st.stageNum} ${isActive ? 'is-active-stage' : ''}" id="thpt-stage-${st.stageNum}" ${this._isDetailsOpen(`thpt-stage-${st.stageNum}`, st.stageNum === thptUnlockedMax) ? 'open' : ''}>
+                                    <summary class="rm-stage-summary">
+                                        <div class="rm-stage-left">
+                                            <div class="rm-stage-num ${isDoneAll ? 'is-done' : isUnlocked ? 'is-current' : ''}">
+                                                ${isDoneAll ? '<i class="fa-solid fa-check"></i>' : st.stageNum}
+                                            </div>
+                                            <div class="rm-stage-info">
+                                                <div class="rm-stage-title-row">
+                                                    <h4 class="rm-stage-title">${st.title}</h4>
+                                                    <span class="rm-sec-meta">${st.subtitle}</span>
+                                                </div>
+                                                <p class="rm-stage-desc">${st.description}</p>
+                                            </div>
+                                        </div>
+                                        <div class="rm-stage-right">
+                                            ${stPill}
+                                            <i class="fa-solid fa-chevron-down os-acc-chevron" style="font-size:11px;color:var(--ink-muted)"></i>
+                                        </div>
+                                    </summary>
+                                    <div class="rm-lessons" style="gap:10px">
+                                        ${[1, 2, 3, 4].map(modNum => {
+                                            const modSteps = st.steps.filter(s => (s.moduleNum || 1) === modNum);
+                                            if (!modSteps.length) return '';
+                                            const modDone = modSteps.filter(x => thptDoneSteps.includes(x.id) || this.getThptStepProgress(x, st).met).length;
+                                            const firstUnfinishedMod = ([1, 2, 3, 4].find(m => st.steps.filter(s => (s.moduleNum || 1) === m).some(x => !thptDoneSteps.includes(x.id))) || 1);
+                                            const modTitle = (st.modules && st.modules[modNum - 1]) || `Học phần ${modNum}`;
+                                            const modAllLocked = modSteps.every(step => (thptStepStates[step.id]?.status || 'locked') === 'locked');
+                                            if (modAllLocked) {
+                                                return `
+                                                    <div id="thpt-mod-${st.stageNum}-${modNum}" class="rounded-xl border border-slate-200/70 dark:border-slate-800 bg-slate-50/40 dark:bg-slate-900/30 px-3.5 py-2.5 flex items-center justify-between gap-2 text-xs text-slate-500 dark:text-slate-400">
+                                                        <span class="font-semibold"><i class="fa-solid fa-lock text-[10px] mr-1.5 opacity-70"></i>${modTitle}</span>
+                                                        <span class="text-[11px] font-medium shrink-0">Chưa mở · ${modSteps.length} bước</span>
+                                                    </div>
+                                                `;
+                                            }
+                                            return `
+                                                <details id="thpt-mod-${st.stageNum}-${modNum}" class="rounded-xl border border-slate-200/80 dark:border-slate-800 bg-slate-50/40 dark:bg-slate-900/40" ${this._isDetailsOpen(`thpt-mod-${st.stageNum}-${modNum}`, modNum === firstUnfinishedMod) ? 'open' : ''}>
+                                                    <summary class="px-3.5 py-2.5 flex items-center justify-between gap-2 cursor-pointer select-none text-xs font-bold text-slate-800 dark:text-slate-200">
+                                                        <span>${modTitle}</span>
+                                                        <span class="px-2 py-0.5 rounded-md ${modDone === modSteps.length ? 'bg-emerald-100 text-emerald-800' : 'bg-white dark:bg-slate-800 text-slate-600 dark:text-slate-300 border border-slate-200/80'} text-[11px] font-semibold tabular-nums">${modDone}/${modSteps.length} bước</span>
+                                                    </summary>
+                                                    <div class="px-2.5 pb-2.5 space-y-1.5">
+                                                        ${modSteps.map(step => {
+                                                            const stObj = thptStepStates[step.id] || { status: 'locked', prog: this.getThptStepProgress(step, st) };
+                                                            const prog = stObj.prog;
+                                                            const isDone = stObj.status === 'completed';
+                                                            const isCurrent = stObj.status === 'current';
+                                                            const isStepLocked = stObj.status === 'locked';
+                                                            const skillCls = `rm-part-tag--${step.skill === 'mock' ? 'read' : step.skill === 'srs' ? 'grammar' : step.skill || 'vocab'}`;
+                                                            let subPills = '';
+                                                            if (step.decks && step.decks.length && !isStepLocked) {
+                                                                subPills = `<div class="rm-chip-strip">${step.decks.map(d => {
+                                                                    const doneD = this._isVocabDeckDone(d, !!step.recall);
+                                                                    const qArg = JSON.stringify({ id: step.id, track: 'thpt', decks: step.decks, recall: !!step.recall, minRecallPct: Number(step.minRecallPct) || 85, title: step.title }).replace(/"/g, '&quot;');
+                                                                    const tabArg = step.studyTab || (step.recall ? 'spelling' : 'word');
+                                                                    return `<button type="button" onclick="PersonalizedRoadmapEngine.openVocabDeck('${d.replace(/'/g, "\\'")}', { tab: '${tabArg}', queue: ${qArg}, triggerBtn: this })" class="rm-link-pill">${doneD ? '✓ ' : ''}${d}</button>`;
+                                                                }).join('')}</div>`;
+                                                            } else if (step.topics && step.topics.length && !isStepLocked) {
+                                                                subPills = `<div class="rm-chip-strip">${step.topics.map(tp => `<button type="button" onclick="PersonalizedRoadmapEngine.openGrammarSlug('${tp.slug}', ${!!step.speedDrill})" class="rm-link-pill">${tp.label}</button>`).join('')}</div>`;
+                                                            }
+                                                            return `
+                                                                <div class="rm-lesson-row ${isCurrent ? 'is-current' : ''} ${isStepLocked ? 'is-locked' : ''}">
+                                                                    ${isCurrent ? '<span class="rm-bookmark-ribbon" title="Bước đang học" aria-hidden="true"></span>' : ''}
+                                                                    <div class="rm-node-dot ${isDone ? 'is-done' : isCurrent ? 'is-current' : ''}">
+                                                                        ${isDone ? '<i class="fa-solid fa-check" style="font-size:10px"></i>' : isStepLocked ? '<i class="fa-solid fa-lock" style="font-size:9px"></i>' : st.stageNum}
+                                                                    </div>
+                                                                    <div class="rm-lesson-body">
+                                                                        <div class="rm-lesson-top">
+                                                                            <span class="rm-part-tag ${skillCls}">${step.tag}</span>
+                                                                            ${isCurrent ? '<span class="rm-pill rm-pill--cobalt" style="padding:1px 8px;font-size:10.5px">Đang học</span>' : ''}
+                                                                            <span class="rm-sec-meta" style="font-weight:600">${isDone ? '✓ ' + prog.label : prog.label}</span>
+                                                                        </div>
+                                                                        <h5 class="rm-lesson-title">${step.title}</h5>
+                                                                        <p class="rm-lesson-obj">${step.desc}</p>
+                                                                        ${subPills}
+                                                                    </div>
+                                                                    <div class="rm-lesson-cta">
+                                                                        ${isStepLocked ? '<span class="rm-sec-meta">Chưa mở</span>' : `
+                                                                            <button type="button" onclick="PersonalizedRoadmapEngine.startThptStep('${step.id}', this)" class="rm-btn ${isCurrent ? 'rm-btn--primary' : 'rm-btn--subtle'}" style="height:30px;padding:0 12px;font-size:11.5px">${step.action === 'thpt-mock' ? 'Thi Chặng →' : step.action === 'srs-clear' ? 'Dọn FSRS →' : step.action === 'thpt-postmortem' ? 'Chốt Take Note →' : isDone ? 'Luyện lại →' : 'Học ngay →'}</button>
+                                                                        `}
+                                                                    </div>
+                                                                </div>
+                                                            `;
+                                                        }).join('')}
+                                                    </div>
+                                                </details>
+                                            `;
+                                        }).join('')}
+                                        ${isUnlocked && !isDoneAll && st.stageNum < totalThptStages ? `
+                                            <div style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px;padding:10px 14px;border-top:1px dashed var(--border-hairline);background:rgba(225,29,72,0.04)">
+                                                <span style="font-size:12px;color:var(--ink-secondary)">Muốn mở nhanh <strong>Chặng ${st.stageNum + 1}</strong>? Hoàn tất ≥ ${Math.ceil(st.steps.length * 0.65)}/${st.steps.length} bước + 0 nợ FSRS rồi thi vượt Chặng (≥ ${st.minPassPct}% · 0% Nghe).</span>
+                                                <button type="button" onclick="PersonalizedRoadmapEngine.startMiniCheck(${st.stageNum}, 'thpt')" class="rm-btn rm-btn--ghost" style="height:30px;padding:0 12px;font-size:12px">
+                                                    Thi vượt Chặng ${st.stageNum} (${stDone}/${st.steps.length})
+                                                </button>
+                                            </div>
+                                        ` : ''}
+                                    </div>
+                                </details>
+                            `;
+                        }).join('')}
+                        </div>
+                    </div>
+                </div>
+            `;
+            return;
+        }
+
         if (activeTrack === 'cefr') {
             const { unlockedMaxStage: cefrUnlockedMax, doneSteps, passed: cefrPassed } = this.calculateCefrUnlockState();
+            if (cefrUnlockedMax >= 4 && !this._lazyVocabTriggered && window.DocumentToolkit && typeof window.DocumentToolkit.ensureVocabBank === 'function') {
+                this._lazyVocabTriggered = true;
+                window.DocumentToolkit.ensureVocabBank(cefrUnlockedMax >= 5 ? 'all' : 'b2').catch(() => {});
+            }
             const cefrStepStates = this.getCefrStepStates();
             const totalCefr = this.cefrStages.reduce((s, st) => s + st.steps.length, 0);
             const doneCefrCount = this.cefrStages.reduce((s, st) => s + st.steps.filter(x => doneSteps.includes(x.id)).length, 0);
             const cefrPct = totalCefr > 0 ? Math.round((doneCefrCount / totalCefr) * 100) : 0;
+            const cefrAudioTotal = Number(window._cefrPacksTotalCount) || 383;
 
             container.innerHTML = `
                 <div class="rm-shell">
@@ -2458,7 +4279,7 @@ window.PersonalizedRoadmapEngine = {
                                     Lộ trình <span class="rm-title-accent">A1 → C2 · 4 Kỹ năng</span> Toàn diện
                                 </h2>
                                 <p class="rm-subtitle">
-                                    Lộ trình <strong>6 Chương · ${totalCefr} bài</strong> tích lũy thật: Từ vựng Recall ≥ 80% · 35 Ngữ pháp ≥ 80% · 364 Audio + 600 Chép · Đọc hiểu &amp; Capstone 25–40 câu.
+                                    Lộ trình <strong>6 Chương · ${totalCefr} bài</strong> tích lũy thật: Từ vựng Recall ≥ 80% · 35 Ngữ pháp ≥ 80% · ${cefrAudioTotal} Audio + 600 Chép · Đọc hiểu &amp; Capstone 25–40 câu.
                                 </p>
                                 <div class="rm-actions-row">
                                     <button type="button" onclick="if(typeof openEllloModal==='function') openEllloModal('A1')" class="rm-btn rm-btn--primary">
@@ -2479,8 +4300,8 @@ window.PersonalizedRoadmapEngine = {
                                 </div>
                                 <div class="rm-kpi-col">
                                     <span class="rm-kpi-label">Nghe thật</span>
-                                    <span class="rm-kpi-val">964+</span>
-                                    <span class="rm-kpi-sub">364 + 600 bài</span>
+                                    <span class="rm-kpi-val">${cefrAudioTotal + 600}+</span>
+                                    <span class="rm-kpi-sub">${cefrAudioTotal} + 600 bài</span>
                                 </div>
                                 <div class="rm-kpi-col">
                                     <span class="rm-kpi-label">Tiến độ</span>
@@ -2563,6 +4384,27 @@ window.PersonalizedRoadmapEngine = {
                                         </div>
                                     </summary>
                                     <div class="rm-lessons" style="gap:10px">
+                                        ${isUnlocked ? (() => {
+                                            const stats = this.getCefrFourSkillStats(st);
+                                            const items = [
+                                                { key: 'listen', tone: 'listen' },
+                                                { key: 'read', tone: 'read' },
+                                                { key: 'write', tone: 'write' },
+                                                { key: 'speak', tone: 'speak' }
+                                            ];
+                                            return `<div class="rm-cefr-4skills" aria-label="Tiến độ 4 kỹ năng ${st.level}">
+                                                ${items.map(it => {
+                                                    const b = stats[it.key];
+                                                    return `<div class="rm-cefr-skill-item is-${it.tone}">
+                                                        <div class="rm-cefr-skill-top">
+                                                            <span class="rm-cefr-skill-name">${b.label}</span>
+                                                            <span class="rm-cefr-skill-val">${b.done}/${b.total} (${b.pct}%)</span>
+                                                        </div>
+                                                        <div class="rm-cefr-skill-track"><div class="rm-cefr-skill-fill" style="width:${b.pct}%"></div></div>
+                                                    </div>`;
+                                                }).join('')}
+                                            </div>`;
+                                        })() : ''}
                                         ${[1, 2, 3, 4].map(modNum => {
                                             const modSteps = st.steps.filter(s => (s.moduleNum || 1) === modNum);
                                             if (!modSteps.length) return '';
@@ -2632,12 +4474,31 @@ window.PersonalizedRoadmapEngine = {
                                         }).join('')}
                                         ${isUnlocked && !isDoneAll && st.stageNum < 6 ? `
                                             <div style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px;padding:10px 14px;border-top:1px dashed var(--border-hairline);background:rgba(16,185,129,0.04)">
-                                                <span style="font-size:12px;color:var(--ink-secondary)">Chốt <strong>Chương ${st.level}</strong> để mở khóa <strong>${this.cefrStages[st.stageNum]?.level}</strong>: hoàn tất ≥ ${Math.ceil(st.steps.length * 0.65)}/${st.steps.length} bài${st.stageNum >= 4 ? ' + 0 nợ SRS' : ''} rồi thi Capstone (≥ ${this.getStageMinPassPct(st.stageNum)}%).</span>
-                                                <button type="button" onclick="PersonalizedRoadmapEngine.startMiniCheck(${st.stageNum}, 'cefr')" class="rm-btn rm-btn--ghost" style="height:30px;padding:0 12px;font-size:12px">
-                                                    Thi Capstone ${st.level} (${stDone}/${st.steps.length})
-                                                </button>
+                                                <span style="font-size:12px;color:var(--ink-secondary)">Chốt <strong>Chương ${st.level}</strong> để mở khóa <strong>${this.cefrStages[st.stageNum]?.level}</strong>: hoàn tất ≥ ${Math.ceil(st.steps.length * 0.70)}/${st.steps.length} bài (≥ 70%) + Viết &amp; Nói + 0 nợ SRS rồi thi Capstone (≥ ${this.getStageMinPassPct(st.stageNum)}%).</span>
+                                                <div style="display:flex;flex-wrap:wrap;align-items:center;gap:8px">
+                                                    <button type="button" id="cefrPromoBtn_${st.level}" onclick="PersonalizedRoadmapEngine.openCefrPromotionReport(${st.stageNum})" class="rm-btn rm-btn--ghost" style="height:30px;padding:0 12px;font-size:12px">
+                                                        Báo cáo ${st.level}
+                                                    </button>
+                                                    <button type="button" onclick="PersonalizedRoadmapEngine.startMiniCheck(${st.stageNum}, 'cefr')" class="rm-btn rm-btn--ghost" style="height:30px;padding:0 12px;font-size:12px">
+                                                        Thi Capstone ${st.level} (${stDone}/${st.steps.length})
+                                                    </button>
+                                                </div>
                                             </div>
-                                        ` : ''}
+                                        ` : (isUnlocked ? `
+                                            <div style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px;padding:10px 14px;border-top:1px dashed var(--border-hairline);background:rgba(16,185,129,0.04)">
+                                                <span style="font-size:12px;color:var(--ink-secondary)">${isDoneAll ? `🎉 <strong>Đã hoàn tất Chương ${st.level}</strong> — xem tổng kết năng lực 4 kỹ năng &amp; điểm Capstone.` : `Hoàn thiện <strong>Chương ${st.level}</strong>: kiểm tra tổng kết năng lực hoặc thi Capstone (≥ ${this.getStageMinPassPct(st.stageNum)}%).`}</span>
+                                                <div style="display:flex;flex-wrap:wrap;align-items:center;gap:8px">
+                                                    <button type="button" id="cefrPromoBtn_${st.level}" onclick="PersonalizedRoadmapEngine.openCefrPromotionReport(${st.stageNum})" class="rm-btn rm-btn--ghost" style="height:30px;padding:0 12px;font-size:12px">
+                                                        Xem Báo cáo thăng hạng ${st.level}
+                                                    </button>
+                                                    ${st.stageNum === 6 && !isDoneAll ? `
+                                                        <button type="button" onclick="PersonalizedRoadmapEngine.startMiniCheck(${st.stageNum}, 'cefr')" class="rm-btn rm-btn--ghost" style="height:30px;padding:0 12px;font-size:12px">
+                                                            Thi Capstone ${st.level} (${stDone}/${st.steps.length})
+                                                        </button>
+                                                    ` : ''}
+                                                </div>
+                                            </div>
+                                        ` : '')}
                                     </div>
                                 </details>
                             `;
@@ -2800,7 +4661,7 @@ window.PersonalizedRoadmapEngine = {
                             let dictDoneTotal = 0;
                             if (fd && isStageUnlocked && !Array.isArray(stage.modules)) {
                                 try {
-                                    const dk = JSON.parse(localStorage.getItem('dailydictation_completed_keys') || '[]');
+                                    const dk = JSON.parse(localStorage.getItem(this._scopedKey('dailydictation_completed_keys')) || '[]');
                                     if (Array.isArray(dk)) dictDoneTotal = dk.length;
                                 } catch (e) {}
                             }
@@ -3018,7 +4879,7 @@ window.PersonalizedRoadmapEngine = {
             } catch (e) {}
         }
         completed.add(nodeId);
-        user.completedNodes = Array.from(completed).filter(id => /^s[1-6]_n[1-7]$/.test(id)).slice(0, 42);
+        user.completedNodes = Array.from(completed).filter(id => /^(?:s[1-6]_n[1-7]|t(?:[1-9]|10)_[a-z0-9_]{2,18})$/.test(id)).slice(0, 300);
         const signedIn = !isGuestUser;
         let synced = !signedIn;
         if (signedIn) {
@@ -3111,16 +4972,17 @@ window.PersonalizedRoadmapEngine = {
         const old = document.getElementById('rmGoalModalBackdrop');
         if (old) old.remove();
 
-        const user = this.getActiveUser() || { targetScore: '600', examDate: '' };
-        const rawDate = String(user.examDate || '').trim();
+        const isThpt = this.getActiveTrack() === 'thpt';
+        const user = this.getActiveUser() || { targetScore: '600', thptTargetScore: '8.5', examDate: '', thptExamDate: '' };
+        const rawDate = String((isThpt ? (user.thptExamDate || user.examDate) : user.examDate) || '').trim();
         let isoDate = '';
         if (/^\d{4}-\d{2}-\d{2}$/.test(rawDate)) isoDate = rawDate;
         else {
             const m = rawDate.match(/^(\d{1,2})\/(\d{1,2})\/(\d{4})$/);
             if (m) isoDate = `${m[3]}-${m[2].padStart(2, '0')}-${m[1].padStart(2, '0')}`;
         }
-        const curScore = Number(user.targetScore || 600);
-        const presets = [450, 600, 750, 900];
+        const curScore = isThpt ? this.getThptTargetScore() : Number(user.targetScore || 600);
+        const presets = isThpt ? [6.5, 7.5, 8.5, 9.25] : [450, 600, 750, 900];
 
         const wrap = document.createElement('div');
         wrap.id = 'rmGoalModalBackdrop';
@@ -3128,16 +4990,16 @@ window.PersonalizedRoadmapEngine = {
         wrap.innerHTML = `
             <div class="rm-goal-modal" role="dialog" aria-modal="true" aria-labelledby="rmGoalTitle">
                 <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:14px">
-                    <h3 id="rmGoalTitle" style="font-size:16px;font-weight:800;margin:0">Đặt Mục Tiêu &amp; Ngày Thi</h3>
+                    <h3 id="rmGoalTitle" style="font-size:16px;font-weight:800;margin:0">Đặt Mục Tiêu &amp; Ngày Thi ${isThpt ? '(THPT Quốc gia)' : ''}</h3>
                     <button type="button" onclick="PersonalizedRoadmapEngine.closeGoalModal()" class="rm-btn rm-btn--ghost" style="height:30px;width:30px;padding:0;justify-content:center">✕</button>
                 </div>
                 <div style="display:flex;flex-direction:column;gap:14px">
                     <div>
-                        <label style="display:block;font-size:12px;font-weight:700;margin-bottom:6px;color:var(--ink-secondary)">Mức điểm TOEIC mục tiêu (10–990)</label>
+                        <label style="display:block;font-size:12px;font-weight:700;margin-bottom:6px;color:var(--ink-secondary)">${isThpt ? 'Mức điểm Tiếng Anh THPT mục tiêu (1.0 – 10.0)' : 'Mức điểm TOEIC mục tiêu (10–990)'}</label>
                         <div class="rm-goal-chips" style="margin-bottom:8px">
-                            ${presets.map(p => `<button type="button" data-goal-preset="${p}" onclick="PersonalizedRoadmapEngine.pickGoalPreset(${p})" class="rm-goal-chip ${curScore === p ? 'is-active' : ''}">${p}+</button>`).join('')}
+                            ${presets.map(p => `<button type="button" data-goal-preset="${p}" onclick="PersonalizedRoadmapEngine.pickGoalPreset(${p})" class="rm-goal-chip ${curScore === p ? 'is-active' : ''}">${p}${isThpt ? '' : '+'}</button>`).join('')}
                         </div>
-                        <input id="rmGoalScoreInput" type="number" min="10" max="990" step="5" value="${curScore}" oninput="PersonalizedRoadmapEngine.updateGoalPacingPreview()" style="width:100%;padding:9px 12px;border-radius:10px;border:1px solid var(--border-hairline);background:transparent;color:var(--ink-primary);font-size:14px;font-weight:700">
+                        <input id="rmGoalScoreInput" type="number" min="${isThpt ? '1' : '10'}" max="${isThpt ? '10' : '990'}" step="${isThpt ? '0.25' : '5'}" value="${curScore}" oninput="PersonalizedRoadmapEngine.updateGoalPacingPreview()" style="width:100%;padding:9px 12px;border-radius:10px;border:1px solid var(--border-hairline);background:transparent;color:var(--ink-primary);font-size:14px;font-weight:700">
                     </div>
                     <div>
                         <label style="display:block;font-size:12px;font-weight:700;margin-bottom:6px;color:var(--ink-secondary)">Ngày dự kiến thi (để trống nếu chưa chốt)</label>
@@ -3174,24 +5036,41 @@ window.PersonalizedRoadmapEngine = {
     updateGoalPacingPreview() {
         const preview = document.getElementById('rmGoalPacingPreview');
         if (!preview) return;
+        const isThpt = this.getActiveTrack() === 'thpt';
         const dateVal = (document.getElementById('rmGoalDateInput')?.value || '').trim();
-        const { nodeStates } = this.calculateNodeStates();
-        const remaining = Object.values(nodeStates).filter(s => s && s.status !== 'completed' && s.status !== 'exempted').length;
+        let remaining = 0;
+        let totalLabel = '254 bài TOEIC';
+        if (isThpt) {
+            const totalThpt = (this.thptStages || []).reduce((s, st) => s + (st.steps ? st.steps.length : 0), 0) || 360;
+            const done = (this.calculateThptUnlockState().doneSteps || []).length;
+            remaining = Math.max(0, totalThpt - done);
+            totalLabel = `${totalThpt} bước THPT`;
+        } else {
+            const { nodeStates } = this.calculateNodeStates();
+            remaining = Object.values(nodeStates).filter(s => s && s.status !== 'completed' && s.status !== 'exempted').length;
+        }
         if (!dateVal || !this.isValidExamDateValue(dateVal)) {
-            preview.textContent = `Còn ${remaining}/42 bài trong lộ trình TOEIC. Chọn ngày thi để tính nhịp học mỗi ngày.`;
+            preview.textContent = `Còn ${remaining} bước chưa hoàn thành (${totalLabel}). Chọn ngày thi để tính nhịp học mỗi ngày.`;
             return;
         }
         const [y, m, d] = dateVal.split('-').map(Number);
         const now = new Date();
         const days = Math.max(1, Math.round((Date.UTC(y, m - 1, d) - Date.UTC(now.getFullYear(), now.getMonth(), now.getDate())) / 86400000));
         const perDay = Math.max(1, Math.ceil(remaining / days));
-        preview.textContent = `Còn ${days} ngày đến kỳ thi · Còn ${remaining} bài → Gợi ý hoàn thành ~${perDay} bài/ngày.`;
+        preview.textContent = `Còn ${days} ngày đến kỳ thi · Còn ${remaining} bước → Gợi ý hoàn thành ~${perDay} bước/ngày.`;
     },
 
     async saveGoalModal() {
+        const isThpt = this.getActiveTrack() === 'thpt';
         const scoreStr = String(document.getElementById('rmGoalScoreInput')?.value || '').trim();
         const dateVal = String(document.getElementById('rmGoalDateInput')?.value || '').trim();
-        if (!/^(?:[1-9]\d{1,2}|990)$/.test(scoreStr) || Number(scoreStr) < 10 || Number(scoreStr) > 990) {
+        const numScore = Number(scoreStr);
+        if (isThpt) {
+            if (!Number.isFinite(numScore) || numScore < 1 || numScore > 10) {
+                if (typeof showToast === 'function') showToast('Điểm THPT mục tiêu phải nằm trong khoảng 1.0 đến 10.0.');
+                return false;
+            }
+        } else if (!/^(?:[1-9]\d{1,2}|990)$/.test(scoreStr) || numScore < 10 || numScore > 990) {
             if (typeof showToast === 'function') showToast('Điểm mục tiêu phải là số nguyên từ 10 đến 990.');
             return false;
         }
@@ -3200,24 +5079,37 @@ window.PersonalizedRoadmapEngine = {
             return false;
         }
         if (window.currentUserAccount && window.currentUserAccount.id !== 'acc-guest-tested') {
-            window.currentUserAccount.targetScore = scoreStr;
-            window.currentUserAccount.examDate = dateVal;
+            if (isThpt) {
+                window.currentUserAccount.thptTargetScore = scoreStr;
+                if (dateVal) window.currentUserAccount.thptExamDate = dateVal;
+            } else {
+                window.currentUserAccount.targetScore = scoreStr;
+                window.currentUserAccount.examDate = dateVal;
+            }
             if (window.syncCurrentAccountState) window.syncCurrentAccountState();
             try {
                 await fetch('/api/user/profile', {
                     method: 'POST', credentials: 'include',
                     headers: { 'Content-Type': 'application/json' },
-                    body: JSON.stringify({ targetScore: scoreStr, examDate: dateVal })
+                    body: JSON.stringify(isThpt
+                        ? { thptTargetScore: scoreStr, examDate: dateVal || window.currentUserAccount.examDate }
+                        : { targetScore: scoreStr, examDate: dateVal })
                 });
             } catch (e) {}
         } else {
             try {
-                localStorage.setItem('cung_dang_guest_goal_v1', JSON.stringify({ targetScore: scoreStr, examDate: dateVal }));
+                const prev = JSON.parse(localStorage.getItem('cung_dang_guest_goal_v1') || '{}') || {};
+                const next = isThpt
+                    ? { ...prev, thptTargetScore: scoreStr, thptExamDate: dateVal }
+                    : { ...prev, targetScore: scoreStr, examDate: dateVal };
+                localStorage.setItem('cung_dang_guest_goal_v1', JSON.stringify(next));
             } catch (e) {}
         }
         this.closeGoalModal();
+        if (isThpt) this._triggerThptCloudSync('THPT_GOAL_UPDATE');
         this.renderRoadmapView();
-        if (typeof showToast === 'function') showToast(`🎯 Đã lưu mục tiêu ${scoreStr}+ TOEIC!`);
+        if (typeof window.updateDashboardStudioHero === 'function') window.updateDashboardStudioHero();
+        if (typeof showToast === 'function') showToast(`🎯 Đã lưu mục tiêu ${scoreStr}${isThpt ? '/10 THPT!' : '+ TOEIC!'}`);
         return true;
     }
 };
@@ -3570,14 +5462,17 @@ window.TOEICTrapsEngine = {
                     if (qq && (ans.startsWith(exp.slice(0, 2)) || ans === exp)) correctCnt++;
                 });
                 const pct = Math.round((correctCnt / Math.max(answeredKeys.length, minReq)) * 100);
-                const map = JSON.parse(localStorage.getItem('toeic_traps_mastered_v1') || '{}') || {};
+                const trapKey = (window.ScopedStorage && typeof window.ScopedStorage.getKey === 'function')
+                    ? window.ScopedStorage.getKey('toeic_traps_mastered_v1')
+                    : 'toeic_traps_mastered_v1';
+                const map = JSON.parse(localStorage.getItem(trapKey) || '{}') || {};
                 const prev = Number(map[this.currentTrapId]?.bestPct || 0);
                 map[this.currentTrapId] = {
                     bestPct: Math.max(prev, pct),
                     answered: answeredKeys.length,
                     updatedAt: Date.now()
                 };
-                localStorage.setItem('toeic_traps_mastered_v1', JSON.stringify(map));
+                localStorage.setItem(trapKey, JSON.stringify(map));
                 if (window.PersonalizedRoadmapEngine && typeof window.PersonalizedRoadmapEngine.syncToeicCredits === 'function') {
                     window.PersonalizedRoadmapEngine.syncToeicCredits();
                 }

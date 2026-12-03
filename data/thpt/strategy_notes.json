@@ -1,0 +1,126 @@
+{
+  "version": "thpt-strategy-2026-v1",
+  "sources": [
+    "Ma trận Đề Chính Thức TN THPT 2025 (Mã 1101) — Phân tích 40 câu",
+    "Phong Tỏa Ngữ Pháp Tiếng Anh — Chuyên đề Mệnh đề, Giả định, Song hành & Rút gọn"
+  ],
+  "examMatrix1101": {
+    "totalQuestions": 40,
+    "totalMinutes": 50,
+    "breakdown": [
+      {
+        "type": "announcement_cloze",
+        "label": "Đục lỗ 1 (Thông báo)",
+        "count": 6,
+        "topics": [
+          "Đại từ quan hệ",
+          "Rút gọn MĐQH",
+          "Từ loại",
+          "Cụm ĐT (Phrasal)",
+          "Lượng từ / Cụm từ chỉ số lượng",
+          "Nghĩa của từ"
+        ]
+      },
+      {
+        "type": "leaflet_cloze",
+        "label": "Đục lỗ 2 (Tờ rơi)",
+        "count": 6,
+        "topics": [
+          "Giới từ",
+          "Liên từ - từ nối",
+          "Trật tự từ (OSASCOMP / Cụm N)",
+          "Lượng từ",
+          "Từ vựng B2–C1",
+          "Thành ngữ (Idioms)"
+        ]
+      },
+      {
+        "type": "arrangement",
+        "label": "Sắp xếp a–e",
+        "count": 5,
+        "topics": [
+          "2 Hội thoại (3 lượt)",
+          "1 Lá thư (5 câu)",
+          "2 Đoạn văn mạch logic (5 câu)"
+        ]
+      },
+      {
+        "type": "information_filling",
+        "label": "Đọc điền mệnh đề (5 câu)",
+        "count": 5,
+        "topics": [
+          "2 Cấu trúc song hành / Mệnh đề phân từ",
+          "1 Các loại mệnh đề (N/Adj/Adv)",
+          "1 Nghĩa câu – So sánh",
+          "1 Phối hợp & Liên kết đoạn"
+        ]
+      },
+      {
+        "type": "reading_8_10",
+        "label": "Đọc hiểu (8 + 10 câu)",
+        "count": 18,
+        "topics": [
+          "2 NOT MENTIONED",
+          "2 Đồng nghĩa / 1 Trái nghĩa",
+          "2 Quy chiếu đại từ",
+          "2 Paraphrase câu",
+          "1 TRUE / NOT TRUE",
+          "2 Định vị đoạn văn",
+          "1 Chèn câu [I–IV]",
+          "1 Mục đích/Chức năng",
+          "2 Tóm tắt ý chính",
+          "1 Suy luận (Inference)",
+          "1 Chi tiết cụ thể"
+        ]
+      }
+    ]
+  },
+  "byQuestionType": {
+    "announcement_cloze": {
+      "title": "Chiến thuật Đục lỗ Thông báo (6 câu · 2.5 phút)",
+      "tips": [
+        "Từ loại: Kiểm tra trước/sau chỗ trống (tobe + Adj, V + Adv, Tri giác/Look/Seem/Remain + Adj, Mạo từ/Sở hữu/Giới từ + N, giữa 2 động từ dùng Adv).",
+        "Rút gọn MĐQH: Khi câu đã có 1 động từ chính và KHÔNG có liên từ -> chỗ trống là rút gọn: To-V (sau the first/last/only/so sánh nhất), P2 (bị động), V-ing (chủ động có tân ngữ).",
+        "MĐQH: Không dùng \"that\" sau dấu phẩy hoặc sau giới từ; \"whose + N\" thay cho sở hữu bất kể người/vật."
+      ]
+    },
+    "leaflet_cloze": {
+      "title": "Chiến thuật Đục lỗ Tờ rơi (6 câu · 2.5 phút)",
+      "tips": [
+        "Trật tự cụm N: Tìm danh từ trung tâm đứng cuối, rồi đặt Tính từ miêu tả trước danh từ phụ (VD: long plane journey, sustainable wood products).",
+        "Lượng từ: other + N nhiều/không đếm được; another + N ít; others/the others đứng một mình làm đại từ; most + N vs most of + the/my + N.",
+        "Liên từ & Từ nối: Phân biệt 2 nhóm — nhóm + Mệnh đề (Although/Though/While/Because) vs nhóm + Cụm N/V-ing (Despite/In spite of/Because of/Due to)."
+      ]
+    },
+    "arrangement": {
+      "title": "Chiến thuật Sắp xếp a–e (5 câu · 5 phút)",
+      "tips": [
+        "Hội thoại: Tìm câu chào/hỏi mở màn không chứa đại từ quy chiếu lơ lửng (this/that/it/they) rồi bám cặp Hỏi–Đáp.",
+        "Lá thư: Mở thư (Hi/Dear + cảm ơn/lí do viết thư) -> triển khai chi tiết -> kết thư (Looking forward / Best / Let me know).",
+        "Đoạn văn: Tìm câu chủ đề khái quát nhất -> bám từ nối chuyển tiếp (First/Additionally/However -> Therefore/In summary)."
+      ]
+    },
+    "information_filling": {
+      "title": "Chiến thuật Điền Mệnh đề 5 câu (7 phút)",
+      "tips": [
+        "Quy tắc vàng Phong Tỏa: Hai mệnh đề đơn KHÔNG được nối với nhau bằng dấu phẩy đơn thuần — bắt buộc dùng liên từ hoặc mệnh đề rút gọn.",
+        "Nếu vế đầu khuyết chủ ngữ mở bằng V-ing / P2 / Having P2 rồi đến dấu phẩy -> chỗ trống ngay sau dấu phẩy BẮT BUỘC mở bằng đúng Chủ ngữ thực hiện hành động đó.",
+        "Soát phép song hành khi gặp and/or/but: V-to-V với to-V, danh từ với danh từ, mệnh đề với mệnh đề."
+      ]
+    },
+    "reading_8": {
+      "title": "Chiến thuật Đọc hiểu 8 câu (12 phút)",
+      "tips": [
+        "Làm theo thứ tự dễ -> khó: Quy chiếu (it/they/which) -> Từ vựng đồng/trái nghĩa -> Chi tiết/NOT MENTIONED -> Paraphrase câu -> Ý chính toàn bài.",
+        "Câu NOT MENTIONED / TRUE: Khoanh 3 đáp án có từ khóa xuất hiện trực tiếp trong đoạn rồi đối chiếu ngược xem chi tiết nào bị đảo nghĩa hoặc không nhắc tới."
+      ]
+    },
+    "reading_10": {
+      "title": "Chiến thuật Đọc sâu 10 câu C1–C2 (21 phút)",
+      "tips": [
+        "Câu chèn [I][II][III][IV]: Đọc kỹ câu liền trước & liền sau từng khe; kiểm tra đại từ quy chiếu (This/Such/These) và trạng từ nối (However/Consequently) khớp 2 chiều.",
+        "Câu Paraphrase & Inference: Tuyệt đối không chọn đáp án suy diễn quá phạm vi bằng chứng bài đọc hoặc đánh tráo điều kiện tuyệt đối (always/only/all)."
+      ]
+    }
+  }
+}

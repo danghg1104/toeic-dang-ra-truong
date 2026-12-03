@@ -1,0 +1,1330 @@
+{
+  "examId": "thpt-2026-71",
+  "title": "Bộ Đề Thi Nâng Cao B2–C2 THPT 2026 — Đề Thi Thử Số 13",
+  "year": 2026,
+  "sourceType": "bo_minh_hoa",
+  "pool": "mock",
+  "difficultyBand": "hard",
+  "durationMinutes": 50,
+  "totalQuestions": 40,
+  "fingerprint": "c6db3bf49f0c",
+  "sections": [
+    {
+      "sectionId": "s1-announcement_cloze",
+      "questionType": "announcement_cloze",
+      "questionRange": [
+        1,
+        6
+      ],
+      "instruction": "Read the following article and mark the letter A, B, C or D, or D to indicate the correct option that best fits each of the numbered blanks from 1 to 6.",
+      "passageText": "Ho Chi Minh City is being reimagined by policy-makers and “=\nindustry leaders as a locus of convalescence and preventive care, ~~\na city where wellness itineraries intersect with advanced medicine\nand urban culture. With world-class clinicians, modern hospitals,\nand a reputation for value, the metropolis now offers (1) ______ specialised services ranging from IVF and reconstructive dentistry\nto integrative therapies. Many providers advertise international\naccreditation and invest in interpreter teams, yet true competitiveness depends on institutional (2) ______ rather than marketing gloss.\n\nAlthough the city (3) ______ steadily climbing visitor numbers for health-related stays,\nCapacity remains underutilised. For wellness to be more than a slogan, products must be\ngenuinely (4) ______ — bundling evidence-based treatments with restorative experiences, from\nlow-noise recovery hotels to curated green corridors. Partnerships, (5) ______ hospitals\ncoordinate with tour operators and fintech gateways, can address pain points like payment\nfrictions and cross-border insurance. The broader ambition is to (6) ______ dormant demand by\naligning visa flexibility, workforce proficiency, and service reliability around quality, not price alone.\n\n(Adapted from Viet Nam News, “Healing horizons as HCM City eyes wellness wave”, 2025)",
+      "passageVi": "Thành phố Hồ Chí Minh đang được các nhà hoạch định chính sách và các nhà lãnh đạo ngành tái định hình như một trung tâm dưỡng bệnh và chăm sóc dự phòng, một thành phố nơi các hành trình chăm sóc sức khỏe giao thoa với y học tiên tiến và văn hóa đô thị. Với các bác sĩ đẳng cấp quốc tế, bệnh viện hiện đại và danh tiếng về giá trị, đô thị này hiện cung cấp rất nhiều dich vụ chuyên biệt, từ thụ tỉnh trong ống nghiệm và nha khoa tái tạo đến các liệu pháp tích hợp. Nhiều nhà cung cấp quảng bá chứng nhận quốc tế và đầu tư vào đội ngũ phiên dịch, nhưng sức cạnh tranh thực sự phụ thuộc vào khả năng chống chịu Mặc dù thành phố đã ghi nhận số lượng khách đến lưu trú vì mục đích y tế ngày càng tăng, nhưng công suất vẫn chưa được khai thác hết. Để chăm sóc sức khỏe không chỉ là một khẩu hiệu, các sản phẩm phải thực sự toàn diện - kết hợp các phương pháp điều tri dựa trên bang chứng với những trai nghiệm phục hồi, từ khách sạn yên tinh cho quá trình Các quan hệ hợp tác, nơi bệnh viện phối hợp với các công ty lữ hành và cổng thanh toán số, có thể giải quyết những vấn đề nan giải như sự cố trong thanh toán và bảo hiểm xuyên biên giới. Tham vọng rộng lớn hơn là khai thác nguồn cầu tiềm ẩn bằng cách điều chỉnh sự linh hoạt của thị thực, năng lực của lực",
+      "questions": [
+        {
+          "num": 1,
+          "stem": "",
+          "options": [
+            "a multitude of",
+            "much of",
+            "a little of",
+            "few"
+          ],
+          "answerIndex": 0,
+          "subSkill": "word_order_or_collocation",
+          "evidenceQuote": "With world-class clinicians, modern hospitals, and a reputation for value, the metropolis now offers (1) ______ specialised services ranging from IVF and reconstructive dentistry to integrative therapies.",
+          "explanationVi": "Đáp án đúng là A. multitude of. Cụm “offers a multitude of specialised services” miêu tả chính xác ý “cung cấp rất nhiều dịch vụ chuyên biệt”. Đây là cụm từ chuẩn và phù hợp với ngữ cảnh nói về sự đa dạng dịch vụ y tế. Phương án B “much of” thường đi với danh từ không đếm được (much of the money, much of the time), không phù hợp với “specialised services” (danh từ đếm được số nhiều). Phương án C “a little of” chỉ số lượng nhỏ, lại dùng với danh từ không đếm được, nên sai cả về ngữ pháp và ngữ nghĩa. Phương án D “few” nghĩa là “ít, hầu như không có”, mang nghĩa phủ định, trái với ý tác giả muốn nhấn mạnh sự đa dạng dịch vụ.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Bẫy word_order_or_collocation",
+              "noteVi": "B (much of) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy word_order_or_collocation",
+              "noteVi": "C (a little of) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_order_or_collocation",
+              "noteVi": "D (few) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 2,
+          "stem": "",
+          "options": [
+            "resilience",
+            "resilient",
+            "resile",
+            "resiliency"
+          ],
+          "answerIndex": 0,
+          "subSkill": "word_formation",
+          "evidenceQuote": "Many providers advertise international accreditation and invest in interpreter teams, yet true competitiveness depends on institutional (2) ______ rather than marketing gloss.",
+          "explanationVi": "Đáp án đúng là A. resilience. Câu “true competitiveness depends on institutional resilience” mang nghĩa “sức cạnh tranh thực sự phụ thuộc vào khả năng chồng chịu, bên bi của tô chức”. Danh từ “resilience” hợp ngữ cảnh khi bàn về năng lực nội tại của hệ thông y tế. Phương án B “resilient” là tính từ, không phù hợp vì cần một danh từ sau “institutional”. Phương án C “resile” là động từ hiếm dùng, nghĩa là “thoái lui, rút lại”, hoàn toàn không khớp ngữ cảnh. Phương án D “resiliency” cũng là danh từ nhưng it được dùng trong văn phong học thuật, đặc biệt ở Anh-Anh. Trong văn báo chí hàn lâm, “resilience” được ưu tiên.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "B (resilient): kiên cường, có khả năng phục hồi nhanh"
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy word_formation",
+              "noteVi": "C (resile) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_formation",
+              "noteVi": "D (resiliency) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 3,
+          "stem": "",
+          "options": [
+            "has reported",
+            "reported",
+            "is reporting",
+            "had reported"
+          ],
+          "answerIndex": 0,
+          "subSkill": "verb_tense_or_reduced",
+          "evidenceQuote": "Although the city (3) ______ steadily climbing visitor numbers for health-related stays, Capacity remains underutilised.",
+          "explanationVi": "Đáp án đúng là A. has reported. Đoạn văn nói về tình trạng hiện tại (“Although the city has reported steadily climbing visitor numbers...”), thì hiện tại hoàn thành phù hợp để nhấn mạnh kết quả kéo dài đến nay. Phương án B “reported” ở thì quá khứ đơn, thiếu tính liên tục và không nhấn mạnh mối liên hệ với hiện tại. Phương án C “is reporting” diễn đạt hành động đang diễn ra, nhưng ở đây có thể nhấn mạnh xu hướng đã có từ trước và vẫn còn, không phải một hành động nhất thời. Phương án D “had reported” (quá khứ hoàn thành) chỉ thích hợp khi so sánh với một mốc quá khứ khác, không phù hợp ngữ cảnh.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Bẫy verb_tense_or_reduced",
+              "noteVi": "B (reported) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy verb_tense_or_reduced",
+              "noteVi": "C (is reporting) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy verb_tense_or_reduced",
+              "noteVi": "D (had reported) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 4,
+          "stem": "",
+          "options": [
+            "holistic",
+            "palliative",
+            "perfunctory",
+            "derivative"
+          ],
+          "answerIndex": 0,
+          "subSkill": "word_choice",
+          "evidenceQuote": "For wellness to be more than a slogan, products must be genuinely (4) ______ — bundling evidence-based treatments with restorative experiences, from low-noise recovery hotels to curated green corridors.",
+          "explanationVi": "Đáp án đúng là A. holistic. “Products must be genuinely holistic” tức là “sản phẩm phải toàn điện, gan kết trị liệu băng chứng với trải nghiệm phục hôi”. Từ “holistic” thường dùng trong ngữ cảnh y tế và chăm sóc sức khỏe, rất chuẩn xác. Phương án B “palliative” nghĩa là “giảm nhẹ, tạm thời”, thường dùng cho chăm sóc cuối đời, không phù hợp khi nói đến trải nghiệm phục hôi toàn diện. Phương án C “perfunctory” nghĩa là “qua loa, hời hot”, mang sac thái tiêu cực, trái ý đoạn văn. Phương án D “derivative” nghĩa là “sao chép, không độc đáo”, cũng mang nghĩa xấu, không khớp.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "B (palliative): chăm sóc giảm nhẹ làm dịu cơn đau và nâng chất lượng sống"
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy word_choice",
+              "noteVi": "C (perfunctory) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "D (derivative): công cụ tài chính phái sinh bảo hiểm"
+            }
+          ]
+        },
+        {
+          "num": 5,
+          "stem": "",
+          "options": [
+            "in which",
+            "whose",
+            "where",
+            "that"
+          ],
+          "answerIndex": 2,
+          "subSkill": "word_choice",
+          "evidenceQuote": "Partnerships, (5) ______ hospitals coordinate with tour operators and fintech gateways, can address pain points like payment frictions and cross-border insurance.",
+          "explanationVi": "Đáp án đúng là C. where. Câu “Partnerships, where hospitals coordinate with tour operators and fintech gateways...” có nghĩa “các quan hệ hợp tác, trong đó bệnh viện phối hợp với công ty du lịch và công thanh toán...”. “Where” phù hợp để chỉ bối cảnh của sự hợp tác. Phương án A “in which” cũng có thể dùng nhưng làm câu kém tự nhiên hơn, vì chủ ngữ chính là “partnerships” (loại quan hệ) vốn thường đi với “where”. Phương án B “whose” chỉ sở hữu, không phù hợp. Phương án D “that” dùng cho mệnh đề quan hệ xác định, nhưng câu này mang tính Giải thích (non-defining), nên “that” sai.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy word_choice",
+              "noteVi": "A (in which) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy word_choice",
+              "noteVi": "B (whose) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "D (that): kia, người kia"
+            }
+          ]
+        },
+        {
+          "num": 6,
+          "stem": "",
+          "options": [
+            "tap into",
+            "gloss over",
+            "play down",
+            "phase out"
+          ],
+          "answerIndex": 0,
+          "subSkill": "phrasal_or_collocation",
+          "evidenceQuote": "The broader ambition is to (6) ______ dormant demand by aligning visa flexibility, workforce proficiency, and service reliability around quality, not price alone.",
+          "explanationVi": "Đáp án đúng là A. tap into. Cụm “to tap into dormant demand” nghĩa là “khai thác nguồn nhu cầu잠재적”. Đây là cụm động từ chuẩn trong kinh tế và marketing. Phương án B “gloss over” nghĩa là “làm qua lướt, che đậy vấn đề”, không liên quan đến bồi cảnh khai thác nhu cầu. Phương án C “play down” nghĩa là “giảm nhẹ, xem nhẹ”. cũng sai. Phương án D “phase out” nghĩa là “loại bỏ hoàn toàn”, trái ngược hoàn toàn với ý “khai thác nhu cầu”.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Bẫy phrasal_or_collocation",
+              "noteVi": "B (gloss over) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy phrasal_or_collocation",
+              "noteVi": "C (play down) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy phrasal_or_collocation",
+              "noteVi": "D (phase out) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sectionId": "s2-leaflet_cloze",
+      "questionType": "leaflet_cloze",
+      "questionRange": [
+        7,
+        12
+      ],
+      "instruction": "Read the following article and mark the letter A, B, C or D, or D to indicate the correct option that best fits each of the numbered blanks from 7 to 12.",
+      "passageText": "Praising the depth of inter-parliamentary ties, leaders in Hanoi and Vientiane framed\nlegislative cooperation as a strategic scaffold for broader state-to-state relations. (7) ______ ,\nboth sides outlined tools to synchronise oversight, exchange drafting expertise, and align scrutiny\nof flagship projects (8) ______ regional standards. They also underlined that institutional\nlearning must be distributed so that (9) ______ committee internalises comparative practice\nrather than siloing know-how in small liaison teams.\n\nSymbolism matters too: the presence of high-ranking delegations affirmed a living, not\nceremonial, partnership. Future work will require a (10) ______ framework to evaluate budget\ntransparency and project delivery, alongside (11) ______ commitments to protect citizens’\nrights during reform. Archiving shared experience in a co-authored volume is intended to deepen\npublic understanding while reinforcing parliamentary (12) ______ as the moral centre of\nbilateral cooperation.\n\n(Adapted from Viet Nam News, “Vietnamese parliament pledges to stand side by side with Lao\ncounterpart’, 2025)",
+      "passageVi": "Ca ngợi chiều sâu của các mối quan hệ liên nghị viện, các nhà lãnh đạo ở Hà Nội và Viêng Chăn đã xem hợp tác lập pháp như một khung chiến lược cho quan hệ nhà nước với nhà nước rộng lớn hơn. Theo đó, cả hai bên đã nêu ra các công cụ để đồng bộ hóa giám sát, trao đổi chuyên môn soạn thảo và đối chiếu sự giám sát các dự án trọng điểm với các chuẩn mực khu vực. Họ cũng nhấn mạnh rang việc học tập thé chế phải được phân bổ để mỗi ủy ban tiếp thu thực tiễn so sánh thay vì cô lập kiến thức trong các nhóm liên lạc nhỏ. Biểu tượng cũng quan trọng: sự hiện diện của các phái đoàn cấp cao khẳng định một mối quan hệ sống động chứ không chỉ mang tính nghi lễ. Công việc trong tương lai sẽ đòi hỏi một khuôn khổ đánh giá lập pháp so sánh nghiêm ngặt để đánh giá tính minh bạch ngân sách và việc thực hiện dự án, cùng với các cam kết tương hỗ nhằm bảo vệ quyền công dân trong quá trình cải cách. Việc lưu trữ kinh nghiệm chung trong một ấn phẩm đồng tác giả nhằm mục đích nâng cao sự hiểu biết của công chúng đồng thời củng cố vai trò giám sát của nghị viện như trung tâm đạo lý trong hợp tác",
+      "questions": [
+        {
+          "num": 7,
+          "stem": "",
+          "options": [
+            "Nevertheless",
+            "Accordingly",
+            "Meanwhile",
+            "Conversely"
+          ],
+          "answerIndex": 1,
+          "subSkill": "word_choice",
+          "evidenceQuote": "(7) ______ , both sides outlined tools to synchronise oversight, exchange drafting expertise, and align scrutiny of flagship projects (8) ______ regional standards.",
+          "explanationVi": "Đáp án đúng là B. Accordingly. Trong ngữ cảnh, câu trước nói về việc “cố vấn chiêu sâu trong quan hệ liên hệ viện”, và câu sau “cả hai bên đã đưa ra công cụ đề đồng bộ hóa giám sát...”. Đây là mỗi quan hệ nguyên nhân - kết quả: vì quan hệ sâu sắc, nên cả hai bên hành động theo. “Accordingly” nghĩa là “theo đó, vì vậy” diễn đạt đúng. Phương án A “Nevertheless” (tuy nhiên) mang nghĩa đối lập, trái với ngữ cảnh đồng thuận. Phương án C “Meanwhile” (trong khi đó) chỉ sự song song thời gian, không thể hiện quan hệ logic nguyên nhân - kết quả. Phương án D “Conversely” (ngược lại) hoàn toàn không phù hợp vì ngữ cảnh không có sự đối lập.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "A (Nevertheless): tuy nhiên, dẫu vậy"
+            },
+            {
+              "idx": 2,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "C (Meanwhile): trong lúc đó"
+            },
+            {
+              "idx": 3,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "D (Conversely): ngược lại, trái lại"
+            }
+          ]
+        },
+        {
+          "num": 8,
+          "stem": "",
+          "options": [
+            "at",
+            "with",
+            "against",
+            "to"
+          ],
+          "answerIndex": 2,
+          "subSkill": "preposition",
+          "evidenceQuote": "(7) ______ , both sides outlined tools to synchronise oversight, exchange drafting expertise, and align scrutiny of flagship projects (8) ______ regional standards.",
+          "explanationVi": "Đáp án đúng là C. against. Cụm “align scrutiny of flagship projects against regional standards” là cách diễn đạt chuẩn trong chính trị - hành chính: đối chiếu / so sánh sự giám sát các dự án trọng điểm với các chuẩn mực khu vực. Phương án A “at” không tạo thành cụm đúng ngữ pháp ở đây. Phương án B “with” thường dùng khi kết hợp hoặc đồng hành, nhưng khi nói đến đối chiếu chuẩn mực, “against” chuẩn xác hơn. Phương án D “to” không tự nhiên và sai kết hợp trong ngữ cảnh này.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy preposition",
+              "noteVi": "A (at) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy preposition",
+              "noteVi": "B (with) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy preposition",
+              "noteVi": "D (to) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 9,
+          "stem": "",
+          "options": [
+            "much",
+            "several",
+            "each",
+            "every of"
+          ],
+          "answerIndex": 2,
+          "subSkill": "word_choice",
+          "evidenceQuote": "They also underlined that institutional learning must be distributed so that (9) ______ committee internalises comparative practice rather than siloing know-how in small liaison teams.",
+          "explanationVi": "Đáp án đúng là C. each. Câu “so that each committee internalises comparative practice” nghĩa là “mỗi ủy ban đều tiếp thu kinh nghiệm so sánh”. Đây là cách dùng chính xác và hợp ngữ cảnh. Phương án A “much” đi với danh từ không đếm được, không phù hợp với “committee”. Phương án B “several” chỉ số lượng nhiều, nhưng nếu dùng sẽ sai ngữ nghĩa: “several committee” cũng sai ngữ pháp (phải là several committees). Phương án D “every of” là cấu trúc sai (không tồn tại “every of”), nên không thể dùng.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy word_choice",
+              "noteVi": "A (much) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy word_choice",
+              "noteVi": "B (several) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_choice",
+              "noteVi": "D (every of) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 10,
+          "stem": "",
+          "options": [
+            "rigorous comparative legislative-assessment",
+            "legislative-assessment rigorous comparative",
+            "comparative rigorous legislative-assessment",
+            "legislative-assessment comparative rigorous"
+          ],
+          "answerIndex": 0,
+          "subSkill": "word_order_or_collocation",
+          "evidenceQuote": "Future work will require a (10) ______ framework to evaluate budget transparency and project delivery, alongside (11) ______ commitments to protect citizens’ rights during reform.",
+          "explanationVi": "Đáp án đúng là A. rigorous comparative legislative assessment. Cầu trúc đúng trong tiếng Anh là “tính từ + tính từ + danh từ chính”. Ở đây “assessmenf” là danh từ chính, được bỗ nghĩa bởi “legislative” (thuộc về lập pháp), “comparative” (so sánh), và “rigorous” (nghiêm ngặt). Trật tự tính từ trong tiếng Anh chuân là “opinion/quality — type — noun”. Do đó, “rigorous comparative legislative assessment” là chuẩn mực. Phương án B, C, D đều đảo trật tự không theo chuẩn tiếng Anh, nghe không tự nhiên và sai quy tac.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Bẫy word_order_or_collocation",
+              "noteVi": "B (legislative-assessment rigorous comparative) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy word_order_or_collocation",
+              "noteVi": "C (comparative rigorous legislative-assessment) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_order_or_collocation",
+              "noteVi": "D (legislative-assessment comparative rigorous) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 11,
+          "stem": "",
+          "options": [
+            "reciprocal",
+            "precarious",
+            "gratuitous",
+            "refractory"
+          ],
+          "answerIndex": 0,
+          "subSkill": "word_choice",
+          "evidenceQuote": "Future work will require a (10) ______ framework to evaluate budget transparency and project delivery, alongside (11) ______ commitments to protect citizens’ rights during reform.",
+          "explanationVi": "Đáp án đúng là A. reciprocal. Câu “alongside reciprocal commitments to protect citizens’ rights” nghĩa là “cùng với các cam kết mang tính hai chiều để bảo vệ quyền của công dân”. “Reciprocal” thể hiện tính hai chiều, phù hợp trong ngữ cảnh hợp tác song phương. Phương án B “precarious” nghĩa là “bấp bênh, không định”, trái ngữ cảnh tích cực. Phương án C “gratuitous” nghĩa là “vô cớ, không chính đáng”, hoàn toàn sai. Phương án D “refractory” nghĩa là “cứng đầu, khó bao”, không khớp.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Bẫy word_choice",
+              "noteVi": "B (precarious) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy word_choice",
+              "noteVi": "C (gratuitous) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_choice",
+              "noteVi": "D (refractory) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 12,
+          "stem": "",
+          "options": [
+            "solidarity",
+            "oversight",
+            "compliance",
+            "synergy"
+          ],
+          "answerIndex": 1,
+          "subSkill": "word_choice",
+          "evidenceQuote": "Archiving shared experience in a co-authored volume is intended to deepen public understanding while reinforcing parliamentary (12) ______ as the moral centre of bilateral cooperation.",
+          "explanationVi": "Đáp án đúng là B. oversight. Câu “reinforcing parliamentary oversight as the moral centre of bilateral cooperation” nghĩa là “củng cố vai trò giám sát của nghị viện như trung tâm đạo lý trong hợp tác song phương”. “Oversight” là từ chuyên ngành chuẩn xác trong nghị viện, chỉ chức năng giám sát. Phương án A “solidarity” (đoàn kết) thiên về cảm xúc, không đúng chức năng nghị viện. Phương án C “compliance” (tuân thủ) nói về sự làm theo, không thể hiện vai trò chủ động của nghị viện. Phương án D “synergy” (hiệu ứng hiệp lực) phù hợp khi nói về hợp tác, nhưng ở đây nhấn mạnh vai trò giám sát, nên không chính xác.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "A (solidarity): tinh thần đoàn kết"
+            },
+            {
+              "idx": 2,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "C (compliance): sự tuân thủ quy định"
+            },
+            {
+              "idx": 3,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "D (synergy): sự hợp lực cộng hưởng sức mạnh"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sectionId": "s3-arrangement",
+      "questionType": "arrangement",
+      "questionRange": [
+        13,
+        17
+      ],
+      "instruction": "Mark the letter A, B, C or D to indicate the best arrangement of utterances or sentences to make a meaningful exchange or text in each of the following questions from 13 to 17.",
+      "passageText": "",
+      "questions": [
+        {
+          "num": 13,
+          "stem": "a. Left to metastasise online, conspiratorial claims about “rigged counts” corrode\nnot only a candidate’s fortunes but the electorate’s trust in the ballot itself.\nb. Platforms, publishers, and regulators therefore face a paradox: over-moderate\nand you chill legitimate critique; under-moderate and you incubate civic nihilism.\nc. Authoritarian actors have long instrumentalised disinformation to launder sham\nelections as genuine victories, while democracies struggle to inoculate publics\nwithout curbing speech.\nd. Case studies from Zimbabwe, Serbia, and South Africa show coordinated\nsmears against observers and officials, especially women in visible roles, to\ndelegitimise institutions.\ne. Sustained media-literacy campaigns and transparent audit mechanisms can\nraise the cost of fabrication without licensing censorship by another name.\n(Adapted from Freedom House, “Freedom on the Net 2024 (Booklet)”)",
+          "options": [
+            "a-d-c-—b-e",
+            "d-c-a-e-b",
+            "c-d-a-b-e",
+            "b-a-c-d-e"
+          ],
+          "answerIndex": 2,
+          "subSkill": "dialogue_order",
+          "evidenceQuote": "",
+          "explanationVi": "Đáp án đúng là C (c - d— a — b — e). Câu c mở đầu hợp lý vì nó nêu bức tranh tổng quan: các chế độ độc tài đã lâu nay lợi dụng thông tin sai lệch, còn dân chủ thì loay hoay cân bằng tự do ngôn luận. Tiếp đến là câu d, đưa ra bằng chứng cụ thể từ Zimbabwe, Serbia và Nam Phi để minh họa cho luận điểm ở câu c. Sau đó là câu a, thu gom lại vấn đề: những cáo buộc gian lận bầu cử trực tuyến làm xói mòn niêm tin cử tri. Tiếp theo, câu b đặt ra nghịch lý đối với các nền tảng và nhà quản lý: kiểm duyệt quá nhiều cản trở, quá ít thì nuôi dưỡng hoài nghi. Cuối cùng, câu e đưa ra giải pháp: nâng cao hiệu biết truyền thông và minh bạch kiểm toán. Phương án A sai vì sắp xếp a lên đầu làm đoạn văn thiếu bối cảnh, nhảy ngay vào chi tiết.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "A đặt 'a.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            },
+            {
+              "idx": 1,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "B đặt 'd.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "D đặt 'b.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            }
+          ]
+        },
+        {
+          "num": 14,
+          "stem": "a. John: Labeling contentious posts as ‘harmful’ at the first whiff of controversy\nincentivises self-censorship.\nb. John: Design guardrails, yes; but they must be appealable and view-point\nneutral, or else legitimacy collapses.\nc. Kim: Yet, without targeted friction — rate limits, context boxes — bad-faith actors\nswamp the discourse.\n(Adapted from Freedom House, “Freedom on the Net 2024 (Booklet)”)",
+          "options": [
+            "a-—b-c",
+            "b-a-c",
+            "c-a-b",
+            "a-c-—b"
+          ],
+          "answerIndex": 3,
+          "subSkill": "dialogue_order",
+          "evidenceQuote": "",
+          "explanationVi": "Đáp án đúng là D (a—c — b). Câu a của John mở đầu, nêu quan ngại rằng việc gắn nhãn bài viết “gây hai” quá sớm sẽ dẫn đến tự kiểm duyệt. Kim (c) phán bác ngay: nếu không có biện pháp can thiệp (friction) thì những kẻ xấu sẽ chiếm lĩnh diễn đàn. John (b) sau đó nhượng bộ một phần: đồng ý với biện pháp bảo vệ, nhưng nhấn mạnh cân bằng công bằng và có cơ chế kháng nghị. Trình tự này phản ánh nhịp đôi thoại tự nhiên: đưa ý kiến — phán biện — cân bằng. Phương án A sai vì sau a lại đến b, khiến cuộc hội thoại thành độc thoại của John, chưa có phán biện từ Kim. Phương án B sai vì đặt b lên trước, mất tính liên mạch của lập luận. Phương án C sai vì dé Kim nói trước, thiểu số dân nhập của John.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Đứt mạch liên kết",
+              "noteVi": "A đảo sai trật tự chuyển ý sau câu 'a'."
+            },
+            {
+              "idx": 1,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "B đặt 'b.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "C đặt 'c.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            }
+          ]
+        },
+        {
+          "num": 15,
+          "stem": "a. Henry: Europe’s comfort with post-Cold-War complacency ended in February\n2022; strategy must now be capabilities-first.\nb. Jack: Capabilities without coalitions fail — minilaterals with non-EU partners will\ndetermine deterrence credibility.\nc. Henry: Agreed, and defence industrial policy needs sequencing: munitions now,\nadvanced platforms later, resilience throughout.\nd. Jack: And political bandwidth? A fragmented Parliament could still pass what’s\nvital if issue-linkage is deft.\ne. Henry: “Then we anchor transatlantic ties while hedging for volatility — both/and,\nnot either/or.”\n(Adapted from European Policy Centre, “EPC Outlook 2025 — Five\nnumbers to watch’)",
+          "options": [
+            "a-b-c-—d-e",
+            "b-a-c-d-e",
+            "a-c-—b-d-e",
+            "a-b-d-c-e"
+          ],
+          "answerIndex": 0,
+          "subSkill": "dialogue_order",
+          "evidenceQuote": "",
+          "explanationVi": "Đáp án đúng là A (a— b— c —d—e). Câu a của Henry mở dau bang mốc 2022, khang định chiến lược châu Âu phải dựa vào năng lực. Jack (b) đáp lại: năng lực mà không có liên minh thì không hiệu quả. Henry (c) tiếp tục phát triên, nhấn mạnh chính sách công nghiệp quốc phòng cân có thứ tự ưu tiên. Jack (đ) lại bố sung khó khăn về chính trị, nhấn mạnh Nghị viện phân mảnh vẫn có thê hành động néu khéo léo. Cuối cing, Henry (e) kết luận băng cách khẳng định vai trò song song của quan hệ xuyên Đại Tây Dương và sự chuẩn bị trước biến động. Phương án B sai vì mở dau bang b làm mất tính mốc thời gian và nên tang ở câu a. Phương án C sai vi a — c — b làm cho mạch đối thoại đảo lộn, Henry nói liên tiếp mà thiếu sự xen kẽ của Jack. Phương án D sai vì đặt d l",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "B đặt 'b.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            },
+            {
+              "idx": 2,
+              "tag": "Đứt mạch liên kết",
+              "noteVi": "C đảo sai trật tự chuyển ý sau câu 'a'."
+            },
+            {
+              "idx": 3,
+              "tag": "Đứt mạch liên kết",
+              "noteVi": "D đảo sai trật tự chuyển ý sau câu 'a'."
+            }
+          ]
+        },
+        {
+          "num": 16,
+          "stem": "a. The Union cannot afford another half-decade of procedural quarrels while a\nrevanchist neighbour tests its perimeter daily.\nb. Hence the Commission should table a compact linking defence spending\nbenchmarks to single-market incentives for dual-use innovation.\nc. Member states retain democratic discretion, but opt-ins must translate into\ndeployable forces, not communiqués.\nd. Europe's citizens, having paid dearly, expect competence: supply chains filled,\narsenals replenished, alliances renewed.\ne. If 2025 is decisive, then budgets, mandates, and industrial policy must converge\nat speed.\n(Adapted from European Policy Centre, “EPC Outlook 2025 — Five\nnumbers to watch’)",
+          "options": [
+            "d-a-e-b-c",
+            "a-d-e-c-b",
+            "e-a-d-b-c",
+            "a-d-e-b-c"
+          ],
+          "answerIndex": 3,
+          "subSkill": "dialogue_order",
+          "evidenceQuote": "",
+          "explanationVi": "Đáp án đúng là D (a — d — e —b — e). Câu a mở đâu hợp lý: EU không thê tiếp tục tranh cãi thủ tục khi láng giêng phục thù đang gây sức ép. Tiếp theo là d, nhấn mạnh sự mong đợi của công dan về năng lực quản lý. Câu e tiếp tục: năm 2025 là thời khắc quyết định, cân thống nhất ngân sách và chính sách công nghiệp. Sau đó b đưa ra dé xuất cụ thê từ Ủy ban: gắn chi tiêu quốc phòng với động lực thị trường. Cuối cùng là c, khang định quyền tự chủ của các quốc gia nhưng nhấn mạnh opt-in phải biến thành lực lượng thực tê. Phương án A sai vì mở dau băng d, đặt sự kỳ vọng của công dân lên trước bối cảnh chiến lược. Phương án B sai vì sắp xếp e sau a rồi đến d, khiến luận điểm mat sự nhịp nhàng (nói kế hoạch trước rôi mới quay lại mong đợi). Phương án",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "A đặt 'd.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            },
+            {
+              "idx": 1,
+              "tag": "Đứt mạch liên kết",
+              "noteVi": "B đảo sai trật tự chuyển ý sau câu 'a'."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "C đặt 'e.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            }
+          ]
+        },
+        {
+          "num": 17,
+          "stem": "a. Elsewhere, the Tigris-Euphrates illustrates zero-sum hydraulics: upstream dam\ncascades have throttled Iraq’s flows, while bilateral pacts — thin and partial — leave\nsystemic coordination elusive.\nb. The MENA region’s aridity, compounded by climate-driven droughts, turns water\nmanagement into geopolitics by other means.\nc. Without basin-wide, binding agreements that price scarcity and share risk during\nmulti-year droughts, unilateral operations will push rivers and aquifers past\necological thresholds.\nd. The Blue Nile dispute shows how hydropower ambitions and downstream\ndependence collide; absent conjunctive management, every dry year becomes a\ndiplomatic crisis.\ne. Quality is deteriorating alongside quantity: salinity, agricultural runoff, and\nuntreated effluent render surface supplies increasingly unusable without expensive\ntreatment.\n(Adapted from Carnegie Endowment, “The Looming Climate and Water\nCrisis in the Middle East and North Africa”)",
+          "options": [
+            "b-a-e-d-c",
+            "d-b-a-c-e",
+            "b-d-a-e-c",
+            "a-d-b-e-c"
+          ],
+          "answerIndex": 0,
+          "subSkill": "dialogue_order",
+          "evidenceQuote": "",
+          "explanationVi": "Đáp án đúng là A (b — a — e — đ— e). Câu b mở đâu đặt bối cảnh rộng: hạn hán và khô hạn biến quản lý nước thành vấn đề địa chính trị Tiếp theo a, đưa ví dụ Tigris-Euphrates với việc đập nước làm giảm lưu lượng. Sau đó e bô sung van đề chất lượng nước: nhiễm mặn, 6 nhiễm nông nghiệp, nước thải. Câu d tiếp tục với vi dụ Blue Nile, xung đột lợi ích thủy điện — nhu câu hạ lưu. Cuối cùng c khái quát giải pháp: can hiệp định ràng buộc, néu không hoạt động đơn phương sẽ vượt ngưỡng sinh thái. Phương án B sai vì mở dau bang d khiến đoạn thiêu bồi cảnh chung. Phương án C sai vì đặt d sau b, rồi mới đến a, làm vi du Nile chen ngang trước khi kết thúc ví dụ Tigris—Euphrates. Phương án D sai vì bat dau bang a, nhảy ngay vào ví dụ cụ thé mà chưa có phan",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "B đặt 'd.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            },
+            {
+              "idx": 2,
+              "tag": "Đứt mạch liên kết",
+              "noteVi": "C đảo sai trật tự chuyển ý sau câu 'b'."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "D đặt 'a.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sectionId": "s4-information_filling",
+      "questionType": "information_filling",
+      "questionRange": [
+        18,
+        22
+      ],
+      "instruction": "Read the following passage and mark the letter A, B, C or D, or D to indicate the correct option that best fits each of the numbered blanks from 18 to 22.",
+      "passageText": "Debates over high art and popular culture rarely proceed as if they were merely aesthetic\nskirmishes; rather, they rehearse deeper disputes about authority, pleasure, and the conditions\nunder which freedom might be felt. Adorno’s critique continues to unsettle contemporary media\ntheory precisely because it does not simply sneer at mass taste; it indicts a production logic that,\nby calibrating attention through repetition, induces compliance even where enjoyment is loudly\nproclaimed. Concert halls, museums, and streaming platforms alike become arenas in which\nautonomy is either protected or domesticated. In this light, the opposition between the “serious”\nand the “commercial” is less a taxonomy than a political economy of form. (18) ______ .\n\nTo insist that form bears moral weight is, for Adorno, to insist that artworks must be\nexperienced as internally coherent rather than as a sequence of detachable thrills. (19) ______ :\naudiences are trained to anticipate climactic “set-pieces” and vending-machine hooks, thereby\noutsourcing interpretation to formula. Hence the paradox: the more meticulously the industry\nguarantees satisfaction, the less room remains for uncertainty, frustration, and the slow labor of\nsense-making. Even high culture is not absolved; it may hide its own exclusions behind pieties\nabout refinement. (20) ______ , the social cost of admission — time, money, insulation from\nprecarity — means that access to aesthetic freedom is rationed. The argument thus refuses a\nnaive hierarchy. It asks instead whether a culture that confers pleasure without emancipating\nperception has (21) ______ .\n\nWere the boundary between elite and popular art anything but porous, the critique would\ncollapse. But genres bleed; symphonic minimalism borrows from club loops, blockbuster scores\nmimic late-Romantic swells, and avant-garde installations circulate as Instagram moments. Only\n(22) ______ can we evaluate whether such crossovers liberate attention or merely repackage\nconstraint.\n\n(Adapted from Aeon, “The culture industry: was Adorno right about pop?”)",
+      "passageVi": "Các cuộc tranh luận về nghệ thuật han lâm và văn hóa đại chúng hiếm khi diễn ra như những cuộc chạm trán thuần túy về thẩm mỹ; đúng hơn, chúng tái hiện những tranh cãi sâu xa hơn về quyền lực, khoái cảm và những điều kiện mà tự do có thể được cảm nhận. Phê phán của Adorno tiếp tục làm lý thuyết truyền thông đương đại bất an chính vì nó không đơn thuần chê bai thị hiếu đại chúng; mà nó buộc tội một logic sản xuất, vốn bằng cách hiệu chỉnh sự chú ý qua sự lặp lại, khiến con người tuân phục ngay cả khi niềm vui được công khai khẳng định. Phòng hòa nhạc, bảo tàng và các nền tang phát trực tuyến đều trở thành đấu trường nơi tính tự chủ được bảo vệ hoặc bị thuần hóa. Trong bối cảnh này, sự đối lập giữa “nghiêm túc” và “thương mại” ít mang tính phân loại hơn là một nén kinh tế chính trị của hình thức. Chỉ khi ta xem xét cách sự lặp lại được thương mại hóa chi phối việc lắng nghe, thì những nhãn quen thuộc mới bộc lộ hàm ý cưỡng chế của chúng. Việc khẳng định rằng hình thức mang trọng lượng đạo đức, theo Adorno, cũng đồng nghĩa với việc khẳng định rằng tác phẩm nghệ thuật phải được trải nghiệm như một chỉnh thể nội tại chặt chẽ, chứ không phải một chuỗi khoái cảm rời rac có thể tháo rời. Nếu thị trường đề cao những màn trình diễn rời rac — như thực tế nó vẫn làm - thì khả năng diễn giải sẽ bị suy giảm. Do đó xuất hiện nghịch lý: càng được bảo đảm thỏa mãn một cách tỉ mỉ bởi ngành công nghiệp, càng ít chỗ cho sự bất định, thất vọng và lao động chậm rãi của việc kiến tạo ý nghĩa. Ngay cả nghệ thuật hàn lâm cũng không được miễn trừ; nó có thể che giấu sự loại trừ của riêng mình sau những lời ca tụng về sự tỉnh tế. Hơn nữa, bởi vì khan giả, tất yếu, phải bù đắp cho sự khan hiếm bằng sự kiên nhẫn và gia thé. Do đó, lập luận này từ chối một hệ thống phân cấp ngây thơ. Thay vào đó, nó đặt câu hỏi liệu một nền văn hóa đem lại khoái cảm nhưng không giải phóng nhận thức có thực sự đạt được điều mà nó hứa hẹn chỉ trên danh thuật đại chúng không phải là ranh giới thẩm thấu, thi phê phán này sẽ sup đổ. Nhung các thể loại luôn hòa trộn; chủ nghĩa tối giản giao hưởng vay mượn từ vòng lặp câu lạc bộ, nhạc phim bom tấn bắt chước những dâng trào lang mạn muộn, và các tác phẩm sắp đặt tiên phong lại lưu hành như những khoảnh khắc trên Instagram. Chỉ thông qua những đánh giá theo từng trường hợp cu thể - nhiều trường hợp trong số đó mang tính lai ghép - thay vì lãng mạn hóa một trong hai cực, chúng ta mới có",
+      "questions": [
+        {
+          "num": 18,
+          "stem": "",
+          "options": [
+            "Only after we examined how commodified repetitions governs listening does the familiar labels disclose a coercive subtext.",
+            "Only when is examined how commodified repetition govern listenings do familiar labels disclose its coercive subtexts.",
+            "Not until we examine how commodified repetition governs listening do the familiar labels disclose their coercive subtext.",
+            "Not only when we are examined about commodified repetition governing listening the familiar labels disclosed their coercive subtext."
+          ],
+          "answerIndex": 2,
+          "subSkill": "clause_coherence",
+          "evidenceQuote": "Adorno’s critique continues to unsettle contemporary media theory precisely because it does not simply sneer at mass taste; it indicts a production logic that, by calibrating attention through repetition, induces compliance even where enjoy",
+          "explanationVi": "Đáp án đúng là C vì cấu trúc “Not until ... do ...” là cấu trúc đảo chuẩn mực, đề nhấn mạnh ý “Chỉ khi chúng ta xem xét ... thì những nhãn quen thuộc mới tiết lộ...”. Ở đây, ngữ pháp và nghĩa đều trôi chảy: “Not until we examine how commodified repetition governs listening do the familiar labels disclose their coercive subtext.” Các lựa chọn khác mắc lỗi ngữ pháp hoặc diễn đạt không tự nhiên. A sai vì “Only after we examined” là thì quá khứ, trong khi cả bài đang phân tích luận điểm ở thì hiện tại. B sai ở chỗ “when is examined ... govern listenings” sai cấu trúc và ngữ pháp. D sai vì “Not only when ... the familiar labels disclosed” vừa sai thì (quá khứ), vừa sai cấu trúc đảo.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "A (Only after we examined how commodified repetitions governs listening does the familiar labels disclose a coercive subtext.) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "B (Only when is examined how commodified repetition govern listenings do familiar labels disclose its coercive subtexts.) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "D (Not only when we are examined about commodified repetition governing listening the familiar labels disclosed their coercive subtext.) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 19,
+          "stem": "",
+          "options": [
+            "If the marketplace privileges modular spectacle — as indeed it did — interpretive agency had been attenuated.",
+            "Were the marketplace to privilege modular spectacle — as indeed it does — interpretive agency would be attenuated.",
+            "Should the marketplace have privileged modular spectacle, as indeed it does, so is interpretive agency attenuated.",
+            "If the marketplace were privileging modular spectacles — as indeed it do — interpretive agency is attenuating."
+          ],
+          "answerIndex": 1,
+          "subSkill": "adverbial_or_connector_clause",
+          "evidenceQuote": "(19) ______ : audiences are trained to anticipate climactic “set-pieces” and vending-machine hooks, thereby outsourcing interpretation to formula.",
+          "explanationVi": "Đáp án đúng là B vì cấu trúc điêu kiện giả định “Were ... to ..., ... would ...” là cấu trúc chuẩn ở mức học thuật C1-C2. Câu đây đủ: “Were the marketplace to privilege modular spectacle — as indeed it does — interpretive agency would be attenuated.” Điều này nhấn mạnh tính giả định nhưng đồng thời vẫn phán ánh thực tế (“as indeed it does”). A sai vì dùng quá khứ hoàn thành “had been attenuated” không phù hợp với ngữ cảnh hiện tại. C sai vì “Should the marketplace have privileged ... so is ...” vừa sai cấu trúc, vừa hời cung. D sai vì “If the marketplace were privileging ... as indeed it do...” chứa lỗi ngữ pháp (“do” thay vì “does”) và dùng hiện tại tiếp diễn không tự nhiên.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy adverbial_or_connector_clause",
+              "noteVi": "A (If the marketplace privileges modular spectacle — as indeed it did — interpretive agency had been attenuated.) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy adverbial_or_connector_clause",
+              "noteVi": "C (Should the marketplace have privileged modular spectacle, as indeed it does, so is interpretive agency attenuated.) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy adverbial_or_connector_clause",
+              "noteVi": "D (If the marketplace were privileging modular spectacles — as indeed it do — interpretive agency is attenuating.) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 20,
+          "stem": "",
+          "options": [
+            "moreover; for patrons must, by necessity, subsidize scarcity with patience and pedigree",
+            "nevertheless; thus patrons who are, by necessity, subsidizing scarcity with patience and pedigree",
+            "moreover, which is why patrons are who must, by necessity, subsidize scarcity with patience and pedigree",
+            "however, patrons must who are by necessity subsidize scarcity with patience and pedigree"
+          ],
+          "answerIndex": 0,
+          "subSkill": "adverbial_or_connector_clause",
+          "evidenceQuote": "(20) ______ , the social cost of admission — time, money, insulation from precarity — means that access to aesthetic freedom is rationed.",
+          "explanationVi": "Đáp án đúng là A vì cấu trúc chuyển tiếp “moreover; for...” hợp lý cả ngữ pháp lẫn ngữ nghĩa. Câu trở thành: “Even high culture is not absolved ... Moreover; for patrons must, by necessity, subsidize scarcity with patience and pedigree.” Đây là diễn dat trang trong, hợp với văn phong han lâm. B sai vi “nevertheless: thus” gây mâu thuần logic: “nevertheless” phủ định nhưng “thus” lại mang tính hệ quả, mâu thuần nhau. C sai vi “moreover, which is why patrons are who must ...” vừa ling củng, vừa sai trật tự từ. D sai vì “however, patrons must who are ...” sai ngữ pháp.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Bẫy adverbial_or_connector_clause",
+              "noteVi": "B (nevertheless; thus patrons who are, by necessity, subsidizing scarcity with patience and pedigree) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy adverbial_or_connector_clause",
+              "noteVi": "C (moreover, which is why patrons are who must, by necessity, subsidize scarcity with patience and pedigree) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy adverbial_or_connector_clause",
+              "noteVi": "D (however, patrons must who are by necessity subsidize scarcity with patience and pedigree) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 21,
+          "stem": "",
+          "options": [
+            "achieving what it had promised only nominal — not emancipatory — senses",
+            "been achieving what it promises merely in nominally, not emancipatory sense",
+            "to have achieved what it promised only in the nominal, not emancipatory senses",
+            "achieved what it promises only in a nominal, not emancipatory, sense"
+          ],
+          "answerIndex": 2,
+          "subSkill": "clause_coherence",
+          "evidenceQuote": "It asks instead whether a culture that confers pleasure without emancipating perception has (21) ______ .",
+          "explanationVi": "Đáp án đúng là C vì cấu trúc “to have achieved.... only in the nominal, not emancipatory senses” chuan ngữ pháp và phù hợp với ngữ cảnh triết học. Câu đây đủ: “Tt asks instead whether a culture that confers pleasure without emancipating perception has to have achieved what it promised only in the nominal, not emancipatory senses.” A sai vi “achieving what it had promised” không khớp thi và diễn đạt vụng. B sai vi “been achieving ... in nominally” vừa sai ngữ pháp, vừa không trang trọng. D sai vi “achieved what it promises” lệch thì (qua khứ kết hợp hiện tại) và thiếu sự mạch lạc.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "A (achieving what it had promised only nominal — not emancipatory — senses) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "B (been achieving what it promises merely in nominally, not emancipatory sense) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "D (achieved what it promises only in a nominal, not emancipatory, sense) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 22,
+          "stem": "",
+          "options": [
+            "through case-by-case judgment — many of which hybridizes — rather than romanticizing either poles",
+            "by judging case-by-case, many of which hybridize, rather than romanticizing either pole",
+            "by case-by-case judgments, much of them hybridizing, rather than romanticize either pole",
+            "through case-by-case judgments — many of which hybridize — rather than romanticizing either pole"
+          ],
+          "answerIndex": 3,
+          "subSkill": "clause_coherence",
+          "evidenceQuote": "Only (22) ______ can we evaluate whether such crossovers liberate attention or merely repackage constraint.",
+          "explanationVi": "Đáp án đúng là D vì “through case by case judgments — many of which hybridize — rather than romanticizing either pole” vừa chính xác về ngữ pháp, vừa duy trì văn phong học thuật. Câu: “Only through case by case judgments — many of which hybridize — rather than romanticizing either pole can we evaluate ...” Day là câu đảo ngữ chuẩn xác, súc tích. A sai vi “many of which hybridizes” sai số (danh từ số nhiều + động từ số it). B sai vi “by judging case by case, many of which hybridize” sai logic ngữ pháp (không thé gan mệnh dé quan hệ vào động từ dang V-ing). C sai vì “by case by case judgments, much of them hybridizing” sai ngữ pháp (“much of them” thay vi “many of them”, động từ “romanticize” không chia dung dang).",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "A (through case-by-case judgment — many of which hybridizes — rather than romanticizing either poles) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "B (by judging case-by-case, many of which hybridize, rather than romanticizing either pole) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "C (by case-by-case judgments, much of them hybridizing, rather than romanticize either pole) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sectionId": "s5-reading_8",
+      "questionType": "reading_8",
+      "questionRange": [
+        23,
+        30
+      ],
+      "instruction": "Read the following passage and mark the letter A, B, C or D, or D to indicate the correct answer",
+      "passageText": "to each of the questions from 23 to 30.\n\nCampus speech policies have often been justified as prophylactics against harm: to\nwiden inclusion, administrators narrowed the range of acceptable expression. In some instances,\nthis meant denying microphones to explicit bigotry; in others, the definition of exclusionary\nrhetoric expanded to positions many citizens hold for non-prejudicial reasons. On certain\ncampuses, merely advocating a policy judged by some to disadvantage a protected group\nsufficed to trigger disinvitation.\n\nOver the past decade, campaigns to sanction academics surged, with watchdog tallies\nindicating thousands of incidents from both right and left. During this period, conservatives\nincreasingly styled themselves defenders of unfettered speech, while segments of the\nprogressive coalition were candid about curbing expression in the name of inclusion. Yet\nthese alignments have proved unstable.\n\nIn recent months, wars abroad and protests at home have inverted familiar talking points.\nChants once parsed as political opinion are now, by some officials, read as coded bigotry;\nlegislators urge universities to silence such speech so as to protect a historically vulnerable\nconstituency. The dispute thus pivots not on whether to regulate, but on who names harm and\nwho must be shielded.\n\nThe larger lesson is disquieting: coalitions recalibrate their speech ethics when the\nexpressive costs weigh against their own side. Transparency about these trade-offs is rare;\narguments are framed as absolutes even as they shift with circumstance. The debate, therefore,\nis not settled but cyclical, returning with each controversy to the same friction between dignity and\ndissent.\n(Adapted from Vox, “Make ‘free speech’ a progressive rallying cry again’)",
+      "passageVi": "Các chính sách về phát ngôn trong khuôn viên trường thường được biện minh như những biện pháp phòng ngừa tác hại: để mở rộng sự bao dung, ban quản trị đã thu hẹp phạm vi của những phát ngôn được chấp nhận. Trong một số trường hợp, điều nay đồng nghĩa với việc từ chối diễn đàn cho những phát ngôn mang tính kỳ thị công khai; ở những trường hợp khác, định nghĩa về ngôn từ loại trừ được mở rộng sang cả những lập trường mà nhiều công dân nắm giữ vì những lý do không hề mang tính định kiến. Tại một số trường, chỉ cần ủng hộ một chính sách bị cho là gây bất lợi cho một nhóm được bảo vệ cũng đủ để dẫn đến Trong thập kỷ qua, các chiến dịch nhằm trừng phạt giới học thuật đã gia tăng mạnh mẽ, với các thống kê giám sát cho thấy hàng nghìn vụ việc từ cả phe cánh hữu lẫn cánh tả. Trong thời kỳ này, những người bảo thủ ngày càng tự xem mình là những người bảo vệ cho tự do ngôn luận không bị ràng buộc, trong khi một số thành phần trong liên minh cấp tiến lại thẳng than thừa nhận việc hạn chế ngôn luận nhân danh sự bao dung. Tuy nhiên, những sự liên kết này đã chứng tỏ là không ổn Trong những tháng gần đây, các cuộc chiến ở nước ngoài và các cuộc biểu tình trong nước đã đảo ngược những luận điểm quen thuộc. Những khẩu hiệu từng được coi là quan điểm chính trị nay lại bị một số quan chức diễn giải thành sự kỳ thị ngấm ngầm; các nhà lập pháp kêu gọi các trường đại học dập tắt những phát ngôn như vậy để bảo vệ một nhóm cử tri vốn dĩ dễ bị tổn thương trong lịch sử. Vì vậy, tranh cãi không còn nằm ở việc có nên kiểm soát hay không, mà ở chỗ Bài học lớn hơn mang tính đáng lo ngại: các liên minh chính trị thường điều chỉnh lại đạo đức ngôn luận của mình khi cái giá phải trả về phát ngôn ảnh hưởng đến phe của họ. Sự minh bạch về những đánh đổi này là điều hiếm thấy; các lập luận thường được trình bày như những chân lý tuyệt đối, ngay cả khi chúng thay đổi tùy hoàn cảnh. Vì thế, cuộc tranh luận không hề chấm dứt mà mang tính chu kỳ, cứ mỗi cuộc tranh cãi lại quay về cùng một sự xung đột giữa phẩm giá và",
+      "questions": [
+        {
+          "num": 23,
+          "stem": "The word prophylactics in paragraph 1 is closest in meaning to .",
+          "options": [
+            "safeguards",
+            "condemnations",
+            "provocations",
+            "substitutes"
+          ],
+          "answerIndex": 0,
+          "subSkill": "closest_meaning",
+          "evidenceQuote": "Campus speech policies have often been justified as prophylactics against harm: to widen inclusion, administrators narrowed the range of acceptable expression.",
+          "explanationVi": "Từ prophylactics trong đoạn 1 có nghĩa gan nhất là “biện pháp phòng ngừa” hoặc “sự bảo vệ”. Trong ngữ cảnh, campus speech policies (chính sách ngôn luận ở trường đại học) được biện minh như một công cụ phòng ngừa tác hại. Do đó, nghĩa đúng nhất là safeguards (biện pháp bảo vệ). Phương án B (condemnations) nghĩa là sự chỉ trích, không đúng vì đoạn văn nhấn mạnh vai trò “ngăn ngừa” chứ không phải “lên án”. Phương án C (provocations) nghĩa là sự khiêu khích, trái ngược hoàn toàn với ngữ cảnh. Phương án D (substitutes) nghĩa là vật thay thé, không liên quan đến ý phòng ngừa.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Trái nghĩa / Lệch sắc thái",
+              "noteVi": "B (condemnations) không đồng nghĩa với \"prophylactics\" trong ngữ cảnh."
+            },
+            {
+              "idx": 2,
+              "tag": "Trái nghĩa / Lệch sắc thái",
+              "noteVi": "C (provocations) không đồng nghĩa với \"prophylactics\" trong ngữ cảnh."
+            },
+            {
+              "idx": 3,
+              "tag": "Trái nghĩa / Lệch sắc thái",
+              "noteVi": "D (substitutes) không đồng nghĩa với \"prophylactics\" trong ngữ cảnh."
+            }
+          ]
+        },
+        {
+          "num": 24,
+          "stem": "Which of the following is NOT mentioned in paragraph 1 as a way campuses\nresponded to speech concerns?",
+          "options": [
+            "Blocking explicitly bigoted demagoguery",
+            "Treating certain non-hateful positions as exclusionary",
+            "Criminally prosecuting student protest leaders",
+            "Disinviting speakers whose views were deemed harmful"
+          ],
+          "answerIndex": 2,
+          "subSkill": "negative_fact",
+          "evidenceQuote": "On certain campuses, merely advocating a policy judged by some to disadvantage a protected group sufficed to trigger disinvitation.",
+          "explanationVi": "Trong đoạn 1, văn bản nêu rõ ba cách phản ứng: “denying microphones to explicit bigotry” (ngăn chặn sự phát ngôn công khai mang tính kỳ thi), “definition of exclusionary rhetoric expanded” (mở rộng định nghĩa lời nói loại trừ đến cả những lập trường không kỳ thi), và “advocating...sufficed to trigger disinvitation” (hủy lời mời diễn thuyết). Tuy nhiên, không có chỗ nào nhắc đến việc criminally prosecuting student protest leaders (truy tô hình sự lãnh đạo các cuộc biéu tinh sinh viên). Do đó, phương án C là đáp án đúng. Phương án A đúng vì đoạn có nói đến việc chặn phát ngôn kỳ thị. Phương án B đúng vì đoạn có đề cập đến việc xem những lập trường không kỳ thị cũng bị coi là loại trừ. Phương án D đúng vì đoạn có nói đến việc hủy lời mời điển",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Thông tin xuất hiện trong đoạn văn",
+              "noteVi": "A thuộc nhóm chi tiết có căn cứ trong bài đọc."
+            },
+            {
+              "idx": 1,
+              "tag": "Có nhắc trong bài (bị loại vì đề hỏi NOT/EXCEPT)",
+              "noteVi": "B chứa thông tin đã đề cập (certain, positions, exclusionary) nên loại."
+            },
+            {
+              "idx": 3,
+              "tag": "Thông tin xuất hiện trong đoạn văn",
+              "noteVi": "D thuộc nhóm chi tiết có căn cứ trong bài đọc."
+            }
+          ]
+        },
+        {
+          "num": 25,
+          "stem": "Which of the following best paraphrases the underlined sentence in paragraph 2?",
+          "options": [
+            "Conservatives framed themselves as champions of open debate, whereas some progressives openly justified restrictions for the sake of inclusion.",
+            "Progressives uniformly opposed restrictions while conservatives insisted universities regulate offensive speech.",
+            "Both camps rejected limits on expression but disagreed about how inclusion should be defined.",
+            "Conservatives and progressives traded places by abandoning their traditional commitments to free association."
+          ],
+          "answerIndex": 0,
+          "subSkill": "paraphrase_sentence",
+          "evidenceQuote": "During this period, conservatives increasingly styled themselves defenders of unfettered speech, while segments of the progressive coalition were candid about curbing expression in the name of inclusion.",
+          "explanationVi": "Câu gạch chân trong đoạn 3 nói rằng: chỉ những chiến dịch đánh hình ảnh công bằng nhưng đồng thời lồng ghép cam kết phân bổ lại nguồn lực thực sự trong hoạt động (redistributive commitments in operations) mới tránh bị coi là “diễn”. Điều này khớp với đáp án D: “Only when justice-themed messaging is coupled with codified, resource-backed redistribution inside the firm’s processes do campaigns escape the label of mere performance.” Đáp án A sai vì khẳng định khán giả sẽ luôn coi đó là biêu diễn ngay cả khi có thay đổi thực chất. Đáp án B sai vì gợi ý nên bỏ qua han chế công bằng, điều này không được nhắc đến. Đáp án C sai vì cho rằng chỉ cần dùng hình ảnh công bằng thì sẽ đủ để được coi là chân thực, trái với ý chính.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "B lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "C lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 26,
+          "stem": "The word unfettered in paragraph 2 is OPPOSITE in meaning to .",
+          "options": [
+            "constrained",
+            "persuasive",
+            "vigorous",
+            "principled"
+          ],
+          "answerIndex": 0,
+          "subSkill": "opposite_meaning",
+          "evidenceQuote": "During this period, conservatives increasingly styled themselves defenders of unfettered speech, while segments of the progressive coalition were candid about curbing expression in the name of inclusion.",
+          "explanationVi": "Từ unfettered nghĩa là “không bị rang buộc, không bị giới hạn”. Trái nghĩa sẽ là constrained (bi giới han, bi gò bó). Do đó, đáp án đúng là A. Phương án B (persuasive) nghĩa là có sức thuyết phục, không phải trái nghĩa. Phương án C (vigorous) nghĩa là mạnh mẽ, không liên quan. Phương án D (principled) nghĩa là có nguyên tac, cũng không phải trái nghĩa.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Đồng nghĩa / Lệch nghĩa (bẫy ngược đề)",
+              "noteVi": "B (persuasive) không trái nghĩa với \"unfettered\" trong ngữ cảnh."
+            },
+            {
+              "idx": 2,
+              "tag": "Đồng nghĩa / Lệch nghĩa (bẫy ngược đề)",
+              "noteVi": "C (vigorous) không trái nghĩa với \"unfettered\" trong ngữ cảnh."
+            },
+            {
+              "idx": 3,
+              "tag": "Đồng nghĩa / Lệch nghĩa (bẫy ngược đề)",
+              "noteVi": "D (principled) không trái nghĩa với \"unfettered\" trong ngữ cảnh."
+            }
+          ]
+        },
+        {
+          "num": 27,
+          "stem": "The word these in paragraph 2 refers to .",
+          "options": [
+            "alignments",
+            "incidents",
+            "coalitions",
+            "disinvitations"
+          ],
+          "answerIndex": 0,
+          "subSkill": "reference",
+          "evidenceQuote": "Yet these alignments have proved unstable.",
+          "explanationVi": "Từ these trong đoạn 2 ám chi “alignments” (sự sắp xếp, liên kết chính tri) giữa phe bảo thủ và phe cấp tiền trong tranh luận vẻ tự do ngôn luận. Câu trước đó nói: “Yet these alignments have proved unstable.” Như vậy, từ these chỉ về “alignments”. Phương án B (incidents) không hợp lý vì câu nói về sự bất ôn trong liên kết, không phải số lượng sự kiện. Phương án C (coalitions) không chính xác vì đoạn văn không nói trực tiếp đến các liên minh, mà nói đến sự “căn chỉnh” quan điểm. Phương án D (disinvitations) không liên quan vì phan này nói đến thay đôi lập trường chính trị, không phải chuyện hủy mời.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "B đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 2,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "C đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 3,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "D đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            }
+          ]
+        },
+        {
+          "num": 28,
+          "stem": "Which of the following is TRUE according to paragraph 4?",
+          "options": [
+            "Movements consistently disclose the costs they impose on their own allies.",
+            "The rhetoric of absolutism often masks tactical shifts in speech norms.",
+            "The debate has ended because a stable consensus has been reached.",
+            "Once set, campus policies rarely change with political context."
+          ],
+          "answerIndex": 1,
+          "subSkill": "detail_comprehension",
+          "evidenceQuote": "Chants once parsed as political opinion are now, by some officials, read as coded bigotry; legislators urge universities to silence such speech so as to protect a historically vulnerable constituency.",
+          "explanationVi": "Đoạn 4 nói rõ rằng “arguments are framed as absolutes even as they shift with circumstance” (các lập luận được trình bày như chân lý tuyệt đối dù trên thực tế thay đổi theo hoàn cảnh). Điều này cho thay “The rhetoric of absolutism often masks tactical shifts in speech norms” (Ngôn từ tuyệt đối thường che giấu sự thay đổi chiến thuật). Do đó, đáp án đúng là B. Phương án A sai vì đoạn nhấn mạnh sự thiếu minh bạch, không phải sự tiết tấu thường xuyên. Phương án C sai vì văn bản khẳng định tranh luận chưa kết thúc mà vẫn tiếp diễn. Phương án D sai vì chính sách thay đổi liên tục tùy bối cảnh chính trị, không phải cố định.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "A lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "C lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 29,
+          "stem": "Which paragraph mentions an inversion of the usual partisan positions on free\nspeech?",
+          "options": [
+            "Paragraph 3",
+            "Paragraph 1",
+            "Paragraph 4",
+            "Paragraph 2"
+          ],
+          "answerIndex": 0,
+          "subSkill": "detail_comprehension",
+          "evidenceQuote": "In some instances, this meant denying microphones to explicit bigotry; in others, the definition of exclusionary rhetoric expanded to positions many citizens hold for non-prejudicial reasons.",
+          "explanationVi": "Đoạn 3 nói rang: “wars abroad and protests at home have inverted familiar talking points” (các cuộc chiến ở nước ngoài và biểu tình trong nước đã đảo ngược lập luận quen thuộc). Đây là đê cập trực tiếp đến việc các vị trí chính trị thông thường bị đảo ngược. Do đó, đáp án đúng là A (Paragraph 3). Đoạn 1 chỉ nói về việc giới hạn ngôn luận. Đoạn 2 chỉ nói về sự thay đôi liên kết phe phái, chưa phải “inversion”. Đoạn 4 nói về tính chu kỳ, không phải đảo ngược.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "B đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 2,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "C đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 3,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "D đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            }
+          ]
+        },
+        {
+          "num": 30,
+          "stem": "Which paragraph mentions the practice of disinviting or blocking certain speakers\nas part of inclusion efforts?",
+          "options": [
+            "Paragraph 1",
+            "Paragraph 3",
+            "Paragraph 4",
+            "Paragraph 2"
+          ],
+          "answerIndex": 0,
+          "subSkill": "detail_comprehension",
+          "evidenceQuote": "Campus speech policies have often been justified as prophylactics against harm: to widen inclusion, administrators narrowed the range of acceptable expression.",
+          "explanationVi": "Đoạn 1 đề cập đến “denying microphones to explicit bigotry” và “trigger disinvitation”, tức là việc hủy lời mời hoặc chặn diện giả như một phần của nỗ lực thúc day sự bao dung. Đây là nội dung đúng với câu hỏi. Đoạn 2 chi nói về các chiến dịch kỷ luật học giả, không nói về disinviting. Đoạn 3 bàn về sự đảo ngược lập luận. Đoạn 4 nói về tính chu kỳ của tranh luận. Do đó, đáp án đúng là A.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "B đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 2,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "C đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 3,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "D đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sectionId": "s6-reading_10",
+      "questionType": "reading_10",
+      "questionRange": [
+        31,
+        40
+      ],
+      "instruction": "Read the following passage and mark the letter A, B, C or D, or D to indicate the correct answer to each of the questions from 31 to 40.",
+      "passageText": "As governments pledge net-zero by mid-century, some oil and gas firms market\n“carbon-neutral” fuels by pairing combustion with offsets. Investigations, however, have\nrepeatedly found offset schemes unreliable, diverting attention from the requirement that fossil\noutput decline steeply now if warming is to be held near 1.5°C. [I] In public health terms, the\ntrade-off is stark: every year, millions die early or fall ill from pollution born of extraction and\nburning, while communities near wells and refineries absorb the collateral damage. In this\ncontext, to describe delay-heavy strategies as a bridge is to dignify a detour.\n\nBeyond carbon, the supply chain emits criteria pollutants and hazardous air toxics — from\nparticulate matter and nitrogen oxides to benzene and toluene — linked to heart and lung disease,\nadverse birth outcomes, and cognitive decline. In the United States alone, roughly 18 million\npeople — about 5% of the population — live within a mile (1.6 km) of at least one active oil or gas\nwell, with studies reporting higher hospitalization rates, asthma exacerbations, and elevated\nmortality among the elderly in such zones. Monitoring has detected dangerous benzene levels\nwithin 500 feet (150 m) of facilities. [II] Waste streams laced with arsenic, barium, and naturally\noccurring radioactive materials have long outpaced federal safeguards, and shale operations\nintensify water stress while risking contamination documented in Ohio, Pennsylvania, and\nWyoming.\nHarms distribute unevenly. Between 2011 and 2019, 17% of 2,743 socio-environmental\nconflicts tracked worldwide were tied to oil and gas supply projects; environmental defenders face\ncriminalization and violence, with Colombia recording 65 murders in 2020, a third involving\nIndigenous or Afro-descendant people. In South Texas, Hispanic residents experienced\nsignificantly more nightly flaring than white residents; across several U.S. states, minorities\ndisproportionately live near fracking wells. Even if offsets and capture scaled flawlessly. spills\n— from Deepwater Horizon-style failures to Peru’s Pampilla refinery after a distant volcanic\nshock — would still puncture any claim to safety. [III]\n\nBiodiversity, too, is at risk: 327 oil or gas blocks — spanning about 108 million hectares —\nare open or under exploration in the Amazon Basin, while developments in western Canada have\nseverely affected caribou populations. Advocates of a just transition therefore urge planners to\nlook past “carbon tunnel vision”: evaluate projects not only for global emissions they lock in but\nalso for local air and water, forest loss, and rights abuses. [IV]\n\n(Adapted from SEI, “It’s time to move beyond ‘carbon tunnel vision”)",
+      "passageVi": "Khi các chính phủ cam kết đạt mức phát thải ròng bang 0 vào giữa thế kỷ, một số công ty dầu khí tiếp thị nhiên liệu “trung hòa carbon” bằng cách kết hợp quá trình đốt với các biện pháp bù đắp. Tuy nhiên, nhiều cuộc điều tra đã nhiều lần phát hiện các chương trình bù đắp không đáng tin cậy, khiến người ta sao nhang yêu cầu phải giảm mạnh sản lượng nhiên liệu hóa thạch ngay bây giờ nếu muốn giữ mức nóng lên gần 1,5°C. Sự dai dang của những bất công này Giải thích vì sao các nhóm công bằng môi trường nhìn nhận thương hiệu “trung hòa carbon” với sự hoài nghi đặc biệt. Xét về sức khỏe cộng đồng, sự đánh đổi này là nghiệt ngã: mỗi năm, hàng triệu người chết sớm hoặc mắc bệnh do 6 nhiễm sinh ra từ khai thác và đốt nhiên liệu, trong khi các cộng đồng gần giếng dầu và nhà máy lọc dầu phải gánh chịu tổn thất phụ. Trong bối cảnh đó, mô tả những chiến Ngoài carbon, chuỗi cung ứng còn phát thải các chất ô nhiễm tiêu chuẩn và độc tố không khí nguy hại — từ bụi mịn và oxit nitơ đến benzen và toluen — có liên quan đến bệnh tim, phổi, kết quả sinh nở bất lợi và suy giảm nhận thức. Chỉ riêng ở Hoa Kỳ, khoảng 18 triệu người — chiếm khoảng 5% dân số — sống trong phạm vi 1 dặm (1,6 km) so với ít nhất một giếng dầu hoặc khí đang hoạt động, với các nghiên cứu cho thấy tỷ lệ nhập viện cao hơn, cơn hen suyễn trầm trọng hơn và tỷ lệ tử vong cao hơn ở người cao tuổi tại các khu vực này. Việc giám sát đã phát hiện mức benzen nguy hiểm trong phạm vi 500 feet (150 m) từ các cơ sở. Các dòng thải có chứa asen, bari và vật liệu phóng xạ tự nhiên từ lâu đã vượt quá mức bảo vệ liên bang, và hoạt động khai thác đá phiến làm gia tăng áp lực về nước đồng thời gây nguy cơ ô nhiễm đã được ghi nhận ở Ohio, Pennsylvania và Wyoming. Tác hại phân bổ không đồng đều. Trong giai đoạn 2011-2019, 17% trong số 2.743 xung đột xã hội — môi trường được ghi nhận trên toàn cầu có liên quan đến các dự án cung ứng dầu khí; những người bảo vệ môi trường đối mặt với sự hình sự hóa và bạo lực, với Colombia ghi nhận 65 vụ sát hại vào năm 2020, trong đó một phần ba liên quan đến người bản địa hoặc người gốc Phi. Ở Nam Texas, cư dân gốc Tây Ban Nha phải chịu hiện tượng đốt khí vào ban đêm nhiều hơn đáng kể so với cư dân da trắng; trên nhiều bang của Hoa Kỳ, các cộng đồng thiểu số chịu tỷ lệ sống gần giếng fracking cao không cân xứng. Ngay cả khi các biện pháp bù đắp và thu giữ carbon được mở rộng hoàn hảo, các sự cố tràn — từ thảm họa kiểu Deepwater Horizon đến vu tràn ở nhà máy lọc dầu Da dạng sinh học cũng đang bị đe dọa: 327 lô dầu hoặc khí - trải rộng khoảng 108 triệu hecta — đang mở hoặc trong giai đoạn thăm dò tại lưu vực Amazon, trong khi các dự án ở miền tay Canada đã ảnh hưởng nghiêm trọng đến quần thể tuần lộc caribou. Vì vậy, những người ủng hộ một quá trình chuyển đổi công bằng kêu gọi các nhà hoạch định hãy nhìn vượt ra ngoài “tầm nhìn đường hầm carbon”: đánh giá các dự án không chỉ dựa trên lượng phát thải",
+      "questions": [
+        {
+          "num": 31,
+          "stem": "According to paragraph 1, branding fossil fuels as ‘carbon-neutral’ chiefly .",
+          "options": [
+            "accelerates deployment of proven removal technologies thereby eliminating near-term health risks",
+            "reframes the status quo as progress, postponing necessary production declines despite mounting public-health costs",
+            "ensures that offsets will be measured and verified to a standard that satisfies environmental justice advocates",
+            "reflects a scientific consensus that net-zero can only be achieved through indefinite reliance on offsets"
+          ],
+          "answerIndex": 1,
+          "subSkill": "detail_comprehension",
+          "evidenceQuote": "As governments pledge net-zero by mid-century, some oil and gas firms market “carbon-neutral” fuels by pairing combustion with offsets.",
+          "explanationVi": "Đáp án đúng là B vì đoạn 1 nói rõ: việc gắn nhãn “carbon neutral” cho nhiên liệu hóa thạch khiến người ta tưởng rằng đó là tiến bộ, trong khi thực chất là trì hoãn việc cắt giảm sản lượng, bất chấp chi phí sức khỏe cộng đồng đang gia tăng. Ý này được thể hiện ở câu “diverting attention from the requirement that fossil output decline steeply now...” và đoạn so sánh với sức khỏe cộng đồng. A sai vì không có thông tin nào nói về việc gắn nhãn này “tăng tốc triển khai công nghệ loại bỏ” và “xóa bỏ rủi ro sức khỏe giới hạn”. C sai vì bài không đề cập tới việc offset sẽ được đo lường, thẩm định và làm hài lòng giới hoạt động công bằng môi trường. D sai vì không có “đồng thuận khoa học” nào nói rằng net zero chỉ có thể đạt được bằng offset vô tội.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "A đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "C lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy tuyệt đối hóa (Extreme)",
+              "noteVi": "D dùng từ khẳng định tuyệt đối (only/always/never/all...) vượt mức đoạn văn."
+            }
+          ]
+        },
+        {
+          "num": 32,
+          "stem": "The word puncture in paragraph 3 mostly means .",
+          "options": [
+            "undermine",
+            "transport",
+            "quantify",
+            "consolidate"
+          ],
+          "answerIndex": 0,
+          "subSkill": "detail_comprehension",
+          "evidenceQuote": "spills — from Deepwater Horizon-style failures to Peru’s Pampilla refinery after a distant volcanic shock — would still puncture any claim to safety.",
+          "explanationVi": "Đáp án đúng là A (undermine). Từ “puncture” trong văn cảnh “spills... would still puncture any claim to safety” nghĩa là làm suy yếu, phá vỡ, phủ nhận sự an toàn. B (transport) sai vi “puncture” không có nghĩa là vận chuyên. C (quantify) sai vì không liên quan đến việc định lượng. D (consolidate) sai vì có nghĩa là củng cô, ngược han với ý trong bai.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "B đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 2,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "C đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 3,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "D đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            }
+          ]
+        },
+        {
+          "num": 33,
+          "stem": "Which of the following best summarises paragraph 2?",
+          "options": [
+            "Despite strict regulation, emissions and wastes from oil and gas pose minimal risks to nearby communities.",
+            "Air toxics and poorly controlled waste streams generate serious health and water hazards, especially where people live close to operations.",
+            "Criteria pollutants are less consequential than greenhouse gases and therefore receive less monitoring.",
+            "Water contamination from shale operations has been theorized but not documented in U-S. case studies."
+          ],
+          "answerIndex": 1,
+          "subSkill": "main_idea_summary",
+          "evidenceQuote": "[II] Waste streams laced with arsenic, barium, and naturally occurring radioactive materials have long outpaced federal safeguards, and shale operations intensify water stress while risking contamination documented in Ohio, Pennsylvania, an",
+          "explanationVi": "Đáp án đúng là B vì đoạn 2 mô tả rõ ràng việc phát thải chất độc hại trong không khí, dòng thải nguy hiểm không được kiểm soát tốt, dân tới rủi ro sức khỏe và nước, đặc biệt cho công đông sống gan cơ sở. A sai vì bài nói đến sự thiếu kiểm soát và nguy hiểm, không phải “quy định nghiêm ngặt” và “rủi ro tối thiểu”. C sai vì không có câu nào nói rang chất ô nhiễm tiêu chí it quan trong hơn khí nhà kính. D sai vì bài đã dan chứng thực tế về 6 nhiễm nước ở Ohio, Pennsylvania, Wyoming — chứ không phải “chỉ mới lý thuyết”.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "A lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "C lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 34,
+          "stem": "Based on paragraph 3, which claim about distributional impacts is supported?",
+          "options": [
+            "Exposure to flaring and proximity to wells are randomly distributed across demographics.",
+            "Minority and Indigenous communities disproportionately bear risks associated with extraction.",
+            "Violence against environmental defenders has declined steadily since 2020.",
+            "Most socio-environmental conflicts relate to mining rather than oil and gas."
+          ],
+          "answerIndex": 1,
+          "subSkill": "detail_comprehension",
+          "evidenceQuote": "Between 2011 and 2019, 17% of 2,743 socio-environmental conflicts tracked worldwide were tied to oil and gas supply projects; environmental defenders face criminalization and violence, with Colombia recording 65 murders in 2020, a third inv",
+          "explanationVi": "Đáp án đúng là B vì đoạn 3 nêu rõ cộng đông thiêu số và người bản địa (Indigenous, Afro-descendant, Hispanic residents) chịu rủi ro không cân xứng từ khai thác dâu khí. A sai vì bằng chứng cho thay sự phân bố không phải ngẫu nhiên mà có xu hướng nhắm vào công đông yếu thé. C sai vi bài nói năm 2020 ở Colombia có tới 65 vụ sát hại, tức không có sự giảm dan. D sai vì 17% xung đột môi trường liên quan trực tiếp đến dâu khí, không phải “hâu hết là khai thác mo”.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "A lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "C lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 35,
+          "stem": "According to paragraph 4, which example illustrates biodiversity risks tied to\ncontinued extraction?",
+          "options": [
+            "A nationwide decline in hospital admissions after refineries adopted cleaner fuels",
+            "The opening and exploration of 327 oil or gas blocks across ~108 million hectares of the Amazon Basin",
+            "A moratorium on Arctic exploration that eliminated threats to marine mammals",
+            "The universal recovery of caribou populations in western Canada"
+          ],
+          "answerIndex": 1,
+          "subSkill": "detail_comprehension",
+          "evidenceQuote": "In South Texas, Hispanic residents experienced significantly more nightly flaring than white residents; across several U.S.",
+          "explanationVi": "Đáp án đúng là B vì đoạn 4 ghi: “327 oil or gas blocks — spanning about 108 million hectares — are open or under exploration in the Amazon Basin,” minh họa rõ ràng rủi ro đa sinh học. A sai vì không có thông tin về “giảm nhập viện sau khi dùng nhiên liệu sạch”. C sai vì không có chi tiết nào về “moratorium ở Bắc Cực”. D sai vì Canada được nhắc tới là gây hai quan thú caribou, không phải phục hôi hoàn toàn.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "A lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 2,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "C đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 36,
+          "stem": "The phrase this context in paragraph 1 refers to .",
+          "options": [
+            "the epidemiological literature on benzene exposure near well pads",
+            "the conflation of offset marketing with delays amid ongoing health burdens from fossil use",
+            "the statutory definition of criteria air pollutants",
+            "the economic case for subsidizing refineries through transition periods"
+          ],
+          "answerIndex": 1,
+          "subSkill": "reference",
+          "evidenceQuote": "In this context, to describe delay-heavy strategies as a bridge is to dignify a detour.",
+          "explanationVi": "Đáp án đúng là B. Cụm “this context” trong đoạn 1 nói về tình huéng khi offset bị quảng bá trong lúc cộng đồng vẫn chịu gánh nặng sức khỏe từ việc đốt và khai thác nhiên liệu hóa thạch. A sai vì chi tiết “benzene exposure near well pads” thuộc đoạn 2, không liên quan đến đoạn 1. C sai vi “criteria air pollutants” cũng năm ở đoạn 2, không phải ngữ cảnh ở đoạn 1. D sai vì không có đề cập tới “case kinh tế trợ giá nhà máy lọc đâu”.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "A đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "C lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 37,
+          "stem": "Which of the following best paraphrases the underlined sentence in paragraph 3?",
+          "options": [
+            "Because spill events arise from isolated negligence, stronger offsets and capture would make them irrelevant to assessments of overall safety.",
+            "Spills occur only when offsets and capture underperform, so once these systems scale flawlessly, safety assurances become beyond dispute.",
+            "Perfectly implemented offsets and capture would eliminate spill hazards entirely, thereby substantiating the industry’s safety claims.",
+            "Even under an ideal rollout of offsets and carbon capture, persistent spill risks — whether from catastrophic failures or distant-triggered incidents — would still invalidate blanket assurances of safety."
+          ],
+          "answerIndex": 3,
+          "subSkill": "paraphrase_sentence",
+          "evidenceQuote": "Harms distribute unevenly.",
+          "explanationVi": "Đáp án đúng là D. Câu được gạch chân nhấn mạnh rang ngay cả khi offset và công nghệ bắt giữ carbon hoàn hảo, sự cô tràn đâu/gas (đo thảm họa hoặc tác nhân từ xa) vẫn đủ để phủ nhận lời hứa về an toàn. A sai vì sự cố tràn không chỉ do “isolated negligence”, mà là rủi ro hệ thông. B sai vi tràn dau không phụ thuộc việc offset hay capture “underperform”. C sai vi không thé “xóa bỏ hoàn toàn” sự cô tran dù offset hoàn hảo.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "A lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy tuyệt đối hóa (Extreme)",
+              "noteVi": "B dùng từ khẳng định tuyệt đối (only/always/never/all...) vượt mức đoạn văn."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "C lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 38,
+          "stem": "Which of the following can be inferred from the passage?",
+          "options": [
+            "Perfectly reliable offsets would eliminate local air-quality harms from extraction.",
+            "Net-zero pathways that ignore co-pollutants risk entrenching inequities even if carbon targets are met.",
+            "Once biodiversity corridors are fragmented, caribou populations quickly rebound without management.",
+            "Documented water contamination is confined to South America rather than the United States."
+          ],
+          "answerIndex": 1,
+          "subSkill": "inference",
+          "evidenceQuote": "Beyond carbon, the supply chain emits criteria pollutants and hazardous air toxics — from particulate matter and nitrogen oxides to benzene and toluene — linked to heart and lung disease, adverse birth outcomes, and cognitive decline.",
+          "explanationVi": "Đáp án đúng là B. Từ toàn bài có thê suy ra: nêu chỉ tập trung vào carbon mà bỏ qua đông 6 nhiễm (co pollutants) thì bất bình dang van duy trì, ngay cả khi đạt mục tiêu carbon. A sai vi offset hoàn hảo không thé loại bỏ độc tô không khí địa phương. C sai vi caribou không “nhanh chóng phục hôi”, mà còn bị ảnh hưởng nặng. D sai vì 6 nhiễm nước cũng được ghi nhận ở Mỹ (Ohio, Pennsylvania, Wyoming), không chi Nam Mỹ.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "A lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "C lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 39,
+          "stem": "Where would the following sentence best fit in the passage?\nThe persistence of these inequities explains why environmental justice groups view\n“carbon-neutral” branding with special skepticism.",
+          "options": [
+            "[I]",
+            "[II]",
+            "[III]",
+            "[IV]"
+          ],
+          "answerIndex": 0,
+          "subSkill": "sentence_insertion",
+          "evidenceQuote": "[I] In public health terms, the trade-off is stark: every year, millions die early or fall ill from pollution born of extraction and burning, while communities near wells and refineries absorb the collateral damage.",
+          "explanationVi": "Đáp án đúng là A ({I]). Câu “The persistence of these inequities explains why environmental justice groups view ‘carbon neutral’ branding with special skepticism” phù hợp đặt sau đoạn 1, vì đoạn này nói về offset đánh lạc hướng, kéo dai bat công và chi phí sức khỏe. Day là chỗ hợp lý dé nêu thêm quan điểm của các nhóm công bang môi trường. B sai vi [II] liên quan đến chất ô nhiễm và chất thải, không trực tiếp về bất công xã hội. C sai vi [III] là phan bàn về sự cô tràn và phân bồ rủi ro. D sai vì [IV] tập trung vào đa dạng sinh học và tầm nhìn vượt “carbon tunnel vision”.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "B đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 2,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "C đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 3,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "D đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            }
+          ]
+        },
+        {
+          "num": 40,
+          "stem": "Which of the following best summarises the passage?",
+          "options": [
+            "Because offsets are improving, a carbon-only focus is sufficient to safeguard health and ecosystems while meeting net-zero goals.",
+            "The harms of oil and gas extraction — from air toxics and water contamination to rights abuses and biodiversity loss — persist even under net-zero accounting; planners must move beyond “carbon tunnel vision” toward a just transition.",
+            "Biodiversity risks arise primarily from refinery failures rather than exploration or transport.",
+            "Socio-environmental conflicts have little to do with extraction and mostly stem from academic debates over pollution metrics. w"
+          ],
+          "answerIndex": 1,
+          "subSkill": "main_idea_summary",
+          "evidenceQuote": "Advocates of a just transition therefore urge planners to look past “carbon tunnel vision”: evaluate projects not only for global emissions they lock in but also for local air and water, forest loss, and rights abuses.",
+          "explanationVi": "Đáp án đúng là B. Toàn bài nhấn mạnh: dù có tính toán net zero, dau khí van gây ra nhiêu hệ lụy (ô nhiễm không khí, 6 nhiễm nước, bất công xã hội, mat đa dang sinh học). Vi vậy cần vượt qua “carbon tunnel vision” đê hướng tới chuyên đổi công bang. A sai vì bài không hề khang định “offset đang cải thiện” hay “chi can tập trung vào carbon”. C sai vì rủi ro đa dang sinh học không chi từ nhà máy lọc dau mà còn từ khai thác và thăm do. D sai vì xung đột môi trường liên quan nhiều đến dau khí, không phải “chủ yéu do tranh luận học thuật”.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "A lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "C lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

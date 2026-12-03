@@ -2007,11 +2007,16 @@ VP of Human Resources, Vanguard Tech`,
                 recommendedStage: recommendedStage
             };
 
-            // Lưu vào localStorage đa tầng
+            // Lưu vào localStorage đa tầng (tách namespace theo UID tránh rò rỉ giữa các tài khoản)
             try {
                 localStorage.setItem('cung_dang_session_user', JSON.stringify(user));
-                localStorage.setItem('cung_dang_diagnostic_results', JSON.stringify(user.diagnosticResults));
-                localStorage.setItem('study_studio_guest_diagnostic', JSON.stringify(user.diagnosticResults));
+                const diagKey = (window.ScopedStorage && typeof window.ScopedStorage.getKey === 'function')
+                    ? window.ScopedStorage.getKey('cung_dang_diagnostic_results', user.id)
+                    : 'cung_dang_diagnostic_results';
+                localStorage.setItem(diagKey, JSON.stringify(user.diagnosticResults));
+                if (!user.id || user.id === 'guest' || String(user.id).startsWith('acc-guest')) {
+                    localStorage.setItem('study_studio_guest_diagnostic', JSON.stringify(user.diagnosticResults));
+                }
             } catch (e) {}
 
             if (window.syncCurrentAccountState) {

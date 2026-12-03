@@ -1,0 +1,1325 @@
+{
+  "examId": "thpt-2025-56",
+  "title": "Đề Thi Thử THPT 2025 — Sở GD&ĐT Quảng Bình",
+  "year": 2025,
+  "sourceType": "so_gd",
+  "pool": "mock",
+  "difficultyBand": "hard",
+  "durationMinutes": 50,
+  "totalQuestions": 40,
+  "fingerprint": "edde668e35d9",
+  "sections": [
+    {
+      "sectionId": "s1-announcement_cloze",
+      "questionType": "announcement_cloze",
+      "questionRange": [
+        1,
+        6
+      ],
+      "instruction": "Read the following advertisement and mark the letter A, B, C, or D on your answer sheet to indicate the option that best fits each of the numbered blanks from 1 to 6.",
+      "passageText": "SMARTPHONES\nSmartphones have become an essential part of our daily lives, (1) ______ a variety of apps that can help us with various\ntasks. One particularly (2) ______ is Giant. It allows users to create to-do lists and set reminders for important deadlines. The\napp provides users with a well-organized way (3) ______ tasks effectively. (4) ______ this app, users can easily (5) ______\ntheir schedules, making it simpler to keep track of what needs to be done. Many people also enjoy the feature that allows\nthem to check their progress daily, which can be very (6) ______. It's a useful way to ensure that nothing gets overlooked.\n(Adapted from Global Perspectives)",
+      "questions": [
+        {
+          "num": 1,
+          "stem": "",
+          "options": [
+            "offered",
+            "offering",
+            "to offer",
+            "is offering"
+          ],
+          "answerIndex": 1,
+          "subSkill": "verb_tense_or_reduced",
+          "evidenceQuote": "SMARTPHONES Smartphones have become an essential part of our daily lives, (1) ______ a variety of apps that can help us with various tasks.",
+          "explanationVi": "A. offered (quá khứ phân từ) →F sai vì không phù hợp ngữ pháp. B. offering → đúng vì đóng vai trò là mệnh đề quan hệ rút gọn, thay thế cho &#8220;which offer&#8221;. C. to offer → sai vì &#8220;to V&#8221; không phù hợp trong ngữ cảnh này. D. is offering → sai vì động từ chia ở hiện tại tiếp diễn không phù hợp. → B. offering là đáp án đúng",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy verb_tense_or_reduced",
+              "noteVi": "A (offered) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy verb_tense_or_reduced",
+              "noteVi": "C (to offer) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy verb_tense_or_reduced",
+              "noteVi": "D (is offering) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 2,
+          "stem": "",
+          "options": [
+            "useful smartphone app",
+            "useful app smartphone",
+            "app useful smartphone",
+            "smartphone useful app"
+          ],
+          "answerIndex": 0,
+          "subSkill": "word_order_or_collocation",
+          "evidenceQuote": "One particularly (2) ______ is Giant.",
+          "explanationVi": "Cấu trúc đúng của cụm danh từ: tính từ + danh từ chính A. useful smartphone app → đúng thứ tự cấu trúc B. useful app smartphone → sai thứ tự cấu trúc C. app useful smartphone → sai thứ tự cấu trúc D. smartphone useful app → sai thứ tự cấu trúc → A. useful smartphone app là đáp án đúng",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Bẫy word_order_or_collocation",
+              "noteVi": "B (useful app smartphone) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy word_order_or_collocation",
+              "noteVi": "C (app useful smartphone) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_order_or_collocation",
+              "noteVi": "D (smartphone useful app) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 3,
+          "stem": "",
+          "options": [
+            "organize",
+            "to organizing",
+            "to organize",
+            "organizing"
+          ],
+          "answerIndex": 2,
+          "subSkill": "verb_tense_or_reduced",
+          "evidenceQuote": "The app provides users with a well-organized way (3) ______ tasks effectively.",
+          "explanationVi": "&#8220;Way&#8221; đi với &#8220;to V&#8221; để chỉ mục đích. A. organize → sai vì thiếu &#8220;to&#8221; sau &#8220;way&#8221;. B. to organizing → sai vì không có dạng &#8220;to + V-ing&#8221;. C. to organize → đúng cấu trúc D. organizing → sai vì &#8220;organizing&#8221; không phù hợp sau &#8220;way&#8221; → C. to organize là đáp án đúng",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "A (organize): sắp xếp phân loại hồ sơ"
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy verb_tense_or_reduced",
+              "noteVi": "B (to organizing) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy verb_tense_or_reduced",
+              "noteVi": "D (organizing) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 4,
+          "stem": "",
+          "options": [
+            "To",
+            "Under",
+            "With",
+            "About"
+          ],
+          "answerIndex": 2,
+          "subSkill": "preposition",
+          "evidenceQuote": "(4) ______ this app, users can easily (5) ______ their schedules, making it simpler to keep track of what needs to be done.",
+          "explanationVi": "A. To → sai vì &#8220;to&#8221; thường chỉ mục đích chứ không chỉ phương tiện. B. Under → sai vì &#8220;under&#8221; thường chỉ trạng thái bị ảnh hưởng. C. With → đúng với ngữ cảnh của câu D. About → sai vì không phù hợp trong ngữ cảnh này. → C. With là đáp án đúng",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy preposition",
+              "noteVi": "A (To) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "B (Under): ở phía dưới"
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy preposition",
+              "noteVi": "D (About) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 5,
+          "stem": "",
+          "options": [
+            "set",
+            "pay",
+            "develop",
+            "keep"
+          ],
+          "answerIndex": 0,
+          "subSkill": "word_choice",
+          "evidenceQuote": "(4) ______ this app, users can easily (5) ______ their schedules, making it simpler to keep track of what needs to be done.",
+          "explanationVi": "A. set: đặt, thiết lập (lịch trình) → đúng ngữ cảnh B. pay: trả (tiền,&#8230;) C. develop: phát triển D. keep: giữ → A. set là đáp án đúng",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "B (pay): mức thù lao trả"
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy word_choice",
+              "noteVi": "C (develop) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_choice",
+              "noteVi": "D (keep) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 6,
+          "stem": "",
+          "options": [
+            "motivate",
+            "motivation",
+            "motivated",
+            "motivating"
+          ],
+          "answerIndex": 3,
+          "subSkill": "word_formation",
+          "evidenceQuote": "Many people also enjoy the feature that allows them to check their progress daily, which can be very (6) ______.",
+          "explanationVi": "A. motivate (động từ) → sai vì cần tính từ. B. motivation (danh từ) → sai vì không phù hợp về ngữ pháp. C. motivated (tính từ) → sai vì từ này dùng để nói về chủ thể có động lực, chứ không phải tạo ra động lực D. motivating (tính từ) → đúng, vì nó dùng để mô tả việc truyền động lực → D. motivating là đáp án đúng",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy word_formation",
+              "noteVi": "A (motivate) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy word_formation",
+              "noteVi": "B (motivation) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy word_formation",
+              "noteVi": "C (motivated) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sectionId": "s2-leaflet_cloze",
+      "questionType": "leaflet_cloze",
+      "questionRange": [
+        7,
+        12
+      ],
+      "instruction": "Read the following leaflet and mark the letter A, B, C or D on your answer sheet to indicate the option that best fits each of the numbered blanks from 7 to 12.",
+      "passageText": "Marketing Executive\nWe are an organization operating in the healthcare segment for over a decade and are in search of a dynamic, dedicated, and\npassionate individual to fulfill the aforesaid vacancy.\nRequirements:\n• Liaising and networking with a range of stakeholders, including customers, colleagues, suppliers, and (7) ______.\n• Communicating with target audiences and (8) ______ customer relationships.\n• Managing the production of marketing materials, including leaflets, posters, and flyers.\n• Arranging the effective (9) ______ of marketing materials.\n• Conducting market research, (10) ______, using customer questionnaires and focus groups.\n• That helps reduce the (11) ______ of unnecessary advertisements.\n• Supporting the marketing manager in monitoring competitor (12) ______.",
+      "questions": [
+        {
+          "num": 7,
+          "stem": "",
+          "options": [
+            "others",
+            "other",
+            "the others",
+            "another"
+          ],
+          "answerIndex": 0,
+          "subSkill": "articles_determiners",
+          "evidenceQuote": "Requirements: • Liaising and networking with a range of stakeholders, including customers, colleagues, suppliers, and (7) ______.",
+          "explanationVi": "A. others → đúng vì có thể thay thế cho danh từ số nhiều đã nhắc đến trước đó B. other → sai vì &#8220;other&#8221; phải đi với danh từ (other people, other stakeholders). C. the others → sai vì &#8220;the others&#8221; dùng khi chỉ nhóm đã xác định. D. another → sai vì &#8220;another&#8221; đi với danh từ số ít. → A. others là đáp án đúng",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Bẫy articles_determiners",
+              "noteVi": "B (other) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy articles_determiners",
+              "noteVi": "C (the others) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy articles_determiners",
+              "noteVi": "D (another) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 8,
+          "stem": "",
+          "options": [
+            "giving in",
+            "building up",
+            "passing out",
+            "turning off"
+          ],
+          "answerIndex": 1,
+          "subSkill": "phrasal_or_collocation",
+          "evidenceQuote": "• Communicating with target audiences and (8) ______ customer relationships.",
+          "explanationVi": "A. giving in → sai vì &#8220;give in&#8221; nghĩa là nhượng bộ, không hợp ngữ cảnh. B. building up → đúng vì cụm từ này có nghĩa là xây dựng (mối quan hệ) C. passing out → sai vì &#8220;pass out&#8221; nghĩa là ngất xỉu. D. turning off → sai vì &#8220;turn off&#8221; nghĩa là tắt thiết bị. → B. building up là đáp án đúng",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy phrasal_or_collocation",
+              "noteVi": "A (giving in) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy phrasal_or_collocation",
+              "noteVi": "C (passing out) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy phrasal_or_collocation",
+              "noteVi": "D (turning off) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 9,
+          "stem": "",
+          "options": [
+            "distribution",
+            "development",
+            "exposure",
+            "method"
+          ],
+          "answerIndex": 0,
+          "subSkill": "word_choice",
+          "evidenceQuote": "• Arranging the effective (9) ______ of marketing materials.",
+          "explanationVi": "A. distribution → đúng vì từ này có nghĩa là phân phối B. development → sai vì từ này là phát triển, không liên quan đến việc phân phối. C. exposure → sai vì &#8220;exposure&#8221; là sự tiếp xúc, không phù hợp. D. method → sai vì &#8220;method&#8221; là phương pháp, không liên quan đến phân phối. → A. distribution là đáp án đúng",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Bẫy word_choice",
+              "noteVi": "B (development) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy word_choice",
+              "noteVi": "C (exposure) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_choice",
+              "noteVi": "D (method) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 10,
+          "stem": "",
+          "options": [
+            "therefore",
+            "for example",
+            "in case of",
+            "as long as"
+          ],
+          "answerIndex": 1,
+          "subSkill": "word_order_or_collocation",
+          "evidenceQuote": "• Conducting market research, (10) ______, using customer questionnaires and focus groups.",
+          "explanationVi": "A. therefore (vì vậy) → sai vì không dùng để đưa ra ví dụ. B. for example (ví dụ) → đúng vì dùng để đưa ra ví dụ. C. in case of (trong trường hợp) → sai vì không phù hợp về nghĩa. D. as long as (miễn là) → sai vì không liên quan đến ví dụ. → B. for example là đáp án đúng",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "A (therefore): do đó, vì vậy"
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy word_order_or_collocation",
+              "noteVi": "C (in case of) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_order_or_collocation",
+              "noteVi": "D (as long as) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 11,
+          "stem": "",
+          "options": [
+            "a great deal",
+            "amount",
+            "number",
+            "lots"
+          ],
+          "answerIndex": 1,
+          "subSkill": "word_order_or_collocation",
+          "evidenceQuote": "• That helps reduce the (11) ______ of unnecessary advertisements.",
+          "explanationVi": "unnecessary advertisements là một khái niệm chung nên ta coi như là 1 cụm danh từ không đếm được (dù advertisement đếm được) A. a great deal: sai, vì không phù hợp trong ngữ cảnh này dù có thể dùng với danh từ không đếm được. B. amount of: đúng, vì có thể dùng danh từ không đếm được. C. number: sai, vì có thể dùng với danh từ đếm được số nhiều nhưng ở đây cụm danh từ đang là cụm không đếm được. D. lots: sai, vì có thể đi với cả danh từ đếm được và không đếm được, nhưng mang tính không trang trọng (informal). → B. amount là đáp án đúng",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy word_order_or_collocation",
+              "noteVi": "A (a great deal) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "C (number): số điện thoại, con số"
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_order_or_collocation",
+              "noteVi": "D (lots) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 12,
+          "stem": "",
+          "options": [
+            "programs",
+            "factors",
+            "solutions",
+            "activities"
+          ],
+          "answerIndex": 3,
+          "subSkill": "word_choice",
+          "evidenceQuote": "• Supporting the marketing manager in monitoring competitor (12) ______.",
+          "explanationVi": "A. programs (chương trình) → sai vì nghĩa không phù hợp. B. factors (yếu tố) → sai vì không hợp lý trong ngữ cảnh này. C. solutions (giải pháp) → sai vì nghĩa không liên quan. D. activities (hoạt động) → đúng vì tạo thành collocation: competitor activities (hoạt động của đối thủ cạnh tranh → D. activities là đáp án đúng",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "A (programs): chương trình máy tính"
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy word_choice",
+              "noteVi": "B (factors) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy word_choice",
+              "noteVi": "C (solutions) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sectionId": "s3-arrangement",
+      "questionType": "arrangement",
+      "questionRange": [
+        13,
+        17
+      ],
+      "instruction": "Mark the letter A, B, C or D on your answer sheet to indicate the best arrangement of utterances or sentences to make a meaningful exchange or text in each of the following questions from 13 to 17.",
+      "passageText": "",
+      "questions": [
+        {
+          "num": 13,
+          "stem": "a. Man: Yes, that won't be a problem. I can wait until she's available.\nb. Man: Hello, I need to see the doctor please. I'm feeling quite unwell.\nc. Nurse: She's currently with another patient. Can you hang on for a few minutes?",
+          "options": [
+            "b-a-c",
+            "a-c-b",
+            "b-c-a",
+            "c-a-b"
+          ],
+          "answerIndex": 2,
+          "subSkill": "dialogue_order",
+          "evidenceQuote": "",
+          "explanationVi": "Câu đầu tiên: b &#8211; Người đàn ông yêu cầu gặp bác sĩ vì cảm thấy không khỏe. Câu tiếp theo: c &#8211; Y tá trả lời rằng bác sĩ đang bận với bệnh nhân khác và yêu cầu người đàn ông đợi một chút. Câu cuối: a &#8211; Người đàn ông trả lời rằng việc đợi sẽ không thành vấn đề, anh ta có thể chờ đến khi bác sĩ có sẵn. → C. b-c-a là đáp án đúng",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Đứt mạch liên kết",
+              "noteVi": "A đảo sai trật tự chuyển ý sau câu 'b'."
+            },
+            {
+              "idx": 1,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "B đặt 'a.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "D đặt 'c.' lên đầu trong khi câu này mang lời chào / câu hỏi mở đầu tự nhiên."
+            }
+          ]
+        },
+        {
+          "num": 14,
+          "stem": "a. Mary: Yes, I do! What can we do?\nb. Tom: Exactly! And we should recycle paper and bottles. It's important for the Earth.\nc. Tom: We can use reusable bags when we shop. It helps reduce plastic waste.\nd. Tom: Hi, Mary! Do you want to help the environment?\ne. Mary: That's a good idea! We can also turn off the lights when we leave a room.",
+          "options": [
+            "c-d-a-b-e",
+            "c-a-b-e-d",
+            "d-a-c-e-b",
+            "d-e-a-c-b"
+          ],
+          "answerIndex": 3,
+          "subSkill": "dialogue_order",
+          "evidenceQuote": "",
+          "explanationVi": "d: Tom bắt đầu cuộc trò chuyện với Mary, hỏi cô ấy có muốn giúp bảo vệ môi trường không. e: Mary đồng ý và gợi ý tắt đèn khi rời khỏi phòng. a: Mary tiếp tục trả lời rằng cô ấy muốn giúp và hỏi xem có thể làm gì. c: Tom đề xuất sử dụng túi tái sử dụng khi đi mua sắm để giảm chất thải nhựa. b: Tom bổ sung rằng tái chế giấy và chai lọ cũng rất quan trọng đối với Trái Đất. → D. d-e-a-c-b là đáp án đúng",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "A đặt 'c.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            },
+            {
+              "idx": 1,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "B đặt 'c.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            },
+            {
+              "idx": 2,
+              "tag": "Đứt mạch liên kết",
+              "noteVi": "C đảo sai trật tự chuyển ý sau câu 'd'."
+            }
+          ]
+        },
+        {
+          "num": 15,
+          "stem": "Dear Mr. John,\na. I am attaching the Resume in the prescribed form and the soft copies of my certificates.\nb. I am a graduate in Journalism and have experience as Blog Writer in a reputable website.\nc. I am looking forward to your reply.\nd. I am writing this mail in response to the advertisement on your website for the recruitment of a Content Writer.\ne. I would like to offer my candidature for the same.\nRespectfully,\nJoja George",
+          "options": [
+            "d-e-b-a-c",
+            "a-d-c-e-b",
+            "b-d-a-e-c",
+            "c-a-b-e-d"
+          ],
+          "answerIndex": 0,
+          "subSkill": "paragraph_order",
+          "evidenceQuote": "",
+          "explanationVi": "d: Đầu thư, người viết giới thiệu lý do viết thư. e: Người viết tiếp tục thể hiện mong muốn ứng tuyển. b: Người viết cung cấp thông tin về học vấn và kinh nghiệm làm việc. a: Sau đó, người viết đính kèm các tài liệu cần thiết. c: Cuối cùng, người viết kết thư và mong đợi phản hồi. → A. d-e-b-a-c là đáp án đúng",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "B đặt 'a.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "C đặt 'b.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "D đặt 'c.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            }
+          ]
+        },
+        {
+          "num": 16,
+          "stem": "a. While managing large teams and coordinating multiple tasks can be challenging, the sense of accomplishment when a\nproject is completed successfully is truly rewarding.\nb. I started my journey in project management five years ago, where I quickly developed a passion for overseeing complex\nprojects.\nc. My ability to communicate clearly with clients and colleagues is one of my greatest strengths in this role.\nd. I have honed my skills through various leadership training programs and by handling diverse projects across industries.\ne. In conclusion, my experience in leading teams and delivering results under tight deadlines has shaped me into a well-\nrounded project manager.",
+          "options": [
+            "b-d-c-a-e",
+            "c-a-d-b-e",
+            "d-b-a-c-e",
+            "a-c-b-d-e"
+          ],
+          "answerIndex": 0,
+          "subSkill": "paragraph_order",
+          "evidenceQuote": "",
+          "explanationVi": "b: Câu mở đầu về việc bắt đầu hành trình quản lý dự án. d: Tiếp theo là việc phát triển kỹ năng thông qua các chương trình huấn luyện và dự án đã thực hiện. c: Sau đó, người viết nêu ra một trong những điểm mạnh của mình là khả năng giao tiếp. a: Người viết tiếp tục giải thích một khó khăn trong công việc và thành tựu đạt được. e: Cuối cùng, người viết kết luận bằng cách tóm tắt những kinh nghiệm có được. → A. b-d-c-a-e là đáp án đúng",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "B đặt 'c.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "C đặt 'd.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "D đặt 'a.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            }
+          ]
+        },
+        {
+          "num": 17,
+          "stem": "a. Luckily, soon after the Great Smog, the government created the Clean Air Act to reduce the level of pollution across the\ncountry.\nb. Pollution from fires and traffic remained in the air, causing Londoners to endure thick smog for hundreds of years.\nc. However, the Great Smog of 1952 was the worst one ever because it was so thick and so dark that drivers could not see the\nlights of other cars, people walked into each other on the streets, and nobody could see the sun.\nd. In early December 1952, the weather in London was very cold with little wind.\ne. In their houses, people lit fires to stay warm, and on the streets, they took cars, buses to train to work.",
+          "options": [
+            "d-b-c-e-a",
+            "d-c-a-b-e",
+            "d-e-a-b-c",
+            "d-a-b-c-a"
+          ],
+          "answerIndex": 0,
+          "subSkill": "paragraph_order",
+          "evidenceQuote": "",
+          "explanationVi": "d: Mở đầu câu chuyện về thời tiết lạnh giá ở London vào đầu tháng 12 năm 1952. c: Mô tả thảm họa sương mù lớn năm 1952 và mức độ nghiêm trọng của nó. a: Sau đó nói về hành động của chính phủ, đưa ra Đạo luật Không khí Sạch để giảm ô nhiễm. b: Nói về ô nhiễm kéo dài từ các đám cháy và giao thông, dẫn đến sương mù dày. e: Cuối cùng mô tả tình trạng sinh hoạt của người dân vào thời điểm đó, như việc nhóm lửa ở nhà để giữ ấm → B. d-c-a-b-e là đáp án đúng",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Đứt mạch liên kết",
+              "noteVi": "B đảo sai trật tự chuyển ý sau câu 'd'."
+            },
+            {
+              "idx": 2,
+              "tag": "Đứt mạch liên kết",
+              "noteVi": "C đảo sai trật tự chuyển ý sau câu 'd'."
+            },
+            {
+              "idx": 3,
+              "tag": "Đứt mạch liên kết",
+              "noteVi": "D đảo sai trật tự chuyển ý sau câu 'd'."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sectionId": "s4-information_filling",
+      "questionType": "information_filling",
+      "questionRange": [
+        18,
+        22
+      ],
+      "instruction": "Read the following passage about Vietnamese Family Day and mark the letter A, B, C or D on your answer sheet to indicate the option that best fits each of the numbered blanks from 18 to 22.",
+      "passageText": "Vietnamese Family Day is not an official national holiday, but it is very popular and widely celebrated throughout the\ncountry. Its aim is to honour and spread traditional family values, and provide an opportunity for family members to get\ntogether, (18) ______. Viet Nam, as a nation, prides itself on preserving its core cultural ideals, with a profound emphasis on\nthe enduring values of family loyalty and harmony. In Vietnamese culture, the family is viewed as a unit, and children are\nexpected to demonstrate the utmost respect to their parents, (19) ______, as a reminder of these values.\nVarious cultural activities are organised in cities all across Viet Nam, (20) ______, and include sports, cooking and singing\ncontests, (21) ______, as well as workshops on financial planning and career development. Families can participate in fun\ngames and activities such as scavenger hunts, obstacle courses, and relay races, (22) ______.",
+      "questions": [
+        {
+          "num": 18,
+          "stem": "",
+          "options": [
+            "and also connect with their cultural roots",
+            "but only in the southern provinces",
+            "which replaces all other national holidays",
+            "yet it is unknown to most Vietnamese families"
+          ],
+          "answerIndex": 0,
+          "subSkill": "clause_coherence",
+          "evidenceQuote": "Its aim is to honour and spread traditional family values, and provide an opportunity for family members to get together, (18) ______.",
+          "explanationVi": "A. and also connect with their cultural roots → đúng vì hợp ngữ cảnh B. but only in the southern provinces → không chính xác vì Ngày Gia đình Việt Nam được tổ chức rộng rãi trên toàn quốc. C. which replaces all other national holidays → không phù hợp vì Ngày Gia đình không thay thế các ngày lễ quốc gia khác. D. yet it is unknown to most Vietnamese families → không đúng vì Ngày Gia đình rất phổ biến tại Việt Nam. → A là đáp án đúng",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "B (but only in the southern provinces) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "C (which replaces all other national holidays) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "D (yet it is unknown to most Vietnamese families) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 19,
+          "stem": "",
+          "options": [
+            "Family Day was established on June 28th, 2001, by the Deputy Prime Minister",
+            "Family Day is only celebrated in major cities, where people have more free time",
+            "The Vietnamese government thought that Family Day as an international holiday",
+            "Many people believe Family Day is more important than the Lunar New Year"
+          ],
+          "answerIndex": 3,
+          "subSkill": "clause_coherence",
+          "evidenceQuote": "In Vietnamese culture, the family is viewed as a unit, and children are expected to demonstrate the utmost respect to their parents, (19) ______, as a reminder of these values.",
+          "explanationVi": "A nói về việc thành lập Ngày Gia đình vào năm 2001, nhưng không liên quan đến tầm quan trọng của nó so với Tết. B không chính xác vì Ngày Gia đình được tổ chức rộng rãi, không chỉ ở các thành phố lớn. C không hợp lý vì không có thông tin nào cho thấy chính phủ Việt Nam coi Ngày Gia đình là ngày lễ quốc tế D đúng vì nó phù hợp cho với ngữ cảnh đoạn văn → D là đáp án đúng",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "A (Family Day was established on June 28th, 2001, by the Deputy Prime Minister) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "B (Family Day is only celebrated in major cities, where people have more free time) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "C (The Vietnamese government thought that Family Day as an international holiday) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 20,
+          "stem": "",
+          "options": [
+            "This year’s celebrations are themed ‘Peaceful Family, Happy Society’",
+            "The government has chosen the theme ‘Modern Families, Stronger Nation’ this year",
+            "The theme for this year’s event focuses mainly on financial independence",
+            "In recent years, Family Day themes have been chosen randomly without a clear focus"
+          ],
+          "answerIndex": 0,
+          "subSkill": "clause_coherence",
+          "evidenceQuote": "Various cultural activities are organised in cities all across Viet Nam, (20) ______, and include sports, cooking and singing contests, (21) ______, as well as workshops on financial planning and career development.",
+          "explanationVi": "A đúng vì đưa ra chủ đề “Gia đình hòa thuận, xã hội hạnh phúc,” là một chủ đề phổ biến của Ngày Gia đình. Các đáp án B, C, D không phù hợp và không phản ánh nội dung chính → A là đáp án đúng",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "B (The government has chosen the theme ‘Modern Families, Stronger Nation’ this year) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "C (The theme for this year’s event focuses mainly on financial independence) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "D (In recent years, Family Day themes have been chosen randomly without a clear focus) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 21,
+          "stem": "",
+          "options": [
+            "The event will include mandatory training for parents on how to raise children",
+            "Most of the activities during Family Day are strictly for children under 12 years old",
+            "The event will also feature educational seminars on family values and parenting skills",
+            "There will be limited access to parenting seminars due to high registration fees"
+          ],
+          "answerIndex": 2,
+          "subSkill": "clause_coherence",
+          "evidenceQuote": "Various cultural activities are organised in cities all across Viet Nam, (20) ______, and include sports, cooking and singing contests, (21) ______, as well as workshops on financial planning and career development.",
+          "explanationVi": "C là đúng vì thông tin đã nêu rõ các buổi hội thảo giáo dục về giá trị gia đình và kỹ năng làm cha mẹ sẽ được tổ chức trong Ngày Gia đình. Các đáp án khác không liên quan hoặc không đúng với ngữ cảnh của đoạn văn. → C là đáp án đúng",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "A (The event will include mandatory training for parents on how to raise children) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "B (Most of the activities during Family Day are strictly for children under 12 years old) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "D (There will be limited access to parenting seminars due to high registration fees) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 22,
+          "stem": "",
+          "options": [
+            "which include intense physical training for athletes",
+            "that promote teamwork and bonding",
+            "so that individuals can compete for cash prizes",
+            "but only if they are members of registered organizations"
+          ],
+          "answerIndex": 1,
+          "subSkill": "clause_coherence",
+          "evidenceQuote": "Families can participate in fun games and activities such as scavenger hunts, obstacle courses, and relay races, (22) ______.",
+          "explanationVi": "B đúng vì phù hợp nhất với ý nghĩa của câu. Các đáp án A, C, D không hợp lý trong ngữ cảnh này, vì không nói đến sự hợp tác hay gắn kết giữa các thành viên gia đình. → B là đáp án đúng",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "A (which include intense physical training for athletes) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "C (so that individuals can compete for cash prizes) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "D (but only if they are members of registered organizations) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sectionId": "s5-reading_8",
+      "questionType": "reading_8",
+      "questionRange": [
+        23,
+        30
+      ],
+      "instruction": "Read the following passage about parenting styles and mark the letter A, B, C, or D on your answer sheet to indicate the option that best fits each of the numbered blanks from 23 to 30.",
+      "passageText": "1.Is there a right way to bring up children? Some parents read guides to find an answer, many just follow their instinct.\nWhatever they do, a doubt always remains: could I have done a better job?\n2.A recent contribution to the subject is Amy Chua's controversial book Battle Hymn of the Tiger Mother, which describes the\napproach to child-rearing of an ambitious Chinese parent living in the west. According to Chua, western mothers are far too\nsoft on their children. She says they are always praising their children for every effort they make, even if the result is coming\nlast in a race or playing a piano piece badly. These are the kind of parents who will give in to their children's demands to go\nout and play rather than do their homework, if they protest loud enough.\n3.The tiger mother method is very different and the key is total control. Tiger mothers will accept nothing less than 'A' grades\nin every subject - failure to achieve these is just proof that they have not worked hard enough. They will encourage not with\npraise and reward, but by punishing and shaming. Chua told her own daughter that she would take her doll's house to a\ncharity shop if she failed to master a difficult piano piece. She even rejected a homemade birthday card from her daughter\nSophia because she had drawn it in a hurry.\n4.But that highlights another difference, says Chua, which is directness and honesty. A tiger mother will not hesitate to tell her\nchildren that they are lazy, whereas western parents are always telling their children not to worry, that they will do better next\ntime, even if they think they have been lazy. The constant nagging of the tiger mother, the banning of TV and computer\ngames seems harsh, but perhaps it works. Chua's children have not rebelled, and they don't resent their strict upbringing.\nThey regularly get the top grades at school and are proficient at violin and piano-stereotypical symbols of success, critics\nwould say. By contrast, children with more freedom and more laid-back parents will often lack self-discipline and will fail to\npush themselves to achieve more.\n(Adapted from Life)",
+      "questions": [
+        {
+          "num": 23,
+          "stem": "The word approach in the passage could be best replaced by_______.",
+          "options": [
+            "perspective",
+            "contribution",
+            "manner",
+            "program"
+          ],
+          "answerIndex": 0,
+          "subSkill": "closest_meaning",
+          "evidenceQuote": "2.A recent contribution to the subject is Amy Chua's controversial book Battle Hymn of the Tiger Mother, which describes the approach to child-rearing of an ambitious Chinese parent living in the west.",
+          "explanationVi": "A. perspective (quan điểm) → phù hợp nhất để thay thế B. contribution (đóng góp) → không phù hợp với ngữ cảnh này. C. manner (cách thức) → có thể nhưng không đủ chính xác. D. program (chương trình) → không hợp lý trong ngữ cảnh của câu. → A. perspective là đáp án đúng",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Trái nghĩa / Lệch sắc thái",
+              "noteVi": "B (contribution): khoản tiền đóng góp (quỹ hưu trí)"
+            },
+            {
+              "idx": 2,
+              "tag": "Trái nghĩa / Lệch sắc thái",
+              "noteVi": "C (manner) không đồng nghĩa với \"approach\" trong ngữ cảnh."
+            },
+            {
+              "idx": 3,
+              "tag": "Trái nghĩa / Lệch sắc thái",
+              "noteVi": "D (program): chương trình máy tính"
+            }
+          ]
+        },
+        {
+          "num": 24,
+          "stem": "The word they in paragraph 2 refers to",
+          "options": [
+            "children",
+            "western mothers",
+            "demands",
+            "Chinese parents"
+          ],
+          "answerIndex": 1,
+          "subSkill": "reference",
+          "evidenceQuote": "Whatever they do, a doubt always remains: could I have done a better job?",
+          "explanationVi": "Đọc cả đoạn từ chỗ “According to Chua,&#8230;” thì từ they chỉ các bà mẹ phương Tây → B. western mothers là đáp án đúng",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "A đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 2,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "C đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 25,
+          "stem": "The word shaming in paragraph 3 is OPPOSITE in meaning to",
+          "options": [
+            "complimenting",
+            "joking",
+            "ridiculing",
+            "ignoring"
+          ],
+          "answerIndex": 0,
+          "subSkill": "opposite_meaning",
+          "evidenceQuote": "They will encourage not with praise and reward, but by punishing and shaming.",
+          "explanationVi": "A. complimenting (khen ngợi) → đúng vì là nghĩa đối lập của “shaming”. B. joking (đùa giỡn) → sai, vì không phải là nghĩa đối lập của &#8220;shaming&#8221;. C. ridiculing (chế giễu) → sai, vì không phải là nghĩa đối lập của &#8220;shaming&#8221;. D. ignoring (lờ đi) → sai, vì không phải là nghĩa đối lập của &#8220;shaming&#8221;. → A. complimenting là đáp án đúng",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Đồng nghĩa / Lệch nghĩa (bẫy ngược đề)",
+              "noteVi": "B (joking) không trái nghĩa với \"shaming\" trong ngữ cảnh."
+            },
+            {
+              "idx": 2,
+              "tag": "Đồng nghĩa / Lệch nghĩa (bẫy ngược đề)",
+              "noteVi": "C (ridiculing) không trái nghĩa với \"shaming\" trong ngữ cảnh."
+            },
+            {
+              "idx": 3,
+              "tag": "Đồng nghĩa / Lệch nghĩa (bẫy ngược đề)",
+              "noteVi": "D (ignoring) không trái nghĩa với \"shaming\" trong ngữ cảnh."
+            }
+          ]
+        },
+        {
+          "num": 26,
+          "stem": "Which of the following best paraphrases the underlined sentence in paragraph 4?",
+          "options": [
+            "Although tiger mothers seem very strict, their approach might be effective.",
+            "Tiger mothers do not allow TV or computer games, which makes children hate them.",
+            "Tiger mothers are too strict, and their method does not work at all.",
+            "Children who do not watch TV or play games are more intelligent."
+          ],
+          "answerIndex": 0,
+          "subSkill": "paraphrase_sentence",
+          "evidenceQuote": "Tiger mothers will accept nothing less than 'A' grades in every subject - failure to achieve these is just proof that they have not worked hard enough.",
+          "explanationVi": "A đúng vì là câu viết lại thể hiện đúng nghĩa của câu được gạch chân B sai vì việc trẻ con ghét các người mẹ “hổ” cấm xem TV và chơi máy tính không được nhắc đến C sai vì có nhắc đến phương pháp này có thể hiệu quả D sai vì không nhắc đến thông tin này → A là đáp án đúng",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "B lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "C lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 27,
+          "stem": "Which of the following is NOT mentioned as a characteristic of tiger mothers?",
+          "options": [
+            "They accept nothing less than top grades.",
+            "They will help their children get rewards and high marks.",
+            "They use punishment and shaming to motivate their children.",
+            "They are direct and honest with their children."
+          ],
+          "answerIndex": 1,
+          "subSkill": "negative_fact",
+          "evidenceQuote": "A tiger mother will not hesitate to tell her children that they are lazy, whereas western parents are always telling their children not to worry, that they will do better next time, even if they think they have been lazy.",
+          "explanationVi": "A có nhắc đến trong bài B sai vì nó nói rằng các bà mẹ &#8220;hổ&#8221; giúp con cái nhận thưởng và điểm cao, điều này không đúng với phương pháp nuôi dạy của họ C có nhắc đến trong bài D có nhắc đến trong bài → B là đáp án đúng",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Có nhắc trong bài (bị loại vì đề hỏi NOT/EXCEPT)",
+              "noteVi": "A chứa thông tin đã đề cập (accept, nothing, grades) nên loại."
+            },
+            {
+              "idx": 2,
+              "tag": "Có nhắc trong bài (bị loại vì đề hỏi NOT/EXCEPT)",
+              "noteVi": "C chứa thông tin đã đề cập (shaming, their, children) nên loại."
+            },
+            {
+              "idx": 3,
+              "tag": "Có nhắc trong bài (bị loại vì đề hỏi NOT/EXCEPT)",
+              "noteVi": "D chứa thông tin đã đề cập (direct, honest, their) nên loại."
+            }
+          ]
+        },
+        {
+          "num": 28,
+          "stem": "Which of the following is TRUE according to the passage?",
+          "options": [
+            "Tiger mothers demand high academic achievement from their children.",
+            "Chinese parents will not allow their children to go out if they want.",
+            "A tiger mother will not be ready to tell their children that they are lazy.",
+            "Children with more freedom and more laid-back parents will lead to success."
+          ],
+          "answerIndex": 0,
+          "subSkill": "detail_comprehension",
+          "evidenceQuote": "According to Chua, western mothers are far too soft on their children.",
+          "explanationVi": "A đúng vì có nhắc đến trong bài B không được nhắc đến trong bài viết. C sai vì bà mẹ &#8220;hổ&#8221; sẽ không ngần ngại nói con cái lười biếng. D sai vì bài viết chỉ ra rằng trẻ em tự do và phụ huynh dễ dãi có thể thiếu kỷ luật và không đạt được thành công. → A là đáp án đúng",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "B lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "C lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 29,
+          "stem": "In which paragraph does the writer emphasize the value of being straightforward in the tiger mother's\napproach?",
+          "options": [
+            "Paragraph 1",
+            "Paragraph 2",
+            "Paragraph 3",
+            "Paragraph 4"
+          ],
+          "answerIndex": 3,
+          "subSkill": "detail_comprehension",
+          "evidenceQuote": "2.A recent contribution to the subject is Amy Chua's controversial book Battle Hymn of the Tiger Mother, which describes the approach to child-rearing of an ambitious Chinese parent living in the west.",
+          "explanationVi": "A. Paragraph 1 → sai vì không nhấn mạnh tính trực tiếp. B. Paragraph 2 → sai vì so sánh các bà mẹ phương Tây và phương Đông, không đề cập đến sự thẳng thắn. C. Paragraph 3 → sai vì tập trung vào các phương pháp nghiêm khắc mà không nhấn mạnh việc thẳng thắn. D. Paragraph 4 → đúng vì nhấn mạnh việc trực tiếp và thành thật trong phương pháp của các bà mẹ &#8220;hổ&#8221; → D. Paragraph 4 là đáp án đúng",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "A đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 1,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "B đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 2,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "C đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            }
+          ]
+        },
+        {
+          "num": 30,
+          "stem": "In which paragraph does the writer mention how Amy Chua applied strict parenting rules to her own children?",
+          "options": [
+            "Paragraph 1",
+            "Paragraph 2",
+            "Paragraph 3",
+            "Paragraph 4"
+          ],
+          "answerIndex": 2,
+          "subSkill": "detail_comprehension",
+          "evidenceQuote": "Chua's children have not rebelled, and they don't resent their strict upbringing.",
+          "explanationVi": "A. Paragraph 1 không đề cập đến việc Amy Chua áp dụng các quy tắc nuôi dạy nghiêm khắc. B. Paragraph 2 nói về các bà mẹ phương Tây, không phải phương pháp của Amy Chua. C. Paragraph 3 là đoạn mà tác giả mô tả cách Amy Chua áp dụng các quy tắc nuôi dạy nghiêm khắc đối với con cái của mình D. Paragraph 4 không nói về cách Amy Chua áp dụng phương pháp với con cái, chỉ nói về tính trực tiếp trong phương pháp. → C. Paragraph 3 là đáp án đúng",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "A đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 1,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "B đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 3,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "D đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sectionId": "s6-reading_10",
+      "questionType": "reading_10",
+      "questionRange": [
+        31,
+        40
+      ],
+      "instruction": "Read the following passage about Urbanization and mark the letter A, B, C or D on your answer sheet to indicate the best answer to each of the following questions from 31 to 40.",
+      "passageText": "Urbanization, the process of people moving from rural areas to cities, is a significant aspect of global development.\nThis migration is often motivated by the pursuit of better employment opportunities, education, healthcare, and overall living\nconditions available in urban areas. However, the relationship between rural and urban areas, known as rural-urban linkages,\nis equally important.\n[I] Rural-urban linkages are the connections and interactions between rural and urban areas. [II] For instance, rural\nareas supply cities with essential resources like food, water, and raw materials, while urban areas provide rural communities\nwith markets, technology, and services. [III] Effective linkages can give a boost to economic growth, reduce poverty, and\nimprove living standards in both rural and urban areas. [IV]\nThe benefits of strong rural-urban linkages are manifold. They can help diversify economies, create jobs, and\nenhance access to services such as education and healthcare. Furthermore, they can promote sustainable development by\nbalancing growth and reducing inequalities between rural and urban regions. Improved infrastructure, such as transportation\nand communication networks, plays a critical role in strengthening these linkages, enabling easier and more efficient\nexchanges.\nHowever, there are challenges to fostering effective rural-urban linkages. In many developing countries, inadequate\ninfrastructure, limited access to technology, and poor policy coordination hinder these connections. Addressing these\nchallenges requires comprehensive strategies that include investments in infrastructure, supportive policies, and inclusive\nplanning. For example, enhancing transportation networks can facilitate better access to markets for rural producers,\nwhile improving digital connectivity can bridge information gaps.\nIn conclusion, understanding and enhancing rural-urban linkages is crucial for inclusive and sustainable development.\nBy promoting stronger connections between rural and urban areas, we can create more resilient, prosperous, and balanced\ncommunities, ultimately contributing to overall national development and improved quality of life for all.\n(Adapted from https://www.ied.org)",
+      "questions": [
+        {
+          "num": 31,
+          "stem": "Where in paragraph 2 does the following sentence best fit?\nThese linkages involve the flow of people, goods, services, information, and capital between these regions.",
+          "options": [
+            "[I]",
+            "[II]",
+            "[III]",
+            "[IV]"
+          ],
+          "answerIndex": 1,
+          "subSkill": "sentence_insertion",
+          "evidenceQuote": "[II] For instance, rural areas supply cities with essential resources like food, water, and raw materials, while urban areas provide rural communities with markets, technology, and services.",
+          "explanationVi": "A. [I]: Mở đầu đoạn văn về mối liên kết nông thôn &#8211; thành thị → sai vì chưa nói cụ thể về các mối liên kết B. [II]: Đoạn này chính xác nhất mô tả sự trao đổi giữa nông thôn và thành thị → đúng vì đã nói cụ thể như câu văn đề cập C. [III]: Đoạn này nói về lợi ích của mối liên kết nông thôn &#8211; thành thị → sai vì nội dung không liên quan D. [IV]: Đoạn này đề cập đến các thách thức trong mối liên kết → sai vì nội dung không liên quan → B. [II] là đáp án đúng",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "A đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 2,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "C đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 3,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "D đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            }
+          ]
+        },
+        {
+          "num": 32,
+          "stem": "The phrase \"give a boost to\" in paragraph 2 could best be replaced by______.",
+          "options": [
+            "step up",
+            "lead to",
+            "give out",
+            "take up"
+          ],
+          "answerIndex": 0,
+          "subSkill": "detail_comprehension",
+          "evidenceQuote": "[III] Effective linkages can give a boost to economic growth, reduce poverty, and improve living standards in both rural and urban areas.",
+          "explanationVi": "A. step to (sự tăng cường) → đúng vì có nét nghĩa tương đồng với cụm từ B. lead to (dẫn đến) →sai vì không phù hợp với ý nghĩa của cụm từ C. give out (phân phát/cung cấp) → sai vì không phù hợp với ngữ cảnh. D. take up (đảm nhận) → sai vì không liên quan. → A. step up là đáp án đúng",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "B đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 2,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "C đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 3,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "D đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            }
+          ]
+        },
+        {
+          "num": 33,
+          "stem": "The word \"they\" in paragraph 3 refers to______.",
+          "options": [
+            "Strong rural-urban linkages",
+            "accessible services",
+            "diversified economies",
+            "job opportunities"
+          ],
+          "answerIndex": 0,
+          "subSkill": "reference",
+          "evidenceQuote": "They can help diversify economies, create jobs, and enhance access to services such as education and healthcare.",
+          "explanationVi": "A. strong rural-urban linkages → đúng, vì là cụm mà they được dùng để thay thế B. accessible services → sai vì nó chỉ là một trong những lợi ích của “they” C. diversified economies → sai vì chỉ là một trong những lợi ích của “they” D. job opportunities → sai vì nó chỉ là một trong những lợi ích của “they” → A. strong rural-urban linkages là đáp án đúng",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "B lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "C lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "D đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            }
+          ]
+        },
+        {
+          "num": 34,
+          "stem": "The word \"comprehensive\" in paragraph 4 is OPPOSITE in meaning to",
+          "options": [
+            "thorough",
+            "partial",
+            "extensive",
+            "inclusive"
+          ],
+          "answerIndex": 1,
+          "subSkill": "opposite_meaning",
+          "evidenceQuote": "Addressing these challenges requires comprehensive strategies that include investments in infrastructure, supportive policies, and inclusive planning.",
+          "explanationVi": "A. thorough (tỉ mỉ, chi tiết) → sai vì không phải đối lập của &#8220;comprehensive&#8221;. B. partial (một phần) → đúng vì trái nghĩa với “comprehensive” (toàn diện) C. extensive (rộng lớn, bao quát) → sai vì nghĩa gần giống với &#8220;comprehensive”, không phải đối lập. D. inclusive (bao hàm) → sai vì không phải đối lập với &#8220;comprehensive&#8221;. → B. partial là đáp án đúng",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Đồng nghĩa / Lệch nghĩa (bẫy ngược đề)",
+              "noteVi": "A (thorough) không trái nghĩa với \"comprehensive\" trong ngữ cảnh."
+            },
+            {
+              "idx": 2,
+              "tag": "Đồng nghĩa / Lệch nghĩa (bẫy ngược đề)",
+              "noteVi": "C (extensive) không trái nghĩa với \"comprehensive\" trong ngữ cảnh."
+            },
+            {
+              "idx": 3,
+              "tag": "Đồng nghĩa / Lệch nghĩa (bẫy ngược đề)",
+              "noteVi": "D (inclusive) không trái nghĩa với \"comprehensive\" trong ngữ cảnh."
+            }
+          ]
+        },
+        {
+          "num": 35,
+          "stem": "According the paragraph 2, which of the following is NOT an effective linkage?",
+          "options": [
+            "the growth of economy",
+            "the higher living standard",
+            "the lower rate of poverty",
+            "the rate of crime"
+          ],
+          "answerIndex": 3,
+          "subSkill": "detail_comprehension",
+          "evidenceQuote": "[III] Effective linkages can give a boost to economic growth, reduce poverty, and improve living standards in both rural and urban areas.",
+          "explanationVi": "A. the growth of economy → sai vì có nhắc đến trong đoạn B. the higher living standard → sai vì có nhắc đến trong đoạn C. the lower rate of poverty → sai vì có nhắc đến trong đoạn D. the rate of crime → đúng, vì ko nhắc đến trong đoạn → D. the rate of crime là đáp án đúng",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "A lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 1,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "B lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "C lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 36,
+          "stem": "Which of the following best summarizes paragraph 4?",
+          "options": [
+            "The passage discusses the benefits of rural-urban linkages for economic growth.",
+            "The passage highlights challenges in rural-urban linkages and suggests solutions like better transport and digital connectivity.",
+            "The passage argues that urban development should be prioritized over rural areas.",
+            "The passage states that digital technology alone can solve rural-urban issues."
+          ],
+          "answerIndex": 1,
+          "subSkill": "main_idea_summary",
+          "evidenceQuote": "For example, enhancing transportation networks can facilitate better access to markets for rural producers, while improving digital connectivity can bridge information gaps.",
+          "explanationVi": "A. Đoạn này không chỉ nói về lợi ích mà còn về thách thức. B. Đoạn này tập trung vào các thách thức đối với mối liên kết nông thôn &#8211; thành thị C. Không có sự ưu tiên phát triển đô thị hơn nông thôn trong đoạn này. D. Đoạn này không chỉ đề cập đến công nghệ số mà còn nhấn mạnh các giải pháp khác. → B là đáp án đúng",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "A lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "C lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 37,
+          "stem": "According to the passage, which of the following is TRUE about rural-urban linkages?",
+          "options": [
+            "They can limit economic growth, reduce poverty.",
+            "They hinder the flow of goods and services between regions.",
+            "They can reduce poverty and balance living standards.",
+            "They require improved infrastructure and policy support."
+          ],
+          "answerIndex": 2,
+          "subSkill": "detail_comprehension",
+          "evidenceQuote": "[III] Effective linkages can give a boost to economic growth, reduce poverty, and improve living standards in both rural and urban areas.",
+          "explanationVi": "A và B không đúng vì chúng nói về các yếu tố tiêu cực không được đề cập trong bài. C đúng vì giải thích rằng mối liên kết nông thôn &#8211; thành thị mạnh mẽ có thể giảm nghèo và cân bằng mức sống giữa các khu vực nông thôn và thành thị. D sai vì không phải là sự lựa chọn tốt nhất. → C là đáp án đúng",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "A lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 1,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "B lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 38,
+          "stem": "Which of the following best paraphrases the underlined sentence in paragraph 4?",
+          "options": [
+            "Strengthening healthcare systems can improve access to medical services, while increasing public awareness can prevent the spread of diseases.",
+            "Developing affordable housing projects can address homelessness, while implementing job training programs can enhance employment opportunities.",
+            "Investing in public education can raise literacy rates, while improving teacher training can ensure higher- quality instruction.",
+            "Improving transportation networks can provide rural producers with better access to markets, while boosting digital connectivity can help close information gaps."
+          ],
+          "answerIndex": 3,
+          "subSkill": "paraphrase_sentence",
+          "evidenceQuote": "For example, enhancing transportation networks can facilitate better access to markets for rural producers, while improving digital connectivity can bridge information gaps.",
+          "explanationVi": "A. Sai vì đáp án này nói về hệ thống y tế và nhận thức cộng đồng → không liên quan đến câu gốc B. Sai vì đáp án này đề cập đến dự án nhà ở và đào tạo nghề → không liên quan đến câu gốc C. Sai vì đáp án này nói về giáo dục công cộng và đào tạo giáo viên → không liên quan đến câu gốc D. Đúng vì phù hợp với nội dung về cơ sở hạ tầng giao thông và kết nối số trong câu gốc. → D là đáp án đúng",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "A lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 1,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "B lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "C lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 39,
+          "stem": "Which of the following can be inferred from the passage?",
+          "options": [
+            "Rural-urban linkages are only relevant in developed countries.",
+            "Strong linkages can lead to more resilient and balanced communities.",
+            "Rural areas do not contribute significantly to urban growth.",
+            "Urbanization eliminates the need for rural development."
+          ],
+          "answerIndex": 1,
+          "subSkill": "inference",
+          "evidenceQuote": "By promoting stronger connections between rural and urban areas, we can create more resilient, prosperous, and balanced communities, ultimately contributing to overall national development and improved quality of life for all.",
+          "explanationVi": "A. Sai vì mối liên kết nông thôn &#8211; thành thị có tầm quan trọng không chỉ ở các quốc gia phát triển mà còn ở các quốc gia đang phát triển. B. Đúng vì có thể suy luận ra từ bài viết (những liên kết giúp xây dựng cộng đồng kiên cường và cân bằng) C. Sai vì nông thôn đóng góp rất lớn vào sự phát triển của thành thị thông qua cung cấp tài nguyên và lao động. D. Sai vì nông thôn vẫn có vai trò quan trọng trong phát triển, ngay cả khi đô thị hóa gia tăng. → B là đáp án đúng",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "A lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "C lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 40,
+          "stem": "Which of the following best summarizes the passage?",
+          "options": [
+            "While urbanization offers better economic opportunities and living conditions, it also creates challenges such as overcrowding and inequality, making rural-urban linkages a necessary solution for sustainable development.",
+            "The movement of people from rural to urban areas is inevitable due to better employment and services, but rural areas continue to play a vital role by supplying essential resources to cities.",
+            "Rural-urban linkages, which involve the exchange of people, goods, services, and information, are crucial for economic growth, poverty reduction, and balanced development, yet they face challenges that require strategic solutions.",
+            "Although rural areas rely on urban centers for markets, technology, and services, inadequate infrastructure and poor policy coordination hinder the benefits of these interactions."
+          ],
+          "answerIndex": 2,
+          "subSkill": "main_idea_summary",
+          "evidenceQuote": "[III] Effective linkages can give a boost to economic growth, reduce poverty, and improve living standards in both rural and urban areas.",
+          "explanationVi": "A. Sai vì bài viết không chỉ tập trung vào những thách thức của đô thị hóa mà còn đề cập đến những lợi ích của liên kết nông thôn &#8211; thành thị. B. Sai vì không đề cập đến đầy đủ các thách thức và giải pháp cho mối liên kết này. C. Đúng vì là sự tóm tắt chính xác nhất về nội dung của toàn bộ bài văn D. Sai vì chỉ nhấn mạnh vào các vấn đề về cơ sở hạ tầng và chính sách mà không nói đến các lợi ích và tầm quan trọng của mối liên kết. → D là đáp án đúng",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "A lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 1,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "B lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

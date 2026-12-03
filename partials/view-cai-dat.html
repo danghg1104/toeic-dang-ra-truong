@@ -1,0 +1,160 @@
+                <!-- Top Back Link -->
+                <div>
+                    <button onclick="switchTab('hom-nay')" class="inline-flex items-center gap-2 text-[13.5px] font-semibold text-slate-600 dark:text-slate-300 hover:text-blue-600 transition">
+                        <i class="fa-solid fa-arrow-left text-xs"></i>
+                        <span>Tài khoản</span>
+                    </button>
+                </div>
+
+                <!-- Card 1: Tạo mật khẩu -->
+                <div class="bg-white dark:bg-slate-900 rounded-[24px] p-6 shadow-sm border border-slate-100 dark:border-slate-800 max-w-5xl space-y-4">
+                    <div>
+                        <h2 class="text-[17px] font-extrabold text-slate-900 dark:text-white">Tạo mật khẩu</h2>
+                        <p class="text-[13.5px] text-slate-600 dark:text-slate-400 mt-1">
+                            Tài khoản của bạn đăng nhập bằng Google và chưa có mật khẩu. Tạo mật khẩu để có thể đăng nhập bằng email.
+                        </p>
+                    </div>
+
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+                        <div>
+                            <label class="block text-[12.5px] font-bold text-slate-800 dark:text-slate-200 mb-2">Mật khẩu mới</label>
+                            <input id="settingsNewPassword" type="password" placeholder="••••••••" class="w-full px-4 py-2.5 rounded-xl bg-slate-50/80 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-sm focus:outline-none focus:border-blue-500">
+                        </div>
+                        <div>
+                            <label class="block text-[12.5px] font-bold text-slate-800 dark:text-slate-200 mb-2">Xác nhận</label>
+                            <input id="settingsConfirmPassword" type="password" placeholder="••••••••" class="w-full px-4 py-2.5 rounded-xl bg-slate-50/80 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-sm focus:outline-none focus:border-blue-500">
+                        </div>
+                    </div>
+
+                    <div>
+                        <button onclick="updateAccountPassword()" class="px-5 py-2.5 rounded-xl bg-blue-600 hover:bg-blue-700 text-white text-[13.5px] font-bold flex items-center gap-2 shadow-sm transition">
+                            <i class="fa-regular fa-floppy-disk"></i>
+                            <span>Cập nhật</span>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Card 2: Giao diện -->
+                <div class="bg-white dark:bg-slate-900 rounded-[24px] p-6 shadow-sm border border-slate-100 dark:border-slate-800 max-w-5xl space-y-3">
+                    <div>
+                        <h2 class="text-[15px] font-extrabold text-slate-900 dark:text-white">Giao diện</h2>
+                        <p class="text-[13.5px] text-slate-600 dark:text-slate-400 mt-1">
+                            Chọn chế độ sáng, tối hoặc theo hệ thống — áp dụng ngay cho toàn bộ ứng dụng.
+                        </p>
+                    </div>
+                    <div class="inline-flex items-center p-1 rounded-full border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800">
+                        <button id="settingsThemeLightBtn" onclick="setAppThemeMode('light')" class="px-4 py-1.5 rounded-full bg-blue-600 text-white text-xs font-bold flex items-center gap-1.5 transition">
+                            <i class="fa-regular fa-sun"></i>
+                            <span>Sáng</span>
+                        </button>
+                        <button id="settingsThemeDarkBtn" onclick="setAppThemeMode('dark')" class="px-4 py-1.5 rounded-full text-slate-700 dark:text-slate-300 text-xs font-bold flex items-center gap-1.5 transition">
+                            <i class="fa-regular fa-moon"></i>
+                            <span>Tối</span>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Card 3: Ngôn ngữ -->
+                <div class="bg-white dark:bg-slate-900 rounded-[24px] p-6 shadow-sm border border-slate-100 dark:border-slate-800 max-w-5xl space-y-3">
+                    <div class="flex items-center gap-2 text-[15px] font-extrabold text-slate-900 dark:text-white">
+                        <i class="fa-solid fa-globe text-slate-700 dark:text-slate-300"></i>
+                        <h2>Ngôn ngữ</h2>
+                    </div>
+                    <div>
+                        <span class="inline-block px-4 py-1.5 rounded-full bg-blue-600 text-white text-xs font-bold">Tiếng Việt</span>
+                    </div>
+                    <p class="text-[12px] text-slate-500">Hiện chỉ có tiếng Việt. Các ngôn ngữ khác sẽ mở khi nội dung sẵn sàng.</p>
+                </div>
+
+                <!-- Card 4: Cài đặt ứng dụng -->
+                <div class="bg-white dark:bg-slate-900 rounded-[24px] p-6 shadow-sm border border-slate-100 dark:border-slate-800 max-w-5xl space-y-2">
+                    <div class="flex items-center gap-2 text-[15px] font-extrabold text-slate-900 dark:text-white">
+                        <i class="fa-solid fa-download text-slate-700 dark:text-slate-300 text-xs"></i>
+                        <h2>Cài đặt ứng dụng Tôi Đi Đâu Đó</h2>
+                    </div>
+                    <div class="text-[13.5px] font-semibold text-emerald-600 flex items-center gap-1.5">
+                        <i class="fa-solid fa-check text-xs"></i>
+                        <span>Đã cài ứng dụng trên thiết bị này</span>
+                    </div>
+                </div>
+
+                <!-- Card 5: Cài đặt AI Bóc Băng File Nghe (Speech-to-Text) -->
+                <div class="bg-white dark:bg-slate-900 rounded-[24px] p-6 shadow-sm border border-slate-100 dark:border-slate-800 max-w-5xl space-y-4">
+                    <div class="flex items-center gap-2.5 text-[15px] font-extrabold text-slate-900 dark:text-white">
+                        <div class="w-8 h-8 rounded-xl bg-teal-50 dark:bg-teal-900/40 text-teal-600 dark:text-teal-400 flex items-center justify-center text-sm">
+                            <i class="fa-solid fa-wand-magic-sparkles"></i>
+                        </div>
+                        <h2>Công nghệ AI Bóc Băng File Nghe (Speech-to-Text)</h2>
+                    </div>
+                    <p class="text-[13.5px] text-slate-600 dark:text-slate-400">
+                        Cấu hình công nghệ nhận diện giọng nói cho Trạm Bóc Băng TOEIC / IELTS. Mặc định xử lý trực tiếp trên trình duyệt qua Web Worker hoặc qua dịch vụ Cloud Speech-to-Text.
+                    </p>
+
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                        <div>
+                            <label class="block text-[12.5px] font-bold text-slate-800 dark:text-slate-200 mb-2">Nguồn nhận diện giọng nói (STT Engine)</label>
+                            <select id="settingsSttEngineSelect" onchange="saveBocBangSettingsFromGlobal()" class="w-full px-4 py-2.5 rounded-xl bg-slate-50/80 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-sm font-semibold text-slate-800 dark:text-slate-100 focus:outline-none focus:border-teal-500">
+                                <option value="browser_transformers">⚡ Trình duyệt: Web Worker Whisper Tiny (Xử lý cục bộ trên máy)</option>
+                                <option value="cloud_ai">🚀 Cloud AI: Groq Whisper Large V3</option>
+                            </select>
+                        </div>
+
+                        <div>
+                            <label class="block text-[12.5px] font-bold text-slate-800 dark:text-slate-200 mb-2">Groq API Key (Nếu dùng Cloud AI)</label>
+                            <input id="settingsGroqApiKeyInput" type="password" placeholder="gsk_..." onchange="saveBocBangSettingsFromGlobal()" class="w-full px-4 py-2.5 rounded-xl bg-slate-50/80 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-sm font-mono focus:outline-none focus:border-teal-500">
+                            <span class="text-xs text-slate-500 mt-1 block">Nhận API Key miễn phí tại <a href="https://console.groq.com/keys" target="_blank" class="text-teal-600 underline font-semibold">console.groq.com</a> (14,400 lượt/ngày không cần thẻ tín dụng).</span>
+                        </div>
+                    </div>
+
+                    <div class="pt-1">
+                        <button onclick="saveBocBangSettingsFromGlobal()" class="px-5 py-2.5 rounded-xl bg-teal-600 hover:bg-teal-700 text-white text-[13.5px] font-bold flex items-center gap-2 shadow-sm transition">
+                            <i class="fa-regular fa-floppy-disk"></i>
+                            <span>Lưu cấu hình AI</span>
+                        </button>
+                    </div>
+                </div>
+                <!-- Card 6: Quyền riêng tư & Điều khoản sử dụng -->
+                <div class="bg-white dark:bg-slate-900 rounded-[24px] p-6 shadow-sm border border-slate-100 dark:border-slate-800 max-w-5xl space-y-3">
+                    <div class="flex items-center gap-2.5 text-[15px] font-extrabold text-slate-900 dark:text-white">
+                        <div class="w-8 h-8 rounded-xl bg-indigo-50 dark:bg-indigo-900/40 text-indigo-600 dark:text-indigo-400 flex items-center justify-center text-sm">
+                            <i class="fa-solid fa-shield-halved"></i>
+                        </div>
+                        <h2>Quyền riêng tư & Pháp lý</h2>
+                    </div>
+                    <p class="text-[13.5px] text-slate-600 dark:text-slate-400">
+                        Bảo mật dữ liệu học tập cá nhân, quyền riêng tư và điều khoản dịch vụ minh bạch.
+                    </p>
+                    <div class="flex flex-wrap items-center gap-3 pt-1">
+                        <button type="button" onclick="openPrivacyPolicyModal()" class="px-4 py-2 rounded-xl bg-slate-100 hover:bg-slate-200 dark:bg-slate-800 text-slate-800 dark:text-slate-200 text-xs font-bold transition flex items-center gap-1.5 cursor-pointer">
+                            <i class="fa-solid fa-user-shield text-indigo-600"></i>
+                            <span>Chính sách quyền riêng tư</span>
+                        </button>
+                        <button type="button" onclick="openTermsOfServiceModal()" class="px-4 py-2 rounded-xl bg-slate-100 hover:bg-slate-200 dark:bg-slate-800 text-slate-800 dark:text-slate-200 text-xs font-bold transition flex items-center gap-1.5 cursor-pointer">
+                            <i class="fa-solid fa-scale-balanced text-teal-600"></i>
+                            <span>Điều khoản sử dụng & Tuyên bố ETS</span>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Card 7: Vùng nguy hiểm & Xóa dữ liệu (Danger Zone) -->
+                <div class="bg-white dark:bg-slate-900 rounded-[24px] p-6 shadow-sm border border-rose-200 dark:border-rose-950 max-w-5xl space-y-4">
+                    <div class="flex items-center gap-2.5 text-[15px] font-extrabold text-rose-600 dark:text-rose-400">
+                        <div class="w-8 h-8 rounded-xl bg-rose-50 dark:bg-rose-900/40 text-rose-600 dark:text-rose-400 flex items-center justify-center text-sm">
+                            <i class="fa-solid fa-triangle-exclamation"></i>
+                        </div>
+                        <h2>Vùng nguy hiểm & Quản lý dữ liệu</h2>
+                    </div>
+                    <p class="text-[13.5px] text-slate-600 dark:text-slate-400">
+                        Các thao tác này sẽ can thiệp trực tiếp đến dữ liệu cá nhân, tiến độ học tập và tài khoản của bạn.
+                    </p>
+                    <div class="flex flex-wrap items-center gap-3 pt-1">
+                        <button type="button" onclick="handleUserResetProgress()" class="px-4 py-2.5 rounded-xl bg-amber-50 hover:bg-amber-100 text-amber-800 border border-amber-300 dark:bg-amber-950/40 dark:text-amber-300 dark:border-amber-900 text-xs font-bold transition flex items-center gap-1.5 cursor-pointer">
+                            <i class="fa-solid fa-rotate-left"></i>
+                            <span>Đặt lại tiến độ học tập (Reset)</span>
+                        </button>
+                        <button type="button" onclick="handleUserDeleteAccount()" class="px-4 py-2.5 rounded-xl bg-rose-600 hover:bg-rose-700 text-white text-xs font-bold shadow-sm transition flex items-center gap-1.5 cursor-pointer">
+                            <i class="fa-solid fa-trash-can"></i>
+                            <span>Xóa vĩnh viễn tài khoản & Toàn bộ dữ liệu</span>
+                        </button>
+                    </div>
+                </div>

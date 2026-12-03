@@ -1,0 +1,1325 @@
+{
+  "examId": "thpt-2025-22",
+  "title": "Đề Chuẩn Cấu Trúc GDPT 2018 — Bộ Mẫu Số 13",
+  "year": 2025,
+  "sourceType": "de_chuan_2025",
+  "difficultyBand": "medium",
+  "durationMinutes": 50,
+  "totalQuestions": 40,
+  "fingerprint": "2b55a549beeb",
+  "sections": [
+    {
+      "sectionId": "s1-announcement_cloze",
+      "questionType": "announcement_cloze",
+      "questionRange": [
+        1,
+        6
+      ],
+      "instruction": "Read the following advertisement and mark the letter A, B, C or D on your answer sheet to indicate the option that best fits each of the numbered blanks from 1 to 6:",
+      "passageText": "IMPROVE YOUR SLEEP QUALITY\nTired of sleepless nights? Our revolutionary sleep program is designed to help you (1) _____ deeper\nand more restful sleep. Say goodbye to tossing and turning, and hello to waking up refreshed. Through guided\nmeditation, (2) _____ sounds, and expert advice, you’ll transform your sleep quality in just a few days. You\ncan access our program from the comfort of your home, and it’s available 24/7. The program also (3) _____\npersonalized sleep plans based on your habits and preferences. Don't (4) _____ poor sleep ruin your day – sign\nup now and discover the difference (5) _____ a good night’s sleep can make. Try it risk-free 30 days and feel a\nhealthier, more energized you. Remember, a great night’s sleep is (6) _____!",
+      "questions": [
+        {
+          "num": 1,
+          "stem": "",
+          "options": [
+            "with",
+            "on",
+            "in",
+            "to"
+          ],
+          "answerIndex": 0,
+          "subSkill": "preposition",
+          "evidenceQuote": "Our revolutionary sleep program is designed to help you (1) _____ deeper and more restful sleep.",
+          "explanationVi": "Chọn A (with). Cụm giới từ cố định đi kèm danh từ hoặc tính/động từ ngay trước hoặc sau chỗ trống. Ngữ cảnh tại chỗ trống (1): \"Our revolutionary sleep program is designed to help you (1) _____ deeper and more restful sleep.\".",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Bẫy preposition",
+              "noteVi": "B (on) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy preposition",
+              "noteVi": "C (in) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy preposition",
+              "noteVi": "D (to) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 2,
+          "stem": "",
+          "options": [
+            "calm",
+            "calmed",
+            "calming",
+            "calmingly"
+          ],
+          "answerIndex": 2,
+          "subSkill": "word_formation",
+          "evidenceQuote": "Through guided meditation, (2) _____ sounds, and expert advice, you’ll transform your sleep quality in just a few days.",
+          "explanationVi": "Chọn C (calming). Kiểm tra vị trí cấu trúc (sau mạo từ/tính từ cần danh từ, trước danh từ cần tính từ, bổ nghĩa động từ cần trạng từ) để chia đúng từ loại. Ngữ cảnh tại chỗ trống (2): \"Through guided meditation, (2) _____ sounds, and expert advice, you’ll transform your sleep quality in just a few days.\". Đối chiếu từ vựng: Nhiễu A (calm): bình tĩnh, điềm đạm.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "A (calm): bình tĩnh, điềm đạm"
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy word_formation",
+              "noteVi": "B (calmed) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_formation",
+              "noteVi": "D (calmingly) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 3,
+          "stem": "",
+          "options": [
+            "gives",
+            "offers",
+            "helps",
+            "fixes"
+          ],
+          "answerIndex": 1,
+          "subSkill": "word_choice",
+          "evidenceQuote": "The program also (3) _____ personalized sleep plans based on your habits and preferences.",
+          "explanationVi": "Chọn B (offers). Đối chiếu sắc thái nghĩa của 4 từ cùng từ loại để chọn từ khớp nhất với chủ đề đoạn. Ngữ cảnh tại chỗ trống (3): \"The program also (3) _____ personalized sleep plans based on your habits and preferences.\". Đối chiếu từ vựng: Đúng B (offers): lời mời làm việc chính thức | Nhiễu C (helps): hỗ trợ giúp đỡ.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy word_choice",
+              "noteVi": "A (gives) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "C (helps): hỗ trợ giúp đỡ"
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_choice",
+              "noteVi": "D (fixes) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 4,
+          "stem": "",
+          "options": [
+            "allow",
+            "permit",
+            "let",
+            "help"
+          ],
+          "answerIndex": 2,
+          "subSkill": "word_choice",
+          "evidenceQuote": "Don't (4) _____ poor sleep ruin your day – sign up now and discover the difference (5) _____ a good night’s sleep can make.",
+          "explanationVi": "Chọn C (let). Đối chiếu sắc thái nghĩa của 4 từ cùng từ loại để chọn từ khớp nhất với chủ đề đoạn. Ngữ cảnh tại chỗ trống (4): \"Don't (4) _____ poor sleep ruin your day – sign up now and discover the difference (5) _____ a good night’s sleep can make.\". Đối chiếu từ vựng: Nhiễu D (help): hỗ trợ giúp đỡ.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy word_choice",
+              "noteVi": "A (allow) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy word_choice",
+              "noteVi": "B (permit) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "D (help): hỗ trợ giúp đỡ"
+            }
+          ]
+        },
+        {
+          "num": 5,
+          "stem": "",
+          "options": [
+            "those",
+            "these",
+            "this",
+            "that"
+          ],
+          "answerIndex": 3,
+          "subSkill": "word_choice",
+          "evidenceQuote": "Don't (4) _____ poor sleep ruin your day – sign up now and discover the difference (5) _____ a good night’s sleep can make.",
+          "explanationVi": "Chọn D (that). Đối chiếu sắc thái nghĩa của 4 từ cùng từ loại để chọn từ khớp nhất với chủ đề đoạn. Ngữ cảnh tại chỗ trống (5): \"Don't (4) _____ poor sleep ruin your day – sign up now and discover the difference (5) _____ a good night’s sleep can make.\". Đối chiếu từ vựng: Đúng D (that): kia, người kia | Nhiễu C (this): đây, người này.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy word_choice",
+              "noteVi": "A (those) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy word_choice",
+              "noteVi": "B (these) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "C (this): đây, người này"
+            }
+          ]
+        },
+        {
+          "num": 6,
+          "stem": "",
+          "options": [
+            "away a click",
+            "away just a click",
+            "just away a click",
+            "just a click away"
+          ],
+          "answerIndex": 3,
+          "subSkill": "phrasal_or_collocation",
+          "evidenceQuote": "Remember, a great night’s sleep is (6) _____!",
+          "explanationVi": "Chọn D (just a click away). Kiểm tra cụm động từ (phrasal verb) hoặc collocation cố định hợp ngữ cảnh. Ngữ cảnh tại chỗ trống (6): \"Remember, a great night’s sleep is (6) _____!\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy phrasal_or_collocation",
+              "noteVi": "A (away a click) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy phrasal_or_collocation",
+              "noteVi": "B (away just a click) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy phrasal_or_collocation",
+              "noteVi": "C (just away a click) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sectionId": "s2-leaflet_cloze",
+      "questionType": "leaflet_cloze",
+      "questionRange": [
+        7,
+        12
+      ],
+      "instruction": "Read the following leaflet and mark the letter A, B, C or D on your answer sheet to indicate the option that best fits each of the numbered blanks from 7 to 12.",
+      "passageText": "Boosting Your Immune System\nLooking to strengthen your immune system and keep yourself healthy? Here are a few tips to help.\nImportant Facts: Nearly 40% of adults don’t get enough vitamins and minerals, which are essential to (7)\n____ a strong immune system. A healthy diet can make a huge difference in how you feel and how well your\nbody fights illness.\nWhat You Can Do:\n\n● Eat a variety of fruits and vegetables to boost (8) _____ of vitamins.\n● Exercise regularly! Physical activity helps boost circulation (9) ____ support healthy immune function.\n● Get enough sleep! Lack of rest can weaken your ability to fight off (10) _____.\n● Reduce stress! Chronic stress can lower (11) _____, so find time to (12) _____ every day.",
+      "questions": [
+        {
+          "num": 7,
+          "stem": "",
+          "options": [
+            "maintain",
+            "remain",
+            "prevent",
+            "contain"
+          ],
+          "answerIndex": 0,
+          "subSkill": "word_formation",
+          "evidenceQuote": "Important Facts: Nearly 40% of adults don’t get enough vitamins and minerals, which are essential to (7) ____ a strong immune system.",
+          "explanationVi": "Chọn A (maintain). Kiểm tra vị trí cấu trúc (sau mạo từ/tính từ cần danh từ, trước danh từ cần tính từ, bổ nghĩa động từ cần trạng từ) để chia đúng từ loại. Ngữ cảnh tại chỗ trống (7): \"Important Facts: Nearly 40% of adults don’t get enough vitamins and minerals, which are essential to (7) ____ a strong immune system.\".",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Bẫy word_formation",
+              "noteVi": "B (remain) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy word_formation",
+              "noteVi": "C (prevent) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_formation",
+              "noteVi": "D (contain) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 8,
+          "stem": "",
+          "options": [
+            "your income",
+            "your intake",
+            "your inside",
+            "your input"
+          ],
+          "answerIndex": 1,
+          "subSkill": "word_choice",
+          "evidenceQuote": "What You Can Do: ● Eat a variety of fruits and vegetables to boost (8) _____ of vitamins.",
+          "explanationVi": "Chọn B (your intake). Đối chiếu sắc thái nghĩa của 4 từ cùng từ loại để chọn từ khớp nhất với chủ đề đoạn. Ngữ cảnh tại chỗ trống (8): \"What You Can Do: ● Eat a variety of fruits and vegetables to boost (8) _____ of vitamins.\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy word_choice",
+              "noteVi": "A (your income) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy word_choice",
+              "noteVi": "C (your inside) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_choice",
+              "noteVi": "D (your input) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 9,
+          "stem": "",
+          "options": [
+            "but also",
+            "so also",
+            "and also",
+            "or also"
+          ],
+          "answerIndex": 2,
+          "subSkill": "word_choice",
+          "evidenceQuote": "Physical activity helps boost circulation (9) ____ support healthy immune function.",
+          "explanationVi": "Chọn C (and also). Đối chiếu sắc thái nghĩa của 4 từ cùng từ loại để chọn từ khớp nhất với chủ đề đoạn. Ngữ cảnh tại chỗ trống (9): \"Physical activity helps boost circulation (9) ____ support healthy immune function.\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy word_choice",
+              "noteVi": "A (but also) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy word_choice",
+              "noteVi": "B (so also) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_choice",
+              "noteVi": "D (or also) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 10,
+          "stem": "",
+          "options": [
+            "inductions",
+            "insertions",
+            "reflections",
+            "infections."
+          ],
+          "answerIndex": 3,
+          "subSkill": "word_choice",
+          "evidenceQuote": "Lack of rest can weaken your ability to fight off (10) _____.",
+          "explanationVi": "Chọn D (infections.). Đối chiếu sắc thái nghĩa của 4 từ cùng từ loại để chọn từ khớp nhất với chủ đề đoạn. Ngữ cảnh tại chỗ trống (10): \"Lack of rest can weaken your ability to fight off (10) _____.\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy word_choice",
+              "noteVi": "A (inductions) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy word_choice",
+              "noteVi": "B (insertions) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy word_choice",
+              "noteVi": "C (reflections) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 11,
+          "stem": "",
+          "options": [
+            "the stressing system",
+            "the healthy system",
+            "the immune system",
+            "the chronic system"
+          ],
+          "answerIndex": 2,
+          "subSkill": "word_order_or_collocation",
+          "evidenceQuote": "Chronic stress can lower (11) _____, so find time to (12) _____ every day.",
+          "explanationVi": "Chọn C (the immune system). Áp dụng trật tự cụm danh từ / tính từ tự nhiên (OSASCOMP) và ngữ pháp câu. Ngữ cảnh tại chỗ trống (11): \"Chronic stress can lower (11) _____, so find time to (12) _____ every day.\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy word_order_or_collocation",
+              "noteVi": "A (the stressing system) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy word_order_or_collocation",
+              "noteVi": "B (the healthy system) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_order_or_collocation",
+              "noteVi": "D (the chronic system) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 12,
+          "stem": "",
+          "options": [
+            "take a holiday",
+            "take a day off",
+            "take a rest",
+            "take a vacation"
+          ],
+          "answerIndex": 2,
+          "subSkill": "word_order_or_collocation",
+          "evidenceQuote": "Chronic stress can lower (11) _____, so find time to (12) _____ every day.",
+          "explanationVi": "Chọn C (take a rest). Áp dụng trật tự cụm danh từ / tính từ tự nhiên (OSASCOMP) và ngữ pháp câu. Ngữ cảnh tại chỗ trống (12): \"Chronic stress can lower (11) _____, so find time to (12) _____ every day.\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy word_order_or_collocation",
+              "noteVi": "A (take a holiday) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy word_order_or_collocation",
+              "noteVi": "B (take a day off) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_order_or_collocation",
+              "noteVi": "D (take a vacation) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sectionId": "s3-arrangement",
+      "questionType": "arrangement",
+      "questionRange": [
+        13,
+        17
+      ],
+      "instruction": "Mark the letter A, B, C or D on your answer sheet to indicate the best arrangement of utterances or sentences to make a meaningful exchange or text in each of the following questions from 13 to 17.",
+      "passageText": "",
+      "questions": [
+        {
+          "num": 13,
+          "stem": "a. Emma: Hey, Jack! I haven’t seen you in ages.\nb. Emma: That’s fantastic! I need to get back to the gym, too.\nc. Jack: Hi, Emma! Yeah, I’ve been busy with work, but I go to the gym regularly.",
+          "options": [
+            "a-c-b",
+            "c-a-b",
+            "a-b-c",
+            "b-c-a"
+          ],
+          "answerIndex": 0,
+          "subSkill": "dialogue_order",
+          "evidenceQuote": "",
+          "explanationVi": "Đáp án đúng là A (a-c-b). Câu 'a' đứng đầu vì có câu giới thiệu chủ đề / bối cảnh mở đầu; nối tiếp theo c. (câu triển khai chi tiết mạch ý liền trước) → b. (câu triển khai chi tiết mạch ý liền trước). Loại các phương án mở bằng (c, b) vì không phù hợp làm câu dẫn đầu đoạn.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "B đặt 'c.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            },
+            {
+              "idx": 2,
+              "tag": "Đứt mạch liên kết",
+              "noteVi": "C đảo sai trật tự chuyển ý sau câu 'a'."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "D đặt 'b.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            }
+          ]
+        },
+        {
+          "num": 14,
+          "stem": "a. John: I’ve been thinking about starting a new blog.\nb. Linda: That’s a great idea! What will it be about?\nc. John: I’m planning to write about travel and photography.\nd. Linda: Sounds exciting! You’ve always been passionate about those topics.\ne. John: Exactly! I can’t wait to share my experiences.",
+          "options": [
+            "a-b-c-d-e",
+            "a-c-d-b-e",
+            "a-d-b-c-e",
+            "a-b-d-c-e"
+          ],
+          "answerIndex": 0,
+          "subSkill": "dialogue_order",
+          "evidenceQuote": "",
+          "explanationVi": "Đáp án đúng là A (a-b-c-d-e). Câu 'a' đứng đầu vì có câu giới thiệu chủ đề / bối cảnh mở đầu; nối tiếp theo b. (lời chào / câu hỏi mở đầu tự nhiên) → c. (câu triển khai chi tiết mạch ý liền trước). Các phương án còn lại làm đứt quy chiếu giữa câu trước và câu sau.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Đứt mạch liên kết",
+              "noteVi": "B đảo sai trật tự chuyển ý sau câu 'a'."
+            },
+            {
+              "idx": 2,
+              "tag": "Đứt mạch liên kết",
+              "noteVi": "C đảo sai trật tự chuyển ý sau câu 'a'."
+            },
+            {
+              "idx": 3,
+              "tag": "Đứt mạch liên kết",
+              "noteVi": "D đảo sai trật tự chuyển ý sau câu 'a'."
+            }
+          ]
+        },
+        {
+          "num": 15,
+          "stem": "Hi Sophie,\na. I’ve just finished reading the book you recommended.\nb. It was such a gripping story! I couldn’t put it down.\nc. The characters were so well-developed, and the plot twists were unexpected.\nd. Thanks again for the recommendation — I loved it!\ne. Let’s catch up soon and talk more about it.\nBest,\nJames",
+          "options": [
+            "a-b-c-d-e",
+            "a-c-b-d-e",
+            "a-b-d-c-e",
+            "a-d-c-b-e"
+          ],
+          "answerIndex": 0,
+          "subSkill": "paragraph_order",
+          "evidenceQuote": "",
+          "explanationVi": "Đáp án đúng là A (a-b-c-d-e). Câu 'a' đứng đầu vì có câu giới thiệu chủ đề / bối cảnh mở đầu; nối tiếp theo b. (cụm/đại từ hồi chỉ quy chiếu về danh từ vừa nêu) → c. (câu triển khai chi tiết mạch ý liền trước). Các phương án còn lại làm đứt quy chiếu giữa câu trước và câu sau.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Đứt mạch liên kết",
+              "noteVi": "B đảo sai trật tự chuyển ý sau câu 'a'."
+            },
+            {
+              "idx": 2,
+              "tag": "Đứt mạch liên kết",
+              "noteVi": "C đảo sai trật tự chuyển ý sau câu 'a'."
+            },
+            {
+              "idx": 3,
+              "tag": "Đứt mạch liên kết",
+              "noteVi": "D đảo sai trật tự chuyển ý sau câu 'a'."
+            }
+          ]
+        },
+        {
+          "num": 16,
+          "stem": "a. It also enhances cognitive abilities and boosts memory.\nb. In addition, it can open doors to new career opportunities.\nc. Language learning requires consistent practice and dedication.\nd. Overall, it’s a rewarding process that enriches both personal and professional life.\ne. One of the main benefits of learning a new language is improving communication skills.",
+          "options": [
+            "a-b-d-c-e",
+            "a-c-b-d-e",
+            "e-a-b-c-d",
+            "a-d-c-b-e"
+          ],
+          "answerIndex": 2,
+          "subSkill": "paragraph_order",
+          "evidenceQuote": "",
+          "explanationVi": "Đáp án đúng là C (e-a-b-c-d). Câu 'e' đứng đầu vì có câu giới thiệu chủ đề / bối cảnh mở đầu; nối tiếp theo a. (cụm/đại từ hồi chỉ quy chiếu về danh từ vừa nêu) → b. (từ nối bổ sung luận điểm tiếp theo). Loại các phương án mở bằng (a) vì không phù hợp làm câu dẫn đầu đoạn.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "A đặt 'a.' lên đầu trong khi câu này mang cụm/đại từ hồi chỉ quy chiếu về danh từ vừa nêu."
+            },
+            {
+              "idx": 1,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "B đặt 'a.' lên đầu trong khi câu này mang cụm/đại từ hồi chỉ quy chiếu về danh từ vừa nêu."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "D đặt 'a.' lên đầu trong khi câu này mang cụm/đại từ hồi chỉ quy chiếu về danh từ vừa nêu."
+            }
+          ]
+        },
+        {
+          "num": 17,
+          "stem": "a. As a result, they raised over $10,000 to support educational programs.\nb. It was a huge success, thanks to the effort of volunteers and organizers.\nc. The community center recently hosted a charity event to raise funds for local schools.\nd. The event attracted hundreds of people, including families and local businesses.\ne. There were games, food stalls, and performances by students.",
+          "options": [
+            "c-d-e-a-b",
+            "a-c-d-b-e",
+            "a-d-c-b-e",
+            "a-b-d-c-e"
+          ],
+          "answerIndex": 0,
+          "subSkill": "paragraph_order",
+          "evidenceQuote": "",
+          "explanationVi": "Đáp án đúng là A (c-d-e-a-b). Câu 'c' đứng đầu vì có câu giới thiệu chủ đề / bối cảnh mở đầu; nối tiếp theo d. (câu triển khai chi tiết mạch ý liền trước) → e. (câu triển khai chi tiết mạch ý liền trước). Loại các phương án mở bằng (a) vì không phù hợp làm câu dẫn đầu đoạn.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "B đặt 'a.' lên đầu trong khi câu này mang quan hệ nguyên nhân – hệ quả từ ý đứng trước."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "C đặt 'a.' lên đầu trong khi câu này mang quan hệ nguyên nhân – hệ quả từ ý đứng trước."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "D đặt 'a.' lên đầu trong khi câu này mang quan hệ nguyên nhân – hệ quả từ ý đứng trước."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sectionId": "s4-information_filling",
+      "questionType": "information_filling",
+      "questionRange": [
+        18,
+        22
+      ],
+      "instruction": "Read the following passage about cultural diversity and mark the letter A, B, C or D on your answer sheet to indicate the option that best fits each of the numbered blanks from 18 to 22.",
+      "passageText": "Cultural diversity is a rich tapestry of beliefs, customs, and traditions that shape our world. It is essential to\nembrace and celebrate cultural diversity, as it fosters understanding, tolerance, and innovation. (18)\n_________. From diverse perspectives come unique solutions to global challenges.\nOne of the most significant benefits of cultural diversity is the exchange of ideas and knowledge. (19)\n_________. By interacting with people from different cultures, we can broaden our horizons and challenge our\nown assumptions.\n\nMoreover, cultural diversity can enhance creativity and innovation. (20) _________. When people from\ndifferent backgrounds come together, they bring diverse perspectives and experiences, leading to new and\ninnovative ideas.\nHowever, cultural diversity can also pose challenges. (21) _________. Misunderstandings and conflicts may\narise due to differences in language, customs, and values.\nTo promote cultural understanding and harmony, it is crucial to foster intercultural dialogue and empathy.\n(22) _________. By learning about different cultures and respecting their traditions, we can build bridges and\ncreate a more inclusive world.",
+      "questions": [
+        {
+          "num": 18,
+          "stem": "",
+          "options": [
+            "However, cultural diversity can also lead to misunderstandings.",
+            "It is important to celebrate cultural differences.",
+            "Cultural diversity can lead to conflict and division.",
+            "Diversity is essential for a thriving society."
+          ],
+          "answerIndex": 3,
+          "subSkill": "adverbial_or_connector_clause",
+          "evidenceQuote": "It is essential to embrace and celebrate cultural diversity, as it fosters understanding, tolerance, and innovation.",
+          "explanationVi": "Chọn D (Diversity is essential for a thriving society.). Xác định mệnh đề trạng ngữ chỉ điều kiện/nhượng bộ/thời gian nối mạch ý với câu liền kề. Ngữ cảnh tại chỗ trống (18): \"It is essential to embrace and celebrate cultural diversity, as it fosters understanding, tolerance, and innovation.\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy adverbial_or_connector_clause",
+              "noteVi": "A (However, cultural diversity can also lead to misunderstandings.) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy adverbial_or_connector_clause",
+              "noteVi": "B (It is important to celebrate cultural differences.) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy adverbial_or_connector_clause",
+              "noteVi": "C (Cultural diversity can lead to conflict and division.) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 19,
+          "stem": "",
+          "options": [
+            "Cultural exchange can lead to the spread of harmful stereotypes.",
+            "It is important to maintain our cultural identity.",
+            "Cultural diversity can lead to a loss of traditional values.",
+            "By learning about different cultures, we can develop empathy and tolerance."
+          ],
+          "answerIndex": 3,
+          "subSkill": "clause_coherence",
+          "evidenceQuote": "By learning about different cultures and respecting their traditions, we can build bridges and create a more inclusive world.",
+          "explanationVi": "Chọn D (By learning about different cultures, we can develop empathy and tolerance.). Chọn mệnh đề giữ nguyên chủ ngữ logic và nối mạch nguyên nhân – hệ quả trực tiếp với câu trước/sau chỗ trống. Ngữ cảnh tại chỗ trống (19): \"By learning about different cultures and respecting their traditions, we can build bridges and create a more inclusive world.\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "A (Cultural exchange can lead to the spread of harmful stereotypes.) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "B (It is important to maintain our cultural identity.) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "C (Cultural diversity can lead to a loss of traditional values.) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 20,
+          "stem": "",
+          "options": [
+            "Cultural diversity can stifle creativity.",
+            "It is important to prioritize cultural homogeneity.",
+            "Diversity of thought can lead to innovative solutions.",
+            "Cultural differences can hinder collaboration."
+          ],
+          "answerIndex": 2,
+          "subSkill": "clause_coherence",
+          "evidenceQuote": "When people from different backgrounds come together, they bring diverse perspectives and experiences, leading to new and innovative ideas.",
+          "explanationVi": "Chọn C (Diversity of thought can lead to innovative solutions.). Chọn mệnh đề giữ nguyên chủ ngữ logic và nối mạch nguyên nhân – hệ quả trực tiếp với câu trước/sau chỗ trống. Ngữ cảnh tại chỗ trống (20): \"When people from different backgrounds come together, they bring diverse perspectives and experiences, leading to new and innovative ideas.\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "A (Cultural diversity can stifle creativity.) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "B (It is important to prioritize cultural homogeneity.) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "D (Cultural differences can hinder collaboration.) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 21,
+          "stem": "",
+          "options": [
+            "Cultural diversity can lead to misunderstandings and conflicts.",
+            "It is important to celebrate cultural differences.",
+            "Cultural diversity can lead to a loss of traditional values.",
+            "Diversity is essential for a thriving society."
+          ],
+          "answerIndex": 0,
+          "subSkill": "clause_coherence",
+          "evidenceQuote": "Cultural diversity is a rich tapestry of beliefs, customs, and traditions that shape our world.",
+          "explanationVi": "Chọn A (Cultural diversity can lead to misunderstandings and conflicts.). Chọn mệnh đề giữ nguyên chủ ngữ logic và nối mạch nguyên nhân – hệ quả trực tiếp với câu trước/sau chỗ trống. Ngữ cảnh tại chỗ trống (21): \"Cultural diversity is a rich tapestry of beliefs, customs, and traditions that shape our world.\".",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "B (It is important to celebrate cultural differences.) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "C (Cultural diversity can lead to a loss of traditional values.) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "D (Diversity is essential for a thriving society.) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 22,
+          "stem": "",
+          "options": [
+            "It is important to prioritize our own cultural identity.",
+            "By learning about different cultures, we can develop empathy and tolerance.",
+            "Cultural exchange can lead to the spread of harmful stereotypes.",
+            "Cultural diversity can lead to conflict and division."
+          ],
+          "answerIndex": 1,
+          "subSkill": "clause_coherence",
+          "evidenceQuote": "By learning about different cultures and respecting their traditions, we can build bridges and create a more inclusive world.",
+          "explanationVi": "Chọn B (By learning about different cultures, we can develop empathy and tolerance.). Chọn mệnh đề giữ nguyên chủ ngữ logic và nối mạch nguyên nhân – hệ quả trực tiếp với câu trước/sau chỗ trống. Ngữ cảnh tại chỗ trống (22): \"By learning about different cultures and respecting their traditions, we can build bridges and create a more inclusive world.\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "A (It is important to prioritize our own cultural identity.) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "C (Cultural exchange can lead to the spread of harmful stereotypes.) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "D (Cultural diversity can lead to conflict and division.) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sectionId": "s5-reading_8",
+      "questionType": "reading_8",
+      "questionRange": [
+        23,
+        30
+      ],
+      "instruction": "Read the following passage about urbanization and mark the letter A, B, C, or D on your answer sheet to indicate the best answer to each of the following questions from 23 to 30.",
+      "passageText": "Urbanization refers to the increasing number of people that live in urban areas. It predominantly results\nfrom the movement of people from rural to urban areas, driven by the search for better employment\nopportunities, education, and living conditions. As cities grow, they often face challenges related to\ninfrastructure, housing, and social services. This rapid growth can lead to overcrowded cities, traffic\ncongestion, and strain on public services.\nOne of the most notable effects of urbanization is the change in land use. As urban areas expand,\nagricultural land and natural habitats are often converted into residential and industrial areas. This can lead to a\ndecrease in local biodiversity and affect ecosystems. Additionally, urbanization contributes to environmental\nissues such as pollution and increased carbon emissions due to higher energy consumption.\nUrbanization also has significant social and economic impacts. On one hand, cities can offer more job\nopportunities, higher salaries, and improved access to education and healthcare. On the other hand, the rapid\ninflux of people can lead to inadequate housing and increased cost of living. This disparity often results in the\ngrowth of informal settlements and slums, where living conditions are poor, and residents lack access to basic\nservices.\nGovernments and urban planners play a crucial role in managing urbanization effectively. By implementing\nsustainable development policies and investing in infrastructure, they can mitigate some of the negative\nimpacts of urbanization. Strategies such as developing public transportation, creating green spaces, and\nensuring affordable housing are essential for creating livable and sustainable cities.\nTechnology and innovation also contribute to addressing the challenges of urbanization. Smart city\ninitiatives, for example, leverage technology to improve the efficiency of urban services, enhance the quality of\nlife for residents, and reduce environmental impact. These advancements can help cities become more resilient\nand adaptable to the needs of their growing populations.",
+      "questions": [
+        {
+          "num": 23,
+          "stem": "Which of the following is NOT mentioned as a factor driving people to urban areas?",
+          "options": [
+            "Better employment opportunities",
+            "Higher crime rates",
+            "Improved living conditions",
+            "Access to education"
+          ],
+          "answerIndex": 1,
+          "subSkill": "negative_fact",
+          "evidenceQuote": "Urbanization refers to the increasing number of people that live in urban areas.",
+          "explanationVi": "Đáp án đúng là B (Higher crime rates). Dẫn chứng: \"Urbanization refers to the increasing number of people that live in urban areas.\". Phân tích bẫy loại trừ: A: Có nhắc trong bài (bị loại vì đề hỏi NOT/EXCEPT) · C: Có nhắc trong bài (bị loại vì đề hỏi NOT/EXCEPT) · D: Có nhắc trong bài (bị loại vì đề hỏi NOT/EXCEPT).",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Có nhắc trong bài (bị loại vì đề hỏi NOT/EXCEPT)",
+              "noteVi": "A chứa thông tin đã đề cập (better, employment, opportunities) nên loại."
+            },
+            {
+              "idx": 2,
+              "tag": "Có nhắc trong bài (bị loại vì đề hỏi NOT/EXCEPT)",
+              "noteVi": "C chứa thông tin đã đề cập (improved, living, conditions) nên loại."
+            },
+            {
+              "idx": 3,
+              "tag": "Có nhắc trong bài (bị loại vì đề hỏi NOT/EXCEPT)",
+              "noteVi": "D chứa thông tin đã đề cập (access, education) nên loại."
+            }
+          ]
+        },
+        {
+          "num": 24,
+          "stem": "The word \"converted\" in paragraph 2 is closest in meaning to:",
+          "options": [
+            "preserved",
+            "destroyed",
+            "transformed",
+            "maintained"
+          ],
+          "answerIndex": 2,
+          "subSkill": "closest_meaning",
+          "evidenceQuote": "As urban areas expand, agricultural land and natural habitats are often converted into residential and industrial areas.",
+          "explanationVi": "Đáp án đúng là C (transformed). Từ gốc \"converted\". Câu gốc: \"As urban areas expand, agricultural land and natural habitats are often converted into residential and industrial areas.\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Trái nghĩa / Lệch sắc thái",
+              "noteVi": "A (preserved) không đồng nghĩa với \"converted\" trong ngữ cảnh."
+            },
+            {
+              "idx": 1,
+              "tag": "Trái nghĩa / Lệch sắc thái",
+              "noteVi": "B (destroyed) không đồng nghĩa với \"converted\" trong ngữ cảnh."
+            },
+            {
+              "idx": 3,
+              "tag": "Trái nghĩa / Lệch sắc thái",
+              "noteVi": "D (maintained) không đồng nghĩa với \"converted\" trong ngữ cảnh."
+            }
+          ]
+        },
+        {
+          "num": 25,
+          "stem": "The word \"they\" in paragraph 3 refers to:",
+          "options": [
+            "city-dwellers",
+            "policies",
+            "settlements",
+            "governments and urban planners"
+          ],
+          "answerIndex": 3,
+          "subSkill": "reference",
+          "evidenceQuote": "As cities grow, they often face challenges related to infrastructure, housing, and social services.",
+          "explanationVi": "Đáp án đúng là D (governments and urban planners). Dẫn chứng: \"As cities grow, they often face challenges related to infrastructure, housing, and social services.\". Phân tích bẫy loại trừ: A: Suy diễn ngoài phạm vi bài · B: Suy diễn ngoài phạm vi bài · C: Suy diễn ngoài phạm vi bài.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "A đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 1,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "B đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 2,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "C đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            }
+          ]
+        },
+        {
+          "num": 26,
+          "stem": "The word \"disparity\" in paragraph 3 could be best replaced by:",
+          "options": [
+            "equality",
+            "similarity",
+            "gap",
+            "improvement"
+          ],
+          "answerIndex": 2,
+          "subSkill": "closest_meaning",
+          "evidenceQuote": "This disparity often results in the growth of informal settlements and slums, where living conditions are poor, and residents lack access to basic services.",
+          "explanationVi": "Đáp án đúng là C (gap). Từ gốc \"disparity\" (sự chênh lệch bất công (thu nhập, cơ hội)). Câu gốc: \"This disparity often results in the growth of informal settlements and slums, where living conditions are poor, and residents lack access to basic services.\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Trái nghĩa / Lệch sắc thái",
+              "noteVi": "A (equality): sự công bằng bình đẳng"
+            },
+            {
+              "idx": 1,
+              "tag": "Trái nghĩa / Lệch sắc thái",
+              "noteVi": "B (similarity) không đồng nghĩa với \"disparity\" trong ngữ cảnh."
+            },
+            {
+              "idx": 3,
+              "tag": "Trái nghĩa / Lệch sắc thái",
+              "noteVi": "D (improvement) không đồng nghĩa với \"disparity\" trong ngữ cảnh."
+            }
+          ]
+        },
+        {
+          "num": 27,
+          "stem": "Which of the following best paraphrases the underlined sentence in paragraph 5?",
+          "options": [
+            "Technology is the only solution to urbanization challenges.",
+            "Innovations can help address the challenges posed by urbanization.",
+            "Urbanization can be solved without technological advancements.",
+            "Technology has no role in managing urbanization."
+          ],
+          "answerIndex": 1,
+          "subSkill": "paraphrase_sentence",
+          "evidenceQuote": "Technology and innovation also contribute to addressing the challenges of urbanization.",
+          "explanationVi": "Đáp án đúng là B (Innovations can help address the challenges posed by urbanization.). Dẫn chứng: \"Technology and innovation also contribute to addressing the challenges of urbanization.\". Phân tích bẫy loại trừ: A: Bẫy tuyệt đối hóa (Extreme) · C: Sai lệch / Đảo cực chi tiết · D: Sai lệch / Đảo cực chi tiết.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy tuyệt đối hóa (Extreme)",
+              "noteVi": "A dùng từ khẳng định tuyệt đối (only/always/never/all...) vượt mức đoạn văn."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "C lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 28,
+          "stem": "Which of the following is TRUE according to the passage?",
+          "options": [
+            "Urbanization does not affect land use.",
+            "Cities never face challenges due to urbanization.",
+            "Urbanization can lead to the growth of informal settlements.",
+            "Urbanization solely benefits the economy."
+          ],
+          "answerIndex": 2,
+          "subSkill": "detail_comprehension",
+          "evidenceQuote": "This disparity often results in the growth of informal settlements and slums, where living conditions are poor, and residents lack access to basic services.",
+          "explanationVi": "Đáp án đúng là C (Urbanization can lead to the growth of informal settlements.). Dẫn chứng: \"This disparity often results in the growth of informal settlements and slums, where living conditions are poor, and residents lack access to basic services.\". Phân tích bẫy loại trừ: A: Sai lệch / Đảo cực chi tiết · B: Bẫy tuyệt đối hóa (Extreme) · D: Bẫy tuyệt đối hóa (Extreme).",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "A lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy tuyệt đối hóa (Extreme)",
+              "noteVi": "B dùng từ khẳng định tuyệt đối (only/always/never/all...) vượt mức đoạn văn."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy tuyệt đối hóa (Extreme)",
+              "noteVi": "D dùng từ khẳng định tuyệt đối (only/always/never/all...) vượt mức đoạn văn."
+            }
+          ]
+        },
+        {
+          "num": 29,
+          "stem": "In which paragraph does the writer mention the social and economic impacts of urbanization?",
+          "options": [
+            "Paragraph 1",
+            "Paragraph 2",
+            "Paragraph 3",
+            "Paragraph 4"
+          ],
+          "answerIndex": 2,
+          "subSkill": "detail_comprehension",
+          "evidenceQuote": "Urbanization also has significant social and economic impacts.",
+          "explanationVi": "Đáp án đúng là C (Paragraph 3). Dẫn chứng: \"Urbanization also has significant social and economic impacts.\". Phân tích bẫy loại trừ: A: Suy diễn ngoài phạm vi bài · B: Suy diễn ngoài phạm vi bài · D: Suy diễn ngoài phạm vi bài.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "A đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 1,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "B đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 3,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "D đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            }
+          ]
+        },
+        {
+          "num": 30,
+          "stem": "In which paragraph does the writer explore technological solutions for urbanization?",
+          "options": [
+            "Paragraph 1",
+            "Paragraph 2",
+            "Paragraph 4",
+            "Paragraph 5"
+          ],
+          "answerIndex": 3,
+          "subSkill": "detail_comprehension",
+          "evidenceQuote": "Urbanization refers to the increasing number of people that live in urban areas.",
+          "explanationVi": "Đáp án đúng là D (Paragraph 5). Dẫn chứng: \"Urbanization refers to the increasing number of people that live in urban areas.\". Phân tích bẫy loại trừ: A: Suy diễn ngoài phạm vi bài · B: Suy diễn ngoài phạm vi bài · C: Suy diễn ngoài phạm vi bài.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "A đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 1,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "B đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 2,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "C đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sectionId": "s6-reading_10",
+      "questionType": "reading_10",
+      "questionRange": [
+        31,
+        40
+      ],
+      "instruction": "Read the following passage about the role of technology in education and mark the letter A, B, C, or D on your answer sheet to indicate the best answer to each of the following questions from 31 to 40.",
+      "passageText": "[I] Technology has transformed education in numerous ways, enhancing accessibility, interactivity, and the\nquality of educational resources. [II] Digital tools and online platforms enable students to access a wealth of\ninformation from anywhere in the world, breaking down traditional barriers to learning (Merrill & Smith,\n2020). [III] Despite its benefits, the integration of technology in education also brings challenges, such as\nmaintaining student engagement and managing screen time effectively (Wang & Liu, 2021). [IV]\nOne major advantage of technology in education is its ability to facilitate personalized learning. Unlike\nconventional classroom settings, digital platforms can adapt content to meet the individual needs and learning\npace of each student. For example, many educational apps use algorithms to assess a student's progress and\nadjust activities accordingly, promoting a tailored approach to education. This allows students to learn in a way\nthat best suits their unique strengths and weaknesses.\nHowever, the increased use of technology in the classroom can have downsides. Excessive screen time is\nlinked to a range of issues, including eye strain, reduced physical activity, and decreased social interaction. In\naddition, some students may feel isolated as they interact with screens rather than with peers, limiting\nopportunities for collaboration and teamwork (Rosen & Carrier, 2019).\nTo balance these pros and cons, educators are encouraged to blend technology with traditional teaching\nmethods. This approach, often referred to as \"blended learning,\" enables students to benefit from digital tools\nwhile still engaging in face-to-face interactions. According to experts, combining online resources with in-\nperson activities can enhance learning outcomes, promoting both academic success and social skills (Garrison\n& Vaughan, 2018).\n(Adapted from Educational Technology and Pedagogy by Merrill, Rosen, and colleagues)",
+      "questions": [
+        {
+          "num": 31,
+          "stem": "Where in paragraph I does the following sentence best fit?\nTeachers now utilize digital resources like videos and interactive simulations to enrich lessons.",
+          "options": [
+            "[I]",
+            "[II]",
+            "[III]",
+            "[IV]"
+          ],
+          "answerIndex": 1,
+          "subSkill": "sentence_insertion",
+          "evidenceQuote": "[II] Digital tools and online platforms enable students to access a wealth of information from anywhere in the world, breaking down traditional barriers to learning (Merrill & Smith, 2020).",
+          "explanationVi": "Đáp án đúng là B ([II]). Dẫn chứng: \"[II] Digital tools and online platforms enable students to access a wealth of information from anywhere in the world, breaking down traditional barriers to learning (Merrill & Smith, 2020).\". Phân tích bẫy loại trừ: A: Suy diễn ngoài phạm vi bài · C: Suy diễn ngoài phạm vi bài · D: Suy diễn ngoài phạm vi bài.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "A đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 2,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "C đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 3,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "D đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            }
+          ]
+        },
+        {
+          "num": 32,
+          "stem": "The phrase \"breaking down traditional barriers\" in paragraph 1 could be best replaced by ____.",
+          "options": [
+            "opening new perspectives",
+            "removing old obstacles",
+            "creating innovative methods",
+            "focusing on accessibility"
+          ],
+          "answerIndex": 1,
+          "subSkill": "closest_meaning",
+          "evidenceQuote": "[II] Digital tools and online platforms enable students to access a wealth of information from anywhere in the world, breaking down traditional barriers to learning (Merrill & Smith,",
+          "explanationVi": "Đáp án đúng là B (removing old obstacles). Từ gốc \"breaking down traditional barriers\". Câu gốc: \"[II] Digital tools and online platforms enable students to access a wealth of information from anywhere in the world, breaking down traditional barriers to learning (Merrill & Smith,\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Trái nghĩa / Lệch sắc thái",
+              "noteVi": "A (opening new perspectives) không đồng nghĩa với \"breaking down traditional barriers\" trong ngữ cảnh."
+            },
+            {
+              "idx": 2,
+              "tag": "Trái nghĩa / Lệch sắc thái",
+              "noteVi": "C (creating innovative methods) không đồng nghĩa với \"breaking down traditional barriers\" trong ngữ cảnh."
+            },
+            {
+              "idx": 3,
+              "tag": "Trái nghĩa / Lệch sắc thái",
+              "noteVi": "D (focusing on accessibility) không đồng nghĩa với \"breaking down traditional barriers\" trong ngữ cảnh."
+            }
+          ]
+        },
+        {
+          "num": 33,
+          "stem": "The word \"its\" in paragraph 1 refers to ____.",
+          "options": [
+            "information",
+            "technology",
+            "education",
+            "resources"
+          ],
+          "answerIndex": 1,
+          "subSkill": "reference",
+          "evidenceQuote": "[III] Despite its benefits, the integration of technology in education also brings challenges, such as maintaining student engagement and managing screen time effectively (Wang & Liu, 2021).",
+          "explanationVi": "Đáp án đúng là B (technology). Dẫn chứng: \"[III] Despite its benefits, the integration of technology in education also brings challenges, such as maintaining student engagement and managing screen time effectively (Wang & Liu, 2021).\". Phân tích bẫy loại trừ: A: Suy diễn ngoài phạm vi bài · C: Sai lệch / Đảo cực chi tiết · D: Suy diễn ngoài phạm vi bài.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "A đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "C lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "D đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            }
+          ]
+        },
+        {
+          "num": 34,
+          "stem": "According to paragraph 2, which of the following is NOT a benefit of personalized learning?",
+          "options": [
+            "Customizable learning pace",
+            "Activities adjusted by algorithms",
+            "Enhanced teamwork",
+            "Focus on individual needs"
+          ],
+          "answerIndex": 2,
+          "subSkill": "detail_comprehension",
+          "evidenceQuote": "[III] Despite its benefits, the integration of technology in education also brings challenges, such as maintaining student engagement and managing screen time effectively (Wang & Liu, 2021).",
+          "explanationVi": "Đáp án đúng là C (Enhanced teamwork). Dẫn chứng: \"[III] Despite its benefits, the integration of technology in education also brings challenges, such as maintaining student engagement and managing screen time effectively (Wang & Liu, 2021).\". Phân tích bẫy loại trừ: A: Suy diễn ngoài phạm vi bài · B: Sai lệch / Đảo cực chi tiết · D: Sai lệch / Đảo cực chi tiết.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "A đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 1,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "B lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 35,
+          "stem": "Which of the following best summarizes paragraph 3?",
+          "options": [
+            "Excessive technology use in education may lead to isolation and reduced social skills.",
+            "Screen time in education can harm physical health and social interactions.",
+            "Technology reduces students' opportunities for collaboration and physical activity.",
+            "Over-reliance on technology negatively impacts students' overall health."
+          ],
+          "answerIndex": 1,
+          "subSkill": "main_idea_summary",
+          "evidenceQuote": "One major advantage of technology in education is its ability to facilitate personalized learning.",
+          "explanationVi": "Đáp án đúng là B (Screen time in education can harm physical health and social interactions.). Dẫn chứng: \"One major advantage of technology in education is its ability to facilitate personalized learning.\". Phân tích bẫy loại trừ: A: Sai lệch / Đảo cực chi tiết · C: Sai lệch / Đảo cực chi tiết · D: Sai lệch / Đảo cực chi tiết.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "A lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "C lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 36,
+          "stem": "The word \"blend\" in paragraph 4 is CLOSEST in meaning to ____.",
+          "options": [
+            "replace",
+            "separate",
+            "combine",
+            "emphasize"
+          ],
+          "answerIndex": 2,
+          "subSkill": "closest_meaning",
+          "evidenceQuote": "To balance these pros and cons, educators are encouraged to blend technology with traditional teaching methods.",
+          "explanationVi": "Đáp án đúng là C (combine). Từ gốc \"blend\". Câu gốc: \"To balance these pros and cons, educators are encouraged to blend technology with traditional teaching methods.\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Trái nghĩa / Lệch sắc thái",
+              "noteVi": "A (replace): thay thế món mới"
+            },
+            {
+              "idx": 1,
+              "tag": "Trái nghĩa / Lệch sắc thái",
+              "noteVi": "B (separate) không đồng nghĩa với \"blend\" trong ngữ cảnh."
+            },
+            {
+              "idx": 3,
+              "tag": "Trái nghĩa / Lệch sắc thái",
+              "noteVi": "D (emphasize) không đồng nghĩa với \"blend\" trong ngữ cảnh."
+            }
+          ]
+        },
+        {
+          "num": 37,
+          "stem": "Which of the following is TRUE according to the passage?",
+          "options": [
+            "Technology should fully replace traditional teaching methods to improve learning.",
+            "Blended learning enhances both educational outcomes and social skills.",
+            "Screen time has only positive effects on students' learning experience.",
+            "Digital tools are primarily used for high-level education only."
+          ],
+          "answerIndex": 1,
+          "subSkill": "detail_comprehension",
+          "evidenceQuote": "According to experts, combining online resources with in- person activities can enhance learning outcomes, promoting both academic success and social skills (Garrison & Vaughan, 2018).",
+          "explanationVi": "Đáp án đúng là B (Blended learning enhances both educational outcomes and social skills.). Dẫn chứng: \"According to experts, combining online resources with in- person activities can enhance learning outcomes, promoting both academic success and social skills (Garrison & Vaughan, 2018).\". Phân tích bẫy loại trừ: A: Sai lệch / Đảo cực chi tiết · C: Bẫy tuyệt đối hóa (Extreme) · D: Bẫy tuyệt đối hóa (Extreme).",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "A lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy tuyệt đối hóa (Extreme)",
+              "noteVi": "C dùng từ khẳng định tuyệt đối (only/always/never/all...) vượt mức đoạn văn."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy tuyệt đối hóa (Extreme)",
+              "noteVi": "D dùng từ khẳng định tuyệt đối (only/always/never/all...) vượt mức đoạn văn."
+            }
+          ]
+        },
+        {
+          "num": 38,
+          "stem": "Which of the following best paraphrases the underlined sentence in paragraph 4?",
+          "options": [
+            "Combining traditional and digital methods allows for improved academic performance and social interaction.",
+            "Blended learning only succeeds if digital tools are minimized in classrooms.",
+            "Schools must completely integrate digital tools into lessons to enhance learning.",
+            "Focusing on digital resources is essential for successful academic outcomes."
+          ],
+          "answerIndex": 0,
+          "subSkill": "paraphrase_sentence",
+          "evidenceQuote": "Excessive screen time is linked to a range of issues, including eye strain, reduced physical activity, and decreased social interaction.",
+          "explanationVi": "Đáp án đúng là A (Combining traditional and digital methods allows for improved academic performance and social interaction.). Dẫn chứng: \"Excessive screen time is linked to a range of issues, including eye strain, reduced physical activity, and decreased social interaction.\". Phân tích bẫy loại trừ: B: Bẫy tuyệt đối hóa (Extreme) · C: Bẫy tuyệt đối hóa (Extreme) · D: Sai lệch / Đảo cực chi tiết.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Bẫy tuyệt đối hóa (Extreme)",
+              "noteVi": "B dùng từ khẳng định tuyệt đối (only/always/never/all...) vượt mức đoạn văn."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy tuyệt đối hóa (Extreme)",
+              "noteVi": "C dùng từ khẳng định tuyệt đối (only/always/never/all...) vượt mức đoạn văn."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 39,
+          "stem": "Which of the following can be inferred from the passage?",
+          "options": [
+            "Technology may eventually eliminate the need for in-person learning.",
+            "Students prefer screen-based learning over traditional classroom interactions.",
+            "Digital resources offer accessibility benefits but should be used in moderation.",
+            "Blended learning has little effect on students' social development."
+          ],
+          "answerIndex": 2,
+          "subSkill": "inference",
+          "evidenceQuote": "[I] Technology has transformed education in numerous ways, enhancing accessibility, interactivity, and the quality of educational resources.",
+          "explanationVi": "Đáp án đúng là C (Digital resources offer accessibility benefits but should be used in moderation.). Dẫn chứng: \"[I] Technology has transformed education in numerous ways, enhancing accessibility, interactivity, and the quality of educational resources.\". Phân tích bẫy loại trừ: A: Sai lệch / Đảo cực chi tiết · B: Sai lệch / Đảo cực chi tiết · D: Sai lệch / Đảo cực chi tiết.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "A lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 1,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "B lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 40,
+          "stem": "Which of the following best summarizes the passage?",
+          "options": [
+            "While digital tools revolutionize education through accessible information and personalization, balancing these with traditional methods can maximize learning and social benefits.",
+            "Technology fully transforms education by replacing conventional methods, eliminating social skills concerns, and enabling personalized learning.",
+            "Screen time limitations in classrooms are necessary to prevent physical and social issues, despite the personalization benefits of digital resources.",
+            "Personalized learning and blended learning are essential for achieving academic success, with technology playing a minor role in educational reform."
+          ],
+          "answerIndex": 0,
+          "subSkill": "main_idea_summary",
+          "evidenceQuote": "[II] Digital tools and online platforms enable students to access a wealth of information from anywhere in the world, breaking down traditional barriers to learning (Merrill & Smith, 2020).",
+          "explanationVi": "Đáp án đúng là A (While digital tools revolutionize education through accessible information and personalization, balancing these with traditional methods can maximize learning and social benefits.). Dẫn chứng: \"[II] Digital tools and online platforms enable students to access a wealth of information from anywhere in the world, breaking down traditional barriers to learning (Merrill & Smith, 2020).\". Phân tích bẫy loại trừ: B: Sai lệch / Đảo cực chi tiết · C: Sai lệch / Đảo cực chi tiết · D: Sai lệch / Đảo cực chi tiết.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "B lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "C lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "pool": "drill"
+}

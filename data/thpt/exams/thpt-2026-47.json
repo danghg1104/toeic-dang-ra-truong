@@ -1,0 +1,1325 @@
+{
+  "examId": "thpt-2026-47",
+  "title": "Đề Khảo Sát & Thi Thử THPT 2026 — Sở GD&ĐT Sơn La (Lần 2)",
+  "year": 2026,
+  "sourceType": "so_gd",
+  "pool": "mock",
+  "difficultyBand": "medium",
+  "durationMinutes": 50,
+  "totalQuestions": 40,
+  "fingerprint": "4f418af18433",
+  "sections": [
+    {
+      "sectionId": "s1-announcement_cloze",
+      "questionType": "announcement_cloze",
+      "questionRange": [
+        1,
+        6
+      ],
+      "instruction": "Read the advertisement about the Sơn La English Debate Tournament 2026 and mark the letter A, B, C, or D on your answer sheet to indicate the option that best fits each of the numbered blanks.",
+      "passageText": "Sơn La English Debate Tournament 2026\nAre you passionate about expressing ideas and defending your opinions (1) ______ English? Join the Sơn La English\nDebate Tournament 2026, an exciting event for high school students who want to improve their speaking skills and\ncritical thinking. Debate helps students not only speak more confidently, (2) ______ also listen carefully, analyse\nideas, and respond effectively to different points of view.\nDuring the contest, participants will work in teams to discuss school, social, and environmental issues. They will\nlearn to respect (3) ______ while supporting their own arguments with clear reasons and examples. Before the official\nrounds, all contestants will take part in a short training session and experience a truly (4) ______ competition. More\nthan just a contest, the event offers a valuable (5) ______ for students to use English in a meaningful academic setting\nand become more (6) ______ speakers in real life.",
+      "questions": [
+        {
+          "num": 1,
+          "stem": "",
+          "options": [
+            "in",
+            "of",
+            "on",
+            "with"
+          ],
+          "answerIndex": 0,
+          "subSkill": "preposition",
+          "evidenceQuote": "Sơn La English Debate Tournament 2026 Are you passionate about expressing ideas and defending your opinions (1) ______ English?",
+          "explanationVi": "Ta có cụm cố định: in English = bằng tiếng Anh Giới từ",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Bẫy preposition",
+              "noteVi": "B (of) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy preposition",
+              "noteVi": "C (on) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy preposition",
+              "noteVi": "D (with) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 2,
+          "stem": "",
+          "options": [
+            "or",
+            "and",
+            "so",
+            "but"
+          ],
+          "answerIndex": 3,
+          "subSkill": "conjunction_connector",
+          "evidenceQuote": "Debate helps students not only speak more confidently, (2) ______ also listen carefully, analyse ideas, and respond effectively to different points of view.",
+          "explanationVi": "Câu này dùng cấu trúc cố định: not only &#8230; but also … = không chỉ &#8230; mà còn &#8230; Liên từ",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy conjunction_connector",
+              "noteVi": "A (or) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy conjunction_connector",
+              "noteVi": "B (and) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy conjunction_connector",
+              "noteVi": "C (so) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 3,
+          "stem": "",
+          "options": [
+            "others",
+            "another",
+            "the others",
+            "other"
+          ],
+          "answerIndex": 0,
+          "subSkill": "articles_determiners",
+          "evidenceQuote": "They will learn to respect (3) ______ while supporting their own arguments with clear reasons and examples.",
+          "explanationVi": "other + danh từ số nhiều = những cái/người khác Ví dụ: other people Others = những người/cái khác Từ này đã là đại từ, không cần danh từ phía sau. another + danh từ số ít = một người/cái khác Ví dụ: another student the others = những người/cái còn lại trong một nhóm xác định. Đại từ bất định",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Bẫy articles_determiners",
+              "noteVi": "B (another) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy articles_determiners",
+              "noteVi": "C (the others) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy articles_determiners",
+              "noteVi": "D (other) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 4,
+          "stem": "",
+          "options": [
+            "exciting debate English",
+            "exciting English debate",
+            "debate exciting English",
+            "English exciting debate"
+          ],
+          "answerIndex": 1,
+          "subSkill": "word_order_or_collocation",
+          "evidenceQuote": "Before the official rounds, all contestants will take part in a short training session and experience a truly (4) ______ competition.",
+          "explanationVi": "Trật tự đúng là: exciting + English debate + competition Trong đó: Exciting (adj): thú vị, hấp dẫn English debate (n): tranh biện tiếng Anh Competition (n): cuộc thi Trật tự từ",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy word_order_or_collocation",
+              "noteVi": "A (exciting debate English) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy word_order_or_collocation",
+              "noteVi": "C (debate exciting English) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_order_or_collocation",
+              "noteVi": "D (English exciting debate) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 5,
+          "stem": "",
+          "options": [
+            "experience",
+            "opportunity",
+            "benefit",
+            "foundation"
+          ],
+          "answerIndex": 1,
+          "subSkill": "word_choice",
+          "evidenceQuote": "More than just a contest, the event offers a valuable (5) ______ for students to use English in a meaningful academic setting and become more (6) ______ speakers in real life.",
+          "explanationVi": "an opportunity for someone to do something: một cơ hội cho ai làm gì Từ vựng",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "A (experience): kinh nghiệm thực tế"
+            },
+            {
+              "idx": 2,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "C (benefit): phúc lợi xã hội"
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_choice",
+              "noteVi": "D (foundation) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 6,
+          "stem": "",
+          "options": [
+            "persuasive",
+            "persuasion",
+            "persuade",
+            "persuasively"
+          ],
+          "answerIndex": 0,
+          "subSkill": "word_formation",
+          "evidenceQuote": "More than just a contest, the event offers a valuable (5) ______ for students to use English in a meaningful academic setting and become more (6) ______ speakers in real life.",
+          "explanationVi": "more ______ speakers Sau chỗ trống là danh từ speakers. Trước danh từ thường cần một tính từ để bổ nghĩa. Từ loại",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "B (persuasion): nghệ thuật thuyết phục đàm phán"
+            },
+            {
+              "idx": 2,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "C (persuade): thuyết phục bằng lời lẽ thấu tình"
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_formation",
+              "noteVi": "D (persuasively) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sectionId": "s2-arrangement",
+      "questionType": "arrangement",
+      "questionRange": [
+        7,
+        11
+      ],
+      "instruction": "Mark the letter A, B, C, or D on your answer sheet to indicate the best arrangement of utterances or sentences to make a meaningful exchange, letter or text in each of the following questions.",
+      "passageText": "",
+      "questions": [
+        {
+          "num": 7,
+          "stem": "a. Minh: Really? I’m thinking about joining, but I’m not sure what activities they have.\nb. Lan: They have team-building games, physical training, and lessons on discipline and survival skills.\nc. Lan: I’ve just signed up for the military summer camp this year.",
+          "options": [
+            "a - c - b",
+            "c - a – b",
+            "b - a - c",
+            "b - c - a"
+          ],
+          "answerIndex": 1,
+          "subSkill": "dialogue_order",
+          "evidenceQuote": "",
+          "explanationVi": "c. Lan: Mình vừa đăng ký tham gia trại hè quân đội năm nay. a. Minh: Thật à? Mình đang nghĩ đến việc tham gia, nhưng mình chưa chắc họ có những hoạt động gì. b. Lan: Họ có các trò chơi xây dựng tinh thần đồng đội, huấn luyện thể chất, và các bài học về kỷ luật cũng như kỹ năng sinh tồn.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "A đặt 'a.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "C đặt 'b.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "D đặt 'b.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            }
+          ]
+        },
+        {
+          "num": 8,
+          "stem": "a. Mai: That sounds reasonable. She has good ideas for school activities and student welfare.\nb. Mai: Have you decided who to vote for in the school election next week?\nc. Nam: Yes, I’m planning to vote for Linda for class president.\nd. Nam: Exactly. She is also confident and responsible.\ne. Mai: I agree. I hope more students will take the election seriously this year.",
+          "options": [
+            "c - a - d - e - b",
+            "b - c - a - d - e",
+            "c - b - a - e - d",
+            "b - a - c - d - e"
+          ],
+          "answerIndex": 1,
+          "subSkill": "dialogue_order",
+          "evidenceQuote": "",
+          "explanationVi": "b. Mai: Bạn đã quyết định sẽ bầu cho ai trong cuộc bầu cử ở trường vào tuần tới chưa? c. Nam: Rồi, mình dự định bầu cho Linda làm lớp trưởng. a. Mai: Nghe hợp lý đấy. Cô ấy có những ý tưởng hay cho các hoạt động của trường và phúc lợi học sinh. d. Nam: Chính xác. Cô ấy cũng tự tin và có trách nhiệm. e. Mai: Mình đồng ý. Mình hy vọng năm nay sẽ có nhiều học sinh nghiêm túc hơn với cuộc bầu cử.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "A đặt 'c.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "C đặt 'c.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            },
+            {
+              "idx": 3,
+              "tag": "Đứt mạch liên kết",
+              "noteVi": "D đảo sai trật tự chuyển ý sau câu 'b'."
+            }
+          ]
+        },
+        {
+          "num": 9,
+          "stem": "Dear Mr Brown,\na. We understand how inconvenient this situation has been, especially as the item was intended for your business\nevent.\nb. We are writing to sincerely apologise for the delay in delivering your recent order.\nc. Once again, we are truly sorry for the inconvenience and appreciate your patience and understanding.\nd. Due to an unexpected problem in our shipping system, your package did not arrive on the scheduled date.\ne. To make up for this, we have arranged express delivery at no extra cost and added a discount voucher for your\nnext purchase.\nBest regards,\nCustomer Service Team",
+          "options": [
+            "b - d - e - a - c",
+            "b - a - d - e - c",
+            "b - d - a - e - c",
+            "d - b - a - e - c"
+          ],
+          "answerIndex": 2,
+          "subSkill": "paragraph_order",
+          "evidenceQuote": "",
+          "explanationVi": "b. Chúng tôi viết thư này để chân thành xin lỗi về sự chậm trễ trong việc giao đơn hàng gần đây của ông. d. Do một sự cố bất ngờ trong hệ thống vận chuyển của chúng tôi, kiện hàng của ông đã không đến đúng ngày dự kiến. a. Chúng tôi hiểu tình huống này đã gây bất tiện như thế nào, đặc biệt khi món hàng được dùng cho sự kiện kinh doanh của ông. e. Để bù đắp cho việc này, chúng tôi đã sắp xếp giao hàng nhanh miễn phí và thêm một phiếu giảm giá cho lần mua tiếp theo của ông. c. Một lần nữa, chúng tôi thật sự xin lỗi vì sự bất tiện này và cảm ơn sự kiên nhẫn cũng như thông cảm của ông.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Đứt mạch liên kết",
+              "noteVi": "A đảo sai trật tự chuyển ý sau câu 'b'."
+            },
+            {
+              "idx": 1,
+              "tag": "Đứt mạch liên kết",
+              "noteVi": "B đảo sai trật tự chuyển ý sau câu 'b'."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "D đặt 'd.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            }
+          ]
+        },
+        {
+          "num": 10,
+          "stem": "a. It allows nations to develop, children to learn, and communities to live without fear.\nb. For this reason, protecting peace should be the responsibility of every individual as well as every nation.\nc. Peace is one of the most valuable conditions for human life and social progress.\nd. When peace is broken by war or conflict, people suffer not only physical destruction but also emotional and\neconomic loss.\ne. By promoting understanding, cooperation, and respect, we can help build a safer and more stable world for future\ngenerations.",
+          "options": [
+            "c - d - a - e - b",
+            "c - a - d - b - e",
+            "c - d - b - a – e",
+            "c - a - b - d - e"
+          ],
+          "answerIndex": 1,
+          "subSkill": "paragraph_order",
+          "evidenceQuote": "",
+          "explanationVi": "c. Hòa bình là một trong những điều kiện quý giá nhất đối với đời sống con người và sự tiến bộ xã hội. a. Nó cho phép các quốc gia phát triển, trẻ em được học tập, và cộng đồng được sống mà không sợ hãi. d. Khi hòa bình bị phá vỡ bởi chiến tranh hoặc xung đột, con người không chỉ chịu sự tàn phá về thể chất mà còn chịu tổn thất về tinh thần và kinh tế. b. Vì lý do này, bảo vệ hòa bình nên là trách nhiệm của mỗi cá nhân cũng như mỗi quốc gia. e. Bằng cách thúc đẩy sự thấu hiểu, hợp tác và tôn trọng, chúng ta có thể góp phần xây dựng một thế giới an toàn và ổn định hơn cho các thế hệ tương lai.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Đứt mạch liên kết",
+              "noteVi": "A đảo sai trật tự chuyển ý sau câu 'c'."
+            },
+            {
+              "idx": 2,
+              "tag": "Đứt mạch liên kết",
+              "noteVi": "C đảo sai trật tự chuyển ý sau câu 'c'."
+            },
+            {
+              "idx": 3,
+              "tag": "Đứt mạch liên kết",
+              "noteVi": "D đảo sai trật tự chuyển ý sau câu 'c'."
+            }
+          ]
+        },
+        {
+          "num": 11,
+          "stem": "a. With ambition, ethics, and determination, together with support from schools and society, young people can help\ncreate a strong driving force for national development.\nb. Madame Ton Nu Thi Ninh believes that Vietnam needs a generation that is confident, creative, and united enough\nto lead the country’s breakthrough.\nc. For that reason, Vietnamese youth should not only dream of success but also take action to help the country move\nforward.\nd. She also stresses that the nation needs a clear sense of direction, because lasting development cannot happen\nwithout a common goal.\ne. As Vietnam moves into a new stage of development, the younger generation is expected to play a central role in\nshaping its future.",
+          "options": [
+            "d - b - e - a - c",
+            "e - b - d - a - c",
+            "e - a - b - d – c",
+            "b - d - a - e - c"
+          ],
+          "answerIndex": 1,
+          "subSkill": "paragraph_order",
+          "evidenceQuote": "",
+          "explanationVi": "e. Khi Việt Nam bước vào một giai đoạn phát triển mới, thế hệ trẻ được kỳ vọng sẽ đóng vai trò trung tâm trong việc định hình tương lai của đất nước. b. Bà Tôn Nữ Thị Ninh tin rằng Việt Nam cần một thế hệ đủ tự tin, sáng tạo và đoàn kết để dẫn dắt bước đột phá của đất nước. d. Bà cũng nhấn mạnh rằng đất nước cần một định hướng rõ ràng, bởi sự phát triển bền vững không thể xảy ra nếu thiếu một mục tiêu chung. a. Với hoài bão, đạo đức và quyết tâm, cùng với sự hỗ trợ từ nhà trường và xã hội, người trẻ có thể góp phần tạo nên một động lực mạnh mẽ cho sự phát triển quốc gia. c. Vì lý do đó, thanh niên Việt Nam không chỉ nên mơ ước thành công mà còn cần hành động để giúp đất nước tiến lên.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "A đặt 'd.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            },
+            {
+              "idx": 2,
+              "tag": "Đứt mạch liên kết",
+              "noteVi": "C đảo sai trật tự chuyển ý sau câu 'e'."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "D đặt 'b.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sectionId": "s3-announcement_cloze",
+      "questionType": "announcement_cloze",
+      "questionRange": [
+        12,
+        17
+      ],
+      "instruction": "Read the following announcement and mark the letter A, B, C, or D on your answer sheet to indicate the option that best fits each of the numbered blanks.",
+      "passageText": "Vietnam Golden Autumn Fair 2025 – A Celebration of Trade and Culture\nVietnam Golden Autumn Fair 2025 will take place from October 25 to November 4 at the Vietnam Exhibition Center.\nThe fair will include many booths from local and international businesses, many of (12) ______ will introduce new\nproducts, services, and cultural items to visitors.\nUnder the theme “Connecting People, Creating Prosperity”, the event aims to promote trade and strengthen economic\n(13) ______. Visitors can explore five thematic zones showing different parts of Vietnam’s culture and business life.\nThere will also be special displays (14) ______ to present OCOP goods, local food, and new technology. In addition,\nspecial booths will be (15) ______ to welcome guests and support trade activities. People can visit (16) ______ five\nzones in one place. Organizers hope the fair will leave a positive (17) ______ on visitors and business partners.",
+      "questions": [
+        {
+          "num": 12,
+          "stem": "",
+          "options": [
+            "which",
+            "whom",
+            "whose",
+            "who"
+          ],
+          "answerIndex": 0,
+          "subSkill": "relative_pronoun",
+          "evidenceQuote": "The fair will include many booths from local and international businesses, many of (12) ______ will introduce new products, services, and cultural items to visitors.",
+          "explanationVi": "many of which = nhiều trong số đó Ta dùng which khi danh từ phía trước là vật, sự việc, tổ chức, doanh nghiệp.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Bẫy relative_pronoun",
+              "noteVi": "B (whom) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy relative_pronoun",
+              "noteVi": "C (whose) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "D (who): ai, là người nào"
+            }
+          ]
+        },
+        {
+          "num": 13,
+          "stem": "",
+          "options": [
+            "integration",
+            "celebration",
+            "invention",
+            "discussion"
+          ],
+          "answerIndex": 0,
+          "subSkill": "word_choice",
+          "evidenceQuote": "Under the theme “Connecting People, Creating Prosperity”, the event aims to promote trade and strengthen economic (13) ______.",
+          "explanationVi": "economic integration = hội nhập kinh tế Collocations",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Bẫy word_choice",
+              "noteVi": "B (celebration) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy word_choice",
+              "noteVi": "C (invention) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_choice",
+              "noteVi": "D (discussion) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 14,
+          "stem": "",
+          "options": [
+            "designing",
+            "design",
+            "designed",
+            "to design"
+          ],
+          "answerIndex": 2,
+          "subSkill": "verb_tense_or_reduced",
+          "evidenceQuote": "There will also be special displays (14) ______ to present OCOP goods, local food, and new technology.",
+          "explanationVi": "Đây là dạng rút gọn mệnh đề quan hệ bị động. Khi danh từ phía trước được làm gì đó, ta dùng quá khứ phân từ V-ed/V3 để bổ nghĩa cho danh từ. Mệnh đề quan hệ rút gọn",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy verb_tense_or_reduced",
+              "noteVi": "A (designing) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy verb_tense_or_reduced",
+              "noteVi": "B (design) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy verb_tense_or_reduced",
+              "noteVi": "D (to design) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 15,
+          "stem": "",
+          "options": [
+            "turned down",
+            "set up",
+            "put off",
+            "taken after"
+          ],
+          "answerIndex": 1,
+          "subSkill": "phrasal_or_collocation",
+          "evidenceQuote": "In addition, special booths will be (15) ______ to welcome guests and support trade activities.",
+          "explanationVi": "turn down = từ chối, vặn nhỏ set up = thiết lập, dựng lên, tổ chức put off = trì hoãn take after = giống ai đó, thường là người thân trong gia đình Phrasal verb",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy phrasal_or_collocation",
+              "noteVi": "A (turned down) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy phrasal_or_collocation",
+              "noteVi": "C (put off) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy phrasal_or_collocation",
+              "noteVi": "D (taken after) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 16,
+          "stem": "",
+          "options": [
+            "other",
+            "another",
+            "every",
+            "all"
+          ],
+          "answerIndex": 3,
+          "subSkill": "articles_determiners",
+          "evidenceQuote": "People can visit (16) ______ five zones in one place.",
+          "explanationVi": "Khi muốn nói tất cả một số lượng cụ thể, ta dùng: all + số lượng + danh từ số nhiều",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy articles_determiners",
+              "noteVi": "A (other) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy articles_determiners",
+              "noteVi": "B (another) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy articles_determiners",
+              "noteVi": "C (every) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 17,
+          "stem": "",
+          "options": [
+            "attention",
+            "interest",
+            "impression",
+            "effect"
+          ],
+          "answerIndex": 2,
+          "subSkill": "word_choice",
+          "evidenceQuote": "Organizers hope the fair will leave a positive (17) ______ on visitors and business partners.",
+          "explanationVi": "leave an impression on someone = để lại ấn tượng với ai Collocations",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy word_choice",
+              "noteVi": "A (attention) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy word_choice",
+              "noteVi": "B (interest) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_choice",
+              "noteVi": "D (effect) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sectionId": "s4-reading_8",
+      "questionType": "reading_8",
+      "questionRange": [
+        18,
+        25
+      ],
+      "instruction": "Read the following passage and mark the letter A, B, C, or D on your answer sheet to indicate the correct answer",
+      "passageText": "to each of the questions.\nRecently, scientists discovered that though our brains are almost at their full size by the age of six, they are far from\nfully developed. Only during adolescence do our brains truly “grow up.” During this time, they go through great\nchanges, like a computer system being upgraded. This “upgrade” was once thought to be finished by about age 12.\n\nNow, scientists have concluded that our brains continue to change until age 25. However, a still-developing brain\ndoes this clumsily. The result, scientists claim, is the unpredictable behavior seen in teenagers.\nThe studies confirm that teens are more likely to take risks and behave in extreme ways. Fortunately, the news isn’t\nall negative. As brain scientist B. J. Casey points out, the teen brain inspires such behavior in order to help\nteenagers prepare for adult life.\nOne way the brain does this is by changing the way teens measure risk and reward. Researchers found that when\nteens think about rewards, their brains release more of the chemicals that create pleasure than an adult brain would.\nResearchers believe this makes the rewards seem more important and rewarding than the risks, and makes teens feel\nthe excitement of new experiences more keenly than adults do.\nUnfortunately, this hunt for greater rewards can sometimes lead teens to make bad decisions. However, it also means\nthat teens are more likely, and less afraid, to try new things or to be independent. The scientists’ findings suggest that\nin the long run, the impulses of the teen brain are what help teens leave their parents’ care and live their own lives\nsuccessfully.",
+      "questions": [
+        {
+          "num": 18,
+          "stem": "The word “they” in paragraph 1 refers to ______.",
+          "options": [
+            "changes",
+            "impulses",
+            "experiences",
+            "brains"
+          ],
+          "answerIndex": 3,
+          "subSkill": "reference",
+          "evidenceQuote": "Recently, scientists discovered that though our brains are almost at their full size by the age of six, they are far from fully developed.",
+          "explanationVi": "Ta xét câu trước của từ they: our brains truly “grow up” = bộ não của chúng ta thật sự “trưởng thành”.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "A đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 1,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "B đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 2,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "C đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            }
+          ]
+        },
+        {
+          "num": 19,
+          "stem": "The word “clumsily” in paragraph 1 is closest in meaning to ______.",
+          "options": [
+            "violently",
+            "efficiently",
+            "awkwardly",
+            "cautiously"
+          ],
+          "answerIndex": 2,
+          "subSkill": "closest_meaning",
+          "evidenceQuote": "However, a still-developing brain does this clumsily.",
+          "explanationVi": "Từ “clumsily” nghĩa là: một cách vụng về, lúng túng, chưa khéo léo. Từ gần nghĩa nhất là: awkwardly = một cách vụng về, lúng túng. A. violently: sai, nghĩa là một cách bạo lực/dữ dội. B. efficiently: sai, nghĩa là một cách hiệu quả. Trái với “clumsily”. C. awkwardly: đúng, nghĩa gần nhất với “vụng về”. D. cautiously: sai, nghĩa là một cách thận trọng. Từ vựng",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Trái nghĩa / Lệch sắc thái",
+              "noteVi": "A (violently) không đồng nghĩa với \"clumsily\" trong ngữ cảnh."
+            },
+            {
+              "idx": 1,
+              "tag": "Trái nghĩa / Lệch sắc thái",
+              "noteVi": "B (efficiently) không đồng nghĩa với \"clumsily\" trong ngữ cảnh."
+            },
+            {
+              "idx": 3,
+              "tag": "Trái nghĩa / Lệch sắc thái",
+              "noteVi": "D (cautiously) không đồng nghĩa với \"clumsily\" trong ngữ cảnh."
+            }
+          ]
+        },
+        {
+          "num": 20,
+          "stem": "The word “rewarding” in paragraph 3 is opposite in meaning to ______.",
+          "options": [
+            "unforgiving",
+            "unsurprising",
+            "unconvincing",
+            "unfulfilling"
+          ],
+          "answerIndex": 3,
+          "subSkill": "opposite_meaning",
+          "evidenceQuote": "Researchers believe this makes the rewards seem more important and rewarding than the risks, and makes teens feel the excitement of new experiences more keenly than adults do.",
+          "explanationVi": "Từ rewarding nghĩa là: đáng giá, đem lại sự thỏa mãn, có ích về mặt cảm xúc/tinh thần. Trái nghĩa phù hợp nhất là: unfulfilling = không đem lại sự thỏa mãn, không khiến người ta cảm thấy có ý nghĩa. A. unforgiving: sai, nghĩa là không khoan dung, không tha thứ. B. unsurprising: sai, nghĩa là không gây ngạc nhiên. C. unconvincing: sai, nghĩa là không thuyết phục. D. unfulfilling: đúng, trái nghĩa với “rewarding”. Từ vựng",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Đồng nghĩa / Lệch nghĩa (bẫy ngược đề)",
+              "noteVi": "A (unforgiving) không trái nghĩa với \"rewarding\" trong ngữ cảnh."
+            },
+            {
+              "idx": 1,
+              "tag": "Đồng nghĩa / Lệch nghĩa (bẫy ngược đề)",
+              "noteVi": "B (unsurprising) không trái nghĩa với \"rewarding\" trong ngữ cảnh."
+            },
+            {
+              "idx": 2,
+              "tag": "Đồng nghĩa / Lệch nghĩa (bẫy ngược đề)",
+              "noteVi": "C (unconvincing) không trái nghĩa với \"rewarding\" trong ngữ cảnh."
+            }
+          ]
+        },
+        {
+          "num": 21,
+          "stem": "According to the passage, what can be inferred about adolescent and teenage behavior?",
+          "options": [
+            "It originates mostly from a lack of social connections.",
+            "It serves a vital developmental purpose for future adulthood.",
+            "It is primarily driven by a desire for rebellion.",
+            "It decreases notably when teenagers meet entirely new people."
+          ],
+          "answerIndex": 1,
+          "subSkill": "inference",
+          "evidenceQuote": "The result, scientists claim, is the unpredictable behavior seen in teenagers.",
+          "explanationVi": "Bài đọc nói rằng hành vi tuổi teen, dù đôi khi khó đoán, mạo hiểm hoặc cực đoan, không hoàn toàn tiêu cực. Theo nhà khoa học B. J. Casey, não tuổi teen tạo ra những hành vi đó để giúp thanh thiếu niên chuẩn bị cho cuộc sống trưởng thành. Vậy có thể suy ra: hành vi tuổi teen có mục đích phát triển quan trọng, giúp các em chuẩn bị cho tuổi trưởng thành. A. Sai. Bài không nói hành vi tuổi teen chủ yếu bắt nguồn từ việc thiếu kết nối xã hội. B. Đúng. Bài nói rõ các hành vi đó giúp thanh thiếu niên chuẩn bị cho đời sống người lớn. C. Sai. Bài không nói hành vi tuổi teen chủ yếu đến từ mong muốn nổi loạn. D. Sai. Bài không nói hành vi này giảm đi khi thanh thiếu niên gặp người mới.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "A đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 2,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "C đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 22,
+          "stem": "Which sentence is closest in meaning to the underlined sentence in paragraph 2?",
+          "options": [
+            "Unpredictable actions prevent adolescents from successfully entering adulthood.",
+            "Structural changes allow teenagers to avoid typical adult responsibilities.",
+            "Extreme behaviors naturally force teenagers into completely independent lives.",
+            "Biological developments encourage actions that ready adolescents for maturity."
+          ],
+          "answerIndex": 3,
+          "subSkill": "closest_meaning",
+          "evidenceQuote": "Now, scientists have concluded that our brains continue to change until age 25.",
+          "explanationVi": "Câu gốc nghĩa là: Não tuổi teen thúc đẩy những hành vi như vậy để giúp thanh thiếu niên chuẩn bị cho cuộc sống người lớn. Đáp án D diễn đạt lại đúng ý này: Biological developments = sự phát triển sinh học, tức sự phát triển của não bộ. encourage actions = khuyến khích/thúc đẩy hành động. ready adolescents for maturity = chuẩn bị cho thanh thiếu niên trưởng thành.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Trái nghĩa / Lệch sắc thái",
+              "noteVi": "A (Unpredictable actions prevent adolescents from successfully entering adulthood.) không đồng nghĩa với \"từ khóa\" trong ngữ cảnh."
+            },
+            {
+              "idx": 1,
+              "tag": "Trái nghĩa / Lệch sắc thái",
+              "noteVi": "B (Structural changes allow teenagers to avoid typical adult responsibilities.) không đồng nghĩa với \"từ khóa\" trong ngữ cảnh."
+            },
+            {
+              "idx": 2,
+              "tag": "Trái nghĩa / Lệch sắc thái",
+              "noteVi": "C (Extreme behaviors naturally force teenagers into completely independent lives.) không đồng nghĩa với \"từ khóa\" trong ngữ cảnh."
+            }
+          ]
+        },
+        {
+          "num": 23,
+          "stem": "According to the passage, all of the following statements concerning the development of the teenage\nbrain are true EXCEPT:",
+          "options": [
+            "It considers forming new social connections to be especially fulfilling.",
+            "It releases substantially fewer pleasure chemicals than adult brains do.",
+            "It is supposed to attain its almost complete physical size by age of six.",
+            "It struggles to flawlessly balance sudden impulses with established rules."
+          ],
+          "answerIndex": 1,
+          "subSkill": "negative_fact",
+          "evidenceQuote": "Researchers found that when teens think about rewards, their brains release more of the chemicals that create pleasure than an adult brain would.",
+          "explanationVi": "Câu hỏi yêu cầu chọn đáp án không đúng. Trong bài, tác giả nói não tuổi teen tiết ra nhiều hơn các chất hóa học tạo cảm giác vui thích so với não người lớn khi nghĩ về phần thưởng. Nhưng đáp án B lại nói: fewer pleasure chemicals = ít chất hóa học tạo khoái cảm hơn. Điều này trái ngược trực tiếp với bài đọc.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Thông tin xuất hiện trong đoạn văn",
+              "noteVi": "A thuộc nhóm chi tiết có căn cứ trong bài đọc."
+            },
+            {
+              "idx": 2,
+              "tag": "Thông tin xuất hiện trong đoạn văn",
+              "noteVi": "C thuộc nhóm chi tiết có căn cứ trong bài đọc."
+            },
+            {
+              "idx": 3,
+              "tag": "Thông tin xuất hiện trong đoạn văn",
+              "noteVi": "D thuộc nhóm chi tiết có căn cứ trong bài đọc."
+            }
+          ]
+        },
+        {
+          "num": 24,
+          "stem": "In which paragraph is the idea that teenage brains are still developing until age 25 mentioned?",
+          "options": [
+            "Paragraph 4",
+            "Paragraph 1",
+            "Paragraph 3",
+            "Paragraph 2"
+          ],
+          "answerIndex": 1,
+          "subSkill": "detail_comprehension",
+          "evidenceQuote": "Now, scientists have concluded that our brains continue to change until age 25.",
+          "explanationVi": "Dẫn chứng trong bài: “Now, scientists have concluded that our brains continue to change until age 25.” Giải thích: Câu này xuất hiện ở đoạn 1. Bài nói rằng trước đây người ta từng nghĩ quá trình “nâng cấp” của não kết thúc khoảng 12 tuổi, nhưng hiện nay các nhà khoa học kết luận não tiếp tục thay đổi đến 25 tuổi.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "A đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 2,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "C đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 3,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "D đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            }
+          ]
+        },
+        {
+          "num": 25,
+          "stem": "In which paragraph is it mentioned the drawbacks of rewards?",
+          "options": [
+            "Paragraph 1",
+            "Paragraph 3",
+            "Paragraph 4",
+            "Paragraph 2"
+          ],
+          "answerIndex": 2,
+          "subSkill": "detail_comprehension",
+          "evidenceQuote": "Researchers found that when teens think about rewards, their brains release more of the chemicals that create pleasure than an adult brain would.",
+          "explanationVi": "Dẫn chứng trong bài “Unfortunately, this hunt for greater rewards can sometimes lead teens to make bad decisions.” Giải thích Câu hỏi hỏi đoạn nào nhắc đến mặt trái/tác hại của việc tìm kiếm phần thưởng. Đoạn 4 nói rõ rằng việc theo đuổi phần thưởng lớn hơn có thể khiến thanh thiếu niên đưa ra quyết định sai. Từ khóa quan trọng: Unfortunately = không may là lead teens to make bad decisions = khiến thanh thiếu niên đưa ra quyết định xấu/sai lầm.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "A đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 1,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "B đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 3,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "D đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sectionId": "s5-reading_10",
+      "questionType": "reading_10",
+      "questionRange": [
+        26,
+        35
+      ],
+      "instruction": "Read the following passage and mark the letter A, B, C, or D on your answer sheet to indicate the correct answer",
+      "passageText": "to each of the questions.\nThe first reference to Bitcoin appeared in 2008, in a paper by a writer supposedly named Satoshi Nakamoto.\nHowever, the name turned out to be a pseudonym for a person or group who preferred to remain anonymous. A year\nlater, Bitcoin was released as open-source software.\nBitcoin was not the first attempt at a cryptocurrency; others had existed in one form or another for nearly 50 years,\nbut without much success. In a short space of time, though, Bitcoin became the first cryptocurrency to be widely\ntraded internationally. The first Bitcoins were mined in January 2009; within 200 days, one million coins had been\nmined. By 2019, this had risen to over 17 million Bitcoins—worth a total of U.S. $65 billion—and more than 300,000\nnew transactions were taking place every day.\nMore sophisticated uses of this currency may occur in the future. In most cases, financial transactions involve\nexchange fees, taxes, and payment delays to guard against fraud. Virtual transactions, however, are speedy and\ncheap—and are settled immediately. And unlike a credit card exchange, where credit card numbers and security\ninformation are handed over completely for any transaction, a Bitcoin transfer is authorized only to pay a specific\namount.\nVirtual currencies also make it possible to make a digital payment without needing PayPal or a credit card. This is\nparticularly useful in many parts of Africa, Latin America, and South Asia. Immigrants to developed countries may\nfind it a convenient way to send funds back home to their families. Bitcoin supporter Jonathan Mohan says, “[I] The\nvast majority of people on the planet don’t even own a bank account [II]… Just as in Africa, people went directly to\ncell phones. [III] In these developing nations, you’re not going to see them start getting bank accounts. [IV]”\nThe most obvious drawback is a lack of stability in the value of the currency. Bitcoin’s independence makes it\nmore stable in principle than traditional currencies. In reality, though, its value has fluctuated wildly over the\ntime it has been in existence. In 2012, the price of a Bitcoin was about U.S. $12; by December 2015, it had reached\nU.S. $400. Two years later, it reached a peak of almost U.S. $20,000, but then lost almost 80 percent of that value\nwithin a year. Those are some wild swings.",
+      "questions": [
+        {
+          "num": 26,
+          "stem": "The word “their” in paragraph 4 refers to ______.",
+          "options": [
+            "immigrants’",
+            "countries’",
+            "parts’",
+            "currencies’"
+          ],
+          "answerIndex": 0,
+          "subSkill": "reference",
+          "evidenceQuote": "Immigrants to developed countries may find it a convenient way to send funds back home to their families.",
+          "explanationVi": "Ta xét cụm ngay trước từ their: Immigrants to developed countries = những người nhập cư đến các nước phát triển. Câu nói rằng những người nhập cư có thể dùng Bitcoin như một cách thuận tiện để gửi tiền về nhà cho gia đình của họ.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "B lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 2,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "C đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 3,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "D đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            }
+          ]
+        },
+        {
+          "num": 27,
+          "stem": "The word “fraud” in paragraph 3 is closest in meaning to ______.",
+          "options": [
+            "limitation",
+            "access",
+            "punishment",
+            "crime"
+          ],
+          "answerIndex": 3,
+          "subSkill": "closest_meaning",
+          "evidenceQuote": "In most cases, financial transactions involve exchange fees, taxes, and payment delays to guard against fraud.",
+          "explanationVi": "Từ fraud nghĩa là: sự gian lận, hành vi lừa đảo Từ gần nghĩa nhất là: crime = tội phạm. Phân tích đáp án A. limitation: sai, nghĩa là sự giới hạn. B. access: sai, nghĩa là sự truy cập/quyền tiếp cận. C. punishment: sai, nghĩa là hình phạt. D. crime: đúng, vì “fraud” là một dạng tội phạm. Từ vựng",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Trái nghĩa / Lệch sắc thái",
+              "noteVi": "A (limitation) không đồng nghĩa với \"fraud\" trong ngữ cảnh."
+            },
+            {
+              "idx": 1,
+              "tag": "Trái nghĩa / Lệch sắc thái",
+              "noteVi": "B (access): quyền truy cập hệ thống"
+            },
+            {
+              "idx": 2,
+              "tag": "Trái nghĩa / Lệch sắc thái",
+              "noteVi": "C (punishment) không đồng nghĩa với \"fraud\" trong ngữ cảnh."
+            }
+          ]
+        },
+        {
+          "num": 28,
+          "stem": "According to the passage, which of the following statements can be inferred?",
+          "options": [
+            "Bitcoin possesses significant global potential despite demonstrating extreme historical price volatility.",
+            "Cryptocurrency values remain entirely predictable during major international financial market fluctuations.",
+            "Traditional banking institutions will quickly eliminate all existing virtual currency platforms.",
+            "Satoshi Nakamoto successfully managed multiple global corporations using anonymous digital payments."
+          ],
+          "answerIndex": 0,
+          "subSkill": "inference",
+          "evidenceQuote": "In 2012, the price of a Bitcoin was about U.S.",
+          "explanationVi": "Bài đọc vừa nói Bitcoin có tiềm năng lớn: được giao dịch rộng rãi trên thế giới, giao dịch nhanh, rẻ, hữu ích ở những khu vực ít người có tài khoản ngân hàng. Nhưng bài cũng nhấn mạnh nhược điểm lớn của Bitcoin là giá trị biến động mạnh. Vì vậy, có thể suy ra rằng Bitcoin có tiềm năng toàn cầu đáng kể, mặc dù lịch sử giá của nó rất bất ổn.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "B lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy tuyệt đối hóa (Extreme)",
+              "noteVi": "C dùng từ khẳng định tuyệt đối (only/always/never/all...) vượt mức đoạn văn."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 29,
+          "stem": "Which sentence best summarizes paragraph 3?",
+          "options": [
+            "Transactions are processed quickly, cheaply, and finalized with certain delays at some points.",
+            "Bitcoin ensures secure transfers by limiting authorization to huge payment amounts.",
+            "This currency may develop more advanced and varied applications in future contexts.",
+            "Traditional payments involve added costs and safeguards which plus costumer’s expenses."
+          ],
+          "answerIndex": 2,
+          "subSkill": "main_idea_summary",
+          "evidenceQuote": "Bitcoin was not the first attempt at a cryptocurrency; others had existed in one form or another for nearly 50 years, but without much success.",
+          "explanationVi": "Đoạn 3 mở đầu bằng câu: “More sophisticated uses of this currency may occur in the future.” Sau đó đoạn văn giải thích thêm: “Virtual transactions, however, are speedy and cheap &#8211; and are settled immediately.” “a Bitcoin transfer is authorized only to pay a specific amount.” Ý chính của đoạn 3 là: Bitcoin có thể có những cách sử dụng phức tạp, hiện đại hơn trong tương lai. Sau đó tác giả đưa ra các lợi thế của giao dịch ảo so với giao dịch tài chính truyền thống. Đáp án C tóm tắt đúng nhất ý mở đầu và nội dung chính của đoạn.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "A lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 1,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "B lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 30,
+          "stem": "Which sentence is closest in meaning to the underlined sentence in paragraph 5?",
+          "options": [
+            "Compared with traditional currencies, Bitcoin’s independence offers inferior theoretical stability.",
+            "Bitcoin, despite its independence, is theoretically more stable than traditional currencies.",
+            "In principle, Bitcoin’s autonomy renders it more stable than conventional currencies.",
+            "What makes Bitcoin more stable than standard currencies is only its inherent independence."
+          ],
+          "answerIndex": 2,
+          "subSkill": "closest_meaning",
+          "evidenceQuote": "Bitcoin supporter Jonathan Mohan says, “[I] The vast majority of people on the planet don’t even own a bank account [II]… Just as in Africa, people went directly to cell phones.",
+          "explanationVi": "Câu gốc: “Bitcoin’s independence makes it more stable in principle than traditional currencies.” Giải thích: Câu gốc nghĩa là: Sự độc lập của Bitcoin khiến nó ổn định hơn về mặt nguyên tắc so với các loại tiền tệ truyền thống. Ta có các cụm tương đương: independence = autonomy = sự độc lập, tự chủ in principle = về mặt nguyên tắc traditional currencies = conventional currencies = tiền tệ truyền thống makes it more stable = renders it more stable = khiến nó ổn định hơn",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Trái nghĩa / Lệch sắc thái",
+              "noteVi": "A (Compared with traditional currencies, Bitcoin’s independence offers inferior theoretical stability.) không đồng nghĩa với \"từ khóa\" trong ngữ cảnh."
+            },
+            {
+              "idx": 1,
+              "tag": "Trái nghĩa / Lệch sắc thái",
+              "noteVi": "B (Bitcoin, despite its independence, is theoretically more stable than traditional currencies.) không đồng nghĩa với \"từ khóa\" trong ngữ cảnh."
+            },
+            {
+              "idx": 3,
+              "tag": "Trái nghĩa / Lệch sắc thái",
+              "noteVi": "D (What makes Bitcoin more stable than standard currencies is only its inherent independence.) không đồng nghĩa với \"từ khóa\" trong ngữ cảnh."
+            }
+          ]
+        },
+        {
+          "num": 31,
+          "stem": "What can be inferred about Bitcoin from the passage?",
+          "options": [
+            "Bitcoin will likely take the place of traditional currencies in developed countries very soon.",
+            "Bitcoin could become more widely accepted where access to banking services remains limited.",
+            "Bitcoin is originally used by governments to control national and international financial systems.",
+            "Bitcoin users prefer it to conventional currencies because it guarantees stable and predictable values."
+          ],
+          "answerIndex": 1,
+          "subSkill": "inference",
+          "evidenceQuote": "In a short space of time, though, Bitcoin became the first cryptocurrency to be widely traded internationally.",
+          "explanationVi": "Dẫn chứng trong bài “Virtual currencies also make it possible to make a digital payment without needing PayPal or a credit card.” “This is particularly useful in many parts of Africa, Latin America, and South Asia.” “The vast majority of people on the planet don’t even own a bank account&#8230;” Giải thích: Bài đọc nói tiền ảo như Bitcoin đặc biệt hữu ích ở nhiều khu vực nơi người dân không có tài khoản ngân hàng hoặc khó tiếp cận dịch vụ tài chính truyền thống. Vì vậy, có thể suy ra rằng Bitcoin có thể được chấp nhận rộng rãi hơn ở những nơi việc tiếp cận ngân hàng còn hạn chế.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "A lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "C lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 32,
+          "stem": "According to the passage, what can be considered one disadvantage of bitcoins?",
+          "options": [
+            "Its lack of autonomy",
+            "Its unexpected profit",
+            "Its value unpredictability",
+            "Its inconsistent procedure"
+          ],
+          "answerIndex": 2,
+          "subSkill": "detail_comprehension",
+          "evidenceQuote": "The first Bitcoins were mined in January 2009; within 200 days, one million coins had been mined.",
+          "explanationVi": "Bài đọc nói nhược điểm rõ ràng nhất là: a lack of stability in the value = sự thiếu ổn định về giá trị. Nói cách khác, giá Bitcoin khó đoán, lên xuống thất thường. Vì vậy đáp án đúng là: Its value unpredictability = sự khó dự đoán về giá trị của nó.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "A đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 1,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "B đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 3,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "D đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            }
+          ]
+        },
+        {
+          "num": 33,
+          "stem": "Which of the following is not TRUE about Bitcoin users in developing regions?",
+          "options": [
+            "They are adopting virtual currencies directly, much like mobile phone usage.",
+            "They can easily complete digital payments without needing a credit card.",
+            "They will likely open traditional bank accounts for their future transactions.",
+            "They frequently use virtual currency to receive money from relatives abroad."
+          ],
+          "answerIndex": 2,
+          "subSkill": "negative_fact",
+          "evidenceQuote": "[III] In these developing nations, you’re not going to see them start getting bank accounts.",
+          "explanationVi": "Dẫn chứng trong bài: “The vast majority of people on the planet don’t even own a bank account&#8230;” “Just as in Africa, people went directly to cell phones.” “In these developing nations, you’re not going to see them start getting bank accounts.” Giải thích: Câu hỏi yêu cầu chọn đáp án không đúng. Bài đọc nói rõ rằng ở các quốc gia đang phát triển, người dân có thể không bắt đầu bằng việc mở tài khoản ngân hàng. Họ có thể đi thẳng đến các giải pháp như Bitcoin, giống như nhiều nơi từng đi thẳng đến điện thoại di động mà bỏ qua điện thoại cố định. Đáp án C nói họ có khả năng sẽ mở tài khoản ngân hàng truyền thống cho giao dịch tương lai. Điều này trái với bài.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Có nhắc trong bài (bị loại vì đề hỏi NOT/EXCEPT)",
+              "noteVi": "A chứa thông tin đã đề cập (virtual, currencies, directly) nên loại."
+            },
+            {
+              "idx": 1,
+              "tag": "Có nhắc trong bài (bị loại vì đề hỏi NOT/EXCEPT)",
+              "noteVi": "B chứa thông tin đã đề cập (complete, digital, without) nên loại."
+            },
+            {
+              "idx": 3,
+              "tag": "Có nhắc trong bài (bị loại vì đề hỏi NOT/EXCEPT)",
+              "noteVi": "D chứa thông tin đã đề cập (virtual, currency) nên loại."
+            }
+          ]
+        },
+        {
+          "num": 34,
+          "stem": "Which of the following best summarizes the passage?",
+          "options": [
+            "The history of global banking systems and their influence on digital currencies",
+            "The comparison between credit cards and traditional banking services worldwide",
+            "Bitcoin’s development, advantages and challenges in modern financial systems",
+            "The technological structure behind cryptocurrencies and their security mechanisms"
+          ],
+          "answerIndex": 2,
+          "subSkill": "main_idea_summary",
+          "evidenceQuote": "The first reference to Bitcoin appeared in 2008, in a paper by a writer supposedly named Satoshi Nakamoto.",
+          "explanationVi": "Toàn bài gồm các ý chính: Bitcoin xuất hiện từ năm 2008 và được phát hành năm 2009. Bitcoin phát triển thành tiền mã hóa được giao dịch quốc tế rộng rãi. Bitcoin có ưu điểm: nhanh, rẻ, tiện lợi, hữu ích ở nơi thiếu ngân hàng. Bitcoin có thách thức lớn: giá trị biến động mạnh. Vì vậy, đáp án C tóm tắt đầy đủ nhất.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "A lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 1,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "B lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 35,
+          "stem": "Where in the passage does the following sentence best fit?\n“You’re going to see them just going straight to Bitcoins.”",
+          "options": [
+            "[II]",
+            "[III]",
+            "[I]",
+            "[IV]"
+          ],
+          "answerIndex": 3,
+          "subSkill": "sentence_insertion",
+          "evidenceQuote": "[IV]” The most obvious drawback is a lack of stability in the value of the currency.",
+          "explanationVi": "Câu trước vị trí [IV] là: In these developing nations, you’re not going to see them start getting bank accounts. = Ở các quốc gia đang phát triển này, bạn sẽ không thấy họ bắt đầu mở tài khoản ngân hàng. Câu cần chèn là: You’re going to see them just going straight to Bitcoins. = Bạn sẽ thấy họ đi thẳng đến Bitcoin. Hai câu này tạo thành cặp ý rất logic: Không mở tài khoản ngân hàng truyền thống. Mà đi thẳng đến Bitcoin. Vì vậy, vị trí phù hợp nhất là [IV].",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "A đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 1,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "B đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 2,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "C đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sectionId": "s6-information_filling",
+      "questionType": "information_filling",
+      "questionRange": [
+        36,
+        40
+      ],
+      "instruction": "Read the following passage and mark the letter A, B, C, or D on your answer sheet to indicate the option that best fits each of the numbered blanks.",
+      "passageText": "For generations, the search for gold has occupied a powerful place in the American imagination, symbolising both\nmaterial ambition and the desire for a different kind of life. Atlantic City, Wyoming, is one of the places where this\nhistory can still be felt. During the gold rush, the town briefly flourished as miners, merchants, and travellers arrived\nin large numbers, hoping that the surrounding land would transform their fortunes. When that optimism faded,\nhowever, (36) ______.\nYet decline did not necessarily mean exhaustion. According to Brad, a modern prospector, the old miners did not\nleave because every deposit had disappeared. Rather, (37) ______. What was once impractical may no longer be so\ntoday. Because the value of gold has risen and extraction methods have improved significantly, (38) ______.\nEven so, economics alone cannot explain why people continue to return. Brad is not a professional miner but a retired\nbusinessman, and his reasons are only partly financial. (39) ______. In this respect, prospecting reflects more than\nthe search for a precious metal; it also expresses a lasting attachment to the American West, (40) ______.\n(Adapted from Linguapress)",
+      "questions": [
+        {
+          "num": 36,
+          "stem": "",
+          "options": [
+            "many businesses shut down, and the settlement took on the stillness of a ghost town",
+            "the local population continued expanding as mining gave way to large-scale agriculture",
+            "the town remained prosperous because railway development replaced the need for mining",
+            "further discoveries nearby immediately restored confidence among investors"
+          ],
+          "answerIndex": 0,
+          "subSkill": "clause_coherence",
+          "evidenceQuote": "When that optimism faded, however, (36) ______.",
+          "explanationVi": "Đoạn văn đang nói về Atlantic City, Wyoming trong thời kỳ cơn sốt vàng. Ban đầu thị trấn flourished = phát triển thịnh vượng trong một thời gian ngắn vì nhiều thợ mỏ, thương nhân và khách lữ hành kéo đến. Nhưng cụm: When that optimism faded, however = Tuy nhiên, khi sự lạc quan đó phai nhạt cho thấy sau đó tình hình chuyển sang hướng tiêu cực. Vì vậy, đáp án cần nói về sự suy tàn của thị trấn. Đáp án A phù hợp nhất:",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "B (the local population continued expanding as mining gave way to large-scale agriculture) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "C (the town remained prosperous because railway development replaced the need for mining) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "D (further discoveries nearby immediately restored confidence among investors) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 37,
+          "stem": "",
+          "options": [
+            "most prospectors had already achieved financial security and chose to retire early",
+            "the remaining gold was often too hard to locate or too costly to extract with the available methods",
+            "mining communities were encouraged to relocate in order to support urban industry",
+            "federal regulations prevented independent miners from continuing their work in the region"
+          ],
+          "answerIndex": 1,
+          "subSkill": "clause_coherence",
+          "evidenceQuote": "Because the value of gold has risen and extraction methods have improved significantly, (38) ______.",
+          "explanationVi": "Cấu trúc: not because &#8230;, rather … = không phải vì &#8230;, mà đúng hơn là &#8230; Bài nói: Những thợ mỏ cũ không rời đi vì tất cả các mỏ vàng đã biến mất. Vậy lý do thật sự phải là một lý do khác. Đáp án B nói: the remaining gold was often too hard to locate or too costly to extract with the available methods = lượng vàng còn lại thường quá khó tìm hoặc quá tốn kém để khai thác bằng các phương pháp sẵn có.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "A (most prospectors had already achieved financial security and chose to retire early) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "C (mining communities were encouraged to relocate in order to support urban industry) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "D (federal regulations prevented independent miners from continuing their work in the region) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 38,
+          "stem": "",
+          "options": [
+            "many former mining towns rely entirely on tourism rather than extraction",
+            "few people now consider prospecting worth the physical effort involved",
+            "several abandoned concessions have again become economically workable",
+            "modern prospectors tend to avoid old sites because they are usually unproductive"
+          ],
+          "answerIndex": 2,
+          "subSkill": "clause_coherence",
+          "evidenceQuote": "Because the value of gold has risen and extraction methods have improved significantly, (38) ______.",
+          "explanationVi": "Câu này có cấu trúc nguyên nhân &#8211; kết quả: Because + nguyên nhân, kết quả Nguyên nhân gồm hai ý: the value of gold has risen = giá trị của vàng đã tăng extraction methods have improved significantly = phương pháp khai thác đã cải thiện đáng kể Khi vàng có giá hơn và kỹ thuật khai thác tốt hơn, kết quả hợp lý là những khu vực trước đây không khai thác được nay trở nên có lợi về kinh tế. Đáp án C phù hợp nhất: several abandoned concessions have again become economically workable = một số khu khai thác bị bỏ hoang nay lại trở nên khả thi về mặt kinh tế.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "A (many former mining towns rely entirely on tourism rather than extraction) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "B (few people now consider prospecting worth the physical effort involved) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "D (modern prospectors tend to avoid old sites because they are usually unproductive) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 39,
+          "stem": "",
+          "options": [
+            "As a result, the activity has become less appealing to those interested in local history",
+            "In fact, many people now regard prospecting as little more than an outdated pastime",
+            "For some, it offers solitude, independence, and a sense of connection with a legendary landscape",
+            "For this reason, most amateur prospectors prefer working in crowded and commercially active areas"
+          ],
+          "answerIndex": 2,
+          "subSkill": "adverbial_or_connector_clause",
+          "evidenceQuote": "For generations, the search for gold has occupied a powerful place in the American imagination, symbolising both material ambition and the desire for a different kind of life.",
+          "explanationVi": "Đoạn này chuyển từ lý do kinh tế sang lý do tinh thần/cảm xúc. Bài nói: economics alone cannot explain why people continue to return = chỉ riêng yếu tố kinh tế không thể giải thích vì sao người ta tiếp tục quay lại. Sau đó bài nói Brad không phải thợ mỏ chuyên nghiệp, và lý do của ông chỉ một phần là tài chính. Vậy câu cần điền phải nói về những lý do không phải tiền bạc. Đáp án C phù hợp nhất: For some, it offers solitude, independence, and a sense of connection with a legendary landscape = Với một số người, hoạt động này mang lại sự tĩnh lặng, độc lập và cảm giác kết nối với một vùng đất huyền thoại.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy adverbial_or_connector_clause",
+              "noteVi": "A (As a result, the activity has become less appealing to those interested in local history) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy adverbial_or_connector_clause",
+              "noteVi": "B (In fact, many people now regard prospecting as little more than an outdated pastime) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy adverbial_or_connector_clause",
+              "noteVi": "D (For this reason, most amateur prospectors prefer working in crowded and commercially active areas) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 40,
+          "stem": "",
+          "options": [
+            "where the pursuit of gold still suggests freedom and the possibility of reinvention",
+            "which younger generations now associate mainly with economic decline",
+            "whose cultural significance has almost disappeared from the public imagination",
+            "while most contemporary visitors value it primarily for its commercial potential"
+          ],
+          "answerIndex": 0,
+          "subSkill": "adverbial_or_connector_clause",
+          "evidenceQuote": "In this respect, prospecting reflects more than the search for a precious metal; it also expresses a lasting attachment to the American West, (40) ______.",
+          "explanationVi": "Câu này đang nói việc tìm vàng không chỉ là tìm kim loại quý, mà còn thể hiện sự gắn bó lâu dài với miền Tây nước Mỹ. Vì vậy, phần điền vào cần giải thích ý nghĩa biểu tượng của the American West. Đáp án A phù hợp nhất: where the pursuit of gold still suggests freedom and the possibility of reinvention = nơi việc theo đuổi vàng vẫn gợi lên sự tự do và khả năng làm lại cuộc đời.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Bẫy adverbial_or_connector_clause",
+              "noteVi": "B (which younger generations now associate mainly with economic decline) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy adverbial_or_connector_clause",
+              "noteVi": "C (whose cultural significance has almost disappeared from the public imagination) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy adverbial_or_connector_clause",
+              "noteVi": "D (while most contemporary visitors value it primarily for its commercial potential) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

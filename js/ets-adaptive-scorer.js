@@ -29,11 +29,15 @@
             const user = window.currentUserAccount || {};
             let diag = user.diagnosticResults || null;
 
-            // Kiểm tra cả bộ nhớ tạm guest nếu là khách làm bài
+            // Kiểm tra dữ liệu chẩn đoán theo UID trước khi fallback sang guest
             if (!diag) {
                 try {
-                    const guestDiag = localStorage.getItem('cung_dang_diagnostic_results') || localStorage.getItem('study_studio_guest_diagnostic');
-                    if (guestDiag) diag = JSON.parse(guestDiag);
+                    const scopedKey = (window.ScopedStorage && typeof window.ScopedStorage.getKey === 'function')
+                        ? window.ScopedStorage.getKey('cung_dang_diagnostic_results')
+                        : 'cung_dang_diagnostic_results';
+                    const isGuest = !user.id || user.id === 'guest' || String(user.id).startsWith('acc-guest');
+                    const rawDiag = localStorage.getItem(scopedKey) || (isGuest ? localStorage.getItem('study_studio_guest_diagnostic') : null);
+                    if (rawDiag) diag = JSON.parse(rawDiag);
                 } catch (e) {}
             }
 

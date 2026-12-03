@@ -798,9 +798,15 @@
             console.log('⚡ VocabularyEngine initialized with EdTech 5-Tab Studio & Gamified Match Arena.');
         },
 
+        _vocabKey(baseKey) {
+            return (window.ScopedStorage && typeof window.ScopedStorage.getKey === 'function')
+                ? window.ScopedStorage.getKey(baseKey)
+                : baseKey;
+        },
+
         loadSavedState() {
             try {
-                const raw = localStorage.getItem('cung_dang_vocab_state');
+                const raw = localStorage.getItem(this._vocabKey('cung_dang_vocab_state'));
                 if (raw) {
                     const parsed = JSON.parse(raw);
                     if (parsed.masteredWordsMap) this.masteredWordsMap = parsed.masteredWordsMap;
@@ -817,8 +823,15 @@
                     bookmarkedWordsMap: this.bookmarkedWordsMap,
                     srsScheduleMap: this.srsScheduleMap
                 };
-                localStorage.setItem('cung_dang_vocab_state', JSON.stringify(payload));
+                localStorage.setItem(this._vocabKey('cung_dang_vocab_state'), JSON.stringify(payload));
             } catch (e) {}
+        },
+
+        reloadForActiveUser() {
+            this.masteredWordsMap = {};
+            this.bookmarkedWordsMap = {};
+            this.srsScheduleMap = {};
+            this.loadSavedState();
         },
 
         setupPopstateListener() {
@@ -930,7 +943,7 @@
             try {
                 window.history.pushState({ view: 'vocabulary-study', slug: topicSlug, wordIndex }, '', `/vocabulary/${topicSlug}/study`);
             } catch (e) {}
-            this.showStudyView(topicSlug, wordIndex, true, studyTab);
+            return this.showStudyView(topicSlug, wordIndex, true, studyTab);
         },
 
         navigateToMatch() {
@@ -940,6 +953,64 @@
             this.showMatchView(true);
         },
 
+        _hasSlugLoaded(topicSlug) {
+            const slugLow = String(topicSlug || '').toLowerCase();
+            if (!window.vocabDecksDatabase || !slugLow) return false;
+            for (const k of Object.keys(window.vocabDecksDatabase)) {
+                const s = k.toLowerCase().replace(/[^a-z0-9]+/g, '-');
+                if (s === slugLow || k.toLowerCase() === slugLow) {
+                    const cards = window.vocabDecksDatabase[k];
+                    if (/^(?:b2|c1|c2)\s*·|vstep/i.test(k) && (!Array.isArray(cards) || cards.length < 20)) return false;
+                    return Array.isArray(cards) && cards.length > 0;
+                }
+            }
+            return false;
+        },
+
+        isThptDeck(deckName) {
+            const name = String(deckName || '').trim();
+            if (!name) return false;
+            if (/^THPT\s*·/i.test(name)) return true;
+            const q = window._roadmapVocabQueue;
+            if (q && (q.track === 'thpt' || String(q.id || '').startsWith('thpt_'))) return true;
+            if (window.PersonalizedRoadmapEngine && typeof window.PersonalizedRoadmapEngine.getActiveTrack === 'function') {
+                if (window.PersonalizedRoadmapEngine.getActiveTrack() === 'thpt' && q) return true;
+            }
+            return false;
+        },
+
+        _resolveFsrsTrack() {
+            const q = window._roadmapVocabQueue;
+            if (q && q.track) return String(q.track).toLowerCase();
+            if (this.isThptDeck(this.currentTopicTitle)) return 'thpt';
+            if (window.PersonalizedRoadmapEngine && typeof window.PersonalizedRoadmapEngine.getActiveTrack === 'function') {
+                return window.PersonalizedRoadmapEngine.getActiveTrack() || 'toeic';
+            }
+            return 'toeic';
+        },
+
+        _syncFsrsTrack(wordObj, grade = 3) {
+            try {
+                if (!window.FSRS5Engine || typeof window.FSRS5Engine.rateTrackCard !== 'function' || !wordObj?.word) return null;
+                const track = this._resolveFsrsTrack();
+                const cardId = String(wordObj.id || wordObj.word).trim().toLowerCase();
+                const res = window.FSRS5Engine.rateTrackCard(cardId, grade, track, {
+                    word: wordObj.word,
+                    deckName: this.currentTopicTitle || '',
+                    source: track === 'thpt' ? 'thpt-4phase' : 'vocab-studio'
+                });
+                const badge = document.getElementById('thptFsrsDueBadge');
+                if (badge && track === 'thpt' && typeof window.FSRS5Engine.getTrackDueCards === 'function') {
+                    const cnt = window.FSRS5Engine.getTrackDueCards('thpt', 99).length;
+                    badge.textContent = `FSRS thpt: ${cnt} đến hạn`;
+                    badge.className = `px-2 py-0.5 rounded-md ${cnt > 0 ? 'bg-amber-100 text-amber-800' : 'bg-emerald-100 text-emerald-800'}`;
+                }
+                return res;
+            } catch (e) {
+                return null;
+            }
+        },
+
         showHubView(shouldScroll = true) {
             this.hideAllViews();
             const view = document.getElementById('view-tu-vung');
@@ -947,18 +1018,34 @@
                 view.classList.remove('hidden');
             }
             this.highlightSidebar();
+            if (window.DocumentToolkit && typeof window.DocumentToolkit.ensureVocabBank === 'function') {
+                window.DocumentToolkit.ensureVocabBank('all').catch(() => {});
+            }
             if (typeof renderAllVocabGroups === 'function') renderAllVocabGroups();
             this.updateHubCounters();
             if (shouldScroll) window.scrollTo({ top: 0, behavior: 'smooth' });
         },
 
-        showStudyView(topicSlug = 'contracts', wordIndex = 0, shouldScroll = true, studyTab = null) {
+        async showStudyView(topicSlug = 'contracts', wordIndex = 0, shouldScroll = true, studyTab = null) {
+            const needsThpt = /^thpt-/i.test(String(topicSlug || '')) || window._roadmapVocabQueue?.track === 'thpt' || String(window._roadmapVocabQueue?.id || '').startsWith('thpt_');
+            if (needsThpt && window.DocumentToolkit && typeof window.DocumentToolkit.ensureThptVocabBanks === 'function') {
+                try { await window.DocumentToolkit.ensureThptVocabBanks(); } catch (e) {}
+            } else if (!this._hasSlugLoaded(topicSlug) && window.DocumentToolkit && typeof window.DocumentToolkit.ensureVocabBank === 'function') {
+                try {
+                    const scope = /^b2-/i.test(topicSlug) ? 'b2' : 'all';
+                    await window.DocumentToolkit.ensureVocabBank(scope);
+                } catch (e) {}
+            }
             this.hideAllViews();
             this.loadTopicWords(topicSlug);
             this.currentWordIndex = Math.max(0, Math.min(wordIndex, this.currentWords.length - 1));
             this.isFlipped = false;
-            this.activeStudyTab = (studyTab && ['word', 'lesson', 'quiz', 'spelling', 'srs'].includes(studyTab)) ? studyTab : 'word';
+            this.activeStudyTab = (studyTab && ['word', 'lesson', 'quiz', 'para-match', 'spelling', 'srs'].includes(studyTab)) ? studyTab : 'word';
+            if (this.activeStudyTab === 'para-match') {
+                this.initParaMatchRound(true);
+            }
 
+            if (window.state) window.state.currentTab = 'vocabulary-study';
             const view = document.getElementById('view-vocabulary-study');
             if (view) {
                 view.classList.remove('hidden');
@@ -973,7 +1060,10 @@
             }
         },
 
-        showMatchView(shouldScroll = true) {
+        async showMatchView(shouldScroll = true) {
+            if (window.DocumentToolkit && typeof window.DocumentToolkit.ensureVocabBank === 'function') {
+                try { await window.DocumentToolkit.ensureVocabBank('all'); } catch (e) {}
+            }
             this.hideAllViews();
             const view = document.getElementById('view-vocabulary-match');
             if (view) {
@@ -1086,11 +1176,37 @@
 
                 const tipText = String(item.tip || '').trim();
                 const synMatch = tipText.match(/(?:đồng nghĩa|synonym|tương đương)\s*(?:với|:)?\s*([A-Za-z][A-Za-z\s,/-]{2,45})/i);
+                const thptParaList = Array.isArray(window.THPT_DATA?.paraphraseMap) ? window.THPT_DATA.paraphraseMap : [];
+                const matchedPara = thptParaList.find(p =>
+                    String(p?.passageTerm || '').toLowerCase() === targetWord.toLowerCase() ||
+                    String(p?.questionTerm || '').toLowerCase() === targetWord.toLowerCase()
+                );
+                const paraAlt = matchedPara
+                    ? (String(matchedPara.passageTerm || '').toLowerCase() === targetWord.toLowerCase() ? matchedPara.questionTerm : matchedPara.passageTerm)
+                    : '';
                 const derivedSynonyms = Array.isArray(item.synonyms) && item.synonyms.length
                     ? item.synonyms
-                    : synMatch
-                        ? synMatch[1].split(/[,/]/).map(s => s.trim()).filter(Boolean).slice(0, 3)
-                        : [cleanColloc];
+                    : paraAlt
+                        ? [paraAlt, cleanColloc].filter(Boolean)
+                        : synMatch
+                            ? synMatch[1].split(/[,/]/).map(s => s.trim()).filter(Boolean).slice(0, 3)
+                            : [cleanColloc];
+
+                let customQuiz = null;
+                if (item.thptCluster && Array.isArray(item.thptCluster.options) && item.thptCluster.options.length >= 2) {
+                    const cOpts = item.thptCluster.options.slice(0, 4).map((o, oIdx) => ({
+                        key: keys[oIdx] || String.fromCharCode(65 + oIdx),
+                        text: o.phonetic ? `${o.word} (${o.phonetic})` : o.word,
+                        isCorrect: !!o.isCorrect,
+                        explanation: o.isCorrect
+                            ? `Chính xác! "${o.word}" (${o.meaningVi || ''}) phù hợp ngữ cảnh đề THPT.`
+                            : `Nhiễu Word-Choice: "${o.word}" mang nghĩa "${o.meaningVi || ''}", không khớp ngữ cảnh chỗ trống.`
+                    }));
+                    customQuiz = {
+                        question: String(item.thptCluster.contextSentence || cleanExEn).trim(),
+                        options: cOpts
+                    };
+                }
 
                 return {
                     id,
@@ -1123,10 +1239,12 @@
                     },
                     memoryHook: tipText || `Ghi nhớ cụm "${cleanColloc}" gắn với ví dụ "${cleanExEn}".`,
                     tags: [`#${inferredLevel.toLowerCase()}`, `#${topicSlug}`],
-                    quiz: {
+                    quiz: customQuiz || {
                         question: buildContextualCloze(targetWord, cleanExEn, item.meaning, cleanColloc),
                         options
                     },
+                    thptParaphrase: item.thptParaphrase || matchedPara || null,
+                    isThptDeck: !!item.isThptDeck,
                     dictationHint: targetWord.split('').map((c, i) => i === 0 || i === targetWord.length - 1 || c === ' ' ? c : '_').join(' ')
                 };
             };
@@ -1378,13 +1496,14 @@
                             </div>
                         </div>
 
-                        <!-- CỘT PHẢI: 5-TAB LEARNING WORKSPACE -->
+                        <!-- CỘT PHẢI: 5-TAB LEARNING WORKSPACE + 4-PHASE THPT LOOP -->
                         <div class="lg:col-span-9 space-y-3.5">
+                            ${this.renderThptPhaseBarHtml()}
                             <!-- Minimalist Underline Tab Bar -->
                             <div class="vs-underline-tabs flex items-center gap-1 overflow-x-auto">
                                 <button onclick="VocabularyEngine.switchStudyTab('word')" class="vs-tab-btn ${this.activeStudyTab === 'word' ? 'is-active' : ''}">
                                     <i class="fa-regular fa-clone text-[11px]"></i>
-                                    <span>Thẻ từ</span>
+                                    <span>${this.isThptDeck(this.currentTopicTitle) ? 'Pha 1 · Thẻ từ' : 'Thẻ từ'}</span>
                                 </button>
                                 <button onclick="VocabularyEngine.switchStudyTab('lesson')" class="vs-tab-btn ${this.activeStudyTab === 'lesson' ? 'is-active' : ''}">
                                     <i class="fa-solid fa-book-open text-[11px]"></i>
@@ -1392,15 +1511,19 @@
                                 </button>
                                 <button onclick="VocabularyEngine.switchStudyTab('quiz')" class="vs-tab-btn ${this.activeStudyTab === 'quiz' ? 'is-active' : ''}">
                                     <i class="fa-regular fa-circle-check text-[11px]"></i>
-                                    <span>Quiz</span>
+                                    <span>${this.isThptDeck(this.currentTopicTitle) ? 'Pha 2 · Word-Choice' : 'Quiz'}</span>
+                                </button>
+                                <button onclick="VocabularyEngine.switchStudyTab('para-match')" class="vs-tab-btn ${this.activeStudyTab === 'para-match' ? 'is-active' : ''}">
+                                    <i class="fa-solid fa-shuffle text-[11px]"></i>
+                                    <span>${this.isThptDeck(this.currentTopicTitle) ? 'Pha 3 · Paraphrase' : 'Ghép nghĩa'}</span>
                                 </button>
                                 <button onclick="VocabularyEngine.switchStudyTab('spelling')" class="vs-tab-btn ${this.activeStudyTab === 'spelling' ? 'is-active' : ''}">
                                     <i class="fa-regular fa-keyboard text-[11px]"></i>
-                                    <span>Chính tả</span>
+                                    <span>${this.isThptDeck(this.currentTopicTitle) ? 'Pha 4 · Recall ≥85%' : 'Chính tả'}</span>
                                 </button>
                                 <button onclick="VocabularyEngine.switchStudyTab('srs')" class="vs-tab-btn ${this.activeStudyTab === 'srs' ? 'is-active' : ''}">
                                     <i class="fa-solid fa-chart-simple text-[11px]"></i>
-                                    <span>Đánh giá</span>
+                                    <span>FSRS v5</span>
                                 </button>
                             </div>
 
@@ -1458,6 +1581,8 @@
                     return this.renderTabLessonHtml(w);
                 case 'quiz':
                     return this.renderTabQuizHtml(w);
+                case 'para-match':
+                    return this.renderTabParaMatchHtml();
                 case 'spelling':
                     return this.renderTabSpellingHtml(w);
                 case 'srs':
@@ -1465,6 +1590,184 @@
                 default:
                     return this.renderTabWordHtml(w);
             }
+        },
+
+        renderThptPhaseBarHtml() {
+            if (!this.isThptDeck(this.currentTopicTitle)) return '';
+            const fsrsDue = (window.FSRS5Engine && typeof window.FSRS5Engine.getTrackDueCards === 'function')
+                ? window.FSRS5Engine.getTrackDueCards('thpt', 99).length
+                : 0;
+            const rs = this._thptRecallSession || { attempts: 0, correct: 0 };
+            const recallPct = rs.attempts > 0 ? Math.round((rs.correct / rs.attempts) * 100) : 0;
+            const masteredCount = this.currentWords.filter(item => this.masteredWordsMap[item.id]).length;
+            const totalCount = this.currentWords.length || 1;
+            const phases = [
+                { key: 'word', step: 'Pha 1', label: 'Context + Trap', done: masteredCount > 0 },
+                { key: 'quiz', step: 'Pha 2', label: 'Word-Choice Cloze', done: !!this._thptClozeDone },
+                { key: 'para-match', step: 'Pha 3', label: 'Paraphrase Match', done: !!this._thptParaDone },
+                { key: 'spelling', step: 'Pha 4', label: `Recall ≥85%${rs.attempts > 0 ? ` (${recallPct}%)` : ''}`, done: rs.attempts >= 5 && recallPct >= 85 }
+            ];
+            return `
+                <div class="rounded-2xl border border-rose-200/80 dark:border-rose-900/60 bg-gradient-to-r from-rose-50/80 via-white to-amber-50/70 dark:from-slate-900 dark:via-slate-900 dark:to-slate-800/80 p-3 flex flex-wrap items-center justify-between gap-2.5">
+                    <div class="flex items-center gap-1.5 flex-wrap">
+                        <span class="px-2 py-0.5 rounded-md bg-rose-600 text-white text-[10px] font-black uppercase tracking-wider">THPT 4 PHA</span>
+                        ${phases.map(p => {
+                            const active = this.activeStudyTab === p.key;
+                            const cls = active
+                                ? 'bg-slate-900 text-white border-slate-900 dark:bg-rose-600 dark:border-rose-600'
+                                : p.done
+                                    ? 'bg-emerald-50 text-emerald-800 border-emerald-200 dark:bg-emerald-950/40 dark:text-emerald-300 dark:border-emerald-800'
+                                    : 'bg-white/90 text-slate-600 border-slate-200 dark:bg-slate-800 dark:text-slate-300 dark:border-slate-700';
+                            return `<button type="button" onclick="VocabularyEngine.switchStudyTab('${p.key}')" class="px-2.5 py-1 rounded-lg border text-[11px] font-bold transition cursor-pointer ${cls}">${p.done ? '✓ ' : ''}${p.step}: ${p.label}</button>`;
+                        }).join('')}
+                    </div>
+                    <div class="flex items-center gap-2 text-[11px] font-bold text-slate-500 dark:text-slate-300">
+                        <span>Thuộc ${masteredCount}/${totalCount}</span>
+                        <span id="thptFsrsDueBadge" class="px-2 py-0.5 rounded-md ${fsrsDue > 0 ? 'bg-amber-100 text-amber-800' : 'bg-emerald-100 text-emerald-800'}">FSRS thpt: ${fsrsDue} đến hạn</span>
+                    </div>
+                </div>
+            `;
+        },
+
+        initParaMatchRound(forceReset = false) {
+            if (!forceReset && this._paraRound && Array.isArray(this._paraRound.pairs) && this._paraRound.pairs.length) return;
+            const paraList = Array.isArray(window.THPT_DATA?.paraphraseMap) ? window.THPT_DATA.paraphraseMap : [];
+            const pairs = [];
+            const seen = new Set();
+
+            // Prioritize paraphrase pairs overlapping current deck words or paraphrase deck
+            const wordLowSet = new Set((this.currentWords || []).map(w => String(w.word || '').toLowerCase()));
+            const prioritizePara = /paraphrase/i.test(this.currentTopicTitle || '') || paraList.length > 0;
+            if (prioritizePara) {
+                for (const item of (this.currentWords || [])) {
+                    const pr = item.thptParaphrase;
+                    if (pr && pr.passageTerm && pr.questionTerm && !seen.has(pr.passageTerm.toLowerCase())) {
+                        seen.add(pr.passageTerm.toLowerCase());
+                        pairs.push({ id: `pm_${pairs.length}`, left: pr.passageTerm, right: pr.questionTerm, wordObj: item });
+                        if (pairs.length >= 6) break;
+                    }
+                }
+                if (pairs.length < 6) {
+                    const startIdx = Math.min(this.currentWordIndex || 0, Math.max(0, (this.currentWords || []).length - 6));
+                    for (let i = startIdx; i < (this.currentWords || []).length && pairs.length < 6; i++) {
+                        const item = this.currentWords[i];
+                        if (!item || !item.word || seen.has(item.word.toLowerCase())) continue;
+                        seen.add(item.word.toLowerCase());
+                        const syn = Array.isArray(item.synonyms) && item.synonyms[0] && item.synonyms[0].toLowerCase() !== item.word.toLowerCase() && !item.synonyms[0].includes('context')
+                            ? item.synonyms[0]
+                            : (item.vietnameseMeaning || 'Nghĩa tiếng Việt');
+                        pairs.push({ id: `pm_${pairs.length}`, left: item.word, right: syn, wordObj: item });
+                    }
+                }
+                if (pairs.length < 6 && paraList.length) {
+                    for (const pr of paraList) {
+                        const l = String(pr?.passageTerm || '').trim();
+                        const r = String(pr?.questionTerm || '').trim();
+                        if (!l || !r || seen.has(l.toLowerCase())) continue;
+                        if (wordLowSet.size && pairs.length < 3 && !wordLowSet.has(l.toLowerCase())) continue;
+                        seen.add(l.toLowerCase());
+                        pairs.push({ id: `pm_${pairs.length}`, left: l, right: r, wordObj: { id: l.toLowerCase(), word: l } });
+                        if (pairs.length >= 6) break;
+                    }
+                }
+            }
+
+            const shuffle = arr => [...arr].sort(() => Math.random() - 0.5);
+            this._paraRound = {
+                pairs,
+                leftList: shuffle(pairs.map(p => ({ id: p.id, text: p.left }))),
+                rightList: shuffle(pairs.map(p => ({ id: p.id, text: p.right }))),
+                selectedLeft: null,
+                selectedRight: null,
+                matchedIds: [],
+                wrongCount: 0
+            };
+        },
+
+        renderTabParaMatchHtml() {
+            this.initParaMatchRound(false);
+            const r = this._paraRound || { pairs: [], leftList: [], rightList: [], matchedIds: [] };
+            const allDone = r.pairs.length > 0 && r.matchedIds.length === r.pairs.length;
+            return `
+                <div class="space-y-4 max-w-2xl mx-auto">
+                    <div class="flex items-center justify-between flex-wrap gap-2 pb-3 border-b border-slate-100 dark:border-slate-800">
+                        <div>
+                            <span class="px-2.5 py-0.5 rounded-full bg-indigo-50 dark:bg-indigo-950/60 text-indigo-700 dark:text-indigo-300 font-black text-[11px] uppercase">Pha 3 · Ghép Paraphrase & Từ đồng nghĩa</span>
+                            <p class="text-xs text-slate-500 mt-1">Chạm 1 thuật ngữ bên trái rồi chọn từ diễn đạt lại / nghĩa tương ứng bên phải.</p>
+                        </div>
+                        <span class="text-xs font-black tabular-nums px-2.5 py-1 rounded-lg bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-200">${r.matchedIds.length}/${r.pairs.length} cặp</span>
+                    </div>
+                    ${allDone ? `
+                        <div class="p-5 rounded-2xl bg-emerald-50 dark:bg-emerald-950/40 border border-emerald-200 dark:border-emerald-800 text-center space-y-3">
+                            <div class="text-2xl">🎯</div>
+                            <h4 class="text-base font-black text-emerald-900 dark:text-emerald-200">Hoàn tất Pha 3 Paraphrase Match (${r.wrongCount === 0 ? 'Không lỗi!' : `Nhầm ${r.wrongCount} lượt`})</h4>
+                            <div class="flex items-center justify-center gap-2 flex-wrap">
+                                <button type="button" onclick="VocabularyEngine.initParaMatchRound(true); VocabularyEngine.renderStudyWorkspace();" class="px-4 py-2 rounded-xl border border-emerald-300 bg-white dark:bg-slate-800 text-emerald-800 dark:text-emerald-200 text-xs font-bold cursor-pointer">Ghép lượt mới</button>
+                                <button type="button" onclick="VocabularyEngine.switchStudyTab('spelling')" class="px-4 py-2 rounded-xl bg-slate-900 dark:bg-rose-600 text-white text-xs font-bold cursor-pointer">Sang Pha 4 · Blind Recall Gate (≥85%) →</button>
+                            </div>
+                        </div>
+                    ` : `
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                            <div class="space-y-2">
+                                ${r.leftList.map(c => {
+                                    const matched = r.matchedIds.includes(c.id);
+                                    const sel = r.selectedLeft === c.id;
+                                    const cls = matched
+                                        ? 'bg-emerald-50 border-emerald-300 text-emerald-700 opacity-60'
+                                        : sel
+                                            ? 'bg-slate-900 text-white border-slate-900 dark:bg-indigo-600 dark:border-indigo-600'
+                                            : 'bg-white dark:bg-slate-800 border-slate-200 dark:border-slate-700 hover:border-indigo-400';
+                                    return `<button type="button" ${matched ? 'disabled' : ''} onclick="VocabularyEngine.clickParaMatchCell('left','${c.id}')" class="w-full text-left px-3.5 py-2.5 rounded-xl border text-xs font-bold transition cursor-pointer ${cls}">${matched ? '✓ ' : ''}${c.text}</button>`;
+                                }).join('')}
+                            </div>
+                            <div class="space-y-2">
+                                ${r.rightList.map(c => {
+                                    const matched = r.matchedIds.includes(c.id);
+                                    const sel = r.selectedRight === c.id;
+                                    const cls = matched
+                                        ? 'bg-emerald-50 border-emerald-300 text-emerald-700 opacity-60'
+                                        : sel
+                                            ? 'bg-slate-900 text-white border-slate-900 dark:bg-indigo-600 dark:border-indigo-600'
+                                            : 'bg-white dark:bg-slate-800 border-slate-200 dark:border-slate-700 hover:border-indigo-400';
+                                    return `<button type="button" ${matched ? 'disabled' : ''} onclick="VocabularyEngine.clickParaMatchCell('right','${c.id}')" class="w-full text-left px-3.5 py-2.5 rounded-xl border text-xs font-semibold transition cursor-pointer ${cls}">${matched ? '✓ ' : ''}${c.text}</button>`;
+                                }).join('')}
+                            </div>
+                        </div>
+                    `}
+                </div>
+            `;
+        },
+
+        clickParaMatchCell(side, id) {
+            const r = this._paraRound;
+            if (!r || r.matchedIds.includes(id)) return;
+            if (side === 'left') r.selectedLeft = (r.selectedLeft === id ? null : id);
+            else r.selectedRight = (r.selectedRight === id ? null : id);
+
+            if (r.selectedLeft && r.selectedRight) {
+                if (r.selectedLeft === r.selectedRight) {
+                    r.matchedIds.push(id);
+                    const p = r.pairs.find(x => x.id === id);
+                    if (p?.wordObj) {
+                        this.masteredWordsMap[p.wordObj.id || p.wordObj.word] = true;
+                        this.saveMasteredWordToken(p.wordObj);
+                        this._syncFsrsTrack(p.wordObj, 3);
+                        this.saveState();
+                    }
+                    this.playFeedbackAudio(true);
+                    if (r.matchedIds.length === r.pairs.length) {
+                        this._thptParaDone = true;
+                        if (window.PersonalizedRoadmapEngine?.syncThptCredits) window.PersonalizedRoadmapEngine.syncThptCredits();
+                    }
+                } else {
+                    r.wrongCount++;
+                    this.playFeedbackAudio(false);
+                    if (typeof showToast === 'function') showToast('Chưa khớp cặp Paraphrase — thử nối lại nhé!');
+                }
+                r.selectedLeft = null;
+                r.selectedRight = null;
+            }
+            this.renderStudyWorkspace();
         },
 
         // TAB 1: 3D FLASHCARD (MINIMALIST STUDIO CARD)
@@ -1801,15 +2104,20 @@
             }
 
             this.playFeedbackAudio(isCorrect);
+            this._syncFsrsTrack(w, isCorrect ? 3 : 1);
             if (isCorrect) {
+                this._thptClozeDone = true;
                 this.recordVocabRecallWord(w);
                 this.saveMasteredWordToken(w);
                 if (window.state) {
                     window.state.xp = (window.state.xp || 0) + 5;
                     if (typeof updateDashboardMetrics === 'function') updateDashboardMetrics();
                 }
-                if (window.PersonalizedRoadmapEngine && typeof window.PersonalizedRoadmapEngine.syncCefrCredits === 'function') {
+                if (window.PersonalizedRoadmapEngine?.syncCefrCredits) {
                     window.PersonalizedRoadmapEngine.syncCefrCredits();
+                }
+                if (window.PersonalizedRoadmapEngine?.syncThptCredits) {
+                    window.PersonalizedRoadmapEngine.syncThptCredits();
                 }
             }
         },
@@ -1818,24 +2126,34 @@
             try {
                 const token = String(w?.word || '').trim().toLowerCase();
                 if (!token) return;
-                const list = JSON.parse(localStorage.getItem('vocab_recall_words_v1') || '[]') || [];
+                const rk = this._vocabKey('vocab_recall_words_v1');
+                const list = JSON.parse(localStorage.getItem(rk) || '[]') || [];
                 const set = new Set(Array.isArray(list) ? list : []);
                 set.add(token);
-                localStorage.setItem('vocab_recall_words_v1', JSON.stringify(Array.from(set)));
+                localStorage.setItem(rk, JSON.stringify(Array.from(set)));
             } catch (e) {}
         },
 
-        // TAB 4: GÕ CHÍNH TẢ & PHÁT ÂM (DICTATION)
+        // TAB 4: GÕ CHÍNH TẢ & PHÁT ÂM (DICTATION / PHASE 4 BLIND RECALL GATE >= 85%)
         renderTabSpellingHtml(w) {
+            const isThpt = this.isThptDeck(this.currentTopicTitle);
+            const rs = this._thptRecallSession || { attempts: 0, correct: 0 };
+            const pct = rs.attempts > 0 ? Math.round((rs.correct / rs.attempts) * 100) : 0;
             return `
                 <div class="space-y-6 max-w-lg mx-auto text-center">
                     <div>
                         <span class="px-3 py-1 rounded-full bg-purple-100 text-purple-800 font-extrabold text-[11px] uppercase tracking-wider">
-                            GÕ CHÍNH TẢ & PHÁT ÂM
+                            ${isThpt ? 'PHA 4 · BLIND RECALL GATE (≥ 85%)' : 'GÕ CHÍNH TẢ & PHÁT ÂM'}
                         </span>
-                        <h3 class="text-lg font-black text-slate-900 dark:text-white mt-2">Nghe audio và gõ lại đúng từng ký tự</h3>
+                        <h3 class="text-lg font-black text-slate-900 dark:text-white mt-2">${isThpt ? `Gõ lại từ khớp nghĩa "${w.vietnameseMeaning || ''}"` : 'Nghe audio và gõ lại đúng từng ký tự'}</h3>
                         <p class="text-xs text-slate-500">Giúp não bộ ghi nhớ sâu mặt chữ và phản xạ chính tả chuẩn xác.</p>
                     </div>
+                    ${isThpt ? `
+                        <div class="p-3 rounded-2xl border ${rs.attempts >= 5 && pct >= 85 ? 'bg-emerald-50 border-emerald-200 text-emerald-800' : 'bg-amber-50/70 border-amber-200 text-amber-900'} text-xs font-bold flex items-center justify-between gap-2">
+                            <span>Cổng Recall THPT: ${rs.correct}/${rs.attempts} đúng (${pct}%)</span>
+                            <span>${rs.attempts >= 5 && pct >= 85 ? '✓ Đạt chuẩn ≥ 85%' : 'Cần ≥ 5 từ & ≥ 85%'}</span>
+                        </div>
+                    ` : ''}
 
                     <!-- Audio Trigger -->
                     <div class="py-2">
@@ -1874,18 +2192,27 @@
 
             const val = inp.value.trim().toLowerCase();
             const target = w.word.trim().toLowerCase();
+            this._thptRecallSession = this._thptRecallSession || { attempts: 0, correct: 0 };
+            this._thptRecallSession.attempts++;
+            const isMatch = val === target;
+            if (isMatch) this._thptRecallSession.correct++;
+            this._syncFsrsTrack(w, isMatch ? 3 : 1);
 
             fb.classList.remove('hidden');
-            if (val === target) {
+            if (isMatch) {
                 this.masteredWordsMap[w.id] = true;
                 this.saveMasteredWordToken(w);
                 this.recordVocabRecallWord(w);
                 this.saveState();
+                const acc = Math.round((this._thptRecallSession.correct / this._thptRecallSession.attempts) * 100);
                 fb.className = 'p-3.5 rounded-2xl bg-emerald-50 text-emerald-800 border border-emerald-200 font-extrabold';
-                fb.innerHTML = '🎉 Chính xác 100%! Bạn đã nắm chắc chính tả từ này.';
+                fb.innerHTML = `🎉 Chính xác 100%! Recall phiên: ${this._thptRecallSession.correct}/${this._thptRecallSession.attempts} (${acc}%).`;
                 this.playFeedbackAudio(true);
-                if (window.PersonalizedRoadmapEngine && typeof window.PersonalizedRoadmapEngine.syncCefrCredits === 'function') {
+                if (window.PersonalizedRoadmapEngine?.syncCefrCredits) {
                     window.PersonalizedRoadmapEngine.syncCefrCredits();
+                }
+                if (window.PersonalizedRoadmapEngine?.syncThptCredits) {
+                    window.PersonalizedRoadmapEngine.syncThptCredits();
                 }
             } else {
                 fb.className = 'p-3.5 rounded-2xl bg-rose-50 text-rose-800 border border-rose-200 font-bold animate-shake';
@@ -1956,15 +2283,29 @@
             const w = this.currentWords[this.currentWordIndex];
             const daysMap = { 1: 0, 2: 1, 3: 3, 4: 7 };
             const stageMap = { 1: 'Cần ôn gấp', 2: 'Đang ghi nhớ', 3: 'Đã thuộc vững', 4: 'Thành thạo chuyên sâu' };
+            const track = this._resolveFsrsTrack();
+            const fsrsCard = this._syncFsrsTrack(w, score);
+            const intervalDays = (score === 1)
+                ? 0
+                : (fsrsCard && window.FSRS5Engine && typeof window.FSRS5Engine.calcInterval === 'function')
+                    ? Math.max(1, Math.round(window.FSRS5Engine.calcInterval(fsrsCard.stability, 0.9)))
+                    : daysMap[score];
 
             this.srsScheduleMap[w.id] = {
-                intervalDays: daysMap[score],
+                intervalDays,
+                nextReview: fsrsCard?.nextReview || (Date.now() + intervalDays * 86400000),
                 stage: stageMap[score],
+                track,
                 lastReviewed: new Date().toISOString()
             };
+            if (score >= 3) {
+                this.masteredWordsMap[w.id] = true;
+                this.saveMasteredWordToken(w);
+            }
             this.saveState();
+            if (window.PersonalizedRoadmapEngine?.syncThptCredits) window.PersonalizedRoadmapEngine.syncThptCredits();
 
-            showToast(`📅 Đã xếp lịch ôn từ "${w.word}": ${stageMap[score]}`);
+            showToast(`📅 FSRS [${track.toUpperCase()}] "${w.word}": ${stageMap[score]} (${intervalDays === 0 ? 'ôn ngay' : `sau ${intervalDays} ngày`})`);
             setTimeout(() => this.nextWord(), 500);
         },
 
@@ -2108,6 +2449,7 @@
         switchStudyTab(tabName) {
             if (tabName !== 'word') this.stopHandsFree();
             this.activeStudyTab = tabName;
+            if (tabName === 'para-match') this.initParaMatchRound(false);
             this.renderStudyWorkspace();
         },
 
@@ -2168,7 +2510,7 @@
         saveMasteredWordToken(w) {
             try {
                 if (!w || !w.word) return;
-                const key = 'vocab_mastered_words_v1';
+                const key = this._vocabKey('vocab_mastered_words_v1');
                 const set = new Set(JSON.parse(localStorage.getItem(key) || '[]') || []);
                 set.add(String(w.word).trim().toLowerCase());
                 localStorage.setItem(key, JSON.stringify(Array.from(set)));
@@ -2229,6 +2571,7 @@
             const w = this.currentWords[this.currentWordIndex];
             this.masteredWordsMap[w.id] = true;
             this.saveMasteredWordToken(w);
+            this._syncFsrsTrack(w, 3);
             this.saveState();
             this.playFeedbackAudio(true);
 
@@ -2268,8 +2611,11 @@
             if (window.EtsAdaptiveScorer && typeof window.EtsAdaptiveScorer.renderDashboardWidget === 'function') {
                 window.EtsAdaptiveScorer.renderDashboardWidget();
             }
-            if (window.PersonalizedRoadmapEngine && typeof window.PersonalizedRoadmapEngine.syncCefrCredits === 'function') {
+            if (window.PersonalizedRoadmapEngine?.syncCefrCredits) {
                 window.PersonalizedRoadmapEngine.syncCefrCredits();
+            }
+            if (window.PersonalizedRoadmapEngine?.syncThptCredits) {
+                window.PersonalizedRoadmapEngine.syncThptCredits();
             }
 
             setTimeout(() => this.nextWord(), 420);
@@ -2278,7 +2624,11 @@
         markUnmastered() {
             const w = this.currentWords[this.currentWordIndex];
             this.masteredWordsMap[w.id] = false;
+            this._syncFsrsTrack(w, 1);
             this.saveState();
+            if (window.PersonalizedRoadmapEngine?.syncThptCredits) {
+                window.PersonalizedRoadmapEngine.syncThptCredits();
+            }
 
             if (window.SoiMayCompanion) {
                 window.SoiMayCompanion.encourage(`Đừng lo! Sói Mây đã note lại từ "${w.word}" để ôn lại!`);

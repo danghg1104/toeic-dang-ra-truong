@@ -1,0 +1,1330 @@
+{
+  "examId": "thpt-2026-63",
+  "title": "Bộ Đề Thi Nâng Cao B2–C2 THPT 2026 — Đề Thi Thử Số 04",
+  "year": 2026,
+  "sourceType": "bo_minh_hoa",
+  "pool": "mock",
+  "difficultyBand": "hard",
+  "durationMinutes": 50,
+  "totalQuestions": 40,
+  "fingerprint": "23fcc95869d3",
+  "sections": [
+    {
+      "sectionId": "s1-announcement_cloze",
+      "questionType": "announcement_cloze",
+      "questionRange": [
+        1,
+        6
+      ],
+      "instruction": "Read the following article and mark the letter A, B, C or D, or D to indicate the correct option that best fits each of the numbered blanks from 1 to 6.",
+      "passageText": "The Allure of Island Tourism\n\nContemporary travel trends demonstrate an (1) ______ surge in interest toward\narchipelagic destinations, particularly among affluent millennials seeking authentic experiences.\nIsland tourism represents more than mere escapism; it embodies humanity's primordial connection\nto pristine natural environments. (2) ______ , these destinations offer unparalleled\nopportunities for cultural immersion and ecological discovery.\n\nThe socioeconomic implications of island tourism extend far beyond individual satisfaction.\nLocal communities benefit substantially from tourism revenue, which enables them to preserve\nindigenous traditions while modernizing essential infrastructure. This economic symbiosis compels\ngovernments (3) ______ sustainable development policies that balance environmental\nconservation with commercial viability. Tourism boards emphasize the critical importance of\nresponsible travel practices.\n\nSustainable island tourism requires comprehensive planning strategies. Travel agencies\nrecommend that visitors should (4) ______ proactive measures by researching local customs\nand supporting community-based enterprises. Furthermore, they advocate for the utilization of eco-\nfriendly accommodations (5) ______ carbon footprints while promoting environmental\nawareness. Ultimately, creating harmonious relationships between tourists and local (6) ______ ensures long-term destination viability.",
+      "passageVi": "Xu hướng du lịch đương đại cho thay một sự gia tăng đáng kể về quan tâm đến các điểm đến đảo, đặc biệt là trong giới trẻ khá giả tìm kiếm trải nghiệm chân thực. Du lịch đảo không chỉ đơn thuần là sự thoát ly; nó thể hiện mối liên kết nguyên thủy của loài người với môi trường tự nhiên nguyên sơ. (2) Hơn nữa, những điểm đến nay mang cơ hội vô song để hòa mình Tác động kinh tế - xã hội của du lịch đảo vượt xa sự thỏa mãn cá nhân. Cộng đồng địa phương hưởng lợi đáng kể từ truyền thông bản địa đồng thời hiện đại hóa cơ sở hạ tầng thiết yếu. Môi quan hệ cộng sinh về kinh tế này thúc đẩy các chính phủ hướng tới các chính sách phát triển bên vững, cân bằng giữa bao tôn môi trường và khả năng thương mại. Các cơ quan du lịch nhấn mạnh tầm quan trọng then chốt của Du lịch đảo bền vững đòi hỏi các chiến lược quy hoạch toàn diện. Các công ty lữ hành khuyến nghị du khách nên thực hiện các biện pháp chủ động bằng cách tìm hiểu phong tục địa phương và hỗ trợ các doanh nghiệp dựa vào cộng đồng. Hơn nữa, họ ủng hộ việc sử dụng các cơ sở lưu trú thân thiện với môi trường (5) để giảm thiểu dấu chân carbon đồng thời nâng cao nhận thức về môi trường. Cuối cùng, việc xây dựng mối quan hệ hài hòa giữa du",
+      "questions": [
+        {
+          "num": 1,
+          "stem": "",
+          "options": [
+            "remarkably",
+            "remarkable",
+            "remarked",
+            "remarking"
+          ],
+          "answerIndex": 1,
+          "subSkill": "word_formation",
+          "evidenceQuote": "The Allure of Island Tourism Contemporary travel trends demonstrate an (1) ______ surge in interest toward archipelagic destinations, particularly among affluent millennials seeking authentic experiences.",
+          "explanationVi": "Trong câu “an (1) surge in interest toward archipelagic destinations”, từ cần điền đứng trước danh từ “surge” nên phải là một tính từ. Trong bốn đáp án, chi “remarkable” là tính từ, mang nghĩa “đáng chú ý, đáng kể”. “Remarkably” là trạng từ, “remarked” và “remarking” là động từ ở các dạng khác nhau nên không phù hợp về ngữ pháp. Vì vậy, “remarkable” là lựa chọn đúng, tạo thành cụm “a remarkable surge” nghĩa là “một sự gia tăng đáng kể”.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy word_formation",
+              "noteVi": "A (remarkably) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy word_formation",
+              "noteVi": "C (remarked) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_formation",
+              "noteVi": "D (remarking) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 2,
+          "stem": "",
+          "options": [
+            "In addition to this",
+            "Furthermore",
+            "Nevertheless",
+            "In contrast"
+          ],
+          "answerIndex": 1,
+          "subSkill": "word_order_or_collocation",
+          "evidenceQuote": "(2) ______ , these destinations offer unparalleled opportunities for cultural immersion and ecological discovery.",
+          "explanationVi": "Câu “(2) „ these destinations offer unparalleled opportunities for cultural immersion and ecological discovery” mang ý bé sung thông tin tích cực cho câu trước. “Furthermore” là trạng từ liên kết diễn đạt ý “hơn nữa” hoặc “bên cạnh đó”, phù hợp để nối hai câu cùng chiều ý nghĩa. “In addition to this” thường đi với cụm danh từ, không tự nhiên khi đứng đầu câu như liên từ độc lập ở đây. “Nevertheless” và “In contrast” diễn đạt ý trái ngược, không phù hợp với mạch văn đang nói thêm lợi ích của du lịch đảo.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy word_order_or_collocation",
+              "noteVi": "A (In addition to this) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "C (Nevertheless): tuy nhiên, dẫu vậy"
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_order_or_collocation",
+              "noteVi": "D (In contrast) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 3,
+          "stem": "",
+          "options": [
+            "toward",
+            "for",
+            "with",
+            "into"
+          ],
+          "answerIndex": 0,
+          "subSkill": "preposition",
+          "evidenceQuote": "This economic symbiosis compels governments (3) ______ sustainable development policies that balance environmental conservation with commercial viability.",
+          "explanationVi": "Cấu trúc “compel somebody toward something” nghĩa là “thúc đẩy ai đó hướng tới điều gì”. Trong câu, “governments” là chủ thể bị thúc đẩy và “sustainable development policies” là mục tiêu. “Toward” hợp lý vì chỉ hướng tới chính sách phát triển bền vững. “For”, “with”, “into” không diễn đạt chính xác ý “hướng tới” trong bối cảnh chính sách.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Bẫy preposition",
+              "noteVi": "B (for) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy preposition",
+              "noteVi": "C (with) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy preposition",
+              "noteVi": "D (into) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 4,
+          "stem": "",
+          "options": [
+            "make",
+            "take",
+            "do",
+            "have"
+          ],
+          "answerIndex": 1,
+          "subSkill": "word_choice",
+          "evidenceQuote": "Travel agencies recommend that visitors should (4) ______ proactive measures by researching local customs and supporting community-based enterprises.",
+          "explanationVi": "Cụm collocation thông dụng là “take proactive measures” nghĩa là “thực hiện các biện pháp chủ động”. “Make measures” là sai kết hợp từ, “do measures” và “have measures” không được sử dung trong tiếng Anh chuẩn. Vì vay, “take” là động từ kết hợp chính xác nhất với “measures” trong ngữ cảnh này.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy word_choice",
+              "noteVi": "A (make) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy word_choice",
+              "noteVi": "C (do) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_choice",
+              "noteVi": "D (have) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 5,
+          "stem": "",
+          "options": [
+            "minimize",
+            "minimizing",
+            "to minimize",
+            "minimized"
+          ],
+          "answerIndex": 2,
+          "subSkill": "verb_tense_or_reduced",
+          "evidenceQuote": "Furthermore, they advocate for the utilization of eco- friendly accommodations (5) ______ carbon footprints while promoting environmental awareness.",
+          "explanationVi": "Cấu trúc “advocate for the utilization of eco-friendly accommodations (5) carbon footprints” yêu cầu động từ nguyên mẫu có “to” để diễn đạt mục đích, tức “để giảm thiểu đà chân carbon”. “To minimize” diễn đạt rõ mục đích, phù hợp về ngữ pháp và ý nghĩa. “Minimize” (nguyên mẫu không to) không đúng sau giới từ “of” trong cấu trúc này, “minimizing” là dạng V-ing không diễn đạt rõ mục đích, “minimized” là quá khứ phân từ không phù hợp ngữ pháp.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy verb_tense_or_reduced",
+              "noteVi": "A (minimize) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy verb_tense_or_reduced",
+              "noteVi": "B (minimizing) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy verb_tense_or_reduced",
+              "noteVi": "D (minimized) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 6,
+          "stem": "",
+          "options": [
+            "inhabitants",
+            "settlers",
+            "residents",
+            "occupants"
+          ],
+          "answerIndex": 2,
+          "subSkill": "word_choice",
+          "evidenceQuote": "Ultimately, creating harmonious relationships between tourists and local (6) ______ ensures long-term destination viability.",
+          "explanationVi": "Trong cụm “local (6) ensures long-term destination viability”, danh từ chỉ người sống ở địa phương được yêu cau. “Residents” là từ thông dụng dé chỉ những người cư trú thường xuyên tại một khu vực, phù hợp với ngữ cảnh du lịch và cộng đồng địa phương. “Inhabitants” cũng có nghĩa tương tự nhưng mang sắc thái chung chung hơn, “settlers” ám chỉ người đến định cư mới, “occupants” thường dùng cho người đang chiếm giữ một vị trí hay chỗ ngồi, không phù hợp với nghĩa cộng đồng địa phương lâu dài. Vì vậy, “residents” là đáp án hợp lý nhất. 1",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy word_choice",
+              "noteVi": "A (inhabitants) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy word_choice",
+              "noteVi": "B (settlers) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_choice",
+              "noteVi": "D (occupants) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sectionId": "s2-leaflet_cloze",
+      "questionType": "leaflet_cloze",
+      "questionRange": [
+        7,
+        12
+      ],
+      "instruction": "Read the following article and mark the letter A, B, C or D, or D to indicate the correct option that best fits each of the numbered blanks from 7 to 12.",
+      "passageText": "The Environmental Renaissance Through Plastic Recycling\n\nEnvironmental consciousness has prompted consumers to (7) ______ the paramount\nsignificance of plastic waste recycling in combating ecological degradation. This paradigmatic\ntransformation represents a fundamental rejection of linear consumption models in favor of circular\neconomy principles. Recycling facilities report experiencing unprecedented increases in plastic\nwaste processing demands.\n\nModern-day recycling operations require a substantial (8) ______ of sophisticated\nequipment to efficiently process diverse polymer materials. When technicians are (9) ______ advanced sorting technologies, they often achieve remarkable improvements in material recovery\nrates. This technological integration demands considerable financial investment and specialized\nexpertise.\n\nDifferent recycling facilities specialize in various (10) ______ plastic polymer types. For\ninstance, one facility might excel at processing polyethylene while struggling with polystyrene\nmaterials. Meanwhile, operators can (11) ______ new processing techniques immediately\nwhen observing innovative methodologies at industry conferences.\nEnvironmental advocates increasingly emphasize recycling's transformative potential for\necosystem restoration. (12) ______ individuals dismiss recycling initiatives as ineffective, but\nthe overwhelming majority now recognize their crucial role in environmental preservation.",
+      "passageVi": "dùng (7) nhận ra tâm quan trọng hàng dau của việc tái chê rác thải nhựa trong cuộc chiên chong lại sự suy thoái sinh thái. Sự chuyên đôi mang tính mô hình này thê hiện sự từ bỏ căn ban đôi với các mô hình tiêu dùng tuyên tính, thay the băng các nguyên tắc của nên kinh tế tuần hoàn. Các cơ sở tái che báo cáo rang họ dang trải qua sự gia tăng Hoạt động tái chê hiện đại đòi hỏi một (8) lượng lớn thiết bị tinh vi dé xử lý hiệu quả các loại vật liệu polyme đa dạng. Khi các kỹ thuật viên đang (9) áp dụng các công nghệ phân loại tiên tiên, họ thường đạt được những cải thiện đáng ké trong tỷ lệ thu hồi vật liệu. Việc tích hợp công nghệ này đòi hỏi một khoản đầu tư tài chính đáng kể và Các cơ sở tái chê khác nhau chuyên xử lý các loại polyme nhựa (10) hiện đại, tiên tiến, chuyên biệt khác nhau. Ví dụ, một cơ sở có thê xuât sắc trong việc xử lý polyethylene nhưng gặp khó khăn với các vật liệu polystyrene. Trong khi đó, các nhà vận hành có thé (11) học được các kỹ thuật xử lý mới ngay lập tức khi quan sát những phương Các nhà bảo vệ môi trường ngày càng nhấn mạnh tiềm năng mang tinh thay đổi của tái chế trong việc khôi phục hệ sinh thái. (12) Rat ít người coi nhẹ các sáng kiến tái chế là không hiệu quả, nhưng đại đa số hiện nay đã",
+      "questions": [
+        {
+          "num": 7,
+          "stem": "",
+          "options": [
+            "comprehend",
+            "acknowledge",
+            "perceive",
+            "recognize"
+          ],
+          "answerIndex": 3,
+          "subSkill": "word_choice",
+          "evidenceQuote": "The Environmental Renaissance Through Plastic Recycling Environmental consciousness has prompted consumers to (7) ______ the paramount significance of plastic waste recycling in combating ecological degradation.",
+          "explanationVi": "Trong câu “Environmental consciousness has prompted consumers to (7) the paramount significance of plastic waste recycling...”, ta cần một động từ diễn đạt ý “nhận ra, công nhận” tầm quan trọng. Ca “acknowledge” và “recognize” đều có nghĩa này, nhưng “recognize the significance” là cụm kết hợp từ phổ biến và tự nhiên nhất trong văn viết học thuật. “Comprehend” và “perceive” thường dùng để nói về quá trình hiểu hoặc cảm nhận, không mạnh bằng “recognize” trong ngữ cảnh công nhận tầm quan trọng. Vì vậy “recognize” là đáp án hợp lý nhất.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy word_choice",
+              "noteVi": "A (comprehend) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy word_choice",
+              "noteVi": "B (acknowledge) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy word_choice",
+              "noteVi": "C (perceive) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 8,
+          "stem": "",
+          "options": [
+            "amount",
+            "number",
+            "quantity",
+            "volume"
+          ],
+          "answerIndex": 0,
+          "subSkill": "word_choice",
+          "evidenceQuote": "Modern-day recycling operations require a substantial (8) ______ of sophisticated equipment to efficiently process diverse polymer materials.",
+          "explanationVi": "Câu “Modern-day recycling operations require a substantial (8) of sophisticated equipment...” cần một danh từ đi với “equipment”. “Equipment” là danh từ không đếm được nên phải dùng “amount” để chỉ số lượng. “Number” chỉ dùng cho danh từ đếm được, “quantity” và “volume” cũng có thể dùng cho không đếm được nhưng ở đây “amount of equipment” là cách diễn đạt tự nhiên, phổ biến và chính xác hơn trong văn cảnh kỹ thuật.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "B (number): số điện thoại, con số"
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy word_choice",
+              "noteVi": "C (quantity) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_choice",
+              "noteVi": "D (volume) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 9,
+          "stem": "",
+          "options": [
+            "to implement",
+            "implementing",
+            "implemented",
+            "implement"
+          ],
+          "answerIndex": 1,
+          "subSkill": "verb_tense_or_reduced",
+          "evidenceQuote": "When technicians are (9) ______ advanced sorting technologies, they often achieve remarkable improvements in material recovery rates.",
+          "explanationVi": "Trong câu “When technicians are (9) advanced sorting technologies...”, chủ ngit “technicians” két hop véi “are” cho thay can mét dang V-ing dé tao thi hién tai tiép diễn. “Are implementing” diễn tả hành động đang áp dụng công nghệ phân loại tiên tiến. “To implement” (nguyên mẫu) sai cấu trúc, “implemented” (quá khứ phân từ) sẽ biến câu thành bị động không phù hợp ngữ cảnh, “implement” (nguyên mẫu không to) cũng sai ngữ pháp sau “are”.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy verb_tense_or_reduced",
+              "noteVi": "A (to implement) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "C (implemented): Thực hiện, triển khai, thi hành (chính sách, phần mềm, kế hoạch) (Động từ); Công cụ, dụng cụ (Danh từ)"
+            },
+            {
+              "idx": 3,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "D (implement): triển khai, thực thi"
+            }
+          ]
+        },
+        {
+          "num": 10,
+          "stem": "",
+          "options": [
+            "specialized advanced modern",
+            "modern advanced specialized",
+            "advanced specialized modern",
+            "specialized modern advanced"
+          ],
+          "answerIndex": 1,
+          "subSkill": "word_order_or_collocation",
+          "evidenceQuote": "Different recycling facilities specialize in various (10) ______ plastic polymer types.",
+          "explanationVi": "Câu “Different recycling facilities specialize in various (10) plastic polymer types” yêu cầu thứ tự tinh từ trước danh từ “plastic polymer types”. Quy tắc trật tự tinh từ trong tiếng Anh: ý kiến — kích cỡ — tuổi — hình dáng — màu sắc —> nguồn gốc — chất liệu — mục đích. Ở đây, “modern” (hiện đại) mang tính đánh giá chung, “advanced” (tiên tiến) chỉ mức độ kỹ thuật, “specialized” (chuyên biệt) liên quan đến mục đích/chức năng nên đứng sát danh từ nhất. Do đó, trật tự đúng là “modern advanced specialized”.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy word_order_or_collocation",
+              "noteVi": "A (specialized advanced modern) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy word_order_or_collocation",
+              "noteVi": "C (advanced specialized modern) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_order_or_collocation",
+              "noteVi": "D (specialized modern advanced) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 11,
+          "stem": "",
+          "options": [
+            "pick up",
+            "take over",
+            "put forward",
+            "bring about"
+          ],
+          "answerIndex": 0,
+          "subSkill": "phrasal_or_collocation",
+          "evidenceQuote": "Meanwhile, operators can (11) ______ new processing techniques immediately when observing innovative methodologies at industry conferences.",
+          "explanationVi": "Trong cau “operators can (11) new processing techniques immediately...”, nghĩa cần diễn đạt là “học hỏi, tiếp thu” các kỹ thuật mới. “Pick up” là cum động từ thông dụng với nghĩa “học được, tiếp thu được” một kỹ năng hoặc thông tin. “Take over” nghĩa là tiếp quan, “put forward” nghĩa là đề xuất, “bring about” nghĩa là mang lại, gây ra — cả ba đều không phù hợp với ngữ cảnh học hỏi kỹ thuật.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Bẫy phrasal_or_collocation",
+              "noteVi": "B (take over) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy phrasal_or_collocation",
+              "noteVi": "C (put forward) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy phrasal_or_collocation",
+              "noteVi": "D (bring about) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 12,
+          "stem": "",
+          "options": [
+            "Few",
+            "A few",
+            "Little",
+            "A little"
+          ],
+          "answerIndex": 0,
+          "subSkill": "articles_determiners",
+          "evidenceQuote": "(12) ______ individuals dismiss recycling initiatives as ineffective, but the overwhelming majority now recognize their crucial role in environmental preservation.",
+          "explanationVi": "Trong câu “(12) individuals dismiss recycling initiatives as ineffective, but the overwhelming majority...”, mệnh đề sau dùng “but” để so sánh tương phản, ám chỉ chỉ một số ít người phản đối, còn đa số thì ủng hộ. “Few” mang nghĩa “rất ít” và có sắc thái phủ định (hàm ý hầu như không có), phù hợp để dẫn đến ý “đa số công nhận”. “A few” mang nghĩa “một vài” (sắc thái tích hợp hơn), “Little” và “A little” dùng cho danh từ không đếm được, nên không phù hợp với “individuals” là danh từ đếm được. Plastic Recycling chế nhựa",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Bẫy articles_determiners",
+              "noteVi": "B (A few) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy articles_determiners",
+              "noteVi": "C (Little) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy articles_determiners",
+              "noteVi": "D (A little) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sectionId": "s3-arrangement",
+      "questionType": "arrangement",
+      "questionRange": [
+        13,
+        17
+      ],
+      "instruction": "Mark the letter A, B, C or D to indicate the best arrangement of utterances or sentences to make a meaningful exchange or text in each of the following questions from 13 to 17.",
+      "passageText": "",
+      "questions": [
+        {
+          "num": 13,
+          "stem": "Dear Ms. Thompson,\na. I have been reflecting extensively on our conversation regarding mindful\nconsumption practices.\nb. Thank you for sharing your insights about sustainable shopping strategies during\nour coffee meeting.\nc. Your recommendations about budgeting techniques have fundamentally\ntransformed my purchasing decisions.\nd. I was particularly impressed by your discipline in avoiding impulse purchases\nbefore our discussion.\ne. Would you be available to discuss investment strategies for ethical consumer\ngoods next month?\nBest regards,\nMichael",
+          "options": [
+            "b-d-a-c-e",
+            "a-d-c-—b-e",
+            "b-a-d-c-e",
+            "c-a-e-d-b"
+          ],
+          "answerIndex": 2,
+          "subSkill": "paragraph_order",
+          "evidenceQuote": "",
+          "explanationVi": "Bức thu cần mở đầu bằng lời cảm ơn (b) để tạo sự lịch sự và bối cảnh, tiếp theo là phản tư về cuộc trò chuyện (a). Sau đó, tác giả nêu ấn tượng cụ thể về kỷ luật của người nhận (d), rồi chỉ ra tác động tích cực của lời khuyên (c). Cuối cùng, bức thư kết thúc bằng lời đề nghị hẹn gặp tiếp theo để trao đôi sâu hơn (e). Trình tự b — a - d— e— e đảm bao mạch ý diễn ra logic: giới thiệu —> phản tư — ví du minh chứng > kết quả > lời mời kết thúc.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Đứt mạch liên kết",
+              "noteVi": "A đảo sai trật tự chuyển ý sau câu 'b'."
+            },
+            {
+              "idx": 1,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "B đặt 'a.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "D đặt 'c.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            }
+          ]
+        },
+        {
+          "num": 14,
+          "stem": "a. Consequently, retailers must balance profit margins with ethical sourcing practices\nwhile maintaining competitive pricing structures.\nb. Modern consumer behavior demonstrates increasing awareness of sustainable\npurchasing decisions and their environmental implications.\nc. Furthermore, impulse buying tendencies significantly impact household budgets\nand contribute to unnecessary waste accumulation.\nd. As economic pressures intensify globally, consumers increasingly prioritize value-\nbased shopping over luxury brand preferences.\ne. However, educational initiatives promoting financial literacy and conscious\nconsumption offer promising solutions for sustainable economic growth.",
+          "options": [
+            "b-d-c-a-e",
+            "a-b-d-e-c",
+            "b-a-d-c-e",
+            "d-b-a-e-c"
+          ],
+          "answerIndex": 0,
+          "subSkill": "paragraph_order",
+          "evidenceQuote": "",
+          "explanationVi": "Đoạn văn cần bắt đầu bằng câu nêu bối cảnh về nhận thức bền vững của người tiêu dùng (b), sau đó là sự thay đôi ưu tiên mua sắm do áp lực kinh tế (d). Tiếp theo là hệ qua từ thói quen mua sắm bốc đồng (c), rồi mới đến yêu cầu các nhà bán lẻ cân bằng lợi nhuận và đạo đức (a). Cuối cùng, câu e đưa ra giải pháp giáo dục tài chính và tiêu dùng có ý thức. Trình tu b —d—c—a~e giữ cho mach ý di từ hiện trạng — nguyên nhân — hệ qua — yêu cầu — giải pháp.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "B đặt 'a.' lên đầu trong khi câu này mang quan hệ nguyên nhân – hệ quả từ ý đứng trước."
+            },
+            {
+              "idx": 2,
+              "tag": "Đứt mạch liên kết",
+              "noteVi": "C đảo sai trật tự chuyển ý sau câu 'b'."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "D đặt 'd.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            }
+          ]
+        },
+        {
+          "num": 15,
+          "stem": "a. Sarah: That's fascinating! Have you noticed significant differences in product\nquality between discount and premium retailers?\nb. Emma: I'm researching consumer psychology behind impulse purchasing\nbehaviors for my economics thesis.\nc. Emma: Absolutely. Price-quality correlations vary dramatically across different\nproduct categories and consumer demographics.",
+          "options": [
+            "b-a-c",
+            "a-b-c",
+            "c-a-b",
+            "b-c-a"
+          ],
+          "answerIndex": 0,
+          "subSkill": "dialogue_order",
+          "evidenceQuote": "",
+          "explanationVi": "Đoạn hội thoại cần mở đầu bằng lời giới thiệu chủ đề nghiên cứu của Emma (b) để người nghe hiểu bối cảnh. Sarah phản hồi bằng câu hỏi thể hiện sự hứng thú và muốn biết chi tiết (a). Cuối cùng, Emma trả lời câu hỏi đó bằng nhận xét cụ thể về mối quan hệ giá cả ~ chất lượng (c). Trình tự b — a - c giúp cuộc trò chuyện liền mạch và hợp lý.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "B đặt 'a.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "C đặt 'c.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            },
+            {
+              "idx": 3,
+              "tag": "Đứt mạch liên kết",
+              "noteVi": "D đảo sai trật tự chuyển ý sau câu 'b'."
+            }
+          ]
+        },
+        {
+          "num": 16,
+          "stem": "a. Revolutionary e-commerce platforms are implementing artificial intelligence\nalgorithms to personalize shopping experiences based on individual preferences.\nb. These technological innovations promise to transform retail landscapes by\nenabling precise product recommendations tailored to specific consumer needs.\nc. Traditional brick-and-mortar stores often rely on generic marketing strategies that\nmay prove ineffective for diverse customer segments.\nd. Unfortunately, privacy concerns regarding data collection have created consumer\nskepticism about personalized advertising methodologies.\ne. If implemented ethically, personalized shopping technologies could dramatically\nenhance consumer satisfaction while reducing unnecessary purchases.",
+          "options": [
+            "a-b-c-d-e",
+            "c-a-—b-e-d",
+            "a-c-b-e-d",
+            "c-—b-a-d-e"
+          ],
+          "answerIndex": 0,
+          "subSkill": "paragraph_order",
+          "evidenceQuote": "",
+          "explanationVi": "Bài viết nên bắt đầu với câu a giới thiệu việc các nền tang thương mai điện tử ứng dụng AI. Tiếp đó, câu b Giải thích lợi ích của công nghệ này. Sau đó, câu c so sánh với cách tiếp cận kém hiệu quả của cửa hàng truyền thống, tạo cơ sở dé hiéu vì sao công nghệ cá nhân hóa cần thiết. Câu d đưa ra mối lo ngại về quyền riêng tư khi cá nhân hóa, và cuối cùng câu e khép lại bằng nhận định tích cực nếu công nghệ được áp dụng đúng cách. Trinh tự a — b — c —d—e đảm bảo mach logic từ giới thiệu —> lợi ích —> so sánh — thách thức — kết luận.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "B đặt 'c.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            },
+            {
+              "idx": 2,
+              "tag": "Đứt mạch liên kết",
+              "noteVi": "C đảo sai trật tự chuyển ý sau câu 'a'."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "D đặt 'c.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            }
+          ]
+        },
+        {
+          "num": 17,
+          "stem": "a. Dr. Martinez: Endangered species conservation requires immediate international\nintervention to prevent irreversible biodiversity loss.\nb. Professor Lee: Indeed. Habitat destruction and climate change are accelerating\nextinction rates at unprecedented levels.\nc. Dr. Martinez: Precisely. Collaborative research initiatives and protected area\nestablishment represent critical conservation strategies.\nd. Professor Lee: Which specific species do you believe face the most imminent\nextinction threats currently?\ne. Dr. Martinez: Sumatran orangutans, vaquita porpoises, and Javan rhinoceroses\nrequire urgent conservation attention immediately.",
+          "options": [
+            "a-b-c-d-e",
+            "a-d-e-b-c",
+            "d-a-b-e-c",
+            "a-—b-d-c-e"
+          ],
+          "answerIndex": 0,
+          "subSkill": "dialogue_order",
+          "evidenceQuote": "",
+          "explanationVi": "Cuộc trò chuyện bắt đầu bằng lời nhận định của Dr. Martinez (a) về sự cần thiết can thiệp quốc tế trong bảo tồn loài nguy cấp. Professor Lee đồng tình và bỗ sung nguyên nhân (b). Dr. Martinez tiép tuc bằng việc nêu chiến lược cụ thể (c). Professor Lee hỏi về loài nào đang bị đe dọa nhất (d) và Dr. Martinez trả lời bằng danh sách cụ thé (e). Trinh tự a - b ~c —d~e giúp cuộc đối thoại rõ ràng, mach lạc và hợp lý. [Questiong CaS Dear Ms. Thompson, Kính gửi bà Thompson,",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Đứt mạch liên kết",
+              "noteVi": "B đảo sai trật tự chuyển ý sau câu 'a'."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "C đặt 'd.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            },
+            {
+              "idx": 3,
+              "tag": "Đứt mạch liên kết",
+              "noteVi": "D đảo sai trật tự chuyển ý sau câu 'a'."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sectionId": "s4-information_filling",
+      "questionType": "information_filling",
+      "questionRange": [
+        18,
+        22
+      ],
+      "instruction": "Read the following passage about endangered species and mark the letter A, B, C or D, or D to indicate the correct option that best fits each of the numbered blanks from 18 to 22.",
+      "passageText": "Biodiversity constitutes Earth's most invaluable evolutionary patrimony, yet myriad\ntaxonomic entities confront unprecedented extirpation perils attributable to anthropocentric\ninterventions. (18) ______ . Conservation biologists underscore that instantaneous\nremediation remains imperative to forestall irreversible ecological disintegration and safeguard\nphylogenetic heterogeneity for posterity.\n\nThe critically endangered Pongo abelii epitomizes the catastrophic ramifications of habitat\nfragmentation and anthropogenic territorial incursions. (19) ______ . Nevertheless,\nsystematic deforestation for monocultural palm oil cultivation persists in decimating their\nindigenous biotopes despite multilateral conservation protocols and regenerative agricultural\nparadigms.\n\n(20) ______ , sovereign administrations globally are instituting protected wildlife\ncorridors and promulgating more stringent anti-poaching jurisprudence. These preservationist\nstratagems endeavor to fortify pivotal ecosystemic refugia whilst simultaneously fostering\necologically sustainable economic proliferation. Certain nation-states wholeheartedly embrace\ncomprehensive biodiversity stewardship programs, whilst others accord precedence to ephemeral\nfiscal imperatives.\n\nPelagic ecosystems encounter particularly acute vulnerabilities owing to (21) ______ :\nClimatic perturbations, oceanic acidification, and polymeric contamination exacerbate these\npredicaments exponentially.\n\nNotwithstanding conservational impediments, faunal protection endeavors perpetually\nexpand internationally. Supranational organizations now orchestrate transfrontier conservation\ncollaborations, whilst corporate benefactors subsidize pioneering investigational undertakings. (22)\n\n(Adapted from Lexiverse: Advanced Materials for National High School Exam)",
+      "passageVi": "Da cứng sinh học là di sản tiên giá nhất của Trái Đất, tuy nhiên vô số nhóm phân loại đang phải đối mặt với những hiểm họa tuyệt chủng chưa từng có do tác động từ con người. (18) Bị đe dọa bởi sự suy thoái môi trường sống và biến động khí hậu, vô số loài đang trải qua sự suy giảm dân số nghiêm trọng. Các nhà sinh học bảo tồn nhấn mạnh rang cần hành động ngay lập tức để ngăn chặn sự tan rã sinh thái không thể đảo ngược và bảo vệ sự đa dạng di truyền cho các thế hệ mai sau. Loài Pongo abelii (dương úi Sumatra) đang ở mức cực kỳ nguy cấp, là minh chứng rõ ràng cho những hậu quả thảm khốc của sự chia cắt môi trường sống và sự xâm lấn lãnh thổ từ con người. (19) Các trung tâm phục hồi đã cải thiện đáng kể tỷ lệ sống sót của dương úi nhờ những nhà bảo tồn tận tâm đã thành lập chúng. Tuy nhiên, nan rừng có hệ thống để trồng cây dau chua đơn canh vẫn tiếp tục hủy hoại môi trường sống bản địa của chúng bất chấp các nghị định bảo tồn đa phương và các mô hình nông nghiệp tái tạo. (20) Nhận biết những yêu cầu cấp bach nay trong việc bảo tồn đa dạng sinh học, các chính phủ trên toàn thế giới đang thiết lập các hành lang bảo vệ động vật hoang dã và ban hành luật chống săn trộm nghiêm ngặt hơn. Những chiến lược bảo tồn này nhằm củng cố các khu vực sinh thái trong đồng thời thúc đẩy sự phát triển kinh tế bên vững về mặt sinh thái. Một số quốc gia hoàn toàn ủng hộ các chương trình quản lý đa dạng sinh học toàn diện, trong khi những quốc gia khác lại ưu tiên lợi ích tài chính ngắn hạn. Các hệ sinh thái biên khơi gặp phải những nguy cơ đặc biệt nghiêm trọng do (21) việc khai thác quá mức tài nguyên sinh học biên một cách có hệ thống thông qua các phương pháp đánh bắt công nghiệp. Nguy cơ ô nhiễm nhựa làm trầm trọng thêm Batchap những trở ngại trong công tác bảo tồn, các nỗ lực bảo vệ động vật hoang dã vẫn không ngừng mở rộng trên phạm vi quốc tế. Các tổ chức siêu quốc gia hiện đang điêu phôi các chương trình hợp tác bảo tồn xuyên biên giới, trong khi các nhà tài trợ doanh nghiệp hỗ trợ tài chính cho những dự án nghiên cứu tiên phong. (22) Lộ trình bảo tồn đa dạng sinh học nhiều khả năng sẽ được quyết định bởi các nỗ lực bảo tồn bền vững và sự hợp tác",
+      "questions": [
+        {
+          "num": 18,
+          "stem": "",
+          "options": [
+            "Imperiled by habitat degradation and climatic oscillations, innumerable species are experiencing precipitous demographic deterioration",
+            "Innumerable species, which imperiled by habitat degradation and climatic oscillations, are experiencing precipitous demographic deterioration",
+            "The imperilment from habitat degradation and climatic oscillations have precipitated innumerable species to experience demographic deterioration",
+            "Having been imperiled by habitat degradation and climatic oscillations, innumerable species experiences precipitous demographic deterioration"
+          ],
+          "answerIndex": 0,
+          "subSkill": "clause_coherence",
+          "evidenceQuote": "The critically endangered Pongo abelii epitomizes the catastrophic ramifications of habitat fragmentation and anthropogenic territorial incursions.",
+          "explanationVi": "Câu cần một mệnh đề mở đầu đoạn văn thứ nhất, đóng vai trò câu rút gọn phân từ dé giới thiệu bối cảnh. “Imperiled by habitat degradation and climatic oscillations” là cụm phân từ quá khứ, chủ thể là “innumerable species” (vô số loài). Sau đó, động từ “are experiencing” ở thì hiện tại tiếp diễn phù hợp về số (số nhiều). Đáp án A vừa đảm bảo ngữ pháp, vừa súc tích và liên kết tốt với câu sau. B sai ngữ pháp vì thiếu động từ to be sau “which”, C dùng “have precipitated... to experience” không tự nhiên, D sai hòa hợp chủ- động từ khi dùng “experiences” với chủ ngữ sé nhiều.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "B (Innumerable species, which imperiled by habitat degradation and climatic oscillations, are experiencing precipitous demographic deterioration) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "C (The imperilment from habitat degradation and climatic oscillations have precipitated innumerable species to experience demographic deterioration) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "D (Having been imperiled by habitat degradation and climatic oscillations, innumerable species experiences precipitous demographic deterioration) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 19,
+          "stem": "",
+          "options": [
+            "Committed conservationists who have established rehabilitation sanctuaries had successfully augmented orangutan survivability quotients",
+            "Rehabilitation sanctuaries have substantially enhanced orangutan survivability quotients through committed conservationists who established them",
+            "Substantially enhanced survivability quotients have been accomplished by committed conservationists who establishing rehabilitation sanctuaries",
+            "The committed conservationists establishing rehabilitation sanctuaries has accomplished substantially enhanced orangutan survivability quotients"
+          ],
+          "answerIndex": 1,
+          "subSkill": "clause_coherence",
+          "evidenceQuote": "Biodiversity constitutes Earth's most invaluable evolutionary patrimony, yet myriad taxonomic entities confront unprecedented extirpation perils attributable to anthropocentric interventions.",
+          "explanationVi": "Câu nói về việc các trung tâm phục hồi đã cải thiện đáng kể tỷ lệ sống sót của loài voi Sumatra. Cần một câu ở thể chủ động, có cấu trúc rõ ràng. Đáp án B: “Rehabilitation sanctuaries have substantially enhanced orangutan survivability quotients through committed conservationists who established them” thể hiện rõ chủ thể (sanctuaries) và người thực hiện (conservationists), đồng thời sử dụng thì hiện tại hoàn thành để nhấn mạnh kết quả. A dùng quá khứ hoàn thành “had” không cần thiết, C sai ngữ pháp với “who establishing...”, D sai hòa hợp chủ-động từ với “has” cho chủ ngữ số nhiều.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "A (Committed conservationists who have established rehabilitation sanctuaries had successfully augmented orangutan survivability quotients) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "C (Substantially enhanced survivability quotients have been accomplished by committed conservationists who establishing rehabilitation sanctuaries) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "D (The committed conservationists establishing rehabilitation sanctuaries has accomplished substantially enhanced orangutan survivability quotients) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 20,
+          "stem": "",
+          "options": [
+            "Acknowledging these exigent biodiversity preservation imperatives",
+            "In accordance with this exigent biodiversity preservation imperatives",
+            "These exigent biodiversity preservation imperatives having been acknowledged",
+            "Having acknowledged these exigent biodiversity preservation imperatives"
+          ],
+          "answerIndex": 0,
+          "subSkill": "clause_coherence",
+          "evidenceQuote": "(20) ______ , sovereign administrations globally are instituting protected wildlife corridors and promulgating more stringent anti-poaching jurisprudence.",
+          "explanationVi": "Câu này cần một cụm mở đầu bằng danh động từ hoặc phân từ để nối với ý sau. “Acknowledging these exigent biodiversity preservation imperatives” (Công nhận những yêu cầu cấp bách này về bảo tồn đa dạng sinh học) hợp lý vì sau đó là mệnh đề chính “sovereign administrations globally are instituting...”. B sai vì “in accordance with this exigent biodiversity preservation imperatives” dùng “this” với danh từ số nhiều, C sai vì cấu trúc phân từ hoàn thành không phù hợp, D không “Having acknowledged...” không phù hợp với sắc thái tiếp nói trong ngữ cảnh.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "B (In accordance with this exigent biodiversity preservation imperatives) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "C (These exigent biodiversity preservation imperatives having been acknowledged) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "D (Having acknowledged these exigent biodiversity preservation imperatives) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 21,
+          "stem": "",
+          "options": [
+            "the systematic overextraction of marine bioresources through industrialized piscatorial methodologies",
+            "it has systematically overextracted marine bioresources through industrialized piscatorial methodologies",
+            "it shall systematically overextract marine bioresources through industrialized piscatorial methodologies",
+            "the systematic overextraction of marine bioresources transpires through industrialized piscatorial methodologies"
+          ],
+          "answerIndex": 0,
+          "subSkill": "clause_coherence",
+          "evidenceQuote": "Pelagic ecosystems encounter particularly acute vulnerabilities owing to (21) ______ : Climatic perturbations, oceanic acidification, and polymeric contamination exacerbate these predicaments exponentially.",
+          "explanationVi": "Ở đây cần một cụm danh từ dé làm tân ngữ của giới tir “owing to”. “The systematic overextraction of marine bioresources through industrialized piscatorial methodologies” (Việc khai thác quá mức tai nguyên sinh học biên một cách có hệ thống bằng các phương pháp đánh bắt công nghiệp) là lựa chọn đúng. B và C bắt đầu bằng “it” sẽ biến câu thành mệnh đề độc lập, sai cấu trúc ngữ pháp, D với “transpires” lại biến cụm thành mệnh dé, không phù hợp với vi trí sau giới từ “owing to”.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "B (it has systematically overextracted marine bioresources through industrialized piscatorial methodologies) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "C (it shall systematically overextract marine bioresources through industrialized piscatorial methodologies) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "D (the systematic overextraction of marine bioresources transpires through industrialized piscatorial methodologies) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 22,
+          "stem": "",
+          "options": [
+            "The trajectory of biodiversity preservation shall presumably be dictated by sustained conservational endeavors and multilateral collaboration",
+            "Sustained conservational endeavors and multilateral collaboration shall scarcely dictates the trajectory of biodiversity preservation",
+            "It is presumable that the trajectory of biodiversity preservation shall dictate sustained conservational endeavors and multilateral collaboration",
+            "Dictated the trajectory of biodiversity preservation, sustained conservational endeavors and multilateral collaboration are presumably insufficient"
+          ],
+          "answerIndex": 0,
+          "subSkill": "clause_coherence",
+          "evidenceQuote": "(22) (Adapted from Lexiverse: Advanced Materials for National High School Exam)",
+          "explanationVi": "Câu kết cần tổng kết và đưa ra dự đoán: “The trajectory of biodiversity preservation shall presumably be dictated by sustained conservational endeavors and multilateral collaboration” (L6 bảo tồn đa dạng sinh học có thể sẽ được quyết định bởi các nỗ lực bảo tồn bền vững và hợp tác đa phương) là lựa chọn đúng cả về ngữ pháp lẫn ý nghĩa. B sai hòa hợp chủ-động từ (“shall... dictates”), C đảo ý nguyên nhân-kết quả không hợp logic, D sai cấu trúc rút gọn và không rõ nghĩa.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "B (Sustained conservational endeavors and multilateral collaboration shall scarcely dictates the trajectory of biodiversity preservation) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "C (It is presumable that the trajectory of biodiversity preservation shall dictate sustained conservational endeavors and multilateral collaboration) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "D (Dictated the trajectory of biodiversity preservation, sustained conservational endeavors and multilateral collaboration are presumably insufficient) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sectionId": "s5-reading_8",
+      "questionType": "reading_8",
+      "questionRange": [
+        23,
+        30
+      ],
+      "instruction": "Read the following passage about social media trends and mark the letter A, B, C or D, or D to indicate the correct answer to each of the questions from 23 to 30.",
+      "passageText": "The proliferation of ephemeral digital phenomena has fundamentally metamorphosed\ncontemporary cyberculture, engendering unprecedented prospects for transnational\ninterconnectivity whilst concomitantly exposing participants to profound psychological and\ncorporeal jeopardies. What initially manifested as innocuous recreational diversions has\ntransmuted into an intricate sociological paradigm with comprehensive ramifications for\nadolescent maturation and communal behavioral modalities.\n\nViral phenomena proffer ostensible advantageous attributes for digital participation and\ninnovative articulation. Participants encounter ephemeral notoriety, amplified social corroboration,\nand affiliation with cosmopolitan communities harboring analogous proclivities. Content architects\nderive exponential follower proliferation, latent monetization prospects, and enhanced personal\nbrandification. Nonetheless, these perceived merits frequently obfuscate underlying psychological\ndependencies and perilous behavioral configurations necessitating judicious contemplation.\n\nPeer coercion epitomizes the most pernicious facet of viral phenomenon participation.\nSocial media algorithms magnify trending content, fabricating spurious urgency and trepidation\nregarding exclusion among susceptible users. Numerous adolescents articulate experiencing\ncompulsion to participate in hazardous phenomena to sustain social pertinence, notwithstanding\nacknowledging prospective repercussions. The psychological manipulation inherent within these\nplatforms exploits fundamental anthropological necessities for acceptance and communal\nintegration.\n\nPsychological wellness implications of viral phenomenon culture manifest increasingly\ndisconcerting. Empirical investigations indicate that excessive social media engagement correlates\nwith heightened anxiety manifestations, depressive symptomatology, and somatic perception\ndistortions. Juveniles juxtaposing themselves against curated digital personas frequently cultivate\nunrealistic expectations and attenuated self-valorization. Additionally, the habituating nature of\nsocial validation through approbation metrics engenders pathological dependencies on extrinsic\nendorsement for ego-reinforcement.\n\n(Adapted from Lexiverse: Advanced Materials for National High School Exam)",
+      "passageVi": "Sự bùng nô của các hiện tượng kỹ thuật số ngắn hạn đã làm biến đổi căn bản văn hóa mạng đương đại, tạo ra những cơ hội chưa từng có cho sự kết nối xuyên quốc gia, đồng thời khiến người tham gia phải đối mặt với những nguy cơ nghiêm trọng về tâm lý và thé chất. Những trò giải trí ban đầu tưởng chừng vô hại nay đã biến đổi thành một mô hình xã hội phức tạp với những tác động toàn diện đối với sự trưởng thành của thanh thiếu niên và các hình thái hành vi cộng đồng. Các hiện tượng lan truyén mang lai những lợi ich rõ ràng cho việc tham gia vào không gian số và thể hiện sự sáng tạo. Người tham gia có được danh tiếng nhất thời, sự củng cố xã hội được tăng cường và sự gắn kết với các cộng đồng quốc tế có cùng sở thích. Những người sáng tạo nội dung đạt được lượng người theo dõi tăng trưởng theo cấp số nhân, cơ hội kiếm tiền tiềm an và nâng cao thương hiệu cá nhân. Tuy nhiên, những lợi ích được nhận thay này thường che mờ các sự phụ thuộc tâm lý tiềm an và những khuynh hướng hành vi nguy hiểm cần được cân nhắc thận trọng. Sức ép từ ban bè thê hiện rõ nhat khía cạnh nguy hại nhất của việc tham gia các hiện tượng lan truyền. Các thuật toán mang xã hội khuếch đại nội dung thịnh hành, tạo ra sự cấp bách giả và nỗi lo sợ bị loại trừ ở những người dùng dễ bị tác động. Nhiều thanh thiếu niên bày tỏ rằng họ cảm thấy bị thôi thúc tham gia vào các hiện tượng nguy hiểm để duy trì sự gắn kết xã hội, mặc dù họ nhận thức được hậu quả có thể xảy ra. Sự thao túng tâm lý vốn có trong các nền tảng này khai thác những nhu nhập cộng đồng. Các tác động đôi với sức khỏe tâm lý từ văn dang lo ngại. Các nghiên cứu thực nghiệm chi ra rang việc tham gia mang xã hội quá mức có liên quan đến việc gia tăng các biểu hiện lo âu, triệu chứng trầm cảm và sự méo mó trong nhận thức về cơ thể. Thanh thiếu niên so sánh bản thân với những hình ảnh kỹ thuật số được chọn lọc thường hình thành kỳ vọng phi thực tế và làm giảm sự tự đánh giá bản thân. Ngoài ra, bản chất gây nghiện của việc tìm kiếm sự công nhận xã hội thông qua các chỉ số tán thưởng dẫn đến sự phụ thuộc bệnh lý vào sự tán thành từ bên ngoài dé củng có cái tôi.",
+      "questions": [
+        {
+          "num": 23,
+          "stem": "Which of the following best paraphrases the underlined sentence in paragraph 1?",
+          "options": [
+            "Innocuous diversions have provisionally evolved into intricate sociological paradigms throughout contemporary periods.",
+            "The initial manifestation of innocuous diversions has evolved into perpetual sociological paradigms affecting societal structures.",
+            "Recreational diversions that manifested as innocuous initially have transmuted into intricate sociological paradigms with comprehensive implications.",
+            "Something appeared as benign amusement has metamorphosed into a convoluted social predicament with extensive consequences."
+          ],
+          "answerIndex": 2,
+          "subSkill": "paraphrase_sentence",
+          "evidenceQuote": "What initially manifested as innocuous recreational diversions has transmuted into an intricate sociological paradigm with comprehensive ramifications for adolescent maturation and communal behavioral modalities.",
+          "explanationVi": "Câu được gạch chân trong đoạn 1: “What initially manifested as innocuous recreational diversions has transmuted into an intricate sociological paradigm with comprehensive ramifications for adolescent maturation and communal behavioral modalities.” Cấu trúc này mô tả rõ “những trò tiêu khiển giải trí ban đầu tưởng chừng vô hại” đã biến đổi thành “một mô hình xã hội phức tạp với những tác động toàn diện”. Đáp án C diễn đạt đúng cả phần “ban đầu vô hại”, “giải trí” và “biến đổi thành mô hình xã hội phức tạp” kèm theo “tác động toàn diện”. A và B thiếu hoặc sai sắc thái thời gian và mức độ; D tuy gần nghĩa nhưng thiếu yếu tố “ban đầu vô hại” ở dạng mạch lạc và không nói rõ “giải trí”. 9",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "A lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 1,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "B lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 24,
+          "stem": "Which of the following is NOT mentioned as an advantageous attribute of viral\nphenomena for participants?",
+          "options": [
+            "ephemeral notoriety acquisition",
+            "amplified social corroboration",
+            "cosmopolitan community affiliation",
+            "assured financial remuneration"
+          ],
+          "answerIndex": 3,
+          "subSkill": "negative_fact",
+          "evidenceQuote": "Viral phenomena proffer ostensible advantageous attributes for digital participation and innovative articulation.",
+          "explanationVi": "Các lợi ích được nêu trong đoạn 2 gồm: “ephemeral notoriety” (danh tiếng nhất thời), “amplified social corroboration” (củng cố xã hội được tăng cường), “affiliation with cosmopolitan communities” (kết nôi với cộng đồng quốc tế) và “latent monetization prospects” (cơ hội kiếm tiền tiềm ẩn). Không có chỗ nào đến “assured financial remuneration” (thu nhập tài chính đảm bảo). Vì vậy, D là đáp án không được đề cập.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Có nhắc trong bài (bị loại vì đề hỏi NOT/EXCEPT)",
+              "noteVi": "A chứa thông tin đã đề cập (ephemeral, notoriety) nên loại."
+            },
+            {
+              "idx": 1,
+              "tag": "Có nhắc trong bài (bị loại vì đề hỏi NOT/EXCEPT)",
+              "noteVi": "B chứa thông tin đã đề cập (amplified, social, corroboration) nên loại."
+            },
+            {
+              "idx": 2,
+              "tag": "Có nhắc trong bài (bị loại vì đề hỏi NOT/EXCEPT)",
+              "noteVi": "C chứa thông tin đã đề cập (cosmopolitan, affiliation) nên loại."
+            }
+          ]
+        },
+        {
+          "num": 25,
+          "stem": "The word magnify in paragraph 3 can be best replaced by .",
+          "options": [
+            "amplify",
+            "attenuate",
+            "scrutinize",
+            "manipulate"
+          ],
+          "answerIndex": 0,
+          "subSkill": "closest_meaning",
+          "evidenceQuote": "Social media algorithms magnify trending content, fabricating spurious urgency and trepidation regarding exclusion among susceptible users.",
+          "explanationVi": "Trong câu “Social media algorithms magnify trending content...”, từ “magnify” nghĩa là “làm tăng, khuếch đại”. “Amplify” là từ đồng nghĩa phù hợp nhất. “Attenuate” nghĩa là làm giảm, trái nghĩa; “scrutinize” nghĩa là xem xét kỹ; “manipulate” nghĩa là thao tác — không cùng nghĩa với “magnify” trong ngữ cảnh này.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Trái nghĩa / Lệch sắc thái",
+              "noteVi": "B (attenuate) không đồng nghĩa với \"magnify\" trong ngữ cảnh."
+            },
+            {
+              "idx": 2,
+              "tag": "Trái nghĩa / Lệch sắc thái",
+              "noteVi": "C (scrutinize): xem xét kỹ lưỡng, soi xét từng chi tiết"
+            },
+            {
+              "idx": 3,
+              "tag": "Trái nghĩa / Lệch sắc thái",
+              "noteVi": "D (manipulate) không đồng nghĩa với \"magnify\" trong ngữ cảnh."
+            }
+          ]
+        },
+        {
+          "num": 26,
+          "stem": "The word attenuated in paragraph 4 is opposite in meaning to .",
+          "options": [
+            "diminished",
+            "augmented",
+            "sustained",
+            "quantified"
+          ],
+          "answerIndex": 1,
+          "subSkill": "opposite_meaning",
+          "evidenceQuote": "Juveniles juxtaposing themselves against curated digital personas frequently cultivate unrealistic expectations and attenuated self-valorization.",
+          "explanationVi": "Từ “attenuated” trong đoạn 4 nghĩa là “suy giảm, yếu đi”. Từ trái nghĩa phù hợp là “augmented” (tăng lên, gia tăng). “Diminished” đồng nghĩa, “sustained” (duy trì) và “quantified” (định lượng) không phải trái nghĩa trực tiếp.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Đồng nghĩa / Lệch nghĩa (bẫy ngược đề)",
+              "noteVi": "A (diminished) không trái nghĩa với \"attenuated\" trong ngữ cảnh."
+            },
+            {
+              "idx": 2,
+              "tag": "Đồng nghĩa / Lệch nghĩa (bẫy ngược đề)",
+              "noteVi": "C (sustained) không trái nghĩa với \"attenuated\" trong ngữ cảnh."
+            },
+            {
+              "idx": 3,
+              "tag": "Đồng nghĩa / Lệch nghĩa (bẫy ngược đề)",
+              "noteVi": "D (quantified) không trái nghĩa với \"attenuated\" trong ngữ cảnh."
+            }
+          ]
+        },
+        {
+          "num": 27,
+          "stem": "The word these in paragraph 3 refers to :",
+          "options": [
+            "phenomena",
+            "algorithms",
+            "platforms",
+            "users"
+          ],
+          "answerIndex": 2,
+          "subSkill": "reference",
+          "evidenceQuote": "Nonetheless, these perceived merits frequently obfuscate underlying psychological dependencies and perilous behavioral configurations necessitating judicious contemplation.",
+          "explanationVi": "Trong đoạn 3, câu “The psychological manipulation inherent within these platforms...” — đại từ chi định “these” ám chi “platforms” (các nên tảng) được nói tới trước đó trong cùng đoạn. Không phải là “phenomena”, “algorithms” hay “users”.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "A đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 1,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "B đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 3,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "D đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            }
+          ]
+        },
+        {
+          "num": 28,
+          "stem": "Which of the following is TRUE according to the passage?",
+          "options": [
+            "All viral digital phenomena provide entirely advantageous experiences for participants universally.",
+            "Social media algorithms fabricate spurious urgency encouraging phenomenon participation systematically.",
+            "Adolescents universally acknowledge and circumvent hazardous viral phenomenon repercussions consistently.",
+            "Extrinsic endorsement through social media approbation exerts negligible impact on ego- reinforcement development."
+          ],
+          "answerIndex": 1,
+          "subSkill": "detail_comprehension",
+          "evidenceQuote": "Social media algorithms magnify trending content, fabricating spurious urgency and trepidation regarding exclusion among susceptible users.",
+          "explanationVi": "Đoạn 3 viết: “Social media algorithms magnify trending content, fabricating spurious urgency and trepidation regarding exclusion among susceptible users.” Điêu này nghĩa là các thuật toán truyền thông xã hội tao ra su cấp bách gia, khuyến khích việc tham gia vào các hiện tượng lan truyền. Đây chính là nội dung đáp án B. A sai vì bài viết có nêu tác hại, không phải toàn bộ là lợi ích; C sai vì không phải thanh thiêu niên nào cũng tránh rủi ro; D sai vì bài cho thấy sự công nhận của mạng xã hội ảnh hưởng mạnh đến việc củng có bản ngã.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy tuyệt đối hóa (Extreme)",
+              "noteVi": "A dùng từ khẳng định tuyệt đối (only/always/never/all...) vượt mức đoạn văn."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "C lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 29,
+          "stem": "In which paragraph does the writer discuss psychological manipulation in social\nmedia platforms?",
+          "options": [
+            "Paragraph 1",
+            "Paragraph 2",
+            "Paragraph 3",
+            "Paragraph 4"
+          ],
+          "answerIndex": 2,
+          "subSkill": "detail_comprehension",
+          "evidenceQuote": "The psychological manipulation inherent within these platforms exploits fundamental anthropological necessities for acceptance and communal integration.",
+          "explanationVi": "Nội dung về “psychological manipulation” (sự thao túng tâm lý) nằm trong đoạn 3: “The psychological manipulation inherent within these platforms exploits fundamental anthropological necessities...”. Vì vậy đáp an đúng là C (đoạn 3).",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "A đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 1,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "B đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 3,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "D đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            }
+          ]
+        },
+        {
+          "num": 30,
+          "stem": "In which paragraph does the writer mention empirical psychological wellness\ninvestigations?",
+          "options": [
+            "Paragraph 1",
+            "Paragraph 2",
+            "Paragraph 3",
+            "Paragraph 4"
+          ],
+          "answerIndex": 3,
+          "subSkill": "detail_comprehension",
+          "evidenceQuote": "Psychological wellness implications of viral phenomenon culture manifest increasingly disconcerting.",
+          "explanationVi": "Các nghiên cứu thực nghiệm về sức khỏe tâm lý được nhắc ở đoạn 4: “Empirical investigations indicate that excessive social media engagement correlates with heightened anxiety manifestations, depressive symptomatology...” Vì vậy đáp án đúng la D (doan 4). 10",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "A đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 1,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "B đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 2,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "C đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sectionId": "s6-reading_10",
+      "questionType": "reading_10",
+      "questionRange": [
+        31,
+        40
+      ],
+      "instruction": "Read the following passage about climate change and photosynthesis and mark the letter A, B, C or D, or D to indicate the correct answer to each of the questions from 31 to 40.",
+      "passageText": "[I] Climatic perturbations constitute humanity's most formidable ecological adversity,\nfundamentally transmuting atmospheric compositional parameters whilst simultaneously disrupting\nphotosynthetic mechanisms that perpetuate terrestrial biotopes. [II] As planetary thermal indices\nescalate and carbon dioxide concentrations attain unprecedented thresholds, botanical physiology\nundergoes multifaceted adaptations that permeate throughout trophic hierarchies. [III] The\nlabyrinthine correlation between climatic variables and photosynthetic efficacy determines\nplanetary oxygen synthesis and carbon sequestration capabilities. [IV]\n\nPhotosynthesis, the biochemical cornerstone of terrestrial vitality, exhibits extraordinary\nsusceptibility to environmental oscillations. Elevated atmospheric carbon dioxide initially augments\nphotosynthetic velocities through enhanced substrate bioavailability, a phenomenon scientists\ndenominate the \"COz fertilization paradigm.\" Nevertheless, this ostensible advantageous outcome\nattenuates expeditiously as constraining parameters including nitrogen bioavailability, hydric\nstress, and thermal extremes circumscribe botanical proliferation. The sanguine prognostications\nof enhanced botanical productivity under elevated COz2 scenarios have proven predominantly\nchimerical when contemplating authentic ecological limitations.\n\nThermal extremities impose particularly acute menaces to photosynthetic apparatus.\nHyperthermia compromises pivotal enzymes implicated in carbon sequestration, whilst excessive\ntemperatures disrupt chloroplast architecture and diminish photosystem operational capacity.\nConversely, protracted hypothermic periods inhibit enzymatic catalysis and constrain metabolic\nprocesses indispensable for botanical survival. These thermal disruptions precipitate cascading\nramifications throughout ecosystems, affecting primary productivity whilst subsequently influencing\nherbivorous demographics and predator-prey equilibriums.\n\nHydric accessibility increasingly governs photosynthetic processes under fluctuating\nclimatic parameters. Drought-induced stress compels botanical organisms to occlude stomatal\napertures for water conservation, concurrently restricting carbon dioxide assimilation requisite for\nphotosynthesis. This physiological dichotomy between hydric preservation and carbon\nincreasingly capricious and meteorological extremities intensify. Furthermore, modified\nprecipitation regimes influence pedological nutrient cycling, subsequently constraining\nphotosynthetic capacity and ecosystemic productivity.\n\n(Adapted from Lexiverse: Advanced Materials for National High School Exam)",
+      "passageVi": "Những biến động khí hậu là thách thức sinh thái to lớn nhất đôi với loài người, làm thay đổi căn bản các thông số thành chê quang hợp duy trì quần xã sinh vật trên cạn. Khi chỉ số nhiệt độ toàn cầu tăng và nồng độ carbon dioxide đạt ngưỡng chưa từng có, sinh lý thực vật trải qua những sự thích nghi đa dạng lan tỏa khắp các bậc dinh dưỡng. Mối tương quan phức tạp giữa các biến số khí hậu và hiệu quả quang hợp quyết định khả năng tổng hợp oxy và lưu giữ carbon của hành tinh. Hệ quả của những biến động sinh thái này sẽ ảnh hưởng đến quang hợp, nên tảng sinh hóa của sự sông trên cạn, thể hiện sự nhạy cảm trước các biến động môi trường. Lượng carbon dioxide trong khí quyển tăng ban đầu làm tăng tốc độ quang hợp nhờ khả dung chất nên được cải thiện, một hiện tượng mà các nhà khoa học gọi là “hiệu ứng CO2”. Tuy nhiên, lợi ích bề ngoai này nhanh chóng suy giảm khi các yêu tố hạn chế như khả dụng nitơ, stress nước và cực trị nhiệt độ giới hạn sự phát triển của thực vật. Những dự đoán lạc quan về năng suất sinh học tăng trong điều kiện CO2 cao phần lớn đã trở nên hao huyền khi xét đến các giới hạn sinh thái thực tế. Các cực trị nhiệt độ gây ra những môi đe dọa đặc biệt nghiêm trọng đối với bộ máy quang hợp. Nhiệt độ quá cao làm suy giảm hoạt động của các enzym then chốt liên quan đến quá trình cố định carbon, trong khi nhiệt độ quá mức phá vỡ cấu trúc lục lap và làm giảm năng suất hoạt động của hệ quang hợp. Ngược lại, những giai đoạn lạnh kéo dài ức chế quá trình xúc tác của enzym và hạn chế các hoạt động trao đổi chất thiết yếu cho sự sống của thực vật. Những gián đoạn nhiệt này tạo ra các tác động dây chuyền khắp hệ sinh thái, ảnh hưởng Kha năng tiệp cận nước ngày càng chiêu kiện khí climate biên động. Căng thăng do hạn hán buộc thực vật phải đóng các khí không giữ nước, đồng thời hạn chế sự hấp thụ carbon dioxide cần thiết cho quang hợp. Sự mâu thuẫn sinh lý giữa việc giữ water và hap thu carbon này trở nên ngày càng nghiêm trọng khi mô lượng mưa trở nên that thường hơn và thời tiết cực đoan gia tăng. Hơn nữa, các che độ mưa thay đôi ảnh hưởng đến chu trình dinh dưỡng trong đất, từ đó làm giảm năng lực quang hợp và năng suất của cả hệ sinh thái.",
+      "questions": [
+        {
+          "num": 31,
+          "stem": "Where in paragraph 1 does the following sentence best fit?\nThe ramifications of these ecological disruptions shall reverberate through biospheric\nsystems for millennia.",
+          "options": [
+            "[I]",
+            "[II]",
+            "[III]",
+            "[IV]"
+          ],
+          "answerIndex": 3,
+          "subSkill": "sentence_insertion",
+          "evidenceQuote": "[IV] Photosynthesis, the biochemical cornerstone of terrestrial vitality, exhibits extraordinary susceptibility to environmental oscillations.",
+          "explanationVi": "Câu cần một câu kết đoạn nhấn mạnh “hệ quả kéo dài hàng thiên niên kỷ” của các biến động khí hậu lên quang hợp và hệ sinh thái. Trong đoạn 1, [I] nêu thách thức và cơ chế tác động, [II] nêu bối cảnh nhiệt 46/CO2 tăng và thích nghi sinh lý thực vật, [III] nêu hệ quả ở mức chức năng hành tinh (oxy và hấp thụ carbon). Do đó, câu “The ramifications of these ecological disruptions shall reverberate...” hợp lý nhất ở vị trí [IV] để kết nối và mở rộng tầm ảnh hưởng theo trục thời gian dài hạn.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "A đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 1,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "B đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 2,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "C đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            }
+          ]
+        },
+        {
+          "num": 32,
+          "stem": "According to paragraph 2, which of the following is NOT mentioned as a constraining\nparameter for botanical proliferation under elevated CO2?",
+          "options": [
+            "nitrogen bioavailability limitations",
+            "hydric stress manifestations",
+            "thermal extremity fluctuations",
+            "pedological pH coefficient variations"
+          ],
+          "answerIndex": 3,
+          "subSkill": "negative_fact",
+          "evidenceQuote": "Elevated atmospheric carbon dioxide initially augments photosynthetic velocities through enhanced substrate bioavailability, a phenomenon scientists denominate the \"COz fertilization paradigm.\" Nevertheless, this ostensible advantageous out",
+          "explanationVi": "Đoạn 2 liệt kê rõ các tham số “ràng buộc” làm suy giảm hiệu ứng bón CO:: “nitrogen bioavailability” (kha dụng nito), “hydric stress” (stress nước), và “thermal extremes” (cực trị nhiệt). Không hè đề cập đến “pedological pH coefficient variations” (biến thiên hệ số pH đất). Vì vậy D là phương án “không được nêu”.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Có nhắc trong bài (bị loại vì đề hỏi NOT/EXCEPT)",
+              "noteVi": "A chứa thông tin đã đề cập (nitrogen, bioavailability, limitations) nên loại."
+            },
+            {
+              "idx": 1,
+              "tag": "Có nhắc trong bài (bị loại vì đề hỏi NOT/EXCEPT)",
+              "noteVi": "B chứa thông tin đã đề cập (hydric, stress) nên loại."
+            },
+            {
+              "idx": 2,
+              "tag": "Thông tin xuất hiện trong đoạn văn",
+              "noteVi": "C thuộc nhóm chi tiết có căn cứ trong bài đọc."
+            }
+          ]
+        },
+        {
+          "num": 33,
+          "stem": "Which of the following best summarises paragraph 3?",
+          "options": [
+            "Thermal extremities compromise photosynthetic enzymes and chloroplast architectures, yet botanical organisms can effortlessly adapt through evolutionary mechanisms.",
+            "Hyperthermia and hypothermia severely disrupt photosynthetic processes, compromising pivotal enzymes whilst precipitating cascading ecosystemic ramifications.",
+            "Thermal disruptions affect photosynthetic apparatus, particularly enzymes and chloroplasts, necessitating immediate technological intervention for ecosystemic restoration.",
+            "The most substantial menace to photosynthesis is thermal variation, which affects enzymatic function yet rarely influences broader ecosystemic dynamics."
+          ],
+          "answerIndex": 1,
+          "subSkill": "main_idea_summary",
+          "evidenceQuote": "Thermal extremities impose particularly acute menaces to photosynthetic apparatus.",
+          "explanationVi": "Đoạn 3 triển khai hai cực trị nhiệt: “Hyperthermia compromises pivotal enzymes... disrupt chloroplast architecture...” và “protracted hypothermic periods inhibit enzymatic catalysis...”, rồi kết luận “These thermal disruptions precipitate cascading ramifications...”. Tóm lược phù hợp nhất là B: cả tăng nhiệt và hạ nhiệt đều phá vỡ qua trình quang hợp (enzym, lục lạp), theo hệ quả dây chuyền trong hệ sinh thái. A và D sai vì hạ thấp mức độ tác động; C thêm chỉ tiết “cần can thiệp công nghệ ngay” mà đoạn văn không nói.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "A lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "C lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 34,
+          "stem": "The word these in paragraph 3 refers to .",
+          "options": [
+            "temperatures",
+            "enzymes",
+            "disruptions",
+            "processes"
+          ],
+          "answerIndex": 2,
+          "subSkill": "reference",
+          "evidenceQuote": "These thermal disruptions precipitate cascading ramifications throughout ecosystems, affecting primary productivity whilst subsequently influencing herbivorous demographics and predator-prey equilibriums.",
+          "explanationVi": "Dai từ “these” trong câu “These thermal disruptions precipitate...” chỉ về “thermal disruptions” (những gián đoạn do nhiệt) vừa nêu trước đó, không phải “temperatures/enzymes/processes”.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "A đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 1,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "B đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 3,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "D đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            }
+          ]
+        },
+        {
+          "num": 35,
+          "stem": "The word capricious in paragraph 4 is opposite in meaning to .",
+          "options": [
+            "predictable",
+            "intensive",
+            "frequent",
+            "beneficial"
+          ],
+          "answerIndex": 0,
+          "subSkill": "opposite_meaning",
+          "evidenceQuote": "This physiological dichotomy between hydric preservation and carbon increasingly capricious and meteorological extremities intensify.",
+          "explanationVi": "“Capricious” nghĩa là “thất thường, khó đoán”. Từ trái nghĩa trực tiếp là “predictable” (có thể dự đoán). Các lựa chọn “intensive/frequent/beneficial” không đối lập về nghĩa với “capricious”.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Đồng nghĩa / Lệch nghĩa (bẫy ngược đề)",
+              "noteVi": "B (intensive) không trái nghĩa với \"capricious\" trong ngữ cảnh."
+            },
+            {
+              "idx": 2,
+              "tag": "Đồng nghĩa / Lệch nghĩa (bẫy ngược đề)",
+              "noteVi": "C (frequent): thường xuyên diễn ra"
+            },
+            {
+              "idx": 3,
+              "tag": "Đồng nghĩa / Lệch nghĩa (bẫy ngược đề)",
+              "noteVi": "D (beneficial): có lợi, mang lại ích lợi"
+            }
+          ]
+        },
+        {
+          "num": 36,
+          "stem": "Which of the following best paraphrases the underlined sentence in paragraph 4?",
+          "options": [
+            "Botanical organisms must equilibrate hydric retention with carbon dioxide assimilation, which becomes increasingly arduous as meteorological conditions become unpredictable.",
+            "The physiological equilibrium between hydric conservation and carbon assimilation engenders progressively arduous challenges during capricious meteorological configurations.",
+            "Hydric conservation and carbon dioxide assimilation engender physiological conflicts that intensify during meteorological extremities.",
+            "Botanical organisms confront progressively problematic dichotomies between hydric preservation and carbon assimilation during predictable meteorological conditions."
+          ],
+          "answerIndex": 0,
+          "subSkill": "paraphrase_sentence",
+          "evidenceQuote": "Hyperthermia compromises pivotal enzymes implicated in carbon sequestration, whilst excessive temperatures disrupt chloroplast architecture and diminish photosystem operational capacity.",
+          "explanationVi": "Câu gạch chân nói mâu thuẫn sinh lý giữa “giữ nước” và “hấp thu carbon” ngày càng trầm trọng khi mưa thất thường và thời tiết cực đoan gia tăng. Phương án A diễn đạt đúng đủ: thực vật “phải cân bằng” giữa giữ nước và hấp thu CO2, và việc này “trở nên khó khăn hơn” khi điều kiện khí tượng “khó dự đoán”. B thiếu chủ thể hành động; C thiếu yếu tố “day càng” và “thất thường”; D sai nghĩa vì “predictable”.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "B lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "C lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 37,
+          "stem": "The word constraining in paragraph 4 mostly means .",
+          "options": [
+            "augmenting",
+            "circumscribing",
+            "facilitating",
+            "quantifying"
+          ],
+          "answerIndex": 1,
+          "subSkill": "detail_comprehension",
+          "evidenceQuote": "Elevated atmospheric carbon dioxide initially augments photosynthetic velocities through enhanced substrate bioavailability, a phenomenon scientists denominate the \"COz fertilization paradigm.\" Nevertheless, this ostensible advantageous out",
+          "explanationVi": "“Constraining” trong ngữ cảnh “constraining photosynthetic capacity” mang nghĩa “giới han, hạn chế\", tương đương “circumscribing”. “Augmenting” là tăng cường, “facilitating” là tạo thuận lợi, “quantifying” là định lượng — đều không đúng.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "A đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 2,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "C đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 3,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "D đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            }
+          ]
+        },
+        {
+          "num": 38,
+          "stem": "Which of the following is TRUE according to the passage?",
+          "options": [
+            "Elevated atmospheric COz2 consistently augments botanical productivity across all environmental parameters universally.",
+            "Thermal extremities exclusively benefit photosynthetic processes through enhanced enzymatic catalysis.",
+            "The CO, fertilization paradigm provides sustained advantageous outcomes despite environmental constraining parameters.",
+            "Hyperthermia can compromise pivotal enzymes implicated in photosynthetic carbon sequestration processes."
+          ],
+          "answerIndex": 3,
+          "subSkill": "detail_comprehension",
+          "evidenceQuote": "Hyperthermia compromises pivotal enzymes implicated in carbon sequestration, whilst excessive temperatures disrupt chloroplast architecture and diminish photosystem operational capacity.",
+          "explanationVi": "Đoạn 3 khẳng định “Hyperthermia compromises pivotal enzymes implicated in carbon sequestration”, tức tăng nhiệt làm tồn hại các enzyme then chốt của quá trình có định carbon. Vì vậy D đúng. A và C trái với toàn đoạn 2 (hiệu ứng bón CO: chỉ ban đầu, rồi suy giảm do các ràng buộc). B càng sai vì nói “chỉ có lợi”.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy tuyệt đối hóa (Extreme)",
+              "noteVi": "A dùng từ khẳng định tuyệt đối (only/always/never/all...) vượt mức đoạn văn."
+            },
+            {
+              "idx": 1,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "B lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "C lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 39,
+          "stem": "Which of the following can be inferred from the passage?",
+          "options": [
+            "Climatic perturbation impacts on photosynthesis engender multifaceted, interconnected ramifications throughout ecological systems necessitating comprehensive mitigation strategies.",
+            "Elevated carbon dioxide concentrations universally augment botanical productivity irrespective of alternative environmental constraints.",
+            "Photosynthetic processes remain substantially unaffected by climatic perturbations due to botanical organisms’ extraordinary adaptability.",
+            "Hydric accessibility exerts minimal influence on photosynthetic efficacy compared to thermal and CO>2 parameters."
+          ],
+          "answerIndex": 0,
+          "subSkill": "inference",
+          "evidenceQuote": "[I] Climatic perturbations constitute humanity's most formidable ecological adversity, fundamentally transmuting atmospheric compositional parameters whilst simultaneously disrupting photosynthetic mechanisms that perpetuate terrestrial bio",
+          "explanationVi": "Từ toàn bài có thể suy ra tác động khí hậu lên quang hợp là da chiều và liên thông: CO2 tăng ban đầu có lợi rồi bị giới hạn; cực trị nhiệt phá enzyme/lục lạp và gây hiệu ứng dây chuyền; stress nước chỉ phối mở khí cơ và chu trình dinh dưỡng đất. Suy ra cần chiến lược giảm thiểu tông thê — phù hợp với A. Các lựa chọn B, C, D đều mâu thuẫn nội dung văn bản.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "B lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "C lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 40,
+          "stem": "Which of the following best summarises the passage?",
+          "options": [
+            "Climatic perturbations fundamentally transmute photosynthetic processes through elevated COz, thermal extremities, and hydric stress, engendering multifaceted ecosystemic disruptions despite initial CO2 fertilization advantageous outcomes.",
+            "Photosynthesis demonstrates extraordinary adaptation to climatic perturbations through the CO2 fertilization paradigm, though thermal and hydric constraints pose negligible challenges.",
+            "Atmospheric COz augmentations enhance botanical productivity substantially, whilst thermal extremities and drought engender provisional setbacks in photosynthetic efficacy.",
+            "Climatic perturbations affect photosynthesis primarily through thermal variations and hydric stress, with elevated COz providing consistent advantageous outcomes for botanical proliferation. w"
+          ],
+          "answerIndex": 0,
+          "subSkill": "main_idea_summary",
+          "evidenceQuote": "Elevated atmospheric carbon dioxide initially augments photosynthetic velocities through enhanced substrate bioavailability, a phenomenon scientists denominate the \"COz fertilization paradigm.\" Nevertheless, this ostensible advantageous out",
+          "explanationVi": "Tổng quan bài viết: biến đôi khí hậu tác động lên quang hop thông qua ba trục chính — CO: tăng (hiệu ứng bón nhưng ngắn han), cực trị nhiệt, và stress nước — dan đến xáo trộn hệ sinh thái. Phương án A bao quát đầy đủ các mạch ý đó; B, C, D đều đánh giá thấp vai trò ràng buộc hoặc thôi phông lợi ích bền vững của COz.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "B lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "C lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

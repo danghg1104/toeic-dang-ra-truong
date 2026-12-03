@@ -1,0 +1,1325 @@
+{
+  "examId": "thpt-2026-04",
+  "title": "Đề Khảo Sát & Thi Thử THPT 2026 — Đề luyện THPT Tiếng Anh — So GDDT Phu Tho",
+  "year": 2026,
+  "sourceType": "so_gd",
+  "difficultyBand": "hard",
+  "durationMinutes": 50,
+  "totalQuestions": 40,
+  "fingerprint": "670d56d9d2be",
+  "sections": [
+    {
+      "sectionId": "s1-reading_8",
+      "questionType": "reading_8",
+      "questionRange": [
+        1,
+        8
+      ],
+      "instruction": "Read the passage and mark the letter A, B, C or D on your answer sheet to indicate the best answer to each of the following questions from 1 to 8.",
+      "passageText": "For much of the 20th century, AI struggled not from a lack of ambition, but because available\nhardware wasn't powerful enough. Early systems hit limits on processing speed and memory, contributing to\n\"AI winters\" as progress stalled and funding dried up. Today, this problem is largely resolved. AI models are\nnow trained on specialized chips in vast data centers. Compute, which used to be the main bottleneck, can\nnow simply be purchased. Companies like Nvidia mass-produce powerful graphics processing units\n(GPUs)—originally designed for gaming but perfectly suited to AI calculations. What holds AI back now?\nThe physical limit of electricity.\nModern AI models don't just train once; they operate continuously, powering chatbots, search\nengines, and autonomous agents. This shift has made AI a constant, large-scale electricity consumer.\nAccording to Sampsa Samila of IESE Business School, \"the core issue is not a shortage of energy in\nabsolute terms, but rather the availability of reliable, firm capacity at the right place and the right\ntime\".\nPredictions for AI energy consumption show this strain. The International Energy Agency (IEA)\nprojects data centers will consume more than twice as much electricity by the decade's end. In parts of the\nU.S., data center power usage already rivals heavy industry.\nHow AI is used matters as much as how it is trained. Training large models consumes immense power but\noccurs infrequently. What is growing faster is the everyday work of models responding to users. Samila notes\nthat newer \"reasoning\" AI systems, which deliberate longer, push energy demands into everyday operations\nrather than occasional large training runs.\n(Adapted from: https://www.livescience.com)",
+      "questions": [
+        {
+          "num": 1,
+          "stem": "Which of the following is NOT mentioned in the passage as a factor that contributed to AI’s\nslow progress in the 20th century?",
+          "options": [
+            "Limited memory capacity",
+            "Absence of skilled AI engineers and scientists",
+            "Insufficient processing speed",
+            "Lack of research funding after stalled progress"
+          ],
+          "answerIndex": 1,
+          "subSkill": "negative_fact",
+          "evidenceQuote": "For much of the 20th century, AI struggled not from a lack of ambition, but because available hardware wasn't powerful enough.",
+          "explanationVi": "Đáp án đúng là B (Absence of skilled AI engineers and scientists). Dẫn chứng: \"For much of the 20th century, AI struggled not from a lack of ambition, but because available hardware wasn't powerful enough.\". Phân tích bẫy loại trừ: A: Có nhắc trong bài (bị loại vì đề hỏi NOT/EXCEPT) · C: Có nhắc trong bài (bị loại vì đề hỏi NOT/EXCEPT) · D: Có nhắc trong bài (bị loại vì đề hỏi NOT/EXCEPT).",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Có nhắc trong bài (bị loại vì đề hỏi NOT/EXCEPT)",
+              "noteVi": "A chứa thông tin đã đề cập (memory, capacity) nên loại."
+            },
+            {
+              "idx": 2,
+              "tag": "Có nhắc trong bài (bị loại vì đề hỏi NOT/EXCEPT)",
+              "noteVi": "C chứa thông tin đã đề cập (processing, speed) nên loại."
+            },
+            {
+              "idx": 3,
+              "tag": "Có nhắc trong bài (bị loại vì đề hỏi NOT/EXCEPT)",
+              "noteVi": "D chứa thông tin đã đề cập (funding, stalled, progress) nên loại."
+            }
+          ]
+        },
+        {
+          "num": 2,
+          "stem": "The word stalled in paragraph 1 is OPPOSITE in meaning to ____?",
+          "options": [
+            "accelerated",
+            "frozen",
+            "prevented",
+            "paused"
+          ],
+          "answerIndex": 0,
+          "subSkill": "opposite_meaning",
+          "evidenceQuote": "Early systems hit limits on processing speed and memory, contributing to \"AI winters\" as progress stalled and funding dried up.",
+          "explanationVi": "Đáp án đúng là A (accelerated). Từ gốc \"stalled\". Câu gốc: \"Early systems hit limits on processing speed and memory, contributing to \"AI winters\" as progress stalled and funding dried up.\".",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Đồng nghĩa / Lệch nghĩa (bẫy ngược đề)",
+              "noteVi": "B (frozen) không trái nghĩa với \"stalled\" trong ngữ cảnh."
+            },
+            {
+              "idx": 2,
+              "tag": "Đồng nghĩa / Lệch nghĩa (bẫy ngược đề)",
+              "noteVi": "C (prevented) không trái nghĩa với \"stalled\" trong ngữ cảnh."
+            },
+            {
+              "idx": 3,
+              "tag": "Đồng nghĩa / Lệch nghĩa (bẫy ngược đề)",
+              "noteVi": "D (paused) không trái nghĩa với \"stalled\" trong ngữ cảnh."
+            }
+          ]
+        },
+        {
+          "num": 3,
+          "stem": "In paragraph 2, the phrase this shift refers to ____?",
+          "options": [
+            "the change from AI training occasionally to AI operating continuously across multiple applications",
+            "the move from running AI computations on local machines to large-scale cloud data centers",
+            "the development of more powerful GPU chips by companies such as Nvidia and AMD for AI use",
+            "the transition from AI being used for research to being used commercially"
+          ],
+          "answerIndex": 0,
+          "subSkill": "reference",
+          "evidenceQuote": "This shift has made AI a constant, large-scale electricity consumer.",
+          "explanationVi": "Đáp án đúng là A (the change from AI training occasionally to AI operating continuously across multiple applications). Dẫn chứng: \"This shift has made AI a constant, large-scale electricity consumer.\". Phân tích bẫy loại trừ: B: Sai lệch / Đảo cực chi tiết · C: Sai lệch / Đảo cực chi tiết · D: Suy diễn ngoài phạm vi bài.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "B lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "C lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "D đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            }
+          ]
+        },
+        {
+          "num": 4,
+          "stem": "The word bottleneck as used in paragraph 1 is CLOSEST in meaning to ____?",
+          "options": [
+            "resource",
+            "barrier",
+            "component",
+            "advantage"
+          ],
+          "answerIndex": 1,
+          "subSkill": "closest_meaning",
+          "evidenceQuote": "Compute, which used to be the main bottleneck, can now simply be purchased.",
+          "explanationVi": "Đáp án đúng là B (barrier). Từ gốc \"bottleneck as used\". Câu gốc: \"Compute, which used to be the main bottleneck, can now simply be purchased.\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Trái nghĩa / Lệch sắc thái",
+              "noteVi": "A (resource) không đồng nghĩa với \"bottleneck as used\" trong ngữ cảnh."
+            },
+            {
+              "idx": 2,
+              "tag": "Trái nghĩa / Lệch sắc thái",
+              "noteVi": "C (component): linh kiện cấu thành mạch"
+            },
+            {
+              "idx": 3,
+              "tag": "Trái nghĩa / Lệch sắc thái",
+              "noteVi": "D (advantage) không đồng nghĩa với \"bottleneck as used\" trong ngữ cảnh."
+            }
+          ]
+        },
+        {
+          "num": 5,
+          "stem": "Which of the following BEST paraphrases the underlined sentence in paragraph 2?",
+          "options": [
+            "AI data centers should move to energy-surplus regions to resolve the power shortage crisis.",
+            "The world currently does not generate sufficient electricity to meet the growing demands of modern AI systems.",
+            "The challenge is not the global energy supply, but ensuring stable power is available where and when AI systems require it.",
+            "Energy companies have not made sufficient investments in the infrastructure required to adequately support global AI growth."
+          ],
+          "answerIndex": 2,
+          "subSkill": "paraphrase_sentence",
+          "evidenceQuote": "Modern AI models don't just train once; they operate continuously, powering chatbots, search engines, and autonomous agents.",
+          "explanationVi": "Đáp án đúng là C (The challenge is not the global energy supply, but ensuring stable power is available where and when AI systems require it.). Dẫn chứng: \"Modern AI models don't just train once; they operate continuously, powering chatbots, search engines, and autonomous agents.\". Phân tích bẫy loại trừ: A: Sai lệch / Đảo cực chi tiết · B: Sai lệch / Đảo cực chi tiết · D: Sai lệch / Đảo cực chi tiết.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "A lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 1,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "B lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 6,
+          "stem": "According to the passage, which of the following statements is NOT TRUE?",
+          "options": [
+            "The IEA projects data center electricity use will more than double by the end of the decade.",
+            "Training large AI models is currently the fastest-growing source of AI energy consumption.",
+            "Reasoning AI systems increase energy use during everyday operations rather than only during training.",
+            "GPUs were originally developed for gaming and visualization before being used in AI."
+          ],
+          "answerIndex": 1,
+          "subSkill": "negative_fact",
+          "evidenceQuote": "Training large models consumes immense power but occurs infrequently.",
+          "explanationVi": "Đáp án đúng là B (Training large AI models is currently the fastest-growing source of AI energy consumption.). Dẫn chứng: \"Training large models consumes immense power but occurs infrequently.\". Phân tích bẫy loại trừ: A: Có nhắc trong bài (bị loại vì đề hỏi NOT/EXCEPT) · C: Có nhắc trong bài (bị loại vì đề hỏi NOT/EXCEPT) · D: Có nhắc trong bài (bị loại vì đề hỏi NOT/EXCEPT).",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Có nhắc trong bài (bị loại vì đề hỏi NOT/EXCEPT)",
+              "noteVi": "A chứa thông tin đã đề cập (projects, center, electricity) nên loại."
+            },
+            {
+              "idx": 2,
+              "tag": "Có nhắc trong bài (bị loại vì đề hỏi NOT/EXCEPT)",
+              "noteVi": "C chứa thông tin đã đề cập (reasoning, systems, energy) nên loại."
+            },
+            {
+              "idx": 3,
+              "tag": "Có nhắc trong bài (bị loại vì đề hỏi NOT/EXCEPT)",
+              "noteVi": "D chứa thông tin đã đề cập (originally, gaming) nên loại."
+            }
+          ]
+        },
+        {
+          "num": 7,
+          "stem": "In which paragraph does the author explain how GPUs, though originally designed for gaming,\nbecame central to AI processing?",
+          "options": [
+            "Paragraph 4",
+            "Paragraph 1",
+            "Paragraph 3",
+            "Paragraph 2"
+          ],
+          "answerIndex": 1,
+          "subSkill": "detail_comprehension",
+          "evidenceQuote": "Companies like Nvidia mass-produce powerful graphics processing units (GPUs)—originally designed for gaming but perfectly suited to AI calculations.",
+          "explanationVi": "Đáp án đúng là B (Paragraph 1). Dẫn chứng: \"Companies like Nvidia mass-produce powerful graphics processing units (GPUs)—originally designed for gaming but perfectly suited to AI calculations.\". Phân tích bẫy loại trừ: A: Suy diễn ngoài phạm vi bài · C: Suy diễn ngoài phạm vi bài · D: Suy diễn ngoài phạm vi bài.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "A đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 2,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "C đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 3,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "D đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            }
+          ]
+        },
+        {
+          "num": 8,
+          "stem": "Which paragraph mentions the everyday operations of newer \"reasoning\" systems responding to\nusers?",
+          "options": [
+            "Paragraph 4",
+            "Paragraph 3",
+            "Paragraph 1",
+            "Paragraph 2"
+          ],
+          "answerIndex": 0,
+          "subSkill": "detail_comprehension",
+          "evidenceQuote": "Samila notes that newer \"reasoning\" AI systems, which deliberate longer, push energy demands into everyday operations rather than occasional large training runs.",
+          "explanationVi": "Đáp án đúng là A (Paragraph 4). Dẫn chứng: \"Samila notes that newer \"reasoning\" AI systems, which deliberate longer, push energy demands into everyday operations rather than occasional large training runs.\". Phân tích bẫy loại trừ: B: Suy diễn ngoài phạm vi bài · C: Suy diễn ngoài phạm vi bài · D: Suy diễn ngoài phạm vi bài.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "B đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 2,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "C đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 3,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "D đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sectionId": "s2-reading_10",
+      "questionType": "reading_10",
+      "questionRange": [
+        9,
+        18
+      ],
+      "instruction": "Read the passage and mark the letter A, B, C or D on your answer sheet to indicate the best answer to each of the following questions from 9 to 18.",
+      "passageText": "The so-called generation gap has arguably never been wider, yet it has never been more\nmisunderstood. [I] Picture a family dinner at which a grandparent laments that young people are glued to\nscreens, while a grandchild concludes the elder is irrelevant. Both retreat into their own certainties, leaving\ntheir misalignment of values, priorities, and lived experiences entirely unexamined. Commentators habitually\nframe this estrangement as a consequence of technological acceleration: older generations struggle to master\ntools that younger ones absorb instinctively, and each side interprets the other's unfamiliarity as evidence of\ndeeper inadequacy.\nSocial media has transformed what was once a private tension into an intractable cultural spectacle.\nViral videos pit young professionals against exasperated older voices, harvesting engagement through\ngenerational grievance. Older adults are mocked as technologically incompetent and emotionally rigid;\nyounger generations are dismissed as entitled and incapable of sustained effort. [II] Media features and\ncorporate reports amplify these caricatures into boardrooms, classrooms, and policy chambers, where\nconsequential decisions about employment, education, and social provision are made.\nThe term 'generation gap' entered popular discourse in the 1960s, but the practice of treating\ngenerational difference as fixed, oppositional, and insurmountable has intensified in recent decades.\nEmployers who dismiss younger workers as entitled simultaneously overlook their own rigidity in the face of\nchange. [III] Researchers have documented how the burden of proof is disproportionately assigned to the\nyoung: it is consistently they who must adapt their communication styles, suppress their expectations, and\nperform gratitude for opportunities previous generations received without question. Performance review\nculture illustrates this imbalance most vividly, as assessments of 'professionalism' routinely encode the\npreferences of whoever holds the senior position.\nWhy does this matter beyond interpersonal friction? Surface-level interventions — reverse-mentoring\nprogrammes and generational awareness workshops — are adopted by HR departments eager to signal\nmodernity while leaving underlying power hierarchies untouched. [IV] Expecting harmony between\ngenerations without fostering conditions for genuine mutual listening resembles asking two musicians\nto perform in unison when neither has agreed to hear the other's melody. Collaborative possibilities\nremain squandered, not because the divide is unbridgeable, but because addressing it seriously would require\norganisations to redistribute power rather than merely rebrand it.\nBridging the generation gap authentically — through enforceable equity, transparent dialogue, and a genuine\nwillingness to revise inherited assumptions — is indispensable if workplaces and families are to harness the\nfull range of human experience across age.",
+      "questions": [
+        {
+          "num": 9,
+          "stem": "According to paragraph 1, framing the generation gap purely as a consequence of technological\nacceleration will _____.",
+          "options": [
+            "prevent any genuine exploration of the deeper value and priority differences separating both sides",
+            "prove financially costly for families attempting to close the technological divide at home",
+            "widen the existing digital competence gap between older and younger generations significantly",
+            "inspire both older and younger generations to invest greater effort in mastering unfamiliar tools"
+          ],
+          "answerIndex": 0,
+          "subSkill": "detail_comprehension",
+          "evidenceQuote": "Commentators habitually frame this estrangement as a consequence of technological acceleration: older generations struggle to master tools that younger ones absorb instinctively, and each side interprets the other's unfamiliarity as evidenc",
+          "explanationVi": "Đáp án đúng là A (prevent any genuine exploration of the deeper value and priority differences separating both sides). Dẫn chứng: \"Commentators habitually frame this estrangement as a consequence of technological acceleration: older generations struggle to master tools that younger ones absorb instinctively, and each side interprets the other's unfamiliarity as evidenc\". Phân tích bẫy loại trừ: B: Sai lệch / Đảo cực chi tiết · C: Sai lệch / Đảo cực chi tiết · D: Sai lệch / Đảo cực chi tiết.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "B lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "C lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 10,
+          "stem": "The word intractable in paragraph 2 mostly means _____.",
+          "options": [
+            "constant",
+            "evolving",
+            "outdated",
+            "insignificant"
+          ],
+          "answerIndex": 0,
+          "subSkill": "detail_comprehension",
+          "evidenceQuote": "Social media has transformed what was once a private tension into an intractable cultural spectacle.",
+          "explanationVi": "Đáp án đúng là A (constant). Dẫn chứng: \"Social media has transformed what was once a private tension into an intractable cultural spectacle.\". Phân tích bẫy loại trừ: B: Suy diễn ngoài phạm vi bài · C: Suy diễn ngoài phạm vi bài · D: Suy diễn ngoài phạm vi bài.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "B đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 2,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "C đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 3,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "D đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            }
+          ]
+        },
+        {
+          "num": 11,
+          "stem": "Which of the following best summarises paragraph 2?",
+          "options": [
+            "Social media platforms have become the primary arena in which generational stereotypes are produced, circulated, and eventually dismantled.",
+            "Generational stereotypes have spread beyond private settings into media and institutions where consequential decisions are made.",
+            "Corporate diversity reports have successfully reduced generational tension in workplaces by representing the perspectives of both employers and employees fairly.",
+            "Digital communication has made it easier for members of different generations to identify common ground and bridge inherited cultural divisions."
+          ],
+          "answerIndex": 1,
+          "subSkill": "main_idea_summary",
+          "evidenceQuote": "Social media has transformed what was once a private tension into an intractable cultural spectacle.",
+          "explanationVi": "Đáp án đúng là B (Generational stereotypes have spread beyond private settings into media and institutions where consequential decisions are made.). Dẫn chứng: \"Social media has transformed what was once a private tension into an intractable cultural spectacle.\". Phân tích bẫy loại trừ: A: Sai lệch / Đảo cực chi tiết · C: Sai lệch / Đảo cực chi tiết · D: Sai lệch / Đảo cực chi tiết.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "A lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "C lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 12,
+          "stem": "What does the passage suggest about employers who dismiss younger workers as entitled?",
+          "options": [
+            "They are equally susceptible to generational bias, failing to recognise their own resistance to change.",
+            "They are products of a formal education system that never adequately prepared them for managing a multi-generational workforce.",
+            "They are largely correct in their assessments, as younger workers consistently fail to demonstrate adequate commitment to organisational goals.",
+            "They are typically overruled by HR departments that enforce strict equity policies across all generational cohorts."
+          ],
+          "answerIndex": 0,
+          "subSkill": "detail_comprehension",
+          "evidenceQuote": "Employers who dismiss younger workers as entitled simultaneously overlook their own rigidity in the face of change.",
+          "explanationVi": "Đáp án đúng là A (They are equally susceptible to generational bias, failing to recognise their own resistance to change.). Dẫn chứng: \"Employers who dismiss younger workers as entitled simultaneously overlook their own rigidity in the face of change.\". Phân tích bẫy loại trừ: B: Bẫy tuyệt đối hóa (Extreme) · C: Sai lệch / Đảo cực chi tiết · D: Bẫy tuyệt đối hóa (Extreme).",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Bẫy tuyệt đối hóa (Extreme)",
+              "noteVi": "B dùng từ khẳng định tuyệt đối (only/always/never/all...) vượt mức đoạn văn."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "C lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy tuyệt đối hóa (Extreme)",
+              "noteVi": "D dùng từ khẳng định tuyệt đối (only/always/never/all...) vượt mức đoạn văn."
+            }
+          ]
+        },
+        {
+          "num": 13,
+          "stem": "What challenge do younger workers face in professional environments, according to paragraph\n3?",
+          "options": [
+            "A systematic exclusion from senior promotional pathways regardless of demonstrated performance",
+            "A widespread tendency among peers of the same generation to undermine one another's efforts",
+            "An unequal expectation that they must be the ones to adjust their behaviour to fit existing norms",
+            "A legal framework that actively prevents them from challenging outdated professional standards"
+          ],
+          "answerIndex": 2,
+          "subSkill": "detail_comprehension",
+          "evidenceQuote": "Viral videos pit young professionals against exasperated older voices, harvesting engagement through generational grievance.",
+          "explanationVi": "Đáp án đúng là C (An unequal expectation that they must be the ones to adjust their behaviour to fit existing norms). Dẫn chứng: \"Viral videos pit young professionals against exasperated older voices, harvesting engagement through generational grievance.\". Phân tích bẫy loại trừ: A: Sai lệch / Đảo cực chi tiết · B: Suy diễn ngoài phạm vi bài · D: Suy diễn ngoài phạm vi bài.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "A lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 1,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "B đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 3,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "D đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            }
+          ]
+        },
+        {
+          "num": 14,
+          "stem": "The word their in paragraph 3 refers to _____.",
+          "options": [
+            "researchers",
+            "opportunities",
+            "generations",
+            "the young"
+          ],
+          "answerIndex": 3,
+          "subSkill": "reference",
+          "evidenceQuote": "Both retreat into their own certainties, leaving their misalignment of values, priorities, and lived experiences entirely unexamined.",
+          "explanationVi": "Đáp án đúng là D (the young). Dẫn chứng: \"Both retreat into their own certainties, leaving their misalignment of values, priorities, and lived experiences entirely unexamined.\". Phân tích bẫy loại trừ: A: Suy diễn ngoài phạm vi bài · B: Suy diễn ngoài phạm vi bài · C: Suy diễn ngoài phạm vi bài.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "A đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 1,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "B đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 2,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "C đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            }
+          ]
+        },
+        {
+          "num": 15,
+          "stem": "Which of the following best paraphrases the underlined sentence in paragraph 4?",
+          "options": [
+            "Generational harmony is impossible unless both sides adopt the same communication technology as a shared platform for dialogue.",
+            "Cohesion across generations cannot be achieved unless both sides are genuinely willing to understand and acknowledge each other's perspective.",
+            "Since both generations already share common goals, the only remaining barrier to harmony is the absence of a structured programme to coordinate their efforts.",
+            "The differences between generations are so fundamental that no institutional intervention, however well-designed, can realistically overcome them."
+          ],
+          "answerIndex": 1,
+          "subSkill": "paraphrase_sentence",
+          "evidenceQuote": "The term 'generation gap' entered popular discourse in the 1960s, but the practice of treating generational difference as fixed, oppositional, and insurmountable has intensified in recent decades.",
+          "explanationVi": "Đáp án đúng là B (Cohesion across generations cannot be achieved unless both sides are genuinely willing to understand and acknowledge each other's perspective.). Dẫn chứng: \"The term 'generation gap' entered popular discourse in the 1960s, but the practice of treating generational difference as fixed, oppositional, and insurmountable has intensified in recent decades.\". Phân tích bẫy loại trừ: A: Bẫy tuyệt đối hóa (Extreme) · C: Bẫy tuyệt đối hóa (Extreme) · D: Sai lệch / Đảo cực chi tiết.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy tuyệt đối hóa (Extreme)",
+              "noteVi": "A dùng từ khẳng định tuyệt đối (only/always/never/all...) vượt mức đoạn văn."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy tuyệt đối hóa (Extreme)",
+              "noteVi": "C dùng từ khẳng định tuyệt đối (only/always/never/all...) vượt mức đoạn văn."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 16,
+          "stem": "Which of the following can be inferred from the passage?",
+          "options": [
+            "Younger and older workers, having recognised their mutual biases, are increasingly collaborating to reform the professional review systems that disadvantage both groups.",
+            "HR departments are effectively dismantling intergenerational hierarchies through the consistent and rigorous application of reverse-mentoring programmes.",
+            "Organisations play an active role in preserving the conditions that sustain intergenerational division, as redistributing power would threaten existing institutional structures.",
+            "The primary responsibility for resolving generational conflict rests with older workers, who hold the institutional power needed to initiate meaningful structural change."
+          ],
+          "answerIndex": 2,
+          "subSkill": "inference",
+          "evidenceQuote": "Collaborative possibilities remain squandered, not because the divide is unbridgeable, but because addressing it seriously would require organisations to redistribute power rather than merely rebrand it.",
+          "explanationVi": "Đáp án đúng là C (Organisations play an active role in preserving the conditions that sustain intergenerational division, as redistributing power would threaten existing institutional structures.). Dẫn chứng: \"Collaborative possibilities remain squandered, not because the divide is unbridgeable, but because addressing it seriously would require organisations to redistribute power rather than merely rebrand it.\". Phân tích bẫy loại trừ: A: Sai lệch / Đảo cực chi tiết · B: Sai lệch / Đảo cực chi tiết · D: Sai lệch / Đảo cực chi tiết.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "A lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 1,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "B lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 17,
+          "stem": "Where in the passage does the following sentence best fit?\nYet the more consequential divide is not technological but psychological.",
+          "options": [
+            "[IV]",
+            "[II]",
+            "[III]",
+            "[I]"
+          ],
+          "answerIndex": 3,
+          "subSkill": "sentence_insertion",
+          "evidenceQuote": "[I] Picture a family dinner at which a grandparent laments that young people are glued to screens, while a grandchild concludes the elder is irrelevant.",
+          "explanationVi": "Đáp án đúng là D ([I]). Dẫn chứng: \"[I] Picture a family dinner at which a grandparent laments that young people are glued to screens, while a grandchild concludes the elder is irrelevant.\". Phân tích bẫy loại trừ: A: Suy diễn ngoài phạm vi bài · B: Suy diễn ngoài phạm vi bài · C: Suy diễn ngoài phạm vi bài.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "A đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 1,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "B đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 2,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "C đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            }
+          ]
+        },
+        {
+          "num": 18,
+          "stem": "Which of the following best summarises the passage?",
+          "options": [
+            "The generation gap is a culturally reinforced divide that demands genuine structural reform, not superficial fixes.",
+            "Bridging the generation gap requires younger generations to take the initiative in revising their professional expectations and communication habits to align with established norms.",
+            "The rise of social media has made the generation gap irreversible, as digital platforms continuously produce new stereotypes faster than institutions can address the old ones.",
+            "Intergenerational conflict is predominantly a workplace issue, and its resolution depends entirely on employers introducing enforceable equity policies in performance review systems."
+          ],
+          "answerIndex": 0,
+          "subSkill": "main_idea_summary",
+          "evidenceQuote": "[IV] Expecting harmony between generations without fostering conditions for genuine mutual listening resembles asking two musicians to perform in unison when neither has agreed to hear the other's melody.",
+          "explanationVi": "Đáp án đúng là A (The generation gap is a culturally reinforced divide that demands genuine structural reform, not superficial fixes.). Dẫn chứng: \"[IV] Expecting harmony between generations without fostering conditions for genuine mutual listening resembles asking two musicians to perform in unison when neither has agreed to hear the other's melody.\". Phân tích bẫy loại trừ: B: Sai lệch / Đảo cực chi tiết · C: Sai lệch / Đảo cực chi tiết · D: Sai lệch / Đảo cực chi tiết.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "B lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "C lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sectionId": "s3-leaflet_cloze",
+      "questionType": "leaflet_cloze",
+      "questionRange": [
+        19,
+        24
+      ],
+      "instruction": "Read the following passage and mark the letter A, B, C, or D on your answer sheet to indicate the correct word or phrase that best fits each of the numbered blanks from 19 to 24.",
+      "passageText": "Urban gardening has become a powerful movement for city dwellers seeking a deeper connection\n(19)_____ nature. Growing food in small spaces — whether on rooftops, balconies, or community plots —\nbrings both environmental and mental health benefits. (20)_____, it empowers residents to take meaningful\ncontrol over what they consume, reducing dependence on long supply chains.\nOur neighborhood initiative has recently launched a series of (21)_____ to help beginners get started.\nVolunteers provide tools, seeds, and hands-on training every Saturday morning. (22)_____ participant who\ncompletes the four-week programme will receive a certificate of achievement.\nConsistent effort is essential if you wish to (23)_____ a thriving garden over the long term. While the\ninitial setup can feel overwhelming, many growers report that the (24)_____ obstacles of the first season\nquickly give way to confidence and creativity.",
+      "questions": [
+        {
+          "num": 19,
+          "stem": "",
+          "options": [
+            "on",
+            "to",
+            "from",
+            "for"
+          ],
+          "answerIndex": 1,
+          "subSkill": "preposition",
+          "evidenceQuote": "Urban gardening has become a powerful movement for city dwellers seeking a deeper connection (19)_____ nature.",
+          "explanationVi": "Chọn B (to). Cụm giới từ cố định đi kèm danh từ hoặc tính/động từ ngay trước hoặc sau chỗ trống. Ngữ cảnh tại chỗ trống (19): \"Urban gardening has become a powerful movement for city dwellers seeking a deeper connection (19)_____ nature.\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy preposition",
+              "noteVi": "A (on) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy preposition",
+              "noteVi": "C (from) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy preposition",
+              "noteVi": "D (for) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 20,
+          "stem": "",
+          "options": [
+            "However",
+            "Although",
+            "In addition",
+            "Therefore"
+          ],
+          "answerIndex": 2,
+          "subSkill": "word_choice",
+          "evidenceQuote": "(20)_____, it empowers residents to take meaningful control over what they consume, reducing dependence on long supply chains.",
+          "explanationVi": "Chọn C (In addition). Đối chiếu sắc thái nghĩa của 4 từ cùng từ loại để chọn từ khớp nhất với chủ đề đoạn. Ngữ cảnh tại chỗ trống (20): \"(20)_____, it empowers residents to take meaningful control over what they consume, reducing dependence on long supply chains.\". Đối chiếu từ vựng: Nhiễu A (However): tuy nhiên | Nhiễu B (Although): mặc dù (nhượng bộ) | Nhiễu D (Therefore): do đó, vì vậy.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "A (However): tuy nhiên"
+            },
+            {
+              "idx": 1,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "B (Although): mặc dù (nhượng bộ)"
+            },
+            {
+              "idx": 3,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "D (Therefore): do đó, vì vậy"
+            }
+          ]
+        },
+        {
+          "num": 21,
+          "stem": "",
+          "options": [
+            "gardening practical workshops",
+            "practical gardening workshops",
+            "gardening workshops practical",
+            "workshops practical gardening"
+          ],
+          "answerIndex": 1,
+          "subSkill": "word_order_or_collocation",
+          "evidenceQuote": "Our neighborhood initiative has recently launched a series of (21)_____ to help beginners get started.",
+          "explanationVi": "Chọn B (practical gardening workshops). Áp dụng trật tự cụm danh từ / tính từ tự nhiên (OSASCOMP) và ngữ pháp câu. Ngữ cảnh tại chỗ trống (21): \"Our neighborhood initiative has recently launched a series of (21)_____ to help beginners get started.\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy word_order_or_collocation",
+              "noteVi": "A (gardening practical workshops) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy word_order_or_collocation",
+              "noteVi": "C (gardening workshops practical) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_order_or_collocation",
+              "noteVi": "D (workshops practical gardening) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 22,
+          "stem": "",
+          "options": [
+            "Many",
+            "Several",
+            "All",
+            "Every"
+          ],
+          "answerIndex": 3,
+          "subSkill": "articles_determiners",
+          "evidenceQuote": "(22)_____ participant who completes the four-week programme will receive a certificate of achievement.",
+          "explanationVi": "Chọn D (Every). Xét danh từ đếm được số ít/nhiều/xác định phía sau chỗ trống để chọn đúng mạo từ hoặc lượng từ. Ngữ cảnh tại chỗ trống (22): \"(22)_____ participant who completes the four-week programme will receive a certificate of achievement.\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy articles_determiners",
+              "noteVi": "A (Many) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy articles_determiners",
+              "noteVi": "B (Several) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy articles_determiners",
+              "noteVi": "C (All) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 23,
+          "stem": "",
+          "options": [
+            "establish",
+            "abandon",
+            "diminish",
+            "sustain"
+          ],
+          "answerIndex": 3,
+          "subSkill": "word_choice",
+          "evidenceQuote": "Consistent effort is essential if you wish to (23)_____ a thriving garden over the long term.",
+          "explanationVi": "Chọn D (sustain). Đối chiếu sắc thái nghĩa của 4 từ cùng từ loại để chọn từ khớp nhất với chủ đề đoạn. Ngữ cảnh tại chỗ trống (23): \"Consistent effort is essential if you wish to (23)_____ a thriving garden over the long term.\". Đối chiếu từ vựng: Nhiễu A (establish): thành lập doanh nghiệp chi nhánh.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "A (establish): thành lập doanh nghiệp chi nhánh"
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy word_choice",
+              "noteVi": "B (abandon) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy word_choice",
+              "noteVi": "C (diminish) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 24,
+          "stem": "",
+          "options": [
+            "predictable",
+            "daunting",
+            "permanent",
+            "trivial"
+          ],
+          "answerIndex": 1,
+          "subSkill": "word_choice",
+          "evidenceQuote": "While the initial setup can feel overwhelming, many growers report that the (24)_____ obstacles of the first season quickly give way to confidence and creativity.",
+          "explanationVi": "Chọn B (daunting). Đối chiếu sắc thái nghĩa của 4 từ cùng từ loại để chọn từ khớp nhất với chủ đề đoạn. Ngữ cảnh tại chỗ trống (24): \"While the initial setup can feel overwhelming, many growers report that the (24)_____ obstacles of the first season quickly give way to confidence and creativity.\". Đối chiếu từ vựng: Đúng B (daunting): làm nản lòng, đầy thử thách đáng ngại.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy word_choice",
+              "noteVi": "A (predictable) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy word_choice",
+              "noteVi": "C (permanent) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_choice",
+              "noteVi": "D (trivial) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sectionId": "s4-leaflet_cloze",
+      "questionType": "leaflet_cloze",
+      "questionRange": [
+        25,
+        30
+      ],
+      "instruction": "Read the following passage and mark the letter A, B, C, or D on your answer sheet to indicate the correct word or phrase that best fits each of the numbered blanks from 25 to 30.",
+      "passageText": "Vietnam’s Cultural Diversity Week 2025\nVietnam's Cultural Diversity Week 2025 has attracted a record (25)_____ of participating\ncommunities, making it the grandest edition in the event's history. Organizers expect it to be the most\nremarkable cultural (26)_____ the nation has ever seen.\nThe event's organizing committee, (27)_____ by the Ministry of Culture, Sports and Tourism, has\nprepared an exciting lineup of activities, including folk music concerts, traditional craft exhibitions, and\nculinary showcases. Indigenous artisans are among the (28)_____ contributors to this year's programme,\noffering visitors a rare glimpse into centuries-old traditions.\nSpanning from October 15th to October 22nd, the festival features over two hundred performances,\n(29)_____ are expected to attract both domestic and international audiences.\nOver the past decade, Vietnam's Cultural Diversity Week has helped the country (30)_____ its role as\na guardian of Southeast Asia's rich multicultural heritage.\n(Adapted from https://www.vietnamculture.vn)",
+      "questions": [
+        {
+          "num": 25,
+          "stem": "",
+          "options": [
+            "volume",
+            "number",
+            "amount",
+            "sum"
+          ],
+          "answerIndex": 1,
+          "subSkill": "word_choice",
+          "evidenceQuote": "Vietnam’s Cultural Diversity Week 2025 Vietnam's Cultural Diversity Week 2025 has attracted a record (25)_____ of participating communities, making it the grandest edition in the event's history.",
+          "explanationVi": "Chọn B (number). Đối chiếu sắc thái nghĩa của 4 từ cùng từ loại để chọn từ khớp nhất với chủ đề đoạn. Ngữ cảnh tại chỗ trống (25): \"Vietnam’s Cultural Diversity Week 2025 Vietnam's Cultural Diversity Week 2025 has attracted a record (25)_____ of participating communities, making it the grandest edition in the event's history.\". Đối chiếu từ vựng: Đúng B (number): số điện thoại, con số.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy word_choice",
+              "noteVi": "A (volume) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy word_choice",
+              "noteVi": "C (amount) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_choice",
+              "noteVi": "D (sum) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 26,
+          "stem": "",
+          "options": [
+            "celebrated",
+            "celebratory",
+            "celebrate",
+            "celebration"
+          ],
+          "answerIndex": 3,
+          "subSkill": "word_formation",
+          "evidenceQuote": "Organizers expect it to be the most remarkable cultural (26)_____ the nation has ever seen.",
+          "explanationVi": "Chọn D (celebration). Kiểm tra vị trí cấu trúc (sau mạo từ/tính từ cần danh từ, trước danh từ cần tính từ, bổ nghĩa động từ cần trạng từ) để chia đúng từ loại. Ngữ cảnh tại chỗ trống (26): \"Organizers expect it to be the most remarkable cultural (26)_____ the nation has ever seen.\". Đối chiếu từ vựng: Nhiễu C (celebrate): tổ chức kỷ niệm chung vui.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy word_formation",
+              "noteVi": "A (celebrated) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy word_formation",
+              "noteVi": "B (celebratory) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "C (celebrate): tổ chức kỷ niệm chung vui"
+            }
+          ]
+        },
+        {
+          "num": 27,
+          "stem": "",
+          "options": [
+            "establishing",
+            "established",
+            "is establishing",
+            "has established"
+          ],
+          "answerIndex": 1,
+          "subSkill": "verb_tense_or_reduced",
+          "evidenceQuote": "The event's organizing committee, (27)_____ by the Ministry of Culture, Sports and Tourism, has prepared an exciting lineup of activities, including folk music concerts, traditional craft exhibitions, and culinary showcases.",
+          "explanationVi": "Chọn B (established). Xét thì động từ hoặc rút gọn mệnh đề quan hệ (V-ing chủ động / V-ed bị động / to-V mục đích). Ngữ cảnh tại chỗ trống (27): \"The event's organizing committee, (27)_____ by the Ministry of Culture, Sports and Tourism, has prepared an exciting lineup of activities, including folk music concerts, traditional craft exhibitions, and culinary showcases.\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy verb_tense_or_reduced",
+              "noteVi": "A (establishing) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy verb_tense_or_reduced",
+              "noteVi": "C (is establishing) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy verb_tense_or_reduced",
+              "noteVi": "D (has established) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 28,
+          "stem": "",
+          "options": [
+            "leading",
+            "rising",
+            "advancing",
+            "heading"
+          ],
+          "answerIndex": 0,
+          "subSkill": "verb_tense_or_reduced",
+          "evidenceQuote": "Indigenous artisans are among the (28)_____ contributors to this year's programme, offering visitors a rare glimpse into centuries-old traditions.",
+          "explanationVi": "Chọn A (leading). Xét thì động từ hoặc rút gọn mệnh đề quan hệ (V-ing chủ động / V-ed bị động / to-V mục đích). Ngữ cảnh tại chỗ trống (28): \"Indigenous artisans are among the (28)_____ contributors to this year's programme, offering visitors a rare glimpse into centuries-old traditions.\".",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Bẫy verb_tense_or_reduced",
+              "noteVi": "B (rising) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy verb_tense_or_reduced",
+              "noteVi": "C (advancing) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy verb_tense_or_reduced",
+              "noteVi": "D (heading) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 29,
+          "stem": "",
+          "options": [
+            "when",
+            "which",
+            "where",
+            "who"
+          ],
+          "answerIndex": 1,
+          "subSkill": "relative_pronoun",
+          "evidenceQuote": "Spanning from October 15th to October 22nd, the festival features over two hundred performances, (29)_____ are expected to attract both domestic and international audiences.",
+          "explanationVi": "Chọn B (which). Xét danh từ tiền ngữ đứng trước (chỉ người, vật, sở hữu hay trạng ngữ nơi chốn/thời gian) để chọn đại từ quan hệ. Ngữ cảnh tại chỗ trống (29): \"Spanning from October 15th to October 22nd, the festival features over two hundred performances, (29)_____ are expected to attract both domestic and international audiences.\". Đối chiếu từ vựng: Nhiễu D (who): ai, là người nào.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy relative_pronoun",
+              "noteVi": "A (when) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy relative_pronoun",
+              "noteVi": "C (where) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "D (who): ai, là người nào"
+            }
+          ]
+        },
+        {
+          "num": 30,
+          "stem": "",
+          "options": [
+            "take up",
+            "take in",
+            "take off",
+            "take on"
+          ],
+          "answerIndex": 3,
+          "subSkill": "phrasal_or_collocation",
+          "evidenceQuote": "Over the past decade, Vietnam's Cultural Diversity Week has helped the country (30)_____ its role as a guardian of Southeast Asia's rich multicultural heritage.",
+          "explanationVi": "Chọn D (take on). Kiểm tra cụm động từ (phrasal verb) hoặc collocation cố định hợp ngữ cảnh. Ngữ cảnh tại chỗ trống (30): \"Over the past decade, Vietnam's Cultural Diversity Week has helped the country (30)_____ its role as a guardian of Southeast Asia's rich multicultural heritage.\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy phrasal_or_collocation",
+              "noteVi": "A (take up) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy phrasal_or_collocation",
+              "noteVi": "B (take in) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy phrasal_or_collocation",
+              "noteVi": "C (take off) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sectionId": "s5-information_filling",
+      "questionType": "information_filling",
+      "questionRange": [
+        31,
+        35
+      ],
+      "instruction": "Read the following passage and mark the letter A, B, C, or D on your answer sheet to indicate the correct word or phrase that best fits each of the numbered blanks from 31 to 35.",
+      "passageText": "(31)____ Across both wealthy and developing nations, the growing gap between those who possess\ndigital skills and those who do not, (32)____ is reshaping access to employment, education, and civic\nparticipation in profound ways. This unequal distribution of technological competence has led policymakers\nto question whether existing education systems are adequately equipping all members of society to thrive in\nan increasingly automated world.\nThe consequences of this divide, however, extend well beyond individual career prospects. Large\nsegments of the population, particularly low-income households and communities in remote areas, (33)_____\nrather than being empowered to participate meaningfully in the digital economy. Such structural and\nfinancial barriers often prevent these individuals from developing even the most basic digital competencies\nneeded for everyday life. (34)____. This growing disadvantage not only widens pre-existing socioeconomic\ngaps but also threatens the cohesion of communities that risk being left permanently behind. Bridging this\ndivide demands sustained public investment in digital infrastructure, affordable access to devices and\nconnectivity, and (35). Without a coordinated effort across government, industry, and civil society, the digital\nrevolution risks deepening inequality rather than alleviating it.",
+      "questions": [
+        {
+          "num": 31,
+          "stem": "",
+          "options": [
+            "Many governments have long struggled to bridge the digital divide and address persistent regional inequalities",
+            "Tech corporations face growing global scrutiny over the digital divide and access inequalities",
+            "Leading tech experts argue that the digital divide stems from significant hardware inequalities in schools",
+            "The digital divide remains a defining and widespread inequality across contemporary societies"
+          ],
+          "answerIndex": 3,
+          "subSkill": "clause_coherence",
+          "evidenceQuote": "(31)____ Across both wealthy and developing nations, the growing gap between those who possess digital skills and those who do not, (32)____ is reshaping access to employment, education, and civic participation in profound ways.",
+          "explanationVi": "Chọn D (The digital divide remains a defining and widespread inequality across contemporary societies). Chọn mệnh đề giữ nguyên chủ ngữ logic và nối mạch nguyên nhân – hệ quả trực tiếp với câu trước/sau chỗ trống. Ngữ cảnh tại chỗ trống (31): \"(31)____ Across both wealthy and developing nations, the growing gap between those who possess digital skills and those who do not, (32)____ is reshaping access to employment, education, and civic participation in profound ways.\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "A (Many governments have long struggled to bridge the digital divide and address persistent regional inequalities) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "B (Tech corporations face growing global scrutiny over the digital divide and access inequalities) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "C (Leading tech experts argue that the digital divide stems from significant hardware inequalities in schools) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 32,
+          "stem": "",
+          "options": [
+            "all of which place a disproportionate burden on rural schools and young learners",
+            "which continues to widen despite government pledges to expand broadband coverage",
+            "where high-tech hubs concentrate the best opportunities in wealthy urban districts",
+            "this gap is expected to narrow as mobile devices become more widely adopted"
+          ],
+          "answerIndex": 1,
+          "subSkill": "clause_coherence",
+          "evidenceQuote": "(31)____ Across both wealthy and developing nations, the growing gap between those who possess digital skills and those who do not, (32)____ is reshaping access to employment, education, and civic participation in profound ways.",
+          "explanationVi": "Chọn B (which continues to widen despite government pledges to expand broadband coverage). Chọn mệnh đề giữ nguyên chủ ngữ logic và nối mạch nguyên nhân – hệ quả trực tiếp với câu trước/sau chỗ trống. Ngữ cảnh tại chỗ trống (32): \"(31)____ Across both wealthy and developing nations, the growing gap between those who possess digital skills and those who do not, (32)____ is reshaping access to employment, education, and civic participation in profound ways.\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "A (all of which place a disproportionate burden on rural schools and young learners) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "C (where high-tech hubs concentrate the best opportunities in wealthy urban districts) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "D (this gap is expected to narrow as mobile devices become more widely adopted) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 33,
+          "stem": "",
+          "options": [
+            "being systematically excluded from the opportunities that digital literacy unlocks",
+            "are systematically excluded from the opportunities that digital literacy unlocks",
+            "local authorities have failed to provide them with adequate internet facilities nearby",
+            "having been excluded from the opportunities that technology often provides"
+          ],
+          "answerIndex": 1,
+          "subSkill": "clause_coherence",
+          "evidenceQuote": "Large segments of the population, particularly low-income households and communities in remote areas, (33)_____ rather than being empowered to participate meaningfully in the digital economy.",
+          "explanationVi": "Chọn B (are systematically excluded from the opportunities that digital literacy unlocks). Chọn mệnh đề giữ nguyên chủ ngữ logic và nối mạch nguyên nhân – hệ quả trực tiếp với câu trước/sau chỗ trống. Ngữ cảnh tại chỗ trống (33): \"Large segments of the population, particularly low-income households and communities in remote areas, (33)_____ rather than being empowered to participate meaningfully in the digital economy.\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "A (being systematically excluded from the opportunities that digital literacy unlocks) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "C (local authorities have failed to provide them with adequate internet facilities nearby) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "D (having been excluded from the opportunities that technology often provides) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 34,
+          "stem": "",
+          "options": [
+            "Recent figures reveal rural students are likely to lack a lot of digital skills due to cost and distance",
+            "Several municipal governments have introduced subsidies to improve digital access in underserved areas",
+            "Some volunteer organisations run mobile programmes to bring basic digital training to remote communities",
+            "Deteriorating connectivity in rural zones continues to raise serious concerns among non-government organisations"
+          ],
+          "answerIndex": 0,
+          "subSkill": "clause_coherence",
+          "evidenceQuote": "(31)____ Across both wealthy and developing nations, the growing gap between those who possess digital skills and those who do not, (32)____ is reshaping access to employment, education, and civic participation in profound ways.",
+          "explanationVi": "Chọn A (Recent figures reveal rural students are likely to lack a lot of digital skills due to cost and distance). Chọn mệnh đề giữ nguyên chủ ngữ logic và nối mạch nguyên nhân – hệ quả trực tiếp với câu trước/sau chỗ trống. Ngữ cảnh tại chỗ trống (34): \"(31)____ Across both wealthy and developing nations, the growing gap between those who possess digital skills and those who do not, (32)____ is reshaping access to employment, education, and civic participation in profound ways.\".",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "B (Several municipal governments have introduced subsidies to improve digital access in underserved areas) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "C (Some volunteer organisations run mobile programmes to bring basic digital training to remote communities) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "D (Deteriorating connectivity in rural zones continues to raise serious concerns among non-government organisations) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 35,
+          "stem": "",
+          "options": [
+            "the provision of inclusive digital literacy training and the elimination of barriers to online participation",
+            "to deliver digital literacy training and the removal of technical barriers to online services",
+            "because delivering digital literacy training helps remove technical barriers facing rural users",
+            "the provision of inclusive digital literacy training and to systematically eliminate barriers to online participation"
+          ],
+          "answerIndex": 0,
+          "subSkill": "adverbial_or_connector_clause",
+          "evidenceQuote": "Bridging this divide demands sustained public investment in digital infrastructure, affordable access to devices and connectivity, and (35).",
+          "explanationVi": "Chọn A (the provision of inclusive digital literacy training and the elimination of barriers to online participation). Xác định mệnh đề trạng ngữ chỉ điều kiện/nhượng bộ/thời gian nối mạch ý với câu liền kề. Ngữ cảnh tại chỗ trống (35): \"Bridging this divide demands sustained public investment in digital infrastructure, affordable access to devices and connectivity, and (35).\".",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Bẫy adverbial_or_connector_clause",
+              "noteVi": "B (to deliver digital literacy training and the removal of technical barriers to online services) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy adverbial_or_connector_clause",
+              "noteVi": "C (because delivering digital literacy training helps remove technical barriers facing rural users) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy adverbial_or_connector_clause",
+              "noteVi": "D (the provision of inclusive digital literacy training and to systematically eliminate barriers to online participation) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sectionId": "s6-arrangement",
+      "questionType": "arrangement",
+      "questionRange": [
+        36,
+        40
+      ],
+      "instruction": "Mark the letter A, B, C or D on your answer sheet to indicate the best arrangement of utterances or sentences to make a cohesive and coherent exchange or text in each of the following questions from 36",
+      "passageText": "",
+      "questions": [
+        {
+          "num": 36,
+          "stem": "a. Mary: That's fine! Enjoy your walk and your workout then.\nb. Mary: It's starting to rain. Do you want me to drive you to the train station?\nc. Tom: Thanks for the offer, but I have an umbrella and I'd prefer to walk to the gym first.",
+          "options": [
+            "b – a – c",
+            "b – c – a",
+            "a – c – b",
+            "a – b – c"
+          ],
+          "answerIndex": 1,
+          "subSkill": "dialogue_order",
+          "evidenceQuote": "",
+          "explanationVi": "Đáp án đúng là B (b – c – a). Câu 'b' đứng đầu vì có lời chào / câu hỏi mở đầu tự nhiên; nối tiếp theo c. (câu triển khai chi tiết mạch ý liền trước) → a. (câu triển khai chi tiết mạch ý liền trước). Loại các phương án mở bằng (a) vì không phù hợp làm câu dẫn đầu đoạn.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Đứt mạch liên kết",
+              "noteVi": "A đảo sai trật tự chuyển ý sau câu 'b'."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "C đặt 'a.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "D đặt 'a.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            }
+          ]
+        },
+        {
+          "num": 37,
+          "stem": "a. Jack: Uh, once you get used to making plans, you can balance everything without stress.\nb. Jose: You handle schoolwork well even with all your clubs; what's your secret to being organized?\nc. Jack: I plan my week every Sunday and write down my assignments.\nd. Jose: That's smart! I often forget what to do because I have many tasks.\ne. Jose: I should start doing that! It sounds like a great way to avoid stress.",
+          "options": [
+            "b – c – a – d – e",
+            "b – d – c – a – e",
+            "b – c – d – a – e",
+            "c – b – d – a – e"
+          ],
+          "answerIndex": 2,
+          "subSkill": "dialogue_order",
+          "evidenceQuote": "",
+          "explanationVi": "Đáp án đúng là C (b – c – d – a – e). Câu 'b' đứng đầu vì có câu giới thiệu chủ đề / bối cảnh mở đầu; nối tiếp theo c. (câu triển khai chi tiết mạch ý liền trước) → d. (câu triển khai chi tiết mạch ý liền trước). Loại các phương án mở bằng (c) vì không phù hợp làm câu dẫn đầu đoạn.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Đứt mạch liên kết",
+              "noteVi": "A đảo sai trật tự chuyển ý sau câu 'b'."
+            },
+            {
+              "idx": 1,
+              "tag": "Đứt mạch liên kết",
+              "noteVi": "B đảo sai trật tự chuyển ý sau câu 'b'."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "D đặt 'c.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            }
+          ]
+        },
+        {
+          "num": 38,
+          "stem": "a. I dedicated a lot of time to organizing my presentation materials, hoping to make a strong impression on\nthe committee.\nb. The situation, however, turned out to be quite different when I met with unexpected technical difficulties\nduring my speech.\nc. This challenging experience was truly a great lesson that helped me build more resilience in my\nprofessional life.\nd. Accepting a position as a project coordinator at a leading firm motivated me to develop my leadership\nskills further.\ne. Rather than losing my confidence, I remained calm and adapted my approach to complete the task\nsuccessfully.",
+          "options": [
+            "c – a – e – d – b",
+            "c – b – e – a – d",
+            "d – b – e – c – a",
+            "d – a – b – e – c"
+          ],
+          "answerIndex": 3,
+          "subSkill": "paragraph_order",
+          "evidenceQuote": "",
+          "explanationVi": "Đáp án đúng là D (d – a – b – e – c). Câu 'd' đứng đầu vì có câu giới thiệu chủ đề / bối cảnh mở đầu; nối tiếp theo a. (câu triển khai chi tiết mạch ý liền trước) → b. (câu triển khai chi tiết mạch ý liền trước). Loại các phương án mở bằng (c) vì không phù hợp làm câu dẫn đầu đoạn.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "A đặt 'c.' lên đầu trong khi câu này mang cụm/đại từ hồi chỉ quy chiếu về danh từ vừa nêu."
+            },
+            {
+              "idx": 1,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "B đặt 'c.' lên đầu trong khi câu này mang cụm/đại từ hồi chỉ quy chiếu về danh từ vừa nêu."
+            },
+            {
+              "idx": 2,
+              "tag": "Đứt mạch liên kết",
+              "noteVi": "C đảo sai trật tự chuyển ý sau câu 'd'."
+            }
+          ]
+        },
+        {
+          "num": 39,
+          "stem": "Dear Valued Customer,\na. If you do not update your information, it may lead to temporary limits on using your online banking\nservices.\nb. To keep your access working, please update your contact information, especially your mobile number, in\nthe 'Profile' section before October 15th.\nc. We are writing to tell you about an important security improvement to our online banking system, starting\nnext month.\nd. We thank you for your help in keeping the highest level of security for your money transactions.\ne. This new part will add two-factor authentication for all logins, greatly increasing the protection of your\naccounts.\nYours sincerely,\nThe Customer Security Team",
+          "options": [
+            "a – c – b – e – d",
+            "c – b – e – a – d",
+            "e – c – b – a – d",
+            "c – e – b – a – d"
+          ],
+          "answerIndex": 3,
+          "subSkill": "paragraph_order",
+          "evidenceQuote": "",
+          "explanationVi": "Đáp án đúng là D (c – e – b – a – d). Câu 'c' đứng đầu vì có câu giới thiệu chủ đề / bối cảnh mở đầu; nối tiếp theo e. (cụm/đại từ hồi chỉ quy chiếu về danh từ vừa nêu) → b. (câu triển khai chi tiết mạch ý liền trước). Loại các phương án mở bằng (a, e) vì không phù hợp làm câu dẫn đầu đoạn.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "A đặt 'a.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            },
+            {
+              "idx": 1,
+              "tag": "Đứt mạch liên kết",
+              "noteVi": "B đảo sai trật tự chuyển ý sau câu 'c'."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "C đặt 'e.' lên đầu trong khi câu này mang cụm/đại từ hồi chỉ quy chiếu về danh từ vừa nêu."
+            }
+          ]
+        },
+        {
+          "num": 40,
+          "stem": "a. These wide-ranging developments illustrate a profound transformation of the district, turning it from a\ndeclining industrial zone into a prestigious and socially integrated urban core.\nb. This transition was further supported by the ecological restoration of the nearby waterfront, marked by the\nintroduction of long-lasting green corridors and recreational facilities.\nc. Historically forgotten sectors were greatly renovated, involving the large-scale demolition of old buildings\nfor luxury high-rise apartments.\nd. Concurrently, a significant expansion of the service sector emerged, most notably through the development\nof high-tech innovation hubs and large retail complexes on former industrial sites.\ne. Throughout the early 21st century, the outskirts of Aethelgard underwent a major transformation, signaling\na shift toward thorough modernization and renewed economic expansion.",
+          "options": [
+            "e – d – b – a – c",
+            "e – c – d – b – a",
+            "e – c – b – a – d",
+            "e – a – b – d – c"
+          ],
+          "answerIndex": 1,
+          "subSkill": "paragraph_order",
+          "evidenceQuote": "",
+          "explanationVi": "Đáp án đúng là B (e – c – d – b – a). Câu 'e' đứng đầu vì có câu giới thiệu chủ đề / bối cảnh mở đầu; nối tiếp theo c. (câu triển khai chi tiết mạch ý liền trước) → d. (câu triển khai chi tiết mạch ý liền trước). Các phương án còn lại làm đứt quy chiếu giữa câu trước và câu sau.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Đứt mạch liên kết",
+              "noteVi": "A đảo sai trật tự chuyển ý sau câu 'e'."
+            },
+            {
+              "idx": 2,
+              "tag": "Đứt mạch liên kết",
+              "noteVi": "C đảo sai trật tự chuyển ý sau câu 'e'."
+            },
+            {
+              "idx": 3,
+              "tag": "Đứt mạch liên kết",
+              "noteVi": "D đảo sai trật tự chuyển ý sau câu 'e'."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "pool": "mock"
+}

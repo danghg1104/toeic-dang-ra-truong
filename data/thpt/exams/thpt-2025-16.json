@@ -1,0 +1,1325 @@
+{
+  "examId": "thpt-2025-16",
+  "title": "Đề Chuẩn Cấu Trúc GDPT 2018 — Bộ Mẫu Số 07",
+  "year": 2025,
+  "sourceType": "de_chuan_2025",
+  "difficultyBand": "easy",
+  "durationMinutes": 50,
+  "totalQuestions": 40,
+  "fingerprint": "8d3939f577e1",
+  "sections": [
+    {
+      "sectionId": "s1-announcement_cloze",
+      "questionType": "announcement_cloze",
+      "questionRange": [
+        1,
+        6
+      ],
+      "instruction": "Read the following advertisement and mark the letter A, B, C or D on your answer sheet to indicate the option that best fits each of the numbered blanks from 1 to 6:",
+      "passageText": "DISCOVER HEALTHY EATING\nWant to eat better but don’t know where to start? Our healthy eating app (1)_____ you with recipes, meal\nplans, and shopping lists that are easy to follow. Whether you’re (2)_____ to lose weight, gain muscle, or just\nimprove your overall well-being, we’ve got you covered. You can customize your meals based on your dietary\npreferences, and all our recipes (3)_____ natural, whole foods. Start today and see how (4)_____ a few small\nchanges can make a big difference. Sign (5)_____ for free, and gain access to hundreds of healthy recipes.\nEating well has never been (6)_____!",
+      "questions": [
+        {
+          "num": 1,
+          "stem": "",
+          "options": [
+            "guides",
+            "guided",
+            "had guided",
+            "has guided"
+          ],
+          "answerIndex": 0,
+          "subSkill": "word_choice",
+          "evidenceQuote": "Our healthy eating app (1)_____ you with recipes, meal plans, and shopping lists that are easy to follow.",
+          "explanationVi": "Chọn A (guides). Đối chiếu sắc thái nghĩa của 4 từ cùng từ loại để chọn từ khớp nhất với chủ đề đoạn. Ngữ cảnh tại chỗ trống (1): \"Our healthy eating app (1)_____ you with recipes, meal plans, and shopping lists that are easy to follow.\". Đối chiếu từ vựng: Đúng A (guides): hướng dẫn chỉ dẫn thao tác.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Bẫy word_choice",
+              "noteVi": "B (guided) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy word_choice",
+              "noteVi": "C (had guided) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_choice",
+              "noteVi": "D (has guided) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 2,
+          "stem": "",
+          "options": [
+            "teaching",
+            "being",
+            "kissing",
+            "hoping"
+          ],
+          "answerIndex": 3,
+          "subSkill": "verb_tense_or_reduced",
+          "evidenceQuote": "Whether you’re (2)_____ to lose weight, gain muscle, or just improve your overall well-being, we’ve got you covered.",
+          "explanationVi": "Chọn D (hoping). Xét thì động từ hoặc rút gọn mệnh đề quan hệ (V-ing chủ động / V-ed bị động / to-V mục đích). Ngữ cảnh tại chỗ trống (2): \"Whether you’re (2)_____ to lose weight, gain muscle, or just improve your overall well-being, we’ve got you covered.\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy verb_tense_or_reduced",
+              "noteVi": "A (teaching) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy verb_tense_or_reduced",
+              "noteVi": "B (being) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy verb_tense_or_reduced",
+              "noteVi": "C (kissing) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 3,
+          "stem": "",
+          "options": [
+            "uses",
+            "using",
+            "use",
+            "used"
+          ],
+          "answerIndex": 2,
+          "subSkill": "word_choice",
+          "evidenceQuote": "You can customize your meals based on your dietary preferences, and all our recipes (3)_____ natural, whole foods.",
+          "explanationVi": "Chọn C (use). Đối chiếu sắc thái nghĩa của 4 từ cùng từ loại để chọn từ khớp nhất với chủ đề đoạn. Ngữ cảnh tại chỗ trống (3): \"You can customize your meals based on your dietary preferences, and all our recipes (3)_____ natural, whole foods.\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy word_choice",
+              "noteVi": "A (uses) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy word_choice",
+              "noteVi": "B (using) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_choice",
+              "noteVi": "D (used) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 4,
+          "stem": "",
+          "options": [
+            "exciting",
+            "confusing",
+            "easy",
+            "difficult"
+          ],
+          "answerIndex": 2,
+          "subSkill": "word_choice",
+          "evidenceQuote": "Start today and see how (4)_____ a few small changes can make a big difference.",
+          "explanationVi": "Chọn C (easy). Đối chiếu sắc thái nghĩa của 4 từ cùng từ loại để chọn từ khớp nhất với chủ đề đoạn. Ngữ cảnh tại chỗ trống (4): \"Start today and see how (4)_____ a few small changes can make a big difference.\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy word_choice",
+              "noteVi": "A (exciting) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy word_choice",
+              "noteVi": "B (confusing) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_choice",
+              "noteVi": "D (difficult) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 5,
+          "stem": "",
+          "options": [
+            "off",
+            "with",
+            "up",
+            "on"
+          ],
+          "answerIndex": 2,
+          "subSkill": "word_choice",
+          "evidenceQuote": "Sign (5)_____ for free, and gain access to hundreds of healthy recipes.",
+          "explanationVi": "Chọn C (up). Đối chiếu sắc thái nghĩa của 4 từ cùng từ loại để chọn từ khớp nhất với chủ đề đoạn. Ngữ cảnh tại chỗ trống (5): \"Sign (5)_____ for free, and gain access to hundreds of healthy recipes.\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy word_choice",
+              "noteVi": "A (off) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy word_choice",
+              "noteVi": "B (with) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_choice",
+              "noteVi": "D (on) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 6,
+          "stem": "",
+          "options": [
+            "simple",
+            "simplest",
+            "simpler",
+            "more simple"
+          ],
+          "answerIndex": 2,
+          "subSkill": "word_choice",
+          "evidenceQuote": "Eating well has never been (6)_____!",
+          "explanationVi": "Chọn C (simpler). Đối chiếu sắc thái nghĩa của 4 từ cùng từ loại để chọn từ khớp nhất với chủ đề đoạn. Ngữ cảnh tại chỗ trống (6): \"Eating well has never been (6)_____!\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy word_choice",
+              "noteVi": "A (simple) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy word_choice",
+              "noteVi": "B (simplest) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_choice",
+              "noteVi": "D (more simple) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sectionId": "s2-leaflet_cloze",
+      "questionType": "leaflet_cloze",
+      "questionRange": [
+        7,
+        12
+      ],
+      "instruction": "Read the following leaflet and mark the letter A, B, C or D on your answer sheet to indicate the option that bestfits each of the numbered blanks from 7 to 12.",
+      "passageText": "Stress Management Tips\nFeeling overwhelmed? Managing stress is crucial for maintaining both mental and physical health.\nStress Facts: Did you know that over 50% of people (7)_____ from high levels of stress? Chronic stress can\naffect your overall well-being and lead to fatigue.\nSteps to Manage Stress:\n● Practice deep breathing! This simple technique can (8)_____ calmness and lower anxiety.\n● Stay active! Exercise helps reduce stress by releasing endorphins and boosting (9)_____ mood.\n● Get organized! (10)_____ letting stress build up, manage your time and tasks effectively to (11)_____\nfeeling overwhelmed.\n● Seek support! Talk to friends or a counselor if you're feeling (12)_____ by stress.",
+      "questions": [
+        {
+          "num": 7,
+          "stem": "",
+          "options": [
+            "suffer",
+            "enjoy",
+            "recover",
+            "lower"
+          ],
+          "answerIndex": 0,
+          "subSkill": "word_choice",
+          "evidenceQuote": "Stress Facts: Did you know that over 50% of people (7)_____ from high levels of stress?",
+          "explanationVi": "Chọn A (suffer). Đối chiếu sắc thái nghĩa của 4 từ cùng từ loại để chọn từ khớp nhất với chủ đề đoạn. Ngữ cảnh tại chỗ trống (7): \"Stress Facts: Did you know that over 50% of people (7)_____ from high levels of stress?\". Đối chiếu từ vựng: Nhiễu B (enjoy): tận hưởng cuộc sống.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "B (enjoy): tận hưởng cuộc sống"
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy word_choice",
+              "noteVi": "C (recover) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_choice",
+              "noteVi": "D (lower) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 8,
+          "stem": "",
+          "options": [
+            "protect",
+            "promote",
+            "avoid",
+            "decrease"
+          ],
+          "answerIndex": 1,
+          "subSkill": "word_choice",
+          "evidenceQuote": "This simple technique can (8)_____ calmness and lower anxiety.",
+          "explanationVi": "Chọn B (promote). Đối chiếu sắc thái nghĩa của 4 từ cùng từ loại để chọn từ khớp nhất với chủ đề đoạn. Ngữ cảnh tại chỗ trống (8): \"This simple technique can (8)_____ calmness and lower anxiety.\". Đối chiếu từ vựng: Đúng B (promote): Thăng chức, cất nhắc (nhân sự); Đẩy mạnh, quảng bá (sản phẩm, dịch vụ); Thúc đẩy (tăng trưởng) | Nhiễu A (protect): bảo vệ.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "A (protect): bảo vệ"
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy word_choice",
+              "noteVi": "C (avoid) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_choice",
+              "noteVi": "D (decrease) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 9,
+          "stem": "",
+          "options": [
+            "overall",
+            "temporary",
+            "low",
+            "minimal"
+          ],
+          "answerIndex": 0,
+          "subSkill": "word_choice",
+          "evidenceQuote": "Exercise helps reduce stress by releasing endorphins and boosting (9)_____ mood.",
+          "explanationVi": "Chọn A (overall). Đối chiếu sắc thái nghĩa của 4 từ cùng từ loại để chọn từ khớp nhất với chủ đề đoạn. Ngữ cảnh tại chỗ trống (9): \"Exercise helps reduce stress by releasing endorphins and boosting (9)_____ mood.\".",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Bẫy word_choice",
+              "noteVi": "B (temporary) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy word_choice",
+              "noteVi": "C (low) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_choice",
+              "noteVi": "D (minimal) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 10,
+          "stem": "",
+          "options": [
+            "On account of",
+            "Despite",
+            "Instead of",
+            "Due to"
+          ],
+          "answerIndex": 2,
+          "subSkill": "phrasal_or_collocation",
+          "evidenceQuote": "(10)_____ letting stress build up, manage your time and tasks effectively to (11)_____ feeling overwhelmed.",
+          "explanationVi": "Chọn C (Instead of). Kiểm tra cụm động từ (phrasal verb) hoặc collocation cố định hợp ngữ cảnh. Ngữ cảnh tại chỗ trống (10): \"(10)_____ letting stress build up, manage your time and tasks effectively to (11)_____ feeling overwhelmed.\". Đối chiếu từ vựng: Nhiễu B (Despite): bất chấp, mặc cho (+ N/V-ing).",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy phrasal_or_collocation",
+              "noteVi": "A (On account of) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "B (Despite): bất chấp, mặc cho (+ N/V-ing)"
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy phrasal_or_collocation",
+              "noteVi": "D (Due to) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 11,
+          "stem": "",
+          "options": [
+            "avoid",
+            "beg",
+            "delay",
+            "postpone"
+          ],
+          "answerIndex": 0,
+          "subSkill": "word_choice",
+          "evidenceQuote": "(10)_____ letting stress build up, manage your time and tasks effectively to (11)_____ feeling overwhelmed.",
+          "explanationVi": "Chọn A (avoid). Đối chiếu sắc thái nghĩa của 4 từ cùng từ loại để chọn từ khớp nhất với chủ đề đoạn. Ngữ cảnh tại chỗ trống (11): \"(10)_____ letting stress build up, manage your time and tasks effectively to (11)_____ feeling overwhelmed.\". Đối chiếu từ vựng: Nhiễu C (delay): hoãn hoãn chuyến bay | Nhiễu D (postpone): Hoãn lại, dời lại sang một thời điểm sau đó (Động từ).",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Bẫy word_choice",
+              "noteVi": "B (beg) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "C (delay): hoãn hoãn chuyến bay"
+            },
+            {
+              "idx": 3,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "D (postpone): Hoãn lại, dời lại sang một thời điểm sau đó (Động từ)"
+            }
+          ]
+        },
+        {
+          "num": 12,
+          "stem": "",
+          "options": [
+            "defeated",
+            "distracted",
+            "relieved",
+            "relaxed"
+          ],
+          "answerIndex": 0,
+          "subSkill": "verb_tense_or_reduced",
+          "evidenceQuote": "Talk to friends or a counselor if you're feeling (12)_____ by stress.",
+          "explanationVi": "Chọn A (defeated). Xét thì động từ hoặc rút gọn mệnh đề quan hệ (V-ing chủ động / V-ed bị động / to-V mục đích). Ngữ cảnh tại chỗ trống (12): \"Talk to friends or a counselor if you're feeling (12)_____ by stress.\".",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Bẫy verb_tense_or_reduced",
+              "noteVi": "B (distracted) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy verb_tense_or_reduced",
+              "noteVi": "C (relieved) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy verb_tense_or_reduced",
+              "noteVi": "D (relaxed) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sectionId": "s3-arrangement",
+      "questionType": "arrangement",
+      "questionRange": [
+        13,
+        17
+      ],
+      "instruction": "Mark the letter A, B, C or D on your answer sheet to indicate the best arrangement of utterances or sentences to make a meaningful exchange or text in each of thefollowing questions from 13 to 17.",
+      "passageText": "",
+      "questions": [
+        {
+          "num": 13,
+          "stem": "a. James: Hi, Lily! I’ve been doing great, just got a new job recently.\nb. Lily: Hi, James! How have you been?\nc. Lily: Really? That’s awesome! What are you doing now?",
+          "options": [
+            "a-b-c",
+            "b-a-c",
+            "a-c-b",
+            "c-b-a"
+          ],
+          "answerIndex": 1,
+          "subSkill": "dialogue_order",
+          "evidenceQuote": "",
+          "explanationVi": "Đáp án đúng là B (b-a-c). Câu 'b' đứng đầu vì có lời chào / câu hỏi mở đầu tự nhiên; nối tiếp theo a. (câu triển khai chi tiết mạch ý liền trước) → c. (lời chào / câu hỏi mở đầu tự nhiên). Loại các phương án mở bằng (a, c) vì không phù hợp làm câu dẫn đầu đoạn.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "A đặt 'a.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "C đặt 'a.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "D đặt 'c.' lên đầu trong khi câu này mang lời chào / câu hỏi mở đầu tự nhiên."
+            }
+          ]
+        },
+        {
+          "num": 14,
+          "stem": "a. Tom: That’s a wonderful idea! Have you thought about what kind of pet you want?\nb. Jane: I’m thinking about adopting a pet.\nc. Tom: Dogs are great companions!\nd. Jane: Yes, I think they’ll fit perfectly with my lifestyle.\ne. Jane: I’m leaning towards adopting a dog.",
+          "options": [
+            "a-b-c-d-e",
+            "b-a-e-c-d.",
+            "a-d-c-b-e",
+            "a-b-d-c-e"
+          ],
+          "answerIndex": 1,
+          "subSkill": "dialogue_order",
+          "evidenceQuote": "",
+          "explanationVi": "Đáp án đúng là B (b-a-e-c-d.). Câu 'b' đứng đầu vì có câu giới thiệu chủ đề / bối cảnh mở đầu; nối tiếp theo a. (lời chào / câu hỏi mở đầu tự nhiên) → e. (câu triển khai chi tiết mạch ý liền trước). Loại các phương án mở bằng (a) vì không phù hợp làm câu dẫn đầu đoạn.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "A đặt 'a.' lên đầu trong khi câu này mang lời chào / câu hỏi mở đầu tự nhiên."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "C đặt 'a.' lên đầu trong khi câu này mang lời chào / câu hỏi mở đầu tự nhiên."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "D đặt 'a.' lên đầu trong khi câu này mang lời chào / câu hỏi mở đầu tự nhiên."
+            }
+          ]
+        },
+        {
+          "num": 15,
+          "stem": "Hi Alex,\na. I feel much more confident about presenting it now.\nb. I hope we can work together again in the future!\nc. Let me know if you’re available for another collaboration soon.\nd. Thanks so much for your help with the project last week.\ne. Your suggestions really improved the final outcome.\nBest,\nCatherine",
+          "options": [
+            "a-b-c-d-e",
+            "a-c-b-d-e",
+            "d-e-a-b-c.",
+            "a-d-b-c-e"
+          ],
+          "answerIndex": 2,
+          "subSkill": "paragraph_order",
+          "evidenceQuote": "",
+          "explanationVi": "Đáp án đúng là C (d-e-a-b-c.). Câu 'd' đứng đầu vì có câu giới thiệu chủ đề / bối cảnh mở đầu; nối tiếp theo e. (câu triển khai chi tiết mạch ý liền trước) → a. (câu triển khai chi tiết mạch ý liền trước). Loại các phương án mở bằng (a) vì không phù hợp làm câu dẫn đầu đoạn.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "A đặt 'a.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            },
+            {
+              "idx": 1,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "B đặt 'a.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "D đặt 'a.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            }
+          ]
+        },
+        {
+          "num": 16,
+          "stem": "a. I usually start by writing down the most important tasks in the morning.\nb. This helps me prioritize and avoid procrastination.\nc. Planning ahead is key to staying organized throughout the day.\nd. By doing so, I can ensure that I meet deadlines without feeling overwhelmed.\ne. It’s a habit that has made me more efficient at work and in life.",
+          "options": [
+            "a-b-c-d-e",
+            "a-d-b-c-e",
+            "c-a-b-d-e.",
+            "b-a-c-d-e"
+          ],
+          "answerIndex": 2,
+          "subSkill": "paragraph_order",
+          "evidenceQuote": "",
+          "explanationVi": "Đáp án đúng là C (c-a-b-d-e.). Câu 'c' đứng đầu vì có câu giới thiệu chủ đề / bối cảnh mở đầu; nối tiếp theo a. (câu triển khai chi tiết mạch ý liền trước) → b. (cụm/đại từ hồi chỉ quy chiếu về danh từ vừa nêu). Loại các phương án mở bằng (a, b) vì không phù hợp làm câu dẫn đầu đoạn.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "A đặt 'a.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            },
+            {
+              "idx": 1,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "B đặt 'a.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "D đặt 'b.' lên đầu trong khi câu này mang cụm/đại từ hồi chỉ quy chiếu về danh từ vừa nêu."
+            }
+          ]
+        },
+        {
+          "num": 17,
+          "stem": "a. The town recently installed new solar-powered streetlights.\nb. Residents have also expressed positive feedback about the brighter streets at night.\nc. Overall, it’s a great step towards sustainability.\nd. These lights are more energy-efficient and reduce the town’s electricity bill.\ne. The local government hopes this initiative will encourage other cities to follow suit.",
+          "options": [
+            "a-b-d-e-c",
+            "a-b-c-d-e",
+            "a-d-c-b-e",
+            "a-d-b-e-c."
+          ],
+          "answerIndex": 3,
+          "subSkill": "paragraph_order",
+          "evidenceQuote": "",
+          "explanationVi": "Đáp án đúng là D (a-d-b-e-c.). Câu 'a' đứng đầu vì có câu giới thiệu chủ đề / bối cảnh mở đầu; nối tiếp theo d. (cụm/đại từ hồi chỉ quy chiếu về danh từ vừa nêu) → b. (câu triển khai chi tiết mạch ý liền trước). Các phương án còn lại làm đứt quy chiếu giữa câu trước và câu sau.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Đứt mạch liên kết",
+              "noteVi": "A đảo sai trật tự chuyển ý sau câu 'a'."
+            },
+            {
+              "idx": 1,
+              "tag": "Đứt mạch liên kết",
+              "noteVi": "B đảo sai trật tự chuyển ý sau câu 'a'."
+            },
+            {
+              "idx": 2,
+              "tag": "Đứt mạch liên kết",
+              "noteVi": "C đảo sai trật tự chuyển ý sau câu 'a'."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sectionId": "s4-information_filling",
+      "questionType": "information_filling",
+      "questionRange": [
+        18,
+        22
+      ],
+      "instruction": "Read the following passage about language learning and mark the letter A, B, C, or D on your answer sheet to indicate the option that best fits each of the numbered blanks from 18 to 22.",
+      "passageText": "Learning a new language can be a transformative experience, opening doors to new cultures and\nperspectives. (18) _________. It enhances cognitive skills and increases career opportunities. The process of\nacquiring a new language also helps individuals understand and appreciate the nuances of different cultures.\n(19) _________. This cultural insight fosters empathy and broadens one’s worldview.\nOne of the most significant benefits of language learning is its impact on communication. (20) _________.\nLanguage learners can connect with people from diverse backgrounds, facilitating friendships and professional\nrelationships. This exchange of ideas enriches our lives and promotes a more inclusive society.\nTo succeed in language learning, consistency and practice are key. (21) _________. Engaging with native\nspeakers, consuming media in the target language, and practicing speaking can accelerate proficiency.\nLanguage learning is not just about memorizing vocabulary; it’s about immersing oneself in the language.\nFinally, sharing the knowledge gained through language learning can empower others. (22) _________. By\nteaching what we've learned, we contribute to a community of learners and foster a culture of understanding\nand collaboration.",
+      "questions": [
+        {
+          "num": 18,
+          "stem": "",
+          "options": [
+            "Language learning is often tedious.",
+            "Learning a language can be beneficial.",
+            "Only children can learn new languages.",
+            "Language skills are overrated."
+          ],
+          "answerIndex": 1,
+          "subSkill": "clause_coherence",
+          "evidenceQuote": "Learning a new language can be a transformative experience, opening doors to new cultures and perspectives.",
+          "explanationVi": "Chọn B (Learning a language can be beneficial.). Chọn mệnh đề giữ nguyên chủ ngữ logic và nối mạch nguyên nhân – hệ quả trực tiếp với câu trước/sau chỗ trống. Ngữ cảnh tại chỗ trống (18): \"Learning a new language can be a transformative experience, opening doors to new cultures and perspectives.\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "A (Language learning is often tedious.) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "C (Only children can learn new languages.) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "D (Language skills are overrated.) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 19,
+          "stem": "",
+          "options": [
+            "Understanding cultures is unnecessary.",
+            "Cultural knowledge can hinder communication.",
+            "Language learning promotes cultural understanding.",
+            "Culture is irrelevant to language learning."
+          ],
+          "answerIndex": 2,
+          "subSkill": "clause_coherence",
+          "evidenceQuote": "Learning a new language can be a transformative experience, opening doors to new cultures and perspectives.",
+          "explanationVi": "Chọn C (Language learning promotes cultural understanding.). Chọn mệnh đề giữ nguyên chủ ngữ logic và nối mạch nguyên nhân – hệ quả trực tiếp với câu trước/sau chỗ trống. Ngữ cảnh tại chỗ trống (19): \"Learning a new language can be a transformative experience, opening doors to new cultures and perspectives.\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "A (Understanding cultures is unnecessary.) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "B (Cultural knowledge can hinder communication.) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "D (Culture is irrelevant to language learning.) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 20,
+          "stem": "",
+          "options": [
+            "Language learning isolates individuals.",
+            "Communication skills are not affected by language learning.",
+            "Language learning can enhance interpersonal communication.",
+            "Learning a language is a solitary process."
+          ],
+          "answerIndex": 2,
+          "subSkill": "clause_coherence",
+          "evidenceQuote": "One of the most significant benefits of language learning is its impact on communication.",
+          "explanationVi": "Chọn C (Language learning can enhance interpersonal communication.). Chọn mệnh đề giữ nguyên chủ ngữ logic và nối mạch nguyên nhân – hệ quả trực tiếp với câu trước/sau chỗ trống. Ngữ cảnh tại chỗ trống (20): \"One of the most significant benefits of language learning is its impact on communication.\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "A (Language learning isolates individuals.) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "B (Communication skills are not affected by language learning.) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "D (Learning a language is a solitary process.) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 21,
+          "stem": "",
+          "options": [
+            "Consistent practice is essential for language learning.",
+            "Language learners should avoid native speakers.",
+            "Practicing in isolation is effective.",
+            "Memorizing vocabulary is the only requirement."
+          ],
+          "answerIndex": 0,
+          "subSkill": "clause_coherence",
+          "evidenceQuote": "To succeed in language learning, consistency and practice are key.",
+          "explanationVi": "Chọn A (Consistent practice is essential for language learning.). Chọn mệnh đề giữ nguyên chủ ngữ logic và nối mạch nguyên nhân – hệ quả trực tiếp với câu trước/sau chỗ trống. Ngữ cảnh tại chỗ trống (21): \"To succeed in language learning, consistency and practice are key.\".",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "B (Language learners should avoid native speakers.) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "C (Practicing in isolation is effective.) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "D (Memorizing vocabulary is the only requirement.) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 22,
+          "stem": "",
+          "options": [
+            "Sharing knowledge hinders language acquisition.",
+            "Teaching others can strengthen our own skills.",
+            "Language skills are only for personal use.",
+            "Only experts can share their knowledge."
+          ],
+          "answerIndex": 1,
+          "subSkill": "clause_coherence",
+          "evidenceQuote": "By teaching what we've learned, we contribute to a community of learners and foster a culture of understanding and collaboration.",
+          "explanationVi": "Chọn B (Teaching others can strengthen our own skills.). Chọn mệnh đề giữ nguyên chủ ngữ logic và nối mạch nguyên nhân – hệ quả trực tiếp với câu trước/sau chỗ trống. Ngữ cảnh tại chỗ trống (22): \"By teaching what we've learned, we contribute to a community of learners and foster a culture of understanding and collaboration.\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "A (Sharing knowledge hinders language acquisition.) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "C (Language skills are only for personal use.) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "D (Only experts can share their knowledge.) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sectionId": "s5-reading_8",
+      "questionType": "reading_8",
+      "questionRange": [
+        23,
+        30
+      ],
+      "instruction": "Read the following passage about green living and mark the letter A, B, C, or D on your answer sheet to indicate the best answer to each of the following questions from 23 to 30",
+      "passageText": "Green living refers to a lifestyle that promotes sustainability and environmental consciousness. This way of\nlife encourages individuals to make choices that reduce their carbon footprint and conserve natural resources.\nPractices such as recycling, using renewable energy sources, and reducing waste are fundamental aspects of\ngreen living. By adopting these practices, individuals can contribute to the preservation of the environment and\npromote a healthier planet for future generations.\n\nOne significant component of green living is the use of renewable energy sources. Solar, wind, and\nhydroelectric power are examples of renewable energy that can replace fossil fuels. Using renewable energy\nreduces greenhouse gas emissions and dependence on non-renewable resources. Additionally, renewable\nenergy sources are often more sustainable and have less impact on the environment.\nAnother important aspect of green living is sustainable consumption. This involves choosing products that\nare environmentally friendly and responsibly sourced. For example, buying locally produced food reduces the\ncarbon footprint associated with transportation. Moreover, opting for products made from recycled materials\nhelps conserve resources and reduce waste.\nGreen living also emphasizes the importance of conserving water and energy. Simple actions such as\nturning off lights when not in use, fixing leaks, and using energy-efficient appliances can significantly reduce\nenergy and water consumption. These practices not only benefit the environment but also save money on\nutility bills.\nEducation and awareness play a crucial role in promoting green living. By educating individuals about the\nbenefits of sustainable practices and how to implement them, communities can foster a culture of\nenvironmental responsibility. Awareness campaigns, workshops, and educational programs are effective ways\nto encourage people to adopt green living practices.",
+      "questions": [
+        {
+          "num": 23,
+          "stem": "Which of the following is NOT mentioned as a practice of green living?",
+          "options": [
+            "Recycling",
+            "Using renewable energy",
+            "Reducing waste",
+            "Driving more"
+          ],
+          "answerIndex": 3,
+          "subSkill": "negative_fact",
+          "evidenceQuote": "Practices such as recycling, using renewable energy sources, and reducing waste are fundamental aspects of green living.",
+          "explanationVi": "Đáp án đúng là D (Driving more). Dẫn chứng: \"Practices such as recycling, using renewable energy sources, and reducing waste are fundamental aspects of green living.\". Phân tích bẫy loại trừ: A: Thông tin xuất hiện trong đoạn văn · B: Có nhắc trong bài (bị loại vì đề hỏi NOT/EXCEPT) · C: Có nhắc trong bài (bị loại vì đề hỏi NOT/EXCEPT).",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Thông tin xuất hiện trong đoạn văn",
+              "noteVi": "A thuộc nhóm chi tiết có căn cứ trong bài đọc."
+            },
+            {
+              "idx": 1,
+              "tag": "Có nhắc trong bài (bị loại vì đề hỏi NOT/EXCEPT)",
+              "noteVi": "B chứa thông tin đã đề cập (using, renewable, energy) nên loại."
+            },
+            {
+              "idx": 2,
+              "tag": "Có nhắc trong bài (bị loại vì đề hỏi NOT/EXCEPT)",
+              "noteVi": "C chứa thông tin đã đề cập (reducing, waste) nên loại."
+            }
+          ]
+        },
+        {
+          "num": 24,
+          "stem": "The word \"renewable\" in paragraph 2 is closest in meaning to:",
+          "options": [
+            "finite",
+            "endless",
+            "temporary",
+            "limited"
+          ],
+          "answerIndex": 1,
+          "subSkill": "closest_meaning",
+          "evidenceQuote": "Practices such as recycling, using renewable energy sources, and reducing waste are fundamental aspects of green living.",
+          "explanationVi": "Đáp án đúng là B (endless). Từ gốc \"renewable\" (tái tạo được (năng lượng mặt trời). Câu gốc: \"Practices such as recycling, using renewable energy sources, and reducing waste are fundamental aspects of green living.\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Trái nghĩa / Lệch sắc thái",
+              "noteVi": "A (finite) không đồng nghĩa với \"renewable\" trong ngữ cảnh."
+            },
+            {
+              "idx": 2,
+              "tag": "Trái nghĩa / Lệch sắc thái",
+              "noteVi": "C (temporary) không đồng nghĩa với \"renewable\" trong ngữ cảnh."
+            },
+            {
+              "idx": 3,
+              "tag": "Trái nghĩa / Lệch sắc thái",
+              "noteVi": "D (limited) không đồng nghĩa với \"renewable\" trong ngữ cảnh."
+            }
+          ]
+        },
+        {
+          "num": 25,
+          "stem": "The word \" them\" in paragraph 5 refers to:",
+          "options": [
+            "sustainable practices",
+            "non-renewable resources",
+            "renewable energy sources",
+            "greenhouse gas emissions"
+          ],
+          "answerIndex": 0,
+          "subSkill": "reference",
+          "evidenceQuote": "By educating individuals about the benefits of sustainable practices and how to implement them, communities can foster a culture of environmental responsibility.",
+          "explanationVi": "Đáp án đúng là A (sustainable practices). Dẫn chứng: \"By educating individuals about the benefits of sustainable practices and how to implement them, communities can foster a culture of environmental responsibility.\". Phân tích bẫy loại trừ: B: Sai lệch / Đảo cực chi tiết · C: Sai lệch / Đảo cực chi tiết · D: Sai lệch / Đảo cực chi tiết.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "B lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "C lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 26,
+          "stem": "The word \"conserve\" in paragraph 3 could be best replaced by:",
+          "options": [
+            "save",
+            "waste",
+            "deplete",
+            "increase"
+          ],
+          "answerIndex": 0,
+          "subSkill": "closest_meaning",
+          "evidenceQuote": "This way of life encourages individuals to make choices that reduce their carbon footprint and conserve natural resources.",
+          "explanationVi": "Đáp án đúng là A (save). Từ gốc \"conserve\" (bảo tồn, tiết kiệm (nước, tài nguyên)) đồng nghĩa với A (save: lưu lại tập tin). Câu gốc: \"This way of life encourages individuals to make choices that reduce their carbon footprint and conserve natural resources.\".",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Trái nghĩa / Lệch sắc thái",
+              "noteVi": "B (waste): rác thải, lãng phí"
+            },
+            {
+              "idx": 2,
+              "tag": "Trái nghĩa / Lệch sắc thái",
+              "noteVi": "C (deplete): làm suy kiệt"
+            },
+            {
+              "idx": 3,
+              "tag": "Trái nghĩa / Lệch sắc thái",
+              "noteVi": "D (increase) không đồng nghĩa với \"conserve\" trong ngữ cảnh."
+            }
+          ]
+        },
+        {
+          "num": 27,
+          "stem": "Which of the following best paraphrases the underlined sentence in paragraph 4?",
+          "options": [
+            "Conserving water and energy is not important.",
+            "Simple actions can lead to significant reductions in consumption.",
+            "Turning off lights has no impact on energy consumption.",
+            "Fixing leaks is the only way to conserve water."
+          ],
+          "answerIndex": 1,
+          "subSkill": "paraphrase_sentence",
+          "evidenceQuote": "Another important aspect of green living is sustainable consumption.",
+          "explanationVi": "Đáp án đúng là B (Simple actions can lead to significant reductions in consumption.). Dẫn chứng: \"Another important aspect of green living is sustainable consumption.\". Phân tích bẫy loại trừ: A: Sai lệch / Đảo cực chi tiết · C: Sai lệch / Đảo cực chi tiết · D: Bẫy tuyệt đối hóa (Extreme).",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "A lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "C lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy tuyệt đối hóa (Extreme)",
+              "noteVi": "D dùng từ khẳng định tuyệt đối (only/always/never/all...) vượt mức đoạn văn."
+            }
+          ]
+        },
+        {
+          "num": 28,
+          "stem": "Which of the following is TRUE according to the passage?",
+          "options": [
+            "Renewable energy sources are less sustainable than fossil fuels.",
+            "Sustainable consumption involves choosing environmentally friendly products.",
+            "Green living does not emphasize water conservation.",
+            "Education has no role in promoting green living."
+          ],
+          "answerIndex": 1,
+          "subSkill": "detail_comprehension",
+          "evidenceQuote": "This involves choosing products that are environmentally friendly and responsibly sourced.",
+          "explanationVi": "Đáp án đúng là B (Sustainable consumption involves choosing environmentally friendly products.). Dẫn chứng: \"This involves choosing products that are environmentally friendly and responsibly sourced.\". Phân tích bẫy loại trừ: A: Sai lệch / Đảo cực chi tiết · C: Sai lệch / Đảo cực chi tiết · D: Sai lệch / Đảo cực chi tiết.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "A lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "C lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 29,
+          "stem": "In which paragraph does the writer mention the economic benefits of green living practices?",
+          "options": [
+            "Paragraph 1",
+            "Paragraph 2",
+            "Paragraph 3",
+            "Paragraph 4"
+          ],
+          "answerIndex": 3,
+          "subSkill": "detail_comprehension",
+          "evidenceQuote": "Practices such as recycling, using renewable energy sources, and reducing waste are fundamental aspects of green living.",
+          "explanationVi": "Đáp án đúng là D (Paragraph 4). Dẫn chứng: \"Practices such as recycling, using renewable energy sources, and reducing waste are fundamental aspects of green living.\". Phân tích bẫy loại trừ: A: Suy diễn ngoài phạm vi bài · B: Suy diễn ngoài phạm vi bài · C: Suy diễn ngoài phạm vi bài.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "A đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 1,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "B đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 2,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "C đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            }
+          ]
+        },
+        {
+          "num": 30,
+          "stem": "In which paragraph does the writer explore the role of education in green living?",
+          "options": [
+            "Paragraph 1",
+            "Paragraph 2",
+            "Paragraph 3",
+            "Paragraph 5"
+          ],
+          "answerIndex": 3,
+          "subSkill": "detail_comprehension",
+          "evidenceQuote": "Education and awareness play a crucial role in promoting green living.",
+          "explanationVi": "Đáp án đúng là D (Paragraph 5). Dẫn chứng: \"Education and awareness play a crucial role in promoting green living.\". Phân tích bẫy loại trừ: A: Suy diễn ngoài phạm vi bài · B: Suy diễn ngoài phạm vi bài · C: Suy diễn ngoài phạm vi bài.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "A đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 1,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "B đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 2,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "C đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sectionId": "s6-reading_10",
+      "questionType": "reading_10",
+      "questionRange": [
+        31,
+        40
+      ],
+      "instruction": "Read the following passage about the benefits and challenges of remote work and mark the letter A, B, C, or D on your answer sheet to indicate the best answer to each of the following questions from 31 to 40.",
+      "passageText": "[I] The rise of remote work has transformed the modern workplace, offering flexibility and a better work-\nlife balance for employees around the world (Bloom et al., 2015). [II] This trend, accelerated by technological\nadvancements and the COVID-19 pandemic, allows employees to work from home or any location with\ninternet access (Gajendran & Harrison, 2007). [III] While remote work provides numerous benefits, it also\npresents challenges that organizations and employees must address to remain productive and engaged. [IV]\nOne of the main benefits of remote work is increased flexibility. Employees can manage their time more\neffectively, which often leads to higher job satisfaction and reduced stress. Furthermore, remote work\neliminates the need for daily commutes, saving time and reducing transportation expenses. Many employees\nreport feeling more empowered to control their schedules, allowing them to better balance personal and\nprofessional responsibilities.\nHowever, remote work also comes with significant challenges. Isolation is a common issue, as employees\nmiss out on face-to-face interactions and team bonding, which are important for mental well-being and\ncollaboration. Studies have shown that prolonged isolation can lead to feelings of loneliness, reducing job\nsatisfaction and affecting mental health (Ozcelik & Barsade, 2018). Additionally, remote workers may struggle\nto maintain boundaries between work and personal life, leading to overwork and burnout.\nTo make remote work successful, companies need to implement strategies that support employee well-being\nand productivity. Providing tools for virtual collaboration, setting clear work-life boundaries, and encouraging\nregular team check-ins can help mitigate the challenges of remote work. By balancing flexibility with\nstructured support, organizations can create a sustainable remote work environment that benefits both\nemployers and employees (Larson & DeChurch, 2020).\n(Adapted from Remote Work and Employee Well-being by Bloom, Ozcelik, and others)",
+      "questions": [
+        {
+          "num": 31,
+          "stem": "Where in paragraph I does the following sentence best fit?\nRemote work has become more popular due to advancements in digital communication tools.",
+          "options": [
+            "[I]",
+            "[II]",
+            "[III]",
+            "[IV]"
+          ],
+          "answerIndex": 1,
+          "subSkill": "sentence_insertion",
+          "evidenceQuote": "[II] This trend, accelerated by technological advancements and the COVID-19 pandemic, allows employees to work from home or any location with internet access (Gajendran & Harrison, 2007).",
+          "explanationVi": "Đáp án đúng là B ([II]). Dẫn chứng: \"[II] This trend, accelerated by technological advancements and the COVID-19 pandemic, allows employees to work from home or any location with internet access (Gajendran & Harrison, 2007).\". Phân tích bẫy loại trừ: A: Suy diễn ngoài phạm vi bài · C: Suy diễn ngoài phạm vi bài · D: Suy diễn ngoài phạm vi bài.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "A đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 2,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "C đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 3,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "D đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            }
+          ]
+        },
+        {
+          "num": 32,
+          "stem": "The phrase \"work-life balance\" in paragraph 1 could be best replaced by ____.",
+          "options": [
+            "career advancement",
+            "professional success",
+            "equilibrium between work and personal life",
+            "job security"
+          ],
+          "answerIndex": 2,
+          "subSkill": "closest_meaning",
+          "evidenceQuote": "[I] The rise of remote work has transformed the modern workplace, offering flexibility and a better work- life balance for employees around the world (Bloom et al., 2015).",
+          "explanationVi": "Đáp án đúng là C (equilibrium between work and personal life). Từ gốc \"work-life balance\". Câu gốc: \"[I] The rise of remote work has transformed the modern workplace, offering flexibility and a better work- life balance for employees around the world (Bloom et al., 2015).\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Trái nghĩa / Lệch sắc thái",
+              "noteVi": "A (career advancement) không đồng nghĩa với \"work-life balance\" trong ngữ cảnh."
+            },
+            {
+              "idx": 1,
+              "tag": "Trái nghĩa / Lệch sắc thái",
+              "noteVi": "B (professional success) không đồng nghĩa với \"work-life balance\" trong ngữ cảnh."
+            },
+            {
+              "idx": 3,
+              "tag": "Trái nghĩa / Lệch sắc thái",
+              "noteVi": "D (job security) không đồng nghĩa với \"work-life balance\" trong ngữ cảnh."
+            }
+          ]
+        },
+        {
+          "num": 33,
+          "stem": "The word \"their\" in paragraph 2 refers to ____.",
+          "options": [
+            "employees",
+            "responsibilities",
+            "schedules",
+            "expenses"
+          ],
+          "answerIndex": 0,
+          "subSkill": "reference",
+          "evidenceQuote": "Employees can manage their time more effectively, which often leads to higher job satisfaction and reduced stress.",
+          "explanationVi": "Đáp án đúng là A (employees). Dẫn chứng: \"Employees can manage their time more effectively, which often leads to higher job satisfaction and reduced stress.\". Phân tích bẫy loại trừ: B: Suy diễn ngoài phạm vi bài · C: Suy diễn ngoài phạm vi bài · D: Suy diễn ngoài phạm vi bài.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "B đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 2,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "C đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 3,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "D đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            }
+          ]
+        },
+        {
+          "num": 34,
+          "stem": "According to paragraph 2, which of the following is NOT a benefit of remote work?",
+          "options": [
+            "Increased flexibility",
+            "Higher transportation costs",
+            "Improved work-life balance",
+            "Reduced stress"
+          ],
+          "answerIndex": 1,
+          "subSkill": "detail_comprehension",
+          "evidenceQuote": "One of the main benefits of remote work is increased flexibility.",
+          "explanationVi": "Đáp án đúng là B (Higher transportation costs). Dẫn chứng: \"One of the main benefits of remote work is increased flexibility.\". Phân tích bẫy loại trừ: A: Sai lệch / Đảo cực chi tiết · C: Suy diễn ngoài phạm vi bài · D: Sai lệch / Đảo cực chi tiết.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "A lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 2,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "C đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 35,
+          "stem": "Which of the following best summarizes paragraph 3?",
+          "options": [
+            "Remote work challenges employees with isolation and blurred boundaries, leading to potential overwork and mental health concerns.",
+            "The advantages of remote work significantly outweigh any challenges employees might face.",
+            "Isolation is easily managed by virtual collaboration tools in a remote work setting.",
+            "Remote work eliminates work-related stress and improves collaboration."
+          ],
+          "answerIndex": 0,
+          "subSkill": "main_idea_summary",
+          "evidenceQuote": "Additionally, remote workers may struggle to maintain boundaries between work and personal life, leading to overwork and burnout.",
+          "explanationVi": "Đáp án đúng là A (Remote work challenges employees with isolation and blurred boundaries, leading to potential overwork and mental health concerns.). Dẫn chứng: \"Additionally, remote workers may struggle to maintain boundaries between work and personal life, leading to overwork and burnout.\". Phân tích bẫy loại trừ: B: Sai lệch / Đảo cực chi tiết · C: Sai lệch / Đảo cực chi tiết · D: Sai lệch / Đảo cực chi tiết.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "B lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "C lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 36,
+          "stem": "The word \"mitigate\" in paragraph 4 is CLOSEST in meaning to ____.",
+          "options": [
+            "worsen",
+            "intensify",
+            "reduce",
+            "acknowledge"
+          ],
+          "answerIndex": 2,
+          "subSkill": "closest_meaning",
+          "evidenceQuote": "Providing tools for virtual collaboration, setting clear work-life boundaries, and encouraging regular team check-ins can help mitigate the challenges of remote work.",
+          "explanationVi": "Đáp án đúng là C (reduce). Từ gốc \"mitigate\" (làm giảm nhẹ, làm dịu bớt tác động tiêu cực) đồng nghĩa với C (reduce: cắt giảm bớt). Câu gốc: \"Providing tools for virtual collaboration, setting clear work-life boundaries, and encouraging regular team check-ins can help mitigate the challenges of remote work.\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Trái nghĩa / Lệch sắc thái",
+              "noteVi": "A (worsen) không đồng nghĩa với \"mitigate\" trong ngữ cảnh."
+            },
+            {
+              "idx": 1,
+              "tag": "Trái nghĩa / Lệch sắc thái",
+              "noteVi": "B (intensify) không đồng nghĩa với \"mitigate\" trong ngữ cảnh."
+            },
+            {
+              "idx": 3,
+              "tag": "Trái nghĩa / Lệch sắc thái",
+              "noteVi": "D (acknowledge) không đồng nghĩa với \"mitigate\" trong ngữ cảnh."
+            }
+          ]
+        },
+        {
+          "num": 37,
+          "stem": "Which of the following is TRUE according to the passage?",
+          "options": [
+            "Remote work reduces social interactions, which can lead to feelings of loneliness.",
+            "Daily commuting is essential for remote workers to maintain productivity.",
+            "Companies are not responsible for supporting remote employees' well-being.",
+            "Remote work always leads to overwork and burnout."
+          ],
+          "answerIndex": 0,
+          "subSkill": "detail_comprehension",
+          "evidenceQuote": "Studies have shown that prolonged isolation can lead to feelings of loneliness, reducing job satisfaction and affecting mental health (Ozcelik & Barsade, 2018).",
+          "explanationVi": "Đáp án đúng là A (Remote work reduces social interactions, which can lead to feelings of loneliness.). Dẫn chứng: \"Studies have shown that prolonged isolation can lead to feelings of loneliness, reducing job satisfaction and affecting mental health (Ozcelik & Barsade, 2018).\". Phân tích bẫy loại trừ: B: Sai lệch / Đảo cực chi tiết · C: Sai lệch / Đảo cực chi tiết · D: Bẫy tuyệt đối hóa (Extreme).",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "B lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "C lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy tuyệt đối hóa (Extreme)",
+              "noteVi": "D dùng từ khẳng định tuyệt đối (only/always/never/all...) vượt mức đoạn văn."
+            }
+          ]
+        },
+        {
+          "num": 38,
+          "stem": "Which of the following best paraphrases the underlined sentence in paragraph 4?",
+          "options": [
+            "Companies must avoid setting boundaries for employees' work-life balance.",
+            "Employers should support remote work by providing resources and encouraging a structured environment.",
+            "Employees need minimal guidance from companies to manage remote work challenges.",
+            "Employers should prevent remote employees from accessing collaboration tools."
+          ],
+          "answerIndex": 1,
+          "subSkill": "paraphrase_sentence",
+          "evidenceQuote": "By balancing flexibility with structured support, organizations can create a sustainable remote work environment that benefits both employers and employees (Larson & DeChurch, 2020).",
+          "explanationVi": "Đáp án đúng là B (Employers should support remote work by providing resources and encouraging a structured environment.). Dẫn chứng: \"By balancing flexibility with structured support, organizations can create a sustainable remote work environment that benefits both employers and employees (Larson & DeChurch, 2020).\". Phân tích bẫy loại trừ: A: Sai lệch / Đảo cực chi tiết · C: Sai lệch / Đảo cực chi tiết · D: Sai lệch / Đảo cực chi tiết.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "A lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "C lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 39,
+          "stem": "Which of the following can be inferred from the passage?",
+          "options": [
+            "Remote work completely eliminates the need for personal life boundaries.",
+            "The lack of face-to-face interaction is a minor issue in remote work.",
+            "Effective remote work requires a combination of flexibility and organizational support.",
+            "Remote work only benefits employees, not organizations."
+          ],
+          "answerIndex": 2,
+          "subSkill": "inference",
+          "evidenceQuote": "By balancing flexibility with structured support, organizations can create a sustainable remote work environment that benefits both employers and employees (Larson & DeChurch, 2020).",
+          "explanationVi": "Đáp án đúng là C (Effective remote work requires a combination of flexibility and organizational support.). Dẫn chứng: \"By balancing flexibility with structured support, organizations can create a sustainable remote work environment that benefits both employers and employees (Larson & DeChurch, 2020).\". Phân tích bẫy loại trừ: A: Bẫy tuyệt đối hóa (Extreme) · B: Sai lệch / Đảo cực chi tiết · D: Bẫy tuyệt đối hóa (Extreme).",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy tuyệt đối hóa (Extreme)",
+              "noteVi": "A dùng từ khẳng định tuyệt đối (only/always/never/all...) vượt mức đoạn văn."
+            },
+            {
+              "idx": 1,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "B lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy tuyệt đối hóa (Extreme)",
+              "noteVi": "D dùng từ khẳng định tuyệt đối (only/always/never/all...) vượt mức đoạn văn."
+            }
+          ]
+        },
+        {
+          "num": 40,
+          "stem": "Which of the following best summarizes the passage?",
+          "options": [
+            "Remote work offers flexibility and convenience but can cause isolation and work-life imbalance, which companies must address to ensure employee well-being.",
+            "Remote work requires employees to spend more time commuting to improve productivity.",
+            "Companies benefit from remote work as employees are more isolated and less engaged.",
+            "Remote work allows complete freedom for employees without any challenges."
+          ],
+          "answerIndex": 0,
+          "subSkill": "main_idea_summary",
+          "evidenceQuote": "To make remote work successful, companies need to implement strategies that support employee well-being and productivity.",
+          "explanationVi": "Đáp án đúng là A (Remote work offers flexibility and convenience but can cause isolation and work-life imbalance, which companies must address to ensure employee well-being.). Dẫn chứng: \"To make remote work successful, companies need to implement strategies that support employee well-being and productivity.\". Phân tích bẫy loại trừ: B: Sai lệch / Đảo cực chi tiết · C: Sai lệch / Đảo cực chi tiết · D: Bẫy tuyệt đối hóa (Extreme).",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "B lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "C lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy tuyệt đối hóa (Extreme)",
+              "noteVi": "D dùng từ khẳng định tuyệt đối (only/always/never/all...) vượt mức đoạn văn."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "pool": "drill"
+}

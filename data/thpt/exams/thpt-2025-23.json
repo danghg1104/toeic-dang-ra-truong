@@ -1,0 +1,1325 @@
+{
+  "examId": "thpt-2025-23",
+  "title": "Đề Chuẩn Cấu Trúc GDPT 2018 — Bộ Mẫu Số 14",
+  "year": 2025,
+  "sourceType": "de_chuan_2025",
+  "difficultyBand": "medium",
+  "durationMinutes": 50,
+  "totalQuestions": 40,
+  "fingerprint": "eda28d1f0960",
+  "sections": [
+    {
+      "sectionId": "s1-announcement_cloze",
+      "questionType": "announcement_cloze",
+      "questionRange": [
+        1,
+        6
+      ],
+      "instruction": "Read the following advertisement and mark the letter A, B, C or D on your answer sheet to indicate the option that best fits each of the numbered blanks from 1 to 6:",
+      "passageText": "PLAN YOUR NEXT VACATION\nDreaming of a perfect vacation? Look no further! Our travel agency offers (1) _____ vacation packages\ntailored to your needs. (2) _____ you want to relax on a tropical beach or experience a bustling city, we have\nthe perfect trip for you. Our packages include flights, accommodation, and guided tours to make sure you have\nan unforgettable experience. With our easy booking system, you can plan your dream vacation (3) _____ a few\n\nclicks. Don't miss out! Start planning today (4) _____ exclusive deals on top destinations. Vacations have\nnever been easier (5) _____! (6) _____ you have to do is to book now and explore the world with us.",
+      "questions": [
+        {
+          "num": 1,
+          "stem": "",
+          "options": [
+            "customizable",
+            "customary",
+            "customarily",
+            "customizing"
+          ],
+          "answerIndex": 0,
+          "subSkill": "word_formation",
+          "evidenceQuote": "Our travel agency offers (1) _____ vacation packages tailored to your needs.",
+          "explanationVi": "Chọn A (customizable). Kiểm tra vị trí cấu trúc (sau mạo từ/tính từ cần danh từ, trước danh từ cần tính từ, bổ nghĩa động từ cần trạng từ) để chia đúng từ loại. Ngữ cảnh tại chỗ trống (1): \"Our travel agency offers (1) _____ vacation packages tailored to your needs.\".",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Bẫy word_formation",
+              "noteVi": "B (customary) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy word_formation",
+              "noteVi": "C (customarily) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_formation",
+              "noteVi": "D (customizing) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 2,
+          "stem": "",
+          "options": [
+            "Unless",
+            "Whether",
+            "Regardless",
+            "Until"
+          ],
+          "answerIndex": 1,
+          "subSkill": "word_choice",
+          "evidenceQuote": "(2) _____ you want to relax on a tropical beach or experience a bustling city, we have the perfect trip for you.",
+          "explanationVi": "Chọn B (Whether). Đối chiếu sắc thái nghĩa của 4 từ cùng từ loại để chọn từ khớp nhất với chủ đề đoạn. Ngữ cảnh tại chỗ trống (2): \"(2) _____ you want to relax on a tropical beach or experience a bustling city, we have the perfect trip for you.\". Đối chiếu từ vựng: Nhiễu A (Unless): trừ khi (= if ... not) | Nhiễu D (Until): cho đến khi.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "A (Unless): trừ khi (= if ... not)"
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy word_choice",
+              "noteVi": "C (Regardless) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "D (Until): cho đến khi"
+            }
+          ]
+        },
+        {
+          "num": 3,
+          "stem": "",
+          "options": [
+            "on all",
+            "on just",
+            "in all",
+            "in just"
+          ],
+          "answerIndex": 3,
+          "subSkill": "word_choice",
+          "evidenceQuote": "With our easy booking system, you can plan your dream vacation (3) _____ a few clicks.",
+          "explanationVi": "Chọn D (in just). Đối chiếu sắc thái nghĩa của 4 từ cùng từ loại để chọn từ khớp nhất với chủ đề đoạn. Ngữ cảnh tại chỗ trống (3): \"With our easy booking system, you can plan your dream vacation (3) _____ a few clicks.\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy word_choice",
+              "noteVi": "A (on all) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy word_choice",
+              "noteVi": "B (on just) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy word_choice",
+              "noteVi": "C (in all) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 4,
+          "stem": "",
+          "options": [
+            "or you’ll get",
+            "and you’ll get",
+            "or to get",
+            "and to get"
+          ],
+          "answerIndex": 1,
+          "subSkill": "phrasal_or_collocation",
+          "evidenceQuote": "Start planning today (4) _____ exclusive deals on top destinations.",
+          "explanationVi": "Chọn B (and you’ll get). Kiểm tra cụm động từ (phrasal verb) hoặc collocation cố định hợp ngữ cảnh. Ngữ cảnh tại chỗ trống (4): \"Start planning today (4) _____ exclusive deals on top destinations.\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy phrasal_or_collocation",
+              "noteVi": "A (or you’ll get) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy phrasal_or_collocation",
+              "noteVi": "C (or to get) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy phrasal_or_collocation",
+              "noteVi": "D (and to get) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 5,
+          "stem": "",
+          "options": [
+            "and easier",
+            "or easier",
+            "but easier",
+            "so easier"
+          ],
+          "answerIndex": 0,
+          "subSkill": "word_choice",
+          "evidenceQuote": "Vacations have never been easier (5) _____!",
+          "explanationVi": "Chọn A (and easier). Đối chiếu sắc thái nghĩa của 4 từ cùng từ loại để chọn từ khớp nhất với chủ đề đoạn. Ngữ cảnh tại chỗ trống (5): \"Vacations have never been easier (5) _____!\".",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Bẫy word_choice",
+              "noteVi": "B (or easier) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy word_choice",
+              "noteVi": "C (but easier) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_choice",
+              "noteVi": "D (so easier) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 6,
+          "stem": "",
+          "options": [
+            "All which",
+            "All this",
+            "All that",
+            "All what"
+          ],
+          "answerIndex": 2,
+          "subSkill": "word_choice",
+          "evidenceQuote": "(6) _____ you have to do is to book now and explore the world with us.",
+          "explanationVi": "Chọn C (All that). Đối chiếu sắc thái nghĩa của 4 từ cùng từ loại để chọn từ khớp nhất với chủ đề đoạn. Ngữ cảnh tại chỗ trống (6): \"(6) _____ you have to do is to book now and explore the world with us.\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy word_choice",
+              "noteVi": "A (All which) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy word_choice",
+              "noteVi": "B (All this) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_choice",
+              "noteVi": "D (All what) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sectionId": "s2-leaflet_cloze",
+      "questionType": "leaflet_cloze",
+      "questionRange": [
+        7,
+        12
+      ],
+      "instruction": "Read the following leaflet and mark the letter A, B, C or D on your answer sheet to indicate the option that best fits each of the numbered blanks from 7 to 12.",
+      "passageText": "Improving Focus and Concentration\nWant to sharpen your focus and be more productive? These strategies can help you stay on track.\nChallenges: It's estimated that 60% of people struggle against distractions during the day, (7) _____ their\nability to concentrate on important tasks.\nProven Techniques:\n● Limit distractions! Turn off notifications and create (8) _____ work in.\n● Break tasks into smaller parts! This method helps maintain strong focus (8) _____ burnout.\n● Take regular breaks! (10) _____ working non-stop for hours, (11) _____ short breaks to recharge and refresh\nyour mental energy.\n● Get enough sleep! A well-rested mind is better able to focus (12) _____ daily tasks.",
+      "questions": [
+        {
+          "num": 7,
+          "stem": "",
+          "options": [
+            "which affecting",
+            "that affecting",
+            "which affects",
+            "that affects"
+          ],
+          "answerIndex": 2,
+          "subSkill": "word_choice",
+          "evidenceQuote": "Challenges: It's estimated that 60% of people struggle against distractions during the day, (7) _____ their ability to concentrate on important tasks.",
+          "explanationVi": "Chọn C (which affects). Đối chiếu sắc thái nghĩa của 4 từ cùng từ loại để chọn từ khớp nhất với chủ đề đoạn. Ngữ cảnh tại chỗ trống (7): \"Challenges: It's estimated that 60% of people struggle against distractions during the day, (7) _____ their ability to concentrate on important tasks.\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy word_choice",
+              "noteVi": "A (which affecting) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy word_choice",
+              "noteVi": "B (that affecting) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_choice",
+              "noteVi": "D (that affects) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 8,
+          "stem": "",
+          "options": [
+            "a quiet space for",
+            "a quiet space to",
+            "a quiet space and",
+            "a quiet space or"
+          ],
+          "answerIndex": 1,
+          "subSkill": "word_order_or_collocation",
+          "evidenceQuote": "Turn off notifications and create (8) _____ work in.",
+          "explanationVi": "Chọn B (a quiet space to). Áp dụng trật tự cụm danh từ / tính từ tự nhiên (OSASCOMP) và ngữ pháp câu. Ngữ cảnh tại chỗ trống (8): \"Turn off notifications and create (8) _____ work in.\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy word_order_or_collocation",
+              "noteVi": "A (a quiet space for) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy word_order_or_collocation",
+              "noteVi": "C (a quiet space and) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_order_or_collocation",
+              "noteVi": "D (a quiet space or) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 9,
+          "stem": "",
+          "options": [
+            "and prevent",
+            "and preventing",
+            "and prevented",
+            "and prevents"
+          ],
+          "answerIndex": 3,
+          "subSkill": "word_choice",
+          "evidenceQuote": "Improving Focus and Concentration Want to sharpen your focus and be more productive?",
+          "explanationVi": "Chọn D (and prevents). Đối chiếu sắc thái nghĩa của 4 từ cùng từ loại để chọn từ khớp nhất với chủ đề đoạn. Ngữ cảnh tại chỗ trống (9): \"Improving Focus and Concentration Want to sharpen your focus and be more productive?\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy word_choice",
+              "noteVi": "A (and prevent) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy word_choice",
+              "noteVi": "B (and preventing) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy word_choice",
+              "noteVi": "C (and prevented) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 10,
+          "stem": "",
+          "options": [
+            "Together with",
+            "Rather than",
+            "In spite of",
+            "Because of"
+          ],
+          "answerIndex": 1,
+          "subSkill": "phrasal_or_collocation",
+          "evidenceQuote": "(10) _____ working non-stop for hours, (11) _____ short breaks to recharge and refresh your mental energy.",
+          "explanationVi": "Chọn B (Rather than). Kiểm tra cụm động từ (phrasal verb) hoặc collocation cố định hợp ngữ cảnh. Ngữ cảnh tại chỗ trống (10): \"(10) _____ working non-stop for hours, (11) _____ short breaks to recharge and refresh your mental energy.\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy phrasal_or_collocation",
+              "noteVi": "A (Together with) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy phrasal_or_collocation",
+              "noteVi": "C (In spite of) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy phrasal_or_collocation",
+              "noteVi": "D (Because of) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 11,
+          "stem": "",
+          "options": [
+            "allow yourself",
+            "allow you",
+            "allow your",
+            "allow yours"
+          ],
+          "answerIndex": 0,
+          "subSkill": "word_choice",
+          "evidenceQuote": "(10) _____ working non-stop for hours, (11) _____ short breaks to recharge and refresh your mental energy.",
+          "explanationVi": "Chọn A (allow yourself). Đối chiếu sắc thái nghĩa của 4 từ cùng từ loại để chọn từ khớp nhất với chủ đề đoạn. Ngữ cảnh tại chỗ trống (11): \"(10) _____ working non-stop for hours, (11) _____ short breaks to recharge and refresh your mental energy.\".",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Bẫy word_choice",
+              "noteVi": "B (allow you) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy word_choice",
+              "noteVi": "C (allow your) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_choice",
+              "noteVi": "D (allow yours) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 12,
+          "stem": "",
+          "options": [
+            "to handling",
+            "and handling",
+            "and handle",
+            "and handles"
+          ],
+          "answerIndex": 2,
+          "subSkill": "word_choice",
+          "evidenceQuote": "A well-rested mind is better able to focus (12) _____ daily tasks.",
+          "explanationVi": "Chọn C (and handle). Đối chiếu sắc thái nghĩa của 4 từ cùng từ loại để chọn từ khớp nhất với chủ đề đoạn. Ngữ cảnh tại chỗ trống (12): \"A well-rested mind is better able to focus (12) _____ daily tasks.\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy word_choice",
+              "noteVi": "A (to handling) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy word_choice",
+              "noteVi": "B (and handling) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_choice",
+              "noteVi": "D (and handles) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sectionId": "s3-arrangement",
+      "questionType": "arrangement",
+      "questionRange": [
+        13,
+        17
+      ],
+      "instruction": "Mark the letter A, B, C or D on your answer sheet to indicate the best arrangement of utterances or sentences to make a meaningful exchange or text in each of the following questions from 13 to 17.",
+      "passageText": "",
+      "questions": [
+        {
+          "num": 13,
+          "stem": "a. John: Really? I’ve been meaning to watch it this weekend.\nb. John: Hey, Mike! Have you seen the new movie that came out last week?\nc. Mike: Hi, John! Yes, I saw it yesterday. It was incredible!",
+          "options": [
+            "a-b-c",
+            "b-c-a.",
+            "a-c-b",
+            "b-a-c"
+          ],
+          "answerIndex": 1,
+          "subSkill": "dialogue_order",
+          "evidenceQuote": "",
+          "explanationVi": "Đáp án đúng là B (b-c-a.). Câu 'b' đứng đầu vì có lời chào / câu hỏi mở đầu tự nhiên; nối tiếp theo c. (câu triển khai chi tiết mạch ý liền trước) → a. (câu triển khai chi tiết mạch ý liền trước). Loại các phương án mở bằng (a) vì không phù hợp làm câu dẫn đầu đoạn.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "A đặt 'a.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "C đặt 'a.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            },
+            {
+              "idx": 3,
+              "tag": "Đứt mạch liên kết",
+              "noteVi": "D đảo sai trật tự chuyển ý sau câu 'b'."
+            }
+          ]
+        },
+        {
+          "num": 14,
+          "stem": "a. Jake: That’s awesome! What kind of dishes are you learning?\nb. Sarah: I’m starting with simple recipes like pasta and soups.\nc. Sarah: I’ve been learning how to cook recently.\nd. Jake: That sounds delicious!\ne. Sarah: Yeah, it’s been fun experimenting with new ingredients.",
+          "options": [
+            "a-b-c-d-e",
+            "c-a-b-e-d",
+            "a-d-c-b-e",
+            "c-a-b-d-e."
+          ],
+          "answerIndex": 3,
+          "subSkill": "dialogue_order",
+          "evidenceQuote": "",
+          "explanationVi": "Đáp án đúng là D (c-a-b-d-e.). Câu 'c' đứng đầu vì có câu giới thiệu chủ đề / bối cảnh mở đầu; nối tiếp theo a. (lời chào / câu hỏi mở đầu tự nhiên) → b. (câu triển khai chi tiết mạch ý liền trước). Loại các phương án mở bằng (a) vì không phù hợp làm câu dẫn đầu đoạn.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "A đặt 'a.' lên đầu trong khi câu này mang lời chào / câu hỏi mở đầu tự nhiên."
+            },
+            {
+              "idx": 1,
+              "tag": "Đứt mạch liên kết",
+              "noteVi": "B đảo sai trật tự chuyển ý sau câu 'c'."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "C đặt 'a.' lên đầu trong khi câu này mang lời chào / câu hỏi mở đầu tự nhiên."
+            }
+          ]
+        },
+        {
+          "num": 15,
+          "stem": "Hi Claire,\na. It was such a fantastic read!\nb. I finished it in just a few days because I couldn’t put it down.\nc. I just wanted to thank you for recommending that book to me.\nd. Hope to chat soon.\ne. Let me know if you have any more suggestions like that!\nBest,\nLaura",
+          "options": [
+            "c-a-b-e-d.",
+            "a-c-b-d-e",
+            "a-b-d-c-e",
+            "c-a-d-b-e"
+          ],
+          "answerIndex": 0,
+          "subSkill": "paragraph_order",
+          "evidenceQuote": "",
+          "explanationVi": "Đáp án đúng là A (c-a-b-e-d.). Câu 'c' đứng đầu vì có câu giới thiệu chủ đề / bối cảnh mở đầu; nối tiếp theo a. (cụm/đại từ hồi chỉ quy chiếu về danh từ vừa nêu) → b. (câu triển khai chi tiết mạch ý liền trước). Loại các phương án mở bằng (a) vì không phù hợp làm câu dẫn đầu đoạn.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "B đặt 'a.' lên đầu trong khi câu này mang cụm/đại từ hồi chỉ quy chiếu về danh từ vừa nêu."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "C đặt 'a.' lên đầu trong khi câu này mang cụm/đại từ hồi chỉ quy chiếu về danh từ vừa nêu."
+            },
+            {
+              "idx": 3,
+              "tag": "Đứt mạch liên kết",
+              "noteVi": "D đảo sai trật tự chuyển ý sau câu 'c'."
+            }
+          ]
+        },
+        {
+          "num": 16,
+          "stem": "a. This simple habit has made a huge difference in how I feel.\nb. It’s a great way to stay focused and calm throughout the day.\nc. Practicing mindfulness has helped me reduce stress.\nd. I try to take at least 10 minutes every day to meditate.\ne. I highly recommend it to anyone looking to improve their mental well-being.",
+          "options": [
+            "c-d-b-a-e.",
+            "b-a-c-d-e",
+            "a-c-b-d-e",
+            "c-e-a-b-d"
+          ],
+          "answerIndex": 0,
+          "subSkill": "paragraph_order",
+          "evidenceQuote": "",
+          "explanationVi": "Đáp án đúng là A (c-d-b-a-e.). Câu 'c' đứng đầu vì có câu giới thiệu chủ đề / bối cảnh mở đầu; nối tiếp theo d. (câu triển khai chi tiết mạch ý liền trước) → b. (cụm/đại từ hồi chỉ quy chiếu về danh từ vừa nêu). Loại các phương án mở bằng (b, a) vì không phù hợp làm câu dẫn đầu đoạn.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "B đặt 'b.' lên đầu trong khi câu này mang cụm/đại từ hồi chỉ quy chiếu về danh từ vừa nêu."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "C đặt 'a.' lên đầu trong khi câu này mang cụm/đại từ hồi chỉ quy chiếu về danh từ vừa nêu."
+            },
+            {
+              "idx": 3,
+              "tag": "Đứt mạch liên kết",
+              "noteVi": "D đảo sai trật tự chuyển ý sau câu 'c'."
+            }
+          ]
+        },
+        {
+          "num": 17,
+          "stem": "a. Many residents have already signed up and started using the service.\nb. It’s a great step towards making the city greener and more sustainable.\nc. The city has launched a new bike-sharing program to reduce traffic congestion.\nd. People can now rent bikes from different stations around the city.\ne. This initiative aims to promote eco-friendly transportation.",
+          "options": [
+            "d-e-a-b-c",
+            "b-d-e-a-c",
+            "c-d-a-e-b.",
+            "a-b-d-c-e"
+          ],
+          "answerIndex": 2,
+          "subSkill": "paragraph_order",
+          "evidenceQuote": "",
+          "explanationVi": "Đáp án đúng là C (c-d-a-e-b.). Câu 'c' đứng đầu vì có câu giới thiệu chủ đề / bối cảnh mở đầu; nối tiếp theo d. (câu triển khai chi tiết mạch ý liền trước) → a. (câu triển khai chi tiết mạch ý liền trước). Loại các phương án mở bằng (d, b, a) vì không phù hợp làm câu dẫn đầu đoạn.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "A đặt 'd.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            },
+            {
+              "idx": 1,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "B đặt 'b.' lên đầu trong khi câu này mang cụm/đại từ hồi chỉ quy chiếu về danh từ vừa nêu."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "D đặt 'a.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sectionId": "s4-information_filling",
+      "questionType": "information_filling",
+      "questionRange": [
+        18,
+        22
+      ],
+      "instruction": "Read the following passage about urbanization and mark the letter A, B, C or D on your answer sheet to indicate the option that best fits each of the numbered blanks from 18 to 22.",
+      "passageText": "Urbanization, the process of increasing urban population and the expansion of urban areas, is a significant\nglobal trend. (18) _________. As more and more people migrate to cities in search of opportunities, urban\ncentres are growing at an unprecedented rate.\nUrbanization can bring numerous benefits, such as economic growth, cultural exchange, and access to\neducation and healthcare. (19) _________. Cities can serve as hubs of innovation, attracting talented\nindividuals and fostering creativity.\nHowever, rapid urbanization also presents challenges, including overcrowding, pollution, and social\ninequality. (20) _________. Inadequate infrastructure, such as transportation and sanitation systems, can strain\nurban resources.\nTo address these challenges, sustainable urban planning is essential. (21) _________. By creating green\nspaces, promoting public transportation, and investing in renewable energy, cities can reduce their\nenvironmental impact and improve the quality of life for their residents.\nUltimately, the success of urbanization depends on our ability to balance economic growth with social and\nenvironmental sustainability. (22) _________. By adopting sustainable practices and prioritizing the well-\nbeing of urban dwellers, we can shape cities that are both vibrant and resilient.",
+      "questions": [
+        {
+          "num": 18,
+          "stem": "",
+          "options": [
+            "However, urbanization can also lead to negative consequences.",
+            "Urbanization is a natural process that has been occurring for centuries.",
+            "Many people are moving from rural to urban areas.",
+            "Cities are becoming increasingly diverse."
+          ],
+          "answerIndex": 2,
+          "subSkill": "adverbial_or_connector_clause",
+          "evidenceQuote": "Urbanization, the process of increasing urban population and the expansion of urban areas, is a significant global trend.",
+          "explanationVi": "Chọn C (Many people are moving from rural to urban areas.). Xác định mệnh đề trạng ngữ chỉ điều kiện/nhượng bộ/thời gian nối mạch ý với câu liền kề. Ngữ cảnh tại chỗ trống (18): \"Urbanization, the process of increasing urban population and the expansion of urban areas, is a significant global trend.\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy adverbial_or_connector_clause",
+              "noteVi": "A (However, urbanization can also lead to negative consequences.) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy adverbial_or_connector_clause",
+              "noteVi": "B (Urbanization is a natural process that has been occurring for centuries.) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy adverbial_or_connector_clause",
+              "noteVi": "D (Cities are becoming increasingly diverse.) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 19,
+          "stem": "",
+          "options": [
+            "Cities can provide a wide range of opportunities for individuals.",
+            "Urbanization can lead to social isolation and loneliness.",
+            "Cities can be overcrowded and stressful.",
+            "Urbanization can contribute to climate change."
+          ],
+          "answerIndex": 0,
+          "subSkill": "clause_coherence",
+          "evidenceQuote": "As more and more people migrate to cities in search of opportunities, urban centres are growing at an unprecedented rate.",
+          "explanationVi": "Chọn A (Cities can provide a wide range of opportunities for individuals.). Chọn mệnh đề giữ nguyên chủ ngữ logic và nối mạch nguyên nhân – hệ quả trực tiếp với câu trước/sau chỗ trống. Ngữ cảnh tại chỗ trống (19): \"As more and more people migrate to cities in search of opportunities, urban centres are growing at an unprecedented rate.\".",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "B (Urbanization can lead to social isolation and loneliness.) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "C (Cities can be overcrowded and stressful.) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "D (Urbanization can contribute to climate change.) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 20,
+          "stem": "",
+          "options": [
+            "Urbanization can lead to increased economic inequality.",
+            "Cities are often centres of culture and innovation.",
+            "Urbanization can improve access to education and healthcare.",
+            "Urbanization can reduce poverty and inequality."
+          ],
+          "answerIndex": 0,
+          "subSkill": "clause_coherence",
+          "evidenceQuote": "Urbanization can bring numerous benefits, such as economic growth, cultural exchange, and access to education and healthcare.",
+          "explanationVi": "Chọn A (Urbanization can lead to increased economic inequality.). Chọn mệnh đề giữ nguyên chủ ngữ logic và nối mạch nguyên nhân – hệ quả trực tiếp với câu trước/sau chỗ trống. Ngữ cảnh tại chỗ trống (20): \"Urbanization can bring numerous benefits, such as economic growth, cultural exchange, and access to education and healthcare.\".",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "B (Cities are often centres of culture and innovation.) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "C (Urbanization can improve access to education and healthcare.) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "D (Urbanization can reduce poverty and inequality.) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 21,
+          "stem": "",
+          "options": [
+            "Urban planners should prioritize economic growth.",
+            "Cities should focus on attracting foreign investment.",
+            "Urban planners should consider the environmental and social impacts of development.",
+            "Cities should promote car ownership to improve mobility."
+          ],
+          "answerIndex": 2,
+          "subSkill": "clause_coherence",
+          "evidenceQuote": "Ultimately, the success of urbanization depends on our ability to balance economic growth with social and environmental sustainability.",
+          "explanationVi": "Chọn C (Urban planners should consider the environmental and social impacts of development.). Chọn mệnh đề giữ nguyên chủ ngữ logic và nối mạch nguyên nhân – hệ quả trực tiếp với câu trước/sau chỗ trống. Ngữ cảnh tại chỗ trống (21): \"Ultimately, the success of urbanization depends on our ability to balance economic growth with social and environmental sustainability.\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "A (Urban planners should prioritize economic growth.) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "B (Cities should focus on attracting foreign investment.) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "D (Cities should promote car ownership to improve mobility.) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 22,
+          "stem": "",
+          "options": [
+            "By embracing technology, cities can become more efficient and sustainable.",
+            "Cities should focus on attracting businesses and industries.",
+            "Urbanization is inevitable and should be embraced.",
+            "Cities should prioritize economic growth over environmental sustainability."
+          ],
+          "answerIndex": 0,
+          "subSkill": "clause_coherence",
+          "evidenceQuote": "By adopting sustainable practices and prioritizing the well- being of urban dwellers, we can shape cities that are both vibrant and resilient.",
+          "explanationVi": "Chọn A (By embracing technology, cities can become more efficient and sustainable.). Chọn mệnh đề giữ nguyên chủ ngữ logic và nối mạch nguyên nhân – hệ quả trực tiếp với câu trước/sau chỗ trống. Ngữ cảnh tại chỗ trống (22): \"By adopting sustainable practices and prioritizing the well- being of urban dwellers, we can shape cities that are both vibrant and resilient.\".",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "B (Cities should focus on attracting businesses and industries.) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "C (Urbanization is inevitable and should be embraced.) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "D (Cities should prioritize economic growth over environmental sustainability.) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sectionId": "s5-reading_8",
+      "questionType": "reading_8",
+      "questionRange": [
+        23,
+        30
+      ],
+      "instruction": "Read the following passage about artificial intelligence and mark the letter A, B, C, or D on your answer sheet to indicate the best answer to each of the following questions from 23 to 30.",
+      "passageText": "Artificial intelligence (AI) refers to the simulation of human intelligence in machines that are programmed\nto think and learn like humans. AI has become an integral part of modern technology, impacting various\nsectors such as healthcare, finance, education, and transportation. By analysing vast amounts of data, AI\nsystems can identify patterns, make decisions, and even predict future outcomes. These capabilities make AI a\npowerful tool for solving complex problems and improving efficiency.\nOne of the most significant applications of AI is in healthcare. AI algorithms can analyse medical data to\nassist in diagnosing diseases, recommending treatments, and predicting patient outcomes. This can lead to\nmore accurate diagnoses and personalized treatment plans, ultimately improving patient care. Additionally, AI -\npowered robots can perform surgeries with precision and consistency, reducing the risk of human error.\n\nIn the financial sector, AI is used for fraud detection, risk management, and algorithmic trading. By\nanalysing transaction patterns and identifying anomalies, AI systems can detect fraudulent activities in real-\ntime, protecting both consumers and financial institutions. AI also enables more effective risk management by\npredicting market trends and potential risks, allowing businesses to make informed decisions.\nEducation is another area where AI is making a significant impact. AI-powered educational tools can\nprovide personalized learning experiences, adapting to the needs and learning styles of individual students.\nThis can enhance student engagement and improve learning outcomes. Moreover, AI can automate\nadministrative tasks, allowing educators to focus more on teaching and less on paperwork.\nDespite its many benefits, AI also poses several challenges. Ethical concerns arise regarding data privacy,\nalgorithmic bias, and the potential for job displacement. As AI systems become more prevalent, it is crucial to\naddress these issues and ensure that AI is developed and implemented responsibly.",
+      "questions": [
+        {
+          "num": 23,
+          "stem": "Which of the following is NOT mentioned as a sector impacted by AI?",
+          "options": [
+            "Healthcare",
+            "Finance",
+            "Education",
+            "Agriculture"
+          ],
+          "answerIndex": 3,
+          "subSkill": "negative_fact",
+          "evidenceQuote": "AI has become an integral part of modern technology, impacting various sectors such as healthcare, finance, education, and transportation.",
+          "explanationVi": "Đáp án đúng là D (Agriculture). Dẫn chứng: \"AI has become an integral part of modern technology, impacting various sectors such as healthcare, finance, education, and transportation.\". Phân tích bẫy loại trừ: A: Thông tin xuất hiện trong đoạn văn · B: Thông tin xuất hiện trong đoạn văn · C: Thông tin xuất hiện trong đoạn văn.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Thông tin xuất hiện trong đoạn văn",
+              "noteVi": "A thuộc nhóm chi tiết có căn cứ trong bài đọc."
+            },
+            {
+              "idx": 1,
+              "tag": "Thông tin xuất hiện trong đoạn văn",
+              "noteVi": "B thuộc nhóm chi tiết có căn cứ trong bài đọc."
+            },
+            {
+              "idx": 2,
+              "tag": "Thông tin xuất hiện trong đoạn văn",
+              "noteVi": "C thuộc nhóm chi tiết có căn cứ trong bài đọc."
+            }
+          ]
+        },
+        {
+          "num": 24,
+          "stem": "The word \"integral\" in paragraph 1 is closest in meaning to:",
+          "options": [
+            "unnecessary",
+            "essential",
+            "optional",
+            "separate"
+          ],
+          "answerIndex": 1,
+          "subSkill": "closest_meaning",
+          "evidenceQuote": "AI has become an integral part of modern technology, impacting various sectors such as healthcare, finance, education, and transportation.",
+          "explanationVi": "Đáp án đúng là B (essential). Từ gốc \"integral\". Câu gốc: \"AI has become an integral part of modern technology, impacting various sectors such as healthcare, finance, education, and transportation.\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Trái nghĩa / Lệch sắc thái",
+              "noteVi": "A (unnecessary) không đồng nghĩa với \"integral\" trong ngữ cảnh."
+            },
+            {
+              "idx": 2,
+              "tag": "Trái nghĩa / Lệch sắc thái",
+              "noteVi": "C (optional) không đồng nghĩa với \"integral\" trong ngữ cảnh."
+            },
+            {
+              "idx": 3,
+              "tag": "Trái nghĩa / Lệch sắc thái",
+              "noteVi": "D (separate) không đồng nghĩa với \"integral\" trong ngữ cảnh."
+            }
+          ]
+        },
+        {
+          "num": 25,
+          "stem": "The word where\" in paragraph 2 refers to:",
+          "options": [
+            "medical data",
+            "education",
+            "healthcare",
+            "patient care"
+          ],
+          "answerIndex": 1,
+          "subSkill": "reference",
+          "evidenceQuote": "One of the most significant applications of AI is in healthcare.",
+          "explanationVi": "Đáp án đúng là B (education). Dẫn chứng: \"One of the most significant applications of AI is in healthcare.\". Phân tích bẫy loại trừ: A: Suy diễn ngoài phạm vi bài · C: Sai lệch / Đảo cực chi tiết · D: Suy diễn ngoài phạm vi bài.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "A đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "C lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "D đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            }
+          ]
+        },
+        {
+          "num": 26,
+          "stem": "The word \"anomalies\" in paragraph 3 could be best replaced by:",
+          "options": [
+            "errors",
+            "patterns",
+            "transactions",
+            "uncertainties"
+          ],
+          "answerIndex": 0,
+          "subSkill": "closest_meaning",
+          "evidenceQuote": "By analysing transaction patterns and identifying anomalies, AI systems can detect fraudulent activities in real- time, protecting both consumers and financial institutions.",
+          "explanationVi": "Đáp án đúng là A (errors). Từ gốc \"anomalies\". Câu gốc: \"By analysing transaction patterns and identifying anomalies, AI systems can detect fraudulent activities in real- time, protecting both consumers and financial institutions.\".",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Trái nghĩa / Lệch sắc thái",
+              "noteVi": "B (patterns) không đồng nghĩa với \"anomalies\" trong ngữ cảnh."
+            },
+            {
+              "idx": 2,
+              "tag": "Trái nghĩa / Lệch sắc thái",
+              "noteVi": "C (transactions): giao dịch tài chính thanh toán"
+            },
+            {
+              "idx": 3,
+              "tag": "Trái nghĩa / Lệch sắc thái",
+              "noteVi": "D (uncertainties) không đồng nghĩa với \"anomalies\" trong ngữ cảnh."
+            }
+          ]
+        },
+        {
+          "num": 27,
+          "stem": "Which of the following best paraphrases the underlined sentence in paragraph 4?",
+          "options": [
+            "AI in education is limited to administrative tasks.",
+            "AI tools provide the same learning experience for all students.",
+            "Personalized learning with AI adapts to individual student needs.",
+            "AI in education does not affect student engagement."
+          ],
+          "answerIndex": 2,
+          "subSkill": "paraphrase_sentence",
+          "evidenceQuote": "AI-powered educational tools can provide personalized learning experiences, adapting to the needs and learning styles of individual students.",
+          "explanationVi": "Đáp án đúng là C (Personalized learning with AI adapts to individual student needs.). Dẫn chứng: \"AI-powered educational tools can provide personalized learning experiences, adapting to the needs and learning styles of individual students.\". Phân tích bẫy loại trừ: A: Sai lệch / Đảo cực chi tiết · B: Bẫy tuyệt đối hóa (Extreme) · D: Sai lệch / Đảo cực chi tiết.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "A lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy tuyệt đối hóa (Extreme)",
+              "noteVi": "B dùng từ khẳng định tuyệt đối (only/always/never/all...) vượt mức đoạn văn."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 28,
+          "stem": "Which of the following is TRUE according to the passage?",
+          "options": [
+            "AI-powered robots are not used in surgeries.",
+            "AI can help detect fraudulent activities in real-time.",
+            "AI has no impact on risk management in finance.",
+            "AI is not beneficial in the education sector."
+          ],
+          "answerIndex": 1,
+          "subSkill": "detail_comprehension",
+          "evidenceQuote": "By analysing transaction patterns and identifying anomalies, AI systems can detect fraudulent activities in real- time, protecting both consumers and financial institutions.",
+          "explanationVi": "Đáp án đúng là B (AI can help detect fraudulent activities in real-time.). Dẫn chứng: \"By analysing transaction patterns and identifying anomalies, AI systems can detect fraudulent activities in real- time, protecting both consumers and financial institutions.\". Phân tích bẫy loại trừ: A: Sai lệch / Đảo cực chi tiết · C: Sai lệch / Đảo cực chi tiết · D: Sai lệch / Đảo cực chi tiết.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "A lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "C lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 29,
+          "stem": "In which paragraph does the writer mention ethical concerns related to AI?",
+          "options": [
+            "Paragraph 1",
+            "Paragraph 2",
+            "Paragraph 4",
+            "Paragraph 5"
+          ],
+          "answerIndex": 3,
+          "subSkill": "detail_comprehension",
+          "evidenceQuote": "Ethical concerns arise regarding data privacy, algorithmic bias, and the potential for job displacement.",
+          "explanationVi": "Đáp án đúng là D (Paragraph 5). Dẫn chứng: \"Ethical concerns arise regarding data privacy, algorithmic bias, and the potential for job displacement.\". Phân tích bẫy loại trừ: A: Suy diễn ngoài phạm vi bài · B: Suy diễn ngoài phạm vi bài · C: Suy diễn ngoài phạm vi bài.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "A đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 1,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "B đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 2,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "C đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            }
+          ]
+        },
+        {
+          "num": 30,
+          "stem": "In which paragraph does the writer explore the impact of AI on healthcare?",
+          "options": [
+            "Paragraph 1",
+            "Paragraph 2",
+            "Paragraph 3",
+            "Paragraph 4"
+          ],
+          "answerIndex": 1,
+          "subSkill": "detail_comprehension",
+          "evidenceQuote": "AI has become an integral part of modern technology, impacting various sectors such as healthcare, finance, education, and transportation.",
+          "explanationVi": "Đáp án đúng là B (Paragraph 2). Dẫn chứng: \"AI has become an integral part of modern technology, impacting various sectors such as healthcare, finance, education, and transportation.\". Phân tích bẫy loại trừ: A: Suy diễn ngoài phạm vi bài · C: Suy diễn ngoài phạm vi bài · D: Suy diễn ngoài phạm vi bài.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "A đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 2,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "C đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 3,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "D đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sectionId": "s6-reading_10",
+      "questionType": "reading_10",
+      "questionRange": [
+        31,
+        40
+      ],
+      "instruction": "Read the following passage about the benefits and limitations of renewable energy and mark the letter A, B, C, or D on your answer sheet to indicate the best answer to each of the following questions from 31 to 40.",
+      "passageText": "[I] Renewable energy sources, such as solar, wind, and hydroelectric power, have gained global popularity\nas a sustainable alternative to fossil fuels. [II] Unlike coal and oil, renewable energy generates electricity\nwithout releasing harmful emissions, making it a cleaner option for the environment (Jacobson et al., 2017).\n[III] However, despite the advantages of renewable energy, there are still notable challenges that need to be\naddressed for it to fully replace traditional energy sources (Ell Abban et al., 2014). [IV]\nOne major advantage of renewable energy is its sustainability. Renewable resources, unlike fossil fuels, are\nnaturally replenished and do not deplete over time. For instance, solar power harnesses energy from sunlight,\nwhich is virtually endless. In addition, renewable energy contributes to reducing greenhouse gas emissions,\nwhich helps combat climate change. Many countries are increasingly investing in renewable technologies to\ndecrease their carbon footprint and meet international climate goals.\nHowever, renewable energy has certain limitations. One significant issue is its intermittent nature; for\nexample, solar and wind power depend on weather conditions, making it difficult to generate a consistent\npower supply. This variability can disrupt the energy grid, which relies on a steady supply of electricity to meet\ndemand. Another challenge is the high initial cost of setting up renewable energy facilities. Although prices\nhave decreased in recent years, installing solar panels or wind turbines still requires substantial upfront\ninvestment (IRENA, 2019).\nDespite these challenges, advancements in technology are gradually making renewable energy more\nefficient and accessible. Improved energy storage systems, such as batteries, allow excess power generated\n\nduring favourable conditions to be stored and used later, ensuring a more reliable energy supply. As\ntechnology and infrastructure improve, renewable energy may eventually.",
+      "questions": [
+        {
+          "num": 31,
+          "stem": "Where in paragraph I does the following sentence best fit?\nThese sources of energy have numerous environmental and economic benefits.",
+          "options": [
+            "[I]",
+            "[II]",
+            "[III]",
+            "[IV]"
+          ],
+          "answerIndex": 1,
+          "subSkill": "sentence_insertion",
+          "evidenceQuote": "[II] Unlike coal and oil, renewable energy generates electricity without releasing harmful emissions, making it a cleaner option for the environment (Jacobson et al., 2017).",
+          "explanationVi": "Đáp án đúng là B ([II]). Dẫn chứng: \"[II] Unlike coal and oil, renewable energy generates electricity without releasing harmful emissions, making it a cleaner option for the environment (Jacobson et al., 2017).\". Phân tích bẫy loại trừ: A: Suy diễn ngoài phạm vi bài · C: Suy diễn ngoài phạm vi bài · D: Suy diễn ngoài phạm vi bài.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "A đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 2,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "C đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 3,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "D đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            }
+          ]
+        },
+        {
+          "num": 32,
+          "stem": "The phrase \"virtually endless\" in paragraph 2 could be best replaced by ____.",
+          "options": [
+            "limited",
+            "infinite",
+            "renewable",
+            "temporary"
+          ],
+          "answerIndex": 1,
+          "subSkill": "closest_meaning",
+          "evidenceQuote": "For instance, solar power harnesses energy from sunlight, which is virtually endless.",
+          "explanationVi": "Đáp án đúng là B (infinite). Từ gốc \"virtually endless\". Câu gốc: \"For instance, solar power harnesses energy from sunlight, which is virtually endless.\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Trái nghĩa / Lệch sắc thái",
+              "noteVi": "A (limited) không đồng nghĩa với \"virtually endless\" trong ngữ cảnh."
+            },
+            {
+              "idx": 2,
+              "tag": "Trái nghĩa / Lệch sắc thái",
+              "noteVi": "C (renewable): tái tạo được (năng lượng mặt trời"
+            },
+            {
+              "idx": 3,
+              "tag": "Trái nghĩa / Lệch sắc thái",
+              "noteVi": "D (temporary) không đồng nghĩa với \"virtually endless\" trong ngữ cảnh."
+            }
+          ]
+        },
+        {
+          "num": 33,
+          "stem": "The word \"it\" in paragraph 1 refers to ____.",
+          "options": [
+            "fossil fuels",
+            "the environment",
+            "renewable energy",
+            "electricity"
+          ],
+          "answerIndex": 2,
+          "subSkill": "reference",
+          "evidenceQuote": "[I] Renewable energy sources, such as solar, wind, and hydroelectric power, have gained global popularity as a sustainable alternative to fossil fuels.",
+          "explanationVi": "Đáp án đúng là C (renewable energy). Dẫn chứng: \"[I] Renewable energy sources, such as solar, wind, and hydroelectric power, have gained global popularity as a sustainable alternative to fossil fuels.\". Phân tích bẫy loại trừ: A: Sai lệch / Đảo cực chi tiết · B: Suy diễn ngoài phạm vi bài · D: Suy diễn ngoài phạm vi bài.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "A lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 1,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "B đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 3,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "D đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            }
+          ]
+        },
+        {
+          "num": 34,
+          "stem": "According to paragraph 2, which of the following is NOT an advantage of renewable energy?",
+          "options": [
+            "Reducing greenhouse gas emissions",
+            "Decreasing dependency on fossil fuels",
+            "Maintaining a steady energy supply",
+            "Contributing to climate change goals"
+          ],
+          "answerIndex": 2,
+          "subSkill": "detail_comprehension",
+          "evidenceQuote": "One major advantage of renewable energy is its sustainability.",
+          "explanationVi": "Đáp án đúng là C (Maintaining a steady energy supply). Dẫn chứng: \"One major advantage of renewable energy is its sustainability.\". Phân tích bẫy loại trừ: A: Sai lệch / Đảo cực chi tiết · B: Sai lệch / Đảo cực chi tiết · D: Sai lệch / Đảo cực chi tiết.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "A lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 1,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "B lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 35,
+          "stem": "Which of the following best summarizes paragraph 3?",
+          "options": [
+            "Renewable energy can fully replace fossil fuels without any major challenges.",
+            "Renewable energy is limited by inconsistent supply and high installation costs.",
+            "Renewable energy is currently too expensive to implement globally.",
+            "Renewable energy sources are reliable and cost-effective for all countries."
+          ],
+          "answerIndex": 1,
+          "subSkill": "main_idea_summary",
+          "evidenceQuote": "Another challenge is the high initial cost of setting up renewable energy facilities.",
+          "explanationVi": "Đáp án đúng là B (Renewable energy is limited by inconsistent supply and high installation costs.). Dẫn chứng: \"Another challenge is the high initial cost of setting up renewable energy facilities.\". Phân tích bẫy loại trừ: A: Bẫy tuyệt đối hóa (Extreme) · C: Sai lệch / Đảo cực chi tiết · D: Bẫy tuyệt đối hóa (Extreme).",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy tuyệt đối hóa (Extreme)",
+              "noteVi": "A dùng từ khẳng định tuyệt đối (only/always/never/all...) vượt mức đoạn văn."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "C lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy tuyệt đối hóa (Extreme)",
+              "noteVi": "D dùng từ khẳng định tuyệt đối (only/always/never/all...) vượt mức đoạn văn."
+            }
+          ]
+        },
+        {
+          "num": 36,
+          "stem": "The word \"intermittent\" in paragraph 3 is CLOSEST in meaning to ____.",
+          "options": [
+            "irregular",
+            "constant",
+            "continuous",
+            "beneficial"
+          ],
+          "answerIndex": 0,
+          "subSkill": "closest_meaning",
+          "evidenceQuote": "One significant issue is its intermittent nature; for example, solar and wind power depend on weather conditions, making it difficult to generate a consistent power supply.",
+          "explanationVi": "Đáp án đúng là A (irregular). Từ gốc \"intermittent\". Câu gốc: \"One significant issue is its intermittent nature; for example, solar and wind power depend on weather conditions, making it difficult to generate a consistent power supply.\".",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Trái nghĩa / Lệch sắc thái",
+              "noteVi": "B (constant) không đồng nghĩa với \"intermittent\" trong ngữ cảnh."
+            },
+            {
+              "idx": 2,
+              "tag": "Trái nghĩa / Lệch sắc thái",
+              "noteVi": "C (continuous): liên tục liền mạch không hề đứt đoạn ngắt quãng"
+            },
+            {
+              "idx": 3,
+              "tag": "Trái nghĩa / Lệch sắc thái",
+              "noteVi": "D (beneficial): có lợi, mang lại ích lợi"
+            }
+          ]
+        },
+        {
+          "num": 37,
+          "stem": "Which of the following is TRUE according to the passage?",
+          "options": [
+            "Renewable energy produces harmful emissions like fossil fuels.",
+            "Solar power is a reliable energy source regardless of weather conditions.",
+            "Renewable energy is increasingly viable thanks to technological advances.",
+            "Fossil fuels are a more sustainable energy source than renewable energy."
+          ],
+          "answerIndex": 2,
+          "subSkill": "detail_comprehension",
+          "evidenceQuote": "Many countries are increasingly investing in renewable technologies to decrease their carbon footprint and meet international climate goals.",
+          "explanationVi": "Đáp án đúng là C (Renewable energy is increasingly viable thanks to technological advances.). Dẫn chứng: \"Many countries are increasingly investing in renewable technologies to decrease their carbon footprint and meet international climate goals.\". Phân tích bẫy loại trừ: A: Sai lệch / Đảo cực chi tiết · B: Sai lệch / Đảo cực chi tiết · D: Sai lệch / Đảo cực chi tiết.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "A lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 1,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "B lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 38,
+          "stem": "Which of the following best paraphrases the underlined sentence in paragraph 4?",
+          "options": [
+            "Technology makes it harder to store energy produced during unfavorable conditions.",
+            "Technological improvements enhance the reliability and accessibility of renewable energy.",
+            "Technological advancements increase the cost and complexity of renewable energy.",
+            "Technology is not crucial for the global adoption of renewable energy."
+          ],
+          "answerIndex": 1,
+          "subSkill": "paraphrase_sentence",
+          "evidenceQuote": "Despite these challenges, advancements in technology are gradually making renewable energy more efficient and accessible.",
+          "explanationVi": "Đáp án đúng là B (Technological improvements enhance the reliability and accessibility of renewable energy.). Dẫn chứng: \"Despite these challenges, advancements in technology are gradually making renewable energy more efficient and accessible.\". Phân tích bẫy loại trừ: A: Sai lệch / Đảo cực chi tiết · C: Sai lệch / Đảo cực chi tiết · D: Sai lệch / Đảo cực chi tiết.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "A lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "C lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 39,
+          "stem": "Which of the following can be inferred from the passage?",
+          "options": [
+            "Fossil fuels will remain the primary energy source indefinitely.",
+            "Renewable energy is unlikely to become widely adopted due to its limitations.",
+            "With better storage solutions, renewable energy could become a consistent power source.",
+            "Renewable energy is currently more economical than fossil fuels for all applications."
+          ],
+          "answerIndex": 2,
+          "subSkill": "inference",
+          "evidenceQuote": "[I] Renewable energy sources, such as solar, wind, and hydroelectric power, have gained global popularity as a sustainable alternative to fossil fuels.",
+          "explanationVi": "Đáp án đúng là C (With better storage solutions, renewable energy could become a consistent power source.). Dẫn chứng: \"[I] Renewable energy sources, such as solar, wind, and hydroelectric power, have gained global popularity as a sustainable alternative to fossil fuels.\". Phân tích bẫy loại trừ: A: Sai lệch / Đảo cực chi tiết · B: Sai lệch / Đảo cực chi tiết · D: Bẫy tuyệt đối hóa (Extreme).",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "A lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 1,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "B lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy tuyệt đối hóa (Extreme)",
+              "noteVi": "D dùng từ khẳng định tuyệt đối (only/always/never/all...) vượt mức đoạn văn."
+            }
+          ]
+        },
+        {
+          "num": 40,
+          "stem": "Which of the following best summarizes the passage?",
+          "options": [
+            "Renewable energy is a sustainable alternative to fossil fuels with benefits for the environment, though it faces challenges like inconsistency and setup costs.",
+            "Renewable energy is replacing fossil fuels rapidly with no significant challenges.",
+            "Renewable energy sources are only useful in certain climates where resources are available.",
+            "The environmental impact of renewable energy is negligible, and it is readily available."
+          ],
+          "answerIndex": 0,
+          "subSkill": "main_idea_summary",
+          "evidenceQuote": "[I] Renewable energy sources, such as solar, wind, and hydroelectric power, have gained global popularity as a sustainable alternative to fossil fuels.",
+          "explanationVi": "Đáp án đúng là A (Renewable energy is a sustainable alternative to fossil fuels with benefits for the environment, though it faces challenges like inconsistency and setup costs.). Dẫn chứng: \"[I] Renewable energy sources, such as solar, wind, and hydroelectric power, have gained global popularity as a sustainable alternative to fossil fuels.\". Phân tích bẫy loại trừ: B: Sai lệch / Đảo cực chi tiết · C: Bẫy tuyệt đối hóa (Extreme) · D: Sai lệch / Đảo cực chi tiết.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "B lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy tuyệt đối hóa (Extreme)",
+              "noteVi": "C dùng từ khẳng định tuyệt đối (only/always/never/all...) vượt mức đoạn văn."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "pool": "drill"
+}

@@ -1,0 +1,137 @@
+                <!-- 1. NGÂN HÀNG ĐỘC LẬP THEO TỪNG PART -->
+                <div id="readingIndependentBankCard" class="bg-white/95 dark:bg-slate-900/95 rounded-2xl p-4 sm:p-5 border border-slate-200/80 dark:border-slate-800 shadow-2xs space-y-3.5">
+                    <div class="flex flex-wrap items-center justify-between gap-3">
+                        <div class="min-w-0">
+                            <div class="flex items-center gap-2">
+                                <h2 class="text-base font-bold text-slate-900 dark:text-white tracking-tight">Luyện Đọc Từng Part (Workstation 2 Cột)</h2>
+                                <span class="px-2 py-0.5 rounded-md bg-emerald-50 dark:bg-emerald-950/60 text-emerald-700 dark:text-emerald-300 text-[11px] font-semibold">104 câu</span>
+                            </div>
+                            <p class="text-xs text-slate-500 dark:text-slate-400 mt-0.5">Bám sát cấu trúc đề thi, bấm từ tra nghĩa nhanh và giải thích chi tiết từng phương án.</p>
+                        </div>
+                        <div class="flex items-center gap-1.5 shrink-0">
+                            <button type="button" onclick="switchTab('ngu-phap')" class="px-3 py-1.5 rounded-xl bg-slate-50 hover:bg-slate-100 dark:bg-slate-800 border border-slate-200/80 dark:border-slate-700 text-xs font-semibold text-slate-700 dark:text-slate-200 flex items-center gap-1.5 cursor-pointer">
+                                <i class="fa-solid fa-book-open text-blue-600 text-[11px]"></i>
+                                <span>Công thức Part 5</span>
+                            </button>
+                            <button type="button" onclick="switchTab('bay-de-thi'); if(window.TOEICTrapsEngine) window.TOEICTrapsEngine.selectPart('part5');" class="px-3 py-1.5 rounded-xl bg-slate-50 hover:bg-slate-100 dark:bg-slate-800 border border-slate-200/80 dark:border-slate-700 text-xs font-semibold text-slate-700 dark:text-slate-200 flex items-center gap-1.5 cursor-pointer">
+                                <i class="fa-solid fa-shield-halved text-rose-600 text-[11px]"></i>
+                                <span>Bẫy Part 5–7</span>
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="grid grid-cols-1 md:grid-cols-3 gap-3.5">
+                        <div class="rounded-xl bg-slate-50/70 dark:bg-slate-800/60 border border-slate-200/80 dark:border-slate-700 p-4 flex flex-col justify-between space-y-3">
+                            <div class="space-y-1.5">
+                                <div class="flex items-center justify-between">
+                                    <span class="text-[11px] font-bold text-blue-700 dark:text-blue-400 uppercase tracking-wider">Part 5 · Điền câu</span>
+                                    <span class="text-[11px] font-semibold text-slate-400">40 câu</span>
+                                </div>
+                                <h3 class="text-sm font-bold text-slate-900 dark:text-white">Incomplete Sentences</h3>
+                                <p class="text-xs text-slate-500 dark:text-slate-400 leading-relaxed">Từ loại, chia thì, liên từ, giới từ &amp; ngữ cảnh thương mại (20–25s/câu).</p>
+                            </div>
+                            <button data-reading-part="5" onclick="window.ToeicReadingWorkstation && window.ToeicReadingWorkstation.open({part:5,count:40,title:&quot;Reading Part 5 - 40 câu độc lập&quot;})" class="w-full px-3 py-2 rounded-xl bg-slate-900 hover:bg-slate-800 dark:bg-indigo-600 text-white text-xs font-semibold cursor-pointer transition">Luyện Part 5 →</button>
+                        </div>
+
+                        <div class="rounded-xl bg-slate-50/70 dark:bg-slate-800/60 border border-slate-200/80 dark:border-slate-700 p-4 flex flex-col justify-between space-y-3">
+                            <div class="space-y-1.5">
+                                <div class="flex items-center justify-between">
+                                    <span class="text-[11px] font-bold text-emerald-700 dark:text-emerald-400 uppercase tracking-wider">Part 6 · Điền đoạn</span>
+                                    <span class="text-[11px] font-semibold text-slate-400">16 câu</span>
+                                </div>
+                                <h3 class="text-sm font-bold text-slate-900 dark:text-white">Text Completion</h3>
+                                <p class="text-xs text-slate-500 dark:text-slate-400 leading-relaxed">Email, Thông báo, Memo &amp; chèn câu (8–10 phút/4 đoạn).</p>
+                            </div>
+                            <button data-reading-part="6" onclick="window.ToeicReadingWorkstation && window.ToeicReadingWorkstation.open({part:6,count:16,title:&quot;Reading Part 6 - 16 câu độc lập&quot;})" class="w-full px-3 py-2 rounded-xl bg-slate-900 hover:bg-slate-800 dark:bg-indigo-600 text-white text-xs font-semibold cursor-pointer transition">Luyện Part 6 →</button>
+                        </div>
+
+                        <div class="rounded-xl bg-slate-50/70 dark:bg-slate-800/60 border border-slate-200/80 dark:border-slate-700 p-4 flex flex-col justify-between space-y-3">
+                            <div class="space-y-1.5">
+                                <div class="flex items-center justify-between">
+                                    <span class="text-[11px] font-bold text-amber-700 dark:text-amber-400 uppercase tracking-wider">Part 7 · Đa đoạn</span>
+                                    <span class="text-[11px] font-semibold text-slate-400">48 câu</span>
+                                </div>
+                                <h3 class="text-sm font-bold text-slate-900 dark:text-white">Reading Comprehension</h3>
+                                <p class="text-xs text-slate-500 dark:text-slate-400 leading-relaxed">Đoạn đơn, đôi &amp; ba kèm kỹ năng Skimming/Paraphrasing.</p>
+                            </div>
+                            <button data-reading-part="7" onclick="window.ToeicReadingWorkstation && window.ToeicReadingWorkstation.open({part:7,count:48,title:&quot;Reading Part 7 - 48 câu độc lập&quot;})" class="w-full px-3 py-2 rounded-xl bg-slate-900 hover:bg-slate-800 dark:bg-indigo-600 text-white text-xs font-semibold cursor-pointer transition">Luyện Part 7 →</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 2. KHO 10 ĐỀ ĐỌC RC ETS 2026 CHÍNH THỨC (1,000 CÂU CÂU 101-200) -->
+                <div id="etsReadingQuickGridCard" class="rounded-[20px] p-5 sm:p-6 space-y-4">
+                    <div class="flex flex-wrap items-center justify-between gap-3">
+                        <div>
+                            <div class="flex items-center gap-2 mb-1">
+                                <span class="px-2.5 py-0.5 rounded-full bg-blue-50 dark:bg-blue-950/60 text-blue-700 dark:text-blue-300 border border-blue-200 dark:border-blue-800 text-[11px] font-extrabold uppercase">ETS 2026 Reading (RC)</span>
+                                <span class="text-xs font-semibold text-slate-500 dark:text-slate-400">10 Bộ đề × 100 câu (Câu 101–200 · 75 phút)</span>
+                            </div>
+                            <h2 class="text-lg font-extrabold text-slate-900 dark:text-white">Giải Đề Reading ETS 2026 Trọn Vẹn (100 Câu/Đề)</h2>
+                            <p class="text-xs text-slate-600 dark:text-slate-300">Vào thẳng phần Đọc (Part 5 + Part 6 + Part 7) của bất kỳ đề ETS 2026 nào để rèn phân bổ thời gian 75 phút phòng thi thật.</p>
+                        </div>
+                        <button type="button" onclick="switchTab('thi-thu')" class="os-btn-secondary px-3.5 py-2 rounded-xl text-xs font-bold cursor-pointer">
+                            Xem Full Test 200 câu ➔
+                        </button>
+                    </div>
+
+                    <div class="grid grid-cols-2 sm:grid-cols-5 gap-2.5">
+                        <button type="button" onclick="if(window.Ets2026Database) window.Ets2026Database.startPractice('full_rc', 1);" class="os-btn-secondary p-3 rounded-xl text-left space-y-1 cursor-pointer">
+                            <div class="text-xs font-extrabold text-slate-900 dark:text-white">ETS RC · Test 01</div>
+                            <div class="text-[11px] text-slate-500">100 câu · 75 phút</div>
+                        </button>
+                        <button type="button" onclick="if(window.Ets2026Database) window.Ets2026Database.startPractice('full_rc', 2);" class="os-btn-secondary p-3 rounded-xl text-left space-y-1 cursor-pointer">
+                            <div class="text-xs font-extrabold text-slate-900 dark:text-white">ETS RC · Test 02</div>
+                            <div class="text-[11px] text-slate-500">100 câu · 75 phút</div>
+                        </button>
+                        <button type="button" onclick="if(window.Ets2026Database) window.Ets2026Database.startPractice('full_rc', 3);" class="os-btn-secondary p-3 rounded-xl text-left space-y-1 cursor-pointer">
+                            <div class="text-xs font-extrabold text-slate-900 dark:text-white">ETS RC · Test 03</div>
+                            <div class="text-[11px] text-slate-500">100 câu · 75 phút</div>
+                        </button>
+                        <button type="button" onclick="if(window.Ets2026Database) window.Ets2026Database.startPractice('full_rc', 4);" class="os-btn-secondary p-3 rounded-xl text-left space-y-1 cursor-pointer">
+                            <div class="text-xs font-extrabold text-slate-900 dark:text-white">ETS RC · Test 04</div>
+                            <div class="text-[11px] text-slate-500">100 câu · 75 phút</div>
+                        </button>
+                        <button type="button" onclick="if(window.Ets2026Database) window.Ets2026Database.startPractice('full_rc', 5);" class="os-btn-secondary p-3 rounded-xl text-left space-y-1 cursor-pointer">
+                            <div class="text-xs font-extrabold text-slate-900 dark:text-white">ETS RC · Test 05</div>
+                            <div class="text-[11px] text-slate-500">100 câu · 75 phút</div>
+                        </button>
+                        <button type="button" onclick="if(window.Ets2026Database) window.Ets2026Database.startPractice('full_rc', 6);" class="os-btn-secondary p-3 rounded-xl text-left space-y-1 cursor-pointer">
+                            <div class="text-xs font-extrabold text-slate-900 dark:text-white">ETS RC · Test 06</div>
+                            <div class="text-[11px] text-slate-500">100 câu · 75 phút</div>
+                        </button>
+                        <button type="button" onclick="if(window.Ets2026Database) window.Ets2026Database.startPractice('full_rc', 7);" class="os-btn-secondary p-3 rounded-xl text-left space-y-1 cursor-pointer">
+                            <div class="text-xs font-extrabold text-slate-900 dark:text-white">ETS RC · Test 07</div>
+                            <div class="text-[11px] text-slate-500">100 câu · 75 phút</div>
+                        </button>
+                        <button type="button" onclick="if(window.Ets2026Database) window.Ets2026Database.startPractice('full_rc', 8);" class="os-btn-secondary p-3 rounded-xl text-left space-y-1 cursor-pointer">
+                            <div class="text-xs font-extrabold text-slate-900 dark:text-white">ETS RC · Test 08</div>
+                            <div class="text-[11px] text-slate-500">100 câu · 75 phút</div>
+                        </button>
+                        <button type="button" onclick="if(window.Ets2026Database) window.Ets2026Database.startPractice('full_rc', 9);" class="os-btn-secondary p-3 rounded-xl text-left space-y-1 cursor-pointer">
+                            <div class="text-xs font-extrabold text-slate-900 dark:text-white">ETS RC · Test 09</div>
+                            <div class="text-[11px] text-slate-500">100 câu · 75 phút</div>
+                        </button>
+                        <button type="button" onclick="if(window.Ets2026Database) window.Ets2026Database.startPractice('full_rc', 10);" class="os-btn-secondary p-3 rounded-xl text-left space-y-1 cursor-pointer">
+                            <div class="text-xs font-extrabold text-slate-900 dark:text-white">ETS RC · Test 10</div>
+                            <div class="text-[11px] text-slate-500">100 câu · 75 phút</div>
+                        </button>
+                    </div>
+
+                    <!-- 75-Minute Pace Strategy Strip -->
+                    <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 pt-2 border-t border-slate-100 dark:border-slate-800 text-xs">
+                        <div class="flex items-center gap-2.5 text-slate-600 dark:text-slate-300">
+                            <span class="w-6 h-6 rounded-lg bg-blue-50 dark:bg-slate-800 text-blue-700 dark:text-blue-400 font-extrabold flex items-center justify-center shrink-0">1</span>
+                            <span><strong>Phút 01–12 (Part 5):</strong> Chốt nhanh câu từ loại trong 15s, không sa lầy câu từ vựng lạ.</span>
+                        </div>
+                        <div class="flex items-center gap-2.5 text-slate-600 dark:text-slate-300">
+                            <span class="w-6 h-6 rounded-lg bg-emerald-50 dark:bg-slate-800 text-emerald-700 dark:text-emerald-400 font-extrabold flex items-center justify-center shrink-0">2</span>
+                            <span><strong>Phút 13–22 (Part 6):</strong> Đọc câu trước &amp; sau chỗ trống trước khi chọn câu điền đoạn.</span>
+                        </div>
+                        <div class="flex items-center gap-2.5 text-slate-600 dark:text-slate-300">
+                            <span class="w-6 h-6 rounded-lg bg-amber-50 dark:bg-slate-800 text-amber-700 dark:text-amber-400 font-extrabold flex items-center justify-center shrink-0">3</span>
+                            <span><strong>Phút 23–75 (Part 7):</strong> Dành trọn 53 phút cuối quét từ khóa câu hỏi trước khi đọc bài.</span>
+                        </div>
+                    </div>
+                </div>
+

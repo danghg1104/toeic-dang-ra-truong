@@ -1,0 +1,176 @@
+                
+                <!-- ZERO-FRICTION INSTANT FLASHCARD STUDIO (PHIÊN 10 TỪ · CHẠM HỌC NGAY) -->
+                <div id="vocabInstantCardWrap"></div>
+
+                <!-- Minimalist Mode & Filter Toolbar -->
+                <div class="bg-white/95 dark:bg-slate-900/95 rounded-2xl p-3.5 border border-slate-200/80 dark:border-slate-800 shadow-2xs space-y-2.5">
+                    <div class="flex flex-wrap items-center justify-between gap-2.5">
+                        <div class="bg-slate-100/90 dark:bg-slate-800/80 rounded-xl p-1 flex flex-wrap items-center gap-1">
+                            <button id="vocabTabCards" onclick="switchVocabSubMode('cards')" class="os-seg-btn is-active py-1.5 px-3 rounded-lg font-semibold text-xs flex items-center gap-1.5 cursor-pointer">
+                                <i class="fa-solid fa-layer-group text-[11px]"></i>
+                                <span>Học thẻ (164 bộ)</span>
+                            </button>
+                            <button id="vocabTabMatch" onclick="if(window.VocabularyEngine){ VocabularyEngine.navigateToMatch(); } else { switchVocabSubMode('match'); }" class="os-seg-btn py-1.5 px-3 rounded-lg font-semibold text-xs flex items-center gap-1.5 cursor-pointer">
+                                <i class="fa-solid fa-link text-[11px]"></i>
+                                <span>Ghép cụm từ</span>
+                            </button>
+                            <button id="vocabTabFamily" onclick="switchVocabSubMode('family')" class="os-seg-btn py-1.5 px-3 rounded-lg font-semibold text-xs flex items-center gap-1.5 cursor-pointer">
+                                <i class="fa-solid fa-sitemap text-[11px]"></i>
+                                <span>Họ từ &amp; Collocations</span>
+                            </button>
+                            <button id="vocabTabLearned" onclick="switchVocabSubMode('learned')" class="os-seg-btn py-1.5 px-3 rounded-lg font-semibold text-xs flex items-center gap-1.5 cursor-pointer">
+                                <i class="fa-solid fa-book text-[11px]"></i>
+                                <span>Đã học</span>
+                                <span id="learnedWordsBadge" class="px-1.5 py-0.5 rounded-md bg-slate-200/80 dark:bg-slate-700 text-[10px]">0</span>
+                            </button>
+                            <button id="vocabTabSaved" onclick="switchVocabSubMode('saved')" class="os-seg-btn py-1.5 px-3 rounded-lg font-semibold text-xs flex items-center gap-1.5 cursor-pointer">
+                                <i class="fa-regular fa-bookmark text-[11px]"></i>
+                                <span>Sổ tay</span>
+                                <span id="savedWordsBadge" class="px-1.5 py-0.5 rounded-md bg-slate-200/80 dark:bg-slate-700 text-[10px]">0</span>
+                            </button>
+                        </div>
+
+                        <button id="btnToggleAllVocabGroups" type="button" onclick="toggleAllVocabGroups()" class="px-3 py-1.5 rounded-xl bg-slate-50 hover:bg-slate-100 dark:bg-slate-800 border border-slate-200/80 dark:border-slate-700 text-xs font-semibold text-slate-600 dark:text-slate-300 cursor-pointer">
+                            Mở tất cả 12 nhóm
+                        </button>
+                    </div>
+
+                    <!-- Search + Compact Filters on 1 Clean Row -->
+                    <div id="vocabFilterBar" class="flex flex-wrap items-center justify-between gap-2 pt-1">
+                        <div class="relative flex-1 min-w-[200px] max-w-sm">
+                            <i class="fa-solid fa-magnifying-glass absolute left-3 top-1/2 -translate-y-1/2 text-slate-400 text-xs"></i>
+                            <input id="vocabSearchInput" name="vocab-topic-filter" oninput="this.dataset.userTyped='1'; renderAllVocabGroups()" type="search" autocomplete="off" data-lpignore="true" data-1p-ignore="true" readonly onfocus="this.removeAttribute('readonly')" placeholder="Tìm từ vựng hoặc tên bộ từ..." class="w-full pl-8 pr-3 py-1.5 rounded-xl bg-slate-50 dark:bg-slate-800 border border-slate-200/80 dark:border-slate-700 text-xs focus:outline-none focus:bg-white focus:border-slate-400">
+                        </div>
+
+                        <div class="flex flex-wrap items-center gap-1.5">
+                            <select id="vocabExamFilter" onchange="renderAllVocabGroups()" class="px-2.5 py-1.5 rounded-xl bg-slate-50 dark:bg-slate-800 border border-slate-200/80 dark:border-slate-700 text-xs font-semibold text-slate-700 dark:text-slate-200 focus:outline-none">
+                                <option value="ALL" selected>TOEIC &amp; CEFR (164 bộ)</option>
+                                <option value="TOEIC">Chỉ TOEIC</option>
+                                <option value="VSTEP">VSTEP &amp; Học thuật</option>
+                            </select>
+                            <select id="vocabCourseFilter" onchange="handleVocabCourseDropdownChange(this.value)" class="px-2.5 py-1.5 rounded-xl bg-slate-50 dark:bg-slate-800 border border-slate-200/80 dark:border-slate-700 text-xs font-semibold text-slate-700 dark:text-slate-200 focus:outline-none">
+                                <option value="ALL">Tất cả trình độ</option>
+                                <option value="tier_0_500">0–500: Căn bản</option>
+                                <option value="tier_600">600–750: Cốt lõi</option>
+                                <option value="tier_800">800+: Điểm cao</option>
+                            </select>
+                            <select id="vocabGroupFilter" onchange="renderAllVocabGroups()" class="px-2.5 py-1.5 rounded-xl bg-slate-50 dark:bg-slate-800 border border-slate-200/80 dark:border-slate-700 text-xs font-semibold text-slate-700 dark:text-slate-200 focus:outline-none">
+                                <option value="ALL">Tất cả 6 nhóm</option>
+                                <option value="Business & Workplace">Business &amp; Workplace</option>
+                                <option value="Personnel & HR">Personnel &amp; HR</option>
+                                <option value="Purchasing & Logistics">Purchasing &amp; Logistics</option>
+                                <option value="Finance & Accounting">Finance &amp; Accounting</option>
+                                <option value="Travel & Entertainment">Travel &amp; Entertainment</option>
+                                <option value="Health & VSTEP">Health &amp; Academic</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <!-- Slim Level Quick Filter Row -->
+                    <div id="vocabTierBarRow" class="flex flex-wrap items-center gap-1.5 pt-2 border-t border-slate-100 dark:border-slate-800">
+                        <span class="text-[11px] font-medium text-slate-400 mr-1">Phân tầng:</span>
+                        <button id="btnTierALL" onclick="setVocabLevelFilter('ALL', this)" class="vocab-tier-btn os-seg-btn is-active px-2.5 py-1 rounded-lg text-[11px] font-semibold cursor-pointer">
+                            Tất cả (56)
+                        </button>
+                        <button id="btnTier0500" onclick="setVocabLevelFilter('tier_0_500', this)" class="vocab-tier-btn os-seg-btn px-2.5 py-1 rounded-lg text-[11px] font-semibold cursor-pointer">
+                            0–500 Căn bản
+                        </button>
+                        <button id="btnTier600" onclick="setVocabLevelFilter('tier_600', this)" class="vocab-tier-btn os-seg-btn px-2.5 py-1 rounded-lg text-[11px] font-semibold cursor-pointer">
+                            600+ Cốt lõi
+                        </button>
+                        <button id="btnTier800" onclick="setVocabLevelFilter('tier_800', this)" class="vocab-tier-btn os-seg-btn px-2.5 py-1 rounded-lg text-[11px] font-semibold cursor-pointer">
+                            800+ Điểm cao
+                        </button>
+                    </div>
+                </div>
+
+                <!-- SUB-MODE 1: All Collapsible Vocabulary Deck Groups -->
+                <div id="vocabModeCardsContainer" class="space-y-3.5">
+                    <!-- Populated via JS renderAllVocabGroups() -->
+                </div>
+
+                <!-- SUB-MODE 2: Interactive Collocation Matching Game (Ghép cụm từ) -->
+                <div id="vocabModeMatchContainer" class="hidden glass-panel rounded-[24px] p-6 space-y-4">
+                    <div class="flex flex-wrap items-center justify-between gap-3">
+                        <div>
+                            <span class="px-2.5 py-0.5 rounded-full bg-cyan-100 text-cyan-800 text-xs font-bold">Trò chơi tương tác</span>
+                            <h2 class="text-[18px] font-extrabold text-slate-900 dark:text-white mt-1">Ghép cụm từ & Collocation TOEIC</h2>
+                            <p class="text-[12px] text-slate-500">Chọn 1 cụm từ tiếng Anh bên trái và ghép với nghĩa tiếng Việt tương ứng bên phải.</p>
+                        </div>
+                        <button onclick="initCollocationMatchGame()" class="px-4 py-2 rounded-xl bg-cyan-600 hover:bg-cyan-700 text-white text-xs font-bold flex items-center gap-1.5">
+                            <i class="fa-solid fa-rotate"></i> Đổi bộ từ mới
+                        </button>
+                    </div>
+                    <div id="collocationMatchBoard" class="grid grid-cols-1 md:grid-cols-2 gap-4 pt-2">
+                        <!-- Populated via JS -->
+                    </div>
+                </div>
+
+                <!-- SUB-MODE: Tra cứu Họ từ & Collocations (Word Family Explorer) -->
+                <div id="vocabModeFamilyContainer" class="hidden glass-panel rounded-[24px] p-6 space-y-4">
+                    <div class="flex flex-wrap items-center justify-between gap-3 border-b border-slate-100 dark:border-slate-800 pb-3">
+                        <div>
+                            <span class="px-2.5 py-0.5 rounded-full bg-sky-100 text-sky-800 text-xs font-bold">Word Family & Collocation Explorer</span>
+                            <h2 class="text-[18px] font-extrabold text-slate-900 dark:text-white mt-1">Bách khoa Họ từ (Word Family) & Collocations</h2>
+                            <p class="text-[12px] text-slate-500">Tra từ gốc bất kỳ để xem toàn bộ dạng Danh từ, Động từ, Tính từ, Trạng từ, Đồng nghĩa, Trái nghĩa và Cụm từ hay gặp trong TOEIC.</p>
+                        </div>
+                        <div class="flex items-center gap-2">
+                            <button onclick="switchTab('tu-dien')" class="px-4 py-2 rounded-xl bg-sky-600 hover:bg-sky-700 text-white text-xs font-bold flex items-center gap-1.5 shadow-sm transition">
+                                <i class="fa-solid fa-spell-check"></i> Mở Từ điển Anh - Việt
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="flex flex-wrap items-center gap-2">
+                        <input id="vocabFamilySearchInput" onkeydown="if(event.key==='Enter') renderVocabFamilySearch(this.value);" type="text" placeholder="Nhập từ gốc (VD: economic, require, contract, produce...)" class="flex-1 min-w-[220px] px-3.5 py-2.5 rounded-xl border border-sky-200 dark:bg-slate-800 text-xs font-bold text-slate-800 dark:text-white focus:outline-none focus:border-sky-500">
+                        <button onclick="renderVocabFamilySearch(document.getElementById('vocabFamilySearchInput').value)" class="px-4 py-2.5 rounded-xl bg-sky-600 hover:bg-sky-700 text-white text-xs font-bold transition">Khám phá họ từ</button>
+                    </div>
+
+                    <!-- Interactive Fast Word Selector Chips -->
+                    <div class="flex flex-wrap items-center gap-1.5 text-xs pt-1">
+                        <span class="text-slate-400 font-bold text-xs">Từ gốc tiêu biểu:</span>
+                        <button onclick="renderVocabFamilySearch('economic')" class="px-2.5 py-1 rounded-lg bg-sky-50 hover:bg-sky-100 text-sky-700 font-bold border border-sky-200">economic</button>
+                        <button onclick="renderVocabFamilySearch('require')" class="px-2.5 py-1 rounded-lg bg-sky-50 hover:bg-sky-100 text-sky-700 font-bold border border-sky-200">require</button>
+                        <button onclick="renderVocabFamilySearch('produce')" class="px-2.5 py-1 rounded-lg bg-sky-50 hover:bg-sky-100 text-sky-700 font-bold border border-sky-200">produce</button>
+                        <button onclick="renderVocabFamilySearch('contract')" class="px-2.5 py-1 rounded-lg bg-sky-50 hover:bg-sky-100 text-sky-700 font-bold border border-sky-200">contract</button>
+                        <button onclick="renderVocabFamilySearch('compete')" class="px-2.5 py-1 rounded-lg bg-sky-50 hover:bg-sky-100 text-sky-700 font-bold border border-sky-200">compete</button>
+                        <button onclick="renderVocabFamilySearch('apply')" class="px-2.5 py-1 rounded-lg bg-sky-50 hover:bg-sky-100 text-sky-700 font-bold border border-sky-200">apply</button>
+                        <button onclick="renderVocabFamilySearch('decide')" class="px-2.5 py-1 rounded-lg bg-sky-50 hover:bg-sky-100 text-sky-700 font-bold border border-sky-200">decide</button>
+                        <button onclick="renderVocabFamilySearch('negotiate')" class="px-2.5 py-1 rounded-lg bg-sky-50 hover:bg-sky-100 text-sky-700 font-bold border border-sky-200">negotiate</button>
+                        <button onclick="renderVocabFamilySearch('manage')" class="px-2.5 py-1 rounded-lg bg-sky-50 hover:bg-sky-100 text-sky-700 font-bold border border-sky-200">manage</button>
+                        <button onclick="renderVocabFamilySearch('succeed')" class="px-2.5 py-1 rounded-lg bg-sky-50 hover:bg-sky-100 text-sky-700 font-bold border border-sky-200">succeed</button>
+                    </div>
+
+                    <!-- Render Container -->
+                    <div id="vocabFamilyResultArea" class="space-y-4 pt-2">
+                        <!-- Populated via JS renderVocabFamilySearch() -->
+                    </div>
+                </div>
+
+                <!-- SUB-MODE 3: Sổ từ đã học -->
+                <div id="vocabModeLearnedContainer" class="hidden glass-panel rounded-[24px] p-6 space-y-4">
+                    <div class="flex items-center justify-between">
+                        <div>
+                            <h2 class="text-[17px] font-extrabold text-slate-900 dark:text-white">Sổ từ đã học</h2>
+                            <p class="text-[12px] text-slate-500">Danh sách các từ vựng bạn đã lật thẻ và đánh dấu thuộc.</p>
+                        </div>
+                        <button onclick="if(window.VocabularyEngine){ VocabularyEngine.navigateToStudy('contracts'); } else { openVocabFlashcardModal('Contracts'); }" class="px-4 py-2 rounded-xl bg-gradient-to-r from-indigo-600 to-purple-600 text-white text-xs font-bold shadow-sm transition">Học thêm từ mới ➔</button>
+                    </div>
+                    <div id="learnedWordsListContainer" class="grid grid-cols-1 md:grid-cols-2 gap-3"></div>
+                </div>
+
+                <!-- SUB-MODE 4: Sổ tay từ vựng cá nhân -->
+                <div id="vocabModeSavedContainer" class="hidden glass-panel rounded-[24px] p-6 space-y-4">
+                    <div class="flex flex-wrap items-center justify-between gap-3">
+                        <div>
+                            <h2 class="text-[17px] font-extrabold text-slate-900 dark:text-white">Sổ tay từ vựng của bạn</h2>
+                            <p class="text-[12px] text-slate-500">Lưu các từ khó hoặc tự thêm từ vựng mới của riêng bạn.</p>
+                        </div>
+                        <div class="flex items-center gap-2">
+                            <input id="customWordInput" type="text" placeholder="Nhập từ tiếng Anh..." class="px-3 py-1.5 rounded-xl border border-slate-200 text-xs">
+                            <input id="customMeaningInput" type="text" placeholder="Nghĩa tiếng Việt..." class="px-3 py-1.5 rounded-xl border border-slate-200 text-xs">
+                            <button onclick="addCustomSavedWord()" class="px-3.5 py-1.5 rounded-xl bg-amber-600 hover:bg-amber-700 text-white text-xs font-bold">+ Thêm từ</button>
+                        </div>
+                    </div>
+                    <div id="savedWordsListContainer" class="grid grid-cols-1 md:grid-cols-2 gap-3"></div>
+                </div>

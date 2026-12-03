@@ -1,0 +1,1325 @@
+{
+  "examId": "thpt-2026-92",
+  "title": "Mục Tiêu 9+ 2026 — Đề VIP Số 10",
+  "year": 2026,
+  "sourceType": "bo_minh_hoa",
+  "pool": "mock",
+  "difficultyBand": "hard",
+  "durationMinutes": 50,
+  "totalQuestions": 40,
+  "fingerprint": "4f65c16bce75",
+  "sections": [
+    {
+      "sectionId": "s1-announcement_cloze",
+      "questionType": "announcement_cloze",
+      "questionRange": [
+        1,
+        6
+      ],
+      "instruction": "Read the following advertisement and mark the letter A, B, C or D on your answer sheet to indicate the option that best fits each of the numbered blanks from 1 to 6.",
+      "passageText": "REVOLUTIONIZE YOUR DIET WITH SUSTAINABLE MEALWORM POWDER!\nSUSTAINABLE BRS you ready to try the future of food? Our environmentally friendly\nPROTEIN\nmealworm powder is now (1) ______ in the EU market! This innovative\nr product, (2) ______ has been approved by the European Commission, meets the\nhighest safety standards for your peace of mind.\na > (3) ______ from carefully processed insects, our powder provides\nhigh-quality protein for health-conscious consumers. Our products (4) ______ traditional protein sources by offering a sustainable alternative that requires minimal resources.\n> }& of nutritious benefits await you in every serving—essential amino acids, vitamins, and\nminerals! Our crushed (6) ______ undergo strict quality control, including heat treatment and UVB\nexposure, ensuring a safe and premium product you can trust.\nJoin the sustainable food revolution today! Available in stores starting January 20, 2025.\n* Note: This product may cause allergic reactions in people sensitive to crustaceans or dust mites. Please\ncheck the label carefully.",
+      "questions": [
+        {
+          "num": 1,
+          "stem": "",
+          "options": [
+            "availability",
+            "availably",
+            "avail",
+            "available"
+          ],
+          "answerIndex": 3,
+          "subSkill": "word_formation",
+          "evidenceQuote": "Our environmentally friendly PROTEIN mealworm powder is now (1) ______ in the EU market!",
+          "explanationVi": "available - ĐÚNG — Đây là một tính từ mang ý nghĩa là sẵn có hoặc có sẵn để dùng và nó hoàn toàn tương thích với vị trí đứng sau động từ to be để miêu tả trạng thái của chủ ngữ. Trong các văn bản quảng cáo hoặc thông tin thị trường thì tính từ này là lựa chọn tối ưu nhất để thông báo tới khách hàng rằng một mặt hàng nào đó hiện đã được bán chính thức. Nó giúp câu văn trở nên mạch lạc và giúp người tiêu dùng hiểu ngay lập tức rang họ có thể tìm thấy sản phẩm này trên thị trường Liên minh Châu Âu. Việc sử dụng đúng tính từ ở đây không chỉ đảm bảo đúng quy tắc ngữ pháp nhưng còn tăng cường hiệu quả truyền thông và tính chuyên nghiệp cho toàn bộ đoạn văn bản quảng bá sản phẩm. Tạm dịch: Our environmentally friendly mealworm powder is now avail",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy word_formation",
+              "noteVi": "A (availability) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy word_formation",
+              "noteVi": "B (availably) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy word_formation",
+              "noteVi": "C (avail) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 2,
+          "stem": "",
+          "options": [
+            "that",
+            "where",
+            "which",
+            "who"
+          ],
+          "answerIndex": 2,
+          "subSkill": "relative_pronoun",
+          "evidenceQuote": "This innovative r product, (2) ______ has been approved by the European Commission, meets the highest safety standards for your peace of mind.",
+          "explanationVi": "which - ĐÚNG — Đây là đại từ quan hệ được sử dụng để thay thế cho danh vật hoặc động vật và nó hoàn toàn được phép xuất hiện trong các mệnh đề quan hệ không xác định có đấu phây. Vì đối tượng được nhắc đến ở đây là một sản phẩm bột sâu quy và thông tin phía sau chi là phan bỏ sung thêm để tăng độ tin cậy nên việc dùng từ này là lựa chọn duy nhất đúng. Nó giúp kết nối mệnh đề phụ về việc được phê duyệt bởi Ủy ban Châu Âu với mệnh đề chính một cách chính xác về mặt ngữ pháp. Việc sử dụng đại từ nảy dam bảo cho câu văn vừa cung cấp đủ thông tin vừa tuân thủ đúng các quy tắc về đầu câu và cấu trúc mệnh đề trong văn phong tiếng Anh chuẩn mực nhất.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "A (that): kia, người kia"
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy relative_pronoun",
+              "noteVi": "B (where) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "D (who): ai, là người nào"
+            }
+          ]
+        },
+        {
+          "num": 3,
+          "stem": "",
+          "options": [
+            "Made",
+            "Having made",
+            "Which made",
+            "Mading"
+          ],
+          "answerIndex": 0,
+          "subSkill": "word_choice",
+          "evidenceQuote": "a > (3) ______ from carefully processed insects, our powder provides high-quality protein for health-conscious consumers.",
+          "explanationVi": "Made - DUNG - Đây là dạng quá khứ phân từ được sử dụng đề bắt đầu một mệnh đề rút gọn mang ¥ nghĩa bị đông nhằm miêu tả nguồn gốc của sản pham một cách ngắn gọn. Câu gốc day đủ của phan này là our powder which is made from nhưng đã được lược bo đại từ và động từ to be để tạo nên một cấu trúc chuyên nghiệp hơn trong văn phong quảng cáo. Việc dùng phân từ hai là hoàn toàn chính xác vì sản phẩm bột sâu quy là đối tượng được con người tạo ra từ quá trình chế biến chứ không thể tự thực hiện hành động đó. Cách viết này giúp nhấn mạnh vào thành phân nguyên liệu của sản phẩm ngay từ đầu câu và tạo ra một an tượng mạnh mẽ về chất lượng đối với người tiêu dùng đang đọc bản tin.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Bẫy word_choice",
+              "noteVi": "B (Having made) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy word_choice",
+              "noteVi": "C (Which made) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_choice",
+              "noteVi": "D (Mading) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 4,
+          "stem": "",
+          "options": [
+            "move away from",
+            "look down on",
+            "stand out from",
+            "keep away from"
+          ],
+          "answerIndex": 2,
+          "subSkill": "phrasal_or_collocation",
+          "evidenceQuote": "Our products (4) ______ traditional protein sources by offering a sustainable alternative that requires minimal resources.",
+          "explanationVi": "stand out from — ĐÚNG — Cụm động từ này mang ý nghĩa là trở nên nỗi bật hoặc khác biệt một cách tích cực so với những đối tượng cùng loại trong một tập hợp nao đó. Trong ngữ cảnh quảng cáo sản phẩm bột sâu quy, người viết muốn nhấn mạnh răng đây là một sản phẩm vượt trội và có những đặc tính ưu việt hơn han so với các nguôn protein truyền thông nhờ vào tính bên vững và tiết kiệm tài nguyên. Lựa chọn này hoan toàn phù hợp với mục đích làm nỗi bật lợi thé cạnh tranh của sản phẩm trên thị trường thực phẩm EU đây tính cạnh tranh. Nó tạo ra một hình ảnh thương hiệu hiện đại, tiên phong và đây sức hút đối với những. khách hang dang tìm kiếm sự mới mẻ. Đây chính là đáp án chính xác nhất đề hoàn thiện ý nghĩa và cấu trúc của toàn bộ câu văn.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy phrasal_or_collocation",
+              "noteVi": "A (move away from) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy phrasal_or_collocation",
+              "noteVi": "B (look down on) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy phrasal_or_collocation",
+              "noteVi": "D (keep away from) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 5,
+          "stem": "",
+          "options": [
+            "Much",
+            "Plenty",
+            "Many",
+            "Few"
+          ],
+          "answerIndex": 1,
+          "subSkill": "word_choice",
+          "evidenceQuote": "REVOLUTIONIZE YOUR DIET WITH SUSTAINABLE MEALWORM POWDER!",
+          "explanationVi": "Plenty — DUNG - Day là một lựa chon hoàn hao vì cấu trúc plenty ofcó thể được sử dụng linh hoạt với cả danh từ đếm được số nhiều và danh từ không đếm được đề chỉ một lượng lớn thứ gì đó. Trong ngữ cảnh này, cum từ plenty of nutritious benefits giúp nhắn mạnh sự đôi dào và đa dạng của các lợi ích sức khỏe mà sản phẩm bột sâu quy cung cấp cho người tiêu dùng. Nó mang một sắc thái tích cực, hứa hẹn vê một giá trị dinh dưỡng phong phú và tràn đây năng lượng trong mỗi khẩu phan ăn. Việc sử dụng cấu trúc này không chi dam bảo sự chính xác tuyệt đối về mặt ngữ pháp mà còn giúp cho lời văn quảng cáo trở nên hap dan, mượt mà và tạo được niềm tin mạnh mẽ vào chất lượng cao cấp của sản phẩm đối với những người tiêu dùng tiêm năng.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy word_choice",
+              "noteVi": "A (Much) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy word_choice",
+              "noteVi": "C (Many) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_choice",
+              "noteVi": "D (Few) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 6,
+          "stem": "",
+          "options": [
+            "larvae",
+            "grains",
+            "insects",
+            "pupae"
+          ],
+          "answerIndex": 0,
+          "subSkill": "word_choice",
+          "evidenceQuote": "Our crushed (6) ______ undergo strict quality control, including heat treatment and UVB exposure, ensuring a safe and premium product you can trust.",
+          "explanationVi": "larvae - ĐÚNG — Đây là thuật ngữ sinh học dùng để chỉ giai đoạnấu trùng của côn trùng, và đối với loài sâu quy mealworm thì đây chính là giai đoạn mà chúng được thu hoạch để chế biến thành bột thực phẩm. Mealworm thực chất là dạng ấu trùng của loài bọ cánh cứng bóng đêm, do đó việc sử dụng từ này là hoàn toàn chính xác về mặt khoa học và đúng với bản chất của nguyên liệu đầu vào. Trong quy trình sản xuất thực phẩm từ côn trùng, giai đoạn này cung cấp hàm lượng protein và chất béo tối ưu cho con người. Việc lựa chọn từ này thể hiện sự am hiểu về sản phẩm và tính chuyên nghiệp trong việc trình bày quy trình kiểm soát chất lượng. Day là đáp án khớp hoàn toàn với ngữ cảnh của một sản phẩm đã qua kiểm định khắt khe và đạt tiêu chuẩn an toà",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Bẫy word_choice",
+              "noteVi": "B (grains) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy word_choice",
+              "noteVi": "C (insects) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_choice",
+              "noteVi": "D (pupae) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sectionId": "s2-leaflet_cloze",
+      "questionType": "leaflet_cloze",
+      "questionRange": [
+        7,
+        12
+      ],
+      "instruction": "Read of the following leaflet and mark the letter A, B, C or D on your answer sheet to indicate the option that best fits each of the numbered blanks from 7 to 12.",
+      "passageText": "CRANBROOK SCHOOL'S NEW PHONE POLICY\nProtecting Your Child's Future\n“ Dear Parents and Students,\n> Starting this term, our school ts (7) ______ favor of creating a safer digital environment for all\nprimary students. We understand that children need phones for safety. (8) ______ smartphones can\nharm their academic and social development. Our (9) ______ requires students in Years 3-6 to use\nbasic flip phones only.\n“ Why Choose Flip Phones?\n> Simple flip phones help students (10) ______ focused on learning without digital distractions during\nschool hours. While some schools allow smartphones, (11) ______ have already banned them\ncompletely to protect students. Research shows that inappropriate smartphone (12) ______ can lead\nto cyberbullying. poor grades, and social problems.\n* What You Need to Know:\nJv Approved phones: Nokia 2660 or Opel Mobile Flip Phone (under $100)\nY_ No internet access allowed\nVv Phones must be turned off during class\nJV For emergency contact only\nJoin us in supporting your child's healthy development and academic success!\n“ For more information, contact the school office.",
+      "questions": [
+        {
+          "num": 7,
+          "stem": "",
+          "options": [
+            "for",
+            "with",
+            "to",
+            "in"
+          ],
+          "answerIndex": 3,
+          "subSkill": "preposition",
+          "evidenceQuote": "CRANBROOK SCHOOL'S NEW PHONE POLICY Protecting Your Child's Future “ Dear Parents and Students, > Starting this term, our school ts (7) ______ favor of creating a safer digital environment for all primary students.",
+          "explanationVi": "in - ĐÚNG — Đây là giới từ duy nhất tạo nên cụm từ có định in favor of mang nghĩa là ủng hộ hoặc tán thành một kiến hay một chính sách nào đó. Trong ngữ cảnh của bài đọc thì trường đang thể hiện sự đồng tình và quyết tâm trong việc thiết lập một môi trường học tập an toàn hơn cho học sinh tiểu học thông qua việc thay đổi cách sử dụng điện thoại. Cấu trúc này rất phổ biến trong văn phong trang trọng nhằm khẳng định vị trí và quan điểm của một chức đối với một sự thay đổi cụ thể. Việc sử dụng đúng giới từ nay giúp câu văn trở nên trôi chảy và thể hiện đúng tính chất chuyên nghiệp của thông báo từ phía trường. Tạm dịch: Starting this term, our school is in favor of creating a safer digital environment for all primary students. (“B",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy preposition",
+              "noteVi": "A (for) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy preposition",
+              "noteVi": "B (with) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy preposition",
+              "noteVi": "C (to) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 8,
+          "stem": "",
+          "options": [
+            "nor",
+            "but",
+            "so",
+            "and"
+          ],
+          "answerIndex": 1,
+          "subSkill": "conjunction_connector",
+          "evidenceQuote": "(8) ______ smartphones can harm their academic and social development.",
+          "explanationVi": "but - ĐÚNG — Đây là một liên từ đối lập được sử dụng để kết nối hai mệnh đề có ý nghĩa trái ngược hoặc mâu thuẫn với nhau trong cùng một câu. Trong ngữ cảnh này nhà trường thừa nhận rằng trẻ em cân điện thoại để giữ liên lạc an toàn với gia đình nhưng đồng thời cũng nhấn mạnh tác hại của điện thoại thông minh đối với việc học tập và phát triển xã hội. Sự xuất hiện của liên từ nay giúp làm nổi bật sự khác biệt giữa nhu cầu thiết yếu và những nguy cơ tiềm ẩn từ công nghệ hiện đại. Đây là lựa chọn hoàn hảo nhất để tạo ra một lập luận chặt chẽ và thuyết phục giúp phụ huynh hiểu rõ lý do đằng sau chính sách mới của trường.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy conjunction_connector",
+              "noteVi": "A (nor) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy conjunction_connector",
+              "noteVi": "C (so) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy conjunction_connector",
+              "noteVi": "D (and) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 9,
+          "stem": "",
+          "options": [
+            "school policy innovative",
+            "innovative policy school",
+            "innovative school policy",
+            "policy school innovative"
+          ],
+          "answerIndex": 2,
+          "subSkill": "word_order_or_collocation",
+          "evidenceQuote": "Our (9) ______ requires students in Years 3-6 to use basic flip phones only.",
+          "explanationVi": "innovative school policy - ĐÚNG - Day là phương án sắp xếp hoàn toàn chính xác theo quy tắc trật tự từ trong tiếng Anh với tính từ innovative đứng đâu để miêu tả đặc điểm của toàn bộ cụm danh từ phía sau. Tiếp theo là danh từ school đóng vai trò bể nghĩa cho danh từ chính policy để giới hạn phạm vi của chính sách này là thuộc về nhà trường. Sự kết hợp này tạo nên một cụm danh từ hoàn chỉnh và chuyên nghiệp mang nghĩa là chính sách trường học mang tính đổi mới. Nó giúp truyền tải thông điệp về sự tiên phong và quan tâm của nhà trường đối với học sinh một cách rõ ràng và súc tích nhất phù hợp hoàn hảo với ngữ cảnh của một thông báo quan trọng từ ban giám hiệu.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy word_order_or_collocation",
+              "noteVi": "A (school policy innovative) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy word_order_or_collocation",
+              "noteVi": "B (innovative policy school) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_order_or_collocation",
+              "noteVi": "D (policy school innovative) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 10,
+          "stem": "",
+          "options": [
+            "remain",
+            "continue",
+            "maintain",
+            "sustained"
+          ],
+          "answerIndex": 0,
+          "subSkill": "word_choice",
+          "evidenceQuote": "> Simple flip phones help students (10) ______ focused on learning without digital distractions during school hours.",
+          "explanationVi": "remain — DUNG — Động từ này đóng vai trò là một động từ nối mang nghĩa là giữ nguyên một trạng thái nào đó không thay đôi theo thời gian. Trong ngữ cảnh này cụm từ remain focused mang nghĩa là giữ cho bản thân luôn tập trung vào việc hoc tập mà không bi xao nhãng bởi các yếu tổ bên ngoài như điện thoại thông minh. Đây là một cách kết hợp từ rất phô biến và tự nhiên trong tiếng Anh đề miêu tả sự duy trì trạng thái tinh thần của học sinh trong giờ học. Việc sử dụng động từ này giúp nhấn mạnh mục tiêu của nhà trường là tạo ra một môi trường học tập thuân túy nơi mà sự chú ¥ của học sinh được bảo vệ một cách tối đa khỏi những tác động tiêu cực của công nghệ.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Bẫy word_choice",
+              "noteVi": "B (continue) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy word_choice",
+              "noteVi": "C (maintain) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_choice",
+              "noteVi": "D (sustained) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 11,
+          "stem": "",
+          "options": [
+            "another",
+            "others",
+            "the others",
+            "other"
+          ],
+          "answerIndex": 1,
+          "subSkill": "articles_determiners",
+          "evidenceQuote": "While some schools allow smartphones, (11) ______ have already banned them completely to protect students.",
+          "explanationVi": "others — ĐÚNG — Day là một đại từ số nhiều được sử dụng để thay thé cho cụm từ other schools đã được ngụ ý ở phía trước nhằm tránh sự lặp từ không cần thiết. Trong ngữ cảnh so sánh giữa các nhóm trường học khác nhau thì việc dùng đại từ này là hoàn toàn chính xác và tự nhiên để chỉ một số trường khác trong cộng đồng giáo dục. Nó đảm bảo sự hòa hợp tuyệt đối với động từ số nhiều have ở phía sau và giúp cho câu văn trở nên súc tích mạch lạc hơn. Lựa chọn này phản ánh đúng thực tế rang không chỉ trường Cranbrook ma còn nhiêu cơ sở giáo dục khác cũng đang có những bước đi tương tự để bảo vệ học sinh khỏi tác hai của công nghệ hiện đại.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy articles_determiners",
+              "noteVi": "A (another) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy articles_determiners",
+              "noteVi": "C (the others) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy articles_determiners",
+              "noteVi": "D (other) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 12,
+          "stem": "",
+          "options": [
+            "function",
+            "access",
+            "activity",
+            "usage"
+          ],
+          "answerIndex": 3,
+          "subSkill": "word_choice",
+          "evidenceQuote": "Research shows that inappropriate smartphone (12) ______ can lead to cyberbullying.",
+          "explanationVi": "usage - DUNG — Đây là danh từ chính xác nhất đề chỉ cách thức sử dung hoặc tân suất sử dụng một thứ gì đó đặc biệt là các thiết bị công nghệ hoặc ngôn ngữ. Cụm từ inappropriate smartphone usage mang nghĩa là việc sử dụng điện thoại thông minh không đúng cách và đây là nguyên nhân trực tiếp dẫn đến các van đề tiêu cực như bắt nat qua mang hay kết qua học tập kém. Từ này phan ánh đúng trọng tâm của van đề mà nhà trường đang lo ngại đó là hành vi sử dụng thiếu kiểm soát của học sinh. Việc dùng từ này giúp câu văn mang tính học thuật cao và tạo ra sức nặng cho những lập luận dựa trên các kết quả nghiên cứu khoa học mà nhà trường đã trích dẫn trong văn bản.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "A (function): hàm xử lý trong mã"
+            },
+            {
+              "idx": 1,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "B (access): quyền truy cập hệ thống"
+            },
+            {
+              "idx": 2,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "C (activity): hoạt động vui chơi"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sectionId": "s3-arrangement",
+      "questionType": "arrangement",
+      "questionRange": [
+        13,
+        17
+      ],
+      "instruction": "Mark the letter A, B, C or D on your answer sheet to indicate the best arrangement of utterances or sentences to make a meaningful exchange or text in each of the following questions from 13 to 17.",
+      "passageText": "",
+      "questions": [
+        {
+          "num": 13,
+          "stem": "a. Anna: Look at this video! The president is singing a funny song!\nb. Anna: Oh no! How do we know what is true now? This is scary for voting!\nc. Ben: Wait, that's not real. It's a fake video made by a computer. We call it \"deep fake.\"",
+          "options": [
+            "a-c-b",
+            "b-c-a",
+            "c-b-a",
+            "a-b-c"
+          ],
+          "answerIndex": 0,
+          "subSkill": "dialogue_order",
+          "evidenceQuote": "",
+          "explanationVi": "Giải thích: Kiến thức về sắp xếp câu tạo thành đoạn hội thoại a. Anna mở đâu cuộc trò chuyện bang cách bay tỏ sự ngạc nhiên trước một nội dung gây sốc trên mang: “Look at this video! The president is singing a funny song!” Câu này đóng vai trò giới thiệu tình hudéng và gợi mở chủ đề về tính thực thực hư hư của các video kỹ thuật số hiện nay. c. Ben phan hồi bang cách đưa ra lời cảnh báo và Giải thích về ban chất của đoạn video đó: “Wait, that’s not real. It's a fake video made by a computer. We call it deep fake.” Câu này cung cấp thông tin kỹ thuật can thiết đề đính chính nhận thức sai lâm ban đâu của Anna về sự thật. b. Anna kết thúc đoạn hội thoại bằng một suy nghĩ sâu sắc về những hệ lụy chính trị và xã hội: “Oh no! How do we know what",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "B đặt 'b.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "C đặt 'c.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            },
+            {
+              "idx": 3,
+              "tag": "Đứt mạch liên kết",
+              "noteVi": "D đảo sai trật tự chuyển ý sau câu 'a'."
+            }
+          ]
+        },
+        {
+          "num": 14,
+          "stem": "a. Sara: That's amazing because young people forget old traditions, but we need them!\nb. Tom: These people are heroes because they keep our history alive, and we should help them!\nc. Tom: I met an old man yesterday, and he protects ancient songs from our village.\nd. Sara: My grandmother does the same with old recipes, and she writes them in a big book because she\nwants to save them.\ne. Tom: He sings every day to children, and he teaches them so the songs don't die.",
+          "options": [
+            "c-e-d-b-a",
+            "b-c-e-a-d",
+            "c-a-e-d-b",
+            "e-d-a-c-b"
+          ],
+          "answerIndex": 2,
+          "subSkill": "dialogue_order",
+          "evidenceQuote": "",
+          "explanationVi": "Giải thích: Kiến thức về sắp xếp câu tạo thành đoạn hội thoại c. Tom khởi đâu cuộc trò chuyện bang cách đưa ra một thông tin mới mẻ đề thu hút sự chú Ý: “I met an old man yesterday, and he protects ancient songs from our village.” Cau này giới thiệu nhân vat cụ ông và hành động bảo vệ những bài hát cổ, đặt nên móng cho chủ dé bảo tồn văn hóa. a. Sara phản hội ngay lập tức bang một lời khen ngợi và đưa ra nhận định về thực trạng hiện nay: “That's amazing because young people forget old traditions, but we need them!” Câu này thể hiện sự đồng tình của Sara với giá trị của việc làm mà Tom vừa kê, đông thời nhấn mạnh tâm quan trọng của truyền thông đối với giới trẻ. e. Tom tiếp nói mạch chuyện bang cách Giải thích chi tiết hơn về phương pháp bảo",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Đứt mạch liên kết",
+              "noteVi": "A đảo sai trật tự chuyển ý sau câu 'c'."
+            },
+            {
+              "idx": 1,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "B đặt 'b.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "D đặt 'e.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            }
+          ]
+        },
+        {
+          "num": 15,
+          "stem": "Dear Maria.\na. This \"free agent” way of thinking 1s perfect because you stay completely independent while you help\nmany different people who truly value what you do.\nb. I hope you are doing very well, because I want to share something really important that changed how I\nthink about my work life completely.\nc. Although I work fewer hours at each place than before, I earn more money because all three companies\nreally need my special skills and experience.\nd. Irecently learned that depending on one boss is quite dangerous, so I started working for three different\ncompanies, which makes me feel much safer.\ne. When one job becomes too difficult or boring for me, I don't worry anymore because I have other work\nthat keeps me busy and happy.\nYour friend,\nTC",
+          "options": [
+            "e-c-b-a-d",
+            "b-d-c-e-a",
+            "d-e-b-c-a",
+            "c-d-e-b-a"
+          ],
+          "answerIndex": 1,
+          "subSkill": "paragraph_order",
+          "evidenceQuote": "",
+          "explanationVi": "Giải thích: Kiến thức về sắp xếp tạo thành bức thư b. Mở dau bang lời chao xã giao và dẫn dắt vào chủ đề chính của bức thu: “I hope you are doing very well, because I want to share something really important that changed how I think about my work life completely.” Câu này tao ra một sự khởi dau tự nhiên và than mật giữa hai người bạn. d. Tác giả trình bay về sự thay đôi trong quan điểm công việc sau khi nhận ra rủi ro: “I recently learned that depending on one boss is quite dangerous, so I started working for three different companies. which makes me feel much safer.” Day là bước ngoặt quan trọng Giải thích cho hành động của người viết. c. Người viết liệt kê những lợi ích thực tế về mặt tài chính và thời gian của mô hình mới: “Although I wo",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "A đặt 'e.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "C đặt 'd.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "D đặt 'c.' lên đầu trong khi câu này mang từ nối chuyển ý tương phản (However/Yet...)."
+            }
+          ]
+        },
+        {
+          "num": 16,
+          "stem": "a. Many beautiful old places around the world are disappearing because climate change and pollution are\ndestroying them, which makes scientists and tourists very worried.\nb. Venice in Italy is sinking into the sea while its old buildings crack, so the government must save it\nbefore the water covers everything completely.\nc. The Great Barrier Reef is dying because the ocean 1s getting warmer, and if we don't act quickly, all the\ncolorful fish will disappear forever.\nd. Egypt's pyramids are breaking apart when acid rain falls on them, although the government tries to\nprotect these amazing buildings that tourists love to visit.\ne. Unless we work together to stop pollution and climate change soon, our children won't see these\nwonderful places that tell stories about human history.",
+          "options": [
+            "a-b-c-d-e",
+            "c-d-b-a-e",
+            "d-a-b-c-e",
+            "c-d-a-b-e"
+          ],
+          "answerIndex": 0,
+          "subSkill": "paragraph_order",
+          "evidenceQuote": "",
+          "explanationVi": "Giải thích: Kiến thức về sắp xếp tạo thành đoạn văn a. Mở đoạn bang việc nêu lên một thực trang mang tính toàn câu về các di san: “Many beautiful old places around the world are disappearing because climate change and pollution are destroying them, which makes scientists and tourists very worried.” Câu này đóng vai trò là câu chủ đề cho toàn bộ các ví dụ phía sau. b. Đưa ra ví dụ cụ thé đâu tiên về tình trạng của thành phố nỗi tiếng tạt Ý: “Venicein Italy is sinking into the sea while its old buildings crack, so the government must save it before the water covers everything completely.” Vi du nay minh họa cho tác đông của biến đôi khí hậu đối với các công trình kiến trúc cô. c. Tiếp tục với một ví dụ khác về hệ sinh thái tự nhiên đang bị đe",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "B đặt 'c.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "C đặt 'd.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "D đặt 'c.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            }
+          ]
+        },
+        {
+          "num": 17,
+          "stem": "a. When elderly people live in autonomous homes, they feel more confident because automatic lights tum\non at night, so they won't fall down the stairs.\nb. Ifsomeone falls or gets sick suddenly, the house calls for help immediately. and this safety feature\nmakes families feel better about their loved ones.\nc. Although these intelligent homes cost more money than regular houses, they give people real\nindependence because everything works together to support a comfortable daily life.\nd. Modern homes are becoming smarter because new technology helps people live alone safely, and these\nspecial houses can do many things without any human help.\ne. Smart kitchens can remind you to take medicine while the refrigerator orders food online, which means\nyou don't need to go shopping very often anymore.",
+          "options": [
+            "d-a-b-e-c",
+            "d-b-a-c-e",
+            "d-e-c-b-a",
+            "d-a-e-b-c"
+          ],
+          "answerIndex": 3,
+          "subSkill": "paragraph_order",
+          "evidenceQuote": "",
+          "explanationVi": "Giải thích: Kiến thức về sắp xếp tạo thành đoạn hội thoại c. Mở đầu bằng cách giới thiệu xu hướng nhật ở hiện đại và lợi ích tng quát của công nghệ: “Modern homes are becoming smarter because new technology helps people live alone safely, and these special houses can do many things without any human help.” Câu này thiết lập bối cảnh cho các ứng dụng cụ thể. a. Ben phản hồi tích cực và chia sẻ thói quen riêng: “That's great! I study at night...” Câu này tạo sự tương tác hai chiêu. e. Anna đặt câu hỏi để tim hiểu sâu hơn: “Do you study every day...?” Cau nay thúc day hội thoại phát triển. d. Ben trả lời câu hỏi và nêu lý do: “I study every day because...” Y nay làm 16 quan điểm về việc duy trì thói quen. b. Anna kết thúc băng nhận xét khẳng định lợi ích: “You're right! When we study regularly...” Câu này chốt lại vấn đề và kết thúc cuộc trao đôi.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Đứt mạch liên kết",
+              "noteVi": "A đảo sai trật tự chuyển ý sau câu 'd'."
+            },
+            {
+              "idx": 1,
+              "tag": "Đứt mạch liên kết",
+              "noteVi": "B đảo sai trật tự chuyển ý sau câu 'd'."
+            },
+            {
+              "idx": 2,
+              "tag": "Đứt mạch liên kết",
+              "noteVi": "C đảo sai trật tự chuyển ý sau câu 'd'."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sectionId": "s4-information_filling",
+      "questionType": "information_filling",
+      "questionRange": [
+        18,
+        22
+      ],
+      "instruction": "Read the following passage about The Growing Tension Between Cruise Tourism and Local Communities and mark the letter A, B, C or D on your answer sheet to indicate the option that best",
+      "passageText": "fits each of the numbered blanks from 18 to 22.\n\nThe cruise industry faces serious challenges as tourist destinations worldwide deal with too many\nvisitors. If cruise lines were to ignore these growing problems, they would risk losing access to popular ports\ncompletely. Barcelona and Venice have already taken strong action against mass tourism, creating strict rules\nto protect their historical centers from too many visitors. Amsterdam shows this problem clearly:\n\n(8s) : locals believe they cause especially big disruptions to daily life. Local communities, tired of\nconstant tourist crowds, have organized protests asking for better tourism policies. Santorini and Dubrovnik\nnow limit daily visitor numbers, forcing cruise companies to change their schedules. Whether economic\n\nbenefits are worth environmental damage (19) ______ . Who once happily welcomed tourist money.\nInfrastructure problems have become very obvious during busy season when several ships arrive together.\nThese restrictions try to protect destinations for future generations. (20) ______ . Tourist taxes have\nbecome one solution, creating money for infrastructure improvements while possibly reducing visitor\nnumbers. Port authorities understand the need for balance; (21) ______ . Environmental concems add\nanother problem to these discussions. In the future, cruise companies will need to adapt how they operate to\nrespect these new rules. They might consider using smaller vessels, (22) ______ , and working closely\nwith local shops and restaurants to prove they care about sustainable tourism. The success of these efforts\ndepends on everyone working together—cruise lines. local governments, and community members must\nfind solutions that benefit all parties equally.",
+      "questions": [
+        {
+          "num": 18,
+          "stem": "",
+          "options": [
+            "because hotel visitors create just two thirds from total revenue gains",
+            "whenever beach travelers bring over five million with annual profits",
+            "although cruise passengers make up only one percent of yearly tourists",
+            "despite train commuters form nearly ten times than monthly arrivals"
+          ],
+          "answerIndex": 2,
+          "subSkill": "adverbial_or_connector_clause",
+          "evidenceQuote": "The cruise industry faces serious challenges as tourist destinations worldwide deal with too many visitors.",
+          "explanationVi": "although cruise passengers make up only one percent of yearly tourists — ĐÚNG - Lựa chọn này hoàn toàn chính xác cả về cấu trúc ngữ pháp lẫn logic ngữ nghĩa trong cảnh của đoạn văn. Về ngữ pháp, liên từ \"although\" (mặc dù) tạo ra một sự tương phản cần thiết giữa số lượng và tác động. Câu văn trở nên cực kỳ sắc sao: mặc dù khách du lịch tàu biển chỉ chiếm một phân trăm rất nhỏ (one percent) trong tổng số du khách hàng năm, nhưng người dân địa phương lại tin rằng họ là tác nhân chính gây ra sự gián đoạn lớn nhất đối với cuộc sống thường nhật. Điều này làm nổi bật tính chất \"tập trung đông đúc\" của du lịch tàu biển, khi hàng ngàn người cùng lúc bộ xuống một khu vực nhỏ trong thời gian ngắn, gây ra áp lực hạ tầng lớn hơn nhiều so với khá",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy adverbial_or_connector_clause",
+              "noteVi": "A (because hotel visitors create just two thirds from total revenue gains) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy adverbial_or_connector_clause",
+              "noteVi": "B (whenever beach travelers bring over five million with annual profits) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy adverbial_or_connector_clause",
+              "noteVi": "D (despite train commuters form nearly ten times than monthly arrivals) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 19,
+          "stem": "",
+          "options": [
+            "has come to be questioned by residents in these places",
+            "that never gets approved for public use after reviews",
+            "where nobody can gather without paying all new permit",
+            "having gone through months of waiting for new permits"
+          ],
+          "answerIndex": 0,
+          "subSkill": "clause_coherence",
+          "evidenceQuote": "Whether economic benefits are worth environmental damage (19) ______ .",
+          "explanationVi": "has come to be questioned by residents in these places — ĐÚNG - Lựa chọn này là đáp án chính xác nhất vì nó hoàn thiện mệnh đề danh ngữ đóng vai trò chủ ngữ trong câu. Cụm từ \"Whether economic benefits are worth environmental damage\" (Liệu lợi ích kinh tế có xứng đáng với thiệt hại môi trường hay không) là một mệnh đề danh ngữ bắt đầu bảng \"Whether\", và nó can một động từ chính để tạo thành câu hoàn chỉnh. Cụm \"has come to be questioned by residents in these places\" đóng vai trò là vị ngữ, thể hiện một xu hướng đang diễn ra: người dân tại những điểm du lịch nay bắt đầu nghi ngờ và đặt câu hỏi về giá trị thực sự của tiên bạc từ du lịch so với sự hủy hoại môi trường. Điều này hoan toàn khớp với mạch văn ở câu tiếp theo khi nhắc đến những ngườ",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "B (that never gets approved for public use after reviews) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "C (where nobody can gather without paying all new permit) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "D (having gone through months of waiting for new permits) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 20,
+          "stem": "",
+          "options": [
+            "how few tourists, surprisingly, rarely ever fully understand during current trips",
+            "which is what many travelers, unfortunately, often don't realize these days",
+            "whether all visitors, regrettably, truly will appreciate during their short stays",
+            "why most tourists, predictably, always will remember after going back home"
+          ],
+          "answerIndex": 1,
+          "subSkill": "clause_coherence",
+          "evidenceQuote": "The cruise industry faces serious challenges as tourist destinations worldwide deal with too many visitors.",
+          "explanationVi": "which is what many travelers, unfortunately, often don't realize these days — ĐÚNG - Lựa chọn này là đáp án chính xác nhất vì nó sử dụng mệnh đề quan hệ không xác định bắt đầu bằng \"which\" để bỏ nghĩa cho toàn bộ Ý tưởng của về câu trước đó. Việc bảo vệ các điểm đến cho hệ tương lai là một mục tiêu cao cả, và mệnh đề \"which is what many travelers, unfortunately, often don't realize these days\" đã thêm vào một nhận định về thực trạng hiện nay: thật không may là nhiều du khách không nhận ra điều này. Trạng từ \"unfortunately\" thể hiện thái độ của người viết một cách phù hợp với bối cảnh đáng tiếc của sự xung đột du lịch. Cụm từ \"these days\" (ngày nay) tạo ra sự tương phản giữa mục tiêu \"future generations\" (thế hệ tương lai) và thực tại. C",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "A (how few tourists, surprisingly, rarely ever fully understand during current trips) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "C (whether all visitors, regrettably, truly will appreciate during their short stays) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "D (why most tourists, predictably, always will remember after going back home) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 21,
+          "stem": "",
+          "options": [
+            "meanwhile, building trust between opposing sides always stays extremely complex",
+            "therefore, making decisions within smaller teams often becomes quite manageable",
+            "however, finding agreement among different groups still remains very difficult",
+            "likewise, seeking unity through diverse opinions often becomes truly impossible"
+          ],
+          "answerIndex": 2,
+          "subSkill": "adverbial_or_connector_clause",
+          "evidenceQuote": "Port authorities understand the need for balance; (21) ______ .",
+          "explanationVi": "however, finding agreement among different groups still remains very difficult— ĐÚNG — Lựa chọn này là đáp án chính xác nhất vì nó phản ánh đúng thực trạng phức tap của van dé. Từ nói \"however\" (tuy nhiên) được sử dung để tạo ra sự tương phản: mặc di chính quyền cảng nhận thức được nhu cầu phải cân bang lợi ich (balance), nhưng việc thực sự tìm được tiếng nói chung giữa các nhóm khác nhau (công ty tàu biển muốn lợi nhuận, cư dân muốn yên bình, chính phủ muốn thuế) vẫn là một thử thách vô cùng lớn. Cum từ \"finding agreement among different groups” bám sát vào nội dung của đoạn văn khi nói về sự phối hợp giữa nhiêu bên. Trạng từ \"still\" nhấn mạnh răng đây là một vần dé nan giải chưa có lời giải đáp ngay lập tức. Phương án này tạo ra một sự ch",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy adverbial_or_connector_clause",
+              "noteVi": "A (meanwhile, building trust between opposing sides always stays extremely complex) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy adverbial_or_connector_clause",
+              "noteVi": "B (therefore, making decisions within smaller teams often becomes quite manageable) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy adverbial_or_connector_clause",
+              "noteVi": "D (likewise, seeking unity through diverse opinions often becomes truly impossible) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 22,
+          "stem": "",
+          "options": [
+            "will become less harmful, keeping ships by new docks",
+            "which are more eco-friendly, staying longer at each port",
+            "have grown quite green, parking vessels in all bays",
+            "where they cause less damage. holding boats on calm sites"
+          ],
+          "answerIndex": 1,
+          "subSkill": "clause_coherence",
+          "evidenceQuote": "They might consider using smaller vessels, (22) ______ , and working closely with local shops and restaurants to prove they care about sustainable tourism.",
+          "explanationVi": "which are more eco-friendly, staying longer at each port - ĐÚNG - Lựa chọn này hoàn hảo cả về ngữ pháp lẫn logic. Đại từ quan hệ \"which\" được dùng để bê nghĩa cho \"smaller vessels\" (các con tàu nhỏ hơn). Việc khẳng định tàu nhỏ \"thân thiện với môi trường hơn\" (more eco-friendly) và \"ở lại lâu hơn tại mỗi cảng\" (staying longer at each port) là những giải pháp then chốt cho du lịch biển vững. Khi tàu ở lại lâu hơn, du khách có xu hướng chỉ tiêu nhiều hơn tại các cửa hàng và nhà hàng địa phương thay vì chỉ đỗ bộ xuống rồi đi ngay, từ đó mang lại lợi ích kinh tế thực chất hơn cho cộng đồng. Đông thời, tàu nhỏ hơn gây ít áp lực lên hạ tầng và cảnh quan hơn. Cấu trúc câu sử dụng mệnh đề quan hệ kết hợp với cụm phân từ \"staying...\" tạo ra một dòng",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "A (will become less harmful, keeping ships by new docks) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "C (have grown quite green, parking vessels in all bays) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "D (where they cause less damage. holding boats on calm sites) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sectionId": "s5-reading_8",
+      "questionType": "reading_8",
+      "questionRange": [
+        23,
+        30
+      ],
+      "instruction": "Read the following passage about Buy Now, Pay Later (BNPL) and mark the letter A, B, C or D on your answer sheet to indicate the best answer to each of the following questions from 23 to 30.",
+      "passageText": "“ The Growth of Flexible Payment Plans\n\n> A2025 study examined how Americans use short-term financing services, allowing delayed purchase\npayments. These programs. splitting costs into four equal payments without extra fees, have grown\nsignificantly since 2019. Research shows that around twenty percent of Americans with credit histories\nused leading providers during 2022. Many customers were frequent participants, obtaining several\nagreements monthly. Investigators found that holding multiple simultaneous contracts was common,\nwith sixty-five percent managing overlapping deals from different companies.\n\n“ User Demographics and Debt Patterns\n\n> The study revealed concerning patterns about customer characteristics. People with poor credit ratings\nreceive large portions of this financing. Young adults between eighteen and twenty-four depend heavily\non these programs, which represent a bigger portion of their total debts compared to older groups.\nCustomers generally have higher amounts of other debts—including credit cards, personal loans, and\nstore accounts—than non-users. This evidence indicates these programs work mainly as extra borrowing\nrather than replacing traditional options, therefore increasing financial pressure for struggling families.\n\n* Default Rates and Hidden Problems\n\n> Interestingly, non-payment rates stay low at about two percent yearly, much lower than credit card\nfailures among similar customers. Automatic payment systems may explain this result, though they\ncould hide serious financial difficulties among heavy users. A major issue involves poor reporting to\nmonitoring organizations. Because most companies avoid sharing contract details with regular agencies,\nthese obligations remain invisible in the credit system. Therefore, banks, government officials, and\nborrowers cannot properly judge total debt levels.\n\n¢ Regulatory Uncertainty and Future Implications\n\n> Government oversight remains unclear. Although authorities previously tried classifying providers\nunder existing protection laws, recent statements showed reduced enforcement plans. This creates\nconfusion about future monitoring methods and safety measures. The research describes these programs\nas popular but poorly regulated tools increasingly used by financially weak populations, highlighting the\nneed for better policies as this trend continues to change American borrowing habits.",
+      "questions": [
+        {
+          "num": 23,
+          "stem": "All of the following are mentioned EXCEPT",
+          "options": [
+            "The specific income requirements for qualifying for these payment programs",
+            "The percentage of customers managing overlapping deals from different companies",
+            "The typical non-payment rate compared to credit card failures",
+            "The age group that depends most heavily on these financing services"
+          ],
+          "answerIndex": 0,
+          "subSkill": "negative_fact",
+          "evidenceQuote": "Young adults between eighteen and twenty-four depend heavily on these programs, which represent a bigger portion of their total debts compared to older groups.",
+          "explanationVi": "The specific income requirements for qualifying for these payment programs — DUNG - Day là đáp án chính xác vì nó là thông tin duy nhất không xuất hiện trong văn ban. Câu hỏi thuộc dang nhận biết thông tin chỉ tiết (Scanning), yêu câu người đọc tìm ra chi tiết không được nhac tới. Mặc di bài viết đề cập rất kỹ đến các khía cạnh của chương trình tài chính linh hoạt này như cách thức hoạt động (chia làm bến đợt thanh toán), đặc điểm người dùng (người có lịch sử tin dụng kém, người trẻ tuôi), và các rủi ro tiém ẩn, nhưng tuyệt nhiên không có bất kỳ con số hay quy định cụ thể nào về mức thu nhập tối thiểu (income requirements) để được tham gia. Việc thiểu thông tin này phản ánh thực tế rằng các chương trình này thường dé tiếp cận hơn tín dụng t",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Có nhắc trong bài (bị loại vì đề hỏi NOT/EXCEPT)",
+              "noteVi": "B chứa thông tin đã đề cập (customers, managing, overlapping) nên loại."
+            },
+            {
+              "idx": 2,
+              "tag": "Có nhắc trong bài (bị loại vì đề hỏi NOT/EXCEPT)",
+              "noteVi": "C chứa thông tin đã đề cập (payment, compared, credit) nên loại."
+            },
+            {
+              "idx": 3,
+              "tag": "Có nhắc trong bài (bị loại vì đề hỏi NOT/EXCEPT)",
+              "noteVi": "D chứa thông tin đã đề cập (group, heavily, these) nên loại."
+            }
+          ]
+        },
+        {
+          "num": 24,
+          "stem": "The word “overlapping” in paragraph 1 is OPPOSITE in meaning to .",
+          "options": [
+            "continuous",
+            "frequent",
+            "parallel",
+            "separate"
+          ],
+          "answerIndex": 3,
+          "subSkill": "opposite_meaning",
+          "evidenceQuote": "Investigators found that holding multiple simultaneous contracts was common, with sixty-five percent managing overlapping deals from different companies.",
+          "explanationVi": "separate —- DUNG - Đây là đáp án chính xác vì \"separate\" có nghĩa là tách biệt, riêng rẽ, không có sự liên quan hay trùng lặp về mặt không gian hoặc thời gian. Trong ngữ cảnh của đoạn 1, \"overlapping deals\" ám chỉ việc một người quản lý nhiêu khoản nợ từ các công ty khác nhau diễn ra cùng một lúc, khiến thời han trả nợ đè lên nhau. Từ trái nghĩa hoàn hảo nhất cho sự chồng chéo này chính là sự tách biệt (separate), nghĩa là các khoản nợ hoặc thỏa thuận tài chính diễn ra theo trình tự, cái này kết thúc rồi mới đến cái kia, không có sự trùng lặp về mặt thời gian trả nợ. Việc sử dụng \"separate\" tạo ra một trạng thái tài chính rõ ràng và dễ quản lý hơn, đối lập hoàn toàn với gánh nặng của các giao dịch \"overlapping\". Vì vậy, xét về cả ngữ nghĩa",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Đồng nghĩa / Lệch nghĩa (bẫy ngược đề)",
+              "noteVi": "A (continuous): liên tục liền mạch không hề đứt đoạn ngắt quãng"
+            },
+            {
+              "idx": 1,
+              "tag": "Đồng nghĩa / Lệch nghĩa (bẫy ngược đề)",
+              "noteVi": "B (frequent): thường xuyên diễn ra"
+            },
+            {
+              "idx": 2,
+              "tag": "Đồng nghĩa / Lệch nghĩa (bẫy ngược đề)",
+              "noteVi": "C (parallel) không trái nghĩa với \"overlapping\" trong ngữ cảnh."
+            }
+          ]
+        },
+        {
+          "num": 25,
+          "stem": "The word “their” in paragraph 2 refers to .",
+          "options": [
+            "these programs",
+            "young adults between eighteen and twenty-four",
+            "older groups",
+            "struggling families"
+          ],
+          "answerIndex": 1,
+          "subSkill": "reference",
+          "evidenceQuote": "Young adults between eighteen and twenty-four depend heavily on these programs, which represent a bigger portion of their total debts compared to older groups.",
+          "explanationVi": "young adults between eighteen and twenty-four - DUNG - Đây là đáp án chính xác dựa trên cấu trúc câu và mạch luận của đoạn 2. Câu văn bắt đầu bằng việc xác định chủ ngữ chính là \"Young adults between eighteen and twenty-four\" (người trẻ tuổi từ mười tám đến hai mươi bốn). Sau đó, về tiếp theo cho biết các chương trình này chiếm một phân lớn hơn trong \"their total debts\" (tổng số nợ của họ). Về mặt ngữ pháp, đại từ \"their\" luôn có xu hướng tham chiếu đến danh từ số nhiều gân nhất đóng vai trò chủ thể trong câu, và ở đây chính là nhóm thanh niên nay. Về mặt logic, người trẻ tuôi là những người vay tiền và đang phải gánh vác các khoản nợ, nên \"tổng số nợ của ho\" là cách diễn đạt hoàn toàn hợp lý. Việc phân tích mối liên hệ giữa nhóm tuôi và cầ",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "A lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "C lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 26,
+          "stem": "The word “invisible” in paragraph 3 could be best replaced by .",
+          "options": [
+            "undetected",
+            "uncertain",
+            "temporary",
+            "flexible"
+          ],
+          "answerIndex": 0,
+          "subSkill": "closest_meaning",
+          "evidenceQuote": "Because most companies avoid sharing contract details with regular agencies, these obligations remain invisible in the credit system.",
+          "explanationVi": "undetected - ĐÚG - Từ \"invisible\" trong đoạn 3 được sử dụng để mô tả các khoản nợ không được báo cáo cho các cơ quan giám sát tín dụng, dẫn đến việc chúng không xuất hiện trong hệ thống đánh giá tài chính. Trong ngữ cảnh này, \"invisible\" mang nghĩa là không thể nhìn thấy hoặc không thể bị phát hiện bởi các bên liên quan như ngân hàng hay chính phủ. Từ \"undetected\" (không bị phát hiện/không được nhận ra) là từ thay thế hoàn hảo nhất vì nó phán ánh chính xác trạng thái của những khoản nợ tồn tại nhưng không được ghi nhận trong hồ sơ chính thức. Khi các nghĩa vụ tài chính còn \"undetected\", hệ thống tín dụng sẽ không có dữ liệu để đánh giá rủi ro của người vay. Điều này khớp hoàn toàn với câu tiếp theo trong bài: \"banks, government offici",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Trái nghĩa / Lệch sắc thái",
+              "noteVi": "B (uncertain) không đồng nghĩa với \"invisible\" trong ngữ cảnh."
+            },
+            {
+              "idx": 2,
+              "tag": "Trái nghĩa / Lệch sắc thái",
+              "noteVi": "C (temporary) không đồng nghĩa với \"invisible\" trong ngữ cảnh."
+            },
+            {
+              "idx": 3,
+              "tag": "Trái nghĩa / Lệch sắc thái",
+              "noteVi": "D (flexible): linh hoạt, dễ điều chỉnh"
+            }
+          ]
+        },
+        {
+          "num": 27,
+          "stem": "Which of the following best paraphrases the underlined sentence in paragraph 4?",
+          "options": [
+            "Officials once tried regulating providers, but now plan stricter enforcement measures.",
+            "Regulators attempted categorizing these services before, yet recently indicated weaker oversight.",
+            "Authorities successfully classified payment providers while currently increasing monitoring efforts.",
+            "Government agencies avoided regulating these companies but now propose stronger controls."
+          ],
+          "answerIndex": 1,
+          "subSkill": "paraphrase_sentence",
+          "evidenceQuote": "Because most companies avoid sharing contract details with regular agencies, these obligations remain invisible in the credit system.",
+          "explanationVi": "Regulators attempted categorizing these services before, yet recently indicated weaker oversight. — DUNG - Đây là đáp án chính xác nhất vì nó phan ánh trung thực và day đủ các ý chính của câu gốc trong đoạn 4. \"Regulators attempted categorizing these services before\" tương ứng hoàn hao với \"authorities previously tried classifying providers under existing protection laws\". Cum từ \"indicated weaker oversight\" (cho thay sự giám sát yêu hơn) là một cách diễn dat lại xuất sắc cho \"showed reduced enforcement plans\". Cách dùng liên từ \"yet\" để nối hai về cũng thể hiện đúng sự thay đổi trong thái độ và hành động của chính phủ theo thời gian. Phương án này giữ nguyên được cả dòng thời gian (quá khứ và gan đây) lẫn tính chất của sự việc (từ nỗ lực q",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "A lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "C lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 28,
+          "stem": "Which of the following is TRUE according to the passage?",
+          "options": [
+            "These payment programs primarily replace traditional credit options for most users.",
+            "Default rates exceed credit card failure rates among comparable customer groups.",
+            "Companies regularly report contract information to standard credit monitoring agencies nationwide.",
+            "Most users manage multiple overlapping contracts from various service providers simultaneously."
+          ],
+          "answerIndex": 3,
+          "subSkill": "detail_comprehension",
+          "evidenceQuote": "Investigators found that holding multiple simultaneous contracts was common, with sixty-five percent managing overlapping deals from different companies.",
+          "explanationVi": "Most users manage multiple overlapping contracts from various service providers simultaneously. ~ ĐÚG - Đây là khang định chính xác duy nhất và có bằng chứng trực tiếp trong đoạn 1 của văn bản. Bai đọc nêu rõ: \"Investigators found that holding multiple simultaneous contracts was common, with sixty-five percent managing overlapping deals from different companies.\" Với con số sáu mươi ba phần trăm, việc sử dụng từ \"most users\" (hầu hết người dùng) là hoàn toàn hợp lý (vì 65% là đa số). Cụm từ \"overlapping deals from different companies\" tương ứng với \"overlapping contracts from various service providers\". Việc quản lý đồng thời (simultaneously) nhiều khoản nợ này phán ánh đúng thực trạng vay mượn của người tiêu dùng được nghiên cứu chỉ ra.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "A lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 1,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "B lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "C lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 29,
+          "stem": "In which paragraph does the writer mention why low default rates might be misleading?",
+          "options": [
+            "Paragraph 1",
+            "Paragraph 2",
+            "Paragraph 3",
+            "Paragraph 4"
+          ],
+          "answerIndex": 2,
+          "subSkill": "detail_comprehension",
+          "evidenceQuote": "* Default Rates and Hidden Problems > Interestingly, non-payment rates stay low at about two percent yearly, much lower than credit card failures among similar customers.",
+          "explanationVi": "Paragraph 3 — DUNG - Đây là đáp án chính xác vì đoạn 3 thảo luận trực tiếp về \"Default Rates and Hidden Problems\" (Tỷ lệ vỡ nợ và các van đề an giấu). Tác giả viết: \"Interestingly, non-payment rates stay low at about two percent yearly... Automatic payment systems may explain this result, though they could hide serious financial difficulties among heavy users.” (Thú vi là, tỷ lệ không thanh toán van ở mức thấp khoảng hai phan trăm mỗi năm... Các hệ thống thanh toán tự động có thé Giải thích kết quả nay, mặc dù chúng có thé che giấu những khó khăn tài chính nghiêm trọng của những người dùng nhiều). Câu văn này chỉ ra rõ rang rằng con số 2% trông có vẻ khả quan nhưng thực chất có thé gây hiểu lầm vì nó là kết quả của việc tự động trừ tiên, kh",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "A đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 1,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "B đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 3,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "D đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            }
+          ]
+        },
+        {
+          "num": 30,
+          "stem": "In which paragraph does the writer mention why young adults are particularly vulnerable to\nthese services?",
+          "options": [
+            "Paragraph 1",
+            "Paragraph 2",
+            "Paragraph 3",
+            "Paragraph 4"
+          ],
+          "answerIndex": 1,
+          "subSkill": "detail_comprehension",
+          "evidenceQuote": "Young adults between eighteen and twenty-four depend heavily on these programs, which represent a bigger portion of their total debts compared to older groups.",
+          "explanationVi": "Paragraph 2 - DUNG - Day là đáp án chính xác vì đoạn 2 dành hăn một phan lớn nội dung để thảo luận về \"User Demographics\" (Đặc điểm nhân khâu học của người đùng). Tác giả chỉ rõ: \"Young adults between eighteen and twenty-four depend heavily on these programs, which represent a bigger portion of their total debts compared to older groups.\" (Người trẻ từ mười tám đến hai mươi bồn tuổi phụ thuộc nặng nề vào các chương trình này, thứ chiếm một phân nợ lớn hơn trong tổng số nợ của họ so với các nhóm lớn tuôi hơn). Đoạn văn Giải thích lý do họ dé bị tôn thương là vì các khoản nợ này chiếm tỷ trọng lớn trong hỗ sơ tài chính vốn đã mỏng manh của họ và thường đi kèm với các loại nợ khác như nợ thẻ tín dụng hay nợ cửa hàng, tạo ra gánh nặng tài chính",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "A đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 2,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "C đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 3,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "D đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sectionId": "s6-reading_10",
+      "questionType": "reading_10",
+      "questionRange": [
+        31,
+        40
+      ],
+      "instruction": "Read the following passage about the A Game-Changer for Cancer Care and mark the letter A, B, C or D on your answer sheet to indicate the best answer to each of the following questions from 31 to 40.",
+      "passageText": "An important meta-analysis published in 2025 has broken new ground in proving medical marijuana\nhelps cancer patients. [I] This complete review looked at over 10.600 peer-reviewed studies, making it the\nlargest investigation into cannabis-based cancer treatments ever done. The findings leave no room for\ndoubt about marijuana's medical value. with researchers finding an \"overwhelming scientific consensus\"\nsupporting its use. This major research changes how healthcare professionals think about alternative\ntreatments for cancer patients around the world.\n\nThe study showed that medical cannabis clearly reduces many cancer-related symptoms. Patients\nsuffering from chronic pain, severe nausea, vomiting, appetite loss, inflammation, and extreme tiredness\nfound real relief through marijuana use. [II] These improvements went beyond physical comfort, as people\nreported feeling emotionally better while dealing with difficult cancer therapy. Such wide-ranging benefits\nexplain why more healthcare providers are now considering different approaches to helping patients manage\ntheir symptoms.\n\nBesides helping with symptoms, the analysis discovered promising anti-cancer properties in\ncannabinoid compounds. [IIT] THC and CBD seem to stop tumor cells from growing, reduce their spread.\nand trigger apoptosis—the process that makes cancer cells destroy themselves. While these biological\neffects need more clinical testing, the similar results across many studies suggest great therapeutic\npossibilities. Scientists point out that current regulations have slowed down both research progress and\npatient access, even though growing evidence shows cannabis is safe and well-tolerated by different groups\nof people.\n\nThe researchers want medical marijuana to become part of standard cancer care immediately. They\nargue that old-fashioned regulations keep blocking scientific progress while preventing patients from\ngetting potentially helpful treatments. The meta-analysis asks policymakers, doctors, and healthcare systems\nto rethink cannabis’s place in modern cancer treatment. [TV] With millions of cancer patients worldwide\nlooking for better treatment options, the authors believe caring, evidence-based cannabis treatments could\ngreatly improve patients lives. This complete study challenges old beliefs and supports new approaches to\ncancer care.",
+      "questions": [
+        {
+          "num": 31,
+          "stem": "The phrase “leave no room for doubt’ in paragraph 1 has the closest meaning to .",
+          "options": [
+            "bear out",
+            "bring about",
+            "hold back",
+            "break down"
+          ],
+          "answerIndex": 0,
+          "subSkill": "closest_meaning",
+          "evidenceQuote": "The findings leave no room for doubt about marijuana's medical value.",
+          "explanationVi": "bear out B. bring about C. hold back",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Trái nghĩa / Lệch sắc thái",
+              "noteVi": "B (bring about) không đồng nghĩa với \"từ khóa\" trong ngữ cảnh."
+            },
+            {
+              "idx": 2,
+              "tag": "Trái nghĩa / Lệch sắc thái",
+              "noteVi": "C (hold back) không đồng nghĩa với \"từ khóa\" trong ngữ cảnh."
+            },
+            {
+              "idx": 3,
+              "tag": "Trái nghĩa / Lệch sắc thái",
+              "noteVi": "D (break down) không đồng nghĩa với \"từ khóa\" trong ngữ cảnh."
+            }
+          ]
+        },
+        {
+          "num": 32,
+          "stem": "According to the passage. which is NOT mentioned as a cancer-related symptom treated by\ncannabis?",
+          "options": [
+            "Chronic pain",
+            "Severe nausea",
+            "Appetite loss",
+            "Memory problems"
+          ],
+          "answerIndex": 3,
+          "subSkill": "negative_fact",
+          "evidenceQuote": "The study showed that medical cannabis clearly reduces many cancer-related symptoms.",
+          "explanationVi": "Memory problems - DUNG - Day là đáp an chính xác vi trong toàn bộ bai đọc, không có bat kỳ thông tin nào đề cập đến việc sử dụng cần sa dé điều trị memory problems (các van dé về trí nhớ). Mặc dù bài viết liệt kê rất nhiều lợi ích từ thé chất như giảm đau, chống nôn đến cảm xúc, nhưng trí nhớ không năm trong danh sách các triệu chứng được cải thiện. Thậm chí, trong các nghiên cứu y khoa thông thường, cân sa đôi khi còn được thảo luận về những tác động tiêu cực tiêm tang đối với trí nhớ ngắn han thay vi là một phương pháp điều tri. Vì chi tiết này hoàn toàn vắng bóng trong văn bản, nó chính là yếu tổ duy nhất thỏa mãn yêu. câu của câu hỏi.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Thông tin xuất hiện trong đoạn văn",
+              "noteVi": "A thuộc nhóm chi tiết có căn cứ trong bài đọc."
+            },
+            {
+              "idx": 1,
+              "tag": "Có nhắc trong bài (bị loại vì đề hỏi NOT/EXCEPT)",
+              "noteVi": "B chứa thông tin đã đề cập (severe, nausea) nên loại."
+            },
+            {
+              "idx": 2,
+              "tag": "Thông tin xuất hiện trong đoạn văn",
+              "noteVi": "C thuộc nhóm chi tiết có căn cứ trong bài đọc."
+            }
+          ]
+        },
+        {
+          "num": 33,
+          "stem": "Where in the paragraph does the following sentence best fit?\nQuality of life improvements were consistently documented across multiple studies.",
+          "options": [
+            "[]",
+            "[II]",
+            "[II]",
+            "[IV]"
+          ],
+          "answerIndex": 1,
+          "subSkill": "sentence_insertion",
+          "evidenceQuote": "[II] These improvements went beyond physical comfort, as people reported feeling emotionally better while dealing with difficult cancer therapy.",
+          "explanationVi": "[II] - ĐÚG - Vị trí [IT] là nơi phù hợp nhất vì nó năm ở cuối đoạn 2, ngay sau khi bài viết liệt kê một loạt các triệu chứng thể chất được thuyên giảm như đau, nôn và mất ngủ, cũng như các cải thiện về mặt cảm xúc. Câu Quality of life improvements were consistently documented across multiple studies đóng vai trò như một câu kết luận hoặc tóm lược hoàn hảo cho toàn bộ đoạn 2. Đoạn này đang thảo luận về việc bệnh nhân cảm thấy tốt hơn cả về chất lẫn tinh thần, và thuật ngữ quality of life chính là khái niệm bao hàm tất cả những sự cải thiện đó. Việc đặt câu ở đây tạo ra một sự chuyển tiếp mượt mà, xác nhận rang những lợi ích vừa nêu không phải là ngẫu nhiên mà được ghi nhận đông nhất trong nhiều nghiên cứu khác nhau.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "A đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 2,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "C đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 3,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "D đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            }
+          ]
+        },
+        {
+          "num": 34,
+          "stem": "The word “their” in paragraph 2 refers to .",
+          "options": [
+            "patients",
+            "healthcare providers",
+            "benefits",
+            "approaches"
+          ],
+          "answerIndex": 0,
+          "subSkill": "reference",
+          "evidenceQuote": "Such wide-ranging benefits explain why more healthcare providers are now considering different approaches to helping patients manage their symptoms.",
+          "explanationVi": "patients — ĐÚNG — Trong đoạn 2, câu văn chứa dai từ nay là: Such wide-ranging benefits explain why more healthcare providers are now considering different approaches to helping patients manage their symptoms. Dé xác định đối tượng mà their thay thé, ta cần xem xét mối quan hệ sở hữu trong ngữ cảnh quản lý triệu chứng. Triệu chứng (symptoms) là thứ mà bệnh nhân (patients) đang phải gánh chịu và cần được điêu trị. Các nhà cung cấp dịch vụ y tế giúp đỡ bệnh nhân quản lý các triệu chứng của chính những bệnh nhân đó. Theo quy tắc hòa hợp giữa đại từ và danh từ đứng trước trong cấu trúc help someone do something, their bê nghĩa cho danh từ chỉ người sở hữu các triệu chứng đó, tức là patients. Do đó, phương án A là câu trả lời chính xác nhất về mặ",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "B lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "C lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 35,
+          "stem": "Which of the following best paraphrases the underlined sentence in paragraph 3?",
+          "options": [
+            "Clinical trials have confirmed biological effects, but varied results limit therapeutic potential.",
+            "Biological effects are proven, yet inconsistent findings question their therapeutic value overall.",
+            "More clinical testing is needed, but consistent results indicate promising therapeutic potential.",
+            "Insufficient clinical evidence exists, and scattered findings cannot confirm therapeutic benefits."
+          ],
+          "answerIndex": 2,
+          "subSkill": "paraphrase_sentence",
+          "evidenceQuote": "While these biological effects need more clinical testing, the similar results across many studies suggest great therapeutic possibilities.",
+          "explanationVi": "More clinical testing is needed, but consistent results indicate promising therapeutic potential. — ĐÚG - Đây là một sự diễn giải hoàn hảo cho câu gạch chân. Cụm từ While these biological effects need more clinical testing được chuyển đổi chính xác thành More clinical testing is needed. Phan còn lại của câu gốc the similar results across many studies suggest great therapeutic possibilities được diễn đạt lại một cách súc tích thành consistent results indicate promising therapeutic potential. Sự tương đồng giữa similar và consistent, cũng như great possibilities và promising potential, cho thấy người viết đã nắm bắt đúng tâm của thông điệp: dù cần thêm dữ liệu lâm sàng nhưng những bằng chứng hiện tại rất đông nhất và đây hứa hẹn cho tương",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "A lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 1,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "B lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 36,
+          "stem": "Which of the following best summarises paragraph 4?",
+          "options": [
+            "The study recommends gradual policy reforms to enable future cannabis research for cancer treatment development.",
+            "Researchers urge immediate integration of medical marijuana into standard care, challenging outdated regulations preventing patient access.",
+            "Authors suggest conducting more clinical trials before implementing cannabis-based therapies in mainstream cancer treatment protocols.",
+            "The analysis proposes cautious evaluation of cannabis evidence to develop comprehensive regulatory frameworks for healthcare systems."
+          ],
+          "answerIndex": 1,
+          "subSkill": "main_idea_summary",
+          "evidenceQuote": "The researchers want medical marijuana to become part of standard cancer care immediately.",
+          "explanationVi": "Researchers urge immediate integration of medical marijuana into standard care, challenging outdated regulations preventing patient access. — DUNG — Day là ban tóm tắt chính xác và day đủ nhất cho đoạn 4. Câu này bao quát được tất cả các ý chính: lời kêu gọi tích hợp ngay lập tic (immediate 1ntegration) vào quy trình chăm sóc tiêu chuẩn, việc chỉ trích các quy định lỗi thời (outdated regulations tương ứng với old-fashioned regulations) và mục tiêu cuối cùng là giúp bệnh nhân tiếp cận (patient access) các phương pháp điêu trị tiêm năng. Nó phản ánh đúng tinh thần của đoạn văn là một lời kêu gọi hành động dựa trên băng chứng khoa học đẻ phá vỡ những rào cản pháp lý đang ngăn cản sự tiến bộ của y học và quyền lợi của người bệnh ung thư.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "A lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "C lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 37,
+          "stem": "The word “old-fashioned” in paragraph 4 is OPPOSITE in meaning to .",
+          "options": [
+            "conventional",
+            "established",
+            "restrictive",
+            "progressive"
+          ],
+          "answerIndex": 3,
+          "subSkill": "opposite_meaning",
+          "evidenceQuote": "They argue that old-fashioned regulations keep blocking scientific progress while preventing patients from getting potentially helpful treatments.",
+          "explanationVi": "progressive — ĐÚNG — Từ progressive có nghĩa là tiến bộ, đổi mới, luôn hướng tới sự phát triển và áp dụng những cái mới. Đây là từ trái nghĩa hoàn hảo nhất cho old-fashioned (cũ kỹ, lạc hậu). Trong khi old-fashioned đại diện cho những rao can từ quá khứ và sự bảo thủ trong quy định, thi progressive đại diện cho tư đuy cởi mở, sẵn sang thay đôi dựa trên bằng chứng khoa học mới nhất đề cải thiện hệ thống y tế. Bai viết đang kêu gọi một cách tiếp cận mang tính tiến bộ đề thay thé cho những luật lệ lỗi thời. Do đó, progressive phan ánh chính xác sự đối lập về cả thời gian lẫn tư duy mà câu hỏi yêu cau người đọc xác định.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Đồng nghĩa / Lệch nghĩa (bẫy ngược đề)",
+              "noteVi": "A (conventional): theo lối mòn, truyền thống"
+            },
+            {
+              "idx": 1,
+              "tag": "Đồng nghĩa / Lệch nghĩa (bẫy ngược đề)",
+              "noteVi": "B (established) không trái nghĩa với \"old-fashioned\" trong ngữ cảnh."
+            },
+            {
+              "idx": 2,
+              "tag": "Đồng nghĩa / Lệch nghĩa (bẫy ngược đề)",
+              "noteVi": "C (restrictive) không trái nghĩa với \"old-fashioned\" trong ngữ cảnh."
+            }
+          ]
+        },
+        {
+          "num": 38,
+          "stem": "Which of the following is TRUE according to the passage?",
+          "options": [
+            "The meta-analysis examined over 10,600 studies, finding an overwhelming scientific consensus.",
+            "Emotional improvements were documented as significantly superior to physical symptom relief.",
+            "Researchers recommend extensive additional trials before implementing cannabis treatment protocols.",
+            "Cannabinoid compounds successfully eliminated tumors in all documented patient cases."
+          ],
+          "answerIndex": 0,
+          "subSkill": "detail_comprehension",
+          "evidenceQuote": "with researchers finding an \"overwhelming scientific consensus\" supporting its use.",
+          "explanationVi": "The meta-analysis examined over 10,600 studies, finding an overwhelming scientific consensus. — DUNG - Đây là thông tin được nêu trực tiếp và chính xác trong đoạn 1 của bài viết. Tác giả viết: This complete review looked at over 10,600 peer-reviewed studies và researchers finding an \"overwhelming scientific consensus” supporting its use. Mọi chi tiết trong phương án này đều khớp hoàn toàn với đữ liệu định lượng và định tính được trình bay ở phan đâu của văn bản. Day là nên tảng quan trọng nhất dé tác giả khẳng định tính đột phá và độ tin cậy của nghiên cứu, cho thay sự đồng thuận rộng rãi trong cộng đồng khoa học về giá trị của cân sa y té trong viéc hỗ trợ điêu tri ung thư.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "B lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "C lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy tuyệt đối hóa (Extreme)",
+              "noteVi": "D dùng từ khẳng định tuyệt đối (only/always/never/all...) vượt mức đoạn văn."
+            }
+          ]
+        },
+        {
+          "num": 39,
+          "stem": "Which of the following can be inferred from the passage?",
+          "options": [
+            "Most cancer patients globally currently have legal access to medical marijuana treatments.",
+            "THC and CBD compounds have already replaced traditional chemotherapy in several countries.",
+            "Current regulatory frameworks clearly haven't kept pace with emerging scientific cannabis evidence.",
+            "Healthcare providers universally accept cannabis as primary cancer treatment over conventional methods."
+          ],
+          "answerIndex": 2,
+          "subSkill": "inference",
+          "evidenceQuote": "Scientists point out that current regulations have slowed down both research progress and patient access, even though growing evidence shows cannabis is safe and well-tolerated by different groups of people.",
+          "explanationVi": "Current regulatory frameworks clearly haven't kept pace with emerging scientific cannabis evidence. — DUNG - Day là một suy luận hoàn toàn hợp lý dựa trên nội dung bài. Tác giả chỉ ra rằng có một sự đồng thuận khoa học áp đảo và một lượng lớn bằng chứng (hơn 10.600 nghiên cứu) ủng hộ cần sa y tế, nhưng đông thời cũng phê phán các quy định old-fashioned dang blocking scientific progress. Sự mâu thuẫn giữa tiền bộ của khoa học và sự đứng yên của luật pháp chính là bang chứng cho thay các khung pháp lý chưa theo kịp (haven't kept pace) với những khám phá mới. Lời kêu gọi thay đổi chính sách ở đoạn cuối cảng củng cố cho kết luận răng hệ thông quy định hiện tại đang lạc hậu so với thực tế nghiên cứu.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "A lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 1,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "B đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 40,
+          "stem": "Which of the following best summarises the passage?",
+          "options": [
+            "Research proves cannabis eliminates tumors, requiring more trials before implementation.",
+            "Meta-analysis shows overwhelming cannabis benefits, demanding immediate integration despite regulations.",
+            "Study confirms emotional improvements outweigh physical benefits for cancer patients.",
+            "Scientists discovered cannabinoids work effectively while supporting current regulatory restrictions."
+          ],
+          "answerIndex": 1,
+          "subSkill": "main_idea_summary",
+          "evidenceQuote": "Scientists point out that current regulations have slowed down both research progress and patient access, even though growing evidence shows cannabis is safe and well-tolerated by different groups of people.",
+          "explanationVi": "Meta-analysis shows overwhelming cannabis benefits, demanding immediate integration despite regulations. — DUNG — Day là câu tóm tắt tron ven và chính xác nhất tinh thần của toàn bộ bài viết. Nó bao quát được quy mô của nghiên cứu (meta-analysis), kết luận về lợi ích (overwhelming benefits), và mục tiêu. cuối cùng của các tác gia (demanding immediate integration) bat chap những rao can pháp lý hiện tại (despite regulations). Câu này kết nối được dữ liệu khoa học từ các đoạn đâu với lời kêu gọi hành động ở đoạn cuối, phản ánh đúng thái độ của nghiên cứu là sử dụng bằng chứng thực nghiệm mạnh mẽ đề thúc đẩy sự thay đôi trong hệ thống chăm sóc sức khỏe cho bệnh nhân ung thư.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "A lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "C lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

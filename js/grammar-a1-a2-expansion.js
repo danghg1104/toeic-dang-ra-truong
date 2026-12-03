@@ -21,7 +21,8 @@
                     options: r[1],
                     ans: r[2],
                     explain: r[3],
-                    translation_vi: r[4] || ''
+                    translation_vi: r[4] || '',
+                    tier: /^\[Tìm lỗi sai\]/i.test(String(r[0])) ? 2 : 1
                 };
             });
         bank[bankKey] = cur.concat(added);

@@ -1,0 +1,142 @@
+                <!-- Unified OS Page Header -->
+                <div class="banner-traps rounded-[20px] p-5 flex flex-col lg:flex-row items-start lg:items-center justify-between gap-4">
+                    <div class="flex items-center gap-3.5">
+                        <div class="w-11 h-11 rounded-xl bg-rose-600 text-white flex items-center justify-center shadow-sm shrink-0">
+                            <i class="fa-solid fa-clapperboard text-base"></i>
+                        </div>
+                        <div>
+                            <div class="flex items-center gap-2">
+                                <span class="px-2.5 py-0.5 rounded-full bg-rose-50 dark:bg-rose-950/60 text-rose-700 dark:text-rose-300 border border-rose-200 dark:border-rose-800 text-[11px] font-extrabold uppercase">Cinema Context</span>
+                                <span class="text-xs font-semibold text-slate-500 dark:text-slate-400">Phát âm Đời thực · Đa giọng</span>
+                            </div>
+                            <h1 class="text-[22px] font-extrabold text-slate-900 dark:text-white mt-0.5">Từ vựng &amp; Ngữ điệu Trong Phim</h1>
+                            <p class="text-[12.5px] text-slate-600 dark:text-slate-300">Nghe nhân vật hội thoại phát âm từ vựng TOEIC trong ngữ cảnh đời thực US, UK và AUS.</p>
+                        </div>
+                    </div>
+
+                    <button type="button" onclick="openEllloModal('B1')" class="os-btn-primary px-4 py-2.5 rounded-xl text-xs font-bold flex items-center gap-2 shrink-0 cursor-pointer">
+                        <i class="fa-solid fa-headphones"></i>
+                        <span>Mở Phòng Audio Bản Xứ</span>
+                    </button>
+                </div>
+
+                <!-- Search Bar & Accent Selector -->
+                <div class="glass-panel rounded-[24px] p-4 flex flex-wrap items-center justify-between gap-3">
+                    <div class="flex items-center gap-2 flex-1 min-w-[260px]">
+                        <div class="relative flex-1">
+                            <i class="fa-solid fa-magnifying-glass absolute left-4 top-1/2 -translate-y-1/2 text-rose-500 text-sm"></i>
+                            <input id="youglishSearchInput" onkeydown="if(event.key==='Enter') searchYouGlishWord()" type="text" value="schedule" placeholder="Nhập từ hoặc cụm từ tiếng Anh (VD: schedule, negotiate, abide by, out of the blue)..." class="w-full pl-10 pr-4 py-2.5 rounded-2xl bg-white dark:bg-slate-800 border-2 border-rose-200 dark:border-slate-700 focus:border-rose-500 focus:outline-none text-sm font-bold text-slate-800 dark:text-white">
+                        </div>
+                        <button onclick="searchYouGlishWord()" class="px-5 py-2.5 rounded-2xl bg-rose-600 hover:bg-rose-700 text-white text-xs font-extrabold shadow-sm transition">
+                            Tìm cảnh phim
+                        </button>
+                    </div>
+
+                    <!-- Accent Filter Buttons -->
+                    <div class="flex items-center gap-1.5 bg-slate-100 dark:bg-slate-800 p-1 rounded-2xl text-xs font-bold">
+                        <button onclick="setYouGlishAccent('all', this)" class="yg-acc-btn px-3 py-1.5 rounded-xl bg-rose-600 text-white">Tất cả</button>
+                        <button onclick="setYouGlishAccent('us', this)" class="yg-acc-btn px-3 py-1.5 rounded-xl text-slate-700 dark:text-slate-300">🇺🇸 US</button>
+                        <button onclick="setYouGlishAccent('uk', this)" class="yg-acc-btn px-3 py-1.5 rounded-xl text-slate-700 dark:text-slate-300">🇬🇧 UK</button>
+                        <button onclick="setYouGlishAccent('aus', this)" class="yg-acc-btn px-3 py-1.5 rounded-xl text-slate-700 dark:text-slate-300">🇦🇺 AUS</button>
+                    </div>
+                </div>
+
+                <!-- Popular Movie Words Quick Chips -->
+                <div class="flex flex-wrap items-center gap-2 px-1">
+                    <span class="text-xs font-bold text-slate-500">Từ khóa phim hot:</span>
+                    <button onclick="quickSelectYouGlish('schedule')" class="px-3 py-1 rounded-full bg-white hover:bg-rose-50 border border-rose-200 text-rose-700 text-xs font-bold transition">🎬 schedule</button>
+                    <button onclick="quickSelectYouGlish('negotiate')" class="px-3 py-1 rounded-full bg-white hover:bg-rose-50 border border-rose-200 text-rose-700 text-xs font-bold transition">🎬 negotiate</button>
+                    <button onclick="quickSelectYouGlish('abide by')" class="px-3 py-1 rounded-full bg-white hover:bg-rose-50 border border-rose-200 text-rose-700 text-xs font-bold transition">🎬 abide by</button>
+                    <button onclick="quickSelectYouGlish('deadline')" class="px-3 py-1 rounded-full bg-white hover:bg-rose-50 border border-rose-200 text-rose-700 text-xs font-bold transition">🎬 deadline</button>
+                    <button onclick="quickSelectYouGlish('out of the blue')" class="px-3 py-1 rounded-full bg-white hover:bg-rose-50 border border-rose-200 text-rose-700 text-xs font-bold transition">🎬 out of the blue</button>
+                    <button onclick="quickSelectYouGlish('promotion')" class="px-3 py-1 rounded-full bg-white hover:bg-rose-50 border border-rose-200 text-rose-700 text-xs font-bold transition">🎬 promotion</button>
+                    <button onclick="quickSelectYouGlish('compromise')" class="px-3 py-1 rounded-full bg-white hover:bg-rose-50 border border-rose-200 text-rose-700 text-xs font-bold transition">🎬 compromise</button>
+                </div>
+
+                <!-- Interactive Cinema Scene Player + Word Breakdown -->
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-4">
+                    <!-- Left: Cinema Screen & Subtitle Studio (8 cols) -->
+                    <div class="lg:col-span-8 glass-panel rounded-[26px] p-5 space-y-4">
+                        <!-- Movie Theater Screen -->
+                        <div class="rounded-[22px] bg-slate-950 text-white p-6 relative overflow-hidden min-h-[250px] flex flex-col justify-between border-2 border-slate-800 shadow-xl">
+                            <div class="flex items-center justify-between z-10">
+                                <div class="flex items-center gap-2">
+                                    <span class="w-2.5 h-2.5 rounded-full bg-rose-500 animate-pulse"></span>
+                                    <span id="ygMovieTitle" class="text-xs font-extrabold tracking-wide text-rose-400 uppercase">SUITS (SEASON 2, EPISODE 4) · US ACCENT 🇺🇸</span>
+                                </div>
+                                <span id="ygClipCounter" class="px-2.5 py-0.5 rounded-full bg-white/10 text-xs font-bold text-slate-300">Cảnh phim 1 / 7</span>
+                            </div>
+
+                            <!-- Center Scene Visual & Play Button -->
+                            <div class="my-4 text-center space-y-3 z-10">
+                                <div class="flex items-center justify-center gap-3">
+                                    <button onclick="speakCurrentMovieScene('en-US')" class="px-5 py-2.5 rounded-2xl bg-rose-600 hover:bg-rose-500 text-white font-extrabold text-xs flex items-center gap-2 shadow-lg shadow-rose-600/40 transition">
+                                        <i class="fa-solid fa-volume-high"></i> Nghe thoại US 🇺🇸
+                                    </button>
+                                    <button onclick="speakCurrentMovieScene('en-GB')" class="px-4 py-2.5 rounded-2xl bg-white/10 hover:bg-white/20 text-white font-bold text-xs flex items-center gap-2 transition">
+                                        <i class="fa-solid fa-volume-high"></i> Nghe giọng UK 🇬🇧
+                                    </button>
+                                </div>
+
+                                <!-- Interactive Subtitle with Highlighted Target Word -->
+                                <div id="ygSubtitleEn" class="text-[17px] md:text-[19px] font-extrabold leading-relaxed text-slate-100 max-w-2xl mx-auto px-2">
+                                    "We are already behind <span class="px-2 py-0.5 rounded-lg bg-amber-400 text-slate-950">schedule</span>, so let's finalize the contract tonight."
+                                </div>
+                                <div id="ygSubtitleVi" class="text-xs text-slate-400 italic">
+                                    "Chúng ta đã bị trễ tiến độ rồi, vì vậy hãy chốt hợp đồng ngay tối nay nhé."
+                                </div>
+                            </div>
+
+                            <!-- Bottom Player Controls -->
+                            <div class="flex flex-wrap items-center justify-between gap-2 pt-3 border-t border-white/10 z-10 text-xs">
+                                <div class="flex items-center gap-2">
+                                    <button onclick="prevMovieClip()" class="px-3 py-1.5 rounded-xl bg-white/10 hover:bg-white/20 font-bold">⏮ Cảnh trước</button>
+                                    <button onclick="nextMovieClip()" class="px-3.5 py-1.5 rounded-xl bg-rose-600 hover:bg-rose-500 font-bold">Cảnh phim tiếp theo ⏭</button>
+                                </div>
+                                <button onclick="saveMovieWordToTakeNote()" class="px-3 py-1.5 rounded-xl bg-amber-500/20 hover:bg-amber-500/30 text-amber-300 border border-amber-400/30 font-bold flex items-center gap-1.5">
+                                    <i class="fa-solid fa-book-bookmark"></i> Lưu câu thoại vào Sổ Take Note
+                                </button>
+                            </div>
+                        </div>
+
+                        <!-- Studio Practice Audio Prompt (Internal Engine, zero external embed) -->
+                        <div class="p-4 rounded-2xl bg-slate-50 dark:bg-slate-800/60 border border-slate-200 dark:border-slate-700 flex flex-wrap items-center justify-between gap-3">
+                            <div class="flex items-center gap-3">
+                                <div class="w-9 h-9 rounded-xl bg-rose-100 text-rose-600 flex items-center justify-center font-bold"><i class="fa-solid fa-waveform-lines"></i></div>
+                                <div>
+                                    <div class="text-xs font-extrabold text-slate-800 dark:text-white">Luyện phản xạ nhại âm (Shadowing Đa giọng)</div>
+                                    <div class="text-xs text-slate-500">Chuyển trực tiếp sang Phòng Audio Bản Xứ (A1–B2) hoặc nghe câu thoại ở tốc độ chậm 0.85x.</div>
+                                </div>
+                            </div>
+                            <div class="flex items-center gap-2">
+                                <button type="button" onclick="speakCurrentMovieScene('en-US')" class="px-3.5 py-2 rounded-xl bg-slate-900 hover:bg-slate-800 text-white text-xs font-bold transition cursor-pointer">
+                                    <i class="fa-solid fa-ear-listen text-amber-400 mr-1"></i> Nhại âm chuẩn
+                                </button>
+                            </div>
+                        </div>
+                        <div id="youglishEmbedWrapper" class="hidden"></div>
+                    </div>
+
+                    <!-- Right: Phonetics & Movie Word Analysis (4 cols) -->
+                    <div class="lg:col-span-4 space-y-4">
+                        <div class="glass-panel rounded-[24px] p-5 space-y-3 border-t-4 border-t-rose-500">
+                            <div class="flex items-center justify-between">
+                                <span class="px-2.5 py-0.5 rounded-full bg-rose-100 text-rose-700 text-xs font-extrabold">PHÂN TÍCH TỪ VỰNG PHIM</span>
+                                <span class="text-xs text-slate-400">TOEIC · Giao tiếp</span>
+                            </div>
+                            <div id="ygWordHeader" class="text-2xl font-extrabold text-slate-900 dark:text-white">schedule</div>
+                            <div id="ygWordIpa" class="text-xs font-bold text-rose-600">🇺🇸 /ˈskedʒuːl/ · 🇬🇧 /ˈʃedjuːl/</div>
+                            <div id="ygWordMeaning" class="p-3 rounded-xl bg-rose-50/80 dark:bg-slate-800 text-xs font-bold text-slate-800 dark:text-slate-200">
+                                (n, v) Lịch trình, tiến độ, lên lịch hẹn
+                            </div>
+                            <div class="space-y-1.5 text-xs text-slate-600 dark:text-slate-300 pt-1">
+                                <div class="font-extrabold text-slate-800 dark:text-white">Cụm từ hay gặp trong phim & TOEIC:</div>
+                                <div id="ygWordCollocations" class="space-y-1">
+                                    <div>• <strong>ahead of schedule:</strong> trước tiến độ</div>
+                                    <div>• <strong>behind schedule:</strong> trễ tiến độ</div>
+                                    <div>• <strong>on schedule:</strong> đúng tiến độ</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>

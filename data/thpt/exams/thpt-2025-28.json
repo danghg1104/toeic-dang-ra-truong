@@ -1,0 +1,1325 @@
+{
+  "examId": "thpt-2025-28",
+  "title": "Đề Chuẩn Cấu Trúc GDPT 2018 — Bộ Mẫu Số 19",
+  "year": 2025,
+  "sourceType": "de_chuan_2025",
+  "difficultyBand": "hard",
+  "durationMinutes": 50,
+  "totalQuestions": 40,
+  "fingerprint": "c6f4208a13f4",
+  "sections": [
+    {
+      "sectionId": "s1-announcement_cloze",
+      "questionType": "announcement_cloze",
+      "questionRange": [
+        1,
+        6
+      ],
+      "instruction": "Read the following advertisement and mark the letter A, B, C or D on your answer sheet to indicate the option that best fits each of the numbered blanks from 1 to 6.",
+      "passageText": "Embrace Green Living for a Better Tomorrow\n❖ In today's fast-paced world, adopting a sustainable lifestyle is not just an option; it’s a necessity. Green\nliving involves making (1) _________choices that reduce our environmental footprint and promote a healthier\nplanet.\n⮚ By using eco-friendly products, we can decrease waste and conserve energy, ensuring a better future\nfor the generations to come. Green living is not only about protecting the environment but also about creating a\nsustainable future.\n⮚ The (2) _________ is a great way to contribute to a clean, healthy, sustainable environment. People (3)\n_________ a green lifestyle often feel more connected to nature. We should invest energy-saving appliances\n(4) _________the community to reduce our carbon footprint\n❖ Living sustainably is the (5) _________forward for a brighter, greener future. Reducing waste is more\neffective than just (6) _________it.",
+      "questions": [
+        {
+          "num": 1,
+          "stem": "",
+          "options": [
+            "consciousness",
+            "conscious",
+            "unconscious",
+            "unconsciousness"
+          ],
+          "answerIndex": 1,
+          "subSkill": "word_formation",
+          "evidenceQuote": "Green living involves making (1) _________choices that reduce our environmental footprint and promote a healthier planet.",
+          "explanationVi": "Chọn B (conscious). Kiểm tra vị trí cấu trúc (sau mạo từ/tính từ cần danh từ, trước danh từ cần tính từ, bổ nghĩa động từ cần trạng từ) để chia đúng từ loại. Ngữ cảnh tại chỗ trống (1): \"Green living involves making (1) _________choices that reduce our environmental footprint and promote a healthier planet.\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy word_formation",
+              "noteVi": "A (consciousness) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy word_formation",
+              "noteVi": "C (unconscious) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_formation",
+              "noteVi": "D (unconsciousness) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 2,
+          "stem": "",
+          "options": [
+            "eco-friendly choice product",
+            "product eco-friendly choice",
+            "eco-friendly product choice",
+            "choice product eco-friendly"
+          ],
+          "answerIndex": 2,
+          "subSkill": "word_order_or_collocation",
+          "evidenceQuote": "⮚ The (2) _________ is a great way to contribute to a clean, healthy, sustainable environment.",
+          "explanationVi": "Chọn C (eco-friendly product choice). Áp dụng trật tự cụm danh từ / tính từ tự nhiên (OSASCOMP) và ngữ pháp câu. Ngữ cảnh tại chỗ trống (2): \"⮚ The (2) _________ is a great way to contribute to a clean, healthy, sustainable environment.\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy word_order_or_collocation",
+              "noteVi": "A (eco-friendly choice product) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy word_order_or_collocation",
+              "noteVi": "B (product eco-friendly choice) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_order_or_collocation",
+              "noteVi": "D (choice product eco-friendly) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 3,
+          "stem": "",
+          "options": [
+            "which adopted",
+            "adopted",
+            "was adopted",
+            "adopting"
+          ],
+          "answerIndex": 3,
+          "subSkill": "verb_tense_or_reduced",
+          "evidenceQuote": "People (3) _________ a green lifestyle often feel more connected to nature.",
+          "explanationVi": "Chọn D (adopting). Xét thì động từ hoặc rút gọn mệnh đề quan hệ (V-ing chủ động / V-ed bị động / to-V mục đích). Ngữ cảnh tại chỗ trống (3): \"People (3) _________ a green lifestyle often feel more connected to nature.\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy verb_tense_or_reduced",
+              "noteVi": "A (which adopted) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy verb_tense_or_reduced",
+              "noteVi": "B (adopted) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy verb_tense_or_reduced",
+              "noteVi": "C (was adopted) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 4,
+          "stem": "",
+          "options": [
+            "about",
+            "for",
+            "to",
+            "in"
+          ],
+          "answerIndex": 3,
+          "subSkill": "preposition",
+          "evidenceQuote": "We should invest energy-saving appliances (4) _________the community to reduce our carbon footprint ❖ Living sustainably is the (5) _________forward for a brighter, greener future.",
+          "explanationVi": "Chọn D (in). Cụm giới từ cố định đi kèm danh từ hoặc tính/động từ ngay trước hoặc sau chỗ trống. Ngữ cảnh tại chỗ trống (4): \"We should invest energy-saving appliances (4) _________the community to reduce our carbon footprint ❖ Living sustainably is the (5) _________forward for a brighter, greener future.\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy preposition",
+              "noteVi": "A (about) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy preposition",
+              "noteVi": "B (for) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy preposition",
+              "noteVi": "C (to) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 5,
+          "stem": "",
+          "options": [
+            "way",
+            "method",
+            "manner",
+            "path"
+          ],
+          "answerIndex": 0,
+          "subSkill": "word_choice",
+          "evidenceQuote": "We should invest energy-saving appliances (4) _________the community to reduce our carbon footprint ❖ Living sustainably is the (5) _________forward for a brighter, greener future.",
+          "explanationVi": "Chọn A (way). Đối chiếu sắc thái nghĩa của 4 từ cùng từ loại để chọn từ khớp nhất với chủ đề đoạn. Ngữ cảnh tại chỗ trống (5): \"We should invest energy-saving appliances (4) _________the community to reduce our carbon footprint ❖ Living sustainably is the (5) _________forward for a brighter, greener future.\". Đối chiếu từ vựng: Đúng A (way): lối đi phương hướng | Nhiễu D (path): con đường mòn xuyên rừng.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Bẫy word_choice",
+              "noteVi": "B (method) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy word_choice",
+              "noteVi": "C (manner) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "D (path): con đường mòn xuyên rừng"
+            }
+          ]
+        },
+        {
+          "num": 6,
+          "stem": "",
+          "options": [
+            "recycle",
+            "recycling",
+            "to recycle",
+            "to recycling"
+          ],
+          "answerIndex": 1,
+          "subSkill": "verb_tense_or_reduced",
+          "evidenceQuote": "Reducing waste is more effective than just (6) _________it.",
+          "explanationVi": "Chọn B (recycling). Xét thì động từ hoặc rút gọn mệnh đề quan hệ (V-ing chủ động / V-ed bị động / to-V mục đích). Ngữ cảnh tại chỗ trống (6): \"Reducing waste is more effective than just (6) _________it.\". Đối chiếu từ vựng: Nhiễu A (recycle): tái chế rác.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "A (recycle): tái chế rác"
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy verb_tense_or_reduced",
+              "noteVi": "C (to recycle) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy verb_tense_or_reduced",
+              "noteVi": "D (to recycling) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sectionId": "s2-leaflet_cloze",
+      "questionType": "leaflet_cloze",
+      "questionRange": [
+        7,
+        12
+      ],
+      "instruction": "Read of the following leaflet and mark the letter A, B, C or D on your answer sheet to indicate the option that best fits each of the numbered blanks from 7 to 12.",
+      "passageText": "⮚ In today’s world, other cultures play a significant role in shaping our global society. Many people from\n(7) _________countries bring with them unique traditions and customs, enriching our lives. While some\npeople are open to these new ideas, others might feel uncomfortable or resistant to change.\n\n⮚ To better understand each other, it is important to (8) _________ and engage with individuals from\ndifferent cultural backgrounds. By doing so, we not only broaden our perspectives but also foster a more\ninclusive and harmonious society.\n⮚ One key aspect of multiculturalism is (9) _________—the ability to accept and respect differences.\nTolerance allows individuals to coexist peacefully despite their cultural and social distinctions.\n⮚ The government, (10) _________ cultural organizations, plays a vital role in promoting cross-cultural\ndialogue and understanding. By supporting multicultural events and educational programs, they create an (11)\n_________where diversity is celebrated.\n❖ In a multicultural society, there is a (12) _________of experiences, traditions, and perspectives to\nexplore. People can learn from each other and grow through exposure to new ideas, which ultimately leads to a\nmore well-rounded worldview.",
+      "questions": [
+        {
+          "num": 7,
+          "stem": "",
+          "options": [
+            "another",
+            "others",
+            "the others",
+            "other"
+          ],
+          "answerIndex": 3,
+          "subSkill": "articles_determiners",
+          "evidenceQuote": "Many people from (7) _________countries bring with them unique traditions and customs, enriching our lives.",
+          "explanationVi": "Chọn D (other). Xét danh từ đếm được số ít/nhiều/xác định phía sau chỗ trống để chọn đúng mạo từ hoặc lượng từ. Ngữ cảnh tại chỗ trống (7): \"Many people from (7) _________countries bring with them unique traditions and customs, enriching our lives.\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy articles_determiners",
+              "noteVi": "A (another) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy articles_determiners",
+              "noteVi": "B (others) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy articles_determiners",
+              "noteVi": "C (the others) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 8,
+          "stem": "",
+          "options": [
+            "reach out",
+            "break in",
+            "fall back",
+            "hope for"
+          ],
+          "answerIndex": 0,
+          "subSkill": "phrasal_or_collocation",
+          "evidenceQuote": "⮚ To better understand each other, it is important to (8) _________ and engage with individuals from different cultural backgrounds.",
+          "explanationVi": "Chọn A (reach out). Kiểm tra cụm động từ (phrasal verb) hoặc collocation cố định hợp ngữ cảnh. Ngữ cảnh tại chỗ trống (8): \"⮚ To better understand each other, it is important to (8) _________ and engage with individuals from different cultural backgrounds.\".",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Bẫy phrasal_or_collocation",
+              "noteVi": "B (break in) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy phrasal_or_collocation",
+              "noteVi": "C (fall back) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy phrasal_or_collocation",
+              "noteVi": "D (hope for) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 9,
+          "stem": "",
+          "options": [
+            "forbearance",
+            "tolerance",
+            "impartiality",
+            "altruism"
+          ],
+          "answerIndex": 1,
+          "subSkill": "word_choice",
+          "evidenceQuote": "⮚ One key aspect of multiculturalism is (9) _________—the ability to accept and respect differences.",
+          "explanationVi": "Chọn B (tolerance). Đối chiếu sắc thái nghĩa của 4 từ cùng từ loại để chọn từ khớp nhất với chủ đề đoạn. Ngữ cảnh tại chỗ trống (9): \"⮚ One key aspect of multiculturalism is (9) _________—the ability to accept and respect differences.\". Đối chiếu từ vựng: Đúng B (tolerance): dung sai kỹ thuật cho phép | Nhiễu A (forbearance): sự khoan dung tạm hoãn thu nợ có thỏa thuận giúp khách vượt khủng hoảng.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "A (forbearance): sự khoan dung tạm hoãn thu nợ có thỏa thuận giúp khách vượt khủng hoảng"
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy word_choice",
+              "noteVi": "C (impartiality) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_choice",
+              "noteVi": "D (altruism) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 10,
+          "stem": "",
+          "options": [
+            "out of",
+            "due to",
+            "along with",
+            "instead of"
+          ],
+          "answerIndex": 2,
+          "subSkill": "phrasal_or_collocation",
+          "evidenceQuote": "⮚ The government, (10) _________ cultural organizations, plays a vital role in promoting cross-cultural dialogue and understanding.",
+          "explanationVi": "Chọn C (along with). Kiểm tra cụm động từ (phrasal verb) hoặc collocation cố định hợp ngữ cảnh. Ngữ cảnh tại chỗ trống (10): \"⮚ The government, (10) _________ cultural organizations, plays a vital role in promoting cross-cultural dialogue and understanding.\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy phrasal_or_collocation",
+              "noteVi": "A (out of) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy phrasal_or_collocation",
+              "noteVi": "B (due to) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy phrasal_or_collocation",
+              "noteVi": "D (instead of) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 11,
+          "stem": "",
+          "options": [
+            "setting",
+            "conditions",
+            "environment",
+            "milieu"
+          ],
+          "answerIndex": 2,
+          "subSkill": "word_choice",
+          "evidenceQuote": "By supporting multicultural events and educational programs, they create an (11) _________where diversity is celebrated.",
+          "explanationVi": "Chọn C (environment). Đối chiếu sắc thái nghĩa của 4 từ cùng từ loại để chọn từ khớp nhất với chủ đề đoạn. Ngữ cảnh tại chỗ trống (11): \"By supporting multicultural events and educational programs, they create an (11) _________where diversity is celebrated.\". Đối chiếu từ vựng: Đúng C (environment): môi trường sống | Nhiễu A (setting): thiết lập thông số.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "A (setting): thiết lập thông số"
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy word_choice",
+              "noteVi": "B (conditions) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_choice",
+              "noteVi": "D (milieu) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 12,
+          "stem": "",
+          "options": [
+            "wealth",
+            "treasure trove",
+            "capital",
+            "bounty"
+          ],
+          "answerIndex": 0,
+          "subSkill": "word_choice",
+          "evidenceQuote": "❖ In a multicultural society, there is a (12) _________of experiences, traditions, and perspectives to explore.",
+          "explanationVi": "Chọn A (wealth). Đối chiếu sắc thái nghĩa của 4 từ cùng từ loại để chọn từ khớp nhất với chủ đề đoạn. Ngữ cảnh tại chỗ trống (12): \"❖ In a multicultural society, there is a (12) _________of experiences, traditions, and perspectives to explore.\". Đối chiếu từ vựng: Nhiễu C (capital): nguồn vốn đầu tư kinh doanh.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Bẫy word_choice",
+              "noteVi": "B (treasure trove) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "C (capital): nguồn vốn đầu tư kinh doanh"
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_choice",
+              "noteVi": "D (bounty) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sectionId": "s3-arrangement",
+      "questionType": "arrangement",
+      "questionRange": [
+        13,
+        17
+      ],
+      "instruction": "Mark the letter A, B, C or D on your answer sheet to indicate the best arrangement of utterances or sentences to make a meaningful exchange or text in each of the following questions from 13 to 17.",
+      "passageText": "",
+      "questions": [
+        {
+          "num": 13,
+          "stem": "a. John: Well, we have the client meeting on Thursday, so we should prepare the presentation first. I think we\nshould focus on that today.\nb. John: Hey Alice, we need to organize our tasks for this week. Do you have a minute?\nc. Alice: Sure, John! I was just going through my to-do list. What should we prioritize?",
+          "options": [
+            "a-b-c",
+            "c-a-b",
+            "b-c-a",
+            "c-b-a"
+          ],
+          "answerIndex": 2,
+          "subSkill": "dialogue_order",
+          "evidenceQuote": "",
+          "explanationVi": "Đáp án đúng là C (b-c-a). Câu 'b' đứng đầu vì có lời chào / câu hỏi mở đầu tự nhiên; nối tiếp theo c. (lời chào / câu hỏi mở đầu tự nhiên) → a. (câu triển khai chi tiết mạch ý liền trước). Loại các phương án mở bằng (a, c) vì không phù hợp làm câu dẫn đầu đoạn.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "A đặt 'a.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            },
+            {
+              "idx": 1,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "B đặt 'c.' lên đầu trong khi câu này mang lời chào / câu hỏi mở đầu tự nhiên."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "D đặt 'c.' lên đầu trong khi câu này mang lời chào / câu hỏi mở đầu tự nhiên."
+            }
+          ]
+        },
+        {
+          "num": 14,
+          "stem": "a. Alice: Alright, I’ll finish gathering the data, and once you're done with the budget section, we can combine\neverything.\nb. Alice: Hey John, I just realized we forgot to include the budget details in the presentation. Should we add\nthat now or leave it out?\nc. John: Sounds good. Also, I just received an email from the client asking for some additional information. I’ll\nforward it to you so you can include it in the report.\nd. Alice: Okay, no problem. I’ll make sure to review the new details before I send the report to you for the final\ncheck.\ne. John: Good catch, Alice! We definitely need to include the budget section. Let’s add it to the slides after we\nfinish the data. I’ll work on that part.",
+          "options": [
+            "b-d-c-e-a",
+            "e-b-c-a-d",
+            "a-b-c-e-d",
+            "b-e-a-c-d"
+          ],
+          "answerIndex": 3,
+          "subSkill": "dialogue_order",
+          "evidenceQuote": "",
+          "explanationVi": "Đáp án đúng là D (b-e-a-c-d). Câu 'b' đứng đầu vì có câu giới thiệu chủ đề / bối cảnh mở đầu; nối tiếp theo e. (câu triển khai chi tiết mạch ý liền trước) → a. (câu triển khai chi tiết mạch ý liền trước). Loại các phương án mở bằng (e, a) vì không phù hợp làm câu dẫn đầu đoạn.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Đứt mạch liên kết",
+              "noteVi": "A đảo sai trật tự chuyển ý sau câu 'b'."
+            },
+            {
+              "idx": 1,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "B đặt 'e.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "C đặt 'a.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            }
+          ]
+        },
+        {
+          "num": 15,
+          "stem": "Hi Alice,\na. I’m sure we can mix both relaxation and a bit of adventure. Would the end of this month work for you to go?\nb. I hope you're doing well! I’ve been thinking about how we could really use a break, and I wanted to suggest\nwe plan a trip.\nc. What do you think about Da Lat? It’s got beautiful scenery, cool weather, and lots of outdoor activities like\ntrekking, visiting flower gardens, and exploring nature.\nd. If you're up for something more adventurous, I found a few options like kayaking on the lake and hiking\nthrough the forests.\ne. Let me know what you think – I’m excited about the idea!\nBest,\nLK",
+          "options": [
+            "b-c-d-a-e",
+            "c-a-d-b-e",
+            "a-d-c-b-e",
+            "b-a-e-d-c"
+          ],
+          "answerIndex": 0,
+          "subSkill": "paragraph_order",
+          "evidenceQuote": "",
+          "explanationVi": "Đáp án đúng là A (b-c-d-a-e). Câu 'b' đứng đầu vì có câu giới thiệu chủ đề / bối cảnh mở đầu; nối tiếp theo c. (câu triển khai chi tiết mạch ý liền trước) → d. (câu triển khai chi tiết mạch ý liền trước). Loại các phương án mở bằng (c, a) vì không phù hợp làm câu dẫn đầu đoạn.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "B đặt 'c.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "C đặt 'a.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            },
+            {
+              "idx": 3,
+              "tag": "Đứt mạch liên kết",
+              "noteVi": "D đảo sai trật tự chuyển ý sau câu 'b'."
+            }
+          ]
+        },
+        {
+          "num": 16,
+          "stem": "a. Nonetheless, the fusion of cultures has made the world a more dynamic and open place, where people can\ncelebrate both their unique heritage and the beauty of diversity.\nb. Thanks to advancements in technology and communication, people from different countries and\nbackgrounds can now share ideas, traditions, and experiences more easily than ever before.\nc. This cultural exchange has led to the blending of various elements such as food, fashion, music, and\nlanguage, creating a rich, diverse global society.\nd. In today’s interconnected world, global culture has become an important aspect of modern life.\ne. While this global culture encourages understanding and unity, it also presents challenges, such as the loss of\nlocal traditions and the risk of cultural homogenization.",
+          "options": [
+            "a-b-d-c-a",
+            "b-c-e-d-a",
+            "e-c-d-b-a",
+            "d-b-c-e-a"
+          ],
+          "answerIndex": 3,
+          "subSkill": "paragraph_order",
+          "evidenceQuote": "",
+          "explanationVi": "Đáp án đúng là D (d-b-c-e-a). Câu 'd' đứng đầu vì có câu giới thiệu chủ đề / bối cảnh mở đầu; nối tiếp theo b. (câu triển khai chi tiết mạch ý liền trước) → c. (cụm/đại từ hồi chỉ quy chiếu về danh từ vừa nêu). Loại các phương án mở bằng (a, b, e) vì không phù hợp làm câu dẫn đầu đoạn.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "A đặt 'a.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            },
+            {
+              "idx": 1,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "B đặt 'b.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "C đặt 'e.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            }
+          ]
+        },
+        {
+          "num": 17,
+          "stem": "a. However, it also presents challenges such as time zone differences, cultural misunderstandings, and the need\nfor effective communication across languages.\nb. With the rise of remote work, outsourcing, and multinational companies, businesses can now tap into talent\nfrom all corners of the world.\nc. In the modern economy, the concept of a global workforce has become increasingly prevalent.\nd. Despite these obstacles, the global workforce continues to grow, making the world of work more\ninterconnected and dynamic than ever before.\ne. This has opened up opportunities for people to collaborate across borders, bringing together diverse\nperspectives and skills. A global workforce allows companies to access specialized expertise, reduce costs, and\noperate more efficiently.",
+          "options": [
+            "c-d-e-a-b",
+            "c-a-d-b-e",
+            "c-e-b-a-d",
+            "c-b-e-a-d"
+          ],
+          "answerIndex": 3,
+          "subSkill": "paragraph_order",
+          "evidenceQuote": "",
+          "explanationVi": "Đáp án đúng là D (c-b-e-a-d). Câu 'c' đứng đầu vì có câu giới thiệu chủ đề / bối cảnh mở đầu; nối tiếp theo b. (câu triển khai chi tiết mạch ý liền trước) → e. (cụm/đại từ hồi chỉ quy chiếu về danh từ vừa nêu). Các phương án còn lại làm đứt quy chiếu giữa câu trước và câu sau.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Đứt mạch liên kết",
+              "noteVi": "A đảo sai trật tự chuyển ý sau câu 'c'."
+            },
+            {
+              "idx": 1,
+              "tag": "Đứt mạch liên kết",
+              "noteVi": "B đảo sai trật tự chuyển ý sau câu 'c'."
+            },
+            {
+              "idx": 2,
+              "tag": "Đứt mạch liên kết",
+              "noteVi": "C đảo sai trật tự chuyển ý sau câu 'c'."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sectionId": "s4-information_filling",
+      "questionType": "information_filling",
+      "questionRange": [
+        18,
+        22
+      ],
+      "instruction": "Read the following passage about The Life of Albert Einstein and mark the letter A, B, C or D on your answer sheet to indicate the option that best fits each of the numbered blanks from 18 to 22.",
+      "passageText": "Albert Einstein, one of the most brilliant minds in history, was born in the city of Ulm, Germany, in 1879.\nHe showed signs of his intellectual brilliance at a young age. (18) _________. However, he wasn’t always a\ngreat student in school, as his teachers often thought he was a rebellious child. (19) _________.\nAs a young man, Einstein moved to Switzerland to study at the Swiss Federal Polytechnic. He earned his\ndegree in physics in 1900 and later took a job at the Swiss patent office. This job, however, allowed him the\ntime and space to think deeply about the nature of the universe. In 1905, he published four groundbreaking\npapers in the Annalen der Physik, (20) _________.\nEinstein’s theory of relativity revolutionized the way we understand time, space, and gravity. People\naround the world began to realize that Einstein was not just a scientist, but a genius who would change the\ncourse of history. (21) _________.\nThough Einstein was highly regarded for his scientific achievements, his personal life was more\ncomplicated. He had married Mileva Marić, a fellow physicist, in 1903, but their relationship ended in divorce\nin 1919. Despite these personal struggles, (22) _________.\nIn the later years of his life, Einstein became an outspoken advocate for peace and civil rights. He also\nemigrated to the United States in 1933 after Adolf Hitler rose to power. Having escaped Nazi persecution, he\ntook a position at the Institute for Advanced Study in Princeton, where he would continue his work until his\ndeath in 1955.",
+      "questions": [
+        {
+          "num": 18,
+          "stem": "",
+          "options": [
+            "By the time he was a teenager, who he had already developed an interest in mathematics and physics",
+            "By the time he was a teenager, he had already developed an interest in mathematics and physics, which he was passionate about",
+            "By the time he was a teenager, he had already developed an interest in mathematics and physics",
+            "Having developed already an interest in mathematics and physics, he was ready to study them more seriously"
+          ],
+          "answerIndex": 2,
+          "subSkill": "clause_coherence",
+          "evidenceQuote": "He earned his degree in physics in 1900 and later took a job at the Swiss patent office.",
+          "explanationVi": "Chọn C (By the time he was a teenager, he had already developed an interest in mathematics and physics). Chọn mệnh đề giữ nguyên chủ ngữ logic và nối mạch nguyên nhân – hệ quả trực tiếp với câu trước/sau chỗ trống. Ngữ cảnh tại chỗ trống (18): \"He earned his degree in physics in 1900 and later took a job at the Swiss patent office.\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "A (By the time he was a teenager, who he had already developed an interest in mathematics and physics) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "B (By the time he was a teenager, he had already developed an interest in mathematics and physics, which he was passionate about) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "D (Having developed already an interest in mathematics and physics, he was ready to study them more seriously) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 19,
+          "stem": "",
+          "options": [
+            "He had struggled with some subjects and his passion for learning never wavered",
+            "He had struggled with some subjects, so his passion for learning never wavered",
+            "He had struggled with some subjects, but his passion for learning never wavered",
+            "He had struggled with some subjects although his passion for learning never wavered"
+          ],
+          "answerIndex": 2,
+          "subSkill": "clause_coherence",
+          "evidenceQuote": "Albert Einstein, one of the most brilliant minds in history, was born in the city of Ulm, Germany, in 1879.",
+          "explanationVi": "Chọn C (He had struggled with some subjects, but his passion for learning never wavered). Chọn mệnh đề giữ nguyên chủ ngữ logic và nối mạch nguyên nhân – hệ quả trực tiếp với câu trước/sau chỗ trống. Ngữ cảnh tại chỗ trống (19): \"Albert Einstein, one of the most brilliant minds in history, was born in the city of Ulm, Germany, in 1879.\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "A (He had struggled with some subjects and his passion for learning never wavered) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "B (He had struggled with some subjects, so his passion for learning never wavered) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "D (He had struggled with some subjects although his passion for learning never wavered) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 20,
+          "stem": "",
+          "options": [
+            "one of which was introducing the famous theory of special relativity",
+            "one of which had introduced the famous theory of special relativity",
+            "one of which is introducing the famous theory of special relativity",
+            "one of which introduced the famous theory of special relativity"
+          ],
+          "answerIndex": 3,
+          "subSkill": "clause_coherence",
+          "evidenceQuote": "In 1905, he published four groundbreaking papers in the Annalen der Physik, (20) _________.",
+          "explanationVi": "Chọn D (one of which introduced the famous theory of special relativity). Chọn mệnh đề giữ nguyên chủ ngữ logic và nối mạch nguyên nhân – hệ quả trực tiếp với câu trước/sau chỗ trống. Ngữ cảnh tại chỗ trống (20): \"In 1905, he published four groundbreaking papers in the Annalen der Physik, (20) _________.\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "A (one of which was introducing the famous theory of special relativity) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "B (one of which had introduced the famous theory of special relativity) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "C (one of which is introducing the famous theory of special relativity) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 21,
+          "stem": "",
+          "options": [
+            "His work in theoretical physics earned him the Nobel Prize in Physics, and it was for his discovery of the photoelectric effect",
+            "His work in theoretical physics earned him the Nobel Prize, because he discovered the photoelectric effect",
+            "His work in theoretical physics earned him the Nobel Prize in Physics in 1921, although he discovered the photoelectric effect",
+            "His work in theoretical physics earned him the Nobel Prize in Physics in 1921 for his discovery of the photoelectric effect"
+          ],
+          "answerIndex": 3,
+          "subSkill": "clause_coherence",
+          "evidenceQuote": "He earned his degree in physics in 1900 and later took a job at the Swiss patent office.",
+          "explanationVi": "Chọn D (His work in theoretical physics earned him the Nobel Prize in Physics in 1921 for his discovery of the photoelectric effect). Chọn mệnh đề giữ nguyên chủ ngữ logic và nối mạch nguyên nhân – hệ quả trực tiếp với câu trước/sau chỗ trống. Ngữ cảnh tại chỗ trống (21): \"He earned his degree in physics in 1900 and later took a job at the Swiss patent office.\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "A (His work in theoretical physics earned him the Nobel Prize in Physics, and it was for his discovery of the photoelectric effect) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "B (His work in theoretical physics earned him the Nobel Prize, because he discovered the photoelectric effect) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "C (His work in theoretical physics earned him the Nobel Prize in Physics in 1921, although he discovered the photoelectric effect) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 22,
+          "stem": "",
+          "options": [
+            "Einstein continued to work on his theories and make significant contributions to the scientific community",
+            "Einstein continued to work on his theories and continued to make significant contributions to the scientific community",
+            "Einstein continued to work on his theories and makes significant contributions to the scientific community",
+            "Einstein continued working on his theories and making significant contributions to the scientific community"
+          ],
+          "answerIndex": 0,
+          "subSkill": "clause_coherence",
+          "evidenceQuote": "Despite these personal struggles, (22) _________.",
+          "explanationVi": "Chọn A (Einstein continued to work on his theories and make significant contributions to the scientific community). Chọn mệnh đề giữ nguyên chủ ngữ logic và nối mạch nguyên nhân – hệ quả trực tiếp với câu trước/sau chỗ trống. Ngữ cảnh tại chỗ trống (22): \"Despite these personal struggles, (22) _________.\".",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "B (Einstein continued to work on his theories and continued to make significant contributions to the scientific community) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "C (Einstein continued to work on his theories and makes significant contributions to the scientific community) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "D (Einstein continued working on his theories and making significant contributions to the scientific community) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sectionId": "s5-reading_8",
+      "questionType": "reading_8",
+      "questionRange": [
+        23,
+        30
+      ],
+      "instruction": "Read the following passage about Nelson Mandela and mark the letter A, B, C or D on your answer sheet to indicate the best answer to each of the following questions from 23 to 30.",
+      "passageText": "Nelson Mandela, born on July 18, 1918, in the village of Mvezo in South Africa, is one of the most iconic\nfigures of the 20th century. He is best known for leading the fight against apartheid, a system of\ninstitutionalized racial segregation and discrimination in South Africa. Mandela was born into the Thembu\nroyal family and received a traditional education, but he went on to study law at the University of Fort Hare\nand the University of Witwatersrand.\nMandela’s journey as an anti-apartheid leader began in the 1940s when he joined the African National\nCongress (ANC). During the 1950s, he became increasingly involved in activism, leading protests and legal\nchallenges against apartheid policies. In 1962, Mandela was arrested and sentenced to life imprisonment for his\ninvolvement in planning sabotage against the government. He spent 27 years in prison, mostly on Robben\nIsland, under harsh conditions. Despite his imprisonment, Mandela’s reputation grew globally, and he became\na symbol of resistance to oppression.\nIn 1990, due to intense domestic and international pressure, the South African government released\nMandela from prison. He played a crucial role in negotiating the end of apartheid and the transition to\nmultiracial democracy. In 1994, Mandela became South Africa’s first black president in the country’s first\nfully representative democratic election.\nMandela’s presidency marked a new era of racial reconciliation and healing. He focused on national unity,\nforgiveness, and peace, famously saying, \"I have walked that long road to freedom. I have tried not to\nfalter; I have made missteps along the way. But I have discovered the secret that after climbing a great\nhill, one only finds that there are many more hills to climb.\"\nAfter stepping down as president in 1999, Mandela continued his activism, focusing on issues like\nHIV/AIDS awareness and global peace. He passed away on December 5, 2013, leaving behind a legacy of\ncourage, perseverance, and hope for future generations.",
+      "questions": [
+        {
+          "num": 23,
+          "stem": "Which of the following is NOT mentioned as a symbolic activity Nelson Mandela participated\nin?",
+          "options": [
+            "Leading protests against apartheid policies",
+            "Negotiating the end of apartheid",
+            "Serving as South Africa’s first black president",
+            "Creating a new political party to oppose apartheid"
+          ],
+          "answerIndex": 3,
+          "subSkill": "negative_fact",
+          "evidenceQuote": "Mandela’s journey as an anti-apartheid leader began in the 1940s when he joined the African National Congress (ANC).",
+          "explanationVi": "Đáp án đúng là D (Creating a new political party to oppose apartheid). Dẫn chứng: \"Mandela’s journey as an anti-apartheid leader began in the 1940s when he joined the African National Congress (ANC).\". Phân tích bẫy loại trừ: A: Có nhắc trong bài (bị loại vì đề hỏi NOT/EXCEPT) · B: Có nhắc trong bài (bị loại vì đề hỏi NOT/EXCEPT) · C: Có nhắc trong bài (bị loại vì đề hỏi NOT/EXCEPT).",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Có nhắc trong bài (bị loại vì đề hỏi NOT/EXCEPT)",
+              "noteVi": "A chứa thông tin đã đề cập (leading, protests, against) nên loại."
+            },
+            {
+              "idx": 1,
+              "tag": "Có nhắc trong bài (bị loại vì đề hỏi NOT/EXCEPT)",
+              "noteVi": "B chứa thông tin đã đề cập (negotiating, apartheid) nên loại."
+            },
+            {
+              "idx": 2,
+              "tag": "Có nhắc trong bài (bị loại vì đề hỏi NOT/EXCEPT)",
+              "noteVi": "C chứa thông tin đã đề cập (south, africa, first) nên loại."
+            }
+          ]
+        },
+        {
+          "num": 24,
+          "stem": "The word “racial” in paragraph 1 is OPPOSITE in meaning to_________.",
+          "options": [
+            "Multicultural",
+            "Homogeneous",
+            "Segregated",
+            "Uniform"
+          ],
+          "answerIndex": 1,
+          "subSkill": "opposite_meaning",
+          "evidenceQuote": "He is best known for leading the fight against apartheid, a system of institutionalized racial segregation and discrimination in South Africa.",
+          "explanationVi": "Đáp án đúng là B (Homogeneous). Từ gốc \"racial\". Câu gốc: \"He is best known for leading the fight against apartheid, a system of institutionalized racial segregation and discrimination in South Africa.\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Đồng nghĩa / Lệch nghĩa (bẫy ngược đề)",
+              "noteVi": "A (Multicultural): đa văn hóa"
+            },
+            {
+              "idx": 2,
+              "tag": "Đồng nghĩa / Lệch nghĩa (bẫy ngược đề)",
+              "noteVi": "C (Segregated) không trái nghĩa với \"racial\" trong ngữ cảnh."
+            },
+            {
+              "idx": 3,
+              "tag": "Đồng nghĩa / Lệch nghĩa (bẫy ngược đề)",
+              "noteVi": "D (Uniform): đồng phục công sở"
+            }
+          ]
+        },
+        {
+          "num": 25,
+          "stem": "The word “He” in paragraph 3 refers to_________.",
+          "options": [
+            "The South African government",
+            "The African National Congress (ANC)",
+            "The political pressure groups",
+            "Nelson Mandela"
+          ],
+          "answerIndex": 3,
+          "subSkill": "reference",
+          "evidenceQuote": "During the 1950s, he became increasingly involved in activism, leading protests and legal challenges against apartheid policies.",
+          "explanationVi": "Đáp án đúng là D (Nelson Mandela). Dẫn chứng: \"During the 1950s, he became increasingly involved in activism, leading protests and legal challenges against apartheid policies.\". Phân tích bẫy loại trừ: A: Sai lệch / Đảo cực chi tiết · B: Sai lệch / Đảo cực chi tiết · C: Suy diễn ngoài phạm vi bài.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "A lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 1,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "B lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 2,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "C đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            }
+          ]
+        },
+        {
+          "num": 26,
+          "stem": "The word “apartheid” in paragraph 3 could be best replaced by_________.",
+          "options": [
+            "Segregationist policies",
+            "Oligarchy",
+            "Egalitarianism",
+            "Federalism"
+          ],
+          "answerIndex": 0,
+          "subSkill": "closest_meaning",
+          "evidenceQuote": "During the 1950s, he became increasingly involved in activism, leading protests and legal challenges against apartheid policies.",
+          "explanationVi": "Đáp án đúng là A (Segregationist policies). Từ gốc \"apartheid\". Câu gốc: \"During the 1950s, he became increasingly involved in activism, leading protests and legal challenges against apartheid policies.\".",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Trái nghĩa / Lệch sắc thái",
+              "noteVi": "B (Oligarchy) không đồng nghĩa với \"apartheid\" trong ngữ cảnh."
+            },
+            {
+              "idx": 2,
+              "tag": "Trái nghĩa / Lệch sắc thái",
+              "noteVi": "C (Egalitarianism) không đồng nghĩa với \"apartheid\" trong ngữ cảnh."
+            },
+            {
+              "idx": 3,
+              "tag": "Trái nghĩa / Lệch sắc thái",
+              "noteVi": "D (Federalism) không đồng nghĩa với \"apartheid\" trong ngữ cảnh."
+            }
+          ]
+        },
+        {
+          "num": 27,
+          "stem": "Which of the following best paraphrases the underlined sentence in paragraph 4?",
+          "options": [
+            "I have faced many struggles, but I know that after reaching my goals, there will be no more difficulties.",
+            "The road to freedom is easy, but there are moments of doubt and failure along the way.",
+            "Despite facing many challenges and setbacks, I have learned that the path to freedom is long, and there will always be more obstacles to overcome.",
+            "My journey has been short, but I am grateful for the obstacles that have shaped me into a stronger person."
+          ],
+          "answerIndex": 2,
+          "subSkill": "paraphrase_sentence",
+          "evidenceQuote": "Despite his imprisonment, Mandela’s reputation grew globally, and he became a symbol of resistance to oppression.",
+          "explanationVi": "Đáp án đúng là C (Despite facing many challenges and setbacks, I have learned that the path to freedom is long, and there will always be more obstacles to overcome.). Dẫn chứng: \"Despite his imprisonment, Mandela’s reputation grew globally, and he became a symbol of resistance to oppression.\". Phân tích bẫy loại trừ: A: Sai lệch / Đảo cực chi tiết · B: Sai lệch / Đảo cực chi tiết · D: Suy diễn ngoài phạm vi bài.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "A lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 1,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "B lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "D đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            }
+          ]
+        },
+        {
+          "num": 28,
+          "stem": "Which of the following is TRUE according to the passage?",
+          "options": [
+            "Nelson Mandela became South Africa’s first black president after the fall of apartheid in 1990.",
+            "Mandela focused solely on issues related to economic development after stepping down as president.",
+            "He was born in the city of Johannesburg and later studied law at the University of Cape Town.",
+            "Mandela was imprisoned for 27 years, mostly on Robben Island, but his reputation grew internationally during his time in prison."
+          ],
+          "answerIndex": 3,
+          "subSkill": "detail_comprehension",
+          "evidenceQuote": "Despite his imprisonment, Mandela’s reputation grew globally, and he became a symbol of resistance to oppression.",
+          "explanationVi": "Đáp án đúng là D (Mandela was imprisoned for 27 years, mostly on Robben Island, but his reputation grew internationally during his time in prison.). Dẫn chứng: \"Despite his imprisonment, Mandela’s reputation grew globally, and he became a symbol of resistance to oppression.\". Phân tích bẫy loại trừ: A: Sai lệch / Đảo cực chi tiết · B: Bẫy tuyệt đối hóa (Extreme) · C: Suy diễn ngoài phạm vi bài.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "A lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy tuyệt đối hóa (Extreme)",
+              "noteVi": "B dùng từ khẳng định tuyệt đối (only/always/never/all...) vượt mức đoạn văn."
+            },
+            {
+              "idx": 2,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "C đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            }
+          ]
+        },
+        {
+          "num": 29,
+          "stem": "In which paragraph does the writer mention the inheritance of Nelson Mandela?",
+          "options": [
+            "Paragraph 2",
+            "Paragraph 5",
+            "Paragraph 3",
+            "Paragraph 4"
+          ],
+          "answerIndex": 1,
+          "subSkill": "detail_comprehension",
+          "evidenceQuote": "Nelson Mandela, born on July 18, 1918, in the village of Mvezo in South Africa, is one of the most iconic figures of the 20th century.",
+          "explanationVi": "Đáp án đúng là B (Paragraph 5). Dẫn chứng: \"Nelson Mandela, born on July 18, 1918, in the village of Mvezo in South Africa, is one of the most iconic figures of the 20th century.\". Phân tích bẫy loại trừ: A: Suy diễn ngoài phạm vi bài · C: Suy diễn ngoài phạm vi bài · D: Suy diễn ngoài phạm vi bài.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "A đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 2,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "C đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 3,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "D đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            }
+          ]
+        },
+        {
+          "num": 30,
+          "stem": "In which paragraph does the writer mention the sorrowful year of Nelson Mandela?",
+          "options": [
+            "Paragraph 6",
+            "Paragraph 4",
+            "Paragraph 1",
+            "Paragraph 2"
+          ],
+          "answerIndex": 0,
+          "subSkill": "detail_comprehension",
+          "evidenceQuote": "Nelson Mandela, born on July 18, 1918, in the village of Mvezo in South Africa, is one of the most iconic figures of the 20th century.",
+          "explanationVi": "Đáp án đúng là A (Paragraph 6). Dẫn chứng: \"Nelson Mandela, born on July 18, 1918, in the village of Mvezo in South Africa, is one of the most iconic figures of the 20th century.\". Phân tích bẫy loại trừ: B: Suy diễn ngoài phạm vi bài · C: Suy diễn ngoài phạm vi bài · D: Suy diễn ngoài phạm vi bài.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "B đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 2,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "C đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 3,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "D đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sectionId": "s6-reading_10",
+      "questionType": "reading_10",
+      "questionRange": [
+        31,
+        40
+      ],
+      "instruction": "Read the following passage about the Urbanization in South Korea and mark the letter A, B, C or D on your answer sheet to indicate the best answer to each of the following questions from 31 to 40.",
+      "passageText": "Urbanization in South Korea has been one of the most significant transformations in the country’s history,\nespecially after the Korean War. From the 1950s onwards, South Korea experienced rapid industrialization,\nleading to a massive shift from a predominantly rural society to a modern urban one. Seoul, the capital city,\nbecame the central hub for economic, political, and cultural development. The government played a pivotal\nrole in this transition by investing heavily in infrastructure, improving transportation, and creating job\nopportunities in cities, particularly in manufacturing and service sectors. These efforts attracted a large number\nof people from rural areas, eager to escape poverty and seek better opportunities.\nAs a result, cities expanded rapidly, and the demand for housing skyrocketed. To accommodate the\ngrowing population, high-rise apartment complexes were built, which became a defining feature of the urban\nlandscape. [I]. Overcrowding in urban centres became a significant issue, and with it, the rise in pollution\nlevels, especially air and water pollution, which negatively affected the quality of life in cities[II].\n[III]Additionally, the cost of living, particularly in Seoul, became increasingly high, [IV]making it difficult for\nmany citizens to afford housing and basic services.\nDespite these challenges, urbanization has played a key role in driving South Korea’s economic growth\nand technological advancement. The country is now recognized as one of the world’s leading economies,\nlargely due to the industrial and technological developments that took place in its urban centres. Urban areas\nhave become centres of innovation, where new industries, such as information technology and electronics,\nthrive.\nToday, the government is working to address the negative effects of rapid urbanization. Efforts to reduce\npollution, improve environmental sustainability, and promote balanced development between urban and rural\nareas are central to current policy. While urbanization has brought prosperity and social mobility to many\nSouth Koreans, the challenge of managing growth while ensuring sustainability remains a complex issue.\nIn conclusion, urbanization has fundamentally reshaped South Korea’s economy, culture, and society. It\nhas been a driving force behind the country's rise as a global economic power. However, as cities continue to\ngrow, finding a balance between development and sustainability will be essential to ensure the well-being\nof future generations.",
+      "questions": [
+        {
+          "num": 31,
+          "stem": "The phrase “defining feature” in paragraph 2 could be best replaced by_________.",
+          "options": [
+            "stand out",
+            "grown on",
+            "light up",
+            "break up"
+          ],
+          "answerIndex": 0,
+          "subSkill": "closest_meaning",
+          "evidenceQuote": "To accommodate the growing population, high-rise apartment complexes were built, which became a defining feature of the urban landscape.",
+          "explanationVi": "Đáp án đúng là A (stand out). Từ gốc \"defining feature\". Câu gốc: \"To accommodate the growing population, high-rise apartment complexes were built, which became a defining feature of the urban landscape.\".",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Trái nghĩa / Lệch sắc thái",
+              "noteVi": "B (grown on) không đồng nghĩa với \"defining feature\" trong ngữ cảnh."
+            },
+            {
+              "idx": 2,
+              "tag": "Trái nghĩa / Lệch sắc thái",
+              "noteVi": "C (light up) không đồng nghĩa với \"defining feature\" trong ngữ cảnh."
+            },
+            {
+              "idx": 3,
+              "tag": "Trái nghĩa / Lệch sắc thái",
+              "noteVi": "D (break up) không đồng nghĩa với \"defining feature\" trong ngữ cảnh."
+            }
+          ]
+        },
+        {
+          "num": 32,
+          "stem": "Where in paragraph 2 does the following sentence best fit?\nHowever, with this rapid growth came numerous challenges",
+          "options": [
+            "[I]",
+            "[II]",
+            "[III]",
+            "[IV]"
+          ],
+          "answerIndex": 0,
+          "subSkill": "sentence_insertion",
+          "evidenceQuote": "Overcrowding in urban centres became a significant issue, and with it, the rise in pollution levels, especially air and water pollution, which negatively affected the quality of life in cities[II].",
+          "explanationVi": "Đáp án đúng là A ([I]). Dẫn chứng: \"Overcrowding in urban centres became a significant issue, and with it, the rise in pollution levels, especially air and water pollution, which negatively affected the quality of life in cities[II].\". Phân tích bẫy loại trừ: B: Suy diễn ngoài phạm vi bài · C: Suy diễn ngoài phạm vi bài · D: Suy diễn ngoài phạm vi bài.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "B đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 2,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "C đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 3,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "D đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            }
+          ]
+        },
+        {
+          "num": 33,
+          "stem": "The word “it” in paragraph 2 refers to_________.",
+          "options": [
+            "The rise in pollution levels",
+            "The growing population",
+            "The overcrowding in urban centres",
+            "The rapid industrialization"
+          ],
+          "answerIndex": 2,
+          "subSkill": "reference",
+          "evidenceQuote": "As a result, cities expanded rapidly, and the demand for housing skyrocketed.",
+          "explanationVi": "Đáp án đúng là C (The overcrowding in urban centres). Dẫn chứng: \"As a result, cities expanded rapidly, and the demand for housing skyrocketed.\". Phân tích bẫy loại trừ: A: Sai lệch / Đảo cực chi tiết · B: Sai lệch / Đảo cực chi tiết · D: Sai lệch / Đảo cực chi tiết.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "A lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 1,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "B lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 34,
+          "stem": "Which of the following is NOT mentioned as a challenge of urbanization in South Korea?",
+          "options": [
+            "Overcrowding in urban centres",
+            "Decreased access to education",
+            "Rise in pollution levels",
+            "High cost of living, particularly in Seoul"
+          ],
+          "answerIndex": 1,
+          "subSkill": "negative_fact",
+          "evidenceQuote": "Despite these challenges, urbanization has played a key role in driving South Korea’s economic growth and technological advancement.",
+          "explanationVi": "Đáp án đúng là B (Decreased access to education). Dẫn chứng: \"Despite these challenges, urbanization has played a key role in driving South Korea’s economic growth and technological advancement.\". Phân tích bẫy loại trừ: A: Có nhắc trong bài (bị loại vì đề hỏi NOT/EXCEPT) · C: Có nhắc trong bài (bị loại vì đề hỏi NOT/EXCEPT) · D: Có nhắc trong bài (bị loại vì đề hỏi NOT/EXCEPT).",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Có nhắc trong bài (bị loại vì đề hỏi NOT/EXCEPT)",
+              "noteVi": "A chứa thông tin đã đề cập (overcrowding, urban, centres) nên loại."
+            },
+            {
+              "idx": 2,
+              "tag": "Có nhắc trong bài (bị loại vì đề hỏi NOT/EXCEPT)",
+              "noteVi": "C chứa thông tin đã đề cập (pollution, levels) nên loại."
+            },
+            {
+              "idx": 3,
+              "tag": "Có nhắc trong bài (bị loại vì đề hỏi NOT/EXCEPT)",
+              "noteVi": "D chứa thông tin đã đề cập (living, particularly, seoul) nên loại."
+            }
+          ]
+        },
+        {
+          "num": 35,
+          "stem": "Which of the following best summarises paragraph 3?",
+          "options": [
+            "Urbanization has contributed to South Korea’s economic and technological growth, with cities becoming centres of innovation in industries like IT and electronics.",
+            "The government is focusing on reducing pollution and managing the rising cost of living in urban centres.",
+            "The industrialization process in South Korea is responsible for the increase in pollution levels and overcrowding.",
+            "Urbanization in South Korea has resulted in the creation of more job opportunities for people from rural areas."
+          ],
+          "answerIndex": 0,
+          "subSkill": "main_idea_summary",
+          "evidenceQuote": "Despite these challenges, urbanization has played a key role in driving South Korea’s economic growth and technological advancement.",
+          "explanationVi": "Đáp án đúng là A (Urbanization has contributed to South Korea’s economic and technological growth, with cities becoming centres of innovation in industries like IT and electronics.). Dẫn chứng: \"Despite these challenges, urbanization has played a key role in driving South Korea’s economic growth and technological advancement.\". Phân tích bẫy loại trừ: B: Sai lệch / Đảo cực chi tiết · C: Sai lệch / Đảo cực chi tiết · D: Sai lệch / Đảo cực chi tiết.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "B lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "C lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 36,
+          "stem": "The word “prosperity” in paragraph 4 is OPPOSITE in meaning to_________.",
+          "options": [
+            "Affluence",
+            "Flourishing",
+            "Destitution",
+            "Opulence"
+          ],
+          "answerIndex": 2,
+          "subSkill": "opposite_meaning",
+          "evidenceQuote": "While urbanization has brought prosperity and social mobility to many",
+          "explanationVi": "Đáp án đúng là C (Destitution). Từ gốc \"prosperity\" (sự thịnh vượng, phồn vinh). Câu gốc: \"While urbanization has brought prosperity and social mobility to many\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Đồng nghĩa / Lệch nghĩa (bẫy ngược đề)",
+              "noteVi": "A (Affluence): sự giàu có, sung túc"
+            },
+            {
+              "idx": 1,
+              "tag": "Đồng nghĩa / Lệch nghĩa (bẫy ngược đề)",
+              "noteVi": "B (Flourishing) không trái nghĩa với \"prosperity\" trong ngữ cảnh."
+            },
+            {
+              "idx": 3,
+              "tag": "Đồng nghĩa / Lệch nghĩa (bẫy ngược đề)",
+              "noteVi": "D (Opulence) không trái nghĩa với \"prosperity\" trong ngữ cảnh."
+            }
+          ]
+        },
+        {
+          "num": 37,
+          "stem": "Which of the following is TRUE according to the passage?",
+          "options": [
+            "Urbanization in South Korea has been an unqualified success, yielding no significant difficulties.",
+            "The environmental impact of urbanization in South Korea has been negligible, with little to no effect on air and water quality.",
+            "The government has played an instrumental role by investing substantially in infrastructure and fostering employment opportunities in urban areas.",
+            "Seoul has diminished in prominence as the primary hub for economic, political, and cultural affairs in South Korea."
+          ],
+          "answerIndex": 2,
+          "subSkill": "detail_comprehension",
+          "evidenceQuote": "The government played a pivotal role in this transition by investing heavily in infrastructure, improving transportation, and creating job opportunities in cities, particularly in manufacturing and service sectors.",
+          "explanationVi": "Đáp án đúng là C (The government has played an instrumental role by investing substantially in infrastructure and fostering employment opportunities in urban areas.). Dẫn chứng: \"The government played a pivotal role in this transition by investing heavily in infrastructure, improving transportation, and creating job opportunities in cities, particularly in manufacturing and service sectors.\". Phân tích bẫy loại trừ: A: Sai lệch / Đảo cực chi tiết · B: Sai lệch / Đảo cực chi tiết · D: Sai lệch / Đảo cực chi tiết.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "A lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 1,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "B lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 38,
+          "stem": "Which of the following best paraphrases the underlined sentence in paragraph 5?",
+          "options": [
+            "It will be crucial to prioritize economic growth over environmental concerns to ensure the prosperity of future generations.",
+            "Cities should be allowed to grow without restrictions, as this will guarantee a bright future for all generations.",
+            "The government must focus solely on environmental sustainability, disregarding any concerns about urban growth, to protect future generations.",
+            "As urbanization accelerates, it is important to strike a balance between growth and environmental responsibility in order to safeguard future generations."
+          ],
+          "answerIndex": 3,
+          "subSkill": "paraphrase_sentence",
+          "evidenceQuote": "South Koreans, the challenge of managing growth while ensuring sustainability remains a complex issue.",
+          "explanationVi": "Đáp án đúng là D (As urbanization accelerates, it is important to strike a balance between growth and environmental responsibility in order to safeguard future generations.). Dẫn chứng: \"South Koreans, the challenge of managing growth while ensuring sustainability remains a complex issue.\". Phân tích bẫy loại trừ: A: Sai lệch / Đảo cực chi tiết · B: Bẫy tuyệt đối hóa (Extreme) · C: Bẫy tuyệt đối hóa (Extreme).",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "A lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy tuyệt đối hóa (Extreme)",
+              "noteVi": "B dùng từ khẳng định tuyệt đối (only/always/never/all...) vượt mức đoạn văn."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy tuyệt đối hóa (Extreme)",
+              "noteVi": "C dùng từ khẳng định tuyệt đối (only/always/never/all...) vượt mức đoạn văn."
+            }
+          ]
+        },
+        {
+          "num": 39,
+          "stem": "Which of the following can be inferred from the passage?",
+          "options": [
+            "The urbanization process in South Korea was primarily propelled by governmental initiatives in infrastructural enhancement.",
+            "The swift urban expansion in South Korea has resulted in both substantial economic prosperity and significant environmental degradation.",
+            "Seoul's demographic is now predominantly rural due to the repercussions of urbanization.",
+            "The South Korean government has entirely alleviated the issues related to pollution in metropolitan regions."
+          ],
+          "answerIndex": 1,
+          "subSkill": "inference",
+          "evidenceQuote": "Urbanization in South Korea has been one of the most significant transformations in the country’s history, especially after the Korean War.",
+          "explanationVi": "Đáp án đúng là B (The swift urban expansion in South Korea has resulted in both substantial economic prosperity and significant environmental degradation.). Dẫn chứng: \"Urbanization in South Korea has been one of the most significant transformations in the country’s history, especially after the Korean War.\". Phân tích bẫy loại trừ: A: Sai lệch / Đảo cực chi tiết · C: Sai lệch / Đảo cực chi tiết · D: Sai lệch / Đảo cực chi tiết.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "A lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "C lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 40,
+          "stem": "Which of the following best summarises the passage?",
+          "options": [
+            "South Korea's rapid urbanization following the Korean War has been a crucial catalyst for its economic prosperity, although it has also engendered substantial challenges such as urban sprawl, environmental degradation, and escalating living expenses, which the government is endeavouring to mitigate.",
+            "The urbanization process in South Korea has effectively eradicated poverty and secured a high standard of living for the entire population, ensuring widespread economic affluence.",
+            "South Korea's focus on urban expansion has primarily concentrated on preserving rural areas while curbing urban growth in order to forestall ecological deterioration.",
+            "Governmental investments in urban infrastructure and residential development have transformed Seoul into the epitome of affordability and environmental sustainability, boasting minimal pollution levels."
+          ],
+          "answerIndex": 0,
+          "subSkill": "main_idea_summary",
+          "evidenceQuote": "Despite these challenges, urbanization has played a key role in driving South Korea’s economic growth and technological advancement.",
+          "explanationVi": "Đáp án đúng là A (South Korea's rapid urbanization following the Korean War has been a crucial catalyst for its economic prosperity, although it has also engendered substantial challenges such as urban sprawl, environmental degradation, and escalating living expenses, which the government is endeavouring to mitigate.). Dẫn chứng: \"Despite these challenges, urbanization has played a key role in driving South Korea’s economic growth and technological advancement.\". Phân tích bẫy loại trừ: B: Sai lệch / Đảo cực chi tiết · C: Sai lệch / Đảo cực chi tiết · D: Sai lệch / Đảo cực chi tiết.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "B lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "C lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "pool": "mock"
+}

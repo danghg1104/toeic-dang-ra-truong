@@ -58,7 +58,6 @@
     z-index: 1;
     background: radial-gradient(circle, rgba(217, 119, 6, 0.12) 0%, rgba(185, 28, 28, 0.045) 42%, transparent 72%);
     transform: translate3d(-999px, -999px, 0);
-    will-change: transform;
 }
 
 /* Sticky Topbar matching sanhTopHeaderBar */
@@ -74,10 +73,8 @@
     border-radius: 999px;
     background:
         radial-gradient(280px circle at var(--gx, 50%) 50%, rgba(254, 243, 199, 0.65), transparent 65%),
-        rgba(254, 247, 237, 0.92);
+        rgba(254, 247, 237, 0.97);
     border: 1px solid #eadfcb;
-    backdrop-filter: blur(14px);
-    -webkit-backdrop-filter: blur(14px);
     box-shadow: 0 8px 24px rgba(120, 90, 40, 0.08);
     transform: perspective(1000px) rotateX(var(--rx, 0deg)) rotateY(var(--ry, 0deg));
     transition: transform 0.2s ease-out;
@@ -259,7 +256,6 @@
     transform-style: preserve-3d;
     transform: rotateX(var(--rx, 0deg)) rotateY(var(--ry, 0deg));
     transition: transform 0.2s ease-out, box-shadow 0.2s ease;
-    will-change: transform;
 }
 
 .vn3d-stage-card:hover {
@@ -295,6 +291,8 @@
     position: relative;
     z-index: 2;
     margin-top: 38px;
+    content-visibility: auto;
+    contain-intrinsic-size: 1px 360px;
 }
 
 .vn3d-section-head {
@@ -336,7 +334,6 @@
     transform-style: preserve-3d;
     transform: rotateX(var(--rx, 0deg)) rotateY(var(--ry, 0deg)) translateZ(0);
     transition: transform 0.18s ease-out, border-color 0.2s ease, box-shadow 0.2s ease;
-    will-change: transform;
     overflow: hidden;
 }
 
@@ -474,6 +471,8 @@
 /* Bottom Conversion Footer Card */
 .vn3d-footer-cta {
     margin-top: 34px;
+    content-visibility: auto;
+    contain-intrinsic-size: 1px 140px;
     padding: 24px 26px;
     border-radius: 22px;
     background:
@@ -489,7 +488,6 @@
     transform-style: preserve-3d;
     transform: perspective(1100px) rotateX(var(--rx, 0deg)) rotateY(var(--ry, 0deg));
     transition: transform 0.2s ease-out, box-shadow 0.2s ease;
-    will-change: transform;
 }
 
 .vn3d-footer-title {

@@ -1,0 +1,1325 @@
+{
+  "examId": "thpt-2026-93",
+  "title": "Mục Tiêu 9+ 2026 — Đề VIP Số 11",
+  "year": 2026,
+  "sourceType": "bo_minh_hoa",
+  "pool": "mock",
+  "difficultyBand": "hard",
+  "durationMinutes": 50,
+  "totalQuestions": 40,
+  "fingerprint": "440426d2b404",
+  "sections": [
+    {
+      "sectionId": "s1-announcement_cloze",
+      "questionType": "announcement_cloze",
+      "questionRange": [
+        1,
+        6
+      ],
+      "instruction": "Read the following advertisement and mark the letter A, B, C or D on your answer sheet to indicate the option that best fits each of the numbered blanks from 1 to 6.",
+      "passageText": "VOICEGUARD~— Your Protection Against AI Voice Scams\nVOICEGUARD Barve you worried about fake voice calls? Carefully protect yourself and your\nC7 family with VoiceGuard, the new (1) ______ app that helps you identify real\ne 4 voices from fake ones. (2) ______ of our users report feeling safer after just\none week of using our app.\n> VoiceGuard ts the solution (3) ______ thousands of families trust to stay\nStee == safe from AI scams. Don't (4) ______ protecting yourself—install VoiceGuard\ntoday!\n> Our app uses technology (5) ______ by security experts to detect fake voices instantly. VoiceGuard\nhelps you avoid (6) ______ situations by alerting you when someone uses AI to copy voices.\n* Download VoiceGuard now—because your family's safety matters!\n“ Available on App Store and Google Play",
+      "questions": [
+        {
+          "num": 1,
+          "stem": "",
+          "options": [
+            "secure",
+            "security",
+            "securely",
+            "securify"
+          ],
+          "answerIndex": 1,
+          "subSkill": "word_formation",
+          "evidenceQuote": "Carefully protect yourself and your C7 family with VoiceGuard, the new (1) ______ app that helps you identify real e 4 voices from fake ones.",
+          "explanationVi": "security — DUNG - Vitri trồng nam sau tính từ \"new\" và đứng trước danh từ chính \"app\", tao thành một cụm danh từ phức hợp \"security app\" có nghĩa là ứng dụng bảo mật. Trong tiếng Anh chuyên ngành công nghệ. \"security\" thường xuyên đóng vai trò là danh từ bê trợ cho một danh từ khác để chỉ mục đích hoặc lĩnh vực hoạt động. Việc sử dung \"security app\" giúp xác định rõ ràng chức năng của phan mém là bảo vệ người dùng khỏi các môi đe dọa, hoàn toàn phù hợp với cầu trúc ngữ pháp và ngữ cảnh bài viết.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy word_formation",
+              "noteVi": "A (secure) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy word_formation",
+              "noteVi": "C (securely) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_formation",
+              "noteVi": "D (securify) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 2,
+          "stem": "",
+          "options": [
+            "Any",
+            "Some",
+            "Much",
+            "Most"
+          ],
+          "answerIndex": 3,
+          "subSkill": "articles_determiners",
+          "evidenceQuote": "(2) ______ of our users report feeling safer after just one week of using our app.",
+          "explanationVi": "Most—- ĐÚG — Đây là lựa chọn hoàn hảo cả về mặt ngữ pháp lẫn ngữ nghĩa. \"Most of\" đi kèm với danh từ đếm được số nhiều mang nghĩa là đa số hoặc phân lớn. Trong ngữ cảnh quảng cáo cho ứng dụng VoiceGuard, việc khẳng định \"phan lớn người dùng cam thay an toàn hon\" tạo ra hiệu ứng tin cậy mạnh mẽ, chứng minh hiệu quả diện rộng của sản phẩm. Cấu trúc này hoàn toàn phù hợp với động từ \"report\" ở dạng số nhiều phía sau, đảm bảo sự hòa hợp giữa chủ ngữ và động từ. Tạm dịch: Most of our users report feeling safer after just one week of using our app. (“Phan lớn người dùng của chúng tôi báo cáo răng ho cam thay an toàn hon chỉ sau một tuân sử dụng ứng dụng.”)",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy articles_determiners",
+              "noteVi": "A (Any) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy articles_determiners",
+              "noteVi": "B (Some) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy articles_determiners",
+              "noteVi": "C (Much) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 3,
+          "stem": "",
+          "options": [
+            "whom",
+            "who",
+            "whose",
+            "that"
+          ],
+          "answerIndex": 3,
+          "subSkill": "relative_pronoun",
+          "evidenceQuote": "> VoiceGuard ts the solution (3) ______ thousands of families trust to stay Stee == safe from AI scams.",
+          "explanationVi": "that— ĐÚNG — Dai từ quan hệ \"that\" có thé thay thé cho cả danh từ chỉ người và danh từ chỉ vật, đóng vai trò làm chủ ngữ hoặc tân ngữ trong mệnh dé quan hệ xác định. Trong trường hợp này, \"that\" thay thé cho \"the solution\" và đóng vai trò là tân ngữ của động từ \"trust\" (tin tưởng vào giải pháp đó). Đây là lựa chon phô biển và chính xác nhất đề kết nối mệnh đề, giúp câu văn mach lạc và đúng quy tắc ngữ pháp về mệnh dé quan hệ bê nghĩa cho vật. Tạm dịch: VoiceGuard is the solution that thousands of families trust to stay safe from AI scams. (“VoiceGuard là giải pháp ma hang nghìn gia đình tin tưởng đề giữ an toàn trước các trò lừa đảo bang AI”)",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy relative_pronoun",
+              "noteVi": "A (whom) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "B (who): ai, là người nào"
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy relative_pronoun",
+              "noteVi": "C (whose) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 4,
+          "stem": "",
+          "options": [
+            "put off",
+            "give up",
+            "take on",
+            "look into"
+          ],
+          "answerIndex": 0,
+          "subSkill": "phrasal_or_collocation",
+          "evidenceQuote": "Don't (4) ______ protecting yourself—install VoiceGuard today!",
+          "explanationVi": "put off— DUNG - Cụm động từ này mang nghĩa là trì hoãn hoặc hoãn lại một việc gi đó (to delay). Trong ngữ cảnh của một lời kêu gọi hành động (call to action), câu \"Don't put off protecting yourself’ mang ý nghĩa thúc giục người dùng không nên chan chừ hay trì hoãn việc bảo vệ ban thân trước các môi nguy hiểm từ công nghệ. Điều này hoàn toàn logic với về sau \"install VoiceGuard today\", tạo ra một thông điệp khẩn thiết và trực tiếp về việc bảo mật thông tin cá nhân ngay lập tức.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Bẫy phrasal_or_collocation",
+              "noteVi": "B (give up) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy phrasal_or_collocation",
+              "noteVi": "C (take on) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy phrasal_or_collocation",
+              "noteVi": "D (look into) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 5,
+          "stem": "",
+          "options": [
+            "had developed",
+            "developing",
+            "developed",
+            "which developed"
+          ],
+          "answerIndex": 2,
+          "subSkill": "word_choice",
+          "evidenceQuote": "> Our app uses technology (5) ______ by security experts to detect fake voices instantly.",
+          "explanationVi": "developed — DUNG -— Đây là dang rút gon của mệnh đẻ quan hệ ở thể bị động (Quá khứ phân từ V3/ed). Câu gốc đây đủ sẽ là \"technology which is/was developed by security experts\". Khi rút gọn, ta lược bỏ đại từ quan hệ \"which\" và động từ to-be, chỉ giữ lại phân từ \"developed\". Phương án này hoàn toàn chính xác vẻ mặt ngữ pháp và diễn đạt đúng ý nghĩa: công nghệ được các chuyên gia bảo mật phát triển, nhấn mạnh vào chất lượng và nguôn gốc uy tín của ứng dụng.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy word_choice",
+              "noteVi": "A (had developed) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy word_choice",
+              "noteVi": "B (developing) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_choice",
+              "noteVi": "D (which developed) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 6,
+          "stem": "",
+          "options": [
+            "suspicious",
+            "dangerous",
+            "uncomfortable",
+            "confusing"
+          ],
+          "answerIndex": 1,
+          "subSkill": "word_choice",
+          "evidenceQuote": "VoiceGuard helps you avoid (6) ______ situations by alerting you when someone uses AI to copy voices.",
+          "explanationVi": "dangerous — DUNG - Tinh từ nay mang nghia 1a nguy hiểm. Trong bồi cảnh các vụ lừa đảo bang giọng nói AI (AI voice scams) có thể dẫn đến mất mát tài sản lớn hoặc bị tổng tiên, đây thực sự là những \"tình huống nguy hiểm\". Việc sử dung \"dangerous situations” giúp nhấn mạnh vào hậu quả nghiêm trọng của việc bị lừa dao, từ đó làm tăng giá trị sử dụng của ứng dụng trong mat người dùng. Đây là từ vựng phi hợp nhất với ngữ cảnh về an ninh và bảo vệ an toàn cho gia đình.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy word_choice",
+              "noteVi": "A (suspicious) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy word_choice",
+              "noteVi": "C (uncomfortable) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_choice",
+              "noteVi": "D (confusing) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sectionId": "s2-leaflet_cloze",
+      "questionType": "leaflet_cloze",
+      "questionRange": [
+        7,
+        12
+      ],
+      "instruction": "Read of the following leaflet and mark the letter A, B, C or D on your answer sheet to indicate the option that best fits each of the numbered blanks from 7 to 12.",
+      "passageText": "DISCOVER THE 15-MINUTE CITY\nA Better Way to Live in Your Community\nWhat is a 15-Minute City?\n> Imagine living in touch (7) ______ . everything you need—shops, parks, schools, and cafes—all\nwithin a short walk from your home! The 15-minute city creates (8) ______ living centers where\nresidents can enjoy a complete life without long commutes.\n* Why Choose This Lifestyle?\n> Some neighborhoods already use this model, while (9) ______ are starting to transform. You can\nwalk to work, (10) ______ you can also choose to bike or use public transport. Our (11) ______ makes your daily life easier and healthier!\n* Benefits for You:\nVv Save money on gas and parking\nJV Get exercise naturally every day\nV Meet neighbors and make friends\nVv Enjoy cleaner air\nJY Support local businesses\n“ Key Features:\ne (12) ______ zones combine homes, shops, and offices in the same area\ne@ Green spaces within walking distance\ne@ Safe bike lanes and sidewalks\ne@ Community centers for all ages\nJoin the Movement!\nContact your local planning office to learn how your neighborhood can become a 15-minute city.\n\n info@15minutecity.org | 1-800-WALKABLE",
+      "questions": [
+        {
+          "num": 7,
+          "stem": "",
+          "options": [
+            "with",
+            "for",
+            "about",
+            "of"
+          ],
+          "answerIndex": 0,
+          "subSkill": "preposition",
+          "evidenceQuote": "> Imagine living in touch (7) ______ .",
+          "explanationVi": "with - ĐÚG — Trong tiếng Anh, cấu trúc \"in touch with someone/something\" là một thành ngữ có định (idiom) mang nghĩa là có liên lạc với, tiếp cận được với hoặc giữ mối liên hệ gắn bó với cái gì đó. Trong ngữ cảnh này, cum từ \"living in touch with everything you need\" mô tả trạng thái sống mà cư dân có thể đắp tiếp mọi dịch vụ thiết yếu ngay sát bên mình. Giới từ \"with\" giúp hoàn thiện cấu trúc ngữ pháp và biểu đạt chính xác ý đồ của tác giả về sự kết nối thuận tiện trong không gian sống.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Bẫy preposition",
+              "noteVi": "B (for) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy preposition",
+              "noteVi": "C (about) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy preposition",
+              "noteVi": "D (of) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 8,
+          "stem": "",
+          "options": [
+            "self-contained",
+            "self-sufficient",
+            "well-rounded",
+            "all-inclusive"
+          ],
+          "answerIndex": 0,
+          "subSkill": "word_choice",
+          "evidenceQuote": "The 15-minute city creates (8) ______ living centers where residents can enjoy a complete life without long commutes.",
+          "explanationVi": "self-contained - ĐÚG - Tính từ nay dùng để mô tả một khu vực hoặc một hệ thống có đây đủ mọi thứ cần thiết bên trong nó, không cần phải dựa vào bên ngoài (complete and having everything that is needed within itself). Trong quy hoạch đô thị, \"self-contained living centers\" chỉ các trung tâm dân cư khép kín về mặt tiện ích, nơi người dân có thể tìm thấy mọi dịch vụ mà không cần di chuyển xa. Đây là thuật ngữ chuyên ngành chính xác nhất để mô tả đặc điểm cốt lõi của mô hình thành phố 15 phút.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Bẫy word_choice",
+              "noteVi": "B (self-sufficient) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy word_choice",
+              "noteVi": "C (well-rounded) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_choice",
+              "noteVi": "D (all-inclusive) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 9,
+          "stem": "",
+          "options": [
+            "others",
+            "the others",
+            "another",
+            "other"
+          ],
+          "answerIndex": 0,
+          "subSkill": "articles_determiners",
+          "evidenceQuote": "> Some neighborhoods already use this model, while (9) ______ are starting to transform.",
+          "explanationVi": "others - ĐÚG - Đây là đại từ dùng để thay thế cho \"other neighborhoods\" (những khu xóm khác) đã được nhắc đến gián tiếp ở trước (\"Some neighborhoods\"). Trong cấu trúc so sánh hoặc liệt kê không xác định, cặp \"Some... others...\" (Một số... những cái khác...) là cấu trúc chuẩn để chỉ các nhóm đối tượng khác nhau trong một tổng thể không xác định rõ số lượng. \"Others\" đóng vai trò là chủ ngữ của mệnh đề thứ hai, giúp tránh lặp từ và đảm bảo tinh mạch lạc cho văn bản.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Bẫy articles_determiners",
+              "noteVi": "B (the others) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy articles_determiners",
+              "noteVi": "C (another) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy articles_determiners",
+              "noteVi": "D (other) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 10,
+          "stem": "",
+          "options": [
+            "so",
+            "and",
+            "if",
+            "but"
+          ],
+          "answerIndex": 3,
+          "subSkill": "conjunction_connector",
+          "evidenceQuote": "You can walk to work, (10) ______ you can also choose to bike or use public transport.",
+          "explanationVi": "but— ĐÚNG — Trong ngữ cảnh này, \"but\" được dùng để mở rộng thêm các lựa chọn ngoài việc đi bộ đã nêu ở trước. Cấu trúc \"You can walk.... but you can also...\" (Bạn có thé đi bộ.... nhưng bạn cũng có thé...) nhấn mạnh tính linh hoạt của mô hình đô thị. Nó cho thấy ring đi bộ không phải là cách duy nhất; cư dan vấn có những lựa chọn tuyệt vời khác. Cách dùng này giúp làm nổi bật sự đa dang trong phương tiện giao thông, phù hợp với phong cách viết lôi cuôn của một bài giới thiệu dịch vụ. Tạm dịch: You can walk to work, but you can also choose to bike or use public transport. (“Ban có thé đi bộ đi làm, nhưng bạn cũng có thể chọn đi xe đạp hoặc sử dụng phương tiện công cộng. ”)",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy conjunction_connector",
+              "noteVi": "A (so) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy conjunction_connector",
+              "noteVi": "B (and) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy conjunction_connector",
+              "noteVi": "C (if) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 11,
+          "stem": "",
+          "options": [
+            "urban planning innovative",
+            "innovative planning urban",
+            "innovative urban planning",
+            "planning innovative urban"
+          ],
+          "answerIndex": 2,
+          "subSkill": "word_order_or_collocation",
+          "evidenceQuote": "Our (11) ______ makes your daily life easier and healthier!",
+          "explanationVi": "innovative urban planning — DUNG - Đây là trật tự từ hoàn hảo theo quy tắc: Tinh từ chỉ quan điểm tính chất (innovative) + Danh từ ghép chỉ lĩnh vực chuyên môn (urban planning). Cụm từ này mang nghĩa \"quy hoạch đô thị đôi mới/sáng tạo”. Trong tiếng Anh, các tính từ mang tính đánh giá hoặc miêu tả đặc điểm luôn ưu tiên đứng trước danh từ chính để tạo thành một khối thông tin thông nhất và dé hiểu cho người đọc.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy word_order_or_collocation",
+              "noteVi": "A (urban planning innovative) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy word_order_or_collocation",
+              "noteVi": "B (innovative planning urban) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_order_or_collocation",
+              "noteVi": "D (planning innovative urban) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 12,
+          "stem": "",
+          "options": [
+            "Multi-purpose",
+            "Mixed-use",
+            "Combined-function",
+            "Multi-functional"
+          ],
+          "answerIndex": 1,
+          "subSkill": "word_choice",
+          "evidenceQuote": "* Benefits for You: Vv Save money on gas and parking JV Get exercise naturally every day V Meet neighbors and make friends Vv Enjoy cleaner air JY Support local businesses “ Key Features: e (12) ______ zones combine homes, shops, and office",
+          "explanationVi": "Mixed-use - ĐÚG - Day là thuật ngữ chuyên ngành (jargon) chính xác nhất trong kiến trúc và quy hoạch đô thị (Mixed-use zoning/development). Nó được dùng để chỉ các khu vực hoặc tòa nhà được quy hoạch để sử dụng cho nhiều mục đích khác nhau như để ở, làm văn phòng và kinh doanh thương mại đồng thời. Cụm từ \"Mixed-use zones\" phản ánh đúng bản chất của thành phố 15 phút, nơi không gian được tối ưu hóa để phục vụ mọi nhu cầu của cư dân tại cùng một địa điểm.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy word_choice",
+              "noteVi": "A (Multi-purpose) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy word_choice",
+              "noteVi": "C (Combined-function) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_choice",
+              "noteVi": "D (Multi-functional) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sectionId": "s3-arrangement",
+      "questionType": "arrangement",
+      "questionRange": [
+        13,
+        17
+      ],
+      "instruction": "Mark the letter A, B, C or D on your answer sheet to indicate the best arrangement of utterances or sentences to make a meaningful exchange or text in each of the following questions from 13 to 17.",
+      "passageText": "",
+      "questions": [
+        {
+          "num": 13,
+          "stem": "a. Anna: Wow! He makes our neighborhood beautiful, but he never wants to be famous. He's a quiet hero!\nb. Ben: Yes, but he never tells anyone. My grandma says he also fixes old people's doors for free.\nce. Anna: Look! Mr. Chen planted new trees in our street again. He does this every Sunday.",
+          "options": [
+            "c-a-b",
+            "a-b-c",
+            "c-b-a",
+            "b-c-a"
+          ],
+          "answerIndex": 2,
+          "subSkill": "dialogue_order",
+          "evidenceQuote": "",
+          "explanationVi": "Giải thích: Kiến thức về sắp xếp câu tạo thành đoạn hội thoại c. Anna mở đầu bang việc chi ra một sự việc cụ thé: “Look! Mr. Chen planted...” Câu này giới thiệu chủ đề về hành động của nhân vật Mr. Chen để bắt đầu cuộc thoại. b. Ben phản hôi bang cách bê sung thông tin: “Yes, but he never tells... fixes old people's doors...” Từ “Yes” tao mối liên kết trực tiếp đề xác nhận và mở rộng Ý của câu trước. a. Anna kết thúc bang lời khen và định nghĩa về nhân vật: “Wow! He's a quiet hero!” Câu này tổng kết lại toàn bộ các hành động tốt đã nêu và khép lại hội thoại.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Đứt mạch liên kết",
+              "noteVi": "A đảo sai trật tự chuyển ý sau câu 'c'."
+            },
+            {
+              "idx": 1,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "B đặt 'a.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "D đặt 'b.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            }
+          ]
+        },
+        {
+          "num": 14,
+          "stem": "a. Tom: I understand because moving to a new country is hard, and you miss your old home.\nb. Maria: Yes! When we eat together on Sundays, they teach us their songs, and we teach them our games!\nc. Maria: My new neighbors are from Syria, and they make delicious bread, but they look sad sometimes.\nd. Tom: We should help them because they want to learn our language, but they also want to keep their\ntraditions.\ne. Maria: Their children go to our school, but they can't speak English well, so making friends 1s difficult.",
+          "options": [
+            "c-e-b-a-d",
+            "a-b-e-d-c",
+            "c-a-e-d-b",
+            "e-d-a-c-b"
+          ],
+          "answerIndex": 2,
+          "subSkill": "dialogue_order",
+          "evidenceQuote": "",
+          "explanationVi": "Giải thích: Kiến thức về sap xếp câu tạo thành đoạn hội thoại c. Maria mở dau bang cách giới thiệu nhân vật và tình trạng: “My new neighbors... look sad sometimes.” Câu này thiết lập bối cảnh và nêu vấn đề khởi đâu. a. Tom phản hôi bang sự thấu cảm: “I understand... moving to a new country is hard.” Nội dung này Giải thích cho trạng thái buôn bã đã nhắc ở câu c. e. Maria tiếp tục nêu khó khăn về ngôn ngữ của con cái họ: “Their children... can't speak English well...” Y nay phat triển thêm các thách thức ma người hàng xóm đang gặp phải. d. Tom đưa ra đề xuất giúp đỡ: “We should help them because...” Câu này phan ứng lại các khó khăn đã nêu bằng một giải pháp nhân văn. b. Maria kết thúc bang ví dụ về sự giao lưu tích cực: “Yes! When we eat to",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Đứt mạch liên kết",
+              "noteVi": "A đảo sai trật tự chuyển ý sau câu 'c'."
+            },
+            {
+              "idx": 1,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "B đặt 'a.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "D đặt 'e.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            }
+          ]
+        },
+        {
+          "num": 15,
+          "stem": "Dear Sam,\na. When I watch videos while I'm eating my breakfast in the kitchen, I forget everything before I even\nfinish drinking my morning coffee.\nb. Since I realized this problem last week, I've started reading just one book very slowly, and now I can\nremember every single page perfectly!\nc. My mother says that we look at too much information every day, which makes our brains too tired to\nremember anything properly at all.\nd. I'm writing to you because I noticed something very strange that happens when I use my phone to read\narticles every single morning.\ne. Although I read fifty different articles yesterday on my phone, I cannot remember what any of them said\nwhen I woke up today.\nYour friend,\nAL",
+          "options": [
+            "e-d-c-a-b",
+            "c-a-d-e-b",
+            "a-e-b-d-c",
+            "d-e-a-c-b"
+          ],
+          "answerIndex": 3,
+          "subSkill": "paragraph_order",
+          "evidenceQuote": "",
+          "explanationVi": "Giải thích: Kiến thức về viết the d. AL mở đâu bang việc nêu mục đích viết thư: “I'm writing to you because...” Câu này giới thiệu hiện tượng lạ mà người viết muôn chia sé. e. AL đưa ra ví dụ thực tế đầu tiên: “Although I read fifty different articles... cannot remember...” Ý này minh họa trực tiếp cho điều lạ lùng đã đề cập ở câu d. a. AL bê sung ví dụ thứ hai về việc hay quên: “When I watch videos... I forget everything...” Sự việc nay củng có thêm mức độ nghiêm trong của van đề. c. AL dẫn lời Giải thích từ mẹ về nguyên nhân: “My mother says... look at too much information...” Câu này chuyên sang giai đoạn tìm hiểu lý do cho sự việc. b. AL kết thúc bang giải pháp và kết qua: “Since I realized this problem... remember every single page...”",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "A đặt 'e.' lên đầu trong khi câu này mang từ nối chuyển ý tương phản (However/Yet...)."
+            },
+            {
+              "idx": 1,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "B đặt 'c.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "C đặt 'a.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            }
+          ]
+        },
+        {
+          "num": 16,
+          "stem": "a. Many countries want to control the internet because they believe foreign websites can be dangerous.\nwhich creates big problems for people who use them.\nb. Ifevery country builds its own internet walls like this, we will live in separate digital worlds where we\ncannot share ideas with others.\nc. Russia created its own social media because the government wants to watch what people write, but\nyoung people still try to use foreign apps.\nd. When China blocks Google and Facebook, millions of people cannot search for information or talk to\nfriends who live in other countries around the world.\ne. Although governments say these rules protect citizens from fake news and bad content, people lose their\nfreedom to choose what they want to read.",
+          "options": [
+            "a-d-c-e-b",
+            "c-e-d-a-b",
+            "d-a-e-c-b",
+            "e-c-a-d-b"
+          ],
+          "answerIndex": 0,
+          "subSkill": "paragraph_order",
+          "evidenceQuote": "",
+          "explanationVi": "Giải thích: Kiến thức về sắp xếp câu tạo thành đoạn văn a. Câu mở dau nêu chủ đề chung về kiểm soát internet: “Many countries want to control... foreign websites can be dangerous...” Day là câu chủ đề định hướng nội dung toàn đoạn. d. Tác giả đưa ra ví dụ minh họa tại Trung Quốc: “When China blocks Google and Facebook...” Ý này làm rõ tác động tiêu cực đầu tiên của việc kiểm soát. c. Tác giả dan chứng thêm vi dụ tại Nga: “Russia created its own social media...” Việc đưa thêm dan chứng giúp tăng tính thuyết phục cho nhận định ở câu mở đâu. e. Tác giả phân tích sự đánh đôi về quyền lợi: “Although governments say... people lose their freedom...” Cau nay nhin nhan van đề sâu hơn sau khi đã có các vi dụ thực tế. b. Câu kết luận về hệ qua tương l",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "B đặt 'c.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "C đặt 'd.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "D đặt 'e.' lên đầu trong khi câu này mang từ nối chuyển ý tương phản (However/Yet...)."
+            }
+          ]
+        },
+        {
+          "num": 17,
+          "stem": "a. Although his family worried about money and thought he was crazy to change careers, he opened a\nsmall restaurant that became very popular quickly.\nb. Many successful people leave their jobs because they want to try something completely different, which\nrequires great courage and strength to begin again.\nc. Ifyou really want to change your life but feel scared about starting over, remember that learning new\nskills makes you stronger and happier.\nd. My uncle was a famous doctor for twenty years, but he quit his job last year because he always dreamed\nof becoming a chef.\ne. When he started cooking school, younger students laughed at him because he made beginner mistakes,\nyet he continued studying harder than everyone else there.",
+          "options": [
+            "b-a-c-e-d",
+            "b-d-e-a-c",
+            "b-e-c-d-a",
+            "b-d-a-e-c"
+          ],
+          "answerIndex": 1,
+          "subSkill": "paragraph_order",
+          "evidenceQuote": "",
+          "explanationVi": "Giải thích: Kiến thức về sắp xếp câu tạo thành đoạn văn b. Câu mở dau nêu nhận định khái quát về việc đôi nghệ: “Many successful people leave their jobs...” Day là câu chủ đẻ dẫn dat vào nội dung về sự can đảm. d. Tác giả giới thiệu ví dụ về người chú để minh hoa: “My uncle was a famous doctor... dreamed of becoming a chef.” Y nay cu thé hóa nhận định chung ở câu b. e. Miêu tả thử thách tại trường nấu ăn: “When he started cooking school... yet he continued studying harder...” Đại từ “he” liên kết trực tiếp với nhân vật người chú ở câu trước. a. Nêu kết quả thành công sau những khó khăn: “Although his family worried... opened a small restaurant... popular quickly.” Câu này giải quyết các xung đột và khép lại câu chuyện về người chú. c. Câu k",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Đứt mạch liên kết",
+              "noteVi": "A đảo sai trật tự chuyển ý sau câu 'b'."
+            },
+            {
+              "idx": 2,
+              "tag": "Đứt mạch liên kết",
+              "noteVi": "C đảo sai trật tự chuyển ý sau câu 'b'."
+            },
+            {
+              "idx": 3,
+              "tag": "Đứt mạch liên kết",
+              "noteVi": "D đảo sai trật tự chuyển ý sau câu 'b'."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sectionId": "s4-information_filling",
+      "questionType": "information_filling",
+      "questionRange": [
+        18,
+        22
+      ],
+      "instruction": "Read the following passage about How Remote Work Is Changing American Cities Forever and mark the letter A, B, C or D on your answer sheet to indicate the option that best fits each of the numbered",
+      "passageText": "blanks from 18 to 22.\n\nThe growing trend of remote work has completely changed American cities, creating serious problems\nfor urban areas that nobody expected before. (18) ______ . they could have prepared better plans to\nhandle mixed-use buildings. Office vacancy rates reaching almost twenty percent show how serious this\nchange has become; (19) ______ . The Penn Institute's detailed study, which collected opinions from\nmany university researchers and business experts, shows that hybrid working will continue permanently.\nCommercial property values dropping by forty-five percent means about six hundred billion dollars in losses\nacross the country, putting city budgets that depend on taxes at risk.\n\n(20) ______ . Downtown areas, once full of workers, are now struggling to stay alive; as a result,\nbuses and trains have fewer passengers and less money. Empty office buildings, their dark windows showing\nfailed business dreams, remind us of an old way of working. (21) ______ . Changing empty offices into\napartments or community centers could bring life back to dying neighborhoods while solving housing\nproblems, too. Small businesses and creative companies looking for cheaper spaces might move into these\nformer corporate buildings, creating new business areas.\n\nSuccessful change needs cooperation between government offices, building developers, and local\ncommunities—a difficult task requiring lots of money and effort. Without good planning, some city centers\nmight decline forever, losing their ability to compete economically. Cities (22) ______ . while those\nfighting against change face long periods of being stuck.",
+      "questions": [
+        {
+          "num": 18,
+          "stem": "",
+          "options": [
+            "Having noted early signs of remote-work shifts in prior policy reports",
+            "Key survey data that had indicated remote-work trends at an early stage",
+            "Urban experts who had detected early signals of online labor change",
+            "Had city leaders predicted this huge move toward working from home earlier"
+          ],
+          "answerIndex": 3,
+          "subSkill": "clause_coherence",
+          "evidenceQuote": "The Penn Institute's detailed study, which collected opinions from many university researchers and business experts, shows that hybrid working will continue permanently.",
+          "explanationVi": "Had city leaders predicted this huge move toward working from home earlier — DUNG — Day 1a cấu trúc dao ngữ của câu điêu kiện loại ba (Inversion of Conditionals Type 3), diễn tả một gia thiết trái ngược với quá khứ. Cấu trúc Had + S + V3/VED hoàn toàn khớp với mệnh dé chính they could have prepared ở phía sau để tạo thành một câu điều kiện hoàn chỉnh. Về mặt ngữ cảnh, nó thể hiện sự nuối tiếc răng néu các nhà lãnh đạo thành phố dự đoán được xu hướng làm việc tại nhà sớm hơn, họ đã có thé chuẩn bị các kế hoạch tốt hơn cho các tòa nhà đa năng. Tạm dịch: Had city leaders predicted this huge move toward working from home earlier, they could have prepared better plans to handle mixed-use buildings. (“Nếu các nhà lãnh đạo thành phố dự đoán được s",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "A (Having noted early signs of remote-work shifts in prior policy reports) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "B (Key survey data that had indicated remote-work trends at an early stage) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "C (Urban experts who had detected early signals of online labor change) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 19,
+          "stem": "",
+          "options": [
+            "however, these figures fully explain the entire situation",
+            "therefore, these numbers solve most concerns for city planners",
+            "however, these numbers only reveal part of the problem",
+            "moreover, these figures prove offices will soon return to full capacity"
+          ],
+          "answerIndex": 2,
+          "subSkill": "adverbial_or_connector_clause",
+          "evidenceQuote": "Office vacancy rates reaching almost twenty percent show how serious this change has become; (19) ______ .",
+          "explanationVi": "however, these numbers only reveal part of the problem — DUNG — Đáp án này đạt được sự chính xác tuyệt đối về cả ngữ pháp lẫn mạch văn. Việc sử dụng however tạo ra sự tương phản cần thiết giữa con số thống kê bé nỗi (tỷ lệ trống 20%) và những vấn đẻ phức tạp tiêm ẩn bên dudi. Cấu trúc này mở đường cho câu tiếp theo nói về nghiên cứu của Viện Penn, cho thấy tình hình không chỉ dừng lại ở con số mà còn là một sự thay đổi vĩnh viễn về cấu trúc lao động. Điều này giúp duy trì tinh thống nhất và dẫn dat người đọc vào phân tích sâu hơn.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy adverbial_or_connector_clause",
+              "noteVi": "A (however, these figures fully explain the entire situation) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy adverbial_or_connector_clause",
+              "noteVi": "B (therefore, these numbers solve most concerns for city planners) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy adverbial_or_connector_clause",
+              "noteVi": "D (moreover, these figures prove offices will soon return to full capacity) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 20,
+          "stem": "",
+          "options": [
+            "That many offices are still underused is forcing landlords to cut rents",
+            "What worries economists most is the possible domino effect on services and transport",
+            "How downtown retailers are adapting to fewer workers is still unclear",
+            "Whether farmers grow vegetables determines the local market prices for electronics and technology"
+          ],
+          "answerIndex": 1,
+          "subSkill": "clause_coherence",
+          "evidenceQuote": "blanks from 18 to 22.",
+          "explanationVi": "What worries economists most is the possible domino effect on services and transport — DUNG -— Đây là một mệnh đề danh ngữ (Noun Clause) đóng vai trò chủ ngữ hoàn hảo cho câu. Về mặt nội dung, nó đóng vai trò là câu chủ dé (topic sentence) cho đoạn văn tiếp theo. Việc nhắc đến domino effect (hiệu ứng domino) lên dịch vụ và vận tải cung cấp một sự chuyển giao logic mượt mà sang các chi tiết về việc xe buýt, tàu hỏa vắng khách và các khu trung tâm đang chật vật tồn tại. Đáp án này đảm bảo tính liên kết chặt chẽ giữa các thành phân kinh tế vĩ mô được nêu ở đoạn trước.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "A (That many offices are still underused is forcing landlords to cut rents) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "C (How downtown retailers are adapting to fewer workers is still unclear) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "D (Whether farmers grow vegetables determines the local market prices for electronics and technology) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 21,
+          "stem": "",
+          "options": [
+            "However, smart cities see opportunities in this difficult situation",
+            "Moreover, many firms are expanding office space to bring everyone back full-time",
+            "Therefore, office vacancies no longer affect city budgets or transit systems",
+            "For example, smart cities are abandoning digital infrastructure to return to traditional planning"
+          ],
+          "answerIndex": 0,
+          "subSkill": "adverbial_or_connector_clause",
+          "evidenceQuote": "Successful change needs cooperation between government offices, building developers, and local communities—a difficult task requiring lots of money and effort.",
+          "explanationVi": "However, smart cities see opportunities in this difficult situation — DUNG - Từ nối However được sử dụng cực kỳ hiệu quả để chuyển đổi tông giọng của đoạn văn từ tiêu cực (văn phòng trồng, kinh doanh thất bai) sang tích cực (co hội đổi mới). Câu này đóng vai trò bản lẻ, dẫn dắt vào các giải pháp cụ thé ở những câu tiếp theo như chuyển đổi văn phòng thành căn hộ hay trung tâm cộng đồng. Nó đáp ứng hoàn hảo yêu câu về tính mạch lạc và logic, giúp bài viết không chỉ dừng lại ở việc nêu van dé mà còn mở ra những hướng đi mang tính kiến tạo.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Bẫy adverbial_or_connector_clause",
+              "noteVi": "B (Moreover, many firms are expanding office space to bring everyone back full-time) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy adverbial_or_connector_clause",
+              "noteVi": "C (Therefore, office vacancies no longer affect city budgets or transit systems) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy adverbial_or_connector_clause",
+              "noteVi": "D (For example, smart cities are abandoning digital infrastructure to return to traditional planning) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 22,
+          "stem": "",
+          "options": [
+            "that avoiding risks in deciding when to close their stores were definitely becoming worse",
+            "accept change by rethinking how to use their spaces would probably become stronger",
+            "that accept change by rethinking how to use their spaces will probably become stronger",
+            "accepted change by rethinking how to use their spaces will probably become stronger"
+          ],
+          "answerIndex": 2,
+          "subSkill": "clause_coherence",
+          "evidenceQuote": "The growing trend of remote work has completely changed American cities, creating serious problems for urban areas that nobody expected before.",
+          "explanationVi": "that accept change by rethinking how to use their spaces will probably become stronger — DUNG - Đây là đáp án chính xác nhất vi sử dụng mệnh đề quan hệ xác định that accept... dé bố nghĩa cho danh từ Cities. Cấu trúc này giúp xác định rõ đối tượng nào sẽ trở nên mạnh mẽ hơn trong tương lai. Về mặt ngữ nghĩa, nó hoàn thiện phép so sánh đối lập với về sau while those fighting against change. tạo nên một câu kết luận chặt chẽ, mạch lạc và giàu sức thuyết phục về tâm quan trọng của việc thích nghỉ trong bối cảnh thay đôi kinh tế.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "A (that avoiding risks in deciding when to close their stores were definitely becoming worse) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "B (accept change by rethinking how to use their spaces would probably become stronger) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "D (accepted change by rethinking how to use their spaces will probably become stronger) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sectionId": "s5-reading_8",
+      "questionType": "reading_8",
+      "questionRange": [
+        23,
+        30
+      ],
+      "instruction": "Read the following passage about The Rise of Palm Payment Technology and mark the letter A, B, C or D on your answer sheet to indicate the best answer to each of the following questions from 23 to 30.",
+      "passageText": "Amazon has launched an innovative payment method called Amazon One, which uses palm recognition\nto identify customers. This biometric system scans both surface lines and vein patterns beneath the skin,\ncreating a unique identification for each person. Users can register through their smartphones, connecting\npalm data to their accounts. Once enrolled, they can make purchases by simply holding their hands above\nscanners, eliminating the need for wallets or phones. The technology promises to transform how people shop\nin busy environments.\n\nCurrently operating in over four hundred stores nationwide, including Whole Foods Markets, this\nsolution extends beyond Amazon's own establishments. Various venues like sports arenas, airports, and\ndining establishments have begun implementing these scanners. The corporation emphasizes speed and\nefficiency as primary benefits, particularly in crowded locations where traditional checkout methods create\nbottlenecks. Additionally, potential applications include building entry systems, membership verification,\nand medical facilities, suggesting broader uses beyond retail transactions.\n\nNevertheless, serious concerns surround this advancement. Security experts highlight fundamental risks\nwith biometric information storage, since compromised biological data remains permanent, unlike\nchangeable passwords. Cloud-based storage amplifies vulnerability to cyberattacks, while questions about\ncorporate surveillance persist. Many consumers lack a complete understanding of future data usage, creating\ntransparency issues that regulatory frameworks haven't adequately addressed yet.\n\nThis palm-scanning innovation reflects society's movement toward touchless interactions and automated\nservices. Success depends on balancing customer convenience against privacy protection\nrequirements. While adoption continues growing, debates about ethical implications intensify. The outcome\nwill likely influence how businesses handle personal identification going forward, potentially establishing\nprecedents for biometric authentication standards across industries worldwide.",
+      "questions": [
+        {
+          "num": 23,
+          "stem": "Which information is NOT MENTIONED in the passage?",
+          "options": [
+            "The technology scans both surface lines and vein patterns",
+            "Users can register using their smartphones",
+            "The system is used in sports arenas and airports",
+            "The specific time required to process each palm scan"
+          ],
+          "answerIndex": 3,
+          "subSkill": "negative_fact",
+          "evidenceQuote": "This biometric system scans both surface lines and vein patterns beneath the skin, creating a unique identification for each person.",
+          "explanationVi": "The specific time required to process each palm scan — DUNG - Đáp án nay có nghĩa là thời gian cụ thé cần thiết để xử lý mỗi lần quét lòng ban tay. Mặc dù bài đọc có dé cập đến lợi ích về \"speed and efficiency\" (tốc độ và hiệu quả), nhưng không có bất kỳ con số cụ thể nào về số giây hay đơn vị thời gian để hoàn thành một giao dịch.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Có nhắc trong bài (bị loại vì đề hỏi NOT/EXCEPT)",
+              "noteVi": "A chứa thông tin đã đề cập (technology, scans, surface) nên loại."
+            },
+            {
+              "idx": 1,
+              "tag": "Có nhắc trong bài (bị loại vì đề hỏi NOT/EXCEPT)",
+              "noteVi": "B chứa thông tin đã đề cập (users, register, their) nên loại."
+            },
+            {
+              "idx": 2,
+              "tag": "Có nhắc trong bài (bị loại vì đề hỏi NOT/EXCEPT)",
+              "noteVi": "C chứa thông tin đã đề cập (system, sports, arenas) nên loại."
+            }
+          ]
+        },
+        {
+          "num": 24,
+          "stem": "The word “their” in paragraph 1 refers to .",
+          "options": [
+            "Amazon's employees",
+            "The scanners",
+            "The smartphones",
+            "The enrolled users"
+          ],
+          "answerIndex": 3,
+          "subSkill": "reference",
+          "evidenceQuote": "Users can register through their smartphones, connecting palm data to their accounts.",
+          "explanationVi": "The enrolled users — ĐÚNG — Đáp án này có nghĩa là những người dùng đã đăng ký. Trong cấu trúc \"Once enrolled, they can make purchases by simply holding their hands above scanners\", từ \"their\" bề nghĩa cho \"hands\", thuộc về chủ ngữ \"they\", ma \"they\" ở đây thay thé cho nhóm người đã hoàn tất quy trình đăng ký tài khoản hệ thông.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "A đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 1,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "B đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "C lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 25,
+          "stem": "The word “venues” in paragraph 2 is OPPOSITE in meaning to :",
+          "options": [
+            "locations",
+            "establishments",
+            "facilities",
+            "absences"
+          ],
+          "answerIndex": 3,
+          "subSkill": "opposite_meaning",
+          "evidenceQuote": "Various venues like sports arenas, airports, and dining establishments have begun implementing these scanners.",
+          "explanationVi": "absences— ĐÚNG — Đáp án này có nghĩa là sự vắng mặt hoặc sự không tổn tại. Vì \"venues\" chỉ các địa điểm có thật, hiện hữu nơi công nghệ được lắp đặt, nên sự thiếu vắng hoặc không có mặt của một không gian vật lý chính là khái niệm trái ngược hoàn toàn về mặt logic.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Đồng nghĩa / Lệch nghĩa (bẫy ngược đề)",
+              "noteVi": "A (locations) không trái nghĩa với \"venues\" trong ngữ cảnh."
+            },
+            {
+              "idx": 1,
+              "tag": "Đồng nghĩa / Lệch nghĩa (bẫy ngược đề)",
+              "noteVi": "B (establishments) không trái nghĩa với \"venues\" trong ngữ cảnh."
+            },
+            {
+              "idx": 2,
+              "tag": "Đồng nghĩa / Lệch nghĩa (bẫy ngược đề)",
+              "noteVi": "C (facilities): cơ sở sản xuất"
+            }
+          ]
+        },
+        {
+          "num": 26,
+          "stem": "The word “compromised” in paragraph 3 could be best replaced by .",
+          "options": [
+            "enhanced",
+            "breached",
+            "maintained",
+            "restricted"
+          ],
+          "answerIndex": 1,
+          "subSkill": "closest_meaning",
+          "evidenceQuote": "Security experts highlight fundamental risks with biometric information storage, since compromised biological data remains permanent, unlike changeable passwords.",
+          "explanationVi": "breached - ĐÚG - Đáp án này có nghĩa là bị vi phạm hoặc bị đột nhập. Dẫn chứng \"Security experts highlight fundamental risks... since compromised biological data remains permanent\" cho thay khi dữ liệu sinh học bị lộ hoặc bị tấn công hacker, nó sẽ gây ra hậu quả vĩnh viễn, vì vậy \"breached\" phản ánh chính xác trạng thái này.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Trái nghĩa / Lệch sắc thái",
+              "noteVi": "A (enhanced) không đồng nghĩa với \"compromised\" trong ngữ cảnh."
+            },
+            {
+              "idx": 2,
+              "tag": "Trái nghĩa / Lệch sắc thái",
+              "noteVi": "C (maintained) không đồng nghĩa với \"compromised\" trong ngữ cảnh."
+            },
+            {
+              "idx": 3,
+              "tag": "Trái nghĩa / Lệch sắc thái",
+              "noteVi": "D (restricted) không đồng nghĩa với \"compromised\" trong ngữ cảnh."
+            }
+          ]
+        },
+        {
+          "num": 27,
+          "stem": "Which of the following best paraphrases the underlined sentence in paragraph 4?",
+          "options": [
+            "Achievement relies on harmonizing customer convenience with safeguarding personal privacy protection needs",
+            "Development focuses on prioritizing technological advancement over addressing fundamental security protection concerns",
+            "Innovation requires eliminating privacy concerns completely while maximizing customer convenience benefits exclusively",
+            "Implementation emphasizes protecting corporate surveillance interests through controlling customer information access strictly"
+          ],
+          "answerIndex": 0,
+          "subSkill": "paraphrase_sentence",
+          "evidenceQuote": "Success depends on balancing customer convenience against privacy protection requirements.",
+          "explanationVi": "Achievement relies on harmonizing customer convenience with safeguarding personal privacy protection needs — DUNG - Đáp án này có nghĩa là thành tựu phụ thuộc vào việc hai hòa sự tiện lợi của khách hàng với việc bảo vệ các nhu cầu riêng tư cá nhân. Đây là bản dịch chính xác câu \"Success depends on balancing customer convenience against privacy protection requirements\" bằng cách dùng các từ đồng nghĩa như \"achievement\" cho \"success\" và \"harmonizing\" cho \"balancing\".",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "B lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy tuyệt đối hóa (Extreme)",
+              "noteVi": "C dùng từ khẳng định tuyệt đối (only/always/never/all...) vượt mức đoạn văn."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 28,
+          "stem": "Which of the following is TRUE according to the passage?",
+          "options": [
+            "Amazon One operates exclusively in Amazon-owned retail stores nationwide",
+            "Consumers fully understand how their biometric data will be used",
+            "Compromised biometric data remains permanent, unlike traditional changeable password systems",
+            "Current regulatory frameworks adequately address all biometric data privacy concerns"
+          ],
+          "answerIndex": 2,
+          "subSkill": "detail_comprehension",
+          "evidenceQuote": "Security experts highlight fundamental risks with biometric information storage, since compromised biological data remains permanent, unlike changeable passwords.",
+          "explanationVi": "Compromised biometric data remains permanent, unlike traditional changeable password systems ~ ĐÚG - Đáp án này có nghĩa là dữ liệu sinh trắc học bị xâm nhập sẽ tồn tại vĩnh viễn, không giống như các hệ thống mật khẩu truyền thông có thể thay đôi. Dẫn chứng \"compromised biological data remains permanent, unlike changeable passwords\" trong đoạn 3 xác nhận chính xác sự khác biệt nguy hiểm này.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "A lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 1,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "B lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy tuyệt đối hóa (Extreme)",
+              "noteVi": "D dùng từ khẳng định tuyệt đối (only/always/never/all...) vượt mức đoạn văn."
+            }
+          ]
+        },
+        {
+          "num": 29,
+          "stem": "In which paragraph does the writer mention where the technology has been implemented\nbesides retail stores?",
+          "options": [
+            "Paragraph 1",
+            "Paragraph 2",
+            "Paragraph 3",
+            "Paragraph 4"
+          ],
+          "answerIndex": 1,
+          "subSkill": "detail_comprehension",
+          "evidenceQuote": "The technology promises to transform how people shop in busy environments.",
+          "explanationVi": "Paragraph 2 ~ DUNG — Đáp án này chỉ đoạn 2. Day là nơi tác giả liệt kê cụ thé các địa điểm không phải cửa hàng bán lẻ như \"sports arenas, airports, and dining establishments\" cũng như các ứng dụng tiêm năng trong tương lai như hệ thông ra vào tòa nhà và cơ sở y tế.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "A đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 2,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "C đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 3,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "D đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            }
+          ]
+        },
+        {
+          "num": 30,
+          "stem": "In which paragraph does the writer mention the permanent nature of biometric data and its\nvulnerability to breaches/cyberattacks?",
+          "options": [
+            "Paragraph 2",
+            "Paragraph 3",
+            "Paragraph 4",
+            "Paragraph 1"
+          ],
+          "answerIndex": 1,
+          "subSkill": "detail_comprehension",
+          "evidenceQuote": "Security experts highlight fundamental risks with biometric information storage, since compromised biological data remains permanent, unlike changeable passwords.",
+          "explanationVi": "Paragraph 3 — DUNG — Đáp án nay chi doan 3. Tac gia danh riéng doan nay để nói về an ninh, trong đó khẳng định \"biological data remains permanent\" và \"Cloud-based storage amplifies vulnerability to cyberattacks\", trực tiếp trả lời cho câu hỏi về các mỗi de doa bao mật. BANG Tạm dịch SONG NGỮ Amazon has launched an innovative payment method Amazon đã ra mắt một phương thức thanh toán called Amazon One, which uses palm recognition to sáng tao mang tên Amazon One, sử dụng nhận. identify customers. This biometric system scans both dang long ban tay đề xác định danh tính khách surface lines and vein patterns beneath the skin, hàng. Hệ thống sinh trắc học này quét cả các manh creating a unique identification for each person. Users đường vân trên",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "A đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 2,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "C đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 3,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "D đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sectionId": "s6-reading_10",
+      "questionType": "reading_10",
+      "questionRange": [
+        31,
+        40
+      ],
+      "instruction": "Read the following passage about the Global Environmental Crises: A Call for Unified Action and mark the letter A, B, C or D on your answer sheet to indicate the best answer to each of the following",
+      "passageText": "questions from 31 to 40.\nA major United Nations report by nearly 300 scientists from 83 countries\nshows humanity faces serious environmental problems. Climate change, loss of\nwildlife, damaged land, and pollution are all connected and make each other\nworse. [I] Scientists say past efforts have been too separated and not enough.\nAs the old saying goes. we reap what we sow—years of harming nature now\nput our future at risk. The report suggests moving to a circular economy that\nrespects nature's limits. We need everyone working together: governments,\nbusinesses, banks, industries, and ordinary people.\n\nCurrent situations are very worrying. Gases that trap heat reached record levels in 2024, even after\nmany climate meetings. Scientists predict Earth will warm about 2.4°C above past temperatures by 2100,\nmuch higher than the 1.5°C Paris Agreement goal. [II] This means more extreme weather, dry periods, heat\nwaves, and wildfires. Already, 40% of the world’s land is damaged. and pollution kills approximately 9\nmillion people each year. Climate change aggravates land problems, forest loss. and species disappearance.\n\nAlthough changing everything costs money, it makes economic sense. [III] Reaching zero emissions\nand saving nature needs about § trillion yearly investment. However, around 2050. the good results will be\nworth more than the costs, growing to 20 trillion per year by 2070 and possibly $100 trillion later. Lead\nscientist Bob Watson says countries should stop using only GDP to measure success because it doesn't show\nwhether growth is sustainable or harms the environment.\n\nPolitical problems remain significant. International cooperation is getting weaker when we need it most.\n[IV] The United States left important agreements, supported fossil fuels, and rejected scientific findings.\nStill, scientists have some hope. Climate researcher Katharine Hayhoe says fixing climate problems\nhelps solve other environmental emergencies. Michael Mann believes leaders must choose what is right\ninstead of what is politically easy because the risks are huge. Change is still possible, but time is running out\nquickly.",
+      "questions": [
+        {
+          "num": 31,
+          "stem": "The phrase “reap what we sow’ in paragraph 1 has the closest meaning to .",
+          "options": [
+            "look at",
+            "pay for",
+            "give up",
+            "carry on"
+          ],
+          "answerIndex": 1,
+          "subSkill": "closest_meaning",
+          "evidenceQuote": "A major United Nations report by nearly 300 scientists from 83 countries shows humanity faces serious environmental problems.",
+          "explanationVi": "pay for — ĐÚNG~ Đáp án này có nghĩa là tra giá cho. Trong ngữ cảnh \"years of harming nature now put our future at risk\", việc \"gieo nhân nào gặt qua nay\" (reap what we sow) ám chỉ con người đang phải tra giá bằng những rủi ro cho tương lai do những sai lâm trong quá khứ đối với thiên nhiên.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Trái nghĩa / Lệch sắc thái",
+              "noteVi": "A (look at) không đồng nghĩa với \"từ khóa\" trong ngữ cảnh."
+            },
+            {
+              "idx": 2,
+              "tag": "Trái nghĩa / Lệch sắc thái",
+              "noteVi": "C (give up) không đồng nghĩa với \"từ khóa\" trong ngữ cảnh."
+            },
+            {
+              "idx": 3,
+              "tag": "Trái nghĩa / Lệch sắc thái",
+              "noteVi": "D (carry on) không đồng nghĩa với \"từ khóa\" trong ngữ cảnh."
+            }
+          ]
+        },
+        {
+          "num": 32,
+          "stem": "All of the following environmental problems are mentioned EXCEPT .",
+          "options": [
+            "Climate change",
+            "Loss of wildlife",
+            "Pollution",
+            "Ocean acidification"
+          ],
+          "answerIndex": 3,
+          "subSkill": "negative_fact",
+          "evidenceQuote": "A major United Nations report by nearly 300 scientists from 83 countries shows humanity faces serious environmental problems.",
+          "explanationVi": "Ocean acidification — ĐÚNG — Đáp án này có nghĩa là axit hóa đại dương. Mặc dù đây là một van đề môi trường nghiêm trọng ngoài thực tế, nhưng trong phạm vi văn ban nay, tác gia không hé liệt kê hay đề cập đến hiện tượng axit hóa đại đương trong danh sách các thảm họa.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Có nhắc trong bài (bị loại vì đề hỏi NOT/EXCEPT)",
+              "noteVi": "A chứa thông tin đã đề cập (climate, change) nên loại."
+            },
+            {
+              "idx": 1,
+              "tag": "Thông tin xuất hiện trong đoạn văn",
+              "noteVi": "B thuộc nhóm chi tiết có căn cứ trong bài đọc."
+            },
+            {
+              "idx": 2,
+              "tag": "Thông tin xuất hiện trong đoạn văn",
+              "noteVi": "C thuộc nhóm chi tiết có căn cứ trong bài đọc."
+            }
+          ]
+        },
+        {
+          "num": 33,
+          "stem": "Where in the paragraph does the following sentence best fit?\nThese issues threaten our health, economy, food, water, and safety.",
+          "options": [
+            "[]",
+            "[II]",
+            "[I]",
+            "[IV]"
+          ],
+          "answerIndex": 0,
+          "subSkill": "sentence_insertion",
+          "evidenceQuote": "The report suggests moving to a circular economy that respects nature's limits.",
+          "explanationVi": "[I] - DUNG - Đáp án này chỉ vị trí ngay sau câu liệt kê các vấn đề môi trường kết nối với nhau. Câu \"These issues threaten our health, economy, food, water, and safety\" đóng vai trò Giải thích hệ quả trực tiếp của \"Climate change, loss of wildlife, damaged land, and pollution\" đối với đời sông con người.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "B đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 2,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "C đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 3,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "D đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            }
+          ]
+        },
+        {
+          "num": 34,
+          "stem": "The word “aggravates” in paragraph 2 is OPPOSITE in meaning to .",
+          "options": [
+            "worsens",
+            "increases",
+            "improves",
+            "damages"
+          ],
+          "answerIndex": 2,
+          "subSkill": "opposite_meaning",
+          "evidenceQuote": "Climate change aggravates land problems, forest loss.",
+          "explanationVi": "improves — DUNG - Đáp án này có nghĩa là cải thiện hoặc làm cho tốt hơn. Vi \"aggravates\" được dùng để chỉ hành động làm cho một tình huéng xấu trở nên tôi tệ hơn, nên hành động làm cho tình huéng đó chuyển biến tích cực (improve) chính là sự đối lập hoàn hảo.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Đồng nghĩa / Lệch nghĩa (bẫy ngược đề)",
+              "noteVi": "A (worsens) không trái nghĩa với \"aggravates\" trong ngữ cảnh."
+            },
+            {
+              "idx": 1,
+              "tag": "Đồng nghĩa / Lệch nghĩa (bẫy ngược đề)",
+              "noteVi": "B (increases) không trái nghĩa với \"aggravates\" trong ngữ cảnh."
+            },
+            {
+              "idx": 3,
+              "tag": "Đồng nghĩa / Lệch nghĩa (bẫy ngược đề)",
+              "noteVi": "D (damages) không trái nghĩa với \"aggravates\" trong ngữ cảnh."
+            }
+          ]
+        },
+        {
+          "num": 35,
+          "stem": "Which of the following best summarises paragraph 3?",
+          "options": [
+            "Environmental investment requires substantial upfront costs but will generate increasing economic returns over time, and GDP 1s insufficient for measuring sustainable progress.",
+            "Achieving environmental goals demands significant financial resources immediately, though future economic benefits may eventually compensate for current expenditures and investments.",
+            "Countries must invest heavily in environmental protection regardless of costs, as GDP measurements accurately reflect the long-term economic value of sustainable development.",
+            "Environmental transformation is economically impractical due to high investment requirements, but countries should still prioritize GDP growth alongside their sustainability objectives."
+          ],
+          "answerIndex": 0,
+          "subSkill": "main_idea_summary",
+          "evidenceQuote": "Scientists predict Earth will warm about 2.4°C above past temperatures by 2100, much higher than the 1.5°C Paris Agreement goal.",
+          "explanationVi": "Environmental investment requires substantial upfront costs but will generate increasing economic returns over time, and GDP is insufficient for measuring sustainable progress. — DUNG -— Đáp án nay tóm gọn cả hai ý chính của đoạn: dau tư môi trường tốn kém ban dau nhưng sinh lời lớn trong tương lai ($100 trillion) và lời khuyên của Bob Watson về việc thay thé thước đo GDP truyền thống.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "B lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "C lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 36,
+          "stem": "The word “it” in paragraph 3 refers to .",
+          "options": [
+            "success",
+            "growth",
+            "the environment",
+            "GDP"
+          ],
+          "answerIndex": 3,
+          "subSkill": "reference",
+          "evidenceQuote": "Current situations are very worrying.",
+          "explanationVi": "GDP - DUNG - Đáp án này có nghĩa là tổng sản phẩm quốc nội. Trong câu \"countries should stop using only GDP to measure success because it doesn't show...\", từ \"it\" thay thé cho \"GDP\" để Giải thích lý do tại sao chỉ số này không đủ khả năng phản ánh tính bền vững của sự phát triển.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "A đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 1,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "B đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 2,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "C đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            }
+          ]
+        },
+        {
+          "num": 37,
+          "stem": "Which of the following best paraphrases the underlined sentence in paragraph 4?",
+          "options": [
+            "According to Hayhoe, environmental emergencies must be resolved before addressing climate-related challenges effectively.",
+            "Hayhoe suggests that climate solutions require simultaneous actions on all environmental crises to achieve success.",
+            "Hayhoe argues that addressing climate issues contributes to resolving other environmental crises as well.",
+            "Hayhoe believes climate problems and environmental emergencies need separate solutions for maximum effectiveness."
+          ],
+          "answerIndex": 2,
+          "subSkill": "paraphrase_sentence",
+          "evidenceQuote": "Although changing everything costs money, it makes economic sense.",
+          "explanationVi": "Hayhoe argues that addressing climate issues contributes to resolving other environmental crises as well. — DUNG — Đáp án này có nghĩa là Hayhoe lập luận rang giải quyết vấn dé khí hậu cũng góp phan giải quyết các cuộc khủng hoảng môi trường khác. Đây là bản diễn đạt lại trung thành nhất với cụm \"fixing climate problems helps solve other environmental emergencies”.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "A lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy tuyệt đối hóa (Extreme)",
+              "noteVi": "B dùng từ khẳng định tuyệt đối (only/always/never/all...) vượt mức đoạn văn."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 38,
+          "stem": "Which of the following is TRUE according to the passage?",
+          "options": [
+            "The predicted global temperature increase by 2100 will remain within the Paris Agreement's targeted limit.",
+            "Environmental investments will generate immediate economic returns that exceed their costs from the beginning of implementation.",
+            "The economic benefits of environmental transformation will surpass investment costs starting approximately around 2050.",
+            "International cooperation on environmental issues has strengthened significantly despite political challenges in recent years."
+          ],
+          "answerIndex": 2,
+          "subSkill": "detail_comprehension",
+          "evidenceQuote": "Although changing everything costs money, it makes economic sense.",
+          "explanationVi": "The economic benefits of environmental transformation will surpass investment costs starting approximately around 2050. — DUNG — Đáp án này có nghĩa là lợi ích kinh tế sẽ vượt chi phí dau tư bắt đầu từ khoảng năm 2050. Dẫn chứng \"around 2050, the good results will be worth more than the costs\" trong đoạn 3 xác nhận chính xác mốc thời gian này.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "A lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 1,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "B lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 39,
+          "stem": "Which of the following can be inferred from the passage?",
+          "options": [
+            "Previous environmental strategies have successfully addressed multiple ecological crises through comprehensive integrated approaches.",
+            "The Paris Agreement’s temperature targets will likely be achieved given current international commitment levels.",
+            "Current fragmented approaches to environmental problems have proven insufficient and require fundamental systemic changes.",
+            "Economic costs of environmental action will permanently outweigh financial benefits throughout the entire transition period."
+          ],
+          "answerIndex": 2,
+          "subSkill": "inference",
+          "evidenceQuote": "A major United Nations report by nearly 300 scientists from 83 countries shows humanity faces serious environmental problems.",
+          "explanationVi": "Current fragmented approaches to environmental problems have proven insufficient and require fundamental systemic changes.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "A lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 1,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "B lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 40,
+          "stem": "Which of the following best summarises the passage?",
+          "options": [
+            "Despite overwhelming scientific consensus on environmental crises, lack of political will and inadequate funding prevent meaningful progress toward sustainability goals worldwide.",
+            "Interconnected environmental crises demand urgent integrated solutions and global cooperation, offering long-term economic benefits despite initial costs and current political obstacles.",
+            "Environmental problems have worsened primarily due to excessive focus on economic growth, requiring immediate abandonment of GDP measurements and fossil fuel industries.",
+            "While climate agreements have failed to reduce emissions significantly, technological innovations and circular economy models will automatically resolve environmental emergencies by 2050."
+          ],
+          "answerIndex": 1,
+          "subSkill": "main_idea_summary",
+          "evidenceQuote": "Although changing everything costs money, it makes economic sense.",
+          "explanationVi": "Interconnected environmental crises demand urgent integrated solutions and global cooperation, offering long-term economic benefits despite initial costs and current political obstacles. — ĐÚG - Đáp án này bao quát toàn diện: tính kết nối của khủng hoảng (đoạn 1), sự can thiết của hợp tác và giải pháp tích hợp, lợi ích kinh tế dài hạn (đoạn 3) và các rào cản chính trị hiện tại (đoạn 4).",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "A lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "C lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

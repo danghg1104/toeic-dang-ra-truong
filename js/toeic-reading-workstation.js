@@ -137,12 +137,33 @@
             }
 
             // Xử lý options
+            this.isThpt = !!options.isThpt;
+            this.thptStageNum = Number(options.thptStageNum || options.stageId) || 1;
+            this.thptMode = String(options.thptMode || '').trim();
+            this.thptQuestionType = String(options.questionType || '').trim();
+            this.thptSubSkill = String(options.thptSubSkill || '').trim();
+            this.thptUnitCursor = Number(options.unitCursor) || 0;
+            this.thptTier = String(options.tier || '').trim();
+            this.thptSpiralMix = String(options.spiralMix || '').trim();
+            this.thptWrongItems = Array.isArray(options.wrongItems) ? options.wrongItems : [];
+            this.requestedQuestionsCount = Number(options.questionsCount) || 0;
+
             this.currentTopic = String(options.topic || '').trim();
-            this.part = Number(options.part) || SUBTOPIC_PART_MAP[this.currentTopic] || 5;
-            this.isEts2026 = !!options.isEts2026;
+            if (this.isThpt) {
+                if (this.thptMode === 'micro_drill' || this.thptMode === 'rematch_wrong') {
+                    this.part = 5;
+                } else if (['announcement_cloze', 'leaflet_cloze', 'information_filling'].includes(this.thptQuestionType)) {
+                    this.part = 6;
+                } else {
+                    this.part = 7;
+                }
+            } else {
+                this.part = Number(options.part) || SUBTOPIC_PART_MAP[this.currentTopic] || 5;
+            }
+            this.isEts2026 = !this.isThpt && !!options.isEts2026;
             this.testNumber = options.testNum ? parseInt(options.testNum, 10) : 1;
             this.roadmapNodeId = options.roadmapNodeId || null;
-            this.stageId = Number(options.stageId) || 1;
+            this.stageId = Number(options.stageId) || this.thptStageNum || 1;
             this.requestedCount = Number(options.count) || 0;
             this.miniCheckStageId = Number(options.miniCheckStageId) || 0;
             this.miniCheckConfig = options.miniCheckConfig || null;
@@ -155,6 +176,8 @@
             // Đặt tiêu đề mặc định
             if (options.title) {
                 this.title = options.title;
+            } else if (this.isThpt) {
+                this.title = `THPT Chặng ${this.thptStageNum} · Luyện tập chuyên sâu`;
             } else {
                 if (this.part === 5) this.title = 'Part 5 - Incomplete Sentences (Điền từ)';
                 else if (this.part === 6) this.title = 'Part 6 - Text Completion (Điền đoạn văn)';
@@ -163,7 +186,10 @@
             }
 
             // Xác định Tên bộ đề / chuyên đề hiển thị
-            if (this.isEts2026) {
+            if (this.isThpt) {
+                this.currentTestName = `THPT Quốc gia · Chặng ${this.thptStageNum}`;
+                this.subtitle = this.thptSpiralMix || 'Dữ liệu đề thi & câu hỏi THPT chuẩn cấu trúc 2025+';
+            } else if (this.isEts2026) {
                 this.currentTestName = `ETS 2026 - Test ${String(this.testNumber).padStart(2, '0')}`;
                 this.subtitle = 'Bộ đề Full Test 2026 chuẩn ETS';
             } else if (this.currentTopic) {
@@ -434,6 +460,10 @@
         }
 
         async loadItems() {
+            if (this.isThpt) {
+                await this.loadThptItems();
+                return;
+            }
             // 1. Nếu ReadingPracticeDatabase đã có, lấy ngay không chờ
             if (!window.ReadingPracticeDatabase) {
                 // Load only the independently authored, rights-cleared practice bank.
@@ -475,6 +505,324 @@
             // No fallback to legacy third-party datasets: public practice uses only the independently authored bank.
         }
 
+        _escapeThptHtml(str) {
+            return String(str || '')
+                .replace(/&/g, '&amp;')
+                .replace(/</g, '&lt;')
+                .replace(/>/g, '&gt;')
+                .replace(/"/g, '&quot;')
+                .replace(/'/g, '&#39;');
+        }
+
+        _formatThptExplanation(q) {
+            const parts = [];
+            if (q.explanationVi) parts.push(String(q.explanationVi).trim());
+            if (q.evidenceQuote) parts.push(`📍 Dẫn chứng: "${String(q.evidenceQuote).trim()}"`);
+            if (Array.isArray(q.distractorHints) && q.distractorHints.length) {
+                const hints = q.distractorHints
+                    .filter(h => h && h.noteVi)
+                    .map(h => `• ${h.tag ? `[${h.tag}] ` : ''}${h.noteVi}`)
+                    .join('\n');
+                if (hints) parts.push(`Bẫy đáp án nhiễu:\n${hints}`);
+            }
+            return parts.join('\n\n') || 'Đáp án đúng theo ngữ cảnh và cấu trúc đề THPT.';
+        }
+
+        _formatThptPassageHtml(rawText, isCloze, fallbackPrompt = '') {
+            const safe = this._escapeThptHtml(rawText || fallbackPrompt || '').trim();
+            if (!safe) return '';
+            if (isCloze) {
+                return safe
+                    .replace(/\((\d{1,3})\)\s*_{2,}/g, '____[$1]')
+                    .replace(/_{2,}\s*\((\d{1,3})\)\s*_{0,}/g, '____[$1]')
+                    .replace(/\[(\d{1,3})\]\s*_{2,}/g, '____[$1]')
+                    .replace(/\n{2,}/g, '\n\n');
+            }
+            return safe
+                .split(/\n{2,}/)
+                .map(p => `<p class="leading-relaxed">${p.replace(/\n/g, '<br>')}</p>`)
+                .join('');
+        }
+
+        _adaptThptUnitToItem(unit, unitIdx = 0, extraHtml = '') {
+            const qType = unit.questionType || 'reading_8';
+            const isCloze = ['announcement_cloze', 'leaflet_cloze', 'information_filling'].includes(qType);
+            const renderPart = isCloze ? 6 : 7;
+            const typeLabelMap = {
+                announcement_cloze: 'Thông báo / Quảng cáo (6 chỗ)',
+                leaflet_cloze: 'Tờ rơi / Leaflet (6 chỗ)',
+                arrangement: 'Sắp xếp Hội thoại / Đoạn văn (a–e)',
+                information_filling: 'Điền khuyết Mệnh đề (5 chỗ)',
+                reading_8: 'Đọc hiểu 8 câu (Chuẩn Bộ)',
+                reading_10: 'Đọc hiểu chuyên sâu 10 câu [I–IV]'
+            };
+            const questions = (unit.questions || []).map((q, qIdx) => {
+                const qNum = Number(q.num) || (qIdx + 1);
+                const letters = ['A', 'B', 'C', 'D'];
+                return {
+                    id: `${unit.unitId || `thpt_u_${unitIdx}`}_q${qNum}`,
+                    qNum,
+                    q: qType === 'arrangement'
+                        ? String(q.stem || '').trim()
+                        : (q.stem && String(q.stem).trim()) ? String(q.stem).trim() : (isCloze ? `Chọn đáp án đúng cho chỗ trống (${qNum})` : `Câu ${qNum}`),
+                    options: (q.options || []).map((opt, oIdx) => {
+                        const txt = String(opt || '').trim();
+                        return /^[A-D][.)]\s+/i.test(txt) ? txt : `${letters[oIdx] || ''}. ${txt}`;
+                    }),
+                    ans: Number(q.answerIndex) || 0,
+                    ansLetter: letters[Number(q.answerIndex) || 0] || 'A',
+                    explanation_vi: this._formatThptExplanation(q),
+                    thptSubSkill: q.subSkill || '',
+                    evidenceQuote: q.evidenceQuote || '',
+                    _rawThptQ: q,
+                    _sourceUnit: unit.unitId || ''
+                };
+            });
+            const qStart = questions[0]?.qNum || 1;
+            const qEnd = questions[questions.length - 1]?.qNum || qStart;
+            const evidenceMap = {};
+            questions.forEach(q => {
+                if (q.evidenceQuote) evidenceMap[q.qNum] = q.evidenceQuote;
+            });
+
+            if (isCloze) {
+                return {
+                    id: unit.unitId || `thpt_u_${unitIdx}`,
+                    _renderPart: renderPart,
+                    _thptUnit: unit,
+                    qRange: `${qStart}-${qEnd}`,
+                    passageTitle: `${unit.sourceTitle || 'Đề THPT'} · ${typeLabelMap[qType] || qType}${unit.spiralRole === 'spiral_review_30' ? ' (Ôn Xoắn Ốc 30%)' : ''}`,
+                    instruction: unit.instruction || 'Select the best option for each numbered blank.',
+                    passageText: this._formatThptPassageHtml(unit.passageText, true),
+                    questions
+                };
+            }
+
+            const arrHelper = qType === 'arrangement'
+                ? `<div class="p-4 rounded-xl bg-amber-50/70 dark:bg-slate-800/80 border border-amber-200 dark:border-slate-700 text-xs leading-relaxed space-y-1.5">
+                        <div class="font-extrabold text-amber-900 dark:text-amber-300">Chiến thuật Sắp xếp THPT (a–e):</div>
+                        <div>• Bước 1: Đọc câu hỏi/chào mở lượt (Turn 1) hoặc câu chủ đề khái quát.</div>
+                        <div>• Bước 2: Bắt đại từ quy chiếu (<em>this, such, they</em>) và từ nối (<em>however, moreover, finally</em>) ở đầu mỗi câu để khóa cặp kề nhau.</div>
+                        <div>• Bước 3: Đối chiếu câu đầu & câu kết trên 4 phương án A–B–C–D bên phải để loại ngay 2–3 đáp án sai.</div>
+                   </div>`
+                : '';
+
+            const bodyHtml = unit.passageText
+                ? `${extraHtml}${this._formatThptPassageHtml(unit.passageText, false)}`
+                : `${extraHtml}${arrHelper}<p class="text-xs text-slate-500 mt-2">${this._escapeThptHtml(unit.instruction || '')}</p>`;
+
+            return {
+                id: unit.unitId || `thpt_u_${unitIdx}`,
+                _renderPart: renderPart,
+                _thptUnit: unit,
+                qRange: `${qStart}-${qEnd}`,
+                docType: typeLabelMap[qType] || 'Đoạn đọc THPT',
+                passageTitle: `${unit.sourceTitle || 'Đề THPT'} · ${typeLabelMap[qType] || qType}${unit.spiralRole === 'spiral_review_30' ? ' (Ôn Xoắn Ốc 30%)' : ''}`,
+                instruction: unit.instruction || '',
+                passageContent: bodyHtml,
+                evidence: evidenceMap,
+                questions
+            };
+        }
+
+        async _fetchThptJson(relPath) {
+            if (window.DocumentToolkit && typeof window.DocumentToolkit.ensureThptData === 'function') {
+                return window.DocumentToolkit.ensureThptData(relPath);
+            }
+            try {
+                const r = await fetch(`/data/thpt/${relPath}?v=20261203_g5`);
+                return r.ok ? await r.json() : null;
+            } catch (e) {
+                return null;
+            }
+        }
+
+        async loadThptItems() {
+            const stageNum = Math.max(1, Math.min(10, Number(this.thptStageNum) || 1));
+            const pad2 = n => String(n).padStart(2, '0');
+            const mode = this.thptMode || 'stage_primary';
+            const letters = ['A', 'B', 'C', 'D'];
+
+            if (mode === 'rematch_wrong') {
+                const wrongList = Array.isArray(this.thptWrongItems) ? this.thptWrongItems : [];
+                this.items = wrongList.map((w, idx) => ({
+                    id: w.qId,
+                    _renderPart: 5,
+                    qNum: idx + 1,
+                    q: w.q || `Câu ôn lại #${idx + 1}`,
+                    options: Array.isArray(w.options) ? w.options : [],
+                    ans: Number(w.ans) || 0,
+                    ansLetter: letters[Number(w.ans) || 0] || 'A',
+                    explanation_vi: w.explanation_vi || 'Ôn lại câu THPT bạn từng trả lời sai.',
+                    _sourceWrongId: w.qId
+                }));
+                this.currentIndex = 0;
+                return;
+            }
+
+            if (mode === 'micro_drill') {
+                const data = await this._fetchThptJson('micro_drills.json');
+                const all = Array.isArray(data?.drills) ? data.drills : [];
+                const wanted = Math.max(5, Number(this.requestedCount) || 12);
+                const sub = this.thptSubSkill || '';
+
+                const matchSub = (d) => {
+                    if (!sub || sub === 'spiral_mix') return true;
+                    if (sub === 'word_formation') return /word_form|word_order/i.test(d.subSkill || '') || /word-formation/i.test(d.grammarSlug || '');
+                    if (sub === 'collocation_phrasal') return /collocation|phrasal|preposition|word_choice/i.test(d.subSkill || '');
+                    if (sub === 'grammar_trap') return /tense|voice|relative|conjunction|clause|agreement|infinitive|gerund|modal|inversion/i.test(`${d.subSkill || ''} ${d.grammarSlug || ''}`);
+                    return true;
+                };
+
+                let chosen = [];
+                if (sub === 'spiral_mix') {
+                    const primaryTarget = Math.ceil(wanted * 0.7);
+                    const spiralTarget = Math.max(1, wanted - primaryTarget);
+                    const curPool = all.filter(d => Number(d.stageTarget) === stageNum);
+                    const prevPool = all.filter(d => Number(d.stageTarget) < stageNum);
+                    const curFill = curPool.length ? curPool : all.filter(d => Number(d.stageTarget) <= stageNum + 1);
+                    const prevFill = prevPool.length ? prevPool : all;
+                    for (let i = 0; i < primaryTarget && curFill.length; i++) chosen.push(curFill[i % curFill.length]);
+                    for (let i = 0; i < spiralTarget && prevFill.length; i++) chosen.push(prevFill[(i * 3) % prevFill.length]);
+                } else {
+                    const exact = all.filter(d => Number(d.stageTarget) === stageNum && matchSub(d));
+                    const stageAny = all.filter(d => Number(d.stageTarget) === stageNum);
+                    const nearSub = all.filter(d => Math.abs(Number(d.stageTarget) - stageNum) <= 2 && matchSub(d));
+                    const merged = [...exact, ...nearSub, ...stageAny, ...all];
+                    const seenIds = new Set();
+                    for (const d of merged) {
+                        if (!d || seenIds.has(d.drillId)) continue;
+                        seenIds.add(d.drillId);
+                        chosen.push(d);
+                        if (chosen.length >= wanted) break;
+                    }
+                }
+
+                this.items = chosen.slice(0, wanted).map((d, idx) => ({
+                    id: d.drillId || `thpt_md_${idx}`,
+                    _renderPart: 5,
+                    qNum: idx + 1,
+                    q: d.stem || '',
+                    options: (d.options || []).map((o, oIdx) => /^[A-D][.)]\s+/i.test(String(o)) ? String(o) : `${letters[oIdx] || ''}. ${o}`),
+                    ans: Number(d.answerIndex) || 0,
+                    ansLetter: letters[Number(d.answerIndex) || 0] || 'A',
+                    explanation_vi: this._formatThptExplanation(d),
+                    thptMeta: { stageTarget: d.stageTarget, grammarSlug: d.grammarSlug, subSkill: d.subSkill, examId: d.examId }
+                }));
+                this.currentIndex = 0;
+                return;
+            }
+
+            if (mode === 'stage_mock') {
+                const manifest = await this._fetchThptJson('manifest.json');
+                const mockExams = (manifest?.exams || []).filter(e => e.pool === 'mock');
+                const easyMocks = mockExams.filter(e => e.difficultyBand === 'easy');
+                const medMocks = mockExams.filter(e => e.difficultyBand === 'medium');
+                const hardMocks = mockExams.filter(e => e.difficultyBand === 'hard');
+                const officialExam = mockExams.find(e => e.sourceType === 'bo_chinh_thuc');
+
+                let pickedMeta = null;
+                if (stageNum <= 2 && easyMocks.length) pickedMeta = easyMocks[(stageNum - 1) % easyMocks.length];
+                else if (stageNum <= 5 && medMocks.length) pickedMeta = medMocks[(stageNum - 3) % medMocks.length];
+                else if (stageNum === 10 && officialExam) pickedMeta = officialExam;
+                else if (hardMocks.length) pickedMeta = hardMocks[(stageNum - 6 + hardMocks.length) % hardMocks.length];
+                else pickedMeta = mockExams[(stageNum - 1) % Math.max(1, mockExams.length)];
+
+                const examData = pickedMeta ? await this._fetchThptJson(pickedMeta.file || `exams/${pickedMeta.examId}.json`) : null;
+                const sections = Array.isArray(examData?.sections) ? examData.sections : [];
+                const targetQCount = Number(this.requestedQuestionsCount) || 40;
+                const adapted = [];
+                let accQs = 0;
+                for (let i = 0; i < sections.length; i++) {
+                    const sec = sections[i];
+                    const item = this._adaptThptUnitToItem({
+                        unitId: `${examData.examId}_${sec.sectionId || i}`,
+                        sourceExamId: examData.examId,
+                        sourceTitle: examData.title,
+                        difficultyBand: examData.difficultyBand,
+                        questionType: sec.questionType,
+                        instruction: sec.instruction || sec.title,
+                        passageText: sec.passageText || '',
+                        questions: sec.questions || []
+                    }, i);
+                    adapted.push(item);
+                    accQs += item.questions.length;
+                    if (accQs >= targetQCount) break;
+                }
+                this.items = adapted;
+                this.currentIndex = 0;
+                if (this.items[0]?._renderPart) this.part = this.items[0]._renderPart;
+                return;
+            }
+
+            // stage_primary | stage_spiral | paraphrase_drill -> fetch /data/thpt/drills/stage-XX.json
+            const stageJson = await this._fetchThptJson(`drills/stage-${pad2(stageNum)}.json`);
+            const units = Array.isArray(stageJson?.units) ? stageJson.units : [];
+            const wantedUnits = Math.max(1, Number(this.requestedCount) || (mode === 'stage_spiral' ? 3 : 2));
+
+            let selectedUnits = [];
+            if (mode === 'stage_spiral') {
+                const primaryPool = units.filter(u => u.spiralRole !== 'spiral_review_30');
+                const spiralPool = units.filter(u => u.spiralRole === 'spiral_review_30');
+                if (spiralPool.length > 0 && wantedUnits >= 2) {
+                    const spiralWanted = Math.max(1, Math.round(wantedUnits * 0.3));
+                    const primaryWanted = Math.max(1, wantedUnits - spiralWanted);
+                    const cur = this.thptUnitCursor || 0;
+                    for (let i = 0; i < primaryWanted && primaryPool.length; i++) {
+                        selectedUnits.push(primaryPool[(cur + i) % primaryPool.length]);
+                    }
+                    for (let i = 0; i < spiralWanted && spiralPool.length; i++) {
+                        selectedUnits.push(spiralPool[(cur + i) % spiralPool.length]);
+                    }
+                } else {
+                    for (let i = 0; i < wantedUnits && units.length; i++) {
+                        selectedUnits.push(units[(this.thptUnitCursor + i) % units.length]);
+                    }
+                }
+            } else if (mode === 'paraphrase_drill') {
+                const [paraData, s7Data] = await Promise.all([
+                    this._fetchThptJson('paraphrase_map.json'),
+                    stageNum < 7 ? this._fetchThptJson('drills/stage-07.json') : Promise.resolve(null)
+                ]);
+                const readUnits = [...units, ...(s7Data?.units || [])].filter(u => u.questionType === 'reading_8' || u.questionType === 'reading_10');
+                const pool = readUnits.length ? readUnits : units;
+                selectedUnits = pool.slice(0, wantedUnits);
+                const pairs = (paraData?.pairs || []).slice(0, 12);
+                const extraParaHtml = pairs.length ? `
+                    <div class="p-3.5 mb-3 rounded-xl bg-indigo-50/80 dark:bg-indigo-950/40 border border-indigo-200 dark:border-indigo-800 space-y-2 text-xs">
+                        <div class="font-black text-indigo-800 dark:text-indigo-200 uppercase">Paraphrase Map Trọng Điểm (Text ↔ Câu hỏi):</div>
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-1.5">
+                            ${pairs.map(pr => `<div class="px-2 py-1 rounded bg-white/80 dark:bg-slate-800/80 border border-indigo-100 dark:border-slate-700 font-semibold"><strong>${this._escapeThptHtml(pr.passageTerm)}</strong> ↔ ${this._escapeThptHtml(pr.questionTerm)}</div>`).join('')}
+                        </div>
+                    </div>
+                ` : '';
+                this.items = selectedUnits.map((u, idx) => this._adaptThptUnitToItem(u, idx, idx === 0 ? extraParaHtml : ''));
+                this.currentIndex = 0;
+                if (this.items[0]?._renderPart) this.part = this.items[0]._renderPart;
+                return;
+            } else {
+                // stage_primary
+                const primaryPool = units.filter(u => u.spiralRole !== 'spiral_review_30');
+                const typeMatches = this.thptQuestionType
+                    ? primaryPool.filter(u => u.questionType === this.thptQuestionType)
+                    : primaryPool;
+                const basePool = typeMatches.length ? typeMatches : (primaryPool.length ? primaryPool : units);
+                const ordered = [...basePool].sort((a, b) => {
+                    const aHit = this.thptTier && a.difficultyBand === this.thptTier ? 0 : 1;
+                    const bHit = this.thptTier && b.difficultyBand === this.thptTier ? 0 : 1;
+                    return aHit - bHit;
+                });
+                const cur = this.thptUnitCursor || 0;
+                for (let i = 0; i < wantedUnits && ordered.length; i++) {
+                    selectedUnits.push(ordered[(cur + i) % ordered.length]);
+                }
+            }
+
+            this.items = selectedUnits.map((u, idx) => this._adaptThptUnitToItem(u, idx));
+            this.currentIndex = 0;
+            if (this.items[0]?._renderPart) this.part = this.items[0]._renderPart;
+        }
+
         close() {
             this.isOpen = false;
             this.stopTimer();
@@ -514,13 +862,21 @@
             }
 
             const currentItem = this.items[this.currentIndex];
+            const activePart = currentItem._renderPart || this.part;
+            if (this.isThpt && activePart !== this.part) {
+                this.part = activePart;
+                if (this.dom.btnEvidence) {
+                    if (activePart === 5) this.dom.btnEvidence.classList.add('hidden');
+                    else this.dom.btnEvidence.classList.remove('hidden');
+                }
+            }
             this.updateNavRange(currentItem);
 
-            if (this.part === 5) {
+            if (activePart === 5) {
                 this.renderPart5(currentItem);
-            } else if (this.part === 6) {
+            } else if (activePart === 6) {
                 this.renderPart6(currentItem);
-            } else if (this.part === 7) {
+            } else if (activePart === 7) {
                 this.renderPart7(currentItem);
             }
         }
@@ -553,7 +909,7 @@
                     <div class="bg-white dark:bg-slate-900 rounded-2xl p-6 border border-slate-200 dark:border-slate-800 space-y-4 shadow-xs">
                         <div class="flex items-center gap-2 text-indigo-600 dark:text-indigo-400 font-extrabold text-xs uppercase tracking-wider">
                             <i class="fa-solid fa-lightbulb text-sm"></i>
-                            <span>Hướng dẫn làm bài Part 5</span>
+                            <span>${this.isThpt ? 'Hướng dẫn làm câu đơn THPT' : 'Hướng dẫn làm bài Part 5'}</span>
                         </div>
                         <p class="text-xs sm:text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
                             Đọc kỹ câu hỏi, xác định vị trí chỗ trống đứng trước hoặc sau từ loại gì để chọn phương án chính xác nhất.
@@ -773,8 +1129,8 @@
             const showSeparateTranslation = this.showBilingual && normalizedTranslation &&
                 !translationLooksContaminated && normalizedTranslation !== normalizedBasePassage &&
                 !isEts2026Source;
-            // Định dạng các chỗ trống ____[131] thành span có viền đẹp
-            let formattedPassage = passageRaw.replace(/____\[?(\d{3})\]?/g, (m, qn) => {
+            // Định dạng các chỗ trống ____[131] hoặc ____[1] thành span có viền đẹp
+            let formattedPassage = passageRaw.replace(/____\[?(\d{1,3})\]?/g, (m, qn) => {
                 const isFocused = this.activeBlankFocus === qn;
                 return `
                     <span id="blank_${qn}" onclick="ToeicReadingWorkstation.focusQuestion(${qn})" 
@@ -1215,7 +1571,7 @@
                         return `
                             <div id="qcard_${qItem.qNum}" class="bg-white dark:bg-slate-900 rounded-2xl p-5 border border-slate-200 dark:border-slate-800 shadow-sm space-y-4 transition">
                                 <div class="text-sm sm:text-[14.5px] font-bold text-slate-900 dark:text-white leading-relaxed flex items-start justify-between gap-3">
-                                    <span>${questionPrompt}</span>
+                                    <span class="whitespace-pre-line">${questionPrompt}</span>
                                     ${(this.showExplanation && isAnswered) ? `
                                         <span class="px-2 py-0.5 rounded-full ${isCorrect ? 'bg-emerald-100 text-emerald-800' : 'bg-rose-100 text-rose-800'} text-[10px] font-black shrink-0">
                                             ${isCorrect ? '✓ Đúng' : '✗ Sai'}
@@ -1304,13 +1660,13 @@
             }
             this.userAnswers[qId] = optIdx;
 
-            // Kiểm tra đúng/sai
+            // Kiểm tra đúng/sai (hỗ trợ cả câu đơn lẫn đoạn văn trong session hỗn hợp 70/30)
+            const currentSet = this.items[this.currentIndex];
             let targetItem = null;
-            if (this.part === 5) {
-                targetItem = this.items[this.currentIndex];
+            if (currentSet && Array.isArray(currentSet.questions)) {
+                targetItem = currentSet.questions.find(q => (q.id || `q_${q.qNum}`) === qId || q.qNum === qNum);
             } else {
-                const currentSet = this.items[this.currentIndex];
-                targetItem = (currentSet.questions || []).find(q => (q.id || `q_${q.qNum}`) === qId || q.qNum === qNum);
+                targetItem = currentSet;
             }
 
             const isCorrect = targetItem && optIdx === targetItem.ans;
@@ -1353,10 +1709,12 @@
             }
 
             if (window.PersonalizedRoadmapEngine && typeof window.PersonalizedRoadmapEngine.recordPillarResult === 'function') {
-                const pillarId = window.PersonalizedRoadmapEngine.mapPartToPillarId(this.part, this.currentTopic);
+                const pillarId = this.isThpt
+                    ? (window.PersonalizedRoadmapEngine.findThptStep?.(this.roadmapNodeId)?.step?.pillarId || 'thpt-reading8')
+                    : window.PersonalizedRoadmapEngine.mapPartToPillarId(this.part, this.currentTopic);
                 window.PersonalizedRoadmapEngine.recordPillarResult(pillarId, isCorrect);
             }
-            if (!isCorrect && targetItem && window.ToeicListeningSRS && typeof window.ToeicListeningSRS.addQuestion === 'function') {
+            if (!isCorrect && !this.isThpt && targetItem && window.ToeicListeningSRS && typeof window.ToeicListeningSRS.addQuestion === 'function') {
                 window.ToeicListeningSRS.addQuestion({
                     id: qId,
                     part: this.part,
@@ -1483,7 +1841,35 @@
                     return;
                 }
                 if (this.roadmapNodeId && window.PersonalizedRoadmapEngine && typeof window.PersonalizedRoadmapEngine.handleWorkstationComplete === 'function') {
-                    window.PersonalizedRoadmapEngine.handleWorkstationComplete(this.roadmapNodeId, correct, sessionTotal, { avgSecPerQ, timedOut: this.isTimeUp });
+                    const wrongItems = [];
+                    const clearedIds = [];
+                    if (this.isThpt) {
+                        this.items.forEach((it, idx) => {
+                            const qs = Array.isArray(it.questions) ? it.questions : [it];
+                            qs.forEach(q => {
+                                const qId = q.id || (it.questions ? `${it._renderPart === 6 ? 'p6' : 'p7'}_q_${q.qNum}` : `q_${q.qNum || idx}`);
+                                const st = this.answeredState?.[qId];
+                                if (st && st.checked && !st.isCorrect) {
+                                    wrongItems.push({
+                                        qId,
+                                        q: q.q || `Câu ${q.qNum}`,
+                                        options: q.options || [],
+                                        ans: q.ans,
+                                        explanation_vi: q.explanation_vi || ''
+                                    });
+                                } else if (st && st.checked && st.isCorrect) {
+                                    clearedIds.push(qId);
+                                }
+                            });
+                        });
+                    }
+                    window.PersonalizedRoadmapEngine.handleWorkstationComplete(this.roadmapNodeId, correct, sessionTotal, {
+                        avgSecPerQ,
+                        timedOut: this.isTimeUp,
+                        isThpt: this.isThpt,
+                        wrongItems,
+                        clearedIds
+                    });
                     setTimeout(() => this.close(), 400);
                     return;
                 }

@@ -1,0 +1,1330 @@
+{
+  "examId": "thpt-2026-66",
+  "title": "Bộ Đề Thi Nâng Cao B2–C2 THPT 2026 — Đề Thi Thử Số 07",
+  "year": 2026,
+  "sourceType": "bo_minh_hoa",
+  "pool": "mock",
+  "difficultyBand": "hard",
+  "durationMinutes": 50,
+  "totalQuestions": 40,
+  "fingerprint": "641b77641923",
+  "sections": [
+    {
+      "sectionId": "s1-announcement_cloze",
+      "questionType": "announcement_cloze",
+      "questionRange": [
+        1,
+        6
+      ],
+      "instruction": "Read the following article and mark the letter A, B, C or D, or D to indicate the correct option that best fits each of the numbered blanks from 1 to 6.",
+      "passageText": "The Erosion of Cultural Authenticity in a Globalized World\n\nModern ethnographic researchers have documented the (1) ______ phenomenon of\ncultural homogenization across diverse civilizations. Globalization's relentless march has\nfundamentally altered traditional societies, (2) ______ creating standardized consumption\npatterns that transcend geographical boundaries and historical contexts.\n\nThe mechanisms underlying this transformation are profoundly sophisticated. Multinational\ncorporations systematically penetrate local markets through strategic marketing campaigns\ndesigned to supplant indigenous practices (3) ______ standardized global alternatives. This\ncommercial infiltration compels communities to abandon ancestral customs in favor of\nhomogenized lifestyles that mirror Western consumerist paradigms.\n\nCultural preservationists argue that governments must (4) ______ immediate\nremedial action to safeguard endangered traditions before they vanish irreversibly. They\nadvocate implementing comprehensive policies (5) ______ cultural heritage sites while\nsimultaneously promoting educational initiatives that celebrate local distinctiveness. Ultimately,\nfostering authentic cultural (6) ______ requires deliberate resistance against the\nhomogenizing forces of globalization.",
+      "passageVi": "Các nhà nhân học hiện đại đã ghi nhận hiện tượng lan tỏa rộng khắp của sự đồng nhất hóa văn hóa trên nhiều nén văn minh. Bước tiến không ngừng của toàn cầu hóa đã làm thay đổi cắn bản các xã hội truyền thống, hệ quả là tạo ra những mô hình tiêu dùng tiêu chuẩn vượt qua mọi ranh giới địa lý và bối cảnh lịch Các cơ chế nằm sau sự chuyển đổi này vô cùng tỉnh vi. Các tập đoàn đa quốc gia thâm nhập có hệ thống vào thị trường địa phương thông qua các chiến dịch tiếp thị chiến lược được thiết kế để thay thế những tập quán bản địa bằng các lựa chọn toàn cầu tiêu chuẩn hóa. Sự thâm nhập thương mại này buộc các cộng đồng phải từ bỏ tập tục tổ tiên để theo đuổi lối Những người bảo tồn văn hóa cho rằng các chính phủ phải thực hiện ngay các hành động khắc phục để bảo vệ những truyền thống đang bị đe dọa trước khi chúng biến mất vĩnh viễn. Họ kêu gọi triển khai các chính sách toàn diện nhằm bảo vệ các di sản văn hóa đồng thời thúc đẩy các sáng kiến giáo dục tôn vinh bản sắc địa phương. Cuối cùng, việc nuôi dưỡng những biểu hiện van hóa đích thực đòi hỏi phải có sự kháng cự có chủ đích trước",
+      "questions": [
+        {
+          "num": 1,
+          "stem": "",
+          "options": [
+            "pervasive",
+            "pervade",
+            "pervaded",
+            "pervading"
+          ],
+          "answerIndex": 0,
+          "subSkill": "word_formation",
+          "evidenceQuote": "The Erosion of Cultural Authenticity in a Globalized World Modern ethnographic researchers have documented the (1) ______ phenomenon of cultural homogenization across diverse civilizations.",
+          "explanationVi": "Đáp án đúng là A. pervasive. Tinh từ \"pervasive\" mang nghĩa \"lan toa, tràn lan, có mặt ở khắp nơi\", rất phù hợp với câu \"pervasive phenomenon of cultural homogenization\". Các lựa chọn còn lại không phù hợp ngữ pháp hoặc nghĩa. B. pervade là động từ nguyên mẫu, không thể đứng trước danh từ \"phenomenon\". C. pervaded là quá khứ phân từ, cũng không thích hợp làm tính từ miêu tả hiện tượng ở đây. D. pervading có thể dùng như một phân từ hiện tại, nhưng không mang sắc thái hàn lâm bang \"pervasive\" và không tự nhiên trong văn cảnh học thuật này.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Bẫy word_formation",
+              "noteVi": "B (pervade) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy word_formation",
+              "noteVi": "C (pervaded) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_formation",
+              "noteVi": "D (pervading) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 2,
+          "stem": "",
+          "options": [
+            "consequently",
+            "however",
+            "nonetheless",
+            "meanwhile"
+          ],
+          "answerIndex": 0,
+          "subSkill": "word_choice",
+          "evidenceQuote": "Globalization's relentless march has fundamentally altered traditional societies, (2) ______ creating standardized consumption patterns that transcend geographical boundaries and historical contexts.",
+          "explanationVi": "Đáp án đúng là A. consequently. Câu cần một trạng từ chi kết quả để điển tả \"Globalization's relentless march has fundamentally altered traditional societies, consequently creating standardized consumption patterns...\". B. however và C. nonetheless là trạng từ chi sự đối lập, không phù hợp. D. meanwhile đề chỉ sự việc xảy ra song song về thời gian, không đúng nghĩa logic trong mệnh đề này.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "B (however): tuy nhiên"
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy word_choice",
+              "noteVi": "C (nonetheless) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "D (meanwhile): trong lúc đó"
+            }
+          ]
+        },
+        {
+          "num": 3,
+          "stem": "",
+          "options": [
+            "by",
+            "with",
+            "through",
+            "via"
+          ],
+          "answerIndex": 2,
+          "subSkill": "word_choice",
+          "evidenceQuote": "Multinational corporations systematically penetrate local markets through strategic marketing campaigns designed to supplant indigenous practices (3) ______ standardized global alternatives.",
+          "explanationVi": "Đáp án đúng là C. through. Cụm \"penetrate local markets through strategic marketing campaigns\" là cách diễn đạt chuẩn trong học thuật. A. by có thê đi kèm, nhưng \"by\" thường gắn trực tiếp với tác nhân, còn ở đây nhấn mạnh công cụ, nên \"through\" là tự nhiên nhất. B. with không đi với \"marketing campaigns\" trong ngữ cảnh này. D. via thường dùng trong văn nói hoặc công nghệ, ít dùng trong văn phong học thuật xã hội học.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy word_choice",
+              "noteVi": "A (by) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy word_choice",
+              "noteVi": "B (with) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_choice",
+              "noteVi": "D (via) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 4,
+          "stem": "",
+          "options": [
+            "undertake",
+            "conduct",
+            "perform",
+            "execute"
+          ],
+          "answerIndex": 0,
+          "subSkill": "word_choice",
+          "evidenceQuote": "Cultural preservationists argue that governments must (4) ______ immediate remedial action to safeguard endangered traditions before they vanish irreversibly.",
+          "explanationVi": "Đáp án đúng là A. undertake. \"Governments must undertake immediate remedial action\" là cấu trúc han lâm chuẩn xác, mang nghĩa \"thực hiện, đảm nhận trách nhiệm hành động\". B. conduct thường đi với \"research\" hoặc \"survey\", không đi với \"action\". C. perform dùng cho hành động thể, kỹ năng cá nhân, không phù hợp cho phạm vi chính sách. D. execute mang nghĩa \"thi hành\" (thường liên quan pháp luật hoặc mệnh lệnh), nhưng không tự nhiên trong cụm \"remedial action\" theo nghĩa chính sách rộng.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "B (conduct): tiến hành (cuộc phỏng vấn"
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy word_choice",
+              "noteVi": "C (perform) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "D (execute): thực thi câu lệnh phần mềm"
+            }
+          ]
+        },
+        {
+          "num": 5,
+          "stem": "",
+          "options": [
+            "safeguarding",
+            "to safeguard",
+            "safeguarded",
+            "having safeguarded"
+          ],
+          "answerIndex": 1,
+          "subSkill": "verb_tense_or_reduced",
+          "evidenceQuote": "They advocate implementing comprehensive policies (5) ______ cultural heritage sites while simultaneously promoting educational initiatives that celebrate local distinctiveness.",
+          "explanationVi": "Đáp án đúng là B. to safeguard. Câu \"policies to safeguard cultural heritage sites\" là ngữ pháp chuẩn: danh từ + to V chi mục đích. A. safeguarding là dang V-ing, biến câu thành thiếu cấu trúc rõ ràng. C. safeguarded là quá khứ phân từ, sai ngữ pháp vì không có động từ đi kèm. D. having safeguarded diễn tả hành động đã hoàn thành, không hợp lý với mệnh đề chính đang hướng về tương lai.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy verb_tense_or_reduced",
+              "noteVi": "A (safeguarding) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy verb_tense_or_reduced",
+              "noteVi": "C (safeguarded) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy verb_tense_or_reduced",
+              "noteVi": "D (having safeguarded) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 6,
+          "stem": "",
+          "options": [
+            "expressions",
+            "manifestations ©",
+            "demonstrations",
+            "exhibitions"
+          ],
+          "answerIndex": 1,
+          "subSkill": "word_choice",
+          "evidenceQuote": "Ultimately, fostering authentic cultural (6) ______ requires deliberate resistance against the homogenizing forces of globalization.",
+          "explanationVi": "Đáp án đúng là B. manifestations. Câu \"fostering authentic cultural manifestations\" có nghĩa \"nuôi dưỡng những biểu hiện đích thực của văn hóa\". Đây là collocation tự nhiên trong văn hóa học. A. expressions thường mang nghĩa cá nhân, cảm xúc, không phù hợp trong bồi cảnh han lâm. C. demonstrations thiên về hành động biéu tình hoặc phô diễn, không chính xác. D. exhibitions chi các cuộc trưng bay, không phải \"sự biểu hiện\" của văn hóa. The Erosion of Cultural Authenticity in a Sự xói mòn tính xác thực văn hóa trong Globalized World một thế giới toàn cầu hóa",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "A (expressions): sự biểu đạt nét mặt cảm xúc"
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy word_choice",
+              "noteVi": "C (demonstrations) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "D (exhibitions): cuộc triển lãm nghệ thuật"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sectionId": "s2-leaflet_cloze",
+      "questionType": "leaflet_cloze",
+      "questionRange": [
+        7,
+        12
+      ],
+      "instruction": "Read the following article and mark the letter A, B, C or D, or D to indicate the correct option that best fits each of the numbered blanks from 7 to 12.",
+      "passageText": "The Disintegration of Nuclear Family Structures in Post-Industrial Societies\n\nSociologists increasingly (7) ______ the profound transformations occurring within\nfamilial configurations across developed nations. This societal metamorphosis reflects\nfundamental shifts in economic structures, gender dynamics, and individual autonomy that\nchallenge conventional domestic arrangements. Contemporary families require an enormous (8) ______ of adaptability to navigate evolving social expectations and economic pressures.\n\nWhen individuals are (9) ______ these complex transitions, they frequently encounter\nunprecedented challenges regarding child-rearing responsibilities, eldercare obligations, and\nfinancial stability. Various demographic groups respond differently to these structural changes.\nSome communities embrace alternative family models while maintaining traditional values.\nOthers can (10) ______ new approaches immediately when confronting economic\nnecessities or social pressures. The adaptation process varies considerably among different\nsocioeconomic strata. Modern family structures encompass (11) ______ configurations that\nreflect contemporary realities. Single-parent households, blended families, and multigenerational\narrangements have become increasingly prevalent alternatives to nuclear family models.\nSociologists recognize that (12) ______ communities resist these transformations entirely,\nbut most acknowledge the inevitability of evolving family structures in response to changing\nsocietal demands.",
+      "passageVi": "Các nhà xã hội học ngày càng xem xét kỹ lưỡng những biến đổi sâu sắc đang diễn ra trong cấu trúc gia đình ở các quốc gia phát triển. Sự biến đổi xã hội này phản ánh những thay đổi căn bản trong cấu trúc kinh tế, động lực giới tính và tính tự chủ cá nhân, vốn thách thức các mô hình gia đình truyền Các gia đình hiện đại đòi hỏi một phạm vi thích ứng vô cùng lớn để ứng phó với những kỳ vọng xã hội đang thay đổi và áp lực kinh Khi các cá nhân phải đối mặt để xử lý những sự chuyển đổi phức tạp này, họ thường gặp phải những thách thức chưa từng có liên quan đến trách nhiệm nuôi dạy con cái, nghĩa vụ chăm sóc người già và sự ổn định Các nhóm dân cư khác nhau phản ứng theo những cách khác nhau trước các thay đổi cấu trúc này. Một số cộng đồng tiếp nhận mô hình gia đình thay thế trong khi vẫn duy trì các giá trị truyền thống. Những cộng đồng khác có thể chấp nhận cách tiếp cận mới ngay lập tức khi đối diện với nhu cầu kinh tế hoặc áp lực xã hội. Quá trình thích ứng này Các cấu trúc gia đình hiện đại bao gồm những mô hình đa dạng, đương đại và thay thế, phan ánh thực tiễn xã hội ngày nay. Các hộ gia đình đơn thân, gia đình tái hôn và gia đình nhiều thế hệ đã trở thành những lựa chọn thay thế ngày càng phổ biến cho mô hình gia đình hạt nhân. Các nhà xã hội học thừa nhận rang chỉ có một vài cộng đồng hoàn toàn chống lại những sự chuyển đổi này, nhưng phần lớn thừa nhận tính tất yếu của việc gia đình phải",
+      "questions": [
+        {
+          "num": 7,
+          "stem": "",
+          "options": [
+            "discern",
+            "scrutinize",
+            "contemplate",
+            "apprehend"
+          ],
+          "answerIndex": 1,
+          "subSkill": "word_choice",
+          "evidenceQuote": "The Disintegration of Nuclear Family Structures in Post-Industrial Societies Sociologists increasingly (7) ______ the profound transformations occurring within familial configurations across developed nations.",
+          "explanationVi": "Đáp án đúng là B. scrutinize. Trong ngữ cảnh học thuật, “Sociologists increasingly scrutinize the profound transformations...” là cách diễn đạt chuẩn vi “scrutinize” nhấn mạnh hành động xem xét, phân tích kỹ lưỡng các biến đổi. A. discern nghĩa là “nhận thấy, nhận ra”, mức độ nhẹ hơn, không phù hợp với văn phong phân tích học thuật. C. contemplate thường đi cho “suy ngẫm, cân nhắc” mang tính cá nhân, không phù hợp khi nói đến công việc khoa học xã hội. D. apprehend nghĩa là “hiểu, lĩnh hội” hoặc “bắt giữ”, không phù hợp về sắc thái.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy word_choice",
+              "noteVi": "A (discern) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "C (contemplate): suy ngẫm, cân nhắc kỹ"
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_choice",
+              "noteVi": "D (apprehend) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 8,
+          "stem": "",
+          "options": [
+            "degree",
+            "extent",
+            "measure",
+            "scope"
+          ],
+          "answerIndex": 3,
+          "subSkill": "word_choice",
+          "evidenceQuote": "Contemporary families require an enormous (8) ______ of adaptability to navigate evolving social expectations and economic pressures.",
+          "explanationVi": "Đáp án đúng là D. scope. Câu “require an enormous scope of adaptability” điển tả phạm vi rộng lớn của sự thích ứng cần có, phù hợp nhất trong văn cảnh học thuật. A. degree và B. extent chỉ mức độ, nhưng cụm “degree/extent of adaptability” nghe không tự nhiên bang “scope of adaptability”. C. measure of adaptability cũng ít dùng, dễ gây guồng ép. Vì vậy “scope” hiện chính xác cả bề rộng giới hạn thích ứng mà gia đình hiện đại cần có.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "A (degree): bằng cấp đại học"
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy word_choice",
+              "noteVi": "B (extent) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy word_choice",
+              "noteVi": "C (measure) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 9,
+          "stem": "",
+          "options": [
+            "navigating",
+            "to navigate",
+            "navigated",
+            "navigate"
+          ],
+          "answerIndex": 1,
+          "subSkill": "verb_tense_or_reduced",
+          "evidenceQuote": "When individuals are (9) ______ these complex transitions, they frequently encounter unprecedented challenges regarding child-rearing responsibilities, eldercare obligations, and financial stability.",
+          "explanationVi": "Đáp án đúng là B. to navigate. Câu cần một động từ nguyên mẫu sau “When individuals are ... these complex transitions”. Cấu trúc chuẩn là “are to navigate” nghĩa là “phải đối mặt/được kỳ vọng xử lý”. A. navigating (V-ing) sai ngữ pháp vì không khớp cấu trúc với “are”. C. navigated là quá khứ phân từ bị động, vô nghĩa trong câu này. D. navigate (bare infinitive) không phù hợp vì thiếu dấu hiệu ngữ pháp đi với “are”.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy verb_tense_or_reduced",
+              "noteVi": "A (navigating) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy verb_tense_or_reduced",
+              "noteVi": "C (navigated) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "D (navigate): định hướng hành trình di chuyển"
+            }
+          ]
+        },
+        {
+          "num": 10,
+          "stem": "",
+          "options": [
+            "come across",
+            "take on",
+            "bring forth",
+            "carry out"
+          ],
+          "answerIndex": 1,
+          "subSkill": "phrasal_or_collocation",
+          "evidenceQuote": "Others can (10) ______ new approaches immediately when confronting economic necessities or social pressures.",
+          "explanationVi": "Đáp án đúng là B. take on. Cụm “take on new approaches” mang nghĩa “chấp nhận, đảm nhận cách tiếp cận mới”, phù hợp với ngữ cảnh thích ứng mô hình gia đình. A. come across nghĩa là “tình cờ gặp phải”, không phù hợp. C. bring forth nghĩa là “tạo ra, đưa ra”, sai vì câu nhấn mạnh việc áp dụng mô hình mới. D. carry out nghĩa là “thực hiện” (thường dùng với nhiệm vụ, kế hoạch), không hợp với việc tiếp nhận cách tiếp cận xã hội.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy phrasal_or_collocation",
+              "noteVi": "A (come across) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy phrasal_or_collocation",
+              "noteVi": "C (bring forth) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy phrasal_or_collocation",
+              "noteVi": "D (carry out) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 11,
+          "stem": "",
+          "options": [
+            "diverse contemporary alternative",
+            "contemporary diverse alternative",
+            "alternative contemporary diverse",
+            "contemporary alternative diverse"
+          ],
+          "answerIndex": 0,
+          "subSkill": "word_order_or_collocation",
+          "evidenceQuote": "Modern family structures encompass (11) ______ configurations that reflect contemporary realities.",
+          "explanationVi": "Đáp án đúng là A. diverse contemporary alternative. Câu này theo đúng trật tự tính từ OSASCOMP (Opinion, Size, Age, Shape, Color, Origin, Material, Purpose). Trong đó “diverse” (mang tính chất đặc điểm) đứng trước, rồi “contemporary” (thuộc thời đại/tác), sau đó “alternative” bô nghĩa trực tiếp cho danh từ “configurations”. Các phương án B, C, D đều sắp xếp sai trật tự tính từ, làm cho cụm từ không tự nhiên và thiểu chuẩn mực.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Bẫy word_order_or_collocation",
+              "noteVi": "B (contemporary diverse alternative) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy word_order_or_collocation",
+              "noteVi": "C (alternative contemporary diverse) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_order_or_collocation",
+              "noteVi": "D (contemporary alternative diverse) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 12,
+          "stem": "",
+          "options": [
+            "Several",
+            "A number of",
+            "Many",
+            "Numerous"
+          ],
+          "answerIndex": 0,
+          "subSkill": "word_order_or_collocation",
+          "evidenceQuote": "Sociologists recognize that (12) ______ communities resist these transformations entirely, but most acknowledge the inevitability of evolving family structures in response to changing societal demands.",
+          "explanationVi": "Đáp án đúng là A. Several. Câu “Sociologists recognize that several communities resist these transformations” phù hợp nhất, vì “several” ám chỉ một số nhóm nhỏ, đối lập với phần sau “most acknowledge the inevitability...”. B. A number of, C. Many, D. Numerous đều nhấn mạnh số lượng lớn, sẽ mâu thuẫn với ý nghĩa so sánh “chỉ một số ít chống lại, còn phần lớn thì chấp nhận”. Vì vậy “several” thể hiện chính xác sự tương phản này.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Bẫy word_order_or_collocation",
+              "noteVi": "B (A number of) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy word_order_or_collocation",
+              "noteVi": "C (Many) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_order_or_collocation",
+              "noteVi": "D (Numerous) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sectionId": "s3-arrangement",
+      "questionType": "arrangement",
+      "questionRange": [
+        13,
+        17
+      ],
+      "instruction": "Mark the letter A, B, C or D to indicate the best arrangement of utterances or sentences to make a meaningful exchange or text in each of the following questions from 13 to 17.",
+      "passageText": "",
+      "questions": [
+        {
+          "num": 13,
+          "stem": "Dear Ambassador Richardson,\na. The intensifying diplomatic frictions between our governments over cybersecurity\narchitectures have generated formidable obstacles to sustaining bilateral trust.\nb. I am compelled to convey our administration’s grave apprehensions regarding\nthe escalating cyber-espionage incidents.\nc. Your comprehensive blueprint for digital security negotiations reveals both\nnuanced diplomatic foresight and a sophisticated grasp of transnational\ncomplexities.\nd. Prior to reviewing your proposal, our cabinet had been profoundly unsettled by\nthe ramifications of unilateral surveillance operations.\ne. Might it be practicable to convene an extraordinary summit in the coming month\nto deliberate upon multilateral mechanisms for durable conflict resolution?\nRespectfully,\nMinister Jacob",
+          "options": [
+            "b-d-a-c-e",
+            "a-b-d-c-e",
+            "b-a-d-c-e",
+            "c-b-e-d-a"
+          ],
+          "answerIndex": 0,
+          "subSkill": "paragraph_order",
+          "evidenceQuote": "",
+          "explanationVi": "Đáp án đúng là A: b- d— a — c — e. Trong một bức thư ngoại giao, mở dau phải nêu lý do viết thư, vì vậy b (“I am compelled to convey our administration’s grave apprehensions...”) là lựa chọn hợp lý nhất. Sau đó, d (“Prior to reviewing your proposal...”) bô sung sự quan ngại trước khi có đề xuất chính thức. Tiếp theo là a (“The intensifying diplomatic frictions...”) nhăm khái quát bối cảnh căng thang song phương. Sau đó, c (“Your comprehensive blueprint...”) đề thừa nhận giá trị và thiện chí ngoại giao của đối tác. Cuối cùng, e (“Might it be practicable to convene...”) đưa ra kiến nghị cụ thể. Các phương án B, C, D đều sai logic: B bắt đầu băng việc mô tả căng thăng trước khi nêu lý do viết thư; C đảo vị trí a và b gây lệch trọng tâm: D bat",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "B đặt 'a.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            },
+            {
+              "idx": 2,
+              "tag": "Đứt mạch liên kết",
+              "noteVi": "C đảo sai trật tự chuyển ý sau câu 'b'."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "D đặt 'c.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            }
+          ]
+        },
+        {
+          "num": 14,
+          "stem": "a. Consequently, supranational environmental bodies must orchestrate\nunprecedented conservation coalitions while simultaneously safeguarding\nindigenous sovereignty over ancestral lands.\nb. Tropical rainforest biomes are undergoing catastrophic degradation rates that\nimperil both planetary biodiversity and atmospheric equilibrium.\nc. Furthermore, large-scale deforestation eradicates critical carbon sinks\nindispensable for mitigating anthropogenic greenhouse gas accumulation.\nd. With commercial extraction enterprises encroaching upon erstwhile protected\nhabitats, innumerable species now confront imminent extinction thresholds.\ne. Yet, emergent reforestation biotechnologies coupled with sustainable\ndevelopment paradigms furnish feasible pathways toward ecological rejuvenation.",
+          "options": [
+            "b-d-c-a-e",
+            "a-b-d-e-c",
+            "b-a-d-c-e",
+            "d-b-a-e-c"
+          ],
+          "answerIndex": 0,
+          "subSkill": "paragraph_order",
+          "evidenceQuote": "",
+          "explanationVi": "Đáp án đúng là A: b — đ— e—a-— e. B mở đâu (“Tropical rainforest biomes are undergoing catastrophic degradation...”) giới thiệu van dé chính. D (“With commercial extraction enterprises encroaching...”) mô tả nguyên nhân trực tiếp. C (“Furthermore, large-scale deforestation eradicates critical carbon sinks...”) chỉ ra hệ quả môi trường. Sau đó a (“Consequently, supranational environmental bodies must orchestrate...”) đưa ra lời kêu gọi hành động. Cuôi cùng e (“Yet, emergent reforestation biotechnologies...”) kết thúc băng một giải pháp lạc quan. Các lựa chọn khác xáo trộn trình tự logic nguyên nhân — hệ quả — giải pháp, khiến đoạn văn mat mạch lạc học thuật.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "B đặt 'a.' lên đầu trong khi câu này mang quan hệ nguyên nhân – hệ quả từ ý đứng trước."
+            },
+            {
+              "idx": 2,
+              "tag": "Đứt mạch liên kết",
+              "noteVi": "C đảo sai trật tự chuyển ý sau câu 'b'."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "D đặt 'd.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            }
+          ]
+        },
+        {
+          "num": 15,
+          "stem": "a. Dr. Martinez: Precisely. Yet such conjectures inevitably unsettle foundational\nassumptions about mortality, the continuity of personal identity, and the epistemic\nstandards by which we evaluate what constitutes an authentic human experience.\nb. Professor Chen: My current research engages with post-humanist paradigms,\nparticularly those examining the speculative viability of mind uploading and the\nradical reconfiguration of selfhood through digital immortality.\nc. Dr. Martinez: To what extent have you systematically interrogated the ethical and\nmetaphysical implications of technologically mediated human enhancement,\nespecially when contrasted with the inherent limitations of our biological existence?",
+          "options": [
+            "b-a-c",
+            "c-—b-a",
+            "c-a-b",
+            "a-c-b"
+          ],
+          "answerIndex": 1,
+          "subSkill": "dialogue_order",
+          "evidenceQuote": "",
+          "explanationVi": "Đáp án đúng là B: c — b— a. Trong đoạn hội thoại này, người mở dau hợp lý nhất phải là Dr. Martinez (c), đặt câu hỏi mang tính chất khai mở: “To what extent have you systematically interrogated...?”. Đây là bước dan dat, đưa người đối thoại vào chủ đề triết học. Tiếp theo là b, lời đáp của Professor Chen, trong đó ông trình bày nghiên cứu cá nhân liên quan đến post-humanist paradigms và triển vọng bất tử kỹ thuật số. Sau cùng, a quay lai Dr. Martinez, người khang định và mở rộng van dé: “Precisely. Yet such conjectures inevitably unsettle...” nhằm kết thúc bằng sự nhần mạnh về các hệ quả siêu hỉnh và nhận thức luận.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "A đặt 'b.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            },
+            {
+              "idx": 2,
+              "tag": "Đứt mạch liên kết",
+              "noteVi": "C đảo sai trật tự chuyển ý sau câu 'c'."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "D đặt 'a.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            }
+          ]
+        },
+        {
+          "num": 16,
+          "stem": "a. Cutting-edge biotechnology enterprises are pioneering genomic editing\nmodalities capable of eradicating hereditary pathologies in their entirety.\nb. These transformative interventions portend a profound recalibration of human\nevolutionary trajectories by facilitating unprecedentedly precise genomic\nengineering.\nc. Conventional medical frameworks, by contrast, have historically privileged\nsymptomatic alleviation rather than rectifying the genetic substrates of disease.\nd. Nevertheless, the ethical topography of genetic enhancement elicits grave\nconcerns pertaining to distributive justice, informed consent, and unintended\nsocio-biological ramifications.\ne. Should these capacities achieve widespread accessibility, humanity could\nplausibly experience radical gains in longevity, cognitive acuity, and corporeal\nresilience.",
+          "options": [
+            "a-b-c-—d-e",
+            "c-a-b-e-d",
+            "a-—c-—b-e-d",
+            "c-b-a-d-e"
+          ],
+          "answerIndex": 0,
+          "subSkill": "paragraph_order",
+          "evidenceQuote": "",
+          "explanationVi": "Đáp án đúng là A: a — b— e — d— e. Câu a (“Cutting-edge biotechnology enterprises are pioneering...”) hợp lý nhất đề mở dau chủ đề. Tiếp theo là b (“These transformative interventions portend...”) mô tả tiêm năng biến đôi. Sau đó là c (‘Conventional medical frameworks...”) đưa ra sự đối chiếu với cách tiếp cận truyền thống Kế đến d (“Nevertheless, the ethical topography...”) nêu lên các vấn đề đạo đức. Cuối cùng e (“Should these capacities achieve widespread accessibilify...”) mở ra viễn cảnh tương lai. Các đáp án khác đảo trật tự so sánh — nguyên nhân — kết quả, làm mat mach logic.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "B đặt 'c.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            },
+            {
+              "idx": 2,
+              "tag": "Đứt mạch liên kết",
+              "noteVi": "C đảo sai trật tự chuyển ý sau câu 'a'."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "D đặt 'c.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            }
+          ]
+        },
+        {
+          "num": 17,
+          "stem": "a. Senator Williams: The ascendancy of moral relativism in international politics\nsubverts our capacity to codify universal benchmarks for human rights protections.\nb. Ambassador Foster: Indeed. Distinct cultural matrices frequently legitimize\npractices in stark tension with liberal-democratic orthodoxy.\nc. Ambassador Foster: Perhaps a more viable alternative is to cultivate\ncontextualist frameworks that honor cultural sovereignty while concurrently\npreserving intrinsic human dignity.\nd. Senator Williams: Achieving such equilibrium demands extraordinary diplomatic\ndexterity coupled with genuine intercultural literacy.\ne. Senator Williams: Precisely. How can multilateral institutions credibly arbitrate\ndisputes when foundational axiological commitments remain irreconcilable?",
+          "options": [
+            "a-b-c-—d-e",
+            "a-d-e-b-c",
+            "d-a-b-e-c",
+            "a-b-e-c-d"
+          ],
+          "answerIndex": 3,
+          "subSkill": "dialogue_order",
+          "evidenceQuote": "",
+          "explanationVi": "Đáp án đúng là D: a- b — e — c — d. Doan hội thoại bắt đầu bằng a (Senator Williams nêu quan diém phan đối chủ nghĩa tương đối đạo đức). Tiếp đến b (Ambassador Foster đồng tình và bổ sung dan chứng). Sau đó e (Senator Williams đưa ra câu hỏi phản biện dé làm rõ van đề). Tiếp theo là c (Ambassador Foster đề xuất giải pháp dung hòa). Cuối cùng là d (Senator Williams kết luận băng yêu câu năng lực ngoại giao và hiéu biết liên văn hóa). Các phương án khác không đảm bảo mạch đối thoại: hoặc đặt giải pháp trước khi có câu hỏi, hoặc đảo lộn trình tự lập luận phản biện — kết luận. [Questions cat",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Đứt mạch liên kết",
+              "noteVi": "A đảo sai trật tự chuyển ý sau câu 'a'."
+            },
+            {
+              "idx": 1,
+              "tag": "Đứt mạch liên kết",
+              "noteVi": "B đảo sai trật tự chuyển ý sau câu 'a'."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "C đặt 'd.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sectionId": "s4-information_filling",
+      "questionType": "information_filling",
+      "questionRange": [
+        18,
+        22
+      ],
+      "instruction": "Read the following passage about cybersecurity and national sovereignty and mark the letter A, B, C or D, or D to indicate the correct option that best fits each of the numbered blanks",
+      "passageText": "Digital warfare constitutes a paradigm-shifting menace to national sovereignty, eroding\nconventional notions of territorial inviolability and undermining strategic defense doctrines that\nonce appeared immutable. (18) ______ . Intelligence services across continents grapple\nwith the epistemological difficulty of attributing cyber intrusions while simultaneously attempting to\nengineer multidimensional deterrence strategies against adversaries whose technological\nsophistication continues to evolve at an exponential pace.\n\nState-sponsored hacking operations have repeatedly demonstrated the susceptibility of\ncritical infrastructure systems—ranging from electrical grids to financial networks—to covert\nmanipulation and systemic sabotage. (19) ______ . Yet codifying universally accepted\nnorms and legally binding conventions for cyber warfare proves immensely elusive, largely\nbecause jurisdictional ambiguity and attributional opacity render accountability almost\nunattainable in practice.\n\n(20) ______ , sovereign states are allocating unprecedented fiscal and intellectual\ncapital toward the construction of cyber fortifications, national firewalls, and resilient digital\necosystems. These initiatives are intended not merely to shield sensitive data but also to\nsafeguard economic vitality and maintain competitive parity in the global digital hierarchy.\nWhereas some nations invest disproportionately in offensive cyber arsenals, others underscore\ndefensive resilience as the cornerstone of their national strategy.\n\nEnvironmental ramifications of cyber conflict transcend immediate geopolitical concerns,\ninsofar as (21) ______ . Massive data-processing requirements, continuous surveillance\ninfrastructures, and ever-expanding server farms collectively intensify the carbon footprint of the\ndigital age, thereby interlinking cybersecurity with planetary sustainability debates.\n\nDespite the labyrinthine challenges, collaborative frameworks in cybersecurity are\nundergoing rapid institutionalization. Prominent geopolitical actors increasingly negotiate bilateral\naccords concerning digital sovereignty, while multilateral entities labor to draft enforceable\nconventions that regulate hostile cyber operations. (22) ______ .\n\n(Adapted from Lexiverse: Advanced Materials for National High School Exam)",
+      "passageVi": "Chiến tranh kỹ thuật số tạo nên một mối de doa làm thay đổi tận gốc đối với chủ quyền quốc gia, bào mòn những quan niệm truyền thống về sự bất khả xâm phạm lãnh thổ và làm suy yếu các học thuyết phòng thủ chiến lược từng được coi là bất biến. Bằng cách sử dụng phần mầm độc hai tinh vi, xâm nhập bằng thuật toán và thao túng tâm lý, tội phạm mạng có hệ thống khai thác những lỗ hổng tiềm ẩn của hệ thống. Các cơ quan tình báo trên khắp các châu lục phải vật lộn với khó khăn trong việc xác định nguồn gốc các cuộc xâm nhập mạng, đồng thời nỗ lực xây dựng các chiến lược ran đe đa chiều chống lại những đối thủ có trình độ công nghệ ngày càng phát triển với tốc độ cấp số nhân. Các chiến dịch tấn công mạng do nhà nước tài trợ đã nhiều lần cho thấy sự dễ tổn thương của các hệ thống hạ tầng trọng yếu — từ lưới điện đến mạng lưới tài chính — trước sự thao túng bí mật và phá hoại có hệ thống. Nhiều cuộc tấn công mang đã được ngăn chặn bởi các nhà điều hành hạ tầng trọng yếu, với điều kiện họ triển khai được những khung bảo mật đa tầng vững chắc. Tuy nhiên, việc xây dựng các chuẩn mực được chấp nhận toàn cầu và các công ước có tính ràng buộc pháp lý cho chiến tranh mạng lai tổ ra vô cùng khó khăn, chủ yếu vì sự mơ hồ về thẩm quyền và sự thiếu minh bạch trong xác định trách nhiệm khiến việc quy trách nhiệm gần như Để đối phó với những mối đe dọa ghê gớm này đối với kiến trúc an ninh mạng và khả năng chống chịu hệ thống, các quốc gia có chủ quyền dang phân bổ nguồn vốn tài chính và trí tuệ chưa từng có vào việc xây dựng các pháo đài mạng, tường lửa quốc gia và hệ sinh thái kỹ thuật số bền vững. Những sáng kiến này không chỉ nhằm bảo vệ dữ liệu nhạy cảm mà còn dé bảo dam sức sống kinh tế và duy trì sự cân bằng cạnh tranh trong hệ thống kỹ thuật số toàn cầu. Trong khi một số quốc gia đầu tư quá mức vào kho vũ khí mang tan công, thì những nước khác lại nhấn mạnh khả năng phòng thủ bền bi như nền tảng trong Những hệ lụy môi trường của xung đột mang vượt xa các quan ngại địa chính trị trước mắt, bởi sự leo thang của các cuộc xung đột mạng đòi hỏi sức mạnh tính toán khổng lồ và mức tiêu thụ năng lượng cao bất thường trong toàn bộ hệ sinh thái số. Nhu cầu xử lý dữ liệu khổng lồ, hạ tầng giám sát liên tục và các trung tâm dữ liệu ngày càng mở rộng cùng nhau làm gia tang dấu chân carbon của ky nguyên kỹ thuật số, qua đó kết nối vấn đề an ninh mạng với các cuộc tranh luận về tính bền vững của hành tinh. Bất chấp những thách thức phức tap như mê cung, các khuôn khổ hợp tác trong an ninh mạng đang nhanh chóng được thể chế hóa. Các cường quốc địa chính trị hàng đầu ngày càng đàm phán các thỏa thuận song phương liên quan đến chủ quyền kỹ thuật số, trong khi các tổ chức đa phương nỗ lực xây dựng các công ước có thể thực thi nhằm điều chỉnh các hoạt động mạng thù địch. Quỹ đạo an ninh quốc tế, rất có khả năng, sẽ được định hình một cách quyết đoán bởi sự phát triển liên tục của chiến tranh mạng và mức độ đồng bộ",
+      "questions": [
+        {
+          "num": 18,
+          "stem": "",
+          "options": [
+            "Operating through sophisticated malware, algorithmic infiltration, and psychological manipulation, cybercriminals systematically exploit latent system vulnerabilities",
+            "Cybercriminals, who employ highly advanced malware and manipulative engineering tactics, consistently exploit both technological flaws and human fallibility",
+            "The operations of cybercriminals through advanced malware and psychological tactics has continuously exploited systemic vulnerabilities across multiple domains",
+            "Having operated with increasingly refined malware and deceptive psychological tactics, cybercriminals exploits critical weaknesses in both hardware and human cognition"
+          ],
+          "answerIndex": 0,
+          "subSkill": "clause_coherence",
+          "evidenceQuote": "State-sponsored hacking operations have repeatedly demonstrated the susceptibility of critical infrastructure systems—ranging from electrical grids to financial networks—to covert manipulation and systemic sabotage.",
+          "explanationVi": "Đáp án đúng là A. Câu cần một mệnh đề độc lập bỗng thông tin, đứng sau câu đầu tiên, mô tả cụ thể cách thức tấn công mạng diễn ra. A. “Operating through sophisticated malware, algorithmic infiltration, and psychological manipulation, cybercriminals systematically exploit latent system vulnerabilities” vừa chuẩn về ngữ pháp (cấu trúc V-ing mở đâu + mệnh đề chính), vừa chứng nghĩa, liên mạch với đoạn trước. B cũng đúng chứng nghĩa nhưng lặp cấu trúc dài, kém học thuật hơn A. C sai ngữ pháp ở phần “has continuously exploited” (chủ ngữ “operations” số nhiều nhưng động từ chia số ít). D sai hòa hợp chủ ngữ - động từ (“cybercriminals exploits”), cùng thời cụm “Having § operated...” không khớp logic vì câu trước nói về hiện tại, chưa phải nhân.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "B (Cybercriminals, who employ highly advanced malware and manipulative engineering tactics, consistently exploit both technological flaws and human fallibility) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "C (The operations of cybercriminals through advanced malware and psychological tactics has continuously exploited systemic vulnerabilities across multiple domains) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "D (Having operated with increasingly refined malware and deceptive psychological tactics, cybercriminals exploits critical weaknesses in both hardware and human cognition) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 19,
+          "stem": "",
+          "options": [
+            "Critical infrastructure operators, who have implemented robust multi-layered security frameworks, have successfully thwarted a considerable number of sophisticated cyber offensives",
+            "Numerous cyber offensives have been thwarted by critical infrastructure operators, provided that they implemented robust multi-layered security frameworks",
+            "A considerable number of cyber offensives prevented by critical infrastructure operators who implementing robust multi-layered security frameworks",
+            "The critical infrastructure operators implementing robust multi-layered security protocols prevents a considerable number of cyber offensives"
+          ],
+          "answerIndex": 1,
+          "subSkill": "clause_coherence",
+          "evidenceQuote": "State-sponsored hacking operations have repeatedly demonstrated the susceptibility of critical infrastructure systems—ranging from electrical grids to financial networks—to covert manipulation and systemic sabotage.",
+          "explanationVi": "Đáp án đúng là B. Câu cần diễn đạt mối quan hệ điêu kiện: nhiều cuộc tấn công đã bị ngăn chặn miễn là có biện pháp bảo mật đa tầng. B. “Numerous cyber offensives have been thwarted by critical infrastructure operators, provided that they implemented robust multi-layered security frameworks” vừa đúng ngữ pháp, vừa khớp với mạch văn (dù có thể ngăn chặn, nhưng quy chuẩn chung vẫn khó đạt). A có thể dùng, nhưng văn phong hơi thừa, kém tự nhiên vì “who have implemented...” lặp lại thông tin. C sai ngữ pháp (“who implementing” thay vì “who implement/are implementing”). D sai hòa hợp thi: “operators ... prevents” (sai vì chủ ngữ số nhiều mà động từ chia số ít).",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "A (Critical infrastructure operators, who have implemented robust multi-layered security frameworks, have successfully thwarted a considerable number of sophisticated cyber offensives) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "C (A considerable number of cyber offensives prevented by critical infrastructure operators who implementing robust multi-layered security frameworks) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "D (The critical infrastructure operators implementing robust multi-layered security protocols prevents a considerable number of cyber offensives) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 20,
+          "stem": "",
+          "options": [
+            "Acknowledging these formidable threats to cybersecurity architecture and systemic resilience",
+            "In response to these formidable threats to cybersecurity architecture and systemic resilience",
+            "These formidable threats to cybersecurity architecture and systemic resilience having been acknowledged",
+            "Having acknowledged these formidable threats to cybersecurity architecture and systemic resilience"
+          ],
+          "answerIndex": 1,
+          "subSkill": "clause_coherence",
+          "evidenceQuote": "(20) ______ , sovereign states are allocating unprecedented fiscal and intellectual capital toward the construction of cyber fortifications, national firewalls, and resilient digital ecosystems.",
+          "explanationVi": "Đáp án đúng là B. Câu này cần một trạng ngữ mở đâu dẫn đến mệnh đề chính “sovereign states are allocating...”. B. “In response to these formidable threats to cybersecurity architecture and systemic resilience” tạo mối quan hệ nhân quả rõ ràng. A. “Acknowledging these formidable threats...” cũng có thể dùng, nhưng ngữ nghĩa thiên về “công nhận” chứ không phải “đáp lại”, kém logic hơn. C và D dùng phân từ hoàn thành (“having been acknowledged / having acknowledged”) gây lệch thị, không khớp mạch văn hiện tại và làm câu văn nặng nề.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "A (Acknowledging these formidable threats to cybersecurity architecture and systemic resilience) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "C (These formidable threats to cybersecurity architecture and systemic resilience having been acknowledged) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "D (Having acknowledged these formidable threats to cybersecurity architecture and systemic resilience) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 21,
+          "stem": "",
+          "options": [
+            "the escalation of cyber conflicts necessitates massive computational power and disproportionately high energy consumption across digital ecosystems",
+            "it necessitated massive computational power and disproportionately high energy consumption whenever cyber conflicts escalated",
+            "it will necessitate massive computational power and disproportionately high energy consumption whenever cyber conflicts escalate",
+            "the necessity of massive computational power and disproportionately high energy consumption occurs whenever cyber conflicts escalate"
+          ],
+          "answerIndex": 0,
+          "subSkill": "clause_coherence",
+          "evidenceQuote": "Environmental ramifications of cyber conflict transcend immediate geopolitical concerns, insofar as (21) ______ .",
+          "explanationVi": "Đáp án đúng là A. Câu yêu cầu bêu sáng thông tin theo hướng học thuật: “Environmental ramifications of cyber conflict transcend immediate geopolitical concerns, insofar as the escalation of cyber conflicts necessitates massive computational power and disproportionately high energy consumption...” — A vừa đúng cấu trúc ngữ pháp, vừa phù hợp mạch ý. B sai thi (past tense “necessitated”), không khớp bối cảnh hiện tại. C cũng gan đúng nhưng “will necessitate” mang nghĩa tương lai giả định, không ăn khớp với luận điểm khẳng định hiện tại. D diễn đạt hề củng và kém chuẩn học thuật (“the necessity ... occurs”).",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "B (it necessitated massive computational power and disproportionately high energy consumption whenever cyber conflicts escalated) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "C (it will necessitate massive computational power and disproportionately high energy consumption whenever cyber conflicts escalate) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "D (the necessity of massive computational power and disproportionately high energy consumption occurs whenever cyber conflicts escalate) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 22,
+          "stem": "",
+          "options": [
+            "The trajectory of international security will, in all likelihood, be shaped decisively by the continued evolution of cyber warfare and the degree of diplomatic synchronization achieved",
+            "Continued evolution of cyber warfare and diplomatic synchronization will unlikely shape decisively the trajectory of international security",
+            "It is highly probable that the trajectory of international security will determine by the continued evolution of cyber warfare and diplomatic synchronization",
+            "Determining the trajectory of international security, the continued evolution of cyber warfare and diplomatic synchronization are unlikely to converge meaningfully"
+          ],
+          "answerIndex": 0,
+          "subSkill": "clause_coherence",
+          "evidenceQuote": "Yet codifying universally accepted norms and legally binding conventions for cyber warfare proves immensely elusive, largely because jurisdictional ambiguity and attributional opacity render accountability almost unattainable in practice.",
+          "explanationVi": "Đáp án đúng là A. Câu cuối can một kết luận mạnh, mang tính dự báo. A. “The trajectory of international security will, in all likelihood, be shaped decisively by the continued evolution of cyber warfare and the degree of diplomatic synchronization achieved” chuẩn xác cả về ngữ pháp lẫn văn phong học thuật. B sai logic vì đảo cụm “unlikely” không tự nhiên và làm sai nghĩa. C sai ngữ pháp (“will determine by” thiêu bị động đúng: “will be determined by”). D sai nghĩa vì nói “are unlikely to converge meaningfully”, đi ngược lại toàn bộ đoạn văn (đoạn nhan mạnh hợp tác đang được thé chế hóa chứ không phủ định).",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "B (Continued evolution of cyber warfare and diplomatic synchronization will unlikely shape decisively the trajectory of international security) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "C (It is highly probable that the trajectory of international security will determine by the continued evolution of cyber warfare and diplomatic synchronization) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "D (Determining the trajectory of international security, the continued evolution of cyber warfare and diplomatic synchronization are unlikely to converge meaningfully) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sectionId": "s5-reading_8",
+      "questionType": "reading_8",
+      "questionRange": [
+        23,
+        30
+      ],
+      "instruction": "Read the following passage about deforestation and biodiversity loss and mark the letter",
+      "passageText": "A, B, C or D, or D to indicate the correct answer to each of the questions from 23 to 30.\n\nAnthropogenic deforestation has precipitated an ecological catastrophe of unprecedented\nmagnitude, threatening the planet's biodiversity equilibrium and climate stability. What\ncommenced as localized resource extraction has metastasized into systematic habitat destruction\nthat imperils countless species and disrupts intricate ecosystem interdependencies.\nCommercial logging operations and agricultural expansion provide substantial\neconomic incentives for continued forest clearance. Corporations benefit from timber\nharvests, agricultural land conversion, and mineral extraction opportunities. Meanwhile, local\ncommunities often depend on these activities for subsistence and employment. However, these\nshort-term economic gains frequently obscure the profound long-term environmental\nconsequences that threaten global sustainability.\n\nBiodiversity loss represents the most catastrophic ramification of widespread\ndeforestation. Complex forest ecosystems harbor extraordinary species richness that has\nevolved over millennia. When pristine habitats undergo fragmentation or complete destruction,\nendemic species face immediate extinction threats. Additionally, disrupted ecological networks\ncompromise pollination cycles, seed dispersal mechanisms, and predator-prey relationships that\nmaintain natural equilibrium.\n\nScientific research demonstrates that intact forests provide crucial ecosystem services\nincluding carbon sequestration, water cycle regulation, and soil preservation. Advanced satellite\nmonitoring systems and ground-based research stations now enable scientists to quantify\ndeforestation rates with unprecedented accuracy. Nevertheless, translating scientific knowledge\ninto effective conservation policies requires overcoming significant political and economic\nobstacles that prioritize immediate profits over environmental sustainability.\n\n(Adapted from Lexiverse: Advanced Materials for National High School Exam)",
+      "passageVi": "Nạn phá rừng do con người gây ra đã dan đến một thảm họa sinh thái chưa từng có, đe dọa sự cân bằng đa dạng sinh học và sự ổn định khí hậu của hành tinh. Điều khởi đầu chỉ là khai thác tài nguyên nhỏ lẻ đã lan rộng thành sự tàn phá môi trường sống có hệ thống, gây nguy hiểm cho vô số loài và phá vỡ các mối quan hệ phụ thuộc phức tạp Các hoạt động khai thác gỗ thương mại và mở rộng nông nghiệp mang lại những động cơ kinh tế đáng kể cho việc tiếp tục chặt phá rừng. Doanh nghiệp thu lợi từ khai thác gỗ, chuyển đổi đất nông nghiệp và khai khoáng. Trong khi đó, cộng đồng địa phương thường phụ thuộc vào những hoạt động này để mưu sinh và có việc làm. Tuy nhiên, những lợi ích kinh tế ngắn hạn ấy thường che khuất các hậu quả môi trường sâu xa về lâu dài, vốn đe dọa đến sự bền vững toàn cầu. Sự mất mát da dạng sinh học là hệ quả thảm khốc nhất của nạn phá rừng trên diện rộng. Các hệ sinh thái rừng phức tạp chứa đựng sự phong phú loài phi thường được hình thành qua hàng thiên niên kỷ. Khi những môi trường sống nguyên sơ bị chia cắt hoặc bị phá hủy hoàn toàn, các loài đặc hữu sé phải đối mặt với nguy cơ tuyệt chủng tức thì. Thêm vào đó, mạng lưới sinh thái bị gián đoạn làm suy yếu chu kỳ thụ phấn, cơ chế phát tán hạt giống và mối quan hệ săn mồi — con mồi vốn duy trì sự cân bang tự nhiên. Các nghiên cứu khoa học chi ra rang những cánh rừng nguyên vẹn cung cấp các dịch vụ hệ sinh thái thiết yếu như hấp thụ carbon, điều tiết vòng tuần hoàn nước và bảo tồn đất. Các hệ thống giám sát vệ tỉnh tiên tiến cùng các trạm nghiên cứu mặt đất hiện nay cho phép các nhà khoa học đo lường tốc độ phá rừng với độ chính xác chưa từng có. Tuy nhiên, việc chuyển hóa tri thức khoa học thành chính sách bảo tồn hiệu quả đòi hỏi phải vượt qua những rào can chính trị và kinh tế lớn, vốn thường đặt lợi nhuận trước mắt lên trên sự bền vững môi trường.",
+      "questions": [
+        {
+          "num": 23,
+          "stem": "Which of the following best paraphrases the underlined sentence in paragraph 2?",
+          "options": [
+            "The practice of clearing forests continues largely because of the ecological necessity created by agriculture and logging.",
+            "Economic motivations for ongoing deforestation stem from the profitability of logging industries and the expansion of farmland.",
+            "Forest clearance has persisted primarily due to cultural traditions linked to agriculture rather than modern commercial incentives.",
+            "Agricultural activities and logging operations discourage further deforestation by reducing the demand for new land and timber."
+          ],
+          "answerIndex": 1,
+          "subSkill": "paraphrase_sentence",
+          "evidenceQuote": "Anthropogenic deforestation has precipitated an ecological catastrophe of unprecedented magnitude, threatening the planet's biodiversity equilibrium and climate stability.",
+          "explanationVi": "Đáp án đúng là B vì câu này giữ trọn vẹn cả nghĩa và câu trúc logic của câu gốc: “economic motivations” tương ứng với “substantial economic incentives”, “ongoing deforestation” trùng ý “continued forest clearance”, còn “profitability of logging industries and the expansion of farmland” khớp với “commercial logging operations and agricultural expansion”. A sai vi thay “động cơ kinh tế” bang “nhu câu sinh thai/necessity”, làm lệch nguyên nhân. C sai do gan nguyên nhân cho “truyền thông văn hóa” thay vì lợi ích kinh tê của lâm nghiệp thương mại và mở rộng nông nghiệp. D sai về mặt nghĩa khi nói các hoạt động nông nghiệp và khai thác gỗ “ngăn cản” (discourage) phá rừng, trái ngược hoàn toàn với mệnh đề “provide substantial economic incentives f",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "A lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "C lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 24,
+          "stem": "Which of the following is NOT mentioned as an economic incentive for\ndeforestation?",
+          "options": [
+            "timber harvesting profits",
+            "agricultural land development",
+            "mineral extraction revenues",
+            "ecotourism development opportunities"
+          ],
+          "answerIndex": 3,
+          "subSkill": "negative_fact",
+          "evidenceQuote": "Commercial logging operations and agricultural expansion provide substantial economic incentives for continued forest clearance.",
+          "explanationVi": "Đáp án đúng là D. Trong đoạn 2, tác giả liệt kê các cơ kinh tế cho việc phá rừng: khai thác gỗ, chuyên đôi đất nông nghiệp, và khai thác khoáng sản. Ecotourism (du lịch sinh thái) hoàn toàn không được nhắc đến. Các phương án A, B, C đều nằm trong văn bản.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Có nhắc trong bài (bị loại vì đề hỏi NOT/EXCEPT)",
+              "noteVi": "A chứa thông tin đã đề cập (timber, profits) nên loại."
+            },
+            {
+              "idx": 1,
+              "tag": "Thông tin xuất hiện trong đoạn văn",
+              "noteVi": "B thuộc nhóm chi tiết có căn cứ trong bài đọc."
+            },
+            {
+              "idx": 2,
+              "tag": "Có nhắc trong bài (bị loại vì đề hỏi NOT/EXCEPT)",
+              "noteVi": "C chứa thông tin đã đề cập (mineral, extraction) nên loại."
+            }
+          ]
+        },
+        {
+          "num": 25,
+          "stem": "The word harbor in paragraph 3 can be best replaced by .",
+          "options": [
+            "shelter",
+            "exclude",
+            "distribute",
+            "relocate"
+          ],
+          "answerIndex": 0,
+          "subSkill": "closest_meaning",
+          "evidenceQuote": "Complex forest ecosystems harbor extraordinary species richness that has evolved over millennia.",
+          "explanationVi": "Đáp án đúng là A. Trong đoạn 3, câu “Complex forest ecosystems harbor extraordinary species richness...” nghĩa là các hệ sinh thái rừng chứa đựng hoặc nuôi dưỡng sự đa dạng loài đặc biệt. “Harbor” ở đây đồng nghĩa với “shelter” (che chở, chứa đựng). B. exclude nghĩa là loại trừ, trái ngược. C. distribute là phân phối, không đúng. D. relocate là đi đời, cũng không hợp.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Trái nghĩa / Lệch sắc thái",
+              "noteVi": "B (exclude) không đồng nghĩa với \"harbor\" trong ngữ cảnh."
+            },
+            {
+              "idx": 2,
+              "tag": "Trái nghĩa / Lệch sắc thái",
+              "noteVi": "C (distribute) không đồng nghĩa với \"harbor\" trong ngữ cảnh."
+            },
+            {
+              "idx": 3,
+              "tag": "Trái nghĩa / Lệch sắc thái",
+              "noteVi": "D (relocate) không đồng nghĩa với \"harbor\" trong ngữ cảnh."
+            }
+          ]
+        },
+        {
+          "num": 26,
+          "stem": "The word compromise in paragraph 3 is opposite in meaning to .",
+          "options": [
+            "negotiate",
+            "strengthen",
+            "adjust",
+            "balance"
+          ],
+          "answerIndex": 1,
+          "subSkill": "opposite_meaning",
+          "evidenceQuote": "Additionally, disrupted ecological networks compromise pollination cycles, seed dispersal mechanisms, and predator-prey relationships that maintain natural equilibrium.",
+          "explanationVi": "Đáp án đúng là B. Trong đoạn 3, “disrupted ecological networks compromise pollination cycles...” nghĩa là “làm suy yếu” hoặc “làm tôn hại”. Từ trái nghĩa với “compromise” trong ngữ cảnh này là “strengthen” (làm mạnh lên). A. negotiate nghĩa là đàm phán, không đúng ngữ cảnh. C. adjust là điều chỉnh, không phải đối nghĩa. D. balance nghĩa là cân bang, cũng không đối lập hoàn toàn.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Đồng nghĩa / Lệch nghĩa (bẫy ngược đề)",
+              "noteVi": "A (negotiate): Đàm phán, thương lượng"
+            },
+            {
+              "idx": 2,
+              "tag": "Đồng nghĩa / Lệch nghĩa (bẫy ngược đề)",
+              "noteVi": "C (adjust) không trái nghĩa với \"compromise\" trong ngữ cảnh."
+            },
+            {
+              "idx": 3,
+              "tag": "Đồng nghĩa / Lệch nghĩa (bẫy ngược đề)",
+              "noteVi": "D (balance): số dư trong tài khoản"
+            }
+          ]
+        },
+        {
+          "num": 27,
+          "stem": "The word these in paragraph 2 refers to .",
+          "options": [
+            "corporations",
+            "communities",
+            "activities",
+            "consequences"
+          ],
+          "answerIndex": 2,
+          "subSkill": "reference",
+          "evidenceQuote": "Meanwhile, local communities often depend on these activities for subsistence and employment.",
+          "explanationVi": "Đáp án đúng là C. Trong đoạn 2, câu “local communities often depend on these activities for subsistence and employment” — “these” rõ rang chi “activities” (hoạt động như khai thác gỗ, chuyên đôi đất, khai khoáng). A. corporations, B. communities, D. consequences không đúng ngữ cảnh.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "A đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 1,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "B lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "D đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            }
+          ]
+        },
+        {
+          "num": 28,
+          "stem": "Which of the following is TRUE according to the passage?",
+          "options": [
+            "All forest ecosystems provide identical ecosystem services regardless of their geographical location.",
+            "Scientific knowledge automatically translates into effective conservation policies without political intervention.",
+            "Advanced monitoring systems enable scientists to measure deforestation rates with greater precision than before.",
+            "Short-term economic benefits consistently outweigh long-term environmental costs in forest management decisions."
+          ],
+          "answerIndex": 2,
+          "subSkill": "detail_comprehension",
+          "evidenceQuote": "Advanced satellite monitoring systems and ground-based research stations now enable scientists to quantify deforestation rates with unprecedented accuracy.",
+          "explanationVi": "Đáp án đúng là C. Đoạn 4 nhấn mạnh: “Advanced satellite monitoring systems and ground-based research stations now enable scientists to quantify deforestation rates with unprecedented accuracy.” — Hệ thống giám sát tiên tiên giúp do lường chính xác hơn trước. A sai vì không phải tat cả rừng đêu cung cấp dich vụ giống nhau. B sai vì văn ban nói cân vượt qua rào cản chính trị và kinh tế. D sai vì lợi ích ngăn hạn “thường che mờ” hậu quả dài hạn, chứ không hé “luôn vượt trội”.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy tuyệt đối hóa (Extreme)",
+              "noteVi": "A dùng từ khẳng định tuyệt đối (only/always/never/all...) vượt mức đoạn văn."
+            },
+            {
+              "idx": 1,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "B lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 29,
+          "stem": "In which paragraph does the writer discuss scientific monitoring of deforestation?",
+          "options": [
+            "Paragraph 1",
+            "Paragraph 2",
+            "Paragraph 3",
+            "Paragraph 4"
+          ],
+          "answerIndex": 3,
+          "subSkill": "detail_comprehension",
+          "evidenceQuote": "Advanced satellite monitoring systems and ground-based research stations now enable scientists to quantify deforestation rates with unprecedented accuracy.",
+          "explanationVi": "Đáp án đúng là D. Đoạn 4 bàn về “Advanced satellite monitoring systems and ground-based research stations now enable scientists to quantify deforestation rates...” — đây là phan nói về giám sát khoa học của nan phá rừng. Các đoạn 1-3 nói về thảm họa sinh thái, động cơ kinh tế, và mất đa đạng sinh học, chứ không đề cập trực tiếp đến giám sát khoa học.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "A đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 1,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "B đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 2,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "C đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            }
+          ]
+        },
+        {
+          "num": 30,
+          "stem": "In which paragraph does the writer mention economic motivations for forest\nclearance?",
+          "options": [
+            "Paragraph 1",
+            "Paragraph 2",
+            "Paragraph 3",
+            "Paragraph 4"
+          ],
+          "answerIndex": 1,
+          "subSkill": "detail_comprehension",
+          "evidenceQuote": "Commercial logging operations and agricultural expansion provide substantial economic incentives for continued forest clearance.",
+          "explanationVi": "Đáp án đúng là B. Đoạn 2 nói về các động cơ kinh tế: “Commercial logging operations and agricultural expansion provide substantial economic incentives... Corporations benefit... Meanwhile, local communities depend on these activities...” —> chính đoạn này nêu rõ lý do kinh tế cho việc phá rừng. Các đoạn khác không bàn về động cơ kinh tế. 12",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "A đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 2,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "C đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 3,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "D đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sectionId": "s6-reading_10",
+      "questionType": "reading_10",
+      "questionRange": [
+        31,
+        40
+      ],
+      "instruction": "Read the following passage about post-humanist philosophy and mark the letter A, B, C or D, or D to indicate the correct answer to each of the questions from 31 to 40.",
+      "passageText": "[I] Post-humanist philosophy challenges anthropocentric worldviews that have dominated\nWestern intellectual traditions for centuries, questioning fundamental assumptions about human\nexceptionalism and consciousness. [II] As technological advancement enables unprecedented\nmodifications to human biology and cognition, philosophers must reconsider what constitutes\nauthentic humanity in an era of enhancement possibilities. [III] The implications of these inquiries\nextend far beyond academic discourse. [IV]\n\nContemporary transhumanist movements advocate for deliberate human enhancement\nthrough genetic engineering, cybernetic implants, and consciousness uploading technologies.\nThese proponents argue that overcoming biological limitations represents humanity's natural\nevolutionary trajectory, potentially eliminating aging, disease, and cognitive constraints. However,\ncritics contend that such transformations threaten essential human characteristics including\nvulnerability, mortality, and embodied experience that define authentic existence.\n\nTechnological singularity theories postulate an imminent convergence between human\nand artificial intelligence that will fundamentally transform civilization. Machine learning algorithms\nalready demonstrate capabilities that surpass human performance in specific domains, while\nneural interface technologies enable direct brain-computer communication. These developments\nraise profound questions about consciousness, identity, and the boundaries between organic and\nartificial cognition.\n\nEthical considerations surrounding post-humanist aspirations prove extraordinarily\ncomplex and contentious Enhancement technologies could exacerbate existing\ninequalities by creating distinct classes of enhanced and unmodified humans.\nFurthermore, irreversible modifications raise concerns about informed consent, particularly\nregarding future generations who inherit genetic alterations. Philosophers debate whether\nembracing post-humanist possibilities represents liberation from biological constraints or betrayal\nof fundamental human values and dignity.\n\n(Adapted from Lexiverse: Advanced Materials for National High School Exam)",
+      "passageVi": "Triết hoc hậu nhân loại thách thức thế giới quan lấy con người làm trung tâm vốn đã thống trị các truyền thống trí thức phương Tây trong nhiều thế kỷ, đặt lại vấn đề về những giả định cơ bản liên quan đến tính độc tôn và ý thức của con người. Khi tiến bộ công nghệ cho phép những biến đổi chưa từng có đối với sinh học và nhận thức con người, các triết gia buộc phải xem xét lại điều gì cấu thành nhân tính đích thực trong kỷ nguyên của những khả năng tăng cường. Hệ quả của những truy vấn này vượt xa phạm vi diễn ngôn học thuật. Những khảo cứu triết học này cuối cùng sé quyết định quỹ đạo tương lai của nhân loại và mối quan hệ với công nghệ. Các phong trào xuyên nhân loại đương đại ủng hộ việc cải tiến con người một cách có chủ đích thông qua kỹ thuật di truyền, cấy ghép điều khiển học và công nghệ tải ý thức. Những người ủng hộ lập luận rằng việc vượt qua các giới hạn sinh học phản ánh quỹ đạo tiến hóa tự nhiên của loài người, có khả năng xóa bỏ sự lão hóa, bệnh tật và những rang buộc về nhận thức. Tuy nhiên, những nhà phê bình cho rằng các biến đổi đó đe dọa những đặc tính cốt lỗi của con người, bao gồm sự mong manh, tính hữu tử và trải nghiệm gắn với thân thể vốn định nghĩa nên sự tồn tại đích thực. Các lý thuyết về điểm kỳ dị công nghệ giả định rằng sẽ có một sự hội tụ sắp xảy ra giữa trí tuệ con người và trí tuệ nhân tạo, điều này sẽ làm bién đổi căn bản nền văn minh. Các thuật toán học máy đã cho thấy những nẵng lực vượt qua con người trong một số lĩnh vực cụ thể, trong khi các công nghệ giao diện thần kinh cho phép giao tiếp trực tiếp giữa não bộ và máy tính. Những phát triển này đặt ra những câu hỏi sâu sắc về ý thức, bản sắc và ranh giới giữa nhận thức hữu cơ và nhân tạo. vọng hậu nhân loại tỏ ra vô cùng phức tạp và gây tranh cãi. Các công nghệ tang cường có thể làm trầm trọng thêm bất bình đẳng hiện tại bằng cách tạo ra những giai cấp riêng biệt giữa con người đã được cải biến và những người chưa được cải biến. Hơn nữa, những biến đổi không thể đảo ngược đặt ra lo ngại về sự đồng thuận có thông tin, đặc biệt liên quan đến các thế hệ tương lai sẽ thừa hưởng những thay đổi di truyền này. Các triết gia tranh luận rằng việc chấp nhận các khả năng hậu nhân loại liệu có đại diện cho sự giải phóng khỏi những ràng buộc sinh học, hay lại",
+      "questions": [
+        {
+          "num": 31,
+          "stem": "Where in paragraph 1 does the following sentence best fit?\nThese philosophical investigations will ultimately determine humanity's future trajectory\nand relationship with technology.",
+          "options": [
+            "[I]",
+            "[II]",
+            "[III]",
+            "[IV]"
+          ],
+          "answerIndex": 3,
+          "subSkill": "sentence_insertion",
+          "evidenceQuote": "[IV] Contemporary transhumanist movements advocate for deliberate human enhancement through genetic engineering, cybernetic implants, and consciousness uploading technologies.",
+          "explanationVi": "Câu chén “These philosophical investigations will ultimately determine humanity's future trajectory and relationship with technology.” phù hợp nhất ở [IV] vì nó triển khai cụ thể hệ vừa được khẳng định ở [III] (“The implications of these inquiries extend far beyond academic discourse.”). Đặt sau [III] giúp mạch luận đi từ nêu vấn đề (thách thức chủ nghĩa nhân loại trung tâm) — hệ quả rộng lớn — kết tinh hệ qua ở cấp “quỹ đạo tương lai” và “quan hệ với công nghệ”. A ({I]) sai vì chen vào trước khi thiết lập bối cảnh triết học. B ({II]) kém tự nhiên do chen giữa phân định nghĩa/vấn đề và trước khi có câu bản lề về “implications”. C ([IH]) sai vì đưa câu mới vào trước phát biểu tông quát về hệ quả sẽ làm lệch nhịp lập luận.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "A đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 1,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "B đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 2,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "C đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            }
+          ]
+        },
+        {
+          "num": 32,
+          "stem": "According to paragraph 2, which of the following is NOT mentioned as a potential\noutcome of human enhancement technologies?",
+          "options": [
+            "elimination of aging processes",
+            "eradication of disease conditions",
+            "enhancement of cognitive abilities",
+            "improvement of aesthetic appearance"
+          ],
+          "answerIndex": 3,
+          "subSkill": "negative_fact",
+          "evidenceQuote": "[II] As technological advancement enables unprecedented modifications to human biology and cognition, philosophers must reconsider what constitutes authentic humanity in an era of enhancement possibilities.",
+          "explanationVi": "Đoạn 2 nêu các kết quả tiêm năng: loại bỏ lão hóa, bệnh tật và rào cản nhận thức (“eliminating aging, disease, and cognitive constraints”), không hề đề cập “cải thiện diện mạo thâm mỹ”. Vi vậy D không được nhắc tới và là lựa chọn đúng theo yêu cau “NOT mentioned”.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Thông tin xuất hiện trong đoạn văn",
+              "noteVi": "A thuộc nhóm chi tiết có căn cứ trong bài đọc."
+            },
+            {
+              "idx": 1,
+              "tag": "Thông tin xuất hiện trong đoạn văn",
+              "noteVi": "B thuộc nhóm chi tiết có căn cứ trong bài đọc."
+            },
+            {
+              "idx": 2,
+              "tag": "Có nhắc trong bài (bị loại vì đề hỏi NOT/EXCEPT)",
+              "noteVi": "C chứa thông tin đã đề cập (enhancement, cognitive, abilities) nên loại."
+            }
+          ]
+        },
+        {
+          "num": 33,
+          "stem": "Which of the following best summarises paragraph 3?",
+          "options": [
+            "Technological singularity theories suggest imminent convergence between human and artificial intelligence, with AI already surpassing human capabilities in some areas while neural interfaces enable brain-computer communication.",
+            "Machine learning algorithms demonstrate superior performance compared to humans, and neural interface technologies facilitate direct communication, leading to questions about consciousness and identity.",
+            "The convergence of human and artificial intelligence through technological singularity will transform civilization by enabling direct brain-computer communication and superior algorithmic performance.",
+            "Technological singularity represents the point where artificial intelligence surpasses human intelligence, though current developments focus primarily on neural interface technologies."
+          ],
+          "answerIndex": 0,
+          "subSkill": "main_idea_summary",
+          "evidenceQuote": "Contemporary transhumanist movements advocate for deliberate human enhancement through genetic engineering, cybernetic implants, and consciousness uploading technologies.",
+          "explanationVi": "Đoạn 3 vừa nêu thuyết điểm kỳ di (singularity) với “imminent convergence”, vừa minh hoa thực tế: thuật toán ML đã vượt người trong một số miễn và giao diện thân kinh cho phép giao tiếp não-máy. Phương án A bao quát đủ cả lý thuyết, hiện trạng và công nghệ. B thiếu ý “singularity/convergence” nên tóm tat không day đủ. C nói đúng tinh than nhưng biến tóm tắt thành mệnh đề nhân-quả đơn tuyến, không phản ánh phan “những câu hỏi sâu sắc” được nêu ở cudi đoạn. D vừa định nghĩa lệch trong tâm (nhấn “AI vượt người” mà xem nhẹ phân “convergence”), vừa thu hẹp phát triển hiện tai chủ yếu vào giao diện thân kinh.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "B lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "C lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 34,
+          "stem": "The word these in paragraph 2 refers to .",
+          "options": [
+            "movements",
+            "proponents",
+            "limitations",
+            "transformations"
+          ],
+          "answerIndex": 1,
+          "subSkill": "reference",
+          "evidenceQuote": "[III] The implications of these inquiries extend far beyond academic discourse.",
+          "explanationVi": "“Từ these” trong cum “These proponents argue...” quy chiếu về “proponents” — những người ủng hộ phong trào xuyên nhân loại học. A (“movements”) là tập hợp trừu tượng, không khớp với “these proponents” ở mức tham chiều cá nhân/nhóm. C (“limitations”) và D (“transformations”) không tương hợp ngữ pháp lẫn ngữ nghĩa với vị trí chỉ định “these”. 14",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "A đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 2,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "C đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 3,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "D đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            }
+          ]
+        },
+        {
+          "num": 35,
+          "stem": "The word contentious in paragraph 4 is opposite in meaning to .",
+          "options": [
+            "harmonious",
+            "significant",
+            "relevant",
+            "obvious"
+          ],
+          "answerIndex": 0,
+          "subSkill": "opposite_meaning",
+          "evidenceQuote": "Ethical considerations surrounding post-humanist aspirations prove extraordinarily complex and contentious Enhancement technologies could exacerbate existing inequalities by creating distinct classes of enhanced and unmodified humans.",
+          "explanationVi": "“Contentious” mang nghĩa “gây tranh cãi, xung đột quan điểm”. Từ trái nghĩa phù hợp nhất là “harmonious” (hài hòa, ít tranh cãi). B “significant” (đáng kế), C “relevant” (liên quan), D “obvious” (hiển nhiên) không đối lập về trục “xung đột/đông thuận” nên không phải antonym.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Đồng nghĩa / Lệch nghĩa (bẫy ngược đề)",
+              "noteVi": "B (significant): đáng kể, quan trọng lớn"
+            },
+            {
+              "idx": 2,
+              "tag": "Đồng nghĩa / Lệch nghĩa (bẫy ngược đề)",
+              "noteVi": "C (relevant) không trái nghĩa với \"contentious\" trong ngữ cảnh."
+            },
+            {
+              "idx": 3,
+              "tag": "Đồng nghĩa / Lệch nghĩa (bẫy ngược đề)",
+              "noteVi": "D (obvious) không trái nghĩa với \"contentious\" trong ngữ cảnh."
+            }
+          ]
+        },
+        {
+          "num": 36,
+          "stem": "Which of the following best paraphrases the underlined sentence in paragraph 4?",
+          "options": [
+            "Enhancement technologies might worsen current inequalities by distinguishing between enhanced and natural humans.",
+            "Current social inequalities could be intensified through enhancement technologies that separate enhanced from unmodified individuals.",
+            "Enhancement technologies could reduce existing inequalities by creating opportunities for human improvement.",
+            "Distinct classes of enhanced and unmodified humans might eliminate existing inequalities through technological advancement."
+          ],
+          "answerIndex": 1,
+          "subSkill": "paraphrase_sentence",
+          "evidenceQuote": "These proponents argue that overcoming biological limitations represents humanity's natural evolutionary trajectory, potentially eliminating aging, disease, and cognitive constraints.",
+          "explanationVi": "Câu gạch chân: “Enhancement technologies could exacerbate existing inequalities by creating distinct classes of enhanced and unmodified humans.” Phương án B giữ nguyên quan hệ nhân-quả và mức độ: “could be intensified” ~ “could exacerbate”, “separate ... enhanced from unmodified” ~ “creating distinct classes”. A gan đúng nhưng “distinguishing between” yêu cầu hơn “creating distinct classes”. C và D dao nghĩa thành giảm hoặc xóa bỏ bình đẳng, trái nội dung nguyên bản.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "A lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "C lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 37,
+          "stem": "The word exacerbate in paragraph 4 mostly means .",
+          "options": [
+            "reduce",
+            "intensify",
+            "eliminate",
+            "modify"
+          ],
+          "answerIndex": 1,
+          "subSkill": "detail_comprehension",
+          "evidenceQuote": "Ethical considerations surrounding post-humanist aspirations prove extraordinarily complex and contentious Enhancement technologies could exacerbate existing inequalities by creating distinct classes of enhanced and unmodified humans.",
+          "explanationVi": "“Exacerbate” trong ngữ cảnh bất bình đăng nghĩa là “làm trầm trọng thêm, gia tăng mức độ” nên đồng nghĩa với “intensify”. A “reduce”, C “eliminate”, D “modify” không đúng sc thái tăng nang.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "A đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 2,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "C đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 3,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "D đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            }
+          ]
+        },
+        {
+          "num": 38,
+          "stem": "Which of the following is TRUE according to the passage?",
+          "options": [
+            "Transhumanist movements universally reject traditional concepts of human vulnerability and mortality as outdated limitations.",
+            "Machine learning algorithms consistently demonstrate superior performance compared to human capabilities across all cognitive domains.",
+            "Neural interface technologies currently enable direct communication between human brains and computer systems.",
+            "Enhancement technologies raise no significant concerns regarding informed consent or future generational impacts."
+          ],
+          "answerIndex": 2,
+          "subSkill": "detail_comprehension",
+          "evidenceQuote": "Machine learning algorithms already demonstrate capabilities that surpass human performance in specific domains, while neural interface technologies enable direct brain-computer communication.",
+          "explanationVi": "Đoạn 3 viết “neural interface technologies enable direct brain-computer communication”, tức hiện tại đã “cho phép giao tiếp trực tiếp não-máy”. A sai vì đoạn văn không nói các phong trào xuyên nhân loại “nhất loạt bác bỏ” tính để tôn thương và tử tính; đó là điểm tranh luận với phía phê phán. B sai vi ML chi “surpass ... in specific domains”, không phải “across all cognitive domains”. D sai vì đoạn 4 nêu hàng loạt băn khoăn về đông thuận và tác động liên thé hệ.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "A lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy tuyệt đối hóa (Extreme)",
+              "noteVi": "B dùng từ khẳng định tuyệt đối (only/always/never/all...) vượt mức đoạn văn."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 39,
+          "stem": "Which of the following can be inferred from the passage?",
+          "options": [
+            "Post-humanist philosophy represents an inevitable progression that all societies must eventually embrace to remain competitive.",
+            "The tension between human enhancement possibilities and preservation of authentic humanity reflects deeper philosophical disagreements about human nature.",
+            "Technological singularity will definitively resolve current debates about consciousness and identity through empirical evidence.",
+            "Enhancement technologies will automatically eliminate social inequalities by providing equal access to human improvements."
+          ],
+          "answerIndex": 1,
+          "subSkill": "inference",
+          "evidenceQuote": "[II] As technological advancement enables unprecedented modifications to human biology and cognition, philosophers must reconsider what constitutes authentic humanity in an era of enhancement possibilities.",
+          "explanationVi": "Đoan 2 khẳng định việc xác định ranh giới chấp nhận được là “extraordinarily challenging when considering diverse theological doctrines, philosophical frameworks, and cultural sensitivities across global research communities.” Điều này cho thấy tranh luận toàn câu bị ảnh hưởng mạnh bởi sự khác biệt văn hóa, tôn giáo, triết học, khiện việc thiết lập hệ thống giám sát thống nhất là vô cùng khó khăn. Vì vậy, đáp án đúng là B.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy tuyệt đối hóa (Extreme)",
+              "noteVi": "A dùng từ khẳng định tuyệt đối (only/always/never/all...) vượt mức đoạn văn."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "C lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 40,
+          "stem": "Which of the following best summarises the passage?",
+          "options": [
+            "Post-humanist philosophy questions human exceptionalism while transhumanist movements promote enhancement technologies, though technological singularity theories and ethical concerns about inequality and consent complicate these aspirations.",
+            "Contemporary philosophy challenges anthropocentric worldviews through post-humanist inquiries that examine human enhancement possibilities, technological singularity, and complex ethical implications for future civilization.",
+            "Transhumanist movements advocate genetic engineering and consciousness uploading to overcome biological limitations, while critics worry about losing essential human characteristics and creating social inequalities.",
+            "Post-humanist philosophy examines technological enhancement possibilities including genetic modification and neural interfaces, though ethical considerations regarding inequality and consent remain unresolved. w"
+          ],
+          "answerIndex": 0,
+          "subSkill": "main_idea_summary",
+          "evidenceQuote": "Ethical considerations surrounding post-humanist aspirations prove extraordinarily complex and contentious Enhancement technologies could exacerbate existing inequalities by creating distinct classes of enhanced and unmodified humans.",
+          "explanationVi": "Phương án A gom đủ trục nội dung: đặt van đề hậu nhân loại học với human exceptionalism; phong trào xuyên nhân loại đề xuất công nghệ tăng cường: thuyết kỳ di công nghệ: và lớp đạo đức về bất bình đăng, đồng thuận. B tuy gan đúng nhưng chung chung, thiểu rõ hình tuyến “phong trào xuyên nhân loại + kỳ dị + đạo đức cụ thể”. C thiên về đoạn 2 và 4, bỏ lửng khung triết học mở dau và phan ky di như một lý thuyết. D thiếu nhấn mạnh các tranh luận triết học nên tảng và không nêu rõ vai trò singularity.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "B lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "C lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1330 @@
+{
+  "examId": "thpt-2026-62",
+  "title": "Bộ Đề Thi Nâng Cao B2–C2 THPT 2026 — Đề Thi Thử Số 03",
+  "year": 2026,
+  "sourceType": "bo_minh_hoa",
+  "pool": "mock",
+  "difficultyBand": "hard",
+  "durationMinutes": 50,
+  "totalQuestions": 40,
+  "fingerprint": "0e38cf1f3cc1",
+  "sections": [
+    {
+      "sectionId": "s1-announcement_cloze",
+      "questionType": "announcement_cloze",
+      "questionRange": [
+        1,
+        6
+      ],
+      "instruction": "Read the following article and mark the letter A, B, C or D, or D to indicate the correct option that best fits each of the numbered blanks from 1 to 6.",
+      "passageText": "Neuroplasticity and Cognitive Rehabilitation\n\nRecent breakthroughs in neuroscience have illuminated the brain's extraordinary\n\nadaptability, fundamentally altering therapeutic approaches to cognitive impairment. The (1) ______ understanding of neuroplasticity demonstrates that neural networks can reorganize\nfollowing injury or disease. This capability, (2) ______ , Offers unprecedented hope for\nrecovery in patients with traumatic brain injuries.\n\nAdvanced rehabilitation techniques leverage this adaptability by engaging patients in\ntargeted exercises. Therapists encourage consistent practice (3) ______ neural pathways to\nstrengthen. Consequently, individuals who once faced permanent disability now achieve\nremarkable functional improvements.\n\nHowever, harnessing neuroplasticity requires precision. Interventions must (4) ______ the delicate balance between stimulation and overexertion. Cutting-edge technology, such as Al-\ndriven diagnostics, assists clinicians in designing (5) ______ protocols. Success ultimately\ndepends on the brain's inherent capacity to rewire itself, a phenomenon (6) ______ as “cortical\nremapping.”",
+      "passageVi": "Những đột phá gan đây trong khoa học thân kinh đã làm sáng tỏ khả năng thích nghi phi thường của não bộ, làm thay đôi căn ban các phương pháp điều trị suy giảm nhận thức. Sự hiểu biết (1) mang tính biến đổi sâu sắc về tính mềm dẻo thân kinh cho thay các mạng lưới thân kinh có thể tái tổ chức sau chấn thương hoặc bệnh tật. Khả năng nay, (2) vì vậy, mang lại hy vọng chưa từng có cho quá trình hôi phục của bệnh nhân chấn thương sọ não. Cac kỹ thuật phục hôi chức năng tiên tiên khai thác kha năng thích nghỉ nay bằng cách cho bệnh nhân tham gia các bài tập có mục tiêu. Các nhà trị liệu khuyên khích luyện tập đều đặn (3) nhằm giúp các đường dẫn truyền thần kinh trở nên mạnh mẽ hơn. Do đó, những người từng đôi mặt với tình trang tàn tật vĩnh viễn giờ đây đạt được Tuy nhiên, việc khai thác tính mềm dẻo than kinh đòi hỏi sự chính xác. Các biện pháp can thiệp phải (4) đạt được sự cân bang tinh tế giữa kích thích và quá sức. Công nghệ tiên tiến, như bác sĩ thiết kế các phác đồ điều tri (5) được cá nhân hóa. Thành công cuối cùng phụ thuộc vào khả năng vốn có của não bộ trong việc tự tái kết nói, một hiện tượng (6) được gọi là “tái lập bản",
+      "questions": [
+        {
+          "num": 1,
+          "stem": "",
+          "options": [
+            "transformative",
+            "transformation",
+            "transformed",
+            "transformatively"
+          ],
+          "answerIndex": 0,
+          "subSkill": "word_formation",
+          "evidenceQuote": "The (1) ______ understanding of neuroplasticity demonstrates that neural networks can reorganize following injury or disease.",
+          "explanationVi": "Từ cần điền là một tính từ bỗ nghĩa cho danh tir “understanding” dé diễn đạt ý “sự hiểu biết mang tinh cách mạng, thay đổi cách nhìn nhận”. “Transformative” (A) là tính từ nghĩa là “mang tính biến đôi sâu sắc” phù hợp ngữ cảnh nói về hiểu biết mới trong lĩnh vực khoa học than kinh. “Transformation” (B) là danh từ, “transformed” (C) là phân từ quá khứ dùng như tính từ nhưng diễn đạt nghĩa “đã bị biến đổi” không hợp ý ở đây, “transformatively” (D) là trạng từ, không thé bé nghĩa trực tiếp cho danh từ.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "B (transformation): sự biến hình thay đổi hình hài"
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy word_formation",
+              "noteVi": "C (transformed) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_formation",
+              "noteVi": "D (transformatively) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 2,
+          "stem": "",
+          "options": [
+            "however",
+            "therefore",
+            "conversely",
+            "similarly"
+          ],
+          "answerIndex": 1,
+          "subSkill": "word_choice",
+          "evidenceQuote": "This capability, (2) ______ , Offers unprecedented hope for recovery in patients with traumatic brain injuries.",
+          "explanationVi": "Câu trước nói về khả năng tái t6 chức của não bộ sau tổn thương, câu sau nêu kết quả là mở ra hy vọng mới cho bệnh nhân. Từ nói cần diễn đạt mối quan hệ nguyên nhân-kết qua, “therefore” (B) nghĩa là “vì vậy” phù hợp nhât. “However” (A) diễn đạt tương phản, “conversely” (C) chỉ đối lập, “similarly” (D) chỉ tương đồng, đều không phù hợp ngữ cảnh.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "A (however): tuy nhiên"
+            },
+            {
+              "idx": 2,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "C (conversely): ngược lại, trái lại"
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_choice",
+              "noteVi": "D (similarly) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 3,
+          "stem": "",
+          "options": [
+            "for",
+            "to",
+            "with",
+            "by"
+          ],
+          "answerIndex": 0,
+          "subSkill": "preposition",
+          "evidenceQuote": "Therapists encourage consistent practice (3) ______ neural pathways to strengthen.",
+          "explanationVi": "Cấu trúc “practice (3) neural pathways to strengthen” cần một giới từ để tạo thành mệnh đề “practice for neural pathways to strengthen” nghĩa là “luyện tập nhằm giúp các đường dẫn thần kinh trở nên mạnh mẽ hơn”. “For” (A) phù hợp vì diễn tả mục đích. “To” (B) sẽ khiến câu thiếu chủ ngữ hợp lệ cho động từ “strengthen”, “with” (C) và “by” (D) không hợp logic mục đích ở đây.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Bẫy preposition",
+              "noteVi": "B (to) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy preposition",
+              "noteVi": "C (with) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy preposition",
+              "noteVi": "D (by) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 4,
+          "stem": "",
+          "options": [
+            "attain",
+            "strike",
+            "reach",
+            "achieve"
+          ],
+          "answerIndex": 1,
+          "subSkill": "word_choice",
+          "evidenceQuote": "Interventions must (4) ______ the delicate balance between stimulation and overexertion.",
+          "explanationVi": "Cụm cố định “strike a balance” nghĩa là “đạt được sự cân bằng” phù hợp với ý câu về việc cân bằng giữa kích thích và xúc tác. “Attain” (A), “reach” (C) hay “achieve” (D) đi với “balance” nghe vẫn có thể hiểu được nhưng không phải collocation chuẩn mực và không tự nhiên bằng “strike a balance”.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy word_choice",
+              "noteVi": "A (attain) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy word_choice",
+              "noteVi": "C (reach) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_choice",
+              "noteVi": "D (achieve) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 5,
+          "stem": "",
+          "options": [
+            "personalization",
+            "personalized",
+            "personalizing",
+            "personalize"
+          ],
+          "answerIndex": 1,
+          "subSkill": "word_formation",
+          "evidenceQuote": "Cutting-edge technology, such as Al- driven diagnostics, assists clinicians in designing (5) ______ protocols.",
+          "explanationVi": "Từ cần điền là một tính từ bô nghĩa cho danh từ “protocols” để diễn đạt ý “các phác đồ điều trị được cá nhân hóa”. “Personalized” (B) là tính từ đúng ngữ pháp và phù hợp nghĩa. “Personalization” (A) là danh từ, “personalizing” (C) là dạng V-ing, “personalize” (D) là động từ nguyên mẫu đều không thể đứng ở vị trí này.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy word_formation",
+              "noteVi": "A (personalization) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy word_formation",
+              "noteVi": "C (personalizing) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_formation",
+              "noteVi": "D (personalize) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 6,
+          "stem": "",
+          "options": [
+            "termed",
+            "term",
+            "terms",
+            "to term"
+          ],
+          "answerIndex": 0,
+          "subSkill": "word_choice",
+          "evidenceQuote": "Success ultimately depends on the brain's inherent capacity to rewire itself, a phenomenon (6) ______ as “cortical remapping.”",
+          "explanationVi": "Câu trúc “be termed” nghĩa là “được gọi là” phù hợp đê Giải thích hiện tượng “cortical remapping”. “Termed” (A) là dạng phân từ quá khứ dùng trong câu trúc bị động. “Term” (B) là động từ nguyên mẫu, “terms” (C) là thì hiện tại số nhiều, “to term” (D) là dạng nguyên mẫu có “to” nhưng không phù hợp cú pháp ở đây.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Bẫy word_choice",
+              "noteVi": "B (term) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy word_choice",
+              "noteVi": "C (terms) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_choice",
+              "noteVi": "D (to term) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sectionId": "s2-leaflet_cloze",
+      "questionType": "leaflet_cloze",
+      "questionRange": [
+        7,
+        12
+      ],
+      "instruction": "Read the following article and mark the letter A, B, C or D, or D to indicate the correct option that best fits each of the numbered blanks from 7 to 12.",
+      "passageText": "Sustainable Architecture in Arid Climates\n\nInnovative architects are redefining urban landscapes by integrating ancient wisdom with\nmodern technology to combat desertification. These pioneers (7) ______ passive cooling\ntechniques, drastically reducing energy consumption in scorching environments. A (8) ______ of research confirms that such designs can lower indoor temperatures by 10-15°C.\n\nWhen (9) ______ vernacular materials like adobe and rammed earth, architects\nprioritize thermal mass and evaporative cooling. These (10) ______ resilient sustainable\nsolutions outperform conventional alternatives. Moreover, designers can (11) ______ local\ncultural heritage while implementing these innovations.\n\n(12) ______ remain skeptical, but empirical data validates the efficacy of bioclimatic\narchitecture. As climate change intensifies, these strategies will become indispensable.",
+      "passageVi": "Các kiến trúc sư sáng tạo đang tái định hình cảnh quan đô thị bằng cách kết hợp trí tuệ cô xưa với công nghệ hiện đại để chống lại sa mạc hóa. Những người tiên phong nay (7) đưa vào thực tiễn các kỹ thuật làm mát thụ động, giúp giảm đáng kể tiêu thụ năng lượng ở những môi trường nắng nóng gay gắt. Một (8) khối lượng nghiên cứu xác nhận rằng các thiết kế như vậy có thê làm Khi (9) sử dụng các vật liệu bản địa như gạch adobe và đất nén, các kiến trúc sư ưu tiên khối lượng nhiệt và làm mát bằng bay hơi. Những giải pháp bền vững cỗ xưa (10) vô cùng hiệu quả và có khả năng chống chịu này vượt trội hơn so với các lựa chọn thông thường. Hơn nữa, các nhà thiết kế có thể (11) khai thác di sản văn hóa địa phương khi áp dụng những đôi mới nay. (12) Một vài người van hoài nghỉ, nhưng dữ liệu thực nghiệm xác nhận hiệu quả của kiến trúc sinh khí hậu. Khi biến đổi khí hậu ngày càng nghiêm trọng, những chiến lược nay sẽ trở nên không thé",
+      "questions": [
+        {
+          "num": 7,
+          "stem": "",
+          "options": [
+            "put into practice",
+            "take into account",
+            "come into effect",
+            "bring into question"
+          ],
+          "answerIndex": 0,
+          "subSkill": "phrasal_or_collocation",
+          "evidenceQuote": "These pioneers (7) ______ passive cooling techniques, drastically reducing energy consumption in scorching environments.",
+          "explanationVi": "Ngữ cảnh nói về các kiến trúc sư tiên phong áp dụng kỹ thuật làm mát thụ động để giảm tiêu thụ năng lượng. Cụm “put into practice” có nghĩa là “đưa vào thực tiễn áp dụng” phù hợp nhất với ý này. “Take into account” nghĩa là “xem xét, tính đến” nhưng không thể hiện hành động áp dụng, “come into effect” thường dùng cho luật hay quy định bắt đầu có hiệu lực, “bring into question” lại mang nghĩa nghi ngờ, trái ngược với ý đoạn văn.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Bẫy phrasal_or_collocation",
+              "noteVi": "B (take into account) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy phrasal_or_collocation",
+              "noteVi": "C (come into effect) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy phrasal_or_collocation",
+              "noteVi": "D (bring into question) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 8,
+          "stem": "",
+          "options": [
+            "body",
+            "number",
+            "volume",
+            "total"
+          ],
+          "answerIndex": 0,
+          "subSkill": "word_choice",
+          "evidenceQuote": "A (8) ______ of research confirms that such designs can lower indoor temperatures by 10-15°C.",
+          "explanationVi": "Cum học thuật chuẩn là “a body of research” dé chỉ “một khôi lượng, tập hợp các nghiên cứu” xác nhận hiệu quả của thiết kế. “Number” thiên về số lượng đếm được, “volume” thường chỉ khối lượng vật lý hoặc tập sách, “total” là tong só, đều không tự nhiên khi kết hợp với “research” trong văn cảnh học thuật.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "B (number): số điện thoại, con số"
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy word_choice",
+              "noteVi": "C (volume) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "D (total): tổng cộng"
+            }
+          ]
+        },
+        {
+          "num": 9,
+          "stem": "",
+          "options": [
+            "utilizing",
+            "utilized",
+            "to utilize",
+            "utilize"
+          ],
+          "answerIndex": 0,
+          "subSkill": "verb_tense_or_reduced",
+          "evidenceQuote": "When (9) ______ vernacular materials like adobe and rammed earth, architects prioritize thermal mass and evaporative cooling.",
+          "explanationVi": "Câu “When (9) vernacular materials like adobe and rammed earth” có dang V-ing sau “When” để diễn đạt hành động đang thực hiện song song hoặc điều kiện chung. “Utilizing” (A) là hiện tại phân từ phù hợp. “Utilized” (B) là dạng bị động, không hợp ngữ cảnh, “to utilize” (C) là động từ nguyên mẫu và “utilize” (D) là nguyên mẫu, cả hai không khớp cấu trúc cú pháp sau “When”.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Bẫy verb_tense_or_reduced",
+              "noteVi": "B (utilized) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy verb_tense_or_reduced",
+              "noteVi": "C (to utilize) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy verb_tense_or_reduced",
+              "noteVi": "D (utilize) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 10,
+          "stem": "",
+          "options": [
+            "remarkably effective ancient",
+            "ancient remarkably effective",
+            "effective ancient remarkably",
+            "remarkably ancient effective"
+          ],
+          "answerIndex": 0,
+          "subSkill": "word_order_or_collocation",
+          "evidenceQuote": "These (10) ______ resilient sustainable solutions outperform conventional alternatives.",
+          "explanationVi": "Theo quy tắc trật tự tinh từ trong tiếng Anh, ta sắp xếp như sau: opinion/mức độ (“remarkably effective”) —> age (“ancient”) —> noun (“solutions”). Vì vậy “remarkably effective ancient” trong đáp an A là đúng. Các phương án B, C, D dao vị trí sai trật tự chuẩn của tính từ.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Bẫy word_order_or_collocation",
+              "noteVi": "B (ancient remarkably effective) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy word_order_or_collocation",
+              "noteVi": "C (effective ancient remarkably) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_order_or_collocation",
+              "noteVi": "D (remarkably ancient effective) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 11,
+          "stem": "",
+          "options": [
+            "carry on",
+            "hold up",
+            "draw on",
+            "set aside"
+          ],
+          "answerIndex": 2,
+          "subSkill": "phrasal_or_collocation",
+          "evidenceQuote": "Moreover, designers can (11) ______ local cultural heritage while implementing these innovations.",
+          "explanationVi": "Ngữ cảnh nói về việc áp dụng đổi mới nhưng van giữ gin giá trị văn hóa bản địa. “Draw on” nghĩa là “dựa vào, khai thác (nguon tri thức, kinh nghiệm)” phù hợp nhất. “Carry on” nghĩa là tiep tục, “hold up” nghĩa là trì hoãn hoặc chống đỡ, “set aside” nghĩa là gat sang một bên, đêu không hợp nghĩa.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy phrasal_or_collocation",
+              "noteVi": "A (carry on) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy phrasal_or_collocation",
+              "noteVi": "B (hold up) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy phrasal_or_collocation",
+              "noteVi": "D (set aside) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 12,
+          "stem": "",
+          "options": [
+            "Few",
+            "A few",
+            "Little",
+            "A little"
+          ],
+          "answerIndex": 1,
+          "subSkill": "articles_determiners",
+          "evidenceQuote": "(12) ______ remain skeptical, but empirical data validates the efficacy of bioclimatic architecture.",
+          "explanationVi": "Câu “(12) remain skeptical, but empirical data validates the efficacy...” nói rằng “van còn một số người hoài nghỉ” nhưng dữ liệu thực nghiệm chứng minh hiệu qua. “A few” dùng với danh từ đếm được số nhiều (“people”) mang nghĩa “một vài” là hợp lý nhất. “Few” mang nghĩa tiêu cực hơn (rat it), “Little” và “A little” dùng với danh từ không đếm được nên sai loại từ.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy articles_determiners",
+              "noteVi": "A (Few) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy articles_determiners",
+              "noteVi": "C (Little) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy articles_determiners",
+              "noteVi": "D (A little) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sectionId": "s3-arrangement",
+      "questionType": "arrangement",
+      "questionRange": [
+        13,
+        17
+      ],
+      "instruction": "Mark the letter A, B, C or D to indicate the best arrangement of utterances or sentences to make a meaningful exchange or text in each of the following questions from 13 to 17.",
+      "passageText": "",
+      "questions": [
+        {
+          "num": 13,
+          "stem": "Dear Editorial Board,\na. I am writing to address the recent article on quantum computing published in your\njournal.\nb. Several methodological oversights potentially undermine the conclusions drawn.\nc. Specifically, the sample size was inadequate for generalizing results across\ndiverse hardware platforms.\nd. Nevertheless, the experimental framework presents a valuable foundation for\nfuture research.\ne. I urge the authors to consider these limitations in subsequent publications.\nSincerely,\nDr. Elena Rossi",
+          "options": [
+            "a-b-c-d-e",
+            "b-a-d-c-e",
+            "a-c-—b-d-e",
+            "c-a-b-e-d"
+          ],
+          "answerIndex": 0,
+          "subSkill": "paragraph_order",
+          "evidenceQuote": "",
+          "explanationVi": "a. I am writing to address the recent article on | a. Tôi viet thư này dé dé cập đên bai báo gan quantum computing published in your | đây về máy tinh lượng tử được đăng trên tạp journal. b. Several methodological oversights | chí của quý vị. l - potentially undermine the conclusions drawn. | b. Một sô thiêu sót về phương pháp có thê làm c. Specifically, the sample size was | suy yếu các kết luận đã được đưa ra. inadequate for generalizing results across | c. Cụ thể, kích thước mẫu không đủ dé khái diverse hardware platforms. quát kết quả cho nhiều nền tảng phan cứng d. Nevertheless, the experimental framework | khác nhau. presents a valuable foundation for future | d. Tuy nhiên, khung thí nghiệm này vẫn là nền research. tang quý giá cho ng",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "B đặt 'b.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            },
+            {
+              "idx": 2,
+              "tag": "Đứt mạch liên kết",
+              "noteVi": "C đảo sai trật tự chuyển ý sau câu 'a'."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "D đặt 'c.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            }
+          ]
+        },
+        {
+          "num": 14,
+          "stem": "a. Consequently, marine ecosystems face unprecedented acidification,\nendangering coral reefs and shellfish populations.\nb. Anthropogenic carbon emissions have accelerated ocean absorption of CO, at\nalarming rates.\nc. This chemical reaction reduces carbonate ion availability, crucial for calcifying\norganisms.\nd. Mitigation strategies, such as carbon capture and renewable energy adoption,\nare now critical.\ne. Without immediate intervention, cascading trophic collapses could devastate\nglobal fisheries.",
+          "options": [
+            "b-c-a-e-d",
+            "a-b-d-c-e",
+            "b-a-c-e-d",
+            "d-—b-a-c-e"
+          ],
+          "answerIndex": 0,
+          "subSkill": "paragraph_order",
+          "evidenceQuote": "",
+          "explanationVi": "Mach logic bat dau tir câu b, nêu nguyên nhân chính là lượng khí thải CO: do con người gây ra khiến đại dương hấp thụ CO: nhanh hơn. Câu c Giải thích cơ chế hóa học làm giảm ion carbonate, gây hại cho sinh vật có vỏ. Câu a tiếp tục mô tả hệ quả trực tiếp là axit hóa đại dương, đe dọa san hô và động vật có vỏ. Câu e mở rộng tác động tới toàn bộ chuỗi thức ăn và nghề cá toàn cầu nếu không can thiệp ngay. Cuối cùng, câu d đưa ra giải pháp như thu giữ carbon và năng lượng tái tạo. Thứ tự b — c = a = e = d dam bảo nguyên nhân —> cơ chê —› hệ qua —> cảnh báo —> giải pháp.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "B đặt 'a.' lên đầu trong khi câu này mang quan hệ nguyên nhân – hệ quả từ ý đứng trước."
+            },
+            {
+              "idx": 2,
+              "tag": "Đứt mạch liên kết",
+              "noteVi": "C đảo sai trật tự chuyển ý sau câu 'b'."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "D đặt 'd.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            }
+          ]
+        },
+        {
+          "num": 15,
+          "stem": "a. Dr. Morales: Our recent spectroscopy analysis indicates the presence of complex\norganic molecules on the surface of Enceladus.\nb. Journalist: How might these findings influence future astrobiology missions to\nSaturn’s moons?\nc. Dr. Morales: They could redefine our target selection criteria, prioritizing celestial\nbodies with subsurface oceans for biosignature detection.",
+          "options": [
+            "a-b-c",
+            "b-a-c",
+            "c-b-a",
+            "b-c-a"
+          ],
+          "answerIndex": 2,
+          "subSkill": "dialogue_order",
+          "evidenceQuote": "",
+          "explanationVi": "Đoạn hội thoại nên mở đầu bằng câu c, trong đó Dr. Khan trình bày phát hiện từ phân tích tương quan về mối tương quan giữa thiếu ngủ và suy giảm chức năng chuyên sâu. Sau đó, câu b là nhà nghiên cứu đặt câu hỏi yêu cầu Dr. Khan Giải thích cơ chế liên kết giữa mất ngủ và kháng insulin. Cuối cùng, câu a để Dr. Khan đưa thêm khuyến nghị cụ thể về các biện pháp can thiệp lâm sàng cho người làm ca, như liệu pháp ánh sáng và điều chỉnh chế độ ăn. Trình tự c — b — a đảm bảo mạch hội thoại mạch lạc. Question lóA =- l l l Cuộc trao đôi bắt đầu với câu a, Giám đốc giới thiệu kết quả nghiên cứu dân tộc học về mô hình đông hóa văn hóa ở cộng đồng nhập cư. Câu b là câu hỏi của nhà nhân học về biến số nhân khẩu học nào có mối tương quan mạnh nhất với tốc độ hội nhập.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "A đặt 'a.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            },
+            {
+              "idx": 1,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "B đặt 'b.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "D đặt 'b.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            }
+          ]
+        },
+        {
+          "num": 16,
+          "stem": "a. Director: The ethnographic study highlights cultural assimilation patterns among\nimmigrant communities.\nb. Anthropologist: Which demographic variables showed the strongest correlation\nwith acculturation speed?\nc. Director: Socioeconomic status and language proficiency emerged as primary\npredictors.\nd. Anthropologist: How do generational differences mediate these assimilation\ntrajectories?\ne. Director: Second-generation immigrants often exhibit bicultural identities,\nwhereas first-generation retain stronger heritage ties.",
+          "options": [
+            "a-b-c-d-e",
+            "b-a-d-c-e",
+            "a-d-b-c-e",
+            "b-c-a-e-d"
+          ],
+          "answerIndex": 2,
+          "subSkill": "dialogue_order",
+          "evidenceQuote": "",
+          "explanationVi": "a. Director: The ethnographic study | a. Giám đốc: Nghiên cứu dân tộc học cho thấy highlights cultural assimilation _ patterns | các mô hình hòa nhập văn hóa ở các cộng đồng among immigrant communities. nhập cư. b. Anthropologist: Which demographic | b. Nhà nhân học: Những biến số nhân khẩu variables showed the strongest correlation | học nào có mối tương quan mạnh nhất với tốc with acculturation speed? d6 hoa nhap? c. Director: Socioeconomic status and | c. Giám đốc: Tình trang kinh tế xã hội và khả language proficiency emerged as primary | năng ngôn ngữ nổi lên như những yếu tố dự predictors. báo chính. d. Anthropologist: How do generational | d. Nhà nhân học: Sự khác biệt giữa các thế hệ differences mediate these assimilation | ảnh hưởng",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Đứt mạch liên kết",
+              "noteVi": "A đảo sai trật tự chuyển ý sau câu 'a'."
+            },
+            {
+              "idx": 1,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "B đặt 'b.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "D đặt 'b.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            }
+          ]
+        },
+        {
+          "num": 17,
+          "stem": "a. Such discoveries necessitate revisions to cosmological models describing dark\nmatter distribution.\nb. Astrophysicists have detected anomalous gravitational lensing effects in galaxy\ncluster MACS J1149.\nc. These observations suggest the presence of non-baryonic matter exceeding\nprevious estimates.\nd. Future telescopes, like the James Webb, will refine these measurements.\ne. Until then, the enigmatic nature of dark matter persists.",
+          "options": [
+            "b-c-a-d-e",
+            "a-—b-d-c-e",
+            "c-a-b-e-d",
+            "b-d-a-c-e"
+          ],
+          "answerIndex": 0,
+          "subSkill": "paragraph_order",
+          "evidenceQuote": "",
+          "explanationVi": "Câu b mở đầu bằng phát hiện các hiệu ứng thấu kính hap dẫn bat thường ở cụm thiên hà MACS J1 149. Câu c diễn giải ý nghĩa của các quan sát này: gợi ý sự hiện diện của vật chất phi baryon vượt mức ước tính trước đây. Câu a tiếp tục chỉ ra hệ quả khoa học: cần điều chỉnh các mô hình vũ trụ học về phân bé vật chất tối. Câu d nói về bước tiếp theo là các kính thiên văn tương lai sẽ tỉnh chỉnh các phép đo này. Cuối cùng, câu e kết thúc bằng nhận định rằng ban chất bí an của vật chất tối vẫn tồn tai cho đến khi có dữ liệu mới. Trinh tự b - c —a—d-—e dam bao từ quan sát > ý nghĩa —> hệ quả —> hướng nghiên cứu —> kết luận mở.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "B đặt 'a.' lên đầu trong khi câu này mang cụm/đại từ hồi chỉ quy chiếu về danh từ vừa nêu."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "C đặt 'c.' lên đầu trong khi câu này mang cụm/đại từ hồi chỉ quy chiếu về danh từ vừa nêu."
+            },
+            {
+              "idx": 3,
+              "tag": "Đứt mạch liên kết",
+              "noteVi": "D đảo sai trật tự chuyển ý sau câu 'b'."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sectionId": "s4-information_filling",
+      "questionType": "information_filling",
+      "questionRange": [
+        18,
+        22
+      ],
+      "instruction": "Read the following passage about quantum computing and mark the letter A, B, C or D, or D to indicate the correct option that best fits each of the numbered blanks from 18 to 22.",
+      "passageText": "Quantum computing harnesses quantum-mechanical phenomena to process information\nexponentially faster than classical systems. (18) ______ , traditional binary bits are\nsuperseded by quantum bits (qubits), which exist in superposition states. This paradigm shift\nenables parallel computation of vast solution spaces.\n\n(19) ______ , Maintaining qubit coherence remains the foremost engineering\nchallenge. Environmental decoherence disrupts quantum states within microseconds.\nConsequently, quantum computers operate near absolute zero temperatures. (20) ______ :\nerror rates would render calculations meaningless.\n\nTheoretical breakthroughs suggest topological qubits could circumvent this limitation. (21) ______ , quantum systems achieve fault tolerance through braided anyons in two-dimensional\nfields. (22) ______ , scalable quantum computers might solve currently intractable problems\nin cryptography and drug discovery.\n\n(Adapted from Lexiverse: Advanced Materials for National High School Exam)",
+      "passageVi": "Máy tính lượng tử khai thác các hiện tượng cơ học lượng tử dé xử lý thông tin nhanh hơn theo cấp số mũ so với các hệ thống cổ điển. (18) Không giống như các kiến trúc máy tính cỗ điển, noi mà các bit nhị phân truyền thống được thay thế bởi các bit lượng tử (qubit), vốn tồn tại trong trang thái chồng chất. Sự thay đổi mô hình này cho phép tính (19) Mặc dù có ưu thế tính toán vượt trội. việc duy trì tính toàn ven (coherence) của qubit vẫn là thách thức kỹ thuật hàng đầu. Sự mất đồng bộ do môi trường gây ra phá vỡ trạng thái lượng tử chỉ trong vai phần triệu giây. Do đó, máy tính lượng tử phải hoạt động gần nhiệt độ không tuyệt doi. (20) Nếu không áp dụng sự cách ly như vậy, tỷ lệ lỗi sẽ khiến Những đột phá ly thuyét cho thay qubit tô-pô có thé vượt qua hạn chế này. (21) Bằng cách mã hóa thông tin trong các thuộc tính tô-pô phi địa phương, các hệ thống lượng tử đạt được khả năng chịu lỗi thông qua các anyon bén trong các trường hai chiều. (22) Nếu cách tiếp cận này trở thành hiện thực, máy tính lượng tử có khả năng mở rộng có thê giải quyết những van dé hiện nay không thé xử lý",
+      "questions": [
+        {
+          "num": 18,
+          "stem": "",
+          "options": [
+            "Unlike classical computing architectures where",
+            "Classical computing architectures, unlike which",
+            "Classical computing architectures which, unlike",
+            "Unlike where classical computing architectures"
+          ],
+          "answerIndex": 0,
+          "subSkill": "clause_coherence",
+          "evidenceQuote": "(18) ______ , traditional binary bits are superseded by quantum bits (qubits), which exist in superposition states.",
+          "explanationVi": "Câu này cần một mệnh dé mở đầu tương phản giữa kiến trúc máy tính cô điển và mô tả về bit lượng tử. “Unlike classical computing architectures where” là cầu trúc đúng ngữ pháp, giới thiệu sự khác biệt: trong kiến trúc cô điền, bit là nhị phân, còn ở máy tính lượng tử thì là qubit ở trạng thái chồng chất. Các đáp án B và C sai cấu trúc mệnh đề quan hệ hoặc trật tự từ, D “Unlike where classical computing architectures” không tự nhiên và sai ngữ pháp.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "B (Classical computing architectures, unlike which) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "C (Classical computing architectures which, unlike) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "D (Unlike where classical computing architectures) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 19,
+          "stem": "",
+          "options": [
+            "Despite their computational superiority",
+            "Notwithstanding computational superiority",
+            "Their computational superiority notwithstanding",
+            "Superior computational notwithstanding"
+          ],
+          "answerIndex": 2,
+          "subSkill": "adverbial_or_connector_clause",
+          "evidenceQuote": "(19) ______ , Maintaining qubit coherence remains the foremost engineering challenge.",
+          "explanationVi": "Câu này cần một mệnh dé nhượng bộ ở đầu câu, nối với ý ở câu trước về ưu thế tính toán. “Their computational superiority notwithstanding” (mặc dù có ưu thê tính toán) là dang đảo câu trúc trang trọng, phù hợp văn phong học thuật và đúng ngữ pháp. A “Despite their computational superiority” cũng đúng nghĩa nhưng không trang trọng bằng và không tối ưu cho văn cảnh, B “Notwithstanding computational superiority” thiếu mao từ và không tự nhiên, D sai về ngữ pháp và ý nghĩa.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy adverbial_or_connector_clause",
+              "noteVi": "A (Despite their computational superiority) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy adverbial_or_connector_clause",
+              "noteVi": "B (Notwithstanding computational superiority) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy adverbial_or_connector_clause",
+              "noteVi": "D (Superior computational notwithstanding) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 20,
+          "stem": "",
+          "options": [
+            "Were such isolation not implemented",
+            "Had such isolation not been implemented",
+            "Should such isolation not be implemented",
+            "Would such isolation not be implemented"
+          ],
+          "answerIndex": 0,
+          "subSkill": "verb_predicate_clause",
+          "evidenceQuote": "(20) ______ : error rates would render calculations meaningless.",
+          "explanationVi": "Ở đây mô tả tình huống giả định trái với thực tế: nếu không có sự cách ly (isolation) như vậy, tỷ lệ lỗi sẽ làm vô nghĩa mọi phép tính. Cấu trúc điều kiện đảo “Were such isolation not implemented” chuẩn và trang trọng. B “Had such isolation not been implemented” nghiêng về quá khứ, không hop vì ý ở đây là nguyên tắc chung. C “Should such isolation not be implemented” diễn đạt khả năng tương lai, không đúng ý. D “Would such isolation not be implemented” sai cấu trúc.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Bẫy verb_predicate_clause",
+              "noteVi": "B (Had such isolation not been implemented) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy verb_predicate_clause",
+              "noteVi": "C (Should such isolation not be implemented) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy verb_predicate_clause",
+              "noteVi": "D (Would such isolation not be implemented) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 21,
+          "stem": "",
+          "options": [
+            "By encoding information in non-local topological properties",
+            "Information encoded in non-local topological properties",
+            "When encode information in non-local topological properties",
+            "Non-local topological properties encoding information"
+          ],
+          "answerIndex": 0,
+          "subSkill": "adverbial_or_connector_clause",
+          "evidenceQuote": "(21) ______ , quantum systems achieve fault tolerance through braided anyons in two-dimensional fields.",
+          "explanationVi": "Câu này cần cụm giới thiệu phương tiện, cách thức: “By encoding information in non- local topological properties” (Bang cách mã hóa thông tin trong các thuộc tính tô-pô phi địa phương) là đúng nhất và dẫn mạch câu trôi chảy. B “Information encoded...” là mệnh đề rút gọn nhưng thiếu động từ chính, C “When encode...” sai ngữ pháp, D cũng sai cấu trúc.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Bẫy adverbial_or_connector_clause",
+              "noteVi": "B (Information encoded in non-local topological properties) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy adverbial_or_connector_clause",
+              "noteVi": "C (When encode information in non-local topological properties) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy adverbial_or_connector_clause",
+              "noteVi": "D (Non-local topological properties encoding information) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 22,
+          "stem": "",
+          "options": [
+            "If this approach to materialize",
+            "Materializing this approach",
+            "Should this approach materialize",
+            "This approach materialized"
+          ],
+          "answerIndex": 2,
+          "subSkill": "adverbial_or_connector_clause",
+          "evidenceQuote": "(22) ______ , scalable quantum computers might solve currently intractable problems in cryptography and drug discovery.",
+          "explanationVi": "Câu cuối diễn đạt điều kiện giả định trong tương lai: “Should this approach materialize” (Nếu cách tiếp cận này trở thành hiện thực) là câu trúc điều kiện đảo trang trọng, phù hợp văn phong học thuật. A “If this approach to materialize” sai ngữ pháp (thiếu dang động từ đúng), B “Materializing this approach” biến câu thành dang danh động từ không đúng ý điêu kiện, D “This approach materialized” lại là quá khứ, không đúng ý giả định tương lai.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy adverbial_or_connector_clause",
+              "noteVi": "A (If this approach to materialize) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy adverbial_or_connector_clause",
+              "noteVi": "B (Materializing this approach) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy adverbial_or_connector_clause",
+              "noteVi": "D (This approach materialized) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sectionId": "s5-reading_8",
+      "questionType": "reading_8",
+      "questionRange": [
+        23,
+        30
+      ],
+      "instruction": "Read the following passage about epigenetics and mark the letter A, B, C or D, or D to indicate the correct answer to each of the questions from 23 to 30.",
+      "passageText": "Epigenetics — the study of heritable phenotype changes not involving DNA sequence\nalterations — has overturned deterministic views of genetic inheritance. Environmental factors like\ndiet, stress, and toxins can activate methyl groups or histone modifications, silencing or expressing\ngenes across generations. Famine survivors’ descendants exhibiting metabolic disorders\nexemplify transgenerational epigenetic inheritance.\n\nClinical applications are revolutionary. Epigenetic biomarkers enable early cancer detection\nwhen tumors are undetectable by conventional imaging. Demethylating agents reactivate tumor-\nsuppressor genes in leukemia, achieving remission where chemotherapy fails. Paradoxically,\nthese therapies risk destabilizing the genome by indiscriminately reversing epigenetic silencing.\n\nMethodological challenges persist. Current sequencing techniques cannot simultaneously\nmap all epigenetic modifications in single cells. Moreover, distinguishing causal epigenetic changes\nfrom correlative ones requires longitudinal studies spanning decades. Machine learning algorithms\nnow predict modification patterns by analyzing chromatin accessibility data, accelerating discovery.\n\nEthical quandaries emerge. Epigenetic editing tools like CRISPR-Cas9 could potentially\n\"reset\" harmful environmental legacies but might inadvertently erase adaptive responses. Legal\nframeworks struggle to classify non-sequence-based inheritance, challenging patent laws and\nbioethics guidelines. As epigenetic therapies near commercialization, equitable access debates\nintensify.\n\n(Adapted from Nature Reviews Genetics)",
+      "passageVi": "Biểu sinh học — lĩnh vực nghiên cứu các thay đôi kiểu hình có thé di truyền mà không liên quan đến sự thay đổi trình tự DNA — đã làm thay đổi quan điểm tất định về di truyền học. Các yếu tố môi trường như chê độ ăn, căng thăng và độc tố có thể kích hoạt các nhóm methyl hoặc các biến đổi histone, làm tắt hoặc kích hoạt gen qua nhiều thế hệ. Con cháu của những người sống sót sau nạn đói mắc các rối loạn chuyển hóa là ví dụ điển hình của sự di truyền biéu sinh qua thé hệ. Các ứng dụng lâm sàng mang tinh cách mạng. Cac chi dau sinh học biéu sinh cho phép phat hiện ung thư sớm khi khối u chưa thé phát hiện bằng các phương pháp chân đoán hình ảnh thông thường. Các chat khử methyl có thê tái kích hoạt các gen ức chế khối u ở bệnh bạch cầu, giúp bệnh thuyên giảm trong những trường hợp hóa trị thất bại. Trớ trêu thay, những liệu pháp này tiềm an nguy cơ làm mất ôn định bộ gen do đảo ngược Các thách thức về phương pháp vẫn ton tại. Cac ky thuật giải trình tự hiện tại không thể đồng thời lập bản do tat cả các biên đôi biêu sinh trong từng tế bào. Hơn nữa, việc phân biệt các thay đôi biêu sinh mang tính nguyên nhân với những thay đôi chỉ mang tính tương quan đòi hỏi các nghiên cứu theo chiêu dọc kéo dài hàng thập kỷ. Hiện nay, các thuật toán học máy dự đoán các mẫu biến đôi bằng cách phân tích dữ liệu về khả năng truy cập chromatin, từ đó đây nhanh quá trình khám phá. Các tinh huông tiên thoái lưỡng nan về dao đức xuất hiện. Các công cụ chỉnh sửa biểu sinh như CRISPR-Cas9 có thé “thiết lập lại” những di sản môi trường có hại nhưng cũng có thé vô tình xóa bỏ các phản ứng thích nghi. Các khuôn khổ pháp lý gặp khó khăn trong việc phân loại sự di truyền không dựa trên trình tự DNA, đặt ra thách thức cho luật bang sáng chê và các hướng dẫn đạo đức sinh học. Khi các liệu pháp biêu sinh tiên gan tới",
+      "questions": [
+        {
+          "num": 23,
+          "stem": "Which best paraphrases the underlined sentence?",
+          "options": [
+            "Metabolic disorders in descendants prove environmental stressors alter DNA sequences heritably.",
+            "Transgenerational epigenetic inheritance is demonstrated when famine survivors’ offspring develop metabolic conditions.",
+            "Descendants inherit metabolic disorders directly from famine survivors through genetic mutations.",
+            "Famine survivors exemplify how metabolic disorders become epigenetic biomarkers."
+          ],
+          "answerIndex": 1,
+          "subSkill": "paraphrase_sentence",
+          "evidenceQuote": "Famine survivors’ descendants exhibiting metabolic disorders exemplify transgenerational epigenetic inheritance.",
+          "explanationVi": "Câu được gạch chân mô tả răng con cháu của những người sống sót sau nạn đói mắc các rối loạn chuyên hóa và đây là ví dụ của “transgenerational epigenetic inheritance” — tức là sự di truyền bội sinh qua nhiều hệ. Đáp án B diễn giải chính xác điều này, nêu rõ mối liên hệ giữa tình trạng sức khỏe của con cháu và cơ chế di truyền bội sinh. Đáp án A và C đều nói về thay đổi hoặc đột biến DNA, trong khi đoạn văn nhắn mạnh rằng không có sự thay đổi trình tự DNA. Đáp án D sai vì metabolic disorders không được đề cập như biomarker trong câu này.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "A lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "C lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 24,
+          "stem": "Which is NOT mentioned as a clinical application?",
+          "options": [
+            "Reactivating tumor-suppressor genes",
+            "Detecting tumors before radiographic visibility",
+            "Replacing chemotherapy entirely",
+            "Using epigenetic biomarkers"
+          ],
+          "answerIndex": 2,
+          "subSkill": "negative_fact",
+          "evidenceQuote": "Clinical applications are revolutionary.",
+          "explanationVi": "H Đoạn 2 nêu ba ứng dụng lâm sang: biomarker giúp phát hiện ung thu sớm, sử dung các thuốc khử methyl dé tái kích hoạt gen ức chế khối u, và khả năng dat lui bệnh khi hóa trị thất bại. Không có chỗ nào nói rằng liệu pháp epigenetic thay thê hoàn toàn hóa trị, do đó C là đáp án đúng cho câu hỏi “không được đề cập”.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Có nhắc trong bài (bị loại vì đề hỏi NOT/EXCEPT)",
+              "noteVi": "A chứa thông tin đã đề cập (tumor, suppressor, genes) nên loại."
+            },
+            {
+              "idx": 1,
+              "tag": "Thông tin xuất hiện trong đoạn văn",
+              "noteVi": "B thuộc nhóm chi tiết có căn cứ trong bài đọc."
+            },
+            {
+              "idx": 3,
+              "tag": "Có nhắc trong bài (bị loại vì đề hỏi NOT/EXCEPT)",
+              "noteVi": "D chứa thông tin đã đề cập (epigenetic, biomarkers) nên loại."
+            }
+          ]
+        },
+        {
+          "num": 25,
+          "stem": "The word indiscriminately in paragraph 2 is closest in meaning to:",
+          "options": [
+            "selectively",
+            "systematically",
+            "haphazardly",
+            "strategically"
+          ],
+          "answerIndex": 2,
+          "subSkill": "closest_meaning",
+          "evidenceQuote": "Paradoxically, these therapies risk destabilizing the genome by indiscriminately reversing epigenetic silencing.",
+          "explanationVi": "Từ “indiscriminately” trong ngữ cảnh “risk destabilizing the genome by indiscriminately reversing epigenetic silencing” mang nghĩa là “một cach bừa bãi, không chon lọc”, trái ngược với cách tiếp cận “selectively”. Trong các lựa chon, “haphazardly” (C) là từ gan nghĩa nhất. Các từ còn lại diễn tả sự có chọn lọc hoặc có hệ thống, không phù hợp.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Trái nghĩa / Lệch sắc thái",
+              "noteVi": "A (selectively) không đồng nghĩa với \"indiscriminately\" trong ngữ cảnh."
+            },
+            {
+              "idx": 1,
+              "tag": "Trái nghĩa / Lệch sắc thái",
+              "noteVi": "B (systematically) không đồng nghĩa với \"indiscriminately\" trong ngữ cảnh."
+            },
+            {
+              "idx": 3,
+              "tag": "Trái nghĩa / Lệch sắc thái",
+              "noteVi": "D (strategically) không đồng nghĩa với \"indiscriminately\" trong ngữ cảnh."
+            }
+          ]
+        },
+        {
+          "num": 26,
+          "stem": "The word quandaries in paragraph 4 is opposite to:",
+          "options": [
+            "solutions",
+            "complexities",
+            "certainties",
+            "innovations"
+          ],
+          "answerIndex": 0,
+          "subSkill": "opposite_meaning",
+          "evidenceQuote": "Ethical quandaries emerge.",
+          "explanationVi": "Từ “quandaries” nghĩa là tình huống khó xử, tiến thoái lưỡng nan. Từ trai nghĩa phù hop nhất trong các lựa chọn là “solutions” (giải pháp), vì giải pháp sẽ cham dứt tình huống khó xử. Các lựa chọn B và C là các từ liên quan đến sự phức tạp hoặc chắc chắn nhưng không phải đôi nghĩa trực tiép; D “innovations” là đôi mới, không đôi nghĩa với khó xử.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Đồng nghĩa / Lệch nghĩa (bẫy ngược đề)",
+              "noteVi": "B (complexities) không trái nghĩa với \"quandaries\" trong ngữ cảnh."
+            },
+            {
+              "idx": 2,
+              "tag": "Đồng nghĩa / Lệch nghĩa (bẫy ngược đề)",
+              "noteVi": "C (certainties) không trái nghĩa với \"quandaries\" trong ngữ cảnh."
+            },
+            {
+              "idx": 3,
+              "tag": "Đồng nghĩa / Lệch nghĩa (bẫy ngược đề)",
+              "noteVi": "D (innovations): sự đổi mới sáng tạo sản phẩm"
+            }
+          ]
+        },
+        {
+          "num": 27,
+          "stem": "What does these refer to in paragraph 2?",
+          "options": [
+            "tumor-suppressor genes",
+            "epigenetic biomarkers",
+            "demethylating agents",
+            "metabolic disorders"
+          ],
+          "answerIndex": 2,
+          "subSkill": "reference",
+          "evidenceQuote": "Demethylating agents reactivate tumor- suppressor genes in leukemia, achieving remission where chemotherapy fails.",
+          "explanationVi": "“these therapies” trong câu “Paradoxically, these therapies risk destabilizing the genome...” rõ rang đề cập den các “demethylating agents” đã được nhac ngay trước đó trong cùng đoạn, vì đây là loại thuoc có tác dụng tái kích hoạt gen ức chê khôi u nhưng cũng tiêm ân nguy cơ gây mât ôn định bộ gen. Các lựa chọn khác (gen ức chê khôi u, biomarker, rối loạn chuyên hóa) không hợp ngữ cảnh.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "A lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 1,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "B lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 28,
+          "stem": "Which is TRUE about epigenetic research?",
+          "options": [
+            "Longitudinal studies efficiently distinguish causal epigenetic modifications.",
+            "CRISPR-Cas$9 tools can currently reset environmental legacies safely.",
+            "Machine learning accelerates mapping of epigenetic modifications.",
+            "Single-cell epigenetic sequencing is comprehensively achievable."
+          ],
+          "answerIndex": 2,
+          "subSkill": "detail_comprehension",
+          "evidenceQuote": "Current sequencing techniques cannot simultaneously map all epigenetic modifications in single cells.",
+          "explanationVi": "Mau chốt nam 6 đoạn 3: “Machine learning algorithms now predict modification patterns by analyzing chromatin accessibility data, accelerating discovery.” Y nay cho thay machine learning không chỉ phân tích dữ liệu mà còn dự đoán các “mẫu biến đổi” (pattern) > nhờ đó đây nhanh việc suy ra/bản đồ hoá (mapping/inference) các biến đổi biểu sinh. Trong nghiên cứu biểu sinh hiện đại, “predict modification patterns” từ dữ liệu độ truy cập chromatin (ATAC-seq, DNase-seq,...) là một cách gián tiếp nhưng hợp lệ để “map” các biến đổi ở quy mô lớn hơn, khi kỹ thuật đo trực tiếp còn hạn chế. Vì vay, phát biểu “Machine learning accelerates mapping of epigenetic modifications.” là đúng về mặt chức năng: ML tăng tốc quá trình lập bản đồ hoặc suy luận bản đồ.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "A lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 1,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "B lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 29,
+          "stem": "In which paragraph are technological limitations discussed?",
+          "options": [
+            "Paragraph 1",
+            "Paragraph 2",
+            "Paragraph 3",
+            "Paragraph 4"
+          ],
+          "answerIndex": 2,
+          "subSkill": "detail_comprehension",
+          "evidenceQuote": "Epigenetics — the study of heritable phenotype changes not involving DNA sequence alterations — has overturned deterministic views of genetic inheritance.",
+          "explanationVi": "Câu hỏi hỏi đoạn nao bàn về han chế công nghệ. Đoạn 3 mở đầu bằng “Methodological challenges persist.” và nêu cụ thể một hạn chế công nghệ/ kỹ thuật đo: “Current sequencing techniques cannot simultaneously map all epigenetic modifications in single cells.” Sau đó tiếp tục một han chế phương pháp luận: cần nghiên cứu doc kéo dai nhiều thập kỷ để phân biệt nhân-quả với tương quan. Như vậy, đoạn 3 là nơi tác giả tập trung nói về giới hạn kỹ thuật lẫn phương pháp, đặc biệt là bất khả thi hiện tại của việc lập bản đồ đồng thời mọi biến đổi biểu sinh ở mức don bào. Các đoạn 1-2 thiên về khái niệm và ứng dụng lâm sàng; đoạn 4 bàn về đạo đức và pháp lý, không phải hạn chế công nghệ.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "A đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 1,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "B đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 3,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "D đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            }
+          ]
+        },
+        {
+          "num": 30,
+          "stem": "Where does the author address ethical implications?",
+          "options": [
+            "Paragraph 1",
+            "Paragraph 2",
+            "Paragraph 3",
+            "Paragraph 4"
+          ],
+          "answerIndex": 3,
+          "subSkill": "detail_comprehension",
+          "evidenceQuote": "Ethical quandaries emerge.",
+          "explanationVi": "§ Câu hỏi hỏi đoạn nào về hệ quả đạo đức. Ngay đầu đoạn 4: “Ethical quandaries emerge.” rồi liệt kê các băn khoăn: chỉnh sửa biểu sinh bằng CRISPR-Cas9 có thể “reset” di sản môi trường nhưng có nguy cơ xoá nhầm các đáp ứng thích nghỉ; khung pháp lý lúng túng với di truyền “không dựa trên trình tự DNA”, gây thách thức cho luật bằng sáng chê và hướng dẫn đạo đức; cuối đoạn còn nhấn mạnh vấn đề công băng tiếp cận khi liệu pháp tiền gần thương mại hóa. Đây là các chủ đề đạo đức-pháp lý điển hình, nên đáp án phải là đoạn 4. Các đoạn trước lần lượt nói về định nghĩa/khái quát (đoạn 1), ứng dụng lâm sàng và rủi ro sinh học (đoạn 2), hạn chế kỹ thuật/phương pháp (đoạn 3), không trực tiếp xử lý khía cạnh đạo đức.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "A đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 1,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "B đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 2,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "C đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sectionId": "s6-reading_10",
+      "questionType": "reading_10",
+      "questionRange": [
+        31,
+        40
+      ],
+      "instruction": "Read the following passage about dark matter cosmology and mark the letter A, B, C or D, or D to indicate the correct answer to each of the questions from 31 to 40.",
+      "passageText": "[I] Dark matter - the invisible substance governing cosmic structure formation — comprises\n85% of the universe's mass, yet defies direct detection. [II] Its gravitational effects are irrefutable:\ngalaxies rotate faster than visible mass allows, and light bends around cosmic voids. [III] Weakly\nInteracting Massive Particles (WIMPs) remain the favored theoretical candidate, despite decades\nof null detection experiments. [IV]\n\nAlternative theories proliferate. Modified Newtonian Dynamics (MoND) proposes adjusted\ngravitational laws but fails to explain cluster collisions like the Bullet Cluster. Axion-like particles,\ndetectable via quantum interference in strong magnetic fields, gained traction when XENON1T\nreported anomalous electronic recoils. Simultaneously, primordial black holes formed in the early\nuniverse reemerged as contenders after LIGO detected unexpected merger events.\n\nCosmological simulations face computational hurdles. Modeling dark matter halos requires\nsolving n-body problems with 10% particles - a task demanding exascale computing. Machine\nlearning now approximates small-scale structure formation using neural networks trained on\nhydrodynamical simulations. Still, the \"cuspy halo\" problem persists: simulated halos exhibit density\nspikes absent in observed galaxies.\n\nPhilosophical implications are profound. If dark matter is undetectable, does it signify\nepistemological limits? String theory posits dark matter exists in folded Calabi-Yau\ndimensions, inaccessible to current instruments. Others argue it reflects incomplete quantum\ngravity frameworks. Future gravitational-wave observatories could distinguish between particle-\nbased and geometric dark matter paradigms.\n\n(Adapted from Annual Review of Astronomy and Astrophysics)",
+      "passageVi": "Vật chat tôi — loại vat chat vô hình chi phôi quá trình hình thành câu trúc vũ trụ — chiêm 85% khôi lượng của vũ trụ, nhưng lại chống lại mọi nỗ lực phát hiện trực tiếp. Các hiệu ứng hấp dẫn của nó là không thé bác bỏ: các thiên hà quay nhanh hơn so với những gì khôi lượng nhìn thây cho phép, và ánh sáng bị bẻ cong xung quanh các khoảng trong vũ trụ. Các hạt nặng tương tác yếu (WIMPs) vẫn là ứng viên lý thuyết được ưa chuộng nhất, mặc dù đã có hàng thập kỷ thử nghiệm nhưng không phát hiện được. Thế bề tắc nay thúc day những diễn giải cấp tiến về vật lý nền tảng. Các ly thuyết thay thê ngày càng nở rộ. Động lực học Newton sửa đôi (MoND) đê xuât điều chỉnh các định luật hap dẫn nhưng lại không thé Giải thích các vụ và chạm cụm thiên hà như Bullet Cluster. Các hạt giông axion, có thê phát hiện thông qua giao thoa lượng tử trong từ trường mạnh, đã nhận được sự quan tâm khi XENONIT báo cáo các phản hồi điện tử bất thường. Đồng thời, các lỗ đen nguyên thủy hình thành từ vũ trụ sơ khai đã quay trở lại như một ứng viên tiềm năng sau khi LIGO phát hiện những vụ hợp nhât bât ngờ. Cac mô phỏng vũ tru học dang đôi mặt với những rào cản tính toán. Việc mô hình hóa các quang vật chất tối đòi hỏi giải các bài toán n-body với 10? hạt - một nhiệm vụ cần đến sức mạnh tính toán ở cấp độ exascale. Hiện nay, học máy được sử dụng để ước lượng quá trình hình thành cấu trúc quy mô nhỏ bằng các mạng nơ-ron được huấn luyện trên các mô phỏng thủy động lực học. Tuy vậy, vấn đề “quang nhọn” vẫn tồn tại: các mô phỏng cho thấy quảng vật chất tối có đỉnh mật độ Những hệ quả triệt học là rât sâu sắc. Nêu vật chât tối không thé phát hiện, liệu điều đó có đồng nghĩa với những giới han của nhận thức luận? Lý thuyết dây cho rằng vật chất tối tồn tại trong các chiều Calabi-Yau bị gấp lại, vốn không thé tiếp cận rằng điều này phan ánh sự chưa hoàn thiện của các khuôn khổ hap dẫn lượng tử. Các dai quan sát sóng hấp dẫn trong tương lai có thể phân biệt giữa các mô hình vật chất tối dựa trên hạt và dựa trên",
+      "questions": [
+        {
+          "num": 31,
+          "stem": "Where does this sentence belong?\nThis impasse fuels radical reinterpretations of fundamental physics.",
+          "options": [
+            "[I]",
+            "[II]",
+            "[III]",
+            "[IV]"
+          ],
+          "answerIndex": 3,
+          "subSkill": "sentence_insertion",
+          "evidenceQuote": "[IV] Alternative theories proliferate.",
+          "explanationVi": "Câu chèn “This impasse fuels radical reinterpretations of fundamental physics.” nói về “thé bế tắc” hiện tại dang kích thích những diễn giải cấp tiến. “Bề tắc” ở đây chính là tình huống ở đoạn [II]: WIMPs vẫn là ứng viên ưa chuộng dù “decades of null detection experiments” (nhiêu thập ky không phát hiện trực tiép). Dat câu này ngay sau [III], tại vị trí [IV], sẽ tạo cầu nói hoàn hảo dẫn sang đoạn 2, nơi các “Alternative theories proliferate” (các lý thuyết thay thé nở rộ). Nếu đặt ở [I] hay [II] thì chưa có “bế tắc” cụ thé dé quy chiêu; còn đặt ở [III] mà không tách thành câu chuyên đoạn sẽ kém tự nhiên. Vì vậy [IV] là vị trí hợp logic nhất.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "A đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 1,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "B đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 2,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "C đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            }
+          ]
+        },
+        {
+          "num": 32,
+          "stem": "According to paragraph 2, which is NOT evidence supporting alternative theories?",
+          "options": [
+            "XENON1T's anomalous recoils",
+            "LIGO's detection of merger events",
+            "The Bullet Cluster observations",
+            "Galactic rotation curves"
+          ],
+          "answerIndex": 2,
+          "subSkill": "detail_comprehension",
+          "evidenceQuote": "85% of the universe's mass, yet defies direct detection.",
+          "explanationVi": "Đoạn 2 nêu ba bằng chứng ủng hộ các lý thuyết thay thé: XENONIT báo cáo “anomalous electronic recoils” khiến axion-like particles “gained traction”, và LIGO phát hiện “unexpected merger events” khién primordial black holes “reemerged as contenders”. Riêng “the Bullet Cluster” được nhac như một bài toán MoND “fails to explain”, tức là nó làm suy yếu MoND chứ không phải bằng chứng ủng hộ các mô hình thay thé; do đó không thé xem là “evidence supporting alternative theories”. “Galactic rotation curves” không được nhắc trong đoạn này. Trong các lựa chọn, phương án không ủng hộ là “The Bullet Cluster observations”.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "A lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 1,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "B lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "D đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            }
+          ]
+        },
+        {
+          "num": 33,
+          "stem": "Which best summarizes paragraph 3?",
+          "options": [
+            "Machine learning solves computational limitations but introduces new observational discrepancies.",
+            "Exascale computing has successfully simulated dark matter halos without density anomalies.",
+            "Neural networks replace cosmological simulations by directly observing dark matter halos.",
+            "The \"cuspy halo\" problem proves dark matter simulations are scientifically worthless."
+          ],
+          "answerIndex": 0,
+          "subSkill": "main_idea_summary",
+          "evidenceQuote": "Interacting Massive Particles (WIMPs) remain the favored theoretical candidate, despite decades of null detection experiments.",
+          "explanationVi": "Đoạn 3 triển khai hai cực trị nhiệt: “Hyperthermia compromises pivotal enzymes... disrupt chloroplast architecture...” và “protracted hypothermic periods inhibit enzymatic catalysis...”, rồi kết luận “These thermal disruptions precipitate cascading ramifications...”. Tóm lược phù hợp nhất là B: cả tăng nhiệt và hạ nhiệt đều phá vỡ qua trình quang hợp (enzym, lục lạp), theo hệ quả dây chuyền trong hệ sinh thái. A và D sai vì hạ thấp mức độ tác động; C sai vì nói NN “thay thế” mô phỏng bằng “quan sát trực tiếp” mà đoạn văn không nói.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "B lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "C lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 34,
+          "stem": "The word profound in paragraph 4 is closest in meaning to:",
+          "options": [
+            "superficial",
+            "theoretical",
+            "deep-seated",
+            "controversial"
+          ],
+          "answerIndex": 2,
+          "subSkill": "closest_meaning",
+          "evidenceQuote": "Philosophical implications are profound.",
+          "explanationVi": "Từ “profound” trong ngữ cảnh “Philosophical implications are profound” mang nghĩa “sâu sắc, ăn rễ sâu”, không phải “bề mặt” hay chỉ là “gây tranh cãi”. “Deep-seated” là từ gần nghĩa nhất, nhấn mạnh chiều sâu và tầm ảnh hưởng lớn của các hệ quả triết học khi đối mặt với giới hạn nhận thức luận.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Trái nghĩa / Lệch sắc thái",
+              "noteVi": "A (superficial) không đồng nghĩa với \"profound\" trong ngữ cảnh."
+            },
+            {
+              "idx": 1,
+              "tag": "Trái nghĩa / Lệch sắc thái",
+              "noteVi": "B (theoretical) không đồng nghĩa với \"profound\" trong ngữ cảnh."
+            },
+            {
+              "idx": 3,
+              "tag": "Trái nghĩa / Lệch sắc thái",
+              "noteVi": "D (controversial) không đồng nghĩa với \"profound\" trong ngữ cảnh."
+            }
+          ]
+        },
+        {
+          "num": 35,
+          "stem": "The word paradigms in paragraph 4 is opposite to:",
+          "options": [
+            "anomalies",
+            "standards",
+            "exceptions",
+            "orthodoxies"
+          ],
+          "answerIndex": 0,
+          "subSkill": "opposite_meaning",
+          "evidenceQuote": "Future gravitational-wave observatories could distinguish between particle- based and geometric dark matter paradigms.",
+          "explanationVi": "“Paradigms” là các mô hình/khung lý thuyết chi phối cách hiểu của cộng đồng khoa học. Từ trái nghĩa phù hợp nhất trong bối cảnh khoa học là “anomalies” — những hiện tượng lệch chuân thách thức hoặc làm lung lay mô hình hiện hành. “Standards” và “orthodoxies” lại gần nghĩa với “paradigms”, còn “exceptions” không diễn đạt đúng sắc thái phương pháp luận trong khoa học như “anomalies”. 10",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Đồng nghĩa / Lệch nghĩa (bẫy ngược đề)",
+              "noteVi": "B (standards): tiêu chuẩn chất lượng quốc tế"
+            },
+            {
+              "idx": 2,
+              "tag": "Đồng nghĩa / Lệch nghĩa (bẫy ngược đề)",
+              "noteVi": "C (exceptions) không trái nghĩa với \"paradigms\" trong ngữ cảnh."
+            },
+            {
+              "idx": 3,
+              "tag": "Đồng nghĩa / Lệch nghĩa (bẫy ngược đề)",
+              "noteVi": "D (orthodoxies) không trái nghĩa với \"paradigms\" trong ngữ cảnh."
+            }
+          ]
+        },
+        {
+          "num": 36,
+          "stem": "Which best paraphrases the sentence in paragraph 4?",
+          "options": [
+            "Current instruments cannot access Calabi-Yau dimensions where string theory locates dark matter.",
+            "Folded dimensions in string theory make dark matter detection impossible across all paradigms.",
+            "Calabi-Yau dimensions are posited by string theory as future-accessible dark matter repositories.",
+            "Dark matter's inaccessibility disproves string theory's Calabi-Yau dimension framework."
+          ],
+          "answerIndex": 0,
+          "subSkill": "paraphrase_sentence",
+          "evidenceQuote": "Alternative theories proliferate.",
+          "explanationVi": "Câu gốc nói: “String theory posits dark matter exists in folded Calabi-Yau dimensions, inaccessible to current instruments.” Paraphrase đúng phải giữ đủ hai ý: lý thuyết day đặt vật chất tối trong các chiều Calabi-Yau “gap lại” và hiện “khéng thé tiếp cận bằng thiết bị hiện có”. Phương án A diễn đạt trọn vẹn hai ý này. B khái quát quá mức và thêm mệnh dé “across all paradigms”; C lai nói “tương lai có thê tiếp cận”, trái nội dung “inaccessible to current instruments”; D suy diễn sai khi nói điều này “bác bỏ” khung Calabi-Yau.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Bẫy tuyệt đối hóa (Extreme)",
+              "noteVi": "B dùng từ khẳng định tuyệt đối (only/always/never/all...) vượt mức đoạn văn."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "C lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 37,
+          "stem": "The word irrefutable in paragraph 1 mostly means:",
+          "options": [
+            "controversial",
+            "unprovable",
+            "indisputable",
+            "theoretical"
+          ],
+          "answerIndex": 2,
+          "subSkill": "detail_comprehension",
+          "evidenceQuote": "[II] Its gravitational effects are irrefutable: galaxies rotate faster than visible mass allows, and light bends around cosmic voids.",
+          "explanationVi": "“Irrefutable” trong câu “Its gravitational effects are irrefutable” nghĩa là “không thể bác bỏ”, “không thể tranh cãi”. Trong các lựa chọn, “indisputable” là đồng nghĩa trực tiếp và chính xác nhất. “Controversial” và “theoretical” không đồng nghĩa; “unprovable” trái nghĩa.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "A đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 1,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "B đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 3,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "D đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            }
+          ]
+        },
+        {
+          "num": 38,
+          "stem": "Which is TRUE about dark matter research?",
+          "options": [
+            "WIMPs have been confirmed through direct detection experiments.",
+            "MOND theory fully explains gravitational lensing in the Bullet Cluster.",
+            "Primordial black holes gained support from gravitational-wave data.",
+            "Exascale computing has resolved the \"cuspy halo\" discrepancy."
+          ],
+          "answerIndex": 2,
+          "subSkill": "detail_comprehension",
+          "evidenceQuote": "Future gravitational-wave observatories could distinguish between particle- based and geometric dark matter paradigms.",
+          "explanationVi": "Đoạn 2 viết “primordial black holes ... reemerged as contenders after LIGO detected unexpected merger events”, tức là dữ liệu sóng hap dẫn đã khiến PBH trở lại như một ứng viên dang cân nhac. Vì vậy C là phát biêu đúng. A sai vì WIMPs chưa hê được “confirmed through direct detection”; B sai vi MoND “fails to explain” Bullet Cluster; D sai vi “cuspy halo problem persists”, nén chua “resolved”.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "A lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 1,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "B lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 39,
+          "stem": "What can be inferred about dark matter detection?",
+          "options": [
+            "Gravitational-wave astronomy will likely provide definitive answers within a decade.",
+            "Its elusiveness may stem from limitations in current theoretical frameworks.",
+            "Particle-based approaches are being abandoned in favor of MOND alternatives.",
+            "Calabi-Yau dimensions will become experimentally accessible soon."
+          ],
+          "answerIndex": 1,
+          "subSkill": "inference",
+          "evidenceQuote": "[I] Dark matter - the invisible substance governing cosmic structure formation — comprises 85% of the universe's mass, yet defies direct detection.",
+          "explanationVi": "Từ đoạn 4: “If dark matter is undetectable, does it signify epistemological limits?” cùng các gợi ý về “incomplete quantum gravity frameworks” cho thay sự “khó năm bat” của vật chat tôi có thê bat nguôn từ giới han của chính các khung lý thuyêt hiện hành, chứ không chỉ do công nghệ đo. Do đó suy luận hợp lý là phương án B. A và D đều đoán định thời gian/kha năng mà văn bản không khang định; C sai vì văn bản không nói “từ bo” hướng hạt đề theo MoND.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "A lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "C lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 40,
+          "stem": "Which best summarizes the passage?",
+          "options": [
+            "Dark matter dominates the universe’s mass but evades detection, driving diverse theoretical models, computational innovations, and philosophical debates about scientific limits.",
+            "WIMPs remain the leading dark matter candidate despite competition from axions and primordial black holes, with computational challenges hindering resolution.",
+            "Philosophical questions about epistemology dominate dark matter research after repeated experimental failures to detect WIMPs or axions.",
+            "Advanced simulations and machine learning have resolved the \"cuspy halo\" problem, validating dark matter’s particle-based nature. soaeno"
+          ],
+          "answerIndex": 0,
+          "subSkill": "main_idea_summary",
+          "evidenceQuote": "[I] Dark matter - the invisible substance governing cosmic structure formation — comprises 85% of the universe's mass, yet defies direct detection.",
+          "explanationVi": "Toàn bài mở đầu bằng thực tế “dominates mass but defies detection”, sau đó trình bày hàng loạt mô hình lý thuyết (WIMPs, MoND, axions, PBH), khó khăn tính toán và sự hỗ trợ của ML, rồi kết bằng những câu hỏi triết học về “epistemological limits”. Phương án A bao quát đầy đủ bốn trục: vai trò vũ trụ học, khó phát hiện, đa dạng mô hình, tiến bộ tính toán, và hệ quả triết học. B quá thu hẹp vào WIMPs và vấn đề tính toán; C phóng đại vai trò triết học; D khẳng định sai rằng vấn đề “cuspy halo” đã được giải quyết.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "B lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "C lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

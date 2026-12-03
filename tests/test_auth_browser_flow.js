@@ -111,6 +111,9 @@ const delay = ms => new Promise(resolve => setTimeout(resolve, ms));
         if (String(input).includes('/api/user/friends')) window.__friendsFetchCalls++;
         return originalFetch(input, init);
       };
+      if (!window.PvPArenaClient && window.DocumentToolkit && typeof window.DocumentToolkit.ensurePvpArena === 'function') {
+        await window.DocumentToolkit.ensurePvpArena();
+      }
       await window.PvPArenaClient.loadFriendsList();
       return window.__friendsFetchCalls;
     });
@@ -227,6 +230,9 @@ const delay = ms => new Promise(resolve => setTimeout(resolve, ms));
         }
         return originalFetch(input, init);
       };
+      if (!window.PvPArenaClient && window.DocumentToolkit && typeof window.DocumentToolkit.ensurePvpArena === 'function') {
+        await window.DocumentToolkit.ensurePvpArena();
+      }
       await window.PvPArenaClient.loadFriendsList();
       window.fetch = originalFetch;
       return { calls, status, currentUserPresent: !!(user && user.id) };

@@ -96,16 +96,126 @@
         'negative-inversion': 'Đảo ngữ Phủ định (Never, Seldom, Hardly)',
         'concession-purpose-clauses': 'Mệnh đề Nhượng bộ & Mục đích nâng cao',
         'reported-speech-variants': 'Câu gián tiếp & Động từ tường thuật biến đổi',
-        'linking-verbs': 'Động từ nối (Linking Verbs + Adjective)'
+        'linking-verbs': 'Động từ nối (Linking Verbs + Adjective)',
+        'spelling-pronunciation-endings': 'Quy tắc thêm đuôi -s/-es/-ed/-ing & Phát âm đuôi',
+        'word-formations-and-forms': 'Cấu tạo từ & Hình thức của Từ (Word Forms)',
+        'phrasal-verbs': 'Cụm động từ thiết yếu (Phrasal Verbs)',
+        'wish-if-only-would-rather': 'Câu ước (Wish / If only) & Cấu trúc Would rather'
     };
 
+    const CONTRACTION_PAIRS = [
+        [/\bdon['’]t\b/g, 'do not'],
+        [/\bdoesn['’]t\b/g, 'does not'],
+        [/\bdidn['’]t\b/g, 'did not'],
+        [/\bisn['’]t\b/g, 'is not'],
+        [/\baren['’]t\b/g, 'are not'],
+        [/\bwasn['’]t\b/g, 'was not'],
+        [/\bweren['’]t\b/g, 'were not'],
+        [/\bhaven['’]t\b/g, 'have not'],
+        [/\bhasn['’]t\b/g, 'has not'],
+        [/\bhadn['’]t\b/g, 'had not'],
+        [/\bwon['’]t\b/g, 'will not'],
+        [/\bwouldn['’]t\b/g, 'would not'],
+        [/\bcan['’]t\b/g, 'cannot'],
+        [/\bcannot\b/g, 'can not'],
+        [/\bcouldn['’]t\b/g, 'could not'],
+        [/\bshouldn['’]t\b/g, 'should not'],
+        [/\bmustn['’]t\b/g, 'must not'],
+        [/\bneedn['’]t\b/g, 'need not'],
+        [/\bi['’]m\b/g, 'i am'],
+        [/\byou['’]re\b/g, 'you are'],
+        [/\bwe['’]re\b/g, 'we are'],
+        [/\bthey['’]re\b/g, 'they are'],
+        [/\bhe['’]s\b/g, 'he is'],
+        [/\bshe['’]s\b/g, 'she is'],
+        [/\bit['’]s\b/g, 'it is'],
+        [/\bi['’]ve\b/g, 'i have'],
+        [/\byou['’]ve\b/g, 'you have'],
+        [/\bwe['’]ve\b/g, 'we have'],
+        [/\bthey['’]ve\b/g, 'they have'],
+        [/\bi['’]ll\b/g, 'i will'],
+        [/\bhe['’]ll\b/g, 'he will'],
+        [/\bshe['’]ll\b/g, 'she will'],
+        [/\bthey['’]ll\b/g, 'they will'],
+        [/\bwe['’]ll\b/g, 'we will']
+    ];
+
+    function normalizeFillAnswer(raw) {
+        let s = String(raw || '')
+            .replace(/[’‘]/g, "'")
+            .trim()
+            .toLowerCase();
+        if (!s) return '';
+        if (['×', 'x', 'none', 'no', '-', '0', 'empty', 'no preposition'].includes(s)) {
+            return '×';
+        }
+        s = s
+            .replace(/\s*[,/;]\s*/g, ' / ')
+            .replace(/[.?!]+$/g, '')
+            .replace(/\s+/g, ' ')
+            .trim();
+        CONTRACTION_PAIRS.forEach(([re, full]) => {
+            s = s.replace(re, full);
+        });
+        return s.replace(/\bcan not\b/g, 'cannot').replace(/\s+/g, ' ').trim();
+    }
+
+    function isFillBlankCorrect(userInput, acceptedAnswers = []) {
+        const normUser = normalizeFillAnswer(userInput);
+        if (!normUser) return false;
+        const normUserSpace = normUser.replace(/\s*\/\s*/g, ' ');
+        return (Array.isArray(acceptedAnswers) ? acceptedAnswers : [acceptedAnswers]).some(ans => {
+            const normAns = normalizeFillAnswer(ans);
+            if (!normAns) return false;
+            return normUser === normAns || normUserSpace === normAns.replace(/\s*\/\s*/g, ' ');
+        });
+    }
+
+    function escHtml(str) {
+        return String(str ?? '')
+            .replace(/&/g, '&amp;')
+            .replace(/</g, '&lt;')
+            .replace(/>/g, '&gt;')
+            .replace(/"/g, '&quot;');
+    }
+
+    const _topicCountCache = new Map();
+
+    const TIER_META = {
+        1: { id: 1, label: 'Bậc 1 · Căn bản đời sống', shortLabel: '1. Căn bản', badgeClass: 'bg-emerald-50 text-emerald-800 border-emerald-200 dark:bg-emerald-950/40 dark:text-emerald-300 dark:border-emerald-800' },
+        2: { id: 2, label: 'Bậc 2 · Ngoại lệ & Dễ bẫy', shortLabel: '2. Ngoại lệ', badgeClass: 'bg-amber-50 text-amber-800 border-amber-200 dark:bg-amber-950/40 dark:text-amber-300 dark:border-amber-800' },
+        3: { id: 3, label: 'Bậc 3 · Thực chiến TOEIC', shortLabel: '3. Thực chiến', badgeClass: 'bg-indigo-50 text-indigo-800 border-indigo-200 dark:bg-indigo-950/40 dark:text-indigo-300 dark:border-indigo-800' }
+    };
+
+    function classifyQuestionTier(item) {
+        if (item && (item.rawTier === 1 || item.rawTier === 2 || item.rawTier === 3)) {
+            return item.rawTier;
+        }
+        const qText = String((item && item.questionText) || '').trim();
+        const expText = String((item && item.explanation) || '').trim();
+        const combined = `${qText} ${expText}`;
+
+        const isCorporateToeic = /\b(mr\.|ms\.|mrs\.|inc\.|corp\.|ltd\.|manager|director|executive|ceo|quarterly|revenue|audit|auditor|compliance|contract|invoice|proposal|procurement|applicant|department|committee|policy|budget|warranty|supervisor|symposium|conference|corporate|enterprise|dividend|shipment|shipping|vendor|personnel|headquarters|merger|client|customer|customers|employee|employees|staff|facility|facilities|marketing|campaign|survey|platform|courier|reception|resignation|inspection|inventory|productivity|submission|deadline|presentation|representative|itinerary|reimbursement|accommodation|maintenance|technician|technicians|attendee|summit|interviewer|candidate|salary|board of directors|project|researcher|company|firm|factory|firm's|logistics|catering|council|foundation|optical|inquiries|software|beta users|installation|consulting|medical device|agency|distribution|confidential|preliminary|trial|structural|modifications|technical delays|identification card|cost-effective|merchandise|commercial|raw material|engineering team|mentorship|initiative|keynote|turbine|parcels|dispatched|server room|cooling|chemical laboratory|asbestos|library branch|mba|premium line|sales|manufactured)\b/i.test(qText)
+            || qText.split(/\s+/).filter(Boolean).length >= 17;
+        if (isCorporateToeic) return 3;
+
+        const isExceptionOrTrap = Boolean(item && item.isZeroTarget)
+            || /\b(bẫy|ngoại lệ|tuyệt đối không|cấm dùng|không dùng với|stative verb|be used to|would rather|it is (high|about) time|had better|bare[- ]infinitive|đảo ngữ|hardly\s+had|under no circumstances|never\s+(have|has|had|did)|seldom\s+(do|does|did|have)|neither\b.*\bnor|either\b.*\bor|the number of|a number of|along with|together with|mixed conditional|hỗn hợp|giả định|subjunctive|nội động từ|không có bị động|âm "h" câm)\b/i.test(combined);
+        if (isExceptionOrTrap) return 2;
+
+        return 1;
+    }
+
     /**
-     * Nạp danh sách câu hỏi THẬT từ topic + window.grammarQuizBank (cắt bỏ vòng lặp sinh chữ giả)
+     * Nạp danh sách câu hỏi THẬT từ topic + window.grammarQuizBank (hỗ trợ cả trắc nghiệm & tự điền fill_blank)
+     * và sắp xếp theo lộ trình 3 bậc: Căn bản đời sống -> Ngoại lệ & Dễ bẫy -> Thực chiến TOEIC.
      */
     function buildTopicQuestions(topic) {
         if (!topic) return [];
         const baseQuestions = (topic.questions || []).map((q, idx) => ({
             id: q.id || (idx + 1),
+            rawTier: q.tier,
+            isZeroTarget: false,
             part: q.part || 5,
             instruction: q.instruction || (topic.targetTags ? topic.targetTags.join(' · ') + ' Practice' : 'CHỌN ĐÁP ÁN ĐÚNG ĐỂ HOÀN THÀNH CÂU'),
             questionText: q.questionText || q.question || '',
@@ -141,6 +251,46 @@
             const qText = String(raw.q || '').trim();
             if (!qText || seenTexts.has(qText.toLowerCase())) return;
             seenTexts.add(qText.toLowerCase());
+
+            if (raw.type === 'fill_blank') {
+                const rawAcc = Array.isArray(raw.acceptedAnswers) && raw.acceptedAnswers.length
+                    ? raw.acceptedAnswers
+                    : [String(raw.ans || '').trim()];
+                const primaryAns = String(raw.ans || rawAcc[0] || '').trim();
+                const isZeroTarget = rawAcc.some(a => ['×', 'x', 'none'].includes(String(a).trim().toLowerCase()));
+                const id = baseQuestions.length + 1;
+                baseQuestions.push({
+                    id,
+                    rawTier: raw.tier,
+                    isZeroTarget,
+                    type: 'fill_blank',
+                    part: raw.part || 5,
+                    instruction: raw.instruction || `TỰ ĐIỀN / CHIA TỪ: ${(topic.title || 'NGỮ PHÁP').toUpperCase()}`,
+                    questionText: qText,
+                    translationVi: raw.translation_vi || '',
+                    acceptedAnswers: rawAcc,
+                    allowCross: isZeroTarget || ['articles-a-an-the', 'prepositions-time-place'].includes(topic.slug),
+                    hintText: raw.hint || primaryAns.split(/\s*\/\s*/).map(p => p.trim() === '×' ? '×' : (p.trim().charAt(0) + '___')).join(' / '),
+                    options: [],
+                    correctAnswer: primaryAns,
+                    explanation: raw.explain || '',
+                    reasoning: {
+                        step1_slotAnalysis: raw.explain || `Xác định cấu trúc hoặc dạng từ cần điền cho "${topic.title}".`,
+                        step2_tenseAnalysis: {
+                            text: 'Kiểm tra dấu hiệu thì, chủ ngữ hoặc ngoại lệ ngữ pháp tiếng Anh.',
+                            eliminatedKeys: []
+                        },
+                        step3_subjectVerbAgreement: {
+                            text: `Chốt đáp án chuẩn: ${primaryAns}.`,
+                            eliminatedKeys: []
+                        },
+                        finalConclusion: raw.explain || `Đáp án chuẩn: ${primaryAns}.`
+                    },
+                    recapNote: topic.goldenRule ? topic.goldenRule.note : topic.description
+                });
+                return;
+            }
+
             const numAns = (typeof raw.ans === 'number' && raw.ans >= 0 && raw.ans <= 3) ? ['A', 'B', 'C', 'D'][raw.ans] : null;
             const ansMatch = !numAns ? String(raw.ans ?? '').trim().match(/^([A-D])\b/i) : null;
             const ansKey = numAns || (ansMatch ? ansMatch[1].toUpperCase() : 'A');
@@ -158,6 +308,8 @@
             const id = baseQuestions.length + 1;
             baseQuestions.push({
                 id,
+                rawTier: raw.tier,
+                isZeroTarget: false,
                 part: 5,
                 instruction: `CHUYÊN ĐỀ: ${(topic.title || 'NGỮ PHÁP').toUpperCase()}`,
                 questionText: qText,
@@ -181,6 +333,20 @@
             });
         });
 
+        baseQuestions.forEach((item, idx) => {
+            const tier = classifyQuestionTier(item);
+            item._origIdx = idx;
+            item.tier = tier;
+            item.tierMeta = TIER_META[tier] || TIER_META[1];
+        });
+        baseQuestions.sort((a, b) => {
+            if (a.tier !== b.tier) return a.tier - b.tier;
+            const aFill = a.type === 'fill_blank' ? 0 : 1;
+            const bFill = b.type === 'fill_blank' ? 0 : 1;
+            if (aFill !== bFill) return aFill - bFill;
+            return a._origIdx - b._origIdx;
+        });
+
         return baseQuestions;
     }
 
@@ -190,9 +356,15 @@
     const GrammarEngine = {
         activeSlug: null,
         topic: null,
+        allQuestions: [],
         questions: [],
+        practiceTypeFilter: 'all',
+        difficultyFilter: 'all',
         currentQuestionIndex: 0,
         selectedOption: null,
+        fillUserAnswer: '',
+        fillHintShown: false,
+        lastAnswerCorrect: false,
         isAnswered: false,
         isBilingual: false,
         instantExplainEnabled: true,
@@ -246,26 +418,103 @@
             });
         },
 
+        _getBookmarksStorageKey() {
+            if (window.ScopedStorage && typeof window.ScopedStorage.getKey === 'function') {
+                return window.ScopedStorage.getKey('grammar_saved_bookmarks');
+            }
+            const rawId = (window.currentUserAccount && window.currentUserAccount.id) ? window.currentUserAccount.id : 'guest';
+            return `grammar_saved_bookmarks_${String(rawId).replace(/[^a-zA-Z0-9_-]/g, '_')}`;
+        },
+
         loadGlobalBookmarks() {
+            this.savedBookmarks = { topics: [], questions: [], formulas: [] };
             try {
-                const b = localStorage.getItem('grammar_saved_bookmarks');
+                const b = localStorage.getItem(this._getBookmarksStorageKey());
                 if (b) {
                     const parsed = JSON.parse(b);
-                    if (parsed.topics) this.savedBookmarks.topics = parsed.topics;
-                    if (parsed.questions) this.savedBookmarks.questions = parsed.questions;
-                    if (parsed.formulas) this.savedBookmarks.formulas = parsed.formulas;
+                    if (Array.isArray(parsed.topics)) this.savedBookmarks.topics = parsed.topics;
+                    if (Array.isArray(parsed.questions)) this.savedBookmarks.questions = parsed.questions;
+                    if (Array.isArray(parsed.formulas)) this.savedBookmarks.formulas = parsed.formulas;
                 }
             } catch (e) {}
         },
 
         saveGlobalBookmarks() {
             try {
-                localStorage.setItem('grammar_saved_bookmarks', JSON.stringify(this.savedBookmarks));
+                localStorage.setItem(this._getBookmarksStorageKey(), JSON.stringify(this.savedBookmarks));
             } catch (e) {}
+            if (window.VietScholarFolio && typeof window.VietScholarFolio.refresh === 'function') {
+                try { window.VietScholarFolio.refresh(); } catch (e) {}
+            }
+        },
+
+        reloadForActiveUser() {
+            this.loadGlobalBookmarks();
+            this.invalidateCountCache();
+            if (this.topic && this.topic.slug) {
+                this.loadTopicState(this.topic.slug);
+            } else {
+                this.questionStatusMap = {};
+                this.flaggedQuestions = [];
+                this.currentQuestionIndex = 0;
+                this.selectedOption = null;
+                this.isAnswered = false;
+            }
+        },
+
+        resolveFormulaBookmark(fid) {
+            if (!fid || typeof fid !== 'string') return null;
+            const stripTags = s => String(s || '').replace(/<[^>]+>/g, '').replace(/\s+/g, ' ').trim();
+            const getTopic = slug => (typeof window.getGrammarTopic === 'function' ? window.getGrammarTopic(slug) : (window.grammarDatabase && window.grammarDatabase[slug])) || null;
+
+            const grMatch = fid.match(/^gr_([a-z0-9-]+)_(\d+)$/i);
+            if (grMatch) {
+                const t = getTopic(grMatch[1]);
+                const txt = stripTags(t && t.goldenRule && Array.isArray(t.goldenRule.formulas) ? t.goldenRule.formulas[Number(grMatch[2])] : '');
+                return txt ? { id: fid, slug: t.slug, topicTitle: t.title, formula: txt } : null;
+            }
+            const qfMatch = fid.match(/^qf_([a-z0-9-]+)_(\d+)$/i);
+            if (qfMatch) {
+                const t = getTopic(qfMatch[1]);
+                const f = t && Array.isArray(t.quickFormulas) ? t.quickFormulas[Number(qfMatch[2])] : null;
+                const txt = stripTags(f && (f.formula || f));
+                return txt ? { id: fid, slug: t.slug, topicTitle: t.title, formula: txt } : null;
+            }
+            const allTopics = (typeof window.getAllGrammarTopics === 'function') ? window.getAllGrammarTopics() : [];
+            for (const t of allTopics) {
+                const found = (t && Array.isArray(t.quickFormulas)) ? t.quickFormulas.find(f => f && f.id === fid) : null;
+                if (found) {
+                    const txt = stripTags(found.formula || found);
+                    if (txt) return { id: fid, slug: t.slug, topicTitle: t.title, formula: txt };
+                }
+            }
+            return null;
+        },
+
+        getSavedFormulaEntries() {
+            const list = Array.isArray(this.savedBookmarks?.formulas) ? this.savedBookmarks.formulas : [];
+            const dbLoaded = Boolean(window.grammarDatabase && Object.keys(window.grammarDatabase).length > 0);
+            const entries = [];
+            const validIds = [];
+            list.forEach(fid => {
+                const resolved = this.resolveFormulaBookmark(fid);
+                if (resolved) {
+                    entries.push(resolved);
+                    validIds.push(fid);
+                }
+            });
+            if (dbLoaded && validIds.length !== list.length) {
+                this.savedBookmarks.formulas = validIds;
+                this.saveGlobalBookmarks();
+            }
+            return entries;
         },
 
         getTopicStorageKey(slug) {
-            const userId = (window.currentUserAccount && window.currentUserAccount.id) ? window.currentUserAccount.id : 'guest';
+            const rawId = (window.currentUserAccount && window.currentUserAccount.id) ? window.currentUserAccount.id : 'guest';
+            const userId = (window.ScopedStorage && typeof window.ScopedStorage.sanitizeUid === 'function')
+                ? window.ScopedStorage.sanitizeUid(rawId)
+                : rawId;
             return `grammar_progress_${userId}_${slug}`;
         },
 
@@ -406,6 +655,9 @@
             if (typeof index !== 'number' || isNaN(index) || index < 0 || index >= this.questions.length) return;
             this.currentQuestionIndex = index;
             this.selectedOption = null;
+            this.fillUserAnswer = '';
+            this.fillHintShown = false;
+            this.lastAnswerCorrect = false;
             this.isAnswered = false;
             if (typeof this.closeQuestionMap === 'function') this.closeQuestionMap();
             this.startCbtTimer();
@@ -515,9 +767,62 @@
             this.missingSlug = '';
             this.activeSlug = cleanSlug;
             this.topic = topicData;
+            this.practiceTypeFilter = 'all';
+            this.difficultyFilter = 'all';
+            this.fillUserAnswer = '';
+            this.fillHintShown = false;
+            this.lastAnswerCorrect = false;
             this.loadTopicState(cleanSlug);
-            this.questions = buildTopicQuestions(topicData);
+            this.allQuestions = buildTopicQuestions(topicData);
+            this.questions = this.allQuestions.slice();
+            if (this.currentQuestionIndex < 0 || this.currentQuestionIndex >= this.questions.length) {
+                this.currentQuestionIndex = 0;
+            }
             return true;
+        },
+
+        _applyPracticeFilters(preferAxis) {
+            const src = Array.isArray(this.allQuestions) && this.allQuestions.length ? this.allQuestions : this.questions;
+            const matches = (q, typeF, tierF) => {
+                if (typeF === 'fill_blank' && q.type !== 'fill_blank') return false;
+                if (typeF === 'mcq' && q.type === 'fill_blank') return false;
+                if (tierF !== 'all' && Number(q.tier) !== Number(tierF)) return false;
+                return true;
+            };
+            let filtered = src.filter(q => matches(q, this.practiceTypeFilter, this.difficultyFilter));
+            if (!filtered.length) {
+                if (preferAxis === 'tier') {
+                    this.practiceTypeFilter = 'all';
+                    filtered = src.filter(q => matches(q, 'all', this.difficultyFilter));
+                } else {
+                    this.difficultyFilter = 'all';
+                    filtered = src.filter(q => matches(q, this.practiceTypeFilter, 'all'));
+                }
+            }
+            if (!filtered.length) {
+                this.practiceTypeFilter = 'all';
+                this.difficultyFilter = 'all';
+                filtered = src.slice();
+            }
+            this.questions = filtered;
+            this.currentQuestionIndex = 0;
+            this.selectedOption = null;
+            this.fillUserAnswer = '';
+            this.fillHintShown = false;
+            this.lastAnswerCorrect = false;
+            this.isAnswered = false;
+            this.renderPracticeView();
+        },
+
+        setPracticeTypeFilter(filter) {
+            this.practiceTypeFilter = String(filter || 'all');
+            this._applyPracticeFilters('type');
+        },
+
+        setDifficultyFilter(tier) {
+            const next = (tier === 'all' || tier === null || tier === undefined) ? 'all' : Number(tier);
+            this.difficultyFilter = (next === 1 || next === 2 || next === 3) ? next : 'all';
+            this._applyPracticeFilters('tier');
         },
 
         navigateToTheory(slug) {
@@ -759,13 +1064,52 @@
                 }
             });
 
+            // Mở khóa kho công thức chi tiết (+ / - / ?), dấu hiệu nhận biết & mẹo nhanh từ window.grammarTheoryDatabase
+            const theoryDb = (typeof window !== 'undefined' && window.grammarTheoryDatabase) ? window.grammarTheoryDatabase : {};
+            const rawThEntry = theoryDb[t.title] || null;
+            const thEntry = (rawThEntry && !rawThEntry.isSynthesized) ? rawThEntry : null;
+            const thFormulas = [];
+            const thSignals = [];
+            const thShortcuts = [];
+            const thExtraTraps = [];
+            if (thEntry && Array.isArray(thEntry.sections)) {
+                const existingTrapKeys = new Set([
+                    ...(t.pedagogyNotes && Array.isArray(t.pedagogyNotes.vnNotes) ? t.pedagogyNotes.vnNotes : []),
+                    ...(Array.isArray(t.traps) ? t.traps.map(tr => `${tr.title || ''} ${tr.explanation || ''}`) : [])
+                ].map(s => String(s || '').trim().toLowerCase()));
+                thEntry.sections.forEach(sec => {
+                    if (!sec || !Array.isArray(sec.items)) return;
+                    if (sec.type === 'formula') {
+                        sec.items.forEach(it => { if (it) thFormulas.push(it); });
+                    } else if (sec.type === 'signals') {
+                        sec.items.forEach(it => { if (it) thSignals.push(String(it)); });
+                    } else if (sec.type === 'shortcut') {
+                        sec.items.forEach(it => { if (it) thShortcuts.push(String(it)); });
+                    } else if (sec.type === 'traps' && !sec.isMlhPedagogy) {
+                        sec.items.forEach(it => {
+                            const s = String(it || '').trim();
+                            if (s && !existingTrapKeys.has(s.toLowerCase())) thExtraTraps.push(s);
+                        });
+                    }
+                });
+            }
+            const hasTheoryBankHtml = Boolean(thFormulas.length || thSignals.length || thShortcuts.length || thExtraTraps.length);
+            const tocLinks = [
+                { id: 'gtSecEssence', label: 'I. Bản chất' },
+                t.pedagogyNotes ? { id: 'gtMlhPedagogySection', label: 'Hệ thống & Lưu ý' } : null,
+                hasTheoryBankHtml ? { id: 'gtTheoryBankSection', label: 'Công thức & Dấu hiệu' } : null,
+                (usageLeftHtml || usageRightHtml) ? { id: 'gtSecUsage', label: 'II. Phân biệt' } : null,
+                (t.traps && t.traps.length) ? { id: 'gtSecTraps', label: 'III. Bẫy đề thi' } : null,
+                (t.examples && t.examples.length) ? { id: 'gtSecExamples', label: 'IV. Ví dụ' } : null
+            ].filter(Boolean);
+
             container.innerHTML = `
-                <div class="space-y-4 pb-32 max-w-6xl mx-auto">
+                <div class="gt-shell space-y-4 pb-16 max-w-6xl mx-auto">
                     <!-- 3.1. COMPACT DOCUMENT HEADER -->
-                    <div class="bg-white/95 dark:bg-slate-900/95 rounded-2xl p-4 sm:p-5 border border-slate-200/80 dark:border-slate-800 shadow-2xs">
-                        <div class="flex items-center gap-2 text-[11px] font-medium text-slate-400 mb-2">
-                            <button onclick="GrammarEngine.navigateBackToTopics()" class="hover:text-slate-700 dark:hover:text-slate-200 transition cursor-pointer flex items-center gap-1">
-                                <i class="fa-solid fa-arrow-left text-[10px]"></i>
+                    <div class="gt-doc-header bg-white/95 dark:bg-slate-900/95 rounded-2xl p-5 sm:p-6 border border-slate-200/80 dark:border-slate-800 shadow-2xs">
+                        <div class="flex items-center gap-2 text-xs font-medium text-slate-400 mb-2">
+                            <button onclick="GrammarEngine.navigateBackToTopics()" class="hover:text-slate-700 dark:hover:text-slate-200 transition cursor-pointer flex items-center gap-1.5 font-semibold">
+                                <i class="fa-solid fa-arrow-left text-[11px]"></i>
                                 <span>Danh sách chuyên đề</span>
                             </button>
                             <i class="fa-solid fa-chevron-right text-[8px] opacity-60"></i>
@@ -773,24 +1117,24 @@
                         </div>
 
                         <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
-                            <div class="space-y-1">
+                            <div class="space-y-1.5">
                                 <div class="flex flex-wrap items-center gap-2">
-                                    <h1 class="text-xl sm:text-2xl font-bold text-slate-900 dark:text-white tracking-tight">${t.title}</h1>
+                                    <h1 class="gt-title text-2xl sm:text-[26px] font-bold text-slate-900 dark:text-white tracking-tight">${t.title}</h1>
                                     ${(t.targetTags || []).map(tag => `
-                                        <span class="px-2 py-0.5 rounded-md bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 text-[11px] font-semibold">${tag}</span>
+                                        <span class="gt-tag-pill">${tag}</span>
                                     `).join('')}
                                     ${levelBadgeHtml}
                                 </div>
-                                <p class="text-xs text-slate-500 dark:text-slate-400 max-w-2xl leading-relaxed">${t.description}</p>
+                                <p class="text-[13.5px] text-slate-600 dark:text-slate-300 max-w-2xl leading-relaxed">${t.description}</p>
                             </div>
 
                             <div class="flex items-center gap-2 shrink-0">
-                                <button onclick="GrammarEngine.toggleTopicBookmark('${t.slug}')" class="px-3 py-2 rounded-xl bg-slate-50 dark:bg-slate-800 border border-slate-200/80 dark:border-slate-700 text-slate-700 dark:text-slate-200 text-xs font-semibold hover:bg-slate-100 transition flex items-center gap-1.5 cursor-pointer">
-                                    <i class="${isBookmarked ? 'fa-solid text-indigo-600' : 'fa-regular'} fa-bookmark text-xs"></i>
+                                <button onclick="GrammarEngine.toggleTopicBookmark('${t.slug}')" class="gt-btn-ghost px-3.5 py-2 rounded-xl text-xs font-bold transition flex items-center gap-1.5 cursor-pointer">
+                                    <i class="${isBookmarked ? 'fa-solid text-[#A83822]' : 'fa-regular'} fa-bookmark text-xs"></i>
                                     <span>Sổ tay</span>
-                                    <span class="px-1.5 py-0.5 rounded-md bg-slate-200/80 dark:bg-slate-700 text-[10px] font-bold">${this.savedBookmarks.topics.length}</span>
+                                    <span class="px-1.5 py-0.5 rounded-md bg-[#EFE6D2] dark:bg-slate-700 text-[10.5px] font-bold">${this.savedBookmarks.topics.length}</span>
                                 </button>
-                                <button onclick="GrammarEngine.navigateToPractice('${t.slug}')" class="px-4 py-2 rounded-xl bg-slate-900 hover:bg-slate-800 dark:bg-indigo-600 text-white font-semibold text-xs flex items-center gap-1.5 transition cursor-pointer">
+                                <button onclick="GrammarEngine.navigateToPractice('${t.slug}')" class="gt-btn-primary px-4 py-2 rounded-xl font-bold text-xs flex items-center gap-1.5 transition cursor-pointer">
                                     <i class="fa-solid fa-play text-[10px]"></i>
                                     <span>Luyện tập (${totalCount} câu) →</span>
                                 </button>
@@ -800,59 +1144,225 @@
 
                     <!-- 3.2. SMART READING FLOW: LEFT STEP-BY-STEP (8 COL) + RIGHT CHEAT SHEET (4 COL) -->
                     <div class="grid grid-cols-1 lg:grid-cols-12 gap-5 items-start">
-                        <!-- LEFT: LUỒNG ĐỌC TỪ TRÊN XUỐNG 1 -> 2 -> 3 -> 4 -->
+                        <!-- LEFT: LUỒNG ĐỌC TỪ TRÊN XUỐNG I -> II -> III -> IV -->
                         <div class="lg:col-span-8 space-y-4">
-                            <!-- Bước 1: Bản chất & Quy trình tư duy -->
-                            <div class="bg-white dark:bg-slate-900 rounded-2xl p-5 border border-slate-200/80 dark:border-slate-800 shadow-2xs space-y-3">
-                                <div class="flex items-center justify-between gap-2">
-                                    <span class="text-[11px] font-bold uppercase tracking-wider text-indigo-600 dark:text-indigo-400">1. Bản chất &amp; Cách tư duy nhanh</span>
-                                    <span class="text-[11px] text-slate-400 font-medium">${cleanFormula(t.goldenRule ? t.goldenRule.title : '')}</span>
+                            ${tocLinks.length > 1 ? `
+                                <nav id="gtQuickTocBar" aria-label="Mục lục bài học" class="gt-section-card rounded-2xl px-4 py-2.5 flex flex-wrap items-center gap-1.5">
+                                    <span class="text-[11px] font-bold uppercase tracking-wider text-[#7A6648] dark:text-slate-400 mr-1">Mục lục:</span>
+                                    ${tocLinks.map(lk => `
+                                        <button type="button" onclick="GrammarEngine.scrollToTheorySection('${lk.id}')" class="px-2.5 py-1 rounded-lg bg-[#FBF7EE] hover:bg-[#EFE6D2] dark:bg-slate-800 dark:hover:bg-slate-700 border border-[#DFC99B]/80 dark:border-slate-700 text-[11px] font-bold text-[#4A3B22] dark:text-slate-200 transition cursor-pointer">${lk.label}</button>
+                                    `).join('')}
+                                </nav>
+                            ` : ''}
+
+                            <!-- Mục I: Bản chất & Quy trình tư duy -->
+                            <div id="gtSecEssence" class="gt-section-card rounded-2xl p-5 sm:p-6 space-y-3.5 scroll-mt-4">
+                                <div class="flex flex-wrap items-center justify-between gap-2 pb-2 border-b border-dashed border-[#DFC99B] dark:border-slate-700">
+                                    <h2 class="gt-sec-head gt-sec-head--cerulean">I. Bản chất &amp; Cách tư duy nhanh</h2>
+                                    <span class="text-xs font-semibold text-[#7A6648] dark:text-slate-400">${cleanFormula(t.goldenRule ? t.goldenRule.title : '')}</span>
                                 </div>
-                                <p class="text-sm font-medium text-slate-800 dark:text-slate-100 leading-relaxed">
+                                <p class="text-[15px] font-semibold text-[#1C1917] dark:text-slate-100 leading-relaxed">
                                     ${cleanFormula(t.goldenRule ? t.goldenRule.note : mentalModelExplanation)}
                                 </p>
                                 ${flowSteps.length ? `
-                                    <div class="pt-2 border-t border-slate-100 dark:border-slate-800 grid grid-cols-1 sm:grid-cols-3 gap-2.5">
+                                    <div class="pt-1 grid grid-cols-1 sm:grid-cols-3 gap-3">
                                         ${flowSteps.map((s, si) => `
-                                            <div class="p-3 rounded-xl bg-slate-50/80 dark:bg-slate-800/60 border border-slate-200/60 dark:border-slate-700/70 space-y-1">
-                                                <div class="text-[10.5px] font-bold uppercase tracking-wider text-slate-400">Bước ${s.step || (si + 1)}</div>
-                                                <div class="text-xs font-bold text-slate-900 dark:text-white">${s.label || 'Phân tích'}</div>
-                                                <div class="text-[11.5px] text-slate-600 dark:text-slate-300 leading-snug">${s.action || s}</div>
+                                            <div class="gt-step-box">
+                                                <div class="gt-step-num">Bước ${s.step || (si + 1)}</div>
+                                                <div class="gt-step-title">${s.label || 'Phân tích'}</div>
+                                                <div class="gt-step-desc">${s.action || s}</div>
                                             </div>
                                         `).join('')}
                                     </div>
                                 ` : ''}
                             </div>
 
-                            <!-- Bước 2: Phân biệt Cách dùng thực chiến -->
-                            ${(usageLeftHtml || usageRightHtml) ? `
-                                <div class="bg-white dark:bg-slate-900 rounded-2xl p-5 border border-slate-200/80 dark:border-slate-800 shadow-2xs space-y-3">
-                                    <div class="text-[11px] font-bold uppercase tracking-wider text-emerald-700 dark:text-emerald-400">
-                                        2. Cách dùng thực chiến
+                            ${t.pedagogyNotes ? (() => {
+                                const ped = t.pedagogyNotes;
+                                const cls = Array.isArray(ped.classifications) ? ped.classifications : [];
+                                const vns = Array.isArray(ped.vnNotes) ? ped.vnNotes : [];
+                                const tbls = Array.isArray(ped.tables) ? ped.tables : [];
+                                const wLists = Array.isArray(ped.wordLists) ? ped.wordLists : [];
+                                return `
+                                    <div id="gtMlhPedagogySection" class="gt-section-card rounded-2xl p-5 sm:p-6 space-y-4 scroll-mt-4">
+                                        <div class="flex flex-wrap items-center justify-between gap-2 pb-2 border-b border-dashed border-[#DFC99B] dark:border-slate-700">
+                                            <h2 class="gt-sec-head gt-sec-head--cerulean">Bản chất hệ thống &amp; Lưu ý cho người Việt</h2>
+                                            <span class="px-2 py-0.5 rounded-md bg-teal-50 dark:bg-teal-950/50 border border-teal-200 dark:border-teal-800 text-[11px] font-bold text-teal-800 dark:text-teal-300">Chuẩn Nền Tảng</span>
+                                        </div>
+                                        ${ped.coreConcept ? `<p class="text-[13.5px] text-[#3F372C] dark:text-slate-200 leading-relaxed">${ped.coreConcept}</p>` : ''}
+                                        ${cls.length ? `
+                                            <div class="space-y-3">
+                                                ${cls.map((c, ci) => `
+                                                    <div class="p-3.5 rounded-xl bg-[#FBF7EE]/85 dark:bg-slate-800/75 border border-[#E6DAC3] dark:border-slate-700 space-y-2">
+                                                        <div class="font-bold text-xs sm:text-[13.5px] text-[#1C1917] dark:text-white">${ci + 1}. ${c.title}</div>
+                                                        <p class="text-xs text-[#5E4B2C] dark:text-slate-300 leading-relaxed whitespace-pre-line">${c.detail}</p>
+                                                        ${Array.isArray(c.examples) && c.examples.length ? `
+                                                            <div class="space-y-1.5 pt-1">
+                                                                ${c.examples.map(ex => `
+                                                                    <div class="gt-example-box">
+                                                                        <div class="space-y-0.5 min-w-0">
+                                                                            <div class="text-xs font-semibold text-[#1C1917] dark:text-white">${ex.en}</div>
+                                                                            <div class="text-[11.5px] text-[#6E542B] dark:text-slate-300">${ex.vi}</div>
+                                                                        </div>
+                                                                        <button type="button" onclick="GrammarEngine.speakText('${String(ex.en || '').replace(/'/g, "\\'")}')" class="gt-audio-btn" title="Nghe phát âm">
+                                                                            <i class="fa-solid fa-volume-high text-[11px]"></i>
+                                                                        </button>
+                                                                    </div>
+                                                                `).join('')}
+                                                            </div>
+                                                        ` : ''}
+                                                    </div>
+                                                `).join('')}
+                                            </div>
+                                        ` : ''}
+                                        ${tbls.length ? `
+                                            <div class="space-y-3.5 pt-1">
+                                                ${tbls.map(tbl => `
+                                                    <div class="space-y-1.5">
+                                                        ${tbl.title ? `<div class="text-xs sm:text-[13px] font-bold text-[#1F4E68] dark:text-sky-300">${escHtml(tbl.title)}</div>` : ''}
+                                                        ${tbl.caption ? `<p class="text-[11.5px] text-[#6E542B] dark:text-slate-400">${escHtml(tbl.caption)}</p>` : ''}
+                                                        <div class="overflow-x-auto rounded-xl border border-[#E6DAC3] dark:border-slate-700">
+                                                            <table class="gt-mlh-table w-full text-left border-collapse text-xs" data-cols="${Array.isArray(tbl.headers) ? tbl.headers.length : 0}">
+                                                                ${Array.isArray(tbl.headers) && tbl.headers.length ? `
+                                                                    <thead class="bg-[#F3EAD6]/80 dark:bg-slate-800 text-[#4A3B22] dark:text-slate-200">
+                                                                        <tr>
+                                                                            ${tbl.headers.map(h => `<th class="px-3 py-2 font-extrabold border-b border-[#E6DAC3] dark:border-slate-700">${escHtml(h)}</th>`).join('')}
+                                                                        </tr>
+                                                                    </thead>
+                                                                ` : ''}
+                                                                <tbody class="divide-y divide-[#EFE6D2] dark:divide-slate-800">
+                                                                    ${(Array.isArray(tbl.rows) ? tbl.rows : []).map((row, rIdx) => `
+                                                                        <tr class="${rIdx % 2 === 1 ? 'bg-[#FBF7EE]/60 dark:bg-slate-800/40' : 'bg-[#FFFDF8] dark:bg-slate-900'}">
+                                                                            ${(Array.isArray(row) ? row : []).map((cell, cIdx) => `<td data-label="${escHtml((tbl.headers && tbl.headers[cIdx]) || '')}" class="px-3 py-2 text-[#1C1917] dark:text-slate-200 align-top leading-relaxed">${escHtml(cell)}</td>`).join('')}
+                                                                        </tr>
+                                                                    `).join('')}
+                                                                </tbody>
+                                                            </table>
+                                                        </div>
+                                                    </div>
+                                                `).join('')}
+                                            </div>
+                                        ` : ''}
+                                        ${wLists.length ? `
+                                            <div class="space-y-3 pt-1">
+                                                ${wLists.map(wl => `
+                                                    <div class="p-3.5 rounded-xl bg-[#FBF7EE]/85 dark:bg-slate-800/75 border border-[#E6DAC3] dark:border-slate-700 space-y-2.5">
+                                                        <div class="flex flex-wrap items-center justify-between gap-2">
+                                                            <div class="font-bold text-xs sm:text-[13.5px] text-[#1C1917] dark:text-white">${escHtml(wl.title || 'Bảng từ cần nhớ')}</div>
+                                                            ${wl.subtitle ? `<span class="text-[11px] text-[#7A6648] dark:text-slate-400">${escHtml(wl.subtitle)}</span>` : ''}
+                                                        </div>
+                                                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-2">
+                                                            ${(Array.isArray(wl.items) ? wl.items : []).map(it => {
+                                                                const speakTarget = String(it.en || it.word || '').replace(/'/g, "\\'");
+                                                                return `
+                                                                    <div class="p-2.5 rounded-xl bg-[#FFFDF8] dark:bg-slate-900 border border-[#E6DAC3]/80 dark:border-slate-700 flex items-start justify-between gap-2">
+                                                                        <div class="min-w-0 space-y-0.5">
+                                                                            <div class="text-xs font-extrabold text-[#1F4E68] dark:text-sky-300">${escHtml(it.word || '')}</div>
+                                                                            ${it.note ? `<div class="text-[11.5px] text-[#4A3B22] dark:text-slate-300">${escHtml(it.note)}</div>` : ''}
+                                                                            ${it.en ? `<div class="text-[11.5px] font-medium text-[#1C1917] dark:text-slate-200 pt-0.5">${escHtml(it.en)}${it.vi ? ` <span class="text-[#7A6648] dark:text-slate-400">— ${escHtml(it.vi)}</span>` : ''}</div>` : ''}
+                                                                        </div>
+                                                                        ${speakTarget ? `
+                                                                            <button type="button" onclick="GrammarEngine.speakText('${speakTarget}')" class="gt-audio-btn shrink-0" title="Nghe phát âm">
+                                                                                <i class="fa-solid fa-volume-high text-[10px]"></i>
+                                                                            </button>
+                                                                        ` : ''}
+                                                                    </div>
+                                                                `;
+                                                            }).join('')}
+                                                        </div>
+                                                    </div>
+                                                `).join('')}
+                                            </div>
+                                        ` : ''}
+                                        ${vns.length ? `
+                                            <div class="p-3.5 rounded-xl bg-amber-50/70 dark:bg-slate-800/80 border border-amber-200/80 dark:border-slate-700 space-y-1.5">
+                                                <div class="text-xs font-extrabold text-amber-900 dark:text-amber-300">☆ Lưu ý ngoại lệ &amp; Lỗi sinh viên Việt hay sai:</div>
+                                                <ul class="list-disc list-inside space-y-1 text-xs text-[#4A3B22] dark:text-slate-200 leading-relaxed">
+                                                    ${vns.map(n => `<li>${n}</li>`).join('')}
+                                                </ul>
+                                            </div>
+                                        ` : ''}
                                     </div>
-                                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                                `;
+                            })() : ''}
+
+                            ${hasTheoryBankHtml ? `
+                                <div id="gtTheoryBankSection" class="gt-section-card rounded-2xl p-5 sm:p-6 space-y-4 scroll-mt-4">
+                                    <div class="flex flex-wrap items-center justify-between gap-2 pb-2 border-b border-dashed border-[#DFC99B] dark:border-slate-700">
+                                        <h2 class="gt-sec-head gt-sec-head--jade">Bảng công thức chi tiết &amp; Dấu hiệu nhận biết</h2>
+                                        <span class="px-2 py-0.5 rounded-md bg-emerald-50 dark:bg-emerald-950/50 border border-emerald-200 dark:border-emerald-800 text-[11px] font-bold text-emerald-800 dark:text-emerald-300">Tra cứu nhanh</span>
+                                    </div>
+                                    ${thFormulas.length ? `
+                                        <div class="space-y-2.5">
+                                            ${thFormulas.map(f => `
+                                                <div class="p-3.5 rounded-xl bg-[#FBF7EE]/85 dark:bg-slate-800/75 border border-[#E6DAC3] dark:border-slate-700 space-y-1.5">
+                                                    ${f.title ? `<div class="text-xs sm:text-[13px] font-bold text-[#1C1917] dark:text-white">${escHtml(f.title)}</div>` : ''}
+                                                    ${f.formula ? `<div class="font-mono text-xs font-bold text-[#1F4E68] dark:text-sky-300 bg-[#FFFDF8] dark:bg-slate-900 px-2.5 py-1.5 rounded-lg border border-[#E6DAC3] dark:border-slate-700 whitespace-pre-wrap">${escHtml(cleanFormula(f.formula))}</div>` : ''}
+                                                    ${f.note ? `<p class="text-xs text-[#5E4B2C] dark:text-slate-300 leading-relaxed">${escHtml(f.note)}</p>` : ''}
+                                                </div>
+                                            `).join('')}
+                                        </div>
+                                    ` : ''}
+                                    ${thSignals.length ? `
+                                        <div class="p-3.5 rounded-xl bg-teal-50/60 dark:bg-slate-800/80 border border-teal-200/80 dark:border-slate-700 space-y-1.5">
+                                            <div class="text-xs font-extrabold text-teal-900 dark:text-teal-300">Dấu hiệu nhận biết (Signal Words &amp; Collocations):</div>
+                                            <ul class="list-disc list-inside space-y-1 text-xs text-[#2C3E35] dark:text-slate-200 leading-relaxed">
+                                                ${thSignals.map(sig => `<li>${escHtml(sig)}</li>`).join('')}
+                                            </ul>
+                                        </div>
+                                    ` : ''}
+                                    ${(thShortcuts.length || thExtraTraps.length) ? `
+                                        <div class="grid grid-cols-1 ${thShortcuts.length && thExtraTraps.length ? 'sm:grid-cols-2' : ''} gap-3">
+                                            ${thShortcuts.length ? `
+                                                <div class="p-3 rounded-xl bg-[#FBF7EE]/85 dark:bg-slate-800/75 border border-[#E6DAC3] dark:border-slate-700 space-y-1.5">
+                                                    <div class="text-xs font-extrabold text-[#1F4E68] dark:text-sky-300">Mẹo giải nhanh 5 giây:</div>
+                                                    <ul class="list-disc list-inside space-y-1 text-xs text-[#4A3B22] dark:text-slate-300 leading-relaxed">
+                                                        ${thShortcuts.map(sc => `<li>${escHtml(sc)}</li>`).join('')}
+                                                    </ul>
+                                                </div>
+                                            ` : ''}
+                                            ${thExtraTraps.length ? `
+                                                <div class="p-3 rounded-xl bg-rose-50/60 dark:bg-slate-800/80 border border-rose-200/80 dark:border-slate-700 space-y-1.5">
+                                                    <div class="text-xs font-extrabold text-rose-900 dark:text-rose-300">Lưu ý bẫy đề thi bổ sung:</div>
+                                                    <ul class="list-disc list-inside space-y-1 text-xs text-[#4A2622] dark:text-slate-200 leading-relaxed">
+                                                        ${thExtraTraps.map(tr => `<li>${escHtml(tr)}</li>`).join('')}
+                                                    </ul>
+                                                </div>
+                                            ` : ''}
+                                        </div>
+                                    ` : ''}
+                                </div>
+                            ` : ''}
+
+                            <!-- Mục II: Phân biệt Cách dùng thực chiến -->
+                            ${(usageLeftHtml || usageRightHtml) ? `
+                                <div id="gtSecUsage" class="gt-section-card gt-section-card--usage rounded-2xl p-5 sm:p-6 space-y-3.5 scroll-mt-4">
+                                    <div class="pb-2 border-b border-dashed border-[#DFC99B] dark:border-slate-700">
+                                        <h2 class="gt-sec-head gt-sec-head--jade">II. Cách dùng thực chiến</h2>
+                                    </div>
+                                    <div class="gt-usage-grid grid grid-cols-1 sm:grid-cols-2 gap-3.5">
                                         ${usageLeftHtml}
                                         ${usageRightHtml}
                                     </div>
                                 </div>
                             ` : ''}
 
-                            <!-- Bước 3: Bẫy thường gặp -->
+                            <!-- Mục III: Bẫy thường gặp -->
                             ${(t.traps && t.traps.length) ? `
-                                <div class="bg-white dark:bg-slate-900 rounded-2xl p-5 border border-slate-200/80 dark:border-slate-800 shadow-2xs space-y-3">
-                                    <div class="flex items-center justify-between">
-                                        <span class="text-[11px] font-bold uppercase tracking-wider text-rose-600 dark:text-rose-400">3. Bẫy đề thi cần tránh</span>
-                                        <span class="text-[11px] text-slate-400">${t.traps.length} lưu ý</span>
+                                <div id="gtSecTraps" class="gt-section-card rounded-2xl p-5 sm:p-6 space-y-3.5 scroll-mt-4">
+                                    <div class="flex items-center justify-between pb-2 border-b border-dashed border-[#DFC99B] dark:border-slate-700">
+                                        <h2 class="gt-sec-head gt-sec-head--cinnabar">III. Bẫy đề thi cần tránh</h2>
+                                        <span class="text-xs font-semibold text-[#7A6648] dark:text-slate-400">${t.traps.length} lưu ý quan trọng</span>
                                     </div>
-                                    <div class="space-y-2.5">
+                                    <div class="space-y-3">
                                         ${t.traps.map((trap, idx) => `
-                                            <div class="p-3.5 rounded-xl bg-slate-50/70 dark:bg-slate-800/60 border border-slate-200/70 dark:border-slate-700 space-y-1.5">
-                                                <div class="text-xs font-bold text-slate-900 dark:text-white">${idx + 1}. ${trap.title}</div>
-                                                <p class="text-xs text-slate-600 dark:text-slate-300 leading-relaxed">${trap.explanation}</p>
+                                            <div class="gt-trap-box">
+                                                <div class="gt-trap-title">${idx + 1}. ${trap.title}</div>
+                                                <p class="gt-trap-desc">${trap.explanation}</p>
                                                 ${(trap.wrongExample || trap.incorrectExample || trap.rightExample || trap.correctExample) ? `
-                                                    <div class="text-[11.5px] flex flex-col sm:flex-row sm:items-center gap-2 pt-1">
-                                                        <span class="text-rose-600 dark:text-rose-400 line-through">${trap.wrongExample || trap.incorrectExample || ''}</span>
-                                                        <span class="text-emerald-700 dark:text-emerald-400 font-semibold">→ ${trap.rightExample || trap.correctExample || ''}</span>
+                                                    <div class="gt-trap-compare">
+                                                        <span class="gt-trap-bad">✗ ${trap.wrongExample || trap.incorrectExample || ''}</span>
+                                                        <span class="gt-trap-good">✓ ${trap.rightExample || trap.correctExample || ''}</span>
                                                     </div>
                                                 ` : ''}
                                             </div>
@@ -861,24 +1371,24 @@
                                 </div>
                             ` : ''}
 
-                            <!-- Bước 4: Ví dụ ngữ cảnh chuẩn -->
+                            <!-- Mục IV: Ví dụ ngữ cảnh chuẩn -->
                             ${(t.examples && t.examples.length) ? `
-                                <div class="bg-white dark:bg-slate-900 rounded-2xl p-5 border border-slate-200/80 dark:border-slate-800 shadow-2xs space-y-3">
-                                    <div class="text-[11px] font-bold uppercase tracking-wider text-slate-500 dark:text-slate-400">
-                                        4. Ví dụ ngữ cảnh (${t.examples.length} câu mẫu)
+                                <div id="gtSecExamples" class="gt-section-card rounded-2xl p-5 sm:p-6 space-y-3.5 scroll-mt-4">
+                                    <div class="pb-2 border-b border-dashed border-[#DFC99B] dark:border-slate-700">
+                                        <h2 class="gt-sec-head gt-sec-head--wood">IV. Ví dụ ngữ cảnh (${t.examples.length} câu mẫu)</h2>
                                     </div>
-                                    <div class="space-y-2">
+                                    <div class="space-y-2.5">
                                         ${t.examples.map(ex => {
                                             const enText = ex.sentenceEn || ex.en || '';
                                             const viText = ex.sentenceVi || ex.vi || '';
                                             return `
-                                                <div class="p-3.5 rounded-xl bg-slate-50/70 dark:bg-slate-800/60 border border-slate-200/70 dark:border-slate-700 flex items-start justify-between gap-3">
-                                                    <div class="space-y-0.5">
-                                                        <p class="text-xs sm:text-[13px] font-semibold text-slate-900 dark:text-white leading-snug">${enText}</p>
-                                                        <p class="text-[11.5px] text-slate-500 dark:text-slate-400">${viText}</p>
+                                                <div class="gt-example-box">
+                                                    <div class="space-y-1 min-w-0">
+                                                        <p class="text-[14px] font-semibold text-[#1C1917] dark:text-white leading-relaxed">${enText}</p>
+                                                        <p class="text-[13px] text-[#6E542B] dark:text-slate-300 leading-relaxed">${viText}</p>
                                                     </div>
-                                                    <button onclick="GrammarEngine.speakText('${enText.replace(/'/g, "\\'")}')" class="w-7 h-7 rounded-lg bg-white dark:bg-slate-900 border border-slate-200/80 text-slate-600 hover:text-slate-900 flex items-center justify-center shrink-0 cursor-pointer transition" title="Nghe phát âm">
-                                                        <i class="fa-solid fa-volume-high text-[10px]"></i>
+                                                    <button onclick="GrammarEngine.speakText('${enText.replace(/'/g, "\\'")}')" class="gt-audio-btn" title="Nghe phát âm">
+                                                        <i class="fa-solid fa-volume-high text-[11px]"></i>
                                                     </button>
                                                 </div>
                                             `;
@@ -890,17 +1400,18 @@
 
                         <!-- RIGHT: TÓM TẮT BỎ TÚI (STICKY SIDEBAR - CÔNG THỨC + MẸO + BẮT ĐẦU) -->
                         <aside class="lg:col-span-4 lg:sticky lg:top-4 space-y-4">
-                            <div class="bg-white dark:bg-slate-900 rounded-2xl p-5 border border-slate-200/80 dark:border-slate-800 shadow-2xs space-y-4">
-                                <div class="space-y-2">
-                                    <div class="text-[11px] font-bold uppercase tracking-wider text-slate-400">Công thức cốt lõi</div>
-                                    <div class="space-y-1.5">
+                            <div class="gt-sidebar-card rounded-2xl p-5 sm:p-6 space-y-4 relative overflow-hidden">
+                                <span class="viet-margin-tag" aria-hidden="true">BÍ KÍP</span>
+                                <div class="space-y-2.5 relative z-[1]">
+                                    <div class="gt-side-label">Công thức cốt lõi</div>
+                                    <div class="space-y-2">
                                         ${allFormulaItems.map(f => {
                                             const isSaved = GrammarEngine.savedBookmarks.formulas.includes(f.id);
                                             return `
-                                                <div class="px-3 py-2 rounded-xl bg-slate-50 dark:bg-slate-800 border border-slate-200/70 dark:border-slate-700 text-xs font-bold text-slate-900 dark:text-slate-100 flex items-center justify-between gap-2">
+                                                <div class="gt-formula-row">
                                                     <div class="flex flex-wrap items-center gap-1 min-w-0">${renderFormulaChips(f.formula)}</div>
-                                                    <button onclick="GrammarEngine.toggleFormulaBookmark('${f.id}')" class="text-slate-400 hover:text-slate-900 cursor-pointer shrink-0" title="Lưu công thức">
-                                                        <i class="${isSaved ? 'fa-solid text-indigo-600' : 'fa-regular'} fa-bookmark text-[11px]"></i>
+                                                    <button onclick="GrammarEngine.toggleFormulaBookmark('${f.id}')" class="text-[#7A6648] hover:text-[#A83822] cursor-pointer shrink-0" title="Lưu công thức">
+                                                        <i class="${isSaved ? 'fa-solid text-[#A83822]' : 'fa-regular'} fa-bookmark text-xs"></i>
                                                     </button>
                                                 </div>
                                             `;
@@ -908,27 +1419,27 @@
                                     </div>
                                 </div>
 
-                                <div class="pt-3 border-t border-slate-100 dark:border-slate-800 space-y-2">
-                                    <div class="text-[11px] font-bold uppercase tracking-wider text-slate-400">Mẹo nhớ nhanh</div>
-                                    <div class="space-y-1.5">
+                                <div class="pt-3.5 border-t border-dashed border-[#DFC99B] dark:border-slate-700 space-y-2.5 relative z-[1]">
+                                    <div class="gt-side-label">Mẹo nhớ nhanh</div>
+                                    <div class="space-y-2">
                                         ${(t.quickTips || []).map(tip => `
-                                            <div class="text-xs text-slate-700 dark:text-slate-300 flex items-start gap-2">
-                                                <i class="fa-solid fa-check text-emerald-600 text-[10px] mt-1 shrink-0"></i>
-                                                <span class="leading-snug">${tip}</span>
+                                            <div class="text-[13px] text-[#3F372C] dark:text-slate-200 flex items-start gap-2 leading-relaxed">
+                                                <i class="fa-solid fa-check text-[#266150] dark:text-emerald-400 text-[10px] mt-1.5 shrink-0"></i>
+                                                <span>${tip}</span>
                                             </div>
                                         `).join('')}
                                     </div>
                                     ${t.mascotTip ? `
-                                        <p class="text-[11.5px] text-slate-500 dark:text-slate-400 pt-1 italic">${t.mascotTip}</p>
+                                        <p class="text-xs text-[#7A6648] dark:text-slate-400 pt-1 italic leading-relaxed">${t.mascotTip}</p>
                                     ` : ''}
                                 </div>
 
-                                <div class="pt-3 border-t border-slate-100 dark:border-slate-800 space-y-2">
-                                    <div class="flex items-center justify-between text-xs text-slate-500">
+                                <div class="pt-3.5 border-t border-dashed border-[#DFC99B] dark:border-slate-700 space-y-2.5 relative z-[1]">
+                                    <div class="flex items-center justify-between text-xs text-[#6E542B] dark:text-slate-400">
                                         <span>Tiến độ bài tập</span>
-                                        <strong class="text-slate-900 dark:text-white tabular-nums">${correctCount}/${totalCount} câu đúng</strong>
+                                        <strong class="text-[#1C1917] dark:text-white tabular-nums">${correctCount}/${totalCount} câu đúng</strong>
                                     </div>
-                                    <button onclick="GrammarEngine.navigateToPractice('${t.slug}')" class="w-full py-2.5 rounded-xl bg-slate-900 hover:bg-slate-800 dark:bg-indigo-600 dark:hover:bg-indigo-700 text-white font-semibold text-xs flex items-center justify-center gap-1.5 transition cursor-pointer">
+                                    <button onclick="GrammarEngine.navigateToPractice('${t.slug}')" class="gt-btn-primary w-full py-2.5 rounded-xl font-bold text-xs flex items-center justify-center gap-1.5 transition cursor-pointer">
                                         <span>Bắt đầu Luyện tập (${totalCount} câu) →</span>
                                     </button>
                                 </div>
@@ -950,9 +1461,10 @@
             const q = this.questions[this.currentQuestionIndex] || this.questions[0];
             const total = this.questions.length;
             const progressPct = total > 0 ? Math.round(((this.currentQuestionIndex + 1) / total) * 100) : 0;
-            const answeredCount = Object.keys(this.questionStatusMap).length;
-            const correctCount = Object.values(this.questionStatusMap).filter(v => v === 'correct').length;
-            const flaggedCount = this.flaggedQuestions.length;
+            const activeIds = new Set(this.questions.map(it => it.id));
+            const answeredCount = Object.keys(this.questionStatusMap).filter(id => activeIds.has(Number(id)) || activeIds.has(id)).length;
+            const correctCount = Object.entries(this.questionStatusMap).filter(([id, v]) => v === 'correct' && (activeIds.has(Number(id)) || activeIds.has(id))).length;
+            const flaggedCount = this.flaggedQuestions.filter(id => activeIds.has(id)).length;
             const unansweredCount = Math.max(0, total - answeredCount);
             const selectedOpt = this.selectedOption;
             const isAnswered = this.isAnswered;
@@ -960,9 +1472,9 @@
             const isFlagged = q ? this.flaggedQuestions.includes(q.id) : false;
 
             container.innerHTML = `
-                <div class="space-y-3.5 pb-32 max-w-6xl mx-auto">
+                <div class="gp-shell space-y-3.5 pb-16 max-w-6xl mx-auto">
                     <!-- 4.1. MINIMALIST STICKY HEADER & QUESTION PALETTE -->
-                    <div class="sticky top-0 z-40 bg-white/95 dark:bg-slate-900/95 backdrop-blur-md rounded-2xl p-3.5 sm:p-4 border border-slate-200/80 dark:border-slate-800 shadow-2xs space-y-3">
+                    <div class="gp-header-card sticky top-0 z-40 backdrop-blur-md rounded-2xl p-3.5 sm:p-4 shadow-2xs space-y-3">
                         <div class="flex flex-wrap items-center justify-between gap-2.5">
                             <div class="flex items-center gap-2.5">
                                 <button onclick="GrammarEngine.navigateToTheory('${this.topic.slug}')" class="w-8 h-8 rounded-xl bg-slate-50 dark:bg-slate-800 border border-slate-200/80 dark:border-slate-700 text-slate-600 dark:text-slate-300 hover:text-slate-900 hover:bg-slate-100 flex items-center justify-center transition cursor-pointer" title="Quay lại lý thuyết">
@@ -1058,13 +1570,13 @@
                                     const status = this.questionStatusMap[ques.id];
                                     const isAns = status !== undefined;
                                     const isFlg = this.flaggedQuestions.includes(ques.id);
-                                    let btnClass = 'bg-slate-50 dark:bg-slate-800 border-slate-200/80 dark:border-slate-700 text-slate-600 dark:text-slate-300 hover:border-slate-400';
+                                    let btnClass = 'gp-qbtn';
                                     if (isCur) {
-                                        btnClass = 'bg-slate-900 border-slate-900 dark:bg-indigo-600 dark:border-indigo-600 text-white font-bold';
+                                        btnClass = 'gp-qbtn gp-qbtn--cur';
                                     } else if (isFlg) {
-                                        btnClass = 'bg-amber-50 dark:bg-amber-950/60 border-amber-300 dark:border-amber-700 text-amber-800 dark:text-amber-200 font-semibold';
+                                        btnClass = 'gp-qbtn gp-qbtn--flag';
                                     } else if (isAns) {
-                                        btnClass = status === 'correct' ? 'bg-emerald-600 text-white font-semibold border-emerald-600' : 'bg-rose-500 text-white font-semibold border-rose-500';
+                                        btnClass = status === 'correct' ? 'gp-qbtn gp-qbtn--ok' : 'gp-qbtn gp-qbtn--bad';
                                     }
                                     return `
                                         <button type="button" onclick="GrammarEngine.jumpToQuestion(${idx})" class="w-7 h-7 rounded-lg border flex items-center justify-center text-[11px] tabular-nums shrink-0 transition relative cursor-pointer ${btnClass}" title="Câu ${idx + 1}">
@@ -1073,10 +1585,39 @@
                                     `;
                                 }).join('')}
                             </div>
+                            ${(() => {
+                                const srcAll = Array.isArray(this.allQuestions) && this.allQuestions.length ? this.allQuestions : this.questions;
+                                const fillTotal = srcAll.filter(it => it.type === 'fill_blank').length;
+                                const mcqTotal = srcAll.length - fillTotal;
+                                const curF = this.practiceTypeFilter || 'all';
+                                const curT = this.difficultyFilter || 'all';
+                                const c1 = srcAll.filter(it => it.tier === 1).length;
+                                const c2 = srcAll.filter(it => it.tier === 2).length;
+                                const c3 = srcAll.filter(it => it.tier === 3).length;
+                                return `
+                                    <div id="gpFilterBarsWrap" class="flex flex-wrap items-center justify-between gap-2 pt-1 text-[11px]">
+                                        ${fillTotal ? `
+                                            <div id="gpPracticeTypeFilterBar" class="flex flex-wrap items-center gap-1.5">
+                                                <span class="font-semibold text-slate-500 dark:text-slate-400 mr-0.5">Dạng bài:</span>
+                                                <button type="button" onclick="GrammarEngine.setPracticeTypeFilter('all')" class="px-2.5 py-1 rounded-lg font-bold border transition cursor-pointer ${curF === 'all' ? 'bg-slate-900 text-white border-slate-900 dark:bg-teal-600 dark:border-teal-600' : 'bg-slate-50 dark:bg-slate-800 border-slate-200 dark:border-slate-700 text-slate-600 dark:text-slate-300'}">Tất cả (${srcAll.length})</button>
+                                                <button type="button" onclick="GrammarEngine.setPracticeTypeFilter('mcq')" class="px-2.5 py-1 rounded-lg font-bold border transition cursor-pointer ${curF === 'mcq' ? 'bg-slate-900 text-white border-slate-900 dark:bg-teal-600 dark:border-teal-600' : 'bg-slate-50 dark:bg-slate-800 border-slate-200 dark:border-slate-700 text-slate-600 dark:text-slate-300'}">Trắc nghiệm (${mcqTotal})</button>
+                                                <button type="button" id="gpFilterFillBlankBtn" onclick="GrammarEngine.setPracticeTypeFilter('fill_blank')" class="px-2.5 py-1 rounded-lg font-bold border transition cursor-pointer ${curF === 'fill_blank' ? 'bg-teal-700 text-white border-teal-700 dark:bg-teal-600' : 'bg-teal-50/80 dark:bg-teal-950/40 border-teal-200 dark:border-teal-800 text-teal-800 dark:text-teal-200'}">Tự điền &amp; Chia từ (${fillTotal})</button>
+                                            </div>
+                                        ` : ''}
+                                        <div id="gpDifficultyFilterBar" class="flex flex-wrap items-center gap-1">
+                                            <span class="font-semibold text-slate-500 dark:text-slate-400 mr-0.5">Bậc:</span>
+                                            <button type="button" onclick="GrammarEngine.setDifficultyFilter('all')" class="px-2 py-1 rounded-lg font-bold border transition cursor-pointer ${curT === 'all' ? 'bg-slate-900 text-white border-slate-900 dark:bg-indigo-600 dark:border-indigo-600' : 'bg-slate-50 dark:bg-slate-800 border-slate-200 dark:border-slate-700 text-slate-600 dark:text-slate-300'}">Theo lộ trình</button>
+                                            ${c1 ? `<button type="button" id="gpTier1Btn" onclick="GrammarEngine.setDifficultyFilter(1)" class="px-2 py-1 rounded-lg font-bold border transition cursor-pointer ${Number(curT) === 1 ? 'bg-emerald-700 text-white border-emerald-700' : 'bg-emerald-50/70 dark:bg-emerald-950/40 border-emerald-200 dark:border-emerald-800 text-emerald-800 dark:text-emerald-300'}">1. Căn bản (${c1})</button>` : ''}
+                                            ${c2 ? `<button type="button" id="gpTier2Btn" onclick="GrammarEngine.setDifficultyFilter(2)" class="px-2 py-1 rounded-lg font-bold border transition cursor-pointer ${Number(curT) === 2 ? 'bg-amber-600 text-white border-amber-600' : 'bg-amber-50/70 dark:bg-amber-950/40 border-amber-200 dark:border-amber-800 text-amber-800 dark:text-amber-300'}">2. Ngoại lệ (${c2})</button>` : ''}
+                                            ${c3 ? `<button type="button" id="gpTier3Btn" onclick="GrammarEngine.setDifficultyFilter(3)" class="px-2 py-1 rounded-lg font-bold border transition cursor-pointer ${Number(curT) === 3 ? 'bg-indigo-700 text-white border-indigo-700' : 'bg-indigo-50/70 dark:bg-indigo-950/40 border-indigo-200 dark:border-indigo-800 text-indigo-800 dark:text-indigo-300'}">3. Thực chiến (${c3})</button>` : ''}
+                                        </div>
+                                    </div>
+                                `;
+                            })()}
                         </div>
 
-                        <div class="w-full h-1 bg-slate-100 dark:bg-slate-800 rounded-full overflow-hidden">
-                            <div class="h-full bg-slate-900 dark:bg-indigo-500 rounded-full transition-all duration-300" style="width: ${progressPct}%"></div>
+                        <div class="w-full h-1.5 bg-[#EFE6D2] dark:bg-slate-800 rounded-full overflow-hidden">
+                            <div class="gp-progress-fill h-full rounded-full transition-all duration-300" style="width: ${progressPct}%"></div>
                         </div>
                     </div>
 
@@ -1092,61 +1633,106 @@
 
                     <div class="grid grid-cols-1 lg:grid-cols-12 gap-4 items-start">
                         <!-- CỘT TRÁI: ĐỀ BÀI & ĐÁP ÁN -->
-                        <div class="lg:col-span-7 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200/80 dark:border-slate-800 p-5 sm:p-6 shadow-2xs space-y-5">
-                            <div class="flex items-center justify-between">
-                                <span class="text-[11px] font-bold tracking-wider uppercase text-slate-400">
+                        <div class="gp-question-card lg:col-span-7 rounded-2xl p-5 sm:p-6 shadow-2xs space-y-5">
+                            <div class="flex flex-wrap items-center justify-between gap-2">
+                                <span class="text-[11px] font-bold tracking-wider uppercase text-[#9A6B21] dark:text-amber-400">
                                     ${q.instruction || 'CHỌN ĐÁP ÁN ĐÚNG'}
                                 </span>
-                                ${isFlagged ? `
-                                    <span class="px-2 py-0.5 rounded-md bg-amber-50 dark:bg-amber-950/60 text-amber-700 dark:text-amber-300 border border-amber-200 text-[10.5px] font-semibold flex items-center gap-1">
-                                        <i class="fa-solid fa-flag text-[9px]"></i> Đánh dấu
-                                    </span>
-                                ` : ''}
+                                <div class="flex items-center gap-1.5">
+                                    ${q.tierMeta ? `
+                                        <span id="gpQuestionTierBadge" class="px-2 py-0.5 rounded-md border text-[10.5px] font-bold ${q.tierMeta.badgeClass}">
+                                            ${q.tierMeta.label}
+                                        </span>
+                                    ` : ''}
+                                    ${isFlagged ? `
+                                        <span class="px-2 py-0.5 rounded-md bg-amber-50 dark:bg-amber-950/60 text-amber-700 dark:text-amber-300 border border-amber-200 text-[10.5px] font-semibold flex items-center gap-1">
+                                            <i class="fa-solid fa-flag text-[9px]"></i> Đánh dấu
+                                        </span>
+                                    ` : ''}
+                                </div>
                             </div>
 
                             <div class="space-y-2">
-                                <h3 class="text-base sm:text-lg font-semibold text-slate-900 dark:text-white leading-relaxed">
+                                <h3 class="gp-question-text text-lg sm:text-[21px] font-bold text-[#1C1917] dark:text-white leading-relaxed">
                                     ${this.formatQuestionText(q.questionText)}
                                 </h3>
                                 ${this.isBilingual && q.translationVi ? `
-                                    <div class="p-3 rounded-xl bg-slate-50 dark:bg-slate-800 text-xs text-slate-600 dark:text-slate-300 border border-slate-200/60 dark:border-slate-700">
+                                    <div class="p-3 rounded-xl bg-[#FBF7EE] dark:bg-slate-800 text-xs text-[#5E4B2C] dark:text-slate-300 border border-[#E6DAC3] dark:border-slate-700">
                                         ${q.translationVi}
                                     </div>
                                 ` : ''}
                             </div>
 
+                            ${q.type === 'fill_blank' ? (() => {
+                                const isRightFill = isAnswered ? Boolean(this.lastAnswerCorrect) : false;
+                                return `
+                                    <form id="gpFillForm" onsubmit="GrammarEngine.submitFillBlank(event)" class="space-y-3">
+                                        <div class="flex flex-wrap items-center gap-2">
+                                            <input id="gpFillInput" type="text" value="${String(this.fillUserAnswer || '').replace(/"/g, '&quot;')}" ${isAnswered ? 'disabled' : ''} placeholder="${q.allowCross ? 'Gõ đáp án (hoặc × nếu không điền)...' : 'Gõ đáp án của bạn rồi nhấn Enter...'}" autocomplete="off" autocapitalize="off" spellcheck="false" class="flex-1 min-w-[220px] px-4 py-3 rounded-xl border text-base font-bold transition focus:outline-none ${isAnswered ? (isRightFill ? 'bg-emerald-50 border-emerald-400 text-emerald-900 dark:bg-emerald-950/40 dark:text-emerald-200' : 'bg-rose-50 border-rose-400 text-rose-900 dark:bg-rose-950/40 dark:text-rose-200') : 'bg-white dark:bg-slate-900 border-[#DFC99B] dark:border-slate-700 text-[#1C1917] dark:text-white focus:border-teal-600'}" />
+                                            ${!isAnswered && q.allowCross ? `
+                                                <button type="button" onclick="GrammarEngine.insertFillSymbol('×')" class="px-3 py-3 rounded-xl border border-[#DFC99B] dark:border-slate-700 bg-[#FBF7EE] dark:bg-slate-800 text-xs font-extrabold text-[#5E4B2C] dark:text-slate-200 hover:border-teal-500 cursor-pointer" title="Không điền giới từ">Chèn ×</button>
+                                            ` : ''}
+                                        </div>
+                                        ${this.fillHintShown && q.hintText ? `
+                                            <div id="gpFillHintBox" class="px-3 py-2 rounded-xl bg-amber-50 dark:bg-amber-950/40 border border-amber-200 dark:border-amber-800 text-xs font-semibold text-amber-900 dark:text-amber-200">
+                                                Gợi ý chữ cái đầu: <span class="font-mono font-bold">${q.hintText}</span>
+                                            </div>
+                                        ` : ''}
+                                        ${!isAnswered ? `
+                                            <div class="flex flex-wrap items-center gap-2">
+                                                <button type="submit" id="gpSubmitFillBtn" class="gt-btn-primary px-4 py-2.5 rounded-xl text-xs font-bold cursor-pointer">
+                                                    Kiểm tra đáp án
+                                                </button>
+                                                <button type="button" id="gpFillHintBtn" onclick="GrammarEngine.revealFillHint()" class="gt-btn-ghost px-3.5 py-2.5 rounded-xl text-xs font-bold cursor-pointer">
+                                                    Gợi ý chữ đầu
+                                                </button>
+                                            </div>
+                                        ` : `
+                                            <div class="p-3.5 rounded-xl border ${isRightFill ? 'bg-emerald-50/80 border-emerald-200 dark:bg-emerald-950/30 dark:border-emerald-800' : 'bg-rose-50/80 border-rose-200 dark:bg-rose-950/30 dark:border-rose-800'} space-y-1.5 text-xs">
+                                                <div class="font-extrabold ${isRightFill ? 'text-emerald-800 dark:text-emerald-300' : 'text-rose-800 dark:text-rose-300'}">
+                                                    ${isRightFill ? '✓ Chính xác!' : `✕ Chưa đúng · Bạn điền: "${this.fillUserAnswer || '(trống)'}"`}
+                                                </div>
+                                                <div class="font-bold text-slate-800 dark:text-slate-100">
+                                                    Đáp án chuẩn: <span class="text-emerald-700 dark:text-emerald-300 font-mono">${q.correctAnswer}</span>
+                                                </div>
+                                                ${q.explanation ? `<p class="text-slate-600 dark:text-slate-300 leading-relaxed pt-1 border-t border-slate-200/70 dark:border-slate-700">${q.explanation}</p>` : ''}
+                                            </div>
+                                        `}
+                                    </form>
+                                `;
+                            })() : `
                             <div class="space-y-2.5">
                                 ${(q.options || []).map(opt => {
                                     const isChosen = selectedOpt === opt.key;
                                     const isCorrect = opt.key === q.correctAnswer;
-                                    let cardClass = 'bg-white dark:bg-slate-900 border-slate-200/90 dark:border-slate-700 hover:border-slate-400 hover:bg-slate-50/60 cursor-pointer';
-                                    let circleClass = 'bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300';
+                                    let cardClass = 'gp-opt-card cursor-pointer';
+                                    let circleClass = 'gp-opt-key';
                                     let statusIcon = opt.key;
                                     let inlineFeedbackHtml = '';
 
                                     if (isAnswered) {
                                         if (isChosen && !isCorrect) {
-                                            cardClass = 'border border-rose-400 bg-rose-50/50 dark:bg-rose-950/40';
-                                            circleClass = 'bg-rose-500 text-white';
+                                            cardClass = 'gp-opt-card gp-opt-card--bad';
+                                            circleClass = 'gp-opt-key gp-opt-key--bad';
                                             statusIcon = '<i class="fa-solid fa-xmark text-[10px]"></i>';
                                             inlineFeedbackHtml = `
-                                                <div class="text-[11.5px] font-medium text-rose-600 dark:text-rose-400 pt-1.5 border-t border-rose-200/60 dark:border-rose-900">
+                                                <div class="text-xs font-medium text-[#A83822] dark:text-rose-300 pt-1.5 border-t border-rose-200/60 dark:border-rose-900">
                                                     ${opt.inlineExplanation}
                                                 </div>
                                             `;
                                         } else if (isCorrect) {
-                                            cardClass = 'border border-emerald-500 bg-emerald-50/50 dark:bg-emerald-950/40';
-                                            circleClass = 'bg-emerald-600 text-white';
+                                            cardClass = 'gp-opt-card gp-opt-card--ok';
+                                            circleClass = 'gp-opt-key gp-opt-key--ok';
                                             statusIcon = '<i class="fa-solid fa-check text-[10px]"></i>';
                                             inlineFeedbackHtml = `
-                                                <div class="text-[11.5px] font-medium text-emerald-700 dark:text-emerald-400 pt-1.5 border-t border-emerald-200/60 dark:border-emerald-900">
+                                                <div class="text-xs font-medium text-[#166534] dark:text-emerald-300 pt-1.5 border-t border-emerald-200/60 dark:border-emerald-900">
                                                     ${opt.inlineExplanation}
                                                 </div>
                                             `;
                                         } else {
-                                            cardClass = 'border-slate-200/70 dark:border-slate-800 bg-slate-50/40 dark:bg-slate-800/40 opacity-60';
+                                            cardClass = 'gp-opt-card opacity-55';
                                             inlineFeedbackHtml = `
-                                                <div class="text-[11px] text-slate-500 dark:text-slate-400 pt-1 border-t border-slate-100 dark:border-slate-800">
+                                                <div class="text-[11.5px] text-slate-500 dark:text-slate-400 pt-1 border-t border-[#E6DAC3] dark:border-slate-800">
                                                     ${opt.inlineExplanation}
                                                 </div>
                                             `;
@@ -1159,7 +1745,7 @@
                                                 <div class="w-7 h-7 rounded-lg flex items-center justify-center font-bold text-xs shrink-0 transition ${circleClass}">
                                                     ${statusIcon}
                                                 </div>
-                                                <div class="text-sm font-medium text-slate-800 dark:text-slate-100 flex-1">
+                                                <div class="text-[14.5px] font-semibold text-[#1C1917] dark:text-slate-100 flex-1">
                                                     ${opt.text}
                                                 </div>
                                             </div>
@@ -1168,18 +1754,19 @@
                                     `;
                                 }).join('')}
                             </div>
+                            `}
 
-                            <div class="flex items-center justify-between pt-3 border-t border-slate-100 dark:border-slate-800">
-                                <button onclick="GrammarEngine.prevQuestion()" ${this.currentQuestionIndex === 0 ? 'disabled' : ''} class="px-3.5 py-2 rounded-xl bg-slate-50 hover:bg-slate-100 dark:bg-slate-800 border border-slate-200/80 dark:border-slate-700 text-slate-700 dark:text-slate-200 text-xs font-semibold transition disabled:opacity-40 disabled:pointer-events-none flex items-center gap-1.5 cursor-pointer">
+                            <div class="flex items-center justify-between pt-3 border-t border-dashed border-[#DFC99B] dark:border-slate-800">
+                                <button onclick="GrammarEngine.prevQuestion()" ${this.currentQuestionIndex === 0 ? 'disabled' : ''} class="gt-btn-ghost px-3.5 py-2 rounded-xl text-xs font-bold transition disabled:opacity-40 disabled:pointer-events-none flex items-center gap-1.5 cursor-pointer">
                                     <i class="fa-solid fa-chevron-left text-[10px]"></i>
                                     <span>Câu trước</span>
                                 </button>
 
-                                <div class="text-[11px] text-slate-400 hidden sm:block">
-                                    Phím tắt <kbd class="px-1.5 py-0.5 rounded bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 text-[10px]">A</kbd> <kbd class="px-1.5 py-0.5 rounded bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 text-[10px]">B</kbd> <kbd class="px-1.5 py-0.5 rounded bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 text-[10px]">C</kbd> <kbd class="px-1.5 py-0.5 rounded bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 text-[10px]">D</kbd>
+                                <div class="text-[11px] text-[#7A6648] dark:text-slate-400 hidden sm:block">
+                                    Phím tắt <kbd class="px-1.5 py-0.5 rounded bg-[#EFE6D2] dark:bg-slate-800 text-[#5E4B2C] dark:text-slate-300 text-[10px] font-bold">A</kbd> <kbd class="px-1.5 py-0.5 rounded bg-[#EFE6D2] dark:bg-slate-800 text-[#5E4B2C] dark:text-slate-300 text-[10px] font-bold">B</kbd> <kbd class="px-1.5 py-0.5 rounded bg-[#EFE6D2] dark:bg-slate-800 text-[#5E4B2C] dark:text-slate-300 text-[10px] font-bold">C</kbd> <kbd class="px-1.5 py-0.5 rounded bg-[#EFE6D2] dark:bg-slate-800 text-[#5E4B2C] dark:text-slate-300 text-[10px] font-bold">D</kbd>
                                 </div>
 
-                                <button onclick="GrammarEngine.nextQuestion()" class="px-4 py-2 rounded-xl bg-slate-900 hover:bg-slate-800 dark:bg-indigo-600 dark:hover:bg-indigo-700 text-white font-semibold text-xs flex items-center gap-1.5 transition cursor-pointer">
+                                <button onclick="GrammarEngine.nextQuestion()" class="gt-btn-primary px-4 py-2 rounded-xl font-bold text-xs flex items-center gap-1.5 transition cursor-pointer">
                                     <span>${this.currentQuestionIndex === total - 1 ? 'Xem tổng kết' : 'Câu tiếp theo'}</span>
                                     <i class="fa-solid fa-chevron-right text-[10px]"></i>
                                 </button>
@@ -1189,24 +1776,28 @@
                         <!-- CỘT PHẢI: SUY LUẬN & PHÂN TÍCH -->
                         <div class="lg:col-span-5 space-y-3.5">
                             ${!isAnswered ? `
-                                <div class="rounded-2xl bg-white dark:bg-slate-900 border border-slate-200/80 dark:border-slate-800 p-7 shadow-2xs flex flex-col items-center justify-center text-center min-h-[300px] space-y-3">
-                                    <div class="w-11 h-11 rounded-xl bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 flex items-center justify-center text-base">
+                                <div class="gp-reason-idle rounded-2xl p-7 shadow-2xs flex flex-col items-center justify-center text-center min-h-[320px] space-y-3 relative overflow-hidden">
+                                    <span class="viet-margin-tag" aria-hidden="true">SUY LUẬN</span>
+                                    <div class="w-11 h-11 rounded-xl bg-[#EFE6D2] dark:bg-slate-800 text-[#1F4E68] dark:text-amber-300 flex items-center justify-center text-base relative z-[1]">
                                         <i class="fa-regular fa-lightbulb"></i>
                                     </div>
-                                    <h4 class="text-sm font-bold text-slate-800 dark:text-slate-200">Hướng dẫn suy luận</h4>
-                                    <p class="text-xs text-slate-400 max-w-xs leading-relaxed">
-                                        Chọn một đáp án ở cột bên trái hoặc mở phân tích 3 bước để xem cấu trúc giải câu.
+                                    <h4 style="font-family:'Lora',Georgia,serif;" class="text-base font-bold text-[#1C1917] dark:text-slate-100 relative z-[1]">Hướng dẫn suy luận</h4>
+                                    <p class="text-[13px] text-[#6E542B] dark:text-slate-300 max-w-xs leading-relaxed relative z-[1]">
+                                        Chọn một đáp án ở trang bên trái hoặc mở phân tích 3 bước để soi cấu trúc giải câu.
                                     </p>
-                                    <button onclick="GrammarEngine.toggleReasoningDrawer(true)" class="px-3.5 py-2 rounded-xl bg-slate-50 hover:bg-slate-100 dark:bg-slate-800 text-xs font-semibold text-slate-700 dark:text-slate-200 border border-slate-200/80 dark:border-slate-700 transition cursor-pointer flex items-center gap-1.5">
+                                    <button onclick="GrammarEngine.toggleReasoningDrawer(true)" class="gt-btn-ghost px-4 py-2 rounded-xl text-xs font-bold transition cursor-pointer flex items-center gap-1.5 relative z-[1]">
                                         <span>Xem phân tích 3 bước</span>
                                         <i class="fa-solid fa-arrow-right text-[10px]"></i>
                                     </button>
                                 </div>
                             ` : `
                                 <div class="space-y-3.5">
-                                    <div class="px-4 py-3 rounded-2xl ${selectedOpt === q.correctAnswer ? 'bg-emerald-50/70 border border-emerald-200 dark:bg-slate-800' : 'bg-rose-50/70 border border-rose-200 dark:bg-slate-800'} flex items-center justify-between">
+                                    ${(() => {
+                                        const isCurCorrect = q.type === 'fill_blank' ? Boolean(this.lastAnswerCorrect) : (selectedOpt === q.correctAnswer);
+                                        return `
+                                    <div class="px-4 py-3 rounded-2xl ${isCurCorrect ? 'bg-emerald-50/70 border border-emerald-200 dark:bg-slate-800' : 'bg-rose-50/70 border border-rose-200 dark:bg-slate-800'} flex items-center justify-between">
                                         <div class="flex items-center gap-2 font-bold text-xs">
-                                            ${selectedOpt === q.correctAnswer ? `
+                                            ${isCurCorrect ? `
                                                 <span class="w-6 h-6 rounded-lg bg-emerald-600 text-white flex items-center justify-center text-[10px]"><i class="fa-solid fa-check"></i></span>
                                                 <span class="text-emerald-800 dark:text-emerald-300">Chính xác</span>
                                             ` : `
@@ -1223,6 +1814,8 @@
                                             </span>
                                         </div>
                                     </div>
+                                        `;
+                                    })()}
 
                                     <div class="rounded-2xl bg-white dark:bg-slate-900 border border-slate-200/80 dark:border-slate-800 p-4 shadow-2xs space-y-3.5 max-h-[80vh] overflow-y-auto">
                                         <div class="flex items-center justify-between pb-2 border-b border-slate-100 dark:border-slate-800">
@@ -1281,14 +1874,14 @@
                                     </div>
 
                                     <!-- Block NGỮ PHÁP CẦN NHỚ -->
-                                    <div class="rounded-3xl p-5 bg-gradient-to-br from-purple-50 via-indigo-50 to-white dark:from-slate-850 dark:to-slate-900 border border-purple-200/80 dark:border-slate-700 shadow-sm space-y-2">
-                                        <div class="flex items-center justify-between">
-                                            <div class="text-xs font-black text-purple-900 dark:text-purple-300 flex items-center gap-1.5 uppercase">
-                                                <i class="fa-solid fa-bookmark text-purple-600"></i>
+                                    <div class="gp-remember-card rounded-2xl p-5 space-y-2">
+                                        <div class="flex items-center justify-between gap-2">
+                                            <div class="gp-remember-head text-xs font-extrabold flex items-center gap-1.5 uppercase">
+                                                <i class="fa-solid fa-bookmark"></i>
                                                 <span>NGỮ PHÁP CẦN NHỚ</span>
                                             </div>
-                                            <button onclick="GrammarEngine.toggleTheoryDrawer(true)" class="text-[11px] font-bold text-purple-600 hover:underline flex items-center gap-1 cursor-pointer">
-                                                <span>📖 Xem lý thuyết đầy đủ</span>
+                                            <button onclick="GrammarEngine.toggleTheoryDrawer(true)" class="gp-remember-link text-[11px] font-bold hover:underline flex items-center gap-1 cursor-pointer">
+                                                <span>Xem lý thuyết đầy đủ</span>
                                                 <i class="fa-solid fa-chevron-right text-[8px]"></i>
                                             </button>
                                         </div>
@@ -1348,11 +1941,7 @@
         // =========================================================================
         // TƯƠNG TÁC CHỌN ĐÁP ÁN & ĐIỀU HƯỚNG CÂU HỎI
         // =========================================================================
-        selectOption(key) {
-            if (this.isAnswered) return;
-            const q = this.questions[this.currentQuestionIndex];
-            if (!q) return;
-
+        _finalizeAnswer(q, isCorrect) {
             if (this.cbtTimerInterval) {
                 const clearFn = (typeof clearInterval === 'function') ? clearInterval : ((typeof window !== 'undefined' && typeof window.clearInterval === 'function') ? window.clearInterval : null);
                 if (clearFn) clearFn(this.cbtTimerInterval);
@@ -1362,11 +1951,9 @@
                 this.stopCbtTimer();
             }
 
-            this.selectedOption = key;
+            this.lastAnswerCorrect = Boolean(isCorrect);
             this.isAnswered = true;
-
-            const isCorrect = key === q.correctAnswer;
-            this.questionStatusMap[q.id] = isCorrect ? 'correct' : 'incorrect';
+            this.questionStatusMap[q.id] = this.lastAnswerCorrect ? 'correct' : 'incorrect';
             this.saveTopicState();
 
             if (window.state) {
@@ -1374,17 +1961,68 @@
                 if (typeof updateDashboardMetrics === 'function') updateDashboardMetrics();
             }
             if (window.PersonalizedRoadmapEngine && typeof window.PersonalizedRoadmapEngine.recordPillarResult === 'function') {
-                window.PersonalizedRoadmapEngine.recordPillarResult('gap-part5-grammar', isCorrect);
+                window.PersonalizedRoadmapEngine.recordPillarResult('gap-part5-grammar', this.lastAnswerCorrect);
             }
 
-            this.playFeedbackAudio(isCorrect);
+            this.playFeedbackAudio(this.lastAnswerCorrect);
             this.renderPracticeView();
+        },
+
+        selectOption(key) {
+            if (this.isAnswered) return;
+            const q = this.questions[this.currentQuestionIndex];
+            if (!q) return;
+            this.selectedOption = key;
+            this._finalizeAnswer(q, key === q.correctAnswer);
+        },
+
+        insertFillSymbol(sym) {
+            const inp = document.getElementById('gpFillInput');
+            if (inp && !this.isAnswered) {
+                inp.value = sym;
+                this.fillUserAnswer = sym;
+                inp.focus();
+            }
+        },
+
+        revealFillHint() {
+            this.fillHintShown = true;
+            const inp = document.getElementById('gpFillInput');
+            if (inp) this.fillUserAnswer = inp.value;
+            this.renderPracticeView();
+        },
+
+        checkFillAnswer: isFillBlankCorrect,
+
+        submitFillBlank(ev, rawOverride) {
+            if (ev && typeof ev.preventDefault === 'function') ev.preventDefault();
+            if (this.isAnswered) {
+                this.nextQuestion();
+                return;
+            }
+            const q = this.questions[this.currentQuestionIndex];
+            if (!q || q.type !== 'fill_blank') return;
+
+            const inp = typeof document !== 'undefined' ? document.getElementById('gpFillInput') : null;
+            const userText = rawOverride !== undefined ? String(rawOverride) : String(inp ? inp.value : (this.fillUserAnswer || ''));
+            if (!userText.trim()) {
+                if (typeof showToast === 'function') showToast('Hãy gõ đáp án vào ô trống trước khi kiểm tra.');
+                if (inp && typeof inp.focus === 'function') inp.focus();
+                return;
+            }
+
+            this.fillUserAnswer = userText.trim();
+            const isCorrect = isFillBlankCorrect(userText, q.acceptedAnswers || [q.correctAnswer]);
+            this._finalizeAnswer(q, isCorrect);
         },
 
         nextQuestion() {
             if (this.currentQuestionIndex < this.questions.length - 1) {
                 this.currentQuestionIndex++;
                 this.selectedOption = null;
+                this.fillUserAnswer = '';
+                this.fillHintShown = false;
+                this.lastAnswerCorrect = false;
                 this.isAnswered = false;
                 if (this.examMode || this.cbtExamMode) this.startCbtTimer();
                 this.saveTopicState();
@@ -1401,6 +2039,9 @@
             if (this.currentQuestionIndex > 0) {
                 this.currentQuestionIndex--;
                 this.selectedOption = null;
+                this.fillUserAnswer = '';
+                this.fillHintShown = false;
+                this.lastAnswerCorrect = false;
                 this.isAnswered = false;
                 if (this.examMode || this.cbtExamMode) this.startCbtTimer();
                 this.saveTopicState();
@@ -1504,6 +2145,57 @@
                     window.AudioService.playWord(text, 'US', { rate: 0.9 });
                 }
             } catch (e) {}
+        },
+
+        scrollToTheorySection(secId) {
+            try {
+                const el = document.getElementById(secId);
+                if (el && typeof el.scrollIntoView === 'function') {
+                    el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                }
+            } catch (e) {}
+        },
+
+        invalidateCountCache() {
+            _topicCountCache.clear();
+        },
+
+        getTopicQuestionCount(slug) {
+            if (!slug) return 0;
+            const cleanSlug = String(slug).trim().toLowerCase();
+            let topicData = null;
+            if (typeof window.getGrammarTopic === 'function') {
+                topicData = window.getGrammarTopic(cleanSlug);
+            } else if (window.grammarDatabase && window.grammarDatabase[cleanSlug]) {
+                topicData = window.grammarDatabase[cleanSlug];
+            }
+            if (!topicData) return 0;
+            const bank = (typeof window !== 'undefined' && window.grammarQuizBank) ? window.grammarQuizBank : {};
+            const bankKey = SLUG_TO_QUIZ_KEY[topicData.slug] || topicData.title;
+            const bankLen = Array.isArray(bank[bankKey]) ? bank[bankKey].length : 0;
+            const dbLen = Array.isArray(topicData.questions) ? topicData.questions.length : 0;
+            const cacheKey = `${topicData.slug}:${dbLen}:${bankLen}`;
+            if (_topicCountCache.has(cacheKey)) {
+                return _topicCountCache.get(cacheKey);
+            }
+            const count = buildTopicQuestions(topicData).length;
+            _topicCountCache.set(cacheKey, count);
+            return count;
+        },
+
+        getTopicQuestions(slug) {
+            if (!slug) return [];
+            const cleanSlug = String(slug).trim().toLowerCase();
+            const topicData = typeof window.getGrammarTopic === 'function'
+                ? window.getGrammarTopic(cleanSlug)
+                : (window.grammarDatabase && window.grammarDatabase[cleanSlug]) || null;
+            return topicData ? buildTopicQuestions(topicData) : [];
+        },
+
+        getTotalQuestionBankCount() {
+            const topics = (typeof window.getAllGrammarTopics === 'function') ? window.getAllGrammarTopics() : [];
+            if (!topics.length) return 0;
+            return topics.reduce((sum, t) => sum + this.getTopicQuestionCount(t.slug), 0);
         },
 
         playFeedbackAudio(isCorrect) {
@@ -1681,6 +2373,12 @@
                                     <strong>${trap.title}:</strong> ${trap.explanation}
                                 </div>
                             `).join('')}
+                            ${t.pedagogyNotes && Array.isArray(t.pedagogyNotes.vnNotes) && t.pedagogyNotes.vnNotes.length ? `
+                                <div class="pt-2 mt-1 border-t border-amber-200/70 dark:border-slate-700 text-[11px] space-y-1">
+                                    <strong class="block">☆ Lưu ý người Việt hay sai:</strong>
+                                    ${t.pedagogyNotes.vnNotes.slice(0, 2).map(n => `<div>• ${n}</div>`).join('')}
+                                </div>
+                            ` : ''}
                         </div>
                     </div>
                 </div>
@@ -1746,10 +2444,13 @@
 
             try {
                 if (this.topic?.slug && total > 0) {
-                    const prev = JSON.parse(localStorage.getItem('grammar_mastered_topics_v1') || '{}') || {};
+                    const gmKey = (window.ScopedStorage && typeof window.ScopedStorage.getKey === 'function')
+                        ? window.ScopedStorage.getKey('grammar_mastered_topics_v1')
+                        : 'grammar_mastered_topics_v1';
+                    const prev = JSON.parse(localStorage.getItem(gmKey) || '{}') || {};
                     const curBest = Number(prev[this.topic.slug]?.bestPct || 0);
                     prev[this.topic.slug] = { bestPct: Math.max(curBest, pct), total, passed: Math.max(curBest, pct) >= 75, updatedAt: Date.now() };
-                    localStorage.setItem('grammar_mastered_topics_v1', JSON.stringify(prev));
+                    localStorage.setItem(gmKey, JSON.stringify(prev));
                     if (window.PersonalizedRoadmapEngine && typeof window.PersonalizedRoadmapEngine.syncCefrCredits === 'function') {
                         window.PersonalizedRoadmapEngine.syncCefrCredits();
                     }

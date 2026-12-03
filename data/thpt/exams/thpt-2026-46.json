@@ -1,0 +1,1325 @@
+{
+  "examId": "thpt-2026-46",
+  "title": "Đề Khảo Sát & Thi Thử THPT 2026 — Sở GD&ĐT Tuyên Quang (Lần 1)",
+  "year": 2026,
+  "sourceType": "so_gd",
+  "pool": "mock",
+  "difficultyBand": "hard",
+  "durationMinutes": 50,
+  "totalQuestions": 40,
+  "fingerprint": "b378d4951ba1",
+  "sections": [
+    {
+      "sectionId": "s1-information_filling",
+      "questionType": "information_filling",
+      "questionRange": [
+        1,
+        5
+      ],
+      "instruction": "Read the following passage and mark the letter A, B, C or D on your answer sheet to indicate the option that best fits each of the numbered blanks from 1 to 5.",
+      "passageText": "Cultural Diversity in the Workplace\nCultural diversity in the workplace is becoming more important as businesses expand globally.\nPeople from different cultural backgrounds bring unique perspectives, ideas, and experiences, (1) ________. A\ndiverse team offers a range of skills, which allows companies to solve problems more creatively. (2) ________, they\ncan learn from each other's experiences, bringing about more open-minded and adaptable individuals. This can create\na more dynamic and productive work environment, improving overall team performance.\nHowever, cultural diversity also brings challenges. (3) ________. Employees may struggle to work together\neffectively if they do not understand each other's cultural backgrounds. To address these challenges, companies need\nto foster a supportive environment that encourages respect and inclusion.\nTraining programs that teach cultural awareness can help employees better understand their colleagues' perspectives\nand working methods. In addition, promoting open communication and organizing team-building activities (4)\n________.\nIn conclusion, cultural diversity in the office provides many benefits, but it requires effort from both employers and\nemployees to make it work effectively. By embracing cultural differences and fostering an inclusive workplace,\ncompanies can create an environment where all employees feel valued and respected.\n(5) ________. A diverse and inclusive office culture helps build a positive work environment and enhances overall\nperformance, leading to long-term growth and success.\n(Adapted from THINK)",
+      "questions": [
+        {
+          "num": 1,
+          "stem": "",
+          "options": [
+            "led to better decision-making and innovative solutions",
+            "leading to innovative solutions and better decision-making",
+            "that can result in better decision-making and innovative solutions",
+            "to which causes better solutions and innovative decision-making"
+          ],
+          "answerIndex": 1,
+          "subSkill": "clause_coherence",
+          "evidenceQuote": "People from different cultural backgrounds bring unique perspectives, ideas, and experiences, (1) ________.",
+          "explanationVi": "Trước chỗ trống là mệnh đề hoàn chỉnh → sau dấu phẩy cần mệnh đề rút gọn (V-ing) A. led → sai thì (quá khứ) B. leading → đúng (rút gọn nguyên nhân/kết quả) C. that can result → mệnh đề quan hệ chứa that không nằm sau dấu phẩy. D. sai cấu trúc Chọn B Mệnh đề quan hệ rút gọn",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "A (led to better decision-making and innovative solutions) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "C (that can result in better decision-making and innovative solutions) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "D (to which causes better solutions and innovative decision-making) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 2,
+          "stem": "",
+          "options": [
+            "Although employees from various cultural backgrounds collaborate",
+            "When employees from various cultural backgrounds collaborate",
+            "So long as employers from various cultural backgrounds collaborate",
+            "In order to collaborate employees from various cultural backgrounds"
+          ],
+          "answerIndex": 1,
+          "subSkill": "adverbial_or_connector_clause",
+          "evidenceQuote": "(2) ________, they can learn from each other's experiences, bringing about more open-minded and adaptable individuals.",
+          "explanationVi": "Câu cần một liên từ chỉ hoàn cảnh xảy ra. When phù hợp nhất để diễn đạt ý: khi nhân viên thuộc các nền văn hóa khác nhau hợp tác, họ học hỏi lẫn nhau. Although trái nghĩa; So long as không tự nhiên; D sai cấu trúc. Chọn B",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy adverbial_or_connector_clause",
+              "noteVi": "A (Although employees from various cultural backgrounds collaborate) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy adverbial_or_connector_clause",
+              "noteVi": "C (So long as employers from various cultural backgrounds collaborate) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy adverbial_or_connector_clause",
+              "noteVi": "D (In order to collaborate employees from various cultural backgrounds) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 3,
+          "stem": "",
+          "options": [
+            "Work ethic values, communication styles, and misunderstandings can give rise to different conflicts",
+            "Differences in communication styles, and values which can cause misunderstandings or conflicts",
+            "Differences in communication styles, work ethics, and values can result in conflicts or misunderstandings",
+            "Communication styles, work ethics, and value misunderstandings or conflicts can generate differences"
+          ],
+          "answerIndex": 2,
+          "subSkill": "clause_coherence",
+          "evidenceQuote": "By embracing cultural differences and fostering an inclusive workplace, companies can create an environment where all employees feel valued and respected.",
+          "explanationVi": "Ý cần điền là một câu nêu rõ thách thức: “Sự khác biệt về cách giao tiếp, đạo đức nghề nghiệp và giá trị có thể gây ra xung đột hoặc hiểu lầm.” C đúng vì: Liệt kê đúng và song song: communication styles, work ethics, and values Động từ phù hợp: can result in Chọn C",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "A (Work ethic values, communication styles, and misunderstandings can give rise to different conflicts) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "B (Differences in communication styles, and values which can cause misunderstandings or conflicts) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "D (Communication styles, work ethics, and value misunderstandings or conflicts can generate differences) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 4,
+          "stem": "",
+          "options": [
+            "the strengthened relationships help reduce the chances of conflict",
+            "can strengthen relationships and reduce the chances of conflict",
+            "strengthened relationships to reduce the chances of conflict",
+            "strengthening relationships to reduce the chances of conflict"
+          ],
+          "answerIndex": 1,
+          "subSkill": "clause_coherence",
+          "evidenceQuote": "In addition, promoting open communication and organizing team-building activities (4) ________.",
+          "explanationVi": "Câu gốc: In addition, promoting open communication and organizing team-building activities (4) ________. Chủ ngữ của câu là một cụm động danh: promoting open communication and organizing team-building activities Sau chủ ngữ này, câu cần một vị ngữ hoàn chỉnh. Phương án B cung cấp đúng vai trò đó: can strengthen relationships and reduce the chances of conflict Ngoài ra, hai động từ strengthen và reduce được phối hợp song song, tạo nên một cấu trúc cân đối, chặt chẽ. Chọn B",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "A (the strengthened relationships help reduce the chances of conflict) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "C (strengthened relationships to reduce the chances of conflict) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "D (strengthening relationships to reduce the chances of conflict) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 5,
+          "stem": "",
+          "options": [
+            "This not only improves teamwork but also contributes to the company's success",
+            "These improve teamwork so that they contribute to the company's success",
+            "What improves teamwork can contribute to the company's success and productivity",
+            "Improving teamwork contributes to the company's success and productivity"
+          ],
+          "answerIndex": 0,
+          "subSkill": "clause_coherence",
+          "evidenceQuote": "A diverse and inclusive office culture helps build a positive work environment and enhances overall performance, leading to long-term growth and success.",
+          "explanationVi": "Đây là câu chuyển ý có chức năng tổng kết lợi ích của môi trường làm việc đa dạng và hòa nhập. Phương án A sử dụng cấu trúc tương liên: not only &#8230; but also &#8230; Đây là kiểu cấu trúc rất phổ biến trong văn phong học thuật vì nó nhấn mạnh hai lợi ích song song: cải thiện tinh thần làm việc nhóm góp phần vào thành công của doanh nghiệp Đại từ This còn có tác dụng liên kết ngược, quy chiếu về toàn bộ quá trình xây dựng môi trường hòa nhập được nói ở trước đó. Chọn A",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "B (These improve teamwork so that they contribute to the company's success) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "C (What improves teamwork can contribute to the company's success and productivity) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "D (Improving teamwork contributes to the company's success and productivity) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sectionId": "s2-announcement_cloze",
+      "questionType": "announcement_cloze",
+      "questionRange": [
+        6,
+        11
+      ],
+      "instruction": "Read the following announcement and mark the letter A, B, C, or D on your answer sheet to indicate the option that best fits each of the numbered blanks from 6 to 11.",
+      "passageText": "Vietnam Heritage Fashion Showcase 2026 – Preserving Tradition in a Modern World\n\nThe Vietnam Heritage Fashion Showcase 2026 will be organised in London from September 19 to 21, introducing\nthe iconic Ao Dai to a wider international audience. The programme features a series of cultural events (6) ________\naim to celebrate Vietnamese heritage while encouraging creative exchange with global designers.\n(7) ________ by the Vietnamese Embassy in the UK, the showcase is expected to attract fashion professionals,\ncultural experts, and art enthusiasts from across Europe.\nDuring the exhibition, visitors will have the opportunity to (8) ________ about traditional handicrafts and gain deeper\ninsight into the craftsmanship behind silk weaving and ceramic production. The event also emphasises that the Ao\nDai (9) ________ a vital role in representing national identity and artistic expression.\nOrganisers hope the showcase will (10) ________ into a sustainable cultural platform, enabling Vietnamese artisans\nto present their stories (11) ________ to the international community.\n(Adapted from https://en.vietnamplus.vn)",
+      "questions": [
+        {
+          "num": 6,
+          "stem": "",
+          "options": [
+            "where",
+            "what",
+            "who",
+            "which"
+          ],
+          "answerIndex": 3,
+          "subSkill": "relative_pronoun",
+          "evidenceQuote": "The programme features a series of cultural events (6) ________ aim to celebrate Vietnamese heritage while encouraging creative exchange with global designers.",
+          "explanationVi": "Danh từ đứng trước chỗ trống là: events (sự kiện) → chỉ vật/sự việc Do đó cần một đại từ quan hệ thay thế cho danh từ chỉ vật: which Loại phương án sai A. where: chỉ nơi chốn B. what: không dùng như đại từ quan hệ theo mô hình này C. who: chỉ người Chọn D Mệnh đề quan hệ",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy relative_pronoun",
+              "noteVi": "A (where) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "B (what): cái gì, là gì"
+            },
+            {
+              "idx": 2,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "C (who): ai, là người nào"
+            }
+          ]
+        },
+        {
+          "num": 7,
+          "stem": "",
+          "options": [
+            "To sponsor",
+            "Sponsor",
+            "Sponsoring",
+            "Sponsored"
+          ],
+          "answerIndex": 3,
+          "subSkill": "verb_tense_or_reduced",
+          "evidenceQuote": "(7) ________ by the Vietnamese Embassy in the UK, the showcase is expected to attract fashion professionals, cultural experts, and art enthusiasts from across Europe.",
+          "explanationVi": "Về bản chất, đây là một mệnh đề quan hệ rút gọn bị động: (Which is) sponsored by &#8230; Vì chủ ngữ the showcase là đối tượng nhận tác động, nên cần dạng phân từ hai: Sponsored Loại phương án sai A. To sponsor: chỉ mục đích, không phù hợp B. Sponsor: nguyên thể, không tạo được cụm bổ nghĩa C. Sponsoring: chủ động, trong khi ở đây cần bị động Chọn D Mệnh đề quan hệ rút gọn",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy verb_tense_or_reduced",
+              "noteVi": "A (To sponsor) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy verb_tense_or_reduced",
+              "noteVi": "B (Sponsor) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy verb_tense_or_reduced",
+              "noteVi": "C (Sponsoring) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 8,
+          "stem": "",
+          "options": [
+            "look up",
+            "get away",
+            "put up",
+            "find out"
+          ],
+          "answerIndex": 3,
+          "subSkill": "phrasal_or_collocation",
+          "evidenceQuote": "During the exhibition, visitors will have the opportunity to (8) ________ about traditional handicrafts and gain deeper insight into the craftsmanship behind silk weaving and ceramic production.",
+          "explanationVi": "find out about = tìm hiểu về A. look up = tra cứu, thường dùng với từ/nghĩa/thông tin cụ thể B. get away = rời đi, thoát khỏi C. put up = dựng lên, treo lên, cho ở nhờ Chọn D Phrasal verb",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy phrasal_or_collocation",
+              "noteVi": "A (look up) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy phrasal_or_collocation",
+              "noteVi": "B (get away) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy phrasal_or_collocation",
+              "noteVi": "C (put up) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 9,
+          "stem": "",
+          "options": [
+            "gives",
+            "makes",
+            "holds",
+            "plays"
+          ],
+          "answerIndex": 3,
+          "subSkill": "word_choice",
+          "evidenceQuote": "The event also emphasises that the Ao Dai (9) ________ a vital role in representing national identity and artistic expression.",
+          "explanationVi": "Cụm đúng là play a vital role in = đóng vai trò quan trọng trong Chọn D Collocations",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy word_choice",
+              "noteVi": "A (gives) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy word_choice",
+              "noteVi": "B (makes) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy word_choice",
+              "noteVi": "C (holds) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 10,
+          "stem": "",
+          "options": [
+            "develop",
+            "raise",
+            "increase",
+            "rise"
+          ],
+          "answerIndex": 0,
+          "subSkill": "word_choice",
+          "evidenceQuote": "Organisers hope the showcase will (10) ________ into a sustainable cultural platform, enabling Vietnamese artisans to present their stories (11) ________ to the international community.",
+          "explanationVi": "develop into = phát triển thành Các đáp án khác: B. raise = nâng lên, gây ra; không dùng raise into C. increase = tăng lên; không dùng increase into D. rise = tăng lên, mọc lên; không hợp với into ở đây Chọn A Từ vựng",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "B (raise): sự tăng lương"
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy word_choice",
+              "noteVi": "C (increase) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_choice",
+              "noteVi": "D (rise) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 11,
+          "stem": "",
+          "options": [
+            "effectiveness",
+            "effect",
+            "effective",
+            "effectively"
+          ],
+          "answerIndex": 3,
+          "subSkill": "word_formation",
+          "evidenceQuote": "Organisers hope the showcase will (10) ________ into a sustainable cultural platform, enabling Vietnamese artisans to present their stories (11) ________ to the international community.",
+          "explanationVi": "Sau động từ present, cần một trạng từ effectively = một cách hiệu quả Các đáp án khác: A. effectiveness = danh từ B. effect = danh từ C. effective = tính từ Chọn D Từ loại",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy word_formation",
+              "noteVi": "A (effectiveness) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy word_formation",
+              "noteVi": "B (effect) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy word_formation",
+              "noteVi": "C (effective) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sectionId": "s3-reading_10",
+      "questionType": "reading_10",
+      "questionRange": [
+        12,
+        21
+      ],
+      "instruction": "Read the passage and mark the letter A, B, C or D on your answer sheet to indicate the best answer to each of the following questions from 12 to 21.",
+      "passageText": "Fast fashion's appeal rests on speed and novelty, but the costs are dispersed across oceans and atmospheres. [I]\nPolyester-heavy garments leach microfibers during washing; dye effluents overwhelm rivers near manufacturing\nhubs; and overproduction ensures that surplus inventory becomes landfill fodder or is incinerated. Brands tout\ncapsule \"conscious\" lines, yet throughput targets remain unaltered, meaning marginal efficiency gains are swamped\nby absolute volume, perpetuating systemic environmental degradation and deepening long-term ecological inequities\nworldwide. Such dynamics reveal a production model structurally predicated on acceleration and disposability,\nwherein ecological costs are externalized, regulatory asymmetries persist across borders, and vulnerable populations\nremain disproportionately exposed to the cumulative burdens of extraction, pollution, and climate volatility.\nSupply chains, optimized for immediacy, rely on subcontracting lattices that outstrip public oversight. [II] When\nprice points race downward, environmental externalities and labor protections are the first to be shaved off. Claims\n\nof circularity, absent durable design and infrastructure for large-scale recirculation, are marketing gloss rather than\nmaterial transformation. Meanwhile, the logistics of reverse supply – collection, sorting, fiber-to-fiber recycling –\nstruggle to keep pace with the torrent of low-grade blends that resist reprocessing, thereby perpetuating systemic\nwaste, obscuring accountability, and delaying substantive structural reform across the industry. This persistent lag\nbetween extraction and recovery underscores how efficiency rhetoric masks structural imbalances, allowing\nproduction to expand unchecked while remediation systems remain chronically underfunded, technologically\nconstrained, and institutionally fragmented across jurisdictions.\nConsumer behavior complicates any remedy. [III] Social-media cycles fetishize perpetual newness, converting\nwardrobes into content pipelines; discount platforms train shoppers to treat clothes as near-disposable. Policy can\ncounteract these incentives – extended producer responsibility, eco-modulated fees, and right-to-repair rules – but\nenforcement gaps and jurisdictional patchworks dilute impact.\nRetailers experiment with rental and resale, only to discover that additional channels often cannibalize quality while\nleaving aggregate volume largely intact, suggesting that without recalibrating demand itself, incremental reforms\nrisk being absorbed by the very growth dynamics they seek to restrain and ultimately failing to curb the sector's\nescalating material footprint.\nWhat endures, then, beyond seasonal campaigns, is a structural arithmetic. [IV] Without binding caps on\nproduction and credible emissions accounting, sustainability talk risks net-greenwashing: relative\nimprovements advertised as planetary salvation. The sector's outsized water draw, chemical intensity, and fossil-\nfuel dependency cannot be reconciled with breakneck turnover unless growth becomes materially decoupled from\nthroughput – a prospect that, so far, appears aspirational rather than achieved, and one that demands coordinated\nregulatory resolve, transparent metrics, and a fundamental reorientation of value away from volume-driven\nexpansion toward genuine long-term ecological stability.\n(Adapted from Earth.org, “Fast Fashion and Its Environmental Impact in 2025”)",
+      "questions": [
+        {
+          "num": 12,
+          "stem": "The word “unaltered” in paragraph 1 is OPPOSITE in meaning to ________.",
+          "options": [
+            "maintained",
+            "modified",
+            "preserved",
+            "unchanged"
+          ],
+          "answerIndex": 1,
+          "subSkill": "opposite_meaning",
+          "evidenceQuote": "Brands tout capsule \"conscious\" lines, yet throughput targets remain unaltered, meaning marginal efficiency gains are swamped by absolute volume, perpetuating systemic environmental degradation and deepening long-term ecological inequities ",
+          "explanationVi": "unaltered = không thay đổi Từ trái nghĩa là modified = đã được thay đổi Các phương án khác: A. maintained = được duy trì C. preserved = được bảo tồn D. unchanged = không thay đổi Chọn B Từ vựng",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Đồng nghĩa / Lệch nghĩa (bẫy ngược đề)",
+              "noteVi": "A (maintained) không trái nghĩa với \"unaltered\" trong ngữ cảnh."
+            },
+            {
+              "idx": 2,
+              "tag": "Đồng nghĩa / Lệch nghĩa (bẫy ngược đề)",
+              "noteVi": "C (preserved) không trái nghĩa với \"unaltered\" trong ngữ cảnh."
+            },
+            {
+              "idx": 3,
+              "tag": "Đồng nghĩa / Lệch nghĩa (bẫy ngược đề)",
+              "noteVi": "D (unchanged) không trái nghĩa với \"unaltered\" trong ngữ cảnh."
+            }
+          ]
+        },
+        {
+          "num": 13,
+          "stem": "The word “torrent” in paragraph 2 is closest in meaning to ________.",
+          "options": [
+            "a relatively small amount",
+            "a short and brief interruption",
+            "a generally stable condition",
+            "a rapid and overwhelming flow"
+          ],
+          "answerIndex": 3,
+          "subSkill": "closest_meaning",
+          "evidenceQuote": "Meanwhile, the logistics of reverse supply – collection, sorting, fiber-to-fiber recycling – struggle to keep pace with the torrent of low-grade blends that resist reprocessing, thereby perpetuating systemic waste, obscuring accountability,",
+          "explanationVi": "torrent ở đây nghĩa là một lượng lớn tuôn ra rất mạnh, rất nhanh Chọn D Từ vựng",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Trái nghĩa / Lệch sắc thái",
+              "noteVi": "A (a relatively small amount) không đồng nghĩa với \"torrent\" trong ngữ cảnh."
+            },
+            {
+              "idx": 1,
+              "tag": "Trái nghĩa / Lệch sắc thái",
+              "noteVi": "B (a short and brief interruption) không đồng nghĩa với \"torrent\" trong ngữ cảnh."
+            },
+            {
+              "idx": 2,
+              "tag": "Trái nghĩa / Lệch sắc thái",
+              "noteVi": "C (a generally stable condition) không đồng nghĩa với \"torrent\" trong ngữ cảnh."
+            }
+          ]
+        },
+        {
+          "num": 14,
+          "stem": "The word “these” in paragraph 3 refers to ________.",
+          "options": [
+            "enforcement gaps and jurisdictional patchworks",
+            "social media trends and discount-driven consumer habits",
+            "rental and resale experiments in global markets",
+            "sustainability campaigns and environmental initiatives"
+          ],
+          "answerIndex": 1,
+          "subSkill": "reference",
+          "evidenceQuote": "Policy can counteract these incentives – extended producer responsibility, eco-modulated fees, and right-to-repair rules – but enforcement gaps and jurisdictional patchworks dilute impact.",
+          "explanationVi": "Từ these trong đoạn 3 chỉ những yếu tố vừa được nhắc đến ngay trước đó. Dẫn chứng: “Social-media cycles fetishize perpetual newness&#8230;” “discount platforms train shoppers to treat clothes as near-disposable.” “Policy can counteract these incentives&#8230;” → these incentives chính là: xu hướng chạy theo cái mới trên mạng xã hội thói quen mua sắm do giảm giá thúc đẩy Chọn B",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "A lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "C lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 15,
+          "stem": "Which of the following is NOT mentioned in the passage?",
+          "options": [
+            "Noise pollution from textile factories",
+            "Microfiber pollution from washing polyester",
+            "River contamination from dye effluents",
+            "Incineration of surplus inventory"
+          ],
+          "answerIndex": 0,
+          "subSkill": "negative_fact",
+          "evidenceQuote": "Such dynamics reveal a production model structurally predicated on acceleration and disposability, wherein ecological costs are externalized, regulatory asymmetries persist across borders, and vulnerable populations remain disproportionatel",
+          "explanationVi": "Đáp án đúng là A (Noise pollution from textile factories). Dẫn chứng: \"Such dynamics reveal a production model structurally predicated on acceleration and disposability, wherein ecological costs are externalized, regulatory asymmetries persist across borders, and vulnerable populations remain disproportionatel\". Phân tích bẫy loại trừ: B: Có nhắc trong bài (bị loại vì đề hỏi NOT/EXCEPT) · C: Có nhắc trong bài (bị loại vì đề hỏi NOT/EXCEPT) · D: Có nhắc trong bài (bị loại vì đề hỏi NOT/EXCEPT).",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Có nhắc trong bài (bị loại vì đề hỏi NOT/EXCEPT)",
+              "noteVi": "B chứa thông tin đã đề cập (microfiber, pollution, washing) nên loại."
+            },
+            {
+              "idx": 2,
+              "tag": "Có nhắc trong bài (bị loại vì đề hỏi NOT/EXCEPT)",
+              "noteVi": "C chứa thông tin đã đề cập (river, effluents) nên loại."
+            },
+            {
+              "idx": 3,
+              "tag": "Có nhắc trong bài (bị loại vì đề hỏi NOT/EXCEPT)",
+              "noteVi": "D chứa thông tin đã đề cập (surplus, inventory) nên loại."
+            }
+          ]
+        },
+        {
+          "num": 16,
+          "stem": "Where in the passage would the following sentence best fit?\nThis inflation of claims risks widening the gap between corporate messaging and biophysical limits, inviting\nregulatory and consumer backlash.",
+          "options": [
+            "[IV]",
+            "[I]",
+            "[II]",
+            "[III]"
+          ],
+          "answerIndex": 0,
+          "subSkill": "sentence_insertion",
+          "evidenceQuote": "[IV] Without binding caps on production and credible emissions accounting, sustainability talk risks net-greenwashing: relative improvements advertised as planetary salvation.",
+          "explanationVi": "Câu cần chèn: “This inflation of claims risks widening the gap between corporate messaging and biophysical limits, inviting regulatory and consumer backlash.” Câu này nói về: phóng đại tuyên bố “xanh” khoảng cách giữa quảng bá và thực tế nguy cơ bị phản ứng từ người tiêu dùng và cơ quan quản lý Nó phù hợp nhất với đoạn cuối đang nói về: “sustainability talk risks net-greenwashing” Chọn A",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "B đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 2,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "C đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 3,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "D đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            }
+          ]
+        },
+        {
+          "num": 17,
+          "stem": "Which of the following best summarises paragraph 2?",
+          "options": [
+            "Recycling systems effectively manage all forms of textile waste in the globe.",
+            "Marketing strategies have completely transformed the fashion industry globally.",
+            "Complex supply chains and weak recycling infrastructure undermine sustainability claims.",
+            "Fast fashion supply chains are transparent and straightforward to regulate globally."
+          ],
+          "answerIndex": 2,
+          "subSkill": "main_idea_summary",
+          "evidenceQuote": "Polyester-heavy garments leach microfibers during washing; dye effluents overwhelm rivers near manufacturing hubs; and overproduction ensures that surplus inventory becomes landfill fodder or is incinerated.",
+          "explanationVi": "Đoạn 2 chủ yếu nói: chuỗi cung ứng rất phức tạp, khó giám sát tái chế không theo kịp lượng hàng thải ra “circularity” nhiều khi chỉ là quảng cáo Dẫn chứng: “Supply chains&#8230; rely on subcontracting lattices that outstrip public oversight.” “the logistics of reverse supply&#8230; struggle to keep pace&#8230;” → ý chính là C",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy tuyệt đối hóa (Extreme)",
+              "noteVi": "A dùng từ khẳng định tuyệt đối (only/always/never/all...) vượt mức đoạn văn."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy tuyệt đối hóa (Extreme)",
+              "noteVi": "B dùng từ khẳng định tuyệt đối (only/always/never/all...) vượt mức đoạn văn."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 18,
+          "stem": "Which of the following statements is TRUE according to the passage?",
+          "options": [
+            "Lower prices often lead to weaker environmental and labor standards.",
+            "Rental and resale always reduce overall clothing production worldwide.",
+            "Recycling infrastructure keeps pace with textile waste in many fashion companies.",
+            "Sustainability campaigns have ended overproduction on a large scale."
+          ],
+          "answerIndex": 0,
+          "subSkill": "detail_comprehension",
+          "evidenceQuote": "[II] When price points race downward, environmental externalities and labor protections are the first to be shaved off.",
+          "explanationVi": "Dẫn chứng: “When price points race downward, environmental externalities and labor protections are the first to be shaved off.” → giá càng bị ép xuống, tiêu chuẩn môi trường và lao động càng dễ bị cắt giảm. Chọn A",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Bẫy tuyệt đối hóa (Extreme)",
+              "noteVi": "B dùng từ khẳng định tuyệt đối (only/always/never/all...) vượt mức đoạn văn."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "C lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 19,
+          "stem": "Which of the following best paraphrases the underlined sentence in paragraph 4?\nWithout binding caps on production and credible emissions accounting, sustainability talk risks net-greenwashing:\nrelative improvements advertised as planetary salvation.",
+          "options": [
+            "Emissions accounting has minimal impact on meaningful environmental protection in the long run.",
+            "Sustainability discussions are unnecessary within the fashion industry today in the current context.",
+            "Production caps alone are enough to guarantee long-term sustainability without requiring additional measures.",
+            "Strict production limits and transparent emissions reporting prevent misleading environmental claims."
+          ],
+          "answerIndex": 3,
+          "subSkill": "paraphrase_sentence",
+          "evidenceQuote": "This persistent lag between extraction and recovery underscores how efficiency rhetoric masks structural imbalances, allowing production to expand unchecked while remediation systems remain chronically underfunded, technologically constrain",
+          "explanationVi": "Câu gốc: “Without binding caps on production and credible emissions accounting, sustainability talk risks net-greenwashing&#8230;” Ý là: nếu không có giới hạn sản xuất và báo cáo phát thải minh bạch, các tuyên bố bền vững dễ trở thành “greenwashing” → diễn đạt lại đúng nhất là D",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "A lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 1,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "B lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "C lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 20,
+          "stem": "Which of the following can be inferred from the passage?",
+          "options": [
+            "Government policies are strictly enforced worldwide and effectively protect public interests.",
+            "Minor efficiency improvements are insufficient to address the environmental damage of fast fashion.",
+            "Consumers are fully informed about supply chain conditions and aware of environmental problems.",
+            "Growth in fashion production has already been separated from environmental impact."
+          ],
+          "answerIndex": 1,
+          "subSkill": "inference",
+          "evidenceQuote": "(Adapted from Earth.org, “Fast Fashion and Its Environmental Impact in 2025”)",
+          "explanationVi": "Bài cho thấy những cải thiện nhỏ không đủ vì sản lượng quá lớn. Dẫn chứng: “marginal efficiency gains are swamped by absolute volume” → những cải thiện nhỏ bị lấn át bởi quy mô sản xuất khổng lồ. Vì vậy suy ra B đúng.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "A lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "C lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 21,
+          "stem": "Which of the following best summarises the entire passage?",
+          "options": [
+            "Recycling innovations will eliminate textile waste in the foreseeable future across the global fashion industry.",
+            "Fast fashion can become sustainable through improved marketing strategies alone without major structural reforms.",
+            "Structural overproduction, weak regulation, and consumer habits make sustainability largely superficial.",
+            "Consumer behavior alone ultimately determines overall environmental outcomes in both rich and poor countries."
+          ],
+          "answerIndex": 2,
+          "subSkill": "main_idea_summary",
+          "evidenceQuote": "[I] Polyester-heavy garments leach microfibers during washing; dye effluents overwhelm rivers near manufacturing hubs; and overproduction ensures that surplus inventory becomes landfill fodder or is incinerated.",
+          "explanationVi": "Dẫn chứng tổng hợp từ bài: Overproduction: “overproduction ensures that surplus inventory becomes landfill fodder&#8230;” weak regulation / oversight: “outstrip public oversight” “enforcement gaps and jurisdictional patchworks dilute impact” consumer habits: “Social-media cycles&#8230;” “discount platforms train shoppers&#8230;” → bài nhấn mạnh rằng tính “bền vững” hiện nay phần lớn còn bề mặt, vì vấn đề gốc mang tính hệ thống. Chọn C",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "A lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 1,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "B lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sectionId": "s4-arrangement",
+      "questionType": "arrangement",
+      "questionRange": [
+        22,
+        26
+      ],
+      "instruction": "Mark the letter A, B, C or D on your answer sheet to indicate the best arrangement of utterances or sentences to make a cohesive and coherent exchange or text in each of the following questions from 22 to 26.",
+      "passageText": "",
+      "questions": [
+        {
+          "num": 22,
+          "stem": "a. Hoa: I completely agree. However, teachers should still guide students to use it responsibly.\nb. Nam: That's true. AI is automating many tasks, from data analysis to customer service, which may significantly\nreduce the need for certain jobs.\nc. Hoa: Many experts believe that artificial intelligence will transform the job market in the near future. Do you share\nthat opinion?",
+          "options": [
+            "b - c - a",
+            "c - b - a",
+            "b - a - c",
+            "c - a - b"
+          ],
+          "answerIndex": 3,
+          "subSkill": "dialogue_order",
+          "evidenceQuote": "",
+          "explanationVi": "c. Hoa: Nhiều chuyên gia tin rằng trí tuệ nhân tạo sẽ làm thay đổi thị trường việc làm trong tương lai gần. Bạn có đồng ý với ý kiến đó không? b. Nam: Điều đó đúng. AI đang tự động hóa nhiều công việc, từ phân tích dữ liệu đến dịch vụ khách hàng, điều này có thể làm giảm đáng kể nhu cầu đối với một số nghề nghiệp. a. Hoa: Tôi hoàn toàn đồng ý. Tuy nhiên, giáo viên vẫn nên hướng dẫn học sinh sử dụng nó một cách có trách nhiệm. Chọn D",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "A đặt 'b.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            },
+            {
+              "idx": 1,
+              "tag": "Đứt mạch liên kết",
+              "noteVi": "B đảo sai trật tự chuyển ý sau câu 'c'."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "C đặt 'b.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            }
+          ]
+        },
+        {
+          "num": 23,
+          "stem": "Dear Members of the School Board,\na. Tentatively titled \"Unity Day,\" this event is designed to provide students with opportunities to develop essential\nskills such as teamwork, communication, and leadership.\nb. We look forward to receiving your support and guidance to make this meaningful initiative a reality.\nc. To ensure feasibility, we have also planned to allocate a reasonable budget for materials and prizes from the Union's\nfund.\nd. I am writing to formally propose organising a school-wide event to foster community spirit and active involvement\namong students.\ne. Given the clear objectives and preparation mentioned above, we respectfully seek your approval to proceed with\nthis plan.\nYours sincerely,\nLe Van Nam - President of the Students' Union",
+          "options": [
+            "d - a - c - e - b",
+            "d - c - a - e - b",
+            "a - d - c - e - b",
+            "a - d - e - c - b"
+          ],
+          "answerIndex": 0,
+          "subSkill": "paragraph_order",
+          "evidenceQuote": "",
+          "explanationVi": "d. Tôi viết thư này để chính thức đề xuất việc tổ chức một sự kiện quy mô toàn trường nhằm thúc đẩy tinh thần cộng đồng và sự tham gia tích cực của học sinh. a. Tạm thời mang tên là “Ngày hội Đoàn kết”, sự kiện này được thiết kế nhằm tạo cơ hội cho học sinh phát triển các kỹ năng thiết yếu như làm việc nhóm, giao tiếp và lãnh đạo. c. Để bảo đảm tính khả thi, chúng tôi cũng đã lên kế hoạch phân bổ một khoản kinh phí hợp lý từ quỹ Đoàn cho vật tư và phần thưởng. e. Với những mục tiêu rõ ràng và sự chuẩn bị nêu trên, chúng tôi kính mong nhận được sự phê duyệt để triển khai kế hoạch này. b. Chúng tôi mong nhận được sự ủng hộ và hướng dẫn từ quý vị để biến sáng kiến ý nghĩa này thành hiện thực. Chọn A",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Đứt mạch liên kết",
+              "noteVi": "B đảo sai trật tự chuyển ý sau câu 'd'."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "C đặt 'a.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "D đặt 'a.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            }
+          ]
+        },
+        {
+          "num": 24,
+          "stem": "a. Tom: I enjoy playing the guitar. It helps me unwind after a long day.\nb. Jerry: I've recently taken up painting. It's a great way to express creativity. How about you?\nc. Jerry: That's cool! Music is definitely good for mental health.\nd. Tom: You seem very relaxed lately. Do you have any new hobbies?\ne. Tom: Exactly. It keeps my mind sharp and stress-free.",
+          "options": [
+            "d - a - b - c - e",
+            "b - a - c - e - d",
+            "d - b - a - c - e",
+            "a - b - c - d - e"
+          ],
+          "answerIndex": 2,
+          "subSkill": "dialogue_order",
+          "evidenceQuote": "",
+          "explanationVi": "d. Tom: Dạo này cậu có vẻ rất thư giãn. Cậu có sở thích mới nào không? b. Jerry: Gần đây tớ bắt đầu tập vẽ. Đó là một cách tuyệt vời để thể hiện sự sáng tạo. Còn cậu thì sao? a. Tom: Tớ thích chơi guitar. Nó giúp tớ thư giãn sau một ngày dài. c. Jerry: Nghe hay đấy! Âm nhạc chắc chắn tốt cho sức khỏe tinh thần. e. Tom: Chính xác. Nó giúp đầu óc tớ tỉnh táo và bớt căng thẳng. Chọn C",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Đứt mạch liên kết",
+              "noteVi": "A đảo sai trật tự chuyển ý sau câu 'd'."
+            },
+            {
+              "idx": 1,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "B đặt 'b.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "D đặt 'a.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            }
+          ]
+        },
+        {
+          "num": 25,
+          "stem": "a. Conversely, the lack of face-to-face interaction can lead to feelings of isolation and weaken team cohesion over\ntime.\nb. Remote work has become a dominant trend in the modern corporate world, presenting both clear advantages and\nsignificant challenges.\nc. Furthermore, without a clear boundary between professional and personal life, many employees struggle with\nburnout and overworking.\nd. Proponents argue that it offers unmatched flexibility, eliminating daily commutes and allowing for a better work-\nlife balance.\ne. Ultimately, companies need to adopt hybrid models that maximize the benefits while mitigating the downsides of\nworking from home.",
+          "options": [
+            "d - b - c - a - e",
+            "d - a - c - e - b",
+            "b - d - a - c - e",
+            "b - a - c - d - e"
+          ],
+          "answerIndex": 2,
+          "subSkill": "paragraph_order",
+          "evidenceQuote": "",
+          "explanationVi": "b. Làm việc từ xa đã trở thành một xu hướng chủ đạo trong thế giới doanh nghiệp hiện đại, mang lại cả những lợi ích rõ ràng lẫn những thách thức đáng kể. d. Những người ủng hộ cho rằng nó đem lại sự linh hoạt vượt trội, loại bỏ việc đi lại hằng ngày và cho phép cân bằng tốt hơn giữa công việc và cuộc sống. a. Ngược lại, việc thiếu tương tác trực tiếp có thể dẫn đến cảm giác cô lập và làm suy yếu sự gắn kết của tập thể theo thời gian. c. Hơn nữa, nếu không có ranh giới rõ ràng giữa công việc và cuộc sống cá nhân, nhiều nhân viên sẽ gặp khó khăn vì kiệt sức và làm việc quá mức. e. Cuối cùng, các công ty cần áp dụng mô hình kết hợp để tối đa hóa lợi ích đồng thời giảm thiểu những mặt hạn chế của việc làm việc tại ",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "A đặt 'd.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            },
+            {
+              "idx": 1,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "B đặt 'd.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            },
+            {
+              "idx": 3,
+              "tag": "Đứt mạch liên kết",
+              "noteVi": "D đảo sai trật tự chuyển ý sau câu 'b'."
+            }
+          ]
+        },
+        {
+          "num": 26,
+          "stem": "a. These limitations have led many educators to question whether examinations alone can accurately reflect a learner's\ntrue abilities.\nb. Examinations remain one of the most widely used methods of assessment worldwide, verifying whether students\nare ready to progress to the next stage of education.\nc. In response to these concerns, some institutions have introduced alternative forms of evaluation, such as\ncoursework and project-based assessment, to provide a more balanced measure of achievement.\nd. Despite their practicality and perceived fairness, exams may encourage superficial learning, as some candidates\nfocus mainly on tested content rather than deep understanding.\ne. For this reason, while exams continue to play an important role, they should be carefully designed and\nsupplemented with other assessment methods to ensure greater validity.",
+          "options": [
+            "d - b - c - a - e",
+            "b - a - d - c - e",
+            "b - d - a - c - e",
+            "d - b - a - c - e"
+          ],
+          "answerIndex": 2,
+          "subSkill": "paragraph_order",
+          "evidenceQuote": "",
+          "explanationVi": "b. Các kỳ thi vẫn là một trong những phương pháp đánh giá được sử dụng rộng rãi nhất trên thế giới, nhằm xác định liệu học sinh có sẵn sàng chuyển sang giai đoạn học tập tiếp theo hay không. d. Mặc dù có tính thực tiễn và được cho là công bằng, các kỳ thi có thể khuyến khích lối học hời hợt, vì một số thí sinh chủ yếu chỉ tập trung vào phần nội dung được kiểm tra thay vì hiểu sâu vấn đề. a. Những hạn chế này đã khiến nhiều nhà giáo dục đặt câu hỏi liệu chỉ riêng các kỳ thi có thể phản ánh chính xác năng lực thực sự của người học hay không. c. Để đáp lại những băn khoăn đó, một số cơ sở giáo dục đã áp dụng các hình thức đánh giá thay thế, chẳng hạn như bài tập quá trình và đánh giá theo dự án, nhằm đưa ra thước ",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "A đặt 'd.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            },
+            {
+              "idx": 1,
+              "tag": "Đứt mạch liên kết",
+              "noteVi": "B đảo sai trật tự chuyển ý sau câu 'b'."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "D đặt 'd.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sectionId": "s5-leaflet_cloze",
+      "questionType": "leaflet_cloze",
+      "questionRange": [
+        27,
+        32
+      ],
+      "instruction": "Read the following leaflet and mark the letter A, B, C, or D on your answer sheet to indicate the option that best fits each of the numbered blanks from 27 to 32.",
+      "passageText": "How to Improve the Quality of Education?\nImproving the quality of education is the duty of not only teachers but also (27) ________ student in the school\ncommunity. In today's competitive and technology-driven world, education is of great importance in shaping future\ngenerations. Small positive habits can make a big (28) ________ in students' academic performance and personal\ndevelopment. For example, learners should develop effective study routines and manage their time wisely.\nAnother important step is to encourage schools to create (29) ________ that boost creativity and critical thinking. In\naddition, students should actively participate (30) ________ classroom discussions and collaborative projects to\nenhance their communication skills.\nParents and teachers should also work together to organise extracurricular (31) ________ such as workshops,\ncompetitions, and career orientation programmes. (32) ________ these activities help students discover their\nstrengths and prepare better for future challenges.\n(Adapted from articles on quality education – UNESCO, https://www.unesco.org)",
+      "questions": [
+        {
+          "num": 27,
+          "stem": "",
+          "options": [
+            "another",
+            "many",
+            "every",
+            "all"
+          ],
+          "answerIndex": 2,
+          "subSkill": "articles_determiners",
+          "evidenceQuote": "Improving the quality of education is the duty of not only teachers but also (27) ________ student in the school community.",
+          "explanationVi": "every đi với danh từ đếm được số ít nên every student là hoàn toàn chính xác Các phương án khác: A. another another student = một học sinh khác → chỉ mang nghĩa “một người khác”, không phù hợp với ý khái quát toàn bộ học sinh. B. many many phải đi với danh từ số nhiều: many students → viết many student là sai ngữ pháp. D. all all cũng phải đi với danh từ số nhiều hoặc cụm danh từ phù hợp: all students → all student là sai. Chọn C",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy articles_determiners",
+              "noteVi": "A (another) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy articles_determiners",
+              "noteVi": "B (many) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy articles_determiners",
+              "noteVi": "D (all) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 28,
+          "stem": "",
+          "options": [
+            "selection",
+            "arrangement",
+            "attempt",
+            "difference"
+          ],
+          "answerIndex": 2,
+          "subSkill": "word_choice",
+          "evidenceQuote": "Small positive habits can make a big (28) ________ in students' academic performance and personal development.",
+          "explanationVi": "Cụm danh từ đúng phải có trật tự: supportive = mang tính hỗ trợ (tính từ) learning = học tập (danh từ bổ nghĩa) environments = môi trường (danh từ chính) → supportive learning environments = môi trường học tập mang tính hỗ trợ Chọn C",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy word_choice",
+              "noteVi": "A (selection) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy word_choice",
+              "noteVi": "B (arrangement) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_choice",
+              "noteVi": "D (difference) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 29,
+          "stem": "",
+          "options": [
+            "learning supportive environments",
+            "supportive environments learning",
+            "supportive learning environments",
+            "environments supportive learning"
+          ],
+          "answerIndex": 2,
+          "subSkill": "word_order_or_collocation",
+          "evidenceQuote": "Another important step is to encourage schools to create (29) ________ that boost creativity and critical thinking.",
+          "explanationVi": "Chọn C (supportive learning environments). Áp dụng trật tự cụm danh từ / tính từ tự nhiên (OSASCOMP) và ngữ pháp câu. Ngữ cảnh tại chỗ trống (29): \"Another important step is to encourage schools to create (29) ________ that boost creativity and critical thinking.\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy word_order_or_collocation",
+              "noteVi": "A (learning supportive environments) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy word_order_or_collocation",
+              "noteVi": "B (supportive environments learning) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_order_or_collocation",
+              "noteVi": "D (environments supportive learning) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 30,
+          "stem": "",
+          "options": [
+            "in",
+            "at",
+            "on",
+            "with"
+          ],
+          "answerIndex": 0,
+          "subSkill": "preposition",
+          "evidenceQuote": "In addition, students should actively participate (30) ________ classroom discussions and collaborative projects to enhance their communication skills.",
+          "explanationVi": "Cụm đúng là participate in = tham gia vào. Chọn A Phrasal verb",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Bẫy preposition",
+              "noteVi": "B (at) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy preposition",
+              "noteVi": "C (on) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy preposition",
+              "noteVi": "D (with) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 31,
+          "stem": "",
+          "options": [
+            "missions",
+            "activities",
+            "operations",
+            "campaigns"
+          ],
+          "answerIndex": 1,
+          "subSkill": "word_choice",
+          "evidenceQuote": "Parents and teachers should also work together to organise extracurricular (31) ________ such as workshops, competitions, and career orientation programmes.",
+          "explanationVi": "Các ví dụ được nêu phía sau gồm: workshops, competitions, career orientation programmes Tất cả đều là các hoạt động, nên từ phù hợp nhất là: activities Cụm đúng là: extracurricular activities = các hoạt động ngoại khóa Vì sao các đáp án khác sai A. missions = nhiệm vụ C. operations = hoạt động vận hành / thao tác D. campaigns = chiến dịch Chọn B Từ vựng",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy word_choice",
+              "noteVi": "A (missions) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy word_choice",
+              "noteVi": "C (operations) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "D (campaigns): chiến dịch (quảng bá"
+            }
+          ]
+        },
+        {
+          "num": 32,
+          "stem": "",
+          "options": [
+            "because",
+            "therefore",
+            "however",
+            "although"
+          ],
+          "answerIndex": 0,
+          "subSkill": "conjunction_connector",
+          "evidenceQuote": "(32) ________ these activities help students discover their strengths and prepare better for future challenges.",
+          "explanationVi": "Câu này cần một từ nối chỉ nguyên nhân: because these activities help students&#8230; Các đáp án khác không phù hợp: therefore = vì vậy, chỉ kết quả however = tuy nhiên although = mặc dù Chọn A",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "B (therefore): do đó, vì vậy"
+            },
+            {
+              "idx": 2,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "C (however): tuy nhiên"
+            },
+            {
+              "idx": 3,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "D (although): mặc dù (nhượng bộ)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sectionId": "s6-reading_8",
+      "questionType": "reading_8",
+      "questionRange": [
+        33,
+        40
+      ],
+      "instruction": "Read the following passage and mark the letter A, B, C, or D on your answer sheet to indicate the best answer to each of the following questions from 33 to 40.",
+      "passageText": "The concept of obtaining fresh water from an iceberg that is towed to populated areas and arid regions of the world\nwas once treated as a joke more appropriate to cartoons than real life. But now it is being considered quite seriously\nby many nations, especially since scientists have warned that the human race will outgrow its fresh water supply\nfaster than it runs out of food. Glaciers are a possible source of freshwater that has been overlooked until recently.\nThree-quarters of the Earth's freshwater supply is still tied up in glacial ice, a reservoir of untapped fresh water so\nimmense that it could sustain all the rivers of the world for 1,000 years. Floating on the oceans every year are 7,659\ntrillion metric tons of ice encased in 10,000 icebergs that break away from the polar ice caps, more than ninety\npercent of them from Antarctica.\nHuge glaciers that stretch over the shallow continental shelf give birth to icebergs throughout the year. Icebergs are\nnot like sea ice, which is formed when the sea itself freezes; rather, they are formed entirely on land, breaking off\nwhen glaciers spread over the sea. As they drift away from the polar region, icebergs sometimes move mysteriously\nin a direction opposite to the wind, pulled by subsurface currents. Because they melt more slowly than smaller pieces\nof ice, icebergs have been known to drift as far north as 35 degrees south of the equator in the Atlantic Ocean.\nThe difficulty arises in other technical matters, such as the prevention of rapid melting in warmer climates and the\nfunneling of fresh water to shore in great volume. But even if the icebergs lost half of their volume in towing, the\nwater they could provide would be far cheaper than that produced by desalination, or removing salt from water.\n(Adapted from TOEFL reading)",
+      "questions": [
+        {
+          "num": 33,
+          "stem": "Which of the following best paraphrases the underlined sentence in paragraph 1?\nThe human race will outgrow its fresh water supply faster than it runs out of food.",
+          "options": [
+            "Fresh water storage will run out before humans need food.",
+            "The demand for fresh water will exceed supply faster than that for food.",
+            "Fresh water and food shortages will never happen at the same time.",
+            "Food shortages will inevitably occur before water shortages."
+          ],
+          "answerIndex": 1,
+          "subSkill": "paraphrase_sentence",
+          "evidenceQuote": "But now it is being considered quite seriously by many nations, especially since scientists have warned that the human race will outgrow its fresh water supply faster than it runs out of food.",
+          "explanationVi": "Câu này có nghĩa: loài người sẽ thiếu nước ngọt nhanh hơn là thiếu lương thực Đáp án B diễn đạt lại đúng ý đó: nhu cầu nước ngọt sẽ vượt quá nguồn cung nhanh hơn nhu cầu thực phẩm Chọn B",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "A lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy tuyệt đối hóa (Extreme)",
+              "noteVi": "C dùng từ khẳng định tuyệt đối (only/always/never/all...) vượt mức đoạn văn."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 34,
+          "stem": "The word “untapped” in paragraph 2 mostly means ________.",
+          "options": [
+            "unused",
+            "unfrozen",
+            "purified",
+            "unprocessed"
+          ],
+          "answerIndex": 0,
+          "subSkill": "detail_comprehension",
+          "evidenceQuote": "Three-quarters of the Earth's freshwater supply is still tied up in glacial ice, a reservoir of untapped fresh water so immense that it could sustain all the rivers of the world for 1,000 years.",
+          "explanationVi": "untapped ở đây nghĩa là: chưa được khai thác chưa được sử dụng Vì vậy unused là từ gần nghĩa nhất. Các phương án khác: B. unfrozen = chưa đóng băng → sai nghĩa C. purified = đã tinh lọc → không liên quan D. unprocessed = chưa qua xử lý → không sát bằng “unused” Chọn A",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "B đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 2,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "C đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 3,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "D đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            }
+          ]
+        },
+        {
+          "num": 35,
+          "stem": "The word encased in paragraph 2 is OPPOSITE in meaning to ________.",
+          "options": [
+            "protected",
+            "shielded",
+            "exposed",
+            "enclosed"
+          ],
+          "answerIndex": 2,
+          "subSkill": "opposite_meaning",
+          "evidenceQuote": "Floating on the oceans every year are 7,659 trillion metric tons of ice encased in 10,000 icebergs that break away from the polar ice caps, more than ninety percent of them from Antarctica.",
+          "explanationVi": "encased nghĩa là: được bao bọc được bọc kín Từ trái nghĩa là: exposed = bị lộ ra, không được che phủ Các phương án khác: A. protected = được bảo vệ B. shielded = được che chắn D. enclosed = được bao quanh → đều gần nghĩa với encased, không phải trái nghĩa Chọn C",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Đồng nghĩa / Lệch nghĩa (bẫy ngược đề)",
+              "noteVi": "A (protected) không trái nghĩa với \"encased\" trong ngữ cảnh."
+            },
+            {
+              "idx": 1,
+              "tag": "Đồng nghĩa / Lệch nghĩa (bẫy ngược đề)",
+              "noteVi": "B (shielded) không trái nghĩa với \"encased\" trong ngữ cảnh."
+            },
+            {
+              "idx": 3,
+              "tag": "Đồng nghĩa / Lệch nghĩa (bẫy ngược đề)",
+              "noteVi": "D (enclosed) không trái nghĩa với \"encased\" trong ngữ cảnh."
+            }
+          ]
+        },
+        {
+          "num": 36,
+          "stem": "The word “they” in paragraph 3 refers to ________.",
+          "options": [
+            "ice caps",
+            "glaciers",
+            "polar regions",
+            "icebergs"
+          ],
+          "answerIndex": 3,
+          "subSkill": "reference",
+          "evidenceQuote": "Icebergs are not like sea ice, which is formed when the sea itself freezes; rather, they are formed entirely on land, breaking off when glaciers spread over the sea.",
+          "explanationVi": "Câu gốc trong bài: “As they drift away from the polar region, icebergs sometimes move mysteriously&#8230;” Đại từ they ở đây thay thế cho icebergs, vì ngay sau đó câu tiếp tục mô tả: sự di chuyển của các tảng băng trôi Chọn D",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "A đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 1,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "B lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "C lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 37,
+          "stem": "Which of the following is TRUE according to the passage?",
+          "options": [
+            "The detachment of icebergs from Antarctic ice caps takes place exclusively during the summer.",
+            "Icebergs can move against the direction of surface winds as a result of subsurface ocean currents.",
+            "Icebergs generally remain near the polar regions because they melt before traveling long distances.",
+            "Sea ice and icebergs originate from identical freezing processes occurring in ocean water."
+          ],
+          "answerIndex": 1,
+          "subSkill": "detail_comprehension",
+          "evidenceQuote": "As they drift away from the polar region, icebergs sometimes move mysteriously in a direction opposite to the wind, pulled by subsurface currents.",
+          "explanationVi": "Bài nói rõ rằng: iceberg có thể di chuyển ngược hướng gió vì chúng bị dòng chảy ngầm dưới mặt biển kéo đi Đây chính là nội dung của đáp án B. Chọn B",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "A lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "C lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 38,
+          "stem": "Which of the following is NOT mentioned in paragraph 4 as a technical challenge in towing icebergs?",
+          "options": [
+            "high cost of desalination",
+            "funneling fresh water to shore",
+            "iceberg volume loss during towing",
+            "prevention of rapid melting"
+          ],
+          "answerIndex": 0,
+          "subSkill": "negative_fact",
+          "evidenceQuote": "But even if the icebergs lost half of their volume in towing, the water they could provide would be far cheaper than that produced by desalination, or removing salt from water.",
+          "explanationVi": "Dẫn chứng trong đoạn 4: “The difficulty arises in other technical matters, such as the prevention of rapid melting in warmer climates and the funneling of fresh water to shore in great volume.” “But even if the icebergs lost half of their volume in towing&#8230;” Đoạn 4 nêu các khó khăn kỹ thuật gồm: ngăn băng tan nhanh ở khí hậu ấm đưa nước ngọt vào bờ với khối lượng lớn mất thể tích khi kéo đi Nhưng chi phí cao của desalination chỉ được nhắc để so sánh giá thành, không phải là khó khăn kỹ thuật của việc kéo iceberg. Chọn A",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Có nhắc trong bài (bị loại vì đề hỏi NOT/EXCEPT)",
+              "noteVi": "B chứa thông tin đã đề cập (funneling, fresh, water) nên loại."
+            },
+            {
+              "idx": 2,
+              "tag": "Có nhắc trong bài (bị loại vì đề hỏi NOT/EXCEPT)",
+              "noteVi": "C chứa thông tin đã đề cập (iceberg, volume, towing) nên loại."
+            },
+            {
+              "idx": 3,
+              "tag": "Có nhắc trong bài (bị loại vì đề hỏi NOT/EXCEPT)",
+              "noteVi": "D chứa thông tin đã đề cập (prevention, rapid, melting) nên loại."
+            }
+          ]
+        },
+        {
+          "num": 39,
+          "stem": "In which paragraph does the writer mention the movement of icebergs?",
+          "options": [
+            "Paragraph 2",
+            "Paragraph 4",
+            "Paragraph 1",
+            "Paragraph 3"
+          ],
+          "answerIndex": 3,
+          "subSkill": "detail_comprehension",
+          "evidenceQuote": "Floating on the oceans every year are 7,659 trillion metric tons of ice encased in 10,000 icebergs that break away from the polar ice caps, more than ninety percent of them from Antarctica.",
+          "explanationVi": "Đoạn 3 có câu: “As they drift away from the polar region, icebergs sometimes move mysteriously in a direction opposite to the wind&#8230;” Đây là đoạn trực tiếp nói đến: sự trôi đi của iceberg hướng di chuyển của chúng nguyên nhân khiến chúng đi ngược gió Chọn D",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "A đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 1,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "B đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 2,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "C đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            }
+          ]
+        },
+        {
+          "num": 40,
+          "stem": "In which paragraph does the writer mention the cost comparison between iceberg water and\ndesalination?",
+          "options": [
+            "Paragraph 1",
+            "Paragraph 2",
+            "Paragraph 4",
+            "Paragraph 3"
+          ],
+          "answerIndex": 2,
+          "subSkill": "detail_comprehension",
+          "evidenceQuote": "But even if the icebergs lost half of their volume in towing, the water they could provide would be far cheaper than that produced by desalination, or removing salt from water.",
+          "explanationVi": "Dẫn chứng trong đoạn 4 “the water they could provide would be far cheaper than that produced by desalination” Đây là câu trực tiếp so sánh: nước lấy từ iceberg nước tạo ra bằng cách khử muối Vì vậy đáp án là Paragraph 4. Chọn C",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "A đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 1,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "B đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 3,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "D đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

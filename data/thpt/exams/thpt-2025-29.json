@@ -1,0 +1,1325 @@
+{
+  "examId": "thpt-2025-29",
+  "title": "Đề Chuẩn Cấu Trúc GDPT 2018 — Bộ Mẫu Số 20",
+  "year": 2025,
+  "sourceType": "de_chuan_2025",
+  "difficultyBand": "hard",
+  "durationMinutes": 50,
+  "totalQuestions": 40,
+  "fingerprint": "d6631210cb9c",
+  "sections": [
+    {
+      "sectionId": "s1-announcement_cloze",
+      "questionType": "announcement_cloze",
+      "questionRange": [
+        1,
+        6
+      ],
+      "instruction": "Read the following advertisement and mark the letter A, B, C or D on your answer sheet to indicate the option that best fits each of the numbered blanks from 1 to 6.",
+      "passageText": "A Sustainable Future for All\n⮚ In today’s fast-paced world, adopting a green lifestyle is (1) _________ for a healthier planet and\nfuture. By using eco-friendly products, we contribute to a cleaner environment and lower our carbon footprint.\n⮚ The green lifestyle not only promotes sustainability but also encourages (2) _________ and recycling\npractices, which are crucial for maintaining the balance of nature.\n⮚ We should all strive to reduce waste, (3) _________ the environment and future generations. Adopting\nrenewable energy sources like solar power is one of the best ways to reduce our impact. In addition to reducing\nwaste, it is important to educate others (4) _________ green living, because sharing knowledge helps inspire\nchange and foster a greener community.\n⮚ Let's work together to make our world a better place, because a little effort can (5) _________ a long\nway in creating a greener tomorrow. By choosing to use public transportation or (6) _________ more often,\nyou can reduce your carbon footprint while also staying active and healthy.",
+      "questions": [
+        {
+          "num": 1,
+          "stem": "",
+          "options": [
+            "essentials",
+            "essential",
+            "essentially",
+            "essentiality"
+          ],
+          "answerIndex": 1,
+          "subSkill": "word_formation",
+          "evidenceQuote": "A Sustainable Future for All ⮚ In today’s fast-paced world, adopting a green lifestyle is (1) _________ for a healthier planet and future.",
+          "explanationVi": "Chọn B (essential). Kiểm tra vị trí cấu trúc (sau mạo từ/tính từ cần danh từ, trước danh từ cần tính từ, bổ nghĩa động từ cần trạng từ) để chia đúng từ loại. Ngữ cảnh tại chỗ trống (1): \"A Sustainable Future for All ⮚ In today’s fast-paced world, adopting a green lifestyle is (1) _________ for a healthier planet and future.\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy word_formation",
+              "noteVi": "A (essentials) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy word_formation",
+              "noteVi": "C (essentially) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_formation",
+              "noteVi": "D (essentiality) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 2,
+          "stem": "",
+          "options": [
+            "energy clean usage",
+            "clean energy usage",
+            "usage clean energy",
+            "energy usage clean"
+          ],
+          "answerIndex": 1,
+          "subSkill": "word_order_or_collocation",
+          "evidenceQuote": "⮚ The green lifestyle not only promotes sustainability but also encourages (2) _________ and recycling practices, which are crucial for maintaining the balance of nature.",
+          "explanationVi": "Chọn B (clean energy usage). Áp dụng trật tự cụm danh từ / tính từ tự nhiên (OSASCOMP) và ngữ pháp câu. Ngữ cảnh tại chỗ trống (2): \"⮚ The green lifestyle not only promotes sustainability but also encourages (2) _________ and recycling practices, which are crucial for maintaining the balance of nature.\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy word_order_or_collocation",
+              "noteVi": "A (energy clean usage) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy word_order_or_collocation",
+              "noteVi": "C (usage clean energy) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_order_or_collocation",
+              "noteVi": "D (energy usage clean) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 3,
+          "stem": "",
+          "options": [
+            "harming",
+            "which harmed",
+            "harmed",
+            "was harmed"
+          ],
+          "answerIndex": 0,
+          "subSkill": "verb_tense_or_reduced",
+          "evidenceQuote": "⮚ We should all strive to reduce waste, (3) _________ the environment and future generations.",
+          "explanationVi": "Chọn A (harming). Xét thì động từ hoặc rút gọn mệnh đề quan hệ (V-ing chủ động / V-ed bị động / to-V mục đích). Ngữ cảnh tại chỗ trống (3): \"⮚ We should all strive to reduce waste, (3) _________ the environment and future generations.\".",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Bẫy verb_tense_or_reduced",
+              "noteVi": "B (which harmed) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy verb_tense_or_reduced",
+              "noteVi": "C (harmed) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy verb_tense_or_reduced",
+              "noteVi": "D (was harmed) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 4,
+          "stem": "",
+          "options": [
+            "with",
+            "for",
+            "about",
+            "to"
+          ],
+          "answerIndex": 2,
+          "subSkill": "preposition",
+          "evidenceQuote": "In addition to reducing waste, it is important to educate others (4) _________ green living, because sharing knowledge helps inspire change and foster a greener community.",
+          "explanationVi": "Chọn C (about). Cụm giới từ cố định đi kèm danh từ hoặc tính/động từ ngay trước hoặc sau chỗ trống. Ngữ cảnh tại chỗ trống (4): \"In addition to reducing waste, it is important to educate others (4) _________ green living, because sharing knowledge helps inspire change and foster a greener community.\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy preposition",
+              "noteVi": "A (with) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy preposition",
+              "noteVi": "B (for) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy preposition",
+              "noteVi": "D (to) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 5,
+          "stem": "",
+          "options": [
+            "make",
+            "bring",
+            "do",
+            "go"
+          ],
+          "answerIndex": 3,
+          "subSkill": "word_choice",
+          "evidenceQuote": "⮚ Let's work together to make our world a better place, because a little effort can (5) _________ a long way in creating a greener tomorrow.",
+          "explanationVi": "Chọn D (go). Đối chiếu sắc thái nghĩa của 4 từ cùng từ loại để chọn từ khớp nhất với chủ đề đoạn. Ngữ cảnh tại chỗ trống (5): \"⮚ Let's work together to make our world a better place, because a little effort can (5) _________ a long way in creating a greener tomorrow.\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy word_choice",
+              "noteVi": "A (make) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy word_choice",
+              "noteVi": "B (bring) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy word_choice",
+              "noteVi": "C (do) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 6,
+          "stem": "",
+          "options": [
+            "to walk",
+            "walking",
+            "walk",
+            "to walking"
+          ],
+          "answerIndex": 1,
+          "subSkill": "verb_tense_or_reduced",
+          "evidenceQuote": "By choosing to use public transportation or (6) _________ more often, you can reduce your carbon footprint while also staying active and healthy.",
+          "explanationVi": "Chọn B (walking). Xét thì động từ hoặc rút gọn mệnh đề quan hệ (V-ing chủ động / V-ed bị động / to-V mục đích). Ngữ cảnh tại chỗ trống (6): \"By choosing to use public transportation or (6) _________ more often, you can reduce your carbon footprint while also staying active and healthy.\". Đối chiếu từ vựng: Đúng B (walking): đi bộ thong thả | Nhiễu C (walk): đi bộ dạo phố.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy verb_tense_or_reduced",
+              "noteVi": "A (to walk) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "C (walk): đi bộ dạo phố"
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy verb_tense_or_reduced",
+              "noteVi": "D (to walking) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sectionId": "s2-leaflet_cloze",
+      "questionType": "leaflet_cloze",
+      "questionRange": [
+        7,
+        12
+      ],
+      "instruction": "Read the following leaflet and mark the letter A, B, C or D on your answer sheet to indicate the option that best fits each of the numbered blanks from 7 to 12.",
+      "passageText": "Embrace Diversity\n⮚ In a multicultural world, we encounter different cultures every day. While some may be familiar, (7)\n_________ can offer entirely new perspectives on life and society. To truly appreciate diversity, we must (8)\n_________ to people from various backgrounds, engaging with them to learn about their traditions, values, and\nways of life.\n⮚ A major benefit of living in a multicultural society is the (9) _________ of our daily experiences and\npersonal growth. We are constantly learning from each other. By participating in activities organized by\nvarious communities, you can help create understanding (10) _________ people of different backgrounds. This\nwill foster unity and collaboration.\n⮚ In a multicultural world, (11) _________ plays a key role in ensuring peace and harmony across\ncultures, fostering mutual respect and shared values. To make the most of this diversity, it is essential to have\n(12) _________ of respect for others, as understanding and tolerance go hand in hand with progress.",
+      "questions": [
+        {
+          "num": 7,
+          "stem": "",
+          "options": [
+            "others",
+            "the others",
+            "another",
+            "other"
+          ],
+          "answerIndex": 0,
+          "subSkill": "articles_determiners",
+          "evidenceQuote": "While some may be familiar, (7) _________ can offer entirely new perspectives on life and society.",
+          "explanationVi": "Chọn A (others). Xét danh từ đếm được số ít/nhiều/xác định phía sau chỗ trống để chọn đúng mạo từ hoặc lượng từ. Ngữ cảnh tại chỗ trống (7): \"While some may be familiar, (7) _________ can offer entirely new perspectives on life and society.\".",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Bẫy articles_determiners",
+              "noteVi": "B (the others) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy articles_determiners",
+              "noteVi": "C (another) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy articles_determiners",
+              "noteVi": "D (other) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 8,
+          "stem": "",
+          "options": [
+            "light up",
+            "break away",
+            "burn out",
+            "reach out"
+          ],
+          "answerIndex": 3,
+          "subSkill": "phrasal_or_collocation",
+          "evidenceQuote": "To truly appreciate diversity, we must (8) _________ to people from various backgrounds, engaging with them to learn about their traditions, values, and ways of life.",
+          "explanationVi": "Chọn D (reach out). Kiểm tra cụm động từ (phrasal verb) hoặc collocation cố định hợp ngữ cảnh. Ngữ cảnh tại chỗ trống (8): \"To truly appreciate diversity, we must (8) _________ to people from various backgrounds, engaging with them to learn about their traditions, values, and ways of life.\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy phrasal_or_collocation",
+              "noteVi": "A (light up) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy phrasal_or_collocation",
+              "noteVi": "B (break away) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy phrasal_or_collocation",
+              "noteVi": "C (burn out) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 9,
+          "stem": "",
+          "options": [
+            "enrichment",
+            "confusion",
+            "limitation",
+            "reduction"
+          ],
+          "answerIndex": 0,
+          "subSkill": "word_choice",
+          "evidenceQuote": "⮚ A major benefit of living in a multicultural society is the (9) _________ of our daily experiences and personal growth.",
+          "explanationVi": "Chọn A (enrichment). Đối chiếu sắc thái nghĩa của 4 từ cùng từ loại để chọn từ khớp nhất với chủ đề đoạn. Ngữ cảnh tại chỗ trống (9): \"⮚ A major benefit of living in a multicultural society is the (9) _________ of our daily experiences and personal growth.\".",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Bẫy word_choice",
+              "noteVi": "B (confusion) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy word_choice",
+              "noteVi": "C (limitation) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_choice",
+              "noteVi": "D (reduction) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 10,
+          "stem": "",
+          "options": [
+            "during",
+            "among",
+            "along",
+            "amid"
+          ],
+          "answerIndex": 1,
+          "subSkill": "word_choice",
+          "evidenceQuote": "By participating in activities organized by various communities, you can help create understanding (10) _________ people of different backgrounds.",
+          "explanationVi": "Chọn B (among). Đối chiếu sắc thái nghĩa của 4 từ cùng từ loại để chọn từ khớp nhất với chủ đề đoạn. Ngữ cảnh tại chỗ trống (10): \"By participating in activities organized by various communities, you can help create understanding (10) _________ people of different backgrounds.\". Đối chiếu từ vựng: Nhiễu A (during): trong suốt khoảng thời gian.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "A (during): trong suốt khoảng thời gian"
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy word_choice",
+              "noteVi": "C (along) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_choice",
+              "noteVi": "D (amid) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 11,
+          "stem": "",
+          "options": [
+            "assimilation",
+            "polarization",
+            "integration",
+            "segregation"
+          ],
+          "answerIndex": 2,
+          "subSkill": "word_choice",
+          "evidenceQuote": "⮚ In a multicultural world, (11) _________ plays a key role in ensuring peace and harmony across cultures, fostering mutual respect and shared values.",
+          "explanationVi": "Chọn C (integration). Đối chiếu sắc thái nghĩa của 4 từ cùng từ loại để chọn từ khớp nhất với chủ đề đoạn. Ngữ cảnh tại chỗ trống (11): \"⮚ In a multicultural world, (11) _________ plays a key role in ensuring peace and harmony across cultures, fostering mutual respect and shared values.\". Đối chiếu từ vựng: Đúng C (integration): tích hợp đồng bộ dữ liệu | Nhiễu A (assimilation): sự đồng hóa văn hóa của người nhập cư.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "A (assimilation): sự đồng hóa văn hóa của người nhập cư"
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy word_choice",
+              "noteVi": "B (polarization) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_choice",
+              "noteVi": "D (segregation) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 12,
+          "stem": "",
+          "options": [
+            "a great deal",
+            "a large amount",
+            "a considerable amount",
+            "a lot"
+          ],
+          "answerIndex": 0,
+          "subSkill": "word_order_or_collocation",
+          "evidenceQuote": "To make the most of this diversity, it is essential to have (12) _________ of respect for others, as understanding and tolerance go hand in hand with progress.",
+          "explanationVi": "Chọn A (a great deal). Áp dụng trật tự cụm danh từ / tính từ tự nhiên (OSASCOMP) và ngữ pháp câu. Ngữ cảnh tại chỗ trống (12): \"To make the most of this diversity, it is essential to have (12) _________ of respect for others, as understanding and tolerance go hand in hand with progress.\".",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Bẫy word_order_or_collocation",
+              "noteVi": "B (a large amount) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy word_order_or_collocation",
+              "noteVi": "C (a considerable amount) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_order_or_collocation",
+              "noteVi": "D (a lot) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sectionId": "s3-arrangement",
+      "questionType": "arrangement",
+      "questionRange": [
+        13,
+        17
+      ],
+      "instruction": "Mark the letter A, B, C or D on your answer sheet to indicate the best arrangement of utterances or sentences to make a meaningful exchange or text in each of the following questions from 13 to 17.",
+      "passageText": "",
+      "questions": [
+        {
+          "num": 13,
+          "stem": "a. Lisa: Exactly! Albert Einstein was born in 1879 in the city of Ulm, Germany. From an early age, he showed\na deep curiosity about the world around him.\nb. Lisa: Hey Tom, have you ever wondered about how Einstein came up with his famous theory of relativity?\nc. Tom: I’ve heard of it, but I don’t really know much about it. Wasn’t Einstein the genius who changed the\nway we look at space and time?",
+          "options": [
+            "a-b-c",
+            "c-b-a",
+            "b-c-a",
+            "a-c-b"
+          ],
+          "answerIndex": 2,
+          "subSkill": "dialogue_order",
+          "evidenceQuote": "",
+          "explanationVi": "Đáp án đúng là C (b-c-a). Câu 'b' đứng đầu vì có câu giới thiệu chủ đề / bối cảnh mở đầu; nối tiếp theo c. (câu triển khai chi tiết mạch ý liền trước) → a. (câu triển khai chi tiết mạch ý liền trước). Loại các phương án mở bằng (a, c) vì không phù hợp làm câu dẫn đầu đoạn.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "A đặt 'a.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            },
+            {
+              "idx": 1,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "B đặt 'c.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "D đặt 'a.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            }
+          ]
+        },
+        {
+          "num": 14,
+          "stem": "a. David: That’s interesting. So, what’s driving this shift from rural to urban areas?\nb. Anna: Hi David! I heard you’re visiting Vietnam for the first time. What do you think of the cities here?\nc. Anna: Well, the main factor is economic development. As Vietnam’s economy has grown, especially after\nthe economic reforms in the 1980s, industries and businesses have expanded in urban areas. This has created a\ndemand for labor, attracting people from the countryside.\nd. Anna: You’re absolutely right! Vietnam has been undergoing a major process of urbanization over the last\nfew decades. More and more people are moving from rural areas to cities in search of better job opportunities\nand living standards.\ne. David: Hi Anna! Yes, I’m really impressed. I’ve been to Hanoi and Ho Chi Minh City, and I’ve noticed a lot\nof construction going on. It seems like Vietnam is rapidly urbanizing.",
+          "options": [
+            "d-a-b-c-a",
+            "b-a-c-e-d",
+            "b-e-d-a-c",
+            "e-a-b-d-c"
+          ],
+          "answerIndex": 2,
+          "subSkill": "dialogue_order",
+          "evidenceQuote": "",
+          "explanationVi": "Đáp án đúng là C (b-e-d-a-c). Câu 'b' đứng đầu vì có câu giới thiệu chủ đề / bối cảnh mở đầu; nối tiếp theo e. (câu triển khai chi tiết mạch ý liền trước) → d. (câu triển khai chi tiết mạch ý liền trước). Loại các phương án mở bằng (d, e) vì không phù hợp làm câu dẫn đầu đoạn.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "A đặt 'd.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            },
+            {
+              "idx": 1,
+              "tag": "Đứt mạch liên kết",
+              "noteVi": "B đảo sai trật tự chuyển ý sau câu 'b'."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "D đặt 'e.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            }
+          ]
+        },
+        {
+          "num": 15,
+          "stem": "Dear John,\na. I’ve also been reading a lot about sustainable fashion lately. I’ve started buying clothes from eco-friendly\nbrands and donating old clothes instead of throwing them away. It's a great way to reduce waste and support\ncompanies that care about the environment.\nb. I hope you’re doing well! I wanted to share something exciting with you—I've recently started focusing on\ngreen living, and I thought you might be interested.\nc. It’s amazing how small actions like using reusable bags and growing my own vegetables can have a positive\nimpact. I thought you might like to try some of these habits too. Maybe we could even do a little gardening\nproject together when I visit next time!\nd. I’ve made a few simple changes, like reducing plastic use, recycling more, and even starting to compost. I\nalso switched to energy-efficient appliances, and I’ve noticed a decrease in my electricity bill. I’ve been using\npublic transport to reduce my carbon footprint and avoid pollution too!\ne. Let me know what you think. I’d love to hear any eco-friendly tips you’ve been using!\nTake care,\nLK",
+          "options": [
+            "a-c-b-d-e",
+            "b-d-c-a-e",
+            "c-d-a-b-e",
+            "e-a-d-c-b"
+          ],
+          "answerIndex": 1,
+          "subSkill": "paragraph_order",
+          "evidenceQuote": "",
+          "explanationVi": "Đáp án đúng là B (b-d-c-a-e). Câu 'b' đứng đầu vì có câu giới thiệu chủ đề / bối cảnh mở đầu; nối tiếp theo d. (câu triển khai chi tiết mạch ý liền trước) → c. (cụm/đại từ hồi chỉ quy chiếu về danh từ vừa nêu). Loại các phương án mở bằng (a, c, e) vì không phù hợp làm câu dẫn đầu đoạn.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "A đặt 'a.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "C đặt 'c.' lên đầu trong khi câu này mang cụm/đại từ hồi chỉ quy chiếu về danh từ vừa nêu."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "D đặt 'e.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            }
+          ]
+        },
+        {
+          "num": 16,
+          "stem": "a. However, these changes also bring challenges. Automation and AI are replacing some jobs, especially in\nmanufacturing and customer service.\nb. The world of work is changing rapidly. Thanks to technology, traditional office jobs are no longer the only\ncareer option. Remote work, freelancing, and the gig economy have become popular, offering more flexibility.\nPeople can now work from anywhere, allowing for better work-life integration and global collaboration.\nc. To address this, companies are focusing more on employee well-being, offering benefits like flexible hours\nand wellness programs.\nd. In conclusion, the future of work is full of opportunities but requires adaptability, continuous learning, and a\nfocus on health and well-being.\ne. Workers need to continuously update their skills to stay competitive in the job market. At the same time,\nmental health in the workplace is becoming a growing concern as remote work blurs the line between personal\nand professional life.",
+          "options": [
+            "b-a-e-c-d",
+            "c-a-b-e-d",
+            "a-e-b-c-d",
+            "e-b-a-c-d"
+          ],
+          "answerIndex": 0,
+          "subSkill": "paragraph_order",
+          "evidenceQuote": "",
+          "explanationVi": "Đáp án đúng là A (b-a-e-c-d). Câu 'b' đứng đầu vì có câu giới thiệu chủ đề / bối cảnh mở đầu; nối tiếp theo a. (từ nối chuyển ý tương phản (However/Yet...)) → e. (câu triển khai chi tiết mạch ý liền trước). Loại các phương án mở bằng (c, a, e) vì không phù hợp làm câu dẫn đầu đoạn.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "B đặt 'c.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "C đặt 'a.' lên đầu trong khi câu này mang từ nối chuyển ý tương phản (However/Yet...)."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "D đặt 'e.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            }
+          ]
+        },
+        {
+          "num": 17,
+          "stem": "a. After studying law, Harrison served in the Union Army during the Civil War and later became a U.S.\nSenator from Indiana.\nb. He also expanded the U.S. Navy and helped the nation acquire new territories. During his time in office, six\nnew states were admitted to the Union.\nc. Harrison's presidency faced economic challenges, and he lost his bid for re-election in 1892. After retiring\nfrom politics, he returned to law and passed away on March 13, 1901. His legacy includes significant\ncontributions to America's industrial development and political policies.\nd. Benjamin Harrison, born on August 20, 1833, in Ohio, was the 23rd President of the United States. He came\nfrom a political family, with his grandfather, William Henry Harrison, serving as the 9th president.\ne. In 1888, Harrison won the presidency against Grover Cleveland despite losing the popular vote. His\nadministration focused on economic growth, supporting industrialization and the Sherman Antitrust Act to\nregulate monopolies.",
+          "options": [
+            "d-b-e-a-c",
+            "d-e-b-c-a",
+            "d-b-a-c-e",
+            "d-a-e-b-c"
+          ],
+          "answerIndex": 3,
+          "subSkill": "paragraph_order",
+          "evidenceQuote": "",
+          "explanationVi": "Đáp án đúng là D (d-a-e-b-c). Câu 'd' đứng đầu vì có câu giới thiệu chủ đề / bối cảnh mở đầu; nối tiếp theo a. (câu triển khai chi tiết mạch ý liền trước) → e. (câu triển khai chi tiết mạch ý liền trước). Các phương án còn lại làm đứt quy chiếu giữa câu trước và câu sau.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Đứt mạch liên kết",
+              "noteVi": "A đảo sai trật tự chuyển ý sau câu 'd'."
+            },
+            {
+              "idx": 1,
+              "tag": "Đứt mạch liên kết",
+              "noteVi": "B đảo sai trật tự chuyển ý sau câu 'd'."
+            },
+            {
+              "idx": 2,
+              "tag": "Đứt mạch liên kết",
+              "noteVi": "C đảo sai trật tự chuyển ý sau câu 'd'."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sectionId": "s4-information_filling",
+      "questionType": "information_filling",
+      "questionRange": [
+        18,
+        22
+      ],
+      "instruction": "Read the following passage about The Life of Steve Jobs and mark the letter A, B, C or D on your answer sheet to indicate the option that best fits each of the numbered blanks from 18 to 22.",
+      "passageText": "Steve Jobs, the co-founder of Apple Inc., is one of the most influential figures in the technology industry.\nHe was born in San Francisco in 1955, and after being adopted by a family, he grew up in California. (18)\n_________ with products like the iPhone, iPad, and MacBook. His vision for innovation, combined with his\nattention to design and user experience, set Apple apart from other companies in the industry. However, Jobs\nwas not always successful, as he faced many setbacks in his early career.\nIn 1985, Jobs was fired from Apple, the company he founded, due to conflicts with the board of directors.\n(19) _________ and bought a small company called Pixar, which would later become a major player in the\nfilm industry. Jobs returned to Apple in 1997, (20) _________. Under his leadership, Apple became one of the\nmost valuable companies in the world.\nSteve Jobs, (21) _________, changed the way we interact with technology. He had always been interested\nin the intersection of technology and the arts, believing that the combination of these two fields would lead to\ngroundbreaking innovations. Jobs’ legacy is not only defined by the products Apple released but also by the\nculture of creativity and innovation he fostered at the company.\nIn conclusion, (22) _________. His journey from being fired from Apple to returning as its CEO shows\nthe power of perseverance and innovation. Jobs' story continues to inspire entrepreneurs around the world.",
+      "questions": [
+        {
+          "num": 18,
+          "stem": "",
+          "options": [
+            "Who achieved remarkable success with Apple, Jobs revolutionized the tech world with",
+            "Which having achieved remarkable success with Apple, Jobs revolutionized the tech world with",
+            "Having achieved remarkable success with Apple, Jobs revolutionize the tech world with",
+            "Having achieved remarkable success with Apple, Jobs revolutionized the tech world"
+          ],
+          "answerIndex": 3,
+          "subSkill": "participle_relative_clause",
+          "evidenceQuote": "(18) _________ with products like the iPhone, iPad, and MacBook.",
+          "explanationVi": "Chọn D (Having achieved remarkable success with Apple, Jobs revolutionized the tech world). Điền mệnh đề quan hệ hoặc cụm phân từ rút gọn đồng chủ ngữ hòa hợp với vế chính. Ngữ cảnh tại chỗ trống (18): \"(18) _________ with products like the iPhone, iPad, and MacBook.\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy participle_relative_clause",
+              "noteVi": "A (Who achieved remarkable success with Apple, Jobs revolutionized the tech world with) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy participle_relative_clause",
+              "noteVi": "B (Which having achieved remarkable success with Apple, Jobs revolutionized the tech world with) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy participle_relative_clause",
+              "noteVi": "C (Having achieved remarkable success with Apple, Jobs revolutionize the tech world with) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 19,
+          "stem": "",
+          "options": [
+            "Having been dismissed from Apple, Jobs started a new company called NeXT",
+            "Being dismissed from Apple, Jobs started a new company called NeXT",
+            "Dismissed from Apple, Jobs started a new company called NeXT",
+            "Dismissing from Apple, Jobs started a new company called NeXT"
+          ],
+          "answerIndex": 0,
+          "subSkill": "clause_coherence",
+          "evidenceQuote": "(19) _________ and bought a small company called Pixar, which would later become a major player in the film industry.",
+          "explanationVi": "Chọn A (Having been dismissed from Apple, Jobs started a new company called NeXT). Chọn mệnh đề giữ nguyên chủ ngữ logic và nối mạch nguyên nhân – hệ quả trực tiếp với câu trước/sau chỗ trống. Ngữ cảnh tại chỗ trống (19): \"(19) _________ and bought a small company called Pixar, which would later become a major player in the film industry.\".",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "B (Being dismissed from Apple, Jobs started a new company called NeXT) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "C (Dismissed from Apple, Jobs started a new company called NeXT) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "D (Dismissing from Apple, Jobs started a new company called NeXT) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 20,
+          "stem": "",
+          "options": [
+            "where he was leading the company through a period of immense growth and innovation",
+            "where he led the company through a period of immense growth and innovation",
+            "which he led the company through a period of immense growth and innovation",
+            "there he led the company through a period of immense growth and innovation"
+          ],
+          "answerIndex": 1,
+          "subSkill": "clause_coherence",
+          "evidenceQuote": "Jobs returned to Apple in 1997, (20) _________.",
+          "explanationVi": "Chọn B (where he led the company through a period of immense growth and innovation). Chọn mệnh đề giữ nguyên chủ ngữ logic và nối mạch nguyên nhân – hệ quả trực tiếp với câu trước/sau chỗ trống. Ngữ cảnh tại chỗ trống (20): \"Jobs returned to Apple in 1997, (20) _________.\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "A (where he was leading the company through a period of immense growth and innovation) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "C (which he led the company through a period of immense growth and innovation) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "D (there he led the company through a period of immense growth and innovation) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 21,
+          "stem": "",
+          "options": [
+            "who was often remembered for his visionary leadership",
+            "which is often remembered for his visionary leadership",
+            "who is often remembered for his visionary leadership",
+            "who will often be remembered for his visionary leadership"
+          ],
+          "answerIndex": 2,
+          "subSkill": "participle_relative_clause",
+          "evidenceQuote": "Steve Jobs, (21) _________, changed the way we interact with technology.",
+          "explanationVi": "Chọn C (who is often remembered for his visionary leadership). Điền mệnh đề quan hệ hoặc cụm phân từ rút gọn đồng chủ ngữ hòa hợp với vế chính. Ngữ cảnh tại chỗ trống (21): \"Steve Jobs, (21) _________, changed the way we interact with technology.\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy participle_relative_clause",
+              "noteVi": "A (who was often remembered for his visionary leadership) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy participle_relative_clause",
+              "noteVi": "B (which is often remembered for his visionary leadership) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy participle_relative_clause",
+              "noteVi": "D (who will often be remembered for his visionary leadership) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 22,
+          "stem": "",
+          "options": [
+            "Steve Jobs was a visionary, redefining technology",
+            "Steve Jobs was a visionary that redefined technology",
+            "Steve Jobs was a visionary who redefined technology",
+            "Steve Jobs is a visionary who redefined technology"
+          ],
+          "answerIndex": 2,
+          "subSkill": "clause_coherence",
+          "evidenceQuote": "In conclusion, (22) _________.",
+          "explanationVi": "Chọn C (Steve Jobs was a visionary who redefined technology). Chọn mệnh đề giữ nguyên chủ ngữ logic và nối mạch nguyên nhân – hệ quả trực tiếp với câu trước/sau chỗ trống. Ngữ cảnh tại chỗ trống (22): \"In conclusion, (22) _________.\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "A (Steve Jobs was a visionary, redefining technology) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "B (Steve Jobs was a visionary that redefined technology) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "D (Steve Jobs is a visionary who redefined technology) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sectionId": "s5-reading_8",
+      "questionType": "reading_8",
+      "questionRange": [
+        23,
+        30
+      ],
+      "instruction": "Read the following passage about The Role of Artificial Intelligence in Shaping the Future of Human Creativity and mark the letter A, B, C or D on your answer sheet to indicate the best answer to each of the",
+      "passageText": "following questions from 23 to 30.\nIn the rapidly evolving world of technology, Artificial Intelligence (AI) is becoming a powerful tool not\nonly in science and industry but also in creativity. From music composition and digital art creation to writing\n\nand filmmaking, AI is collaborating with humans in ways once thought impossible. While some fear that AI\nmight replace human creativity, others argue that it enhances and expands creative possibilities.\nOne of the most intriguing aspects of AI in creativity is its ability to assist in the creative process. For\ninstance, AI helps musicians compose melodies, improve arrangements, and even generate lyrics. In art, AI\ncreates visual works by analyzing existing art and generating new pieces based on that data. This partnership\nbetween human vision and AI’s abilities fosters the exploration of new ideas and styles.\nHowever, the integration of AI into creative fields is controversial. Many artists worry that AI -generated\nworks may devalue human-made art. The question arises: Can AI be truly creative if it mimics patterns and\nprocesses known to humans? While AI aids creativity, many argue that true creativity comes from human\nemotion and experience—qualities AI cannot replicate.\nDespite these concerns, AI opens up new possibilities for creative expression. Filmmakers use AI to edit\nvideos, recommend scripts, and even develop complex narratives. Writers use AI for brainstorming,\nstructuring plots, and creating dialogue, enabling them to focus on meaning and emotion while AI\nhandles technical aspects.\nIn conclusion, AI is not a replacement for human creativity, but a collaborator that amplifies our potential.\nIt brings new tools and possibilities to creators, helping shape a future where technology and artistry coexist\nand thrive.",
+      "questions": [
+        {
+          "num": 23,
+          "stem": "Which of the following is NOT mentioned as a way AI is used in creative fields?",
+          "options": [
+            "Generating artwork",
+            "Composing music",
+            "Replacing human creativity entirely",
+            "Developing scripts for films"
+          ],
+          "answerIndex": 2,
+          "subSkill": "negative_fact",
+          "evidenceQuote": "While some fear that AI might replace human creativity, others argue that it enhances and expands creative possibilities.",
+          "explanationVi": "Đáp án đúng là C (Replacing human creativity entirely). Dẫn chứng: \"While some fear that AI might replace human creativity, others argue that it enhances and expands creative possibilities.\". Phân tích bẫy loại trừ: A: Thông tin xuất hiện trong đoạn văn · B: Thông tin xuất hiện trong đoạn văn · D: Thông tin xuất hiện trong đoạn văn.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Thông tin xuất hiện trong đoạn văn",
+              "noteVi": "A thuộc nhóm chi tiết có căn cứ trong bài đọc."
+            },
+            {
+              "idx": 1,
+              "tag": "Thông tin xuất hiện trong đoạn văn",
+              "noteVi": "B thuộc nhóm chi tiết có căn cứ trong bài đọc."
+            },
+            {
+              "idx": 3,
+              "tag": "Thông tin xuất hiện trong đoạn văn",
+              "noteVi": "D thuộc nhóm chi tiết có căn cứ trong bài đọc."
+            }
+          ]
+        },
+        {
+          "num": 24,
+          "stem": "The word “intriguing” in paragraph 2 is OPPOSITE in meaning to_________.",
+          "options": [
+            "Unremarkable",
+            "Captivating",
+            "Enthralling",
+            "Absorbing"
+          ],
+          "answerIndex": 0,
+          "subSkill": "opposite_meaning",
+          "evidenceQuote": "One of the most intriguing aspects of AI in creativity is its ability to assist in the creative process.",
+          "explanationVi": "Đáp án đúng là A (Unremarkable). Từ gốc \"intriguing\". Câu gốc: \"One of the most intriguing aspects of AI in creativity is its ability to assist in the creative process.\".",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Đồng nghĩa / Lệch nghĩa (bẫy ngược đề)",
+              "noteVi": "B (Captivating) không trái nghĩa với \"intriguing\" trong ngữ cảnh."
+            },
+            {
+              "idx": 2,
+              "tag": "Đồng nghĩa / Lệch nghĩa (bẫy ngược đề)",
+              "noteVi": "C (Enthralling) không trái nghĩa với \"intriguing\" trong ngữ cảnh."
+            },
+            {
+              "idx": 3,
+              "tag": "Đồng nghĩa / Lệch nghĩa (bẫy ngược đề)",
+              "noteVi": "D (Absorbing) không trái nghĩa với \"intriguing\" trong ngữ cảnh."
+            }
+          ]
+        },
+        {
+          "num": 25,
+          "stem": "The word “it” in paragraph 3 refers to_________.",
+          "options": [
+            "The integration of AI into creative fields",
+            "AI-generated works",
+            "The question",
+            "Human-made art"
+          ],
+          "answerIndex": 0,
+          "subSkill": "reference",
+          "evidenceQuote": "One of the most intriguing aspects of AI in creativity is its ability to assist in the creative process.",
+          "explanationVi": "Đáp án đúng là A (The integration of AI into creative fields). Dẫn chứng: \"One of the most intriguing aspects of AI in creativity is its ability to assist in the creative process.\". Phân tích bẫy loại trừ: B: Sai lệch / Đảo cực chi tiết · C: Suy diễn ngoài phạm vi bài · D: Suy diễn ngoài phạm vi bài.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "B lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 2,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "C đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 3,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "D đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            }
+          ]
+        },
+        {
+          "num": 26,
+          "stem": "The word “replicate” in paragraph 3 could be best replaced by_________.",
+          "options": [
+            "Construct",
+            "Elaborate",
+            "Illuminate",
+            "Emulate"
+          ],
+          "answerIndex": 3,
+          "subSkill": "closest_meaning",
+          "evidenceQuote": "While AI aids creativity, many argue that true creativity comes from human emotion and experience—qualities AI cannot replicate.",
+          "explanationVi": "Đáp án đúng là D (Emulate). Từ gốc \"replicate\" đồng nghĩa với D (Emulate: noi theo, mô phỏng, thi đua). Câu gốc: \"While AI aids creativity, many argue that true creativity comes from human emotion and experience—qualities AI cannot replicate.\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Trái nghĩa / Lệch sắc thái",
+              "noteVi": "A (Construct) không đồng nghĩa với \"replicate\" trong ngữ cảnh."
+            },
+            {
+              "idx": 1,
+              "tag": "Trái nghĩa / Lệch sắc thái",
+              "noteVi": "B (Elaborate) không đồng nghĩa với \"replicate\" trong ngữ cảnh."
+            },
+            {
+              "idx": 2,
+              "tag": "Trái nghĩa / Lệch sắc thái",
+              "noteVi": "C (Illuminate) không đồng nghĩa với \"replicate\" trong ngữ cảnh."
+            }
+          ]
+        },
+        {
+          "num": 27,
+          "stem": "Which of the following best paraphrases the underlined sentence in paragraph 4?",
+          "options": [
+            "Writers rely on AI to take care of all the creative processes, allowing them to concentrate on the technical details.",
+            "Writers use AI to assist with creative tasks, letting them concentrate more on the emotional and thematic elements of their work.",
+            "Writers use AI to create the structure and dialogue of their stories, which means they do not need to worry about anything else.",
+            "Writers depend on AI to replace all technical work, so they can focus solely on developing their ideas and emotions."
+          ],
+          "answerIndex": 1,
+          "subSkill": "paraphrase_sentence",
+          "evidenceQuote": "However, the integration of AI into creative fields is controversial.",
+          "explanationVi": "Đáp án đúng là B (Writers use AI to assist with creative tasks, letting them concentrate more on the emotional and thematic elements of their work.). Dẫn chứng: \"However, the integration of AI into creative fields is controversial.\". Phân tích bẫy loại trừ: A: Bẫy tuyệt đối hóa (Extreme) · C: Sai lệch / Đảo cực chi tiết · D: Bẫy tuyệt đối hóa (Extreme).",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy tuyệt đối hóa (Extreme)",
+              "noteVi": "A dùng từ khẳng định tuyệt đối (only/always/never/all...) vượt mức đoạn văn."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "C lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy tuyệt đối hóa (Extreme)",
+              "noteVi": "D dùng từ khẳng định tuyệt đối (only/always/never/all...) vượt mức đoạn văn."
+            }
+          ]
+        },
+        {
+          "num": 28,
+          "stem": "Which of the following is TRUE according to the passage?",
+          "options": [
+            "AI is seen by all as a threat to human creativity.",
+            "AI can fully replace human emotion and creativity in artistic fields.",
+            "AI helps artists and writers by handling technical aspects, allowing them to focus on more creative elements.",
+            "Filmmakers are not using AI to assist with their work."
+          ],
+          "answerIndex": 2,
+          "subSkill": "detail_comprehension",
+          "evidenceQuote": "Writers use AI for brainstorming, structuring plots, and creating dialogue, enabling them to focus on meaning and emotion while AI handles technical aspects.",
+          "explanationVi": "Đáp án đúng là C (AI helps artists and writers by handling technical aspects, allowing them to focus on more creative elements.). Dẫn chứng: \"Writers use AI for brainstorming, structuring plots, and creating dialogue, enabling them to focus on meaning and emotion while AI handles technical aspects.\". Phân tích bẫy loại trừ: A: Bẫy tuyệt đối hóa (Extreme) · B: Sai lệch / Đảo cực chi tiết · D: Sai lệch / Đảo cực chi tiết.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy tuyệt đối hóa (Extreme)",
+              "noteVi": "A dùng từ khẳng định tuyệt đối (only/always/never/all...) vượt mức đoạn văn."
+            },
+            {
+              "idx": 1,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "B lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 29,
+          "stem": "In which paragraph does the writer mention what is one reason some people are concerned about\nAI in creativity?",
+          "options": [
+            "Paragraph 2",
+            "Paragraph 4",
+            "Paragraph 1",
+            "Paragraph 3"
+          ],
+          "answerIndex": 3,
+          "subSkill": "detail_comprehension",
+          "evidenceQuote": "While some fear that AI might replace human creativity, others argue that it enhances and expands creative possibilities.",
+          "explanationVi": "Đáp án đúng là D (Paragraph 3). Dẫn chứng: \"While some fear that AI might replace human creativity, others argue that it enhances and expands creative possibilities.\". Phân tích bẫy loại trừ: A: Suy diễn ngoài phạm vi bài · B: Suy diễn ngoài phạm vi bài · C: Suy diễn ngoài phạm vi bài.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "A đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 1,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "B đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 2,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "C đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            }
+          ]
+        },
+        {
+          "num": 30,
+          "stem": "In which paragraph does the writer mention what is one way AI helps filmmakers?",
+          "options": [
+            "Paragraph 4",
+            "Paragraph 5",
+            "Paragraph 2",
+            "Paragraph 1"
+          ],
+          "answerIndex": 0,
+          "subSkill": "detail_comprehension",
+          "evidenceQuote": "Filmmakers use AI to edit videos, recommend scripts, and even develop complex narratives.",
+          "explanationVi": "Đáp án đúng là A (Paragraph 4). Dẫn chứng: \"Filmmakers use AI to edit videos, recommend scripts, and even develop complex narratives.\". Phân tích bẫy loại trừ: B: Suy diễn ngoài phạm vi bài · C: Suy diễn ngoài phạm vi bài · D: Suy diễn ngoài phạm vi bài.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "B đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 2,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "C đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 3,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "D đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sectionId": "s6-reading_10",
+      "questionType": "reading_10",
+      "questionRange": [
+        31,
+        40
+      ],
+      "instruction": "Read the following passage about the A Changing Landscape and mark the letter A, B, C or D on your answer sheet to indicate the best answer to each of the following questions from 31 to 40.",
+      "passageText": "Urbanization in China has been one of the most remarkable phenomena of recent decades. With a\npopulation of over 1.4 billion people, the country has seen rapid economic growth, leading to significant urban\ndevelopment. Megacities like Beijing, Shanghai, and Guangzhou have expanded, while smaller cities have also\n\ngrown quickly. This transformation is not just about new buildings and infrastructure but also about deep\nsocial, cultural, and environmental changes.\nHistorically, China was an agrarian society, with most people living in rural areas. Since the late 20th\ncentury, government policies have encouraged migration from rural areas to urban centers in search of better\njob opportunities and living standards. The \"hukou\" system, which once restricted the movement of people\nbetween rural and urban areas, has been gradually relaxed, allowing millions to move to cities.\nUrbanization has brought economic growth, with cities becoming centers of industry and innovation. This\nhas fueled the growth of a robust middle class, [I] offering better access to education, healthcare, and jobs.\nMillions have been lifted out of poverty, and living standards have improved for many [II]. However, [III],\nespecially in terms of environmental impact. Air pollution, waste management, and water contamination are\nbecoming major issues. Despite stricter environmental regulations and green initiatives, [IV]addressing these\nproblems remains a difficult task.\nAnother challenge is the growing inequality between urban and rural populations. While city dwellers\nbenefit from better living conditions, many rural residents still face poverty and limited access to resources.\nThe gap in income and access to public services is widening, leading to social divides. Additionally, the\ncultural shift towards urban living is creating a generational divide, with younger generations\ndisconnected from their rural roots.\nThe rise of “ghost cities”—newly built cities with modern infrastructure but few residents—raises\nquestions about the sustainability of China’s urbanization model. These cities are often the result of\nspeculative real estate investments, and their empty nature shows the challenges of rapid urban expansion.\nIn conclusion, urbanization in China offers both opportunities and challenges. It has fueled economic\ngrowth but also created environmental and social issues. As urbanization continues, China must balance\ndevelopment with sustainability, ensuring that the benefits of urbanization are shared more equally across the\npopulation.",
+      "questions": [
+        {
+          "num": 31,
+          "stem": "The phrase “fueled the growth” in paragraph 3 could be best replaced by_________.",
+          "options": [
+            "Drove forward",
+            "Sparked off",
+            "Led to",
+            "Brought about"
+          ],
+          "answerIndex": 0,
+          "subSkill": "closest_meaning",
+          "evidenceQuote": "This has fueled the growth of a robust middle class, [I] offering better access to education, healthcare, and jobs.",
+          "explanationVi": "Đáp án đúng là A (Drove forward). Từ gốc \"fueled the growth\". Câu gốc: \"This has fueled the growth of a robust middle class, [I] offering better access to education, healthcare, and jobs.\".",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Trái nghĩa / Lệch sắc thái",
+              "noteVi": "B (Sparked off) không đồng nghĩa với \"fueled the growth\" trong ngữ cảnh."
+            },
+            {
+              "idx": 2,
+              "tag": "Trái nghĩa / Lệch sắc thái",
+              "noteVi": "C (Led to) không đồng nghĩa với \"fueled the growth\" trong ngữ cảnh."
+            },
+            {
+              "idx": 3,
+              "tag": "Trái nghĩa / Lệch sắc thái",
+              "noteVi": "D (Brought about) không đồng nghĩa với \"fueled the growth\" trong ngữ cảnh."
+            }
+          ]
+        },
+        {
+          "num": 32,
+          "stem": "Where in paragraph 3 does the following clause best fit?\nthe rapid pace of urbanization also brings challenges",
+          "options": [
+            "[I]",
+            "[II]",
+            "[III]",
+            "[IV]"
+          ],
+          "answerIndex": 2,
+          "subSkill": "sentence_insertion",
+          "evidenceQuote": "However, [III], especially in terms of environmental impact.",
+          "explanationVi": "Đáp án đúng là C ([III]). Dẫn chứng: \"However, [III], especially in terms of environmental impact.\". Phân tích bẫy loại trừ: A: Suy diễn ngoài phạm vi bài · B: Suy diễn ngoài phạm vi bài · D: Suy diễn ngoài phạm vi bài.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "A đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 1,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "B đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 3,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "D đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            }
+          ]
+        },
+        {
+          "num": 33,
+          "stem": "Which of the following is NOT mentioned as a result of China’s rapid urbanization?",
+          "options": [
+            "The widening gap between urban and rural populations.",
+            "The decline of traditional agricultural practices.",
+            "Environmental issues, such as air pollution and water contamination.",
+            "Economic growth and the rise of a robust middle class."
+          ],
+          "answerIndex": 1,
+          "subSkill": "negative_fact",
+          "evidenceQuote": "In conclusion, urbanization in China offers both opportunities and challenges.",
+          "explanationVi": "Đáp án đúng là B (The decline of traditional agricultural practices.). Dẫn chứng: \"In conclusion, urbanization in China offers both opportunities and challenges.\". Phân tích bẫy loại trừ: A: Có nhắc trong bài (bị loại vì đề hỏi NOT/EXCEPT) · C: Có nhắc trong bài (bị loại vì đề hỏi NOT/EXCEPT) · D: Có nhắc trong bài (bị loại vì đề hỏi NOT/EXCEPT).",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Có nhắc trong bài (bị loại vì đề hỏi NOT/EXCEPT)",
+              "noteVi": "A chứa thông tin đã đề cập (widening, between, urban) nên loại."
+            },
+            {
+              "idx": 2,
+              "tag": "Có nhắc trong bài (bị loại vì đề hỏi NOT/EXCEPT)",
+              "noteVi": "C chứa thông tin đã đề cập (environmental, issues, pollution) nên loại."
+            },
+            {
+              "idx": 3,
+              "tag": "Có nhắc trong bài (bị loại vì đề hỏi NOT/EXCEPT)",
+              "noteVi": "D chứa thông tin đã đề cập (economic, growth, robust) nên loại."
+            }
+          ]
+        },
+        {
+          "num": 34,
+          "stem": "Which of the following best summarizes paragraph 2?",
+          "options": [
+            "China’s historical focus on agriculture has limited the growth of urban areas.",
+            "Government policies have encouraged rural-to-urban migration, easing restrictions on movement.",
+            "The \"hukou\" system was abolished to prevent overcrowding in cities.",
+            "The rapid growth of megacities has led to a significant decline in rural populations."
+          ],
+          "answerIndex": 1,
+          "subSkill": "main_idea_summary",
+          "evidenceQuote": "This transformation is not just about new buildings and infrastructure but also about deep social, cultural, and environmental changes.",
+          "explanationVi": "Đáp án đúng là B (Government policies have encouraged rural-to-urban migration, easing restrictions on movement.). Dẫn chứng: \"This transformation is not just about new buildings and infrastructure but also about deep social, cultural, and environmental changes.\". Phân tích bẫy loại trừ: A: Sai lệch / Đảo cực chi tiết · C: Sai lệch / Đảo cực chi tiết · D: Sai lệch / Đảo cực chi tiết.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "A lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "C lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 35,
+          "stem": "Which of the following best paraphrases the underlined sentence in paragraph 4?",
+          "options": [
+            "The migration to urban areas is causing older generations to feel left behind, while younger people adapt to modern city life.",
+            "The younger generations are struggling to adapt to urban life, while older generations embrace modernity.",
+            "Urban living has led to a growing divide between rural and urban areas, with both generations benefiting equally from the shift.",
+            "The move towards urban lifestyles is causing a generational gap, as younger people lose their connection to their rural backgrounds."
+          ],
+          "answerIndex": 3,
+          "subSkill": "paraphrase_sentence",
+          "evidenceQuote": "Urbanization has brought economic growth, with cities becoming centers of industry and innovation.",
+          "explanationVi": "Đáp án đúng là D (The move towards urban lifestyles is causing a generational gap, as younger people lose their connection to their rural backgrounds.). Dẫn chứng: \"Urbanization has brought economic growth, with cities becoming centers of industry and innovation.\". Phân tích bẫy loại trừ: A: Sai lệch / Đảo cực chi tiết · B: Sai lệch / Đảo cực chi tiết · C: Sai lệch / Đảo cực chi tiết.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "A lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 1,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "B lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "C lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 36,
+          "stem": "The word “speculative” in paragraph 5 is OPPOSITE in meaning to_________.",
+          "options": [
+            "Well-founded",
+            "Hazardous",
+            "Theoretical",
+            "Precarious"
+          ],
+          "answerIndex": 0,
+          "subSkill": "opposite_meaning",
+          "evidenceQuote": "These cities are often the result of speculative real estate investments, and their empty nature shows the challenges of rapid urban expansion.",
+          "explanationVi": "Đáp án đúng là A (Well-founded). Từ gốc \"speculative\". Câu gốc: \"These cities are often the result of speculative real estate investments, and their empty nature shows the challenges of rapid urban expansion.\".",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Đồng nghĩa / Lệch nghĩa (bẫy ngược đề)",
+              "noteVi": "B (Hazardous) không trái nghĩa với \"speculative\" trong ngữ cảnh."
+            },
+            {
+              "idx": 2,
+              "tag": "Đồng nghĩa / Lệch nghĩa (bẫy ngược đề)",
+              "noteVi": "C (Theoretical) không trái nghĩa với \"speculative\" trong ngữ cảnh."
+            },
+            {
+              "idx": 3,
+              "tag": "Đồng nghĩa / Lệch nghĩa (bẫy ngược đề)",
+              "noteVi": "D (Precarious) không trái nghĩa với \"speculative\" trong ngữ cảnh."
+            }
+          ]
+        },
+        {
+          "num": 37,
+          "stem": "Which of the following is TRUE according to the passage?",
+          "options": [
+            "The \"hukou\" system still severely restricts migration between rural and urban areas.",
+            "Rapid urbanization in China has only led to positive economic outcomes.",
+            "Air pollution, waste management, and water contamination are major environmental issues in China due to urbanization.",
+            "The rise of “ghost cities” in China has solved the problem of overcrowded urban areas."
+          ],
+          "answerIndex": 2,
+          "subSkill": "detail_comprehension",
+          "evidenceQuote": "Air pollution, waste management, and water contamination are becoming major issues.",
+          "explanationVi": "Đáp án đúng là C (Air pollution, waste management, and water contamination are major environmental issues in China due to urbanization.). Dẫn chứng: \"Air pollution, waste management, and water contamination are becoming major issues.\". Phân tích bẫy loại trừ: A: Sai lệch / Đảo cực chi tiết · B: Bẫy tuyệt đối hóa (Extreme) · D: Sai lệch / Đảo cực chi tiết.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "A lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy tuyệt đối hóa (Extreme)",
+              "noteVi": "B dùng từ khẳng định tuyệt đối (only/always/never/all...) vượt mức đoạn văn."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 38,
+          "stem": "The word “It” in paragraph 6 refers to_________.",
+          "options": [
+            "The rise of ghost cities",
+            "The rapid urban expansion",
+            "The challenge of speculative real estate investments",
+            "The sustainability of China’s urbanization model"
+          ],
+          "answerIndex": 3,
+          "subSkill": "reference",
+          "evidenceQuote": "Another challenge is the growing inequality between urban and rural populations.",
+          "explanationVi": "Đáp án đúng là D (The sustainability of China’s urbanization model). Dẫn chứng: \"Another challenge is the growing inequality between urban and rural populations.\". Phân tích bẫy loại trừ: A: Sai lệch / Đảo cực chi tiết · B: Sai lệch / Đảo cực chi tiết · C: Sai lệch / Đảo cực chi tiết.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "A lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 1,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "B lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "C lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 39,
+          "stem": "Which of the following can be inferred from the passage?",
+          "options": [
+            "China’s urbanization has been entirely beneficial to the country’s population.",
+            "The rapid urbanization in China has caused significant environmental and social problems.",
+            "Rural residents in China now have better access to the same opportunities as urban dwellers.",
+            "Ghost cities in China are thriving due to the high demand for housing."
+          ],
+          "answerIndex": 1,
+          "subSkill": "inference",
+          "evidenceQuote": "Despite stricter environmental regulations and green initiatives, [IV]addressing these problems remains a difficult task.",
+          "explanationVi": "Đáp án đúng là B (The rapid urbanization in China has caused significant environmental and social problems.). Dẫn chứng: \"Despite stricter environmental regulations and green initiatives, [IV]addressing these problems remains a difficult task.\". Phân tích bẫy loại trừ: A: Sai lệch / Đảo cực chi tiết · C: Sai lệch / Đảo cực chi tiết · D: Sai lệch / Đảo cực chi tiết.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "A lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "C lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 40,
+          "stem": "Which of the following best summarizes the passage?",
+          "options": [
+            "Urbanization in China has resulted in substantial economic benefits but has also caused social and environmental problems, leading to challenges in balancing growth and sustainability.",
+            "The rapid expansion of Chinese cities has primarily benefited the urban population, leaving rural areas unaffected.",
+            "The government’s relaxation of the \"hukou\" system has resolved most of the issues caused by urban migration.",
+            "China’s ghost cities represent the successful implementation of the country’s urbanization policies and have contributed to its economic development."
+          ],
+          "answerIndex": 0,
+          "subSkill": "main_idea_summary",
+          "evidenceQuote": "It has fueled economic growth but also created environmental and social issues.",
+          "explanationVi": "Đáp án đúng là A (Urbanization in China has resulted in substantial economic benefits but has also caused social and environmental problems, leading to challenges in balancing growth and sustainability.). Dẫn chứng: \"It has fueled economic growth but also created environmental and social issues.\". Phân tích bẫy loại trừ: B: Sai lệch / Đảo cực chi tiết · C: Sai lệch / Đảo cực chi tiết · D: Sai lệch / Đảo cực chi tiết.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "B lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "C lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "pool": "mock"
+}

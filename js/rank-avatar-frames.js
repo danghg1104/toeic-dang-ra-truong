@@ -747,10 +747,13 @@
 
         init() {
             injectStyles();
-            // Automatically hook into header avatar once DOM and accounts are ready
+            // Automatically hook into header avatar once DOM and accounts are ready; defer profile showcase until #view-tai-khoan opens
             setTimeout(() => {
                 this.updateHeaderAvatar();
-                this.renderShowcaseInProfile();
+                const profileView = document.getElementById('view-tai-khoan');
+                if (profileView && !profileView.classList.contains('hidden')) {
+                    this.renderShowcaseInProfile();
+                }
             }, 600);
         }
     };

@@ -1,0 +1,1325 @@
+{
+  "examId": "thpt-2026-48",
+  "title": "Đề Khảo Sát & Thi Thử THPT 2026 — Sở GD&ĐT Điện Biên",
+  "year": 2026,
+  "sourceType": "so_gd",
+  "pool": "mock",
+  "difficultyBand": "hard",
+  "durationMinutes": 50,
+  "totalQuestions": 40,
+  "fingerprint": "5fbbec263ebb",
+  "sections": [
+    {
+      "sectionId": "s1-reading_8",
+      "questionType": "reading_8",
+      "questionRange": [
+        1,
+        8
+      ],
+      "instruction": "Read the passage and mark the letter A, B, C or D on your answer sheet to indicate the best answer to each of the following questions from 1 to 8.",
+      "passageText": "Microplastics are now widely detected within the human body, yet their biological effects remain\nonly partially understood. Some particles appear to become trapped in the mucus lining the\nairways and may be cleared before penetrating underlying tissue. Others, however, are capable of\ntravelling further into the body. Evidence from tissue-based studies suggests that the lungs may\nserve as a major site of accumulation, highlighting inhalation as a significant route of exposure.\nParticle size is likely to play a decisive role in determining biological impact. Microplastics\nmeasuring less than 20 micrometres have been associated with inflammatory responses, while\nthose under five micrometres may cross cellular boundaries and accumulate in multiple organs.\nBecause such particles are not effectively filtered by the nasal passages, they can reach deep\nlung regions and become lodged there. Experimental findings in animals indicate that inhaled\nmicroplastics can disperse rapidly throughout the body and trigger inflammation across several\norgan systems.\nShape, too, appears to influence toxicity. Fibre-like microplastics are considered particularly\nconcerning, as their elongated structure may facilitate deeper penetration into lung tissue and\nprolong their persistence within the body. Once beyond the lungs, these fibres may enter the\nbloodstream and lymphatic system, where they have the potential to interfere with cellular\nprocesses. Similar concerns have long been associated with other microscopic fibres, although\nwhether microplastics exhibit comparable toxicity remains uncertain.\nBeyond their potential to interfere with tissues, there’s also the concern that microplastics often\ncome with company. They are home to a broad range of bacteria, and may carry other\ncontaminants too. It’s been suggested that microplastics might act to amplify the toxicity of other\npollutants in the environment. Taken together, these uncertainties point to a field of research that\nis still in its early stages, with many mechanisms yet to be fully understood.\nSỞ GIÁO DỤC VÀ ĐÀO TẠO\nTỈNH ĐIỆN BIÊN\nKỲ THI THỬ TỐT NGHIỆP THPT NĂM HỌC 2025-2026\nMôn thi: Tiếng Anh\nThời gian làm bài 50 phút, không kể thời gian giao đề",
+      "questions": [
+        {
+          "num": 1,
+          "stem": "The word trapped in paragraph 1 is closest in meaning to ______.",
+          "options": [
+            "produced",
+            "removed",
+            "replaced",
+            "captured"
+          ],
+          "answerIndex": 3,
+          "subSkill": "closest_meaning",
+          "evidenceQuote": "Some particles appear to become trapped in the mucus lining the airways and may be cleared before penetrating underlying tissue.",
+          "explanationVi": "Some particles appear to become trapped in the mucus lining the airways… (Một số hạt dường như bị mắc kẹt trong lớp nhầy lót đường thở) Trap (mắc kẹt, bị giữ lại ở một chỗ nào đó) = captured (bị bắt giữ, bị giữ lại)",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Trái nghĩa / Lệch sắc thái",
+              "noteVi": "A (produced): Sản xuất, chế tạo (động từ); nông sản tươi sống (danh từ)"
+            },
+            {
+              "idx": 1,
+              "tag": "Trái nghĩa / Lệch sắc thái",
+              "noteVi": "B (removed) không đồng nghĩa với \"trapped\" trong ngữ cảnh."
+            },
+            {
+              "idx": 2,
+              "tag": "Trái nghĩa / Lệch sắc thái",
+              "noteVi": "C (replaced) không đồng nghĩa với \"trapped\" trong ngữ cảnh."
+            }
+          ]
+        },
+        {
+          "num": 2,
+          "stem": "Which of the following is NOT explicitly identified as influencing the biological\nimpact of microplastics?",
+          "options": [
+            "Their structural form",
+            "Their chemical composition",
+            "Their pathway into the body",
+            "Their physical dimensions"
+          ],
+          "answerIndex": 1,
+          "subSkill": "detail_comprehension",
+          "evidenceQuote": "Microplastics are now widely detected within the human body, yet their biological effects remain only partially understood.",
+          "explanationVi": "..highlighting inhalation as a significant route of exposure … Particle size is likely to play a decisive role in determining biological impact…Shape, too, appears to influence toxicity… Fibre-like microplastics are considered particularly concerning, as their elongated structure may facilitate deeper penetration… Đoạn 2 nói về kích thước hạt (physical dimensions), đoạn 3 nói về hình dạng (structural form), đoạn 1 nói đường hít thở là con đường phơi nhiễm (pathway into the body). Bài không hề đề cập thành phần hóa học (chemical composition) ảnh hưởng thế nào.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "A lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "C lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 3,
+          "stem": "The word They in the last paragraph refers to ______.",
+          "options": [
+            "pollutants affecting the environment",
+            "bacteria found in the human body",
+            "microplastics present within the body",
+            "contaminants carried in the environment"
+          ],
+          "answerIndex": 2,
+          "subSkill": "reference",
+          "evidenceQuote": "Microplastics are now widely detected within the human body, yet their biological effects remain only partially understood.",
+          "explanationVi": "Beyond their potential to interfere with tissues, there’s also the concern that microplastics often come with company. They are home to a broad range of bacteria… They&#8221; thay thế cho danh từ số nhiều gần nhất và hợp nghĩa, chính là microplastics (vi nhựa).",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "A lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 1,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "B lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 4,
+          "stem": "Which of the following best paraphrases the underlined sentence in paragraph 2?",
+          "options": [
+            "The inability of the nasal passages to effectively screen them allows these particles to penetrate and persist in deeper lung regions.",
+            "Despite being filtered by the nasal system, these particles still accumulate evenly across the respiratory tract.",
+            "The nasal passages direct these particles into deeper lung areas, where they are eventually eliminated.",
+            "Because the nasal passages partially filter them, only a limited number of particles reach the lungs."
+          ],
+          "answerIndex": 3,
+          "subSkill": "paraphrase_sentence",
+          "evidenceQuote": "Particle size is likely to play a decisive role in determining biological impact.",
+          "explanationVi": "Because such particles are not effectively filtered by the nasal passages, they can reach deep lung regions and become lodged there (Vì các hạt này không được đường mũi lọc hiệu quả nên chúng có thể tới vùng sâu của phổi và mắc kẹt ở đó) Đáp án A diễn đạt lại: The inability of the nasal passages to effectively screen them allows these particles to penetrate and persist in deeper lung regions .",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "A lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 1,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "B lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "C lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 5,
+          "stem": "The word elongated in paragraph 3 is OPPOSITE in meaning to ______.",
+          "options": [
+            "shortened",
+            "flattened",
+            "stretched",
+            "compressed"
+          ],
+          "answerIndex": 0,
+          "subSkill": "opposite_meaning",
+          "evidenceQuote": "Fibre-like microplastics are considered particularly concerning, as their elongated structure may facilitate deeper penetration into lung tissue and prolong their persistence within the body.",
+          "explanationVi": "Fibre-like microplastics are considered particularly concerning, as their elongated structure may facilitate deeper penetration into lung tissue and prolong their persistence within the body. Elongated (bị kéo dài ra, thon dài) >< Shortened (bị làm ngắn lại, rút ngắn)",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Đồng nghĩa / Lệch nghĩa (bẫy ngược đề)",
+              "noteVi": "B (flattened) không trái nghĩa với \"elongated\" trong ngữ cảnh."
+            },
+            {
+              "idx": 2,
+              "tag": "Đồng nghĩa / Lệch nghĩa (bẫy ngược đề)",
+              "noteVi": "C (stretched) không trái nghĩa với \"elongated\" trong ngữ cảnh."
+            },
+            {
+              "idx": 3,
+              "tag": "Đồng nghĩa / Lệch nghĩa (bẫy ngược đề)",
+              "noteVi": "D (compressed) không trái nghĩa với \"elongated\" trong ngữ cảnh."
+            }
+          ]
+        },
+        {
+          "num": 6,
+          "stem": "Which of the following statements is TRUE according to the passage?",
+          "options": [
+            "Microplastics are largely prevented from entering deeper lung regions by the nasal system.",
+            "The health effects of microplastics are already well established and widely agreed upon.",
+            "Microplastics have been proven to behave identically to other microscopic fibres.",
+            "Fibre-like microplastics may remain in the body due to their structural properties."
+          ],
+          "answerIndex": 3,
+          "subSkill": "detail_comprehension",
+          "evidenceQuote": "Fibre-like microplastics are considered particularly concerning, as their elongated structure may facilitate deeper penetration into lung tissue and prolong their persistence within the body.",
+          "explanationVi": "Fibre-like microplastics are considered particularly concerning, as their elongated structure may facilitate deeper penetration into lung tissue and prolong their persistence within the body. ( Vi nhựa dạng sợi được coi là đặc biệt đáng lo ngại, vì cấu trúc thon dài của chúng có thể tạo điều kiện xâm nhập sâu hơn vào mô phổi và kéo dài sự tồn tại trong cơ thể.) Prolong their persistence = kéo dài sự tồn tại, tức là ở lại trong cơ thể. Elongated structure chính là structural properties (đặc tính cấu trúc).",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "A lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 1,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "B lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "C lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 7,
+          "stem": "Which paragraph mentions microplastics acting as carriers of contaminants?",
+          "options": [
+            "Paragraph 4",
+            "Paragraph 1",
+            "Paragraph 2",
+            "Paragraph 3"
+          ],
+          "answerIndex": 0,
+          "subSkill": "detail_comprehension",
+          "evidenceQuote": "Microplastics are now widely detected within the human body, yet their biological effects remain only partially understood.",
+          "explanationVi": "Đoạn 4: Beyond their potential to interfere with tissues, there’s also the concern that microplastics often come with company. They are home to a broad range of bacteria , and may carry other contaminants too. It’s been suggested that microplastics might act to amplify the toxicity of other pollutants in the environment. Cụm từ &#8220;carry other contaminants&#8221; (mang theo các chất gây ô nhiễm khác) trực tiếp cho thấy vi nhựa đóng vai trò vật mang (carriers).",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "B đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 2,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "C đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 3,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "D đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            }
+          ]
+        },
+        {
+          "num": 8,
+          "stem": "Which paragraph mentions microplastics entering internal body systems and\naffecting cells?",
+          "options": [
+            "Paragraph 1",
+            "Paragraph 3",
+            "Paragraph 4",
+            "Paragraph 2"
+          ],
+          "answerIndex": 1,
+          "subSkill": "detail_comprehension",
+          "evidenceQuote": "Experimental findings in animals indicate that inhaled microplastics can disperse rapidly throughout the body and trigger inflammation across several organ systems.",
+          "explanationVi": "Đoạn 3: Once beyond the lungs, these fibres may enter the bloodstream and lymphatic system , where they have the potential to interfere with cellular processes . (Một khi đã vượt ra khỏi phổi, những sợi vi nhựa này có thể đi vào máu và hệ bạch huyết, nơi chúng có khả năng can thiệp vào các quá trình của tế bào.) Đoạn 4 nói về việc mang vi khuẩn và chất ô nhiễm, không đề cập đến việc đi vào các hệ thống cơ thể và ảnh hưởng tế bào.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "A đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 2,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "C đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 3,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "D đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sectionId": "s2-arrangement",
+      "questionType": "arrangement",
+      "questionRange": [
+        9,
+        13
+      ],
+      "instruction": "Mark the letter A, B, C or D on your answer sheet to indicate the correct order of the",
+      "passageText": "sentences or utterances to make a meaningful exchange or a coherent text in each of the\nfollowing questions from 9 to 13.",
+      "questions": [
+        {
+          "num": 9,
+          "stem": "a. Anna: That makes sense! I prefer watching the news on TV in the evening.\nb. Ben: I usually check online websites because they are updated quickly.\nc. Anna: What's your favorite way to get the news?",
+          "options": [
+            "b – a – c",
+            "c – b – a",
+            "c – a – b",
+            "a – c – b"
+          ],
+          "answerIndex": 1,
+          "subSkill": "dialogue_order",
+          "evidenceQuote": "sentences or utterances to make a meaningful exchange or a coherent text in each of the following questions from 9 to 13.",
+          "explanationVi": "c. Anna: What&#8217;s your favorite way to get the news? (Cách yêu thích của bạn để cập nhật tin tức là gì?) b. Ben: I usually check online websites because they are updated quickly. (Tôi thường kiểm tra các trang web trực tuyến vì chúng được cập nhật nhanh chóng.) a. Anna: That makes sense! I prefer watching the news on TV in the evening. (Nghe hợp lý đấy! Tôi thì thích xem tin tức trên TV vào buổi tối hơn.)",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "A đặt 'b.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            },
+            {
+              "idx": 2,
+              "tag": "Đứt mạch liên kết",
+              "noteVi": "C đảo sai trật tự chuyển ý sau câu 'c'."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "D đặt 'a.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            }
+          ]
+        },
+        {
+          "num": 10,
+          "stem": "a. Jake: That sounds like a great idea! I'll definitely give it a try.\nb. Jake: What type of trees would you recommend then?\nc. Emma: You could consider planting fruit trees, as they are beneficial for the environment and\ncan also provide you with fresh produce.\nd. Jake: I'm thinking of starting to plant some trees in my garden.\ne. Emma: That's wonderful, Jake! Planting trees is an effective way to support the environment.",
+          "options": [
+            "b – d – e – c – a",
+            "e – d – b – c – a",
+            "d – e – b – c – a",
+            "d – b – e – c – a"
+          ],
+          "answerIndex": 2,
+          "subSkill": "dialogue_order",
+          "evidenceQuote": "sentences or utterances to make a meaningful exchange or a coherent text in each of the following questions from 9 to 13.",
+          "explanationVi": "d. Jake: I&#8217;m thinking of starting to plant some trees in my garden. (Tôi đang nghĩ đến việc bắt đầu trồng một vài cây trong vườn.) e. Emma: That&#8217;s wonderful, Jake! Planting trees is an effective way to support the environment. (Thật tuyệt, Jake! Trồng cây là một cách hiệu quả để hỗ trợ môi trường.) b. Jake: What type of trees would you recommend then? (Vậy bạn khuyên tôi nên trồng loại cây nào?) c. Emma: You could consider planting fruit trees, as they are beneficial for the environment and can also provide you with fresh produce. (Bạn có thể cân nhắc trồng cây ăn quả, vì chúng có lợi cho môi trường và cũng có thể cung cấp cho bạn nông sản tươi.) a. Jake: That sounds like a great idea! I&#8217;ll de",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "A đặt 'b.' lên đầu trong khi câu này mang lời chào / câu hỏi mở đầu tự nhiên."
+            },
+            {
+              "idx": 1,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "B đặt 'e.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            },
+            {
+              "idx": 3,
+              "tag": "Đứt mạch liên kết",
+              "noteVi": "D đảo sai trật tự chuyển ý sau câu 'd'."
+            }
+          ]
+        },
+        {
+          "num": 11,
+          "stem": "Dear Mr. Wanda,\na. I am particularly interested in your company's marketing approach and believe I can make a\nvaluable contribution to your team.\nb. Thank you for considering my application. I look forward to the opportunity to discuss my\nsuitability for the position.\nc. I am writing to apply for the position at your company.\nd. With my experience in sales, I have developed the skills required to perform effectively in this\nrole.\ne. As the position closely matches my skills and career goals, I am eager to contribute to your\norganisation.\nSincerely,\nTam",
+          "options": [
+            "c – b – e – d – a",
+            "a – c – d – e – b",
+            "d – c – a – e – b",
+            "c – e – d – a – b"
+          ],
+          "answerIndex": 3,
+          "subSkill": "paragraph_order",
+          "evidenceQuote": "sentences or utterances to make a meaningful exchange or a coherent text in each of the following questions from 9 to 13.",
+          "explanationVi": "c. I am writing to apply for the position at your company. (Tôi viết thư này để ứng tuyển vị trí tại công ty của ông.) e. As the position closely matches my skills and career goals, I am eager to contribute to your organisation. (Vì vị trí này rất phù hợp với kỹ năng và mục tiêu nghề nghiệp của tôi, tôi rất mong muốn được đóng góp cho tổ chức của ông.) d. With my experience in sales, I have developed the skills required to perform effectively in this role. (Với kinh nghiệm trong lĩnh vực bán hàng, tôi đã phát triển được những kỹ năng cần thiết để làm việc hiệu quả ở vai trò này.) a. I am particularly interested in your company&#8217;s marketing approach and believe I can make a valuable contribution to your tea",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Đứt mạch liên kết",
+              "noteVi": "A đảo sai trật tự chuyển ý sau câu 'c'."
+            },
+            {
+              "idx": 1,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "B đặt 'a.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "C đặt 'd.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            }
+          ]
+        },
+        {
+          "num": 12,
+          "stem": "a. I put in a great deal of effort, staying up late to prepare detailed lesson plans in the hope of\ndelivering effective and engaging lessons.\nb. The reality, however, turned out to be quite different, as I struggled to manage the class despite\nmy best efforts.\nc. This experience proved to be extremely valuable and gradually strengthened my confidence in\npursuing a teaching career.\nd. Working as an intern at a local high school inspired me to seriously consider teaching as a\nfuture profession.\ne. Rather than feeling discouraged, I took time to reflect on my performance and made necessary\nadjustments in subsequent lessons.",
+          "options": [
+            "a – d – b – e – c",
+            "a – b – e – d – c",
+            "d – a – b – e – c",
+            "d – b – a – e – c"
+          ],
+          "answerIndex": 2,
+          "subSkill": "paragraph_order",
+          "evidenceQuote": "sentences or utterances to make a meaningful exchange or a coherent text in each of the following questions from 9 to 13.",
+          "explanationVi": "d. Working as an intern at a local high school inspired me to seriously consider teaching as a future profession. (Làm thực tập sinh tại một trường trung học địa phương đã truyền cảm hứng để tôi nghiêm túc cân nhắc nghề dạy học như một nghề nghiệp tương lai.) a. I put in a great deal of effort, staying up late to prepare detailed lesson plans in the hope of delivering effective and engaging lessons. (Tôi đã nỗ lực rất nhiều, thức khuya để soạn giáo án chi tiết với hy vọng mang đến những bài giảng hiệu quả và lôi cuốn.) b. The reality, however, turned out to be quite different, as I struggled to manage the class despite my best efforts. (Tuy nhiên, thực tế lại diễn ra khá khác biệt, khi tôi chật vật quản lý lớp ",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "A đặt 'a.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            },
+            {
+              "idx": 1,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "B đặt 'a.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            },
+            {
+              "idx": 3,
+              "tag": "Đứt mạch liên kết",
+              "noteVi": "D đảo sai trật tự chuyển ý sau câu 'd'."
+            }
+          ]
+        },
+        {
+          "num": 13,
+          "stem": "a. Regrettably, a growing number of natural habitats are being degraded or eliminated as a result\nof intensified human activities, including deforestation and rapid urban expansion.\nb. It is therefore imperative to implement effective conservation strategies in order to preserve\necological balance and safeguard biodiversity.\nc. In particular, these environments furnish indispensable resources, such as nourishment, shelter,\nand adequate space, enabling species to sustain and reproduce.\nd. Natural habitats constitute a fundamental component in maintaining the viability and\ncontinuity of both flora and fauna.\ne. For example, when forests are cleared for agricultural or infrastructural development,\nnumerous species are displaced, often facing severe survival challenges.",
+          "options": [
+            "d – a – c – e – b",
+            "d – c – a – e – b",
+            "d – a – e – c – b",
+            "d – c – e – a – b"
+          ],
+          "answerIndex": 1,
+          "subSkill": "paragraph_order",
+          "evidenceQuote": "sentences or utterances to make a meaningful exchange or a coherent text in each of the following questions from 9 to 13.",
+          "explanationVi": "d. Natural habitats constitute a fundamental component in maintaining the viability and continuity of both flora and fauna. (Môi trường sống tự nhiên là một thành phần cơ bản trong việc duy trì sự tồn tại và liên tục của cả thực vật và động vật.) c. In particular, these environments furnish indispensable resources, such as nourishment, shelter, and adequate space, enabling species to sustain and reproduce. (Cụ thể, những môi trường này cung cấp các nguồn tài nguyên không thể thiếu, như thức ăn, nơi trú ẩn và không gian đầy đủ, giúp các loài sinh tồn và sinh sản.) a. Regrettably, a growing number of natural habitats are being degraded or eliminated as a result of intensified human activities, including deforesta",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Đứt mạch liên kết",
+              "noteVi": "A đảo sai trật tự chuyển ý sau câu 'd'."
+            },
+            {
+              "idx": 2,
+              "tag": "Đứt mạch liên kết",
+              "noteVi": "C đảo sai trật tự chuyển ý sau câu 'd'."
+            },
+            {
+              "idx": 3,
+              "tag": "Đứt mạch liên kết",
+              "noteVi": "D đảo sai trật tự chuyển ý sau câu 'd'."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sectionId": "s3-leaflet_cloze",
+      "questionType": "leaflet_cloze",
+      "questionRange": [
+        14,
+        19
+      ],
+      "instruction": "Read the following passage and mark the letter A, B, C or D on your answer sheet to indicate the correct word or phrase that best fits each of the numbered blanks from 14 to 19.",
+      "passageText": "Held on the full moon each month, the Hoi An Lantern Festival has evolved into one of Viet\nNam's most distinctive cultural spectacles. In recent years, the event has drawn an unprecedented\n(14) ______ of international visitors eager to immerse themselves in its atmospheric charm.\nLocal performers deliver highly (15) ______ displays, seamlessly blending traditional art forms\nwith contemporary elements.\n\nThe streets, (16) ______ by hundreds of intricately crafted lanterns, are transformed into a\nluminous riverside tableau. The festival is widely regarded as a (17) ______ highlight for those\nseeking authentic cultural experiences. Visitors, (18) ______ are keen to engage more deeply\nwith local traditions, often release lanterns onto the river as a symbolic gesture of hope. Beyond\nits visual appeal, the event also serves as a platform for smaller businesses and artisans to (19)\n______ a distinctive niche in the market and reach a wider audience.\n(Adapted from Vietnam News)",
+      "questions": [
+        {
+          "num": 14,
+          "stem": "",
+          "options": [
+            "number",
+            "volume",
+            "amount",
+            "quantity"
+          ],
+          "answerIndex": 0,
+          "subSkill": "word_choice",
+          "evidenceQuote": "In recent years, the event has drawn an unprecedented (14) ______ of international visitors eager to immerse themselves in its atmospheric charm.",
+          "explanationVi": "&#8230;an unprecedented (14) ______ of international visitors &#8230; (một ______ chưa từng có khách du lịch quốc tế) Visitors là danh từ đếm được số nhiều (countable noun). Trong tiếng Anh, ta dùng number để chỉ số lượng cho danh từ đếm được: a number of + N (số nhiều). Lượng từ trong tiếng Anh",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Bẫy word_choice",
+              "noteVi": "B (volume) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy word_choice",
+              "noteVi": "C (amount) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_choice",
+              "noteVi": "D (quantity) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 15,
+          "stem": "",
+          "options": [
+            "impression",
+            "impressively",
+            "impress",
+            "impressive"
+          ],
+          "answerIndex": 3,
+          "subSkill": "word_formation",
+          "evidenceQuote": "Local performers deliver highly (15) ______ displays, seamlessly blending traditional art forms with contemporary elements.",
+          "explanationVi": "Local performers deliver highly (15) ______ displays &#8230; (Các nghệ sĩ địa phương mang đến những màn trình diễn rất ______) Chỗ trống cần một tính từ (adjective) để bổ nghĩa cho danh từ displays. impressive (adj): ấn tượng",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy word_formation",
+              "noteVi": "A (impression) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy word_formation",
+              "noteVi": "B (impressively) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy word_formation",
+              "noteVi": "C (impress) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 16,
+          "stem": "",
+          "options": [
+            "having lit",
+            "lighting",
+            "to light",
+            "lit"
+          ],
+          "answerIndex": 3,
+          "subSkill": "word_choice",
+          "evidenceQuote": "The streets, (16) ______ by hundreds of intricately crafted lanterns, are transformed into a luminous riverside tableau.",
+          "explanationVi": "The streets , (16) ______ by hundreds of intricately crafted lanterns , are transformed&#8230; (Những con đường, được ______ bởi hàng trăm chiếc đèn lồng được chế tác tinh xảo, biến thành&#8230;) Đây là mệnh đề quan hệ rút gọn bị động: The streets, which are lit by&#8230; → rút gọn thành The streets, lit by&#8230; (đường phố được thắp sáng bởi đèn lồng).",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy word_choice",
+              "noteVi": "A (having lit) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy word_choice",
+              "noteVi": "B (lighting) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy word_choice",
+              "noteVi": "C (to light) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 17,
+          "stem": "",
+          "options": [
+            "weighty",
+            "intense",
+            "defining",
+            "dense"
+          ],
+          "answerIndex": 2,
+          "subSkill": "word_choice",
+          "evidenceQuote": "The festival is widely regarded as a (17) ______ highlight for those seeking authentic cultural experiences.",
+          "explanationVi": "The festival is widely regarded as a (17) ______ highlight for those seeking authentic cultural experiences.&#8221; (Lễ hội được xem là một điểm nhấn ______ cho những ai tìm kiếm trải nghiệm văn hóa đích thực.) defining highlight: điểm nhấn mang tính biểu tượng, tiêu biểu, định hình nên đặc trưng. collocation",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy word_choice",
+              "noteVi": "A (weighty) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy word_choice",
+              "noteVi": "B (intense) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_choice",
+              "noteVi": "D (dense) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 18,
+          "stem": "",
+          "options": [
+            "who",
+            "whom",
+            "whose",
+            "which"
+          ],
+          "answerIndex": 0,
+          "subSkill": "relative_pronoun",
+          "evidenceQuote": "Visitors, (18) ______ are keen to engage more deeply with local traditions, often release lanterns onto the river as a symbolic gesture of hope.",
+          "explanationVi": "Visitors , (18) ______ are keen to engage more deeply with local traditions, often release lanterns&#8230; (Du khách, những người ______ háo hức tìm hiểu sâu hơn về truyền thống địa phương, thường thả đèn lồng&#8230;) Chỗ trống cần một đại từ quan hệ thay thế cho danh từ chỉ người Visitors, và làm chủ ngữ cho động từ are. → dùng who.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Bẫy relative_pronoun",
+              "noteVi": "B (whom) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy relative_pronoun",
+              "noteVi": "C (whose) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy relative_pronoun",
+              "noteVi": "D (which) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 19,
+          "stem": "",
+          "options": [
+            "set off",
+            "bring about",
+            "carve out",
+            "take after"
+          ],
+          "answerIndex": 2,
+          "subSkill": "phrasal_or_collocation",
+          "evidenceQuote": "Beyond its visual appeal, the event also serves as a platform for smaller businesses and artisans to (19) ______ a distinctive niche in the market and reach a wider audience.",
+          "explanationVi": "&#8230;the event also serves as a platform for smaller businesses and artisans to (19) ______ a distinctive niche in the market and reach a wider audience. (&#8230;sự kiện cũng là bệ phóng cho các doanh nghiệp nhỏ và nghệ nhân ______ một vị trí ngách riêng biệt trên thị trường và tiếp cận được nhiều khách hàng hơn.) Carve out a niche nghĩa là tạo cho mình một chỗ đứng riêng, một vị trí đặc thù trên thị trường collocation",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy phrasal_or_collocation",
+              "noteVi": "A (set off) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy phrasal_or_collocation",
+              "noteVi": "B (bring about) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy phrasal_or_collocation",
+              "noteVi": "D (take after) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sectionId": "s4-information_filling",
+      "questionType": "information_filling",
+      "questionRange": [
+        20,
+        24
+      ],
+      "instruction": "Read the following passage and mark the letter A, B, C or D on your answer sheet to indicate the option that best fits each of the numbered blanks from 20 to 24.",
+      "passageText": "Each year, approximately $140 billion is spent globally on conservation, (20) ______. Yet, for all\nthat money, the public messaging around saving animal species and habitats is almost entirely\ndire. Although biodiversity loss is real and serious, the data do not support alarmist claims of\nglobal, catastrophic wildlife collapse and imminent ecological tipping points. (21) ______.\nIn response to the largest meeting of conservation scientists in Cali, Colombia, in late 2024,\nunder the auspices of the United Nations Convention on Biological Diversity, we reviewed\nscientists' understanding of global efforts to stem biodiversity loss. Our work, (22) ______,\nrecognizes that, while there are gaps in our knowledge of biodiversity loss, conservation has\nprevented many extinctions and allowed some once-declining species to flourish. (23) ______,\nand doing so in sensibly chosen and important locations.\nThere are good news stories to tell: In critically surveying progress over the last 25 years, we see\nthat conservation efforts have prevented extinctions, (24) ______, and protected ever-greater\nareas of the planet, both on land and in the ocean.\n(Adapted from https://foreignpolicy.com)",
+      "questions": [
+        {
+          "num": 20,
+          "stem": "",
+          "options": [
+            "which the annual sources of the U.S. Energy Department comparable to",
+            "a sum is comparable to the annual resources of the U.S. Energy Department",
+            "a sum comparable to the annual resources of the U.S. Energy Department",
+            "which the annual sources of the U.S. Energy Department is a comparable sum"
+          ],
+          "answerIndex": 2,
+          "subSkill": "clause_coherence",
+          "evidenceQuote": "Each year, approximately $140 billion is spent globally on conservation, (20) ______.",
+          "explanationVi": "Each year, approximately $140 billion is spent globally on conservation, (20) ______. Cần một cụm danh từ đồng vị (appositive) để bổ sung ý so sánh cho &#8220;$140 billion&#8221;. Cấu trúc &#8220;a sum comparable to&#8230;&#8221; là một cụm đồng vị chuẩn, có nghĩa &#8220;một số tiền tương đương với&#8230;&#8221;.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "A (which the annual sources of the U.S. Energy Department comparable to) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "B (a sum is comparable to the annual resources of the U.S. Energy Department) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "D (which the annual sources of the U.S. Energy Department is a comparable sum) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 21,
+          "stem": "",
+          "options": [
+            "Worse, they distract from practical, evidence-based conservation action",
+            "Positively, they distract from practical, evidence-based conservation action",
+            "Consequently, they intensify practical, evidence-based conservation action",
+            "However, practical, evidence-based conservation action is emphasized"
+          ],
+          "answerIndex": 0,
+          "subSkill": "adverbial_or_connector_clause",
+          "evidenceQuote": "Each year, approximately $140 billion is spent globally on conservation, (20) ______.",
+          "explanationVi": "Although biodiversity loss is real and serious, the data do not support alarmist claims &#8230; (21) ______. Từ nối cần điền: &#8220;Worse&#8221; (Tệ hơn nữa) bổ sung ý tiêu cực, cho thấy những tuyên bố giật gân không chỉ sai mà còn gây tác hại. Đoạn trước chỉ trích các &#8220;alarmist claims&#8221;; câu này nối tiếp: chúng làm phân tâm khỏi hành động thực tế. &#8220;They&#8221; ám chỉ &#8220;alarmist claims&#8221;.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Bẫy adverbial_or_connector_clause",
+              "noteVi": "B (Positively, they distract from practical, evidence-based conservation action) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy adverbial_or_connector_clause",
+              "noteVi": "C (Consequently, they intensify practical, evidence-based conservation action) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy adverbial_or_connector_clause",
+              "noteVi": "D (However, practical, evidence-based conservation action is emphasized) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 22,
+          "stem": "",
+          "options": [
+            "published in the Proceedings of the Royal Society",
+            "was published in the Proceedings of the Royal Society",
+            "which the Proceedings of the Royal Society was published in",
+            "publishing in the Proceedings of the Royal Society"
+          ],
+          "answerIndex": 0,
+          "subSkill": "clause_coherence",
+          "evidenceQuote": "Our work, (22) ______, recognizes that, while there are gaps in our knowledge of biodiversity loss, conservation has prevented many extinctions and allowed some once-declining species to flourish.",
+          "explanationVi": "Our work, (22) ______, recognizes that… Cần một mệnh đề quan hệ rút gọn dạng bị động để bổ nghĩa cho &#8220;Our work&#8221;. &#8220;published in the Proceedings of the Royal Society&#8221; là quá khứ phân từ rút gọn từ which was published. Mệnh đề quan hệ",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "B (was published in the Proceedings of the Royal Society) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "C (which the Proceedings of the Royal Society was published in) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "D (publishing in the Proceedings of the Royal Society) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 23,
+          "stem": "",
+          "options": [
+            "However, international efforts are fostered to protect ever-larger swathes of the planet",
+            "Furthermore, ever-larger swathes of the planet are being protected by international efforts",
+            "Moreover, international efforts are protecting ever-larger swathes of the planet",
+            "Ultimately, ever-larger swathes of the planet are being jeopardized, appealing for international protection"
+          ],
+          "answerIndex": 2,
+          "subSkill": "adverbial_or_connector_clause",
+          "evidenceQuote": "(23) ______, and doing so in sensibly chosen and important locations.",
+          "explanationVi": "(23) ______, and doing so in sensibly chosen and important locations. :&#8221;and doing so&#8221; yêu cầu chủ ngữ phía trước phải là chủ thể thực hiện hành động, do đó cần câu chủ động. &#8220;Moreover, international efforts are protecting ever-larger swathes of the planet&#8221; (Hơn nữa, các nỗ lực quốc tế đang bảo vệ những vùng đất ngày càng rộng lớn) có chủ ngữ &#8220;international efforts&#8221; – chính là chủ thể của &#8220;doing so&#8221;",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy adverbial_or_connector_clause",
+              "noteVi": "A (However, international efforts are fostered to protect ever-larger swathes of the planet) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy adverbial_or_connector_clause",
+              "noteVi": "B (Furthermore, ever-larger swathes of the planet are being protected by international efforts) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy adverbial_or_connector_clause",
+              "noteVi": "D (Ultimately, ever-larger swathes of the planet are being jeopardized, appealing for international protection) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 24,
+          "stem": "",
+          "options": [
+            "enabling some once-declining species to recover and flourish",
+            "enabled some once-declining species to recover and flourish",
+            "species once-declining have been able to recover and flourish",
+            "once-declining species have been enabled to recover and flourish"
+          ],
+          "answerIndex": 1,
+          "subSkill": "adverbial_or_connector_clause",
+          "evidenceQuote": "There are good news stories to tell: In critically surveying progress over the last 25 years, we see that conservation efforts have prevented extinctions, (24) ______, and protected ever-greater areas of the planet, both on land and in the ",
+          "explanationVi": "Concurrently, the regulatory environment has become more labyrinthine , imposing stringent compliance standards that demand meticulous attention. This, combined with the industry&#8217;s shift toward integrated digital deliverables, forces organizations to undertake complex technological transformations . In this high-pressure atmosphere, defined by tight deadlines and frequent client-driven revisions , the traditional, fragmented approach to project management is no longer sufficient . Tóm tắt ý chính: Môi trường pháp lý (regulatory environment) ngày càng phức tạp, khắt khe. Áp lực từ khách hàng (tight deadlines, client-driven revisions) và yêu cầu số hóa (integrated digital deliverables). Cách quản lý truyền ",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy adverbial_or_connector_clause",
+              "noteVi": "A (enabling some once-declining species to recover and flourish) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy adverbial_or_connector_clause",
+              "noteVi": "C (species once-declining have been able to recover and flourish) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy adverbial_or_connector_clause",
+              "noteVi": "D (once-declining species have been enabled to recover and flourish) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sectionId": "s5-leaflet_cloze",
+      "questionType": "leaflet_cloze",
+      "questionRange": [
+        25,
+        30
+      ],
+      "instruction": "Read the following leaflet and mark the letter A, B, C or D on your answer sheet to indicate the correct word or phrase that best fits each of the numbered blanks from 25 to 30.",
+      "passageText": "GREEN ROOFS – AN URBAN TRANSFORMATION\nArchitects have begun to promote green roofs as a viable solution (25) ______ rising\ntemperatures and energy demands. These installations involve covering rooftops with vegetation,\n\nthereby converting underutilized areas into multifunctional spaces. One of the key advantages\nlies in the creation of (26) ______ rooftop gardens that can significantly improve urban living\nconditions. However, the success of such projects often hinges on the amount of rainfall the\nsystem is capable of absorbing during periods of intense precipitation.\nDespite financial constraints, many municipal authorities remain willing (27) ______ in green\ninfrastructure (28) ______ its long-term environmental and economic benefits. Furthermore,\nwhile some buildings have already adopted this innovation, (29) ______ continue to exhibit\nreluctance, often due to structural limitations or maintenance concerns.\nIn addition to moderating urban temperatures, green roofs help to counteract the deleterious\neffects of air pollution by filtering particulate matter. They also contribute to (30) ______\nbiodiversity, as they provide habitats for various species within otherwise inhospitable urban\nlandscapes.",
+      "questions": [
+        {
+          "num": 25,
+          "stem": "",
+          "options": [
+            "on",
+            "with",
+            "at",
+            "to"
+          ],
+          "answerIndex": 3,
+          "subSkill": "preposition",
+          "evidenceQuote": "GREEN ROOFS – AN URBAN TRANSFORMATION Architects have begun to promote green roofs as a viable solution (25) ______ rising temperatures and energy demands.",
+          "explanationVi": "a viable solution (25) ______ rising temperatures a solution to something (một giải pháp cho vấn đề gì).",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy preposition",
+              "noteVi": "A (on) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy preposition",
+              "noteVi": "B (with) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy preposition",
+              "noteVi": "C (at) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 26,
+          "stem": "",
+          "options": [
+            "attractive compact urban",
+            "compact attractive urban",
+            "attractive urban compact",
+            "urban attractive compact"
+          ],
+          "answerIndex": 0,
+          "subSkill": "word_order_or_collocation",
+          "evidenceQuote": "One of the key advantages lies in the creation of (26) ______ rooftop gardens that can significantly improve urban living conditions.",
+          "explanationVi": "the creation of (26) ______ rooftop gardens&#8221; Các tính từ: attractive (hấp dẫn – ý kiến), compact (nhỏ gọn – kích cỡ), urban (đô thị – loại/mục đích). Trật tự tính từ",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Bẫy word_order_or_collocation",
+              "noteVi": "B (compact attractive urban) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy word_order_or_collocation",
+              "noteVi": "C (attractive urban compact) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_order_or_collocation",
+              "noteVi": "D (urban attractive compact) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 27,
+          "stem": "",
+          "options": [
+            "investing",
+            "invested",
+            "to invest",
+            "to investing"
+          ],
+          "answerIndex": 2,
+          "subSkill": "verb_tense_or_reduced",
+          "evidenceQuote": "Despite financial constraints, many municipal authorities remain willing (27) ______ in green infrastructure (28) ______ its long-term environmental and economic benefits.",
+          "explanationVi": "municipal authorities remain willing (27) ______ in green infrastructure Cấu trúc willing + to V: sẵn sàng làm gì",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "A (investing): Đầu tư, bỏ vốn"
+            },
+            {
+              "idx": 1,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "B (invested): Đầu tư, bỏ vốn"
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy verb_tense_or_reduced",
+              "noteVi": "D (to investing) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 28,
+          "stem": "",
+          "options": [
+            "regardless of",
+            "in spite of",
+            "in view of",
+            "in place of"
+          ],
+          "answerIndex": 2,
+          "subSkill": "word_order_or_collocation",
+          "evidenceQuote": "Despite financial constraints, many municipal authorities remain willing (27) ______ in green infrastructure (28) ______ its long-term environmental and economic benefits.",
+          "explanationVi": "willing to invest in green infrastructure (28) ______ its long-term environmental and economic benefits chính quyền sẵn sàng đầu tư vì những lợi ích lâu dài. In view of (xét đến, bởi vì) là phù hợp.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy word_order_or_collocation",
+              "noteVi": "A (regardless of) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy word_order_or_collocation",
+              "noteVi": "B (in spite of) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_order_or_collocation",
+              "noteVi": "D (in place of) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 29,
+          "stem": "",
+          "options": [
+            "another",
+            "other",
+            "others",
+            "the others"
+          ],
+          "answerIndex": 2,
+          "subSkill": "articles_determiners",
+          "evidenceQuote": "Furthermore, while some buildings have already adopted this innovation, (29) ______ continue to exhibit reluctance, often due to structural limitations or maintenance concerns.",
+          "explanationVi": "while some buildings have already adopted this innovation, (29) ______ continue to exhibit reluctance.. Cấu trúc some&#8230; others&#8230; (một số&#8230; những cái khác&#8230;). Phân Biệt Other(s), Another, và The Other(s)",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy articles_determiners",
+              "noteVi": "A (another) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy articles_determiners",
+              "noteVi": "B (other) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy articles_determiners",
+              "noteVi": "D (the others) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 30,
+          "stem": "",
+          "options": [
+            "alleviating",
+            "hindering",
+            "ascertaining",
+            "fostering"
+          ],
+          "answerIndex": 3,
+          "subSkill": "verb_tense_or_reduced",
+          "evidenceQuote": "They also contribute to (30) ______ biodiversity, as they provide habitats for various species within otherwise inhospitable urban landscapes.",
+          "explanationVi": "They also contribute to (30) ______ biodiversity , as they provide habitats… Mái nhà xanh cung cấp môi trường sống, giúp thúc đẩy, nuôi dưỡng đa dạng sinh học. Fostering = nuôi dưỡng, khuyến khích.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy verb_tense_or_reduced",
+              "noteVi": "A (alleviating) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "B (hindering): đang cản trở, làm vướng"
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy verb_tense_or_reduced",
+              "noteVi": "C (ascertaining) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sectionId": "s6-reading_10",
+      "questionType": "reading_10",
+      "questionRange": [
+        31,
+        40
+      ],
+      "instruction": "Read the following passage and mark the letter A, B, C or D on your answer sheet to indicate the correct answer to each of the questions from 31 to 40.",
+      "passageText": "The contemporary site design landscape is navigating a precarious intersection of mounting\ntechnological demands and workforce instability. Engineering firms, often tethered to the\nconstraints of outdated 2D CAD workflows, are facing significant operational challenges. These\ntraditional processes—reliant on manual labor and suboptimal data sharing—create\ninefficiencies, resulting in attenuated productivity and a heightened susceptibility to costly\nerrors. [I] An aging workforce and a shortage of skilled professionals have created a formidable\nexpertise gap. The current over-reliance on engineers for both conceptual design and routine\ndrafting create critical bottlenecks, which are exacerbated by the logistical complexities of\ncollaborating across different global time zones. [II]\nConcurrently, the regulatory environment has become more labyrinthine, imposing stringent\n\ncompliance standards that demand meticulous attention. This, combined with the industry's shift\ntoward integrated digital deliverables, forces organizations to undertake complex technological\ntransformations. [III] In this high-pressure atmosphere, defined by tight deadlines and frequent\nclient-driven revisions, the traditional, fragmented approach to project management is no longer\nsufficient.\nTo succeed in this competitive milieu, forward-thinking firms are adopting solutions like\nOpenSite+. By prioritizing modern technology, these organizations not only improve their\noperations but also cultivate a compelling value proposition for tech-savvy, next-generation\ntalent who seek to utilize the latest tools. OpenSite+ represents a paradigmatic shift in civil site\nengineering, designed to catalyze efficiency through intelligent automation. Central to its design\nis the AI Drawing Production feature, which addresses the pervasive challenge of tedious,\nrepetitive documentation. [IV]\nBy automatically handling tasks like annotation, labeling, and sheet layout, this feature removes\nthe heavy manual burden traditionally placed on engineers. Consequently, the software facilitates\na remarkable acceleration in project delivery, enabling firms to produce construction drawings up\nto ten times faster than conventional methods. By offloading these routine tasks to AI,\nOpenSite+ allows engineering professionals to transcend mechanical drafting, refocusing their\nenergy on the analytical and creative problem-solving essential for modern site development.\nUltimately, this integration transforms the workflow into a cohesive, data-driven process that\nsupports superior design outcomes.\n(Adapted from https://blog.bentley.com)",
+      "questions": [
+        {
+          "num": 31,
+          "stem": "The word attenuated in paragraph could be best replaced with ______.",
+          "options": [
+            "perpetuated",
+            "enervated",
+            "boosted",
+            "reinforced"
+          ],
+          "answerIndex": 1,
+          "subSkill": "closest_meaning",
+          "evidenceQuote": "These traditional processes—reliant on manual labor and suboptimal data sharing—create inefficiencies, resulting in attenuated productivity and a heightened susceptibility to costly errors.",
+          "explanationVi": "attenuated (bị suy giảm, yếu đi) = enervated (làm suy yếu, mất sinh lực)",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Trái nghĩa / Lệch sắc thái",
+              "noteVi": "A (perpetuated) không đồng nghĩa với \"attenuated\" trong ngữ cảnh."
+            },
+            {
+              "idx": 2,
+              "tag": "Trái nghĩa / Lệch sắc thái",
+              "noteVi": "C (boosted) không đồng nghĩa với \"attenuated\" trong ngữ cảnh."
+            },
+            {
+              "idx": 3,
+              "tag": "Trái nghĩa / Lệch sắc thái",
+              "noteVi": "D (reinforced) không đồng nghĩa với \"attenuated\" trong ngữ cảnh."
+            }
+          ]
+        },
+        {
+          "num": 32,
+          "stem": "Where in the passage does the following sentence best fit?\nFurthermore, the industry is grappling with a profound demographic shift.",
+          "options": [
+            "[IV]",
+            "[I]",
+            "[II]",
+            "[III]"
+          ],
+          "answerIndex": 1,
+          "subSkill": "sentence_insertion",
+          "evidenceQuote": "[I] An aging workforce and a shortage of skilled professionals have created a formidable expertise gap.",
+          "explanationVi": "Câu cần chèn: &#8220;Furthermore, the industry is grappling with a profound demographic shift.&#8221; (Hơn nữa, ngành đang đối mặt với sự thay đổi nhân khẩu học sâu sắc). Vị trí [I] nằm trước câu &#8220;An aging workforce and a shortage of skilled professionals have created a formidable expertise gap.&#8221; → câu chèn là câu dẫn cho ý này, bổ sung hoàn hảo về sự thay đổi nhân khẩu học (lão hóa, thiếu hụt lao động tay nghề).",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "A đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 2,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "C đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 3,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "D đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            }
+          ]
+        },
+        {
+          "num": 33,
+          "stem": "What has aggravated the impediments by overloaded engineers?",
+          "options": [
+            "The geographical distance hindering global cooperation.",
+            "Obsolete applications used by engineers.",
+            "A lack of sophisticated workforces lowering productivity.",
+            "Enormous financial allocations on aging engineers."
+          ],
+          "answerIndex": 0,
+          "subSkill": "detail_comprehension",
+          "evidenceQuote": "The current over-reliance on engineers for both conceptual design and routine drafting create critical bottlenecks, which are exacerbated by the logistical complexities of collaborating across different global time zones.",
+          "explanationVi": "The current over-reliance on engineers &#8230; create critical bottlenecks, which are exacerbated by the logistical complexities of collaborating across different global time zones Yếu tố làm trầm trọng thêm trở ngại cho các kỹ sư quá tải chính là khác biệt múi giờ cản trở hợp tác toàn cầu.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "B lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 2,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "C đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 34,
+          "stem": "Which of the following best summarises paragraph 2?",
+          "options": [
+            "The reluctance to changing by companies has exacerbated their stagnation in the increasingly demanding technological landscape, which requires incessant transformations.",
+            "The surge of regulatory frameworks and customers' demands has obsoletized fractured management mindset and necessitated technological transformations.",
+            "In the context of increasingly strict regulations and demands from customers, companies which fail to tailor themselves will be marginalized soon.",
+            "Albeit increasingly rigid standards and enormous pressure from clients' interventions, conventional management approach still prevails."
+          ],
+          "answerIndex": 1,
+          "subSkill": "main_idea_summary",
+          "evidenceQuote": "Concurrently, the regulatory environment has become more labyrinthine, imposing stringent",
+          "explanationVi": "Đáp án đúng là B (The surge of regulatory frameworks and customers' demands has obsoletized fractured management mindset and necessitated technological transformations.). Dẫn chứng: \"Concurrently, the regulatory environment has become more labyrinthine, imposing stringent\". Phân tích bẫy loại trừ: A: Sai lệch / Đảo cực chi tiết · C: Sai lệch / Đảo cực chi tiết · D: Sai lệch / Đảo cực chi tiết.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "A lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "C lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 35,
+          "stem": "The word labyrinthine in paragraph 2 is OPPOSITE in meaning to ______.",
+          "options": [
+            "circuitous",
+            "lucid",
+            "vague",
+            "intricate"
+          ],
+          "answerIndex": 1,
+          "subSkill": "opposite_meaning",
+          "evidenceQuote": "Concurrently, the regulatory environment has become more labyrinthine, imposing stringent",
+          "explanationVi": "Concurrently, the regulatory environment has become more labyrinthine , imposing stringent compliance standards that demand meticulous attention. (Đồng thời, môi trường pháp lý ngày càng trở nên phức tạp như mê cung , áp đặt những tiêu chuẩn tuân thủ khắt khe đòi hỏi sự chú ý tỉ mỉ.) → Vậy trái nghĩa với labyrinthine phải là một từ mang nghĩa rõ ràng, dễ hiểu, minh bạch >< lucid: rõ ràng, minh bạch, dễ hiểu",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Đồng nghĩa / Lệch nghĩa (bẫy ngược đề)",
+              "noteVi": "A (circuitous) không trái nghĩa với \"labyrinthine\" trong ngữ cảnh."
+            },
+            {
+              "idx": 2,
+              "tag": "Đồng nghĩa / Lệch nghĩa (bẫy ngược đề)",
+              "noteVi": "C (vague) không trái nghĩa với \"labyrinthine\" trong ngữ cảnh."
+            },
+            {
+              "idx": 3,
+              "tag": "Đồng nghĩa / Lệch nghĩa (bẫy ngược đề)",
+              "noteVi": "D (intricate): phức tạp tinh vi, rắc rối"
+            }
+          ]
+        },
+        {
+          "num": 36,
+          "stem": "Which of the following best paraphrases the underlined sentence in paragraph 3?",
+          "options": [
+            "The corporations which aim at seeking next generation of engineers who are mostly tech-savvy are recommended to inject more into developing technology.",
+            "State-of-the-art technology can allow the organizations not only to enhance their operations but also entrench inspiration for tech-savvy, who are proficient tech-users.",
+            "To maximize their operations, the companies need to reallocate their resources to researching and developing cutting-edge technology.",
+            "The organizations employing advanced technology can generate mammoth attraction with potential job seekers who are competent in utilizing the latest gadgets."
+          ],
+          "answerIndex": 3,
+          "subSkill": "paraphrase_sentence",
+          "evidenceQuote": "This, combined with the industry's shift toward integrated digital deliverables, forces organizations to undertake complex technological transformations.",
+          "explanationVi": "By prioritizing modern technology, these organizations not only improve their operations but also cultivate a compelling value proposition for tech-savvy, next-generation talent who seek to utilize the latest tools. (Bằng cách ưu tiên công nghệ hiện đại, những tổ chức này không chỉ cải thiện hoạt động mà còn tạo ra một đề xuất giá trị hấp dẫn đối với nhân tài thế hệ mới am hiểu công nghệ, những người tìm kiếm cơ hội sử dụng các công cụ mới nhất.)",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "A lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy tuyệt đối hóa (Extreme)",
+              "noteVi": "B dùng từ khẳng định tuyệt đối (only/always/never/all...) vượt mức đoạn văn."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "C lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 37,
+          "stem": "OpenSite+ delegating routine tasks to AI can ______.",
+          "options": [
+            "stimulate engineers' inspiration with plentiful of data resources by AI.",
+            "free engineers from physically manual tasks, which deplete their energy.",
+            "curb wasted time on analyzing and establishing problem-solving plans.",
+            "curtail workload burden on engineers, shifting their energy to fundamental tasks."
+          ],
+          "answerIndex": 3,
+          "subSkill": "detail_comprehension",
+          "evidenceQuote": "By offloading these routine tasks to AI, OpenSite+ allows engineering professionals to transcend mechanical drafting, refocusing their energy on the analytical and creative problem-solving essential for modern site development.",
+          "explanationVi": "&#8220;By automatically handling tasks like annotation, labeling, and sheet layout, this feature removes the heavy manual burden traditionally placed on engineers. &#8230; By offloading these routine tasks to AI, OpenSite+ allows engineering professionals to transcend mechanical drafting, refocusing their energy on the analytical and creative problem-solving essential for modern site development.&#8221; Phân tích: OpenSite+ giao việc thường nhật cho AI sẽ: Giảm tải gánh nặng công việc cho kỹ sư. Chuyển hướng năng lượng của kỹ sư sang các nhiệm vụ cốt lõi (phân tích, sáng tạo, giải quyết vấn đề).",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "A đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 1,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "B lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "C lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 38,
+          "stem": "The word “their” in paragraph 4 refers to ______.",
+          "options": [
+            "tasks",
+            "professionals",
+            "outcomes",
+            "firms"
+          ],
+          "answerIndex": 2,
+          "subSkill": "reference",
+          "evidenceQuote": "By prioritizing modern technology, these organizations not only improve their operations but also cultivate a compelling value proposition for tech-savvy, next-generation talent who seek to utilize the latest tools.",
+          "explanationVi": "By offloading these routine tasks to AI, OpenSite+ allows engineering professionals to transcend mechanical drafting, refocusing their energy on the analytical and creative problem-solving essential for modern site development. Từ &#8220;their&#8221; là tính từ sở hữu (possessive adjective), dùng để chỉ sự sở hữu của một danh từ số nhiều đứng trước đó. Trong câu, hành động &#8220;refocusing&#8221; (tập trung lại) là do chủ thể nào thực hiện? Chính là &#8220;engineering professionals&#8221; – đối tượng được phép làm gì đó (&#8220;allows engineering professionals to transcend&#8230;&#8221;).",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "A đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 1,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "B đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 3,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "D đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            }
+          ]
+        },
+        {
+          "num": 39,
+          "stem": "What can be inferred from the passage?",
+          "options": [
+            "Companies are predicted to be in rigorous competition for the next generation of employees who highly appreciate latest technologies.",
+            "AI can boost productivity in design; however, it can lead to considerable redundancy of engineers.",
+            "Organizations whose technological capabilities are in line with the increasing demand from the market are more likely to yield enormous profits.",
+            "The shifts in the market's demand can pose incessant complications, leading to inevitable innovations."
+          ],
+          "answerIndex": 0,
+          "subSkill": "inference",
+          "evidenceQuote": "By prioritizing modern technology, these organizations not only improve their operations but also cultivate a compelling value proposition for tech-savvy, next-generation talent who seek to utilize the latest tools.",
+          "explanationVi": "By prioritizing modern technology, these organizations not only improve their operations but also cultivate a compelling value proposition for tech-savvy, next-generation talent who seek to utilize the latest tools. (Bằng cách ưu tiên công nghệ hiện đại, các tổ chức này không chỉ cải thiện hoạt động mà còn tạo ra một đề xuất giá trị hấp dẫn nhằm thu hút nhân tài thế hệ mới am hiểu công nghệ, những người muốn sử dụng các công cụ mới nhất.) Suy luận: Bài chỉ ra rằng các công ty có tư duy tiến bộ đang chủ động tạo sức hút để lôi kéo nhân tài trẻ đam mê công nghệ. Nếu nhiều công ty cùng nhắm đến nhóm nhân tài này, một sự cạnh tranh khốc liệt (rigorous competition) là hệ quả tất yếu.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "B lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "C lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "D đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            }
+          ]
+        },
+        {
+          "num": 40,
+          "stem": "Which of the following best summarizes the passage?",
+          "options": [
+            "Companies fraught with issues ranging from lack of qualified designers to the increasingly demanding market are looking for changes to survive.",
+            "The design landscape is undergoing a wide range of technological reforms; OpenSite+ in integration with AI is an exemplar of future approach.",
+            "The design domain is witnessing a wide range of obstacles, which is further compounded by the integration of AI and automation.",
+            "The increasing volatile market has catalyzed a competition among design companies to reach the most efficient process."
+          ],
+          "answerIndex": 1,
+          "subSkill": "main_idea_summary",
+          "evidenceQuote": "The contemporary site design landscape is navigating a precarious intersection of mounting technological demands and workforce instability.",
+          "explanationVi": "Toàn bài nêu thực trạng nhiều thách thức của ngành thiết kế và giới thiệu OpenSite+ cùng AI như một giải pháp tiêu biểu, đại diện cho hướng đi tương lai.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "A đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "C lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

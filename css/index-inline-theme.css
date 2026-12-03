@@ -1,0 +1,1051 @@
+        /* ========================================================
+           BẢNG MÀU CHUẨN 80-15-5 & THIẾT LẬP QUIET CONFIDENCE (STUDY STUDIO)
+           ======================================================== */
+        :root {
+            --bg-base: #F7F8F5;          /* Xám ấm ngả giấy thi - êm dịu cho mắt */
+            --surface-card: #FFFFFF;     /* Nền thẻ trắng tinh khiết */
+            --surface-sub: #F1F3F5;      /* Nền khu vực phụ */
+            --border-light: #E3E7EC;     /* Viền siêu mảnh, trang nhã */
+            --text-primary: #172033;     /* Slate sâu - độ tương phản cao chuẩn WCAG AAA */
+            --text-secondary: #667085;   /* Chữ phụ giải thích rõ ràng */
+            --text-muted: #98A2B3;       /* Metadata, ngày tháng */
+            --brand-blue: #3157D5;       /* Xanh dương học thuật điềm tĩnh */
+            --brand-hover: #2547B8;
+            --brand-tint: #EEF2FF;       /* Highlight nhẹ, badge active */
+            --accent-amber: #F2B84B;     /* Điểm nhấn Streak, XP */
+            --accent-amber-subtle: #FFF6DE;
+            --skill-grammar: #7759C2;
+            --skill-vocab: #D97A40;
+            --skill-listening: #248A8A;
+            --skill-reading: #3E8B62;
+        }
+
+        /* ========================================================
+           CHẾ ĐỘ GIẤY TỰ NHIÊN & MỰC TRẦM (WARM SAND & DEEP INDIGO)
+           ======================================================== */
+        :root.editorial:not(.dark), html.editorial:not(.dark) {
+            --bg-base: #F4EFEA;          /* Nền giấy tự nhiên ngả cát ấm */
+            --surface-card: #FAF6F0;     /* Thẻ bài làm trắng ngà êm dịu */
+            --surface-sub: #EDE5DC;      /* Khu vực phụ, viền tab */
+            --border-light: #E3DDD5;     /* Viền siêu mảnh mực nhạt */
+            --text-primary: #161E2E;     /* Mực chàm sâu Deep Indigo chuẩn WCAG AAA */
+            --text-secondary: #4B5565;   /* Chữ phụ giải thích dễ chịu */
+            --text-muted: #788292;       /* Metadata, timestamp */
+            --brand-blue: #233876;       /* Xanh chàm học thuật cổ điển */
+            --brand-hover: #192754;
+            --brand-tint: #E8E2D8;       /* Highlight bôi mờ */
+            --accent-amber: #D97706;     /* Điểm nhấn ấm */
+        }
+
+        body {
+            background-color: var(--bg-base);
+            background-image: 
+                radial-gradient(at 100% 0%, rgba(99, 102, 241, 0.035) 0px, transparent 45%),
+                radial-gradient(at 0% 100%, rgba(217, 119, 6, 0.025) 0px, transparent 45%),
+                radial-gradient(circle at 50% 30%, rgba(255, 255, 255, 0.5) 0%, transparent 80%);
+            background-attachment: fixed;
+            background-repeat: no-repeat;
+        }
+
+        html.editorial:not(.dark) body {
+            background-color: var(--bg-base) !important;
+            background-image: 
+                radial-gradient(at 100% 0%, rgba(217, 119, 6, 0.04) 0px, transparent 45%),
+                radial-gradient(at 0% 100%, rgba(79, 70, 229, 0.03) 0px, transparent 45%),
+                radial-gradient(circle at 50% 30%, rgba(255, 253, 250, 0.6) 0%, transparent 80%) !important;
+            background-attachment: fixed;
+            background-repeat: no-repeat;
+            color: var(--text-primary) !important;
+        }
+        @media (max-width: 1024px) {
+            body,
+            html.editorial:not(.dark) body {
+                background-attachment: scroll !important;
+            }
+            #macosFloatingDock,
+            #macosSystemMenuBar,
+            #sanhTopHeaderBar,
+            #mobileStickyTopHeader {
+                backdrop-filter: none !important;
+                -webkit-backdrop-filter: none !important;
+            }
+        }
+
+        html.editorial:not(.dark) .glass-panel,
+        html.editorial:not(.dark) .bg-white,
+        html.editorial:not(.dark) .sidebar-gradient,
+        html.editorial:not(.dark) .stat-card-blue,
+        html.editorial:not(.dark) .stat-card-green,
+        html.editorial:not(.dark) .stat-card-purple,
+        html.editorial:not(.dark) .stat-card-pink,
+        html.editorial:not(.dark) .stat-card-streak,
+        html.editorial:not(.dark) .tasks-card-bg {
+            background-color: var(--surface-card);
+            border-color: var(--border-light);
+            color: var(--text-primary);
+        }
+
+        html.editorial:not(.dark) #sidebarContainer,
+        html.editorial:not(.dark) aside {
+            background-color: var(--bg-base) !important;
+        }
+
+        /* ========================================================
+           CHẾ ĐỘ PHÔNG CHỮ ĐỀ THI ETS SERIF VS INTER SANS-SERIF
+           ======================================================== */
+        /* Phông ETS Serif chỉ áp dụng cho nội dung bài đọc, câu hỏi, đề thi và tra từ */
+        html.font-ets .reading-text,
+        html.font-ets .question-text,
+        html.font-ets .exam-passage,
+        html.font-ets .test-passage,
+        html.font-ets .passage-content,
+        html.font-ets .exam-question,
+        html.font-ets .dict-meaning,
+        html.font-ets .karaoke-text,
+        html.font-ets .cheat-sheet-content,
+        html.font-ets .reading-passage,
+        html.font-ets .workstation-fullscreen-modal .question-stem,
+        html.font-ets .workstation-fullscreen-modal .option-text {
+            font-family: 'EB Garamond', 'Times New Roman', Garamond, Georgia, serif !important;
+            letter-spacing: 0.01em;
+            line-height: 1.6;
+        }
+
+        /* Giữ toàn bộ UI Shell (nút bấm, badge, thanh tiêu đề, menu) ổn định bằng font Sans-serif để không bao giờ bị nhảy/dời layout */
+        html.font-ets button,
+        html.font-ets nav,
+        html.font-ets aside,
+        html.font-ets #sanhTopHeaderBar,
+        html.font-ets .nav-item,
+        html.font-ets .sidebar-text,
+        html.font-ets .btn,
+        html.font-ets input,
+        html.font-ets select,
+        html.font-ets .badge,
+        html.font-ets #heroLessonTitle,
+        html.font-ets h1, html.font-ets h2, html.font-ets h3, html.font-ets h4 {
+            font-family: 'Inter', 'Be Vietnam Pro', -apple-system, BlinkMacSystemFont, sans-serif !important;
+            letter-spacing: -0.01em;
+        }
+
+        :root.font-inter body,
+        html.font-inter body {
+            font-family: 'Inter', 'Be Vietnam Pro', -apple-system, sans-serif !important;
+            letter-spacing: -0.01em;
+        }
+
+        /* ========================================================
+           CẢNH BÁO ĐỎ ĐỒNG HỒ 5 PHÚT CUỐI PHÒNG THI (URGENT TIMER)
+           ======================================================== */
+        @keyframes redUrgentPulse {
+            0%, 100% {
+                background-color: rgba(239, 68, 68, 0.15);
+                border-color: #ef4444;
+                color: #dc2626;
+                box-shadow: 0 0 16px rgba(239, 68, 68, 0.4);
+            }
+            50% {
+                background-color: rgba(239, 68, 68, 0.35);
+                border-color: #b91c1c;
+                color: #991b1b;
+                box-shadow: 0 0 25px rgba(239, 68, 68, 0.7);
+            }
+        }
+
+        .exam-timer-urgency {
+            animation: redUrgentPulse 1s infinite ease-in-out !important;
+            font-weight: 900 !important;
+        }
+
+        *, *::before, *::after {
+            box-sizing: border-box;
+            -webkit-tap-highlight-color: transparent;
+        }
+
+        /* ĐÃ SỬA: Cho phép bôi đen văn bản tự do toàn trang để tra từ điển & ghi chú */
+        body, p, span, div, h1, h2, h3, h4, h5, h6, input, textarea, select, blockquote, [contenteditable="true"], .reading-text, .question-text {
+            -webkit-user-select: text;
+            user-select: text;
+        }
+
+        /* Chỉ cấm bôi đen trên nút bấm & thanh điều hướng để tránh nhấp nháy */
+        button, .nav-item, .no-select, .drag-handle, [role="button"] {
+            -webkit-user-select: none;
+            user-select: none;
+        }
+
+        body {
+            font-family: 'Be Vietnam Pro', sans-serif;
+            background-color: var(--bg-base);
+            color: var(--text-primary);
+            min-height: 100vh;
+            min-height: 100dvh;
+            overflow-x: hidden;
+            line-height: 1.55;
+        }
+        html.dark body {
+            background-color: #0B0F19;
+            color: #F1F5F9;
+        }
+        /* Glass & Pastel Card Styles */
+        .glass-panel {
+            background: rgba(255, 255, 255, 0.82);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            border: 1px solid rgba(255, 255, 255, 0.9);
+            box-shadow: 0 4px 24px -4px rgba(148, 163, 184, 0.12);
+        }
+        html.dark .glass-panel {
+            background: rgba(30, 41, 59, 0.82);
+            border-color: rgba(255, 255, 255, 0.08);
+            box-shadow: 0 4px 24px -4px rgba(0, 0, 0, 0.4);
+        }
+        .sidebar-gradient {
+            background: linear-gradient(180deg, rgba(255,255,255,0.92) 0%, rgba(255,251,235,0.88) 75%, rgba(254,243,199,0.78) 100%);
+            border: 1px solid rgba(255, 255, 255, 0.95);
+            box-shadow: 0 8px 30px rgba(148, 163, 184, 0.14);
+        }
+        html.dark .sidebar-gradient {
+            background: linear-gradient(180deg, rgba(30,41,59,0.95) 0%, rgba(15,23,42,0.95) 100%);
+            border-color: rgba(255,255,255,0.08);
+        }
+
+        /* 3D Flashcard styles */
+        .perspective-1000 {
+            perspective: 1000px;
+        }
+        .transform-style-preserve-3d {
+            -webkit-transform-style: preserve-3d;
+            transform-style: preserve-3d;
+        }
+        .backface-hidden {
+            backface-visibility: hidden;
+            -webkit-backface-visibility: hidden;
+        }
+        .rotate-y-180 {
+            transform: rotateY(180deg) translateZ(1px);
+            -webkit-transform: rotateY(180deg) translateZ(1px);
+            transform: rotateY(180deg);
+        }
+
+        /* Shake Animation for Game Error */
+        @keyframes shake {
+            0%, 100% { transform: translateX(0); }
+            20%, 60% { transform: translateX(-6px); }
+            40%, 80% { transform: translateX(6px); }
+        }
+        .animate-shake {
+            animation: shake 0.45s cubic-bezier(.36,.07,.19,.97) both;
+        }
+
+        /* Match Arena Neon Pulse Glow */
+        @keyframes pulseGlow {
+            0%, 100% { box-shadow: 0 0 15px rgba(99, 102, 241, 0.4); }
+            50% { box-shadow: 0 0 25px rgba(99, 102, 241, 0.7); }
+        }
+        .match-glow-selected {
+            animation: pulseGlow 1.5s infinite;
+        }
+
+        /* Dashboard Top Stat Cards */
+        /* Dashboard Top Stat Cards - Unified Clean White (Quiet Confidence) */
+        .stat-card-blue,
+        .stat-card-green,
+        .stat-card-purple,
+        .stat-card-pink,
+        .stat-card-streak,
+        .tasks-card-bg {
+            background: #FFFFFF !important;
+            border: 1px solid #E3E7EC !important;
+            box-shadow: 0 1px 3px rgba(16, 24, 40, 0.05) !important;
+        }
+        html.dark .stat-card-blue,
+        html.dark .stat-card-green,
+        html.dark .stat-card-purple,
+        html.dark .stat-card-pink,
+        html.dark .stat-card-streak,
+        html.dark .tasks-card-bg {
+            background: #111827 !important;
+            border: 1px solid #1F2937 !important;
+            box-shadow: none !important;
+        }
+
+        /* Section Hero Banners */
+        .banner-grammar {
+            background: linear-gradient(90deg, #ede9fe 0%, #f3e8ff 55%, #fae8ff 100%);
+            border: 1px solid #ddd6fe;
+        }
+        .banner-listening {
+            background: linear-gradient(90deg, #ccfbf1 0%, #e0f2fe 55%, #d1fae5 100%);
+            border: 1px solid #99f6e4;
+        }
+        .banner-reading {
+            background: linear-gradient(90deg, #d1fae5 0%, #dcfce7 55%, #ccfbf1 100%);
+            border: 1px solid #a7f3d0;
+        }
+        .banner-mock {
+            background: linear-gradient(90deg, #fef3c7 0%, #ffedd5 55%, #fde68a 100%);
+            border: 1px solid #fcd34d;
+        }
+        html.dark .banner-grammar,
+        html.dark .banner-listening,
+        html.dark .banner-reading,
+        html.dark .banner-mock {
+            background: linear-gradient(90deg, #1e293b 0%, #0f172a 100%);
+            border-color: rgba(255,255,255,0.12);
+        }
+
+        /* Custom Scrollbar */
+        ::-webkit-scrollbar {
+            width: 8px;
+            height: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: transparent;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #cbd5e1;
+            border-radius: 9999px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #94a3b8;
+        }
+
+        /* Subtle Float Animation for Mascot */
+        @keyframes floatSlow {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-5px); }
+        }
+        .mascot-float {
+            animation: floatSlow 4s ease-in-out infinite;
+        }
+
+        /* Nav active indicator */
+        .nav-item {
+            position: relative;
+            transition: all 0.2s ease;
+        }
+        .nav-active-home {
+            background: linear-gradient(90deg, #dbeafe 0%, #eff6ff 100%);
+            color: #1d4ed8;
+            font-weight: 700;
+        }
+        .nav-active-home::before {
+            content: '';
+            position: absolute;
+            left: 0;
+            top: 8px;
+            bottom: 8px;
+            width: 4px;
+            background: #2563eb;
+            border-radius: 0 4px 4px 0;
+        }
+        .nav-active-grammar {
+            background: linear-gradient(90deg, #ede9fe 0%, rgba(255,255,255,0.5) 100%);
+            font-weight: 700;
+        }
+        .nav-active-grammar::before {
+            content: '';
+            position: absolute;
+            left: 0;
+            top: 6px;
+            bottom: 6px;
+            width: 4px;
+            background: #6d28d9;
+            border-radius: 0 4px 4px 0;
+        }
+        .nav-active-vocab {
+            background: linear-gradient(90deg, #fae8ff 0%, rgba(255,255,255,0.5) 100%);
+            font-weight: 700;
+        }
+        .nav-active-vocab::before {
+            content: '';
+            position: absolute;
+            left: 0;
+            top: 6px;
+            bottom: 6px;
+            width: 4px;
+            background: #a21caf;
+            border-radius: 0 4px 4px 0;
+        }
+        .nav-active-dict {
+            background: linear-gradient(90deg, #e0f2fe 0%, rgba(255,255,255,0.5) 100%);
+            font-weight: 700;
+        }
+        .nav-active-dict::before {
+            content: '';
+            position: absolute;
+            left: 0;
+            top: 6px;
+            bottom: 6px;
+            width: 4px;
+            background: #0284c7;
+            border-radius: 0 4px 4px 0;
+        }
+        .nav-active-listen {
+            background: linear-gradient(90deg, #ccfbf1 0%, rgba(255,255,255,0.5) 100%);
+            font-weight: 700;
+        }
+        .nav-active-listen::before {
+            content: '';
+            position: absolute;
+            left: 0;
+            top: 6px;
+            bottom: 6px;
+            width: 4px;
+            background: #0d9488;
+            border-radius: 0 4px 4px 0;
+        }
+        .nav-active-read {
+            background: linear-gradient(90deg, #dcfce7 0%, rgba(255,255,255,0.5) 100%);
+            font-weight: 700;
+        }
+        .nav-active-read::before {
+            content: '';
+            position: absolute;
+            left: 0;
+            top: 6px;
+            bottom: 6px;
+            width: 4px;
+            background: #16a34a;
+            border-radius: 0 4px 4px 0;
+        }
+        .nav-active-mock {
+            background: linear-gradient(90deg, #fef3c7 0%, rgba(255,255,255,0.5) 100%);
+            font-weight: 700;
+        }
+        .nav-active-mock::before {
+            content: '';
+            position: absolute;
+            left: 0;
+            top: 6px;
+            bottom: 6px;
+            width: 4px;
+            background: #92400e;
+            border-radius: 0 4px 4px 0;
+        }
+        .nav-active-dictation {
+            background: linear-gradient(90deg, #e0e7ff 0%, rgba(255,255,255,0.5) 100%);
+            font-weight: 700;
+        }
+        .nav-active-dictation::before {
+            content: '';
+            position: absolute;
+            left: 0;
+            top: 6px;
+            bottom: 6px;
+            width: 4px;
+            background: #4338ca;
+            border-radius: 0 4px 4px 0;
+        }
+        .nav-active-youglish {
+            background: linear-gradient(90deg, #ffe4e6 0%, rgba(255,255,255,0.5) 100%);
+            font-weight: 700;
+        }
+        .nav-active-youglish::before {
+            content: '';
+            position: absolute;
+            left: 0;
+            top: 6px;
+            bottom: 6px;
+            width: 4px;
+            background: #e11d48;
+            border-radius: 0 4px 4px 0;
+        }
+        .nav-active-note {
+            background: linear-gradient(90deg, #fef3c7 0%, rgba(255,255,255,0.5) 100%);
+            font-weight: 700;
+        }
+        .nav-active-note::before {
+            content: '';
+            position: absolute;
+            left: 0;
+            top: 6px;
+            bottom: 6px;
+            width: 4px;
+            background: #d97706;
+            border-radius: 0 4px 4px 0;
+        }
+        .nav-active-roadmap {
+            background: linear-gradient(90deg, #dcfce7 0%, rgba(255,255,255,0.5) 100%);
+            font-weight: 700;
+        }
+        .nav-active-roadmap::before {
+            content: '';
+            position: absolute;
+            left: 0;
+            top: 6px;
+            bottom: 6px;
+            width: 4px;
+            background: #059669;
+            border-radius: 0 4px 4px 0;
+        }
+        .nav-active-traps {
+            background: linear-gradient(90deg, #fee2e2 0%, rgba(255,255,255,0.5) 100%);
+            font-weight: 700;
+        }
+        .nav-active-traps::before {
+            content: '';
+            position: absolute;
+            left: 0;
+            top: 6px;
+            bottom: 6px;
+            width: 4px;
+            background: #dc2626;
+            border-radius: 0 4px 4px 0;
+        }
+        .nav-active-vocab-game {
+            background: linear-gradient(90deg, #d1fae5 0%, rgba(255,255,255,0.5) 100%);
+            font-weight: 700;
+        }
+        .nav-active-vocab-game::before {
+            content: '';
+            position: absolute;
+            left: 0;
+            top: 6px;
+            bottom: 6px;
+            width: 4px;
+            background: #059669;
+            border-radius: 0 4px 4px 0;
+        }
+
+        @keyframes shake {
+            0%, 100% { transform: translateX(0); }
+            20%, 60% { transform: translateX(-6px); }
+            40%, 80% { transform: translateX(6px); }
+        }
+        .animate-shake {
+            animation: shake 0.35s ease-in-out;
+        }
+
+        /* Notebook Paper Styles for Take Note */
+        .paper-lined {
+            background-color: #fffdf8;
+            background-image: linear-gradient(to bottom, transparent 31px, #e2e8f0 31px, #e2e8f0 32px);
+            background-size: 100% 32px;
+            background-position: 0 12px;
+            line-height: 32px !important;
+            font-size: 15px;
+        }
+        .paper-lined p,
+        .paper-lined div:not(.doc-imported-block) {
+            margin: 0 !important;
+            padding: 0 !important;
+            line-height: 32px !important;
+            min-height: 32px;
+        }
+        .paper-grid {
+            background-color: #ffffff;
+            background-image:
+                linear-gradient(to right, #f1f5f9 1px, transparent 1px),
+                linear-gradient(to bottom, #f1f5f9 1px, transparent 1px);
+            background-size: 24px 24px;
+        }
+        .paper-dotted {
+            background-color: #fffef9;
+            background-image: radial-gradient(#cbd5e1 1.2px, transparent 1.2px);
+            background-size: 20px 20px;
+        }
+        .paper-vintage {
+            background: linear-gradient(135deg, #fef9e7 0%, #fcf3cf 100%);
+        }
+        html.dark .paper-lined,
+        html.dark .paper-grid,
+        html.dark .paper-dotted,
+        html.dark .paper-vintage {
+            background-color: #0f172a;
+            background-image: none;
+            color: #f1f5f9;
+        }
+
+        .dropzone-active {
+            border-color: #d97706 !important;
+            background-color: rgba(254, 243, 199, 0.75) !important;
+            transform: scale(1.005);
+        }
+        .doc-imported-block {
+            background: #ffffff;
+            border: 1px solid #cbd5e1;
+            border-radius: 16px;
+            padding: 18px 20px;
+            margin: 14px 0;
+            box-shadow: 0 4px 14px rgba(15, 23, 42, 0.05);
+            line-height: 1.65 !important;
+        }
+        html.dark .doc-imported-block {
+            background: #1e293b;
+            border-color: #334155;
+            color: #f1f5f9;
+        }
+        .doc-imported-block table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 10px 0;
+            font-size: 13px;
+        }
+        .doc-imported-block th,
+        .doc-imported-block td {
+            border: 1px solid #cbd5e1;
+            padding: 7px 10px;
+        }
+        .doc-imported-block th {
+            background-color: #fef3c7;
+            color: #78350f;
+            font-weight: 800;
+        }
+        .pdf-page-card {
+            background: #f8fafc;
+            border: 1px solid #e2e8f0;
+            border-radius: 14px;
+            padding: 14px;
+            margin-bottom: 14px;
+        }
+        html.dark .pdf-page-card {
+            background: #0f172a;
+            border-color: #334155;
+        }
+
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+        .safe-bottom-nav {
+            padding-bottom: calc(0.45rem + env(safe-area-inset-bottom, 0px));
+        }
+        .doc-imported-block {
+            overflow-x: auto;
+            -webkit-overflow-scrolling: touch;
+        }
+        @media (max-width: 1023px) {
+            /* Chống tự động phóng to (auto-zoom) trên Safari iOS khi bấm vào ô input */
+            input[type="text"], input[type="email"], input[type="password"], input[type="number"], select, textarea {
+                font-size: 16px !important;
+            }
+            .doc-imported-block {
+                padding: 12px 14px;
+                border-radius: 14px;
+            }
+            .doc-imported-block table {
+                display: block;
+                overflow-x: auto;
+                white-space: nowrap;
+                -webkit-overflow-scrolling: touch;
+            }
+            #takeNoteEditorPaper {
+                min-height: 360px !important;
+                padding: 16px !important;
+            }
+        }
+
+        /* ========================================================================= */
+        /* THANH ĐIỀU HƯỚNG BÊN TRÁI - CHẾ ĐỘ THU GỌN / MỞ RỘNG (SCOPED .sb-)        */
+        /* ========================================================================= */
+        :root {
+            --sb-w: 228px;
+        }
+
+        @media (min-width: 1024px) {
+            aside#sidebarContainer {
+                width: var(--sb-w, 228px);
+                min-width: var(--sb-w, 228px);
+                max-width: var(--sb-w, 228px);
+                transition: width 220ms cubic-bezier(0.4, 0, 0.2, 1),
+                            min-width 220ms cubic-bezier(0.4, 0, 0.2, 1),
+                            max-width 220ms cubic-bezier(0.4, 0, 0.2, 1),
+                            opacity 200ms ease,
+                            margin-right 220ms cubic-bezier(0.4, 0, 0.2, 1);
+                will-change: width, min-width, opacity;
+            }
+
+            aside#sidebarContainer.sb-collapsed {
+                width: 0 !important;
+                min-width: 0 !important;
+                max-width: 0 !important;
+                height: 0 !important;
+                min-height: 0 !important;
+                max-height: 0 !important;
+                opacity: 0 !important;
+                overflow: hidden !important;
+                pointer-events: none !important;
+                visibility: hidden !important;
+                margin-right: -1.25rem !important;
+                padding: 0 !important;
+            }
+
+            main.sb-main-collapsed {
+                padding-left: 54px;
+                transition: padding-left 220ms cubic-bezier(0.4, 0, 0.2, 1);
+            }
+        }
+
+        .sb-reopen-btn {
+            transition: transform 180ms ease, opacity 180ms ease, background-color 180ms ease;
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            aside#sidebarContainer,
+            main.sb-main-collapsed,
+            .sb-reopen-btn {
+                transition: none !important;
+                animation: none !important;
+            }
+        }
+
+        /* Anti-flicker pre-render state */
+        html.sb-preload-collapsed aside#sidebarContainer {
+            width: 0 !important;
+            min-width: 0 !important;
+            max-width: 0 !important;
+            opacity: 0 !important;
+            visibility: hidden !important;
+            margin-right: -1.25rem !important;
+            padding: 0 !important;
+            transition: none !important;
+        }
+        html.sb-preload-collapsed main {
+            padding-left: 54px !important;
+            transition: none !important;
+        }
+        html.sb-preload-collapsed #sidebarReopenBtn {
+            display: flex !important;
+            z-index: 35 !important;
+        }
+
+        /* Sidebar Collapse / Expand Toggle Button Rules */
+        @media (max-width: 1023px) {
+            #sidebarCollapseBtn,
+            .sidebar-desktop-collapse-btn {
+                display: none !important;
+            }
+        }
+        @media (min-width: 1024px) {
+            #sidebarCollapseBtn,
+            .sidebar-desktop-collapse-btn {
+                display: flex !important;
+            }
+            aside#sidebarContainer.sb-collapsed #sidebarCollapseBtn,
+            aside#sidebarContainer.sb-collapsed .sidebar-desktop-collapse-btn {
+                display: none !important;
+            }
+            aside#sidebarContainer.sb-collapsed ~ #sidebarReopenBtn,
+            html.sb-preload-collapsed #sidebarReopenBtn {
+                display: flex !important;
+                z-index: 35 !important;
+            }
+        }
+
+        /* Mobile Drawer & Backdrop Solid Stacking Rules */
+        #mobileDrawerBackdrop {
+            z-index: 990 !important;
+        }
+        @media (max-width: 1023px) {
+            aside#sidebarContainer {
+                z-index: 1000 !important;
+                background-color: #f8fafc !important;
+                box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.45) !important;
+            }
+            .dark aside#sidebarContainer,
+            html.dark aside#sidebarContainer {
+                background-color: #090d16 !important;
+            }
+        }
+        @media (min-width: 1024px) {
+            aside#sidebarContainer {
+                z-index: 20 !important;
+            }
+        }
+
+        /* Profile Dropdown Elevation & Hero Layering Rules: keep header (30) & dropdown (45) strictly below z-50+ modals */
+        #sanhTopHeaderBar,
+        .header-bar-elevation {
+            z-index: 30 !important;
+        }
+        #sanhMemberDropdownWrapper,
+        #mobileProfileDropdownWrapper {
+            position: relative;
+            z-index: 35 !important;
+        }
+        #sanhMemberProfileMenu,
+        #mobileProfileMenu,
+        #profileDropdownMenu {
+            z-index: 45 !important;
+        }
+        #mobileConnectModal,
+        #syncDetailsModal,
+        #authModal,
+        #examHistoryModal,
+        #privacyPolicyModal,
+        #termsOfServiceModal,
+        #quizModal,
+        #flashcardModal,
+        #ellloModal,
+        #theoryModal,
+        #targetModal {
+            overscroll-behavior: contain;
+            z-index: 70 !important;
+        }
+        /* Explicit z-index for overlays whose arbitrary Tailwind z-[...] utilities are not in app.bundle.css */
+        #quizQuestionPaletteDrawer { z-index: 60 !important; }
+        #trwNoteModal { z-index: 9990 !important; }
+        #iosPwaInstallModal { z-index: 9995 !important; }
+        #privacyPolicyModal,
+        #termsOfServiceModal { z-index: 10001 !important; }
+        #toastBox { z-index: 10050 !important; }
+        #heroActionCardContainer {
+            position: relative;
+            z-index: 1 !important;
+        }
+
+        /* Workstations, Test & Practice Modals: Phải luôn có z-index tối thượng (10000) đè lên toàn bộ Header, Dashboard và Sidebar */
+        #toeicDiagnosticWorkstation,
+        #toeicListeningWorkstation,
+        #toeicReadingWorkstation,
+        #fullPartPracticeModal,
+        #diagResultModal,
+        #aiTutorModal,
+        #vgFlashcardModal,
+        #toeicRadarAnalyticsModal,
+        #toeicTrapHeatMatrixModal,
+        #toeicAdaptiveTestModal,
+        #toeicCapsuleStationModal,
+        #toeicTinderFlashcardModal,
+        #tinderFlashcardModal,
+        #toeicAuthenticDocumentModal,
+        #authenticDocumentModal,
+        #toeicCheatSheetModal,
+        #onePageCheatSheetModal,
+        #pomodoroHudModal,
+        .workstation-fullscreen-modal {
+            position: fixed !important;
+            inset: 0 !important;
+            z-index: 10000 !important;
+        }
+
+        /* Khi đang làm bài thi / học tập trong Workstation, ẩn hoàn toàn sanhTopHeaderBar để không che khuất màn hình và không cản trở tương tác */
+        body.in-workstation-mode #sanhTopHeaderBar,
+        body.in-workstation-mode #mobileStickyTopHeader,
+        body.in-workstation-mode .header-bar-elevation,
+        body.in-workstation-mode #mobileBottomNav,
+        body.in-workstation-mode aside#sidebarContainer,
+        body.in-workstation-mode #sidebarReopenBtn {
+            display: none !important;
+        }
+
+        /* Khung làm bài Reading Part 6 - 7 chuẩn thi máy CBT (IIG/ETS) */
+        .reading-workspace {
+            display: grid;
+            grid-template-columns: 1.15fr 0.85fr;
+            gap: 16px;
+            align-items: stretch;
+            min-height: 420px;
+        }
+        .passage-pane {
+            overflow-y: auto;
+            padding: 16px 18px;
+            border-radius: 16px;
+            background: #ffffff;
+            border: 1px solid rgba(0, 0, 0, 0.08);
+            max-height: calc(90dvh - 180px);
+        }
+        .questions-pane {
+            overflow-y: auto;
+            padding: 16px 18px;
+            border-radius: 16px;
+            background: #f8fafc;
+            border: 1px solid rgba(0, 0, 0, 0.08);
+            max-height: calc(90dvh - 180px);
+        }
+        .dark .passage-pane {
+            background: #0f172a;
+            border-color: #334155;
+        }
+        .dark .questions-pane {
+            background: rgba(30, 41, 59, 0.6);
+            border-color: #334155;
+        }
+        .doc-header-card {
+            border-radius: 12px;
+            background: #f1f5f9;
+            border: 1px solid #cbd5e1;
+            padding: 10px 14px;
+            margin-bottom: 12px;
+        }
+        .dark .doc-header-card {
+            background: #1e293b;
+            border-color: #475569;
+        }
+        @media (max-width: 768px) {
+            .reading-workspace {
+                grid-template-columns: 1fr;
+                height: auto;
+            }
+            .passage-pane {
+                max-height: 38vh;
+                position: sticky;
+                top: 0;
+                z-index: 20;
+                box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+            }
+            .questions-pane {
+                max-height: none;
+            }
+        }
+    
+        
+        /* Khóa cứng font-family của thanh Top Header Bar nhưng BẢO TOÀN TUYỆT ĐỐI Font Awesome Icons */
+        #sanhTopHeaderBar,
+        #sanhTopHeaderBar span,
+        #sanhTopHeaderBar p,
+        #sanhTopHeaderBar h1,
+        #sanhTopHeaderBar h2,
+        #sanhTopHeaderBar h3,
+        #sanhTopHeaderBar div,
+        #sanhTopHeaderBar button,
+        #mobileStickyTopHeader,
+        #mobileStickyTopHeader span,
+        #mobileStickyTopHeader p,
+        #mobileStickyTopHeader h1 {
+            font-family: 'Inter', 'Be Vietnam Pro', -apple-system, BlinkMacSystemFont, sans-serif !important;
+        }
+
+        /* Bảo toàn tuyệt đối font icon cho Font Awesome trên thanh Header */
+        #sanhTopHeaderBar i,
+        #sanhTopHeaderBar [class*="fa-"],
+        #sanhTopHeaderBar .fa,
+        #sanhTopHeaderBar .fa-solid,
+        #sanhTopHeaderBar .fa-regular,
+        #sanhTopHeaderBar .fa-brands,
+        #mobileStickyTopHeader i,
+        #mobileStickyTopHeader [class*="fa-"],
+        #mobileStickyTopHeader .fa,
+        #mobileStickyTopHeader .fa-solid,
+        #mobileStickyTopHeader .fa-regular {
+            font-family: "Font Awesome 6 Free", "Font Awesome 6 Pro", "FontAwesome" !important;
+            font-style: normal !important;
+            font-variant: normal !important;
+            text-rendering: auto !important;
+            -webkit-font-smoothing: antialiased !important;
+        }
+
+        #btnQuickPomodoroLaunch {
+            min-width: 88px !important;
+            justify-content: center !important;
+        }
+        #quickPomodoroTimeDisplay {
+            display: inline-block !important;
+            width: 44px !important;
+            text-align: center !important;
+            font-variant-numeric: tabular-nums !important;
+        }
+
+        /* Mobile & Virtual Keyboard Responsive CSS */
+        html {
+            overflow-x: hidden !important;
+            max-width: 100vw !important;
+            width: 100%;
+        }
+        body {
+            overflow-x: hidden !important;
+            max-width: 100vw !important;
+            width: 100%;
+            position: relative;
+            -webkit-overflow-scrolling: touch;
+        }
+
+        /* Tự động ẩn thanh điều hướng dưới đáy khi bàn phím ảo iOS / Android mở ra */
+        body.keyboard-open #mobileBottomNav,
+        body.keyboard-open .mobile-nav-fixed {
+            display: none !important;
+        }
+        body.keyboard-open {
+            padding-bottom: 12px !important;
+        }
+
+        /* Đấu trường từ vựng thích ứng chiều cao mượt mà khi bàn phím ảo bật */
+        @media (max-width: 640px) {
+            #vgArenaContainer {
+                height: clamp(340px, 56vh, 480px) !important;
+                min-height: 320px !important;
+            }
+            body.keyboard-open #vgArenaContainer {
+                height: clamp(260px, calc(var(--mobile-visual-height, 100vh) - 160px), 360px) !important;
+                min-height: 240px !important;
+            }
+            #vgReflexLauncher {
+                width: 95px !important;
+                height: 95px !important;
+            }
+            #vgReflexLauncher .w-24 {
+                width: 70px !important;
+                height: 70px !important;
+            }
+        }
+
+        /* Mobile touch target minimum standards (WCAG 2.2 AA) */
+        @media (max-width: 768px) {
+            .mob-nav-item, #mobileBottomNav button {
+                min-height: 48px;
+            }
+            .safe-touch-btn {
+                min-height: 44px;
+                min-width: 44px;
+            }
+        }
+        
+    
+        /* BUG-034: IPA Phonetic Font Stack Fallback */
+        .ipa-text, .ipa-font-stack {
+            font-family: 'Lucida Sans Unicode', 'Arial Unicode MS', 'Doulos SIL', 'DejaVu Sans', sans-serif !important;
+        }
+
+        /* Stage 28: Stack 3-4+ column grammar/note tables into readable cards on mobile (<= 639px) */
+        @media (max-width: 639px) {
+            table.gt-mlh-table[data-cols]:not([data-cols="0"]):not([data-cols="1"]):not([data-cols="2"]) {
+                display: block;
+                width: 100%;
+            }
+            table.gt-mlh-table[data-cols]:not([data-cols="0"]):not([data-cols="1"]):not([data-cols="2"]) thead {
+                display: none;
+            }
+            table.gt-mlh-table[data-cols]:not([data-cols="0"]):not([data-cols="1"]):not([data-cols="2"]) tbody {
+                display: block;
+                width: 100%;
+            }
+            table.gt-mlh-table[data-cols]:not([data-cols="0"]):not([data-cols="1"]):not([data-cols="2"]) tbody tr {
+                display: block;
+                padding: 0.625rem 0.75rem;
+                border-bottom: 1px solid #E6DAC3;
+            }
+            .dark table.gt-mlh-table[data-cols]:not([data-cols="0"]):not([data-cols="1"]):not([data-cols="2"]) tbody tr {
+                border-bottom-color: #334155;
+            }
+            table.gt-mlh-table[data-cols]:not([data-cols="0"]):not([data-cols="1"]):not([data-cols="2"]) tbody tr:last-child {
+                border-bottom: 0;
+            }
+            table.gt-mlh-table[data-cols]:not([data-cols="0"]):not([data-cols="1"]):not([data-cols="2"]) td {
+                display: block;
+                width: 100%;
+                padding: 0.25rem 0 !important;
+                border: 0 !important;
+            }
+            table.gt-mlh-table[data-cols]:not([data-cols="0"]):not([data-cols="1"]):not([data-cols="2"]) td[data-label]:not([data-label=""])::before {
+                content: attr(data-label);
+                display: block;
+                font-size: 10px;
+                font-weight: 800;
+                text-transform: uppercase;
+                letter-spacing: 0.04em;
+                opacity: 0.72;
+                margin-bottom: 2px;
+            }
+        }
+
+        /* Stage 33: Track-adaptive UI (THPT track has 0% Listening -> keep Dock & Drawer laser-focused) */
+        body[data-active-track="thpt"] #macosFloatingDock .mac-dock-item[data-tab="nghe"],
+        body[data-active-track="thpt"] #macDockMobileDrawer button[onclick*="switchTab('nghe')"],
+        body[data-active-track="thpt"] button[onclick*="switchTab('boc-bang-audio')"] {
+            display: none !important;
+        }

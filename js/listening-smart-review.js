@@ -23,6 +23,12 @@
         }
     }
 
+    function getScopedKey(baseKey) {
+        return (window.ScopedStorage && typeof window.ScopedStorage.getKey === 'function')
+            ? window.ScopedStorage.getKey(baseKey)
+            : baseKey;
+    }
+
     const SRS_STORAGE_KEY = 'toeic_listening_srs_v2';
     const BADGES_STORAGE_KEY = 'toeic_listening_badges_v2';
     const AUDIO_CACHE_NAME = 'toeic-listening-audio-v2';
@@ -42,7 +48,7 @@
     const ToeicListeningSRS = {
         getItems() {
             try {
-                const raw = localStorage.getItem(SRS_STORAGE_KEY);
+                const raw = localStorage.getItem(getScopedKey(SRS_STORAGE_KEY));
                 return raw ? JSON.parse(raw) : [];
             } catch (e) {
                 return [];
@@ -51,7 +57,7 @@
 
         saveItems(items) {
             try {
-                localStorage.setItem(SRS_STORAGE_KEY, JSON.stringify(items));
+                localStorage.setItem(getScopedKey(SRS_STORAGE_KEY), JSON.stringify(items));
                 if (window.PersonalizedRoadmapEngine && typeof window.PersonalizedRoadmapEngine.syncToeicCredits === 'function') {
                     window.PersonalizedRoadmapEngine.syncToeicCredits();
                 }
@@ -423,7 +429,7 @@
 
         getUnlockedBadges() {
             try {
-                const raw = localStorage.getItem(BADGES_STORAGE_KEY);
+                const raw = localStorage.getItem(getScopedKey(BADGES_STORAGE_KEY));
                 return raw ? JSON.parse(raw) : ['first_blood'];
             } catch (e) {
                 return ['first_blood'];
@@ -434,7 +440,7 @@
             const unlocked = new Set(this.getUnlockedBadges());
             if (!unlocked.has(badgeId)) {
                 unlocked.add(badgeId);
-                localStorage.setItem(BADGES_STORAGE_KEY, JSON.stringify([...unlocked]));
+                localStorage.setItem(getScopedKey(BADGES_STORAGE_KEY), JSON.stringify([...unlocked]));
                 const def = this.BADGE_DEFINITIONS.find(b => b.id === badgeId);
                 if (def) {
                     safeToast(`🎖️ HUY HIỆU MỚI: ${def.icon} ${def.title} - ${def.desc}`);

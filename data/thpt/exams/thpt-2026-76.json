@@ -1,0 +1,1330 @@
+{
+  "examId": "thpt-2026-76",
+  "title": "Bộ Đề Thi Nâng Cao B2–C2 THPT 2026 — Đề Thi Thử Số 23",
+  "year": 2026,
+  "sourceType": "bo_minh_hoa",
+  "pool": "mock",
+  "difficultyBand": "hard",
+  "durationMinutes": 50,
+  "totalQuestions": 40,
+  "fingerprint": "1e1919a09a96",
+  "sections": [
+    {
+      "sectionId": "s1-announcement_cloze",
+      "questionType": "announcement_cloze",
+      "questionRange": [
+        1,
+        6
+      ],
+      "instruction": "Read the following article and mark the letter A, B, C or D, or D to indicate the correct option that best fits each of the numbered blanks from 1 to 6.",
+      "passageText": "Cancer screening in Viét Nam remains a paradox of high acknowledgement yet low\nuptake. Although public surveys repeatedly show that most adults accept the clinical value of\nearly detection, participation lags behind expectations. In a nationwide poll, respondents\noverwhelmingly agreed that screening can decisively improve outcomes; still, only (1) ______ of eligible adults reported having completed even a basic check. The gap persists because many\npeople, (2) ______ by cost anxieties and diagnostic dread, delay routine visits until symptoms\nemerge. Health officials argue that screening should precede illness, not wait (3) ______ symptoms, and that modern modalities — ranging from immuno-oncology to Al-assisted imaging —\ndeserve broader literacy.\n\nCommunity trust, (4) ______ fragile in the wake of misinformation, hinges on\ntransparent safeguards for data and on clinicians’ bedside clarity. Public campaigns, (5) ______ leverage familiar figures and plain-language messaging, can recast screening as\npreventive self-care rather than a harbinger of doom. To (6) ______ structural obstacles,\npolicymakers are piloting cost-sharing schemes and training family doctors to counsel hesitant\npatients — steps meant to convert awareness into action across provinces.\n(Adapted from Viet Nam News, “Cancer screening reluctance a persistent problem”)",
+      "passageVi": "Công tác sàng lọc ung thư ở Việt Nam vẫn là một nghịch lý: mức độ thừa nhận cao nhưng tỷ lệ tham gia thấp. Mặc dù các khảo sát cộng đồng liên tục cho thấy đa số người trưởng thành chấp nhận giá trị lâm sàng của phát hiện sớm, mức tham gia vẫn thấp hơn kỳ vọng. Trong một cuộc thăm dò toàn quốc, người trả lời phần lớn đầu đồng ý rằng sàng lọc có thể cải thiện kết cục một cách dứt khoát; thế nhưng chỉ một phần nhỏ những người đủ điều kiện báo cáo rằng họ đã hoàn thành ngay cả một kiểm tra cơ bản. Khoảng cách này vẫn tồn tại vì nhiều người, bị cộng dồn bởi nỗi lo chỉ phí và nỗi sợ chẩn đoán, trì hoãn các lần khám định kỳ cho đến khi triệu chứng xuất hiện. Các quan chức y tế cho rằng sàng lọc phải đi trước bệnh, chứ không đợi đến khi có triệu chứng, và rằng các phương thức hiện đại — từ miễn dịch-ung thư học đến chẩn ảnh có hỗ trợ Al — xứng đáng được hiểu biết rộng rãi hơn. Niềm tin của cộng đồng, vốn mong manh một cách bap bênh sau làn sóng thông tin sai lệch, phụ thuộc vào các biện pháp bảo vệ dữ liệu minh bạch và vào sự Giải thích rõ ràng của bác sĩ tại giường bệnh. Các chiến dịch truyền thông cộng đồng, vốn tận dụng những gương mặt quen thuộc và thông điệp ngôn ngữ giản dị, có thể tái định vị sàng lọc như một sự tự chăm sóc mang tính phòng ngừa thay vì điềm báo tai ương. Để tháo gỡ những rào cản mang tính cấu trúc, các nhà hoạch định chính sách đang thí điểm các cơ chế chia sẻ chi phí và đào tạo bác sĩ gia đình tư vấn cho người bệnh còn do dự — những bước đi nhằm chuyển nhận thức",
+      "questions": [
+        {
+          "num": 1,
+          "stem": "",
+          "options": [
+            "a paucity",
+            "a plurality",
+            "a sliver",
+            "a fraction"
+          ],
+          "answerIndex": 3,
+          "subSkill": "word_choice",
+          "evidenceQuote": "In a nationwide poll, respondents overwhelmingly agreed that screening can decisively improve outcomes; still, only (1) ______ of eligible adults reported having completed even a basic check.",
+          "explanationVi": "Ở đây cấu trúc “only ... of eligible adults reported ...” cân một cụm danh từ đếm được chỉ “một phân” của tông thế. “a fraction of” là cụm thành ngữ rất tự nhiên trong văn học thuật, nghĩa là “chỉ một phân nhỏ”, khớp ngữ cảnh “nhận thức cao nhưng tỷ lệ tham gia thấp”. A. a paucity: “paucity” = “sự khan hiếm” thường đứng làm chủ ngữ của mệnh đề (‘There is a paucity of data’), không đi tự nhiên sau “only ... of eligible adults reported...”. Cụm “only a paucity of adults reported” nghe gượng. B. a plurality: nghĩa là “đa số tương đối” (phần lớn nhất nhưng không quá bán) — trái nghĩa mong muôn “tỷ lệ nhỏ”. C. a sliver: nghĩa đen “mảnh rất mỏng”: dùng án dụ “a sliver of” có thể chỉ phần rất nhỏ nhưng sắc thái văn phong mạnh, it trung tâm bang “",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy word_choice",
+              "noteVi": "A (a paucity) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy word_choice",
+              "noteVi": "B (a plurality) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy word_choice",
+              "noteVi": "C (a sliver) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 2,
+          "stem": "",
+          "options": [
+            "compounding",
+            "compounded",
+            "to compound",
+            "compound"
+          ],
+          "answerIndex": 1,
+          "subSkill": "verb_tense_or_reduced",
+          "evidenceQuote": "The gap persists because many people, (2) ______ by cost anxieties and diagnostic dread, delay routine visits until symptoms emerge.",
+          "explanationVi": "Cụm rút gọn phân từ sau danh từ “many people” có thể diễn đạt tình trạng mà họ đang ở trong đó do tác nhân bên ngoài: “many people, compounded by cost anxieties and diagnostic dread, delay ...”. “compounded by” là cấu trúc bị động quen thuộc đề nói một vấn đề bị làm trầm trọng bởi yếu tố X. A. compounding: hiện tại phân từ chủ động sẽ mang nghĩa “nhiều người (đang) làm trầm trọng thêm các nỗi lo ...”, sai cách. C. to compound: động từ nguyên mẫu không phù hợp cấu trúc mệnh đề chèn (appositive participial phrase). D. compound: dạng nguyên mẫu /hiện tại đơn sau dấu phây không tạo thành cụm rút gọn hợp ngữ pháp ở đây.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "A (compounding): lãi kép sinh lời nối tiếp trên cả vốn lẫn lãi trước"
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy verb_tense_or_reduced",
+              "noteVi": "C (to compound) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy verb_tense_or_reduced",
+              "noteVi": "D (compound) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 3,
+          "stem": "",
+          "options": [
+            "on",
+            "for",
+            "upon",
+            "after"
+          ],
+          "answerIndex": 1,
+          "subSkill": "word_choice",
+          "evidenceQuote": "Health officials argue that screening should precede illness, not wait (3) ______ symptoms, and that modern modalities — ranging from immuno-oncology to Al-assisted imaging — deserve broader literacy.",
+          "explanationVi": "Cụm cố định là “wait for symptoms” = “chờ đến khi có triệu chứng”. Câu nhấn mạnh nguyên tắc: “screening should precede illness, not wait for symptoms”. A. on: “wait on” chủ yếu nghĩa phục vụ/đợi tin hiệu ai someone; “wait on symptoms” không tự nhiên. C. upon: “wait upon” rất trang trọng, nghĩa gan “phục dich”, không đúng với “symptoms” trong y văn hiện đại. D. after: “not wait after symptoms” sai logic; nêu đã “after symptoms” thì đã muộn so với ý “sàng lọc phải đi trước bệnh”.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy word_choice",
+              "noteVi": "A (on) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy word_choice",
+              "noteVi": "C (upon) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_choice",
+              "noteVi": "D (after) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 4,
+          "stem": "",
+          "options": [
+            "exquisitely",
+            "precariously",
+            "intensely",
+            "markedly"
+          ],
+          "answerIndex": 1,
+          "subSkill": "word_choice",
+          "evidenceQuote": "Community trust, (4) ______ fragile in the wake of misinformation, hinges on transparent safeguards for data and on clinicians’ bedside clarity.",
+          "explanationVi": "“precariously fragile” diễn tả mức độ bập bênh ở trạng thái bập bênh, dễ sụp đổ — rất khớp bối cảnh “sau làn sóng thông tin sai lệch”. Trạng từ mức độ + tính từ “fragile” là cấu trúc tự nhiên. A. exquisitely: thường gắn sắc thái “tinh xảo, tuyệt mỹ”, không phù hợp sắc thái rủi ro của “niềm tin cộng đồng”. C. intensely: “intensely fragile” nghe kém tự nhiên; “intensely” thường đi với cảm xúc/hành vi (intensely aware, intensely competitive). D. markedly: nghĩa “rõ rệt”: “markedly fragile” chỉ mức độ nhận thay, không truyền tải tính bập bênh/nguy cơ như “precariously”.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy word_choice",
+              "noteVi": "A (exquisitely) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy word_choice",
+              "noteVi": "C (intensely) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_choice",
+              "noteVi": "D (markedly) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 5,
+          "stem": "",
+          "options": [
+            "that",
+            "which",
+            "whose",
+            "where"
+          ],
+          "answerIndex": 1,
+          "subSkill": "relative_pronoun",
+          "evidenceQuote": "Public campaigns, (5) ______ leverage familiar figures and plain-language messaging, can recast screening as preventive self-care rather than a harbinger of doom.",
+          "explanationVi": "Mệnh đề không hạn định (có đấu phẩy) mô tả thêm về “Public campaigns” nên dấu “which”: “Public campaigns, which leverage familiar figures ..., can recast ...”. A. that: thông thường dùng cho mệnh đề hạn định, không đi với dấu phay ở kiểu này. C. whose: dai từ sở hữu, buộc theo sau là danh từ (“whose leverage ...”), làm đôi nghĩa; ở đây ta có liên từ quan hệ chủ ngữ. D. where: chỉ nơi chốn; “Public campaigns, where leverage ...” sai loại quan hệ.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "A (that): kia, người kia"
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy relative_pronoun",
+              "noteVi": "C (whose) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy relative_pronoun",
+              "noteVi": "D (where) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 6,
+          "stem": "",
+          "options": [
+            "iron out",
+            "bear down on",
+            "fend off",
+            "zero in on"
+          ],
+          "answerIndex": 0,
+          "subSkill": "phrasal_or_collocation",
+          "evidenceQuote": "To (6) ______ structural obstacles, policymakers are piloting cost-sharing schemes and training family doctors to counsel hesitant patients — steps meant to convert awareness into action across provinces.",
+          "explanationVi": "“iron out” = “gỡ réi/giai quyết dan những trục tric”, collocation quen thuộc với “problems/obstacles/differences”. “To iron out structural obstacles” nói đúng ý loại bỏ rao cản hệ thông bang các thi điểm chính sách. B. bear down on: “gây áp lực mạnh lên”, không mang nghĩa giải quyết rào cản. C. fend off: “đây lùi/chông đỡ” (đe doa, chỉ trích), không hợp với “obstacles” mang tinh nội tại cân cải cách. D. zero in on: “tập trung vào/nhăm chính xác”, không hàm ý tháo gỡ.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Bẫy phrasal_or_collocation",
+              "noteVi": "B (bear down on) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy phrasal_or_collocation",
+              "noteVi": "C (fend off) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy phrasal_or_collocation",
+              "noteVi": "D (zero in on) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sectionId": "s2-leaflet_cloze",
+      "questionType": "leaflet_cloze",
+      "questionRange": [
+        7,
+        12
+      ],
+      "instruction": "Read the following article and mark the letter A, B, C or D, or D to indicate the correct option that best fits each of the numbered blanks from 7 to 12.",
+      "passageText": "Rapid population ageing is reshaping economies, welfare systems, and everyday life. (7) ______ , the speed of this transition differs dramatically across regions, compelling\ngovernments to recalibrate health financing and labour policies. Older adults live longer (8) ______ unprecedented medical advances, yet the burden of multimorbidity raises demand for\nlong-term care. Policymakers confront trade-offs as (9) ______ country must adapt labour\nmarkets while sustaining intergenerational solidarity.\n\nDesigning eldercare requires joined-up planning that integrates housing, transport, and\n\ndigital access into (10) ______ infrastructure. In the public conversation, the most (11) ______ concern is not merely longevity but healthy life expectancy — years lived with autonomy\nand dignity. Meeting this challenge will depend on the right mix of pensions, prevention, and (12) ______ that enables ageing in place while supporting family caregivers.\n(Adapted from WHO, “Population ageing — Questions and Answers’)",
+      "passageVi": "Tốc độ già hóa dân số nhanh đang định hình lại các nền kinh tế, hệ thống phúc lợi và đời sống hằng ngày. Trái lại, tốc độ chuyển đổi này khác nhau rõ rệt giữa các khu vực, buộc các chính phủ phải điều chỉnh lại chính sách tài chính y tế và lao động. Người cao tuổi sống lâu hơn nhờ những tiến bộ y học chưa từng có, nhưng gánh nặng đa bệnh lý lam gia tăng nhu cầu chăm sóc dài hạn. Các nhà hoạch định chính sách đối mặt với những đánh đổi khi mỗi quốc gia vừa phải điều chỉnh thị trường lao động vừa duy trì sự gắn kết giữa Thiết kế hệ thống chăm sóc người cao tuổi đòi hỏi một kế hoạch đồng bộ tích hợp nhà ở, giao thông và tiếp cận số vào hạ tầng đô thị chúng, mối quan ngại nổi bật nhất không chi là tuổi thọ, nhưng là tuổi thọ khỏe mạnh - số năm sống với sự tự chủ và phẩm giá. Đáp ứng tháchách này phụ thuộc vào sự kết hợp đúng đắn giữa lương hưu, phòng ngừa và hỗ trợ, nhằm giúp người cao tuổi có thể già hóa tại nhà đồng thời nâng đỡ các thành viên gia",
+      "questions": [
+        {
+          "num": 7,
+          "stem": "",
+          "options": [
+            "Notwithstanding",
+            "Be that as itmay",
+            "By contrast",
+            "In consequence"
+          ],
+          "answerIndex": 2,
+          "subSkill": "word_order_or_collocation",
+          "evidenceQuote": "(7) ______ , the speed of this transition differs dramatically across regions, compelling governments to recalibrate health financing and labour policies.",
+          "explanationVi": "Câu “day can một trang tir noiêuêu sự đối chiều giữa nhận định chung “dân số già hóa đang tái định hình...” và thực tế “tốc độ chuyển đổi khác nhau rõ rệt giữa các khu vực”. “By contrast” nêu bật sự tương phản/đồi chiếu, dẫn dắt tự nhiên sang về “khác nhau theo vùng”, sát nghĩa “trong khi đó/đối lại thi...”, nên trôi chảy và mạch lạc. A. Notwithstanding mang nghĩa “bất chấp/mặc dù”, thường đi kèm một cụm danh từ hay mệnh đề theo sau (“notwithstanding X, ...”); dùng đơn độc đầu câu như một câu chuyển tiếp sẽ gượng và không khớp sắc thái đối chiều vùng miễn. B. Be that as it may thiên về sắc thái nhượng bộ (“dẫu vậy thì...”), thường dùng đề chuyển chủ đề hay hạ nhiệt tranh luận; đặt ở đây không làm rõ được quan hệ so sánh giữa các vùng.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "A (Notwithstanding): mặc dù, bất chấp"
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy word_order_or_collocation",
+              "noteVi": "B (Be that as itmay) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_order_or_collocation",
+              "noteVi": "D (In consequence) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 8,
+          "stem": "",
+          "options": [
+            "due to",
+            "by",
+            "from",
+            "through"
+          ],
+          "answerIndex": 0,
+          "subSkill": "phrasal_or_collocation",
+          "evidenceQuote": "Older adults live longer (8) ______ unprecedented medical advances, yet the burden of multimorbidity raises demand for long-term care.",
+          "explanationVi": "Cấu trúc nhân-quả tự nhiên là “live longer due to unprecedented medical advances” = “sông tho hơn nhờ các tién bộ y hoc chưa từng có”. “Due to” là giới từ chuẩn đề nêu nguyên nhân trực tiếp. B. by diễn tả phương thức/cách thức hơn là nguyên nhân (“by train, by doing...”), không hợp khi quy kết nguyên nhân sống thọ. C. from ít dùng để nêu nguyên nhân tích cực cho “live longer”; “from” hay đi với nguôn gốc hoặc nguyên nhân gây hại (“suffer from”). D. through có thể mang sắc thái “thông qua”, nhưng kết hợp “live longer through advances” kém tự nhiên hơn “due to” trong van ban học thuật.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Bẫy phrasal_or_collocation",
+              "noteVi": "B (by) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy phrasal_or_collocation",
+              "noteVi": "C (from) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy phrasal_or_collocation",
+              "noteVi": "D (through) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 9,
+          "stem": "",
+          "options": [
+            "every",
+            "several",
+            "each",
+            "many"
+          ],
+          "answerIndex": 2,
+          "subSkill": "articles_determiners",
+          "evidenceQuote": "Policymakers confront trade-offs as (9) ______ country must adapt labour markets while sustaining intergenerational solidarity.",
+          "explanationVi": "Cụm “as each country must adapt ...” nhấn mạnh từng quốc gia riêng lẻ đều phải tự điều chỉnh thị trường lao động, phù hợp với động từ số ít “must adapt” khi chủ ngữ ngâm hiểu là “country” đơn lẻ trong phạm vi khái quát. A. every cũng có thể đi với danh từ số ít, nhưng “as every country must adapt” thiên về khẳng định phô quát, giảm sắc thái “từng nước một” của câu. “Each” phù hợp hơn khi nói tới yêu cầu điều chỉnh có tính đặc thù theo từng nước. B. several buộc đanh từ theo sau phải là số nhiều (“several countries”) và làm lệch nghĩa từ “mọi/từng” sang “một vài”. D. many cũng đòi danh từ số nhiều và chỉ số lượng lớn chung chung, không khái quát được yêu cầu bao trùm.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy articles_determiners",
+              "noteVi": "A (every) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy articles_determiners",
+              "noteVi": "B (several) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy articles_determiners",
+              "noteVi": "D (many) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 10,
+          "stem": "",
+          "options": [
+            "compact accessible urban",
+            "accessible compact urban",
+            "compact urban accessible",
+            "urban compact accessible"
+          ],
+          "answerIndex": 0,
+          "subSkill": "word_order_or_collocation",
+          "evidenceQuote": "Designing eldercare requires joined-up planning that integrates housing, transport, and digital access into (10) ______ infrastructure.",
+          "explanationVi": "Thứ tự tính từ tự nhiên trước danh từ ghép “urban infrastructure” là “compact. accessible” rồi tới danh từ phân loại “urban”, tạo thành “compact accessible urban infrastructure”, diễn đạt đúng ý quy hoạch: ha tang đô thị vừa “gon – mật độ hợp lý” vừa “để tiếp cận”. B. accessible compact urban đảo thứ tự “accessible/compact”; tuy không sai hoàn toàn về ngữ pháp, nhưng trong diễn ngôn quy hoạch, cụm ý “compact, accessible urban ...” phô biến và trơn tru hơn. C. compact urban accessible đặt “accessible” sau “urban”, tách xa danh từ hạt nhân “infrastructure”, khiến cụm đọc gượng và mơ hồ (dé hiêu nhầm “urban accessible” như một tô hợp riêng). D. urban compact accessible đưa “urban” lên đầu, phá vỡ vai trò “urban” như tính từ phân loại th",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Bẫy word_order_or_collocation",
+              "noteVi": "B (accessible compact urban) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy word_order_or_collocation",
+              "noteVi": "C (compact urban accessible) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_order_or_collocation",
+              "noteVi": "D (urban compact accessible) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 11,
+          "stem": "",
+          "options": [
+            "salient",
+            "resilient",
+            "compliant",
+            "effulgent"
+          ],
+          "answerIndex": 0,
+          "subSkill": "word_choice",
+          "evidenceQuote": "In the public conversation, the most (11) ______ concern is not merely longevity but healthy life expectancy — years lived with autonomy and dignity.",
+          "explanationVi": "“Salient” nghĩa là “nổi bật, then chốt, để nhận thay nhất”, ghép với “concern” rất tự nhiên: “the most salient concern” = “môi quan ngại nổi bật nhất”. Câu nhấn mạnh rang điều đáng lo không chỉ là tuổi thọ mà là “tuổi thọ khoẻ mạnh”. B. resilient nghĩa là “bền bỉ/kha năng bật hôi”, không dùng đề miêu tả mức độ nổi bật của “concern”. C. compliant nghĩa là “tuân thủ, để bảo”, đi với người/quy trình, không phù hợp với “concern”. D. effulgent nghĩa là “rực rỡ, sáng chói” về ánh sáng/vẻ ngoài, không dùng cho “méi quan ngại”.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "B (resilient): kiên cường, có khả năng phục hồi nhanh"
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy word_choice",
+              "noteVi": "C (compliant) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_choice",
+              "noteVi": "D (effulgent) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 12,
+          "stem": "",
+          "options": [
+            "support",
+            "aftercare",
+            "provisioning",
+            "enablement"
+          ],
+          "answerIndex": 0,
+          "subSkill": "word_choice",
+          "evidenceQuote": "Meeting this challenge will depend on the right mix of pensions, prevention, and (12) ______ that enables ageing in place while supporting family caregivers.",
+          "explanationVi": "Cấu trúc “the right mix of pensions, prevention, and support that enables ...” rất tự nhiên trong văn bản chính sách. Dai từ quan hệ “that” ở đây bé nghĩa cho “mix” (số it) nên “enables” là chuẩn. “Support” là danh từ không đếm được thường dùng dé chi các dịch vụ/hỗ trợ giúp người cao tuôi “aging in place” và hỗ trợ người chăm sóc trong gia đình. B. aftercare thường chi chăm sóc sau điều trị y tế, phạm vi hẹp, không bao quát gói chính sách xã hội-y tế rộng hơn. C. provisioning là danh động từ mang sắc thái kỹ thuật về “cấp phát”, ít đùng trong diễn ngôn nhân sinh xã hội và kém tự nhiên khi liệt kê cạnh “pensions, prevention”. D. enablement là danh từ trừu tượng hiếm dùng trong chính sách công: cum “pensions, prevention, and enablement” nghe",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Bẫy word_choice",
+              "noteVi": "B (aftercare) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy word_choice",
+              "noteVi": "C (provisioning) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_choice",
+              "noteVi": "D (enablement) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sectionId": "s3-arrangement",
+      "questionType": "arrangement",
+      "questionRange": [
+        13,
+        17
+      ],
+      "instruction": "Mark the letter A, B, C or D, or D to indicate the best arrangement of utterances or sentences to make a meaningful exchange or text in each of the following questions from 13 to 17.",
+      "passageText": "",
+      "questions": [
+        {
+          "num": 13,
+          "stem": "a. We therefore request committee clearance to publish a joint communiqué\nsignalling that any bid rounds near the NSR will trigger allied consultations.\nb. Since sanctions deepened, Sino—Russian alignment has reframed Arctic\nleaseholds as leverage, not mere logistics; coastal states cannot treat shipping and\nseabed as separate theatres.\nc. With the Council’s paralysis, our ministries must coordinate licensing,\nsurveillance, and resilience funds under a single Arctic risk framework.\nd. Accordingly, the attached brief inventories dual-use ports and research stations\nwhose nominal civilian status masks strategic reach.\ne. To avoid fragmented responses, we propose a timetable for shared monitoring\nthat includes space-based PNT and coast-guard exercises.\n(Adapted from GMF — Conley, Arts, Glaser, Berzina & Archambeau, “A\nNew Era of Arctic Geopolitics”)",
+          "options": [
+            "b-c-d-e-a",
+            "c—b-d-a-e",
+            "c-d-b-e-a",
+            "d-b-c-e-a"
+          ],
+          "answerIndex": 0,
+          "subSkill": "paragraph_order",
+          "evidenceQuote": "",
+          "explanationVi": "Trật tự b- c- d- e -a mach lạc nhất theo logic “bối cảnh — nhủ câu điêu phối => chứng/kiêm kê — đề xuất quy trình — kiên nghị hành động đôi ngoại”. Câu b mở đê bang bối cảnh địa-chính trị sau trừng phạt, nêu hệ quả chiến lược ở Bắc Cực. Câu c nối tự nhiên từ b, chỉ ra vì Hội Đông tê liệt nên các bộ phải hợp lực trong một khung rủi ro chung. Câu d bắt đầu bằng “Accordingly” nên hợp lý đứng sau c đề giới thiệu tài liệu đính kèm về hạ tang đôi dụng. Câu e di tiép với giải pháp lịch trình giám sát chung nham “avoid fragmented responses”, liên kết trực tiếp với nhu cầu phối hợp ở c. Cuối cùng, câu akét băng hành động cụ thể: xin phép ủy ban phát đi thông cáo chung, phù hợp vị trí kết luận. A. Đúng vi tạo được mạch lập luận tăng dần từ bối c",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "B đặt 'c.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "C đặt 'c.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "D đặt 'd.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            }
+          ]
+        },
+        {
+          "num": 14,
+          "stem": "a. Analyst: Right—that’s precisely why Russia’s outreach to non-Arctic partners\nmatters; it normalises a broader presence that, without rules, can shift baselines.\nb. Diplomat: Our note should welcome benign science, yes — but tether visas and\ndata access to verifiable transparency.\nc. Diplomat: And everyone says “science first,” yet some expeditions arrive with\nescorts and memoranda that read like jurisdictional rehearsal.\n(Adapted from GMF — Conley, Arts, Glaser, Berzina & Archambeau, “A\nNew Era of Arctic Geopolitics”)",
+          "options": [
+            "c-b-a",
+            "b-c-a",
+            "a-c-—b",
+            "b-a-c"
+          ],
+          "answerIndex": 0,
+          "subSkill": "dialogue_order",
+          "evidenceQuote": "",
+          "explanationVi": "Chon D (b - a—c). Y b mở bang đề xuất chính sách cụ thé (“note should welcome... but tether...”) để đặt khung hành động. Ya dap lai bang một tâng chiến lược hơn (“Right—that’s precisely why Russia’s outreach... matters”), làm rõ vì sao ràng buộc minh bạch là can thiết trong bối cảnh mở rộng hiện diện. Ýc quay lại bổ sung minh chứng thực địa ở vai Diplomat (“some expeditions arrive with escorts...”), chốt ý rang nếu thiếu quy tác minh bạch thì các hoạt động khoa học dé thành diễn tập thâm quyên. A (€—b~— a) sai vì hai lượt dau đều là Diplomat, không đạt yêu câu xen kẽ: hơn nữa c mô tả hiện tượng trước khi khung chính sách b xuất hiện khiến a ở cuối khó quy chiếu ngược suôn sẻ. B (b—c — a) sai vi vẫn là Diplomat liên tiếp ở b — c, đồng thời đ",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "B đặt 'b.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "C đặt 'a.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "D đặt 'b.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            }
+          ]
+        },
+        {
+          "num": 15,
+          "stem": "a. Editor: Then curate workshops where citizens audit sourcing and safety — so\neyewitness clips don’t launder staged propaganda.\nb. Researcher: Our field notes from 2024 show that when platforms throttle links,\ncitizen journalists pivot to short video, but verification muscles atrophy.\nc. Editor: That's why we should pair speed with friction — checklists, metadata\nprompts, and visible corrections that reward restraint, not virality.\nd. Researcher: Exactly; layoffs and platform volatility have thinned local desks, so\ncommunities lean on volunteers whose risk calculus skews toward reaction.\ne. Researcher: If newsrooms scaffold volunteers with protocols and micro-grants,\nthe “first draft” can be fast without being credulous.\n(Adapted from Reuters Institute, “How 2024 shaped journalism: insights\nfrom the Reuters Institute’s work”)",
+          "options": [
+            "b-d-a-c-e",
+            "b-a-d-c-e",
+            "d-b-a-c-e",
+            "b-d-c-a-e"
+          ],
+          "answerIndex": 1,
+          "subSkill": "dialogue_order",
+          "evidenceQuote": "",
+          "explanationVi": "Chọn B (b - a— d— c - e): b nêu phát hiện thực địa về chuyển dịch sang video ngắn kèm hệ quả suy yếu năng lực thâm định. a đáp lại bằng biện pháp thao tác rất cụ thể (workshops kiểm soát và an toàn). đ xác nhận và bô sung bối cảnh hệ thống (sa thải, biến động nên tảng khiến công đông dựa vào tình nguyện viên). c khái quát nguyên tắc vận hành “pair speed with friction” đề định hướng thực thi. e của Researcher chốt bằng điều kiện bảo trợ (protocols, micro-grants) gắn liên với phát hiện thực địa, bảo đảm “nhanh nhưng không còn tin”. A(b-d-a—e-— e) sai vì hai lượt đầu đều là Researcher, không xen kẽ, và đến a mới đưa ra công cụ can thiệp khiến phán xác nhận “Exactly;” ở d trở nên lặp và ít điểm tựa hành động trước đó. C(dấu—b—a—c— e) sai vì",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Đứt mạch liên kết",
+              "noteVi": "A đảo sai trật tự chuyển ý sau câu 'b'."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "C đặt 'd.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            },
+            {
+              "idx": 3,
+              "tag": "Đứt mạch liên kết",
+              "noteVi": "D đảo sai trật tự chuyển ý sau câu 'b'."
+            }
+          ]
+        },
+        {
+          "num": 16,
+          "stem": "a. The pilot would recruit neighbourhood stringers for daylight beats first, reserving\nhigher-risk slots for accredited teams with protective kit.\nb. Because platform metrics penalise nuance, we propose a duty-of-care charter\nthat decouples funding from raw impressions and centres harm reduction.\nc. We also plan a shared repository for takedown rationales and corrections, so\npatterns of manipulation are analysable across languages.\nd. In light of rising doxxing and legal intimidation, our newsroom requests approval\nfor a citizen-journalism protocol that formalises training, indemnity, and escalation.\ne. Finally, we will publish quarterly audits that disclose strike rates on\nmis/disinformation and the proportion of eyewitness media independently\ncorroborated.\n(Adapted from Reuters Institute, “How 2024 shaped journalism: insights\nfrom the Reuters Institute’s work”)",
+          "options": [
+            "d-a-b-c-e",
+            "d-b-a-c-e",
+            "b-d-a-c-e",
+            "a-d-b-c-e"
+          ],
+          "answerIndex": 0,
+          "subSkill": "dialogue_order",
+          "evidenceQuote": "",
+          "explanationVi": "Chuỗi đ — a — b — c — e theo logic một bản đề xuất nghiệp vụ: nêu yêu cầu phê duyệt > mô tả thí điểm — bô sung nguyên tắc tài trợ an toàn —> đưa công cụ minh bạch/học hỏi hệ thống — công bố kiểm toán định kỳ. Câu d mở băng động lực rủi ro (doxxing, đe dọa pháp lý) và yêu cầu phê duyệt. Câu a Giải thích thí điểm vận hành ra sao, hợp lý ngay sau d. Câu b đưa lý do “Because...” đề thiết kế một charter tách quỹ khỏi “raw impressions”, gắn với triết lý giảm hại, nâng cao chính sách. Câu c thêm hạ tang chia sẻ lý do gỡ/cải chính đề phân tích xuyên ngôn ngữ. Câu e mở đầu “Finally,” nên phải đứng cuôi, công bố các audit hàng quý. A. Đúng vì trình tự từ xin phép đến thiết kế vận hành và bảo đảm trách nhiệm giải trình, rôi chốt bang “Finally”. B. Sa",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Đứt mạch liên kết",
+              "noteVi": "B đảo sai trật tự chuyển ý sau câu 'd'."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "C đặt 'b.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "D đặt 'a.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            }
+          ]
+        },
+        {
+          "num": 17,
+          "stem": "a. Proponents warn that normalising solar radiation management as a hedge could\nsap mitigation resolve; opponents counter that research, carefully fenced, averts\npanic deployments.\nb. The ethics debate circles a familiar trap: if societies bank on reversibility, they\nmay tolerate warmer baselines now, gambling on aerosolised rescues later.\nc. Recent experiments detecting little “moral hazard” in public attitudes complicate\nthe story; yet politics may still reprice emissions once an alternative appears\ngovernable.\nd. A prudent course, the paper argues, is twin-track: lock in emissions cuts with\ninstitutions that are hard to unwind while subjecting any geoengineering pathway to\nphase-gated trials.\ne. Framed this way, prudence is not paralysis but sequencing — front-loading\nmitigation while stipulating sunset clauses and off-ramps for research.\n(Adapted from Schoenegger & Mintz-Woo, “Moral hazards and solar radiation management:\nEvidence from a large-scale online experiment’)",
+          "options": [
+            "b-a-c-—e-d",
+            "b-c-a-d-e",
+            "b-a-c-d-e",
+            "b-c-a-e-d"
+          ],
+          "answerIndex": 2,
+          "subSkill": "dialogue_order",
+          "evidenceQuote": "",
+          "explanationVi": "Trật tự b— a— c—d— e thể hiện chuẩn mực cách triển khai tranh luận đạo đức về “moral hazard” trong SRM: nêu chiếc bay đạo đức tông quát (b), triên khai hai phe với lập luận đối nhau (a), cập nhật chứng thực nghiệm làm phức tạp hóa câu chuyện (c), rồi đề xuất lộ trình thận trong song hành (d) và cuối cùng tái định nghĩa “prudence” như sự sắp xếp trình tự (e). Câu e diễn giải lại nên hợp lý đứng sau d chứ không trước. A. Sai vì đặt e trước d làm diễn giải “Framed this way, prudence ... sequencing” đi trước khi có “this way” (đường lối twin-track) ở d, hỏng tham chiếu. B. Sai vì sau b — c lại đến a, khiến chứng thực nghiệm xuất hiện rồi mới quay lại tông hợp lập luận hai phe, đảo trật tự điển đạt. C. Đúng vì đảm bảo nhịp “khái",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Đứt mạch liên kết",
+              "noteVi": "A đảo sai trật tự chuyển ý sau câu 'b'."
+            },
+            {
+              "idx": 1,
+              "tag": "Đứt mạch liên kết",
+              "noteVi": "B đảo sai trật tự chuyển ý sau câu 'b'."
+            },
+            {
+              "idx": 3,
+              "tag": "Đứt mạch liên kết",
+              "noteVi": "D đảo sai trật tự chuyển ý sau câu 'b'."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sectionId": "s4-information_filling",
+      "questionType": "information_filling",
+      "questionRange": [
+        18,
+        22
+      ],
+      "instruction": "Read the following passage and mark the letter A, B, C or D, or D to indicate the correct option",
+      "passageText": "that best fits each of the numbered blanks from 18 to 22.\n\nAlong a silt-laden bend of the Hoang Long River in Ninh Binh, a self-financed\nmicro-sanctuary has, over years of steady tending, become an improbable refuge for white\nstorks. The couple who lease the alluvial plots have fenced off reedbeds and planted bamboo\ngroves so that, at dusk, great flurries of birds may descend in clamorous spirals to roost. As the\nseasonal floods swell, the islet grows perilous to reach; yet the guardians keep watch,\nconfiscating traps and shooing away would-be poachers. The sanctuary’s growth has been\ncumulative: saplings matured, canopies thickened, and with each monsoon, fresh cohorts of\nstorks returned to breed — (18) ______ . During the lean dry spells, patrols intensify, for (19) ______ . When neighbors accused the caretakers of eccentricity, they shrugged; to them, the\nbirds were wards - living archives of a landscape that persists only insofar as people choose to\ndefend it. Not until 2015 (20) ______ . Since then, the marsh — (21) ______ — has served as\nboth nursery and alarm bell: when shots crack in the distance, flocks lift and wheel above the\ncaretakers’ doorway as if to summon aid. If public agencies and villagers alike sustain the\nvigilance — (22) ______ — the sanctuary may remain a haven rather than a brief reprieve.\n\n(Adapted from Viet Nam News, “Couple spends decades protecting\nwhite storks on Ninh Binh River’)",
+      "passageVi": "Dọc theo một khúc quanh đầy phù sa của sông Hoàng Long ở Ninh Bình, một khu trú ẩn tí hon do tự bỏ tiền gây dựng, qua nhiều năm chăm nom bần bỉ, đã trở thành nơi nương náu tưởng Cặp vợ chồng thuê những thửa đất bồi đã rào kín các bãi say và trồng những lim tre, để lúc chạng vạng, từng đàn chim lớn có thể đổ xuống theo những vòng xoáy ồn ã để về ngủ. Khi lũ theo mùa dâng cao, bãi bồi trở nên nguy hiểm khó tiếp cận; vậy mà những người canh giữ vẫn túc trực, tịch thu bay và xua đuổi Sự lớn lên của khu trú ẩn là tích lũy dần: cây non thành cây, tán lá dày thêm, và mỗi mùa mưa lại có những lứa cò mới quay về sinh san — một quy luật mà những người trông coi khẳng định đã có từ lâu trước mọi toan tính của con Vào những đợt khô hạn khắc nghiệt, tuần tra càng gắt, bởi chính khi ấy bọn đột kích thường xuyên nhất tìm cách xâm nhập. Khi hàng xóm chê họ lập dị, họ chỉ nhún vai; với họ, lũ chim là những “kể được họ bảo hộ” — những tư liệu sống của một cảnh quan chỉ còn tồn tại chừng nào con người còn lựa chọn bảo Mãi đến năm 2015, những người trông coi mới được chứng kiến bầu trời đêm dày đặc Từ đó, vùng đầm lầy - với các ria bung bít say mà hai người đã kiên nhẫn gia cố suốt nhiều năm - vừa là vườn ươm vừa là hồi chuông báo động: khi tiếng súng vang lên đâu đó, các đàn chim vút lên, lượn vòng trên mái hiên nhà người trông coi như thể gọi viện trợ. Nếu các cơ quan công và dân làng cùng duy trì cảnh giác - miễn là ý chí chung bền bỉ hơn bất kỳ cá nhân “anh hùng” nào - khu trú ẩn có thể tiếp tục là chốn an toàn chứ không chỉ là một",
+      "questions": [
+        {
+          "num": 18,
+          "stem": "",
+          "options": [
+            "which the caretakers insist the birds will have chosen long before people could have planned it",
+            "a pattern that the caretakers insist has long predated any human planning",
+            "whose pattern the caretakers insist to have long been predated by human planning",
+            "which pattern the caretakers have insisted long predates humans had planned it"
+          ],
+          "answerIndex": 1,
+          "subSkill": "clause_coherence",
+          "evidenceQuote": "The sanctuary’s growth has been cumulative: saplings matured, canopies thickened, and with each monsoon, fresh cohorts of storks returned to breed — (18) ______ .",
+          "explanationVi": "Sau dau gạch ngang là một phan Giải thích mang tinh “định danh lại” cho cả mệnh đề phía trước, vì vậy cần một cụm danh ngữ đồng vị. “a pattern that the caretakers insist has long predated any human planning” là một danh ngữ hoàn chỉnh, nghĩa mạch lạc: “một quy luật mà những người trông coi khẳng định đã có từ lâu trước mọi toan tính của con người”. Cấu trúc “pattern + that + S + V” đúng ngữ pháp; thì hiện tại hoàn thành “has long predated” điển tả một thực tế kéo dài đến hiện tại, phù hợp ngữ cảnh “mỗi mùa mưa lại có các lứa cò quay về”. A. “which the caretakers insist the birds will have chosen...” đề “which” đề bô nghĩa cho cả mệnh đề trước vẫn chấp nhận, nhưng cum vi ngữ “the birds will have chosen long before people could have pla",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "A (which the caretakers insist the birds will have chosen long before people could have planned it) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "C (whose pattern the caretakers insist to have long been predated by human planning) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "D (which pattern the caretakers have insisted long predates humans had planned it) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 19,
+          "stem": "",
+          "options": [
+            "never do the raiders attempt their incursions when waters recede",
+            "it is precisely then that raiders most reliably attempt their incursions",
+            "raiders seldom having attempted their incursions then",
+            "were the raiders to attempt their incursions then"
+          ],
+          "answerIndex": 1,
+          "subSkill": "clause_coherence",
+          "evidenceQuote": "During the lean dry spells, patrols intensify, for (19) ______ .",
+          "explanationVi": "Câu trước có “patrols intensify, for...” nên sau “for” phải là một mệnh đề nêu lý do thực tế. “it is precisely then that raiders most reliably attempt their incursions” là cấu trúc nhấn mạnh bằng “it is... that ...”, diễn đạt rõ: chính vào thời điểm kiệt nước đó bọn đột kích hay ra tay nhất. Cú pháp đây đủ và ý nghĩa khớp với “vi...”. A. “never do the raiders attempt their incursions when waters recede” phủ định hoàn toàn, mâu thuẫn với lý do tăng cường tuân tra. Nếu “không bao giờ” thì không cân tăng cường. C. “raiders seldom having attempted their incursions then” là mệnh đề rút gọn sai thì và không đủ chức năng làm mệnh đề tân ngữ sau “for”; lại mang nghĩa “hiếm khi”, trái mạch. D. “were the raiders to attempt...” là câu điều kiện đảo (l",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "A (never do the raiders attempt their incursions when waters recede) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "C (raiders seldom having attempted their incursions then) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "D (were the raiders to attempt their incursions then) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 20,
+          "stem": "",
+          "options": [
+            "had the caretakers witnessed nightly skies so densely feathered that branches looked bleached at dawn",
+            "did the caretakers witness nightly skies so densely feathered that branches looked bleached at dawn",
+            "the caretakers were witnessing nightly skies so densely feathered that branches looked bleached at dawn",
+            "would the caretakers have witnessed nightly skies so densely feathered that branches looked bleached at dawn"
+          ],
+          "answerIndex": 1,
+          "subSkill": "clause_coherence",
+          "evidenceQuote": "Not until 2015 (20) ______ .",
+          "explanationVi": "Câu mở đâu với trạng từ phủ định “Not until 2015” bắt buộc đảo trợ động từ ở mệnh đề chính: “did the caretakers witness...”. Cầu trúc chuan: “Not until + time + địd + S + V (bare)”, nghĩa “mãi đến 2015 họ mới chứng kiến...”. hoàn toàn đúng văn cảnh nhấn mạnh bước ngoặt. A. “had the caretakers witnessed...” dùng quá khứ hoàn thành sau “Not until” là không tự nhiên: quá khứ hoàn thành can một mốc quá khứ khác làm tham chiều, ở đây không có. C. “the caretakers were witnessing...” thiếu đảo ngữ bắt buộc sau “Not until” và thì tiếp diễn quá khứ không phù hợp ý “đến tận... mới”. D. “would the caretakers have witnessed...” là điều kiện giả định trái với sự thật; bài đang kê sự kiện thực tế.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "A (had the caretakers witnessed nightly skies so densely feathered that branches looked bleached at dawn) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "C (the caretakers were witnessing nightly skies so densely feathered that branches looked bleached at dawn) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "D (would the caretakers have witnessed nightly skies so densely feathered that branches looked bleached at dawn) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 21,
+          "stem": "",
+          "options": [
+            "whose reed-choked perimeters the couple patiently fortified over the years",
+            "that its reed-choked perimeters were patiently fortified by the couple over the years",
+            "which the couple patiently fortifying its reed-choked perimeters over the years",
+            "where the couple's fortifying its reed-choked perimeters has been patient over the years"
+          ],
+          "answerIndex": 0,
+          "subSkill": "participle_relative_clause",
+          "evidenceQuote": "Since then, the marsh — (21) ______ — has served as both nursery and alarm bell: when shots crack in the distance, flocks lift and wheel above the caretakers’ doorway as if to summon aid.",
+          "explanationVi": "Về trước: “Where the international response devolves into episodic airlifts, public trust erodes: .” Tác giả muốn nhấn mạnh ngay cả khi lượng viện trợ tăng, hệ quả tiêu cực vẫn nảy sinh nếu thiếu chiến lược chính trị. “even if the aid footprint expands, resentment can germinate in the very communities it seeks to shield” diễn đạt đúng quan hệ nhượng bộ: dù đâu viện trợ có mở rộng, sự oán giận vẫn có thể nay mầm. Phương án A sai sắc thái logic: “so long as the aid footprint expands” ham quan hệ điêu kiện (miễn là... thì...), biến mở rộng viện trợ thành điều kiện đủ của oán giận — qua mạnh và lệch ý “nhượng bộ”. Phương án C sai ngữ pháp và nghĩa: “lest” đi với động từ nguyên mẫu (thường có “(should) + V”), không dùng “expands”; hon",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Bẫy participle_relative_clause",
+              "noteVi": "B (that its reed-choked perimeters were patiently fortified by the couple over the years) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy participle_relative_clause",
+              "noteVi": "C (which the couple patiently fortifying its reed-choked perimeters over the years) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy participle_relative_clause",
+              "noteVi": "D (where the couple's fortifying its reed-choked perimeters has been patient over the years) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 22,
+          "stem": "",
+          "options": [
+            "as it were the collective resolve that outlasts any single hero",
+            "as long as collective resolve outlasts any single hero",
+            "so long collective resolve outlast any single hero",
+            "provided collective resolve will outlasts any single hero"
+          ],
+          "answerIndex": 1,
+          "subSkill": "adverbial_or_connector_clause",
+          "evidenceQuote": "If public agencies and villagers alike sustain the vigilance — (22) ______ — the sanctuary may remain a haven rather than a brief reprieve.",
+          "explanationVi": "Cần một mệnh đề điều kiện/giới hạn thời gian khái quát, lồng giữa hai gạch ngang đề nêu điêu kiện bảo toàn khu trú ân. “as long as collective resolve outlasts any single hero” là cấu trúc thời gian-điều kiện tự nhiên, thì hiện tại đơn dùng cho chân lý/điều kiện tông quát, ý nghĩa mạch lạc. A. “as it were the collective resolve...” là cấu trúc giả định “as it were” đề giảm nhẹ phát ngôn, nhưng ghép với mệnh đề danh ngữ không rõ điều kiện rành: lại thiếu động từ chính cho “collective resolve”. C. “so long collective resolve outlast any single hero” thiểu “as” trong cấu trúc chuẩn “so long as...”, đồng thời “outlast” không chia dang phù hợp văn phong toàn câu (thiểu “s” khi chủ ngữ số ít “resolve”). D. “provided collective resolve wil",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy adverbial_or_connector_clause",
+              "noteVi": "A (as it were the collective resolve that outlasts any single hero) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy adverbial_or_connector_clause",
+              "noteVi": "C (so long collective resolve outlast any single hero) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy adverbial_or_connector_clause",
+              "noteVi": "D (provided collective resolve will outlasts any single hero) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sectionId": "s5-reading_8",
+      "questionType": "reading_8",
+      "questionRange": [
+        23,
+        30
+      ],
+      "instruction": "Read the following passage and mark the letter A, B, C or D, or D to indicate the correct answer to each of the questions from 23 to 30.",
+      "passageText": "Shadow banning — the stealthy downgrading of a user’s visibility without explicit\nnotification — has become a flashpoint for researchers studying the speech conditions of\nmarginalized communities online. Scholars note that creators reporting racial, gendered, or queer\nharassment often experience sudden collapses in reach that cannot be explained by seasonal\nchurn or platform fatigue. What complicates remediation is that platforms rarely disclose the\nparameters of their moderation algorithms, thereby forcing affected users to infer\ncausality from opaque metrics. In such an environment, suspicion thrives: an unexplained dip\nin engagement is interpreted not as randomness but as penalty.\n\nA second line of inquiry probes the chilling effects that follow. When artists or activists\ncannot reliably access their audiences, they self-censor, dilute keywords, or abandon contentious\ntopics altogether. Researchers argue that the burden of uncertainty falls unevenly: those whose\nlivelihoods depend on steady exposure must engage in continuous tactical recalibration, whereas\nalready dominant voices weather volatility with fewer consequences.\n\nMethodologically, the study triangulates qualitative interviews with large-scale audits of\ncontent delivery. Participants describe submitting nearly identical posts only to watch one\ncirculate widely while the other languishes; audit teams corroborate that delivery pipelines\nsometimes throttle posts containing specific constellations of terms. The authors caution that\nstrict intentionality is difficult to prove, since platform codebases are labyrinthine and constantly\niterated.\n\nPolicy implications remain contested. Some advocate for procedural transparency —\nappeals dashboards, explainable thresholds, and due-process timelines. Others warn that full\ndisclosure would enable adversarial gaming by spammers. Between these poles lies an\nincremental approach: publish high-level criteria, report aggregate impacts by demographic, and\nestablish independent review mechanisms that can, when necessary, compel remedial action.\n\n(Adapted from University of Michigan Record, “Study looks at\n\nshadowbanning of marginalized social media users”)",
+      "passageVi": "“Shadow banning” — việc âm thầm hạ mức độ hiển thị của người dùng ma không có thông báo rõ ràng - đã trở thành một điểm nóng tranh luận đối với các nhà nghiên cứu về điều kiện phát ngôn của các cộng đồng bi gạt ra bên lề trên môi trường trực tuyến. Các học giả ghi nhận rằng những nhà sáng tạo báo cáo tình trạng bị quấy rối vì chủng tộc, giới, hoặc khuynh hướng tính dục thường trải qua các đợt tụt hạng tiếp cận đột ngột mà không thé Giải thích bằng biến động theo mùa hay sự “mệt mỏi” với nền tang. Điều làm cho việc khắc phục thêm phức tạp là các nền tang hiếm khi công bố các tham số trong thuật toán kiểm duyệt của họ, buộc người dùng bị ảnh hưởng phải suy ra quan hệ nhân quả từ các chỉ số mờ đục. Trong bối cảnh như vậy, nghỉ ngờ nảy nở: một cú sụt giảm tương tác Một hướng nghiên cứu thứ hai đi sâu khảo sát các “hiệu ứng ran de” kéo theo. Khi nghệ si hoặc nhà hoạt động không thể tiếp cận khán giả một cách ổn định, họ tự kiểm duyệt, làm loãng từ khóa, hoặc bỏ hẳn các chủ đề gây tranh cãi. Các nhà nghiên cứu cho rang gánh nặng của sy bất định phân bổ không đồng đều: những người có sinh kế phụ thuộc vào mức độ phơi bày ổn định phải liên tục tái hiệu chỉnh chiến thuật, trong khi các tiếng nói Về phương pháp, nghiên cứu thực hiện “triangulation” bang cách đối chiếu phỏng vấn định tính với các cuộc kiểm toán quy mô lớn về phân phối nội dung. Người tham gia mô tả việc dang các bài gần như giống hệt nhau nhưng chứng kiến một bài lan truyền rộng rãi còn bài kia thì èo uột; các nhóm kiểm toán xác thực rằng các đường ống phân phối đôi khi siết phân phối các bài viết chứa những tổ hợp thuật ngữ nhất định. Các tác giả lưu ý rằng rất khó chứng minh tính cố ý một cách chặt ch, Hàm ý chính sách vẫn còn gây tranh cãi. Một số người ủng hộ minh bạch về thủ tục — các bảng điều khiển khiếu nại, các ngưỡng có thể Giải thích, và các mốc thời hạn theo đúng quy trình. Những người khác cảnh báo rằng công khai hoàn toàn sé tạo điều kiện cho kẻ gửi thư rác và các tác nhân đối kháng “chơi trò” qua mặt hệ thống. Nằm giữa hai cực đó là một cách tiếp cận tăng dần: công bố các tiêu chí cấp cao, báo cáo các tác động tổng hợp theo nhóm nhân khẩu, và thiết lập các cơ chế rà",
+      "questions": [
+        {
+          "num": 23,
+          "stem": "The word probes in paragraph 2 is closest in meaning to .",
+          "options": [
+            "castigates",
+            "examines closely",
+            "lionizes",
+            "disseminates"
+          ],
+          "answerIndex": 1,
+          "subSkill": "closest_meaning",
+          "evidenceQuote": "A second line of inquiry probes the chilling effects that follow.",
+          "explanationVi": "Từ “probes” trong ngữ cảnh “A second line of inquiry probes the chilling effects that follow” mang nghĩa “xem xét kỹ/đi sâu khảo sat”. Cả cum diễn đạt một hướng nghiên cứu thứ hai “đi sâu” vào các hệ qua ran de (chilling effects), nên “examines closely” là tương đương nghĩa. A. “castigates” nghĩa là “chỉ trích nặng nê/trừng phạt bằng lời”, không phù hợp với hoạt động nghiên cứu học thuật trung lập. C. “lionizes” nghĩa là “sùng bai/ca tụng như anh hùng”, trái ngữ cảnh phân tích khoa học. D. “disseminates” nghĩa là “phô biến/phát tán”, là hành động truyền bá chứ không phải đào sâu khảo sát van đề.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Trái nghĩa / Lệch sắc thái",
+              "noteVi": "A (castigates) không đồng nghĩa với \"probes\" trong ngữ cảnh."
+            },
+            {
+              "idx": 2,
+              "tag": "Trái nghĩa / Lệch sắc thái",
+              "noteVi": "C (lionizes) không đồng nghĩa với \"probes\" trong ngữ cảnh."
+            },
+            {
+              "idx": 3,
+              "tag": "Trái nghĩa / Lệch sắc thái",
+              "noteVi": "D (disseminates) không đồng nghĩa với \"probes\" trong ngữ cảnh."
+            }
+          ]
+        },
+        {
+          "num": 24,
+          "stem": "Which of the following is NOT mentioned in the passage as a consequence or\nresponse associated with shadow banning?",
+          "options": [
+            "Creators deliberately simplifying vocabulary to avoid automated suppression.",
+            "Users inferring penalties from unexplained engagement drops.",
+            "Platforms offering complete disclosure of algorithmic thresholds to all users.",
+            "Activists abandoning contentious topics due to unstable reach."
+          ],
+          "answerIndex": 2,
+          "subSkill": "negative_fact",
+          "evidenceQuote": "Shadow banning — the stealthy downgrading of a user’s visibility without explicit notification — has become a flashpoint for researchers studying the speech conditions of marginalized communities online.",
+          "explanationVi": "Phương án C nói các nên tảng “công bố đủ các ngưỡng thuật toán cho tất cả người dùng”. Bài lại nêu điều ngược lại: các nên tảng “hiểm khi công bố các tham số của thuật toán kiểm duyệt”, khiến người dùng phải suy đoán. Vì vậy C là điều không được nêu (thậm chí bị phủ định) > đáp án đúng cho câu hỏi “KHÔNG được đề cập”. A. Bài nêu người sáng tạo “tự kiểm duyệt, làm loãng từ khóa” đề tránh bị chặn — trùng với ý “đơn giản hóa từ vựng để né hệ thống tự động”, nên có đề cập. B. Bài mô tả “một cú tương tác không Giải thích được thường bị diễn giải như hình phạt” — đúng là người dùng suy luận có chế tài. D. Bài viết rang nghệ sĩ/hội đông “từ bỏ các chủ đề gây tranh chấp” khi không tiếp cận khán giả — có đề cập.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Thông tin xuất hiện trong đoạn văn",
+              "noteVi": "A thuộc nhóm chi tiết có căn cứ trong bài đọc."
+            },
+            {
+              "idx": 1,
+              "tag": "Có nhắc trong bài (bị loại vì đề hỏi NOT/EXCEPT)",
+              "noteVi": "B chứa thông tin đã đề cập (users, unexplained, engagement) nên loại."
+            },
+            {
+              "idx": 3,
+              "tag": "Có nhắc trong bài (bị loại vì đề hỏi NOT/EXCEPT)",
+              "noteVi": "D chứa thông tin đã đề cập (activists, contentious, topics) nên loại."
+            }
+          ]
+        },
+        {
+          "num": 25,
+          "stem": "Which of the following best paraphrases the underlined sentence in paragraph 1?",
+          "options": [
+            "Remedies prove elusive because companies seldom reveal how moderation works, obliging those affected to guess causes from inscrutable analytics.",
+            "Repair is straightforward once platforms disclose their moderation rules, enabling users to trace declines to specific code changes.",
+            "Since platforms announce the parameters of moderation openly, harmed users can accurately compute why engagement has fallen.",
+            "The difficulty of fixing problems stems from users refusing to study the transparent metrics that platforms already provide."
+          ],
+          "answerIndex": 0,
+          "subSkill": "paraphrase_sentence",
+          "evidenceQuote": "What complicates remediation is that platforms rarely disclose the parameters of their moderation algorithms, thereby forcing affected users to infer causality from opaque metrics.",
+          "explanationVi": "Câu gạch chân nói việc khắc phục khó vì nên tảng “hiểm khi tiết lộ tham số thuật toán”, buộc người bị ảnh hưởng “suy ra quan hệ nhân quả từ các chỉ số mù mờ”. Phương án A diễn đạt đúng nội dung: khó tìm biện pháp vi thiếu minh bạch, người dùng phải đoán nguyên nhân từ số liệu khó hiểu. B. Bảo “khắc phục trở nên đơn giản ngay khi nên tảng công bố quy tắc” và “người dùng lán ra đôi mã” — nói điều ngược lại nội dung và thêm ý không có. C. Khẳng định nên tảng “công khai tham số” nên người dùng “tính chính xác” nguyên nhân — trái hẳn văn bản. D. Đề lỗi “người dùng từ chối nghiên cứu các chỉ số vốn minh bạch” — văn bản không nói người dùng lười, mà chỉ số “mờ đục”.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "B lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "C lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 26,
+          "stem": "The word opaque in paragraph 1 is OPPOSITE in meaning to .",
+          "options": [
+            "hermetic",
+            "pellucid",
+            "turbid",
+            "tenebrous"
+          ],
+          "answerIndex": 1,
+          "subSkill": "opposite_meaning",
+          "evidenceQuote": "What complicates remediation is that platforms rarely disclose the parameters of their moderation algorithms, thereby forcing affected users to infer causality from opaque metrics.",
+          "explanationVi": "“Opaque” nghĩa là “mờ đục/khó hiểu”. Từ trái nghĩa là “pellucid” (trong suốt, minh bach, dé hiểu). Do đó B là đáp án đúng. A. “hermetic” nghĩa là “kín mítkhó thâm nhập”, gần nghĩa với “opaque”, không phải trái nghĩa. C. “turbid” nghĩa là “đục/lẫn cặn” (nghĩa đen) — đồng hướng với “opaque”, không phải đối nghĩa. D. “tenebrous” nghĩa là “tối tăm/u ám”, cũng gân nghĩa “mờ mit” hơn là trái nghĩa.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Đồng nghĩa / Lệch nghĩa (bẫy ngược đề)",
+              "noteVi": "A (hermetic) không trái nghĩa với \"opaque\" trong ngữ cảnh."
+            },
+            {
+              "idx": 2,
+              "tag": "Đồng nghĩa / Lệch nghĩa (bẫy ngược đề)",
+              "noteVi": "C (turbid) không trái nghĩa với \"opaque\" trong ngữ cảnh."
+            },
+            {
+              "idx": 3,
+              "tag": "Đồng nghĩa / Lệch nghĩa (bẫy ngược đề)",
+              "noteVi": "D (tenebrous) không trái nghĩa với \"opaque\" trong ngữ cảnh."
+            }
+          ]
+        },
+        {
+          "num": 27,
+          "stem": "The word they in paragraph 2 refers to .",
+          "options": [
+            "platforms designing moderation systems",
+            "researchers who examine chilling effects",
+            "creators and activists who cannot reliably reach audiences",
+            "adversaries gaming content pipelines"
+          ],
+          "answerIndex": 2,
+          "subSkill": "reference",
+          "evidenceQuote": "When artists or activists cannot reliably access their audiences, they self-censor, dilute keywords, or abandon contentious topics altogether.",
+          "explanationVi": "Dai từ “they” trong đoạn 2 xuất hiện ngay sau “When artists or activists cannot reliably access their audiences, they self censor, dilute keywords, or abandon contentious topics ...”. Chủ ngữ gân nhất và phù hợp về ngữ nghĩa là “artists or activists”, tức những người sáng tạo/nhà hoạt động không tiếp cận được khán giả. Vì vậy C là đúng. A. “nên tảng thiết kế hệ thông kiểm duyét” không phù hợp vì mệnh đề sau mô tả hành vi “tự kiểm duyệt, làm loãng từ khóa” là của người đăng nội dung, không phải nên tảng. B. “các nhà nghiên cứu” không khớp, vì phân sau là hành vi của người đùng bị ảnh hưởng, không phải hoạt động nghiên cứu. D. “đối thủ lợi dụng đường ống phân phối” không được nhắc ở câu đó và không ăn khớp hành vi “tự kiểm duyét”.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "A lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 1,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "B lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 28,
+          "stem": "Which of the following is TRUE according to paragraph 3?",
+          "options": [
+            "The authors conclusively prove that platform throttling is always intentional and centrally directed.",
+            "Interview data and delivery audits align to indicate that certain lexical patterns are more likely to be suppressed.",
+            "Because platform code is simple and static, causal attribution is straightforward in most cases.",
+            "Posts with identical content invariably achieve identical reach when published under similar conditions."
+          ],
+          "answerIndex": 1,
+          "subSkill": "detail_comprehension",
+          "evidenceQuote": "Methodologically, the study triangulates qualitative interviews with large-scale audits of content delivery.",
+          "explanationVi": "Phương án A: Đoạn 3 khẳng định “measured limits can stabilize teams: the predictability of effort tempers crash cycles...”. Tức là các giới hạn có thể dự đoán giúp giảm những chu kỳ bùng nổ-đổ vỡ trong động lực nhóm. Đây là phát biêu đúng theo văn bản. Phương án B: Văn bản nói tinh thần (morale) phục hôi khi lãnh đạo rời bỏ logic “hiện điện mọi lúc” và chuyên sang “clarity and cadence”. Do đó, “prizes omnipresence” không hé “thường tăng cường tinh thần”, nên sai. Phương án C: “Calibrated diligence” (siêng năng đã được hiệu chỉnh) chỉ thay thế “overcommitment” bằng việc hoàn thành hợp đồng mà không tự hủy; văn bản không nói nó “loại bỏ hoàn toàn” nhu cầu giám sát quan lý, nên khẳng định “invariably eliminates” là quá đà và sai. Phương án D:",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy tuyệt đối hóa (Extreme)",
+              "noteVi": "A dùng từ khẳng định tuyệt đối (only/always/never/all...) vượt mức đoạn văn."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "C lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 29,
+          "stem": "Which paragraph mentions proposals balancing transparency with the risk of\nadversarial manipulation?",
+          "options": [
+            "Paragraph 4",
+            "Paragraph 1",
+            "Paragraph 2",
+            "Paragraph 3"
+          ],
+          "answerIndex": 0,
+          "subSkill": "detail_comprehension",
+          "evidenceQuote": "Some advocate for procedural transparency — appeals dashboards, explainable thresholds, and due-process timelines.",
+          "explanationVi": "Các đề xuất chính sách cân bang giữa “minh bach thủ tục” và nguy cơ “bi đối tượng xấu lợi dụng” được nêu ở đoạn 4, nơi bài viết đặt hai cực quan điểm và đề xuất lộ trình tăng dân (tiêu chí cấp cao, báo cáo tác động theo nhóm nhân khâu, cơ ché rà soát độc lập). Vì vậy A đúng. B. Đoạn 1 tập trung định nghĩa, hệ quả nghi ngờ và thiếu minh bạch, chưa ban giải pháp cân băng. C. Đoạn 2 nói về hiệu ứng răn đe và gánh nặng, không nêu các phương án chính sách. D. Đoạn 3 là phương pháp nghiên cứu và cảnh báo về suy luận cô ý, không phải phan đề xuất chính sách.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "B đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 2,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "C đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 3,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "D đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            }
+          ]
+        },
+        {
+          "num": 30,
+          "stem": "Which paragraph mentions the economic and strategic burdens borne\ndisproportionately by marginalized creators?",
+          "options": [
+            "Paragraph 2",
+            "Paragraph 3",
+            "Paragraph 4",
+            "Paragraph 1"
+          ],
+          "answerIndex": 0,
+          "subSkill": "detail_comprehension",
+          "evidenceQuote": "Shadow banning — the stealthy downgrading of a user’s visibility without explicit notification — has become a flashpoint for researchers studying the speech conditions of marginalized communities online.",
+          "explanationVi": "Đoạn 2 nói rõ gánh nặng kinh té/chién lược roi không đồng đều: những người sống nhờ độ phủ phải “liên tục tái hiệu chỉnh chiến thuật”, còn các tiếng nói đã thông trị chịu ít hệ quả hơn. Đây chính là mô tả “gánh nặng” đặt nặng lên những người sáng tạo bị thiệt thoi — A đúng. B. Đoạn 3 bàn về phương pháp và bang chứng, không tập trung vào gánh nặng kinh tế/chiến lược. C. Đoạn 4 bàn về hàm ý chính sách, không nói trực tiếp về gánh nặng của người sáng tao. D. Đoạn 1 nêu định nghĩa và khó khăn khắc phục, chưa phân tích tính “bat cân xứng” của gánh nặng.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "B đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 2,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "C đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 3,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "D đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sectionId": "s6-reading_10",
+      "questionType": "reading_10",
+      "questionRange": [
+        31,
+        40
+      ],
+      "instruction": "Read the following passage and mark the letter A, B, C or D, or D to indicate the correct answer to each of the questions from 31 to 40.",
+      "passageText": "Regional security in Southeast Asia is increasingly being reconceived through\ncollaborative mechanisms rather than rigid alliance architecture. At the 22nd ASEAN Chiefs of\nDefence Forces Meeting (ACDFM-22), member states launched a joint task force to address\nnon-traditional cross-border threats — from cyber-enabled fraud to disaster relief coordination —\nsignaling a preference for interoperable capacity over formal mutual-defense guarantees. [I]\nAccording to officials. the task force is not a mini-NATO: it is a deliberative platform\ndesigned to catalyze joint action when shared risks crest.\n\nThe platform’s design reflects ASEAN’s long-standing normative frame: the Zone of\nPeace, Freedom and Neutrality (ZOPFAN). Within this logic, sovereignty is neither diluted nor\npooled; rather, coordination proceeds by consent, reinforced by confidence-building instruments\nsuch as the Code for Unplanned Encounters at Sea (CUES), guidelines for military air and\nmaritime interactions, and direct communications infrastructure to defuse miscalculation. [II]\n\nSkeptics contend that, absent binding commitments, the task force could devolve into\nritualized dialogue. [III] Proponents counter that flexibility is a feature, not a bug: by lowering the\nthreshold for participation, ASEAN can mobilize faster against wildfires, typhoons, or\ntransnational scams, while still hewing to international law, including UNCLOS, for dispute\nmanagement. Chairmanship rotation — handed from Malaysia to the Philippines — ensures\nagenda continuity without centralization.\n\nThe immediate test will be whether working groups translate communiqués into standing\nplaybooks — who coordinates cyber forensics, who marshals airlift during disasters, how\nintelligence flows without compromising equities. [IV] If the Manila meeting reviews measurable\nprogress and codifies joint drills, the task force could emerge as a scaffold for practical security\nintegration that preserves ASEAN’s pluralism even as it deepens operational muscle.\n\n(Adapted from Viet Nam News, “ASEAN forms task force for regional security”)",
+      "passageVi": "An ninh khu vực ở Đông Nam A đang ngày càng được tái hình dung thông qua các cơ chế hợp tác thay vì kiến trúc liên minh cứng nhắc. Tại Hội nghị Tư lệnh Lực lượng Phòng vệ ASEAN lần thứ 22 (ACDFM 22), các quốc gia thành viên đã ra mắt một lực lượng đặc nhiệm chung nhằm ứng phó với các mối đe dọa xuyên biên giới phi truyền thống — từ gian lận dựa trên công nghệ số đến điều phối cứu trợ thảm họa — cho thấy sự ưu tiên dành cho năng lực tương tác liên thông thay vì các bảo đảm phòng thủ lẫn nhau mang tính hiệp ước. Theo các quan chức, lực lượng đặc nhiệm này không phải là một “NATO thu nhổ”; đây là một nền tang tham vấn nhằm kích hoạt hành động chung khi các rủi ro chung Thiết kế của nền tang phản ánh khuôn khổ chuẩn tắc lâu đời của ASEAN: Khu vực Hòa bình, Tự do và Trung lập (ZOPFAN). Theo logic này, chủ quyền không bị pha loãng cũng không bị gộp chung; thay vào đó, sự phối hợp được tiến hành trên cơ sở đồng thuận, được củng cố bằng các công cụ xây dựng lòng tin như Quy tắc cho các cuộc chạm trán bất ngờ trên biển (CUES), các hướng dẫn về tương tác quân sự trên không và trên biển, cùng hạ tầng thông tin liên lạc trực tiếp nhằm giảm thiểu tính toán sai lầm. Những người hoài nghỉ cho rằng nếu thiếu các cam kết ràng buộc, lực lượng đặc nhiệm có thể thoái hóa thành các cuộc đối thoại mang tính nghi thức. Các nhà phê bình như vậy lo ngại rang nếu không có các ngưỡng kích hoạt rõ ràng và nghĩa vụ có thể thực thi, diễn đàn có nguy cơ bị đông cứng thành lời lễ suông thay vì trạng thái sẵn sàng. Những người ủng hộ đáp lại rằng tinh linh hoạt là một ưu điểm chứ không phải lỗi: bằng cách hạ thấp ngưỡng tham gia, ASEAN có thể huy động nhanh hơn trước các vụ cháy rừng, bão lớn hoặc lừa đảo xuyên quốc gia, đồng thời vẫn tuân thủ luật pháp quốc tế — bao gồm UNCLOS — trong xử lý tranh chấp. Cơ chế luân phiên chủ tịch — từ Malaysia chuyển giao cho Philippines — bảo đảm tính liên tục của chương Phép thử trước mắt sẽ là liệu các nhóm công tác có chuyển các thông cáo thành những cẩm nang vận hành thường trực hay không — ai điều phối điều tra pháp y số, ai huy động vận tải đường không trong thảm họa, và tình báo luân chuyển thế nào mà không làm tổn hại lợi ích. Nếu cuộc họp tai Manila rà soát được các bước tiến đo lường được và chuẩn hóa các cuộc diễn tập chung, lực lượng đặc nhiệm có thể trở thành một giàn khung cho sự hội nhập an ninh thực tiễn, vừa gìn giữ tính đa dang của ASEAN vừa",
+      "questions": [
+        {
+          "num": 31,
+          "stem": "According to paragraph 1, the establishment of the joint task force primarily\nindicates that ASEAN seeks to .",
+          "options": [
+            "replicate treaty-based collective defense with automatic intervention clauses across the region",
+            "privilege interoperable coordination against diffuse risks rather than formal alliance entanglements",
+            "outsource regional security to external partners willing to underwrite costly standing forces",
+            "abandon confidence-building in favor of unilateral maritime enforcement actions"
+          ],
+          "answerIndex": 1,
+          "subSkill": "detail_comprehension",
+          "evidenceQuote": "Regional security in Southeast Asia is increasingly being reconceived through collaborative mechanisms rather than rigid alliance architecture.",
+          "explanationVi": "Lựa chon B khớp trực tiếp với câu mau chốt ở đoạn 1: việc lập lực lượng đặc nhiệm chung “signal[s] a preference for interoperable capacity over formal mutual defense guarantees”. Nghĩa là ASEAN ưu tiên kha năng phôi hợp tương tac (interoperability) đề xử lý rủi ro lan toa thay vi ràng buộc liên minh phòng thủ chính thức. A sai vi “replicate treaty based collective defense with automatic intervention clauses” điển giải thành sao chép mô hình liên minh hiệp ước với điều khoản can thiệp tự động—trong khi văn bản phủ nhận “mini NATO” và nói rõ không phải bảo đảm phòng thủ lẫn nhau. C sai vi “outsource regional security to external partners” trái tinh than tự chủ khu vực; bài không hé nói giao phó cho bên ngoài mà nhấn mạnh cơ chế phối hợp nội k",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "A lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "C lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 32,
+          "stem": "The phrase being reconceived in paragraph 1 mostly means .",
+          "options": [
+            "is undergoing a conceptual reconfiguration that alters underlying assumptions",
+            "is reverting to an earlier strategic orthodoxy centered on bilateral pacts",
+            "is being suspended temporarily pending institutional review",
+            "is being replaced wholesale by private-sector security consortia"
+          ],
+          "answerIndex": 0,
+          "subSkill": "detail_comprehension",
+          "evidenceQuote": "Regional security in Southeast Asia is increasingly being reconceived through collaborative mechanisms rather than rigid alliance architecture.",
+          "explanationVi": "A đúng vi “being reconceived” mang nghĩa “đang được tái hình dung/ tái khái niệm hóa”, tức thay đôi cách hiểu, giả định nên tảng về an ninh khu vực, phù hợp với việc dịch chuyền từ “rigid alliance architecture” sang “collaborative mechanisms”. B sai vi “reverting to an earlier...bilateral pacts” là quay về chính thong cũ thiên về song phương: bài viết mô tả một hướng đi mới, không phải quay lại. C sai vì “being suspended temporarily” là tạm đình chỉ; văn bản mô tả sự chuyên đôi, không phải ngừng lại. D sai vì “replaced wholesale by private sector security consortia” nói bị thay thé toàn bộ bởi khôi tư nhân: bài không đề cập vai trò doanh nghiệp tư nhân.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "B đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "C lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 33,
+          "stem": "Which of the following best summarises paragraph 2?",
+          "options": [
+            "ASEAN operationalizes non-interference by combining consent-based coordination with instruments that minimize miscalculation while upholding ZOPFAN principles.",
+            "Binding treaty law supersedes ASEAN norms, compelling members to cede sovereignty to centralized military authorities.",
+            "Because ZOPFAN forbids joint activity, ASEAN relies exclusively on ad hoc bilateral hotlines to manage crises.",
+            "Confidence-building mechanisms are symbolic gestures with no practical relevance to regional stability."
+          ],
+          "answerIndex": 0,
+          "subSkill": "main_idea_summary",
+          "evidenceQuote": "Defence Forces Meeting (ACDFM-22), member states launched a joint task force to address non-traditional cross-border threats — from cyber-enabled fraud to disaster relief coordination — signaling a preference for interoperable capacity over",
+          "explanationVi": "A tóm tắt đúng đoạn 2: trong khuôn khô ZOPFAN, chủ quyên không bị “pha loãng” hay “gộp chung”: phối hợp dua trên đông thuận, được củng cô bang các công cụ xây dung lòng tin như CUES, hướng dẫn tương tác và kênh liên lạc trực tiếp đề tránh tính toán sai. B sai vì nói “Binding treaty law supersedes...cede sovereignty” (luật hiệp ước rang buộc buộc chuyển giao chủ quyên) trái ngược câu “sovereignty is neither diluted nor pooled”. C sai vi khang định ZOPFAN “forbids joint activity” nên chi còn đường dây nóng song phương: đoạn 2 cho thay có nhiêu công cụ đa phương. D sai vì cho rang các cơ chế xây dung lòng tin chỉ mang tính biêu tượng: bài nhấn mạnh tính thực tiễn của chúng trong việc giảm rủi ro hiểu lâm.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "B lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "C lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 34,
+          "stem": "According to paragraph 3, what is the central point of disagreement between\nskeptics and proponents regarding the task force?",
+          "options": [
+            "Whether chairmanship rotation violates the United Nations Convention on the Law of the Sea",
+            "Whether flexibility undermines or enhances the task force’s ability to generate timely, collective responses",
+            "Whether international law should be replaced by customary maritime practice in the South China Sea",
+            "Whether dialogue is preferable to kinetic deterrence by forward-deployed assets from outside the region"
+          ],
+          "answerIndex": 1,
+          "subSkill": "detail_comprehension",
+          "evidenceQuote": "According to officials.",
+          "explanationVi": "B đúng vì trung tâm tranh luận là “flexibility”: phe hoài nghị lo ngại thiểu ràng buộc thì chỉ còn “ritualized dialogue”: phe ủng hộ phản biện rang tính linh hoạt là ưu điểm, giúp huy đông nhanh trước cháy rừng, bão, lừa đảo xuyên quốc gia. A sai vì không có tranh cãi nào liên hệ việc luân phiên chủ tịch với UNCLOS. C sai vì không ai đề xuất thay thé luật quốc tế băng tập quan: ngược lại, phe ủng hộ nhấn mạnh “hewing to international law, including ƯNCLOS”. D sai vì không ban chuyện “ưu tiên đối thoại hon ran de vũ lực từ lực lượng ngoài khu VỰC”; mâu chốt là cơ chế linh hoạt vs. ràng buộc.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "A lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "C lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 35,
+          "stem": "Which of the following can be inferred about the chairmanship rotation mentioned\nin paragraph 3?",
+          "options": [
+            "It functions as a procedural device to maintain continuity of priorities without creating a permanent supranational command.",
+            "It transfers coercive legal authority over member militaries to the state currently holding the chair.",
+            "It primarily serves diplomatic pageantry with negligible implications for agenda setting.",
+            "It is incompatible with flexible participation by states facing domestic constraints."
+          ],
+          "answerIndex": 0,
+          "subSkill": "inference",
+          "evidenceQuote": "According to officials.",
+          "explanationVi": "A đúng vì đoạn 3 viết “Chairmanship rotation...ensures agenda continuity without centralization”, tức thiết kế thủ tục đề duy tri tính liên tục nghị sự mà không tạo “bộ chỉ huy siêu quốc gia” thường trực. B sai vì không có chuyện chuyên giao “coercive legal authority” cho nước giữ ghế. C sai vì đoạn văn khang định vai trò thực chất về “agenda continuity”, không chỉ nghĩ thức. D sai vì không có mâu thuẫn giữa luân phiên chủ tịch và “flexible participation”: bài nói cơ chế này hỗ trợ tính liên tục chứ không cản trở linh hoạt.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "B lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "C lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 36,
+          "stem": "The word who in paragraph 4 refers to .",
+          "options": [
+            "external security guarantors underwriting regional defense architectures",
+            "designated entities within ASEAN responsible for specific operational roles",
+            "private contractors tasked with providing logistics during disasters",
+            "civil-society organizations mediating intelligence flows among member states"
+          ],
+          "answerIndex": 1,
+          "subSkill": "reference",
+          "evidenceQuote": "The immediate test will be whether working groups translate communiqués into standing playbooks — who coordinates cyber forensics, who marshals airlift during disasters, how intelligence flows without compromising equities.",
+          "explanationVi": "B đúng vì “who coordinates cyber forensics, who marshals airlift...” ám chỉ các đơn vi/dau mối được chỉ định trong ASEAN chiu trách nhiệm vai trò vận hành cụ thể (nhóm công tác, cơ quan chuyên trách), đúng với bối cảnh “standing playbooks”. A sai vì không bàn đến “external security guarantors”. C sai vì không có bang chứng giao việc cho “private contractors” làm nòng cốt. D sai vì “civil society organizations” không được dé cập trong mạch phân công nghiệp vụ tỉnh báo — cứu trợ.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "A lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "C lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 37,
+          "stem": "Which of the following best paraphrases the underlined sentence in paragraph 1?",
+          "options": [
+            "Officials stress that the initiative should not be misconstrued as an embryonic alliance; rather, it is an arena for planning and triggering joint responses when common dangers intensify.",
+            "Authorities concede the task force approximates a compact mutual-defense treaty even if public statements avoid the label for diplomatic reasons.",
+            "Policymakers accept that a NATO-style hierarchy is inevitable, since credible deterrence presupposes hard commitments and pre-delegated force packages.",
+            "Military leaders imply that deliberation will be minimized so resources can be diverted to fixed garrisons across disputed waters."
+          ],
+          "answerIndex": 0,
+          "subSkill": "paraphrase_sentence",
+          "evidenceQuote": "Regional security in Southeast Asia is increasingly being reconceived through collaborative mechanisms rather than rigid alliance architecture.",
+          "explanationVi": "A diễn đạt chuẩn câu gạch chân: các quan chức nhấn mạnh đây không phải “liên minh kiểu NATO thu nhỏ” mà là một nên tảng tham vấn đề kích hoạt phối hợp khi rủi ro chung lên cao. B sai vì nói “concede approximates a compact mutual defense treaty” trái han phủ định “not a mini NATO”. C sai vi khẳng định “hierarchy is inevitable” và cần cam kết cứng — ngược nội dung gốc về tránh bảo đảm phòng thủ lẫn nhau. D sai vì gợi ý giảm thiểu tham vấn để dồn tài nguyên cho đón trú cơ định; văn bản ca ngợi tính tham vấn và phối hợp linh hoạt, không nói đến đôn trú.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "B lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "C lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "D đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            }
+          ]
+        },
+        {
+          "num": 38,
+          "stem": "Which inference is most strongly supported by paragraph 4 regarding the task\nforce’s prospects?",
+          "options": [
+            "Its durability will be judged by the institutionalization of detailed protocols that assign responsibilities without eroding national prerogatives.",
+            "Its success depends on replacing consensus rules with majority voting to accelerate decision-making in crises.",
+            "It will likely remain aspirational until external great powers commit to funding its core capabilities.",
+            "It cannot reconcile intelligence-sharing with operational effectiveness due to intractable trust deficits."
+          ],
+          "answerIndex": 0,
+          "subSkill": "detail_comprehension",
+          "evidenceQuote": "The platform’s design reflects ASEAN’s long-standing normative frame: the Zone of",
+          "explanationVi": "A được suy ra trực tiếp từ đoạn 4: phép thử năm ở việc biến tuyên bố chung thành “standing playbooks” với phân công rõ “ai” làm gì, đồng thời “preserves ASEAN's pluralism” — tức chuẩn hóa quy trình mà không xâm phạm thâm quyền quốc gia. B sai vi không có yêu cầu thay đông thuận băng đa số; văn bản vẫn bám tinh thần đồng thuận. C sai vì không đặt điều kiện thành công vào tài trợ của cường quốc bên ngoài. D sai vì dù thừa nhận thách thức chia sẻ tình báo, đoạn 4 không kết luận “không thể dung hòa”.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "B đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 2,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "C đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 39,
+          "stem": "Where would the following sentence best fit in the passage?\nSuch critics fear that without firm triggers and enforceable obligations, the forum risks\nossifying into rhetoric rather than readiness.",
+          "options": [
+            "[I]",
+            "[II]",
+            "[III]",
+            "[IV]"
+          ],
+          "answerIndex": 2,
+          "subSkill": "sentence_insertion",
+          "evidenceQuote": "[III] Proponents counter that flexibility is a feature, not a bug: by lowering the threshold for participation, ASEAN can mobilize faster against wildfires, typhoons, or transnational scams, while still hewing to international law, includin",
+          "explanationVi": "Chèn tốt nhất ở [III]. Vị trí này nối tiếp câu nêu quan điểm của phe hoài nghi (“could devolve into ritualized dialogue”) và trước khi chuyên sang phản biện của phe ủng hộ: câu cân chèn khai triển thêm lo ngại về việc thiếu “firm triggers and enforceable obligations”, giữ mạch lập luận liên lạc của phe hoài nghĩ. A không hợp vi [I] năm cuối đoạn 1, nơi tác giả vừa khang định định hướng hop tác và phủ nhận “mini NATO”, chưa vào phân tranh luận. B không hợp vì [II] kết đoạn 2 về ZOPFAN và công cụ xây dựng lòng tin, không phải nơi nêu ý kiến hoài nghĩ. D không hợp vì [IV] ở đoạn 4 đang nói về phép thử vận hành và tiền độ kỹ thuật, không mở rộng tranh luận hoài nghi-ủng hộ.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "A đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 1,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "B đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 3,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "D đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            }
+          ]
+        },
+        {
+          "num": 40,
+          "stem": "Which of the following best summarises the entire passage?",
+          "options": [
+            "The author claims that binding legal commitments are unnecessary because improvised bilateral ties already guarantee efficient responses to every cross-border contingency.",
+            "The passage contends that ASEAN has definitively abandoned neutrality, embracing an explicit collective-defense treaty modeled on NATO to confront maritime disputes with hard power.",
+            "The discussion concludes that regional security requires external arbitration and that ASEAN’s mechanisms are largely decorative, having no plausible path to operational relevance even in disasters.",
+            "The text argues that ASEAN’s joint task force, anchored in ZOPFAN norms and confidence-building tools, aims to translate consensual coordination into operational playbooks for non-traditional threats while avoiding alliance-style entanglements, though doubts remain about execution. [sosssssesoaoo"
+          ],
+          "answerIndex": 3,
+          "subSkill": "main_idea_summary",
+          "evidenceQuote": "At the 22nd ASEAN Chiefs of Defence Forces Meeting (ACDFM-22), member states launched a joint task force to address non-traditional cross-border threats — from cyber-enabled fraud to disaster relief coordination — signaling a preference for",
+          "explanationVi": "D tóm lược chính xác toàn bài: lực lượng đặc nhiệm chung của ASEAN, dựa trên chuẩn mực ZOPFAN và các công cụ xây đựng lòng tin, nhăm chuyên sự phối hợp đông thuận thành “cam nang” vận hành cho các môi đe doa phi truyền thông. tránh vướng mac kiêu liên minh, dù vẫn còn nghi ngờ về khâu thực thi. A sai vì nói “improvised bilateral ties đã đủ cho mọi tình huéng” — bài không khang định như vậy và đang xây dựng cơ ché chung. B sai vì cho rang ASEAN “đã từ bỏ trung lập” và “ôm hiệp ước giống NATO”; văn bản phủ nhận “mini NATO”. C sai vì kết luận cơ chế của ASEAN “trang trí” và “không có con đường khả thi”; tác giả nêu điêu kiện thành công chứ không phủ nhận khả năng vận hành.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy tuyệt đối hóa (Extreme)",
+              "noteVi": "A dùng từ khẳng định tuyệt đối (only/always/never/all...) vượt mức đoạn văn."
+            },
+            {
+              "idx": 1,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "B lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "C lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

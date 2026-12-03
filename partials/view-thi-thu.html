@@ -1,0 +1,339 @@
+                <!-- Top Hero Banner -->
+                <div class="banner-mock rounded-[20px] p-5 flex flex-col lg:flex-row items-start lg:items-center justify-between gap-4">
+                    <div class="flex-1 w-full">
+                        <div class="flex flex-wrap items-center justify-between gap-4">
+                            <div class="flex items-center gap-3.5">
+                                <div class="w-12 h-12 rounded-xl os-icon-cobalt flex items-center justify-center shadow-sm shrink-0">
+                                    <i class="fa-solid fa-bolt text-base"></i>
+                                </div>
+                                <div>
+                                    <h1 class="text-[22px] font-extrabold text-slate-900 dark:text-white">TOEIC Mock Test · ETS 2026</h1>
+                                    <p class="text-[12.5px] text-slate-600 dark:text-slate-300">Thi thử mô phỏng phòng thi thật 120 phút — trọn bộ 10 đề thi 200 câu chuẩn format ETS 2026.</p>
+                                </div>
+                            </div>
+
+                            <!-- 4 Stat Pills -->
+                            <div class="flex flex-wrap items-center gap-2.5">
+                                <div class="bg-slate-50/90 dark:bg-slate-800 rounded-xl px-3.5 py-2 min-w-[98px] border border-slate-200/80 dark:border-slate-700">
+                                    <div class="text-xs text-slate-500 flex items-center gap-1"><i class="fa-solid fa-trophy text-amber-500"></i> Điểm kỷ lục</div>
+                                    <div id="mockBestScore" class="text-[15px] font-extrabold text-slate-900 dark:text-white mt-0.5">—</div>
+                                </div>
+                                <div class="bg-slate-50/90 dark:bg-slate-800 rounded-xl px-3.5 py-2 min-w-[98px] border border-slate-200/80 dark:border-slate-700">
+                                    <div class="text-xs text-slate-500 flex items-center gap-1"><i class="fa-solid fa-bullseye text-blue-700 dark:text-blue-400"></i> Gần nhất</div>
+                                    <div id="mockLatestScore" class="text-[15px] font-extrabold text-slate-900 dark:text-white mt-0.5">—</div>
+                                </div>
+                                <div class="bg-slate-50/90 dark:bg-slate-800 rounded-xl px-3.5 py-2 min-w-[98px] border border-slate-200/80 dark:border-slate-700">
+                                    <div class="text-xs text-slate-500 flex items-center gap-1"><i class="fa-solid fa-list-check text-emerald-600"></i> Đã làm</div>
+                                    <div id="mockCompletedCount" class="text-[15px] font-extrabold text-slate-900 dark:text-white mt-0.5">0 lượt</div>
+                                </div>
+                                <div class="bg-slate-50/90 dark:bg-slate-800 rounded-xl px-3.5 py-2 min-w-[98px] border border-slate-200/80 dark:border-slate-700">
+                                    <div class="text-xs text-slate-500 flex items-center gap-1"><i class="fa-solid fa-book-open text-slate-500"></i> Ngân hàng</div>
+                                    <div class="text-[15px] font-extrabold text-slate-900 dark:text-white mt-0.5">10 Bộ đề</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div id="mockHeroOwl" aria-hidden="true" class="w-24 h-24 shrink-0 hidden md:flex items-center justify-center artisan-polaroid relative">
+                        <img src="/assets/mascot/may_explorer.png" alt="Sói Mây ôn thi" class="max-h-full max-w-full object-contain">
+                    </div>
+                </div>
+
+                <!-- History & Filter Combined Strip -->
+                <div class="glass-panel rounded-[20px] p-4 flex flex-wrap items-center justify-between gap-3">
+                    <div class="flex items-center gap-3">
+                        <div class="w-9 h-9 rounded-xl bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-200 flex items-center justify-center shrink-0">
+                            <i class="fa-solid fa-clock-rotate-left text-xs"></i>
+                        </div>
+                        <div>
+                            <div class="flex flex-wrap items-center gap-2">
+                                <span class="text-sm font-extrabold text-slate-900 dark:text-white">Bộ đề ETS 2026 Chính Thức</span>
+                                <span class="px-2 py-0.5 rounded-full bg-blue-50 dark:bg-blue-950/60 text-blue-700 dark:text-blue-300 border border-blue-200 dark:border-blue-800 text-[11px] font-bold">2,000 câu · Audio &amp; Ảnh gốc</span>
+                            </div>
+                            <p class="text-xs text-slate-500 dark:text-slate-400">Chọn luyện riêng từng kỹ năng LC (45p) / RC (75p) hoặc bấm giờ thi trọn đề 200 câu (120p).</p>
+                        </div>
+                    </div>
+                    <div class="flex flex-wrap items-center gap-2">
+                        <button type="button" onclick="switchTab('bay-de-thi')" class="os-btn-secondary px-4 py-2 rounded-xl text-xs font-bold flex items-center gap-1.5 cursor-pointer">
+                            <i class="fa-solid fa-triangle-exclamation text-rose-600"></i>
+                            <span>Bộ bẫy đề thi 7 Parts</span>
+                        </button>
+                        <button onclick="openExamHistoryModal()" class="os-btn-secondary px-4 py-2 rounded-xl text-xs font-bold flex items-center gap-1.5 cursor-pointer">
+                            <i class="fa-regular fa-clock"></i>
+                            <span>Xem lịch sử làm bài</span>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Mock Test Cards Grid (10 Official ETS 2026 Tests — Unified TOEIC OS Cards) -->
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4" id="etsArenaCardsContainer">
+                    <!-- TEST 01 -->
+                    <div class="glass-panel rounded-[20px] p-5 flex flex-col justify-between space-y-4">
+                        <div class="space-y-3">
+                            <div class="flex items-start justify-between gap-3">
+                                <div class="flex items-center gap-3 min-w-0">
+                                    <div class="w-10 h-10 rounded-xl bg-slate-900 dark:bg-slate-800 text-white flex items-center justify-center shrink-0 font-black text-xs">T.01</div>
+                                    <div class="min-w-0">
+                                        <h3 class="text-[15px] font-extrabold text-slate-900 dark:text-white truncate">ETS 2026 · Test 01</h3>
+                                        <p class="text-xs text-slate-500 dark:text-slate-400">200 câu chuẩn audio &amp; ảnh gốc</p>
+                                    </div>
+                                </div>
+                                <span class="px-2 py-0.5 rounded-full bg-blue-50 dark:bg-blue-950/60 text-blue-700 dark:text-blue-300 border border-blue-200 dark:border-blue-800 text-[11px] font-bold shrink-0">ETS 2026</span>
+                            </div>
+                            <div class="flex items-center justify-between text-xs text-slate-600 dark:text-slate-300 pt-2 border-t border-slate-100 dark:border-slate-800">
+                                <span><i class="fa-regular fa-clock text-slate-400 mr-1"></i>120 phút</span>
+                                <span>100 LC + 100 RC</span>
+                            </div>
+                        </div>
+                        <div class="space-y-2">
+                            <div class="grid grid-cols-2 gap-2">
+                                <button type="button" onclick="if(window.Ets2026Database) window.Ets2026Database.startPractice('full_lc', 1);" class="os-btn-secondary py-2 rounded-xl text-xs font-bold flex items-center justify-center gap-1.5 cursor-pointer"><i class="fa-solid fa-headphones text-[11px] text-teal-600"></i> Luyện LC (100c)</button>
+                                <button type="button" onclick="if(window.Ets2026Database) window.Ets2026Database.startPractice('full_rc', 1);" class="os-btn-secondary py-2 rounded-xl text-xs font-bold flex items-center justify-center gap-1.5 cursor-pointer"><i class="fa-solid fa-book-open text-[11px] text-emerald-600"></i> Luyện RC (100c)</button>
+                            </div>
+                            <button type="button" onclick="if(window.Ets2026Database) window.Ets2026Database.startPractice('full_test', 1);" class="os-btn-primary w-full py-2.5 rounded-xl text-xs font-extrabold flex items-center justify-center gap-2 cursor-pointer"><i class="fa-solid fa-play text-[10px]"></i> Thi Full Test 200 Câu (120p)</button>
+                        </div>
+                    </div>
+
+                    <!-- TEST 02 -->
+                    <div class="glass-panel rounded-[20px] p-5 flex flex-col justify-between space-y-4">
+                        <div class="space-y-3">
+                            <div class="flex items-start justify-between gap-3">
+                                <div class="flex items-center gap-3 min-w-0">
+                                    <div class="w-10 h-10 rounded-xl bg-slate-900 dark:bg-slate-800 text-white flex items-center justify-center shrink-0 font-black text-xs">T.02</div>
+                                    <div class="min-w-0">
+                                        <h3 class="text-[15px] font-extrabold text-slate-900 dark:text-white truncate">ETS 2026 · Test 02</h3>
+                                        <p class="text-xs text-slate-500 dark:text-slate-400">200 câu chuẩn audio &amp; ảnh gốc</p>
+                                    </div>
+                                </div>
+                                <span class="px-2 py-0.5 rounded-full bg-blue-50 dark:bg-blue-950/60 text-blue-700 dark:text-blue-300 border border-blue-200 dark:border-blue-800 text-[11px] font-bold shrink-0">ETS 2026</span>
+                            </div>
+                            <div class="flex items-center justify-between text-xs text-slate-600 dark:text-slate-300 pt-2 border-t border-slate-100 dark:border-slate-800">
+                                <span><i class="fa-regular fa-clock text-slate-400 mr-1"></i>120 phút</span>
+                                <span>100 LC + 100 RC</span>
+                            </div>
+                        </div>
+                        <div class="space-y-2">
+                            <div class="grid grid-cols-2 gap-2">
+                                <button type="button" onclick="if(window.Ets2026Database) window.Ets2026Database.startPractice('full_lc', 2);" class="os-btn-secondary py-2 rounded-xl text-xs font-bold flex items-center justify-center gap-1.5 cursor-pointer"><i class="fa-solid fa-headphones text-[11px] text-teal-600"></i> Luyện LC (100c)</button>
+                                <button type="button" onclick="if(window.Ets2026Database) window.Ets2026Database.startPractice('full_rc', 2);" class="os-btn-secondary py-2 rounded-xl text-xs font-bold flex items-center justify-center gap-1.5 cursor-pointer"><i class="fa-solid fa-book-open text-[11px] text-emerald-600"></i> Luyện RC (100c)</button>
+                            </div>
+                            <button type="button" onclick="if(window.Ets2026Database) window.Ets2026Database.startPractice('full_test', 2);" class="os-btn-primary w-full py-2.5 rounded-xl text-xs font-extrabold flex items-center justify-center gap-2 cursor-pointer"><i class="fa-solid fa-play text-[10px]"></i> Thi Full Test 200 Câu (120p)</button>
+                        </div>
+                    </div>
+
+                    <!-- TEST 03 -->
+                    <div class="glass-panel rounded-[20px] p-5 flex flex-col justify-between space-y-4">
+                        <div class="space-y-3">
+                            <div class="flex items-start justify-between gap-3">
+                                <div class="flex items-center gap-3 min-w-0">
+                                    <div class="w-10 h-10 rounded-xl bg-slate-900 dark:bg-slate-800 text-white flex items-center justify-center shrink-0 font-black text-xs">T.03</div>
+                                    <div class="min-w-0">
+                                        <h3 class="text-[15px] font-extrabold text-slate-900 dark:text-white truncate">ETS 2026 · Test 03</h3>
+                                        <p class="text-xs text-slate-500 dark:text-slate-400">200 câu chuẩn audio &amp; ảnh gốc</p>
+                                    </div>
+                                </div>
+                                <span class="px-2 py-0.5 rounded-full bg-blue-50 dark:bg-blue-950/60 text-blue-700 dark:text-blue-300 border border-blue-200 dark:border-blue-800 text-[11px] font-bold shrink-0">ETS 2026</span>
+                            </div>
+                            <div class="flex items-center justify-between text-xs text-slate-600 dark:text-slate-300 pt-2 border-t border-slate-100 dark:border-slate-800">
+                                <span><i class="fa-regular fa-clock text-slate-400 mr-1"></i>120 phút</span>
+                                <span>100 LC + 100 RC</span>
+                            </div>
+                        </div>
+                        <div class="space-y-2">
+                            <div class="grid grid-cols-2 gap-2">
+                                <button type="button" onclick="if(window.Ets2026Database) window.Ets2026Database.startPractice('full_lc', 3);" class="os-btn-secondary py-2 rounded-xl text-xs font-bold flex items-center justify-center gap-1.5 cursor-pointer"><i class="fa-solid fa-headphones text-[11px] text-teal-600"></i> Luyện LC (100c)</button>
+                                <button type="button" onclick="if(window.Ets2026Database) window.Ets2026Database.startPractice('full_rc', 3);" class="os-btn-secondary py-2 rounded-xl text-xs font-bold flex items-center justify-center gap-1.5 cursor-pointer"><i class="fa-solid fa-book-open text-[11px] text-emerald-600"></i> Luyện RC (100c)</button>
+                            </div>
+                            <button type="button" onclick="if(window.Ets2026Database) window.Ets2026Database.startPractice('full_test', 3);" class="os-btn-primary w-full py-2.5 rounded-xl text-xs font-extrabold flex items-center justify-center gap-2 cursor-pointer"><i class="fa-solid fa-play text-[10px]"></i> Thi Full Test 200 Câu (120p)</button>
+                        </div>
+                    </div>
+
+                    <!-- TEST 04 -->
+                    <div class="glass-panel rounded-[20px] p-5 flex flex-col justify-between space-y-4">
+                        <div class="space-y-3">
+                            <div class="flex items-start justify-between gap-3">
+                                <div class="flex items-center gap-3 min-w-0">
+                                    <div class="w-10 h-10 rounded-xl bg-slate-900 dark:bg-slate-800 text-white flex items-center justify-center shrink-0 font-black text-xs">T.04</div>
+                                    <div class="min-w-0">
+                                        <h3 class="text-[15px] font-extrabold text-slate-900 dark:text-white truncate">ETS 2026 · Test 04</h3>
+                                        <p class="text-xs text-slate-500 dark:text-slate-400">200 câu chuẩn audio &amp; ảnh gốc</p>
+                                    </div>
+                                </div>
+                                <span class="px-2 py-0.5 rounded-full bg-blue-50 dark:bg-blue-950/60 text-blue-700 dark:text-blue-300 border border-blue-200 dark:border-blue-800 text-[11px] font-bold shrink-0">ETS 2026</span>
+                            </div>
+                            <div class="flex items-center justify-between text-xs text-slate-600 dark:text-slate-300 pt-2 border-t border-slate-100 dark:border-slate-800">
+                                <span><i class="fa-regular fa-clock text-slate-400 mr-1"></i>120 phút</span>
+                                <span>100 LC + 100 RC</span>
+                            </div>
+                        </div>
+                        <div class="space-y-2">
+                            <div class="grid grid-cols-2 gap-2">
+                                <button type="button" onclick="if(window.Ets2026Database) window.Ets2026Database.startPractice('full_lc', 4);" class="os-btn-secondary py-2 rounded-xl text-xs font-bold flex items-center justify-center gap-1.5 cursor-pointer"><i class="fa-solid fa-headphones text-[11px] text-teal-600"></i> Luyện LC (100c)</button>
+                                <button type="button" onclick="if(window.Ets2026Database) window.Ets2026Database.startPractice('full_rc', 4);" class="os-btn-secondary py-2 rounded-xl text-xs font-bold flex items-center justify-center gap-1.5 cursor-pointer"><i class="fa-solid fa-book-open text-[11px] text-emerald-600"></i> Luyện RC (100c)</button>
+                            </div>
+                            <button type="button" onclick="if(window.Ets2026Database) window.Ets2026Database.startPractice('full_test', 4);" class="os-btn-primary w-full py-2.5 rounded-xl text-xs font-extrabold flex items-center justify-center gap-2 cursor-pointer"><i class="fa-solid fa-play text-[10px]"></i> Thi Full Test 200 Câu (120p)</button>
+                        </div>
+                    </div>
+
+                    <!-- TEST 05 -->
+                    <div class="glass-panel rounded-[20px] p-5 flex flex-col justify-between space-y-4">
+                        <div class="space-y-3">
+                            <div class="flex items-start justify-between gap-3">
+                                <div class="flex items-center gap-3 min-w-0">
+                                    <div class="w-10 h-10 rounded-xl bg-slate-900 dark:bg-slate-800 text-white flex items-center justify-center shrink-0 font-black text-xs">T.05</div>
+                                    <div class="min-w-0">
+                                        <h3 class="text-[15px] font-extrabold text-slate-900 dark:text-white truncate">ETS 2026 · Test 05</h3>
+                                        <p class="text-xs text-slate-500 dark:text-slate-400">200 câu chuẩn audio &amp; ảnh gốc</p>
+                                    </div>
+                                </div>
+                                <span class="px-2 py-0.5 rounded-full bg-blue-50 dark:bg-blue-950/60 text-blue-700 dark:text-blue-300 border border-blue-200 dark:border-blue-800 text-[11px] font-bold shrink-0">ETS 2026</span>
+                            </div>
+                            <div class="flex items-center justify-between text-xs text-slate-600 dark:text-slate-300 pt-2 border-t border-slate-100 dark:border-slate-800">
+                                <span><i class="fa-regular fa-clock text-slate-400 mr-1"></i>120 phút</span>
+                                <span>100 LC + 100 RC</span>
+                            </div>
+                        </div>
+                        <div class="space-y-2">
+                            <div class="grid grid-cols-2 gap-2">
+                                <button type="button" onclick="if(window.Ets2026Database) window.Ets2026Database.startPractice('full_lc', 5);" class="os-btn-secondary py-2 rounded-xl text-xs font-bold flex items-center justify-center gap-1.5 cursor-pointer"><i class="fa-solid fa-headphones text-[11px] text-teal-600"></i> Luyện LC (100c)</button>
+                                <button type="button" onclick="if(window.Ets2026Database) window.Ets2026Database.startPractice('full_rc', 5);" class="os-btn-secondary py-2 rounded-xl text-xs font-bold flex items-center justify-center gap-1.5 cursor-pointer"><i class="fa-solid fa-book-open text-[11px] text-emerald-600"></i> Luyện RC (100c)</button>
+                            </div>
+                            <button type="button" onclick="if(window.Ets2026Database) window.Ets2026Database.startPractice('full_test', 5);" class="os-btn-primary w-full py-2.5 rounded-xl text-xs font-extrabold flex items-center justify-center gap-2 cursor-pointer"><i class="fa-solid fa-play text-[10px]"></i> Thi Full Test 200 Câu (120p)</button>
+                        </div>
+                    </div>
+
+                    <!-- TEST 06 -->
+                    <div class="glass-panel rounded-[20px] p-5 flex flex-col justify-between space-y-4">
+                        <div class="space-y-3">
+                            <div class="flex items-start justify-between gap-3">
+                                <div class="flex items-center gap-3 min-w-0">
+                                    <div class="w-10 h-10 rounded-xl bg-slate-900 dark:bg-slate-800 text-white flex items-center justify-center shrink-0 font-black text-xs">T.06</div>
+                                    <div class="min-w-0">
+                                        <h3 class="text-[15px] font-extrabold text-slate-900 dark:text-white truncate">ETS 2026 · Test 06</h3>
+                                        <p class="text-xs text-slate-500 dark:text-slate-400">200 câu chuẩn audio &amp; ảnh gốc</p>
+                                    </div>
+                                </div>
+                                <span class="px-2 py-0.5 rounded-full bg-blue-50 dark:bg-blue-950/60 text-blue-700 dark:text-blue-300 border border-blue-200 dark:border-blue-800 text-[11px] font-bold shrink-0">ETS 2026</span>
+                            </div>
+                            <div class="flex items-center justify-between text-xs text-slate-600 dark:text-slate-300 pt-2 border-t border-slate-100 dark:border-slate-800">
+                                <span><i class="fa-regular fa-clock text-slate-400 mr-1"></i>120 phút</span>
+                                <span>100 LC + 100 RC</span>
+                            </div>
+                        </div>
+                        <div class="space-y-2">
+                            <div class="grid grid-cols-2 gap-2">
+                                <button type="button" onclick="if(window.Ets2026Database) window.Ets2026Database.startPractice('full_lc', 6);" class="os-btn-secondary py-2 rounded-xl text-xs font-bold flex items-center justify-center gap-1.5 cursor-pointer"><i class="fa-solid fa-headphones text-[11px] text-teal-600"></i> Luyện LC (100c)</button>
+                                <button type="button" onclick="if(window.Ets2026Database) window.Ets2026Database.startPractice('full_rc', 6);" class="os-btn-secondary py-2 rounded-xl text-xs font-bold flex items-center justify-center gap-1.5 cursor-pointer"><i class="fa-solid fa-book-open text-[11px] text-emerald-600"></i> Luyện RC (100c)</button>
+                            </div>
+                            <button type="button" onclick="if(window.Ets2026Database) window.Ets2026Database.startPractice('full_test', 6);" class="os-btn-primary w-full py-2.5 rounded-xl text-xs font-extrabold flex items-center justify-center gap-2 cursor-pointer"><i class="fa-solid fa-play text-[10px]"></i> Thi Full Test 200 Câu (120p)</button>
+                        </div>
+                    </div>
+
+                    <!-- TEST 07 -->
+                    <div class="glass-panel rounded-[20px] p-5 flex flex-col justify-between space-y-4">
+                        <div class="space-y-3">
+                            <div class="flex items-start justify-between gap-3">
+                                <div class="flex items-center gap-3 min-w-0">
+                                    <div class="w-10 h-10 rounded-xl bg-slate-900 dark:bg-slate-800 text-white flex items-center justify-center shrink-0 font-black text-xs">T.07</div>
+                                    <div class="min-w-0">
+                                        <h3 class="text-[15px] font-extrabold text-slate-900 dark:text-white truncate">ETS 2026 · Test 07</h3>
+                                        <p class="text-xs text-slate-500 dark:text-slate-400">200 câu chuẩn audio &amp; ảnh gốc</p>
+                                    </div>
+                                </div>
+                                <span class="px-2 py-0.5 rounded-full bg-blue-50 dark:bg-blue-950/60 text-blue-700 dark:text-blue-300 border border-blue-200 dark:border-blue-800 text-[11px] font-bold shrink-0">ETS 2026</span>
+                            </div>
+                            <div class="flex items-center justify-between text-xs text-slate-600 dark:text-slate-300 pt-2 border-t border-slate-100 dark:border-slate-800">
+                                <span><i class="fa-regular fa-clock text-slate-400 mr-1"></i>120 phút</span>
+                                <span>100 LC + 100 RC</span>
+                            </div>
+                        </div>
+                        <div class="space-y-2">
+                            <div class="grid grid-cols-2 gap-2">
+                                <button type="button" onclick="if(window.Ets2026Database) window.Ets2026Database.startPractice('full_lc', 7);" class="os-btn-secondary py-2 rounded-xl text-xs font-bold flex items-center justify-center gap-1.5 cursor-pointer"><i class="fa-solid fa-headphones text-[11px] text-teal-600"></i> Luyện LC (100c)</button>
+                                <button type="button" onclick="if(window.Ets2026Database) window.Ets2026Database.startPractice('full_rc', 7);" class="os-btn-secondary py-2 rounded-xl text-xs font-bold flex items-center justify-center gap-1.5 cursor-pointer"><i class="fa-solid fa-book-open text-[11px] text-emerald-600"></i> Luyện RC (100c)</button>
+                            </div>
+                            <button type="button" onclick="if(window.Ets2026Database) window.Ets2026Database.startPractice('full_test', 7);" class="os-btn-primary w-full py-2.5 rounded-xl text-xs font-extrabold flex items-center justify-center gap-2 cursor-pointer"><i class="fa-solid fa-play text-[10px]"></i> Thi Full Test 200 Câu (120p)</button>
+                        </div>
+                    </div>
+
+                    <!-- TEST 08 -->
+                    <div class="glass-panel rounded-[20px] p-5 flex flex-col justify-between space-y-4">
+                        <div class="space-y-3">
+                            <div class="flex items-start justify-between gap-3">
+                                <div class="flex items-center gap-3 min-w-0">
+                                    <div class="w-10 h-10 rounded-xl bg-slate-900 dark:bg-slate-800 text-white flex items-center justify-center shrink-0 font-black text-xs">T.08</div>
+                                    <div class="min-w-0">
+                                        <h3 class="text-[15px] font-extrabold text-slate-900 dark:text-white truncate">ETS 2026 · Test 08</h3>
+                                        <p class="text-xs text-slate-500 dark:text-slate-400">200 câu chuẩn audio &amp; ảnh gốc</p>
+                                    </div>
+                                </div>
+                                <span class="px-2 py-0.5 rounded-full bg-blue-50 dark:bg-blue-950/60 text-blue-700 dark:text-blue-300 border border-blue-200 dark:border-blue-800 text-[11px] font-bold shrink-0">ETS 2026</span>
+                            </div>
+                            <div class="flex items-center justify-between text-xs text-slate-600 dark:text-slate-300 pt-2 border-t border-slate-100 dark:border-slate-800">
+                                <span><i class="fa-regular fa-clock text-slate-400 mr-1"></i>120 phút</span>
+                                <span>100 LC + 100 RC</span>
+                            </div>
+                        </div>
+                        <div class="space-y-2">
+                            <div class="grid grid-cols-2 gap-2">
+                                <button type="button" onclick="if(window.Ets2026Database) window.Ets2026Database.startPractice('full_lc', 8);" class="os-btn-secondary py-2 rounded-xl text-xs font-bold flex items-center justify-center gap-1.5 cursor-pointer"><i class="fa-solid fa-headphones text-[11px] text-teal-600"></i> Luyện LC (100c)</button>
+                                <button type="button" onclick="if(window.Ets2026Database) window.Ets2026Database.startPractice('full_rc', 8);" class="os-btn-secondary py-2 rounded-xl text-xs font-bold flex items-center justify-center gap-1.5 cursor-pointer"><i class="fa-solid fa-book-open text-[11px] text-emerald-600"></i> Luyện RC (100c)</button>
+                            </div>
+                            <button type="button" onclick="if(window.Ets2026Database) window.Ets2026Database.startPractice('full_test', 8);" class="os-btn-primary w-full py-2.5 rounded-xl text-xs font-extrabold flex items-center justify-center gap-2 cursor-pointer"><i class="fa-solid fa-play text-[10px]"></i> Thi Full Test 200 Câu (120p)</button>
+                        </div>
+                    </div>
+
+                    <!-- TEST 09 -->
+                    <div class="glass-panel rounded-[20px] p-5 flex flex-col justify-between space-y-4">
+                        <div class="space-y-3">
+                            <div class="flex items-start justify-between gap-3">
+                                <div class="flex items-center gap-3 min-w-0">
+                                    <div class="w-10 h-10 rounded-xl bg-slate-900 dark:bg-slate-800 text-white flex items-center justify-center shrink-0 font-black text-xs">T.09</div>
+                                    <div class="min-w-0">
+                                        <h3 class="text-[15px] font-extrabold text-slate-900 dark:text-white truncate">ETS 2026 · Test 09</h3>
+                                        <p class="text-xs text-slate-500 dark:text-slate-400">200 câu chuẩn audio &amp; ảnh gốc</p>
+                                    </div>
+                                </div>
+                                <span class="px-2 py-0.5 rounded-full bg-blue-50 dark:bg-blue-950/60 text-blue-700 dark:text-blue-300 border border-blue-200 dark:border-blue-800 text-[11px] font-bold shrink-0">ETS 2026</span>
+                            </div>
+                            <div class="flex items-center justify-between text-xs text-slate-600 dark:text-slate-300 pt-2 border-t border-slate-100 dark:border-slate-800">
+                                <span><i class="fa-regular fa-clock text-slate-400 mr-1"></i>120 phút</span>
+                                <span>100 LC + 100 RC</span>
+                            </div>
+                        </div>
+                        <div class="space-y-2">
+                            <div class="grid grid-cols-2 gap-2">
+                                <button type="button" onclick="if(window.Ets2026Database) window.Ets2026Database.startPractice('full_lc', 9);" class="os-btn-secondary py-2 rounded-xl text-xs font-bold flex items-center justify-center gap-1.5 cursor-pointer"><i class="fa-solid fa-headphones text-[11px] text-teal-600"></i> Luyện LC (100c)</button>
+                                <button type="button" onclick="if(window.Ets2026Database) window.Ets2026Database.startPractice('full_rc', 9);" class="os-btn-secondary py-2 rounded-xl text-xs font-bold flex items-center justify-center gap-1.5 cursor-pointer"><i class="fa-solid fa-book-open text-[11px] text-emerald-600"></i> Luyện RC (100c)</button>
+                            </div>
+                            <button type="button" onclick="if(window.Ets2026Database) window.Ets2026Database.startPractice('full_test', 9);" class="os-btn-primary w-full py-2.5 rounded-xl text-xs font-extrabold flex items-center justify-center gap-2 cursor-pointer"><i class="fa-solid fa-play text-[10px]"></i> Thi Full Test 200 Câu (120p)</button>
+                        </div>
+                    </div>
+
+                    <!-- TEST 10 -->
+                    <div class="glass-panel rounded-[20px] p-5 flex flex-col justify-between space-y-4">
+                        <div class="space-y-3">
+                            <div class="flex items-start justify-between gap-3">
+                                <div class="flex items-center gap-3 min-w-0">
+                                    <div class="w-10 h-10 rounded-xl bg-slate-900 dark:bg-slate-800 text-white flex items-center justify-center shrink-0 font-black text-xs">T.10</div>
+                                    <div class="min-w-0">
+                                        <h3 class="text-[15px] font-extrabold text-slate-900 dark:text-white truncate">ETS 2026 · Test 10</h3>
+                                        <p class="text-xs text-slate-500 dark:text-slate-400">200 câu chuẩn audio &amp; ảnh gốc</p>
+                                    </div>
+                                </div>
+                                <span class="px-2 py-0.5 rounded-full bg-blue-50 dark:bg-blue-950/60 text-blue-700 dark:text-blue-300 border border-blue-200 dark:border-blue-800 text-[11px] font-bold shrink-0">ETS 2026</span>
+                            </div>
+                            <div class="flex items-center justify-between text-xs text-slate-600 dark:text-slate-300 pt-2 border-t border-slate-100 dark:border-slate-800">
+                                <span><i class="fa-regular fa-clock text-slate-400 mr-1"></i>120 phút</span>
+                                <span>100 LC + 100 RC</span>
+                            </div>
+                        </div>
+                        <div class="space-y-2">
+                            <div class="grid grid-cols-2 gap-2">
+                                <button type="button" onclick="if(window.Ets2026Database) window.Ets2026Database.startPractice('full_lc', 10);" class="os-btn-secondary py-2 rounded-xl text-xs font-bold flex items-center justify-center gap-1.5 cursor-pointer"><i class="fa-solid fa-headphones text-[11px] text-teal-600"></i> Luyện LC (100c)</button>
+                                <button type="button" onclick="if(window.Ets2026Database) window.Ets2026Database.startPractice('full_rc', 10);" class="os-btn-secondary py-2 rounded-xl text-xs font-bold flex items-center justify-center gap-1.5 cursor-pointer"><i class="fa-solid fa-book-open text-[11px] text-emerald-600"></i> Luyện RC (100c)</button>
+                            </div>
+                            <button type="button" onclick="if(window.Ets2026Database) window.Ets2026Database.startPractice('full_test', 10);" class="os-btn-primary w-full py-2.5 rounded-xl text-xs font-extrabold flex items-center justify-center gap-2 cursor-pointer"><i class="fa-solid fa-play text-[10px]"></i> Thi Full Test 200 Câu (120p)</button>
+                        </div>
+                    </div>
+                </div>

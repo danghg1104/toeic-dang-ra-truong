@@ -1,0 +1,443 @@
+                <!-- Stage 4: Tập Bút Ký Tổng Hợp 1 chỗ -->
+                <div id="vietUnifiedNotebookSlot"></div>
+                <!-- Hidden Universal File Input -->
+                <input id="takeNoteUniversalFileInput" type="file" multiple onchange="handleNoteFileSelect(event)" class="hidden" accept=".docx,.doc,.pdf,.xlsx,.xls,.csv,.txt,.md,.json,.html,.srt,.png,.jpg,.jpeg,.webp,.gif,.svg,.mp3,.wav,.mp4">
+
+                <!-- Modern 48px Compact Topbar -->
+                <div class="tn-topbar">
+                    <!-- Left: Sidebar Toggle & Breadcrumbs -->
+                    <div class="flex items-center gap-2.5 min-w-0">
+                        <button id="tnSidebarToggleBtn" onclick="TakeNoteHybridEditor.toggleSidebar()" class="tn-btn" title="Đóng / Mở Sidebar danh sách trang">
+                            <i class="fa-solid fa-bars-staggered"></i>
+                        </button>
+                        <div class="tn-breadcrumb truncate">
+                            <span class="cursor-pointer hover:text-amber-600" onclick="TakeNoteHybridEditor.updateBreadcrumbs()">📒 Sổ Take Note</span>
+                            <span class="tn-breadcrumb-separator"><i class="fa-solid fa-chevron-right text-xs"></i></span>
+                            <span id="tnBreadcrumbCat" class="text-amber-700 dark:text-amber-400">📁 Ngữ pháp</span>
+                            <span class="tn-breadcrumb-separator"><i class="fa-solid fa-chevron-right text-xs"></i></span>
+                            <span id="tnBreadcrumbTitle" class="truncate font-extrabold text-slate-800 dark:text-slate-100">📄 Trang ghi chú</span>
+                        </div>
+                    </div>
+
+                    <!-- Right: Save status, Actions, Export, Toggle Toolbar -->
+                    <div class="flex items-center gap-2 shrink-0">
+                        <!-- Auto-save Pill -->
+                        <div class="hidden sm:flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-emerald-50 dark:bg-emerald-950/50 border border-emerald-200 dark:border-emerald-800 text-xs font-bold text-emerald-700 dark:text-emerald-300">
+                            <i class="fa-solid fa-cloud-check text-xs"></i>
+                            <span id="noteAutoSaveStatus">Đã tự động lưu</span>
+                        </div>
+
+                        <!-- Processing File Badge -->
+                        <span id="noteFileProcessingBadge" class="hidden px-2.5 py-1 rounded-full bg-indigo-600 text-white text-xs font-bold animate-pulse">
+                            <i class="fa-solid fa-spinner fa-spin mr-1"></i> Đang đọc file...
+                        </span>
+
+                        <!-- New Page Button -->
+                        <button onclick="createNewTakeNotePage()" class="os-btn-primary h-8 px-3 rounded-xl text-xs font-bold flex items-center gap-1.5 cursor-pointer" title="Tạo trang ghi chú mới">
+                            <i class="fa-solid fa-plus"></i>
+                            <span class="hidden md:inline">Trang mới</span>
+                        </button>
+
+                        <!-- Attach File Button -->
+                        <button onclick="document.getElementById('takeNoteUniversalFileInput').click()" class="os-btn-secondary h-8 px-3 rounded-xl text-xs font-bold flex items-center gap-1.5 cursor-pointer" title="Tải bất kỳ file Word, PDF, Excel, Ảnh, TXT vào Sổ">
+                            <i class="fa-solid fa-file-arrow-up text-blue-700 dark:text-blue-400"></i>
+                            <span class="hidden md:inline">Tải File</span>
+                        </button>
+
+                        <!-- Export Dropdown -->
+                        <div class="relative">
+                            <button id="tnExportDropdownBtn" onclick="TakeNoteHybridEditor.toggleExportDropdown()" class="os-btn-secondary h-8 px-3 rounded-xl text-xs font-bold flex items-center gap-1.5 cursor-pointer">
+                                <i class="fa-solid fa-file-export text-slate-500"></i>
+                                <span>Xuất file</span>
+                                <i class="fa-solid fa-chevron-down text-xs text-slate-400"></i>
+                            </button>
+                            <div id="tnExportDropdown" class="hidden absolute right-0 mt-2 w-48 bg-white dark:bg-slate-800 rounded-2xl shadow-xl border border-slate-200 dark:border-slate-700 p-1.5 z-50 text-xs font-bold space-y-1">
+                                <button onclick="TakeNoteHybridEditor.exportNote('docx')" class="w-full text-left px-3 py-2 rounded-xl hover:bg-blue-50 text-slate-700 dark:text-slate-200 hover:text-blue-700 flex items-center gap-2.5 transition">
+                                    <i class="fa-solid fa-file-word text-blue-600 w-4 text-center"></i>
+                                    <span>Microsoft Word (.doc)</span>
+                                </button>
+                                <button onclick="TakeNoteHybridEditor.exportNote('pdf')" class="w-full text-left px-3 py-2 rounded-xl hover:bg-rose-50 text-slate-700 dark:text-slate-200 hover:text-rose-700 flex items-center gap-2.5 transition">
+                                    <i class="fa-solid fa-file-pdf text-rose-600 w-4 text-center"></i>
+                                    <span>Tài liệu PDF (.pdf)</span>
+                                </button>
+                                <button onclick="TakeNoteHybridEditor.exportNote('txt')" class="w-full text-left px-3 py-2 rounded-xl hover:bg-amber-50 text-slate-700 dark:text-slate-200 hover:text-amber-700 flex items-center gap-2.5 transition">
+                                    <i class="fa-solid fa-file-lines text-amber-600 w-4 text-center"></i>
+                                    <span>Văn bản thô (.txt)</span>
+                                </button>
+                                <button onclick="TakeNoteHybridEditor.exportNote('md')" class="w-full text-left px-3 py-2 rounded-xl hover:bg-purple-50 text-slate-700 dark:text-slate-200 hover:text-purple-700 flex items-center gap-2.5 transition">
+                                    <i class="fa-solid fa-markdown text-purple-600 w-4 text-center"></i>
+                                    <span>Notion Markdown (.md)</span>
+                                </button>
+                            </div>
+                        </div>
+
+                        <!-- Toggle Ribbon Toolbar Button -->
+                        <button id="tnToggleRibbonBtn" onclick="TakeNoteHybridEditor.toggleRibbon()" class="tn-btn" title="Thu gọn / Mở rộng thanh công cụ soạn thảo">
+                            <i id="toggleRibbonIcon" class="fa-solid fa-chevron-up"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Take Note Sub-Mode Switcher (macOS Segmented Control) -->
+                <div class="flex flex-wrap items-center justify-between gap-3">
+                    <div class="os-segmented-bar">
+                        <button id="tnSubModeEditorBtn" onclick="switchTakeNoteSubMode('editor')" class="os-seg-btn is-active px-4 py-2 rounded-xl font-extrabold text-xs flex items-center gap-2 cursor-pointer">
+                            <i class="fa-solid fa-book-open"></i>
+                            <span>Sổ ghi chép &amp; File Studio</span>
+                        </button>
+                        <button id="tnSubModeCopyBtn" onclick="switchTakeNoteSubMode('copying')" class="os-seg-btn px-4 py-2 rounded-xl font-bold text-xs flex items-center gap-2 cursor-pointer">
+                            <i class="fa-solid fa-keyboard"></i>
+                            <span>Luyện chép từ theo ngữ cảnh (10–30 lần)</span>
+                        </button>
+                    </div>
+                    <span class="text-xs font-medium text-slate-500 dark:text-slate-400 px-1 hidden sm:inline">
+                        Mỗi lượt gõ tự động đổi ngữ cảnh câu TOEIC mới
+                    </span>
+                </div>
+
+                <!-- SUB-MODE 1: File Studio & Rich Document Notebook -->
+                <div id="tnEditorWorkspace" class="space-y-4">
+                    <!-- Notebook Main Layout: Left Sidebar Pages (4 cols) + Right Paper Editor (8 cols) -->
+                    <div class="grid grid-cols-1 lg:grid-cols-12 gap-4 items-start">
+                        
+                        <!-- Left Column: Pages List & Category Filter -->
+                        <div id="takeNoteSidebarCol" class="lg:col-span-4 glass-panel rounded-[26px] p-4 space-y-3">
+                            <div class="relative">
+                                <i class="fa-solid fa-magnifying-glass absolute left-3.5 top-1/2 -translate-y-1/2 text-slate-400 text-xs"></i>
+                                <input id="takeNoteSearchInput" name="takenote-filter" oninput="renderTakeNoteSidebarList()" type="search" autocomplete="off" data-lpignore="true" data-1p-ignore="true" readonly onfocus="this.removeAttribute('readonly')" placeholder="Tìm kiếm trang hoặc nội dung file..." class="w-full pl-9 pr-3 py-2 rounded-xl bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-xs font-semibold focus:outline-none focus:border-amber-500">
+                            </div>
+
+                            <div class="flex flex-wrap gap-1.5">
+                                <button onclick="filterTakeNoteTag('ALL', this)" class="tn-tag-btn px-2.5 py-1 rounded-lg bg-amber-600 text-white text-xs font-bold">Tất cả</button>
+                                <button onclick="filterTakeNoteTag('Ngữ pháp', this)" class="tn-tag-btn px-2.5 py-1 rounded-lg bg-slate-100 text-slate-600 text-xs font-bold">Ngữ pháp</button>
+                                <button onclick="filterTakeNoteTag('Từ vựng', this)" class="tn-tag-btn px-2.5 py-1 rounded-lg bg-slate-100 text-slate-600 text-xs font-bold">Từ vựng</button>
+                                <button onclick="filterTakeNoteTag('Mẹo TOEIC', this)" class="tn-tag-btn px-2.5 py-1 rounded-lg bg-slate-100 text-slate-600 text-xs font-bold">Mẹo TOEIC</button>
+                                <button onclick="filterTakeNoteTag('Tài liệu File', this)" class="tn-tag-btn px-2.5 py-1 rounded-lg bg-slate-100 text-slate-600 text-xs font-bold">📂 Tài liệu File</button>
+                            </div>
+
+                            <div id="takeNotePagesList" class="space-y-2 max-h-[460px] overflow-y-auto pr-1">
+                                <!-- Populated via JS -->
+                            </div>
+                        </div>
+
+                        <!-- Right Column: Physical Notebook Paper & Hybrid Ribbon Toolbar -->
+                        <div id="takeNoteEditorCol" class="lg:col-span-8 glass-panel rounded-[26px] p-3.5 sm:p-5 space-y-3 border-2 border-amber-200/80 dark:border-slate-700 max-w-full overflow-hidden">
+                            <!-- Top Page Metadata: Title on its own row, Category & Paper Switcher & Trash on responsive row -->
+                            <div class="space-y-2 pb-2.5 border-b border-slate-200/80 dark:border-slate-700">
+                                <input id="takeNoteTitleInput" oninput="saveCurrentTakeNote()" type="text" placeholder="Tiêu đề trang ghi chú hoặc tên tài liệu..." class="w-full text-base sm:text-[18px] font-extrabold bg-transparent text-slate-900 dark:text-white focus:outline-none placeholder:text-slate-400">
+                                
+                                <div class="flex items-center justify-between gap-1.5 sm:gap-2">
+                                    <div class="flex items-center gap-1.5 sm:gap-2 flex-1 min-w-0">
+                                        <select id="takeNoteCategorySelect" onchange="saveCurrentTakeNote()" class="px-2 py-1 rounded-xl bg-amber-50 dark:bg-slate-800 border border-amber-200 text-amber-900 dark:text-amber-300 text-xs sm:text-xs font-bold max-w-[105px] sm:max-w-none truncate shrink-0">
+                                            <option value="Ngữ pháp">📚 Ngữ pháp</option>
+                                            <option value="Từ vựng">🔤 Từ vựng</option>
+                                            <option value="Mẹo TOEIC">⚡ Mẹo TOEIC</option>
+                                            <option value="Tài liệu File">📂 Tài liệu</option>
+                                            <option value="Nhật ký học">📅 Nhật ký</option>
+                                        </select>
+
+                                        <!-- Paper Texture Switcher -->
+                                        <select id="takeNotePaperStyle" onchange="changeTakeNotePaperStyle(this.value)" class="px-2 py-1 rounded-xl bg-white dark:bg-slate-800 border border-slate-200 text-slate-700 dark:text-slate-200 text-xs sm:text-xs font-bold max-w-[115px] sm:max-w-none truncate shrink-0">
+                                            <option value="paper-lined">📄 Kẻ ngang</option>
+                                            <option value="paper-grid">🔢 Ô vuông</option>
+                                            <option value="paper-dotted">⠿ Dotted</option>
+                                            <option value="paper-vintage">📜 Cổ điển</option>
+                                        </select>
+                                    </div>
+
+                                    <button onclick="deleteCurrentTakeNote()" class="w-8 h-8 rounded-xl bg-rose-50 hover:bg-rose-100 text-rose-600 flex items-center justify-center text-xs shrink-0 transition shadow-sm ml-auto" title="Xóa trang ghi chú này">
+                                        <i class="fa-regular fa-trash-can"></i>
+                                    </button>
+                                </div>
+                            </div>
+
+                            <!-- Attached Files Bar in Current Note -->
+                            <div id="takeNoteAttachedFilesBar" class="hidden p-2.5 sm:p-3 rounded-2xl bg-indigo-50/70 dark:bg-slate-800/80 border border-indigo-200/80 dark:border-slate-700 space-y-2">
+                                <div class="flex items-center justify-between text-xs sm:text-xs font-extrabold text-indigo-900 dark:text-indigo-300">
+                                    <span><i class="fa-solid fa-paperclip mr-1"></i> File đính kèm:</span>
+                                    <button onclick="document.getElementById('takeNoteUniversalFileInput').click()" class="text-indigo-600 hover:underline text-xs">+ Thêm file</button>
+                                </div>
+                                <div id="takeNoteAttachedFilesList" class="flex flex-wrap gap-2"></div>
+                            </div>
+
+                            <!-- Modern Sticky Ribbon Toolbar (Word / Docs Style) -->
+                            <div id="tnRibbonToolbar" class="tn-ribbon-toolbar">
+                                <div class="flex items-center gap-1.5 overflow-x-auto no-scrollbar py-0.5 flex-nowrap">
+                                    <!-- Nhóm 1: Lịch sử & Kiểu chữ (History & Typography) -->
+                                    <div class="tn-toolbar-group">
+                                        <button type="button" onclick="TakeNoteHybridEditor.execCmd('undo')" class="tn-btn" title="Hoàn tác (Ctrl+Z)"><i class="fa-solid fa-rotate-left"></i></button>
+                                        <button type="button" onclick="TakeNoteHybridEditor.execCmd('redo')" class="tn-btn" title="Làm lại (Ctrl+Y)"><i class="fa-solid fa-rotate-right"></i></button>
+                                        <select onchange="TakeNoteHybridEditor.formatBlock(this.value); this.selectedIndex=0;" class="tn-select" title="Định dạng khối văn bản">
+                                            <option value="">Văn bản</option>
+                                            <option value="P">¶ Thường</option>
+                                            <option value="H1">H1 Tiêu đề lớn</option>
+                                            <option value="H2">H2 Tiêu đề vừa</option>
+                                            <option value="H3">H3 Tiêu đề nhỏ</option>
+                                        </select>
+                                        <select onchange="TakeNoteHybridEditor.setFontSize(this.value); this.selectedIndex=0;" class="tn-select" title="Cỡ chữ">
+                                            <option value="">Cỡ chữ</option>
+                                            <option value="13px">13px</option>
+                                            <option value="14px">14px</option>
+                                            <option value="15px">15px</option>
+                                            <option value="16px">16px</option>
+                                            <option value="18px">18px</option>
+                                            <option value="20px">20px</option>
+                                            <option value="24px">24px</option>
+                                        </select>
+                                    </div>
+
+                                    <div class="tn-toolbar-divider"></div>
+
+                                    <!-- Nhóm 2: Định dạng Văn bản & Highlight Pastel (Rich Text Formatting) -->
+                                    <div class="tn-toolbar-group">
+                                        <button type="button" onclick="TakeNoteHybridEditor.execCmd('bold')" class="tn-btn font-extrabold" title="In đậm (Ctrl+B)">B</button>
+                                        <button type="button" onclick="TakeNoteHybridEditor.execCmd('italic')" class="tn-btn italic font-serif" title="In nghiêng (Ctrl+I)">I</button>
+                                        <button type="button" onclick="TakeNoteHybridEditor.execCmd('underline')" class="tn-btn underline" title="Gạch chân (Ctrl+U)">U</button>
+                                        <button type="button" onclick="TakeNoteHybridEditor.execCmd('strikeThrough')" class="tn-btn line-through" title="Gạch ngang chữ">S</button>
+                                        
+                                        <!-- Màu chữ -->
+                                        <div class="relative group">
+                                            <button type="button" class="tn-btn" title="Màu chữ">
+                                                <i class="fa-solid fa-font text-slate-700 dark:text-white"></i>
+                                            </button>
+                                            <div class="hidden group-hover:flex absolute left-0 top-full pt-1 z-40">
+                                                <div class="p-1.5 bg-white dark:bg-slate-800 rounded-xl shadow-lg border border-slate-200 dark:border-slate-700 flex gap-1">
+                                                    <button type="button" onclick="TakeNoteHybridEditor.setTextColor('#0f172a')" class="w-5 h-5 rounded-md bg-slate-900 border" title="Đen"></button>
+                                                    <button type="button" onclick="TakeNoteHybridEditor.setTextColor('#2563eb')" class="w-5 h-5 rounded-md bg-blue-600" title="Xanh dương"></button>
+                                                    <button type="button" onclick="TakeNoteHybridEditor.setTextColor('#dc2626')" class="w-5 h-5 rounded-md bg-red-600" title="Đỏ"></button>
+                                                    <button type="button" onclick="TakeNoteHybridEditor.setTextColor('#059669')" class="w-5 h-5 rounded-md bg-emerald-600" title="Xanh lá"></button>
+                                                    <button type="button" onclick="TakeNoteHybridEditor.setTextColor('#d97706')" class="w-5 h-5 rounded-md bg-amber-600" title="Cam"></button>
+                                                    <button type="button" onclick="TakeNoteHybridEditor.setTextColor('#7c3aed')" class="w-5 h-5 rounded-md bg-purple-600" title="Tím"></button>
+                                                </div>
+                                            </div>
+                                        </div>
+
+                                        <!-- Bút dạ quang pastel -->
+                                        <div class="flex items-center gap-1 pl-1">
+                                            <button type="button" onclick="TakeNoteHybridEditor.highlightSelection('#fef08a')" class="w-6 h-6 rounded-lg bg-[#fef08a] hover:ring-2 hover:ring-amber-400 border border-amber-300 flex items-center justify-center text-xs" title="Dạ quang Vàng chanh">💛</button>
+                                            <button type="button" onclick="TakeNoteHybridEditor.highlightSelection('#fbcfe8')" class="w-6 h-6 rounded-lg bg-[#fbcfe8] hover:ring-2 hover:ring-pink-400 border border-pink-300 flex items-center justify-center text-xs" title="Dạ quang Hồng đào">🌸</button>
+                                            <button type="button" onclick="TakeNoteHybridEditor.highlightSelection('#bbf7d0')" class="w-6 h-6 rounded-lg bg-[#bbf7d0] hover:ring-2 hover:ring-green-400 border border-green-300 flex items-center justify-center text-xs" title="Dạ quang Xanh mint">🍃</button>
+                                            <button type="button" onclick="TakeNoteHybridEditor.highlightSelection('#e9d5ff')" class="w-6 h-6 rounded-lg bg-[#e9d5ff] hover:ring-2 hover:ring-purple-400 border border-purple-300 flex items-center justify-center text-xs" title="Dạ quang Tím nhạt">💜</button>
+                                            <button type="button" onclick="TakeNoteHybridEditor.highlightSelection('#fed7aa')" class="w-6 h-6 rounded-lg bg-[#fed7aa] hover:ring-2 hover:ring-orange-400 border border-orange-300 flex items-center justify-center text-xs" title="Dạ quang Cam đào">🍑</button>
+                                            <button type="button" onclick="TakeNoteHybridEditor.highlightSelection('transparent')" class="w-6 h-6 rounded-lg bg-white dark:bg-slate-700 hover:bg-slate-100 border border-slate-300 text-slate-500 flex items-center justify-center text-xs" title="Tẩy dạ quang (Xóa highlight)">🧹</button>
+                                        </div>
+                                    </div>
+
+                                    <div class="tn-toolbar-divider"></div>
+
+                                    <!-- Nhóm 3: Căn lề & Danh sách (Alignment & Lists) -->
+                                    <div class="tn-toolbar-group">
+                                        <button type="button" onclick="TakeNoteHybridEditor.execCmd('justifyLeft')" class="tn-btn" title="Căn trái"><i class="fa-solid fa-align-left"></i></button>
+                                        <button type="button" onclick="TakeNoteHybridEditor.execCmd('justifyCenter')" class="tn-btn" title="Căn giữa"><i class="fa-solid fa-align-center"></i></button>
+                                        <button type="button" onclick="TakeNoteHybridEditor.execCmd('justifyFull')" class="tn-btn" title="Căn đều 2 bên"><i class="fa-solid fa-align-justify"></i></button>
+                                        <button type="button" onclick="TakeNoteHybridEditor.execCmd('insertUnorderedList')" class="tn-btn" title="Danh sách chấm (Bullet)"><i class="fa-solid fa-list-ul"></i></button>
+                                        <button type="button" onclick="TakeNoteHybridEditor.execCmd('insertOrderedList')" class="tn-btn" title="Danh sách số (Numbered)"><i class="fa-solid fa-list-ol"></i></button>
+                                        <button type="button" onclick="TakeNoteHybridEditor.insertTodoItem()" class="tn-btn" title="Danh sách công việc (To-do Checklist)"><i class="fa-regular fa-square-check text-emerald-600"></i></button>
+                                        <button type="button" onclick="TakeNoteHybridEditor.insertToggleBlock()" class="tn-btn" title="Danh sách thu gọn (Toggle List)"><i class="fa-solid fa-caret-right text-indigo-600"></i></button>
+                                    </div>
+
+                                    <div class="tn-toolbar-divider"></div>
+
+                                    <!-- Nhóm 4: Công cụ Học tiếng Anh & Chèn nhanh (Language Tools & Insert) -->
+                                    <div class="tn-toolbar-group">
+                                        <!-- Bảng Từ Vựng TOEIC -->
+                                        <button type="button" onclick="TakeNoteHybridEditor.insertVocabTable()" class="tn-btn text-amber-700 dark:text-amber-300 font-extrabold flex items-center gap-1 bg-amber-50 dark:bg-amber-950/40 border border-amber-200 dark:border-amber-800" title="Chèn Bảng từ vựng TOEIC 4 cột có loa phát âm">
+                                            <i class="fa-solid fa-table"></i>
+                                            <span>+ Bảng từ</span>
+                                        </button>
+
+                                        <!-- Dropdown Callout Box -->
+                                        <select onchange="if(this.value){ TakeNoteHybridEditor.insertCallout(this.value); this.selectedIndex=0; }" class="tn-select" title="Chèn hộp ghi chú bẫy đề, mẹo học hoặc công thức">
+                                            <option value="">📌 Hộp ghi chú</option>
+                                            <option value="tip">💡 Mẹo làm bài</option>
+                                            <option value="trap">⚠️ Bẫy đề kinh điển</option>
+                                            <option value="formula">📌 Công thức quan trọng</option>
+                                            <option value="target">🎯 Mục tiêu ghi nhớ</option>
+                                        </select>
+
+                                        <!-- Loa đọc đoạn bôi đen -->
+                                        <button type="button" onclick="TakeNoteHybridEditor.speakSelected()" class="tn-btn text-indigo-600 dark:text-indigo-400" title="Nghe phát âm chuẩn đoạn bôi đen">
+                                            <i class="fa-solid fa-volume-high"></i>
+                                        </button>
+
+                                        <!-- Chèn File -->
+                                        <button type="button" onclick="document.getElementById('takeNoteUniversalFileInput').click()" class="tn-btn" title="Chèn / Đính kèm tài liệu vào sổ">
+                                            <i class="fa-solid fa-paperclip text-slate-600 dark:text-slate-300"></i>
+                                        </button>
+
+                                        <!-- Toggle Chuẩn (850px) / Toàn màn hình -->
+                                        <button type="button" onclick="TakeNoteHybridEditor.toggleCanvasWidth()" class="tn-btn" title="Chuyển đổi Khổ giấy Chuẩn (850px) / Toàn màn hình (Full-width)">
+                                            <i id="tnWidthToggleIcon" class="fa-solid fa-expand text-slate-600 dark:text-slate-300"></i>
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Search inside Document Bar -->
+                            <div class="flex flex-wrap items-center justify-between gap-1.5 sm:gap-2 bg-amber-50/60 dark:bg-slate-800/50 p-2 sm:px-3 sm:py-2 rounded-xl border border-amber-200/70 dark:border-slate-700 text-xs">
+                                <div class="flex items-center gap-2 flex-1 min-w-[140px]">
+                                    <i class="fa-solid fa-magnifying-glass text-amber-700 shrink-0 text-xs"></i>
+                                    <input id="docFindInput" type="text" placeholder="Tìm từ khóa trong trang..." class="bg-transparent focus:outline-none font-semibold text-slate-800 dark:text-white w-full text-xs">
+                                </div>
+                                <div class="flex items-center gap-1.5 shrink-0">
+                                    <button onclick="highlightSearchTermInDoc()" class="px-2.5 py-1 rounded-lg bg-amber-600 hover:bg-amber-700 text-white font-bold text-xs sm:text-xs">Tìm & Tô</button>
+                                    <button onclick="document.getElementById('takeNoteUniversalFileInput').click()" class="px-2.5 py-1 rounded-lg bg-white dark:bg-slate-700 text-indigo-700 dark:text-indigo-300 border border-indigo-200 font-bold text-xs sm:text-xs">+ Chèn File</button>
+                                </div>
+                            </div>
+
+                            <!-- Editable Notebook Paper Sheet (Wrapped in tnCanvasWrapper) -->
+                            <div id="tnCanvasWrapper" class="tn-canvas-wrapper tn-canvas-standard">
+                                <div id="takeNoteEditorPaper" contenteditable="true" oninput="saveCurrentTakeNote()" class="paper-lined w-full max-w-full break-words min-h-[480px] lg:min-h-[calc(100vh-270px)] pt-5 px-3.5 sm:px-6 pb-6 rounded-2xl border border-amber-200/90 dark:border-slate-700 focus:outline-none text-[15px] text-slate-800 dark:text-slate-100 shadow-inner overflow-y-auto overflow-x-hidden">
+                                </div>
+                            </div>
+
+                        <div class="flex items-center justify-between text-xs text-slate-400 px-1">
+                            <span id="takeNoteTimestamp">Cập nhật vừa xong</span>
+                            <span id="takeNoteWordCount">0 từ</span>
+                        </div>
+                    </div>
+                </div>
+                </div>
+                <!-- END SUB-MODE 1 -->
+
+                <!-- SUB-MODE 2: Luyện chép từ vựng theo ngữ cảnh (10 - 20 - 30 lần max) -->
+                <div id="tnCopyingWorkspace" class="hidden space-y-4">
+                    <!-- Setup Card -->
+                    <div class="glass-panel rounded-[26px] p-5 space-y-3.5 border-2 border-amber-300/80">
+                        <div class="flex flex-wrap items-center justify-between gap-3">
+                            <div>
+                                <span class="px-2.5 py-0.5 rounded-full bg-amber-100 text-amber-800 text-xs font-bold">Phương pháp Contextual Spaced Copying</span>
+                                <h2 class="text-[18px] font-extrabold text-slate-900 dark:text-white mt-1">Luyện chép từ vựng theo ngữ cảnh độc lập</h2>
+                                <p class="text-[12px] text-slate-500">Mỗi lần chép là một câu văn hoàn toàn mới với các thì, cấu trúc ngữ pháp và tình huống đời sống / công sở khác nhau.</p>
+                            </div>
+                            <div class="flex items-center gap-2">
+                                <span class="text-xs font-bold text-slate-600 dark:text-slate-300">Chọn số lần chép:</span>
+                                <button onclick="selectCopyingCount(10, this)" class="tn-copy-count-btn px-3 py-1.5 rounded-xl bg-amber-600 text-white font-bold text-xs shadow-sm">10 lần</button>
+                                <button onclick="selectCopyingCount(20, this)" class="tn-copy-count-btn px-3 py-1.5 rounded-xl bg-white dark:bg-slate-700 text-slate-700 dark:text-slate-200 border font-bold text-xs hover:border-amber-400">20 lần</button>
+                                <button onclick="selectCopyingCount(30, this)" class="tn-copy-count-btn px-3 py-1.5 rounded-xl bg-white dark:bg-slate-700 text-slate-700 dark:text-slate-200 border font-bold text-xs hover:border-amber-400">30 lần (Max)</button>
+                            </div>
+                        </div>
+
+                        <div class="flex flex-wrap items-center gap-2 pt-1">
+                            <input id="tnTargetWordInput" onkeydown="if(event.key==='Enter') startWordCopyingSessionFromInput();" type="text" placeholder="Nhập từ vựng tiếng Anh (VD: hello, require, economic, contract, produce...)" class="flex-1 min-w-[240px] px-4 py-2.5 rounded-xl border-2 border-amber-200 dark:bg-slate-800 text-sm font-bold text-slate-800 dark:text-white focus:outline-none focus:border-amber-500">
+                            <button onclick="startWordCopyingSessionFromInput()" class="px-5 py-2.5 rounded-xl bg-amber-600 hover:bg-amber-700 text-white font-extrabold text-xs shadow-md transition flex items-center gap-1.5">
+                                <i class="fa-solid fa-play"></i> Bắt đầu luyện chép
+                            </button>
+                        </div>
+
+                        <!-- Quick Keyword Chips -->
+                        <div class="flex flex-wrap items-center gap-1.5 text-xs">
+                            <span class="text-slate-400 font-bold text-xs"><i class="fa-solid fa-bolt text-amber-500"></i> Từ gợi ý:</span>
+                            <button onclick="quickStartCopyingWord('hello')" class="px-2.5 py-1 rounded-lg bg-amber-50 hover:bg-amber-100 text-amber-800 font-bold border border-amber-200">hello</button>
+                            <button onclick="quickStartCopyingWord('economic')" class="px-2.5 py-1 rounded-lg bg-amber-50 hover:bg-amber-100 text-amber-800 font-bold border border-amber-200">economic</button>
+                            <button onclick="quickStartCopyingWord('require')" class="px-2.5 py-1 rounded-lg bg-amber-50 hover:bg-amber-100 text-amber-800 font-bold border border-amber-200">require</button>
+                            <button onclick="quickStartCopyingWord('contract')" class="px-2.5 py-1 rounded-lg bg-amber-50 hover:bg-amber-100 text-amber-800 font-bold border border-amber-200">contract</button>
+                            <button onclick="quickStartCopyingWord('produce')" class="px-2.5 py-1 rounded-lg bg-amber-50 hover:bg-amber-100 text-amber-800 font-bold border border-amber-200">produce</button>
+                            <button onclick="quickStartCopyingWord('schedule')" class="px-2.5 py-1 rounded-lg bg-amber-50 hover:bg-amber-100 text-amber-800 font-bold border border-amber-200">schedule</button>
+                            <button onclick="quickStartCopyingWord('negotiate')" class="px-2.5 py-1 rounded-lg bg-amber-50 hover:bg-amber-100 text-amber-800 font-bold border border-amber-200">negotiate</button>
+                        </div>
+                    </div>
+
+                    <!-- Active Copying Workspace (When session is active) -->
+                    <div id="copyingActiveCard" class="glass-panel rounded-[26px] p-6 space-y-4 border-2 border-amber-200">
+                        <div class="flex flex-wrap items-center justify-between gap-3 border-b border-slate-100 dark:border-slate-800 pb-3">
+                            <div class="flex items-center gap-3">
+                                <div class="w-10 h-10 rounded-2xl bg-amber-500 text-white flex items-center justify-center font-bold text-sm shadow-sm">
+                                    <i class="fa-solid fa-feather-pointed"></i>
+                                </div>
+                                <div>
+                                    <div class="flex items-center gap-2">
+                                        <span id="copyingWordBadge" class="px-2.5 py-0.5 rounded-full bg-amber-100 text-amber-900 font-extrabold text-xs uppercase">Từ: HELLO</span>
+                                        <span id="copyingGrammarBadge" class="px-2.5 py-0.5 rounded-full bg-purple-100 text-purple-800 font-bold text-xs">Hiện tại đơn</span>
+                                    </div>
+                                    <h3 id="copyingIndexLabel" class="text-[17px] font-extrabold text-slate-900 dark:text-white mt-0.5">Lần chép 1 / 10</h3>
+                                </div>
+                            </div>
+
+                            <div class="flex items-center gap-3">
+                                <button onclick="speakCurrentCopyingSentence()" class="px-3.5 py-1.5 rounded-xl bg-amber-100 hover:bg-amber-200 text-amber-900 font-bold text-xs flex items-center gap-1.5 transition">
+                                    <i class="fa-solid fa-volume-high"></i> Nghe đọc câu
+                                </button>
+                                <span id="copyingProgressPct" class="px-3 py-1 rounded-xl bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-200 text-xs font-extrabold">10%</span>
+                            </div>
+                        </div>
+
+                        <!-- Progress Bar -->
+                        <div class="w-full h-2 bg-slate-100 dark:bg-slate-700 rounded-full overflow-hidden">
+                            <div id="copyingProgressBar" class="h-full bg-gradient-to-r from-amber-500 to-orange-500 transition-all duration-300" style="width: 10%"></div>
+                        </div>
+
+                        <!-- Prompt Sentence Box -->
+                        <div class="p-4 rounded-2xl bg-amber-50/70 dark:bg-slate-800/80 border border-amber-200/90 dark:border-slate-700 space-y-1.5">
+                            <div class="text-xs font-bold text-amber-800 dark:text-amber-300 uppercase tracking-wide">Câu mẫu cần chép:</div>
+                            <div id="copyingPromptSentence" class="text-[16px] md:text-[18px] font-extrabold text-slate-900 dark:text-white leading-relaxed">
+                                <!-- Rendered dynamically with target word highlighted -->
+                            </div>
+                            <div id="copyingRuleExplanation" class="text-xs text-slate-500 dark:text-slate-400 italic">
+                                <!-- Rule note -->
+                            </div>
+                        </div>
+
+                        <!-- Typing Input Box -->
+                        <div class="space-y-2">
+                            <div class="flex items-center justify-between text-xs">
+                                <label class="font-bold text-slate-700 dark:text-slate-200">Gõ lại chính xác từng từ:</label>
+                                <span id="copyingTypingStatus" class="font-semibold text-slate-400">Đang gõ: 0 ký tự</span>
+                            </div>
+                            <textarea id="copyingInputBox" oninput="handleCopyingLiveTyping()" onkeydown="if(event.key==='Enter' && !event.shiftKey){event.preventDefault(); verifyCopyingSubmission();}" rows="2" placeholder="Gõ câu tiếng Anh ở trên vào đây rồi bấm Enter hoặc nút 'Hoàn thành câu'..." class="w-full p-4 rounded-2xl bg-white dark:bg-slate-800 border-2 border-amber-200 dark:border-slate-700 focus:border-amber-500 focus:outline-none text-[15px] font-semibold text-slate-800 dark:text-white resize-none shadow-inner"></textarea>
+                            
+                            <div class="flex flex-wrap items-center justify-between gap-2 pt-1">
+                                <div class="flex items-center gap-2">
+                                    <button onclick="verifyCopyingSubmission()" class="px-5 py-2.5 rounded-xl bg-amber-600 hover:bg-amber-700 text-white font-bold text-xs shadow-md transition flex items-center gap-1.5">
+                                        <i class="fa-solid fa-check"></i> Hoàn thành câu (Enter)
+                                    </button>
+                                    <button onclick="fillCopyingHint()" class="px-3.5 py-2.5 rounded-xl bg-amber-50 hover:bg-amber-100 text-amber-900 border border-amber-200 font-bold text-xs transition">
+                                        Gợi ý điền nhanh
+                                    </button>
+                                </div>
+                                <div class="flex items-center gap-2">
+                                    <button onclick="prevCopyingSentence()" class="px-3 py-2 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-700 font-bold text-xs transition">← Câu trước</button>
+                                    <button onclick="skipCopyingSentence()" class="px-3 py-2 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-700 font-bold text-xs transition">Bỏ qua →</button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Feedback Box -->
+                        <div id="copyingFeedbackBox" class="hidden p-3.5 rounded-xl bg-emerald-50 text-emerald-800 border border-emerald-200 text-xs font-bold flex items-center justify-between">
+                            <span>✓ Chính xác tuyệt đối!</span>
+                            <span class="text-emerald-600">Đang tự động chuyển sang câu tiếp theo...</span>
+                        </div>
+                    </div>
+
+                    <!-- Session Completed Celebration Card -->
+                    <div id="copyingVictoryBox" class="hidden glass-panel rounded-[26px] p-6 text-center space-y-4 border-2 border-emerald-400 bg-gradient-to-br from-emerald-50 via-teal-50 to-white dark:from-slate-800 dark:to-slate-900">
+                        <div class="w-16 h-16 rounded-full bg-emerald-100 text-emerald-600 mx-auto flex items-center justify-center text-2xl shadow-sm">
+                            🎉
+                        </div>
+                        <div>
+                            <h3 class="text-[20px] font-extrabold text-emerald-900 dark:text-emerald-300">Chúc mừng bạn đã hoàn thành phiên chép từ vựng!</h3>
+                            <p id="copyingVictorySummary" class="text-xs text-slate-600 dark:text-slate-300 mt-1 max-w-md mx-auto">
+                                Bạn đã chép thành công 10 lần từ vựng trong 10 ngữ cảnh và cấu trúc ngữ pháp khác biệt!
+                            </p>
+                        </div>
+                        <div class="flex flex-wrap items-center justify-center gap-3 pt-2">
+                            <button onclick="saveCopyingSessionToNotePage()" class="px-5 py-2.5 rounded-2xl bg-amber-600 hover:bg-amber-700 text-white font-extrabold text-xs shadow-md flex items-center gap-2 transition">
+                                <i class="fa-solid fa-book-bookmark"></i> Lưu toàn bộ các câu này vào Sổ Take Note
+                            </button>
+                            <button onclick="restartWordCopyingSession()" class="px-5 py-2.5 rounded-2xl bg-white hover:bg-emerald-50 text-emerald-800 border border-emerald-300 font-bold text-xs shadow-sm transition">
+                                <i class="fa-solid fa-rotate"></i> Luyện chép từ vựng khác
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Session Sentence History List -->
+                    <div class="glass-panel rounded-[26px] p-5 space-y-3">
+                        <h4 class="text-[14px] font-extrabold text-slate-900 dark:text-white flex items-center gap-2">
+                            <i class="fa-solid fa-list-check text-amber-600"></i>
+                            <span>Lịch sử các câu đã chép trong đợt này</span>
+                        </h4>
+                        <div id="copyingHistoryList" class="space-y-2 max-h-[260px] overflow-y-auto pr-1">
+                            <!-- Populated dynamically via JS -->
+                        </div>
+                    </div>
+                </div>

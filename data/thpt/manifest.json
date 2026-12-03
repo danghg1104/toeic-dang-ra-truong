@@ -1,0 +1,1852 @@
+{
+  "version": "thpt-bank-v3",
+  "generatedAt": "2026-12-03T18:08:14.768Z",
+  "totalExams": 94,
+  "mockExamsCount": 78,
+  "drillSourceExamsCount": 16,
+  "totalQuestions": 3760,
+  "killerVocabCount": 500,
+  "paraphrasePairsCount": 514,
+  "wordChoiceClustersCount": 397,
+  "microDrillsCount": 772,
+  "drills": [
+    {
+      "stageNum": 1,
+      "file": "drills/stage-01.json",
+      "unitCount": 5
+    },
+    {
+      "stageNum": 2,
+      "file": "drills/stage-02.json",
+      "unitCount": 12
+    },
+    {
+      "stageNum": 3,
+      "file": "drills/stage-03.json",
+      "unitCount": 7
+    },
+    {
+      "stageNum": 4,
+      "file": "drills/stage-04.json",
+      "unitCount": 9
+    },
+    {
+      "stageNum": 5,
+      "file": "drills/stage-05.json",
+      "unitCount": 7
+    },
+    {
+      "stageNum": 6,
+      "file": "drills/stage-06.json",
+      "unitCount": 12
+    },
+    {
+      "stageNum": 7,
+      "file": "drills/stage-07.json",
+      "unitCount": 31
+    },
+    {
+      "stageNum": 8,
+      "file": "drills/stage-08.json",
+      "unitCount": 12
+    },
+    {
+      "stageNum": 9,
+      "file": "drills/stage-09.json",
+      "unitCount": 22
+    },
+    {
+      "stageNum": 10,
+      "file": "drills/stage-10.json",
+      "unitCount": 11
+    }
+  ],
+  "exams": [
+    {
+      "examId": "thpt-2026-01",
+      "title": "Đề Khảo Sát & Thi Thử THPT 2026 — Đề luyện THPT Tiếng Anh — So GDDT Ha Noi",
+      "year": 2026,
+      "sourceType": "so_gd",
+      "pool": "mock",
+      "difficultyBand": "hard",
+      "durationMinutes": 50,
+      "totalQuestions": 40,
+      "sectionTypes": [
+        "announcement_cloze",
+        "leaflet_cloze",
+        "arrangement",
+        "information_filling",
+        "reading_8",
+        "reading_10"
+      ],
+      "file": "exams/thpt-2026-01.json"
+    },
+    {
+      "examId": "thpt-2026-02",
+      "title": "Đề Khảo Sát & Thi Thử THPT 2026 — Đề luyện THPT Tiếng Anh — So GDDT Dong Nai",
+      "year": 2026,
+      "sourceType": "so_gd",
+      "pool": "mock",
+      "difficultyBand": "hard",
+      "durationMinutes": 50,
+      "totalQuestions": 40,
+      "sectionTypes": [
+        "arrangement",
+        "leaflet_cloze",
+        "information_filling",
+        "leaflet_cloze",
+        "reading_10",
+        "reading_8"
+      ],
+      "file": "exams/thpt-2026-02.json"
+    },
+    {
+      "examId": "thpt-2026-03",
+      "title": "Đề Khảo Sát & Thi Thử THPT 2026 — Đề luyện THPT Tiếng Anh — So GDDT Quang Tri",
+      "year": 2026,
+      "sourceType": "so_gd",
+      "pool": "mock",
+      "difficultyBand": "hard",
+      "durationMinutes": 50,
+      "totalQuestions": 40,
+      "sectionTypes": [
+        "arrangement",
+        "information_filling",
+        "announcement_cloze",
+        "reading_8",
+        "reading_10",
+        "leaflet_cloze"
+      ],
+      "file": "exams/thpt-2026-03.json"
+    },
+    {
+      "examId": "thpt-2026-04",
+      "title": "Đề Khảo Sát & Thi Thử THPT 2026 — Đề luyện THPT Tiếng Anh — So GDDT Phu Tho",
+      "year": 2026,
+      "sourceType": "so_gd",
+      "pool": "mock",
+      "difficultyBand": "hard",
+      "durationMinutes": 50,
+      "totalQuestions": 40,
+      "sectionTypes": [
+        "reading_8",
+        "reading_10",
+        "leaflet_cloze",
+        "leaflet_cloze",
+        "information_filling",
+        "arrangement"
+      ],
+      "file": "exams/thpt-2026-04.json"
+    },
+    {
+      "examId": "thpt-2026-05",
+      "title": "Đề Khảo Sát & Thi Thử THPT 2026 — Đề luyện THPT Tiếng Anh — Truong THPT chuyen Ha Long",
+      "year": 2026,
+      "sourceType": "truong_chuyen",
+      "pool": "mock",
+      "difficultyBand": "hard",
+      "durationMinutes": 50,
+      "totalQuestions": 40,
+      "sectionTypes": [
+        "reading_8",
+        "leaflet_cloze",
+        "arrangement",
+        "reading_10",
+        "leaflet_cloze",
+        "information_filling"
+      ],
+      "file": "exams/thpt-2026-05.json"
+    },
+    {
+      "examId": "thpt-2026-06",
+      "title": "Đề Khảo Sát & Thi Thử THPT 2026 — Đề luyện THPT Tiếng Anh — Truong THPT chuyen Tran Phu",
+      "year": 2026,
+      "sourceType": "truong_chuyen",
+      "pool": "mock",
+      "difficultyBand": "hard",
+      "durationMinutes": 50,
+      "totalQuestions": 40,
+      "sectionTypes": [
+        "announcement_cloze",
+        "leaflet_cloze",
+        "arrangement",
+        "information_filling",
+        "reading_8",
+        "reading_10"
+      ],
+      "file": "exams/thpt-2026-06.json"
+    },
+    {
+      "examId": "thpt-2026-07",
+      "title": "Đề Khảo Sát & Thi Thử THPT 2026 — Đề luyện THPT Tiếng Anh — Truong THPT chuyen Bac Giang",
+      "year": 2026,
+      "sourceType": "truong_chuyen",
+      "pool": "mock",
+      "difficultyBand": "hard",
+      "durationMinutes": 50,
+      "totalQuestions": 40,
+      "sectionTypes": [
+        "leaflet_cloze",
+        "leaflet_cloze",
+        "arrangement",
+        "information_filling",
+        "reading_8",
+        "reading_10"
+      ],
+      "file": "exams/thpt-2026-07.json"
+    },
+    {
+      "examId": "thpt-2026-08",
+      "title": "Đề Khảo Sát & Thi Thử THPT 2026 — Đề luyện THPT Tiếng Anh — Cum truong Hai Phong",
+      "year": 2026,
+      "sourceType": "so_gd",
+      "pool": "mock",
+      "difficultyBand": "hard",
+      "durationMinutes": 50,
+      "totalQuestions": 40,
+      "sectionTypes": [
+        "announcement_cloze",
+        "reading_8",
+        "leaflet_cloze",
+        "information_filling",
+        "reading_10",
+        "arrangement"
+      ],
+      "file": "exams/thpt-2026-08.json"
+    },
+    {
+      "examId": "thpt-2026-09",
+      "title": "Đề Khảo Sát & Thi Thử THPT 2026 — Đề luyện THPT Tiếng Anh — So GDDT Bac Ninh",
+      "year": 2026,
+      "sourceType": "so_gd",
+      "pool": "mock",
+      "difficultyBand": "hard",
+      "durationMinutes": 50,
+      "totalQuestions": 40,
+      "sectionTypes": [
+        "reading_10",
+        "arrangement",
+        "information_filling",
+        "leaflet_cloze",
+        "reading_8",
+        "leaflet_cloze"
+      ],
+      "file": "exams/thpt-2026-09.json"
+    },
+    {
+      "examId": "thpt-2026-10",
+      "title": "Đề Khảo Sát & Thi Thử THPT 2026 — Đề luyện THPT Tiếng Anh — Truong THPT chuyen Thoai Ngoc Hau",
+      "year": 2026,
+      "sourceType": "truong_chuyen",
+      "pool": "mock",
+      "difficultyBand": "hard",
+      "durationMinutes": 50,
+      "totalQuestions": 40,
+      "sectionTypes": [
+        "leaflet_cloze",
+        "reading_10",
+        "information_filling",
+        "arrangement",
+        "leaflet_cloze",
+        "reading_8"
+      ],
+      "file": "exams/thpt-2026-10.json"
+    },
+    {
+      "examId": "thpt-2026-11",
+      "title": "Đề Khảo Sát & Thi Thử THPT 2026 — Đề luyện THPT Tiếng Anh — Lien truong Da Nang",
+      "year": 2026,
+      "sourceType": "so_gd",
+      "pool": "mock",
+      "difficultyBand": "hard",
+      "durationMinutes": 50,
+      "totalQuestions": 40,
+      "sectionTypes": [
+        "arrangement",
+        "reading_8",
+        "leaflet_cloze",
+        "information_filling",
+        "leaflet_cloze",
+        "reading_10"
+      ],
+      "file": "exams/thpt-2026-11.json"
+    },
+    {
+      "examId": "thpt-2025-12",
+      "title": "Đề Chuẩn Cấu Trúc GDPT 2018 — Bộ Mẫu Số 01",
+      "year": 2025,
+      "sourceType": "de_chuan_2025",
+      "pool": "drill",
+      "difficultyBand": "easy",
+      "durationMinutes": 50,
+      "totalQuestions": 40,
+      "sectionTypes": [
+        "announcement_cloze",
+        "leaflet_cloze",
+        "arrangement",
+        "information_filling",
+        "reading_8",
+        "reading_10"
+      ],
+      "file": "exams/thpt-2025-12.json"
+    },
+    {
+      "examId": "thpt-2025-13",
+      "title": "Đề Chuẩn Cấu Trúc GDPT 2018 — Bộ Mẫu Số 02",
+      "year": 2025,
+      "sourceType": "de_chuan_2025",
+      "pool": "drill",
+      "difficultyBand": "easy",
+      "durationMinutes": 50,
+      "totalQuestions": 40,
+      "sectionTypes": [
+        "announcement_cloze",
+        "leaflet_cloze",
+        "arrangement",
+        "information_filling",
+        "reading_8",
+        "reading_10"
+      ],
+      "file": "exams/thpt-2025-13.json"
+    },
+    {
+      "examId": "thpt-2025-14",
+      "title": "Đề Chuẩn Cấu Trúc GDPT 2018 — Bộ Mẫu Số 03",
+      "year": 2025,
+      "sourceType": "de_chuan_2025",
+      "pool": "drill",
+      "difficultyBand": "easy",
+      "durationMinutes": 50,
+      "totalQuestions": 40,
+      "sectionTypes": [
+        "announcement_cloze",
+        "leaflet_cloze",
+        "arrangement",
+        "information_filling",
+        "reading_8",
+        "reading_10"
+      ],
+      "file": "exams/thpt-2025-14.json"
+    },
+    {
+      "examId": "thpt-2025-15",
+      "title": "Đề Chuẩn Cấu Trúc GDPT 2018 — Bộ Mẫu Số 06",
+      "year": 2025,
+      "sourceType": "de_chuan_2025",
+      "pool": "drill",
+      "difficultyBand": "easy",
+      "durationMinutes": 50,
+      "totalQuestions": 40,
+      "sectionTypes": [
+        "announcement_cloze",
+        "leaflet_cloze",
+        "arrangement",
+        "information_filling",
+        "reading_8",
+        "reading_10"
+      ],
+      "file": "exams/thpt-2025-15.json"
+    },
+    {
+      "examId": "thpt-2025-16",
+      "title": "Đề Chuẩn Cấu Trúc GDPT 2018 — Bộ Mẫu Số 07",
+      "year": 2025,
+      "sourceType": "de_chuan_2025",
+      "pool": "drill",
+      "difficultyBand": "easy",
+      "durationMinutes": 50,
+      "totalQuestions": 40,
+      "sectionTypes": [
+        "announcement_cloze",
+        "leaflet_cloze",
+        "arrangement",
+        "information_filling",
+        "reading_8",
+        "reading_10"
+      ],
+      "file": "exams/thpt-2025-16.json"
+    },
+    {
+      "examId": "thpt-2025-17",
+      "title": "Đề Chuẩn Cấu Trúc GDPT 2018 — Bộ Mẫu Số 08",
+      "year": 2025,
+      "sourceType": "de_chuan_2025",
+      "pool": "drill",
+      "difficultyBand": "easy",
+      "durationMinutes": 50,
+      "totalQuestions": 40,
+      "sectionTypes": [
+        "announcement_cloze",
+        "leaflet_cloze",
+        "arrangement",
+        "information_filling",
+        "reading_8",
+        "reading_10"
+      ],
+      "file": "exams/thpt-2025-17.json"
+    },
+    {
+      "examId": "thpt-2025-18",
+      "title": "Đề Chuẩn Cấu Trúc GDPT 2018 — Bộ Mẫu Số 09",
+      "year": 2025,
+      "sourceType": "de_chuan_2025",
+      "pool": "drill",
+      "difficultyBand": "medium",
+      "durationMinutes": 50,
+      "totalQuestions": 40,
+      "sectionTypes": [
+        "announcement_cloze",
+        "leaflet_cloze",
+        "arrangement",
+        "information_filling",
+        "reading_8",
+        "reading_10"
+      ],
+      "file": "exams/thpt-2025-18.json"
+    },
+    {
+      "examId": "thpt-2025-19",
+      "title": "Đề Chuẩn Cấu Trúc GDPT 2018 — Bộ Mẫu Số 10",
+      "year": 2025,
+      "sourceType": "de_chuan_2025",
+      "pool": "drill",
+      "difficultyBand": "medium",
+      "durationMinutes": 50,
+      "totalQuestions": 40,
+      "sectionTypes": [
+        "announcement_cloze",
+        "leaflet_cloze",
+        "arrangement",
+        "information_filling",
+        "reading_8",
+        "reading_10"
+      ],
+      "file": "exams/thpt-2025-19.json"
+    },
+    {
+      "examId": "thpt-2025-20",
+      "title": "Đề Chuẩn Cấu Trúc GDPT 2018 — Bộ Mẫu Số 11",
+      "year": 2025,
+      "sourceType": "de_chuan_2025",
+      "pool": "drill",
+      "difficultyBand": "medium",
+      "durationMinutes": 50,
+      "totalQuestions": 40,
+      "sectionTypes": [
+        "announcement_cloze",
+        "leaflet_cloze",
+        "arrangement",
+        "information_filling",
+        "reading_8",
+        "reading_10"
+      ],
+      "file": "exams/thpt-2025-20.json"
+    },
+    {
+      "examId": "thpt-2025-21",
+      "title": "Đề Chuẩn Cấu Trúc GDPT 2018 — Bộ Mẫu Số 12",
+      "year": 2025,
+      "sourceType": "de_chuan_2025",
+      "pool": "drill",
+      "difficultyBand": "medium",
+      "durationMinutes": 50,
+      "totalQuestions": 40,
+      "sectionTypes": [
+        "announcement_cloze",
+        "leaflet_cloze",
+        "arrangement",
+        "information_filling",
+        "reading_8",
+        "reading_10"
+      ],
+      "file": "exams/thpt-2025-21.json"
+    },
+    {
+      "examId": "thpt-2025-22",
+      "title": "Đề Chuẩn Cấu Trúc GDPT 2018 — Bộ Mẫu Số 13",
+      "year": 2025,
+      "sourceType": "de_chuan_2025",
+      "pool": "drill",
+      "difficultyBand": "medium",
+      "durationMinutes": 50,
+      "totalQuestions": 40,
+      "sectionTypes": [
+        "announcement_cloze",
+        "leaflet_cloze",
+        "arrangement",
+        "information_filling",
+        "reading_8",
+        "reading_10"
+      ],
+      "file": "exams/thpt-2025-22.json"
+    },
+    {
+      "examId": "thpt-2025-23",
+      "title": "Đề Chuẩn Cấu Trúc GDPT 2018 — Bộ Mẫu Số 14",
+      "year": 2025,
+      "sourceType": "de_chuan_2025",
+      "pool": "drill",
+      "difficultyBand": "medium",
+      "durationMinutes": 50,
+      "totalQuestions": 40,
+      "sectionTypes": [
+        "announcement_cloze",
+        "leaflet_cloze",
+        "arrangement",
+        "information_filling",
+        "reading_8",
+        "reading_10"
+      ],
+      "file": "exams/thpt-2025-23.json"
+    },
+    {
+      "examId": "thpt-2025-24",
+      "title": "Đề Chuẩn Cấu Trúc GDPT 2018 — Bộ Mẫu Số 15",
+      "year": 2025,
+      "sourceType": "de_chuan_2025",
+      "pool": "drill",
+      "difficultyBand": "hard",
+      "durationMinutes": 50,
+      "totalQuestions": 40,
+      "sectionTypes": [
+        "announcement_cloze",
+        "leaflet_cloze",
+        "arrangement",
+        "information_filling",
+        "reading_8",
+        "reading_10"
+      ],
+      "file": "exams/thpt-2025-24.json"
+    },
+    {
+      "examId": "thpt-2025-25",
+      "title": "Đề Chuẩn Cấu Trúc GDPT 2018 — Bộ Mẫu Số 16",
+      "year": 2025,
+      "sourceType": "de_chuan_2025",
+      "pool": "drill",
+      "difficultyBand": "hard",
+      "durationMinutes": 50,
+      "totalQuestions": 40,
+      "sectionTypes": [
+        "announcement_cloze",
+        "leaflet_cloze",
+        "arrangement",
+        "information_filling",
+        "reading_8",
+        "reading_10"
+      ],
+      "file": "exams/thpt-2025-25.json"
+    },
+    {
+      "examId": "thpt-2025-26",
+      "title": "Đề Chuẩn Cấu Trúc GDPT 2018 — Bộ Mẫu Số 17",
+      "year": 2025,
+      "sourceType": "de_chuan_2025",
+      "pool": "drill",
+      "difficultyBand": "hard",
+      "durationMinutes": 50,
+      "totalQuestions": 40,
+      "sectionTypes": [
+        "announcement_cloze",
+        "leaflet_cloze",
+        "arrangement",
+        "information_filling",
+        "reading_8",
+        "reading_10"
+      ],
+      "file": "exams/thpt-2025-26.json"
+    },
+    {
+      "examId": "thpt-2025-27",
+      "title": "Đề Chuẩn Cấu Trúc GDPT 2018 — Bộ Mẫu Số 18",
+      "year": 2025,
+      "sourceType": "de_chuan_2025",
+      "pool": "drill",
+      "difficultyBand": "hard",
+      "durationMinutes": 50,
+      "totalQuestions": 40,
+      "sectionTypes": [
+        "announcement_cloze",
+        "leaflet_cloze",
+        "arrangement",
+        "information_filling",
+        "reading_8",
+        "reading_10"
+      ],
+      "file": "exams/thpt-2025-27.json"
+    },
+    {
+      "examId": "thpt-2025-28",
+      "title": "Đề Chuẩn Cấu Trúc GDPT 2018 — Bộ Mẫu Số 19",
+      "year": 2025,
+      "sourceType": "de_chuan_2025",
+      "pool": "mock",
+      "difficultyBand": "hard",
+      "durationMinutes": 50,
+      "totalQuestions": 40,
+      "sectionTypes": [
+        "announcement_cloze",
+        "leaflet_cloze",
+        "arrangement",
+        "information_filling",
+        "reading_8",
+        "reading_10"
+      ],
+      "file": "exams/thpt-2025-28.json"
+    },
+    {
+      "examId": "thpt-2025-29",
+      "title": "Đề Chuẩn Cấu Trúc GDPT 2018 — Bộ Mẫu Số 20",
+      "year": 2025,
+      "sourceType": "de_chuan_2025",
+      "pool": "mock",
+      "difficultyBand": "hard",
+      "durationMinutes": 50,
+      "totalQuestions": 40,
+      "sectionTypes": [
+        "announcement_cloze",
+        "leaflet_cloze",
+        "arrangement",
+        "information_filling",
+        "reading_8",
+        "reading_10"
+      ],
+      "file": "exams/thpt-2025-29.json"
+    },
+    {
+      "examId": "thpt-2026-30",
+      "title": "Đề Khảo Sát & Thi Thử THPT 2026 — Đề luyện THPT Tiếng Anh — So GDDT Hue",
+      "year": 2026,
+      "sourceType": "so_gd",
+      "pool": "mock",
+      "difficultyBand": "hard",
+      "durationMinutes": 50,
+      "totalQuestions": 40,
+      "sectionTypes": [
+        "reading_8",
+        "leaflet_cloze",
+        "arrangement",
+        "leaflet_cloze",
+        "reading_10",
+        "information_filling"
+      ],
+      "file": "exams/thpt-2026-30.json"
+    },
+    {
+      "examId": "thpt-2026-31",
+      "title": "Đề Khảo Sát & Thi Thử THPT 2026 — Đề luyện THPT Tiếng Anh — So GDDT Ha Tinh",
+      "year": 2026,
+      "sourceType": "so_gd",
+      "pool": "mock",
+      "difficultyBand": "hard",
+      "durationMinutes": 50,
+      "totalQuestions": 40,
+      "sectionTypes": [
+        "arrangement",
+        "leaflet_cloze",
+        "reading_8",
+        "leaflet_cloze",
+        "information_filling",
+        "reading_10"
+      ],
+      "file": "exams/thpt-2026-31.json"
+    },
+    {
+      "examId": "thpt-2026-32",
+      "title": "Đề Khảo Sát & Thi Thử THPT 2026 — Đề luyện THPT Tiếng Anh — So GDDT Hai Phong",
+      "year": 2026,
+      "sourceType": "so_gd",
+      "pool": "mock",
+      "difficultyBand": "hard",
+      "durationMinutes": 50,
+      "totalQuestions": 40,
+      "sectionTypes": [
+        "leaflet_cloze",
+        "arrangement",
+        "announcement_cloze",
+        "information_filling",
+        "reading_10",
+        "reading_8"
+      ],
+      "file": "exams/thpt-2026-32.json"
+    },
+    {
+      "examId": "thpt-2026-33",
+      "title": "Đề Khảo Sát & Thi Thử THPT 2026 — Đề luyện THPT Tiếng Anh — So GDDT Nghe An",
+      "year": 2026,
+      "sourceType": "so_gd",
+      "pool": "mock",
+      "difficultyBand": "hard",
+      "durationMinutes": 50,
+      "totalQuestions": 40,
+      "sectionTypes": [
+        "reading_10",
+        "arrangement",
+        "information_filling",
+        "leaflet_cloze",
+        "leaflet_cloze",
+        "reading_8"
+      ],
+      "file": "exams/thpt-2026-33.json"
+    },
+    {
+      "examId": "thpt-2026-34",
+      "title": "Đề Khảo Sát & Thi Thử THPT 2026 — Đề luyện THPT Tiếng Anh — So GDDT Quang Ninh",
+      "year": 2026,
+      "sourceType": "so_gd",
+      "pool": "mock",
+      "difficultyBand": "hard",
+      "durationMinutes": 50,
+      "totalQuestions": 40,
+      "sectionTypes": [
+        "announcement_cloze",
+        "reading_8",
+        "arrangement",
+        "reading_10",
+        "information_filling",
+        "leaflet_cloze"
+      ],
+      "file": "exams/thpt-2026-34.json"
+    },
+    {
+      "examId": "thpt-2026-35",
+      "title": "Đề Khảo Sát & Thi Thử THPT 2026 — Đề luyện THPT Tiếng Anh — So GDDT Hung Yen",
+      "year": 2026,
+      "sourceType": "so_gd",
+      "pool": "mock",
+      "difficultyBand": "hard",
+      "durationMinutes": 50,
+      "totalQuestions": 40,
+      "sectionTypes": [
+        "announcement_cloze",
+        "leaflet_cloze",
+        "arrangement",
+        "information_filling",
+        "reading_8",
+        "reading_10"
+      ],
+      "file": "exams/thpt-2026-35.json"
+    },
+    {
+      "examId": "thpt-2026-36",
+      "title": "Đề Khảo Sát & Thi Thử THPT 2026 — Đề luyện THPT Tiếng Anh — So GDDT Lao Cai",
+      "year": 2026,
+      "sourceType": "so_gd",
+      "pool": "mock",
+      "difficultyBand": "hard",
+      "durationMinutes": 50,
+      "totalQuestions": 40,
+      "sectionTypes": [
+        "reading_10",
+        "information_filling",
+        "leaflet_cloze",
+        "reading_8",
+        "arrangement",
+        "leaflet_cloze"
+      ],
+      "file": "exams/thpt-2026-36.json"
+    },
+    {
+      "examId": "thpt-2025-37",
+      "title": "Đề Thi Thử THPT 2025 — Đề luyện THPT Tiếng Anh — DE KHAO SAT CHAT LUONG LAN 2 NAM HOC 2024 2025 SO GDDT PHU THO",
+      "year": 2025,
+      "sourceType": "so_gd",
+      "pool": "mock",
+      "difficultyBand": "hard",
+      "durationMinutes": 50,
+      "totalQuestions": 40,
+      "sectionTypes": [
+        "announcement_cloze",
+        "leaflet_cloze",
+        "arrangement",
+        "information_filling",
+        "reading_8",
+        "reading_10"
+      ],
+      "file": "exams/thpt-2025-37.json"
+    },
+    {
+      "examId": "thpt-2025-38",
+      "title": "Đề Chính Thức Tốt Nghiệp THPT 2025 — Bộ GD&ĐT (Mã 1105)",
+      "year": 2025,
+      "sourceType": "bo_chinh_thuc",
+      "pool": "mock",
+      "difficultyBand": "hard",
+      "durationMinutes": 50,
+      "totalQuestions": 40,
+      "sectionTypes": [
+        "announcement_cloze",
+        "reading_8",
+        "arrangement",
+        "reading_10",
+        "information_filling",
+        "leaflet_cloze"
+      ],
+      "file": "exams/thpt-2025-38.json"
+    },
+    {
+      "examId": "thpt-2025-39",
+      "title": "Đề Thi Thử THPT 2025 — Đề luyện THPT Tiếng Anh — De thi khao sat chat luong hoc ki I nam hoc 2024 2025 mon Tieng Anh 12 THPT GDTX tinh Nam Dinh Ma de 215",
+      "year": 2025,
+      "sourceType": "so_gd",
+      "pool": "mock",
+      "difficultyBand": "hard",
+      "durationMinutes": 50,
+      "totalQuestions": 40,
+      "sectionTypes": [
+        "leaflet_cloze",
+        "leaflet_cloze",
+        "information_filling",
+        "arrangement",
+        "reading_8",
+        "reading_10"
+      ],
+      "file": "exams/thpt-2025-39.json"
+    },
+    {
+      "examId": "thpt-2025-40",
+      "title": "Đề Thi Thử THPT 2025 — Đề luyện THPT Tiếng Anh — De thi thu TN THPT 2025 Quang Nam",
+      "year": 2025,
+      "sourceType": "so_gd",
+      "pool": "mock",
+      "difficultyBand": "hard",
+      "durationMinutes": 50,
+      "totalQuestions": 40,
+      "sectionTypes": [
+        "announcement_cloze",
+        "leaflet_cloze",
+        "arrangement",
+        "information_filling",
+        "reading_8",
+        "reading_10"
+      ],
+      "file": "exams/thpt-2025-40.json"
+    },
+    {
+      "examId": "thpt-2025-41",
+      "title": "Đề Thi Thử THPT 2025 — Đề luyện THPT Tiếng Anh — De thi thu Tot nghiep THPT 2025 Tieng Anh So GDDT Ninh Binh",
+      "year": 2025,
+      "sourceType": "so_gd",
+      "pool": "mock",
+      "difficultyBand": "hard",
+      "durationMinutes": 50,
+      "totalQuestions": 40,
+      "sectionTypes": [
+        "reading_8",
+        "information_filling",
+        "reading_10",
+        "leaflet_cloze",
+        "arrangement",
+        "leaflet_cloze"
+      ],
+      "file": "exams/thpt-2025-41.json"
+    },
+    {
+      "examId": "thpt-2025-42",
+      "title": "Đề Thi Thử THPT 2025 — Đề luyện THPT Tiếng Anh — THI THU LAN 1 NAM 2025 Ba Ria Vung Tau",
+      "year": 2025,
+      "sourceType": "so_gd",
+      "pool": "mock",
+      "difficultyBand": "medium",
+      "durationMinutes": 50,
+      "totalQuestions": 40,
+      "sectionTypes": [
+        "reading_8",
+        "information_filling",
+        "leaflet_cloze",
+        "reading_10",
+        "arrangement",
+        "leaflet_cloze"
+      ],
+      "file": "exams/thpt-2025-42.json"
+    },
+    {
+      "examId": "thpt-2025-43",
+      "title": "Đề Thi Thử THPT 2025 — Đề luyện THPT Tiếng Anh — Thi thu TN THPT 2025 Ha Tinh Tieng Anh Ma de thi 0201",
+      "year": 2025,
+      "sourceType": "so_gd",
+      "pool": "mock",
+      "difficultyBand": "medium",
+      "durationMinutes": 50,
+      "totalQuestions": 40,
+      "sectionTypes": [
+        "announcement_cloze",
+        "leaflet_cloze",
+        "arrangement",
+        "information_filling",
+        "reading_8",
+        "reading_10"
+      ],
+      "file": "exams/thpt-2025-43.json"
+    },
+    {
+      "examId": "thpt-2025-44",
+      "title": "Đề Thi Thử THPT 2025 — Đề luyện THPT Tiếng Anh — de thi thu tieng anh ha noi tn thpt 2025 co dap an",
+      "year": 2025,
+      "sourceType": "so_gd",
+      "pool": "mock",
+      "difficultyBand": "hard",
+      "durationMinutes": 50,
+      "totalQuestions": 40,
+      "sectionTypes": [
+        "arrangement",
+        "leaflet_cloze",
+        "reading_10",
+        "leaflet_cloze",
+        "reading_8",
+        "information_filling"
+      ],
+      "file": "exams/thpt-2025-44.json"
+    },
+    {
+      "examId": "thpt-2025-45",
+      "title": "Đề Thi Thử THPT 2025 — Đề luyện THPT Tiếng Anh — de thi thu tot nghiep thpt 2025 mon tieng anh so gddt yen bai",
+      "year": 2025,
+      "sourceType": "so_gd",
+      "pool": "mock",
+      "difficultyBand": "medium",
+      "durationMinutes": 50,
+      "totalQuestions": 40,
+      "sectionTypes": [
+        "announcement_cloze",
+        "reading_10",
+        "reading_8",
+        "information_filling",
+        "leaflet_cloze",
+        "arrangement"
+      ],
+      "file": "exams/thpt-2025-45.json"
+    },
+    {
+      "examId": "thpt-2026-46",
+      "title": "Đề Khảo Sát & Thi Thử THPT 2026 — Sở GD&ĐT Tuyên Quang (Lần 1)",
+      "year": 2026,
+      "sourceType": "so_gd",
+      "pool": "mock",
+      "difficultyBand": "hard",
+      "durationMinutes": 50,
+      "totalQuestions": 40,
+      "sectionTypes": [
+        "information_filling",
+        "announcement_cloze",
+        "reading_10",
+        "arrangement",
+        "leaflet_cloze",
+        "reading_8"
+      ],
+      "file": "exams/thpt-2026-46.json"
+    },
+    {
+      "examId": "thpt-2026-47",
+      "title": "Đề Khảo Sát & Thi Thử THPT 2026 — Sở GD&ĐT Sơn La (Lần 2)",
+      "year": 2026,
+      "sourceType": "so_gd",
+      "pool": "mock",
+      "difficultyBand": "medium",
+      "durationMinutes": 50,
+      "totalQuestions": 40,
+      "sectionTypes": [
+        "announcement_cloze",
+        "arrangement",
+        "announcement_cloze",
+        "reading_8",
+        "reading_10",
+        "information_filling"
+      ],
+      "file": "exams/thpt-2026-47.json"
+    },
+    {
+      "examId": "thpt-2026-48",
+      "title": "Đề Khảo Sát & Thi Thử THPT 2026 — Sở GD&ĐT Điện Biên",
+      "year": 2026,
+      "sourceType": "so_gd",
+      "pool": "mock",
+      "difficultyBand": "hard",
+      "durationMinutes": 50,
+      "totalQuestions": 40,
+      "sectionTypes": [
+        "reading_8",
+        "arrangement",
+        "leaflet_cloze",
+        "information_filling",
+        "leaflet_cloze",
+        "reading_10"
+      ],
+      "file": "exams/thpt-2026-48.json"
+    },
+    {
+      "examId": "thpt-2026-49",
+      "title": "Đề Khảo Sát & Thi Thử THPT 2026 — Sở GD&ĐT Lâm Đồng",
+      "year": 2026,
+      "sourceType": "so_gd",
+      "pool": "mock",
+      "difficultyBand": "hard",
+      "durationMinutes": 50,
+      "totalQuestions": 40,
+      "sectionTypes": [
+        "announcement_cloze",
+        "leaflet_cloze",
+        "arrangement",
+        "information_filling",
+        "reading_8",
+        "reading_10"
+      ],
+      "file": "exams/thpt-2026-49.json"
+    },
+    {
+      "examId": "thpt-2026-50",
+      "title": "Đề Khảo Sát & Thi Thử THPT 2026 — Sở GD&ĐT An Giang",
+      "year": 2026,
+      "sourceType": "so_gd",
+      "pool": "mock",
+      "difficultyBand": "hard",
+      "durationMinutes": 50,
+      "totalQuestions": 40,
+      "sectionTypes": [
+        "arrangement",
+        "announcement_cloze",
+        "information_filling",
+        "reading_8",
+        "reading_10",
+        "leaflet_cloze"
+      ],
+      "file": "exams/thpt-2026-50.json"
+    },
+    {
+      "examId": "thpt-2025-51",
+      "title": "Đề Thi Thử THPT 2025 — Sở GD&ĐT Thanh Hóa",
+      "year": 2025,
+      "sourceType": "so_gd",
+      "pool": "mock",
+      "difficultyBand": "medium",
+      "durationMinutes": 50,
+      "totalQuestions": 40,
+      "sectionTypes": [
+        "announcement_cloze",
+        "leaflet_cloze",
+        "reading_8",
+        "arrangement",
+        "reading_10",
+        "information_filling"
+      ],
+      "file": "exams/thpt-2025-51.json"
+    },
+    {
+      "examId": "thpt-2025-52",
+      "title": "Đề Thi Thử THPT 2025 — Sở GD&ĐT Hải Dương",
+      "year": 2025,
+      "sourceType": "so_gd",
+      "pool": "mock",
+      "difficultyBand": "hard",
+      "durationMinutes": 50,
+      "totalQuestions": 40,
+      "sectionTypes": [
+        "announcement_cloze",
+        "information_filling",
+        "leaflet_cloze",
+        "arrangement",
+        "reading_10",
+        "reading_8"
+      ],
+      "file": "exams/thpt-2025-52.json"
+    },
+    {
+      "examId": "thpt-2025-53",
+      "title": "Đề Thi Thử THPT 2025 — Sở GD&ĐT Quảng Ninh",
+      "year": 2025,
+      "sourceType": "so_gd",
+      "pool": "mock",
+      "difficultyBand": "hard",
+      "durationMinutes": 50,
+      "totalQuestions": 40,
+      "sectionTypes": [
+        "announcement_cloze",
+        "leaflet_cloze",
+        "arrangement",
+        "information_filling",
+        "reading_8",
+        "reading_10"
+      ],
+      "file": "exams/thpt-2025-53.json"
+    },
+    {
+      "examId": "thpt-2025-54",
+      "title": "Đề Thi Thử THPT 2025 — Sở GD&ĐT Thái Bình",
+      "year": 2025,
+      "sourceType": "so_gd",
+      "pool": "mock",
+      "difficultyBand": "medium",
+      "durationMinutes": 50,
+      "totalQuestions": 40,
+      "sectionTypes": [
+        "announcement_cloze",
+        "leaflet_cloze",
+        "arrangement",
+        "information_filling",
+        "reading_8",
+        "reading_10"
+      ],
+      "file": "exams/thpt-2025-54.json"
+    },
+    {
+      "examId": "thpt-2025-55",
+      "title": "Đề Thi Thử THPT 2025 — Sở GD&ĐT Yên Bái",
+      "year": 2025,
+      "sourceType": "so_gd",
+      "pool": "mock",
+      "difficultyBand": "hard",
+      "durationMinutes": 50,
+      "totalQuestions": 40,
+      "sectionTypes": [
+        "announcement_cloze",
+        "reading_10",
+        "reading_8",
+        "information_filling",
+        "leaflet_cloze",
+        "arrangement"
+      ],
+      "file": "exams/thpt-2025-55.json"
+    },
+    {
+      "examId": "thpt-2025-56",
+      "title": "Đề Thi Thử THPT 2025 — Sở GD&ĐT Quảng Bình",
+      "year": 2025,
+      "sourceType": "so_gd",
+      "pool": "mock",
+      "difficultyBand": "hard",
+      "durationMinutes": 50,
+      "totalQuestions": 40,
+      "sectionTypes": [
+        "announcement_cloze",
+        "leaflet_cloze",
+        "arrangement",
+        "information_filling",
+        "reading_8",
+        "reading_10"
+      ],
+      "file": "exams/thpt-2025-56.json"
+    },
+    {
+      "examId": "thpt-2025-57",
+      "title": "Đề Thi Thử THPT 2025 — Sở GD&ĐT Khánh Hòa",
+      "year": 2025,
+      "sourceType": "so_gd",
+      "pool": "mock",
+      "difficultyBand": "medium",
+      "durationMinutes": 50,
+      "totalQuestions": 40,
+      "sectionTypes": [
+        "announcement_cloze",
+        "leaflet_cloze",
+        "arrangement",
+        "information_filling",
+        "reading_8",
+        "reading_10"
+      ],
+      "file": "exams/thpt-2025-57.json"
+    },
+    {
+      "examId": "thpt-2025-58",
+      "title": "Đề Thi Thử THPT 2025 — Sở GD&ĐT Đồng Tháp",
+      "year": 2025,
+      "sourceType": "so_gd",
+      "pool": "mock",
+      "difficultyBand": "medium",
+      "durationMinutes": 50,
+      "totalQuestions": 40,
+      "sectionTypes": [
+        "announcement_cloze",
+        "leaflet_cloze",
+        "arrangement",
+        "information_filling",
+        "reading_8",
+        "reading_10"
+      ],
+      "file": "exams/thpt-2025-58.json"
+    },
+    {
+      "examId": "thpt-2025-59",
+      "title": "Đề Thi Thử THPT 2025 — THPT Chuyên Phan Bội Châu (Nghệ An)",
+      "year": 2025,
+      "sourceType": "truong_chuyen",
+      "pool": "mock",
+      "difficultyBand": "hard",
+      "durationMinutes": 50,
+      "totalQuestions": 40,
+      "sectionTypes": [
+        "announcement_cloze",
+        "leaflet_cloze",
+        "arrangement",
+        "information_filling",
+        "reading_8",
+        "reading_10"
+      ],
+      "file": "exams/thpt-2025-59.json"
+    },
+    {
+      "examId": "thpt-2026-60",
+      "title": "Bộ Đề Thi Nâng Cao B2–C2 THPT 2026 — Đề Thi Thử Số 01",
+      "year": 2026,
+      "sourceType": "bo_minh_hoa",
+      "pool": "mock",
+      "difficultyBand": "hard",
+      "durationMinutes": 50,
+      "totalQuestions": 40,
+      "sectionTypes": [
+        "announcement_cloze",
+        "leaflet_cloze",
+        "arrangement",
+        "information_filling",
+        "reading_8",
+        "reading_10"
+      ],
+      "file": "exams/thpt-2026-60.json"
+    },
+    {
+      "examId": "thpt-2026-61",
+      "title": "Bộ Đề Thi Nâng Cao B2–C2 THPT 2026 — Đề Thi Thử Số 02",
+      "year": 2026,
+      "sourceType": "bo_minh_hoa",
+      "pool": "mock",
+      "difficultyBand": "hard",
+      "durationMinutes": 50,
+      "totalQuestions": 40,
+      "sectionTypes": [
+        "announcement_cloze",
+        "leaflet_cloze",
+        "arrangement",
+        "information_filling",
+        "reading_8",
+        "reading_10"
+      ],
+      "file": "exams/thpt-2026-61.json"
+    },
+    {
+      "examId": "thpt-2026-62",
+      "title": "Bộ Đề Thi Nâng Cao B2–C2 THPT 2026 — Đề Thi Thử Số 03",
+      "year": 2026,
+      "sourceType": "bo_minh_hoa",
+      "pool": "mock",
+      "difficultyBand": "hard",
+      "durationMinutes": 50,
+      "totalQuestions": 40,
+      "sectionTypes": [
+        "announcement_cloze",
+        "leaflet_cloze",
+        "arrangement",
+        "information_filling",
+        "reading_8",
+        "reading_10"
+      ],
+      "file": "exams/thpt-2026-62.json"
+    },
+    {
+      "examId": "thpt-2026-63",
+      "title": "Bộ Đề Thi Nâng Cao B2–C2 THPT 2026 — Đề Thi Thử Số 04",
+      "year": 2026,
+      "sourceType": "bo_minh_hoa",
+      "pool": "mock",
+      "difficultyBand": "hard",
+      "durationMinutes": 50,
+      "totalQuestions": 40,
+      "sectionTypes": [
+        "announcement_cloze",
+        "leaflet_cloze",
+        "arrangement",
+        "information_filling",
+        "reading_8",
+        "reading_10"
+      ],
+      "file": "exams/thpt-2026-63.json"
+    },
+    {
+      "examId": "thpt-2026-64",
+      "title": "Bộ Đề Thi Nâng Cao B2–C2 THPT 2026 — Đề Thi Thử Số 05",
+      "year": 2026,
+      "sourceType": "bo_minh_hoa",
+      "pool": "mock",
+      "difficultyBand": "hard",
+      "durationMinutes": 50,
+      "totalQuestions": 40,
+      "sectionTypes": [
+        "announcement_cloze",
+        "leaflet_cloze",
+        "arrangement",
+        "information_filling",
+        "reading_8",
+        "reading_10"
+      ],
+      "file": "exams/thpt-2026-64.json"
+    },
+    {
+      "examId": "thpt-2026-65",
+      "title": "Bộ Đề Thi Nâng Cao B2–C2 THPT 2026 — Đề Thi Thử Số 06",
+      "year": 2026,
+      "sourceType": "bo_minh_hoa",
+      "pool": "mock",
+      "difficultyBand": "hard",
+      "durationMinutes": 50,
+      "totalQuestions": 40,
+      "sectionTypes": [
+        "announcement_cloze",
+        "leaflet_cloze",
+        "arrangement",
+        "information_filling",
+        "reading_8",
+        "reading_10"
+      ],
+      "file": "exams/thpt-2026-65.json"
+    },
+    {
+      "examId": "thpt-2026-66",
+      "title": "Bộ Đề Thi Nâng Cao B2–C2 THPT 2026 — Đề Thi Thử Số 07",
+      "year": 2026,
+      "sourceType": "bo_minh_hoa",
+      "pool": "mock",
+      "difficultyBand": "hard",
+      "durationMinutes": 50,
+      "totalQuestions": 40,
+      "sectionTypes": [
+        "announcement_cloze",
+        "leaflet_cloze",
+        "arrangement",
+        "information_filling",
+        "reading_8",
+        "reading_10"
+      ],
+      "file": "exams/thpt-2026-66.json"
+    },
+    {
+      "examId": "thpt-2026-67",
+      "title": "Bộ Đề Thi Nâng Cao B2–C2 THPT 2026 — Đề Thi Thử Số 09",
+      "year": 2026,
+      "sourceType": "bo_minh_hoa",
+      "pool": "mock",
+      "difficultyBand": "hard",
+      "durationMinutes": 50,
+      "totalQuestions": 40,
+      "sectionTypes": [
+        "announcement_cloze",
+        "leaflet_cloze",
+        "arrangement",
+        "information_filling",
+        "reading_8",
+        "reading_10"
+      ],
+      "file": "exams/thpt-2026-67.json"
+    },
+    {
+      "examId": "thpt-2026-68",
+      "title": "Bộ Đề Thi Nâng Cao B2–C2 THPT 2026 — Đề Thi Thử Số 10",
+      "year": 2026,
+      "sourceType": "bo_minh_hoa",
+      "pool": "mock",
+      "difficultyBand": "hard",
+      "durationMinutes": 50,
+      "totalQuestions": 40,
+      "sectionTypes": [
+        "announcement_cloze",
+        "leaflet_cloze",
+        "arrangement",
+        "information_filling",
+        "reading_8",
+        "reading_10"
+      ],
+      "file": "exams/thpt-2026-68.json"
+    },
+    {
+      "examId": "thpt-2026-69",
+      "title": "Bộ Đề Thi Nâng Cao B2–C2 THPT 2026 — Đề Thi Thử Số 11",
+      "year": 2026,
+      "sourceType": "bo_minh_hoa",
+      "pool": "mock",
+      "difficultyBand": "hard",
+      "durationMinutes": 50,
+      "totalQuestions": 40,
+      "sectionTypes": [
+        "announcement_cloze",
+        "leaflet_cloze",
+        "arrangement",
+        "information_filling",
+        "reading_8",
+        "reading_10"
+      ],
+      "file": "exams/thpt-2026-69.json"
+    },
+    {
+      "examId": "thpt-2026-70",
+      "title": "Bộ Đề Thi Nâng Cao B2–C2 THPT 2026 — Đề Thi Thử Số 12",
+      "year": 2026,
+      "sourceType": "bo_minh_hoa",
+      "pool": "mock",
+      "difficultyBand": "hard",
+      "durationMinutes": 50,
+      "totalQuestions": 40,
+      "sectionTypes": [
+        "announcement_cloze",
+        "leaflet_cloze",
+        "arrangement",
+        "information_filling",
+        "reading_8",
+        "reading_10"
+      ],
+      "file": "exams/thpt-2026-70.json"
+    },
+    {
+      "examId": "thpt-2026-71",
+      "title": "Bộ Đề Thi Nâng Cao B2–C2 THPT 2026 — Đề Thi Thử Số 13",
+      "year": 2026,
+      "sourceType": "bo_minh_hoa",
+      "pool": "mock",
+      "difficultyBand": "hard",
+      "durationMinutes": 50,
+      "totalQuestions": 40,
+      "sectionTypes": [
+        "announcement_cloze",
+        "leaflet_cloze",
+        "arrangement",
+        "information_filling",
+        "reading_8",
+        "reading_10"
+      ],
+      "file": "exams/thpt-2026-71.json"
+    },
+    {
+      "examId": "thpt-2026-72",
+      "title": "Bộ Đề Thi Nâng Cao B2–C2 THPT 2026 — Đề Thi Thử Số 14",
+      "year": 2026,
+      "sourceType": "bo_minh_hoa",
+      "pool": "mock",
+      "difficultyBand": "hard",
+      "durationMinutes": 50,
+      "totalQuestions": 40,
+      "sectionTypes": [
+        "announcement_cloze",
+        "leaflet_cloze",
+        "arrangement",
+        "information_filling",
+        "reading_8",
+        "reading_10"
+      ],
+      "file": "exams/thpt-2026-72.json"
+    },
+    {
+      "examId": "thpt-2026-73",
+      "title": "Bộ Đề Thi Nâng Cao B2–C2 THPT 2026 — Đề Thi Thử Số 15",
+      "year": 2026,
+      "sourceType": "bo_minh_hoa",
+      "pool": "mock",
+      "difficultyBand": "hard",
+      "durationMinutes": 50,
+      "totalQuestions": 40,
+      "sectionTypes": [
+        "announcement_cloze",
+        "leaflet_cloze",
+        "arrangement",
+        "information_filling",
+        "reading_8",
+        "reading_10"
+      ],
+      "file": "exams/thpt-2026-73.json"
+    },
+    {
+      "examId": "thpt-2026-74",
+      "title": "Bộ Đề Thi Nâng Cao B2–C2 THPT 2026 — Đề Thi Thử Số 17",
+      "year": 2026,
+      "sourceType": "bo_minh_hoa",
+      "pool": "mock",
+      "difficultyBand": "hard",
+      "durationMinutes": 50,
+      "totalQuestions": 40,
+      "sectionTypes": [
+        "announcement_cloze",
+        "leaflet_cloze",
+        "arrangement",
+        "information_filling",
+        "reading_8",
+        "reading_10"
+      ],
+      "file": "exams/thpt-2026-74.json"
+    },
+    {
+      "examId": "thpt-2026-75",
+      "title": "Bộ Đề Thi Nâng Cao B2–C2 THPT 2026 — Đề Thi Thử Số 22",
+      "year": 2026,
+      "sourceType": "bo_minh_hoa",
+      "pool": "mock",
+      "difficultyBand": "hard",
+      "durationMinutes": 50,
+      "totalQuestions": 40,
+      "sectionTypes": [
+        "announcement_cloze",
+        "leaflet_cloze",
+        "arrangement",
+        "information_filling",
+        "reading_8",
+        "reading_10"
+      ],
+      "file": "exams/thpt-2026-75.json"
+    },
+    {
+      "examId": "thpt-2026-76",
+      "title": "Bộ Đề Thi Nâng Cao B2–C2 THPT 2026 — Đề Thi Thử Số 23",
+      "year": 2026,
+      "sourceType": "bo_minh_hoa",
+      "pool": "mock",
+      "difficultyBand": "hard",
+      "durationMinutes": 50,
+      "totalQuestions": 40,
+      "sectionTypes": [
+        "announcement_cloze",
+        "leaflet_cloze",
+        "arrangement",
+        "information_filling",
+        "reading_8",
+        "reading_10"
+      ],
+      "file": "exams/thpt-2026-76.json"
+    },
+    {
+      "examId": "thpt-2026-77",
+      "title": "Bộ Đề Thi Nâng Cao B2–C2 THPT 2026 — Đề Thi Thử Số 24",
+      "year": 2026,
+      "sourceType": "bo_minh_hoa",
+      "pool": "mock",
+      "difficultyBand": "hard",
+      "durationMinutes": 50,
+      "totalQuestions": 40,
+      "sectionTypes": [
+        "announcement_cloze",
+        "leaflet_cloze",
+        "arrangement",
+        "information_filling",
+        "reading_8",
+        "reading_10"
+      ],
+      "file": "exams/thpt-2026-77.json"
+    },
+    {
+      "examId": "thpt-2026-78",
+      "title": "Bộ Đề Thi Nâng Cao B2–C2 THPT 2026 — Đề Thi Thử Số 26",
+      "year": 2026,
+      "sourceType": "bo_minh_hoa",
+      "pool": "mock",
+      "difficultyBand": "hard",
+      "durationMinutes": 50,
+      "totalQuestions": 40,
+      "sectionTypes": [
+        "announcement_cloze",
+        "leaflet_cloze",
+        "arrangement",
+        "information_filling",
+        "reading_8",
+        "reading_10"
+      ],
+      "file": "exams/thpt-2026-78.json"
+    },
+    {
+      "examId": "thpt-2026-79",
+      "title": "Bộ Đề Thi Nâng Cao B2–C2 THPT 2026 — Đề Thi Thử Số 27",
+      "year": 2026,
+      "sourceType": "bo_minh_hoa",
+      "pool": "mock",
+      "difficultyBand": "hard",
+      "durationMinutes": 50,
+      "totalQuestions": 40,
+      "sectionTypes": [
+        "announcement_cloze",
+        "leaflet_cloze",
+        "arrangement",
+        "information_filling",
+        "reading_8",
+        "reading_10"
+      ],
+      "file": "exams/thpt-2026-79.json"
+    },
+    {
+      "examId": "thpt-2026-80",
+      "title": "Bộ Đề Thi Nâng Cao B2–C2 THPT 2026 — Đề Thi Thử Số 28",
+      "year": 2026,
+      "sourceType": "bo_minh_hoa",
+      "pool": "mock",
+      "difficultyBand": "hard",
+      "durationMinutes": 50,
+      "totalQuestions": 40,
+      "sectionTypes": [
+        "announcement_cloze",
+        "leaflet_cloze",
+        "arrangement",
+        "information_filling",
+        "reading_8",
+        "reading_10"
+      ],
+      "file": "exams/thpt-2026-80.json"
+    },
+    {
+      "examId": "thpt-2026-81",
+      "title": "Bộ Đề Thi Nâng Cao B2–C2 THPT 2026 — Đề Thi Thử Số 29",
+      "year": 2026,
+      "sourceType": "bo_minh_hoa",
+      "pool": "mock",
+      "difficultyBand": "hard",
+      "durationMinutes": 50,
+      "totalQuestions": 40,
+      "sectionTypes": [
+        "announcement_cloze",
+        "leaflet_cloze",
+        "arrangement",
+        "information_filling",
+        "reading_8",
+        "reading_10"
+      ],
+      "file": "exams/thpt-2026-81.json"
+    },
+    {
+      "examId": "thpt-2026-82",
+      "title": "Bộ Đề Thi Nâng Cao B2–C2 THPT 2026 — Đề Thi Thử Số 30",
+      "year": 2026,
+      "sourceType": "bo_minh_hoa",
+      "pool": "mock",
+      "difficultyBand": "hard",
+      "durationMinutes": 50,
+      "totalQuestions": 40,
+      "sectionTypes": [
+        "announcement_cloze",
+        "leaflet_cloze",
+        "arrangement",
+        "information_filling",
+        "reading_8",
+        "reading_10"
+      ],
+      "file": "exams/thpt-2026-82.json"
+    },
+    {
+      "examId": "thpt-2026-83",
+      "title": "Mục Tiêu 9+ 2026 — Đề VIP Số 01",
+      "year": 2026,
+      "sourceType": "bo_minh_hoa",
+      "pool": "mock",
+      "difficultyBand": "hard",
+      "durationMinutes": 50,
+      "totalQuestions": 40,
+      "sectionTypes": [
+        "announcement_cloze",
+        "leaflet_cloze",
+        "arrangement",
+        "information_filling",
+        "reading_8",
+        "reading_10"
+      ],
+      "file": "exams/thpt-2026-83.json"
+    },
+    {
+      "examId": "thpt-2026-84",
+      "title": "Mục Tiêu 9+ 2026 — Đề VIP Số 02",
+      "year": 2026,
+      "sourceType": "bo_minh_hoa",
+      "pool": "mock",
+      "difficultyBand": "hard",
+      "durationMinutes": 50,
+      "totalQuestions": 40,
+      "sectionTypes": [
+        "announcement_cloze",
+        "leaflet_cloze",
+        "arrangement",
+        "information_filling",
+        "reading_8",
+        "reading_10"
+      ],
+      "file": "exams/thpt-2026-84.json"
+    },
+    {
+      "examId": "thpt-2026-85",
+      "title": "Mục Tiêu 9+ 2026 — Đề VIP Số 03",
+      "year": 2026,
+      "sourceType": "bo_minh_hoa",
+      "pool": "mock",
+      "difficultyBand": "hard",
+      "durationMinutes": 50,
+      "totalQuestions": 40,
+      "sectionTypes": [
+        "announcement_cloze",
+        "leaflet_cloze",
+        "arrangement",
+        "information_filling",
+        "reading_8",
+        "reading_10"
+      ],
+      "file": "exams/thpt-2026-85.json"
+    },
+    {
+      "examId": "thpt-2026-86",
+      "title": "Mục Tiêu 9+ 2026 — Đề VIP Số 04",
+      "year": 2026,
+      "sourceType": "bo_minh_hoa",
+      "pool": "mock",
+      "difficultyBand": "hard",
+      "durationMinutes": 50,
+      "totalQuestions": 40,
+      "sectionTypes": [
+        "announcement_cloze",
+        "leaflet_cloze",
+        "arrangement",
+        "information_filling",
+        "reading_8",
+        "reading_10"
+      ],
+      "file": "exams/thpt-2026-86.json"
+    },
+    {
+      "examId": "thpt-2026-87",
+      "title": "Mục Tiêu 9+ 2026 — Đề VIP Số 05",
+      "year": 2026,
+      "sourceType": "bo_minh_hoa",
+      "pool": "mock",
+      "difficultyBand": "hard",
+      "durationMinutes": 50,
+      "totalQuestions": 40,
+      "sectionTypes": [
+        "announcement_cloze",
+        "leaflet_cloze",
+        "arrangement",
+        "information_filling",
+        "reading_8",
+        "reading_10"
+      ],
+      "file": "exams/thpt-2026-87.json"
+    },
+    {
+      "examId": "thpt-2026-88",
+      "title": "Mục Tiêu 9+ 2026 — Đề VIP Số 06",
+      "year": 2026,
+      "sourceType": "bo_minh_hoa",
+      "pool": "mock",
+      "difficultyBand": "hard",
+      "durationMinutes": 50,
+      "totalQuestions": 40,
+      "sectionTypes": [
+        "announcement_cloze",
+        "leaflet_cloze",
+        "arrangement",
+        "information_filling",
+        "reading_8",
+        "reading_10"
+      ],
+      "file": "exams/thpt-2026-88.json"
+    },
+    {
+      "examId": "thpt-2026-89",
+      "title": "Mục Tiêu 9+ 2026 — Đề VIP Số 07",
+      "year": 2026,
+      "sourceType": "bo_minh_hoa",
+      "pool": "mock",
+      "difficultyBand": "hard",
+      "durationMinutes": 50,
+      "totalQuestions": 40,
+      "sectionTypes": [
+        "announcement_cloze",
+        "leaflet_cloze",
+        "arrangement",
+        "information_filling",
+        "reading_8",
+        "reading_10"
+      ],
+      "file": "exams/thpt-2026-89.json"
+    },
+    {
+      "examId": "thpt-2026-90",
+      "title": "Mục Tiêu 9+ 2026 — Đề VIP Số 08",
+      "year": 2026,
+      "sourceType": "bo_minh_hoa",
+      "pool": "mock",
+      "difficultyBand": "hard",
+      "durationMinutes": 50,
+      "totalQuestions": 40,
+      "sectionTypes": [
+        "announcement_cloze",
+        "leaflet_cloze",
+        "arrangement",
+        "information_filling",
+        "reading_8",
+        "reading_10"
+      ],
+      "file": "exams/thpt-2026-90.json"
+    },
+    {
+      "examId": "thpt-2026-91",
+      "title": "Mục Tiêu 9+ 2026 — Đề VIP Số 09",
+      "year": 2026,
+      "sourceType": "bo_minh_hoa",
+      "pool": "mock",
+      "difficultyBand": "hard",
+      "durationMinutes": 50,
+      "totalQuestions": 40,
+      "sectionTypes": [
+        "announcement_cloze",
+        "leaflet_cloze",
+        "arrangement",
+        "information_filling",
+        "reading_8",
+        "reading_10"
+      ],
+      "file": "exams/thpt-2026-91.json"
+    },
+    {
+      "examId": "thpt-2026-92",
+      "title": "Mục Tiêu 9+ 2026 — Đề VIP Số 10",
+      "year": 2026,
+      "sourceType": "bo_minh_hoa",
+      "pool": "mock",
+      "difficultyBand": "hard",
+      "durationMinutes": 50,
+      "totalQuestions": 40,
+      "sectionTypes": [
+        "announcement_cloze",
+        "leaflet_cloze",
+        "arrangement",
+        "information_filling",
+        "reading_8",
+        "reading_10"
+      ],
+      "file": "exams/thpt-2026-92.json"
+    },
+    {
+      "examId": "thpt-2026-93",
+      "title": "Mục Tiêu 9+ 2026 — Đề VIP Số 11",
+      "year": 2026,
+      "sourceType": "bo_minh_hoa",
+      "pool": "mock",
+      "difficultyBand": "hard",
+      "durationMinutes": 50,
+      "totalQuestions": 40,
+      "sectionTypes": [
+        "announcement_cloze",
+        "leaflet_cloze",
+        "arrangement",
+        "information_filling",
+        "reading_8",
+        "reading_10"
+      ],
+      "file": "exams/thpt-2026-93.json"
+    },
+    {
+      "examId": "thpt-2026-94",
+      "title": "Mục Tiêu 9+ 2026 — Đề VIP Số 12",
+      "year": 2026,
+      "sourceType": "bo_minh_hoa",
+      "pool": "mock",
+      "difficultyBand": "hard",
+      "durationMinutes": 50,
+      "totalQuestions": 40,
+      "sectionTypes": [
+        "announcement_cloze",
+        "leaflet_cloze",
+        "arrangement",
+        "information_filling",
+        "reading_8",
+        "reading_10"
+      ],
+      "file": "exams/thpt-2026-94.json"
+    }
+  ]
+}

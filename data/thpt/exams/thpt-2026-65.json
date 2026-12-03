@@ -1,0 +1,1330 @@
+{
+  "examId": "thpt-2026-65",
+  "title": "Bộ Đề Thi Nâng Cao B2–C2 THPT 2026 — Đề Thi Thử Số 06",
+  "year": 2026,
+  "sourceType": "bo_minh_hoa",
+  "pool": "mock",
+  "difficultyBand": "hard",
+  "durationMinutes": 50,
+  "totalQuestions": 40,
+  "fingerprint": "2a299ad6b37f",
+  "sections": [
+    {
+      "sectionId": "s1-announcement_cloze",
+      "questionType": "announcement_cloze",
+      "questionRange": [
+        1,
+        6
+      ],
+      "instruction": "Read the following article and mark the letter A, B, C or D, or D to indicate the correct option that best fits each of the numbered blanks from 1 to 6.",
+      "passageText": "The Ethical Complexities of Human Genome Editing\n\nContemporary biotechnological advancements have unveiled unprecedented opportunities\nfor genetic modification, particularly through CRISPR-Cas9 technology. The (1) ______ controversial nature of human genome editing has precipitated intense philosophical debates\namong bioethicists worldwide. These revolutionary techniques enable scientists to manipulate\nhereditary material with surgical precision, (2) ______ fundamentally altering humanity's\nevolutionary trajectory.\n\nThe ramifications of germline editing extend far beyond individual therapeutic\ninterventions. When researchers implement genetic modifications, they inadvertently create\npermanent alterations that will be transmitted (3) ______ subsequent generations. This\ntransgenerational impact compels bioethicists to scrutinize the long-term consequences of\ngenetic interventions, particularly regarding unforeseen mutations and societal stratification\nbased on genetic enhancement accessibility.\n\nRegulatory frameworks must evolve rapidly to address these emerging challenges.\nInternational organizations recommend that governments should (4) ______ comprehensive\nlegislation establishing clear boundaries for permissible genetic modifications. Furthermore, they\nadvocate for the establishment of oversight committees (5) ______ research proposals and\nensuring adherence to strict ethical protocols. Ultimately, balancing scientific innovation with\nmoral (6) ______ remains paramount in navigating this transformative biotechnological\nlandscape.",
+      "passageVi": "Những tiến bộ công nghệ sinh học hiện đại đã mở ra những cơ hội chưa từng có cho việc biến đổi di truyền, đặc biệt thông qua công nghệ CRISPR-Cas9. Bản chất gây tranh cãi sâu sắc của việc chỉnh sửa hệ gen người đã dẫn đến những cuộc tranh luận triết học gay gắt giữa các nhà đạo đức sinh học trên toàn thế giới. Những kỹ thuật mang tính cách mạng này cho phép các nhà khoa học thao tác Những hệ quả của việc chỉnh sửa dòng mầm vượt xa phạm vi các can thiệp trị liệu cá nhân. Khi các nhà nghiên cứu thực hiện những chỉnh sửa gen, họ vô tình tạo ra những biến đổi vĩnh viễn sẽ được truyền sang các thế hệ sau. Tác động xuyên thế hệ này buộc các nhà đạo đức sinh học phải xem xét kỹ lưỡng những hậu quả lâu dài của các can thiệp di truyền, đặc biệt liên quan đến những đột Các khuôn khổ pháp lý phải phát triển nhanh chóng để đối mặt với những thách thức mới nổi này. Các tổ chức quốc tế khuyến nghị rằng các chính phủ nên thiết lập hệ thống pháp luật toàn diện nhằm xác định ranh giới rõ ràng cho những chỉnh sửa gen được phép. Hơn nữa, ho còn kêu gọi thành lập các ủy ban giám sát đánh giá các đề xuất nghiên cứu và đảm bảo tuân thủ nghiêm ngặt các quy trình đạo đức. Cuối cùng, việc cân bằng đổi mới khoa học với những mệnh lệnh dao",
+      "questions": [
+        {
+          "num": 1,
+          "stem": "",
+          "options": [
+            "profoundly",
+            "profound",
+            "profoundness",
+            "profounding"
+          ],
+          "answerIndex": 0,
+          "subSkill": "word_formation",
+          "evidenceQuote": "The (1) ______ controversial nature of human genome editing has precipitated intense philosophical debates among bioethicists worldwide.",
+          "explanationVi": "Đoan “The (1) controversial nature” cần một trang từ bd nghia cho tinh tir “controversial”. “Profoundly” là trạng từ của “profound”, tao cum cô định và tự nhiên “profoundly controversial nature” (bản chất gây tranh cãi sâu sắc). “Profound” là tính từ nên không thé đứng trước “controversial” dé cùng bô nghĩa một danh từ theo kiều song song trong cấu trúc này: “profoundness” là danh từ không phù hợp; “profounding” không tồn tại.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "B (profound): sâu sắc, uyên thâm"
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy word_formation",
+              "noteVi": "C (profoundness) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_formation",
+              "noteVi": "D (profounding) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 2,
+          "stem": "",
+          "options": [
+            "consequently",
+            "nevertheless",
+            "moreover",
+            "conversely"
+          ],
+          "answerIndex": 0,
+          "subSkill": "word_choice",
+          "evidenceQuote": "These revolutionary techniques enable scientists to manipulate hereditary material with surgical precision, (2) ______ fundamentally altering humanity's evolutionary trajectory.",
+          "explanationVi": "Câu trước nói đến khả năng “manipulate hereditary material with surgical precision”, sau đó cần một trang từ chuyên ý hiện quan hệ nhân causality giữa mệnh đề rút gon “fundamentally altering...”. “Consequently” điển đạt “do đó/hệ quả là” phù hợp nhất. “Nevertheless” và “conversely” hiện đối lập, không đúng nghĩa; “moreover” chỉ bổ sung ý, không nêu hệ quả.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "B (nevertheless): tuy nhiên, dẫu vậy"
+            },
+            {
+              "idx": 2,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "C (moreover): hơn nữa, thêm vào đó"
+            },
+            {
+              "idx": 3,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "D (conversely): ngược lại, trái lại"
+            }
+          ]
+        },
+        {
+          "num": 3,
+          "stem": "",
+          "options": [
+            "through",
+            "across",
+            "to",
+            "within"
+          ],
+          "answerIndex": 2,
+          "subSkill": "preposition",
+          "evidenceQuote": "When researchers implement genetic modifications, they inadvertently create permanent alterations that will be transmitted (3) ______ subsequent generations.",
+          "explanationVi": "Cấu trúc chuẩn là “transmit something to someone/something”, vì vậy phải dùng “to”: “will be transmitted to subsequent generations” (sẽ được truyền sang các thé hệ sau). “Through”, “across”, “within” không di với “transmit” trong ý nghĩa truyền sang đối tượng tiếp nhận.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy preposition",
+              "noteVi": "A (through) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy preposition",
+              "noteVi": "B (across) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy preposition",
+              "noteVi": "D (within) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 4,
+          "stem": "",
+          "options": [
+            "establish",
+            "implement",
+            "enforce",
+            "mandate"
+          ],
+          "answerIndex": 0,
+          "subSkill": "word_choice",
+          "evidenceQuote": "International organizations recommend that governments should (4) ______ comprehensive legislation establishing clear boundaries for permissible genetic modifications.",
+          "explanationVi": "Sau “should” cần động từ nguyên mẫu không “to”. Trong ngữ cảnh khuyến nghị khung pháp lý mới, “establish comprehensive legislation” (ban hành/thiết lập luật toàn điện) là hành động khởi tạo đúng nhất. “Implement” và “enforce” hàm ý thi hành một luật đã tồn tại; “mandate” là ép buộc/ra lệnh, lệch ý “recommend”.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "B (implement): triển khai, thực thi"
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy word_choice",
+              "noteVi": "C (enforce) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "D (mandate): lệnh bắt buộc, quyền ủy thác"
+            }
+          ]
+        },
+        {
+          "num": 5,
+          "stem": "",
+          "options": [
+            "evaluate",
+            "evaluating",
+            "to evaluate",
+            "evaluated"
+          ],
+          "answerIndex": 1,
+          "subSkill": "verb_tense_or_reduced",
+          "evidenceQuote": "Furthermore, they advocate for the establishment of oversight committees (5) ______ research proposals and ensuring adherence to strict ethical protocols.",
+          "explanationVi": "Can một cụm hiện tại phân từ đề rút gọn mệnh đà quan hệ mô tả chức năng của “oversight committees”, đồng thời song song được với “ensuring”: “committees evaluating research proposals and ensuring...”. “Evaluate” tran trụi sai ngữ pháp; “to evaluate” không song song với “ensuring” trừ khi đôi thành “to ensure”; “evaluated” là bị động, không hợp nghĩa.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "A (evaluate): đánh giá kết quả kinh doanh"
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy verb_tense_or_reduced",
+              "noteVi": "C (to evaluate) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy verb_tense_or_reduced",
+              "noteVi": "D (evaluated) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 6,
+          "stem": "",
+          "options": [
+            "imperatives",
+            "obligations",
+            "requirements",
+            "necessities"
+          ],
+          "answerIndex": 0,
+          "subSkill": "word_choice",
+          "evidenceQuote": "Ultimately, balancing scientific innovation with moral (6) ______ remains paramount in navigating this transformative biotechnological landscape.",
+          "explanationVi": "Câu diên đạt chuẩn trong văn bản đạo đức là “moral imperatives” (những mệnh lệnh/đòi hỏi mang tính đạo đức). Câu hoàn chỉnh “balancing scientific innovation with moral imperatives remains paramount” rat tự nhiên. “Obligations/requirements/necessities” về nghĩa đều nhẹ hoặc lệch sắc thái, không tạo thành collocation mạnh bang “imperatives” trong bối cảnh định hướng chuẩn mực.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Bẫy word_choice",
+              "noteVi": "B (obligations) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "C (requirements): Yêu cầu, đòi hỏi, bắt buộc"
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_choice",
+              "noteVi": "D (necessities) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sectionId": "s2-leaflet_cloze",
+      "questionType": "leaflet_cloze",
+      "questionRange": [
+        7,
+        12
+      ],
+      "instruction": "Read the following article and mark the letter A, B, C or D, or D to indicate the correct option that best fits each of the numbered blanks from 7 to 12.",
+      "passageText": "Neuroscientific Revelations and the Illusion of Free Will\n\nRevolutionary neuroscientific discoveries are beginning to (7) ______ fundamental\nassumptions about human autonomy and decision-making processes. These groundbreaking\nfindings suggest that conscious choices might be predetermined by unconscious neural activity\noccurring milliseconds before awareness emerges. Such revelations challenge deeply-rooted\nphilosophical convictions about moral responsibility and individual agency.\n\nContemporary neuroscientists dedicate an extraordinary (8) ______ of resources to\ninvestigating the neurobiological mechanisms underlying volition and consciousness. When\nresearchers are (9) ______ sophisticated brain-imaging technologies, they frequently\nobserve predictable neural patterns preceding supposedly voluntary actions. This phenomenon\nraises profound questions about the authenticity of human choice.\n\nDifferent philosophical schools interpret these findings through (10) ______ perspectives. Some deterministic theorists argue that free will represents an elaborate cognitive\nillusion, while compatibilists maintain that meaningful choice persists despite neurobiological\nconstraints. Meanwhile, libertarian philosophers can (11) ______ these scientific challenges\nby proposing quantum indeterminacy theories.\n\n(12) ______ individuals completely reject neuroscientific evidence, but the majority\nacknowledge its implications while maintaining belief in personal accountability and moral\nresponsibility.",
+      "passageVi": "Những khám phá khoa học than kinh và ảo Những khám phá cách mạng trong khoa học thần kinh dang bắt đầu làm lung lay những giả định nền tảng về tính tự chủ và quá trình ra quyết định của con người. Các phát hiện mang tính đột phá này cho thấy những lựa chọn có ý thức có thể đã được định sẵn bởi hoạt động thần kinh vô thức xảy ra trước khi ý thức xuất hiện vài phần nghìn giây. Những tiết lộ như vậy thách thức những niềm tin triết học ăn sâu về trách nhiệm đạo đức và Các nhà khoa học thần kinh đương đại dành một lượng lớn nguồn lực để nghiên cứu các cơ chế thần kinh sinh học nền tảng của ý chí và ý thức. Khi các nhà nghiên cứu đang sử dụng những công nghệ chụp não tinh vi, họ thường quan sát thấy các mô hình thần kinh có thé dự đoán được xuất hiện trước những hành động được cho là tự nguyện. Hiện tượng này đặt ra những câu hỏi sâu sắc về tính xác thực của sự lựa chon của con người. Các trường phái triết học khác nhau diễn giải những phát hiện này qua những góc nhìn triết học khác biệt và đối lập. Một số nhà lý thuyết tất định cho rằng ý chí tự do chỉ là một ảo tưởng nhận thức tỉnh vi, trong khi các nhà tương thích luận cho rằng sự lựa chọn có ý nghĩa vẫn tồn tại bất chấp những ràng buộc thần kinh sinh học. Trong khi đó, các triết gia theo chủ nghĩa tự do có thể chống đỡ những thách thức khoa học này Rất ít người hoàn toàn bác bỏ bằng chứng khoa học thần kinh, nhưng đa số thừa nhận những hàm ý của nó đồng thời van giữ niềm tin vào trách nhiệm cá nhân và trách nhiệm",
+      "questions": [
+        {
+          "num": 7,
+          "stem": "",
+          "options": [
+            "undermine",
+            "substantiate",
+            "corroborate",
+            "validate"
+          ],
+          "answerIndex": 0,
+          "subSkill": "word_choice",
+          "evidenceQuote": "Neuroscientific Revelations and the Illusion of Free Will Revolutionary neuroscientific discoveries are beginning to (7) ______ fundamental assumptions about human autonomy and decision-making processes.",
+          "explanationVi": "Trong câu “Revolutionary neuroscientific discoveries are beginning to (7) fundamental assumptions about human autonomy...”, động từ cần chọn mang nghĩa “làm suy yếu, đặt nghi ngờ” các giả định cơ bản. “Undermine” phù hợp nhất vì nó hiện việc thách thức hoặc làm lung lay nên tảng. Các lựa chọn còn lại đều mang nghĩa củng cố hoặc xác nhận (“substantiate”, “corroborate”, “validate”), trái ngược với ý đoạn văn.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "B (substantiate): chứng minh bằng dẫn chứng cụ thể"
+            },
+            {
+              "idx": 2,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "C (corroborate): củng cố chứng cứ, xác nhận thêm"
+            },
+            {
+              "idx": 3,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "D (validate): xác nhận hiệu lực vé"
+            }
+          ]
+        },
+        {
+          "num": 8,
+          "stem": "",
+          "options": [
+            "magnitude",
+            "quantity",
+            "extent",
+            "scope"
+          ],
+          "answerIndex": 1,
+          "subSkill": "word_choice",
+          "evidenceQuote": "Contemporary neuroscientists dedicate an extraordinary (8) ______ of resources to investigating the neurobiological mechanisms underlying volition and consciousness.",
+          "explanationVi": "Trong câu “dedicate an extraordinary (§) of resources...”, cân một đanh từ đi với “of resources” đề chỉ số lượng. “Quantity of resources” là cụm cố định và tự nhiên, nhấn mạnh vào số lượng nguồn lực được dồn vào nghiên cứu. “Magnitude” hay “extent” nói về mức độ(trình độ chứ không đi trực tiếp Với “resources” như một khối lượng: “scope” thiên về phạm vi.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy word_choice",
+              "noteVi": "A (magnitude) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy word_choice",
+              "noteVi": "C (extent) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_choice",
+              "noteVi": "D (scope) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 9,
+          "stem": "",
+          "options": [
+            "to employ",
+            "employed",
+            "employing",
+            "employ"
+          ],
+          "answerIndex": 2,
+          "subSkill": "verb_tense_or_reduced",
+          "evidenceQuote": "When researchers are (9) ______ sophisticated brain-imaging technologies, they frequently observe predictable neural patterns preceding supposedly voluntary actions.",
+          "explanationVi": "Trong câu “When researchers are (9) sophisticated brain-imaging technologies...”. động từ phải ở dang V-ing vì đi với “are” đề tạo thì hiện tại tiếp diễn. “Employing” (dang sử dụng) là chính xác. Các lựa chọn “to employ” (dang to-infinitive), “employed” (dang quá khứ/bị động), “employ” (nguyên mẫu) đều không đúng ngữ pháp ở đây.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy verb_tense_or_reduced",
+              "noteVi": "A (to employ) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy verb_tense_or_reduced",
+              "noteVi": "B (employed) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy verb_tense_or_reduced",
+              "noteVi": "D (employ) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 10,
+          "stem": "",
+          "options": [
+            "contrasting philosophical distinct",
+            "distinct contrasting philosophical",
+            "philosophical distinct contrasting",
+            "contrasting distinct philosophical"
+          ],
+          "answerIndex": 1,
+          "subSkill": "word_order_or_collocation",
+          "evidenceQuote": "Different philosophical schools interpret these findings through (10) ______ perspectives.",
+          "explanationVi": "Trong câu “interpret these findings through (10) perspectives”, cần một chuỗi tính từ đứng trước danh từ “perspectives”. Thứ tự đúng là “distinct contrasting philosophical perspectives” (những góc nhìn triết học vừa rõ rệt vừa đối lập). Các phương án khác sắp xếp sai trật tự tính từ, khiến cụm từ không tự nhiên.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy word_order_or_collocation",
+              "noteVi": "A (contrasting philosophical distinct) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy word_order_or_collocation",
+              "noteVi": "C (philosophical distinct contrasting) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_order_or_collocation",
+              "noteVi": "D (contrasting distinct philosophical) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 11,
+          "stem": "",
+          "options": [
+            "ward off",
+            "fend off",
+            "stave off",
+            "hold off"
+          ],
+          "answerIndex": 1,
+          "subSkill": "phrasal_or_collocation",
+          "evidenceQuote": "Meanwhile, libertarian philosophers can (11) ______ these scientific challenges by proposing quantum indeterminacy theories.",
+          "explanationVi": "Trong câu “philosophers can (11) these scientific challenges...”, cụm động từ phù hợp nhất là “fend off” (chồng đỡ, đây lùi). Nó mang nghĩa bảo vệ quan điềm triết học trước thách thức từ khoa học. “Ward off” thường dùng với nguy cơ/điềm xâu; “stave off’ mang nghĩa trì hoãn; “hold off’ là hoãn lại, không phù hợp ngữ cảnh tranh luận triết học.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy phrasal_or_collocation",
+              "noteVi": "A (ward off) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy phrasal_or_collocation",
+              "noteVi": "C (stave off) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy phrasal_or_collocation",
+              "noteVi": "D (hold off) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 12,
+          "stem": "",
+          "options": [
+            "Few",
+            "A few",
+            "Little",
+            "A little"
+          ],
+          "answerIndex": 0,
+          "subSkill": "articles_determiners",
+          "evidenceQuote": "(12) ______ individuals completely reject neuroscientific evidence, but the majority acknowledge its implications while maintaining belief in personal accountability and moral responsibility.",
+          "explanationVi": "Trong câu “(12) individuals completely reject neuroscientific evidence, but the majority acknowledge...”, ta cần một từ chỉ số lượng nhỏ để tạo sự tương phản với “the majority”. “Few” nhấn mạnh “rất ít” người bác bỏ hoàn toàn băng chứng khoa học. “A few” chỉ “một vài” nhưng không nhấn mạnh sự đối lập rõ rệt; “little” và “a little” đi với danh từ không đếm được, không phù hợp với “individuals”. 3",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Bẫy articles_determiners",
+              "noteVi": "B (A few) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy articles_determiners",
+              "noteVi": "C (Little) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy articles_determiners",
+              "noteVi": "D (A little) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sectionId": "s3-arrangement",
+      "questionType": "arrangement",
+      "questionRange": [
+        13,
+        17
+      ],
+      "instruction": "Mark the letter A, B, C or D to indicate the best arrangement of utterances or sentences to make a meaningful exchange or text in each of the following questions from 13 to 17.",
+      "passageText": "",
+      "questions": [
+        {
+          "num": 13,
+          "stem": "Dear Dr. Hartwell,\na. The psychological mechanisms underlying human resilience during catastrophic\nevents have captured my research interest intensely.\nb. I am writing to request your guidance regarding my doctoral dissertation\nproposal on crisis psychology.\nc. Your seminal work on post-traumatic growth has provided invaluable theoretical\nframeworks for my investigation.\nd. Specifically, I am intrigued by the neuroplasticity adaptations that facilitate\nemotional recovery following severe trauma.\ne. Would you consider serving as my dissertation advisor for this complex\ninterdisciplinary project?\nRespectfully,\nMichael",
+          "options": [
+            "b-a-d-c-e",
+            "a-d-c-—b-e",
+            "b-c-a-d-e",
+            "c-a-e-d-b"
+          ],
+          "answerIndex": 2,
+          "subSkill": "paragraph_order",
+          "evidenceQuote": "",
+          "explanationVi": "Trinh tự hợp lí của một bức thư học thuật là mở đâu bang mục đích viết thư (b), sau đó ghi nhận công trình của người nhận (c), tiếp theo giới thiệu môi quan tâm nghiên cứu (a), cụ thé hoá khía cạnh quan tâm (d), và cuối cùng là đưa ra đề nghị (e). Vì vậy đáp án đúng là C: b—c—a— d—e.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Đứt mạch liên kết",
+              "noteVi": "A đảo sai trật tự chuyển ý sau câu 'b'."
+            },
+            {
+              "idx": 1,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "B đặt 'a.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "D đặt 'c.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            }
+          ]
+        },
+        {
+          "num": 14,
+          "stem": "a. Consequently, mental health professionals must develop innovative therapeutic\ninterventions that harness these adaptive mechanisms effectively.\nb. Human psychological resilience manifests through complex neurobiological and\ncognitive processes that enable individuals to overcome severe adversity.\nc. Moreover, social support networks play crucial roles in facilitating recovery by\nproviding emotional validation and practical assistance during crises.\nd. Research demonstrates that resilient individuals typically exhibit enhanced\nprefrontal cortex functioning and superior emotional regulation capabilities.\ne. However, individual variations in genetic predisposition, childhood experiences,\nand cultural background significantly influence resilience trajectories.",
+          "options": [
+            "b-d-c-a-e",
+            "a-b-d-e-c",
+            "b-a-d-c-e",
+            "d-b-a-e-c"
+          ],
+          "answerIndex": 0,
+          "subSkill": "paragraph_order",
+          "evidenceQuote": "",
+          "explanationVi": "Doan van nên bat dau băng ý khái quát về khả năng phục hôi tâm ly (b), rồi dẫn chứng nghiên cứu sinh học và tâm lý (d). Tiếp đó bé sung vai trò của mạng lưới xã hội (c), sau đó đưa ra hệ quả thực hành “Consequently ...” (a). Cuối cùng nhấn mạnh những khác biệt cá nhân (e). Đáp án A: b— đ— e— a— e.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "B đặt 'a.' lên đầu trong khi câu này mang quan hệ nguyên nhân – hệ quả từ ý đứng trước."
+            },
+            {
+              "idx": 2,
+              "tag": "Đứt mạch liên kết",
+              "noteVi": "C đảo sai trật tự chuyển ý sau câu 'b'."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "D đặt 'd.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            }
+          ]
+        },
+        {
+          "num": 15,
+          "stem": "a. Dr. Rodriguez: Have you considered the neuroplasticity implications of\ntrauma-induced brain adaptations?\nb. Professor Chen: I'm investigating synaptic modifications that occur during acute\nstress responses.\nc. Dr. Rodriguez: Fascinating! Those adaptations might explain individual\ndifferences in resilience capacity.",
+          "options": [
+            "b-a-c",
+            "a-b-c",
+            "c-a-b",
+            "b-c-a"
+          ],
+          "answerIndex": 1,
+          "subSkill": "dialogue_order",
+          "evidenceQuote": "",
+          "explanationVi": "Hội thoại nên mở dau băng câu hỏi của Dr. Rodriguez (a), rồi đến câu trả lời của Professor Chen (b), sau đó Dr. Rodriguez nhận xét tiếp (c). Như vậy đoạn hội thoại mach lạc và tự nhiên. Đáp án đúng là B: a — b — c.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "A đặt 'b.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "C đặt 'c.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "D đặt 'b.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            }
+          ]
+        },
+        {
+          "num": 16,
+          "stem": "a. Advanced neuroscientific techniques now enable researchers to visualize\nreal-time brain activity during decision-making processes.\nb. These sophisticated methodologies reveal that unconscious neural activity\nprecedes conscious awareness by several hundred milliseconds.\nc. Traditional psychological theories emphasized the primacy of conscious\ndeliberation in human choice and moral reasoning.\nd. Unfortunately, these discoveries challenge fundamental assumptions about free\nwill and personal responsibility in legal systems.\ne. If consciousness merely ratifies unconscious decisions, traditional notions of\nculpability require comprehensive reconceptualization.",
+          "options": [
+            "a-b-c-—d-e",
+            "c-a-b-e-d",
+            "a-c-—b-e-d",
+            "c-—b-a-d-e"
+          ],
+          "answerIndex": 1,
+          "subSkill": "paragraph_order",
+          "evidenceQuote": "",
+          "explanationVi": "Đoạn văn này bàn về sự thay đổi trong cách hiểu về quá trình ra quyết định và ý chí tự do. Trình tự hợp lí phải bắt đầu bằng quan điểm truyền thông (c) vì đây là nên tang ban đầu: “Traditional psychological theories emphasized...”. Sau đó, ta mới giới thiệu các kỹ thuật hiện đại (a) cho khả năng quan sát não bộ. Tiếp theo, các kỹ thuật này tiết lộ phát hiện quan trọng (b): hoạt động thân kinh vô thức xuất hiện trước ý thức. Từ phát hiện đó, câu (e) được triển khai như một hệ quả: “If consciousness merely ratifies... culpability require reconceptualization”. Cuối cùng, kết luận (d) mở rộng sang hệ qua pháp lý và trách nhiệm cá nhân. Vì vậy đáp án là B: e— a— b— e— đ.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "A đặt 'a.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "C đặt 'a.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            },
+            {
+              "idx": 3,
+              "tag": "Đứt mạch liên kết",
+              "noteVi": "D đảo sai trật tự chuyển ý sau câu 'c'."
+            }
+          ]
+        },
+        {
+          "num": 17,
+          "stem": "a. Dr. Williams: Therapeutic cloning offers immense potential for regenerative\nmedicine and organ transplantation.\nb. Professor Thompson: Indeed, but reproductive cloning raises profound concerns\nabout human dignity and individual uniqueness.\nc. Dr. Williams: Precisely. We must distinguish between therapeutic applications\nand reproductive purposes clearly.\nd. Professor Thompson: What regulatory frameworks do you believe would\neffectively govern these biotechnological developments?\ne. Dr. Williams: International oversight committees with interdisciplinary expertise\nshould establish binding ethical protocols.",
+          "options": [
+            "a-b-c-—d-e",
+            "a-d-e-b-c",
+            "d-a-b-e-c",
+            "a-b-d-c-e"
+          ],
+          "answerIndex": 0,
+          "subSkill": "dialogue_order",
+          "evidenceQuote": "",
+          "explanationVi": "Hội thoại bắt đầu bằng Dr. Williams nêu lợi ích của nhân bản trị liệu (a), sau đó Professor Thompson phản biện về vấn đề nhân bản sinh sản (b), rồi Dr. Williams đồng tình và nhấn mạnh sự khác biệt (c), tiếp theo Thompson hỏi về khung pháp lý (d), và cuối cùng Williams đưa ra giải pháp (e). Đáp án đúng là A: a— b— e— đ— e.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Đứt mạch liên kết",
+              "noteVi": "B đảo sai trật tự chuyển ý sau câu 'a'."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "C đặt 'd.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            },
+            {
+              "idx": 3,
+              "tag": "Đứt mạch liên kết",
+              "noteVi": "D đảo sai trật tự chuyển ý sau câu 'a'."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sectionId": "s4-information_filling",
+      "questionType": "information_filling",
+      "questionRange": [
+        18,
+        22
+      ],
+      "instruction": "Read the following passage about human cloning and mark the letter A, B, C or D, or D to indicate the correct option that best fits each of the numbered blanks from 18 to 22.",
+      "passageText": "Human reproductive cloning represents one of biotechnology’s most contentious frontiers,\nchallenging fundamental conceptions of human identity and procreation. (18) ______ .\nBioethicists worldwide grapple with unprecedented moral dilemmas surrounding genetic\nreplication and its implications for human dignity.\n\nSomatic cell nuclear transfer, the primary cloning methodology, involves transferring\ngenetic material from donor cells into enucleated oocytes. (19) ______ . However, technical\nlimitations and extraordinarily high failure rates continue hampering successful human\nreproductive cloning attempts among scientific communities.\n\n(20) ______ , feligious organizations and humanitarian groups have mobilized\nextensive opposition campaigns. These advocacy movements emphasize concerns about\ncommodifying human life and exploiting vulnerable populations for genetic material harvesting.\nSome nations embrace therapeutic cloning research enthusiastically, while others impose\nabsolute prohibitions.\n\nEmbryonic development complications arising from cloning procedures have generated\nsignificant apprehension regarding (21) ______ . Epigenetic abnormalities and premature\naging phenomena observed in cloned animals raise serious questions about human applications.\n\nDespite technological obstacles, cloning research continues advancing inexorably.\nPharmaceutical corporations invest substantial resources in therapeutic applications, while\nreproductive medicine clinics explore fertility treatment possibilities. (22) ______ .\n\n(Adapted from Lexiverse: Advanced Materials for National High School Exam)",
+      "passageVi": "Nhân bản sinh sản ở người đại diện cho một trong những lĩnh vực gây tranh cãi nhất của công nghệ sinh học, thách thức những quan niệm nền tang về bản sắc và sinh sản của con người. Chuyển nhân tế bào soma, được tạo ra thông qua các thao tác tế bào phức tạp, cho phép sao chép di truyền với độ chính xác chưa từng có. Các nhà đạo đức sinh học trên toàn thế giới đang vật lộn với những nan đề đạo đức chưa từng có liên quan đến việc sao chép di truyền và tác Chuyển nhân tế bào soma, phương pháp nhân bản chính, bao gồm việc chuyển vật liệu di truyền từ tế bào hiến sang noãn bào đã loại bỏ nhân. Nhiều trở ngại kỹ thuật đã được các nhà khoa học tiên phong gặp phải khi cố gắng thực hiện nhân bản sinh sản. Tuy nhiên, những hạn chế về kỹ thuật và tỷ lệ thất bại cực kỳ cao vẫn tiếp tục cản trở các nỗ lực nhân bản sinh sản ở người trong giới khoa học. Để dap lại những lo ngại dao đức về nhân bản người, các tổ chức tôn giáo đã phát động những chiến dịch phản đối rộng rãi. Các phong trào vận động này nhấn mạnh mối quan ngại về việc thương mại hóa sự sống con người và khai thác các nhóm dễ bị tổn thương để thu thập vật liệu di truyền. Một số quốc gia nhiệt tình đón nhận nghiên cứu nhân bản trị liệu, trong khi những nước Những biến chứng trong sự phát triển phôi thai phát sinh từ các quy trình nhân ban đã tạo ra mối lo ngại đáng kể liên quan đến khả năng xảy ra những dị tật phát triển nghiêm trọng trong các phôi nhân bản. Các bất thường biểu sinh và hiện tượng lão hóa sớm quan sát thấy ở động vật nhân bản đặt ra những câu hỏi nghiêm trọng về việc áp dụng Bất chấp những trở ngại về công nghệ, nghiên cứu nhân bản vẫn không ngừng tiến triển. Các tập đoàn dược phẩm đầu tư nguồn lực đáng kể vào những ứng dung trị liệu, trong khi các phòng khám y học sinh sản tìm kiếm khả năng ứng dụng trong điều trị vô sinh. Tương lai của y học sinh sản rất có khả năng sẽ được thay đổi bởi nghiên cứu nhân bản tiếp tục và những cải tiến",
+      "questions": [
+        {
+          "num": 18,
+          "stem": "",
+          "options": [
+            "Somatic cell nuclear transfer, created through intricate cellular manipulation, enables genetic replication with unparalleled precision.",
+            "Having been created through intricate cellular manipulation, somatic cell nuclear transfer enable genetic replication with unparalleled precision.",
+            "Somatic cell nuclear transfer, which creation through intricate cellular manipulation have enabled, allows genetic replication with unparalleled precision.",
+            "Rarely does somatic cell nuclear transfer, which is created through intricate cellular manipulation, fail to enable genetic replication with unparalleled precision."
+          ],
+          "answerIndex": 0,
+          "subSkill": "clause_coherence",
+          "evidenceQuote": "Somatic cell nuclear transfer, the primary cloning methodology, involves transferring genetic material from donor cells into enucleated oocytes.",
+          "explanationVi": "Ở chỗ trống (18), cần một câu giới thiệu đúng cấu trúc ngữ pháp và đồng thời định nghĩa “somatic cell nuclear transfer”. Đáp án A “Somatic cell nuclear transfer, created through intricate cellular manipulation, enables genetic replication with unparalleled precision.” là chính xác vì đây là mệnh đề chính đi kèm với cụm phân từ “created...” Giải thích. Đáp án B sai hòa hợp chủ ngữ-động từ (“enable” thay vì “enables”); C sai cấu trúc (“which creation ... have enabled” không ngữ pháp); D mang nghĩa phủ định hiểm khi sai nhưng không phù hợp với văn cảnh giới thiệu cơ bản.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "B (Having been created through intricate cellular manipulation, somatic cell nuclear transfer enable genetic replication with unparalleled precision.) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "C (Somatic cell nuclear transfer, which creation through intricate cellular manipulation have enabled, allows genetic replication with unparalleled precision.) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "D (Rarely does somatic cell nuclear transfer, which is created through intricate cellular manipulation, fail to enable genetic replication with unparalleled precision.) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 19,
+          "stem": "",
+          "options": [
+            "Numerous technical obstacles have been encountered by pioneering scientists attempting reproductive cloning.",
+            "Numerous technical obstacles encountered by pioneering scientists attempting reproductive cloning.",
+            "Numerous technical obstacles has been encountered by pioneering scientists attempting reproductive cloning.",
+            "Numerous technical obstacles are encountering by pioneering scientists attempting reproductive cloning."
+          ],
+          "answerIndex": 0,
+          "subSkill": "clause_coherence",
+          "evidenceQuote": "However, technical limitations and extraordinarily high failure rates continue hampering successful human reproductive cloning attempts among scientific communities.",
+          "explanationVi": "Câu này cần diễn đạt bị động hoàn chỉnh đề đạt “các nhà khoa tiên phong đã gặp nhiều trở ngại”. Đáp án A “Numerous technical obstacles have been encountered by pioneering scientists...” là chính xác (thi hiện tai hoàn thành, bị động). Đáp án B chỉ là cụm danh từ thiểu động từ chính; C sai hòa hợp chủ ngữ-động từ (“has” với “obstacles”); D dùng “are encountering” (thì hiện tại tiếp diễn) không phù hợp với mạch văn vì đang nói về trở ngại đã diễn ra.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "B (Numerous technical obstacles encountered by pioneering scientists attempting reproductive cloning.) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "C (Numerous technical obstacles has been encountered by pioneering scientists attempting reproductive cloning.) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "D (Numerous technical obstacles are encountering by pioneering scientists attempting reproductive cloning.) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 20,
+          "stem": "",
+          "options": [
+            "Recognizing these ethical concerns about human cloning, extensive opposition campaigns were mobilized by religious groups.",
+            "Having recognized these ethical concerns about human cloning, religious groups mobilize extensive opposition campaigns.",
+            "In response to these ethical concerns about human cloning, religious groups have mobilized extensive opposition campaigns.",
+            "These ethical concerns about human cloning being recognized, religious groups mobilize extensive opposition campaigns."
+          ],
+          "answerIndex": 2,
+          "subSkill": "clause_coherence",
+          "evidenceQuote": "(20) ______ , feligious organizations and humanitarian groups have mobilized extensive opposition campaigns.",
+          "explanationVi": "Can một trạng từ chỉ nguyên nhân-kết quả dé nối sang ý phản đối. Đáp án C “In response to these ethical concerns about human cloning, religious groups have mobilized extensive opposition campaigns.” là đúng vi vừa đúng thi hiện tại hoàn thành, vừa đúng ngữ nghĩa (đáp trả lo ngại đạo đức). A bị động gây rườm rà; B “mobilize” ở hiện tại đơn không hợp ngữ cảnh; D sai cầu trúc tuyệt 461.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "A (Recognizing these ethical concerns about human cloning, extensive opposition campaigns were mobilized by religious groups.) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "B (Having recognized these ethical concerns about human cloning, religious groups mobilize extensive opposition campaigns.) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "D (These ethical concerns about human cloning being recognized, religious groups mobilize extensive opposition campaigns.) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 21,
+          "stem": "",
+          "options": [
+            "the potential occurrence of severe developmental abnormalities in cloned embryos",
+            "it potentially causes severe developmental abnormalities in cloned embryos",
+            "it potentially caused severe developmental abnormalities in cloned embryos",
+            "the potential that severe developmental abnormalities are caused in cloned embryos"
+          ],
+          "answerIndex": 0,
+          "subSkill": "clause_coherence",
+          "evidenceQuote": "Embryonic development complications arising from cloning procedures have generated significant apprehension regarding (21) ______ .",
+          "explanationVi": "Can một danh ngữ làm tân ngữ cho “generated significant apprehension regarding .. ”. Đáp án A “the potential occurrence of severe developmental abnormalities in cloned embryos” là một danh ngữ đây đủ, phù hop ngữ pháp. B và C là mệnh đề (“it potentially causes/caused...”) không ăn khớp với “regarding”; D dai dòng, thiểu tự nhiên.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "B (it potentially causes severe developmental abnormalities in cloned embryos) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "C (it potentially caused severe developmental abnormalities in cloned embryos) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "D (the potential that severe developmental abnormalities are caused in cloned embryos) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 22,
+          "stem": "",
+          "options": [
+            "The future of reproductive medicine is likely to be transformed by continued cloning research and technological refinements.",
+            "Continued cloning research and technological refinements unlikely transform the future of reproductive medicine.",
+            "It is likely that the future of reproductive medicine will transform by continued cloning research and technological refinements.",
+            "Transforming the future of reproductive medicine, continued cloning research and technological refinements are unlikely."
+          ],
+          "answerIndex": 0,
+          "subSkill": "clause_coherence",
+          "evidenceQuote": "Despite technological obstacles, cloning research continues advancing inexorably.",
+          "explanationVi": "Câu kết cần dự đoán mang tính tổng kết. Đáp án A “The future of reproductive medicine is likely to be transformed by continued cloning research and technological refinements.” là hợp ly và trang trọng. B sai nghĩa (“unlikely transform” trái ngữ cảnh lạc quan); C sai cầu trúc bị động (“will transform by...” thiếu chuẩn); D mang nghĩa phủ định “are unlikely” trái văn cảnh. 8",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "B (Continued cloning research and technological refinements unlikely transform the future of reproductive medicine.) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "C (It is likely that the future of reproductive medicine will transform by continued cloning research and technological refinements.) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "D (Transforming the future of reproductive medicine, continued cloning research and technological refinements are unlikely.) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sectionId": "s5-reading_8",
+      "questionType": "reading_8",
+      "questionRange": [
+        23,
+        30
+      ],
+      "instruction": "Read the following passage about artificial intelligence in healthcare and mark the letter A, B, C or D, or D to indicate the correct answer to each of the questions from 23 to 30.",
+      "passageText": "The integration of artificial intelligence into healthcare systems has precipitated\nunprecedented transformations in diagnostic precision, therapeutic interventions, and patient\noutcomes. What initially emerged as experimental computational tools has evolved into\nindispensable medical infrastructure. with algorithmic decision-making systems now\ninfluencing critical treatment protocols across diverse clinical specialties.\n\nAl-powered diagnostic platforms demonstrate remarkable capabilities in pattern\nrecognition, anomaly detection, and prognostic modeling. Machine learning algorithms analyze\nvast datasets encompassing radiological images, laboratory results, and electronic health records\nwith superhuman accuracy. Healthcare providers benefit from enhanced diagnostic confidence,\npersonalized treatment recommendations, and optimized resource allocation strategies.\nHowever, these technological marvels introduce complex challenges requiring meticulous\nconsideration and innovative solutions.\n\nAlgorithmic opacity represents the most formidable obstacle in AI healthcare\nimplementation. Deep learning networks operate through incomprehensible mathematical\nprocesses, making Clinical decision-making rationales virtually indecipherable to human\npractitioners. Additionally, maintaining patient trust becomes increasingly precarious when\ntreatment decisions originate from inscrutable computational systems. Many physicians express\napprehension about relinquishing diagnostic authority to artificial entities while patients question\nthe reliability of algorithmically-generated medical recommendations.\n\nCybersecurity vulnerabilities constitute another critical concern in AI healthcare\ndeployment. Sophisticated neural networks require extensive patient data access, creating\nattractive targets for malicious cyberattacks and data breaches. Healthcare institutions investing\nin robust cybersecurity infrastructure often experience more secure Al implementation processes.\nNevertheless, certain medical specialties remain inherently unsuitable for comprehensive Al\nintegration, particularly those demanding empathetic human interaction and complex ethical\ndecision-making capabilities.\n\n(Adapted from Lexiverse: Advanced Materials for National High School Exam)",
+      "passageVi": "Việc tích hợp trí tuệ nhân tao vào các hệ thống y tế đã dẫn đến những biến đổi chưa từng có trong độ chính xác chẩn đoán, các biện pháp can thiệp điều trị và kết quả của bệnh nhân. Những công cụ tính toán mang tính thử nghiệm ban đầu nay đã phát triển thành hạ tầng y tế không thể thiếu, với các hệ thống ra quyết định dựa trên thuật toán hiện đang ảnh hưởng đến các phác đồ điều trị quan trong trong nhiều chuyên khoa lâm Các nền tảng chẩn đoán được hỗ trợ bởi trí tuệ nhân tạo thể hiện khả năng vượt trội trong việc nhận dạng mẫu, phát hiện bất thường và xây dựng mô hình dự báo. Các thuật toán học máy phân tích khối lượng dữ liệu khổng lồ bao gồm hình ảnh X-quang, kết quả xét nghiệm và hồ sơ y tế điện tử với độ chính xác vượt trội so với con người. Các nhà cung cấp dịch vụ y tế được hưởng lợi nhờ sự tự tin cao hơn trong chẩn đoán, khuyến nghị điều trị cá nhân hóa và chiến lược phân bổ nguồn lực tối ưu. Tuy nhiên, những thành tựu công nghệ này cũng mang đến các thách thức phức tap đòi hỏi sự cân nhắc kỹ lưỡng Sự thiếu minh bạch của thuật toán là trở ngại lớn nhất trong việc triển khai AI vào y tế. Các mạng học sâu hoạt động dựa trên các quá trình toán học khó hiểu, khiến cơ sở lý luận của các quyết định lâm sàng gần như không thể giải mã đối với các bác sĩ. Thêm vào đó, việc duy trì niềm tin của bệnh nhân trở nên mong manh hơn khi các quyết định điều trị bắt nguồn từ những hệ thống tính toán khó nắm bắt. Nhiều bác si bày tỏ lo ngại về việc từ bỏ quyền chẩn đoán cho các thực thể nhân tạo, trong khi bệnh nhân thì đặt câu hỏi về độ tin cậy của các khuyến nghị y khoa do thuật toán tạo ra. Các lỗ hổng an ninh mang là một mối quan ngại quan trọng khác trong việc triển khai AI trong y tế. Các mạng nơ-ron tỉnh vi đòi hỏi quyền truy cập dữ liệu bệnh nhân rộng lớn, từ đó trở thành mục tiêu hấp dẫn cho các cuộc tấn công mạng độc hại và rò rỉ dữ liệu. Những cơ sở y tế đầu tư vào hạ tầng an ninh mạng vững chắc thường có quá trình triển khai AI an toàn hơn. Tuy nhiên, một số chuyên ngành y học vốn dĩ không phù hợp với việc tích hợp AI toàn diện, đặc biệt là những lĩnh vực đòi hỏi sự tương tác đầy thấu cảm giữa con người và khả năng ra",
+      "questions": [
+        {
+          "num": 23,
+          "stem": "Which of the following best paraphrases the underlined sentence in paragraph 1?",
+          "options": [
+            "Experimental tools during AI development have temporarily changed medical practices.",
+            "What began as computational experiments has become essential medical technology.",
+            "Medical infrastructure changed permanently because of experimental tools implemented initially.",
+            "The initial experimental approach to AI has evolved into permanent medical infrastructure."
+          ],
+          "answerIndex": 1,
+          "subSkill": "paraphrase_sentence",
+          "evidenceQuote": "What initially emerged as experimental computational tools has evolved into indispensable medical infrastructure.",
+          "explanationVi": "Trong đoạn 1, câu “What initially emerged as experimental computational tools has evolved into indispensable medical infrastructure” có nghĩa là những công cụ tinh toán thử nghiệm ban dau đã trở thành một phân không thé thiếu của ha tang y tế. Phương án B diễn đạt chính xác nội dung này: “What began as computational experiments has become essential medical technology”. Các phương án A và C sai vì dùng từ “temporarily” hay “permanently changed” không đúng với ý “indispensable” ở đây. Phương án D gan đúng nhưng dùng từ “permanent” chưa phù hợp, vì bài gốc nhấn mạnh sự “indispensable” chứ không phải “permanent”.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "A lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "C lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 24,
+          "stem": "Which of the following is NOT mentioned as a benefit of AI-powered diagnostic\nplatforms for healthcare providers?",
+          "options": [
+            "improved diagnostic accuracy",
+            "customized treatment protocols",
+            "efficient resource management",
+            "reduced malpractice litigation"
+          ],
+          "answerIndex": 3,
+          "subSkill": "negative_fact",
+          "evidenceQuote": "Healthcare providers benefit from enhanced diagnostic confidence, personalized treatment recommendations, and optimized resource allocation strategies.",
+          "explanationVi": "Đoạn 2 liệt kê lợi ích của AI gồm: khả năng phân tích đữ liệu siêu chính xác, tăng độ tin cậy chân đoán, gợi ý điều trị cá nhân hóa và tối ưu hóa phân bô nguồn lực. Các lợi ích này tương ứng với các lựa chon A, B, và C. Tuy nhiên, giảm nguy cơ kiện tụng y khoa (reduced malpractice litigation) không được đề cập. Vì vay, đáp án là D.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Có nhắc trong bài (bị loại vì đề hỏi NOT/EXCEPT)",
+              "noteVi": "A chứa thông tin đã đề cập (diagnostic, accuracy) nên loại."
+            },
+            {
+              "idx": 1,
+              "tag": "Có nhắc trong bài (bị loại vì đề hỏi NOT/EXCEPT)",
+              "noteVi": "B chứa thông tin đã đề cập (treatment, protocols) nên loại."
+            },
+            {
+              "idx": 2,
+              "tag": "Thông tin xuất hiện trong đoạn văn",
+              "noteVi": "C thuộc nhóm chi tiết có căn cứ trong bài đọc."
+            }
+          ]
+        },
+        {
+          "num": 25,
+          "stem": "The word indecipherable in paragraph 3 can be best replaced by .",
+          "options": [
+            "incomprehensible",
+            "transparent",
+            "straightforward",
+            "logical"
+          ],
+          "answerIndex": 0,
+          "subSkill": "closest_meaning",
+          "evidenceQuote": "Deep learning networks operate through incomprehensible mathematical processes, making Clinical decision-making rationales virtually indecipherable to human practitioners.",
+          "explanationVi": "Trong đoạn 3, “indecipherable” mô tả việc lý do sau các quyết định của mạng học sâu gan như không thể hiểu được đối với con người. Từ đồng nghĩa phù hợp nhất ở đây là “incomprehensible”. Các lựa chọn “transparent”, “straightforward” và “logical” đều trái ngược hoặc không phù hợp. Đáp án đúng là A.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Trái nghĩa / Lệch sắc thái",
+              "noteVi": "B (transparent) không đồng nghĩa với \"indecipherable\" trong ngữ cảnh."
+            },
+            {
+              "idx": 2,
+              "tag": "Trái nghĩa / Lệch sắc thái",
+              "noteVi": "C (straightforward) không đồng nghĩa với \"indecipherable\" trong ngữ cảnh."
+            },
+            {
+              "idx": 3,
+              "tag": "Trái nghĩa / Lệch sắc thái",
+              "noteVi": "D (logical) không đồng nghĩa với \"indecipherable\" trong ngữ cảnh."
+            }
+          ]
+        },
+        {
+          "num": 26,
+          "stem": "The word precarious in paragraph 3 is opposite in meaning to .",
+          "options": [
+            "unstable",
+            "secure",
+            "uncertain",
+            "fragile"
+          ],
+          "answerIndex": 1,
+          "subSkill": "opposite_meaning",
+          "evidenceQuote": "Additionally, maintaining patient trust becomes increasingly precarious when treatment decisions originate from inscrutable computational systems.",
+          "explanationVi": "Từ “precarious” trong đoạn 3 nói về việc niêm tin của bệnh nhân trở nên “precarious” khi phải dựa vào hệ thông máy tính khó hiêu, tức là mong manh, không ôn định. Từ đối nghĩa chính xác nhất là “secure” (an toàn, vững chắc). Do đó đáp án là B.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Đồng nghĩa / Lệch nghĩa (bẫy ngược đề)",
+              "noteVi": "A (unstable) không trái nghĩa với \"precarious\" trong ngữ cảnh."
+            },
+            {
+              "idx": 2,
+              "tag": "Đồng nghĩa / Lệch nghĩa (bẫy ngược đề)",
+              "noteVi": "C (uncertain) không trái nghĩa với \"precarious\" trong ngữ cảnh."
+            },
+            {
+              "idx": 3,
+              "tag": "Đồng nghĩa / Lệch nghĩa (bẫy ngược đề)",
+              "noteVi": "D (fragile): dễ vỡ"
+            }
+          ]
+        },
+        {
+          "num": 27,
+          "stem": "The word those in paragraph 4 refers to .",
+          "options": [
+            "institutions",
+            "networks",
+            "specialties",
+            "capabilities"
+          ],
+          "answerIndex": 2,
+          "subSkill": "reference",
+          "evidenceQuote": "Nevertheless, certain medical specialties remain inherently unsuitable for comprehensive Al integration, particularly those demanding empathetic human interaction and complex ethical decision-making capabilities.",
+          "explanationVi": "Trong đoạn 4, câu “Nevertheless, certain medical specialties remain inherently unsuitable for comprehensive AI integration...” có cum “those demanding empathetic human interaction and complex ethical decision-making capabilities”. Từ “those” rõ rang thay thé cho “specialties”. Do đó đáp án là C.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "A đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 1,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "B đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 28,
+          "stem": "Which of the following is TRUE according to the passage?",
+          "options": [
+            "All medical specialties benefit equally from comprehensive Al integration processes.",
+            "Healthcare providers universally embrace AI systems due to enhanced diagnostic capabilities.",
+            "Deep learning networks provide transparent explanations for their clinical recommendations.",
+            "Algorithmic opacity creates significant challenges for AI implementation in healthcare settings."
+          ],
+          "answerIndex": 3,
+          "subSkill": "detail_comprehension",
+          "evidenceQuote": "Algorithmic opacity represents the most formidable obstacle in AI healthcare implementation.",
+          "explanationVi": "Theo bài, “Algorithmic opacity represents the most formidable obstacle in AI healthcare implementation”, nghĩa là sự không minh bạch thuật toán là một thách thức lớn trong việc áp dụng AI. Điều này khẳng định lựa chọn D là đúng. Các lựa chọn A, B, C đều sai vì không có ý nào trong bài cho rằng tất cả chuyên ngành đều hưởng lợi ngang nhau, hay tất cả bác sĩ đều chấp nhận AI, hoặc mạng học sâu minh bạch trong Giải thích.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy tuyệt đối hóa (Extreme)",
+              "noteVi": "A dùng từ khẳng định tuyệt đối (only/always/never/all...) vượt mức đoạn văn."
+            },
+            {
+              "idx": 1,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "B lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "C lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 29,
+          "stem": "In which paragraph does the writer discuss cybersecurity concerns in AI\nhealthcare?",
+          "options": [
+            "Paragraph 1",
+            "Paragraph 2",
+            "Paragraph 3",
+            "Paragraph 4"
+          ],
+          "answerIndex": 3,
+          "subSkill": "detail_comprehension",
+          "evidenceQuote": "Cybersecurity vulnerabilities constitute another critical concern in AI healthcare deployment.",
+          "explanationVi": "Những lo ngại về an ninh mạng được trình bày trong đoạn 4, với nội dung “Cybersecurity vulnerabilities constitute another critical concern...” nên đáp án chính xác là D.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "A đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 1,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "B đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 2,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "C đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            }
+          ]
+        },
+        {
+          "num": 30,
+          "stem": "In which paragraph does the writer mention the evolution of AI from experimental to\nessential medical technology?",
+          "options": [
+            "Paragraph 1",
+            "Paragraph 2",
+            "Paragraph 3",
+            "Paragraph 4"
+          ],
+          "answerIndex": 0,
+          "subSkill": "detail_comprehension",
+          "evidenceQuote": "What initially emerged as experimental computational tools has evolved into indispensable medical infrastructure.",
+          "explanationVi": "Sự chuyên đôi từ công cụ thử nghiệm sang công nghệ y tế thiết yêu được nói rõ ở đoạn 1: “What initially emerged as experimental computational tools has evolved into indispensable medical infrastructure”. Vì vay đáp án đúng là A.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "B đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 2,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "C đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 3,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "D đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sectionId": "s6-reading_10",
+      "questionType": "reading_10",
+      "questionRange": [
+        31,
+        40
+      ],
+      "instruction": "Read the following passage about human-animal chimeras and mark the letter A, B, C or D, or D to indicate the correct answer to each of the questions from 31 to 40.",
+      "passageText": "[I] Human-animal chimeric research has transcended scientific fiction to become tangible\nbiotechnological reality, generating unprecedented ethical quandaries about species boundaries\nand moral consideration. [II] As researchers successfully cultivate organisms containing genetic\nmaterial from multiple species, humanity confronts profound philosophical questions about\nconsciousness, personhood, and the sanctity of natural order. [III] The ramifications of these\nbiotechnological innovations extend far beyond laboratory confines. [IV]\n\nLeading biomedical institutions are pioneering chimeric technologies while simultaneously\nwrestling with the moral complexities inherent in creating hybrid organisms. These research\nfacilities face mounting scrutiny from religious authorities, animal rights advocates, and bioethics\ncommittees demanding transparent protocols and rigorous oversight mechanisms. However,\ndefining acceptable parameters for interspecies genetic integration proves extraordinarily\nchallenging when considering diverse theological doctrines, philosophical frameworks, and\ncultural sensitivities across global research communities.\n\nXenotransplantation applications represent the most promising therapeutic avenue for\nchimeric research. Scientists engineer porcine organs containing human cellular components to\naddress critical organ shortage crises affecting millions of patients worldwide. These innovative\nprocedures could revolutionize transplantation medicine by eliminating immunological rejection\nresponses while providing unlimited organ availability. Nevertheless, introducing animal-derived\npathogens into human recipients raises serious zoonotic transmission concerns that could\nprecipitate devastating pandemic scenarios.\n\nConsciousness attribution dilemmas compound these ethical challenges significantly.\nAdvanced chimeric organisms possessing enhanced cognitive capabilities blur traditional\ndistinctions between human and non-human entities, raising questions about moral\nstatus. rights attribution. and experimentation ethics. Neurobiological chimeras containing\nsubstantial human neural tissue might experience subjective consciousness, pain perception, and\nemotional suffering comparable to human experience. Critics argue that creating sentient hybrid\nbeings for research purposes violates fundamental principles of dignity and autonomy, while\nproponents maintain that such innovations could unlock revolutionary treatments for\nneurodegenerative diseases and psychiatric disorders.\n\n(Adapted from Lexiverse: Advanced Materials for National High School Exam)",
+      "passageVi": "Nghiên cứu chimera người động vật đã vượt qua ranh giới khoa học viễn tưởng để trở thành một thực tế công nghệ sinh học hữu hình, tạo ra những vấn đề đạo đức chưa từng có liên quan đến ranh giới loài và sự cân nhắc về giá trị đạo đức. Khi các nhà khoa học thành công trong việc nuôi cấy các sinh vật chứa vật liệu di truyền từ nhiều loài, nhân loại phải đối mặt với những câu hỏi triết học sâu sắc về ý thức, nhân tính và tính thiêng liêng của trật tự tự nhiên. Những hệ quả của các đổi mới công nghệ sinh học nay vượt xa ngoài phạm vi phòng thí nghiệm. Các quyết định chúng ta đưa ra liên quan đến nghiên cứu chimera sẽ định hình lại Các viện nghiên cứu y sinh hàng đầu đang tiên phong trong công nghệ chimera đồng thời phải đối mặt với những phức tạp đạo đức vốn có trong việc tạo ra các sinh vật lai. Những cơ sở nghiên cứu này phải chịu sự giám sát ngày càng tăng từ các tổ chức tôn giáo, các nhà hoạt động bảo vệ quyền động vật và các ủy ban đạo đức sinh học, những bên luôn yêu cầu quy trình minh bạch và cơ chế giám sát nghiêm ngặt. Tuy nhiên, việc xác định các giới hạn chấp nhận được cho sự tích hợp di truyền giữa các loài lại tỏ ra vô cùng khó khăn khi xét đến sự đa dạng trong giáo lý tôn giáo, hệ tư tưởng triết học và các nhạy cảm văn hóa trên toàn cầu. Ứng dung cấy ghép dị chủng dai diện cho hướng trị liệu hứa hẹn nhất của nghiên cứu chimera. Các nhà khoa học tạo ra các cơ quan của lợn chứa thành phần tế bào người nhằm giải quyết cuộc khủng hoảng thiếu hụt cơ quan trầm trọng đang ảnh hưởng đến hàng triệu bệnh nhân trên toàn thế giới. Những quy trình đổi mới này có thể cách mạng hóa y học cấy ghép bằng cách loại bỏ phan ứng đào thải miễn dịch đồng thời cung cấp nguồn tạng vô hạn. Tuy nhiên, việc đưa các mầm bệnh có nguồn gốc từ động vật vào cơ thé người làm day lên lo ngại nghiêm trọng về sự lây truyền qua loài, có thể dẫn Những nan giải trong việc xác định ý thức làm trầm trọng thêm các thách thức dao đức này một cách đáng kể. Các sinh vật chimera tiên tiến với khả năng nhận thức tăng cường làm mờ ranh giới truyền thống giữa thực thể con người và phi con người, đặt ra các câu hỏi về địa vị đạo đức, việc gán quyền và đạo đức trong nghiên cứu. Các chimera thần kinh có chứa nhiều mô thần kinh người có thể trải nghiệm ý thức chủ quan, cảm nhận đau đớn và chịu đựng cảm xúc tương tự như con người. Những người phản đối cho rằng việc tạo ra các sinh vật lai có tri giác để phục vụ nghiên cứu vi phạm những nguyên tắc cơ bản về phẩm giá và quyền tự chủ, trong khi những người ủng hộ cho rằng các đổi mới này có thể mở ra những phương pháp điều trị mang tính cách mạng cho các bệnh thoái hóa thần kinh và rối loạn tâm thần.",
+      "questions": [
+        {
+          "num": 31,
+          "stem": "Where in paragraph 1 does the following sentence best fit?\nThe decisions we make regarding chimeric research will fundamentally reshape\nbiomedical science and moral philosophy.",
+          "options": [
+            "[I]",
+            "[il]",
+            "[III]",
+            "[IV]"
+          ],
+          "answerIndex": 3,
+          "subSkill": "sentence_insertion",
+          "evidenceQuote": "[IV] Leading biomedical institutions are pioneering chimeric technologies while simultaneously wrestling with the moral complexities inherent in creating hybrid organisms.",
+          "explanationVi": "Câu cân chèn là “The decisions we make regarding chimeric research will fundamentally reshape biomedical science and moral philosophy.” Vị tri [IV] là phù hợp nhat vì nó xuât hiện sau khi tác gia đã nêu ba ý: thực tê công nghệ (1), câu hỏi triệt học sâu sắc (II), hệ quả vượt ngoài phòng thí nghiệm (II). Câu này đóng vai trò kết luận, nhấn mạnh rang các quyết định của con người sẽ định hình lại khoa học y sinh và triết học đạo đức trong tương lai. Vì vậy, đáp án đúng là D.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "A đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 1,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "B đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 2,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "C đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            }
+          ]
+        },
+        {
+          "num": 32,
+          "stem": "According to paragraph 2, which of the following is NOT mentioned as a factor\ncomplicating the definition of acceptable parameters for interspecies genetic integration?",
+          "options": [
+            "theological doctrine variations",
+            "philosophical framework differences",
+            "governmental regulatory policies",
+            "cultural sensitivity considerations"
+          ],
+          "answerIndex": 2,
+          "subSkill": "negative_fact",
+          "evidenceQuote": "However, defining acceptable parameters for interspecies genetic integration proves extraordinarily challenging when considering diverse theological doctrines, philosophical frameworks, and cultural sensitivities across global research comm",
+          "explanationVi": "Đoạn 2 đề cập đến ba yếu tô gây khó khăn trong việc định nghĩa ranh giới chấp nhận được cho việc lai ghép di truyền: “diverse theological doctrines, philosophical frameworks, and cultural sensitivities.’ Không có chỗ nào nhắc đến “governmental regulatory policies”. Do đó, yếu tô không được đề cập là C.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Có nhắc trong bài (bị loại vì đề hỏi NOT/EXCEPT)",
+              "noteVi": "A chứa thông tin đã đề cập (theological, doctrine) nên loại."
+            },
+            {
+              "idx": 1,
+              "tag": "Có nhắc trong bài (bị loại vì đề hỏi NOT/EXCEPT)",
+              "noteVi": "B chứa thông tin đã đề cập (philosophical, framework) nên loại."
+            },
+            {
+              "idx": 3,
+              "tag": "Thông tin xuất hiện trong đoạn văn",
+              "noteVi": "D thuộc nhóm chi tiết có căn cứ trong bài đọc."
+            }
+          ]
+        },
+        {
+          "num": 33,
+          "stem": "Which of the following best summarises paragraph 3?",
+          "options": [
+            "Xenotransplantation through chimeric organ cultivation is increasingly regarded as a potential remedy to global organ shortages, yet it simultaneously amplifies anxieties surrounding zoonotic disease spillover, cross-species viral adaptation, and the far-reaching prospect of triggering unforeseen pandemics.",
+            "Biomedical researchers are attempting to genetically engineer porcine organs embedded with human cellular matrices to alleviate critical shortages, although persistent barriers — ranging from immunological incompatibility and graft rejection to ethical disputes and limitations in large-scale production — continue to constrain feasibility.",
+            "While the therapeutic promise of chimeric xenotransplantation has been heralded as groundbreaking, persistent contestations over animal welfare, interspecies moral boundaries, and regulatory oversight underscore the urgent necessity of establishing internationally coherent bioethical governance structures.",
+            "The purportedly transformative benefit of chimeric research lies in the hypothetical prospect of inexhaustible organ supply; nevertheless, the looming specter of zoonotic contagion, coupled with unpredictable ecological repercussions, renders such optimism precarious despite assurances of manageable biomedical safeguards."
+          ],
+          "answerIndex": 0,
+          "subSkill": "main_idea_summary",
+          "evidenceQuote": "Xenotransplantation applications represent the most promising therapeutic avenue for chimeric research.",
+          "explanationVi": "Đoạn 3 tập trung vào xenotransplantation (cấy ghép di chủng) bang việc sử dụng cơ quan lợn chứa tê bào người dé giải quyết tình trạng thiểu hụt cơ quan, đông thời cảnh báo nguy cơ lây truyền bệnh từ động vật sang người gây ra đại dịch. Phương án A tóm lược day đủ hai mặt: tiêm năng to lớn và nguy cơ nghiêm trọng. Các phương án B, C, D đêu chi đúng một phân hoặc thêm chi tiết không có trong bài. Đáp án đúng là A.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "B lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "C lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 34,
+          "stem": "The word these in paragraph 2 refers to .",
+          "options": [
+            "authorities",
+            "institutions",
+            "complexities",
+            "committees"
+          ],
+          "answerIndex": 2,
+          "subSkill": "reference",
+          "evidenceQuote": "These research facilities face mounting scrutiny from religious authorities, animal rights advocates, and bioethics committees demanding transparent protocols and rigorous oversight mechanisms.",
+          "explanationVi": "Trong đoạn 2, câu “These research facilities face mounting scrutiny from religious authorities, animal rights advocates, and bioethics committees...” sau đó có câu “However, defining acceptable parameters ... proves extraordinarily challenging when considering diverse theological doctrines, philosophical frameworks, and cultural sensitivities.” Từ “these” ở đây chỉ về “complexities” tức những phức tạp về mặt đạo đức. Vì vậy, đáp án đúng là C.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "A lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 1,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "B đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 35,
+          "stem": "The word devastating in paragraph 3 is opposite in meaning to .",
+          "options": [
+            "beneficial",
+            "severe",
+            "catastrophic",
+            "widespread"
+          ],
+          "answerIndex": 0,
+          "subSkill": "opposite_meaning",
+          "evidenceQuote": "Nevertheless, introducing animal-derived pathogens into human recipients raises serious zoonotic transmission concerns that could precipitate devastating pandemic scenarios.",
+          "explanationVi": "Từ “devastating” trong ngữ cảnh “devastating pandemic scenarios” có nghĩa là gây ra hậu quả nghiêm trọng, tàn phá. Từ trái nghĩa phù hợp nhất là “beneficial” (mang lại lợi ích). Các từ “severe”, “catastrophic”, “widespread” đêu gân nghĩa với “devastating” nên sai. Đáp án đúng là A.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Đồng nghĩa / Lệch nghĩa (bẫy ngược đề)",
+              "noteVi": "B (severe) không trái nghĩa với \"devastating\" trong ngữ cảnh."
+            },
+            {
+              "idx": 2,
+              "tag": "Đồng nghĩa / Lệch nghĩa (bẫy ngược đề)",
+              "noteVi": "C (catastrophic) không trái nghĩa với \"devastating\" trong ngữ cảnh."
+            },
+            {
+              "idx": 3,
+              "tag": "Đồng nghĩa / Lệch nghĩa (bẫy ngược đề)",
+              "noteVi": "D (widespread) không trái nghĩa với \"devastating\" trong ngữ cảnh."
+            }
+          ]
+        },
+        {
+          "num": 36,
+          "stem": "Which of the following best paraphrases the underlined sentence in paragraph 4?",
+          "options": [
+            "Advanced chimeric organisms with enhanced cognition challenge traditional human-animal distinctions, raising moral and rights questions.",
+            "Sophisticated hybrid beings possessing cognitive enhancements blur species boundaries while raising questions about ethical treatment.",
+            "Enhanced cognitive capabilities in chimeric organisms create confusion about traditional distinctions between humans and animals.",
+            "Chimeric organisms with advanced cognition challenge species boundaries, though moral status questions remain theoretical."
+          ],
+          "answerIndex": 0,
+          "subSkill": "paraphrase_sentence",
+          "evidenceQuote": "Consciousness attribution dilemmas compound these ethical challenges significantly.",
+          "explanationVi": "Câu gạch chân: “Enhancement technologies could exacerbate existing inequalities by creating distinct classes of enhanced and unmodified humans.” Phương án B giữ nguyên quan hệ nhân-quả và mức độ: “could be intensified” ~ “could exacerbate”, “separate ... enhanced from unmodified” ~ “creating distinct classes”. A gan đúng nhưng “distinguishing between” yêu cầu hơn “creating distinct classes”. C và D dao nghĩa thành giảm hoặc xóa bỏ bình đẳng, trái nội dung nguyên bản.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "B lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "C lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 37,
+          "stem": "The word compound in paragraph 4 mostly means .",
+          "options": [
+            "resolve",
+            "intensify",
+            "clarify",
+            "minimize"
+          ],
+          "answerIndex": 1,
+          "subSkill": "detail_comprehension",
+          "evidenceQuote": "Consciousness attribution dilemmas compound these ethical challenges significantly.",
+          "explanationVi": "Trong ngữ cảnh “Consciousness attribution dilemmas compound these ethical challenges significantly”, tích “compound” mang nghĩa “làm trầm trong them, gia tăng”. Do đó, từ đồng nghĩa là “intensify”. Các từ “resolve”, “clarify”, “minimize” đều trái nghĩa hoặc không đúng ngữ cảnh. Đáp án đúng là B.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "A đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 2,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "C đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 3,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "D đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            }
+          ]
+        },
+        {
+          "num": 38,
+          "stem": "Which of the following is TRUE according to the passage?",
+          "options": [
+            "Xenotransplantation procedures employing chimeric organs are unequivocally portrayed as an absolute biomedical breakthrough that guarantees the eradication of immunological rejection phenomena across all clinical contexts, thereby ensuring universally successful transplant outcomes without exception.",
+            "Religious authorities, despite their diverse theological doctrines, are unanimously depicted as embracing the therapeutic promises of interspecies integration, consistently framing chimeric experimentation as ethically permissible given its potential to alleviate human suffering on a global scale.",
+            "The possibility that neurobiological chimeras incorporating significant proportions of human neural tissue may acquire levels of subjective consciousness, pain perception, and affective experience, thereby complicating ethical debates concerning autonomy, dignity, and the moral permissibility of their experimental use.",
+            "Advocacy groups devoted to the protection of non-human animals are consistently represented as endorsing biomedical endeavors in chimeric research, provided that such practices demonstrably accelerate medical innovation and deliver tangible therapeutic outcomes for human populations."
+          ],
+          "answerIndex": 2,
+          "subSkill": "detail_comprehension",
+          "evidenceQuote": "Neurobiological chimeras containing substantial human neural tissue might experience subjective consciousness, pain perception, and emotional suffering comparable to human experience.",
+          "explanationVi": "Bài viết nhấn mạnh rằng các chimera có mô thân kinh người có thể đạt đến mức độ ý thức chủ quan, cảm nhận đau đớn và khổ sở, dẫn đến tranh luận đạo đức gay gắt. Điều này phù hợp với phương án C. Các phương án A, B, D đều đi ngược với nội dung văn bản: không có chỗ nào nói rằng mọi ca ghép sẽ thành công tuyệt đối, tôn giáo đêu đồng thuận, hay các nhóm bảo vệ động vật đều ủng hộ. Đáp án đúng là C.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy tuyệt đối hóa (Extreme)",
+              "noteVi": "A dùng từ khẳng định tuyệt đối (only/always/never/all...) vượt mức đoạn văn."
+            },
+            {
+              "idx": 1,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "B lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 39,
+          "stem": "What can be inferred about the global debate on chimeric research from the\npassage?",
+          "options": [
+            "Although universal consensus is unattainable, international institutions have already established a uniform regulatory framework governing all forms of chimeric experimentation.",
+            "The moral and legal evaluation of chimeric organisms varies significantly across cultures and religions, making the creation of a unified oversight system highly problematic.",
+            "Theological objections are the sole determinant shaping restrictions on interspecies genetic integration, whereas secular authorities remain largely indifferent.",
+            "Scientific institutions deliberately avoid transparency in order to bypass opposition from religious and cultural communities."
+          ],
+          "answerIndex": 1,
+          "subSkill": "inference",
+          "evidenceQuote": "[I] Human-animal chimeric research has transcended scientific fiction to become tangible biotechnological reality, generating unprecedented ethical quandaries about species boundaries and moral consideration.",
+          "explanationVi": "Đoan 2 khẳng định việc xác định ranh giới chấp nhận được là “extraordinarily challenging when considering diverse theological doctrines, philosophical frameworks, and cultural sensitivities across global research communities.” Điều này cho thấy tranh luận toàn câu bị ảnh hưởng mạnh bởi sự khác biệt văn hóa, tôn giáo, triết học, khiện việc thiết lập hệ thống giám sát thống nhất là vô cùng khó khăn. Vì vậy, đáp án đúng là B.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy tuyệt đối hóa (Extreme)",
+              "noteVi": "A dùng từ khẳng định tuyệt đối (only/always/never/all...) vượt mức đoạn văn."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "C lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 40,
+          "stem": "Which of the following best summarises the passage?",
+          "options": [
+            "Chimeric experimentation is portrayed as a definitive and largely uncontested resolution to global organ scarcity, with biomedical innovation proceeding unimpeded by significant moral, philosophical, or societal objections at either the national or international level.",
+            "Human-animal chimeric research represents a frontier that simultaneously expands the horizons of regenerative medicine and transplantation science while generating profound ethical turbulence concerning species boundaries, consciousness attribution, rights conferral, and the looming specter of zoonotic contagion with pandemic potential.",
+            "The controversies surrounding the creation of hybrid organisms are depicted as stemming almost exclusively from theological injunctions and doctrinal resistance among religious communities, thereby obstructing biomedical progress in xenotransplantation rather than reflecting broader philosophical, cultural, or bioethical deliberations.",
+            "While ethical objections persist in academic discourse, prevailing scholarly consensus purportedly maintains that even cognitively complex chimeric entities lack subjective awareness or morally significant sentience, thus rendering their experimental use analogous to non-sentient laboratory animals."
+          ],
+          "answerIndex": 1,
+          "subSkill": "main_idea_summary",
+          "evidenceQuote": "[I] Human-animal chimeric research has transcended scientific fiction to become tangible biotechnological reality, generating unprecedented ethical quandaries about species boundaries and moral consideration.",
+          "explanationVi": "Toàn bộ bai viết mô tả nghiên cứu chimera vừa mở ra trién vọng to lớn trong y học tái tạo và cay ghép, vừa tạo ra những tranh luận dao đức gay gắt về ranh giới loài, quyền, ý thức và nguy cơ dịch bệnh. Điêu này được tóm gọn chính xác trong phương án B. Các phương án A, C, D đều sai vì hoặc quá đơn giản hóa, hoặc chỉ tập trung vào một khía cạnh hẹp. Đáp án đúng là B.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "A lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "C lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

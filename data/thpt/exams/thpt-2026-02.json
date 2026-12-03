@@ -1,0 +1,1325 @@
+{
+  "examId": "thpt-2026-02",
+  "title": "Đề Khảo Sát & Thi Thử THPT 2026 — Đề luyện THPT Tiếng Anh — So GDDT Dong Nai",
+  "year": 2026,
+  "sourceType": "so_gd",
+  "difficultyBand": "hard",
+  "durationMinutes": 50,
+  "totalQuestions": 40,
+  "fingerprint": "d55bef576edf",
+  "sections": [
+    {
+      "sectionId": "s1-arrangement",
+      "questionType": "arrangement",
+      "questionRange": [
+        1,
+        5
+      ],
+      "instruction": "Mark the letter A, B, C or D on your answer sheet to indicate the best arrangement of utterances or sentences to make a meaningful exchange or text in each of the following questions from 1 to 5.",
+      "passageText": "",
+      "questions": [
+        {
+          "num": 1,
+          "stem": "a. Henry: I still don't think I fully understand the concept of \"teamwork skills\" that we learned about in class.\nb. Henry: Oh, I see. Thanks a lot for your explanation!\nc. Jane: Well, it basically means working well with other people to get things done.",
+          "options": [
+            "c – a – b",
+            "a – b – c",
+            "b – a – c",
+            "a – c – b"
+          ],
+          "answerIndex": 3,
+          "subSkill": "dialogue_order",
+          "evidenceQuote": "",
+          "explanationVi": "Đáp án đúng là D (a – c – b). Câu 'a' đứng đầu vì có câu giới thiệu chủ đề / bối cảnh mở đầu; nối tiếp theo c. (câu triển khai chi tiết mạch ý liền trước) → b. (câu triển khai chi tiết mạch ý liền trước). Loại các phương án mở bằng (c, b) vì không phù hợp làm câu dẫn đầu đoạn.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "A đặt 'c.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            },
+            {
+              "idx": 1,
+              "tag": "Đứt mạch liên kết",
+              "noteVi": "B đảo sai trật tự chuyển ý sau câu 'a'."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "C đặt 'b.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            }
+          ]
+        },
+        {
+          "num": 2,
+          "stem": "a. Frank: No problem. So, do you feel like studying tomorrow for our math exam?\nb. Linda: Hey! How did your physics exam go?\nc. Linda: Oh, it went really well – thanks to your help!\nd. Linda: Yeah, sure! Come over around 10:00, after breakfast.\ne. Frank: Not bad, thanks. I'm just glad it's over! How about you? How did your presentation go?",
+          "options": [
+            "b – a – c – e – d",
+            "b – e – c – a – d",
+            "c – a – d – e – b",
+            "d – e – b – a – c"
+          ],
+          "answerIndex": 1,
+          "subSkill": "dialogue_order",
+          "evidenceQuote": "",
+          "explanationVi": "Đáp án đúng là B (b – e – c – a – d). Câu 'b' đứng đầu vì có lời chào / câu hỏi mở đầu tự nhiên; nối tiếp theo e. (câu triển khai chi tiết mạch ý liền trước) → c. (câu triển khai chi tiết mạch ý liền trước). Loại các phương án mở bằng (c, d) vì không phù hợp làm câu dẫn đầu đoạn.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Đứt mạch liên kết",
+              "noteVi": "A đảo sai trật tự chuyển ý sau câu 'b'."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "C đặt 'c.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "D đặt 'd.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            }
+          ]
+        },
+        {
+          "num": 3,
+          "stem": "Dear Hiring Manager,\na. I am writing to apply for the Tour Guide position advertised on your website.\nb. My experience during this period includes leading both domestic and international tours, along with a\nproven track record of delivering excellent customer service.\nc. These achievements reflect my strong interpersonal and communication skills.\nd. Having worked in the tourism industry for over five years, I am confident in my ability to contribute\npositively to your team.\ne. Thank you for considering my application, and I look forward to your response.\nYours faithfully,",
+          "options": [
+            "a – d – c – b – e",
+            "a – b – d – c – e",
+            "a – d – b – c – e",
+            "a – b – c – d – e"
+          ],
+          "answerIndex": 2,
+          "subSkill": "paragraph_order",
+          "evidenceQuote": "",
+          "explanationVi": "Đáp án đúng là C (a – d – b – c – e). Câu 'a' đứng đầu vì có câu giới thiệu chủ đề / bối cảnh mở đầu; nối tiếp theo d. (câu triển khai chi tiết mạch ý liền trước) → b. (câu triển khai chi tiết mạch ý liền trước). Các phương án còn lại làm đứt quy chiếu giữa câu trước và câu sau.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Đứt mạch liên kết",
+              "noteVi": "A đảo sai trật tự chuyển ý sau câu 'a'."
+            },
+            {
+              "idx": 1,
+              "tag": "Đứt mạch liên kết",
+              "noteVi": "B đảo sai trật tự chuyển ý sau câu 'a'."
+            },
+            {
+              "idx": 3,
+              "tag": "Đứt mạch liên kết",
+              "noteVi": "D đảo sai trật tự chuyển ý sau câu 'a'."
+            }
+          ]
+        },
+        {
+          "num": 4,
+          "stem": "a. For me, though, karaoke is about expressing your feelings through the song.\nb. As winning at karaoke depends largely on the songs you sing, you have to be strategic and choose ones\nthat show off your range.\nc. While I'm not good at communicating my inner thoughts, I can do that through other people's lyrics.\nd. In these events, you are evaluated on your vocal skills, delivery of the song, and mastery of the stage.\ne. We all know karaoke as a fun activity to enjoy with friends on a night out, but competitive karaoke is all\naround us – take popular singing contests, for example.",
+          "options": [
+            "e – d – b – a – c",
+            "b – e – a – c – d",
+            "e – b – d – c – a",
+            "b – e – d – a – c"
+          ],
+          "answerIndex": 0,
+          "subSkill": "paragraph_order",
+          "evidenceQuote": "",
+          "explanationVi": "Đáp án đúng là A (e – d – b – a – c). Câu 'e' đứng đầu vì có câu giới thiệu chủ đề / bối cảnh mở đầu; nối tiếp theo d. (câu triển khai chi tiết mạch ý liền trước) → b. (câu triển khai chi tiết mạch ý liền trước). Loại các phương án mở bằng (b) vì không phù hợp làm câu dẫn đầu đoạn.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "B đặt 'b.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            },
+            {
+              "idx": 2,
+              "tag": "Đứt mạch liên kết",
+              "noteVi": "C đảo sai trật tự chuyển ý sau câu 'e'."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "D đặt 'b.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            }
+          ]
+        },
+        {
+          "num": 5,
+          "stem": "a. The result is devastating habitat and biodiversity loss on the island, but not all species are suffering.\nb. Madagascar's forests are being converted to agricultural land at a rate of one percent every year, a shift\nfueled by the cultivation of the country's main staple crop: rice.\nc. There are few places in the world where relations between agriculture and conservation are more strained.\nd. A key reason for this destruction is that insect pests are destroying vast quantities of what is grown by\nlocal subsistence farmers, leading them to clear forest to create new paddy fields.\ne. In fact, some of the island's insect-eating bats are currently thriving and this has important implications for\nfarmers and conservationists alike.",
+          "options": [
+            "c – d – b – a – e",
+            "b – a – d – c – e",
+            "b – d – a – c – e",
+            "c – b – d – a – e"
+          ],
+          "answerIndex": 3,
+          "subSkill": "dialogue_order",
+          "evidenceQuote": "",
+          "explanationVi": "Đáp án đúng là D (c – b – d – a – e). Câu 'c' đứng đầu vì có câu giới thiệu chủ đề / bối cảnh mở đầu; nối tiếp theo b. (câu triển khai chi tiết mạch ý liền trước) → d. (câu triển khai chi tiết mạch ý liền trước). Loại các phương án mở bằng (b) vì không phù hợp làm câu dẫn đầu đoạn.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Đứt mạch liên kết",
+              "noteVi": "A đảo sai trật tự chuyển ý sau câu 'c'."
+            },
+            {
+              "idx": 1,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "B đặt 'b.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "C đặt 'b.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sectionId": "s2-leaflet_cloze",
+      "questionType": "leaflet_cloze",
+      "questionRange": [
+        6,
+        11
+      ],
+      "instruction": "Read the following advertisement and mark the letter A, B, C or D on your answer sheet to indicate the option that best fits each of the numbered blanks from 6 to 11.",
+      "passageText": "Ruthin School\nFounded in 1284, Ruthin School is one of the oldest independent schools in the UK and combines a rich\nhistory with a modern and (6) __________.\nAbout Us\nRuthin is a selective co-educational day and boarding school, (7) __________ home to around 210 students\nfrom across the UK and more than 30 nationalities worldwide. Here at Ruthin, we offer small class sizes and\npersonalised teaching, while encouraging our students (8) __________ intellectual curiosity, resilience and\nindependence. As a result, our students (9) __________ achieve excellent results.\nWhy Choose Ruthin?\nRuthin School has a long tradition of academic strength, with results that place it among the strongest small\nindependent schools in the UK. Students progress to leading universities, (10) __________ Oxbridge and\nRussell Group institutions. The school maintains high academic standards but is also very friendly and\nwelcoming, making it well-suited to motivate students who enjoy a strong (11) __________ of community.\n(Adapted from topschoolguide.com)",
+      "questions": [
+        {
+          "num": 6,
+          "stem": "",
+          "options": [
+            "education rigorous academically",
+            "academically rigorous education",
+            "academically education rigorous",
+            "education academically rigorous"
+          ],
+          "answerIndex": 1,
+          "subSkill": "word_order_or_collocation",
+          "evidenceQuote": "Ruthin School Founded in 1284, Ruthin School is one of the oldest independent schools in the UK and combines a rich history with a modern and (6) __________.",
+          "explanationVi": "Chọn B (academically rigorous education). Áp dụng trật tự cụm danh từ / tính từ tự nhiên (OSASCOMP) và ngữ pháp câu. Ngữ cảnh tại chỗ trống (6): \"Ruthin School Founded in 1284, Ruthin School is one of the oldest independent schools in the UK and combines a rich history with a modern and (6) __________.\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy word_order_or_collocation",
+              "noteVi": "A (education rigorous academically) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy word_order_or_collocation",
+              "noteVi": "C (academically education rigorous) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_order_or_collocation",
+              "noteVi": "D (education academically rigorous) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 7,
+          "stem": "",
+          "options": [
+            "a",
+            "an",
+            "the",
+            "Ø (no article)"
+          ],
+          "answerIndex": 3,
+          "subSkill": "word_order_or_collocation",
+          "evidenceQuote": "About Us Ruthin is a selective co-educational day and boarding school, (7) __________ home to around 210 students from across the UK and more than 30 nationalities worldwide.",
+          "explanationVi": "Chọn D (Ø (no article)). Áp dụng trật tự cụm danh từ / tính từ tự nhiên (OSASCOMP) và ngữ pháp câu. Ngữ cảnh tại chỗ trống (7): \"About Us Ruthin is a selective co-educational day and boarding school, (7) __________ home to around 210 students from across the UK and more than 30 nationalities worldwide.\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy word_order_or_collocation",
+              "noteVi": "A (a) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy word_order_or_collocation",
+              "noteVi": "B (an) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy word_order_or_collocation",
+              "noteVi": "C (the) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 8,
+          "stem": "",
+          "options": [
+            "developing",
+            "developed",
+            "develop",
+            "to develop"
+          ],
+          "answerIndex": 3,
+          "subSkill": "verb_tense_or_reduced",
+          "evidenceQuote": "Here at Ruthin, we offer small class sizes and personalised teaching, while encouraging our students (8) __________ intellectual curiosity, resilience and independence.",
+          "explanationVi": "Chọn D (to develop). Xét thì động từ hoặc rút gọn mệnh đề quan hệ (V-ing chủ động / V-ed bị động / to-V mục đích). Ngữ cảnh tại chỗ trống (8): \"Here at Ruthin, we offer small class sizes and personalised teaching, while encouraging our students (8) __________ intellectual curiosity, resilience and independence.\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy verb_tense_or_reduced",
+              "noteVi": "A (developing) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy verb_tense_or_reduced",
+              "noteVi": "B (developed) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy verb_tense_or_reduced",
+              "noteVi": "C (develop) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 9,
+          "stem": "",
+          "options": [
+            "consistency",
+            "consistent",
+            "consistently",
+            "consist"
+          ],
+          "answerIndex": 2,
+          "subSkill": "word_formation",
+          "evidenceQuote": "As a result, our students (9) __________ achieve excellent results.",
+          "explanationVi": "Chọn C (consistently). Kiểm tra vị trí cấu trúc (sau mạo từ/tính từ cần danh từ, trước danh từ cần tính từ, bổ nghĩa động từ cần trạng từ) để chia đúng từ loại. Ngữ cảnh tại chỗ trống (9): \"As a result, our students (9) __________ achieve excellent results.\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy word_formation",
+              "noteVi": "A (consistency) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy word_formation",
+              "noteVi": "B (consistent) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_formation",
+              "noteVi": "D (consist) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 10,
+          "stem": "",
+          "options": [
+            "included",
+            "that are included",
+            "including",
+            "be included"
+          ],
+          "answerIndex": 2,
+          "subSkill": "verb_tense_or_reduced",
+          "evidenceQuote": "Students progress to leading universities, (10) __________ Oxbridge and Russell Group institutions.",
+          "explanationVi": "Chọn C (including). Xét thì động từ hoặc rút gọn mệnh đề quan hệ (V-ing chủ động / V-ed bị động / to-V mục đích). Ngữ cảnh tại chỗ trống (10): \"Students progress to leading universities, (10) __________ Oxbridge and Russell Group institutions.\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy verb_tense_or_reduced",
+              "noteVi": "A (included) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy verb_tense_or_reduced",
+              "noteVi": "B (that are included) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy verb_tense_or_reduced",
+              "noteVi": "D (be included) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 11,
+          "stem": "",
+          "options": [
+            "sense",
+            "smell",
+            "taste",
+            "touch"
+          ],
+          "answerIndex": 0,
+          "subSkill": "word_choice",
+          "evidenceQuote": "The school maintains high academic standards but is also very friendly and welcoming, making it well-suited to motivate students who enjoy a strong (11) __________ of community.",
+          "explanationVi": "Chọn A (sense). Đối chiếu sắc thái nghĩa của 4 từ cùng từ loại để chọn từ khớp nhất với chủ đề đoạn. Ngữ cảnh tại chỗ trống (11): \"The school maintains high academic standards but is also very friendly and welcoming, making it well-suited to motivate students who enjoy a strong (11) __________ of community.\". Đối chiếu từ vựng: Nhiễu C (taste): nếm mùi vị món ăn.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Bẫy word_choice",
+              "noteVi": "B (smell) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "C (taste): nếm mùi vị món ăn"
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_choice",
+              "noteVi": "D (touch) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sectionId": "s3-information_filling",
+      "questionType": "information_filling",
+      "questionRange": [
+        12,
+        16
+      ],
+      "instruction": "Read the following passage and mark the letter A, B, C or D on your answer sheet to indicate the option that best fits each of the numbered blanks from 12 to 16.",
+      "passageText": "LESSONS FROM ELON MUSK'S LIFE STORY\nLike that of many successful icons, (12) __________. His life story is as unpredictable as his character,\nentwined with surprisingly relatable moments, and darkened by exceptionally harsh experiences.\nAt first glance, Elon Musk seems as if he were simply born to be amazing. However, his beginnings were not\nreminiscent of a billionaire entrepreneur. His childhood bullies were not amazed by his unique vision, (13)\n__________. Elon Musk wasn't born into greatness at all; he fought his way to it.\nMusk's success demonstrates that sometimes success comes from learning from your failures and (14)\n__________ in your abilities. His drive and perseverance are powerful reminders of how far we can truly go\nwhen we don't let our shortcomings interfere with our goals, (15) __________, but we all have the potential\nto follow our dreams and achieve so much more than we believe we are capable of.\nWork, hardships, and challenges are companions in every journey to success. Faced with these obstacles\nthroughout his journey, Elon Musk reminds us that \"When something is important enough, you do it, (16)\n__________.\"\n(Adapted from goalcast.com/elon-musk-life-story)",
+      "questions": [
+        {
+          "num": 12,
+          "stem": "",
+          "options": [
+            "the birth of Elon Musk did not begin his rise to stardom",
+            "Elon Musk did not begin to rise to stardom at birth",
+            "the rise to stardom did not begin at Elon Musk's birth",
+            "Elon Musk's rise to stardom did not begin at birth"
+          ],
+          "answerIndex": 3,
+          "subSkill": "clause_coherence",
+          "evidenceQuote": "LESSONS FROM ELON MUSK'S LIFE STORY Like that of many successful icons, (12) __________.",
+          "explanationVi": "Chọn D (Elon Musk's rise to stardom did not begin at birth). Chọn mệnh đề giữ nguyên chủ ngữ logic và nối mạch nguyên nhân – hệ quả trực tiếp với câu trước/sau chỗ trống. Ngữ cảnh tại chỗ trống (12): \"LESSONS FROM ELON MUSK'S LIFE STORY Like that of many successful icons, (12) __________.\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "A (the birth of Elon Musk did not begin his rise to stardom) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "B (Elon Musk did not begin to rise to stardom at birth) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "C (the rise to stardom did not begin at Elon Musk's birth) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 13,
+          "stem": "",
+          "options": [
+            "nor did his most groundbreaking ideas happen overnight",
+            "neither his most groundbreaking ideas happened overnight",
+            "either did his most groundbreaking ideas happen overnight",
+            "his most groundbreaking ideas didn't happen overnight too"
+          ],
+          "answerIndex": 0,
+          "subSkill": "clause_coherence",
+          "evidenceQuote": "His childhood bullies were not amazed by his unique vision, (13) __________.",
+          "explanationVi": "Chọn A (nor did his most groundbreaking ideas happen overnight). Chọn mệnh đề giữ nguyên chủ ngữ logic và nối mạch nguyên nhân – hệ quả trực tiếp với câu trước/sau chỗ trống. Ngữ cảnh tại chỗ trống (13): \"His childhood bullies were not amazed by his unique vision, (13) __________.\".",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "B (neither his most groundbreaking ideas happened overnight) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "C (either did his most groundbreaking ideas happen overnight) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "D (his most groundbreaking ideas didn't happen overnight too) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 14,
+          "stem": "",
+          "options": [
+            "strongly believing that you must always move forward",
+            "that you must always move forward with a strong belief",
+            "which always move you forward with a strong belief",
+            "you must always have a strong belief to move forward"
+          ],
+          "answerIndex": 0,
+          "subSkill": "clause_coherence",
+          "evidenceQuote": "Musk's success demonstrates that sometimes success comes from learning from your failures and (14) __________ in your abilities.",
+          "explanationVi": "Chọn A (strongly believing that you must always move forward). Chọn mệnh đề giữ nguyên chủ ngữ logic và nối mạch nguyên nhân – hệ quả trực tiếp với câu trước/sau chỗ trống. Ngữ cảnh tại chỗ trống (14): \"Musk's success demonstrates that sometimes success comes from learning from your failures and (14) __________ in your abilities.\".",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "B (that you must always move forward with a strong belief) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "C (which always move you forward with a strong belief) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "D (you must always have a strong belief to move forward) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 15,
+          "stem": "",
+          "options": [
+            "On the contrary, many of us lack the natural talent or even motivation to build billion-dollar companies",
+            "The natural talent or even motivation to build billion-dollar companies is possessed by quite a few of us",
+            "The natural talent or even motivation to build billion-dollar companies is what none of us have",
+            "Granted, not all of us have the natural talent or even motivation to build billion-dollar companies"
+          ],
+          "answerIndex": 3,
+          "subSkill": "clause_coherence",
+          "evidenceQuote": "His drive and perseverance are powerful reminders of how far we can truly go when we don't let our shortcomings interfere with our goals, (15) __________, but we all have the potential to follow our dreams and achieve so much more than we b",
+          "explanationVi": "Chọn D (Granted, not all of us have the natural talent or even motivation to build billion-dollar companies). Chọn mệnh đề giữ nguyên chủ ngữ logic và nối mạch nguyên nhân – hệ quả trực tiếp với câu trước/sau chỗ trống. Ngữ cảnh tại chỗ trống (15): \"His drive and perseverance are powerful reminders of how far we can truly go when we don't let our shortcomings interfere with our goals, (15) __________, but we all have the potential to follow our dreams and achieve so much more than we b\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "A (On the contrary, many of us lack the natural talent or even motivation to build billion-dollar companies) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "B (The natural talent or even motivation to build billion-dollar companies is possessed by quite a few of us) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "C (The natural talent or even motivation to build billion-dollar companies is what none of us have) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 16,
+          "stem": "",
+          "options": [
+            "even if the odds aren't in your favor",
+            "as if the odds aren't in your favor",
+            "as if your favor isn't in the odds",
+            "even if your favor isn't in the odds"
+          ],
+          "answerIndex": 0,
+          "subSkill": "adverbial_or_connector_clause",
+          "evidenceQuote": "Faced with these obstacles throughout his journey, Elon Musk reminds us that \"When something is important enough, you do it, (16) __________.\" (Adapted from goalcast.com/elon-musk-life-story)",
+          "explanationVi": "Chọn A (even if the odds aren't in your favor). Xác định mệnh đề trạng ngữ chỉ điều kiện/nhượng bộ/thời gian nối mạch ý với câu liền kề. Ngữ cảnh tại chỗ trống (16): \"Faced with these obstacles throughout his journey, Elon Musk reminds us that \"When something is important enough, you do it, (16) __________.\" (Adapted from goalcast.com/elon-musk-life-story)\".",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Bẫy adverbial_or_connector_clause",
+              "noteVi": "B (as if the odds aren't in your favor) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy adverbial_or_connector_clause",
+              "noteVi": "C (as if your favor isn't in the odds) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy adverbial_or_connector_clause",
+              "noteVi": "D (even if your favor isn't in the odds) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sectionId": "s4-leaflet_cloze",
+      "questionType": "leaflet_cloze",
+      "questionRange": [
+        17,
+        22
+      ],
+      "instruction": "Read the following leaflet and mark the letter A, B, C or D on your answer sheet to indicate the option that best fits each of the numbered blanks from 17 to 22.",
+      "passageText": "Individual Actions to Protect the Environment\nWhile large-scale policies are essential, individuals also play a crucial role in environmental protection. Here\nare some simple actions that can make a difference:\n• Reduce, Reuse, Recycle: Minimize waste by opting (17) __________ reusable products and recycling\nmaterials properly.\n• Conserve Water and Energy: Switch off unnecessary lights, unplug unused electronics, and use water-\nsaving (18) __________ to reduce resource consumption.\n• Plant Trees: Trees absorb carbon dioxide, release oxygen into the atmosphere, and provide habitats for\nmany species, (19) __________ supporting biodiversity.\n• Participate in clean-up campaigns: Join local efforts to clean up parks, beaches, and (20) __________\npublic places.\nEnvironmental protection is a shared responsibility that requires action at all levels. Thus, governments,\nbusinesses, and individuals must join (21) __________ to reduce environmental damage. By adopting eco-\nfriendly habits, supporting conservation efforts, and advocating for strong environmental policies, we can\ncreate a healthier, more (22) __________ world for future generations.\n(Adapted from aiu.edu)",
+      "questions": [
+        {
+          "num": 17,
+          "stem": "",
+          "options": [
+            "on",
+            "to",
+            "for",
+            "with"
+          ],
+          "answerIndex": 2,
+          "subSkill": "preposition",
+          "evidenceQuote": "Here are some simple actions that can make a difference: • Reduce, Reuse, Recycle: Minimize waste by opting (17) __________ reusable products and recycling materials properly.",
+          "explanationVi": "Chọn C (for). Cụm giới từ cố định đi kèm danh từ hoặc tính/động từ ngay trước hoặc sau chỗ trống. Ngữ cảnh tại chỗ trống (17): \"Here are some simple actions that can make a difference: • Reduce, Reuse, Recycle: Minimize waste by opting (17) __________ reusable products and recycling materials properly.\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy preposition",
+              "noteVi": "A (on) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy preposition",
+              "noteVi": "B (to) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy preposition",
+              "noteVi": "D (with) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 18,
+          "stem": "",
+          "options": [
+            "supplies",
+            "materials",
+            "appliances",
+            "accessories"
+          ],
+          "answerIndex": 2,
+          "subSkill": "word_choice",
+          "evidenceQuote": "• Conserve Water and Energy: Switch off unnecessary lights, unplug unused electronics, and use water- saving (18) __________ to reduce resource consumption.",
+          "explanationVi": "Chọn C (appliances). Đối chiếu sắc thái nghĩa của 4 từ cùng từ loại để chọn từ khớp nhất với chủ đề đoạn. Ngữ cảnh tại chỗ trống (18): \"• Conserve Water and Energy: Switch off unnecessary lights, unplug unused electronics, and use water- saving (18) __________ to reduce resource consumption.\". Đối chiếu từ vựng: Nhiễu A (supplies): nguồn cung ứng hàng.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "A (supplies): nguồn cung ứng hàng"
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy word_choice",
+              "noteVi": "B (materials) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_choice",
+              "noteVi": "D (accessories) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 19,
+          "stem": "",
+          "options": [
+            "beside",
+            "indeed",
+            "thereby",
+            "instead"
+          ],
+          "answerIndex": 2,
+          "subSkill": "word_choice",
+          "evidenceQuote": "• Plant Trees: Trees absorb carbon dioxide, release oxygen into the atmosphere, and provide habitats for many species, (19) __________ supporting biodiversity.",
+          "explanationVi": "Chọn C (thereby). Đối chiếu sắc thái nghĩa của 4 từ cùng từ loại để chọn từ khớp nhất với chủ đề đoạn. Ngữ cảnh tại chỗ trống (19): \"• Plant Trees: Trees absorb carbon dioxide, release oxygen into the atmosphere, and provide habitats for many species, (19) __________ supporting biodiversity.\". Đối chiếu từ vựng: Đúng C (thereby): qua đó nhờ vậy trực tiếp dẫn tới hệ quả mong muốn (+ V-ing) | Nhiễu D (instead): thay vào đó.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy word_choice",
+              "noteVi": "A (beside) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy word_choice",
+              "noteVi": "B (indeed) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "D (instead): thay vào đó"
+            }
+          ]
+        },
+        {
+          "num": 20,
+          "stem": "",
+          "options": [
+            "another",
+            "the others",
+            "others",
+            "other"
+          ],
+          "answerIndex": 3,
+          "subSkill": "articles_determiners",
+          "evidenceQuote": "• Participate in clean-up campaigns: Join local efforts to clean up parks, beaches, and (20) __________ public places.",
+          "explanationVi": "Chọn D (other). Xét danh từ đếm được số ít/nhiều/xác định phía sau chỗ trống để chọn đúng mạo từ hoặc lượng từ. Ngữ cảnh tại chỗ trống (20): \"• Participate in clean-up campaigns: Join local efforts to clean up parks, beaches, and (20) __________ public places.\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy articles_determiners",
+              "noteVi": "A (another) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy articles_determiners",
+              "noteVi": "B (the others) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy articles_determiners",
+              "noteVi": "C (others) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 21,
+          "stem": "",
+          "options": [
+            "groups",
+            "sides",
+            "ranks",
+            "forces"
+          ],
+          "answerIndex": 3,
+          "subSkill": "word_choice",
+          "evidenceQuote": "Thus, governments, businesses, and individuals must join (21) __________ to reduce environmental damage.",
+          "explanationVi": "Chọn D (forces). Đối chiếu sắc thái nghĩa của 4 từ cùng từ loại để chọn từ khớp nhất với chủ đề đoạn. Ngữ cảnh tại chỗ trống (21): \"Thus, governments, businesses, and individuals must join (21) __________ to reduce environmental damage.\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy word_choice",
+              "noteVi": "A (groups) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy word_choice",
+              "noteVi": "B (sides) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy word_choice",
+              "noteVi": "C (ranks) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 22,
+          "stem": "",
+          "options": [
+            "sustainable",
+            "profitable",
+            "available",
+            "flexible"
+          ],
+          "answerIndex": 0,
+          "subSkill": "word_choice",
+          "evidenceQuote": "By adopting eco- friendly habits, supporting conservation efforts, and advocating for strong environmental policies, we can create a healthier, more (22) __________ world for future generations.",
+          "explanationVi": "Chọn A (sustainable). Đối chiếu sắc thái nghĩa của 4 từ cùng từ loại để chọn từ khớp nhất với chủ đề đoạn. Ngữ cảnh tại chỗ trống (22): \"By adopting eco- friendly habits, supporting conservation efforts, and advocating for strong environmental policies, we can create a healthier, more (22) __________ world for future generations.\". Đối chiếu từ vựng: Đúng A (sustainable): bền vững | Nhiễu C (available): có sẵn, rảnh rang | Nhiễu D (flexible): linh hoạt, dễ điều chỉnh.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Bẫy word_choice",
+              "noteVi": "B (profitable) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "C (available): có sẵn, rảnh rang"
+            },
+            {
+              "idx": 3,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "D (flexible): linh hoạt, dễ điều chỉnh"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sectionId": "s5-reading_10",
+      "questionType": "reading_10",
+      "questionRange": [
+        23,
+        32
+      ],
+      "instruction": "Read the following passage and mark the letter A, B, C or D on your answer sheet to indicate the best answer to each of the following questions from 23 to 32.",
+      "passageText": "Getting Into the Flow\n[I] The psychological concept of \"flow\" describes a joyful state where an individual becomes completely\nimmersed in a challenging but manageable activity. [II] First developed by Hungarian psychologist Mihaly\nCsikszentmihalyi, the concept was initially based on observations of artists who displayed intense focus\nduring their creative work. [III] Ultimately, experiencing flow in leisure and professional pursuits\nsignificantly enhances positive emotions, overall performance, and commitment to meaningful long-term\ngoals. [IV]\nAchieving flow requires specific conditions, primarily characterized by a complete loss of reflective\nself-consciousness. The activity must be voluntary, intrinsically motivating, and must provide clear goals\nwith immediate feedback. Csikszentmihalyi identified six main factors of flow, including intense\nconcentration on the present moment, a strong sense of personal control, and a distorted perception of time.\n\nRegularly experiencing these elements correlates strongly with increased psychological well-being, higher\nself-esteem, and improved concentration.\nTo scientifically measure this optimal state, Csikszentmihalyi and Robert Larson developed the\nexperience sampling method (ESM). Subjects received random beeper alerts prompting them to immediately\nrecord their current activities and emotional states. Over time, this data revealed distinct behavioral patterns\nregarding human happiness. Notably, results demonstrated that individuals reported higher happiness levels\nafter participating in active hobbies or social events compared to passive activities like watching television.\nStudies focusing on teenagers highlight significant differences between \"high-flow\" and \"low-flow\"\nindividuals. High-flow teenagers spend considerably more time on active leisure, resulting in higher self -\nesteem, better social relationships, and greater academic success. Conversely, a preference for low-flow\nactivities like television can unfortunately contribute to lower self-esteem and depression. Despite the\nimmense long-term benefits, people habitually choose low-flow activities because achieving flow requires\nmuch more initial motivation, mental effort, and skill.\nRecent research demonstrates that the benefits of flow extend globally, with similar findings replicated in\ncountries like Italy and India. Beyond youth studies, modern psychology has expanded flow applications into\nprofessional and educational environments. In workplaces, balancing enjoyment, interest, and absorption\ndramatically increases employee productivity, creativity, and overall well-being. Similarly, educators\nwho frequently experience flow are better able to draw on their personal resources, ultimately creating much\nricher learning environments for their students.\n(Adapted from pursuit-of-happiness.org/science-of-happiness)",
+      "questions": [
+        {
+          "num": 23,
+          "stem": "Where in paragraph 1 does the following sentence best fit?\nThese individuals often lost track of time and ignored basic needs like food or sleep while working.",
+          "options": [
+            "[IV]",
+            "[III]",
+            "[I]",
+            "[II]"
+          ],
+          "answerIndex": 1,
+          "subSkill": "sentence_insertion",
+          "evidenceQuote": "[III] Ultimately, experiencing flow in leisure and professional pursuits significantly enhances positive emotions, overall performance, and commitment to meaningful long-term goals.",
+          "explanationVi": "Đáp án đúng là B ([III]). Dẫn chứng: \"[III] Ultimately, experiencing flow in leisure and professional pursuits significantly enhances positive emotions, overall performance, and commitment to meaningful long-term goals.\". Phân tích bẫy loại trừ: A: Suy diễn ngoài phạm vi bài · C: Suy diễn ngoài phạm vi bài · D: Suy diễn ngoài phạm vi bài.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "A đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 2,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "C đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 3,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "D đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            }
+          ]
+        },
+        {
+          "num": 24,
+          "stem": "The reference to artists in paragraph 1 primarily serves to __________.",
+          "options": [
+            "provide an early example of a characteristic associated with flow",
+            "argue that flow is most commonly found in creative professions",
+            "explain the research method Csikszentmihalyi used to study flow",
+            "illustrate that flow is psychologically challenging but manageable"
+          ],
+          "answerIndex": 0,
+          "subSkill": "detail_comprehension",
+          "evidenceQuote": "Getting Into the Flow [I] The psychological concept of \"flow\" describes a joyful state where an individual becomes completely immersed in a challenging but manageable activity.",
+          "explanationVi": "Đáp án đúng là A (provide an early example of a characteristic associated with flow). Dẫn chứng: \"Getting Into the Flow [I] The psychological concept of \"flow\" describes a joyful state where an individual becomes completely immersed in a challenging but manageable activity.\". Phân tích bẫy loại trừ: B: Suy diễn ngoài phạm vi bài · C: Sai lệch / Đảo cực chi tiết · D: Sai lệch / Đảo cực chi tiết.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "B đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "C lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 25,
+          "stem": "According to paragraph 2, which of the following is NOT a characteristic or condition of flow?",
+          "options": [
+            "A strong sense of personal control over the task",
+            "Immediate feedback on the individual's progress",
+            "A less than accurate idea about the passage of time",
+            "A high level of physical strength and endurance"
+          ],
+          "answerIndex": 3,
+          "subSkill": "detail_comprehension",
+          "evidenceQuote": "[III] Ultimately, experiencing flow in leisure and professional pursuits significantly enhances positive emotions, overall performance, and commitment to meaningful long-term goals.",
+          "explanationVi": "Đáp án đúng là D (A high level of physical strength and endurance). Dẫn chứng: \"[III] Ultimately, experiencing flow in leisure and professional pursuits significantly enhances positive emotions, overall performance, and commitment to meaningful long-term goals.\". Phân tích bẫy loại trừ: A: Sai lệch / Đảo cực chi tiết · B: Sai lệch / Đảo cực chi tiết · C: Suy diễn ngoài phạm vi bài.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "A lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 1,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "B lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 2,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "C đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            }
+          ]
+        },
+        {
+          "num": 26,
+          "stem": "The word \"optimal\" in paragraph 3 is CLOSEST in meaning to __________.",
+          "options": [
+            "ideal",
+            "positive",
+            "suitable",
+            "typical"
+          ],
+          "answerIndex": 0,
+          "subSkill": "closest_meaning",
+          "evidenceQuote": "To scientifically measure this optimal state, Csikszentmihalyi and Robert Larson developed the experience sampling method (ESM).",
+          "explanationVi": "Đáp án đúng là A (ideal). Từ gốc \"optimal\". Câu gốc: \"To scientifically measure this optimal state, Csikszentmihalyi and Robert Larson developed the experience sampling method (ESM).\".",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Trái nghĩa / Lệch sắc thái",
+              "noteVi": "B (positive) không đồng nghĩa với \"optimal\" trong ngữ cảnh."
+            },
+            {
+              "idx": 2,
+              "tag": "Trái nghĩa / Lệch sắc thái",
+              "noteVi": "C (suitable): phù hợp, thích hợp"
+            },
+            {
+              "idx": 3,
+              "tag": "Trái nghĩa / Lệch sắc thái",
+              "noteVi": "D (typical) không đồng nghĩa với \"optimal\" trong ngữ cảnh."
+            }
+          ]
+        },
+        {
+          "num": 27,
+          "stem": "The word \"them\" in paragraph 3 refers to __________.",
+          "options": [
+            "alerts",
+            "subjects",
+            "activities",
+            "states"
+          ],
+          "answerIndex": 1,
+          "subSkill": "reference",
+          "evidenceQuote": "Subjects received random beeper alerts prompting them to immediately record their current activities and emotional states.",
+          "explanationVi": "Đáp án đúng là B (subjects). Dẫn chứng: \"Subjects received random beeper alerts prompting them to immediately record their current activities and emotional states.\". Phân tích bẫy loại trừ: A: Sai lệch / Đảo cực chi tiết · C: Sai lệch / Đảo cực chi tiết · D: Sai lệch / Đảo cực chi tiết.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "A lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "C lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 28,
+          "stem": "Which of the following best summarizes paragraph 4?",
+          "options": [
+            "High-flow activities require significant mental effort, making them less popular among teenagers than low-flow activities.",
+            "Teenagers generally prefer passive activities like watching television despite the negative impacts on their mental health.",
+            "While high-flow activities demand initial effort, they yield far better psychological and academic outcomes for teenagers.",
+            "Low-flow activities are directly responsible for the increasing rates of depression and low self -esteem among teenagers."
+          ],
+          "answerIndex": 2,
+          "subSkill": "main_idea_summary",
+          "evidenceQuote": "Regularly experiencing these elements correlates strongly with increased psychological well-being, higher self-esteem, and improved concentration.",
+          "explanationVi": "Đáp án đúng là C (While high-flow activities demand initial effort, they yield far better psychological and academic outcomes for teenagers.). Dẫn chứng: \"Regularly experiencing these elements correlates strongly with increased psychological well-being, higher self-esteem, and improved concentration.\". Phân tích bẫy loại trừ: A: Sai lệch / Đảo cực chi tiết · B: Sai lệch / Đảo cực chi tiết · D: Sai lệch / Đảo cực chi tiết.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "A lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 1,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "B lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 29,
+          "stem": "Which of the following best paraphrases the underlined sentence in paragraph 5?\nIn workplaces, balancing enjoyment, interest, and absorption dramatically increases employee\nproductivity, creativity, and overall well-being.",
+          "options": [
+            "Achieving a combination of enjoyment, interest, and deep engagement at work significantly enhances workers' output and health.",
+            "Engaged employees who find their work enjoyable and interesting are more likely to experience greater workplace well-being.",
+            "Only by independently improving overall productivity and creativity can employees actually achieve enjoyment and absorption.",
+            "Balancing enjoyment, interest, and absorption at work requires creative employees to improve their productivity and well-being."
+          ],
+          "answerIndex": 0,
+          "subSkill": "paraphrase_sentence",
+          "evidenceQuote": "To scientifically measure this optimal state, Csikszentmihalyi and Robert Larson developed the experience sampling method (ESM).",
+          "explanationVi": "Đáp án đúng là A (Achieving a combination of enjoyment, interest, and deep engagement at work significantly enhances workers' output and health.). Dẫn chứng: \"To scientifically measure this optimal state, Csikszentmihalyi and Robert Larson developed the experience sampling method (ESM).\". Phân tích bẫy loại trừ: B: Sai lệch / Đảo cực chi tiết · C: Bẫy tuyệt đối hóa (Extreme) · D: Sai lệch / Đảo cực chi tiết.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "B lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy tuyệt đối hóa (Extreme)",
+              "noteVi": "C dùng từ khẳng định tuyệt đối (only/always/never/all...) vượt mức đoạn văn."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 30,
+          "stem": "Which of the following is TRUE according to the passage?",
+          "options": [
+            "Evidence for the benefits of flow remains largely limited to artistic settings and adolescent populations.",
+            "Many still prefer low-flow activities since they require less effort and motivation at the outset.",
+            "The ESM relied mainly on participants' later reflections on how they had felt during the day.",
+            "Experiencing flow at work tends to raise productivity at the cost of creativity and well-being."
+          ],
+          "answerIndex": 1,
+          "subSkill": "detail_comprehension",
+          "evidenceQuote": "Despite the immense long-term benefits, people habitually choose low-flow activities because achieving flow requires much more initial motivation, mental effort, and skill.",
+          "explanationVi": "Đáp án đúng là B (Many still prefer low-flow activities since they require less effort and motivation at the outset.). Dẫn chứng: \"Despite the immense long-term benefits, people habitually choose low-flow activities because achieving flow requires much more initial motivation, mental effort, and skill.\". Phân tích bẫy loại trừ: A: Sai lệch / Đảo cực chi tiết · C: Suy diễn ngoài phạm vi bài · D: Sai lệch / Đảo cực chi tiết.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "A lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 2,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "C đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 31,
+          "stem": "Which of the following can be inferred from the passage?",
+          "options": [
+            "Passive leisure is less beneficial than active leisure, but schools should not try to reduce it.",
+            "Flow depends more on task difficulty than on motivation, goals, or feedback.",
+            "Creating conditions that support flow could be an effective strategy for educational institutions.",
+            "Because flow is more common in artists, this group stands to benefit more from it than others do."
+          ],
+          "answerIndex": 2,
+          "subSkill": "inference",
+          "evidenceQuote": "[IV] Achieving flow requires specific conditions, primarily characterized by a complete loss of reflective self-consciousness.",
+          "explanationVi": "Đáp án đúng là C (Creating conditions that support flow could be an effective strategy for educational institutions.). Dẫn chứng: \"[IV] Achieving flow requires specific conditions, primarily characterized by a complete loss of reflective self-consciousness.\". Phân tích bẫy loại trừ: A: Sai lệch / Đảo cực chi tiết · B: Sai lệch / Đảo cực chi tiết · D: Sai lệch / Đảo cực chi tiết.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "A lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 1,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "B lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 32,
+          "stem": "Which of the following best summarizes the passage?",
+          "options": [
+            "The concept of flow, initially discovered by observing artists, has now become an essential psychological framework for explaining why individuals prefer passive entertainment.",
+            "Extensive research by psychologist Mihaly Csikszentmihalyi demonstrates that engaging in challenging tasks directly promises academic success and wealth for global citizens.",
+            "Low-flow activities like watching television are widely popular and ultimately lead to higher self - esteem compared to high-flow activities that demand advanced skills.",
+            "A deeply absorbing psychological state that supports well-being and performance across many fields of human endeavor, flow usually requires active engagement."
+          ],
+          "answerIndex": 3,
+          "subSkill": "main_idea_summary",
+          "evidenceQuote": "Getting Into the Flow [I] The psychological concept of \"flow\" describes a joyful state where an individual becomes completely immersed in a challenging but manageable activity.",
+          "explanationVi": "Đáp án đúng là D (A deeply absorbing psychological state that supports well-being and performance across many fields of human endeavor, flow usually requires active engagement.). Dẫn chứng: \"Getting Into the Flow [I] The psychological concept of \"flow\" describes a joyful state where an individual becomes completely immersed in a challenging but manageable activity.\". Phân tích bẫy loại trừ: A: Sai lệch / Đảo cực chi tiết · B: Sai lệch / Đảo cực chi tiết · C: Sai lệch / Đảo cực chi tiết.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "A lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 1,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "B lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "C lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sectionId": "s6-reading_8",
+      "questionType": "reading_8",
+      "questionRange": [
+        33,
+        40
+      ],
+      "instruction": "Read the following passage and mark the letter A, B, C or D on your answer sheet to indicate the best answer to each of the following questions from 33 to 40.",
+      "passageText": "Huge Drop in African Elephants\nAfrican elephants are Earth's largest land animals. They are very intelligent and highly social\ncreatures. A recent study, however, reveals that populations of African elephants have sharply decreased over\nthe past fifty years.\nThe researchers described their work as the most comprehensive study of the two African elephant\nspecies – the savanna elephant and forest elephant. Using data gathered at 475 areas in 37 countries from\n1964 through 2016, the study found that savanna elephant populations fell by about 70 percent on average\nand forest elephant populations dropped by about 90 percent on average. The researchers mainly attributed\nthe decline to illegal hunting and the loss of the animals' natural habitat.\nThe illegal hunting and killing of elephants for their tusks continues unabated, as poachers profit\nheavily from the black-market ivory trade, particularly in China and other parts of Asia, where demand for\nthis commodity remains strong. Poaching has taken a toll on forest elephants – whose population is\nestimated to be about one-third that of savanna elephants – with the damage being especially acute in\nnorthern and eastern Africa, including Mali, Chad, and Nigeria.\nThe study also identified agricultural expansion as a major cause of habitat loss, with more and more\nnatural land being cleared for farming and human settlement. This growing pressure further threatens\nelephant populations that are already weakened by poaching. George Wittemyer, a Colorado State\nUniversity professor and researcher with Save the Elephants who helped lead the study, warned that many\nlost populations are unlikely to return, while others that survive in low numbers continue to face serious\nrisks. The study, published in the Proceedings of the National Academy of Sciences, suggests that further\npopulation losses are likely in the future.\n(Adapted from learningenglish.voanews.com)",
+      "questions": [
+        {
+          "num": 33,
+          "stem": "Which of the following is NOT mentioned as a cause of the decline in African elephant\npopulations?",
+          "options": [
+            "illegal hunting",
+            "climate change",
+            "agricultural expansion",
+            "habitat loss"
+          ],
+          "answerIndex": 1,
+          "subSkill": "negative_fact",
+          "evidenceQuote": "A recent study, however, reveals that populations of African elephants have sharply decreased over the past fifty years.",
+          "explanationVi": "Đáp án đúng là B (climate change). Dẫn chứng: \"A recent study, however, reveals that populations of African elephants have sharply decreased over the past fifty years.\". Phân tích bẫy loại trừ: A: Có nhắc trong bài (bị loại vì đề hỏi NOT/EXCEPT) · C: Có nhắc trong bài (bị loại vì đề hỏi NOT/EXCEPT) · D: Thông tin xuất hiện trong đoạn văn.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Có nhắc trong bài (bị loại vì đề hỏi NOT/EXCEPT)",
+              "noteVi": "A chứa thông tin đã đề cập (illegal, hunting) nên loại."
+            },
+            {
+              "idx": 2,
+              "tag": "Có nhắc trong bài (bị loại vì đề hỏi NOT/EXCEPT)",
+              "noteVi": "C chứa thông tin đã đề cập (agricultural, expansion) nên loại."
+            },
+            {
+              "idx": 3,
+              "tag": "Thông tin xuất hiện trong đoạn văn",
+              "noteVi": "D thuộc nhóm chi tiết có căn cứ trong bài đọc."
+            }
+          ]
+        },
+        {
+          "num": 34,
+          "stem": "The word \"attributed\" in paragraph 2 most nearly means __________.",
+          "options": [
+            "showed",
+            "proved",
+            "linked",
+            "caused"
+          ],
+          "answerIndex": 2,
+          "subSkill": "detail_comprehension",
+          "evidenceQuote": "The researchers mainly attributed the decline to illegal hunting and the loss of the animals' natural habitat.",
+          "explanationVi": "Đáp án đúng là C (linked). Dẫn chứng: \"The researchers mainly attributed the decline to illegal hunting and the loss of the animals' natural habitat.\". Phân tích bẫy loại trừ: A: Suy diễn ngoài phạm vi bài · B: Suy diễn ngoài phạm vi bài · D: Suy diễn ngoài phạm vi bài.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "A đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 1,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "B đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 3,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "D đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            }
+          ]
+        },
+        {
+          "num": 35,
+          "stem": "The phrase \"this commodity\" in paragraph 3 refers to __________.",
+          "options": [
+            "black market",
+            "poaching",
+            "ivory",
+            "trade"
+          ],
+          "answerIndex": 2,
+          "subSkill": "reference",
+          "evidenceQuote": "The illegal hunting and killing of elephants for their tusks continues unabated, as poachers profit heavily from the black-market ivory trade, particularly in China and other parts of Asia, where demand for this commodity remains strong.",
+          "explanationVi": "Đáp án đúng là C (ivory). Dẫn chứng: \"The illegal hunting and killing of elephants for their tusks continues unabated, as poachers profit heavily from the black-market ivory trade, particularly in China and other parts of Asia, where demand for this commodity remains strong.\". Phân tích bẫy loại trừ: A: Sai lệch / Đảo cực chi tiết · B: Suy diễn ngoài phạm vi bài · D: Sai lệch / Đảo cực chi tiết.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "A lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 1,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "B đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 36,
+          "stem": "The word \"acute\" in paragraph 3 is OPPOSITE in meaning to __________.",
+          "options": [
+            "mild",
+            "brief",
+            "noticeable",
+            "significant"
+          ],
+          "answerIndex": 0,
+          "subSkill": "opposite_meaning",
+          "evidenceQuote": "Poaching has taken a toll on forest elephants – whose population is estimated to be about one-third that of savanna elephants – with the damage being especially acute in northern and eastern Africa, including Mali, Chad, and Nigeria.",
+          "explanationVi": "Đáp án đúng là A (mild). Từ gốc \"acute\" (nghiêm trọng, cấp tính, sắc bén). Câu gốc: \"Poaching has taken a toll on forest elephants – whose population is estimated to be about one-third that of savanna elephants – with the damage being especially acute in northern and eastern Africa, including Mali, Chad, and Nigeria.\".",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Đồng nghĩa / Lệch nghĩa (bẫy ngược đề)",
+              "noteVi": "B (brief) không trái nghĩa với \"acute\" trong ngữ cảnh."
+            },
+            {
+              "idx": 2,
+              "tag": "Đồng nghĩa / Lệch nghĩa (bẫy ngược đề)",
+              "noteVi": "C (noticeable) không trái nghĩa với \"acute\" trong ngữ cảnh."
+            },
+            {
+              "idx": 3,
+              "tag": "Đồng nghĩa / Lệch nghĩa (bẫy ngược đề)",
+              "noteVi": "D (significant): đáng kể, quan trọng lớn"
+            }
+          ]
+        },
+        {
+          "num": 37,
+          "stem": "Which of the following best paraphrases the underlined sentence in paragraph 4?\nThis growing pressure further threatens elephant populations that are already weakened by poaching.",
+          "options": [
+            "Poaching has reduced elephant numbers, and continued habitat loss is forcing the survivors into human settlements.",
+            "Ongoing destruction of elephant habitat puts additional strain on populations already severely affected by poaching.",
+            "The expansion of agriculture and human settlement, along with poaching, continues to threaten elephant populations.",
+            "The loss of habitat is encouraging more poaching, which is placing increasing pressure on elephant populations."
+          ],
+          "answerIndex": 1,
+          "subSkill": "paraphrase_sentence",
+          "evidenceQuote": "Poaching has taken a toll on forest elephants – whose population is estimated to be about one-third that of savanna elephants – with the damage being especially acute in northern and eastern Africa, including Mali, Chad, and Nigeria.",
+          "explanationVi": "Đáp án đúng là B (Ongoing destruction of elephant habitat puts additional strain on populations already severely affected by poaching.). Dẫn chứng: \"Poaching has taken a toll on forest elephants – whose population is estimated to be about one-third that of savanna elephants – with the damage being especially acute in northern and eastern Africa, including Mali, Chad, and Nigeria.\". Phân tích bẫy loại trừ: A: Sai lệch / Đảo cực chi tiết · C: Sai lệch / Đảo cực chi tiết · D: Sai lệch / Đảo cực chi tiết.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "A lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "C lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 38,
+          "stem": "Which of the following is TRUE according to the passage?",
+          "options": [
+            "The expansion of agriculture is a major cause of elephant habitat loss.",
+            "The ivory trade is legal in most Asian markets.",
+            "Savanna elephant populations declined by about 90 percent on average.",
+            "Forest elephants now outnumber savanna elephants in many parts of Africa."
+          ],
+          "answerIndex": 0,
+          "subSkill": "detail_comprehension",
+          "evidenceQuote": "The study also identified agricultural expansion as a major cause of habitat loss, with more and more natural land being cleared for farming and human settlement.",
+          "explanationVi": "Đáp án đúng là A (The expansion of agriculture is a major cause of elephant habitat loss.). Dẫn chứng: \"The study also identified agricultural expansion as a major cause of habitat loss, with more and more natural land being cleared for farming and human settlement.\". Phân tích bẫy loại trừ: B: Sai lệch / Đảo cực chi tiết · C: Sai lệch / Đảo cực chi tiết · D: Sai lệch / Đảo cực chi tiết.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "B lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "C lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 39,
+          "stem": "In which paragraph does the writer mention statistical evidence from research?",
+          "options": [
+            "Paragraph 4",
+            "Paragraph 2",
+            "Paragraph 3",
+            "Paragraph 1"
+          ],
+          "answerIndex": 1,
+          "subSkill": "detail_comprehension",
+          "evidenceQuote": "The researchers described their work as the most comprehensive study of the two African elephant species – the savanna elephant and forest elephant.",
+          "explanationVi": "Đáp án đúng là B (Paragraph 2). Dẫn chứng: \"The researchers described their work as the most comprehensive study of the two African elephant species – the savanna elephant and forest elephant.\". Phân tích bẫy loại trừ: A: Suy diễn ngoài phạm vi bài · C: Suy diễn ngoài phạm vi bài · D: Suy diễn ngoài phạm vi bài.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "A đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 2,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "C đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 3,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "D đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            }
+          ]
+        },
+        {
+          "num": 40,
+          "stem": "In which paragraph does the writer discuss possible future consequences for elephants?",
+          "options": [
+            "Paragraph 2",
+            "Paragraph 4",
+            "Paragraph 1",
+            "Paragraph 3"
+          ],
+          "answerIndex": 1,
+          "subSkill": "detail_comprehension",
+          "evidenceQuote": "Huge Drop in African Elephants African elephants are Earth's largest land animals.",
+          "explanationVi": "Đáp án đúng là B (Paragraph 4). Dẫn chứng: \"Huge Drop in African Elephants African elephants are Earth's largest land animals.\". Phân tích bẫy loại trừ: A: Suy diễn ngoài phạm vi bài · C: Suy diễn ngoài phạm vi bài · D: Suy diễn ngoài phạm vi bài.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "A đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 2,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "C đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 3,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "D đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "pool": "mock"
+}

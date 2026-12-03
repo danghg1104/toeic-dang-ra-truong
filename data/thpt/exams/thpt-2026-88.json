@@ -1,0 +1,1325 @@
+{
+  "examId": "thpt-2026-88",
+  "title": "Mục Tiêu 9+ 2026 — Đề VIP Số 06",
+  "year": 2026,
+  "sourceType": "bo_minh_hoa",
+  "pool": "mock",
+  "difficultyBand": "hard",
+  "durationMinutes": 50,
+  "totalQuestions": 40,
+  "fingerprint": "20a7c2ac6f1d",
+  "sections": [
+    {
+      "sectionId": "s1-announcement_cloze",
+      "questionType": "announcement_cloze",
+      "questionRange": [
+        1,
+        6
+      ],
+      "instruction": "Read the following advertisement and mark the letter A, B, C or D on your answer sheet to indicate the option that best fits each of the numbered blanks from 1 to 6.",
+      "passageText": "RECONNECT: Where Digital Meets Genuine\nSurrounded by notifications, yet feeling empty inside?\n> You're not alone. Millions scroll (1) ______ through feeds.\ncollecting likes and follows, but the void only grows deeper. Behind every\nscreen lies a heart seeking connection (2) ______ digital boundaries.\n> Studies reveal a paradox: Gen Z, the most connected generation in\nhistory, reports unprecedented (3) ______ of loneliness. The constant buzz of\ndigital interaction has become white noise, (4) ______ the melody of real\nhuman connection.\n“> It's time to bridge the gap.\n>» RECONNECT revolutionizes social connection through innovative AI (5) ______ technology. Our\nintelligent system, (6) ______ guides you from digital introductions to meaningful real-world\nencounters, doesn't replace human interaction—it amplifies it.\n“> Transform your social life:\nVv Discover compatible souls in your vicinity\nJV Transition seamlessly from chat to coffee\nVY Build lasting bonds, not fleeting followers\nVv Rediscover the joy of genuine laughter\nDownload RECONNECT now.\nBecause the best moments happen when screens fade to black and real life begins.",
+      "questions": [
+        {
+          "num": 1,
+          "stem": "",
+          "options": [
+            "endlessly",
+            "endful",
+            "endless",
+            "endlessness"
+          ],
+          "answerIndex": 0,
+          "subSkill": "word_choice",
+          "evidenceQuote": "Millions scroll (1) ______ through feeds.",
+          "explanationVi": "endlessly - Đúng - endlessly là trạng từ, được hình thành từ tính từ endless bằng cách thêm đuôi -ly. Vị trí trống đứng ngay sau động từ scroll và trước giới từ through, vì vậy cần một trạng từ để diễn tả cách thức hành động “lướt” diễn ra như thế nào. Cụm “scroll endlessly through feeds” là một collocation rất tự nhiên trong tiếng Anh hiện đại, diễn tả việc lướt mang không ngừng, không điểm dừng. Về nghĩa, endlessly nhấn mạnh tính kéo dài, lặp đi lặp lại, đúng với ngữ cảnh nhiều người cứ lướt mạng xã hội mà vẫn cảm thấy trống rông. Nếu thay bằng một từ loại khác (danh từ hay tính từ) thì cấu trúc câu sẽ sai ngữ pháp hoặc nghe rất gượng trong văn phong quảng cáo tiếng Anh.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Bẫy word_choice",
+              "noteVi": "B (endful) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy word_choice",
+              "noteVi": "C (endless) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_choice",
+              "noteVi": "D (endlessness) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 2,
+          "stem": "",
+          "options": [
+            "have transcended",
+            "was transcended",
+            "transcending",
+            "which transcended"
+          ],
+          "answerIndex": 2,
+          "subSkill": "verb_tense_or_reduced",
+          "evidenceQuote": "Behind every screen lies a heart seeking connection (2) ______ digital boundaries.",
+          "explanationVi": "transcending — Đúng - transcending là hiện tại phân từ, dùng để rút gọn mệnh đề quan hệ chủ động, tương đương với mệnh đề này đủ connection which transcends digital boundaries. Khi rút gọn, ta bỏ which và chia động từ về dạng V-ing, tạo thành cấu trúc rất tự nhiên: a heart seeking connection transcending digital boundaries. Về ngữ nghĩa, transcending diễn tả đặc tính liên tục, khái quát, cho thấy kiểu kết nối mà con tim tìm kiếm là loại kết nối có thể vượt qua ranh giới số, không bị giới hạn bởi màn hình hay nên tảng. Cấu trúc này thường dùng trong văn phong học thuật và quảng cáo để súc tích mà vẫn mạch lạc. Đồng thời, nó hòa hợp với các cụm phân từ khác trong đoạn văn, giúp câu trôi chảy và thể hiện rõ kiến thức về rút gọn mệnh đề quan hệ",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy verb_tense_or_reduced",
+              "noteVi": "A (have transcended) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy verb_tense_or_reduced",
+              "noteVi": "B (was transcended) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy verb_tense_or_reduced",
+              "noteVi": "D (which transcended) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 3,
+          "stem": "",
+          "options": [
+            "much",
+            "levels",
+            "each",
+            "many"
+          ],
+          "answerIndex": 1,
+          "subSkill": "word_choice",
+          "evidenceQuote": "> Studies reveal a paradox: Gen Z, the most connected generation in history, reports unprecedented (3) ______ of loneliness.",
+          "explanationVi": "levels — Đúng - levels là danh từ số nhiều, rất thường đi sau tính từ unprecedented để tạo thành cụm unprecedented levels of + danh từ trừu tượng, ví dụ unprecedented levels of stress, anxiety, loneliness. Trong câu, reports unprecedented levels of loneliness diễn tả rằng các nghiên cứu báo cáo những mức độ cô đơn chưa từng có, đây là một collocation chuẩn học thuật, thường gặp trong bài viết khoa học xã hội và tâm lý học. Về cấu trúc, unprecedented đóng vai trò tính từ bổ nghĩa cho danh từ levels, sau đó giới từ of dẫn đến danh từ không đếm được loneliness. Cách kết hợp này vừa ngữ pháp chính xác, vừa giàu tính học thuật, phù hợp với văn phong trích dẫn nghiên cứu trong một đoạn quảng cáo mang hơi hướng khoa học.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy word_choice",
+              "noteVi": "A (much) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy word_choice",
+              "noteVi": "C (each) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_choice",
+              "noteVi": "D (many) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 4,
+          "stem": "",
+          "options": [
+            "bringing up",
+            "picking up",
+            "turning up",
+            "drowning out"
+          ],
+          "answerIndex": 3,
+          "subSkill": "phrasal_or_collocation",
+          "evidenceQuote": "The constant buzz of digital interaction has become white noise, (4) ______ the melody of real human connection.",
+          "explanationVi": "drowning out — ĐÚNG — drown out là cụm động từ rất điển hình trong trường nghĩa âm thanh, dùng để chỉ việc một âm thanh lớn đến mức “nhân chìm, lần at, che khuất” âm thanh khác, ví dụ The traffic noise drowned out the music. Trong câu: “The constant buzz of digital interaction has become white noise. drowning out the melody of real human connection.”, hình anh ân dụ trở nên cực kỳ rõ: âm thanh ồn ào liên tục của tương tác số giéng như tiếng ôn trắng, lần at “giai điệu” kết nối người với người. Cum drowning out vừa đúng về nghĩa, vừa đúng về sắc thái tiêu cực, lại là collocation rat tự nhiên, phù hợp chuẩn đề thi đọc hiểu định hướng học thuật hoặc quảng cáo mang tính an du. Tạm dịch: The constant buzz of digital interaction has become white",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy phrasal_or_collocation",
+              "noteVi": "A (bringing up) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy phrasal_or_collocation",
+              "noteVi": "B (picking up) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy phrasal_or_collocation",
+              "noteVi": "C (turning up) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 5,
+          "stem": "",
+          "options": [
+            "companionship",
+            "friendship",
+            "communication",
+            "connection"
+          ],
+          "answerIndex": 0,
+          "subSkill": "word_choice",
+          "evidenceQuote": ">» RECONNECT revolutionizes social connection through innovative AI (5) ______ technology.",
+          "explanationVi": "companionship - Đúng — companionship là danh từ chỉ “sự bạn, cảm giác có người đồng hành, kết nối tình cảm gắn gũi”. Trong cụm “innovative AI companionship technology”, người viết muốn nhấn mạnh đây là công nghệ AI được thiết kế để hỗ trợ, nuôi dưỡng những mối quan hệ mang tính bạn bè, giúp con người cảm thấy được kết nối và ít cô đơn hơn. Đó thời, trước đó đoạn văn nói về loneliness, about “a heart seeking connection beyond digital boundaries”, và sau đó là “guides you from digital introductions to meaningful real-world encounters”, tất cả đều xoay quanh nhu cầu bấu bè/chia sẻ. Vì vay, companionship tạo ra điểm nhấn khác biệt: không chỉ là giao tiếp thuần túy (communication) hay kết nối kỹ thuật (connection), mà là sự đồng hành già",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "B (friendship): tình bạn chân thành son sắt"
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy word_choice",
+              "noteVi": "C (communication) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_choice",
+              "noteVi": "D (connection) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 6,
+          "stem": "",
+          "options": [
+            "whom",
+            "who",
+            "which",
+            "whose"
+          ],
+          "answerIndex": 2,
+          "subSkill": "relative_pronoun",
+          "evidenceQuote": "Our intelligent system, (6) ______ guides you from digital introductions to meaningful real-world encounters, doesn't replace human interaction—it amplifies it.",
+          "explanationVi": "which — ĐÚNG — which là đại từ quan hệ dùng cho sự vật/động vật trong vai trò chu ngữ hoặc tân ngữ. Ở đây, “Our intelligent system, which guides you from digital introductions to meaningful real-world encounters, doesn't replace human interaction—it amplifies it.” là một câu hoàn chỉnh với mệnh đề quan hệ không xác định (non-defining relative clause), được ngăn bởi dau phẩy. Mệnh đề “which guides you...” bê sung thông tin Giải thích thêm về system, cho biết hệ thông thông minh đó làm gi. Cấu trúc danh từ + , + which + V... rất điền hình trong văn bản quảng cáo và học thuật, dùng để thêm thông tin mà không giới hạn phạm vi ý nghĩa của danh từ chính. Vì thé, which vừa đúng về ngữ pháp, vừa đúng về loại từ được yêu cau trong kiến thức mệnh đề",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy relative_pronoun",
+              "noteVi": "A (whom) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "B (who): ai, là người nào"
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy relative_pronoun",
+              "noteVi": "D (whose) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sectionId": "s2-leaflet_cloze",
+      "questionType": "leaflet_cloze",
+      "questionRange": [
+        7,
+        12
+      ],
+      "instruction": "Read of the following leaflet and mark the letter A, B, C or D on your answer sheet to indicate the option that best fits each of the numbered blanks from 7 to 12.",
+      "passageText": "PROTECT YOUR HEALTH - KNOW YOUR RIGHTS!\n“ Important Information for San Francisco Residents\n> Did you know? San Francisco is taking action (7) ______ light of shocking health statistics from\nultra-processed foods! Major corporations violated the (8) ______ competition law by misleading\nconsumers about their products’ health risks.\n> (9) ______ these companies claim their products are safe, scientific evidence shows they cause\nserious health problems. Our (10) ______ S are seeing more patients with diabetes and heart disease\nevery year.\n> The city filed this lawsuit under the public nuisance (11) ______ . to protect all residents from harmful\nmarketing practices. Some companies have already changed their advertising, while (12) ______ continue targeting children with unhealthy products.\n* What Can You Do?\nV_ Read food labels carefully\nVY Choose fresh, whole foods when possible\nJY Support local businesses selling healthy options\nv_ Report misleading food advertisements to authorities\nFree Community Workshop\n\nEvery Saturday, 10 AM - 12 PM\nSan Francisco Community Health Center\nCall (415) 555-HEALTH\nTogether, we can create a healthier San Francisco!\nThis message is brought to you by the San Francisco Department of Public Health",
+      "questions": [
+        {
+          "num": 7,
+          "stem": "",
+          "options": [
+            "in",
+            "for",
+            "at",
+            "about"
+          ],
+          "answerIndex": 0,
+          "subSkill": "preposition",
+          "evidenceQuote": "San Francisco is taking action (7) ______ light of shocking health statistics from ultra-processed foods!",
+          "explanationVi": "in - DUNG — Cụm cé định “in light of” mang nghĩa “xét theo, dựa trên, trước bối cảnh của”. Trong câu “San Francisco is taking action in light of shocking health statistics...”, ý là thành phô hành động dựa trên các số liệu sức khỏe đáng báo động. Đây là collocation chuẩn trong văn viết trang trọng (báo chí, thông cáo). Về ngữ pháp, “in light of” đi trực tiếp trước danh từ/cụm danh từ, ở đây là “shocking health statistics”, nên cầu trúc khớp hoàn toàn. Dùng “in” giúp câu tự nhiên, đúng phong cách văn bản tuyên truyền cộng đồng và đúng ¥ nhân qua “vì những dé liệu này nên phải hành động”.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Bẫy preposition",
+              "noteVi": "B (for) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy preposition",
+              "noteVi": "C (at) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy preposition",
+              "noteVi": "D (about) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 8,
+          "stem": "",
+          "options": [
+            "improper",
+            "unjust",
+            "unethical",
+            "unfair"
+          ],
+          "answerIndex": 3,
+          "subSkill": "word_choice",
+          "evidenceQuote": "Major corporations violated the (8) ______ competition law by misleading consumers about their products’ health risks.",
+          "explanationVi": "unfair - Đúng — “Unfair competition” là cụm thuật ngữ rất phổ biến để chỉ các hành vi cạnh tranh không lành mạnh như lừa đảo, gây hâm lẫn, quảng cáo sai sự thật. Nhiều hệ thống pháp luật và văn bản truyền thông pháp lý dùng đúng cụm “unfair competition law” để gọi tên nhóm quy định/đạo luật liên quan. Trong câu “Major corporations violated the unfair competition law by misleading consumers...”, “unfair” mô tả đúng bản chất của loại cạnh tranh bị cảm: không công bằng dựa trên thông tin sai lệch. Về collocation, “unfair competition” là kết hợp từ tự nhiên, trang trong và hợp văn cảnh thông cáo kiện tụng của thành phố. Tạm dịch: Major corporations violated the unfair competition law by misleading consumers about their products’ health risk",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy word_choice",
+              "noteVi": "A (improper) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy word_choice",
+              "noteVi": "B (unjust) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "C (unethical): phi đạo đức, trái lương tâm nghề nghiệp"
+            }
+          ]
+        },
+        {
+          "num": 9,
+          "stem": "",
+          "options": [
+            "Although",
+            "Until",
+            "Despite",
+            "However"
+          ],
+          "answerIndex": 0,
+          "subSkill": "conjunction_connector",
+          "evidenceQuote": "> (9) ______ these companies claim their products are safe, scientific evidence shows they cause serious health problems.",
+          "explanationVi": "Although - DUNG - “Although” là liên từ nhượng bộ, dùng đề nối hai mệnh dé có ý đối lập: một bên là tuyên bố của công ty, bên kia là bang chứng khoa học trái ngược. Cấu trúc chuẩn là “Although + S + V, S + V.Ở đây “Although these companies claim...” đối lập với “scientific evidence shows...”, rất khớp với logic cảnh báo. “Although” cũng giúp câu mạch lạc theo văn phong tranh luận: thừa nhận phía doanh nghiệp nói gì, nhưng lập tức phản biện bang dit kiện. Ngoài ra, “Although” đứng đâu câu phù hợp với kiểu viết thông tin công cộng, tạo nhịp nhần mạnh rang lời quảng bá không đáng tin khi đối chiếu khoa học.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "B (Until): cho đến khi"
+            },
+            {
+              "idx": 2,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "C (Despite): bất chấp, mặc cho (+ N/V-ing)"
+            },
+            {
+              "idx": 3,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "D (However): tuy nhiên"
+            }
+          ]
+        },
+        {
+          "num": 10,
+          "stem": "",
+          "options": [
+            "health local centers",
+            "centers local health",
+            "local centers health",
+            "local health centers"
+          ],
+          "answerIndex": 3,
+          "subSkill": "word_order_or_collocation",
+          "evidenceQuote": "Our (10) ______ S are seeing more patients with diabetes and heart disease every year.",
+          "explanationVi": "local health centers — ĐÚNG — Day là trật tự chuẩn và tự nhiên nhất: “health centers” là collocation phô biến chỉ “trung tâm y tế”, trong đó “health” là danh từ bể nghĩa đứng trước “centers”. Tính từ “local” đứng trước cả cum danh từ đề nhấn mạnh phạm vi địa phương. Cum “local health centers” vì thé vừa đúng quy tắc cấu tạo danh ngữ (tính từ + danh từ bổ nghĩa + danh từ chính), vừa đúng phong cách văn bản về y tế cộng đồng. Khi đặt vào câu “Our local health centers are seeing more patients...”, chủ ngữ rõ rang, trang trong, và điển đạt đúng ý các co sở y tế địa phương đang tiếp nhận nhiều bệnh nhân hơn. Tạm dịch: Our local health centers are seeing more patients with diabetes and heart disease every year. (“Các trung tâm y tế địa phương của",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy word_order_or_collocation",
+              "noteVi": "A (health local centers) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy word_order_or_collocation",
+              "noteVi": "B (centers local health) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy word_order_or_collocation",
+              "noteVi": "C (local centers health) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 11,
+          "stem": "",
+          "options": [
+            "regulation",
+            "code",
+            "statute",
+            "law"
+          ],
+          "answerIndex": 2,
+          "subSkill": "word_choice",
+          "evidenceQuote": "> The city filed this lawsuit under the public nuisance (11) ______ .",
+          "explanationVi": "statute- Đúng -— “Statute” là đạo luật do cơ quan lập pháp ban hành, thường được dùng trong ngữ cảnh chính quy định “filed a lawsuit under ...” để chi căn cứ pháp lý cụ thể, có tính chính danh và hiệu lực rõ ràng. Cụm “public nuisance statute” 1a cách diễn đạt rat phổ biến khi nói về việc kiện theo cơ sở “public nuisance” được luật hóa (hoặc dựa trên khung pháp lý thành văn). “Under the public nuisance statute” làm câu mang sắc thái pháp lý chuẩn, trang trọng, và phù hợp với mục tiêu của đoạn quảng cáo: nhấn mạnh thành phố có cơ sở pháp lý để bảo vệ cư dân trước hành vi marketing gây hại. Về collocation, “under a statute” là cấu trúc điển hình trong văn bản pháp lý.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "A (regulation): quy định, sự điều tiết"
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy word_choice",
+              "noteVi": "B (code) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_choice",
+              "noteVi": "D (law) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 12,
+          "stem": "",
+          "options": [
+            "the others",
+            "other",
+            "another",
+            "others"
+          ],
+          "answerIndex": 3,
+          "subSkill": "articles_determiners",
+          "evidenceQuote": "Some companies have already changed their advertising, while (12) ______ continue targeting children with unhealthy products.",
+          "explanationVi": "others - Đúng — “Others” là đại từ số nhiều, dùng để chỉ “những người/cái khác” mà không cần lặp lại danh từ, rất phù hợp khi danh từ đã xuất hiện trước đó (companies). Cấu trúc “Some companies..., while others continue...” là mẫu câu tương phản cực kỳ chuẩn trong tiếng Anh, vừa đúng ngữ pháp vừa tự nhiên trong văn viết. “Others” ở đây đại diện cho “other companies” một cách gọn và trang trọng, không đòi hỏi tập hợp phải được xác định rõ như “the others”. Đó thời, “others” kết hợp đúng với động từ số nhiều “continue”, giúp câu mạch lạc và rõ nghĩa. Tạm dịch: Some companies have already changed their advertising, while others continue targeting children with unhealthy products. (“Một số công ty đã thay đôi quảng cáo của họ, trong khi những",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy articles_determiners",
+              "noteVi": "A (the others) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy articles_determiners",
+              "noteVi": "B (other) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy articles_determiners",
+              "noteVi": "C (another) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sectionId": "s3-arrangement",
+      "questionType": "arrangement",
+      "questionRange": [
+        13,
+        17
+      ],
+      "instruction": "Mark the letter A, B, C or D on your answer sheet to indicate the best arrangement of utterances or sentences to make a meaningful exchange or text in each of the following questions from 13 to 17.",
+      "passageText": "",
+      "questions": [
+        {
+          "num": 13,
+          "stem": "a. Mike: Wow! We can recycle like nature does! That's cool!\nb. Mike: Sarah, why do you put banana peels in that box?\nc. Sarah: It's compost! Old food becomes soil for plants!",
+          "options": [
+            "b-c-a",
+            "a-b-c",
+            "c-b-a",
+            "b-a-c"
+          ],
+          "answerIndex": 0,
+          "subSkill": "dialogue_order",
+          "evidenceQuote": "",
+          "explanationVi": "Giải thích: Kiến thức về sắp xếp câu tạo thành đoạn hội thoại b. Mike mở dau bang câu hỏi trực tiếp về hành động của Sarah: “why do you put banana peels in that box?” Câu này tạo tinh huéng và cân một câu trả lời ngay sau đó. c. Sarah trả lời đúng trong tâm câu hỏi bang cách Giải thích “It’s compost” và nêu công dung “Old food becomes soil for plants”, giúp thông tin rõ ràng và hoàn chỉnh. a. Mike kết lại bằng cảm than “Wow!” thé hién su hiểu ra và thích thú sau khi đã nghe Giải thích, nên đặt cuối sẽ tự nhiên nhất.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "B đặt 'a.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "C đặt 'c.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            },
+            {
+              "idx": 3,
+              "tag": "Đứt mạch liên kết",
+              "noteVi": "D đảo sai trật tự chuyển ý sau câu 'b'."
+            }
+          ]
+        },
+        {
+          "num": 14,
+          "stem": "a. Tom: I want pizza because it is yummy, and my friend likes it too.\nb. Dad: Good! When you think about why you choose, you become more confident and independent.\nc. Dad: Tom, you can choose pizza or rice, but you must think first before you decide.\nd. Dad: Yes! You make small choices every day, so you will be strong and smart in the future.\ne. Tom: IfI make my own choices now, will I become brave like you?",
+          "options": [
+            "c-e-b-d-a",
+            "a-d-e-c-b",
+            "c-a-b-e-d",
+            "e-b-c-a-d"
+          ],
+          "answerIndex": 2,
+          "subSkill": "dialogue_order",
+          "evidenceQuote": "",
+          "explanationVi": "Giải thích: Kiến thức về sắp xếp câu tạo thành đoạn hội thoại c. Dad mở dau bang việc đưa ra lựa chọn và nhắc Tom phải suy nghĩ trước khi quyết định, đây là câu dan tao chủ đề “ra quyết định”. a. Tom đáp lại bằng quyết định cụ thé “I want pizza” và nêu lý do, phù hợp đề phản hôi yêu câu “think first”. b. Dad khen và Giải thích lợi ích của việc suy nghĩ lý do khi chon, phát triển trực tiếp từ nội dung Tom vừa nói. e. Tom hỏi thêm về kết quả lâu dai của việc tự lựa chon, câu hỏi này hợp lý sau khi Dad nói về “confident and independent”. d. Dad kết thúc bằng lời khang định và động viên, tổng kết ý nghĩa của các lựa chọn nhỏ mỗi ngày, nên đặt cuối để đoạn hội thoại trọn vẹn.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Đứt mạch liên kết",
+              "noteVi": "A đảo sai trật tự chuyển ý sau câu 'c'."
+            },
+            {
+              "idx": 1,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "B đặt 'a.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "D đặt 'e.' lên đầu trong khi câu này mang lời chào / câu hỏi mở đầu tự nhiên."
+            }
+          ]
+        },
+        {
+          "num": 15,
+          "stem": "Dear Mr. Chen.\na. If we solve this digital divide now, our school will create a brighter future.\nb. If we provide free bandwidth, they will have equal opportunities and greater motivation.\nc. When children have access to digital resources that are educational, they develop better skills.\nd. Because many students who live in poor areas do not have internet access, they cannot complete their\nonline assignments.\ne. Although the investment is significant, bandwidth has become absolutely essential for modern learning.\nBest regards,\nTC",
+          "options": [
+            "c-e-d-b-a",
+            "e-b-d-c-a",
+            "b-e-a-d-c",
+            "d-b-c-e-a"
+          ],
+          "answerIndex": 3,
+          "subSkill": "paragraph_order",
+          "evidenceQuote": "",
+          "explanationVi": "Giải thích: Kiến thức về sắp xếp tạo thành bức the d. Mở nội dung bang van dé chính và nguyên nhân cụ thé: học sinh vùng nghèo thiểu internet nên không làm được bài tập online, đây là nên tang dé thuyết phục người nhận. b. Tiếp theo đưa ra giải pháp dạng điều kiện “If we provide free bandwidth” và nêu lợi ích công bang cơ hội, nỗi logic trực tiếp từ van dé ở câu d. c. Bỏ sung tác động giáo dục ở mức rộng hơn: khi có tai nguyên số phù hợp, trẻ phát triển kỹ năng tốt hơn, giúp lập luận thuyết phục và có chiêu sâu. e. Thừa nhận khó khăn về chi phí nhưng nhần mạnh tính thiết yếu của băng thông cho học tập hiện đại, đây là phân cân băng lập luận trước khi kết luận. a. Kết thư bằng thông điệp tang kết hướng tới tương lai “brighter future”, tạo kế",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "A đặt 'c.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            },
+            {
+              "idx": 1,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "B đặt 'e.' lên đầu trong khi câu này mang từ nối chuyển ý tương phản (However/Yet...)."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "C đặt 'b.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            }
+          ]
+        },
+        {
+          "num": 16,
+          "stem": "a. Your home is your space, and it helps you work well when you organize it. If your home is clean and\ntidy, you feel happy and can do more.\nb. You need a rest area, so create a comfortable space in your home. Your bedroom must be dark and quiet,\nand it helps you sleep well.\nc. When you arrange your home well, you become independent and productive. Your space helps you, so\norganize it today, and you will feel the difference.\nd. Light is important, and you must have good light in your room. When you have bright light, you work\nbetter, and you feel more energy throughout the day.\ne. You should put your desk in a good place because you need light and quiet when you work. Your work\narea must be separate from your rest area so you can focus.",
+          "options": [
+            "a-e-d-b-c",
+            "d-a-b-e-c",
+            "b-e-a-d-c",
+            "e-d-b-a-c"
+          ],
+          "answerIndex": 0,
+          "subSkill": "paragraph_order",
+          "evidenceQuote": "",
+          "explanationVi": "Giải thích: Kiến thức về sắp xếp tạo thành đoạn van a. Mở đoạn bang ¥ khái quát về vai trò của việc sắp xếp nhà cửa: nhà gọn gàng giúp làm việc tốt và tạo cảm giác tích cực. Đây là câu giới thiệu chủ đề tổng quan. ¬ Tiếp theo đi vào khu vực làm việc, hướng dan đặt bản hoc/ban làm việc ở vị trí phù hợp và tách riêng khu. làm việc với khu nghỉ ngơi đề tăng tập trung. Câu này triển khai trực tiếp từ Ý “organize your space”. d. Sau khi nói về khu làm việc, câu này bê sung một yêu tô quan trọng cho hiệu qua làm việc là anh sáng tốt, nỗi logic với yêu câu “need light” ở câu e. b. Tiếp tục cân bằng không gian sông bằng việc chuyển sang khu nghỉ ngơi, nhấn mạnh phòng ngủ can tối và yên tĩnh để ngủ tốt. Điều này phù hợp vì câu e vừa nhắc phải tách w",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "B đặt 'd.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "C đặt 'b.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "D đặt 'e.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            }
+          ]
+        },
+        {
+          "num": 17,
+          "stem": "a. Extremism is dangerous, so schools teach students to question information. If young people can think\ncritically, they understand different opinions, and they make good choices.\nb. Critical thinking is important today, and it protects society. When you learn to think for yourself, you\nbecome strong, and you help make the world safer and better.\nc. Students learn in school, and they must learn to think carefully. When you think well, you can\nunderstand many ideas, and you do not believe everything you hear.\nd. Teachers help students, and they show them how to check facts. When students learn to read carefully,\nthey find truth, and they avoid false information online.\ne. Radicalization happens when people believe wrong ideas, but education can stop it. If schools teach\nstudents respect and understanding, young people will accept different cultures and religions.",
+          "options": [
+            "c-d-a-e-b",
+            "c-b-e-d-a",
+            "c-a-d-e-b",
+            "c-a-b-d-e"
+          ],
+          "answerIndex": 2,
+          "subSkill": "paragraph_order",
+          "evidenceQuote": "",
+          "explanationVi": "Giải thích: Kiến thức về sắp xếp tao thành đoạn văn c. Mở đoạn bằng Ý nên tảng và khái quát: học sinh can học cách suy nghĩ cần thận đề hiểu nhiều ý tưởng và không tin mọi thứ nghe được. Đây là câu giới thiệu chủ dé “thinking carefully”. a. Tiếp theo nêu van dé cụ thể và ly do cấp thiết: extremism nguy. hiểm nên trường học day học sinh đặt câu hỏi với thông tin, nối trực tiếp với ý “do not believe everything you hear”. d. Sau đó đưa ra cách thực hiện trong nhà trường: giáo viên hướng dẫn kiểm tra sự thật và đọc kỹ đề tìm chân lý, tránh thông tin sai trên mang. Câu này là minh chứng cu thể cho việc “question information” ở cau a e. Mở rộng hậu quả và giải pháp xã hội: radicalization xảy ra khi tin sai, nhưng giáo duc có thé ngăn chan bằng vi",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Đứt mạch liên kết",
+              "noteVi": "A đảo sai trật tự chuyển ý sau câu 'c'."
+            },
+            {
+              "idx": 1,
+              "tag": "Đứt mạch liên kết",
+              "noteVi": "B đảo sai trật tự chuyển ý sau câu 'c'."
+            },
+            {
+              "idx": 3,
+              "tag": "Đứt mạch liên kết",
+              "noteVi": "D đảo sai trật tự chuyển ý sau câu 'c'."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sectionId": "s4-information_filling",
+      "questionType": "information_filling",
+      "questionRange": [
+        18,
+        22
+      ],
+      "instruction": "Read the following passage about The Impact of Cognitive Offloading on Human Memory and mark the letter A, B, C or D on your answer sheet to indicate the option that best fits each of the numbered",
+      "passageText": "blanks from 18 to 22.\n\nCognitive offloading, which means using external tools to help memory, is an important strategy for\nimproving how we remember things. Two large studies (18) ______ . The results show that offloading\nmakes task performance better, especially when people must use it instead of choosing freely. More\nimprovements were found in studies (19) ______ . Another study found that offloading reduces\ndifferences between people, helping everyone perform more consistently. This method works well because it\nremoves pressure from our brains. When we use notebooks, phones, or calendars, we can remember\ninformation more easily and accurately. Additionally, this approach develops better habits for organizing our\ndaily lives.\n\nWhat is interesting about these findings is that the stabilizing effect was stronger in adults than in\nchildren, (20) ______ . The benefit was especially clear in prospective memory tasks, where people need\nto remember to do something in the future. (21) ______ . The type of material used, such as words or\nimages, did not affect how helpful offloading was. These results suggest that cognitive offloading is more\nthan just convenient—it is a powerful tool that improves memory performance while making results more\nequal among different people. (22) ______ . Using aids like written reminders shows real value in modern\nsociety. Research continues to expand our understanding of these benefits.",
+      "questions": [
+        {
+          "num": 18,
+          "stem": "",
+          "options": [
+            "have been done to analyze where instruments teach machines understand complex technological problems",
+            "have been done to examine how this technique helps people complete memory tasks",
+            "have been done to discover why that system prevents birds construct suitable nesting areas",
+            "having been done to measure whether procedures strengthen animals develop protective biological systems"
+          ],
+          "answerIndex": 1,
+          "subSkill": "clause_coherence",
+          "evidenceQuote": "Two large studies (18) ______ .",
+          "explanationVi": "have been done to examine how this technique helps people complete memory tasks - Đúng - Phương án này khớp rat chắc cả về ngữ pháp lẫn mạch luận. Trước hết, câu “Two large studies dg)” can một vi ngữ để hoàn tất mệnh đề độc lập, và “have been done” (hiện tại hoàn thành bị động) là lựa chọn tự nhiên trong văn phong học thuật khi tom tất rằng các nghiên cứu đã được thực hiện và kết quả của chúng còn có giá trị hiện tại. Phân sau “to examine how this technique helps people complete memory tasks” diễn đạt đúng mục đích nghiên cứu bằng cấu trúc “to + V” (mục đích), đồng thời chứa một mệnh đề danh ngữ bắt đầu bằng “how” làm tân ngữ cho động từ “examine”. Đó là điểm then chốt của kiến thức “mệnh đề danh ngữ”: “how this technique helps people",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "A (have been done to analyze where instruments teach machines understand complex technological problems) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "C (have been done to discover why that system prevents birds construct suitable nesting areas) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "D (having been done to measure whether procedures strengthen animals develop protective biological systems) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 19,
+          "stem": "",
+          "options": [
+            "the new groups are doing some tests of drugs now",
+            "which the lazy people had done many kinds of work too",
+            "the main users did lots fewer of those at once",
+            "where the same people did both types of tasks as well"
+          ],
+          "answerIndex": 3,
+          "subSkill": "clause_coherence",
+          "evidenceQuote": "More improvements were found in studies (19) ______ .",
+          "explanationVi": "where the same people did both types of tasks as well— ĐÚNG — Đây là lựa chọn phù hợp nhất cho kiến thức “mệnh đê quan hệ” và khớp mạch nghĩa của đoạn. Về ngữ pháp, “where” có thể dùng như một từ quan hệ để thay cho “in which” khi nói về “studies” như một “bối cảnh/khung nghiên cứu”. Cấu trúc “studies where + clause” hoàn toản tự nhiên trong văn học thuật khi mô ta thiết kế nghiên cứu: “các nghiên cứu mà trong đó người tham gia...”. Mệnh dé “the same people did both types of tasks as well” mô tả thiết ké within-subject (cùng một nhóm người thực hiện ca hai loại nhiệm vụ), đối lập với between-subject (hai nhóm khác nhau). Điều này liên kết trực tiếp với câu “More improvements were found in studies (19) vì trong thiết kế within-subject, việc",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "A (the new groups are doing some tests of drugs now) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "B (which the lazy people had done many kinds of work too) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "C (the main users did lots fewer of those at once) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 20,
+          "stem": "",
+          "options": [
+            "showing that older people benefit more from using external tools",
+            "proving that younger people benefit more from using internal resources",
+            "suggesting that elderly individuals suffer more when avoiding extemal assistance",
+            "indicating that older adults lose more from relying on technological support devices"
+          ],
+          "answerIndex": 0,
+          "subSkill": "clause_coherence",
+          "evidenceQuote": "What is interesting about these findings is that the stabilizing effect was stronger in adults than in children, (20) ______ .",
+          "explanationVi": "showing that older people benefit more from using external tools — Đúng - Vị trí (20) nằm trong câu: “What is interesting about these findings is that the stabilizing effect was stronger in adults than in children, (20) .” Sau đầu phẩy là một phân bổ Giải thích hệ quả hoặc ý diễn giải đi kèm cho nhận định “stronger in adults than in children”. Phương án A dùng cụm phân từ hiện tại “showing that...” để tạo cấu trúc rút gọn mệnh đề, diễn tả “điều này cho thấy...”. Đây là cấu trúc rất phổ biến trong văn học thuật: mệnh đề chính nêu kết quả, sau đó dùng “, showing that + clause” để Giải thích ý nghĩa của kết quả ấy. Về ngữ pháp, “showing” ở dạng V-ing làm thành phần nghĩa cho toàn bộ mệnh đề trước, không cần chủ ngữ mới, nên gắn sau",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "B (proving that younger people benefit more from using internal resources) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "C (suggesting that elderly individuals suffer more when avoiding extemal assistance) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "D (indicating that older adults lose more from relying on technological support devices) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 21,
+          "stem": "",
+          "options": [
+            "Efficiency in testing was prevented but diverse training methods helped several experimental subjects",
+            "Variety in methods has been reduced among selected research team members",
+            "Consistency in performance has been improved across all participant groups",
+            "Instability of results has restricted participation beyond most experimental control boundaries"
+          ],
+          "answerIndex": 2,
+          "subSkill": "clause_coherence",
+          "evidenceQuote": "The results show that offloading makes task performance better, especially when people must use it instead of choosing freely.",
+          "explanationVi": "Consistency in performance has been improved across all participant groups - Đúng - Đây là lựa chọn phù hợp nhất với mạch luận của đoạn và khớp trực tiếp với ý “stabilizing effect” được nêu ngay trước đó. Trước (21), đoạn văn đã trình bày về offloading “reduces differences between people, helping everyone perform more consistently” và đặc biệt lợi ích rõ trong “prospective memory tasks”. Vì vậy, sau câu nhấn mạnh lợi ích trong prospective memory, một câu hợp lý cần khái quát hệ quả quan trọng: hiệu suất trở nên ổn định, nhất quán hơn giữa các nhóm người tham gia. C về mặt ngữ pháp là một mệnh đề độc lập hoàn chỉnh, dùng hiện tại hoàn thành bị động “has been improved” để diễn đạt một hiệu ứng đã được quan sát trong nghiên cứu và có giá trị",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "A (Efficiency in testing was prevented but diverse training methods helped several experimental subjects) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "B (Variety in methods has been reduced among selected research team members) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "D (Instability of results has restricted participation beyond most experimental control boundaries) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 22,
+          "stem": "",
+          "options": [
+            "Personal effort helps focus on details and barriers create confusion about tasks",
+            "Internal motivation complicates everyone's ability to understand important information and tasks",
+            "Limited resources prevent people from forgetting critical information and completing tasks",
+            "External support helps everyone succeed in remembering important information and tasks"
+          ],
+          "answerIndex": 3,
+          "subSkill": "clause_coherence",
+          "evidenceQuote": "Cognitive offloading, which means using external tools to help memory, is an important strategy for improving how we remember things.",
+          "explanationVi": "External support helps everyone succeed in remembering important information and tasks — Đúng - Phương án D là câu phù hợp nhất về cả nội dung lẫn chức năng diễn ngôn ở vị trí kết đoạn. Trước (22), đoạn văn đã kết luận: cognitive offloading là công cụ mạnh giúp cải thiện hiệu suất trí nhớ và làm kết quả bình dân hơn giữa các cá nhân. Sau (22), câu tiếp theo nói: “Using aids like written reminders shows real value in modern society.” Do đó, câu (22) đóng vai trò như một câu câu nối: khái quát lợi ích phổ quát của “external support” và chuẩn bị cho ví dụ “written reminders”. D làm đúng điều đó. Về ngữ nghĩa, “External support” là cách diễn đạt đồng nghĩa với “external tools”, “aids”, “notebooks, phones, calendars” đã nêu trước đó, tạo l",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "A (Personal effort helps focus on details and barriers create confusion about tasks) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "B (Internal motivation complicates everyone's ability to understand important information and tasks) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "C (Limited resources prevent people from forgetting critical information and completing tasks) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sectionId": "s5-reading_8",
+      "questionType": "reading_8",
+      "questionRange": [
+        23,
+        30
+      ],
+      "instruction": "Read the following passage about The 2023 Air Quality Crisis and mark the letter A, B, C or D on your answer sheet to indicate the best answer to each of the following questions from 23 to 30.",
+      "passageText": "During summer 2023, North American air quality faced a serious crisis when Canadian wildfires burned\nover forty million acres of forest. These huge fires forced thousands to leave their homes while creating\nenormous smoke clouds that moved southward across national borders. The resulting air pollution affected\nmillions of Americans, especially those living in northeastern and midwestern regions. This environmental\ndisaster showed how natural disasters can quickly spread beyond one country’s borders.\n\nAfter twenty years of steady improvements, America’s air quality suddenly got worse throughout 2023.\nFine particulate matter (PM2.s) levels reached heights not seen since 2007, while ground-level ozone\nmeasurements matched those recorded in 2012. Forty-two states recorded their highest summer particle\npollution readings within a decade, and forty-five experienced increased ozone amounts. Such widespread\ndecline reversed decades of environmental progress, shocking scientists who had celebrated steady\nimprovement.\n\nSeveral states suffered very serious impacts from these pollutants. California, Oregon, and North\nDakota faced extreme amounts of tiny particles that entered deep into residents’ lungs. Meanwhile,\nCalifornia, Utah, Texas, and Illinois saw dangerous ozone levels that threatened public health. City\npopulations in these areas faced breathing problems, with hospitals reporting more patients arriving for\nrespiratory issues and heart problems.\n\nThis disaster revealed basic weaknesses in current climate preparation strategies. Despite strong\nenvironmental laws, developed nations remain at risk from extreme weather events made worse by\nglobal warming. Experts stress that complete international cooperation, better fire prevention methods, and\nupdated healthcare plans are necessary for handling future risks. The 2023 experience serves as a clear\nwarning that protecting air quality requires working together across national borders.",
+      "questions": [
+        {
+          "num": 23,
+          "stem": "According to the passage. all of the following are mentioned EXCEPT .",
+          "options": [
+            "Canadian wildfires burned over forty million acres of forest in 2023",
+            "Hospitals reported more patients with respiratory and heart problems",
+            "The economic cost of the air quality crisis exceeded billions of dollars",
+            "Forty-five states experienced increased ozone amounts during summer 2023"
+          ],
+          "answerIndex": 0,
+          "subSkill": "negative_fact",
+          "evidenceQuote": "During summer 2023, North American air quality faced a serious crisis when Canadian wildfires burned over forty million acres of forest.",
+          "explanationVi": "Canadian wildfires burned over forty million acres of forest in 2023 — DUNG -Lựa chọn này khớp trực tiếp với câu mở đâu của đoạn 1: cháy rừng ở Canada “burned over forty million acres of forest.” Về ngữ nghĩa, cum “over forty million acres” trong đáp án tương ứng chính xác với “over forty million acres” trong bài, nên không có sai lệch về mức độ hay phạm vi. Về ngữ pháp, mệnh dé quá khứ đơn “burned” phù hợp với mốc thời gian “During summer 2023” và diễn tiền sự kiện đã xảy ra. Về mạch liên kết, chỉ tiết này đóng vai trò nguyên nhân gốc, dẫn tới các hệ quả được liên kết bằng quan hệ nhân quả ở các câu sau như “forced thousands” và “creating enormous smoke clouds,” nên đây là thông tin nên tảng được nêu rõ ràng, không phải suy luận.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Có nhắc trong bài (bị loại vì đề hỏi NOT/EXCEPT)",
+              "noteVi": "B chứa thông tin đã đề cập (hospitals, patients, respiratory) nên loại."
+            },
+            {
+              "idx": 2,
+              "tag": "Có nhắc trong bài (bị loại vì đề hỏi NOT/EXCEPT)",
+              "noteVi": "C chứa thông tin đã đề cập (quality, crisis) nên loại."
+            },
+            {
+              "idx": 3,
+              "tag": "Có nhắc trong bài (bị loại vì đề hỏi NOT/EXCEPT)",
+              "noteVi": "D chứa thông tin đã đề cập (forty, states, experienced) nên loại."
+            }
+          ]
+        },
+        {
+          "num": 24,
+          "stem": "The word “their” in paragraph 1 refers to .",
+          "options": [
+            "The Canadian wildfires",
+            "The smoke clouds",
+            "The Americans affected by pollution",
+            "Thousands of people"
+          ],
+          "answerIndex": 3,
+          "subSkill": "reference",
+          "evidenceQuote": "These huge fires forced thousands to leave their homes while creating enormous smoke clouds that moved southward across national borders.",
+          "explanationVi": "Thousands of people — Đúng - Về ngữ pháp, “their” trong cum “their homes” chỉ một danh từ chỉ người làm chủ thể sở hữu, và “thousands” ở ngay trước đó là danh từ số nhiều chỉ người, khớp hoàn toàn với đại từ sở hữu số nhiều “their.” Về ngữ nghĩa, cấu trúc “forced thousands to leave their homes” là mẫu diễn đạt chuẩn để mô tả sơ tán cư dân: “homes” là tài sản/không gian sống gắn với con người, nên quy chiếu hợp lý và tự nhiên. Về coherence & cohesion, câu này liên kết chặt với y “forced thousands” (tác động xã hội trực tiếp) rồi nối sang “smoke clouds moved southward” (tác động môi trường xuyên biên giới), tạo hai nhánh hậu quả từ cùng một nguyên nhân. Vì vậy “their” quay về “thousands of people” vừa đúng quy tắc chính xác nhất, đúng logic nội",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "A lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 1,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "B lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "C lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 25,
+          "stem": "The word “Fine” in paragraph 2 is OPPOSITE in meaning to :",
+          "options": [
+            "Dense",
+            "Coarse",
+            "Moderate",
+            "Substantial"
+          ],
+          "answerIndex": 1,
+          "subSkill": "opposite_meaning",
+          "evidenceQuote": "Fine particulate matter (PM2.s) levels reached heights not seen since 2007, while ground-level ozone measurements matched those recorded in 2012.",
+          "explanationVi": "Coarse - Đúng - Về ngữ pháp, “coarse” là tính từ mô tả bề mặt thô, to, không mịn; nó đẳng lập trực tiếp với “fine” theo trục “mịn-thô” và cùng trường nghĩa mô tả tính chất vật lý của hạt. Về ngữ nghĩa, trong ngữ cảnh môi trường, “fine particles” là hạt rất nhỏ (như PM2.5), còn “coarse particles” là hạt lớn hơn (thường được phân loại như PM10-2.5), nên đây là cặp đối lập chuẩn về phân loại kích thước. Về coherence, đoạn 2 dùng “Fine particulate matter (PM2.5)” để nhấn mạnh mức tăng đáng báo động; nếu hỏi trái nghĩa thì phải là “coarse” để giữ nhất quán khoa học với chính cách văn bản đang gọi tên nhóm hạt theo kích thước.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Đồng nghĩa / Lệch nghĩa (bẫy ngược đề)",
+              "noteVi": "A (Dense) không trái nghĩa với \"Fine\" trong ngữ cảnh."
+            },
+            {
+              "idx": 2,
+              "tag": "Đồng nghĩa / Lệch nghĩa (bẫy ngược đề)",
+              "noteVi": "C (Moderate) không trái nghĩa với \"Fine\" trong ngữ cảnh."
+            },
+            {
+              "idx": 3,
+              "tag": "Đồng nghĩa / Lệch nghĩa (bẫy ngược đề)",
+              "noteVi": "D (Substantial): đáng kể, lớn lao, thực chất"
+            }
+          ]
+        },
+        {
+          "num": 26,
+          "stem": "The word “saw” in paragraph 3 could be best replaced by :",
+          "options": [
+            "examined",
+            "prevented",
+            "experienced",
+            "anticipated"
+          ],
+          "answerIndex": 2,
+          "subSkill": "closest_meaning",
+          "evidenceQuote": "Meanwhile, California, Utah, Texas, and Illinois saw dangerous ozone levels that threatened public health.",
+          "explanationVi": "Experienced - Đúng - Về ngữ pháp, “experienced” thay thế tự nhiên cho cấu trúc “saw” khi chủ thể là một nơi chốn hoặc cộng đồng: “states experienced dangerous ozone levels” diễn đạt đúng nghĩa các bang đã “trải qua/ghi nhận” tình trạng đó. Về ngữ nghĩa, “experienced” giữ nguyên sắc thái mô tả tác động thực tế lên khu vực và dân cư, phù hợp với phân sau nói về “threatened public health” và bệnh viện tiếp nhận nhiều ca hơn. Về cohesion, trong đoạn 3 tác giả dùng chuỗi động từ cùng trường nghĩa chịu tác động: “faced extreme amounts,” “saw dangerous ozone levels,” “faced breathing problems,” tạo liên kết chặt giữa mức ô nhiễm và hệ quả sức khỏe. “Experienced” duy trì đúng tuyến đó, không thêm vai trò chủ động nghiên cứu hay dự đoán, nên ph",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Trái nghĩa / Lệch sắc thái",
+              "noteVi": "A (examined) không đồng nghĩa với \"saw\" trong ngữ cảnh."
+            },
+            {
+              "idx": 1,
+              "tag": "Trái nghĩa / Lệch sắc thái",
+              "noteVi": "B (prevented) không đồng nghĩa với \"saw\" trong ngữ cảnh."
+            },
+            {
+              "idx": 3,
+              "tag": "Trái nghĩa / Lệch sắc thái",
+              "noteVi": "D (anticipated) không đồng nghĩa với \"saw\" trong ngữ cảnh."
+            }
+          ]
+        },
+        {
+          "num": 27,
+          "stem": "Which of the following best paraphrases the underlined sentence in paragraph 4?",
+          "options": [
+            "Even with strict environmental regulations, wealthy countries still face significant dangers from climate change-intensified severe weather conditions.",
+            "Strong environmental policies enable developed nations to effectively manage most extreme weather risks caused by global warming.",
+            "Developed nations with environmental laws are beginning to address extreme weather events through global warming prevention measures.",
+            "Environmental legislation in wealthy countries has reduced but not eliminated threats from extreme weather and climate change."
+          ],
+          "answerIndex": 0,
+          "subSkill": "paraphrase_sentence",
+          "evidenceQuote": "Several states suffered very serious impacts from these pollutants.",
+          "explanationVi": "Even with strict environmental regulations, wealthy countries still face significant dangers from climate change-intensified severe weather conditions. — ĐÚNG —Vé ngữ pháp, cau tric “Even with” tương đương chức năng với “Despite.” đều biểu thị quan hệ nhượng bộ: có điều kiện thuận lợi (quy định nghiêm/nghiêm ngặt) nhưng kết quả bất lợi vẫn xảy ra (vẫn đối mặt nguy hiểm). Về ngữ nghĩa, “wealthy countries” khớp với “developed nations.” và “still face significant dangers” khớp với “remain at risk.” Cum “climate change-intensified severe weather” diễn đạt đúng ý “extreme weather events made worse by global warming,” chi đổi cách nói nhưng giữ nguyên tác nhân làm tram trọng. Vẻ coherence & cohesion, đáp án A bảo toàn mach lập luận của đoạn 4: lu",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "B lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "C lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 28,
+          "stem": "Which of the following is TRUE according to the passage?",
+          "options": [
+            "Canadian wildfires burned exactly forty million acres, forcing permanent American evacuations.",
+            "Forty-two states recorded decade-high particle pollution; forty-five had increased ozone.",
+            "Only California suffered both extreme particle pollution and dangerous ozone levels.",
+            "PM2.s levels in 2023 exceeded all historical records including 2007 measurements."
+          ],
+          "answerIndex": 1,
+          "subSkill": "detail_comprehension",
+          "evidenceQuote": "Forty-two states recorded their highest summer particle pollution readings within a decade, and forty-five experienced increased ozone amounts.",
+          "explanationVi": "Forty-two states recorded decade-high particle pollution; forty-five had increased ozone.—- Đúng - Về ngữ pháp, cấu trúc rút gon bằng dấu phẩy phản ánh đúng hai mệnh đề song song trong đoạn 2: “Forty-two states recorded their highest summer particle pollution readings within a decade, and forty-five experienced increased ozone amounts.” Về ngữ nghĩa, “decade-high particle pollution” tương ứng trực tiếp với “highest ... within a decade,” con “had increased ozone” tương ứng với “experienced increased ozone amounts.” không làm thay đổi bản chất đữ kiện. Về coherence & cohesion, đáp án B giữ đúng chức năng của hai con số 42 và 45 như bang chứng định lượng chứng minh sự suy giảm trên diện rộng “throughout 2023,” và nhất quán với câu trước nó",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "A lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy tuyệt đối hóa (Extreme)",
+              "noteVi": "C dùng từ khẳng định tuyệt đối (only/always/never/all...) vượt mức đoạn văn."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy tuyệt đối hóa (Extreme)",
+              "noteVi": "D dùng từ khẳng định tuyệt đối (only/always/never/all...) vượt mức đoạn văn."
+            }
+          ]
+        },
+        {
+          "num": 29,
+          "stem": "In which paragraph does the writer mention how many states experienced increased ozone\namounts?",
+          "options": [
+            "Paragraph 3",
+            "Paragraph 1",
+            "Paragraph 4",
+            "Paragraph 2"
+          ],
+          "answerIndex": 3,
+          "subSkill": "detail_comprehension",
+          "evidenceQuote": "Forty-two states recorded their highest summer particle pollution readings within a decade, and forty-five experienced increased ozone amounts.",
+          "explanationVi": "Paragraph 2 - DUNG —Vé ngữ nghĩa, đoạn 2 là nơi tác giả đưa các chỉ số và thông kê toàn diện cho năm 2023: PMz.s “not seen since 2007.” ozone “matched those recorded in 2012,” và quan trọng nhất là hai con số theo bang: “Forty-two states...” (particle pollution) và “forty-five experienced increased ozone amounts.” Đây chính là câu tra lời cho “how many states experienced increased ozone amounts.” Về ngữ pháp, cầu trúc song hành “Forty-two... and forty-five...” thể hiện hai thống kê liên kết, nhấn mạnh mức độ lan rộng. Về coherence & cohesion, đoạn 2 đóng vai trò “trend paragraph” cung cấp bằng chứng định lượng đề hỗ trợ luận điểm “air quality got worse,” nên việc đặt con số 45 bang ở đây là hợp lý và rõ ràng nhất",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "A đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 1,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "B đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 2,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "C đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            }
+          ]
+        },
+        {
+          "num": 30,
+          "stem": "In which paragraph does the writer mention what solutions are suggested for future\npreparation?",
+          "options": [
+            "Paragraph 1",
+            "Paragraph 2",
+            "Paragraph 3",
+            "Paragraph 4"
+          ],
+          "answerIndex": 3,
+          "subSkill": "detail_comprehension",
+          "evidenceQuote": "This disaster revealed basic weaknesses in current climate preparation strategies.",
+          "explanationVi": "Paragraph 4— DUNG —Vé ngữ nghĩa, đoạn 4 trực tiếp nêu các hướng chuẩn bị tương lai: “complete international cooperation, better fire prevention methods, and updated healthcare plans.” Đây chính là các “solutions suggested for future preparation” mà câu hỏi yêu câu. Về ngữ pháp, đoạn 4 có các tín hiệu khuyến nghị rõ rang như “Experts stress that... are necessary,” thể hiện quan điểm đề xuất giải pháp, khác han các đoạn trước chỉ mô tả. Về mạch luận, đoạn 4 kết nối hợp lý với toàn bai: từ thảm họa xuyên biên giới (đoạn 1), suy giảm chỉ số (đoạn 2), tác động sức khỏe (đoạn 3), rôi rút ra lỗ hồng và đưa ra giải pháp (đoạn 4). Về cohesion, các cụm “revealed weaknesses,” “necessary.” “warning” đóng vai trò kết luận và định hướng hành động, xác nh",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "A đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 1,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "B đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 2,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "C đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sectionId": "s6-reading_10",
+      "questionType": "reading_10",
+      "questionRange": [
+        31,
+        40
+      ],
+      "instruction": "Read the following passage about the Urban Rewilding: Bringing Wildlife Back to Cities and mark the letter A, B, C or D on your answer sheet to indicate the best answer to each of the following",
+      "passageText": "questions from 31 to 40.\n\nUrban rewilding is an exciting new way to bring cities back to life by returning native animals to urban\nareas. With almost 70% of people expected to live in cities by 2050, this approach does more than just plant\ntrees or create parks. [I] Instead of only adding green spaces, urban rewilding actively brings back original\nanimal species to their old homes. This fresh idea challenges normal conservation methods, which usually\nfocus on plants while forgetting about important animals needed for healthy ecosystems.\n\nSeveral successful projects show that urban rewilding really works in different parts of the world. [II] In\nSydney's Royal National Park, platypuses are now living and having their babies after being brought back.\nSingapore has hornbills flying between its tall buildings in the city center. These successful examples inspire\nother cities globally. These examples prove that cities can support various wildlife when people manage\nthem properly.\n\nUnfortunately, there are still many problems preventing urban rewilding from becoming common. Many\nrestored parks look green but lack important animal species needed for a balanced nature. [IIT] Unwanted\nanimals like wild cats, rats, and foxes control these areas. making it hard for native species to survive.\nFurthermore, there is a dearth of scientific research about urban rewilding, with only seventeen studies\nfound among 2.800 papers about general rewilding topics examined by researchers.\n\nMaking urban rewilding work requires several important steps, including fixing habitats, controlling\npredators, and building artificial homes for animals. Wildlife paths connecting separated green areas help\nanimals move safely through cities. People need education programs to accept reintroduced wildlife in their\nneighborhoods. [[V] Researchers must track which projects succeed and develop guidelines for choosing\nsuitable species. Through these combined efforts, urban rewilding can create healthier cities where\npeople regularly see native wildlife, helping city residents connect with nature in their daily lives.",
+      "questions": [
+        {
+          "num": 31,
+          "stem": "The phrase “bring something back to life” in paragraph 1 has the closest meaning to",
+          "options": [
+            "break down",
+            "put off",
+            "take over",
+            "liven up"
+          ],
+          "answerIndex": 3,
+          "subSkill": "closest_meaning",
+          "evidenceQuote": "Urban rewilding is an exciting new way to bring cities back to life by returning native animals to urban areas.",
+          "explanationVi": "liven up - Đúng - “Liven up” nghĩa là làm cho thứ gì đó trở nên sống động hơn, vui nhộn hơn, có sức sống hơn (liven up a party; liven up a place). Về ngữ nghĩa, đây là lựa chọn tốt nhất với “bring something back to life” trong ngữ cảnh ẩn dụ: không phải hồi sinh theo nghĩa đen, mà là phục hồi sức sống, sự phong phú và hoạt lực của môi trường đô thị. Về coherence, đoạn 1 lập luận ẩn dụ: không phải hồi sinh theo nghĩa đen, mà là phục hồi sức sống, sự phong phú và hoạt lực của môi trường đô thị. Về cohesion, các cum “exciting new way”, “actively brings back”, “healthy ecosystems” đều kéo nghĩa về “revitalize”, nên “liven up” khớp sắc thái tích cực và hướng",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Trái nghĩa / Lệch sắc thái",
+              "noteVi": "A (break down) không đồng nghĩa với \"bring something back to life\" trong ngữ cảnh."
+            },
+            {
+              "idx": 1,
+              "tag": "Trái nghĩa / Lệch sắc thái",
+              "noteVi": "B (put off) không đồng nghĩa với \"bring something back to life\" trong ngữ cảnh."
+            },
+            {
+              "idx": 2,
+              "tag": "Trái nghĩa / Lệch sắc thái",
+              "noteVi": "C (take over) không đồng nghĩa với \"bring something back to life\" trong ngữ cảnh."
+            }
+          ]
+        },
+        {
+          "num": 32,
+          "stem": "According to the passage. all are mentioned as unwanted animals EXCEPT .",
+          "options": [
+            "wild cats",
+            "hornbills",
+            "rats",
+            "foxes"
+          ],
+          "answerIndex": 0,
+          "subSkill": "negative_fact",
+          "evidenceQuote": "[IIT] Unwanted animals like wild cats, rats, and foxes control these areas.",
+          "explanationVi": "wild cats— ĐÚNG — Trong đoạn 3, tác gia nêu rõ: “Unwanted animals like wild cats, rats, and foxes control these areas...”. Về ngữ nghĩa, “unwanted animals” là nhóm sinh vật không được mong muốn vi gay mất cân bằng sinh thái và cản trở loài bản địa. “Wild cats” nam trực tiếp trong danh sách này, nên chắc chắn được xem là đối tượng cần kiểm soát. Về ngữ pháp, cấu trúc “like + danh sách” hoạt động như ví dụ minh hoa, và “wild cats” là một phân tử của cụm danh từ liệt kê, không phải suy luận ngoài văn bản. Về mach luận (coherence), câu này nối chặt với ý trước rang nhiêu công viên “look green but lack important animal species”, rdi Giải thích nguyên nhân là những loài không mong muốn “control these areas”, vì vậy chọn A là phù hợp với liên kết",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Thông tin xuất hiện trong đoạn văn",
+              "noteVi": "B thuộc nhóm chi tiết có căn cứ trong bài đọc."
+            },
+            {
+              "idx": 2,
+              "tag": "Thông tin xuất hiện trong đoạn văn",
+              "noteVi": "C thuộc nhóm chi tiết có căn cứ trong bài đọc."
+            },
+            {
+              "idx": 3,
+              "tag": "Thông tin xuất hiện trong đoạn văn",
+              "noteVi": "D thuộc nhóm chi tiết có căn cứ trong bài đọc."
+            }
+          ]
+        },
+        {
+          "num": 33,
+          "stem": "Where in the paragraph does the following sentence best fit?\nBeavers have returned to London's wetlands after being gone for four hundred years.",
+          "options": [
+            "[]",
+            "[II]",
+            "[II]",
+            "[IV]"
+          ],
+          "answerIndex": 1,
+          "subSkill": "sentence_insertion",
+          "evidenceQuote": "[II] In Sydney's Royal National Park, platypuses are now living and having their babies after being brought back.",
+          "explanationVi": "[II] - DUNG - Vị tri [II] năm ngay sau câu chủ đề đoạn 2: “Several successful projects show that urban rewilding really works in different parts of the world.” Đây là điểm tối ưu đề chèn thêm một ví dụ bỗ sung vì câu beavers là một minh họa điển hình về việc loài bản địa quay trở lại sau thời gian dài vắng bóng. Về cohesion, câu chèn sẽ liên kết tự nhiên với cấu trúc liệt kê ví du đang theo sau: sau đó văn bản tiếp tục VỚI “In Sydney`s Royal National Park...” và “Singapore has hornbills...”, tạo chuỗi examples nhất quán về địa điểm khác nhau. Về coherence, thêm London vào làm tăng tính “global” đúng với ý “different parts of the world”, và chuẩn bi rất hợp lý cho câu kết “These successful examples inspire other cities globally.” Như vay, câ",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "A đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 2,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "C đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 3,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "D đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            }
+          ]
+        },
+        {
+          "num": 34,
+          "stem": "The word “their” in paragraph 2 refers to .",
+          "options": [
+            "parks",
+            "cities",
+            "beavers",
+            "platypuses"
+          ],
+          "answerIndex": 3,
+          "subSkill": "reference",
+          "evidenceQuote": "[I] Instead of only adding green spaces, urban rewilding actively brings back original animal species to their old homes.",
+          "explanationVi": "platypuses - Đúng -— “Platypuses” là danh từ số nhiều và là chủ thể hành động trong câu: “platypuses are now living and having their babies...”. Về ngữ pháp, “their” làm tính từ sở hữu. bê nghĩa cho “babies”, và chủ thể sở hữu tự nhiên nhất chính là chủ ngữ “platypuses”. Về ngữ nghĩa, “having babies” là hành vi sinh sản phù hợp hoàn toàn với động vật, và câu nhấn mạnh kết quả phục hồi sau khi “being brought back”, tức tái nhập thành công dẫn đến sinh sản. Về cohesion, đại từ sở hữu được đặt ngay sau cụm động từ “living and having”, nên nó gắn chặt với chủ thể gân nhất trong cùng mệnh đề, giúp đoạn văn trôi chảy và tránh lặp lại từ “platypuses” babies”. Về coherence toàn đoạn, đoạn 2 liệt kê các dự án thành công bằng các loài cụ",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "A đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 1,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "B đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 2,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "C đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            }
+          ]
+        },
+        {
+          "num": 35,
+          "stem": "Which of the following best summarises paragraph 3?",
+          "options": [
+            "Urban rewilding faces challenges from insufficient funding and lack of public support for wildlife reintroduction programs in cities.",
+            "Green urban spaces appear successful but fail to create complete ecosystems due to poor planning and management strategies.",
+            "Native species struggle to survive in cities because of habitat destruction and competition from introduced plant species.",
+            "Urban rewilding is hindered by invasive species dominating restored areas and limited scientific research on the topic."
+          ],
+          "answerIndex": 3,
+          "subSkill": "main_idea_summary",
+          "evidenceQuote": "Sydney's Royal National Park, platypuses are now living and having their babies after being brought back.",
+          "explanationVi": "Urban rewilding is hindered by invasive species dominating restored areas and limited scientific research on the topic. — Đúng - Về ngữ nghĩa, D bao quát đúng hai trong tâm của đoạn 3: trở ngại sinh thái và trở ngại tri thức. Cụm “invasive species dominating restored areas” tương ứng với ý “Unwanted animals like wild cats, rats, and foxes control these areas”, điển đạt lại hiện tượng loài không mong muốn lấn át khiến loài ban địa khó sống sót. Cụm “limited scientific research” khớp trực tiếp với “a dearth of scientific research” và chi tiết “only seventeen studies found among 2,800 papers”, là bằng chứng định lượng then chốt. Về coherence, D giữ đúng quan hệ nhân quả: khu vực phục hồi vẫn mất cân bằng vì bị loài gây hại, đồng thời l",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "A lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 1,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "B lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "C lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 36,
+          "stem": "The word “dearth” in paragraph 3 is OPPOSITE in meaning to .",
+          "options": [
+            "insufficiency",
+            "depletion",
+            "profusion",
+            "paucity"
+          ],
+          "answerIndex": 2,
+          "subSkill": "opposite_meaning",
+          "evidenceQuote": "Furthermore, there is a dearth of scientific research about urban rewilding, with only seventeen studies found among 2.800 papers about general rewilding topics examined by researchers.",
+          "explanationVi": "profusion - Đúng - Về ngữ nghĩa, “profusion” nghĩa là sự phong phú, bồi túp, nhiều đến mức tràn ngập (a profusion of flowers. a profusion of ideas). Nó là cực đối lập với “dearth” vốn chỉ sự khan hiếm. Về coherence, đoạn 3 nhấn mạnh chỉ có 17 nghiên cứu trong 2.800 bài, tức lượng nghiên cứu chuyên biệt quá ít; trái nghĩa tương ứng phải là tình trạng có rất nhiều nghiên cứu, đây đủ và đa dạng, chính là “profusion”. Về cohesion và collocation, “a profusion of research/studies” là kết hợp từ tự nhiên trong học thuật để diễn tả số lượng lớn, tương phản rõ với “a dearth of research”. Về ngữ pháp, cấu trúc song song “a dearth of” và “a profusion of” giúp người học nhận ra cặp đối nghĩa chuẩn trong văn viết trang trọng. Vì vậy C là lựa chọn đúng c",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Đồng nghĩa / Lệch nghĩa (bẫy ngược đề)",
+              "noteVi": "A (insufficiency) không trái nghĩa với \"dearth\" trong ngữ cảnh."
+            },
+            {
+              "idx": 1,
+              "tag": "Đồng nghĩa / Lệch nghĩa (bẫy ngược đề)",
+              "noteVi": "B (depletion): sự cạn kiệt (tài nguyên, tầng ozone)"
+            },
+            {
+              "idx": 3,
+              "tag": "Đồng nghĩa / Lệch nghĩa (bẫy ngược đề)",
+              "noteVi": "D (paucity) không trái nghĩa với \"dearth\" trong ngữ cảnh."
+            }
+          ]
+        },
+        {
+          "num": 37,
+          "stem": "Which of the following best paraphrases the underlined sentence in paragraph 4?",
+          "options": [
+            "Coordinated efforts make urban rewilding develop healthier cities where residents frequently observe native animals, strengthening their daily nature connections.",
+            "Separate attempts help urban rewilding establish modern cities where visitors occasionally notice foreign species, improving their weekly outdoor experiences.",
+            "Combined strategies let urban rewilding maintain greener cities where citizens sometimes encounter wild animals, enhancing their seasonal nature activities.",
+            "Individual actions allow urban rewilding build cleaner cities where tourists rarely see local wildlife, supporting their monthly conservation interests."
+          ],
+          "answerIndex": 0,
+          "subSkill": "paraphrase_sentence",
+          "evidenceQuote": "These successful examples inspire other cities globally.",
+          "explanationVi": "Coordinated efforts make urban rewilding develop healthier cities where residents frequently observe native animals, strengthening their daily nature connections. - Đúng - Về ngữ nghĩa, A giữ nguyên nội dung cốt lõi: “coordinated efforts” tương ứng “combined efforts”; “develop healthier cities” tương ứng “create healthier cities”; “residents frequently observe native animals” phản ánh đúng “people regularly see native wildlife”; “strengthening their daily nature connections” khớp với “helping city residents connect with nature in their daily lives”. Về ngữ pháp, A duy trì quan hệ phương tiện-kết quả bằng cụm danh từ mở đầu nguyên nhân (coordinated efforts) dan tới mệnh đề kết quả, tương tự cấu trúc “Through...” trong câu gốc. Về coherenc",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "B lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "C lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 38,
+          "stem": "Which of the following is TRUE according to the passage?",
+          "options": [
+            "Traditional conservation methods effectively balance plant restoration with native animal reintroduction in urban ecosystems worldwide.",
+            "Scientific research on urban rewilding remains limited, with only seventeen studies found among thousands of general rewilding papers.",
+            "Most restored urban parks successfully maintain balanced ecosystems by preventing invasive species from dominating their green spaces.",
+            "Singapore's rewilding projects focus primarily on creating wetland habitats for reintroducing beavers after centuries of absence."
+          ],
+          "answerIndex": 1,
+          "subSkill": "detail_comprehension",
+          "evidenceQuote": "Furthermore, there is a dearth of scientific research about urban rewilding, with only seventeen studies found among 2.800 papers about general rewilding topics examined by researchers.",
+          "explanationVi": "Scientific research on urban rewilding remains limited, with only seventeen studies found among thousands of general rewilding papers. — Đúng - Về ngữ nghĩa, đáp án nay bám sát chính xác thông tin đoạn 3: “there is a dearth of scientific research about urban rewilding, with only seventeen studies found among 2,800 papers about general rewilding topics”. Cụm “remains limited” diễn đạt lai “a dearth”, vẫn giữ nghĩa thiểu hut. Về coherence, đoạn 3 đang trình bày các rao khiến urban rewilding chưa phổ biến, và thiểu nghiên cứu là một rào cản độc lập bên cạnh sinh thái; vì vậy câu khẳng định nghiên cứu còn hạn chế là đúng trục lập luận. Về cohesion, đáp án lặp lại cấu trúc định lượng “only seventeen studies” và bối cảnh đối chiều “amon",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "A lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "C lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 39,
+          "stem": "Which of the following can be inferred from the passage?",
+          "options": [
+            "Urban rewilding success depends on coordinating multiple stakeholders, including researchers, educators, and wildlife managers, for effective implementation.",
+            "Native animal populations naturally recover in urban environments once invasive species are removed and green spaces are properly established.",
+            "Scientific research priorities currently favor traditional plant-based conservation over animal reintroduction projects in metropolitan areas worldwide.",
+            "Most urban residents actively oppose wildlife reintroduction programs because they fear potential conflicts with reintroduced native species."
+          ],
+          "answerIndex": 0,
+          "subSkill": "inference",
+          "evidenceQuote": "Several successful projects show that urban rewilding really works in different parts of the world.",
+          "explanationVi": "Urban rewilding success depends on coordinating multiple stakeholders, including researchers, educators, and wildlife managers, for effective implementation. - Đúng - Về ngữ nghĩa, A không trích nguyên văn nhưng tông hợp hợp lý từ đoạn 4: cân “fixing habitats, controlling predators, building artificial homes”, “wildlife paths”, “education programs”, và “researchers must track... develop guidelines”. Những nhiệm vụ này tương ứng với các nhóm khác nhau: wildlife managers hoặc quan lý thực địa (kiểm soát predator, xây nơi trú an), nhà quy hoạch đô thị hoặc quản lý không gian xanh (tạo hành lang), educators/community outreach (chương trình giáo dục), và researchers (theo dõi, xây hướng dẫn). Về coherence, câu gốc kết thúc bằng “Through",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "B lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "C lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 40,
+          "stem": "Which of the following best summarises the passage?",
+          "options": [
+            "Urban rewilding transforms cities through plant restoration while traditional conservation methods focus on reintroducing native animals to create balanced urban ecosystems worldwide.",
+            "Urban rewilding reintroduces native animals to cities, showing global success despite challenges like invasive species and limited research, requiring coordinated efforts for implementation.",
+            "Urban rewilding primarily addresses overpopulation concerns by creating green spaces where invasive species thrive, though scientific research strongly supports these conservation initiatives.",
+            "Urban rewilding emphasizes wildlife corridor construction between parks while education programs help researchers develop guidelines for managing existing animal populations in cities."
+          ],
+          "answerIndex": 1,
+          "subSkill": "main_idea_summary",
+          "evidenceQuote": "Urban rewilding is an exciting new way to bring cities back to life by returning native animals to urban areas.",
+          "explanationVi": "Urban rewilding reintroduces native animals to cities, showing global success despite challenges like invasive species and limited research, requiring coordinated efforts for implementation. - Đúng - Về ngữ nghĩa, B bao trùm đúng các trụ cột: định nghĩa (reintroduces native animals to cities), bằng chứng (global success), trở ngại (invasive species, limited research), và điều kiện triển khai (requiring coordinated efforts). Về coherence, B di theo đúng tiến trình của văn bản: đoạn 1 nêu khái niệm và điểm mới, đoạn 2 đưa ví dụ thành công, đoạn 3 nêu vần đề loài không mong muốn và thiếu nghiên cứu, đoạn 4 nêu các bước cân phối hợp. Về cohesion, B dùng các cụm tương đương với từ khóa của bài: “native animals”, “challenges”, “limited research”,",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "A lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "C lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

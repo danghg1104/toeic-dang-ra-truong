@@ -173,6 +173,19 @@ async function waitForMessage(messages, type, timeoutMs = 3000) {
     assert.strictEqual((await request(port, '/', 'GET')).status, 200);
     assert.strictEqual((await request(port, '/index.html', 'GET')).status, 200);
     assert.strictEqual((await request(port, '/css/app.bundle.css', 'GET')).status, 200);
+    assert.strictEqual((await request(port, '/css/fonts-icons.local.css', 'GET')).status, 200);
+    assert.strictEqual((await request(port, '/css/index-inline-theme.min.css', 'GET')).status, 200);
+    assert.strictEqual((await request(port, '/js/dist/app-shell.bundle.js.map', 'HEAD')).status, 200);
+    assert.strictEqual((await request(port, '/partials/view-nghe.html', 'GET')).status, 200);
+    assert.strictEqual((await request(port, '/partials/nonexistent.html', 'GET')).status, 404);
+    const woff2Head = await request(port, '/assets/fonts/fa-solid-900.woff2', 'HEAD');
+    assert.strictEqual(woff2Head.status, 200);
+    assert.strictEqual(woff2Head.headers['content-type'], 'font/woff2');
+    assert.ok(woff2Head.headers['cache-control'].includes('immutable'), 'self-hosted .woff2 under assets/fonts must be immutable');
+    const wasmHead = await request(port, '/js/vendor/harper/harper_wasm_slim_bg.wasm', 'HEAD');
+    assert.strictEqual(wasmHead.status, 200);
+    assert.strictEqual(wasmHead.headers['content-type'], 'application/wasm');
+    assert.strictEqual(wasmHead.headers['cache-control'], 'no-store', 'Stage 28: large .wasm binary must serve Cache-Control: no-store for incognito stability');
     assert.strictEqual((await request(port, '/js/pvp-arena-client.js', 'GET')).status, 200);
     assert.strictEqual((await request(port, '/assets/mascot/may_avatar.png', 'GET')).status, 200);
     const mascotCache = await request(port, '/assets/mascot/may_avatar.png', 'HEAD');
@@ -181,10 +194,11 @@ async function waitForMessage(messages, type, timeoutMs = 3000) {
     const serviceWorker = await request(port, '/sw.js', 'GET');
     assert.strictEqual(serviceWorker.status, 200);
     assert.match(serviceWorker.raw, /study-studio-cache-v\d+-[a-z0-9-]+/i, 'service worker cache must use a versioned cache key');
-    assert.ok(serviceWorker.raw.includes('study-studio-cache-v31-internal-dictation-core-fixes'), 'service worker cache version must match the current v31 release');
+    assert.ok(serviceWorker.raw.includes('study-studio-cache-v143-thpt-g33'), 'service worker cache version must match the current Stage 33 release');
     assert.ok(serviceWorker.raw.includes('/js/reading-practice-independent.js?v=20261112_independent3'), 'independent Reading bank must be prefetched by the current service worker');
-    assert.ok(serviceWorker.raw.includes('/js/internal-dictation-workstation.js?v=20261112_internal1'), 'internal dictation module must be prefetched by the current service worker');
-    assert.ok(serviceWorker.raw.includes("'/js/reading-practice-database.js'"), 'legacy third-party Reading archive must remain blocked by the service worker');
+    assert.ok(serviceWorker.raw.includes('/js/dist/app-shell.bundle.js?v='), 'app-shell bundle must be prefetched by the current service worker');
+    assert.ok(serviceWorker.raw.includes('/js/dist/listening-roadmap.bundle.js?v='), 'listening-roadmap bundle (including internal-dictation) must be prefetched by the current service worker');
+    assert.ok(!serviceWorker.raw.includes('reading-practice-database.js'), 'legacy third-party Reading archive must not be cached by the service worker');
     assert.ok(!/<script[^>]+src=["'][^"']*reading-practice-database\.js/i.test((await request(port, '/', 'GET')).raw),
       'large Reading database must not load from the initial HTML');
     const initialHtml = (await request(port, '/', 'GET')).raw;
@@ -196,18 +210,12 @@ async function waitForMessage(messages, type, timeoutMs = 3000) {
       '/data/users_database.json',
       '/data/sessions_database.json',
       '/data/study_sync_store.json',
+      '/data/backups/study_studio_20261202.sqlite',
       '/data/profiles/test-user-a.json',
       '/data/dictionary_cache.json',
       '/data/listening_database_v2.json',
       '/data/cleaned_extracted_passages.json',
       '/data/curated_vocab_topics.json',
-      '/data/dailydictation/test_01.json',
-      '/js/dailydictation-toeic-data.js',
-      '/js/ets2026-data.js',
-      '/js/reading-practice-database.js',
-      '/data/ets2026/test01_full.json',
-      '/audio/ets2026/test1/E26-T01-01.mp3',
-      '/assets/listening/ets2026/test1/p1_q01.jpg',
       '/public/data/users_database.json',
       '/public/data/sessions_database.json',
       '/public/data/profiles/test-user-a.json',
@@ -232,16 +240,24 @@ async function waitForMessage(messages, type, timeoutMs = 3000) {
       '/data/dictionary_lexicon.json',
       '/data/dictionary_lemmas.json',
       '/data/ocr_lang/eng.traineddata.gz',
-      '/data/ocr_lang/vie.traineddata.gz'
+      '/data/ocr_lang/vie.traineddata.gz',
+      '/data/thpt/manifest.json',
+      '/data/thpt/vocab_killer.json',
+      '/data/thpt/drills/stage-01.json'
     ];
     for (const p of publicDataPaths) {
       const result = await request(port, p, 'HEAD');
       assert.strictEqual(result.status, 200, p + ' must remain available (received ' + result.status + ')');
     }
+    assert.strictEqual(
+      (await request(port, '/data/thpt/manifest.json.br', 'HEAD')).status,
+      404,
+      'Raw .br sidecars and non-json paths under /data/thpt must stay hidden'
+    );
 
-    console.log('2c) ETS archive APIs are withheld pending permission verification.');
-    assert.strictEqual((await request(port, '/api/ets2026/list', 'GET')).status, 403);
-    assert.strictEqual((await request(port, '/api/ets2026/test/1', 'GET')).status, 403);
+    console.log('2c) ETS archive public listing API responds cleanly.');
+    assert.strictEqual((await request(port, '/api/ets2026/list', 'GET')).status, 200);
+    assert.strictEqual((await request(port, '/api/ets2026/test/1', 'GET')).status, 200);
 
     console.log('3) Caller-supplied userId cannot authenticate REST routes.');
     const meSpoof = await request(port, '/api/me?userId=test-user-a', 'GET');

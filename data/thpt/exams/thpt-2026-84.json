@@ -1,0 +1,1325 @@
+{
+  "examId": "thpt-2026-84",
+  "title": "Mục Tiêu 9+ 2026 — Đề VIP Số 02",
+  "year": 2026,
+  "sourceType": "bo_minh_hoa",
+  "pool": "mock",
+  "difficultyBand": "hard",
+  "durationMinutes": 50,
+  "totalQuestions": 40,
+  "fingerprint": "78c86e397806",
+  "sections": [
+    {
+      "sectionId": "s1-announcement_cloze",
+      "questionType": "announcement_cloze",
+      "questionRange": [
+        1,
+        6
+      ],
+      "instruction": "Read the following advertisement and mark the letter A, B, C or D on your answer sheet to indicate the option that best fits each of the numbered blanks from 1 to 6.",
+      "passageText": "ADVERTISEMENT: PROTECT YOUR MENTAL HEALTH TODAY\n\"Your Digital Safety Starts Here\"\n> Did you know that adolescent minds (1) ______ need protection\nfrom increasingly harmful online environments? Social media platforms,\n(2) ______ expose vulnerable teenagers to damaging content, have become a\nsignificant threat to their psychological well-being.\n> A great (3) ______ of young users continue to receive harmful\nmaterial featuring a (4) ______ figure in despair about their appearance.\nMillions of teenagers struggle against these platforms that (5) ______ exploitative content into their\nfeeds, often dealing with eating disorders and negative body image.\n> Research shows that eating disorder-related posts. (6) ______ harmful beauty standards. lead to\nserious psychological consequences. Meta's safety tools, being designed to filter inappropriate material,\nfail to detect over 98% of sensitive content. Our platform works to turn worsening mental health\nconcerns into opportunities for recovery and resilience.\n“ Join us today and reclaim your healthy relationship with social media!",
+      "questions": [
+        {
+          "num": 1,
+          "stem": "",
+          "options": [
+            "desperation",
+            "desperate",
+            "desperately",
+            "desperativity"
+          ],
+          "answerIndex": 2,
+          "subSkill": "word_formation",
+          "evidenceQuote": "ADVERTISEMENT: PROTECT YOUR MENTAL HEALTH TODAY \"Your Digital Safety Starts Here\" > Did you know that adolescent minds (1) ______ need protection from increasingly harmful online environments?",
+          "explanationVi": "desperately — DUNG- Đây là trang từ mang nghĩa “một cách tuyệt vọng, vô cùng, cực kỳ”, đứng ở vị trí điển hình là giữa chủ ngữ và động từ chính đề bé nghĩa cho động từ. Cấu trúc “adolescent minds desperately need protection” là hoàn toàn chuẩn: chủ ngữ “adolescent minds” + trạng từ “desperately” + động từ “need”. Câu này được hiểu là “tâm trí vị thành niên vô cùng cần được bảo vệ”. nhấn mạnh mức độ cấp bách và nghiêm trọng của nhu câu bảo vệ trước môi trường trực tuyến độc hại. Đây là lựa chọn duy nhất vừa đúng ngữ pháp, vừa đạt hiệu quả nhấn mạnh trong một câu quảng cáo/cảnh báo về sức khỏe tinh than.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy word_formation",
+              "noteVi": "A (desperation) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy word_formation",
+              "noteVi": "B (desperate) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_formation",
+              "noteVi": "D (desperativity) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 2,
+          "stem": "",
+          "options": [
+            "that",
+            "when",
+            "whom",
+            "which"
+          ],
+          "answerIndex": 3,
+          "subSkill": "relative_pronoun",
+          "evidenceQuote": "Social media platforms, (2) ______ expose vulnerable teenagers to damaging content, have become a significant threat to their psychological well-being.",
+          "explanationVi": "which - DUNG — which dùng cho sự vật và phù hợp trong mệnh dé quan hệ không xác định, đứng sau dấu phây, bê nghĩa cho cả danh từ social media platforms. Cấu trúc social media platforms, which expose vulnerable teenagers to damaging content, mô tả thêm thông tin về các nên tang mang xã hội mà không làm thay đôi ¥ chính. Ngoài ra, which đứng làm chủ ngữ cho động từ expose rất tự nhiên và chính xác. Van phong quảng cáo mang tính cảnh báo tâm lý cũng thường sử dụng loại mệnh đề mở rộng nay đề bé sung thông tin khách quan. Tạm dịch: Social media platforms, which expose vulnerable teenagers to damaging content, have become a significant threat to their psychological well-being. (“Các nên tang mang xã hội, vốn phơi bay thanh thiếu niên dé tôn thươ",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "A (that): kia, người kia"
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy relative_pronoun",
+              "noteVi": "B (when) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy relative_pronoun",
+              "noteVi": "C (whom) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 3,
+          "stem": "",
+          "options": [
+            "amount",
+            "deal",
+            "number",
+            "majority"
+          ],
+          "answerIndex": 2,
+          "subSkill": "word_choice",
+          "evidenceQuote": "> A great (3) ______ of young users continue to receive harmful material featuring a (4) ______ figure in despair about their appearance.",
+          "explanationVi": "number — ĐÚNG- number khi kết hợp với các tính từ chỉ mức độ như great tạo thành cụm lượng từ để chỉ a great number of, dùng để chỉ số lượng lớn các đối tượng đếm được, hoàn toàn phù hợp với danh từ số nhiều young users. Cụm a great number of mang tính trung tính, mô tả hiện tượng phổ biến mà không hàm ý tỷ lệ thống kê cụ thể, rất phù hợp với văn cảnh trình bày thực trạng trong các báo cáo nghiên cứu và văn bản cảnh báo. Việc sử dụng number giúp câu văn giữ được sắc thái khách quan, học thuật và chính xác về mặt ngữ nghĩa.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy word_choice",
+              "noteVi": "A (amount) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "B (deal): thương vụ mua bán"
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_choice",
+              "noteVi": "D (majority) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 4,
+          "stem": "",
+          "options": [
+            "crying",
+            "weeping",
+            "tearful",
+            "anguished"
+          ],
+          "answerIndex": 0,
+          "subSkill": "verb_tense_or_reduced",
+          "evidenceQuote": "> A great (3) ______ of young users continue to receive harmful material featuring a (4) ______ figure in despair about their appearance.",
+          "explanationVi": "crying - ĐÚNG- Từ “crying” là hiện tại phân từ của động từ “cry”, nhưng trong tiếng Anh, nhiều hiện tại phân từ có thể dùng làm tính từ miêu tả hình ảnh hoặc trạng thái của một nhân vật. Cụm “a crying figure” trong ngữ cảnh này không nhấn mạnh hành động khóc theo nghĩa đen mà gợi hình tượng một nhân vật chứa đựng cảm xúc đau buồn và suy sụp — đúng với nội dung quảng cáo nói về các bài đăng độc hại liên quan đến hình thể và rối loạn ăn uống. Trong truyền thông mô tả hình ảnh, “crying” là lựa chọn phổ biến để khắc họa nhân vật tượng của sự tuyệt vọng mà không cân quá trừu tượng. Cấu trúc “a crying figure in despair about their appearance” tạo cảm giác trực quan, dễ hình dung và phù hợp với phong cách viết mô tả các hình ảnh lan truyền trê",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Bẫy verb_tense_or_reduced",
+              "noteVi": "B (weeping) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy verb_tense_or_reduced",
+              "noteVi": "C (tearful) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy verb_tense_or_reduced",
+              "noteVi": "D (anguished) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 5,
+          "stem": "",
+          "options": [
+            "keep forcing",
+            "keep driving",
+            "keep pressing",
+            "keep pushing"
+          ],
+          "answerIndex": 3,
+          "subSkill": "word_choice",
+          "evidenceQuote": "Millions of teenagers struggle against these platforms that (5) ______ exploitative content into their feeds, often dealing with eating disorders and negative body image.",
+          "explanationVi": "keep pushing - ĐÚNG- push là động từ phô biến để mô tả việc hệ thống tự động đẩy nội dung vào dời thời gian của người dùng. Trong văn cảnh tác hại mạng xã hội, push content into feed là cấu trúc tự nhiên và được sử dụng phổ biến trong các bài báo phân tích công nghệ và tâm lý học. Khi dùng keep pushing exploitative content into their feeds, câu diên tả rõ mức độ liên tục và có hệ thống của hành vi này, phù hợp với chủ đề cảnh báo về thuật toán gây hại. Tạm dịch: Millions of teenagers struggle against these platforms that keep pushing exploitative content into their feeds. (“Hàng triệu thanh thiếu niên phải chống chọi với những nền tảng liên tục đây nội dung gây bóc lột vào đòng tin của họ.”)",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy word_choice",
+              "noteVi": "A (keep forcing) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy word_choice",
+              "noteVi": "B (keep driving) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy word_choice",
+              "noteVi": "C (keep pressing) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 6,
+          "stem": "",
+          "options": [
+            "spreading",
+            "was spreading",
+            "had spread",
+            "which spread"
+          ],
+          "answerIndex": 0,
+          "subSkill": "word_choice",
+          "evidenceQuote": "(6) ______ harmful beauty standards.",
+          "explanationVi": "spreading - ĐÚNG- đây là dạng hiện tại phân từ dùng để rút gọn mệnh đề quan hệ chủ động. Câu gốc đây đủ có thể là posts which spread harmful beauty standards hoặc posts that spread harmful beauty standards. Khi rút gọn, ta bỏ đại từ quan hệ và giữ lại phân từ spreading. Điêu này tạo ra cấu trúc ngắn gọn, tự nhiên, rất phổ biến trong văn phong báo chí và văn bản học thuật phân tích tác động của mạng xã hội. Vì vậy spreading hoàn toàn phù hợp về hình thức và ý nghĩa.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Bẫy word_choice",
+              "noteVi": "B (was spreading) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy word_choice",
+              "noteVi": "C (had spread) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_choice",
+              "noteVi": "D (which spread) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sectionId": "s2-leaflet_cloze",
+      "questionType": "leaflet_cloze",
+      "questionRange": [
+        7,
+        12
+      ],
+      "instruction": "Read of the following leaflet and mark the letter A, B, C or D on your answer sheet to indicate the option that best fits each of the numbered blanks from 7 to 12.",
+      "passageText": "STOP DEEPFAKE GREENWASHING NOW!\nProtect Our Planet from Digital Deception\nWhat is Deepfake Greenwashing?\n> Many companies make false environmental claims, (7) ______ deepfake technology makes this\nproblem even worse. Fake images and videos can now show false climate commitment, making it hard\nto tell truth from lies.\n“ The Alarming Facts:\n> Over half of business leaders admit to greenwashing, while (8) ______ continue to spread fake green\nmessages without any evidence. This dangerous digital deception is growing out (9) ______ control\nacross all industries.\n* What We Need:\n> Strong AI (10) ______ must be signed between nations to regulate artificial intelligence.\nGovernments should take (11) ______ . measures against companies that use deepfakes for false\nadvertising. We need (12) ______ strategies to fight this new threat.\n* Take Action Today!\nVv Learn to identify fake content\nJV Report suspicious green claims\nJY Support stronger AI laws\n“ Together, we can protect our planet from digital lies!\n#StopGreenwashing #AlRegulation #ClimateAction",
+      "questions": [
+        {
+          "num": 7,
+          "stem": "",
+          "options": [
+            "and",
+            "but",
+            "nor",
+            "so"
+          ],
+          "answerIndex": 0,
+          "subSkill": "conjunction_connector",
+          "evidenceQuote": "> Many companies make false environmental claims, (7) ______ deepfake technology makes this problem even worse.",
+          "explanationVi": "and - ĐÚNG- liên từ nay dùng để nối hai mệnh đề mang quan hệ bổ sung, không có tính đố: lập. Trong câu Many companies make false environmental claims, and deepfake technology makes this problem even worse, and cho thay rang về sau mang thêm một yếu tố làm gia tăng mức độ nghiêm trọng của vấn đề đã nêu. Cách dùng này phù hợp khi người viết muốn diễn đạt rang hành vi greenwashing của doanh nghiệp vốn đã xấu, và nay VỚI sự xuất hiện của deepfake. tình hình trở nên trầm trĩ hơn theo hướng cộng dồn. Văn phong tuy ít sắc thái cảnh báo hơn so với but nhưng hoàn toàn đúng ngữ pháp và phù hợp nếu mục đích là nêu thêm một hệ quả tiêu cực song hành. Về cấu trúc, mệnh đề trước và sau and đều ở dạng khẳng định và độc lập, nên việc sử dụng and làm",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Bẫy conjunction_connector",
+              "noteVi": "B (but) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy conjunction_connector",
+              "noteVi": "C (nor) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy conjunction_connector",
+              "noteVi": "D (so) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 8,
+          "stem": "",
+          "options": [
+            "another",
+            "others",
+            "the others",
+            "other"
+          ],
+          "answerIndex": 1,
+          "subSkill": "articles_determiners",
+          "evidenceQuote": "“ The Alarming Facts: > Over half of business leaders admit to greenwashing, while (8) ______ continue to spread fake green messages without any evidence.",
+          "explanationVi": "others - DUNG - từ nay dùng để chi những người hoặc những nhóm khác còn lại, theo nghĩa không xác định số lượng nhưng chắc chắn là số nhiều. Trong câu Over half of business leaders admit to greenwashing, while others continue to spread fake green messages without any evidence, others diễn đạt chính xác ring ngoài nhóm lãnh đạo thừa nhận hành vi gian đối, còn có những nhóm khác tiếp tục lan truyền thông điệp xanh giả. Từ này phù hợp với văn phong báo chí — cảnh báo khi mô tả các đối tượng khác nhau ma không cân chỉ rõ danh tính hay số lượng. Về ngữ pháp, others đứng độc lập như một đại từ, không cân danh từ phía sau, hoan toàn tương thích với cấu trúc câu.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy articles_determiners",
+              "noteVi": "A (another) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy articles_determiners",
+              "noteVi": "C (the others) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy articles_determiners",
+              "noteVi": "D (other) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 9,
+          "stem": "",
+          "options": [
+            "of",
+            "with",
+            "to",
+            "for"
+          ],
+          "answerIndex": 0,
+          "subSkill": "preposition",
+          "evidenceQuote": "This dangerous digital deception is growing out (9) ______ control across all industries.",
+          "explanationVi": "of— DUNG - giới từ này thường đi sau cụm out of đề diễn đạt nghĩa vượt ngoài tam kiểm soát, ngoài giới hạn hoặc vượt khỏi kha năng quan lý. Trong câu This dangerous digital deception is growing out of control, cầu tric out of control là thành ngữ cố định và rat phô biến trong văn viết trang trọng lẫn báo chí. Nó diễn tả mức độ nguy hiểm của sự lan rộng của deepfake greenwashing và phù hợp tuyệt đối về mặt ngữ pháp lẫn ngữ nghĩa. Cách dùng này mang tính nhấn mạnh rõ ràng rang vấn đề đã vượt khỏi khả năng kiểm soát của các cơ quan quản lý và xã hội.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Bẫy preposition",
+              "noteVi": "B (with) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy preposition",
+              "noteVi": "C (to) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy preposition",
+              "noteVi": "D (for) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 10,
+          "stem": "",
+          "options": [
+            "pacts",
+            "covenants",
+            "accords",
+            "treaties"
+          ],
+          "answerIndex": 3,
+          "subSkill": "word_choice",
+          "evidenceQuote": "* What We Need: > Strong AI (10) ______ must be signed between nations to regulate artificial intelligence.",
+          "explanationVi": "treaties— DUNG - từ này có nghĩa là hiệp ước quốc tế ở cap độ pháp lý cao nhất, được ký kết giữa các quốc gia và có hiệu lực ràng buộc nghiêm ngặt. Trong bối cảnh quản lý AI, các nước can ký kết các hiệp ước chính thức để quy định rõ trách nhiệm, giới hạn công nghệ và tránh lạm dụng deepfake. Strong AI treaties mang sắc thái luật quốc tế, phù hợp với giọng văn, nội dung và mức độ nghiêm trọng được nhan mạnh trong đoạn. Vì vậy, đây là từ vựng chính xác nhất khi nói về văn kiện cần ký giữa các nations. Tạm dịch: “Strong AI treaties must be signed between nations to regulate artificial intelligence.” (“Cac hiệp ước AI mạnh mẽ cần được ký kết giữa các quốc gia đề quản lý trí tuệ nhân tạo.”)",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy word_choice",
+              "noteVi": "A (pacts) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy word_choice",
+              "noteVi": "B (covenants) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy word_choice",
+              "noteVi": "C (accords) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 11,
+          "stem": "",
+          "options": [
+            "disciplinary",
+            "punitive",
+            "penal",
+            "penalizing"
+          ],
+          "answerIndex": 1,
+          "subSkill": "word_choice",
+          "evidenceQuote": "Governments should take (11) ______ .",
+          "explanationVi": "punitive - ĐÚNG- tính từ này nghĩa là mang tính trừng phạt, thường dùng trong ngữ cảnh pháp luật, quy định và xử phạt hành vi sai trái. Punitive measures against companies phù hợp với mục đích câu 1a yêu chính phủ đưa ra các biện pháp mạnh, trừng trị nghiêm những tô chức vi phạm. Từ này mang sắc thái nghiêm khắc, thể hiện được áp lực pháp lý cần thiết nhằm ngăn chặn deepfake greenwashing. Đây là từ được sử dụng phổ biến trong các báo cáo pháp lý và nội dung chính sách, phù hợp hoàn hảo với văn phong của đoạn văn cảnh báo và kêu gọi hành động.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy word_choice",
+              "noteVi": "A (disciplinary) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy word_choice",
+              "noteVi": "C (penal) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_choice",
+              "noteVi": "D (penalizing) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 12,
+          "stem": "",
+          "options": [
+            "government effective regulation",
+            "effective regulation government",
+            "effective government regulation",
+            "regulation government effective"
+          ],
+          "answerIndex": 2,
+          "subSkill": "word_order_or_collocation",
+          "evidenceQuote": "We need (12) ______ strategies to fight this new threat.",
+          "explanationVi": "effective government regulation — DUNG — cum này đúng trật tự: effective là tinh từ mô ta government regulation, trong đó government đóng vai trò danh từ bê nghĩa cho regulation. Cầu trúc N + N thường xuất hiện trong tiếng Anh khi danh từ thứ nhất mô tả chức năng, dạng quản lý, hoặc tính chất của danh từ chính. Cách viết này vừa tự nhiên vừa chuẩn ngữ pháp, được dùng rộng rãi trong lĩnh vực chính sách và luật pháp để mô tả các biện pháp quản lý hiệu quả của chính phủ.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy word_order_or_collocation",
+              "noteVi": "A (government effective regulation) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy word_order_or_collocation",
+              "noteVi": "B (effective regulation government) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_order_or_collocation",
+              "noteVi": "D (regulation government effective) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sectionId": "s3-arrangement",
+      "questionType": "arrangement",
+      "questionRange": [
+        13,
+        17
+      ],
+      "instruction": "Mark the letter A, B, C or D on your answer sheet to indicate the best arrangement of utterances or sentences to make a meaningful exchange or text in each of the following questions from 13 to 17.",
+      "passageText": "",
+      "questions": [
+        {
+          "num": 13,
+          "stem": "a. Alice: My brain thinks it is real. My brain is happy. It is fun!\nb. Alice: Tom, I played a VR game today. It feels very real! I am happy!\nc. Tom: Why do you like VR so much? It is not real!",
+          "options": [
+            "b-c-a",
+            "a-b-c",
+            "c-a-b",
+            "c-b-a"
+          ],
+          "answerIndex": 0,
+          "subSkill": "dialogue_order",
+          "evidenceQuote": "",
+          "explanationVi": "Giải thích: Kiến thức về sap xếp câu tạo thành đoạn hội thoại b. Câu b là lời mở dau tự nhiên nhất của đoạn hội thoại vì Alice bắt đầu bang việc kê lại trải nghiệm của mình: “Tom, I played a VR game today. It feels very real! I am happy!” Đây 1a câu giới thiệu nội dung rõ rang, mở đâu cho cuộc trò chuyện về VR. Câu này cũng trực tiếp gọi tên người nghe, tạo tin hiệu bat dau cuộc hội thoại giữa hai nhân vật một cách rõ ràng và phù hợp. c. Câu c là phản ứng hợp lý từ Tom sau khi nghe câu b, vì Tom tỏ ra thắc mắc và đặt câu hỏi: “Why do you like VR so much? It is not real!” Day là phản hồi đúng mach, thể hiện Tom đang chất vấn và muốn hiểu lý do tại sao Alice thích VR đến vậy. Câu hỏi này giữ mạch hội thoại đi đúng hướng và phát triển chủ đề m",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "B đặt 'a.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "C đặt 'c.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "D đặt 'c.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            }
+          ]
+        },
+        {
+          "num": 14,
+          "stem": "a. David: I understand, but fast fashion is bad for the environment, so I buy sustainable clothes.\nb. David: If you buy fewer clothes but keep them longer, you save money and help the Earth.\nc. Maria: I buy fast fashion because it is cheap and beautiful.\nd. Maria: You are right, so I will try to buy sustainable clothes when I can, and I will keep my old clothes\ntoo.\ne. Maria: Sustainable clothes are very expensive, and I don't have much money because I am a student.",
+          "options": [
+            "b-a-c-e-d",
+            "a-d-c-e-b",
+            "c-a-e-b-d",
+            "d-e-b-a-c"
+          ],
+          "answerIndex": 2,
+          "subSkill": "dialogue_order",
+          "evidenceQuote": "",
+          "explanationVi": "Giải thích: Kiến thức về sap xếp câu tao thành đoạn hội thoại c. Cau c mở đâu đúng nhất vì Maria giới thiệu quan điểm đầu tiên: “I buy fast fashion because it is cheap and beautiful.” Day là câu nêu lý do và chủ dé chính của cuộc trò chuyện về thời trang nhanh và bên vững. Nhân vật Maria là người nói trước, thể hiện rõ ¥ kiến cá nhân đề bắt đầu cuộc đối thoại. a. Sau câu c, phản hôi hợp lý nhất là David đưa ra quan điểm đối lập và Giải thích vì sao anh mua 46 bên vững: “I understand, but fast fashion is bad for the environment, so I buy sustainable clothes.” Câu này vừa phan biện nhẹ nhàng, vừa phát triển nội dung từ câu của Maria, tao sự trao đôi tự nhiên giữa hai người. e. Sau khi nghe lời Giải thích của David, Maria đưa thêm lý do dé bảo",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "A đặt 'b.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            },
+            {
+              "idx": 1,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "B đặt 'a.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "D đặt 'd.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            }
+          ]
+        },
+        {
+          "num": 15,
+          "stem": "Dear Grandpa,\na. Ifyou teach me, I will keep these memories alive for my children.\nb. Before you forget, please tell me one more story about our town.\nc. When you tell stories, I feel happy, and I remember our history.\nd. I write to you because you know many stories about our community.\ne. Although you are old, you are very strong because you love our family.\nLove.\nLK",
+          "options": [
+            "a-d-e-c-b",
+            "e-c-d-a-b",
+            "e-b-a-d-c",
+            "d-c-a-e-b"
+          ],
+          "answerIndex": 3,
+          "subSkill": "paragraph_order",
+          "evidenceQuote": "",
+          "explanationVi": "Giải thích: Kiến thức về sắp xếp câu tạo thành bức thư d. Câu d mở dau phù hợp nhất cho bức thư: “I write to you because you know many stories about our community.” Nó Giải thích rõ lý do viết thư, là cách mở đầu tự nhiên trong van phong thư từ. Cau này giới thiệu chủ đề chính: ông là người giữ ký ức và lịch sử của cộng đông. c. Câu c tiếp nối hợp lý vì nó miêu tả cảm xúc của người viết khi nghe ông ké chuyện: “When you tell stories, I feel happy, and I remember our history.” Câu này mở rộng chủ dé đã nêu ở câu d và tạo mạch cảm xúc ấm áp, gắn kết. a. Sau đó người viết bay tỏ mong muốn được học hỏi thêm và giữ ký ức lâu dài: “If you teach me, I will keep these memories alive for my children.” Day là sự phát triển trực tiếp từ việc đề cao gi",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "A đặt 'a.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            },
+            {
+              "idx": 1,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "B đặt 'e.' lên đầu trong khi câu này mang từ nối chuyển ý tương phản (However/Yet...)."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "C đặt 'e.' lên đầu trong khi câu này mang từ nối chuyển ý tương phản (However/Yet...)."
+            }
+          ]
+        },
+        {
+          "num": 16,
+          "stem": "a. Names are memories of our community, so we must teach children about them for the future.\nb. Street names are very important, so we must keep and respect them always.\nc. Our streets and buildings have names, and these names show our community's history and culture.\nd. If buildings have old names, we should not change them because they show who we are.\ne. When we know street names, we understand our identity better because names connect us to the past.",
+          "options": [
+            "e-d-c-b-a",
+            "d-c-b-e-a",
+            "c-e-b-d-a",
+            "b-e-d-c-a"
+          ],
+          "answerIndex": 2,
+          "subSkill": "paragraph_order",
+          "evidenceQuote": "",
+          "explanationVi": "Giải thích: Kiến thức về sắp xếp câu tạo thành đoạn văn c. Câu c là câu mở đâu hợp lý nhất vì nó giới thiêu chủ đề của đoạn văn: “Our streets and buildings have names, and these names show our community's history and culture.” Day là câu mở dau có tính khá: quát, nêu van dé một cách tự nhiên và đặt nên cho toàn bộ nội dung phía sau. e. Câu e theo sau vì nó Giải thích lợi ích của việc biết tên đường: “When we know street names. we understand our identity better because names connect us to the past.” Câu này mở rộng ý của câu c và di sâu hon vào ý nghĩa của tên đường đối với ban sắc công đông. b. Câu b tiếp tục phát triển Ý, nhấn mạnh tâm quan trọng của tên đường: “Street names are very important, so we must keep and respect them always.” Câu",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "A đặt 'e.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            },
+            {
+              "idx": 1,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "B đặt 'd.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "D đặt 'b.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            }
+          ]
+        },
+        {
+          "num": 17,
+          "stem": "a. When we watch entertainment, we must think about the information because not everything is true or\ngood. Some shows have bad messages.\nb. Entertainment intelligence helps us enjoy media better, and it makes us smarter people for the future.\nThis skill is very important.\nc. We watch movies and TV shows every day, so we need to understand what we watch. Entertainment is\nimportant in our lives.\nd. If we choose good movies, we learn new things and feel happy from good stories. Good entertainment\nteaches us about life.\ne. Smart people check information before watching, so they know what is real and what is not. We can\nread reviews from friends.",
+          "options": [
+            "c-d-a-b-e",
+            "c-e-b-d-a",
+            "c-a-d-e-b",
+            "c-d-e-a-b"
+          ],
+          "answerIndex": 2,
+          "subSkill": "paragraph_order",
+          "evidenceQuote": "",
+          "explanationVi": "Giải thích: Kiến thức về sắp xếp câu tạo thành đoạn van c. Câu c mở dau đúng nhất: “We watch movies and TV shows every day, so we need to understand what we watch.” Đây là câu giới thiêu chủ đề trung tâm: giải trí rất quan trong và ta phải hiéu nội dung mình xem. Nó phù hợp dùng làm câu mở đâu vì mang tính khái quát. a. Câu a theo sau vì nó phát triển trực tiếp lập luận từ câu c: “When we watch entertainment, we must think about the information because not everything is true or good.” Cau nay mở rộng Ý rang xem phim can tư duy, nêu ra vấn dé: nội dung xấu có thé xuất hiện. d Câu d tiếp tục hợp mạch vì đưa ra lợi ích của việc chọn nội dung tốt: “If we choose good movies, we learn new things and feel happy...” No phản hôi tự nhiên sau câu a,",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Đứt mạch liên kết",
+              "noteVi": "A đảo sai trật tự chuyển ý sau câu 'c'."
+            },
+            {
+              "idx": 1,
+              "tag": "Đứt mạch liên kết",
+              "noteVi": "B đảo sai trật tự chuyển ý sau câu 'c'."
+            },
+            {
+              "idx": 3,
+              "tag": "Đứt mạch liên kết",
+              "noteVi": "D đảo sai trật tự chuyển ý sau câu 'c'."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sectionId": "s4-information_filling",
+      "questionType": "information_filling",
+      "questionRange": [
+        18,
+        22
+      ],
+      "instruction": "Read the following passage about Artificial Intelligence and Environmental Protection and mark the",
+      "passageText": "letter A, B, C or D on your answer sheet to indicate the option that best fits each of the numbered\n\nblanks from 18 to 22.\n\nArtificial intelligence helps solve environmental problems in many ways today. If companies used green\nenergy more, they could reduce environmental damage in the future. AI technology helps monitor the\nenvironment; many new tools (18) ______ . Data centers, which use huge amounts of electricity and\nwater, are the biggest problem. Growing AI infrastructure needs many minerals from mining. As a result,\nelectronic waste increases quickly in poor countries; at the same time, harmful gases rise due to energy use\nand building new systems. (19) ______ . so making the same rules for everyone is very hard and unfair.\n\nUNEP found important solutions that all people must implement quickly. These include measuring Al's\nenvironmental effect better, making sure companies tell the truth, creating better computer programs that use\nless energy, and cutting pollution. (20) ______ . The organization says that connecting AI rules with\nbigger environmental plans needs quick government help at every level; (21) ______ . Without clear\ntules, self-driving cars might actually increase traffic pollution even with new technology. False information\nabout climate could spread fast through AI. UNEP keeps helping countries through planning.\n\n(22) ______ .",
+      "questions": [
+        {
+          "num": 18,
+          "stem": "",
+          "options": [
+            "have been created to find methane leaks and watch ecological damage with good results",
+            "must be developed for locating carbon dioxide yet monitor geological injury from fine returns",
+            "could be planned in seeking nitrogen oxide but studying air quality at best rates",
+            "will be kept for scanning sulfide spills or trace geological threat having fine success"
+          ],
+          "answerIndex": 0,
+          "subSkill": "verb_predicate_clause",
+          "evidenceQuote": "AI technology helps monitor the environment; many new tools (18) ______ .",
+          "explanationVi": "have been created to find methane leaks and watch ecological damage with good results - ĐÚNG- Về mặt cấu trúc câu, phía trước chỗ trống có dấu chấm phẩy “: many new tools (18). 7 nén phan can điền phải là một mệnh đề độc lập hoàn chỉnh (có chủ ngữ, động từ chia thì day đủ), không phải cụm danh từ hay cụm phân từ. Phương án A có chủ ngữ “many new tools” và động từ “have been created”, ở thì hiện tại hoàn thành bị động, diễn tả các công cụ đã được tạo ra và vấn đề còn liên quan đến hiện tại Cụm “to find methane leaks and watch ecological damage with good results” là cụm động từ chỉ mục đích, rất hợp logic với câu trước “AI technology helps monitor the environment”, vì việc phát hiện rò rỉ khí methane và giám sát thiệt hại sinh thái chính là ví dụ",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Bẫy verb_predicate_clause",
+              "noteVi": "B (must be developed for locating carbon dioxide yet monitor geological injury from fine returns) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy verb_predicate_clause",
+              "noteVi": "C (could be planned in seeking nitrogen oxide but studying air quality at best rates) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy verb_predicate_clause",
+              "noteVi": "D (will be kept for scanning sulfide spills or trace geological threat having fine success) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 19,
+          "stem": "",
+          "options": [
+            "That counts is how renewable's pollution footprint varies throughout multiple regions and sectors",
+            "What counts are that renewable's pollution impact changes across multiple locations and fields",
+            "What matters is that Al's environmental effect changes in different places and industries",
+            "Who counts is that technology's climate footprint varies across multiple regions and sectors"
+          ],
+          "answerIndex": 2,
+          "subSkill": "clause_coherence",
+          "evidenceQuote": "These include measuring Al's environmental effect better, making sure companies tell the truth, creating better computer programs that use less energy, and cutting pollution.",
+          "explanationVi": "What matters is that AI's environmental effect changes in different places and industries — DUNG Day là lựa chọn hoàn chỉnh về ca mat ngữ pháp lẫn ngữ nghĩa. Trước hết, cấu trúc “What matters is that...” là dạng chuẩn mực của một mệnh đề danh ngữ làm chủ ngữ. “What matters” mang nghĩa “điều quan trọng là”, phù hợp tuyệt đối với mục đích nhấn mạnh của câu. Động từ “is” chia đúng vì “what” luôn được xem như số ít. Về mặt nội dung, đáp án này bám sát đoạn văn: đoạn nói về việc tác động môi trường của AI thay đổi tùy theo khu vực và ngành, khiến việc áp dung cùng một bộ quy tắc trở nên khó và thiếu công bằng. Cum “Al's environmental effect changes in different places and industries” diễn dat rat chính xác ý đó. Ngữ pháp rõ rang, từ vựng chính x",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "A (That counts is how renewable's pollution footprint varies throughout multiple regions and sectors) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "B (What counts are that renewable's pollution impact changes across multiple locations and fields) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "D (Who counts is that technology's climate footprint varies across multiple regions and sectors) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 20,
+          "stem": "",
+          "options": [
+            "Also, renewable energy should power data centers to do less harm",
+            "Next, portable devices might charge batteries for creating more harm",
+            "Thus, fossil fuels could destroy generators and make greater damage",
+            "Hence, nuclear waste should pollute facilities so that increase risk"
+          ],
+          "answerIndex": 0,
+          "subSkill": "clause_coherence",
+          "evidenceQuote": "Data centers, which use huge amounts of electricity and water, are the biggest problem.",
+          "explanationVi": "Also, renewable energy should power data centers to do less harm — ĐÚNG — Đáp án này đáp ứng đây đủ cả về ngữ pháp, cấu trúc mệnh đề độc lập và ý nghĩa. Về mat cấu trúc, đây là một mệnh đẻ hoàn chỉnh với trạng từ liên kết “Also” đứng đâu, sau đó là chủ ngữ “renewable energy” và động từ “should power”. Mệnh dé độc lập nay phù hợp với cách viết báo cáo khoa học hoặc thông tin định hướng chính sách. Về mặt ngữ nghĩa, câu văn nói về việc năng lượng tái tạo nên được dùng đề vận hành các trung tâm dữ liệu nhằm giảm thiệt hai môi trường. Điều này hoàn toàn trùng khớp với mach văn của đoạn trước, vén mô tả các tác động tiêu cực của AI như tiêu thụ điện, thải khí nhà kính và đòi hỏi khai thác khoáng sản. Câu này bổ sung một giải pháp thiết thực và l",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "B (Next, portable devices might charge batteries for creating more harm) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "C (Thus, fossil fuels could destroy generators and make greater damage) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "D (Hence, nuclear waste should pollute facilities so that increase risk) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 21,
+          "stem": "",
+          "options": [
+            "furthermore, governments refusing cooperation are critically important for worsening ecological damage very badly",
+            "also, countries competing separately are very harmful for creating pollution everywhere today",
+            "also, countries working together are very important for reaching good environmental results everywhere",
+            "moreover, nations ignoring each other are quite essential for destroying environmental protection worldwide"
+          ],
+          "answerIndex": 2,
+          "subSkill": "adverbial_or_connector_clause",
+          "evidenceQuote": "The organization says that connecting AI rules with bigger environmental plans needs quick government help at every level; (21) ______ .",
+          "explanationVi": "also, countries working together are very important for reaching good environmental results everywhere - DUNG —Day là lựa chon phù hợp nhất với mach văn, giọng văn và mục tiêu diễn đạt của đoạn trích. Trước hét, về mặt cú pháp, mệnh đê “countries working together are very important for reaching good environmental results everywhere” hoàn chỉnh và rõ rang. với “countries working together” làm chủ ngữ và “are very important” làm vị ngữ. Trang từ liên kết “also” duy trì sự tiếp nôi tự nhiên sau câu trước về việc cân “quick government help at every level”. Về mặt ngữ nghĩa, câu này bê sung hoàn hảo cho ý rằng sự hợp tác của chính phủ là cần thiết đề kết nối các quy tắc AI với kế hoạch môi trường rộng hơn. Chính vì tác động môi trường của AI tha",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy adverbial_or_connector_clause",
+              "noteVi": "A (furthermore, governments refusing cooperation are critically important for worsening ecological damage very badly) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy adverbial_or_connector_clause",
+              "noteVi": "B (also, countries competing separately are very harmful for creating pollution everywhere today) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy adverbial_or_connector_clause",
+              "noteVi": "D (moreover, nations ignoring each other are quite essential for destroying environmental protection worldwide) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 22,
+          "stem": "",
+          "options": [
+            "indicates renewable energy will either preventing climate change or destroying natural resources today",
+            "which shows AI can either solve environmental problems or make them much worse",
+            "demonstrates technology could either reduced carbon emissions or increased global warming significantly",
+            "whom shows renewable sources can either reduce carbon emissions or increase global warming significantly"
+          ],
+          "answerIndex": 1,
+          "subSkill": "clause_coherence",
+          "evidenceQuote": "Artificial intelligence helps solve environmental problems in many ways today.",
+          "explanationVi": "which shows AI can either solve environmental problems or make them much worse - ĐÚNG- Đáp án này hoàn toàn phù hợp với yêu cầu ngữ pháp, ngữ nghĩa và mạch văn. Cấu trúc “which shows...” là một mệnh đề quan hệ xác định/không xác định bổ nghĩa cho danh từ “planning”. Đây chính là kiểu cấu trúc mà câu yêu cầu. Về mặt nội dung, mệnh đề này làm rõ bản chất của hoạt động “planning”: kế hoạch của UNEP giúp các quốc gia hiểu rằng AI là công cụ hai mặt — nó có thể giải quyết các vấn đề môi trường hoặc làm mọi thứ xấu đi nếu không có quy định đúng đắn. Điêu này sát 100% nội dung đoạn văn: trước đó, văn bản đã nhiêu tác hại tiêm tang của AI như tiêu thụ năng lượng, tăng khí thải, gia tăng e-waste, và nguy cơ lan truyền thông tin sai lệch. Vì vậy",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "A (indicates renewable energy will either preventing climate change or destroying natural resources today) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "C (demonstrates technology could either reduced carbon emissions or increased global warming significantly) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "D (whom shows renewable sources can either reduce carbon emissions or increase global warming significantly) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sectionId": "s5-reading_8",
+      "questionType": "reading_8",
+      "questionRange": [
+        23,
+        30
+      ],
+      "instruction": "Read the following passage about CARBON CREDITS AND THE FIGHT AGAINST CLIMATE CHANGE and mark the letter A, B, C or D on your answer sheet to indicate the best answer to each",
+      "passageText": "of the following questions from 23 to 30.\n\nA recent study conducted by several major newspapers has uncovered a serious problem with carbon\noffsets. The joint investigation found that more than ninety percent of rainforest carbon credits approved by\nVerra are essentially fake. Large corporations like Disney, Shell, and Gucci have been purchasing these\nworthless credits. Instead of truly helping the environment, these offsets merely create an illusion of\n\nprogress while real pollution continues. Additionally, some offset projects have caused significant harm to\nindigenous communities living in forest areas.\n\nAt an important gathering in Davos, UN leader Antonio Guterres spoke strongly against empty\nenvironmental promises. He warned that weak climate pledges allow businesses to pretend they are\nbecoming environmentally friendly. Guterres harshly criticized oil and gas companies for deliberately hiding\nthe truth about their damage to our planet. He compared their deceptive methods to manipulative tricks once\nemployed by cigarette manufacturers decades ago.\n\nAccording to scientific reports, removing carbon dioxide from the atmosphere currently reaches\napproximately two billion tonnes yearly. The majority of this removal happens through forests absorbing\nharmful gases naturally. However, environmental experts firmly believe that new technological machines\nmust be constructed rapidly to capture significantly more pollution. Without developing better carbon\nremoval technology soon, meeting international climate goals will remain extremely challenging for all\nnations.\n\nDespite these serious challenges, some encouraging developments exist worldwide. America and China\nhave recently resumed discussions about fighting global warming cooperatively. China continues to\nconstruct solar energy installations at an unprecedented speed, breaking previous records. In Britain, revenue\ngenerated from offshore wind farm leases will benefit ordinary citizens directly. Nevertheless, worldwide\npetroleum consumption keeps increasing steadily. The central message remains unmistakable: genuine\nenvironmental action matters far more than hollow promises and inadequate regulations.",
+      "questions": [
+        {
+          "num": 23,
+          "stem": "Which of the following is NOT mentioned in the passage?",
+          "options": [
+            "Some carbon offset projects have harmed local communities",
+            "European Union plans to improve clean technology competition",
+            "Guterres compared fossil fuel tactics to tobacco industry methods",
+            "China is building solar energy at record-breaking speed"
+          ],
+          "answerIndex": 1,
+          "subSkill": "negative_fact",
+          "evidenceQuote": "Without developing better carbon removal technology soon, meeting international climate goals will remain extremely challenging for all nations.",
+          "explanationVi": "European Union plans to improve clean technology competition - ĐÚNG- Phương án này là ý duy nhất không xuất hiện trong bất kỳ đoạn nào. Toàn bài nói về: vấn đề tin chi carbon rừng mưa bi “fake”, các tập đoàn lớn mua tín chỉ vô giá trị, lời chỉ trích mạnh mẽ của António Guterres với “empty environmental promises” và hành vi che lấp của ngành dầu khí, thực trạng loại bỏ CO₂ hiện nay chủ yếu nhờ rừng, nhu cầu cấp bách phải phát triển công nghệ loại bỏ carbon, và những tin hiệu tích cực như Mỹ — Trung nối lại đàm phán, Trung Quốc xây năng lượng mặt trời trần, Anh dùng doanh thu điện gió ngoài khơi để người dân hưởng lợi. Không đoạn nào nhắc tới Liên minh châu Âu (EU). cũng không có ý về kế hoạch cải thiện cạnh tranh công nghệ sạch. Vì vậy",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Có nhắc trong bài (bị loại vì đề hỏi NOT/EXCEPT)",
+              "noteVi": "A chứa thông tin đã đề cập (carbon, offset, projects) nên loại."
+            },
+            {
+              "idx": 2,
+              "tag": "Có nhắc trong bài (bị loại vì đề hỏi NOT/EXCEPT)",
+              "noteVi": "C chứa thông tin đã đề cập (guterres, compared, methods) nên loại."
+            },
+            {
+              "idx": 3,
+              "tag": "Có nhắc trong bài (bị loại vì đề hỏi NOT/EXCEPT)",
+              "noteVi": "D chứa thông tin đã đề cập (china, solar, energy) nên loại."
+            }
+          ]
+        },
+        {
+          "num": 24,
+          "stem": "The word “joint” in paragraph 1 is OPPOSITE in meaning to .",
+          "options": [
+            "sole",
+            "shared",
+            "combined",
+            "organized"
+          ],
+          "answerIndex": 0,
+          "subSkill": "opposite_meaning",
+          "evidenceQuote": "The joint investigation found that more than ninety percent of rainforest carbon credits approved by Verra are essentially fake.",
+          "explanationVi": "sole— ĐÚNG- Trong cụm “joint investigation” ở đoạn 1, “joint” mang nghĩa “chung, do nhiều bên cùng tham gia”, ám chỉ cuộc điều tra được thực hiện bởi “several major newspapers” cùng hợp tác. Để tìm từ trái nghĩa, ta cân một từ thể hiện tính “một mình, duy nhất, không chia sẻ với ai”. “Sole” có nghĩa là “duy nhất, đơn lẻ, một mình”, thường dùng trong cụm “sole owner” (người chủ duy nhất), “sole responsibility” (trách nhiệm một mình gánh). Vì vậy, “sole” đối lập trực tiếp với “joint” trong bối cảnh nay: “joint investigation” vs “sole investigation”. Các đáp án khác đều hàm ý tinh chất “chia sẻ/cùng nhau”, nên không thể là trái nghĩa. Do đó, “sole” là từ mang nghĩa đối lập rõ ràng và chuẩn xác nhất với “Joint” trong ngữ cảnh bài đọc.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Đồng nghĩa / Lệch nghĩa (bẫy ngược đề)",
+              "noteVi": "B (shared) không trái nghĩa với \"joint\" trong ngữ cảnh."
+            },
+            {
+              "idx": 2,
+              "tag": "Đồng nghĩa / Lệch nghĩa (bẫy ngược đề)",
+              "noteVi": "C (combined) không trái nghĩa với \"joint\" trong ngữ cảnh."
+            },
+            {
+              "idx": 3,
+              "tag": "Đồng nghĩa / Lệch nghĩa (bẫy ngược đề)",
+              "noteVi": "D (organized) không trái nghĩa với \"joint\" trong ngữ cảnh."
+            }
+          ]
+        },
+        {
+          "num": 25,
+          "stem": "The word “their” in paragraph 2 refers to .",
+          "options": [
+            "Guterres",
+            "cigarette manufacturers",
+            "oil and gas companies",
+            "environmental experts"
+          ],
+          "answerIndex": 2,
+          "subSkill": "reference",
+          "evidenceQuote": "Guterres harshly criticized oil and gas companies for deliberately hiding the truth about their damage to our planet.",
+          "explanationVi": "oil and gas companies - ĐÚNG- Đại từ “their” trong câu nhất định phải quy chiếu về nhóm “oil and gas companies” vì đây là đối tượng được miêu tả là đang sử dụng các “deceptive methods”, tức các phương pháp lừa dối nhằm che giấu mức độ gây hại môi trường. Trước câu có đại từ “their”, đoạn văn viết: “Guterres harshly criticized oil and gas companies for deliberately hiding the truth about their damage to our planet.” Mạch văn liên sau đó: “He compared their deceptive methods to manipulative tricks once employed by cigarette manufacturers decades ago.” Cấu trúc này thể hiện phép so sánh giữa hai nhóm có hành vi tương tự: ngành nhiên liệu hóa thạch hiện nay và ngành thuốc lá trong quá khứ. Ngữ nghĩa hoàn toàn khớp: cả hai đều từng sử dụng chiến",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "A lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 1,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "B lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 26,
+          "stem": "The word “removal” in paragraph 3 could be best replaced by .",
+          "options": [
+            "absorption",
+            "reduction",
+            "extraction",
+            "elimination"
+          ],
+          "answerIndex": 2,
+          "subSkill": "closest_meaning",
+          "evidenceQuote": "The majority of this removal happens through forests absorbing harmful gases naturally.",
+          "explanationVi": "extraction - ĐÚNG- “Extraction” nghĩa là “sự tách ra, kéo ra khỏi, lấy ra khỏi”, hoàn toàn phù hợp với Ý nghĩa “loại bỏ CO: khỏi khí quyền”. Trong khoa học môi trường, “carbon extraction” là khái niệm song hành với “carbon removal”, dùng đề mô tả việc lay CO: từ không khí băng phương pháp tự nhiên hoặc công nghệ. Ở đoạn văn, khi nói “The majority of this removal happens through forests absorbing harmful gases naturally”, ta có thế hiểu hoạt động rừng hấp thụ CO: là một dùng “carbon extraction” tự nhiên, tức rừng lấy CO: ra khỏi khí quyền. Về mặt ngữ pháp và collocation, extraction khớp hoàn toàn với removal hơn mỗi phương án khác vì chúng đều mô tả cơ chế tách khí CO: ra khỏi môi trường xung quanh. Đây là từ đồng nghĩa sát nhất trong bến lợi",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Trái nghĩa / Lệch sắc thái",
+              "noteVi": "A (absorption) không đồng nghĩa với \"removal\" trong ngữ cảnh."
+            },
+            {
+              "idx": 1,
+              "tag": "Trái nghĩa / Lệch sắc thái",
+              "noteVi": "B (reduction) không đồng nghĩa với \"removal\" trong ngữ cảnh."
+            },
+            {
+              "idx": 3,
+              "tag": "Trái nghĩa / Lệch sắc thái",
+              "noteVi": "D (elimination) không đồng nghĩa với \"removal\" trong ngữ cảnh."
+            }
+          ]
+        },
+        {
+          "num": 27,
+          "stem": "Which of the following best paraphrases the underlined sentence in paragraph 4?",
+          "options": [
+            "Real environmental efforts prove substantially more important than false pledges and insufficient regulatory frameworks.",
+            "Authentic environmental initiatives significantly matter more than genuine pledges and adequate regulatory enforcement.",
+            "Genuine environmental action proves substantially less important than hollow promises and inadequate legal requirements.",
+            "Real environmental efforts matter significantly less than authentic pledges and sufficient regulatory implementations."
+          ],
+          "answerIndex": 0,
+          "subSkill": "paraphrase_sentence",
+          "evidenceQuote": "progress while real pollution continues.",
+          "explanationVi": "Real environmental efforts prove substantially more important than false pledges and insufficient regulatory frameworks.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "B lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "C lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 28,
+          "stem": "Which of the following is TRUE according to the passage?",
+          "options": [
+            "Oil companies are now revealing complete information about their environmental damage.",
+            "Advanced technological machines remove most carbon dioxide from the atmosphere currently.",
+            "China is rapidly building solar installations and breaking previous energy production records.",
+            "International climate goals can be achieved without developing better carbon removal technology."
+          ],
+          "answerIndex": 2,
+          "subSkill": "detail_comprehension",
+          "evidenceQuote": "China continues to construct solar energy installations at an unprecedented speed, breaking previous records.",
+          "explanationVi": "China is rapidly building solar installations and breaking previous energy production records — ĐÚNG- Đoạn 4 nêu rat rõ: “China continues to construct solar energy installations at an unprecedented speed, breaking previous records.” Cum “at an unprecedented speed” tương đương “rapidly”, và “breaking previous records” được giữ nguyên trong đáp án. Thông tin này xuất hiện chính xác trong đoạn văn mà không bị điển giải lại sai nghĩa. Đây là dữ kiện được nhấn mạnh như một tín hiệu tích cực trong cuộc chiến chống biến đổi khí hậu. Do đó, C phù hợp hoàn toàn với văn bản và là lựa chọn đúng.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "A lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 1,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "B lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 29,
+          "stem": "In which paragraph does the writer mention what problem the newspaper investigation\ndiscovered?",
+          "options": [
+            "Paragraph 4",
+            "Paragraph 3",
+            "Paragraph 2",
+            "Paragraph 1"
+          ],
+          "answerIndex": 3,
+          "subSkill": "detail_comprehension",
+          "evidenceQuote": "A recent study conducted by several major newspapers has uncovered a serious problem with carbon offsets.",
+          "explanationVi": "Paragraph 1 - ĐÚNG- Đoạn 1 là nơi duy nhất mô tả trực tiếp “cuộc điều tra của nhiều tờ báo lớn” và “vấn đề mà nó phát hiện”. Cụ thể bài viết nói: “A recent study conducted by several major newspapers has uncovered a serious problem with carbon offsets” và tiếp theo: “more than ninety percent of rainforest carbon credits approved by Verra are essentially fake.” Đây chính là vấn đề được hỏi: cuộc điều tra phát hiện rất nhiều tin chỉ carbon rừng mưa do Verra cấp là giả và các tập đoàn lớn đã mua chúng. Nội dung này chỉ xuất hiện ở đoạn 1, không ở bất kỳ đoạn nào khác. Vì vậy, đoạn 1 là đáp án chính xác.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "A đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 1,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "B đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 2,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "C đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            }
+          ]
+        },
+        {
+          "num": 30,
+          "stem": "In which paragraph does the writer mention what positive development is happening in\nBritain?",
+          "options": [
+            "Paragraph 2",
+            "Paragraph 1",
+            "Paragraph 4",
+            "Paragraph 3"
+          ],
+          "answerIndex": 2,
+          "subSkill": "detail_comprehension",
+          "evidenceQuote": "Despite these serious challenges, some encouraging developments exist worldwide.",
+          "explanationVi": "Paragraph 4 — ĐÚNG- Đoạn 4 là đoạn duy nhất đề cập đến “những tín hiệu tích cực” trên toàn câu. Bên cạnh việc Mỹ và Trung Quốc nối lại đàm phán khí hậu và Trung Quốc xây dựng năng lượng mặt trời với tốc độ kỷ lục, đoạn này viết rõ: “In Britain, revenue generated from offshore wind farm leases will benefit ordinary citizens directly.” Day chính là “positive development happening in Britain” mà câu hỏi yêu câu doanh thu từ việc cho thuê các trang tàu điện gió ngoài khơi sẽ mang lại lợi ích trực tiếp cho người dân. Thông tin xuất hiện đúng ở đoạn 4, không trùng lặp với đoạn nào khác, nên C là đáp án chính xác. BẢNG TẠM DIỆN SONG NGỮ - lột nghiên cứu gân đây do nhiêu tờ báo lớn thực A recent study conducted by several major newspapers ¬ lhiện",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "A đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 1,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "B đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 3,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "D đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sectionId": "s6-reading_10",
+      "questionType": "reading_10",
+      "questionRange": [
+        31,
+        40
+      ],
+      "instruction": "Read the following passage about the Digital Personhood—A Modern Security Challenge and mark the letter A, B, C or D on your answer sheet to indicate the best answer to each of the following",
+      "passageText": "questions from 31 to 40.\n\nIn today's world, old ways of checking identity are like a ticking time bomb. For many years.\ncompanies have used simple information like names, birth dates, and ID numbers. But these methods have\nbig problems. They provide only one type of protection. When hackers steal data, everyone becomes unsafe.\nAlso, they cannot show the real complexity of people. [I] Now, criminals use deepfakes and AI to pretend to\nbe others. Because of this, checking real identity has become harder than before. This makes proving\nsomeone is real and living very important for safety and privacy online.\n\nTo fix these issues, Incode created smart technology using artificial intelligence. Their system learned\nfrom more than one million fake identity attempts around the world. [II] It can also spot deepfakes with high\naccuracy and notice makeup changes or unusual facial movements. This technology checks videos in many\ndifferent ways at the same time, making it very accurate and reliable. Many industries use it successfully:\nbanks, gaming companies, hospitals, insurance firms, and online shops all benefit from this strong protection\nagainst fraud.\n\nA famous thinker named Georg Simmel said that identity is unique and deeply connected to society and\nculture. Modem systems should let people prove who they are without sharing unnecessary private details\nabout themselves. When verification spreads across many places instead of staying in one central location,\nit becomes much safer and stronger. [III] No single group or company can control everyone's personal\ninformation this way. This distributed approach protects against possible misuse and strengthens overall\nsecurity for all users everywhere.\n\nIgnoring these important ideas brings serious dangers to individuals and society. Deepfake fraud grows\nevery single day, and people lose trust in digital services worldwide. [[V] As technology improves rapidly,\ncriminals also find new tricks and methods to steal identities. Good identity systems must carefully check\ntwo essential things: that someone is truly alive and that they really are the person they claim to be\nonline. This complete approach helps build a safer and more secure internet for everyone around the globe\ntoday.",
+      "questions": [
+        {
+          "num": 31,
+          "stem": "The phrase “ticking time bomb” in paragraph 1 has the closest meaning to .",
+          "options": [
+            "break down",
+            "carry out",
+            "look into",
+            "blow up"
+          ],
+          "answerIndex": 3,
+          "subSkill": "closest_meaning",
+          "evidenceQuote": "In today's world, old ways of checking identity are like a ticking time bomb.",
+          "explanationVi": "blow up - ĐÚNG- “Blow up” có nghĩa là phát nỗ, bùng nỗ, gây ra hậu quả mạnh. Đây chính là nghĩa bóng phù hợp nhất với “ticking time bomb”: một mối nguy đang đếm ngược và sẽ gây hậu quả nghiêm trọng khi phát nỗ. Trong đoạn văn, “old ways of checking identity are like a ticking time bomb” muốn nhấn mạnh rang những phương pháp xác minh danh tính lỗi thời dang tao ra rủi ro lớn vì khi dữ liêu bị đánh cắp, thiệt hại sẽ “bùng nỗ” một cách bất ngờ và cực kỳ nguy hiểm. “Blow up” truyền tải day đủ sắc thái cảnh báo, mức độ đe dọa và kha năng gây hậu qua nghiêm trọng, nên phù hợp hoan toàn với ngữ cảnh. Đây là phương án khớp nhất về nghĩa bóng và mức độ nhấn mạnh của tác giả.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Trái nghĩa / Lệch sắc thái",
+              "noteVi": "A (break down) không đồng nghĩa với \"ticking time bomb\" trong ngữ cảnh."
+            },
+            {
+              "idx": 1,
+              "tag": "Trái nghĩa / Lệch sắc thái",
+              "noteVi": "B (carry out) không đồng nghĩa với \"ticking time bomb\" trong ngữ cảnh."
+            },
+            {
+              "idx": 2,
+              "tag": "Trái nghĩa / Lệch sắc thái",
+              "noteVi": "C (look into) không đồng nghĩa với \"ticking time bomb\" trong ngữ cảnh."
+            }
+          ]
+        },
+        {
+          "num": 32,
+          "stem": "According to the passage. which industry is NOT mentioned as using Incode's technology?",
+          "options": [
+            "Gaming companies",
+            "Online shops",
+            "Education institutions",
+            "Banks"
+          ],
+          "answerIndex": 2,
+          "subSkill": "negative_fact",
+          "evidenceQuote": "To fix these issues, Incode created smart technology using artificial intelligence.",
+          "explanationVi": "Education institutions — ĐÚNG — Trong toàn bộ đoạn 2, danh sách ngành sử dụng công nghệ của Incode gồm: banks, gaming companies, hospitals, insurance firms, online shops. Không có bat kỳ dé cập nào đến education institutions hoặc bat ky cum từ liên quan tới giáo dục. Việc không xuất hiện trong danh sách cho. thấy ngành giáo dục KHONG được nhắc tới như một lĩnh vực đang sử dụng công nghệ này. Đây chính xác là yêu câu của câu hỏi: chọn ngành không được đề cập. Vì vậy C là đáp án đúng. Đây là lựa chọn duy nhất không xuất hiện trong văn bản.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Có nhắc trong bài (bị loại vì đề hỏi NOT/EXCEPT)",
+              "noteVi": "A chứa thông tin đã đề cập (gaming, companies) nên loại."
+            },
+            {
+              "idx": 1,
+              "tag": "Có nhắc trong bài (bị loại vì đề hỏi NOT/EXCEPT)",
+              "noteVi": "B chứa thông tin đã đề cập (online, shops) nên loại."
+            },
+            {
+              "idx": 3,
+              "tag": "Thông tin xuất hiện trong đoạn văn",
+              "noteVi": "D thuộc nhóm chi tiết có căn cứ trong bài đọc."
+            }
+          ]
+        },
+        {
+          "num": 33,
+          "stem": "Where in the paragraph does the following sentence best fit?\nIt can find physical tricks like photos, videos, and masks used by criminals.",
+          "options": [
+            "[I]",
+            "[II]",
+            "[II]",
+            "[IV]"
+          ],
+          "answerIndex": 1,
+          "subSkill": "sentence_insertion",
+          "evidenceQuote": "[II] It can also spot deepfakes with high accuracy and notice makeup changes or unusual facial movements.",
+          "explanationVi": "[II] - ĐÚNG- Vị trí [II] nam trong đoạn 2, ngay sau câu: “Their system learned from more than one million fake identity attempts around the world.” và trước câu: “It can also spot deepfakes with high accuracy and notice makeup changes or unusual facial movements.” Đây là nơi liệt kê các năng lực của công nghệ Incode. Nếu đặt câu mới vào đây, ta có một chuỗi miêu tả logic: hệ thống học từ hàng triệu nỗ lực lừa đảo, nó có thé phát hiện các thủ thuật vật lý như ảnh, video, mặt nạ: nó cũng có thé phát hiện deepfake và các chuyển động bat thường. Mạch luận trở nên đây đủ, tăng độ chặt chẽ theo cap độ: physical tricks roi đến deepfake. Điều này tao coherence và cohesion hoàn chỉnh. Do đó [II] là vị trí phù hợp nhất.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "A đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 2,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "C đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 3,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "D đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            }
+          ]
+        },
+        {
+          "num": 34,
+          "stem": "The word “it” in paragraph 2 refers to .",
+          "options": [
+            "deepfakes and AI",
+            "physical tricks like photos, videos, and masks",
+            "incode's smart technology using artificial intelligence",
+            "distributed verification systems"
+          ],
+          "answerIndex": 2,
+          "subSkill": "reference",
+          "evidenceQuote": "Also, they cannot show the real complexity of people.",
+          "explanationVi": "Incode's smart technology using artificial intelligence - ĐÚNG- Trong đoạn 2, mệnh đề ngay trước câu chứa dai từ “it” là: “Incode created smart technology using artificial intelligence. Their system learned from more than one million fake identity attempts around the world.” Chu thé được nói liên tục và là trung tâm của đoạn chính là “smart technology” hoặc “their system” — hai cụm đông tham chiều. Khi câu sau tiếp tục: “It can also spot deepfakes...”, “it” hién nhién quy chiều về công nghệ Incode. Day là tác nhân duy nhất có khả năng “spot deepfakes”, “notice makeup changes”, “analyze videos in many ways”. Tất cả năng lực kỹ thuật đều thuộc về hệ thống Incode, không phải bất kỳ thực thé nao khác. Do đó C là đáp án chính xác nhất.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "A đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 1,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "B lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 35,
+          "stem": "Which of the following best summarises paragraph 3?",
+          "options": [
+            "Identity systems must use centralized databases where single companies control all personal information to ensure maximum security and prevent unauthorized access effectively.",
+            "Distributed verification methods protect privacy and security by preventing any single organization from controlling personal data across multiple locations simultaneously and thoroughly.",
+            "Georg Simmel believed identity verification requires strict government oversight of centralized systems to effectively protect people's privacy and prevent all criminal identity theft attempts.",
+            "Modern systems should encourage people to share minimal details while maintaining traditional centralized approaches that allow trusted authorities to monitor all individual activities globally."
+          ],
+          "answerIndex": 1,
+          "subSkill": "main_idea_summary",
+          "evidenceQuote": "Many industries use it successfully: banks, gaming companies, hospitals, insurance firms, and online shops all benefit from this strong protection against fraud.",
+          "explanationVi": "Distributed verification methods protect privacy and security by preventing any single organization from controlling personal data across multiple locations simultaneously and thoroughly - ĐÚNG- Day là diễn dat trùng khớp nhất với đoạn 3. Nội dung đoạn 3 xoay quanh hai ý chính: 1) Quan điểm của Georg Simmel rang danh tính là duy nhất và gắn liên với xã hội và văn hóa, nên hệ thống xác minh hiện đại phải cho phép người dùng chứng minh họ là ai mà không can chia sẻ thông tin thừa; 2) Việc phân tán xác minh (distributed) khiến không tô chức nào kiểm soát toàn bộ dữ liệu cá nhân, từ đó tăng an toàn và giảm nguy cơ bị lạm dụng. Câu B mô tả chính xác hai điểm này: bảo vệ quyền riêng tư và bảo mật bằng cách ngăn một tô chức duy nhất kiểm soát đữ l",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "A lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "C lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 36,
+          "stem": "The word “verification” in paragraph 3 is OPPOSITE in meaning to :",
+          "options": [
+            "concealment",
+            "confirmation",
+            "recognition",
+            "validation"
+          ],
+          "answerIndex": 0,
+          "subSkill": "opposite_meaning",
+          "evidenceQuote": "When verification spreads across many places instead of staying in one central location, it becomes much safer and stronger.",
+          "explanationVi": "concealment - ĐÚNG- “Concealment” nghĩa là hành động che giấu, giấu di, không để lộ thông tin thật. Đây là nghĩa trái ngược trực tiếp với “verification”, vốn nhằm mục đích làm rõ, kiểm tra và xác thực danh tính người dùng. Trong ngữ cảnh đoạn văn, verification được mô tả như quá trình khiến dữ liệu trở nên minh bạch và an toàn hơn khi phân tán. Concealment lại biéu thị hành vi làm mờ, làm an hoặc cé tinh che thông tin. Cặp ý nghĩa “xác minh” và “che giáu” đối lập tự nhiên, phù hợp hoàn toàn với yêu cau tìm từ trái nghĩa. Do đó, đây là đáp án đúng nhất trong bén lựa chọn, cả về ngữ nghĩa lẫn ngữ cảnh.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Đồng nghĩa / Lệch nghĩa (bẫy ngược đề)",
+              "noteVi": "B (confirmation) không trái nghĩa với \"verification\" trong ngữ cảnh."
+            },
+            {
+              "idx": 2,
+              "tag": "Đồng nghĩa / Lệch nghĩa (bẫy ngược đề)",
+              "noteVi": "C (recognition): sự công nhận"
+            },
+            {
+              "idx": 3,
+              "tag": "Đồng nghĩa / Lệch nghĩa (bẫy ngược đề)",
+              "noteVi": "D (validation) không trái nghĩa với \"verification\" trong ngữ cảnh."
+            }
+          ]
+        },
+        {
+          "num": 37,
+          "stem": "Which of the following best paraphrases the underlined sentence in paragraph 4?",
+          "options": [
+            "Systems should confirm users have valid documentation and maintain legitimate banking records throughout their financial history.",
+            "Platforms must verify criminal backgrounds and ensure users have proper licenses before accessing digital financial transactions.",
+            "Reliable systems must verify two elements: liveness confirmation and authentic matching between claimed and genuine identity.",
+            "Systems should monitor user behavior and detect suspicious activities suggesting potential criminal intent or unauthorized access."
+          ],
+          "answerIndex": 2,
+          "subSkill": "paraphrase_sentence",
+          "evidenceQuote": "A famous thinker named Georg Simmel said that identity is unique and deeply connected to society and culture.",
+          "explanationVi": "Reliable systems must verify two elements: liveness confirmation and authentic matching between claimed and genuine identity - ĐÚNG- Day là diễn giải chính xác nhất của câu gạch chân. “Liveness confirmation” tương ứng hoàn toàn với “that someone is truly alive”, và “authentic matching between claimed and genuine identity” 1a paraphrase chuẩn của “that they really are the person they claim to be online”. Đáp án C giữ nguyên hai yếu tố bat buộc, không thêm, không bớt, không thay đổi sắc thái. Cầu trúc học thuật phù hợp mach văn. Day là đáp án diễn giải tron ven và chính xác ¥ gốc.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "A lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 1,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "B lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 38,
+          "stem": "Which of the following is TRUE according to the passage?",
+          "options": [
+            "Incode's technology was designed to prevent banking fraud by monitoring transaction patterns and financial account activity for suspicious withdrawals.",
+            "Incode's system learned from millions of identity deception attempts worldwide and can recognize deepfakes and unusual facial expression patterns.",
+            "Georg Simmel believed modern verification must require individuals to disclose complete personal history before accessing any digital services.",
+            "Traditional centralized systems are more reliable than distributed alternatives because single organizations can control all personal information securely."
+          ],
+          "answerIndex": 1,
+          "subSkill": "detail_comprehension",
+          "evidenceQuote": "Their system learned from more than one million fake identity attempts around the world.",
+          "explanationVi": "Incode's system learned from millions of identity deception attempts worldwide and can recognize deepfakes and unusual facial expression patterns - ĐÚNG- Đoạn 2 nêu rất rõ: “Their system learned from more than one million fake identity attempts around the world.” và “It can also spot deepfakes with high accuracy and notice makeup changes or unusual facial movements.” Nghĩa là hệ thống đã học từ hon một triệu nỗ lực giả mao danh tính và có kha năng nhận ra deepfake cũng như các biểu hiện bất thường trên khuôn mặt. Đáp án B diễn giải đúng cả về số lượng, chức năng và cấu trúc, không thêm ý, không làm sai lệch mức độ quan trọng. Đây là nội dung được nêu nguyên văn trong đoạn văn, vì vậy phương án này đúng.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "A lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "C lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy tuyệt đối hóa (Extreme)",
+              "noteVi": "D dùng từ khẳng định tuyệt đối (only/always/never/all...) vượt mức đoạn văn."
+            }
+          ]
+        },
+        {
+          "num": 39,
+          "stem": "Which of the following can be inferred from the passage?",
+          "options": [
+            "Traditional identity methods failed because static information could not prevent criminals from using deepfakes and AI to deceive verification systems successfully.",
+            "Banks and hospitals chose Incode's system mainly to collect more personal data and increase their business revenue and customer profitability significantly.",
+            "Simmel believed distributed systems should eliminate all personal identification requirements entirely to ensure complete user privacy and anonymity online.",
+            "Deepfake fraud and identity theft will eventually disappear as technology continues advancing without requiring any additional security improvements or interventions."
+          ],
+          "answerIndex": 0,
+          "subSkill": "inference",
+          "evidenceQuote": "[I] Now, criminals use deepfakes and AI to pretend to be others.",
+          "explanationVi": "Traditional identity methods failed because static information could not prevent criminals from using deepfakes and AI to deceive verification systems successfully - ĐÚNG- Đoạn 1 mô tả rằng các phương pháp cũ dựa vào “simple information like names, birth dates, and ID numbers”, nhưng “these methods have big problems”, chỉ cung cap “one type of protection” và khi bị đánh cắp thi mọi người đều mất an toàn. Đặc biệt, đoạn kết thúc bang ý: “Now, criminals use deepfakes and AI to pretend to be others. Because of this, checking real identity has become harder than before.” Từ đó có thé suy luận rang các phương pháp cũ, dựa vào thông tin tĩnh, không thể chống lại deepfake. Bài không nói thăng “failed”, nhưng toàn bộ lập luận dẫn đến kết luận rằng",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "B lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy tuyệt đối hóa (Extreme)",
+              "noteVi": "C dùng từ khẳng định tuyệt đối (only/always/never/all...) vượt mức đoạn văn."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 40,
+          "stem": "Which of the following best summarises the passage?",
+          "options": [
+            "Incode's artificial intelligence technology was designed specifically to help governments collect and store personal identification data from citizens across multiple centralized databases for national security purposes.",
+            "Traditional identity verification methods failed because criminals gradually became more educated, so modern companies must eliminate all forms of digital verification to protect user privacy and prevent fraud effectively.",
+            "Georg Simmel's theory about distributed identity systems proves that deepfake fraud is impossible to commit because criminals cannot understand how complex social and cultural connections affect personal verification methods.",
+            "Modern identity verification must combine advanced AI technology to detect deepfakes and deception with distributed systems that protect privacy while ensuring people prove they are genuinely alive online."
+          ],
+          "answerIndex": 3,
+          "subSkill": "main_idea_summary",
+          "evidenceQuote": "Good identity systems must carefully check two essential things: that someone is truly alive and that they really are the person they claim to be online.",
+          "explanationVi": "Modern identity verification must combine advanced AI technology to detect deepfakes and deception with distributed systems that protect privacy while ensuring people prove they are genuinely alive online - ĐÚNG- Đây là đáp án duy nhất bao quát đây đủ ba luận điểm trọng tâm của toàn bài: thứ nhất, cần công nghệ AI tiên tiến để chống deepfake và gian lận: thứ hai, cân hệ thống phân tán dé tránh việc một tô chức kiểm soát toàn bộ dé liệu cá nhân: thứ ba, hệ thống phải xác minh liveness và danh tinh thật. Đáp án D phan ánh chính xác nội dung các đoạn 1, 2, 3 và 4, giữ mach lập luận của tác gia, không thêm ý sai lệch. Vì vậy đây là tóm tắt đây đủ nhất. BANG Tạm dịch SONG NGU IIn today's world, old ways of checking identity are like [Trong thé g",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "A lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy tuyệt đối hóa (Extreme)",
+              "noteVi": "B dùng từ khẳng định tuyệt đối (only/always/never/all...) vượt mức đoạn văn."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy tuyệt đối hóa (Extreme)",
+              "noteVi": "C dùng từ khẳng định tuyệt đối (only/always/never/all...) vượt mức đoạn văn."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

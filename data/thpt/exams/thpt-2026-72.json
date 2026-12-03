@@ -1,0 +1,1330 @@
+{
+  "examId": "thpt-2026-72",
+  "title": "Bộ Đề Thi Nâng Cao B2–C2 THPT 2026 — Đề Thi Thử Số 14",
+  "year": 2026,
+  "sourceType": "bo_minh_hoa",
+  "pool": "mock",
+  "difficultyBand": "hard",
+  "durationMinutes": 50,
+  "totalQuestions": 40,
+  "fingerprint": "5b06d0838026",
+  "sections": [
+    {
+      "sectionId": "s1-announcement_cloze",
+      "questionType": "announcement_cloze",
+      "questionRange": [
+        1,
+        6
+      ],
+      "instruction": "Read the following article and mark the letter A, B, C or D, or D to indicate the correct option that best fits each of the numbered blanks from 1 to 6.",
+      "passageText": "From the 1946 “Healthy for the Country” campaign to Olympic podia, Vietnamese sport\nhas traced an arduous arc of nation-building and excellence. Across (1) ______ generations of\nathletes, the ethic that President Ho Chi Minh articulated — strength in bodies begetting strength\nin the body politic — has become a civic habit. The call to exercise, first printed in March 1946,\nseeded a public culture of movement (2) ______ outlasted scarcity and upheaval.\nMass-participation programmes, (3) ______ were launched under wartime austerity, helped\ninstitutionalise training even as facilities lagged. In the decades that followed, elite squads (4) ______ from improbable, (5) ______ beginnings to challenge continental leaders; milestones\nfrom the 1962 shooting record to the country’s first Olympic medals redefined what was thinkable.\nToday, a long-horizon strategy to 2030 — with a vision to 2045 — seeks not merely medals but a\nhealthier populace and a professionalised sector that can (6) ______ early gains into durable\ncompetitiveness.\n\n(Adapted from Viet Nam News, “80 years of perseverance in sport”, 2025)",
+      "passageVi": "Từ chiến dịch “Khỏe vì nước” năm 1946 đến các bục vinh quang Olympic, thể thao Việt Nam đã vạch nên một hành trình gian nan của xây dựng Trải qua (1) nhiều thế hệ vận động viên, đạo lý mà Chủ tịch Hồ Chí Minh đã nêu - “thân thể cường tráng sẽ tạo nên quốc gia hùng mạnh” — đã trở thành một thói quen công dân. Lời kêu gọi tập thể dục, lần đầu tiên được đăng tải vào tháng 3 năm 1946, đã gieo mầm cho một nền văn hóa vận động công cộng (2) bền bỉ vượt Các chương trình thé dục quần chúng, (3) ma được triển khai trong điều kiện khắc khổ thời chiến, đã góp phần thể chế hóa việc rèn luyện dù Trong những thập kỷ sau đó, các đội tuyển xuất sắc (4) đã vươn lên từ những khởi đầu (5) non trẻ, khó tin để thách thức các cường quốc châu lục; những cột mốc từ kỷ lục bắn súng năm 1962 đến những tấm huy chương Olympic đầu tiên của đất nước đã tái định nghĩa điều gi là có thé Ngày nay, một chiến lược dài hạn đến năm 2030 - với tầm nhìn đến 2045 — không chỉ hướng tới huy chương mà còn nhằm tạo dựng một dân số khỏe mạnh hơn và một ngành thể thao chuyên nghiệp có thể (6) phát huy những thành quả ban",
+      "questions": [
+        {
+          "num": 1,
+          "stem": "",
+          "options": [
+            "many",
+            "several",
+            "each",
+            "every"
+          ],
+          "answerIndex": 0,
+          "subSkill": "articles_determiners",
+          "evidenceQuote": "Across (1) ______ generations of athletes, the ethic that President Ho Chi Minh articulated — strength in bodies begetting strength in the body politic — has become a civic habit.",
+          "explanationVi": "Đáp án đúng là A. many. Cụm “Across many generations of athletes” mang nghĩa “trai qua nhiều hệ hệ vận động viên”, phù hợp với ngữ cảnh mô tả chặng đường thao Việt Nam qua thời gian dài. “Many” đi với danh từ đếm được số nhiều (generations) và nhấn mạnh số lượng lớn, chính xác trong văn cảnh. Phương án B. several nghĩa là “một vài”, quá ít và không đủ sức nhấn mạnh chiêu dài lịch sử hàng chục năm, nhiễu ý hệ. Phương án C. each nghĩa là “mỗi”, chi dùng để nói đến từng cá thể riêng lẻ, không phù hợp với cách diễn đạt “trải qua nhiều hệ”. Phương án D. every nghĩa là “mọi, mỗi”, thường đi với danh từ ít số, không thể dùng với “generations” số nhiều.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Bẫy articles_determiners",
+              "noteVi": "B (several) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy articles_determiners",
+              "noteVi": "C (each) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy articles_determiners",
+              "noteVi": "D (every) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 2,
+          "stem": "",
+          "options": [
+            "persistence",
+            "persistent",
+            "persistently",
+            "persisting"
+          ],
+          "answerIndex": 1,
+          "subSkill": "word_formation",
+          "evidenceQuote": "The call to exercise, first printed in March 1946, seeded a public culture of movement (2) ______ outlasted scarcity and upheaval.",
+          "explanationVi": "Đáp án đúng là B. persistent. Cấu trúc “seeded a public culture of movement (2) persistent outlasted scarcity and upheaval” — cân tính từ bô nghĩa cho “public culture of movement”. “Persistent” nghĩa là “bền bỉ, lâu dài”, miêu tả nên văn hóa vận động này vẫn tiếp tục bám chịu tiêu cực và biến động. Phương án A. persistence là danh từ, không phù hợp vì vị trí sau đó cần tính từ. Phương án C. persistently là trạng từ, không thể thể nghĩa trực tiếp cho danh từ. Phương án D. persisting là hiện tại phân từ, nghĩa “đang kéo dài”, nhưng sắc thái không trang trọng và không phù hợp với văn viết báo chí lịch sử.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy word_formation",
+              "noteVi": "A (persistence) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy word_formation",
+              "noteVi": "C (persistently) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_formation",
+              "noteVi": "D (persisting) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 3,
+          "stem": "",
+          "options": [
+            "that",
+            "which",
+            "when",
+            "where"
+          ],
+          "answerIndex": 1,
+          "subSkill": "relative_pronoun",
+          "evidenceQuote": "Mass-participation programmes, (3) ______ were launched under wartime austerity, helped institutionalise training even as facilities lagged.",
+          "explanationVi": "Đáp án đúng là B. which. Câu gốc: “Mass participation programmes, (3) were launched under wartime austerity, helped institutionalise training...” — đây là mệnh đề quan hệ không xác định, bổ sung thông tin về “Mass participation programmes”. Vì nên phải dùng “which”. Phương án A. that chỉ dùng trong mệnh đề quan hệ xác định, không có dấu phẩy, nên không phù hợp ở đây. Phương án C. when dùng cho thời gian, không hợp ngữ cảnh vì chủ ngữ là “programmes”. Phương án D. where dùng cho nơi chên, cũng không liên quan.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "A (that): kia, người kia"
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy relative_pronoun",
+              "noteVi": "C (when) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy relative_pronoun",
+              "noteVi": "D (where) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 4,
+          "stem": "",
+          "options": [
+            "have risen",
+            "rose",
+            "have been rising",
+            "had risen"
+          ],
+          "answerIndex": 0,
+          "subSkill": "word_order_or_collocation",
+          "evidenceQuote": "In the decades that followed, elite squads (4) ______ from improbable, (5) ______ beginnings to challenge continental leaders; milestones from the 1962 shooting record to the country’s first Olympic medals redefined what was thinkable.",
+          "explanationVi": "Đáp án đúng là A. have risen. Câu: “elite squads (4) from improbable beginnings to challenge continental leaders” — đây là sự phát triển từ quá khứ đến hiện tại, kết quả vẫn liên quan. Thì hiện tại hoàn thành “have risen” điển tả quá trình phát triển và vẫn tiếp tục đến nay. Phương án B. rose chỉ quá khứ đơn, không phù hợp vì bối cảnh nhấn mạnh thành tựu kéo dài đến hiện tại. Phương án C. have been rising là thì hiện tại hoàn thành tiếp diễn, nghĩa “đã và đang tăng lên”, nhưng ở đây không diễn quá trình liên tục mà là thành tựu đạt được = không tự nhiên. Phương án D. had risen là quá khứ hoàn thành, dùng để chi một hành động xảy ra trước một mốc quá khứ khác, không hợp ngữ cảnh bài báo này.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Bẫy word_order_or_collocation",
+              "noteVi": "B (rose) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy word_order_or_collocation",
+              "noteVi": "C (have been rising) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_order_or_collocation",
+              "noteVi": "D (had risen) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 5,
+          "stem": "",
+          "options": [
+            "nascent",
+            "decadent",
+            "derivative",
+            "obsolescent"
+          ],
+          "answerIndex": 0,
+          "subSkill": "word_choice",
+          "evidenceQuote": "In the decades that followed, elite squads (4) ______ from improbable, (5) ______ beginnings to challenge continental leaders; milestones from the 1962 shooting record to the country’s first Olympic medals redefined what was thinkable.",
+          "explanationVi": "Đáp án đúng là A. nascent. “From improbable, (5) nascent beginnings” — “nascent” nghĩa là “non trẻ, mới hình thành”, mô tả sự khởi dau nhỏ bé nhưng sau đó vươn lên mạnh mẽ. Điều này phù hợp khi nói về đội tuyên thê thao Việt Nam từ thời sơ khai. Phương án B. decadent nghĩa là “suy tan, suy đôi”, trái ngược ý khởi đâu đề phát triển. Phương án C. derivative nghĩa là “bắt chước, không nguyên gốc”, không hợp văn cảnh. Phương án D. obsolescent nghĩa là “lỗi thời, sắp biến mất”, cũng không phù hợp khi nói về khởi dau mới mẻ.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Bẫy word_choice",
+              "noteVi": "B (decadent) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "C (derivative): công cụ tài chính phái sinh bảo hiểm"
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_choice",
+              "noteVi": "D (obsolescent) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 6,
+          "stem": "",
+          "options": [
+            "build on",
+            "break off",
+            "phase out",
+            "fall back from"
+          ],
+          "answerIndex": 0,
+          "subSkill": "phrasal_or_collocation",
+          "evidenceQuote": "Today, a long-horizon strategy to 2030 — with a vision to 2045 — seeks not merely medals but a healthier populace and a professionalised sector that can (6) ______ early gains into durable competitiveness.",
+          "explanationVi": "Đáp án dung 1a A. build on. Cau: “a professionalised sector that can (6) build on early gains into durable competitiveness” — “build on” nghĩa là “dựa trên, phát huy thêm thành tựu đã có”, chính xác trong bối cảnh chiến lược đài hạn. Phương án B. break off nghĩa là “cat đứt, cham đứt”, trái nghĩa. Phương án C. phase out nghĩa là “loại bỏ dân đân”, không liên quan đến phát huy thành quả. Phương án D. fall back from nghĩa là “rút lui, tụt lại”, mang nghĩa tiêu cực, không phù hợp.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Bẫy phrasal_or_collocation",
+              "noteVi": "B (break off) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy phrasal_or_collocation",
+              "noteVi": "C (phase out) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy phrasal_or_collocation",
+              "noteVi": "D (fall back from) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sectionId": "s2-leaflet_cloze",
+      "questionType": "leaflet_cloze",
+      "questionRange": [
+        7,
+        12
+      ],
+      "instruction": "Read the following article and mark the letter A, B, C or D, or D to indicate the correct option that best fits each of the numbered blanks from 7 to 12.",
+      "passageText": "Hanoi is fast-tracking a citywide Low Emission Zone -\n\n(LEZ) scheme to curb traffic-related smog. (7) ______ , the eR —_\nPeople’s Committee has opened the draft regulation for public : a IN 3)\ncomment, aligning the plan (8) ______ Article 28 of the .-5 | 4.\nCapital Law and accelerating timelines relative to earlier 1 ‘e wae\nresolutions. The phased map runs from the inner core outward: | ‘She |\nRing Road 1 by mid-2026, Ring Road 2 in 2028, and the\n\nbroader Ring Road 3 area by 2030, after which (9) ______ xem ?\ndistricts meeting defined criteria must establish their own LEZs.\n\nInside designated corridors, diesel heavy trucks are banned and motorcycles on fossil\nfuels restricted; cars below Euro-4 face curfews or geofenced\nlimits. To operationalise compliance, the city will promulgate (10) ______ , Pair fees for\nhigh-emission vehicles with incentives for clean mobility, and expand monitoring of key pollutants\n— SO2, NO2, TSP, PM10, and PM2.5. The accelerated timetable is deliberately (11) ______ ;\naiming to front-load health and climate benefits while giving residents time to adapt. Air-quality\n(12) ______ will be reported transparently to track progress and calibrate policy over time.\n\n(Adapted from Viet Nam News, “Hanoi opens to public feedback on low\nemission zone plan”, 2025)",
+      "passageVi": "Hà Nội đang đẩy nhanh kế hoạch xây dựng Khu vực phát thải thấp (LEZ) trên toàn thành phố nhằm giảm khói mù do giao thông gây ra. Trong khi đó, Ủy ban Nhân dân Thành phố đã công bố dự thảo quy định để lấy ý kiến công chúng, điều chỉnh kế hoạch theo Điều 28 của Luật Thủ đô và rút ngắn tiến độ so với các nghị quyết trước đây. Bản đồ triển khai theo giai đoạn bắt đầu từ khu lõi trung tâm: vành dai 1 vào giữa năm 2026, vành đai 2 vào năm Trong các hành lang được chỉ định, xe tải chạy dầu diesel bị cấm và xe máy chạy nhiên liệu hóa thạch bị hạn chế; ô tô dưới chuẩn Euro 4 sẽ phải chịu giới nghiêm hoặc giới hạn phạm vi lưu thông. Để triển khai hiệu quả, thành phố sẽ ban hành các tiêu chuẩn nghiêm ngặt cấp thành phố, kết hợp phí đối với phương tiện phát thải cao cùng ưu đãi cho phương tiện sạch, đồng thời mở Lộ trình được đẩy nhanh này có chủ đích mang tính tham vọng, nhằm sớm mang lại lợi ích về sức khỏe và khí hậu, đồng thời cho người dân thời gian thích ứng. Các chỉ số chất lượng không khí sẽ được báo cáo",
+      "questions": [
+        {
+          "num": 7,
+          "stem": "",
+          "options": [
+            "Meanwhile",
+            "Nevertheless",
+            "Consequently",
+            "Conversely"
+          ],
+          "answerIndex": 0,
+          "subSkill": "word_choice",
+          "evidenceQuote": "(7) ______ , the eR —_ People’s Committee has opened the draft regulation for public : a IN 3) comment, aligning the plan (8) ______ Article 28 of the .-5 | 4.",
+          "explanationVi": "Phương án A. Meanwhile là đúng vì nó thể hiện sự song song trong hành động: “Trong khi đó, Uy ban Nhân dân Thành phố đã mở dự thảo quy định để lấy ý kiến công chúng...”. Ở đây, câu trước nói đến việc Hà Nội đang đang nhanh kế hoạch LEZ, và câu sau cho biết hành động cụ thể song song với mục tiêu đó. Phương án B. Nevertheless sai vì “tuy nhiên” mang nghĩa đối lập hoặc nhượng bộ, trong khi cả hai câu đều bổ trợ cho nhau chứ không mâu thuẫn. Phương án C. Consequently sai vì “do đó” thể hiện quan hệ nhân quả, nhưng bản chất câu sau không phải kết quả trực tiếp mà là một hành động đồng thời. Phương án D. Conversely sai vì “ngược lại” nhấn mạnh sự đối lập, hoàn toàn không phù hợp với ngữ cảnh.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "B (Nevertheless): tuy nhiên, dẫu vậy"
+            },
+            {
+              "idx": 2,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "C (Consequently): do đó, hậu quả là"
+            },
+            {
+              "idx": 3,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "D (Conversely): ngược lại, trái lại"
+            }
+          ]
+        },
+        {
+          "num": 8,
+          "stem": "",
+          "options": [
+            "under",
+            "with",
+            "to",
+            "by"
+          ],
+          "answerIndex": 2,
+          "subSkill": "preposition",
+          "evidenceQuote": "(7) ______ , the eR —_ People’s Committee has opened the draft regulation for public : a IN 3) comment, aligning the plan (8) ______ Article 28 of the .-5 | 4.",
+          "explanationVi": "Phương án C. to là đúng vì cụm “align ... to” là cấu trúc chuẩn: “align the plan to Article 28 of the Capital Law”. Nói lên việc điều chỉnh kế hoạch sao cho phù hợp với một quy định pháp lý cụ thể. Phương án A. under sai vì “under Article 28” thường điển đạt “theo điều luật” hoặc “đưới sự quy định của”, nhưng trong văn cảnh này, người ta nhấn mạnh việc điều chỉnh để phù hợp, nên phải dùng “to”. Phương án B. with sai vì “align with” có thể dùng, nhưng nếu dùng thì chủ thể thường là kế hoạch hoặc chính sách phải “phù hợp cùng” một nguyên tắc chung. Ở đây, ngữ pháp bắt buộc “align the plan to Article...”. Phương án D. by sai vì không có cụm “align ... by” mang nghĩa hợp lý trong ngữ cảnh này.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "A (under): ở phía dưới"
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy preposition",
+              "noteVi": "B (with) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy preposition",
+              "noteVi": "D (by) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 9,
+          "stem": "",
+          "options": [
+            "many",
+            "much",
+            "several",
+            "every"
+          ],
+          "answerIndex": 3,
+          "subSkill": "articles_determiners",
+          "evidenceQuote": "The phased map runs from the inner core outward: | ‘She | Ring Road 1 by mid-2026, Ring Road 2 in 2028, and the broader Ring Road 3 area by 2030, after which (9) ______ xem ?",
+          "explanationVi": "Phương án D. every là đúng vì câu “after which every district meeting defined criteria must establish their own LEZs” nhấn mạnh tính bao quát: tất cả các quận đáp ứng tiêu chí phải triển khai. Phương án A. many sai vì “nhiêu quận” không thể hiện nghĩa bắt buộc cho toàn bộ mà chỉ là một phân. Phương án B. much sai về ngữ pháp, vì “much” không dùng với danh từ đếm được số nhiều như “districts”. Phương án C. several sai vì “một vài quận” không đủ sức khái quát chính sách mang tính toàn diện.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy articles_determiners",
+              "noteVi": "A (many) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy articles_determiners",
+              "noteVi": "B (much) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy articles_determiners",
+              "noteVi": "C (several) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 10,
+          "stem": "",
+          "options": [
+            "stringent municipal standards",
+            "municipal stringent standards",
+            "stringently municipal standards",
+            "municipal stringency standards"
+          ],
+          "answerIndex": 0,
+          "subSkill": "word_order_or_collocation",
+          "evidenceQuote": "To operationalise compliance, the city will promulgate (10) ______ , Pair fees for high-emission vehicles with incentives for clean mobility, and expand monitoring of key pollutants — SO2, NO2, TSP, PM10, and PM2.5.",
+          "explanationVi": "Phương án A. stringent municipal standards là đúng vì trật tự tính từ tiếng Anh là: opinion/degree (stringent) + descriptive/technical (municipal) + noun (standards). Day là cum danh từ chuẩn: “các tiêu chuan nghiêm ngặt cấp thành pho”. Phương án B. municipal stringent standards sai vi dao thứ tự, nghe không tự nhiên trong chuẩn tiếng Anh học thuật. Phương án C. stringently municipal standards sai vì “stringently” là trạng từ, không thé bé nghĩa trực tiếp cho danh từ “standards”. Phương án D. municipal stringency standards sai vi “stringency standards” không phải cụm cố định, gây khó hiểu.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Bẫy word_order_or_collocation",
+              "noteVi": "B (municipal stringent standards) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy word_order_or_collocation",
+              "noteVi": "C (stringently municipal standards) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_order_or_collocation",
+              "noteVi": "D (municipal stringency standards) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 11,
+          "stem": "",
+          "options": [
+            "ambitious",
+            "perfunctory",
+            "regressive",
+            "desultory"
+          ],
+          "answerIndex": 0,
+          "subSkill": "word_choice",
+          "evidenceQuote": "The accelerated timetable is deliberately (11) ______ ; aiming to front-load health and climate benefits while giving residents time to adapt.",
+          "explanationVi": "Phương an A. ambitious là đúng vì mô ta hợp lý: “The accelerated timetable is deliberately ambitious” nghĩa là lộ trình được đây nhanh có chủ đích mang tính tham vọng, nhấn mạnh sự quyết tâm lớn. Phương án B. perfunctory sai vì nghĩa là “qua loa, hời hot”, trái han với “accelerated timetable”. Phương án C. regressive sai vì nghĩa là “thụt lùi, thoái bộ”, không hợp logic với việc thúc day tiền độ. Phương án D. desultory sai vì nghĩa là “rời rạc, không có kế hoạch”, trong khi văn cảnh nói rõ đây là kế hoạch có tính toán.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Bẫy word_choice",
+              "noteVi": "B (perfunctory) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy word_choice",
+              "noteVi": "C (regressive) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_choice",
+              "noteVi": "D (desultory) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 12,
+          "stem": "",
+          "options": [
+            "indicators",
+            "pollutants",
+            "indices",
+            "instruments"
+          ],
+          "answerIndex": 0,
+          "subSkill": "word_choice",
+          "evidenceQuote": "Air-quality (12) ______ will be reported transparently to track progress and calibrate policy over time.",
+          "explanationVi": "Phương án A. indicators là đúng vì cụm “air quality indicators” (các chỉ số chất lượng không khí) là cách diễn đạt chuẩn, phù hợp với việc báo cáo minh bạch theo dõi tiến độ. Phương án B. pollutants sai vì “air quality pollutants” nghe không tự nhiên, và “pollutants” chỉ là chất gây ô nhiễm chứ không phải chỉ số đo. Phương án C. indices tuy cũng có nghĩa là “chỉ số”, nhưng “indices” thường dùng trong toán học hoặc tài chính; “air quality indices” có thể dùng nhưng ít phổ biến hơn “indicators” trong ngữ cảnh báo cáo chính sách. Phương án D. instruments sai vì “instruments” thường chỉ công cụ, nhạc cụ, thiết bị đo, không hợp khi gắn trực tiếp với “air quality” trong nghĩa này.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "B (pollutants): chất gây ô nhiễm không khí và nguồn nước"
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy word_choice",
+              "noteVi": "C (indices) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_choice",
+              "noteVi": "D (instruments) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sectionId": "s3-arrangement",
+      "questionType": "arrangement",
+      "questionRange": [
+        13,
+        17
+      ],
+      "instruction": "Mark the letter A, B, C or D to indicate the best arrangement of utterances or sentences to make a meaningful exchange or text in each of the following questions from 13 to 17.",
+      "passageText": "",
+      "questions": [
+        {
+          "num": 13,
+          "stem": "a. Consumer demand is tilting toward verifiably low-carbon offerings, rewarding\nfirms that treat decarbonisation as an innovation brief rather than a reputational fig\nleaf.\nb. Supply chains — which account for a majority share of corporate emissions —\nbecome levers for redesign when procurement embeds nature-positive criteria and\ndata-rich traceability.\nc. Exchanges and regulators, by codifying disclosure and enabling green\ninstruments, help funnel capital toward companies whose strategies integrate\nbiodiversity and circularity.\nd. In practice, sustainability operates not as a compliance box but as a flywheel for\nproduct differentiation, operational efficiency, and market access.\ne. Where policy frameworks and finance cohere, sustainability-led models\nout-innovate peers and scale faster.\n(Adapted from World Economic Forum, “Unlocking green growth:\nSustainability as a key driver of corporate innovation”)",
+          "options": [
+            "d-a-b-c-e",
+            "a-d-b-e-c",
+            "b-d-a-c-e",
+            "d-b-a-c-e"
+          ],
+          "answerIndex": 0,
+          "subSkill": "dialogue_order",
+          "evidenceQuote": "",
+          "explanationVi": "Phương án đúng là A (d — a — b — c— e). Câu d mở dau băng cach khang định rang tính bên vững không chỉ là tuân thủ quy định mà còn là động lực tăng trưởng, từ đó đặt nên tang cho toàn đoạn. Sau đó, câu a bô sung bang dan chứng cụ thé về nhu câu tiêu dùng hướng tới các sản phẩm ít carbon. Câu b tiếp nối hợp lý, trién khai khía cạnh chuỗi cung ứng đóng vai trò đòn bay. Câu c mở rộng sang vai trò của các sàn giao dich và cơ quan quan lý trong việc huy động vốn. Cuối cùng, câu e kết luận, nhấn mạnh khi chính sách và tài chính đông bộ thì mô hình bên vững sẽ tăng trưởng nhanh hơn. Phương án B sai vì trật tự a — đ khiến lập luận bị gãy, vì a nói về người tiêu dùng nhưng sau đó lại quay ngược trở lại với ý khái quát về vai trò bên vững. Phương án",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "B đặt 'a.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "C đặt 'b.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            },
+            {
+              "idx": 3,
+              "tag": "Đứt mạch liên kết",
+              "noteVi": "D đảo sai trật tự chuyển ý sau câu 'd'."
+            }
+          ]
+        },
+        {
+          "num": 14,
+          "stem": "a. CEO: We'll publish a glossy “net-zero” pledge next quarter.\nb. CEO: Point taken; substance must precede slogans.\nc. CSO: Then let's tie it to procurement KPls and supplier transition plans —\notherwise it’s theatre.\n(Adapted from World Economic Forum, “Unlocking green growth:\nSustainability as a key driver of corporate innovation”)",
+          "options": [
+            "a-—b-c",
+            "a-c-—b",
+            "b-a-c",
+            "c-—a-b"
+          ],
+          "answerIndex": 1,
+          "subSkill": "dialogue_order",
+          "evidenceQuote": "",
+          "explanationVi": "Đáp án đúng là B (a — c — b). Câu a mở dau băng phát ngôn của CEO về kế hoạch công bồ cam kết net zero, đặt bối cảnh. Câu c tiếp nối bang phản hôi của CSO, cảnh báo rang néu không gan với chỉ số cu thê thi chỉ là hình thức. Sau đó, câu b khép lại bang sự thừa nhận của CEO răng nội dung thực chất phải đi trước khâu hiệu. Phương án A sai vì sắp xếp a — b — c làm CEO tự phản biện mình trước khi CSO nói, không hợp logic. Phương án C sai vì dé b lên trước sẽ phá vỡ trình tự đối thoại: CEO chưa nói gì đã thừa nhận. Phương án D sai vì mở dau băng c (CSO) sẽ khiến đoạn hội thoại thiếu bối cảnh ban đầu từ CEO.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Đứt mạch liên kết",
+              "noteVi": "A đảo sai trật tự chuyển ý sau câu 'a'."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "C đặt 'b.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "D đặt 'c.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            }
+          ]
+        },
+        {
+          "num": 15,
+          "stem": "a. Principal: Our ranking dipped; surely we need more test drills.\nb. Teacher: Rehearsal without alignment to taught curriculum inflates noise, not\nlearning.\nc. Principal: But the board equates scores with quality — can we risk moving away?\nd. Principal: If rigor and transparency are built in, I can defend that to the board.\ne. Teacher: Let's evidence growth via rich tasks — writing portfolios, problem solving\n— benchmarked over time.\n(Adapted from ASCD, “Why Standardized Tests Don't Measure Educational Quality”)",
+          "options": [
+            "a-b-d-c-e",
+            "a-c-b-d-e",
+            "c-a-b-d-e",
+            "a-b-c-e-d"
+          ],
+          "answerIndex": 3,
+          "subSkill": "dialogue_order",
+          "evidenceQuote": "",
+          "explanationVi": "Đáp án đúng là D (a — b— e — e — đ). Câu a mở đầu hợp lý: Hiệu trưởng bay tỏ lo lắng rang thứ hạng của trường giảm và nghĩ rang cân nhiêu budi luyện đề hơn. Điều này tạo bồi cảnh cho cuộc trao đôi. Câu b là phản hôi trực diện của giáo viên, Giải thích rang việc luyện tập không gắn với chương trình giảng dạy sẽ chỉ làm tăng sự “nhiều”, chứ không tạo ra học tập thực chất. Điều này phản bác trực tiếp đề xuất của hiệu trưởng. Câu c tiếp nối mạch hội thoại: Hiệu trưởng đưa ra sự e ngại rang hội đồng quản trị gan điểm số với chất lượng, vì vậy lo sợ không thé đi chệch khỏi cách tiếp cận dựa trên luyện đề. Đây là một sự lo lăng hợp lý sau khi nghe phản biện từ giáo viên. Câu e là lời đê xuất của giáo viên, đưa ra giải pháp thay thé: chứng minh sự",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Đứt mạch liên kết",
+              "noteVi": "A đảo sai trật tự chuyển ý sau câu 'a'."
+            },
+            {
+              "idx": 1,
+              "tag": "Đứt mạch liên kết",
+              "noteVi": "B đảo sai trật tự chuyển ý sau câu 'a'."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "C đặt 'c.' lên đầu trong khi câu này mang lời chào / câu hỏi mở đầu tự nhiên."
+            }
+          ]
+        },
+        {
+          "num": 16,
+          "stem": "a. Because norm-referenced scores hinge on narrow item samples, they\nmisrepresent classroom learning when used as school report cards.\nb. Our district's overreliance on standardised tests is distorting instruction and\nshort-changing students.\nc. I urge the board to adopt a balanced evidence model that foregrounds\ncurriculum-aligned performance assessments alongside moderated work samples.\nd. Multiple studies document mismatches between what is taught and what these\ninstruments sample, especially in diverse contexts.\ne. Accountability is essential, but the tools must fit the task.\n(Adapted from ASCD, “Why Standardized Tests Don't Measure Educational Quality”)",
+          "options": [
+            "d-b-a-e-c",
+            "e-b-d-a-c",
+            "b-a-d-e-c",
+            "b-d-a-e-c"
+          ],
+          "answerIndex": 3,
+          "subSkill": "paragraph_order",
+          "evidenceQuote": "",
+          "explanationVi": "Đáp án đúng là D (b — đ— a — e — e). Câu b mở đầu bài lời phàn nàn chung về sự lạm abuse thi chuẩn hóa. Câu d cung cấp bằng chứng từ các nghiên cứu về sự lệch pha giữa nội dung bài và đề thi. Câu a tiếp tục Giải thích lý do bản chất: điểm số chuẩn hóa dựa trên mẫu quá hẹp, không phản ánh chính xác học tập. Câu e mở thành nguyên tắc: trách nhiệm giải trình cần thiết nhưng công cụ phải phù hợp. Cuối cùng, câu c kết luận bằng đề xuất giải pháp cân bằng với nhiều hình thức đánh giá hơn. Phương án A sai vì mở đầu bài sẽ đi vào chỉ tiết nghiên cứu quá sớm mà chưa có bối cảnh. Phương án B sai vì e đứng đầu sẽ quá khái quát, thiếu sự dẫn dắt để nêu đề. Phương án C sai vì sắp xếp b — a — đ làm mất tính logic: lý do sâu xa (a) lẽ ra đi sau",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "A đặt 'd.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            },
+            {
+              "idx": 1,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "B đặt 'e.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            },
+            {
+              "idx": 2,
+              "tag": "Đứt mạch liên kết",
+              "noteVi": "C đảo sai trật tự chuyển ý sau câu 'b'."
+            }
+          ]
+        },
+        {
+          "num": 17,
+          "stem": "a. Films function as mnemonic constellations in which disparate pasts are re-edited\ninto the present, a process that foregrounds how memory is performed rather than\nrecovered.\nb. Through reenactment and voice-over — devices that expose their own artifice —\ncinema stages contests over who tells history, under what ideology, and to what\nends.\nc. Consequently, the “truth-telling” pretensions of documentary yield to a self-aware\nhybridity that admits both fabrication and fidelity as conditions of remembering.\nd. Nowhere is this clearer than in meta-documentaries that “remember” by showing\nthe power struggles — between producers, crews, and historical figures — that\nstructure transnational film-making.\ne. The audience, which is co-opted as a judge of credibility, must track shifting\nnarrators and timelines that refuse closure.\n(Adapted from Taylor & Francis Online, “How does a film remember?\nCinematic memory as a living constellation”)",
+          "options": [
+            "d-b-a-e-c",
+            "a-b-d-e-c",
+            "b-d-a-c-e",
+            "a-d-b-c-e"
+          ],
+          "answerIndex": 1,
+          "subSkill": "paragraph_order",
+          "evidenceQuote": "",
+          "explanationVi": "Đáp án đúng là B (a — b—d—e-c). Câu a mở dau bang luận điểm khái quát rang phim là phương tiện tái câu trúc ký ức. Câu b triên khai cách thức điện ảnh thực hiện điêu đó qua tái hiện và lông tiếng. Câu d đưa ví dụ cụ thé về meta documentaries minh họa rõ ràng. Câu e nêu vai trò của khán giả trong việc phán đoán tính xác thực. Cuôi cùng, câu c kết thúc bằng hệ quả: phim tài liệu mất đi “ảo tưởng sự thật” và thừa nhận tính lai tạo. Phương án A sai vi mở dau băng d sẽ đi vào ví đụ quá sớm. Phương án C sai vì bắt dau bang b rồi mới đến đ và a làm mất trật tự khái quát > cụ thể. Phương án D sai vì a — đ — b đảo lộn dong triển khai: vi dụ (d) lại chen vào trước phan Giải thích phương pháp (b). [Questions Ct",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "A đặt 'd.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "C đặt 'b.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            },
+            {
+              "idx": 3,
+              "tag": "Đứt mạch liên kết",
+              "noteVi": "D đảo sai trật tự chuyển ý sau câu 'a'."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sectionId": "s4-information_filling",
+      "questionType": "information_filling",
+      "questionRange": [
+        18,
+        22
+      ],
+      "instruction": "Read the following passage and mark the letter A, B, C or D, or D to indicate the correct option that best fits each of the numbered blanks from 18 to 22.",
+      "passageText": "Founded in East Berlin in 1970 by the Oktoberklub and later folded into the World Festival\nof Youth, the Festival of Political Songs was never merely a concert series; it staged a ritual of\nbelonging in which slogans, seating plans, and stagecraft dramatized who counted as “the\npeople.” Archival traces reveal a mosaic of micro-scenes — student choirs, factory ensembles,\nvisiting protest singers — (18) ______ . As the repertoire circulated between official halls and\nimprovised courtyards, audiences rehearsed solidarities through call-and-response, while ushers\nand security cordons discretely scripted lines of movement. (19) ______ , analysts grasp how\nauthority could be felt as choreography rather than edict.\n\nThe festival’s international invitations were not neutral courtesies. Some guests, vetted by\ncultural bureaucrats, delivered anthems of socialist uplift; others smuggled dissent in metaphors.\nThese juxtapositions formed intersectional publics (20) ______ , redefining “participation” as both\nstaged unanimity and negotiated dissent. Meanwhile, the seating maps and ticket tiers encoded\nhierarchies: party cadres at the front, youth brigades massed for camera shots, foreign\ndelegations placed where translation booths could double as surveillance.\n\nAfter 1990, the institutional scaffolding that once stabilized the event vanished.\nSponsorship dried up; halls were privatized; curators learned the vocabulary of markets. This\n“eventization” of culture, alongside funding cuts, (21) ______ . Yet a simple binary of state\ncoercion versus artistic autonomy misreads the record. Officials also doubled as patrons, and\nclub members navigated both patronage and pressure — (22) ______ . The sociology of festivals,\nthen, requires attending to space as practice: who stands, who sits, who sings together, and how\nthose choreographies sediment into institutions that outlast the music.\n\n(Adapted from Cultural Studies (SAGE), “The spatialization of music and\npolitics in festival spaces”)",
+      "passageVi": "Được thành lập ở Đông Berlin nằm 1970 bởi Oktoberklub và sau đó sáp nhập vào Liên hoan Thanh niên Thế giới, Liên hoan Các bài hát Chính trị chưa bao giờ chỉ đơn thuần là một chuỗi hòa nhạc; nó dàn dựng một nghỉ thức thuộc về cộng đồng, trong đó khẩu hiệu, so đồ chỗ ngồi và nghệ thuật sân khấu đã phác họa ai được coi là “nhân dân”. Các dấu vết lưu trữ cho thấy một bức tranh ghép của nhiều tiểu cảnh — hợp xướng sinh viên, dàn nhạc công nhân, các ca sĩ biểu tình khách mời - nhiều trong số đó, vốn đã được FDI tài trợ, làm mờ ranh giới giữa vui chơi lễ hội và giáo dục chính trị. Khi tiết mục lưu truyền giữa các hội trường chính thức và những sân nhỏ tự dựng, khán giả tập dượt tình đoàn kết qua lối đối đáp, trong khi các tiếp viên và hàng rào an ninh kín đáo sắp đặt lối di chuyển. Chỉ bằng cách chú ý đến dàn dựng không gian của sân khấu và hàng chờ thì các nhà phân tích mới Những lời mời quốc tế của liên hoan không phải là những phép xã giao trung lập. Một số khách mời, được các quan chức văn hóa kiểm duyệt, đã trình bày những bản thánh ca ca ngợi chủ nghĩa xã hội; những người khác thì lén đưa vào những ẩn dụ bất đồng. Những sự đối chiếu này đã hình thành nên công chúng giao thoa mà khi được đọc theo hướng dân tộc học, sẽ hé lộ những định nghĩa cạnh tranh về “nhân dân”, qua đó tái định nghĩa “sự tham gia” vừa là sự thống nhất được dàn dựng vừa là sự bất đồng được thương lượng. Trong khi đó, sơ đồ chỗ ngồi và các hạng vé đã mã hóa những trật tự phân cấp: cán bộ dang Sau năm 1990, bộ khung thể chế từng giữ cho sự kiện ổn định đã biến mất. Tài trợ cạn kiệt; các hội trường bị tư nhân hóa; những người phụ trách học ngôn ngữ của thị trường. Sự “sự kiện hóa” văn hóa này, cùng với việc cắt giảm ngân sách, đã đẩy các sự kiện kế tục thành những buổi trình diễn boutique với công chúng thưa thớt và mục tiêu rời rac. Tuy nhiên, một cách phân đôi giản đơn giữa sự cưỡng chế của nhà nước và tự chủ nghệ thuật là cách hiểu sai về hồ sơ lịch sử. Các quan chức cũng đồng thời là những nhà bảo trợ, và các thành viên câu lạc bộ vừa phải đối diện với bảo trợ vừa chịu áp lực - những sắp đặt trong đó các tuyên bố về tính xác thực cùng tồn tại với sự phụ thuộc, như các học giả từ lâu đã ghi nhận. Do đó, xã hội học về lễ hội đòi hỏi phải chú ý đến không gian như một thực hành: ai đứng, ai ngồi, ai cùng hát,",
+      "questions": [
+        {
+          "num": 18,
+          "stem": "",
+          "options": [
+            "much of which, having been subsidized by the FDJ, were blurring festive play with political pedagogy",
+            "many of them which, having been subsidize, blur festive play with political pedagogy",
+            "many of which, having been subsidized by the FDJ, blurred festive play with political pedagogy",
+            "many of which having been subsidizing by the FDJ, blur festive play with political pedagogy"
+          ],
+          "answerIndex": 2,
+          "subSkill": "participle_relative_clause",
+          "evidenceQuote": "Founded in East Berlin in 1970 by the Oktoberklub and later folded into the World Festival of Youth, the Festival of Political Songs was never merely a concert series; it staged a ritual of belonging in which slogans, seating plans, and sta",
+          "explanationVi": "Đáp án đúng là C vì cấu trúc “many of which” được dùng thay thế cho “micro scenes” ở trước. Mệnh đề rút gọn “having been subsidized by the FDJ” điển tả hành động đã xảy ra trong quá khứ (được tài trợ), và động từ chính “blurred” phải ở thì quá khứ để phù hợp với ngữ cảnh miêu tả lịch sử (những năm 1970). Toàn bộ câu mang nghĩa: “nhiều trong số đó, vốn đã được FDI tài trợ, làm mờ ranh giới giữa vui chơi hội giáo dục chính trị.” A sai vì “much of which” dùng cho danh từ không đếm được, trong khi “micro scenes” là đếm được. B sai vì viết sai ngữ pháp: “many of them which” là kết hợp sai (phải là “many of which”), và động từ “subsidize” để dạng nguyên không đúng. D sai vì “having been subsidizing” diễn đạt sai nghĩa (tiếp diễn, không phù hợp với",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy participle_relative_clause",
+              "noteVi": "A (much of which, having been subsidized by the FDJ, were blurring festive play with political pedagogy) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy participle_relative_clause",
+              "noteVi": "B (many of them which, having been subsidize, blur festive play with political pedagogy) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy participle_relative_clause",
+              "noteVi": "D (many of which having been subsidizing by the FDJ, blur festive play with political pedagogy) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 19,
+          "stem": "",
+          "options": [
+            "Only by attending to the spatial choreography of stages and queues analysts grasped how power circulated without erasing pleasure",
+            "Only by attend to the spatial choreography of stages and queues analysts can grasp how power circulated without erasing pleasure",
+            "Only by attending to the spatial choreography of stages and queues analysts could grasp how power circulated without erasing pleasure",
+            "Only by attending to the spatial choreography of stages and queues can analysts grasp how power circulated without erasing pleasure"
+          ],
+          "answerIndex": 3,
+          "subSkill": "clause_coherence",
+          "evidenceQuote": "(19) ______ , analysts grasp how authority could be felt as choreography rather than edict.",
+          "explanationVi": "Đáp án đúng là D vì cấu trúc chuẩn là “Only by + V-ing + trợ động từ + chủ ngữ + động từ” để tạo đảo ngữ nhấn mạnh. Ở đây “Only by attending ... can analysts grasp ...” diễn đạt đúng ngữ pháp và nghĩa: “Chỉ bằng cách chú ý đến sự dựng không gian của sân khấu và chờ đợi thi các nhà phân tích mới có thể hiểu quy luật được lưu thông ra Sao.” A sai vì động từ “grasped” ở quá khứ làm mất tính logic, trong khi mệnh đề gốc có thể diễn đạt nhận định chung. B sai vì dùng “attend” thay vì “attending” và thiếu đảo ngữ với “can”. C sai vì “could grasp” không phù hợp với “Only by + V-ing” ở đây; thông thường ta dùng “can” để nói về khả năng hiện tại, còn “could” khiến câu tối nghĩa.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "A (Only by attending to the spatial choreography of stages and queues analysts grasped how power circulated without erasing pleasure) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "B (Only by attend to the spatial choreography of stages and queues analysts can grasp how power circulated without erasing pleasure) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "C (Only by attending to the spatial choreography of stages and queues analysts could grasp how power circulated without erasing pleasure) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 20,
+          "stem": "",
+          "options": [
+            "which, when read ethnographically, disclose competing definitions of “the people”",
+            "which, when read ethnographically, discloses competing definitions of “the people”",
+            "that, when reading ethnographically, disclose competing definitions of “the people”",
+            "which, when read ethnographically, discloses competing definition of “the people”"
+          ],
+          "answerIndex": 0,
+          "subSkill": "participle_relative_clause",
+          "evidenceQuote": "These juxtapositions formed intersectional publics (20) ______ , redefining “participation” as both staged unanimity and negotiated dissent.",
+          "explanationVi": "Đáp án đúng là A vi “juxtapositions formed intersectional publics which, when read ethnographically, disclose ...” phải dùng “disclose” (số nhiều) dé hòa hợp với chủ ngữ “juxtapositions” (số nhiều). Câu này nghĩa là: “Những sự đối chiếu đó tạo nên công chúng giao thoa, mà khi được đọc theo hướng dân tộc học, sẽ hé lộ những định nghĩa cạnh tranh về ‘the people'.” B sai vi “discloses” ở ngôi số ít không hòa hợp với “juxtapositions” số nhiều. C sai vì “that, when reading ethnographically” vừa sai ngữ pháp (thiểu bị động “read”), vừa khiến nghĩa mơ hô. D sai vi “discloses” van số it và “definition” thiêu “s” (phải ở số nhiều đề phù hợp với nghĩa “các định nghĩa cạnh tranh”).",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Bẫy participle_relative_clause",
+              "noteVi": "B (which, when read ethnographically, discloses competing definitions of “the people”) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy participle_relative_clause",
+              "noteVi": "C (that, when reading ethnographically, disclose competing definitions of “the people”) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy participle_relative_clause",
+              "noteVi": "D (which, when read ethnographically, discloses competing definition of “the people”) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 21,
+          "stem": "",
+          "options": [
+            "has been push the successor events toward boutique showcases with thin publics and diffuse aims",
+            "has pushed the successor events toward boutique showcases with thin publics and diffuse aims",
+            "have pushed the successor events toward boutique showcases with thin publics and diffuse aims",
+            "were pushing the successor events toward boutique showcases with thin publics and diffuse aims"
+          ],
+          "answerIndex": 1,
+          "subSkill": "verb_predicate_clause",
+          "evidenceQuote": "This “eventization” of culture, alongside funding cuts, (21) ______ .",
+          "explanationVi": "Đáp án đúng là B vì chủ ngữ “This ‘eventization’ of culture, alongside funding cuts” là cụm số ít, nên động từ chính phải là “has pushed” (hiện tại hoàn thành). Câu có nghĩa: “Sự “sự kiện hóa” văn hóa nay, cùng với việc cắt giảm ngân sách, đã đây các sự kiện kế tục thành những buổi trình diễn boutique với công chúng thưa thớt và mục tiêu rời rạc.” A sai vì “has been push” là cấu trúc sai ngữ pháp (phải là “pushing” mới đúng). C sai vì dùng “have pushed” (số nhiều) không hòa hợp với chủ ngữ số ít. D sai vì “were pushing” (quá khứ tiếp diễn) không phù hợp với văn cảnh tổng kết kết quả kéo dài đến hiện tại.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy verb_predicate_clause",
+              "noteVi": "A (has been push the successor events toward boutique showcases with thin publics and diffuse aims) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy verb_predicate_clause",
+              "noteVi": "C (have pushed the successor events toward boutique showcases with thin publics and diffuse aims) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy verb_predicate_clause",
+              "noteVi": "D (were pushing the successor events toward boutique showcases with thin publics and diffuse aims) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 22,
+          "stem": "",
+          "options": [
+            "arrangements in which claims to authenticity coexisted with dependency, that scholars long had noted",
+            "arrangements in which claims to authenticity coexisted with dependency, as scholars have long noted",
+            "arrangements in which claims to authenticity coexisted with dependency, which scholars long have been noting",
+            "arrangements in which claims to authenticity coexisted with dependency, as scholars long note"
+          ],
+          "answerIndex": 1,
+          "subSkill": "clause_coherence",
+          "evidenceQuote": "Officials also doubled as patrons, and club members navigated both patronage and pressure — (22) ______ .",
+          "explanationVi": "Đáp án đúng là B vì “as scholars have long noted” là cầu trúc tự nhiên đề chỉ một nhận định mà giới học giả từ lâu đã ghi nhận. Toàn bộ câu có nghĩa: “Các thành viên câu lạc bộ vừa phải dựa vào bảo trợ vừa chịu áp lực — những sắp đặt trong đó tuyên bồ về tinh xác thực cùng tồn tại với sự phụ thuộc, như các học giả từ lâu đã ghi nhận.” A sai vi “that scholars long had noted” dùng thì quá khứ hoàn thành không hợp lý (ở đây không can nhấn mạnh sự trước-sau). C sai vì “have been noting” dùng thì tiếp diễn hiện tại hoàn thành không phù hợp với nghĩa thông thường (“đã từ lâu ghi nhận”). D sai vì “as scholars long note” dùng thì hiện tại đơn, không tự nhiên trong văn cảnh học thuật tổng kết.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "A (arrangements in which claims to authenticity coexisted with dependency, that scholars long had noted) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "C (arrangements in which claims to authenticity coexisted with dependency, which scholars long have been noting) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "D (arrangements in which claims to authenticity coexisted with dependency, as scholars long note) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sectionId": "s5-reading_8",
+      "questionType": "reading_8",
+      "questionRange": [
+        23,
+        30
+      ],
+      "instruction": "Read the following passage and mark the letter A, B, C or D, or D to indicate the correct answer to each of the questions from 23 to 30.",
+      "passageText": "Nowadays strategy discourse increasingly scrutinizes how corporations instrumentalize\nmoral vocabularies — DEI, sustainability, anti-discrimination — not only to mitigate risk but to\nmanufacture legitimacy. Investor calls, hiring pipelines, and advertising briefs now traffic in ethical\nsignals as routinely as in EBITDA. The wager is double: values talk can recruit scarce talent and\ninoculate brands against activism, yet it also invites audit by stakeholders able to compare\nrhetoric to payrolls, supply chains, and board minutes.\n\nCritics argue that the boundary between conviction and opportunism is precarious.\n“Purpose” copy can launder routine commerce as historical redress, while genuine commitments\n— paid apprenticeships, transparent pay bands, equity in vendor selection — are costly and slow.\nShareholder primacy competes with stakeholder claims, and both camps cite legitimacy: one in\nprofit discipline, the other in social license. The upshot is an arms race of symbolism in which\nmimicry spreads faster than reform.\n\nCampaigns that cue solidarity can boomerang when audiences detect performance\nwithout substance. While many campaigns adopt the iconography of justice. only those that\nembed redistributive commitments in operations avoid the charge of performativity.\nBacklashes have punished firms whose seasonal logos outpaced their factory audits; conversely,\ncompanies that paired messaging with measurable reforms — supplier diversification, grievance\nmechanisms, third-party verification — saw reputational dividends.\n\nDigital traceability has collapsed corporate opacity: leaked decks, NGO scorecards, and\nforensic journalism make promises instantly comparable to outcomes. This compresses the time\nin which firms can reconcile talk and practice, forcing strategy to integrate compliance, HR,\nmarketing, and procurement. Consistency is no longer a moral flourish; it is a condition of risk\nmanagement in markets where political identities shape demand.\n\n(Adapted from SSRN, “Strategy Under Woke Capitalism”)",
+      "passageVi": "Ngày nay, các diễn ngôn chiến lược ngày càng xem xét kỹ lưỡng cách các tập đoàn khai thác các từ vựng đạo đức — như đa dạng, công bằng & hòa nhập (DEI), phát triển bền vững, chống phân biệt đối xử — không chỉ để giảm thiểu rủi ro mà còn để tạo ra tính chính danh. Các cuộc gọi với nhà đầu tư, quy trình tuyển dụng và các bản tóm tắt quảng cáo hiện tràn ngập các tín hiệu đạo đức thường xuyên như chỉ số EBITDA. Canh bạc này có hai mặt: việc nói về giá trị có thể thu hút nhân tài khan hiếm và bảo vệ thương hiệu trước các phong trào hoạt động xã hội, nhưng đồng thời cũng mời gọi sự kiểm tra từ các bên liên quan, những người có thể so sánh lời nói với Các nhà phê bình cho rằng ranh giới giữa niềm tin thực sự và chủ nghĩa cơ hội là mong manh. Những khẩu hiệu về “mục đích” có thể biến việc kinh doanh thông thường thành sự bù đắp lịch sử, trong khi những cam kết thực chất — như chương trình thực tập được trả lương, thang lương minh bạch, công bằng trong lựa chọn nhà cung cấp - lại tốn kém và chậm chap. Nguyên tắc tối thượng của cổ đông cạnh tranh với các yêu cầu từ các bên liên quan, và cả hai đều viện dẫn tính chính danh: một bên dựa vào kỷ luật lợi nhuận, bên kia dựa vào giấy phép xã hội. Kết quả là một cuộc chạy đua biểu tượng, trong đó sự Những chiến dịch gợi ý sự đoàn kết có thể phan tác dụng khi khán giả nhận ra đó chỉ là trình diễn không có thực chất. Trong khi nhiều chiến dịch sử dụng biểu tượng công lý, chỉ những chiến dịch nào lồng ghép cam kết phân phối lại nguồn lực trong hoạt động mới tránh được cáo buộc “diễn xuất”. Các phản ứng dữ dội đã trừng phạt những công ty có logo theo mùa vượt xa việc kiểm toán nhà máy của họ; ngược lại, những công ty kết hợp thông điệp với cải cách đo lường được - đa dạng hóa nhà cung cấp, cơ chế khiếu nại, xác minh bởi bên thứ ba - lại gặt hái được lợi ích về danh tiếng. Khả nang truy xuất kỹ thuật số đã làm sụp đổ sự mờ ám của doanh nghiệp: các tài liệu bị rò rỉ, bảng điểm của NGO và báo chí điều tra khiến lời hứa có thể so sánh ngay lập tức với kết quả. Điều này rút ngắn thời gian để các công ty dung hòa giữa lời nói và hành động, buộc chiến lược phải tích hợp tuân thủ, nhân sự, tiếp thị và mua sắm. Sự nhất quán không còn là một nét tô điểm đạo đức; nó trở thành điều kiện quản trị rủi ro trong các thị trường nơi bản sắc chính trị định hình nhu cầu.",
+      "questions": [
+        {
+          "num": 23,
+          "stem": "The word instrumentalize in paragraph 1 is closest in meaning to .",
+          "options": [
+            "recount as a historical anecdote",
+            "romanticize for aesthetic appeal",
+            "leverage for strategic ends",
+            "enshrine as a moral absolute"
+          ],
+          "answerIndex": 2,
+          "subSkill": "closest_meaning",
+          "evidenceQuote": "Nowadays strategy discourse increasingly scrutinizes how corporations instrumentalize moral vocabularies — DEI, sustainability, anti-discrimination — not only to mitigate risk but to manufacture legitimacy.",
+          "explanationVi": "Từ \"instrumentalize\" trong đoạn 1 có nghĩa là tận dụng hoặc khai thác một điều gi đó cho mục đích chiến lược. Trong ngữ cảnh, các công ty “instrumentalize moral vocabularies” tức là họ tận dung ngôn ngữ đạo đức (như DEI, sustainability) đề phục vụ chiến lược kinh doanh, không đơn thuân là vi lý tưởng. Do đó, đáp án C “leverage for strategic ends” là phù hợp nhất. Đáp án A “recount as a historical anecdote” (kê lại như một giai thoại lịch sử) không liên quan đến ngữ cảnh này. Đáp án B “romanticize for aesthetic appeal” (lý tưởng hóa đề thu hút thâm mỹ) sai vì không liên quan đến chiến lược. Đáp án D “enshrine as a moral absolute” (tôn thờ như một chân lý đạo đức) không phù hợp, vì ý của đoạn không phải là tôn vinh mà là khai thác.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Trái nghĩa / Lệch sắc thái",
+              "noteVi": "A (recount as a historical anecdote) không đồng nghĩa với \"instrumentalize\" trong ngữ cảnh."
+            },
+            {
+              "idx": 1,
+              "tag": "Trái nghĩa / Lệch sắc thái",
+              "noteVi": "B (romanticize for aesthetic appeal) không đồng nghĩa với \"instrumentalize\" trong ngữ cảnh."
+            },
+            {
+              "idx": 3,
+              "tag": "Trái nghĩa / Lệch sắc thái",
+              "noteVi": "D (enshrine as a moral absolute) không đồng nghĩa với \"instrumentalize\" trong ngữ cảnh."
+            }
+          ]
+        },
+        {
+          "num": 24,
+          "stem": "Which of the following is NOT mentioned as a consideration in paragraph 1?",
+          "options": [
+            "recruiting talent",
+            "quarterly profitability metrics",
+            "insulating brands from activism",
+            "stakeholder audits of practices"
+          ],
+          "answerIndex": 1,
+          "subSkill": "negative_fact",
+          "evidenceQuote": "Nowadays strategy discourse increasingly scrutinizes how corporations instrumentalize moral vocabularies — DEI, sustainability, anti-discrimination — not only to mitigate risk but to manufacture legitimacy.",
+          "explanationVi": "Đoạn 1 đề cập đến việc chiến lược bao gồm ba yếu tô: thu hút nhân tài (recruiting talent), bảo vệ thương hiệu khỏi chủ nghĩa hoạt động (inoculate brands against activism), và việc bị kiểm tra bởi các bên liên quan (stakeholder audits). Nhung “quarterly profitability metrics” (chỉ số lợi nhuận hàng quý) không được dé cập. Vì vay đáp án đúng là B. Đáp án A,C,D đều có trong đoạn: A (recruit scarce talent), C (inoculate brands against activism), D (audit by stakeholders).",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Thông tin xuất hiện trong đoạn văn",
+              "noteVi": "A thuộc nhóm chi tiết có căn cứ trong bài đọc."
+            },
+            {
+              "idx": 2,
+              "tag": "Có nhắc trong bài (bị loại vì đề hỏi NOT/EXCEPT)",
+              "noteVi": "C chứa thông tin đã đề cập (brands, activism) nên loại."
+            },
+            {
+              "idx": 3,
+              "tag": "Có nhắc trong bài (bị loại vì đề hỏi NOT/EXCEPT)",
+              "noteVi": "D chứa thông tin đã đề cập (stakeholder, audits) nên loại."
+            }
+          ]
+        },
+        {
+          "num": 25,
+          "stem": "Which of the following best paraphrases the underlined sentence in paragraph 3?",
+          "options": [
+            "Audiences will inevitably brand justice-inflected campaigns as performative, even if the company restructures pay, sourcing, and governance to redistribute benefits.",
+            "The safest route to avoid accusations of performativity is to abandon justice symbolism altogether and focus solely on operational efficiency, not redistribution.",
+            "As long as a campaign consistently uses justice imagery across channels, audiences will regard it as authentic even without internal changes.",
+            "Only when justice-themed messaging is coupled with codified, resource-backed redistribution inside the firm's processes do campaigns escape the label of mere performance."
+          ],
+          "answerIndex": 3,
+          "subSkill": "paraphrase_sentence",
+          "evidenceQuote": "Shareholder primacy competes with stakeholder claims, and both camps cite legitimacy: one in profit discipline, the other in social license.",
+          "explanationVi": "Câu gạch chân trong đoạn 3 nói rằng: chỉ những chiến dịch đánh hình ảnh công bằng nhưng đồng thời lồng ghép cam kết phân bổ lại nguồn lực thực sự trong hoạt động (redistributive commitments in operations) mới tránh bị coi là “diễn”. Điều này khớp với đáp án D: “Only when justice-themed messaging is coupled with codified, resource-backed redistribution inside the firm’s processes do campaigns escape the label of mere performance.” Đáp án A sai vì khẳng định khán giả sẽ luôn coi đó là biêu diễn ngay cả khi có thay đổi thực chất. Đáp án B sai vì gợi ý nên bỏ qua chế độ công bằng, điều này không được nhắc đến. Đáp án C sai vì cho rằng chỉ cần dùng hình ảnh công bằng thì sẽ đủ để được coi là chân thực, trái với ý chính.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "A lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy tuyệt đối hóa (Extreme)",
+              "noteVi": "B dùng từ khẳng định tuyệt đối (only/always/never/all...) vượt mức đoạn văn."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "C lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 26,
+          "stem": "The word boundary in paragraph 2 is OPPOSITE in meaning to .",
+          "options": [
+            "seamless continuum",
+            "demarcating perimeter",
+            "confining cordon",
+            "delimiting frontier"
+          ],
+          "answerIndex": 0,
+          "subSkill": "opposite_meaning",
+          "evidenceQuote": "Critics argue that the boundary between conviction and opportunism is precarious.",
+          "explanationVi": "Trong đoạn 2, “the boundary between conviction and opportunism is precarious” nghĩa là ranh giới giữa niềm tin thật sự và sự cơ hội thi mong manh. Do đó, từ trái nghĩa với “boundary” (ranh giới, giới hạn phân định) sẽ là “seamless continuum” (một sự tiếp nối liên mạch, không có ranh giới). Vì vậy, đáp án đúng là A. Đáp án B, C, D đều đồng nghĩa hoặc gần nghĩa với “boundary” (perimeter, cordon, frontier), không phải trái nghĩa.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Đồng nghĩa / Lệch nghĩa (bẫy ngược đề)",
+              "noteVi": "B (demarcating perimeter) không trái nghĩa với \"boundary\" trong ngữ cảnh."
+            },
+            {
+              "idx": 2,
+              "tag": "Đồng nghĩa / Lệch nghĩa (bẫy ngược đề)",
+              "noteVi": "C (confining cordon) không trái nghĩa với \"boundary\" trong ngữ cảnh."
+            },
+            {
+              "idx": 3,
+              "tag": "Đồng nghĩa / Lệch nghĩa (bẫy ngược đề)",
+              "noteVi": "D (delimiting frontier) không trái nghĩa với \"boundary\" trong ngữ cảnh."
+            }
+          ]
+        },
+        {
+          "num": 27,
+          "stem": "The word This in paragraph 4 refers to .",
+          "options": [
+            "the collapse of corporate opacity via digital traceability",
+            "the rise of third-party verification firms",
+            "the spread of seasonal logo changes",
+            "investor preference for EBITDA over values talk"
+          ],
+          "answerIndex": 0,
+          "subSkill": "reference",
+          "evidenceQuote": "This compresses the time in which firms can reconcile talk and practice, forcing strategy to integrate compliance, HR, marketing, and procurement.",
+          "explanationVi": "Trong đoạn 4, “This compresses the time in which firms can reconcile talk and practice” — “This” ở day chi “Digital traceability has collapsed corporate opacity: leaked decks, NGO scorecards, and forensic journalism make promises instantly comparable to outcomes.” Tức là sự sụp đồ của tinh mờ ám doanh nghiệp do truy xuất số. Do đó đáp án A đúng. Đáp án B (sự trỗi dậy của công ty kiểm định bên thứ ba) chỉ là một phân nhỏ, không phải ý chính. Đáp án C (seasonal logo changes) không liên quan. Đáp án D (EBITDA over values talk) không năm trong đoạn này.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "B lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "C lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 28,
+          "stem": "Which of the following is TRUE according to paragraph 4?",
+          "options": [
+            "Proliferating information flows render NGO scorecards and forensic journalism redundant, allowing firms to manage exposure through siloed compliance units without reconfiguring strategy.",
+            "Politicized demand attenuates reputational risk from inconsistencies because segmented audiences ensure sympathetic reception somewhere, making operational-messaging consistency a secondary concern.",
+            "Because leaks, scorecards, and investigative reporting make claims instantly auditable, the grace window for reconciling rhetoric with operations contracts, obliging cross-functional integration; under such conditions, consistency operates as a core risk-control requirement rather than a discretionary moral flourish.",
+            "The rise of digital traceability empowers marketing to sustain narrative leadership even when operations lag, since stakeholders chiefly reward aspirational intent, thereby reducing the need for costly enterprise-wide alignment."
+          ],
+          "answerIndex": 2,
+          "subSkill": "detail_comprehension",
+          "evidenceQuote": "only those that embed redistributive commitments in operations avoid the charge of performativity.",
+          "explanationVi": "Đoạn 4 khẳng định rằng vì thông tin bị công khai nhanh chóng qua rò rỉ, báo cáo NGO và điều tra, thời gian để doanh nghiệp điều chỉnh lời nói và thực tiễn bị rút ngắn, buộc họ phải tích hợp chiến lược liên phòng ban. Sự nhất quán trở thành một điều kiện quản trị rủi ro chứ không chỉ là “flourish” đạo đức. Đây chính xác là đáp án C. Đáp án A sai vì nói NGO scorecards, báo chí không còn cần thiết, trong khi đoạn văn nhấn mạnh chúng có tác dụng mạnh. Đáp án B sai vì nói nhu cầu chính trị làm giảm rủi ro danh tiếng, trái ngược với đoạn. Đáp án D sai vì cho rang marketing vận hành được ngay cả khi vận hành chậm trễ, nhưng đoạn văn nói ngược lại: cân sự nhất quán toàn diện.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "A lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 1,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "B lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 29,
+          "stem": "Which paragraph mentions audience reactions to corporate campaigns?",
+          "options": [
+            "Paragraph 1",
+            "Paragraph 2",
+            "Paragraph 3",
+            "Paragraph 4"
+          ],
+          "answerIndex": 2,
+          "subSkill": "detail_comprehension",
+          "evidenceQuote": "Campaigns that cue solidarity can boomerang when audiences detect performance without substance.",
+          "explanationVi": "Đoạn 3 đề cập đến “Campaigns that cue solidarity can boomerang when audiences detect performance without substance” và “Backlashes have punished firms...” Đây rõ rang là phản ứng của khán giả đối với các chiến dịch. Vi vậy, đáp án đúng là C (Paragraph 3). Đoạn 1 và 2 nói về chiến lược và ranh giới cơ hội, đoạn 4 về tính minh bạch, không phải phản ứng trực tiếp.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "A đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 1,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "B đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 3,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "D đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            }
+          ]
+        },
+        {
+          "num": 30,
+          "stem": "Which paragraph emphasizes the necessity of cross-functional consistency inside\nthe firm?",
+          "options": [
+            "Paragraph 1",
+            "Paragraph 2",
+            "Paragraph 3",
+            "Paragraph 4"
+          ],
+          "answerIndex": 3,
+          "subSkill": "detail_comprehension",
+          "evidenceQuote": "Consistency is no longer a moral flourish; it is a condition of risk management in markets where political identities shape demand.",
+          "explanationVi": "Đoạn 4 nhén mạnh rang do truy xuất số làm minh bạch hóa moi thứ, các công ty buộc phải tích hợp chiên lược toàn điện (integrate compliance, HR, marketing, procurement). Điều này nhấn mạnh sự cần thiết của sự nhất quán xuyên suốt trong công ty. Do đó, đáp án đúng là D (Paragraph 4). Các đoạn khác không tập trung vào “cross functional consistency” mà nói về mục đích, cơ hội, hay phản ứng.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "A đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 1,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "B đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 2,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "C đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sectionId": "s6-reading_10",
+      "questionType": "reading_10",
+      "questionRange": [
+        31,
+        40
+      ],
+      "instruction": "Read the following passage and mark the letter A, B, C or D, or D to indicate the correct answer to each of the questions from 31 to 40.",
+      "passageText": "In 2019, a Vancouver grocer trialed an unconventional nudge: customers who forgot\nreusable totes were handed single-use plastic bags emblazoned with mortifying store names —\n“Wart Ointment Wholesale,” “Into the Weird Adult Video Emporium.” Fees had plateaued as a\ndeterrent; the new tactic sought to reroute habit by mobilizing stigma in a highly visible, everyday\nritual. [I] The wager was explicitly sociological: if climate peril and marine microplastics feel\nabstract, embarrassment — what Erving Goffman called a threat to one’s “face” — might make\nexternalities suddenly proximate at the checkout line, converting diffuse guilt into an immediate\nreputational cost.\n\nThe experiment unfolded against a broader deluge of plastic waste that municipalities\nstruggle to process; much of the stream is technically recyclable only in brochures. Canada soon\nannounced plans to restrict single-use plastics, aligning federal policy with municipal trials and\nactivist campaigns. But where carbon policy often suffers “tunnel vision” that isolates emissions\nfrom culture, plastic shaming foregrounded ritual: the choreography of queues, packaging\nchoices, and the homeward walk with a conspicuous logo. It made the semiotics of shopping —\nhow hands hold, eyes glance, and bodies move — available for governance. [II] In short, what\npeople carry became a signal dense enough to encode norms, rendering private convenience\nlegible to strangers and therefore sanctionable.\n\nShame, however, is volatile and path-dependent. Some shoppers treated the bags as\nironic collectibles, posting selfies that gamified the stigma; others resented being conscripted into\na morality play and exhibited psychological reactance. Platforms amplified both camps, turning\naisles into micro-theaters of virtue and defiance. Bold logos can make private consumption\nreputationally legible: yet legibility can curdle into spectacle. and spectacle into backlash.\nRetailers thus faced a double bind: escalate the cue and harden resentment, or soften the cue\nand lose salience. [III] Worse, moral licensing lurked: a customer who “bravely” endures the\nembarrassing bag might feel absolved enough to keep requesting plastic next time.\n\nThe more durable pathway braided symbolism with infrastructure: canvas versions of the\ncheeky designs; deposit-and-return points; default bag-off settings at checkout; loyalty points for\nreusables; clearer bin standards; and upstream procurement that actually throttled plastic inflow.\nRetailers paired these with life-cycle disclosures that recalibrated attention from performative\nmoments to material flows. [IV] In this model, ritual and rule converge — habits are scaffolded by\nsystems, so that the nudge’s semiotics is backed by logistics and cost structure. Yet sociologists\nwarn that moral suasion must not eclipse equity: “sin taxes” and penalties bite hardest when\nalternatives are priced out or logistically scarce, and stigma can map onto classed or racialized\njudgments. Designing effective plastic policy, then, is less about perfect slogans than about\naligning reputational incentives with feasible, low-friction alternatives.\n\n(Adapted from The Guardian, “Grocery store urges customers to rethink plastic with\nembarrassing bags”)",
+      "passageVi": "Năm 2019, một cửa hàng tạp hóa ở Vancouver thử nghiệm một “cú hích” (nudge) phi truyền thống: những khách quên mang túi tái sử dụng sẽ được phát túi nhựa dùng một lần in đậm các tên cửa hàng gây xấu hổ — “Wart Ointment Wholesale,” “Into the Weird Adult Video Emporium.” Các khoản phi đã chững lại như một biện pháp răn đe; chiến thuật mới nhằm tái định hướng thói quen bằng cách huy động cảm thức xấu hổ trong một nghi thức thường nhật, dễ thấy. Canh bac này mang tinh xã hội học một cách rõ rệt: nếu hiểm họa khí hậu và vi nhựa đại dương còn trừu tượng, thi sự bể mặt — điều mà Erving Goffman gọi là mối đe dọa đối với “thể diện” — có thể khiến những ngoại tác tre nên gần kề ngay tại quay thanh toán, Thí nghiệm ấy diễn ra trên nền một làn sóng rác thải nhựa khổng lồ mà chính quyền đô thị chật vật xử lý; phần lớn dòng rác này “về mặt kỹ thuật” chỉ tái chế được trên tờ rơi quảng bá. Không lâu sau, Canada công bố kế hoạch hạn chế nhựa dùng một lần, làm cho chính sách liên bang hòa nhịp với các thử nghiệm cấp đô thị và các chiến dịch của nhà hoạt động. Tuy nhiên, nếu chính sách carbon thường mắc “tầm nhìn đường hầm” - tách phát thải ra khỏi van hóa — thì chiến lược gan xấu hổ với nhựa lại đặt nghỉ thức lên tuyến đầu: vũ điệu xếp hàng, lựa chon bao gói, và bước chân trở về nhà với một logo lộ liễu. Nó khiến ký hiệu học của việc mua sắm — tay cầm thé nào, mắt liếc ra sao, cơ thể di chuyển thế nào — trở nên có thể đem ra quản trị. Tóm lại, thứ người ta mang theo đã trở thành một tín hiệu đủ dày để mã hóa chuẩn mực, khiến sự tiện lợi riêng tư trở nên “đọc được” đối với người lạ và vì vậy có thể bị chế Tuy vậy, cảm thức xấu hổ vốn dễ biến động và phụ thuộc vào quỹ đạo tương tác. Một số khách coi những chiếc túi là đồ sưu tầm mang tính mỉa mai, đăng ảnh selfie và biến sự kỳ thị thành trò chơi; số khác bực bội vì bị “trưng dụng” vào một vở kịch đạo đức và thể hiện phản kháng tâm lý. Các nền tang mạng xã hội khuếch đại cả hai phe, biến lối đi siêu thị thành những “tiểu sân khấu” của đức hạnh và phan kháng. Logo đậm có thể khiến tiêu dùng riêng tư trở nên “đọc được” về mặt danh tiếng; nhưng tính đọc được đó có thể đặc quánh thành phô trương, và phô trương lại dễ hóa phản ứng ngược. Vì thế, nhà bán lẻ rơi vào thế tiến thoái lưỡng nan: tăng cường tín hiệu thì làm oán giận thêm cứng rắn, còn làm dịu tín hiệu thì mất độ nổi bật. Cũng chính độ hiển thị ấy, trong khi rắn đe được một số người mua, lại có thể cám dỗ số khác xem những chiếc túi như món sưu tầm di dỏm. Tệ hơn, hiệu ứng “cấp Con đường bền vững hơn là bện chặt tính biểu tượng với hạ tầng: phiên bản bằng vải của các thiết kế tinh quái; điểm ký gửi và hoàn trả; cài đặt mặc định “tắt túi” tại quầy tính tiền; điểm thưởng khách hàng thân thiết cho việc dùng đồ tái sử dụng; tiêu chuẩn thùng rác rõ ràng hon; và khâu mua sắm thượng nguồn thực sự siết chặt dòng chảy nhựa đầu vào. Nhà bán lẻ ghép những biện pháp ấy với các công bố vòng đời sản phẩm nhằm tái hiệu chỉnh sự chú ý từ các khoảnh khắc mang tính trình diễn sang các dòng vật chất thực. Trong mô hình này, nghỉ thức và quy tắc hội tụ - thói quen được hệ thống nâng đỡ, để ký hiệu học của cú hích được hậu thuẫn bởi logistics và cấu trúc chỉ phí. Tuy nhiên, các nhà xã hội học cảnh báo rằng sức thuyết phục đạo đức không được che mờ yếu tố công bằng: “thuế tội lỗi” (thuế đánh vào hành vi có hại) và các chế tài cắn mạnh nhất khi lựa chọn thay thế bị đẩy giá lên hoặc khan hiếm về mặt hậu cần, và sự kỳ thị có thể bám dính vào những phán xét mang tính giai tầng hoặc chủng tộc hóa. Vậy nên, thiết kế chính",
+      "questions": [
+        {
+          "num": 31,
+          "stem": "According to paragraph 1, the Vancouver store’s strategy primarily sought to",
+          "options": [
+            "replace municipal recycling programs with retailer-run schemes",
+            "use social embarrassment to deter reliance on single-use bags",
+            "eliminate plastic by imposing a prohibitive surcharge",
+            "lobby national lawmakers to pass a federal ban"
+          ],
+          "answerIndex": 1,
+          "subSkill": "detail_comprehension",
+          "evidenceQuote": "In 2019, a Vancouver grocer trialed an unconventional nudge: customers who forgot reusable totes were handed single-use plastic bags emblazoned with mortifying store names — “Wart Ointment Wholesale,” “Into the Weird Adult Video Emporium.” ",
+          "explanationVi": "Chiến lược của cửa hàng ở Vancouver nhầm mục đích dùng xúi hô xã hội để ngăn chặn việc dùng túi nhựa một lan. Đoạn 1 mô tả rằng họ In những tên cửa hàng “mortifying” (đáng xấu hổ) trên túi, từ đó tạo cảm giác ngượng ngùng thay vì chỉ dựa vào phí. Đây chính là cách biến sự xấu hỗ thành một công cụ thay đổi hành vi. Phương án A sai vì cửa hàng không thay thế các chương trình tái chế của thành phố. Phương án C sai vì đoạn văn cho thay đã “plateaued” (không còn hiệu quả), nên chiến lược không phải là tăng phí. Phương án D sai vì cửa hàng không đi vận động quốc hội, mà chỉ thực hiện chiến dịch tại chỗ.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "A lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "C lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "D đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            }
+          ]
+        },
+        {
+          "num": 32,
+          "stem": "The word deluge in paragraph 2 mostly means .",
+          "options": [
+            "overwhelming torrent",
+            "incremental trickle",
+            "patchy dispersal",
+            "modest uptick"
+          ],
+          "answerIndex": 0,
+          "subSkill": "detail_comprehension",
+          "evidenceQuote": "The experiment unfolded against a broader deluge of plastic waste that municipalities struggle to process; much of the stream is technically recyclable only in brochures.",
+          "explanationVi": "“Deluge” trong ngữ cảnh “a broader deluge of plastic waste” nghĩa là một dong thác/ lượng không 16, ám chi khối lượng rác thai nhựa không lô. Phương án B “incremental trickle” (nhỏ giọt) trái nghĩa với ý chính. Phương án C “patchy dispersal” (phân tán lẻ té) không hợp lý vi văn bản nhắn mạnh số lượng lớn. Phương án D “modest uptick” (tang nhẹ) cũng không phù hợp vì mức độ không hè nhỏ.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "B đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 2,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "C đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 3,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "D đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            }
+          ]
+        },
+        {
+          "num": 33,
+          "stem": "Which of the following best summarises paragraph 2?",
+          "options": [
+            "Municipal experiments were ineffective until national bans took effect.",
+            "Plastic shaming situates policy within everyday rituals amid mounting waste and emerging regulations.",
+            "Carbon policy and plastic policy are identical in aims and methods.",
+            "Activist campaigns focus on emissions while ignoring culture and behavior."
+          ],
+          "answerIndex": 1,
+          "subSkill": "main_idea_summary",
+          "evidenceQuote": "But where carbon policy often suffers “tunnel vision” that isolates emissions from culture, plastic shaming foregrounded ritual: the choreography of queues, packaging choices, and the homeward walk with a conspicuous logo.",
+          "explanationVi": "Đoạn 2 nói về bối cảnh rác nhựa không lô, chính phủ Canada công bồ kế hoạch hạn chế, và sự khác biệt với chính sách carbon: plastic shaming tập trung vào “ritual” và hành vi thường ngày. Như vay, đoạn này tóm lại là: plastic shaming đặt chính sách vào trong nghi thức hàng ngày, giữa bối cảnh rác thải gia tăng và quy định mới. Phương án A sai vì không nói rang các thử nghiệm thành phố vô hiệu cho tới khi có lệnh cam quốc gia. Phương án C sai vì nhấn mạnh sự khác biệt, không phải giéng nhau. Phương án D sai vì không hé nói chiến dịch chỉ chú trọng khí thai mà bỏ qua hành vi.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "A lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "C lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 34,
+          "stem": "According to paragraph 3, why might the stigma tactic produce unintended\noutcomes?",
+          "options": [
+            "Because shoppers cannot read the logos clearly.",
+            "Because reputational visibility can morph into spectacle that some celebrate rather than avoid.",
+            "Because plastic bags are cheaper to produce than canvas bags.",
+            "Because loyalty programs undermine moral messaging."
+          ],
+          "answerIndex": 1,
+          "subSkill": "detail_comprehension",
+          "evidenceQuote": "Bold logos can make private consumption reputationally legible: yet legibility can curdle into spectacle.",
+          "explanationVi": "Đoạn 3 nói rằng một số người coi túi như món sưu tập hài hước, đăng ảnh selfie: số khác phan kháng vì cảm thay bị ép vào một “morality play”. Điều này cho thay sự hiển thị (logos) có thê biến thành “spectacle” và gây phan ứng ngược. Phương án A sai vì không phải do không đọc được logo. Phương án C sai vi van đê không liên quan chi phí sản xuất. Phương án D sai vì không có thông tin chương trình tích điểm làm suy yếu thông điệp đạo đức.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "A lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "C lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 35,
+          "stem": "Which of the following is suggested in paragraph 4 as a complement to symbolic\nnudges?",
+          "options": [
+            "National advertising campaigns mocking plastic users",
+            "Looser standards for recycling bins to increase participation",
+            "Infrastructure and incentives that reduce plastic at the source while rewarding reuse",
+            "Steeper fines without changes to procurement"
+          ],
+          "answerIndex": 2,
+          "subSkill": "detail_comprehension",
+          "evidenceQuote": "[III] Worse, moral licensing lurked: a customer who “bravely” endures the embarrassing bag might feel absolved enough to keep requesting plastic next time.",
+          "explanationVi": "Đoạn 4 gợi ý “the more durable pathway” kết hop biéu tượng với ha tang: túi vai, điểm hoàn trả, mặc định bỏ túi, tích điểm, tiêu chuẩn thùng rác rõ rang, mua sim ngược dong. Đây chính là hạ tang và khuyến khích đề giảm nhựa tại nguồn và khuyến khích tái sử dụng. Phương án A sai vì không nhắc đến chiến dich quảng cáo chế giéu. Phương án B sai vi can tiêu chuẩn rõ ràng chứ không lỏng lẻo. Phương án D sai vì chỉ tăng phạt mà không thay đôi hệ thông.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "A lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 1,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "B đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 3,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "D đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            }
+          ]
+        },
+        {
+          "num": 36,
+          "stem": "The word this in paragraph 4 refers to .",
+          "options": [
+            "the backlash from customers who collected the bags",
+            "the approach that couples cheeky symbolism with structural supports",
+            "the national plan to restrict single-use plastics",
+            "the practice of printing ironic store names on plastic bags"
+          ],
+          "answerIndex": 1,
+          "subSkill": "reference",
+          "evidenceQuote": "[IV] In this model, ritual and rule converge — habits are scaffolded by systems, so that the nudge’s semiotics is backed by logistics and cost structure.",
+          "explanationVi": "Từ “this” trong câu “In this model, ritual and rule converge” ám chi “the approach that couples cheeky symbolism with structural supports” — tức cách kết hợp giữa biéu tượng và cơ chế hạ tâng. Phương án A sai vì không nói đến phản ứng khách hàng. Phương án C sai vì không nói đến kế hoạch quốc gia. Phương án D sai vì chi in tên cửa hàng trên túi chứ không phải toàn bộ mô hình.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "A lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "C lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 37,
+          "stem": "Which of the following best paraphrases the underlined sentence in paragraph 3?",
+          "options": [
+            "Because heightened transparency reduces informational asymmetries, prominent logos typically defuse conflict by aligning expectations, so spectacle is averted rather than triggered.",
+            "By turning otherwise private purchase choices into publicly interpretable virtue-or-vice signals, conspicuous branding can convert shopping into staged performance — performance that, when it overshadows substance, invites counter-reaction.",
+            "Audience pushback stems chiefly from price adjustments, not from visibility; branding exerts little influence on reputational dynamics in retail settings.",
+            "Rendering consumption legible reliably entrenches norm compliance, since performative elements bolster adherence instead of provoking resistance."
+          ],
+          "answerIndex": 1,
+          "subSkill": "paraphrase_sentence",
+          "evidenceQuote": "Platforms amplified both camps, turning aisles into micro-theaters of virtue and defiance.",
+          "explanationVi": "Câu được gạch chân nói rằng: chi những chiến dịch đánh hình ảnh thương hiệu nhưng sự hiến thị này có thể trở thành “spectacle” và gây phản ứng ngược. Phương án B điển giải rất sát: thương hiệu có thể nhận biết biến việc mua sắm thành biểu diễn, nhưng khi sự biêu diễn lần thực tế, sẽ gây phản ứng ngược. Phương án A sai vì nói logo ngăn mâu thuẫn, ngược nghĩa. Phương án C sai vì cho rằng nguyên nhân phản kháng là do giá cả, không liên quan. Phương án D sai vì cho rằng sự hiến thị luôn củng cố tuân thủ, trái với văn bản.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "A lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "C lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 38,
+          "stem": "Which of the following can be inferred from the passage?",
+          "options": [
+            "Public legibility of consumption reliably strengthens environmental norms; the more conspicuous the branding, the lower the probability of resistance, since audiences reward theatrical displays irrespective of underlying life-cycle or supply-chain adjustments.",
+            "Once federal restrictions align with municipal experiments, shame-based retail tactics become redundant; after national policy arrives, visibility effects no longer matter and consumer compliance stabilizes without additional infrastructure or incentive design.",
+            "Sustainable change is likelier when symbolic cues are embedded within structural supports — procurement shifts, defaults, and incentives — because reputational pressure without feasible alternatives tends to provoke reactance, spectacle, and eventual backlash.",
+            "Equity concerns are secondary to efficacy; even when alternatives are scarce or costly, penalties and stigma remain the most efficient levers, as price signals dominate over habit, ritual, and the logistics of everyday shopping practices."
+          ],
+          "answerIndex": 2,
+          "subSkill": "inference",
+          "evidenceQuote": "Designing effective plastic policy, then, is less about perfect slogans than about aligning reputational incentives with feasible, low-friction alternatives.",
+          "explanationVi": "Có thể suy ra từ toàn bài: thay đổi bền vững hơn khi tin hiệu tượng trưng được kết hợp với hạ tang và khuyến khích cụ thể, còn chỉ dựa vào áp lực danh tiếng để đề phán kháng và phản tác dụng. Phương án A sai vì giả định rằng càng hiển thị thì càng ít phản kháng, nhưng thực tế là có thể gây phản ứng ngược. Phương án B sai vì không nói về chính sách quốc gia làm cho các biện pháp xấu hỗ trở nên thừa. Phương án D sai vì văn bản nhấn mạnh công bằng (equity) chứ không coi nhẹ.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "A lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 1,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "B lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 39,
+          "stem": "Where in the passage would the following sentence best fit?\nYet the same visibility that deters some buyers can tempt others to treat the bags as witty\ncollectibles.",
+          "options": [
+            "[I]",
+            "[II]",
+            "[III]",
+            "[IV]"
+          ],
+          "answerIndex": 2,
+          "subSkill": "sentence_insertion",
+          "evidenceQuote": "[III] Worse, moral licensing lurked: a customer who “bravely” endures the embarrassing bag might feel absolved enough to keep requesting plastic next time.",
+          "explanationVi": "Câu “Yet the same visibility that deters some buyers can tempt others to treat the bags as witty collectibles” phù hợp nhất ở [III], ngay phần nói về một số khách hàng coi túi như vật sưu tập, đăng ảnh. Đây là chỗ làm rõ ý rằng tính hiến thị có thể vừa răn đe vừa hấp dẫn. Ở [1] còn nói về lý thuyết xã hội học, chưa liên quan. Ở [II] nói về tin hiệu xã hội từ việc mang túi. Ở [IV] bàn về mô hình vững chắc, không liên quan.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "A đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 1,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "B đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 3,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "D đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            }
+          ]
+        },
+        {
+          "num": 40,
+          "stem": "Which of the following best summarises the passage?",
+          "options": [
+            "Plastic shaming reconfigures everyday shopping rituals through moral signaling, but proves durable only when coupled with infrastructural scaffolding — reusables, procurement shifts, incentives — and calibrated to avoid spectacle-induced backlash and inequitable burdens that undermine legitimacy and long-term compliance.",
+            "Retail shaming, amplified by federal restrictions, eradicated single-use plastics by itself, conspicuous logos and modest fees provided a sufficient, linear solution, rendering infrastructural redesign, backlash management, and equity considerations largely superfluous to durable behavioral change.",
+            "Acceptance of public embarrassment hinges primarily on punitive price thresholds; once fees are steep enough, consumers internalize norms regardless of semiotic tactics, operational supports, or the risk that visibility morphs into performative spectacle and subsequent resistance.",
+            "Because price signals dominate, the semiotics of queues, logos, and embodied routines is policy-irrelevant; governance should ignore ritual, since market incentives alone determine outcomes and reputational visibility neither destabilizes compliance nor requires cross-functional, infrastructural remedies. a"
+          ],
+          "answerIndex": 0,
+          "subSkill": "main_idea_summary",
+          "evidenceQuote": "The more durable pathway braided symbolism with infrastructure: canvas versions of the cheeky designs; deposit-and-return points; default bag-off settings at checkout; loyalty points for reusables; clearer bin standards; and upstream procur",
+          "explanationVi": "Toàn bài nói rằng plastic shaming có thể thay đổi nghi thức mua sắm nhưng chỉ bên vững khi kết hợp với ha tang, khuyến khích và chú ý đến thương hiệu, tránh nguy cơ biến thành “spectacle” và gây phản ứng ngược. Đáp án A tóm lược đây đủ nhất. Phương án B sai vì cho rằng chỉ cần shaming và cam là đủ, trong khi văn bản nhấn mạnh tính phức tạp. Phương án C sai vì quá tập trung vào mức phí, không phù hợp. Phương án D sai vì loại bỏ yếu tố nghi thức và semiotics, trong khi văn bản nhấn mạnh chính điều đó.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "B lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "C lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

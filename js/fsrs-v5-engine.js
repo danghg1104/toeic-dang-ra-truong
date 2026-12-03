@@ -261,6 +261,69 @@
     }
 
     /**
+     * Resolve storage key scoped by learning track ('thpt' | 'cefr' | 'toeic')
+     * and active user via ScopedStorage when available.
+     */
+    getTrackStorageKey(track = 'toeic') {
+      const cleanTrack = String(track || 'toeic').trim().toLowerCase();
+      const baseKey = cleanTrack === 'thpt'
+        ? 'thpt_fsrs_deck'
+        : cleanTrack === 'cefr'
+          ? 'cefr_fsrs_deck'
+          : 'toeic_fsrs_deck';
+      if (typeof window !== 'undefined' && window.ScopedStorage && typeof window.ScopedStorage.getKey === 'function') {
+        try { return window.ScopedStorage.getKey(baseKey); } catch (e) {}
+      }
+      return baseKey;
+    }
+
+    /**
+     * Storage helper: Save card to track-isolated localStorage deck
+     */
+    saveTrackCard(card, track = 'toeic') {
+      return this.saveCardToStorage(card, this.getTrackStorageKey(track));
+    }
+
+    /**
+     * Storage helper: Get all cards from track-isolated localStorage deck
+     */
+    getTrackCards(track = 'toeic') {
+      return this.getCardsFromStorage(this.getTrackStorageKey(track));
+    }
+
+    /**
+     * Get due cards from a specific learning track without cross-track leakage
+     */
+    getTrackDueCards(track = 'toeic', maxCount = 20) {
+      return this.getDueCards(this.getTrackCards(track), maxCount);
+    }
+
+    /**
+     * Rate or initialize a card in a specific learning track and persist it
+     */
+    rateTrackCard(cardId, grade, track = 'toeic', meta = {}) {
+      const id = String(cardId || '').trim();
+      if (!id) return null;
+      const storageKey = this.getTrackStorageKey(track);
+      let existing = null;
+      try {
+        if (typeof localStorage !== 'undefined') {
+          const deck = JSON.parse(localStorage.getItem(storageKey) || '{}');
+          if (deck && deck[id]) existing = deck[id];
+        }
+      } catch (e) {}
+      const updated = this.rateCard(existing || this.initCard(id), grade);
+      const isLapse = Number(grade) === 1;
+      const enriched = Object.assign({}, existing || {}, updated, meta || {}, {
+        cardId: id,
+        track: String(track || 'toeic').trim().toLowerCase(),
+        ...(isLapse ? { intervalDays: 0, nextReview: Date.now() } : {})
+      });
+      this.saveCardToStorage(enriched, storageKey);
+      return enriched;
+    }
+
+    /**
      * Storage helper: Save card to localStorage deck
      */
     saveCardToStorage(card, storageKey = 'toeic_fsrs_deck') {
@@ -301,6 +364,11 @@
   FSRS5Engine.retrievability = (...args) => FSRS5Engine.defaultInstance.retrievability(...args);
   FSRS5Engine.getDueCards = (...args) => FSRS5Engine.defaultInstance.getDueCards(...args);
   FSRS5Engine.calcInterval = (s, r) => (r === 0 ? Infinity : FSRS5Engine.defaultInstance.calcInterval(s, r));
+  FSRS5Engine.getTrackStorageKey = (...args) => FSRS5Engine.defaultInstance.getTrackStorageKey(...args);
+  FSRS5Engine.saveTrackCard = (...args) => FSRS5Engine.defaultInstance.saveTrackCard(...args);
+  FSRS5Engine.getTrackCards = (...args) => FSRS5Engine.defaultInstance.getTrackCards(...args);
+  FSRS5Engine.getTrackDueCards = (...args) => FSRS5Engine.defaultInstance.getTrackDueCards(...args);
+  FSRS5Engine.rateTrackCard = (...args) => FSRS5Engine.defaultInstance.rateTrackCard(...args);
 
   return FSRS5Engine;
 }));

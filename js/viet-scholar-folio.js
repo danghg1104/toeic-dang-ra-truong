@@ -4,6 +4,12 @@
     const DAYS_KEY = 'vientu_study_days_v1';
     let notebookTab = 'vocab'; // 'vocab' | 'grammar' | 'idioms'
 
+    function getStudyDaysStorageKey() {
+        return (window.ScopedStorage && typeof window.ScopedStorage.getKey === 'function')
+            ? window.ScopedStorage.getKey(DAYS_KEY)
+            : DAYS_KEY;
+    }
+
     function esc(s) {
         return String(s || '')
             .replace(/&/g, '&amp;')
@@ -22,9 +28,10 @@
 
     function recordTodayStudy() {
         try {
-            const set = new Set(JSON.parse(localStorage.getItem(DAYS_KEY) || '[]') || []);
+            const sk = getStudyDaysStorageKey();
+            const set = new Set(JSON.parse(localStorage.getItem(sk) || '[]') || []);
             set.add(todayIso());
-            localStorage.setItem(DAYS_KEY, JSON.stringify(Array.from(set).slice(-90)));
+            localStorage.setItem(sk, JSON.stringify(Array.from(set).slice(-90)));
             return set;
         } catch (e) {
             return new Set([todayIso()]);
@@ -43,7 +50,12 @@
             const rm = window.PersonalizedRoadmapEngine;
             if (rm && typeof rm.getActiveTrack === 'function') {
                 const tr = rm.getActiveTrack();
-                if (tr === 'toeic') {
+                if (tr === 'thpt') {
+                    trackLabel = 'Tốt nghiệp THPT (0.0 → 10.0)';
+                    const total = (rm.thptStages || []).reduce((s, st) => s + (st.steps ? st.steps.length : 0), 0) || 1;
+                    const done = (rm.calculateThptUnlockState().doneSteps || []).length;
+                    pct = Math.round((done / total) * 100);
+                } else if (tr === 'toeic') {
                     trackLabel = 'TOEIC Thực chiến (0 → 990)';
                     const total = (rm.roadmapStages || []).reduce((s, st) => s + (st.nodes ? st.nodes.length : 0), 0) || 1;
                     const done = Object.values(rm.calculateNodeStates().nodeStates || {}).filter(x => x && (x.status === 'completed' || x.status === 'exempted')).length;
@@ -58,7 +70,10 @@
 
         let masteredWords = 0;
         try {
-            const list = JSON.parse(localStorage.getItem('vocab_mastered_words_v1') || '[]');
+            const vKey = (window.ScopedStorage && typeof window.ScopedStorage.getKey === 'function')
+                ? window.ScopedStorage.getKey('vocab_mastered_words_v1')
+                : 'vocab_mastered_words_v1';
+            const list = JSON.parse(localStorage.getItem(vKey) || '[]');
             if (Array.isArray(list)) masteredWords = list.length;
         } catch (e) {}
 
@@ -234,15 +249,22 @@
                 savedVocab = Object.keys(window.VocabularyEngine.bookmarkedWordsMap).filter(k => window.VocabularyEngine.bookmarkedWordsMap[k]);
             }
             if (!savedVocab.length) {
-                const mastered = JSON.parse(localStorage.getItem('vocab_mastered_words_v1') || '[]');
+                const vKey = (window.ScopedStorage && typeof window.ScopedStorage.getKey === 'function')
+                    ? window.ScopedStorage.getKey('vocab_mastered_words_v1')
+                    : 'vocab_mastered_words_v1';
+                const mastered = JSON.parse(localStorage.getItem(vKey) || '[]');
                 if (Array.isArray(mastered)) savedVocab = mastered.slice(-12);
             }
         } catch (e) {}
 
         let savedFormulas = [];
         try {
-            if (window.GrammarEngine && window.GrammarEngine.savedBookmarks && Array.isArray(window.GrammarEngine.savedBookmarks.formulas)) {
-                savedFormulas = window.GrammarEngine.savedBookmarks.formulas;
+            if (window.GrammarEngine && typeof window.GrammarEngine.getSavedFormulaEntries === 'function') {
+                savedFormulas = window.GrammarEngine.getSavedFormulaEntries();
+            } else if (window.GrammarEngine && window.GrammarEngine.savedBookmarks && Array.isArray(window.GrammarEngine.savedBookmarks.formulas)) {
+                savedFormulas = window.GrammarEngine.savedBookmarks.formulas
+                    .map(f => typeof f === 'string' && !/^(gr|qf)_/.test(f) ? { id: f, slug: '', topicTitle: '', formula: f } : null)
+                    .filter(Boolean);
             }
         } catch (e) {}
 
@@ -260,7 +282,7 @@
                 : `<p class="vsf-empty">Trang giấy còn thơm mùi mực mới — hãy bấm lưu hoặc thuộc vài từ vựng đầu tiên nhé.</p>`;
         } else if (notebookTab === 'grammar') {
             bodyHtml = savedFormulas.length
-                ? `<div class="vsf-chip-list">${savedFormulas.slice(0, 12).map(f => `<span class="vsf-saved-chip">${esc(f)}</span>`).join('')}</div>`
+                ? `<div class="vsf-chip-list">${savedFormulas.slice(0, 12).map(entry => `<button type="button" onclick="window.GrammarEngine && window.GrammarEngine.navigateToTheory && window.GrammarEngine.navigateToTheory('${esc(entry.slug)}')" class="vsf-saved-chip cursor-pointer" title="${esc(entry.topicTitle || 'Mở lý thuyết')}">${esc(entry.formula)}</button>`).join('')}</div>`
                 : `<p class="vsf-empty">Chưa có công thức ngữ pháp nào được ghim — bấm biểu tượng dấu trang trong bài Lý thuyết để gom vào đây.</p>`;
         } else {
             bodyHtml = `<div class="vsf-idiom-grid">${sampleIdioms.map(it => `<div class="vsf-idiom-mini"><strong>${esc(it.vi)}</strong><span>${esc(it.en)}</span></div>`).join('')}</div>`;

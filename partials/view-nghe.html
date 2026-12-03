@@ -1,0 +1,536 @@
+                <div id="listeningPriorityDashboard" class="space-y-3">
+                    <!-- Populated dynamically via ListeningDashboard.renderStats() -->
+                </div>
+
+                <!-- Khu Vực Công Cụ Bổ Trợ Kỹ Năng Nghe (3 Cột Đầy Đủ) -->
+                <div class="glass-panel rounded-[20px] p-4 space-y-3">
+                    <div class="flex items-center justify-between">
+                        <span class="text-xs font-extrabold uppercase text-slate-500 tracking-wider flex items-center gap-1.5">
+                            <i class="fa-solid fa-toolbox text-teal-600"></i> Công cụ bổ trợ kỹ năng nghe
+                        </span>
+                        <span class="text-xs text-slate-400">Tùy chọn luyện thêm ngoài bài mẫu</span>
+                    </div>
+                    <div class="grid grid-cols-1 md:grid-cols-3 gap-3">
+                        <div class="p-3 rounded-xl bg-slate-50/90 dark:bg-slate-800/80 border border-slate-200/80 dark:border-slate-700 flex items-center justify-between gap-2">
+                            <div class="flex items-center gap-2.5">
+                                <div class="w-8 h-8 rounded-lg bg-teal-50 dark:bg-slate-700 text-teal-700 dark:text-teal-300 flex items-center justify-center text-xs shrink-0">
+                                    <i class="fa-solid fa-headphones"></i>
+                                </div>
+                                <div>
+                                    <div class="text-xs font-bold text-slate-900 dark:text-white">Hội thoại mẫu (A1–B1)</div>
+                                    <div class="text-xs text-slate-500">Dành cho người mới bắt đầu</div>
+                                </div>
+                            </div>
+                            <button onclick="openEllloModal()" class="os-btn-secondary px-3 py-1.5 rounded-lg text-xs font-bold cursor-pointer">
+                                Mở
+                            </button>
+                        </div>
+
+                        <div class="p-3 rounded-xl bg-slate-50/90 dark:bg-slate-800/80 border border-slate-200/80 dark:border-slate-700 flex items-center justify-between gap-2">
+                            <div class="flex items-center gap-2.5">
+                                <div class="w-8 h-8 rounded-lg bg-blue-50 dark:bg-slate-700 text-blue-700 dark:text-blue-300 flex items-center justify-center text-xs shrink-0">
+                                    <i class="fa-solid fa-pen-nib"></i>
+                                </div>
+                                <div>
+                                    <div class="text-xs font-bold text-slate-900 dark:text-white">Nghe chép chính tả</div>
+                                    <div class="text-xs text-slate-500">10 câu công sở &amp; video tự chọn</div>
+                                </div>
+                            </div>
+                            <button onclick="switchTab('nghe-chinh-ta')" class="os-btn-secondary px-3 py-1.5 rounded-lg text-xs font-bold cursor-pointer">
+                                Chép
+                            </button>
+                        </div>
+
+                        <div class="p-3 rounded-xl bg-slate-50/90 dark:bg-slate-800/80 border border-slate-200/80 dark:border-slate-700 flex items-center justify-between gap-2">
+                            <div class="flex items-center gap-2.5">
+                                <div class="w-8 h-8 rounded-lg bg-rose-50 dark:bg-slate-700 text-rose-600 dark:text-rose-300 flex items-center justify-center text-xs shrink-0">
+                                    <i class="fa-solid fa-clapperboard"></i>
+                                </div>
+                                <div>
+                                    <div class="text-xs font-bold text-slate-900 dark:text-white">Ngữ cảnh Phim &amp; Giọng Thật</div>
+                                    <div class="text-xs text-slate-500">Nghe US · UK · AUS thực tế</div>
+                                </div>
+                            </div>
+                            <button onclick="switchTab('tu-vung-phim')" class="os-btn-secondary px-3 py-1.5 rounded-lg text-xs font-bold cursor-pointer">
+                                Xem
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Thanh Tìm Kiếm & Bộ Lọc Chủ Đề Nghe -->
+                <div class="glass-panel rounded-2xl p-3.5 space-y-3">
+                    <div class="flex flex-col sm:flex-row items-center justify-between gap-3">
+                        <div class="relative w-full sm:w-80">
+                            <i class="fa-solid fa-magnifying-glass absolute left-3.5 top-1/2 -translate-y-1/2 text-slate-400 text-xs"></i>
+                            <input type="search" name="listen-topic-filter" id="listenTopicSearchInput" autocomplete="off" data-lpignore="true" data-1p-ignore="true" readonly onfocus="this.removeAttribute('readonly')" oninput="ListeningDashboard.filterTopics()" placeholder="Tìm chủ đề, từ khóa Part 1-4..." class="w-full pl-9 pr-4 py-2 rounded-xl bg-slate-100 dark:bg-slate-800 border-0 text-xs font-medium focus:ring-2 focus:ring-teal-500 outline-none text-slate-800 dark:text-slate-100 placeholder-slate-400">
+                        </div>
+
+                        <!-- Level Filters -->
+                        <div class="flex flex-wrap items-center gap-1.5 w-full sm:w-auto">
+                            <span class="text-xs font-bold text-slate-400 mr-1 hidden sm:inline">Cấp độ:</span>
+                            <button onclick="window._currentListenLevelFilter='all'; ListeningDashboard.filterTopics(); document.querySelectorAll('.listen-level-btn').forEach(b => b.classList.replace('bg-teal-600', 'bg-slate-100')); this.classList.replace('bg-slate-100', 'bg-teal-600');" class="listen-level-btn px-2.5 py-1 rounded-lg text-xs font-bold bg-teal-600 text-white transition">Tất cả</button>
+                            <button onclick="window._currentListenLevelFilter='A1-A2'; ListeningDashboard.filterTopics(); document.querySelectorAll('.listen-level-btn').forEach(b => b.classList.replace('bg-teal-600', 'bg-slate-100')); this.classList.replace('bg-slate-100', 'bg-teal-600');" class="listen-level-btn px-2.5 py-1 rounded-lg text-xs font-bold bg-slate-100 text-slate-700 dark:bg-slate-800 dark:text-slate-200 transition">A1-A2</button>
+                            <button onclick="window._currentListenLevelFilter='B1-B2'; ListeningDashboard.filterTopics(); document.querySelectorAll('.listen-level-btn').forEach(b => b.classList.replace('bg-teal-600', 'bg-slate-100')); this.classList.replace('bg-slate-100', 'bg-teal-600');" class="listen-level-btn px-2.5 py-1 rounded-lg text-xs font-bold bg-slate-100 text-slate-700 dark:bg-slate-800 dark:text-slate-200 transition">B1-B2</button>
+                            <button onclick="window._currentListenLevelFilter='C1'; ListeningDashboard.filterTopics(); document.querySelectorAll('.listen-level-btn').forEach(b => b.classList.replace('bg-teal-600', 'bg-slate-100')); this.classList.replace('bg-slate-100', 'bg-teal-600');" class="listen-level-btn px-2.5 py-1 rounded-lg text-xs font-bold bg-slate-100 text-slate-700 dark:bg-slate-800 dark:text-slate-200 transition">C1</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Empty State khi không tìm thấy chủ đề -->
+                <div id="listeningTopicsEmptyState" class="hidden p-8 text-center glass-panel rounded-2xl space-y-2 border border-slate-200 dark:border-slate-700">
+                    <div class="w-12 h-12 rounded-full bg-slate-100 dark:bg-slate-800 flex items-center justify-center text-slate-400 mx-auto text-lg">
+                        <i class="fa-solid fa-magnifying-glass"></i>
+                    </div>
+                    <div class="text-sm font-bold text-slate-700 dark:text-slate-200">Không tìm thấy chủ đề nghe phù hợp</div>
+                    <p class="text-xs text-slate-400">Hãy thử từ khóa khác hoặc xóa bộ lọc để hiển thị toàn bộ chủ đề Part 1 - 4.</p>
+                </div>
+
+                <!-- Part 1: Photographs -->
+                <div class="glass-panel rounded-[24px] p-5 border-t-4 border-t-indigo-500 space-y-4">
+                    <div class="flex flex-wrap items-start justify-between gap-3">
+                        <div class="flex items-start gap-3.5">
+                            <div class="w-11 h-11 rounded-2xl bg-indigo-600 text-white flex items-center justify-center shrink-0 shadow-sm">
+                                <i class="fa-regular fa-image"></i>
+                            </div>
+                            <div>
+                                <div class="flex items-center gap-2">
+                                    <span class="px-2.5 py-0.5 rounded-full bg-indigo-50 text-indigo-700 text-xs font-bold">Part 1</span>
+                                    <h2 class="text-[17px] font-extrabold text-slate-900 dark:text-white">Photographs (Mô tả hình ảnh)</h2>
+                                </div>
+                                <p class="text-[12px] text-slate-500 mt-0.5">Quan sát ảnh thực tế và nghe 4 lựa chọn (A, B, C, D) để nhận diện mô tả chính xác nhất.</p>
+                            </div>
+                        </div>
+                        <div class="flex flex-wrap items-center gap-2">
+                            <button onclick="openFullPartPracticeModal(1)" class="px-4 py-2 rounded-full bg-gradient-to-r from-indigo-600 to-indigo-700 hover:from-indigo-700 hover:to-indigo-800 text-white text-[12px] font-bold flex items-center gap-1.5 shadow-sm transition">
+                                <i class="fa-solid fa-bolt text-amber-300 text-xs"></i>
+                                <span>Luyện trọn vẹn Part 1 (6 câu)</span>
+                            </button>
+                            <button onclick="openTheoryModal('Part 1: Photographs')" class="px-3.5 py-2 rounded-full bg-indigo-50 hover:bg-indigo-100 text-indigo-700 dark:bg-slate-800 dark:text-indigo-300 text-[12px] font-bold flex items-center gap-1.5 transition">
+                                <i class="fa-solid fa-book-open text-xs"></i>
+                                <span>Học lý thuyết</span>
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="flex flex-wrap items-center gap-3">
+                        <div class="flex-1 min-w-[200px]">
+                            <div class="flex items-center justify-between text-xs font-semibold mb-1">
+                                <span class="text-slate-500">Độ phủ câu hỏi</span>
+                                <span id="part1Percent" class="text-slate-800 dark:text-white font-bold">0%</span>
+                            </div>
+                            <div class="w-full h-1.5 bg-slate-200/80 rounded-full overflow-hidden">
+                                <div id="part1ProgressBar" class="h-full bg-indigo-600 rounded-full" style="width: 0%"></div>
+                            </div>
+                        </div>
+                        <div class="flex items-center gap-1.5 text-xs font-semibold text-slate-600">
+                            <span id="part1DoneBadge" class="px-2.5 py-1 rounded-full bg-slate-100"><i class="fa-solid fa-list-check mr-1 text-indigo-500"></i>0/6 câu</span>
+                            <span class="px-2.5 py-1 rounded-full bg-slate-100"><i class="fa-solid fa-layer-group mr-1 text-indigo-500"></i>6 bài</span>
+                            <span class="px-2.5 py-1 rounded-full bg-slate-100"><i class="fa-regular fa-clock mr-1 text-indigo-500"></i>~3 phút</span>
+                        </div>
+                    </div>
+
+                    <!-- 4 Sub-cards for Part 1 -->
+                    <div id="part1-topics-container" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3">
+                        <div onclick="startQuickQuiz('listening_part1', 'Part 1: Tranh tả người')" data-level="A1-A2" data-topic-title="Part 1: Tranh tả người hành động tư thế trang phục nhân vật" class="listening-topic-card cursor-pointer rounded-2xl bg-indigo-50/55 hover:bg-indigo-50 dark:bg-slate-800 p-3.5 border border-indigo-100 dark:border-slate-700 flex flex-col justify-between transition group hover:shadow-sm">
+                            <div class="flex items-center justify-between mb-3">
+                                <div class="w-8 h-8 rounded-full bg-white text-indigo-600 flex items-center justify-center shadow-sm">
+                                    <i class="fa-solid fa-user-group text-xs"></i>
+                                </div>
+                                <span class="px-2 py-0.5 rounded-full bg-white dark:bg-slate-700 text-slate-700 dark:text-slate-200 text-xs font-bold">A1-A2</span>
+                            </div>
+                            <div>
+                                <h3 class="text-[13.5px] font-extrabold text-slate-900 dark:text-white mb-1">Tranh tả người</h3>
+                                <div class="flex items-end justify-between gap-1">
+                                    <p class="text-xs text-slate-500 leading-relaxed">Nhận diện hành động, tư thế và trang phục của nhân vật.</p>
+                                    <span class="w-6 h-6 rounded-full bg-white dark:bg-slate-700 text-indigo-600 dark:text-indigo-400 flex items-center justify-center text-xs font-bold shadow-xs group-hover:bg-indigo-600 group-hover:text-white transition">→</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div onclick="startQuickQuiz('listening_part1', 'Part 1: Tranh tả vật')" data-level="A1-A2" data-topic-title="Part 1: Tranh tả vật sắp xếp vị trí đồ vật" class="listening-topic-card cursor-pointer rounded-2xl bg-indigo-50/55 hover:bg-indigo-50 dark:bg-slate-800 p-3.5 border border-indigo-100 dark:border-slate-700 flex flex-col justify-between transition group hover:shadow-sm">
+                            <div class="flex items-center justify-between mb-3">
+                                <div class="w-8 h-8 rounded-full bg-white text-indigo-600 flex items-center justify-center shadow-sm">
+                                    <i class="fa-solid fa-layer-group text-xs"></i>
+                                </div>
+                                <span class="px-2 py-0.5 rounded-full bg-white dark:bg-slate-700 text-slate-700 dark:text-slate-200 text-xs font-bold">A1-A2</span>
+                            </div>
+                            <div>
+                                <h3 class="text-[13.5px] font-extrabold text-slate-900 dark:text-white mb-1">Tranh tả vật</h3>
+                                <div class="flex items-end justify-between gap-1">
+                                    <p class="text-xs text-slate-500 leading-relaxed">Tập trung vào trạng thái, cách sắp xếp và vị trí của đồ vật.</p>
+                                    <span class="w-6 h-6 rounded-full bg-white dark:bg-slate-700 text-indigo-600 dark:text-indigo-400 flex items-center justify-center text-xs font-bold shadow-xs group-hover:bg-indigo-600 group-hover:text-white transition">→</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div onclick="startQuickQuiz('listening_part1', 'Part 1: Cảnh & bối cảnh')" data-level="B1-B2" data-topic-title="Part 1: Cảnh và bối cảnh địa điểm thời tiết" class="listening-topic-card cursor-pointer rounded-2xl bg-indigo-50/55 hover:bg-indigo-50 dark:bg-slate-800 p-3.5 border border-indigo-100 dark:border-slate-700 flex flex-col justify-between transition group hover:shadow-sm">
+                            <div class="flex items-center justify-between mb-3">
+                                <div class="w-8 h-8 rounded-full bg-white text-indigo-600 flex items-center justify-center shadow-sm">
+                                    <i class="fa-regular fa-image text-xs"></i>
+                                </div>
+                                <span class="px-2 py-0.5 rounded-full bg-white dark:bg-slate-700 text-slate-700 dark:text-slate-200 text-xs font-bold">B1-B2</span>
+                            </div>
+                            <div>
+                                <h3 class="text-[13.5px] font-extrabold text-slate-900 dark:text-white mb-1">Cảnh & bối cảnh</h3>
+                                <div class="flex items-end justify-between gap-1">
+                                    <p class="text-xs text-slate-500 leading-relaxed">Xác định địa điểm, thời tiết và các chi tiết không gian nổi bật.</p>
+                                    <span class="w-6 h-6 rounded-full bg-white dark:bg-slate-700 text-indigo-600 dark:text-indigo-400 flex items-center justify-center text-xs font-bold shadow-xs group-hover:bg-indigo-600 group-hover:text-white transition">→</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div onclick="startQuickQuiz('listening_part1', 'Part 1: Người & vật')" data-level="B1-B2" data-topic-title="Part 1: Người và vật tương tác bối cảnh" class="listening-topic-card cursor-pointer rounded-2xl bg-indigo-50/55 hover:bg-indigo-50 dark:bg-slate-800 p-3.5 border border-indigo-100 dark:border-slate-700 flex flex-col justify-between transition group hover:shadow-sm">
+                            <div class="flex items-center justify-between mb-3">
+                                <div class="w-8 h-8 rounded-full bg-white text-indigo-600 flex items-center justify-center shadow-sm">
+                                    <i class="fa-solid fa-people-arrows text-xs"></i>
+                                </div>
+                                <span class="px-2 py-0.5 rounded-full bg-white dark:bg-slate-700 text-slate-700 dark:text-slate-200 text-xs font-bold">B1-B2</span>
+                            </div>
+                            <div>
+                                <h3 class="text-[13.5px] font-extrabold text-slate-900 dark:text-white mb-1">Người & vật tương tác</h3>
+                                <div class="flex items-end justify-between gap-1">
+                                    <p class="text-xs text-slate-500 leading-relaxed">Mối liên kết giữa chủ thể thao tác và đối tượng trong khung hình.</p>
+                                    <span class="w-6 h-6 rounded-full bg-white dark:bg-slate-700 text-indigo-600 dark:text-indigo-400 flex items-center justify-center text-xs font-bold shadow-xs group-hover:bg-indigo-600 group-hover:text-white transition">→</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Part 2: Question-Response -->
+                <div class="glass-panel rounded-[24px] p-5 border-t-4 border-t-fuchsia-500 space-y-4">
+                    <div class="flex flex-wrap items-start justify-between gap-3">
+                        <div class="flex items-start gap-3.5">
+                            <div class="w-11 h-11 rounded-2xl bg-fuchsia-600 text-white flex items-center justify-center shrink-0 shadow-sm">
+                                <i class="fa-regular fa-comment-dots"></i>
+                            </div>
+                            <div>
+                                <div class="flex items-center gap-2">
+                                    <span class="px-2.5 py-0.5 rounded-full bg-fuchsia-50 text-fuchsia-700 text-xs font-bold">Part 2</span>
+                                    <h2 class="text-[17px] font-extrabold text-slate-900 dark:text-white">Question–Response (Hỏi & Đáp)</h2>
+                                </div>
+                                <p class="text-[12px] text-slate-500 mt-0.5">Chuẩn ETS: Đúng 3 lựa chọn (A, B, C) — Bắt đúng dạng câu hỏi Wh-, Yes/No, Lựa chọn để phản xạ nhanh.</p>
+                            </div>
+                        </div>
+                        <div class="flex flex-wrap items-center gap-2">
+                            <button onclick="openFullPartPracticeModal(2)" class="px-4 py-2 rounded-full bg-gradient-to-r from-fuchsia-600 to-fuchsia-700 hover:from-fuchsia-700 hover:to-fuchsia-800 text-white text-[12px] font-bold flex items-center gap-1.5 shadow-sm transition">
+                                <i class="fa-solid fa-bolt text-amber-300 text-xs"></i>
+                                <span>Luyện trọn vẹn Part 2 (25 câu · 3 đáp án)</span>
+                            </button>
+                            <button onclick="openTheoryModal('Part 2: Question–Response')" class="px-3.5 py-2 rounded-full bg-fuchsia-50 hover:bg-fuchsia-100 text-fuchsia-700 dark:bg-slate-800 dark:text-fuchsia-300 text-[12px] font-bold flex items-center gap-1.5 transition">
+                                <i class="fa-solid fa-book-open text-xs"></i>
+                                <span>Học lý thuyết</span>
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="flex flex-wrap items-center gap-3">
+                        <div class="flex-1 min-w-[200px]">
+                            <div class="flex items-center justify-between text-xs font-semibold mb-1">
+                                <span class="text-slate-500">Độ phủ câu hỏi</span>
+                                <span id="part2Percent" class="text-slate-800 dark:text-white font-bold">0%</span>
+                            </div>
+                            <div class="w-full h-1.5 bg-slate-200/80 rounded-full overflow-hidden">
+                                <div id="part2ProgressBar" class="h-full bg-fuchsia-600 rounded-full" style="width: 0%"></div>
+                            </div>
+                        </div>
+                        <div class="flex items-center gap-1.5 text-xs font-semibold text-slate-600">
+                            <span id="part2DoneBadge" class="px-2.5 py-1 rounded-full bg-slate-100"><i class="fa-solid fa-list-check mr-1 text-fuchsia-500"></i>0/25 câu</span>
+                            <span class="px-2.5 py-1 rounded-full bg-slate-100"><i class="fa-solid fa-layer-group mr-1 text-fuchsia-500"></i>25 bài</span>
+                            <span class="px-2.5 py-1 rounded-full bg-slate-100"><i class="fa-regular fa-clock mr-1 text-fuchsia-500"></i>~10 phút</span>
+                        </div>
+                    </div>
+
+                    <!-- 4 Sub-cards for Part 2 -->
+                    <div id="part2-topics-container" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3">
+                        <div onclick="startQuickQuiz('listening_part2', 'Part 2: Câu hỏi Wh-')" data-level="A1-A2" data-topic-title="Part 2: Câu hỏi Wh- Who Where When Why How" class="listening-topic-card cursor-pointer rounded-2xl bg-fuchsia-50/50 hover:bg-fuchsia-50 dark:bg-slate-800 p-3.5 border border-fuchsia-100 dark:border-slate-700 flex flex-col justify-between transition group hover:shadow-sm">
+                            <div class="flex items-center justify-between mb-3">
+                                <div class="w-8 h-8 rounded-full bg-white text-fuchsia-600 flex items-center justify-center shadow-sm">
+                                    <i class="fa-solid fa-question text-xs"></i>
+                                </div>
+                                <span class="px-2 py-0.5 rounded-full bg-white dark:bg-slate-700 text-slate-700 dark:text-slate-200 text-xs font-bold">A1-A2</span>
+                            </div>
+                            <div>
+                                <h3 class="text-[13.5px] font-extrabold text-slate-900 dark:text-white mb-1">Câu hỏi Wh-</h3>
+                                <div class="flex items-end justify-between gap-1">
+                                    <p class="text-xs text-slate-500 leading-relaxed">Who, Where, When, Why, How — nghe từ để hỏi đầu câu.</p>
+                                    <span class="w-6 h-6 rounded-full bg-white dark:bg-slate-700 text-fuchsia-600 dark:text-fuchsia-400 flex items-center justify-center text-xs font-bold shadow-xs group-hover:bg-fuchsia-600 group-hover:text-white transition">→</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div onclick="startQuickQuiz('listening_part2', 'Part 2: Câu hỏi Yes/No')" data-level="B1-B2" data-topic-title="Part 2: Câu hỏi Yes/No câu trả lời gián tiếp" class="listening-topic-card cursor-pointer rounded-2xl bg-fuchsia-50/50 hover:bg-fuchsia-50 dark:bg-slate-800 p-3.5 border border-fuchsia-100 dark:border-slate-700 flex flex-col justify-between transition group hover:shadow-sm">
+                            <div class="flex items-center justify-between mb-3">
+                                <div class="w-8 h-8 rounded-full bg-white text-fuchsia-600 flex items-center justify-center shadow-sm">
+                                    <i class="fa-solid fa-check-double text-xs"></i>
+                                </div>
+                                <span class="px-2 py-0.5 rounded-full bg-white dark:bg-slate-700 text-slate-700 dark:text-slate-200 text-xs font-bold">B1-B2</span>
+                            </div>
+                            <div>
+                                <h3 class="text-[13.5px] font-extrabold text-slate-900 dark:text-white mb-1">Câu hỏi Yes/No</h3>
+                                <div class="flex items-end justify-between gap-1">
+                                    <p class="text-xs text-slate-500 leading-relaxed">Nhận biết các câu trả lời gián tiếp không dùng Yes/No.</p>
+                                    <span class="w-6 h-6 rounded-full bg-white dark:bg-slate-700 text-fuchsia-600 dark:text-fuchsia-400 flex items-center justify-center text-xs font-bold shadow-xs group-hover:bg-fuchsia-600 group-hover:text-white transition">→</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div onclick="startQuickQuiz('listening_part2', 'Part 2: Lựa chọn & Đề nghị')" data-level="B1-B2" data-topic-title="Part 2: Lựa chọn và Đề nghị câu hỏi or lời mời" class="listening-topic-card cursor-pointer rounded-2xl bg-fuchsia-50/50 hover:bg-fuchsia-50 dark:bg-slate-800 p-3.5 border border-fuchsia-100 dark:border-slate-700 flex flex-col justify-between transition group hover:shadow-sm">
+                            <div class="flex items-center justify-between mb-3">
+                                <div class="w-8 h-8 rounded-full bg-white text-fuchsia-600 flex items-center justify-center shadow-sm">
+                                    <i class="fa-solid fa-code-branch text-xs"></i>
+                                </div>
+                                <span class="px-2 py-0.5 rounded-full bg-white dark:bg-slate-700 text-slate-700 dark:text-slate-200 text-xs font-bold">B1-B2</span>
+                            </div>
+                            <div>
+                                <h3 class="text-[13.5px] font-extrabold text-slate-900 dark:text-white mb-1">Lựa chọn & Đề nghị</h3>
+                                <div class="flex items-end justify-between gap-1">
+                                    <p class="text-xs text-slate-500 leading-relaxed">Câu hỏi có "or", lời mời, gợi ý và yêu cầu lịch sự.</p>
+                                    <span class="w-6 h-6 rounded-full bg-white dark:bg-slate-700 text-fuchsia-600 dark:text-fuchsia-400 flex items-center justify-center text-xs font-bold shadow-xs group-hover:bg-fuchsia-600 group-hover:text-white transition">→</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div onclick="startQuickQuiz('listening_part2', 'Part 2: Câu trần thuật')" data-level="C1" data-topic-title="Part 2: Câu trần thuật thông báo phản hồi" class="listening-topic-card cursor-pointer rounded-2xl bg-fuchsia-50/50 hover:bg-fuchsia-50 dark:bg-slate-800 p-3.5 border border-fuchsia-100 dark:border-slate-700 flex flex-col justify-between transition group hover:shadow-sm">
+                            <div class="flex items-center justify-between mb-3">
+                                <div class="w-8 h-8 rounded-full bg-white text-fuchsia-600 flex items-center justify-center shadow-sm">
+                                    <i class="fa-regular fa-comment text-xs"></i>
+                                </div>
+                                <span class="px-2 py-0.5 rounded-full bg-white dark:bg-slate-700 text-slate-700 dark:text-slate-200 text-xs font-bold">C1</span>
+                            </div>
+                            <div>
+                                <h3 class="text-[13.5px] font-extrabold text-slate-900 dark:text-white mb-1">Câu trần thuật</h3>
+                                <div class="flex items-end justify-between gap-1">
+                                    <p class="text-xs text-slate-500 leading-relaxed">Phản hồi đồng tình hoặc đưa giải pháp cho một thông báo.</p>
+                                    <span class="w-6 h-6 rounded-full bg-white dark:bg-slate-700 text-fuchsia-600 dark:text-fuchsia-400 flex items-center justify-center text-xs font-bold shadow-xs group-hover:bg-fuchsia-600 group-hover:text-white transition">→</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Part 3: Conversations (NEW FULL SECTION) -->
+                <div class="glass-panel rounded-[24px] p-5 border-t-4 border-t-teal-500 space-y-4">
+                    <div class="flex flex-wrap items-start justify-between gap-3">
+                        <div class="flex items-start gap-3.5">
+                            <div class="w-11 h-11 rounded-2xl bg-teal-600 text-white flex items-center justify-center shrink-0 shadow-sm">
+                                <i class="fa-solid fa-comments"></i>
+                            </div>
+                            <div>
+                                <div class="flex items-center gap-2">
+                                    <span class="px-2.5 py-0.5 rounded-full bg-teal-50 text-teal-700 text-xs font-bold">Part 3</span>
+                                    <h2 class="text-[17px] font-extrabold text-slate-900 dark:text-white">Conversations</h2>
+                                </div>
+                                <p class="text-[12px] text-slate-500 mt-0.5">Đọc trước 3 câu hỏi, bắt từ khóa trong hội thoại 2–3 người và xử lý câu hỏi bảng biểu.</p>
+                            </div>
+                        </div>
+                        <div class="flex flex-wrap items-center gap-2">
+                            <button onclick="openFullPartPracticeModal(3)" class="px-4 py-2 rounded-full bg-gradient-to-r from-teal-600 to-teal-700 hover:from-teal-700 hover:to-teal-800 text-white text-[12px] font-bold flex items-center gap-1.5 shadow-sm transition cursor-pointer">
+                                <i class="fa-solid fa-bolt text-amber-300 text-xs"></i>
+                                <span>Luyện trọn vẹn Part 3 (39 câu · Theo định dạng TOEIC)</span>
+                            </button>
+                            <button onclick="openTheoryModal('Part 3: Conversations')" class="px-3.5 py-2 rounded-full bg-teal-50 hover:bg-teal-100 text-teal-700 dark:bg-slate-800 dark:text-teal-300 text-[12px] font-bold flex items-center gap-1.5 transition">
+                                <i class="fa-solid fa-book-open text-xs"></i>
+                                <span>Học lý thuyết</span>
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="flex flex-wrap items-center gap-3">
+                        <div class="flex-1 min-w-[200px]">
+                            <div class="flex items-center justify-between text-xs font-semibold mb-1">
+                                <span class="text-slate-500">Độ phủ câu hỏi</span>
+                                <span id="part3Percent" class="text-slate-800 dark:text-white font-bold">0%</span>
+                            </div>
+                            <div class="w-full h-1.5 bg-slate-200/80 rounded-full overflow-hidden">
+                                <div id="part3ProgressBar" class="h-full bg-teal-600 rounded-full" style="width: 0%"></div>
+                            </div>
+                        </div>
+                        <div class="flex items-center gap-1.5 text-xs font-semibold text-slate-600">
+                            <span id="part3DoneBadge" class="px-2.5 py-1 rounded-full bg-slate-100"><i class="fa-solid fa-list-check mr-1 text-teal-600"></i>0/39 câu</span>
+                            <span class="px-2.5 py-1 rounded-full bg-slate-100"><i class="fa-solid fa-layer-group mr-1 text-teal-600"></i>13 bài</span>
+                            <span class="px-2.5 py-1 rounded-full bg-slate-100"><i class="fa-regular fa-clock mr-1 text-teal-600"></i>~18 phút</span>
+                        </div>
+                    </div>
+
+                    <!-- 4 Sub-cards for Part 3 -->
+                    <div id="part3-topics-container" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3">
+                        <div onclick="startQuickQuiz('listening_part3', 'Part 3: Hội thoại công sở & Nhân sự')" data-level="B1-B2" data-topic-title="Part 3: Hội thoại công sở & Nhân sự họp dự án thay đổi lịch trình" class="listening-topic-card cursor-pointer rounded-2xl bg-teal-50/55 hover:bg-teal-50 dark:bg-slate-800 p-3.5 border border-teal-100 dark:border-slate-700 flex flex-col justify-between transition group hover:shadow-sm">
+                            <div class="flex items-center justify-between mb-3">
+                                <div class="w-8 h-8 rounded-full bg-white text-teal-600 flex items-center justify-center shadow-sm">
+                                    <i class="fa-solid fa-briefcase text-xs"></i>
+                                </div>
+                                <span class="px-2 py-0.5 rounded-full bg-white dark:bg-slate-700 text-slate-700 dark:text-slate-200 text-xs font-bold">B1-B2</span>
+                            </div>
+                            <div>
+                                <h3 class="text-[13.5px] font-extrabold text-slate-900 dark:text-white mb-1">Công sở & Nhân sự</h3>
+                                <div class="flex items-end justify-between gap-1">
+                                    <p class="text-xs text-slate-500 leading-relaxed">Họp dự án, thay đổi lịch trình, tuyển dụng và phân công việc.</p>
+                                    <span class="w-6 h-6 rounded-full bg-white dark:bg-slate-700 text-teal-600 dark:text-teal-400 flex items-center justify-center text-xs font-bold shadow-xs group-hover:bg-teal-600 group-hover:text-white transition">→</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div onclick="startQuickQuiz('listening_part3', 'Part 3: Mua sắm, Đặt hàng & Dịch vụ')" data-level="B1-B2" data-topic-title="Part 3: Mua sắm đặt hàng và dịch vụ hỏi giá giao hàng" class="listening-topic-card cursor-pointer rounded-2xl bg-teal-50/55 hover:bg-teal-50 dark:bg-slate-800 p-3.5 border border-teal-100 dark:border-slate-700 flex flex-col justify-between transition group hover:shadow-sm">
+                            <div class="flex items-center justify-between mb-3">
+                                <div class="w-8 h-8 rounded-full bg-white text-teal-600 flex items-center justify-center shadow-sm">
+                                    <i class="fa-solid fa-cart-shopping text-xs"></i>
+                                </div>
+                                <span class="px-2 py-0.5 rounded-full bg-white dark:bg-slate-700 text-slate-700 dark:text-slate-200 text-xs font-bold">B1-B2</span>
+                            </div>
+                            <div>
+                                <h3 class="text-[13.5px] font-extrabold text-slate-900 dark:text-white mb-1">Mua sắm & Dịch vụ</h3>
+                                <div class="flex items-end justify-between gap-1">
+                                    <p class="text-xs text-slate-500 leading-relaxed">Hỏi giá, lỗi sản phẩm, giao hàng trễ và bảo hành thiết bị.</p>
+                                    <span class="w-6 h-6 rounded-full bg-white dark:bg-slate-700 text-teal-600 dark:text-teal-400 flex items-center justify-center text-xs font-bold shadow-xs group-hover:bg-teal-600 group-hover:text-white transition">→</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div onclick="startQuickQuiz('listening_part3', 'Part 3: Du lịch, Sự kiện & Di chuyển')" data-level="B1-B2" data-topic-title="Part 3: Du lịch sự kiện và di chuyển đặt phòng khách sạn vé tàu máy bay" class="listening-topic-card cursor-pointer rounded-2xl bg-teal-50/55 hover:bg-teal-50 dark:bg-slate-800 p-3.5 border border-teal-100 dark:border-slate-700 flex flex-col justify-between transition group hover:shadow-sm">
+                            <div class="flex items-center justify-between mb-3">
+                                <div class="w-8 h-8 rounded-full bg-white text-teal-600 flex items-center justify-center shadow-sm">
+                                    <i class="fa-solid fa-plane-departure text-xs"></i>
+                                </div>
+                                <span class="px-2 py-0.5 rounded-full bg-white dark:bg-slate-700 text-slate-700 dark:text-slate-200 text-xs font-bold">B1-B2</span>
+                            </div>
+                            <div>
+                                <h3 class="text-[13.5px] font-extrabold text-slate-900 dark:text-white mb-1">Du lịch & Sự kiện</h3>
+                                <div class="flex items-end justify-between gap-1">
+                                    <p class="text-xs text-slate-500 leading-relaxed">Đặt phòng khách sạn, vé tàu/máy bay và tổ chức hội nghị.</p>
+                                    <span class="w-6 h-6 rounded-full bg-white dark:bg-slate-700 text-teal-600 dark:text-teal-400 flex items-center justify-center text-xs font-bold shadow-xs group-hover:bg-teal-600 group-hover:text-white transition">→</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div onclick="startQuickQuiz('listening_part3', 'Part 3: Câu hỏi Ngụ ý & Bảng biểu')" data-level="C1" data-topic-title="Part 3: Câu hỏi Ngụ ý và Bảng biểu suy luận ẩn ý nhìn biểu đồ graphic" class="listening-topic-card cursor-pointer rounded-2xl bg-teal-50/55 hover:bg-teal-50 dark:bg-slate-800 p-3.5 border border-teal-100 dark:border-slate-700 flex flex-col justify-between transition group hover:shadow-sm">
+                            <div class="flex items-center justify-between mb-3">
+                                <div class="w-8 h-8 rounded-full bg-white text-teal-600 flex items-center justify-center shadow-sm">
+                                    <i class="fa-solid fa-chart-pie text-xs"></i>
+                                </div>
+                                <span class="px-2 py-0.5 rounded-full bg-white dark:bg-slate-700 text-slate-700 dark:text-slate-200 text-xs font-bold">C1</span>
+                            </div>
+                            <div>
+                                <h3 class="text-[13.5px] font-extrabold text-slate-900 dark:text-white mb-1">Ngụ ý & Bảng biểu</h3>
+                                <div class="flex items-end justify-between gap-1">
+                                    <p class="text-xs text-slate-500 leading-relaxed">Suy luận ẩn ý câu nói trong ngoặc kép & nhìn biểu đồ.</p>
+                                    <span class="w-6 h-6 rounded-full bg-white dark:bg-slate-700 text-teal-600 dark:text-teal-400 flex items-center justify-center text-xs font-bold shadow-xs group-hover:bg-teal-600 group-hover:text-white transition">→</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Part 4: Talks (NEW FULL SECTION) -->
+                <div class="glass-panel rounded-[24px] p-5 border-t-4 border-t-sky-500 space-y-4">
+                    <div class="flex flex-wrap items-start justify-between gap-3">
+                        <div class="flex items-start gap-3.5">
+                            <div class="w-11 h-11 rounded-2xl bg-sky-600 text-white flex items-center justify-center shrink-0 shadow-sm">
+                                <i class="fa-solid fa-microphone-lines"></i>
+                            </div>
+                            <div>
+                                <div class="flex items-center gap-2">
+                                    <span class="px-2.5 py-0.5 rounded-full bg-sky-50 text-sky-700 text-xs font-bold">Part 4</span>
+                                    <h2 class="text-[17px] font-extrabold text-slate-900 dark:text-white">Talks (Bài nói ngắn)</h2>
+                                </div>
+                                <p class="text-[12px] text-slate-500 mt-0.5">Nghe bài độc thoại thông báo, tin nhắn thoại, quảng cáo hoặc bản tin để nắm ý chính và chi tiết.</p>
+                            </div>
+                        </div>
+                        <div class="flex flex-wrap items-center gap-2">
+                            <button onclick="openFullPartPracticeModal(4)" class="px-4 py-2 rounded-full bg-gradient-to-r from-sky-600 to-sky-700 hover:from-sky-700 hover:to-sky-800 text-white text-[12px] font-bold flex items-center gap-1.5 shadow-sm transition cursor-pointer">
+                                <i class="fa-solid fa-bolt text-amber-300 text-xs"></i>
+                                <span>Luyện trọn vẹn Part 4 (30 câu · Theo định dạng TOEIC)</span>
+                            </button>
+                            <button onclick="openTheoryModal('Part 4: Talks')" class="px-3.5 py-2 rounded-full bg-sky-50 hover:bg-sky-100 text-sky-700 dark:bg-slate-800 dark:text-sky-300 text-[12px] font-bold flex items-center gap-1.5 transition">
+                                <i class="fa-solid fa-book-open text-xs"></i>
+                                <span>Học lý thuyết</span>
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="flex flex-wrap items-center gap-3">
+                        <div class="flex-1 min-w-[200px]">
+                            <div class="flex items-center justify-between text-xs font-semibold mb-1">
+                                <span class="text-slate-500">Độ phủ câu hỏi</span>
+                                <span id="part4Percent" class="text-slate-800 dark:text-white font-bold">0%</span>
+                            </div>
+                            <div class="w-full h-1.5 bg-slate-200/80 rounded-full overflow-hidden">
+                                <div id="part4ProgressBar" class="h-full bg-sky-600 rounded-full" style="width: 0%"></div>
+                            </div>
+                        </div>
+                        <div class="flex items-center gap-1.5 text-xs font-semibold text-slate-600">
+                            <span id="part4DoneBadge" class="px-2.5 py-1 rounded-full bg-slate-100"><i class="fa-solid fa-list-check mr-1 text-sky-600"></i>0/30 câu</span>
+                            <span class="px-2.5 py-1 rounded-full bg-slate-100"><i class="fa-solid fa-layer-group mr-1 text-sky-600"></i>10 bài</span>
+                            <span class="px-2.5 py-1 rounded-full bg-slate-100"><i class="fa-regular fa-clock mr-1 text-sky-600"></i>~14 phút</span>
+                        </div>
+                    </div>
+
+                    <!-- 4 Sub-cards for Part 4 -->
+                    <div id="part4-topics-container" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3">
+                        <div onclick="startQuickQuiz('listening_part4', 'Part 4: Thông báo & Tin nhắn thoại')" data-level="B1-B2" data-topic-title="Part 4: Thông báo và Tin nhắn thoại voicemail sân bay nội bộ" class="listening-topic-card cursor-pointer rounded-2xl bg-sky-50/55 hover:bg-sky-50 dark:bg-slate-800 p-3.5 border border-sky-100 dark:border-slate-700 flex flex-col justify-between transition group hover:shadow-sm">
+                            <div class="flex items-center justify-between mb-3">
+                                <div class="w-8 h-8 rounded-full bg-white text-sky-600 flex items-center justify-center shadow-sm">
+                                    <i class="fa-solid fa-bullhorn text-xs"></i>
+                                </div>
+                                <span class="px-2 py-0.5 rounded-full bg-white dark:bg-slate-700 text-slate-700 dark:text-slate-200 text-xs font-bold">B1-B2</span>
+                            </div>
+                            <div>
+                                <h3 class="text-[13.5px] font-extrabold text-slate-900 dark:text-white mb-1">Thông báo & Voicemail</h3>
+                                <div class="flex items-end justify-between gap-1">
+                                    <p class="text-xs text-slate-500 leading-relaxed">Tin nhắn thoại khách hàng, thông báo sân bay và nội bộ.</p>
+                                    <span class="w-6 h-6 rounded-full bg-white dark:bg-slate-700 text-sky-600 dark:text-sky-400 flex items-center justify-center text-xs font-bold shadow-xs group-hover:bg-sky-600 group-hover:text-white transition">→</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div onclick="startQuickQuiz('listening_part4', 'Part 4: Quảng cáo & Giới thiệu sản phẩm')" data-level="B1-B2" data-topic-title="Part 4: Quảng cáo khuyến mãi cửa hàng ra mắt sản phẩm" class="listening-topic-card cursor-pointer rounded-2xl bg-sky-50/55 hover:bg-sky-50 dark:bg-slate-800 p-3.5 border border-sky-100 dark:border-slate-700 flex flex-col justify-between transition group hover:shadow-sm">
+                            <div class="flex items-center justify-between mb-3">
+                                <div class="w-8 h-8 rounded-full bg-white text-sky-600 flex items-center justify-center shadow-sm">
+                                    <i class="fa-solid fa-tags text-xs"></i>
+                                </div>
+                                <span class="px-2 py-0.5 rounded-full bg-white dark:bg-slate-700 text-slate-700 dark:text-slate-200 text-xs font-bold">B1-B2</span>
+                            </div>
+                            <div>
+                                <h3 class="text-[13.5px] font-extrabold text-slate-900 dark:text-white mb-1">Quảng cáo (Ads)</h3>
+                                <div class="flex items-end justify-between gap-1">
+                                    <p class="text-xs text-slate-500 leading-relaxed">Khuyến mãi cửa hàng, ra mắt sản phẩm và dịch vụ mới.</p>
+                                    <span class="w-6 h-6 rounded-full bg-white dark:bg-slate-700 text-sky-600 dark:text-sky-400 flex items-center justify-center text-xs font-bold shadow-xs group-hover:bg-sky-600 group-hover:text-white transition">→</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div onclick="startQuickQuiz('listening_part4', 'Part 4: Bài phát biểu & Hướng dẫn Tour')" data-level="B1-B2" data-topic-title="Part 4: Bài phát biểu và hướng dẫn tour khai mạc hội thảo trao giải" class="listening-topic-card cursor-pointer rounded-2xl bg-sky-50/55 hover:bg-sky-50 dark:bg-slate-800 p-3.5 border border-sky-100 dark:border-slate-700 flex flex-col justify-between transition group hover:shadow-sm">
+                            <div class="flex items-center justify-between mb-3">
+                                <div class="w-8 h-8 rounded-full bg-white text-sky-600 flex items-center justify-center shadow-sm">
+                                    <i class="fa-solid fa-chalkboard-user text-xs"></i>
+                                </div>
+                                <span class="px-2 py-0.5 rounded-full bg-white dark:bg-slate-700 text-slate-700 dark:text-slate-200 text-xs font-bold">B1-B2</span>
+                            </div>
+                            <div>
+                                <h3 class="text-[13.5px] font-extrabold text-slate-900 dark:text-white mb-1">Phát biểu & Sự kiện</h3>
+                                <div class="flex items-end justify-between gap-1">
+                                    <p class="text-xs text-slate-500 leading-relaxed">Khai mạc hội thảo, trao giải thưởng và hướng dẫn tham quan.</p>
+                                    <span class="w-6 h-6 rounded-full bg-white dark:bg-slate-700 text-sky-600 dark:text-sky-400 flex items-center justify-center text-xs font-bold shadow-xs group-hover:bg-sky-600 group-hover:text-white transition">→</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div onclick="startQuickQuiz('listening_part4', 'Part 4: Bản tin Đài, Giao thông & Thời tiết')" data-level="C1" data-topic-title="Part 4: Bản tin đài giao thông và thời tiết kinh tế địa phương" class="listening-topic-card cursor-pointer rounded-2xl bg-sky-50/55 hover:bg-sky-50 dark:bg-slate-800 p-3.5 border border-sky-100 dark:border-slate-700 flex flex-col justify-between transition group hover:shadow-sm">
+                            <div class="flex items-center justify-between mb-3">
+                                <div class="w-8 h-8 rounded-full bg-white text-sky-600 flex items-center justify-center shadow-sm">
+                                    <i class="fa-solid fa-tower-broadcast text-xs"></i>
+                                </div>
+                                <span class="px-2 py-0.5 rounded-full bg-white dark:bg-slate-700 text-slate-700 dark:text-slate-200 text-xs font-bold">C1</span>
+                            </div>
+                            <div>
+                                <h3 class="text-[13.5px] font-extrabold text-slate-900 dark:text-white mb-1">Bản tin (Broadcasts)</h3>
+                                <div class="flex items-end justify-between gap-1">
+                                    <p class="text-xs text-slate-500 leading-relaxed">Dự báo thời tiết, bản tin giao thông và tin kinh tế địa phương.</p>
+                                    <span class="w-6 h-6 rounded-full bg-white dark:bg-slate-700 text-sky-600 dark:text-sky-400 flex items-center justify-center text-xs font-bold shadow-xs group-hover:bg-sky-600 group-hover:text-white transition">→</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+

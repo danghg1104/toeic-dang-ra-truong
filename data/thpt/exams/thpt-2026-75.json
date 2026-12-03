@@ -1,0 +1,1330 @@
+{
+  "examId": "thpt-2026-75",
+  "title": "Bộ Đề Thi Nâng Cao B2–C2 THPT 2026 — Đề Thi Thử Số 22",
+  "year": 2026,
+  "sourceType": "bo_minh_hoa",
+  "pool": "mock",
+  "difficultyBand": "hard",
+  "durationMinutes": 50,
+  "totalQuestions": 40,
+  "fingerprint": "f170fbe1764b",
+  "sections": [
+    {
+      "sectionId": "s1-announcement_cloze",
+      "questionType": "announcement_cloze",
+      "questionRange": [
+        1,
+        6
+      ],
+      "instruction": "Read the following article and mark the letter A, B, C or D, or D to indicate the correct option that best fits each of the numbered blanks from 1 to 6.",
+      "passageText": "On storm-tossed nights in the Tru@ng Sa archipelago, military clinicians work under red\nlamps while vessels radio in distress calls. For (1) ______ fishermen whose livelihoods depend\non the sea, survival often rests on a network of island infirmaries staffed by officers trained to\noperate in austere conditions. The centre in Trvéng Sa Town, now (2) ______ with telemedicine\nconsoles and portable imaging units, coordinates with mainland specialists to triage injuries that\nwould once have required evacuation. Working through the night, the facility (3) ______ routinely to stabilise thousands of cases, from crushed hands to suspected strokes, before dawn\nflights can reach them.\n\nBeyond hardware, it is the tempo of collaboration (4) ______ lends the operation its quiet\nefficacy: surgeons confer in real time, and orders ripple across boats riding heavy swells. The\ndoctors, (5) ______ in their duties, also shoulder the role of public-health stewards — running\nvaccination drives, monitoring outbreaks, and translating complex advice into plain speech over\ncrackly radios. When emergencies escalate, teams pivot, (6) ______ supplies from storerooms,\nrigging splints, and ushering relatives out of cramped wards so procedures can proceed.\n\n(Adapted from Viet Nam News, “Military medics help keep fishermen\n\nafloat with care in isolated offshore areas”)",
+      "passageVi": "Vào những đêm biển động dữ dội ở quần đảo Trường Sa, các y sĩ quân y làm việc dưới ánh đèn đỏ trong khi các tàu thuyền gửi tín hiệu cấp cứu qua vô tuyến. Đối với vô số ngư dân mưu sinh nhờ biển, sự sống còn thường dựa vào mạng lưới trạm xá trên đảo, nơi có các sĩ quan được huấn luyện để làm việc trong điều kiện thiếu thốn. Trung tâm ở thị trấn Trường Sa, nay được trang bị đầy đủ bàn điều khiển y tế từ xa và các thiết bị chẩn đoán hình ảnh cơ động, phối hợp với các chuyên gia ở đất liền để phân loại mức độ chấn thương mà trước đây lẽ ra phải sơ tán. Làm việc suốt đêm, cơ sở này thường xuyên xoay xở để ổn định hàng nghìn ca — từ dập nát bàn tay đến nghi đột quy — trước khi các chuyến bay lúc rang sáng có thể Vượt lên trên máy móc thiết bị, chính nhịp độ phối hợp đã tạo nên hiệu quả âm thầm cho hoạt động này: các bác si phẫu thuật hội chẩn theo thời gian thực, và mệnh lệnh lan tỏa khắp những con tàu đang nhồi sóng lớn. Đội ngũ bác sĩ, kiên định với nhiệm vụ, còn gánh thêm vai trò những người quản nhiệm y tế cộng đồng — tổ chức tiêm chủng, giám sát bùng phát dịch bệnh, và chuyển tải những khuyến cáo phức tạp thành lời lẽ dễ hiểu qua những bộ đàm rè nhiễu. Khi tình huống khẩn cấp leo thang, các kíp trực lập tức xoay trục, lôi vật tư từ kho ra, lắp nẹp cố định, và hướng người nhà ra khỏi những buồng bệnh chật chội để thủ thuật có",
+      "questions": [
+        {
+          "num": 1,
+          "stem": "",
+          "options": [
+            "a multitude of",
+            "no small number of",
+            "a good many",
+            "a host of"
+          ],
+          "answerIndex": 3,
+          "subSkill": "word_order_or_collocation",
+          "evidenceQuote": "For (1) ______ fishermen whose livelihoods depend on the sea, survival often rests on a network of island infirmaries staffed by officers trained to operate in austere conditions.",
+          "explanationVi": "Trong ngữ cảnh mô tả số lượng ngư dân lớn chịu ảnh hưởng của bão tố, \"a host of' diên đạt tự nhiên và giàu tính báo chí để chỉ \"một số lượng rất đông\" người. Cấu trúc \"for a host of + plural noun\" dùng rộng rãi trong văn phong thông tấn và gắn kết mạch ý khái quát ở câu sau (\"survival often rests on... \"). A. \"a multitude of\" cũng nghĩa \"rất nhiều\", nhưng sắc thái thiên về văn viết trang trọng/hàn lâm, đọc nặng hơn trong câu mở miêu tả. Dùng vẫn hiểu được nhưng kém tự nhiên so với \"a host of\" trong văn phong báo chí hiện đại. B. \"no small number of\" là thành ngữ nhấn mạnh \"không hé it\", song mang sắc thái vòng vo, gián tiếp: đặt sau giới từ \"for\" tạo nhịp điệu dai dong, không gọn như \"a host of\". C. \"a good many\" thường hợp văn nói hoặc giọ",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy word_order_or_collocation",
+              "noteVi": "A (a multitude of) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy word_order_or_collocation",
+              "noteVi": "B (no small number of) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy word_order_or_collocation",
+              "noteVi": "C (a good many) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 2,
+          "stem": "",
+          "options": [
+            "equip",
+            "well-equipped",
+            "equipment",
+            "equipping"
+          ],
+          "answerIndex": 1,
+          "subSkill": "word_choice",
+          "evidenceQuote": "The centre in Trvéng Sa Town, now (2) ______ with telemedicine consoles and portable imaging units, coordinates with mainland specialists to triage injuries that would once have required evacuation.",
+          "explanationVi": "Cấu trúc chuẩn là \"be well-equipped with + thiết bị\", diễn tả tình trạng hiện có. \"now well-equipped with telemedicine consoles and portable imaging units\" khớp nghĩa \"giờ đã được trang bị đủ...\" A. \"equip\" là danh từ nguyên dạng, không thể đứng sau \"now\" để bô nghĩa danh từ \"centre\"; thiếu cấu trúc bị động (tính từ. C. \"equipment\" là danh từ (thiết bị), không thể làm vị ngữ tính từ sau \"now\". D. \"equipping\" là V-ing, ngâm diễn tả hành động đang trang bị (ai đang trang bị cho ai), không hợp với ¥ nêu trang bị có của \"the centre\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy word_choice",
+              "noteVi": "A (equip) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "C (equipment): dụng cụ trang thiết bị"
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_choice",
+              "noteVi": "D (equipping) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 3,
+          "stem": "",
+          "options": [
+            "has managed",
+            "manages",
+            "is managing",
+            "managed"
+          ],
+          "answerIndex": 1,
+          "subSkill": "verb_tense_or_reduced",
+          "evidenceQuote": "Working through the night, the facility (3) ______ routinely to stabilise thousands of cases, from crushed hands to suspected strokes, before dawn flights can reach them.",
+          "explanationVi": "Mệnh đề \"Working through the night, the facility ... routinely to stabilise thousands of cases\" diễn tả thói quen/năng lực thường xuyên = dùng hiện tại đơn \"manages\". Cum \"routinely manages to stabilise...\" là collocation tự nhiên, nhan mạnh tinh thường lệ. A. \"has managed\" (hiện tại hoàn thành) nhấn mạnh kết quả tích lũy đến nay, nhưng \"routinely\" thiên về thói quen lặp đi lặp lại; hiện tại đơn hợp hơn. C. \"is managing\" (hiện tại tiếp diễn) diễn tả đang trong quá trình, mâu thuẫn với \"routinely\" (tính thường xuyên, khái quát). D. \"managed\" (quá khứ đơn) làm lệch trục thời, trong khi toàn đoạn đang kê bối cảnh hiện tại (\"now well-equipped\", \"coordinates\").",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy verb_tense_or_reduced",
+              "noteVi": "A (has managed) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy verb_tense_or_reduced",
+              "noteVi": "C (is managing) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "D (managed): Quản lý, điều hành; xoay sở thành công"
+            }
+          ]
+        },
+        {
+          "num": 4,
+          "stem": "",
+          "options": [
+            "who",
+            "which",
+            "that",
+            "where"
+          ],
+          "answerIndex": 2,
+          "subSkill": "relative_pronoun",
+          "evidenceQuote": "Beyond hardware, it is the tempo of collaboration (4) ______ lends the operation its quiet efficacy: surgeons confer in real time, and orders ripple across boats riding heavy swells.",
+          "explanationVi": "\"it is the tempo of collaboration (... ) cần đại từ quan hệ giới hạn nối \"the tempo of collaboration\" với động từ \"lends\" = \"that\" là lựa chọn tự nhiên nhất trong mệnh đề quan hệ xác định, không có dấu phẩy. A. \"who\" chỉ người; \"tempo of collaboration\" là khái niệm => sai phạm vi tham chiều. B. \"which\" có thể dùng trong mệnh đề quan hệ xác định ở Anh-Anh, nhưng văn phong báo chí hiện đại (đặc biệt kiểu Mỹ) ưu tiên \"that\" cho mệnh đề xác định không dấu phẩy; \"which\" có thể bị hiểu lệch sang không xác định khi thiểu dấu phẩy. D. \"where\" chỉ nơi chèn; \"tempo\" không phải địa điểm = sai loại quan hệ.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "A (who): ai, là người nào"
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy relative_pronoun",
+              "noteVi": "B (which) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy relative_pronoun",
+              "noteVi": "D (where) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 5,
+          "stem": "",
+          "options": [
+            "steadfast",
+            "unflinching",
+            "evasive",
+            "skittish"
+          ],
+          "answerIndex": 0,
+          "subSkill": "word_choice",
+          "evidenceQuote": "The doctors, (5) ______ in their duties, also shoulder the role of public-health stewards — running vaccination drives, monitoring outbreaks, and translating complex advice into plain speech over crackly radios.",
+          "explanationVi": "\"kiên định, vững vàng\" là collocation rat tự nhiên: \"kiên định, vững vàng trong nhiêu vụ\". Ngữ cảnh ca ngợi tinh thần bác sĩ quan y gánh vác công vụ và y tế công đông phù hợp với \"steadfast\". B. \"unflinching\" (không chùn bước) thường đi với \"courage/support/gaze\" hoặc trước giới từ \"in the face of...\". \"unflinching in their duties\" không sai ngữ pháp nhưng collocation kém tự nhiên so với \"steadfast in\". C. \"evasive\" (lang tránh) mang nghĩa tiêu cực, trái với nội dung ca ngợi; không hợp ngữ cảnh. D. \"skittish\" (dé hoảng/sợ, khó kiểm soát) dùng cho người/vật dé giật mình: không phù hợp mô tả bác sĩ chuyên nghiệp.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Bẫy word_choice",
+              "noteVi": "B (unflinching) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy word_choice",
+              "noteVi": "C (evasive) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_choice",
+              "noteVi": "D (skittish) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 6,
+          "stem": "",
+          "options": [
+            "turning over",
+            "rolling out",
+            "pulling out",
+            "breaking out"
+          ],
+          "answerIndex": 2,
+          "subSkill": "phrasal_or_collocation",
+          "evidenceQuote": "When emergencies escalate, teams pivot, (6) ______ supplies from storerooms, rigging splints, and ushering relatives out of cramped wards so procedures can proceed.",
+          "explanationVi": "Cấu trúc liệt kê các hành động khi \"teams pivot\": \"pulling out supplies from storerooms, rigging splints, and ushering relatives...\" giữ song song dạng V-ing và collocation \"pull out supplies from...\" là tự nhiên nhất (lấy, rút đồ từ kho). A. \"turning over supplies\" thường nghĩa \"xoay vòng hàng hóa\" (turnover) hoặc \"lật\" đồ; không hợp cảnh lây vật tư từ kho để dùng khan cấp. B. \"rolling out\" thường nghĩa \"ra mắt/triển khai\" (sản phẩm/chương trình), không dùng cho thao tác vật lý lầy lội đồ từ kho. D. \"breaking out\" có thể dùng khâu ngữ (\"break out the kit\"), nhưng đi với \"from storerooms\" nghe gượng: \"break out\" còn đề bị hiểu là \"bùng phát\" (dịch bệnh/hỏa hoạn), gây nhiễu nghĩa.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy phrasal_or_collocation",
+              "noteVi": "A (turning over) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy phrasal_or_collocation",
+              "noteVi": "B (rolling out) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy phrasal_or_collocation",
+              "noteVi": "D (breaking out) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sectionId": "s2-leaflet_cloze",
+      "questionType": "leaflet_cloze",
+      "questionRange": [
+        7,
+        12
+      ],
+      "instruction": "Read the following article and mark the letter A, B, C or D, or D to indicate the correct option that best fits each of the numbered blanks from 7 to 12.",
+      "passageText": "At Viét Nam’s busiest terminals, passengers increasingly pair VNelD with facial biometrics\nto breeze through checkpoints. (7) ______ , uptake remains uneven across sites, partly\nbecause legacy workflows still run in parallel. ACV’s phased rollout began in August; by\nDecember 1, counters will mainly assist travellers with checked bags or special needs, in\naccordance (8) ______ the Prime Minister's directive. Data show (9) ______ Passengers\nnow opt in at security, where staff can intervene promptly when scans misfire.\n\nTo normalise the habit, airports have opened (10) ______ adjacent to conventional\nqueues, and published tutorials that demystify consent, storage, and redress. While early\nadopters extol (11) ______ gains — shorter dwell times and fewer document handoffs — major\nhubs still report patchy performance at boarding gates, suggesting infrastructure and messaging\nmust mature together. Ultimately, VNelID promises a (12) ______ for identity management that\nreduces friction while respecting due process.\n\n(Adapted from Viet Nam News, “Air passengers increasingly turning to\nVNeID, biometrics for check-in, rates still low’)",
+      "passageVi": "Tại các nhà ga nhộn nhịp nhất Việt Nam, hành khách ngày càng kết hợp VNelD với nhận diện khuôn mặt để đi qua các chốt kiểm soát một cách nhanh gọn. Tuy vậy, mức độ đón nhận vẫn không đồng đều giữa các điểm, một phần vì các quy trình cũ vẫn chạy song song. Lộ trình triển khai theo giai đoạn của ACV bắt đầu từ tháng Tám; đến ngày 1 tháng 12, quầy làm thủ tục sẽ chủ yếu hỗ trợ hành khách có hành lý ký gửi hoặc nhu cầu đặc biệt, tuân thủ theo chỉ đạo của Thủ tướng. Dữ liệu cho thấy nhiều hành khách hiện dang ký sử dung tại khu an ninh, nơi nhân viên có thé can thiệp kịp thời khi Để bình thường hóa thói quen này, các sân bay đã mở làn riêng được tối ưu ngay cạnh hàng chờ truyền thống và công bố các hướng dẫn giúp làm rõ các vấn đề về đồng thuận, lưu trữ và khiếu nại. Dù những người dùng sớm ca ngợi các lợi ích hữu hình — thời gian chờ ngắn hơn và ít phải chuyển giao giấy tờ — các đầu mối lớn vẫn báo cáo hiệu năng còn chập chon tại cổng lên máy bay, cho thấy hạ tầng và công tác truyền thông cần phát triển song hành. Sau cùng, VNelD hứa hẹn một khuôn khổ quản trị danh tính giúp giảm ma sát nhưng vẫn tôn trọng quy trình pháp lý.",
+      "questions": [
+        {
+          "num": 7,
+          "stem": "",
+          "options": [
+            "Nevertheless",
+            "Furthermore",
+            "Meanwhile",
+            "Consequently"
+          ],
+          "answerIndex": 0,
+          "subSkill": "word_choice",
+          "evidenceQuote": "(7) ______ , uptake remains uneven across sites, partly because legacy workflows still run in parallel.",
+          "explanationVi": "Câu thứ nhất nêu thực tế \"passengers increasingly pair VNeID...\". Cau sau lại chuyển ý đối lập: \"uptake remains uneven... partly because legacy workflows still run in parallel.\" Cần một trang từ nôi thê hiện sự tương phản. \"Nevertheless\" mang nghĩa \"tuy vậy\", liên kết logic giữa xu hướng tăng và thực trạng không đồng đều, tạo nên đối lập mạch lạc. Các phương án khác sai vì: B. \"Furthermore\" (hơn nữa) là phép nối bổ sung, không phù hợp khi câu sau trái chiêu với câu trước. C. \"Meanwhile\" (trong khi đó) chủ yếu đặt hai sự việc song hành về thời gian, không thể hiện mỗi quan hệ nhượng bộ/nghịch lý có ở đây. D. \"Consequently\" (do đó/hệ quả là) biêu thị nguyên nhân--két quả, trong khi hai mệnh đê đang đối lập chứ không phải kết quả k",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "B (Furthermore): vả lại, ngoài ra còn"
+            },
+            {
+              "idx": 2,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "C (Meanwhile): trong lúc đó"
+            },
+            {
+              "idx": 3,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "D (Consequently): do đó, hậu quả là"
+            }
+          ]
+        },
+        {
+          "num": 8,
+          "stem": "",
+          "options": [
+            "to",
+            "with",
+            "by",
+            "under"
+          ],
+          "answerIndex": 1,
+          "subSkill": "preposition",
+          "evidenceQuote": "ACV’s phased rollout began in August; by December 1, counters will mainly assist travellers with checked bags or special needs, in accordance (8) ______ the Prime Minister's directive.",
+          "explanationVi": "Cụm cố định là \"in accordance with + danh từ\", nghĩa là \"phù hợp/tuân theo\". \"in accordance with the Prime Minister’s directive\" là lựa chọn chính xác về ngữ pháp và collocation. Các phương án khác sai vì: A. \"in accordance to\" không tồn tại trong chuẩn đing: giới từ đi kèm phải là \"with\". C. \"in accordance by\" sai giới từ, không hình thành cụm cố định. D. \"in accordance under\" cũng sai về kết hợp; \"under the directive\" có thể dùng độc lập, nhưng trong khuôn \"in accordance ...\" phải là \"with\". 3",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy preposition",
+              "noteVi": "A (to) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy preposition",
+              "noteVi": "C (by) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "D (under): ở phía dưới"
+            }
+          ]
+        },
+        {
+          "num": 9,
+          "stem": "",
+          "options": [
+            "many",
+            "much",
+            "each",
+            "every"
+          ],
+          "answerIndex": 0,
+          "subSkill": "articles_determiners",
+          "evidenceQuote": "Data show (9) ______ Passengers now opt in at security, where staff can intervene promptly when scans misfire.",
+          "explanationVi": "Sau “Data show”, ta can một từ hạn định số lượng cho “passengers”. “many passengers now opt in...” điển tả đúng ý “nhiều hành khách hiện chon tham gia...”, phù hợp cả về ngữ pháp (đi với danh từ đêm được số nhiều) lẫn ngữ nghĩa. Các phương án khác sai vì: B. “much” đi với danh từ không đếm được; “passengers” là danh từ đếm được số nhiều nên không dùng “much”. C. “each passengers” sai hòa hợp: “each” di với danh từ số it (each passenger”), không đi với số nhiều. D. “every passengers” cũng sai hòa hop: “every” phải theo sau là danh từ số ít (“every passenger”).",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Bẫy articles_determiners",
+              "noteVi": "B (much) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy articles_determiners",
+              "noteVi": "C (each) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy articles_determiners",
+              "noteVi": "D (every) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 10,
+          "stem": "",
+          "options": [
+            "streamlined dedicated corridors",
+            "dedicated streamlined corridors",
+            "streamlined corridors dedicated",
+            "corridors streamlined dedicated"
+          ],
+          "answerIndex": 1,
+          "subSkill": "word_order_or_collocation",
+          "evidenceQuote": "To normalise the habit, airports have opened (10) ______ adjacent to conventional queues, and published tutorials that demystify consent, storage, and redress.",
+          "explanationVi": "Trật tự tính từ tự nhiên trong tiếng Anh thường là \"ý kiến/chất lượng — mục đích/đặc điểm kỹ thuật - danh từ\". \"dedicated\" (đành riêng) và \"streamlined\" (tối ưu, tinh gọn) đều là tính từ trước danh từ \"corridors\"; trong cách nói thường gặp, \"dedicated streamlined corridors\" nghe tự nhiên, giọng đọc phổ biến, và không phải cụm collocation quen thuộc. Các phương án khác sai vì: A. \"streamlined dedicated corridors\" đảo thứ tự khiến nhịp độ gượng, kém tự nhiên giọng, và không phải cụm collocation quen thuộc. C. \"streamlined corridors dedicated\" tách \"dedicated\" ra sau danh từ, thành tính từ hậu định không có lý do ngữ pháp; dùng hậu định như vậy cần cấu trúc đặc biệt hoặc bô nghĩa bổ sung. D. \"corridors streamlined dedicated\" là trật tự bất",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy word_order_or_collocation",
+              "noteVi": "A (streamlined dedicated corridors) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy word_order_or_collocation",
+              "noteVi": "C (streamlined corridors dedicated) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_order_or_collocation",
+              "noteVi": "D (corridors streamlined dedicated) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 11,
+          "stem": "",
+          "options": [
+            "tangible",
+            "tangiblely",
+            "tangibility",
+            "tangibles"
+          ],
+          "answerIndex": 0,
+          "subSkill": "word_formation",
+          "evidenceQuote": "While early adopters extol (11) ______ gains — shorter dwell times and fewer document handoffs — major hubs still report patchy performance at boarding gates, suggesting infrastructure and messaging must mature together.",
+          "explanationVi": "Cấu trúc \"extol + adjective + gains\" là collocation thông dụng: \"extol tangible gains\" = ca ngợi \"những lợi ích hữu hình, nhìn thấy được\". Bồi cảnh liệt kê \"shorter dwell times and fewer document handoffs\" đểu là lợi ích đo đếm cụ thể, nên \"tangible\" là lựa chọn chính xác. Các phương án khác sai vì: B. \"tangiblely\" là trạng từ, không thể bô nghĩa trực tiếp cho danh từ \"gains\": cần tính từ. C. \"tangibility\" là danh từ trừu tượng (\"tính hữu hình\"), không kết hợp tự nhiên với \"gains\" trong vị trí này. D. \"tangibles\" là danh từ số nhiều chỉ \"46 hữu hình\", không phải tính từ để bô nghĩa \"gains\", và cũng không dùng làm danh từ ghép ở đây.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Bẫy word_formation",
+              "noteVi": "B (tangiblely) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy word_formation",
+              "noteVi": "C (tangibility) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_formation",
+              "noteVi": "D (tangibles) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 12,
+          "stem": "",
+          "options": [
+            "framework",
+            "breakthrough",
+            "consensus",
+            "clearance"
+          ],
+          "answerIndex": 0,
+          "subSkill": "word_choice",
+          "evidenceQuote": "Ultimately, VNelID promises a (12) ______ for identity management that reduces friction while respecting due process.",
+          "explanationVi": "Cụm \"a framework for identity management\" là cách nói tiêu chuẩn trong hành chính-công nghệ, miêu tả một khuôn khổ/hệ thống nguyên tắc và quy trình. Mệnh đề quan hệ \"that reduces friction while respecting due process\" bô nghĩa cho \"framework\", khớp nghĩa khi nói về thiết kế quản trị danh tính. Các phương án khác sai vì: B. \"a breakthrough for identity management\" nhấn mạnh đột phá công nghệ: câu sau mô tả thuộc tính vận hành (giảm ma sát, tôn trọng quy trình pháp lý) hợp với \"framework\" hơn là \"breakthrough\". C. \"consensus\" là \"sự đồng thuận\", không phải cấu trúc/quy trình: đặt vào \"promises a consensus for identity management\" sai ngữ nghĩa. D. \"clearance\" thường là \"thủ tục thông quan/cho phép\", không phù hợp để chỉ một hệ thống khuôn khổ",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "B (breakthrough): bước đột phá lớn"
+            },
+            {
+              "idx": 2,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "C (consensus): sự đồng thuận chung"
+            },
+            {
+              "idx": 3,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "D (clearance): đợt xả hàng tồn kho thanh lý"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sectionId": "s3-arrangement",
+      "questionType": "arrangement",
+      "questionRange": [
+        13,
+        17
+      ],
+      "instruction": "Mark the letter A, B, C or D, or D to indicate the best arrangement of utterances or sentences to make a meaningful exchange or text in each of the following questions from 13 to 17.",
+      "passageText": "",
+      "questions": [
+        {
+          "num": 13,
+          "stem": "a. With procurement cycles accelerating, our district risks embedding opaque\nanalytics into routine discipline.\nb. In light of the board’s equity resolution, we submit the enclosed plan to audit\nsurveillance tools against disparate-impact benchmarks.\nc. We further propose a moratorium on auto-flagging in classrooms until students\nand families co-design governance safeguards.\nd. Therefore, before renewal, vendors must disclose training data, error rates by\nsubgroup, and retention schedules.\ne. Only then can we document mitigation measures and align data governance with\npedagogical purpose rather than convenience.\n(Adapted from Akgun & Greenhow, “Artificial intelligence in education:\nAddressing ethical challenges in K-12 settings”)",
+          "options": [
+            "b-a-d-c-e",
+            "a-b-d-e-c",
+            "b-d-a-c-e",
+            "d-a-b-c-e"
+          ],
+          "answerIndex": 0,
+          "subSkill": "dialogue_order",
+          "evidenceQuote": "",
+          "explanationVi": "Trật tự b — a — đ — c — e mach lạc nhất về logic lập luận chính sách. Câu b mở dau bang bồi cảnh “In light of the board’s equity resolution” và hành động “submit the enclosed plan”, định vị văn bản như một kiến nghị chính thức. Câu a đưa ra nguy cơ thúc bách đề biện minh cho kế hoạch: chu trình mua sắm tăng tốc có thể “embedding opaque analytics”. Từ đó, câu d với “Therefore” nêu yêu cau minh bạch cho nhà cung cấp trước gia hạn, hoàn toàn bắc câu từ rủi ro ở a. Tiếp theo, câu c mở rộng (“We further propose”) sang biện pháp tạm dừng auto-flagging đề cùng đông thiết kế cơ chế quản trị. Cuối cùng, câu e kết luận mục tiêu (“Only then can we...”) gn chặt hai biện pháp d và e với đích điêu chỉnh quản trị đữ liệu theo mục đích sư phạm. B.a-b-d—e-—",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "B đặt 'a.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            },
+            {
+              "idx": 2,
+              "tag": "Đứt mạch liên kết",
+              "noteVi": "C đảo sai trật tự chuyển ý sau câu 'b'."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "D đặt 'd.' lên đầu trong khi câu này mang quan hệ nguyên nhân – hệ quả từ ý đứng trước."
+            }
+          ]
+        },
+        {
+          "num": 14,
+          "stem": "a. Parent: Participation without veto power feels cosmetic; dashboards don't\nchange who gets profiled when systems drift.\nb. Parent: Our charter mandates transparency reviews, but procurement has\nmoved faster than the consent framework.\nc. Administrator: Then we'll pause renewals first — let’s co-create rules with\nstudents who bear the false positives, not after rollout.\n(Adapted from Akgun & Greenhow, “Artificial intelligence in education:\nAddressing ethical challenges in K-12 settings”)",
+          "options": [
+            "b-a-c",
+            "a-b-c",
+            "b-c-a",
+            "a-c-—b"
+          ],
+          "answerIndex": 2,
+          "subSkill": "dialogue_order",
+          "evidenceQuote": "",
+          "explanationVi": "Trật tự b — c — a tạo mạch hội thoại hợp lý và khép kín. Câu b (Parent) mở dau bang cơ sở thủ tục: điêu lệ yêu câu rà soát minh bạch nhưng mua sam đã điển ra nhanh hơn khung xin đồng thuận, nêu rõ “điểm nghẽn” quy trình. Nam bắt bối cảnh đó, câu c (Administrator) phản hồi băng hành động cụ thê và có tính sửa sai tức thời: tạm dừng gia han và cùng học sinh đông thiết kế quy tắc trước khi tiếp tục triển khai. Sau khi có cam kết hành động từ phía quản trị, câu a (Parent) đưa ra cảnh báo nội dung mang tính nguyên tac về quyền lực và nguy cơ “trôi dạt” của hệ thông: tham gia mà không có quyên phủ quyết chỉ là hình thức, bảng điều khiển không thay đôi ai bị gan nhãn khi hệ thông lệch chuẩn. Việc kết bang a giúp nhấn mạnh tiêu chuẩn đánh giá khi t",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Đứt mạch liên kết",
+              "noteVi": "A đảo sai trật tự chuyển ý sau câu 'b'."
+            },
+            {
+              "idx": 1,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "B đặt 'a.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "D đặt 'a.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            }
+          ]
+        },
+        {
+          "num": 15,
+          "stem": "a. Surgeon: Right—if novices rehearse rare crises too soon, cognitive overload will\nspike; we need scaffolds that taper.\nb. Researcher: Our scoping review shows that intense early exposure can provoke\nburnout; instead, spaced encounters with high-fidelity stressors preserve transfer\nwithout exhaustion.\nc. Surgeon: So debriefs should attribute progress to strategies — checklists, breath\ncontrol — not mere “talent.”\nd. Researcher: Exactly; when scenarios are calibrated just above competence,\nnear misses sharpen vigilance and retention.\ne. Researcher: Then rotate complexity: airway first, then polytrauma, while\npsychometric logs track workload and flow.\n(Adapted from H. Jiang et al., “Virtual Reality in Medical Students’\nEducation: Scoping Review’)",
+          "options": [
+            "a-d-b-c-e",
+            "a-b-d-c-e",
+            "b-c-d-a-e",
+            "b-a-d-c-e"
+          ],
+          "answerIndex": 3,
+          "subSkill": "dialogue_order",
+          "evidenceQuote": "",
+          "explanationVi": "Trật tự b — a — đ — c — e là mạch trao đổi chặt chẽ và “xen kế? người nói (Researcher — Surgeon — Researcher — Surgeon — Researcher). Câu b mở màn bang bang chứng tông quan: tiếp xúc quá sớm, quá mạnh gay kiệt sức; giải pháp là giãn cách các lan tiếp xúc với “high-fidelity stressors” dé vẫn giữ chuyên giao kỹ năng. Ngay sau đó, câu a của bác sĩ phẫu thuật đồng thuận và cụ thé hóa nỗi lo thực hành: nếu thực tập khủng hoảng hiểm quá sớm, quá tai nhận thức sẽ tăng, nên cân giàn giáo giảm dan. Câu d của nhà nghiên cứu với tín hiệu diễn ngôn “Exactly; ...” phản hôi trực tiếp lập luận ở a, bỗ sung nguyên lý hiệu chỉnh độ khó “vừa trên năng lực” dé “near misses” mài sắc sự cảnh giác và ghi nhớ. Từ nên lý thuyết ấy, câu e của bác sĩ suy ra hệ quả s",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "A đặt 'a.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            },
+            {
+              "idx": 1,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "B đặt 'a.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            },
+            {
+              "idx": 2,
+              "tag": "Đứt mạch liên kết",
+              "noteVi": "C đảo sai trật tự chuyển ý sau câu 'b'."
+            }
+          ]
+        },
+        {
+          "num": 16,
+          "stem": "a. To ensure fairness, outcome dashboards will stratify performance by baseline\nskill and device access, with independent review of adverse events.\nb. We request approval to pilot an adaptive VR module that tunes difficulty to a\nmid-range success frequency and logs effort-based attributions.\nc. Our current drills over-reward trivial wins and under-prepare learners for volatility\non wards.\nd. Accordingly, we propose rotating scenario families — airway, shock, sepsis —\nwhile enforcing structured debriefs that target metacognition.\ne. If authorised this quarter, we will publish a public protocol and consult trainees to\nco-design safeguards before scale-up.\n(Adapted from H. Jiang et al., “Virtual Reality in Medical Students’\nEducation: Scoping Review\")",
+          "options": [
+            "c-b-a-d-e",
+            "c-d-b-a-e",
+            "b-c-—d-a-e",
+            "b-a-d-c-e"
+          ],
+          "answerIndex": 1,
+          "subSkill": "dialogue_order",
+          "evidenceQuote": "",
+          "explanationVi": "Trật tự c— đ— b— a— e theo mạch \"nêu vấn đề —› đề xuất cải tạo đào tạo > xin phê duyệt mô-đun thích ứng — bảo đảm công bằng/giám sát —> kế hoạch công khai và đồng thiết kế\". Câu c chi ra lệch thưởng — phạt của diễn tập hiện tại. Câu d theo sau tự nhiên với \"Accordingly, we propose... structured debriefs...\", đúng quan hệ nhân quả. Câu b chuyển sang yêu cầu phê duyệt mô-đun VR thích ứng, cung cấp co chế kỹ thuật đáp ứng mục tiêu ở d. Câu a bô sung lớp công bằng và an toàn (\"stratify... independent review\"), đặt nên giám sát kết quả. Câu e khép lại bang điều kiện thời gian và cam kết công khai, đồng thiết kế trước khi mở rộng. A.e-b-a-d-e kém máy lạc vì đưa d (xoay vòng kịch bản và debrief có cấu trúc) xuống sau a làm đứt quãng giữa vấn đề",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Đứt mạch liên kết",
+              "noteVi": "A đảo sai trật tự chuyển ý sau câu 'c'."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "C đặt 'b.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "D đặt 'b.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            }
+          ]
+        },
+        {
+          "num": 17,
+          "stem": "a. The commission’s “prudent vigilance” framework rejects a moratorium yet insists\non iterative oversight, public engagement, and transparent risk appraisal.\nb. As synthetic biology blurs design and evolution, debates pivot from narrow\nbiosafety compliance to broader questions of stewardship and justice.\nc. Early reports surveyed benefits — from biofuels to vaccines — while warning that\ndistributional harms and biosecurity externalities would not self-correct.\nd. Consequently, governance should pair baseline safety rules with adaptive\nmonitoring that revisits assumptions as capabilities scale.\ne. These positions, while controversial, reframed policy from static prohibition\ntoward learning systems responsive to uncertainty.\n(Adapted from The Presidential Commission for the Study of Bioethical\nIssues, “New Directions: The Ethics of Synthetic Biology and Emerging Technologies”)",
+          "options": [
+            "c-a-e-d-b",
+            "b-c-—a-e-d",
+            "c-b-a-d-e",
+            "b-a-c-d-e"
+          ],
+          "answerIndex": 2,
+          "subSkill": "dialogue_order",
+          "evidenceQuote": "",
+          "explanationVi": "Trật tự c— b— a— đ — e tạo điền tiến lịch sử-lập luận > khuôn khô chính sách — hệ quả quản trị — tổng kết định vị. Câu e mở màn băng “Early reports” nêu cả lợi ích và cảnh báo bat cập phân phối, làm nên van đề. Câu b nối tiếp khi lĩnh vực “blurs design and evolution”, chỉ ra sự dịch chuyên trọng tâm tranh luận sang quản trị và công băng. Câu a giới thiệu khuôn khổ “prudent vigilance” của Uy ban, cụ thé hóa lập trường giữa hai cực câm đoán và buông lỏng. Từ đó, câu d với “Consequently” rút ra nguyên tac quản trị quy tặc an toàn nên tảng đi kèm giám sát thích nghị, tái xét giả định theo quy mô nang lực. Cuôi cùng, câu e tổng kết tác động điện ngôn: từ cam đoán tĩnh sang “learning systems” đáp ứng bất định. - - - - A.ce-a-e—đ—b sai vì đặt e (t",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Đứt mạch liên kết",
+              "noteVi": "A đảo sai trật tự chuyển ý sau câu 'c'."
+            },
+            {
+              "idx": 1,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "B đặt 'b.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "D đặt 'b.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sectionId": "s4-information_filling",
+      "questionType": "information_filling",
+      "questionRange": [
+        18,
+        22
+      ],
+      "instruction": "Read the following passage and mark the letter A, B, C or D, or D to indicate the correct option that best fits each of the numbered blanks from 18 to 22.",
+      "passageText": "In contemporary political philosophy, appeals to human dignity operate as both a rallying\ncry and a constraint. Jurists often treat dignity as an interstitial principle that mediates between\nlaw, ethics, and politics, insisting that it articulates a status that precedes and legitimises positive\nnorms. Yet the concept’s scope is unsettled: some courts use it to prohibit degrading treatment,\nwhile others deploy it to empower claimants as bearers of inalienable rights. The resulting\narchitecture is hardly linear; it is layered, palimpsestic, and historical, such that new rulings are\ndrafted in conversation with older canons, (18) ______ . Precisely because dignity purportedly\ncommands more than decorum, critics warn against reducing it to mere rhetoric of uplift. (19) ______ , dignity begins to function not as piety but as a criterion for allocating reasons and\nremedies.\n\nA further tension shadows its usage. If dignity is foundational, why does it so often appear\nas a specific norm — say, in prohibitions on humiliation — rather than a master value? One answer\nemphasises jurisprudential prudence: courts, (20) ______ , avoid totalising claims and instead\narticulate justiciable minima. Even so, political theorists note that dignity also names a social\nontology of the person — embodied, relational, yet inviolable — through which duties and\npermissions are coordinated. In curricular reforms and constitutional drafting alike, a repertoire of\nsources (21) ______ . Institutions shift unevenly, however; (22) ______ , the doctrine spreads\nby accretion, through iterative reasoning rather than by fiat.\n\n(Adapted from Internet Encyclopedia of Philosophy — Stephen Riley &\nGerhard Bos, “Human Dignity”)",
+      "passageVi": "Trong triết học chính trị đương đại, những lời kêu gọi về phẩm giá con người vừa đóng vai trò Các nhà luật học thường coi phẩm giá là một nguyên tắc trung gian điều hòa giữa pháp luật, đạo đức và chính trị, nhấn mạnh rằng nó diễn đạt một địa vị có trước và hợp thức hóa các chuẩn tắc thực định. Tuy nhiên, phạm vi của khái niệm này vẫn chưa ổn định: một số tòa án dùng nó để cấm đối xử hạ nhục, trong khi những tòa khác vận dụng nó để trao quyền cho người khởi kiện như những Kiến trúc kết quả vì thế khó mà tuyến tính; nó phân tầng, chồng lấn như văn bản viết lại và mang tinh lich sử, đến mức các phán quyết mới được soạn thảo trong cuộc đối thoại với các kinh điển cũ, nơi án lệ về sau thường âm thầm được ghép nối vào đó. Chính vì phẩm giá được cho là đòi hỏi nhiều hon phép lịch sự hình thức, các nhà phê bình cảnh báo không nên rút gọn nó thành thứ tu từ nâng Chỉ khi khái niệm này được tái kiến tạo với sự lưu tâm đến thực hành thể chế, phẩm giá mới vận hành không phải như một mệnh lệnh đạo đức suông mà như một tiêu chí để phân bổ lý do Nếu phẩm giá là nền tang, vì sao nó lại thường xuất hiện như một chuẩn tắc cụ thé — chẳng hạn trong các quy định cấm làm nhục — hơn là Một câu trả lời nhấn mạnh sự thận trọng về án lệ: các tòa án, vốn nhạy cảm với nguyên tắc phân quyền, tránh các tuyên bế bao trùm và thay vào đó xác định những chuẩn mực tối thiểu Dù vậy, các nhà lý thuyết chính trị lưu ý rằng phẩm giá cũng gọi tên một bản thể học xã hội của con người — có thân thể, có quan hệ, nhưng bất khả xâm phạm — qua đó các nghĩa vụ và cho Trong cả cải cách chương trình giảng day lẫn soạn thảo hiến pháp, một kho tư liệu nguồn đã được viện dẫn, từ các văn kiện nhân quyền hậu chiến đến những bộ quy tắc đạo đức sinh học. Tuy nhiên, các thiết chế chuyển dịch không đồng đều; chỉ đến khi xảy ra những đứt gãy triệt để thì các ý nghĩa mang tính kinh điển mới kết tinh; còn lại, học thuyết lan tỏa bằng sự bồi đắp,",
+      "questions": [
+        {
+          "num": 18,
+          "stem": "",
+          "options": [
+            "to which subsequent jurisprudence is being stitched, had it been settled",
+            "to which subsequent jurisprudence is stitched, often tacitly",
+            "with which subsequent jurisprudence had been stitching, if necessary",
+            "with which subsequent jurisprudence stitches, were it required"
+          ],
+          "answerIndex": 1,
+          "subSkill": "clause_coherence",
+          "evidenceQuote": "The resulting architecture is hardly linear; it is layered, palimpsestic, and historical, such that new rulings are drafted in conversation with older canons, (18) ______ .",
+          "explanationVi": "Cụm cần điền phải bô nghĩa cho \"older canons\" và khớp với mô tả tinh \"layered, palimpsestic, and historical\" của kiến trúc án lệ: các phán quyết mới được soạn trong đối thoại với kinh điển cũ, và về sau án lệ tiếp theo lại găn thêm vào đó. \"to which subsequent jurisprudence is stitched, often tacitly\" dùng giới từ \"to\" sau động từ \"stitch\" theo nghĩa \"khâu/gan (án lệ) vào với\" và thì hiện tại bị động \"is stitched\" diễn tả một xu hướng khái quát, đồng thời trạng ngữ \"often tacitly\" rất tự nhiên trong văn phong học thuật. Cấu quan hệ \"to which\" cũng ăn khớp cú pháp với thành phân liệt kê trước dấu phẩy. Phương án A sai vì \"is being stitched\" (tiếp diễn bị động) không can thiết trong mệnh đề tông quát và cụm giả định \"had i",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "A (to which subsequent jurisprudence is being stitched, had it been settled) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "C (with which subsequent jurisprudence had been stitching, if necessary) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "D (with which subsequent jurisprudence stitches, were it required) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 19,
+          "stem": "",
+          "options": [
+            "Whenever the concept is reconstructed with attention to institutional practice",
+            "Only when the concept is reconstructed with attention to institutional practice",
+            "Even though the concept is reconstructed with attention to institutional practice",
+            "Now that the concept is reconstructed with attention to institutional practice"
+          ],
+          "answerIndex": 1,
+          "subSkill": "clause_coherence",
+          "evidenceQuote": "(19) ______ , dignity begins to function not as piety but as a criterion for allocating reasons and remedies.",
+          "explanationVi": "Câu trước cảnh báo: vì \"dignity\" được cho là mệnh lệnh đạo lý vượt quá \"decorum\", đừng biến nó thành từ nâng đỡ suông. Câu sau khẳng định điều kiện để khái niệm vận hành hữu hiệu như một \"criterion for allocating reasons and remedies\". \"Only when the concept is reconstructed with attention to institutional practice\" nếu điểu kiện đủ: chỉ khi được tái kiến tạo có lưu tâm tới thực hành thì phẩm giá mới thôi là \"piety\" và trở thành tiêu chí phân bổ lý đo/biện pháp. So khớp hoàn hảo với quan hệ điêu kiện-kết quả. Phương án A (\"Whenever...\") làm nghĩa quá rộng: hé bat cứ khi nào tái kiến tạo là đều có hiệu quả, phá vỡ sac thái điêu kiện chặt chẽ \"Only when...\". Phương án C (\"Even though...\") tạo quan hệ nhượng bộ trái logic: nê",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "A (Whenever the concept is reconstructed with attention to institutional practice) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "C (Even though the concept is reconstructed with attention to institutional practice) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "D (Now that the concept is reconstructed with attention to institutional practice) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 20,
+          "stem": "",
+          "options": [
+            "who having been sensitive to separation of powers,",
+            "who, being sensitive to separation of powers,",
+            "which, being sensitive to the separation of powers,",
+            "that are being sensitive to separation of powers,"
+          ],
+          "answerIndex": 2,
+          "subSkill": "participle_relative_clause",
+          "evidenceQuote": "One answer emphasises jurisprudential prudence: courts, (20) ______ , avoid totalising claims and instead articulate justiciable minima.",
+          "explanationVi": "Mệnh đề chèn Giải thích vì sao “courts ... avoid totalising claims”: tòa án, với ý thức về phân quyên, tránh đưa ra tuyên bố bao trùm. “which, being sensitive to the separation of powers,” là mệnh đề quan hệ không hạn định dùng “which” cho danh từ vô tri “courts” và cụm phân từ “being sensitive ...” diên tả nguyên nhân, đi kèm dấu phay đúng chuẩn. “the separation of powers” có mạo từ xác định “the” là tự nhiên trong khái niệm thể chế quen thuộc. Phương án B dùng “who” cho “courts” là không chuẩn phong cách học thuật (thiết chế vô tri nên dùng “which”). Ngoài ra, thiếu “the” trước “separation of powers”. Phương án A sai cấu trúc: “who having been ...” cân mệnh đề hoàn chỉnh hoặc “who, having been........”, ở đây thiếu động từ chính cho “cour",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy participle_relative_clause",
+              "noteVi": "A (who having been sensitive to separation of powers,) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy participle_relative_clause",
+              "noteVi": "B (who, being sensitive to separation of powers,) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy participle_relative_clause",
+              "noteVi": "D (that are being sensitive to separation of powers,) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 21,
+          "stem": "",
+          "options": [
+            "is having been drawn upon, from post-war human rights instruments to bioethical codes",
+            "is drawn upon, from post-war human rights instruments to bioethical codes",
+            "has been drawn upon, from post-war human rights instruments to bioethical codes",
+            "has drawn upon, from post-war human rights instruments to bioethical codes"
+          ],
+          "answerIndex": 2,
+          "subSkill": "verb_predicate_clause",
+          "evidenceQuote": "In curricular reforms and constitutional drafting alike, a repertoire of sources (21) ______ .",
+          "explanationVi": "Chủ ngữ là “a repertoire of sources” (số ít). Nghĩa là “đã được huy động/vận dẫn” trong nhiều bối cảnh: thị hiện tại hoàn thành bị động “has been drawn upon” biểu thị một tiến trình bắt đầu trong quá khứ và còn liên hệ hiện tại. Cấu trúc “from ... to...” liệt kê phạm vi nguồn rất khớp với bị động: “has been drawn upon, from post-war human rights instruments to bioethical codes”. Phương án B “is drawn upon” chỉ hiện tại đơn, yếu sắc thái tích lũy-kéo dài của học giới/thiết chế. Phương án A “is having been drawn upon” là dạng tiếp diễn của hoàn thành bị động sai chuẩn và không đúng trong văn viết trang trọng. Phương án D “has drawn upon” là chủ động với chủ ngữ “repertoire” (kho nguồn) đi “draw upon” thứ khác, đảo ngược quan hệ nghĩa; ở",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy verb_predicate_clause",
+              "noteVi": "A (is having been drawn upon, from post-war human rights instruments to bioethical codes) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy verb_predicate_clause",
+              "noteVi": "B (is drawn upon, from post-war human rights instruments to bioethical codes) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy verb_predicate_clause",
+              "noteVi": "D (has drawn upon, from post-war human rights instruments to bioethical codes) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 22,
+          "stem": "",
+          "options": [
+            "only after radical ruptures do canonical meanings consolidate",
+            "only if radical ruptures had consolidated canonical meanings",
+            "not until radical ruptures do canonical meanings consolidate",
+            "not unless radical ruptures consolidate canonical meanings"
+          ],
+          "answerIndex": 2,
+          "subSkill": "clause_coherence",
+          "evidenceQuote": "Institutions shift unevenly, however; (22) ______ , the doctrine spreads by accretion, through iterative reasoning rather than by fiat.",
+          "explanationVi": "Câu nêu nghịch lý thể chế: chuyên dịch không đều; hệ luận là học thuyết lan tỏa bàng tích lũy, lý luận lặp lại, chứ không phải băng mệnh lệnh. “not until radical ruptures do canonical meanings consolidate” dùng đảo ngữ với trạng ngữ phủ định “not until” đề nhấn mạnh răng chỉ khi có đứt gãy triệt để thì ý nghĩa kinh điển mới kết tinh; ngâm hiểu trong điều kiện bình thường (khi chưa có “ruptures”) thì nó chỉ chong chất dân — đúng mạch “spreads by accretion”. Cấu trúc đảo “do ... consolidate” sau trạng ngữ phủ định là chuẩn mực. Phương án A (“only after... do ... consolidate”) về logic gan đúng, nhưng “not until ...” hop ngữ dung hồn khi tương phản trực diện với mệnh đề sau về su “accretion”: thêm nữa, “only after..., the doctrine spreads ...”",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "A (only after radical ruptures do canonical meanings consolidate) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "B (only if radical ruptures had consolidated canonical meanings) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "D (not unless radical ruptures consolidate canonical meanings) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sectionId": "s5-reading_8",
+      "questionType": "reading_8",
+      "questionRange": [
+        23,
+        30
+      ],
+      "instruction": "Read the following passage and mark the letter A, B, C or D, or D to indicate the correct answer to each of the questions from 23 to 30.",
+      "passageText": "In climate communication, doomism has emerged as a paradoxical heir to denialism:\nrather than contesting science, it affirms catastrophe as foregone and renders agency otiose.\nThough rhetorically distinct, both positions converge in practice on paralysis. Researchers\ncaution that fatalistic narratives do not merely misdescribe trajectories; they also reorganise affect\n— anxiety blooms, efficacy withers — and in so doing reshape political possibility.\n\nExperimental work on metaphor shows that framing matters. Describing climate change\nas a “cliff edge” or a “minefield” alters how urgency, feasibility, and human agency are inferred\nfrom the same facts. When communicators foreground human agency in tandem with\nmetaphor, respondents typically register high urgency without collapsing into futility. a\nconfiguration that mitigates doomist resignation. Absent any cue to agency, the very\nmetaphors that energise attention may harden into counsels of despair.\n\nThe cultural salience of doomism also piggybacks on media ecologies that reward\nsensationalism. Platforms amplify narratives of irreversible tipping points, while disincentivising\nslower stories of adaptation and collective action. Advocates of “constructive urgency” argue that\naudiences can distinguish between alarm and nihilism if messages delineate levers for change —\npolicy instruments, social movements, and everyday practices — that render catastrophe\ncontingent rather than compulsory.\n\nNone of this implies that communicators should mollify risks; rather, it suggests that how\nthreats are narrated conditions public reasoning. When evidence is framed with room for agency,\nindividuals are more likely to imagine coalition, to appraise trade-offs, and to demand institutional\naccountability. This does not guarantee mobilisation; it merely specifies a precondition for it. In\nthis sense, the antidote to doomism is not saccharine optimism but disciplined clarity about what\ncan still be done and by whom. In the studies discussed, this — a coupling of urgency with\npracticable pathways — proved decisive.\n\n(Adapted from Caitlin Johnstone & Elise Stickles, “Navigating the climate change minefield: the\n\ninfluence of metaphor on climate doomism”, Frontiers in Communication, 2024)",
+      "passageVi": "Trong truyền thông về khí hậu, “doomism” (chủ nghĩa bi quan/tận thế) đã nổi lên như một người thừa kế nghịch lý của chủ nghĩa phủ nhận: thay vì tranh cãi với khoa học, nó coi thẩm họa là điều tất yếu đã an bài và khiến năng lực hành động trở nên vô dụng. Dù khác nhau về mặt tu từ, cả hai lập trường khi đi vào thực hành đầu hội tụ ở sự tê liệt. Các nhà nghiên cứu cảnh báo rằng những tự sự định mệnh không chỉ mô tả sai quỹ đạo; chúng còn tái tổ chức cảm xúc — lo âu nở rộ, cảm giác hiệu lực héo Ua - và qua đó tái định hình các khả thể chính trị. Các nghiên cứu thực nghiệm về ẩn dụ cho thấy cách khung diễn (framing) là điều quan trọng. Việc mô tả biến đổi khí hậu như “bờ vực” hay “bãi mìn” làm thay đổi cách mức độ khẩn cấp, tính khả thi và năng lực hành động của con người được suy ra từ cùng một tập sự kiện. Khi người truyền thông đặt năng lực hành động của con người lên phía trước đồng thời với ẩn dụ, người tham gia thường ghi nhận mức độ khẩn cấp cao mà không sụp đổ vào cảm giác vô lực; cấu hình này làm giảm khuynh hướng buông xuôi kiểu doomism. Thiếu vắng bất kỳ tín hiệu nào về năng lực hành động, chính những ẩn dụ Tính nổi bật về mặt văn hóa của doomism cũng dựa dẫm vào các sinh thái truyền thông vốn thưởng cho sự giật gân. Các nền tang khuếch dai những câu chuyện về các điểm bùng phá không thể đảo ngược, đồng thời làm nản chi các câu chuyện chậm rãi hơn về thích ứng và hành động tap thể. Những người ủng hộ “tinh khẩn cấp mang tính xây dựng” cho rằng công chúng có thể phân biệt giữa báo động và hư vô chủ nghĩa nếu thông điệp nêu rõ các đòn bẩy để thay đổi — công cụ chính sách, các phong trào xã hội và các thực hành thường nhật - sao cho biến thẩm họa thành điều có điều kiện chứ không phải tất yếu. Tất cả điều này không hề hàm ý rằng người truyền thông nên làm dịu mức độ rủi ro; trái lại, nó gợi ý rằng cách thức đe dọa được kể lại sẽ điều kiện hóa sự lý luận của công chúng. Khi bằng chứng được đóng khung theo cách chừa chỗ cho năng lực hành động, các cá nhân có xu hướng tưởng tượng liên minh, cân nhắc đánh đổi và đòi hỏi trách nhiệm của các thiết chế. Điều này không bảo đảm sự huy động; nó chỉ xác định một điều kiện tiên quyết cho điều đó. Theo nghĩa này, thuốc giải cho doomism không phải là lạc quan đường mật mà là sự sáng rõ có kỷ luật về những gì vẫn còn có thể làm và ai có thể làm. Trong các nghiên cứu được bàn tới, chính sự kết hợp giữa tính khẩn cấp và các lộ trình khả thi này",
+      "questions": [
+        {
+          "num": 23,
+          "stem": "The word otiose in paragraph 1 is closest in meaning to .",
+          "options": [
+            "counterproductive",
+            "useless",
+            "speculative",
+            "truculent"
+          ],
+          "answerIndex": 1,
+          "subSkill": "closest_meaning",
+          "evidenceQuote": "In climate communication, doomism has emerged as a paradoxical heir to denialism: rather than contesting science, it affirms catastrophe as foregone and renders agency otiose.",
+          "explanationVi": "“Otiose” nghĩa là vô dung, không dem lại tác dung thực tiễn. Trong ngữ cảnh câu: “doomism ... renders agency otiose”, ý là chủ nghĩa bi quan khiến “năng lực hành động” trở nên vô dụng, người ta cảm thay làm gi cũng chăng có ích. A sai vi “counterproductive” là “phản tác dụng”, tức làm hại ngược lại mục tiêu; còn “otiose” chỉ là vô đụng, không nhất thiết gây hại ngược. C sai vi “speculative” là “mang tính suy đoán”, liên quan tới mức độ chắc chăn của tri thức, không đúng tiêu điểm “vô dụng”. D sai vì “truculent” là “hiểu chiến, hung hang”, hoàn toàn không liên quan tới ý “không có tác dụng”.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Trái nghĩa / Lệch sắc thái",
+              "noteVi": "A (counterproductive) không đồng nghĩa với \"otiose\" trong ngữ cảnh."
+            },
+            {
+              "idx": 2,
+              "tag": "Trái nghĩa / Lệch sắc thái",
+              "noteVi": "C (speculative) không đồng nghĩa với \"otiose\" trong ngữ cảnh."
+            },
+            {
+              "idx": 3,
+              "tag": "Trái nghĩa / Lệch sắc thái",
+              "noteVi": "D (truculent) không đồng nghĩa với \"otiose\" trong ngữ cảnh."
+            }
+          ]
+        },
+        {
+          "num": 24,
+          "stem": "Which of the following is NOT mentioned in paragraph 1 as an effect of doomism?",
+          "options": [
+            "It reorganises affect in ways that corrode efficacy.",
+            "It denies the scientific basis of climate change.",
+            "It converges with denialism on practical paralysis.",
+            "It reframes political possibilities by normalising inaction."
+          ],
+          "answerIndex": 1,
+          "subSkill": "negative_fact",
+          "evidenceQuote": "In climate communication, doomism has emerged as a paradoxical heir to denialism: rather than contesting science, it affirms catastrophe as foregone and renders agency otiose.",
+          "explanationVi": "Đoạn 1 không nói doomism phủ nhận cơ sở khoa học của biến đôi khí hậu; trái lại, nó “affirms catastrophe as foregone”, tức thừa nhận thảm họa là điêu tất yếu. Vì vậy, phương án B là điêu không được nêu như một hệ quả của doomism. A sai vì đoạn 1 nêu rõ doomism “reorganises affect — anxiety blooms, efficacy withers”, tức tái tô chức cảm xúc theo cách làm nỗi lo tăng và cảm giác hiệu quả suy giảm. C sai vì câu mở đoạn cho biết doomism, dù khác tu từ so với denialism, “converge in practice on paralysis”, tức cùng dẫn tới tê liệt hành động. D sai vì đoạn 1 kết luận rang những tự sự định mệnh chủ nghĩa “reshape political possibility”, tức tái khuôn định khả thê chính trị băng cách bình thường hóa sự bất động.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Có nhắc trong bài (bị loại vì đề hỏi NOT/EXCEPT)",
+              "noteVi": "A chứa thông tin đã đề cập (affect, efficacy) nên loại."
+            },
+            {
+              "idx": 2,
+              "tag": "Có nhắc trong bài (bị loại vì đề hỏi NOT/EXCEPT)",
+              "noteVi": "C chứa thông tin đã đề cập (denialism, paralysis) nên loại."
+            },
+            {
+              "idx": 3,
+              "tag": "Thông tin xuất hiện trong đoạn văn",
+              "noteVi": "D thuộc nhóm chi tiết có căn cứ trong bài đọc."
+            }
+          ]
+        },
+        {
+          "num": 25,
+          "stem": "Which of the following best paraphrases the underlined sentence in paragraph 2?",
+          "options": [
+            "By invoking dramatic imagery alone, communicators preserve urgency and thereby prevent fatalism among audiences predisposed to panic.",
+            "When messages pair vivid metaphors with an emphasis on what people can do, audiences sustain alarm without surrendering to hopelessness, reducing doomist outcomes.",
+            "Metaphorical framings, regardless of content, uniformly heighten feelings of feasibility and render agency superfluous, undermining doomism.",
+            "If speakers stress human ingenuity instead of risk, recipients interpret the crisis as benign and cease to feel anxious about its consequences."
+          ],
+          "answerIndex": 1,
+          "subSkill": "paraphrase_sentence",
+          "evidenceQuote": "Researchers caution that fatalistic narratives do not merely misdescribe trajectories; they also reorganise affect — anxiety blooms, efficacy withers — and in so doing reshape political possibility.",
+          "explanationVi": "Câu được gạch chân nói: khi người truyền thông song hành việc nhấn mạnh “human agency” với ân dụ, người nghe giữ được mức “khan cấp cao” mà không sụp vào “vô lực”, từ đó giảm xu hướng đau hàng kiểu doomism. Phương án B diễn đạt đúng tinh thần này: ghép ân dụ sinh động với nhấn mạnh những con người có thể làm giúp duy trì cảnh giác mà không tuyệt vọng. A sai vì kháng định “chi sử dụng hình ảnh kịch tính” là đủ; văn bản nhấn mạnh phải có “foreground human agency”, tức cần thêm tín hiệu về khả năng hành động. C sai vì cho rang “bất kể nội dung ra sao, ân dụ luôn làm tăng cảm nhận khả thi và khiến agency thừa thai”; điều này trái ngược văn bản, nơi ân dụ thiếu tín hiệu về agency có thể “harden into counsels of despair”. D sai vì đề nghị “nhấ",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "A lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "C lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 26,
+          "stem": "The word decisive in paragraph 4 is OPPOSITE in meaning to .",
+          "options": [
+            "conclusive",
+            "equivocal",
+            "categorical",
+            "definitive"
+          ],
+          "answerIndex": 1,
+          "subSkill": "opposite_meaning",
+          "evidenceQuote": "In the studies discussed, this — a coupling of urgency with practicable pathways — proved decisive.",
+          "explanationVi": "“Decisive” trong ngữ cảnh kết luận nghiên cứu là “mang tính quyết định, đứt khoát”. Từ trái nghĩa phù hợp là “equivocal” — mơ hô, nước đôi, không rõ ràng. A sai vì “conclusive” đồng nghĩa với “mang tính kết luận/quyết định”, không phải phản nghĩa. C sai vì “categorical” cũng mang nghĩa đứt khoát, tuyệt đối. D sai vi “definitive” là “chung cuộc, đứt khoát”, tương đương “decisive”.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Đồng nghĩa / Lệch nghĩa (bẫy ngược đề)",
+              "noteVi": "A (conclusive) không trái nghĩa với \"decisive\" trong ngữ cảnh."
+            },
+            {
+              "idx": 2,
+              "tag": "Đồng nghĩa / Lệch nghĩa (bẫy ngược đề)",
+              "noteVi": "C (categorical) không trái nghĩa với \"decisive\" trong ngữ cảnh."
+            },
+            {
+              "idx": 3,
+              "tag": "Đồng nghĩa / Lệch nghĩa (bẫy ngược đề)",
+              "noteVi": "D (definitive) không trái nghĩa với \"decisive\" trong ngữ cảnh."
+            }
+          ]
+        },
+        {
+          "num": 27,
+          "stem": "The word this in paragraph 4 refers to .",
+          "options": [
+            "saccharine optimism",
+            "disciplined clarity about residual possibilities",
+            "the empirical studies’ sampling frame",
+            "the mere acknowledgement of risk"
+          ],
+          "answerIndex": 1,
+          "subSkill": "reference",
+          "evidenceQuote": "None of this implies that communicators should mollify risks; rather, it suggests that how threats are narrated conditions public reasoning.",
+          "explanationVi": "“this — a coupling of urgency with practicable pathways — proved decisive” cho thay “this” quy chiếu cầu hình kết hop giữa tinh khan cấp và các lộ trình khả thi. Điêu đó trùng khớp với mệnh đề ngay trước: “antidote ... is ... disciplined clarity about what can still be done and by whom”. Vậy “this” ám chi “sự sáng rõ có kỷ luật về những gi còn có thê làm”, tức phương án B. A sai vì “saccharine optimism” là thứ tác giả bác bỏ, không phải điều “proved decisive”. C sai vi “khung chon mẫu của nghiên cứu” không được nhắc tới. D sai vì “chỉ đơn thuần thừa nhận rủi ro” không đủ; văn bản yêu cầu khung bang chứng “có chỗ cho agency” và vạch ra “pathways”.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "A lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "C lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "D đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            }
+          ]
+        },
+        {
+          "num": 28,
+          "stem": "Which of the following is TRUE according to paragraph 4?",
+          "options": [
+            "Acknowledging risk candidly must be avoided to sustain mobilisation.",
+            "Agency-inclusive framing increases the likelihood of deliberation and collective demands.",
+            "Once mobilisation occurs, doomism can no longer reappear in public discourse.",
+            "Constructive urgency works only when institutional accountability has already been secured."
+          ],
+          "answerIndex": 1,
+          "subSkill": "detail_comprehension",
+          "evidenceQuote": "Platforms amplify narratives of irreversible tipping points, while disincentivising slower stories of adaptation and collective action.",
+          "explanationVi": "Đoạn 4 khang định khi bang chứng được “framed with room for agency”, cá nhân “more likely to imagine coalition, to appraise trade-offs, and to demand institutional accountability”. Day chính là tăng xác suất suy xét và đòi hỏi tập thé, phù hợp phương án B. A sai vì tác giả nói “None of this implies ... should mollify risks”, tức không hề khuyên né tránh nói thật về rủi ro. C sai vi văn bản không nói huy động ri thi doomism biến mat; nó chỉ nêu điều kiện tiên dé cho huy động, không bảo đảm. D sai vi “constructive urgency” không đòi hỏi trước đó đã có trách nhiệm thé chế: trái lại, khung này giúp công chúng “demand institutional accountability”.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "A đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "C lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy tuyệt đối hóa (Extreme)",
+              "noteVi": "D dùng từ khẳng định tuyệt đối (only/always/never/all...) vượt mức đoạn văn."
+            }
+          ]
+        },
+        {
+          "num": 29,
+          "stem": "Which paragraph mentions the role of media infrastructures in entrenching doomist\nnarratives?",
+          "options": [
+            "Paragraph 1",
+            "Paragraph 2",
+            "Paragraph 3",
+            "Paragraph 4"
+          ],
+          "answerIndex": 2,
+          "subSkill": "detail_comprehension",
+          "evidenceQuote": "Researchers caution that fatalistic narratives do not merely misdescribe trajectories; they also reorganise affect — anxiety blooms, efficacy withers — and in so doing reshape political possibility.",
+          "explanationVi": "Đoạn 3 bàn về “media ecologies that reward sensationalism” và cách “platforms amplify narratives of irreversible tipping points”, qua đó góp phần造成 doomism. Vì vay, phương án C đúng. A sai vì đoạn 1 nói về bối cảnh và tác động tâm lý-chính trị của doomism, không về hạ tầng truyền thông. B sai vì đoạn 2 nói về thí nghiệm ân dụ và vai trò của tín hiệu “agency”. D sai vì đoạn 4 bàn về hệ quả của cách khung bàng chứng và “constructive urgency”.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "A đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 1,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "B đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 3,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "D đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            }
+          ]
+        },
+        {
+          "num": 30,
+          "stem": "Which paragraph mentions that metaphor choice interacts with perceived human\nagency to shape responses?",
+          "options": [
+            "Paragraph 1",
+            "Paragraph 2",
+            "Paragraph 3",
+            "Paragraph 4"
+          ],
+          "answerIndex": 1,
+          "subSkill": "detail_comprehension",
+          "evidenceQuote": "When communicators foreground human agency in tandem with metaphor, respondents typically register high urgency without collapsing into futility.",
+          "explanationVi": "Đoạn 2 nêu “framing matters” và mô tả việc “foreground human agency in tandem with metaphor” sẽ định hình nhận thức về “urgency ... agency” như thé nao. Đây chính là việc lựa chọn ân du tương tác với cảm nhận về agency đề tạo phản ứng khác nhau. Do đó, phương án B là đúng. A sai vì đoạn 1 không nói về sự tương tác giữa an du và agency. C sai vì đoạn 3 nói về truyền thông và tính giật gân, không về tương tác ân dụ-ageney. D sai vì đoạn 4 tập trung vào hệ quả chính sách và điều kiện tiền đề cho huy động, không vào ân dụ.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "A đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 2,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "C đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 3,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "D đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sectionId": "s6-reading_10",
+      "questionType": "reading_10",
+      "questionRange": [
+        31,
+        40
+      ],
+      "instruction": "Read the following passage and mark the letter A, B, C or D, or D to indicate the correct answer to each of the questions from 31 to 40.",
+      "passageText": "Governments periodically proclaim that markets require only a nudge _ toward\ndecarbonisation; investors, we are told, will follow the scent of future profits. [I] Yet when policy\nsignals wobble — targets diluted, deadlines deferred — the fiction of automatic transition is\nexposed. The choreography of capital is exquisitely sensitive to credible commitments, and\n“flip-flopping” telegraphs precisely the opposite. In such contexts, talk of an effortless glide to net\nzero functions less as foresight than as ideology.\n\nThe UK’s new climate adviser argues that consistency is a macroeconomic asset: stable\nrules lower financing costs, anchor expectations, and insulate households from gas-price\nwhiplash. [II] Proposals to decouple electricity prices from gas benchmarks and to move green\nlevies into general taxation illustrate the logic: by taming volatility, one renders electrification both\ncheaper and bankable. Expansion of domestic gas extraction, by contrast, is portrayed as a\nmirage — economically negligible, reputationally corrosive, and environmentally regressive.\n\nThese claims are not merely technocratic. They also stage a contest over narrative\nauthority: is the green transition a discretionary luxury or a strategy for resilience and\ncompetitiveness? [III] If ministers pander to short-term political theatrics, investors will read the\ncue as a warning and redeploy capital accordingly. Public sentiment, moreover, is not monolithic;\nwhile scepticism is noisy, polling and citizens’ panels often indicate conditional support — stronger\nwhen fairness mechanisms and clear pathways are legible.\n\nThe illusion persists that markets alone will discipline laggards into alignment. [IV]\nLeadership is not the volume of one’s promises but the proof that policy, investment, and\nregulation cohere — an admission of limits coupled with verifiable progress. In the medium\nterm, jurisdictions that prize predictability will draw talent and capital; those that choreograph\nU-turns will discover that inertia is expensive. The lesson is unglamorous: credibility is a public\ngood, eroded quickly and rebuilt slowly.\n\n(Adapted from Fiona Harvey, “Weakening net zero policy ‘will spook\ninvestors’, warns UK’s climate adviser’, The Guardian, 2025)",
+      "passageVi": "Các chính phủ định kỳ tuyên bố rằng thị trường chi cần một cú hich nhỏ là sé phi các-bon; chúng ta được bảo rang nhà đầu tư sẽ lần theo “mùi” lợi nhuận tương lai. Bầu không khí “tham vọng trình diễn” này che mờ sự mong manh của các cam kết và khiến dòng vốn chùn lại. Thế nhưng khi tín hiệu chính sách lao đảo — mục tiêu bị làm loãng, thời hạn bị hoãn — thi hư cấu về một cuộc chuyển dịch tự động lập tức lộ rõ. “Vũ điệu” của dòng vốn vô cùng nhạy cảm với những cam kết đáng tin cậy, và việc “lật mặt” phát đi tín hiệu hoàn toàn ngược lại. Trong những bối cảnh như vậy, nói về một cú lướt nhẹ tới C6 vấn khí hậu mới của Vương quốc Anh lập luận rang tính nhất quán là một tài san vĩ mô: các quy tắc ổn định giúp hạ chi phí vốn, neo kỳ vọng và bảo vệ các hộ gia đình trước những cú “quật roi” của giá khí đốt. Các đề xuất tách giá điện khỏi các chuẩn tham chiếu giá khí và chuyển các khoản phí xanh vào thuế chung minh họa cho logic này: khi thuần hóa được biến động, quá trình điện khí hóa vừa rẻ hơn vừa có thể huy động vốn. Ngược lại, mở rộng khai thác khí đốt trong nước được mô tả như một ảo ảnh - không đáng kể về kinh tế, bào mòn danh tiếng và Những khẳng định này không chỉ thuần kỹ tri. Chúng còn bày ra một cuộc tranh giành quyền định nghĩa câu chuyện: chuyển dịch xanh là một thú xa xỉ tùy nghi hay là một chiến lược cho khả năng chống chịu và năng lực cạnh tranh? Nếu các bộ trưởng nuông chiều những màn trình diễn chính trị ngắn hạn, nhà đầu tư sẽ đọc đó như một lời cảnh báo và điều chuyển vốn tương ứng. Hơn nữa, dư luận không đồng nhất: dù hoài nghỉ ồn ào, các cuộc thăm dò và hội đồng công dân thường cho thấy sự ủng hộ có điều kiện Ao tưởng vẫn tồn tại rằng chỉ riêng thị trường sẽ “uốn nắn” các bên chậm bước cho vào khuôn. Lãnh đạo không nằm ở độ “to” của lời hứa, mà ở bằng chứng cho thấy chính sách, đầu tư và quy chế ăn khớp với nhau — thừa nhận những giới hạn đi kèm tiến bộ có thể kiểm chứng. Trong trung hạn, những khu vực pháp lý coi trọng tính dễ dự đoán sẽ thu hút nhân tài và vốn; còn những nơi dàn dựng các cú quay xe sẽ nhận ra rằng quán tính có cái giá đắt. Bài học không hào",
+      "questions": [
+        {
+          "num": 31,
+          "stem": "According to paragraph 1, policy oscillation primarily undermines the transition to\nnet zero because it .",
+          "options": [
+            "reveals that renewable technologies are inherently unprofitable regardless of policy",
+            "signals unreliability to capital, thereby deterring investment that depends on stable commitments",
+            "eliminates any prospect of international cooperation on climate targets",
+            "compels regulators to abandon carbon-pricing mechanisms altogether"
+          ],
+          "answerIndex": 1,
+          "subSkill": "detail_comprehension",
+          "evidenceQuote": "[I] Yet when policy signals wobble — targets diluted, deadlines deferred — the fiction of automatic transition is exposed.",
+          "explanationVi": "Đoạn 1 nhan manh “The choreography of capital is exquisitely sensitive to credible commitments, and “flip flopping’ telegraphs precisely the opposite”, tức vốn dau tư cực nhạy với cam két đáng tin; còn việc “lật mặt” tín hiệu chính sách phát đi thông điệp ngược lại, làm nan lòng vốn. Vi thé, dao động chính sách chủ yêu làm suy yếu quá trình chuyển dich bang cách phát tín hiệu thiếu tin cậy cho giới đâu tư, khiến các khoản dau tư phụ thuộc vào khung cam kết ôn định bị trì hoãn hoặc rút lui. ¬ A sai vì văn bản không nói công nghệ tái tạo “bản chât không sinh lời”; vân đê năm ở tín hiệu chính sách thiếu nhất quán làm xói mòn niềm tin, chứ không phải tính sinh lợi nội tại của công nghệ. C sai vì đoạn 1 không đề cập đến việc triệt tiêu trién vọn",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "A lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "C lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 32,
+          "stem": "The word mirage in paragraph 2 mostly means .",
+          "options": [
+            "an alluring but illusory prospect that vanishes under scrutiny",
+            "a robust substitute for systemic electrification",
+            "a volatile commodity priced by marginal gas plants",
+            "a predictable hedge against macroeconomic shocks"
+          ],
+          "answerIndex": 0,
+          "subSkill": "detail_comprehension",
+          "evidenceQuote": "Expansion of domestic gas extraction, by contrast, is portrayed as a mirage — economically negligible, reputationally corrosive, and environmentally regressive.",
+          "explanationVi": "Trong câu “Expansion of domestic gas extraction, by contrast, is portrayed as a mirage — economically negligible, reputationally corrosive, and environmentally regressive”, “mirage” được dùng theo nghĩa “ảo ảnh” hấp dẫn bề ngoài nhưng tiêu tan khi soi kỹ. Tức mở rộng khai thác khí nội địa trông có vẻ là lỗi thoát, nhưng thực chất không đáng kể về kinh tế, hại danh tiếng và tụt lùi về môi trường. B sai vì đoạn văn không xem đây là “thay thế vững chắc” cho điện khí hóa hệ thống: trái lại, nó bị gọi là ảo ảnh. C sai vì mô tả “một hàng hóa biến động được định giá bởi nhà máy khí biên” là nói về cơ chế định giá thị trường điện hiện tại, không phải nghĩa của “mirage”. D sai vì “hàng rào phòng hộ có thể dự đoán trước” trái ngược với cách tác giả",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "B đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 2,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "C đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 3,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "D đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            }
+          ]
+        },
+        {
+          "num": 33,
+          "stem": "Which of the following best summarises paragraph 2?",
+          "options": [
+            "The argument maintains that electricity markets should remain linked to gas to stabilise prices, while new gas fields guarantee affordable energy.",
+            "The paragraph contends that coherent market design — decoupling power prices from gas and shifting levies to taxation — enhances stability and bankability, whereas expanding gas extraction is a costly distraction.",
+            "The section concludes that political hurdles make any reform unworkable and that investors prefer the status quo despite its volatility.",
+            "The passage insists that technological breakthroughs alone, rather than market rules, will deliver affordable decarbonisation."
+          ],
+          "answerIndex": 1,
+          "subSkill": "main_idea_summary",
+          "evidenceQuote": "[II] Proposals to decouple electricity prices from gas benchmarks and to move green levies into general taxation illustrate the logic: by taming volatility, one renders electrification both cheaper and bankable.",
+          "explanationVi": "Đoạn 2 lập luận rang nhất quán là một tài sản vĩ mô; các đề xuất “decouple electricity prices from gas benchmarks” và “move green levies into general taxation” minh họa logic thuận hóa biến động đề quá trình điện khí hóa “cheaper and bankable”. Đối chiều với đó, mở rộng khai thác khí được mô tả là ảo ảnh, vừa kém về kinh tế vừa độc hại về danh tiếng và môi trường. Như vậy, tóm lược chuẩn là khẳng định thiết kế thị trường nhất quán giúp ơn định và đề huy động vốn, trong khi mở rộng khí là một ngã rẽ tốn kém. A sai vì đoạn 2 chủ trương tách giá điện khỏi khí để giảm biến động, không phải “giữ liên kết điện-khí”; và càng không coi mỏ khí mới là bảo chứng cho năng lượng rẻ. C sai vi không có kết luận “bắt khả thi về chính trị” hay “nhà đầu tư tư",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "A lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "C lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 34,
+          "stem": "In paragraph 3, the “contest over narrative authority” refers most directly to\ndisagreement about whether the green transition .",
+          "options": [
+            "should be outsourced to private philanthropy",
+            "is a non-essential indulgence or a competitiveness strategy",
+            "requires dismantling existing electricity markets entirely",
+            "depends exclusively on household behaviour change"
+          ],
+          "answerIndex": 1,
+          "subSkill": "reference",
+          "evidenceQuote": "They also stage a contest over narrative authority: is the green transition a discretionary luxury or a strategy for resilience and competitiveness?",
+          "explanationVi": "Cụm “contest over narrative authority: is the green transition a discretionary luxury or a strategy for resilience and competitiveness?” diễn giải trực tiếp cuộc tranh chấp quyền định nghĩa: chuyên dịch xanh là “xa xỉ tùy nghĩ” hay là “chiến lược cho khả năng chồng chịu và năng lực cạnh tranh”. Do đó, đáp án đúng là bắt đồng về việc đó là một thú xa xỉ không thiết yếu hay là một chiến lược cạnh tranh. A sai vì không có chỗ nào đề xuất “khiến” quá trình này cho từ thiện tư nhân. C sai vì đoạn 3 không nêu yêu cầu “tháo dỡ toàn bộ thị trường điện”. D sai vi văn bản không cho rằng quá trình này “chỉ” phụ thuộc vào thay đổi hành vi hộ gia đỉnh.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "A đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "C lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "D đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            }
+          ]
+        },
+        {
+          "num": 35,
+          "stem": "According to the passage, how are investors likely to react if governments “pander\nto short-term political theatrics’?",
+          "options": [
+            "They will double down on long-term bets in anticipation of future subsidies.",
+            "They will interpret the signal as heightened policy risk and redirect capital elsewhere.",
+            "They will lobby for more fossil permits to diversify portfolios against volatility.",
+            "They will wait passively for polling data to clarify the median voter's preference."
+          ],
+          "answerIndex": 1,
+          "subSkill": "inference",
+          "evidenceQuote": "[III] If ministers pander to short-term political theatrics, investors will read the cue as a warning and redeploy capital accordingly.",
+          "explanationVi": "Đoạn 3 viết: “If ministers pander to short term political theatrics, investors will read the cue as a warning and redeploy capital accordingly.” Tức nhà đầu tư sẽ diễn giải đó là rủi ro chính sách gia tăng và điều chuyển vốn sang nơi khác. Đây chính là phản ứng “tránh rủi ro tín hiệu”. A sai vì không có căn cứ cho tăng đặt cược dài hạn trong bồi cảnh rủi ro tang. C sai vì đoạn văn không nói họ sẽ vận động xin thêm giấy phép hóa thạch đề “đa dạng hóa danh mục”; phản ứng nêu rõ là rút vốn/diều vốn. D sai vì văn bản cho thay họ chủ động đọc tín hiệu và tái phân bổ, chứ không “ngồi chờ” đữ liệu tẩm tờ luận.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "A đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 2,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "C đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 3,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "D đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            }
+          ]
+        },
+        {
+          "num": 36,
+          "stem": "The word those in paragraph 4 refers to .",
+          "options": [
+            "jurisdictions that choreograph U-turns",
+            "talent and capital",
+            "fairness mechanisms",
+            "predictability-prizing regions"
+          ],
+          "answerIndex": 0,
+          "subSkill": "reference",
+          "evidenceQuote": "In the medium term, jurisdictions that prize predictability will draw talent and capital; those that choreograph U-turns will discover that inertia is expensive.",
+          "explanationVi": "Câu then chốt: “jurisdictions that prize predictability will draw talent and capital: those that choreograph U turns will discover that inertia is expensive.” Dai từ “those” quy chiều nhóm chủ thé được nêu ngay sau dau cham phay, tức “những khu vực pháp lý dan đựng các cú quay xe (U-turns)”. Do đó, “those” là “jurisdictions that choreograph U turns”. B sai vi “talent and capital” là thứ được thu hút, không phải đối tượng “those”. C sai vi “fairness mechanisms” thuộc đoạn 3 và không liên quan đến đại từ ở đoạn 4. D sai vì “predictability prizing regions” là về đầu câu, đối lập với “those”.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "B lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "C lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 37,
+          "stem": "Which of the following best paraphrases the underlined sentence in paragraph 4?",
+          "options": [
+            "Credibility derives not from grandiloquent declarations but from the demonstrable fit between policies, investments, and rules, combined with frankness about constraints.",
+            "Excessive promises are the clearest evidence of strong leadership, provided they are repeated frequently and with moral fervour.",
+            "Regulators should defer leadership until all uncertainties vanish and comprehensive perfection is feasible.",
+            "Announcing ambitious goals suffices for leadership when accompanied by occasional pilot projects and inspirational rhetoric."
+          ],
+          "answerIndex": 0,
+          "subSkill": "paraphrase_sentence",
+          "evidenceQuote": "The illusion persists that markets alone will discipline laggards into alignment.",
+          "explanationVi": "A đáp ứng chuẩn cấu trúc câu gạch chân: các quan chức nhấn mạnh đây không phải “liên minh kiểu NATO thu nhỏ” mà là một cấu trúc tham vấn đề kích hoạt phối hợp khi rủi ro chung lên cao. B sai vì nói “concede approximates a compact mutual defense treaty” trái lại phủ định “not a mini NATO”. C sai vi khẳng định “hierarchy is inevitable” và cần cam kết cứng — ngược nội dung gốc về tránh bảo đảm phòng thủ lẫn nhau. D sai vì gợi ý giảm thiểu tham vấn để dồn tài nguyên cho đón trú cơ định; văn bản ca ngợi tính tham vấn và phối hợp linh hoạt, không nói đến đón trú.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "B lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy tuyệt đối hóa (Extreme)",
+              "noteVi": "C dùng từ khẳng định tuyệt đối (only/always/never/all...) vượt mức đoạn văn."
+            },
+            {
+              "idx": 3,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "D đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            }
+          ]
+        },
+        {
+          "num": 38,
+          "stem": "Which inference is most strongly supported by the passage?",
+          "options": [
+            "If price volatility persists, households will inevitably reject all decarbonisation measures as illegitimate.",
+            "Regions offering stable, transparent policies are comparatively more likely to attract investment during the transition.",
+            "Expanding domestic gas extraction is crucial to maintaining international reputation during net-zero alignment.",
+            "Investor behaviour is insensitive to political narratives as long as nominal targets remain unchanged."
+          ],
+          "answerIndex": 1,
+          "subSkill": "detail_comprehension",
+          "evidenceQuote": "[I] Yet when policy signals wobble — targets diluted, deadlines deferred — the fiction of automatic transition is exposed.",
+          "explanationVi": "Toàn bài nhất quán với suy luận: nơi nào cung cấp chính sách ôn định, minh bạch và thuần hóa biến động sẽ “draw talent and capital”, còn nơi nào quay xe sé “discover that inertia is expensive”. Vì vậy có thê suy ra tương đối chắc rang các vùng chính sách ôn định-rõ rang sẽ hấp dan đâu tư hơn trong giai đoạn chuyên dich. A sai vì bài không khang định “hộ gia đình tất yếu bác bỏ mọi biện pháp” nếu biến động giá tồn tại; đoạn 2 còn nêu các cải cách đề bảo vệ hộ gia đình trước “gas price whiplash”. C sai vi văn ban coi mở rộng khí nội địa là “mirage... reputationally corrosive”, chứ không “trọng yếu đề bảo toàn danh tiếng”. D sai vì hành vi nhà đâu tư được mô tả là rất nhạy với “narratives” và tín hiệu chính trị, không “bất biến” miễn là mục ti",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy tuyệt đối hóa (Extreme)",
+              "noteVi": "A dùng từ khẳng định tuyệt đối (only/always/never/all...) vượt mức đoạn văn."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "C lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 39,
+          "stem": "Where would the following sentence best fit in the passage?\nThis atmosphere of performative ambition obscures the fragility of commitments and\nencourages capital to hold back.",
+          "options": [
+            "[I]",
+            "[II]",
+            "[III]",
+            "[IV]"
+          ],
+          "answerIndex": 0,
+          "subSkill": "sentence_insertion",
+          "evidenceQuote": "[I] Yet when policy signals wobble — targets diluted, deadlines deferred — the fiction of automatic transition is exposed.",
+          "explanationVi": "Câu chèn “This atmosphere of performative ambition obscures the fragility of commitments and encourages capital to hold back.” phù hợp nhất sau mệnh đề đâu đoạn 1 về các tuyên bố trơn tru của chính phủ rào thị trường chỉ cần “hích nhẹ”. Đặt ở [I] giúp làm rõ không khí “tham vọng trình diễn” che giấu sự mong manh của cam kết và khuyến khích vốn đứng ngoài, rồi sau đó câu “Yet when policy signals wobble...” triển khai đối lập giữa diễn ngôn và thực tế. Các vị trí [II], [11], [IV] lần lượt đang nói về thiết kế thị trường, quyền định nghĩa câu chuyện, và định nghĩa lãnh đạo nên không khớp mạch lạc. B sai vi [II] mở ra ví du kỹ thuật về tách giá điện khỏi khí và chuyển phí sang thuế, không tương thích với “performative ambition”. C sai vi [III",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "B đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 2,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "C đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 3,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "D đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            }
+          ]
+        },
+        {
+          "num": 40,
+          "stem": "Which option best summarises the entire passage?",
+          "options": [
+            "Emphasising episodic reforms and headline targets, the text celebrates investor risk-taking and suggests that, despite temporary turbulence, market forces will self-correct; as gas prices ease, credibility will reconstitute itself and the transition will proceed without requiring stringent, coherence-oriented governance to reassure capita",
+            "The discussion portrays fossil expansion as a pragmatic anchor that protects households from volatility and secures reputational dividends; by doubling down on domestic extraction while postponing structural market redesign, governments can sustain confidence and rely on gradual technological improvement to deliver an orderly glide toward",
+            "The passage contends that investor caution is warranted when policies vacillate; it argues that predictable, volatility-taming market design and demonstrable coherence between policy, investment, and regulation are essential to crowd in capital, whereas performative U-turns and gas-centric detours corrode competitiveness and perpetuate th",
+            "Framing political narratives as largely irrelevant to capital allocation, the author maintains that published targets and occasional pilot projects suffice to mobilise investment; once voters observe incremental progress, credibility follows automatically, rendering extensive reform of pricing rules, levy structures, or regulatory commitm"
+          ],
+          "answerIndex": 2,
+          "subSkill": "main_idea_summary",
+          "evidenceQuote": "The illusion persists that markets alone will discipline laggards into alignment.",
+          "explanationVi": "Toàn văn lập luận răng thận trọng của nhà đâu tư là hợp lý khi chính sách “flip flops”; muốn “crowd in capital” cần thiết kế thị trường giảm biến động (tách giá điện khỏi khí, chuyển levy sang thuế) và chứng cứ về sự “cohere” giữa chính sách-đầu tư-quy chế; ngược lại, các cú quay xe mang tính trình diễn và lối rẽ tập trung vào khí đốt vừa bào mòn năng lực cạnh tranh vừa duy trì ảo tưởng “thị trường tự lo”. Phương án C tóm trọn các điểm này. A sai vì ca ngợi “lực thị trường tự sửa sai” và xem “cải cách hướng tới tính nhất quán” là không cần thiết, trái ngược thông điệp chính. B sai vi coi mở rộng nhiên liệu hóa thạch là “neo pragmatic”, trong khi bài gọi đó là “mirage”. D sai vì hạ thấp vai trò của diễn ngôn chính trị và cho rang “mục tiêu c",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "A lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 1,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "B lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

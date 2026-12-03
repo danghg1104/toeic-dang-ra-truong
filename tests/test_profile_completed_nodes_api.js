@@ -97,14 +97,14 @@ function request(port, method, route, body, token) {
 
   const saved = await request(port, 'POST', '/api/user/profile', {
     userId: 'forged-user-id-must-be-ignored',
-    completedNodes: ['s1_n1', 's1_n1', 's6_n7', 's7_n1', '../../etc/passwd', null, 44]
+    completedNodes: ['s1_n1', 's1_n1', 's6_n7', 't1_v1', 't1_g1b', 't10_mock10', 's7_n1', 't11_g1', '../../etc/passwd', null, 44]
   }, token);
   assert.strictEqual(saved.status, 200, JSON.stringify(saved.json));
   assert.ok(saved.json.success);
 
   const after = await request(port, 'GET', '/api/me', undefined, token);
   assert.strictEqual(after.status, 200);
-  assert.deepStrictEqual(after.json.user.completedNodes, ['s1_n1', 's6_n7'], 'server must de-duplicate and validate node IDs');
+  assert.deepStrictEqual(after.json.user.completedNodes, ['s1_n1', 's6_n7', 't1_v1', 't1_g1b', 't10_mock10'], 'server must de-duplicate and validate both V1 and TOEIC V2 node IDs');
   assert.ok(!Object.prototype.hasOwnProperty.call(after.json.user, 'password'), 'safeUser must never expose password');
   assert.notStrictEqual(after.json.user.id, 'forged-user-id-must-be-ignored', 'client-supplied userId must not switch account identity');
 

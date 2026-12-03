@@ -1,0 +1,1242 @@
+{
+  "stageNum": 5,
+  "difficultyTarget": "medium",
+  "primaryFormats": [
+    "information_filling"
+  ],
+  "spiralMix": "70% dạng chính + 30% ôn xoắn ốc",
+  "unitCount": 7,
+  "units": [
+    {
+      "unitId": "thpt-2025-18_s4-information_filling",
+      "sourceExamId": "thpt-2025-18",
+      "sourceTitle": "Đề Chuẩn Cấu Trúc GDPT 2018 — Bộ Mẫu Số 09",
+      "difficultyBand": "medium",
+      "questionType": "information_filling",
+      "instruction": "Read the following passage about gender equality and mark the letter A, B, C or D on your answer sheet to indicate the option that best fits each of the numbered blanks from 18 to 22",
+      "passageText": "The Internet has truly transformed (18) _____. While homework today still means spending time in the library, it’s\nfor a different reason. Rather than using books for research, students today can get (19) _____ to download enormous\namounts of data available online. In the past, students were limited to their school’s selection of books. In many cases,\nthey got to the school library and found (20) _____ they needed. Nowadays, such inconvenience can be avoided since\nthe Internet never runs out of information. Students, (21) _____ the information they find online is true. Teachers have\nalso benefited from the homework which is done on the Internet. They do not need to carry students’ papers around with\nthem anymore. This is because online materials allow (22) _____. Of course, this also means that students can no longer\nuse the excuse that the dog ate their homework!",
+      "questions": [
+        {
+          "num": 18,
+          "stem": "",
+          "options": [
+            "when students do their homework",
+            "why students do their homework",
+            "how students do their homework",
+            "what students do their homework"
+          ],
+          "answerIndex": 2,
+          "subSkill": "adverbial_or_connector_clause",
+          "evidenceQuote": "The Internet has truly transformed (18) _____.",
+          "explanationVi": "Chọn C (how students do their homework). Xác định mệnh đề trạng ngữ chỉ điều kiện/nhượng bộ/thời gian nối mạch ý với câu liền kề. Ngữ cảnh tại chỗ trống (18): \"The Internet has truly transformed (18) _____.\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy adverbial_or_connector_clause",
+              "noteVi": "A (when students do their homework) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy adverbial_or_connector_clause",
+              "noteVi": "B (why students do their homework) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy adverbial_or_connector_clause",
+              "noteVi": "D (what students do their homework) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 19,
+          "stem": "",
+          "options": [
+            "full access to the Internet",
+            "to the Internet of full access",
+            "access to full of the Internet",
+            "to full of the Internet access"
+          ],
+          "answerIndex": 0,
+          "subSkill": "clause_coherence",
+          "evidenceQuote": "Rather than using books for research, students today can get (19) _____ to download enormous amounts of data available online.",
+          "explanationVi": "Chọn A (full access to the Internet). Chọn mệnh đề giữ nguyên chủ ngữ logic và nối mạch nguyên nhân – hệ quả trực tiếp với câu trước/sau chỗ trống. Ngữ cảnh tại chỗ trống (19): \"Rather than using books for research, students today can get (19) _____ to download enormous amounts of data available online.\".",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "B (to the Internet of full access) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "C (access to full of the Internet) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "D (to full of the Internet access) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 20,
+          "stem": "",
+          "options": [
+            "out that someone has already taken the books",
+            "out that the books has already been taken",
+            "out that someone had already taken the books",
+            "out that the books had already been taken"
+          ],
+          "answerIndex": 2,
+          "subSkill": "clause_coherence",
+          "evidenceQuote": "In many cases, they got to the school library and found (20) _____ they needed.",
+          "explanationVi": "Chọn C (out that someone had already taken the books). Chọn mệnh đề giữ nguyên chủ ngữ logic và nối mạch nguyên nhân – hệ quả trực tiếp với câu trước/sau chỗ trống. Ngữ cảnh tại chỗ trống (20): \"In many cases, they got to the school library and found (20) _____ they needed.\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "A (out that someone has already taken the books) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "B (out that the books has already been taken) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "D (out that the books had already been taken) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 21,
+          "stem": "",
+          "options": [
+            "although do have to make sure that",
+            "however do have to make sure that",
+            "although, do have to make sure that",
+            "however, do have to make sure that"
+          ],
+          "answerIndex": 3,
+          "subSkill": "adverbial_or_connector_clause",
+          "evidenceQuote": "Students, (21) _____ the information they find online is true.",
+          "explanationVi": "Chọn D (however, do have to make sure that). Xác định mệnh đề trạng ngữ chỉ điều kiện/nhượng bộ/thời gian nối mạch ý với câu liền kề. Ngữ cảnh tại chỗ trống (21): \"Students, (21) _____ the information they find online is true.\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy adverbial_or_connector_clause",
+              "noteVi": "A (although do have to make sure that) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy adverbial_or_connector_clause",
+              "noteVi": "B (however do have to make sure that) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy adverbial_or_connector_clause",
+              "noteVi": "C (although, do have to make sure that) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 22,
+          "stem": "",
+          "options": [
+            "to upload students’ homework for teachers to read and mark",
+            "students to upload homework for teachers to read and mark",
+            "uploading students’ homework for teachers to read and mark",
+            "students how to upload homework for teachers to read and mark"
+          ],
+          "answerIndex": 2,
+          "subSkill": "clause_coherence",
+          "evidenceQuote": "This is because online materials allow (22) _____.",
+          "explanationVi": "Chọn C (uploading students’ homework for teachers to read and mark). Chọn mệnh đề giữ nguyên chủ ngữ logic và nối mạch nguyên nhân – hệ quả trực tiếp với câu trước/sau chỗ trống. Ngữ cảnh tại chỗ trống (22): \"This is because online materials allow (22) _____.\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "A (to upload students’ homework for teachers to read and mark) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "B (students to upload homework for teachers to read and mark) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "D (students how to upload homework for teachers to read and mark) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        }
+      ],
+      "spiralRole": "primary_70"
+    },
+    {
+      "unitId": "thpt-2025-19_s4-information_filling",
+      "sourceExamId": "thpt-2025-19",
+      "sourceTitle": "Đề Chuẩn Cấu Trúc GDPT 2018 — Bộ Mẫu Số 10",
+      "difficultyBand": "medium",
+      "questionType": "information_filling",
+      "instruction": "Read the following passage about green living and mark the letter A, B, C or D on your answer sheet to indicate the option that best fits each of the numbered blanks from 18 to 22.",
+      "passageText": "Green living is a lifestyle choice that focuses on minimizing one's environmental impact. (18) _________.\nBy making conscious choices in everyday life, individuals can contribute to a more sustainable future.\nOne of the most effective ways to practice green living is to reduce energy consumption. (19) _________.\nBy turning off lights, unplugging electronics, and using energy-efficient appliances, individuals can\nsignificantly reduce their carbon footprint.\nAnother essential aspect of green living is water conservation. (20) _________. By fixing leaks, taking\nshorter showers, and watering plants efficiently, individuals can help conserve water resources.\nAdditionally, reducing waste is a crucial component of green living. (21) _________. By reducing, reusing,\nand recycling, individuals can minimize their contribution to landfills.\nFinally, green living involves making conscious choices about transportation. (22) _________. By opting\nfor public transportation, biking, or walking, individuals can reduce their reliance on cars and decrease air\npollution.",
+      "questions": [
+        {
+          "num": 18,
+          "stem": "",
+          "options": [
+            "However, green living can be expensive.",
+            "Green living is a complex and challenging concept.",
+            "By adopting sustainable practices, individuals can help protect the environment.",
+            "Green living is a trend that is becoming increasingly popular."
+          ],
+          "answerIndex": 2,
+          "subSkill": "adverbial_or_connector_clause",
+          "evidenceQuote": "By making conscious choices in everyday life, individuals can contribute to a more sustainable future.",
+          "explanationVi": "Chọn C (By adopting sustainable practices, individuals can help protect the environment.). Xác định mệnh đề trạng ngữ chỉ điều kiện/nhượng bộ/thời gian nối mạch ý với câu liền kề. Ngữ cảnh tại chỗ trống (18): \"By making conscious choices in everyday life, individuals can contribute to a more sustainable future.\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy adverbial_or_connector_clause",
+              "noteVi": "A (However, green living can be expensive.) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy adverbial_or_connector_clause",
+              "noteVi": "B (Green living is a complex and challenging concept.) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy adverbial_or_connector_clause",
+              "noteVi": "D (Green living is a trend that is becoming increasingly popular.) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 19,
+          "stem": "",
+          "options": [
+            "It is not important to use renewable energy sources.",
+            "By conserving energy, individuals spend a lot of money.",
+            "Energy efficiency is a key aspect of green living.",
+            "Green living leads to energy efficiency."
+          ],
+          "answerIndex": 2,
+          "subSkill": "clause_coherence",
+          "evidenceQuote": "One of the most effective ways to practice green living is to reduce energy consumption.",
+          "explanationVi": "Chọn C (Energy efficiency is a key aspect of green living.). Chọn mệnh đề giữ nguyên chủ ngữ logic và nối mạch nguyên nhân – hệ quả trực tiếp với câu trước/sau chỗ trống. Ngữ cảnh tại chỗ trống (19): \"One of the most effective ways to practice green living is to reduce energy consumption.\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "A (It is not important to use renewable energy sources.) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "B (By conserving energy, individuals spend a lot of money.) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "D (Green living leads to energy efficiency.) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 20,
+          "stem": "",
+          "options": [
+            "Water conservation is essential for sustainable living.",
+            "It is important to increase water usage in the home.",
+            "Water pollution is not a major environmental problem.",
+            "Conserving water sources is not important as our globe is full of water."
+          ],
+          "answerIndex": 0,
+          "subSkill": "clause_coherence",
+          "evidenceQuote": "Another essential aspect of green living is water conservation.",
+          "explanationVi": "Chọn A (Water conservation is essential for sustainable living.). Chọn mệnh đề giữ nguyên chủ ngữ logic và nối mạch nguyên nhân – hệ quả trực tiếp với câu trước/sau chỗ trống. Ngữ cảnh tại chỗ trống (20): \"Another essential aspect of green living is water conservation.\".",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "B (It is important to increase water usage in the home.) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "C (Water pollution is not a major environmental problem.) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "D (Conserving water sources is not important as our globe is full of water.) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 21,
+          "stem": "",
+          "options": [
+            "Recycling is the most important aspect of green living.",
+            "Reducing waste can help to protect the environment.",
+            "It is important to avoid using plastic products.",
+            "Reducing waste can’t help protecting the environment."
+          ],
+          "answerIndex": 1,
+          "subSkill": "clause_coherence",
+          "evidenceQuote": "Additionally, reducing waste is a crucial component of green living.",
+          "explanationVi": "Chọn B (Reducing waste can help to protect the environment.). Chọn mệnh đề giữ nguyên chủ ngữ logic và nối mạch nguyên nhân – hệ quả trực tiếp với câu trước/sau chỗ trống. Ngữ cảnh tại chỗ trống (21): \"Additionally, reducing waste is a crucial component of green living.\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "A (Recycling is the most important aspect of green living.) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "C (It is important to avoid using plastic products.) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "D (Reducing waste can’t help protecting the environment.) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 22,
+          "stem": "",
+          "options": [
+            "By driving less, individuals can reduce their carbon footprint.",
+            "Public transportation can increase air pollution.",
+            "Walking and biking are bad forms of exercise.",
+            "Transportation choices can greatly impact environmental sustainability."
+          ],
+          "answerIndex": 0,
+          "subSkill": "clause_coherence",
+          "evidenceQuote": "By turning off lights, unplugging electronics, and using energy-efficient appliances, individuals can significantly reduce their carbon footprint.",
+          "explanationVi": "Chọn A (By driving less, individuals can reduce their carbon footprint.). Chọn mệnh đề giữ nguyên chủ ngữ logic và nối mạch nguyên nhân – hệ quả trực tiếp với câu trước/sau chỗ trống. Ngữ cảnh tại chỗ trống (22): \"By turning off lights, unplugging electronics, and using energy-efficient appliances, individuals can significantly reduce their carbon footprint.\".",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "B (Public transportation can increase air pollution.) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "C (Walking and biking are bad forms of exercise.) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "D (Transportation choices can greatly impact environmental sustainability.) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        }
+      ],
+      "spiralRole": "primary_70"
+    },
+    {
+      "unitId": "thpt-2025-20_s4-information_filling",
+      "sourceExamId": "thpt-2025-20",
+      "sourceTitle": "Đề Chuẩn Cấu Trúc GDPT 2018 — Bộ Mẫu Số 11",
+      "difficultyBand": "medium",
+      "questionType": "information_filling",
+      "instruction": "Read the following passage about inspiring life stories and mark the letter A, B, C, or D on your answer sheet to indicate the option that best fits each of the numbered blanks from 18 to 22.",
+      "passageText": "Inspiring life stories can serve as a beacon of hope and motivation for many people. (18) _________. These\nstories highlight the resilience and perseverance of individuals who have overcome significant challenges.\nOne of the most compelling aspects of these stories is their ability to connect with people on a personal level.\n\n(19) _________. Whether it’s a story of someone who achieved success despite facing adversity, or someone\nwho dedicated their life to helping others, these narratives resonate deeply.\nAnother important element of these stories is the lessons they impart. (20) _________. They teach us that\ndetermination, hard work, and a positive mindset can lead to remarkable achievements. These stories also\nemphasize the importance of kindness, empathy, and compassion. As we read about the journeys of others,\nwe are reminded of our own potential to make a difference.\nTo fully appreciate and learn from these stories, it’s essential to engage with them thoughtfully. (21)\n_________. Reflecting on the experiences and insights shared can provide valuable guidance in our own\nlives. It’s through these reflections that we find inspiration and the courage to pursue our own dreams.\nSharing these stories with others can also have a profound impact. (22) _________. By spreading positive\nand inspiring narratives, we contribute to a culture of hope and encouragement. We remind ourselves and\nothers that no matter the obstacles we face, there is always a path forward.",
+      "questions": [
+        {
+          "num": 18,
+          "stem": "",
+          "options": [
+            "Stories about struggles are not interesting.",
+            "People are often inspired by stories of triumph.",
+            "Adversity is a common theme in literature.",
+            "Life stories are seldom impactful."
+          ],
+          "answerIndex": 1,
+          "subSkill": "clause_coherence",
+          "evidenceQuote": "Inspiring life stories can serve as a beacon of hope and motivation for many people.",
+          "explanationVi": "Chọn B (People are often inspired by stories of triumph.). Chọn mệnh đề giữ nguyên chủ ngữ logic và nối mạch nguyên nhân – hệ quả trực tiếp với câu trước/sau chỗ trống. Ngữ cảnh tại chỗ trống (18): \"Inspiring life stories can serve as a beacon of hope and motivation for many people.\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "A (Stories about struggles are not interesting.) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "C (Adversity is a common theme in literature.) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "D (Life stories are seldom impactful.) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 19,
+          "stem": "",
+          "options": [
+            "Overcoming challenges is a universal experience.",
+            "Personal narratives are often fictional.",
+            "Success stories are easy to relate to.",
+            "Adversity is an inevitable part of life."
+          ],
+          "answerIndex": 0,
+          "subSkill": "clause_coherence",
+          "evidenceQuote": "These stories highlight the resilience and perseverance of individuals who have overcome significant challenges.",
+          "explanationVi": "Chọn A (Overcoming challenges is a universal experience.). Chọn mệnh đề giữ nguyên chủ ngữ logic và nối mạch nguyên nhân – hệ quả trực tiếp với câu trước/sau chỗ trống. Ngữ cảnh tại chỗ trống (19): \"These stories highlight the resilience and perseverance of individuals who have overcome significant challenges.\".",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "B (Personal narratives are often fictional.) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "C (Success stories are easy to relate to.) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "D (Adversity is an inevitable part of life.) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 20,
+          "stem": "",
+          "options": [
+            "Stories of triumph have no moral lessons.",
+            "Personal success is the only valuable lesson.",
+            "Life stories can be educational and inspirational.",
+            "Struggles are not important in life stories."
+          ],
+          "answerIndex": 2,
+          "subSkill": "clause_coherence",
+          "evidenceQuote": "Inspiring life stories can serve as a beacon of hope and motivation for many people.",
+          "explanationVi": "Chọn C (Life stories can be educational and inspirational.). Chọn mệnh đề giữ nguyên chủ ngữ logic và nối mạch nguyên nhân – hệ quả trực tiếp với câu trước/sau chỗ trống. Ngữ cảnh tại chỗ trống (20): \"Inspiring life stories can serve as a beacon of hope and motivation for many people.\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "A (Stories of triumph have no moral lessons.) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "B (Personal success is the only valuable lesson.) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "D (Struggles are not important in life stories.) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 21,
+          "stem": "",
+          "options": [
+            "Reading quickly through life stories is effective.",
+            "Reflecting on life stories helps us learn.",
+            "Analysing every detail of a story is unnecessary.",
+            "Engaging with stories"
+          ],
+          "answerIndex": 1,
+          "subSkill": "clause_coherence",
+          "evidenceQuote": "Inspiring life stories can serve as a beacon of hope and motivation for many people.",
+          "explanationVi": "Chọn B (Reflecting on life stories helps us learn.). Chọn mệnh đề giữ nguyên chủ ngữ logic và nối mạch nguyên nhân – hệ quả trực tiếp với câu trước/sau chỗ trống. Ngữ cảnh tại chỗ trống (21): \"Inspiring life stories can serve as a beacon of hope and motivation for many people.\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "A (Reading quickly through life stories is effective.) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "C (Analysing every detail of a story is unnecessary.) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "D (Engaging with stories) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 22,
+          "stem": "",
+          "options": [
+            "Sharing negative stories creates a supportive environment.",
+            "Keeping stories to oneself is beneficial.",
+            "Stories should be shared to inspire others.",
+            "Stories of failure are more impactful."
+          ],
+          "answerIndex": 2,
+          "subSkill": "clause_coherence",
+          "evidenceQuote": "Sharing these stories with others can also have a profound impact.",
+          "explanationVi": "Chọn C (Stories should be shared to inspire others.). Chọn mệnh đề giữ nguyên chủ ngữ logic và nối mạch nguyên nhân – hệ quả trực tiếp với câu trước/sau chỗ trống. Ngữ cảnh tại chỗ trống (22): \"Sharing these stories with others can also have a profound impact.\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "A (Sharing negative stories creates a supportive environment.) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "B (Keeping stories to oneself is beneficial.) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "D (Stories of failure are more impactful.) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        }
+      ],
+      "spiralRole": "primary_70"
+    },
+    {
+      "unitId": "thpt-2025-21_s4-information_filling",
+      "sourceExamId": "thpt-2025-21",
+      "sourceTitle": "Đề Chuẩn Cấu Trúc GDPT 2018 — Bộ Mẫu Số 12",
+      "difficultyBand": "medium",
+      "questionType": "information_filling",
+      "instruction": "Read the following passage about artificial intelligence and mark the letter A, B, C or D on your answer sheet to indicate the option that best fits each of the numbered blanks from 18 to 22.",
+      "passageText": "Many young people strive to be independent. (18) _______, and you don't have to rely on\nanyone else. However, to live independently, you need a number of life skills in order not to (19) _______ and\nolder brothers or sisters. One of the most important skills is time management (20) _______ and self -\nesteem. With good time management skills, you can perform your daily tasks, including your responsibilities at\nschool and at home with pleasing results. Moreover, you will not feel stressed when exam dates are\napproaching. These skills can also help you act more independently and responsibly, get better grades at school\nand (21) _______.\nDeveloping time-management skills is not as challenging as you may think. Firstly, make a plan for\nthings you need to do, including appointments and deadlines. Using a diary or apps on mobile devices will\nremind you of what you need to accomplish and when you need to accomplish it. Secondly, prioritize your\nactivities. You need to decide which tasks are the most urgent and important. Thirdly, develop routines\nbecause routines, when established, take less time for you to do your tasks.\nTime management skills are not hard to develop; once you master them, you will find out that they are\ngreat keys to success and (22) _______.",
+      "questions": [
+        {
+          "num": 18,
+          "stem": "",
+          "options": [
+            "Meaning you are able to take care of yourself.",
+            "What means you are able to take care of yourself.",
+            "That means you are able to take care of yourself.",
+            "Meant that you are able to take care of yourself."
+          ],
+          "answerIndex": 2,
+          "subSkill": "clause_coherence",
+          "evidenceQuote": "(18) _______, and you don't have to rely on anyone else.",
+          "explanationVi": "Chọn C (That means you are able to take care of yourself.). Chọn mệnh đề giữ nguyên chủ ngữ logic và nối mạch nguyên nhân – hệ quả trực tiếp với câu trước/sau chỗ trống. Ngữ cảnh tại chỗ trống (18): \"(18) _______, and you don't have to rely on anyone else.\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "A (Meaning you are able to take care of yourself.) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "B (What means you are able to take care of yourself.) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "D (Meant that you are able to take care of yourself.) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 19,
+          "stem": "",
+          "options": [
+            "depend on your parents",
+            "depended on your parents",
+            "to depend on your parents",
+            "depending on your parents"
+          ],
+          "answerIndex": 0,
+          "subSkill": "clause_coherence",
+          "evidenceQuote": "However, to live independently, you need a number of life skills in order not to (19) _______ and older brothers or sisters.",
+          "explanationVi": "Chọn A (depend on your parents). Chọn mệnh đề giữ nguyên chủ ngữ logic và nối mạch nguyên nhân – hệ quả trực tiếp với câu trước/sau chỗ trống. Ngữ cảnh tại chỗ trống (19): \"However, to live independently, you need a number of life skills in order not to (19) _______ and older brothers or sisters.\".",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "B (depended on your parents) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "C (to depend on your parents) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "D (depending on your parents) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 20,
+          "stem": "",
+          "options": [
+            "can help you build your confidence",
+            "which can help you build your confidence",
+            "where can help you build your confidence",
+            "can be helped to build your confidence"
+          ],
+          "answerIndex": 1,
+          "subSkill": "clause_coherence",
+          "evidenceQuote": "One of the most important skills is time management (20) _______ and self - esteem.",
+          "explanationVi": "Chọn B (which can help you build your confidence). Chọn mệnh đề giữ nguyên chủ ngữ logic và nối mạch nguyên nhân – hệ quả trực tiếp với câu trước/sau chỗ trống. Ngữ cảnh tại chỗ trống (20): \"One of the most important skills is time management (20) _______ and self - esteem.\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "A (can help you build your confidence) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "C (where can help you build your confidence) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "D (can be helped to build your confidence) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 21,
+          "stem": "",
+          "options": [
+            "have more for family and friends time",
+            "family and friends have more time for",
+            "have more time for your family and friends",
+            "family and friends have for more time"
+          ],
+          "answerIndex": 2,
+          "subSkill": "clause_coherence",
+          "evidenceQuote": "These skills can also help you act more independently and responsibly, get better grades at school and (21) _______.",
+          "explanationVi": "Chọn C (have more time for your family and friends). Chọn mệnh đề giữ nguyên chủ ngữ logic và nối mạch nguyên nhân – hệ quả trực tiếp với câu trước/sau chỗ trống. Ngữ cảnh tại chỗ trống (21): \"These skills can also help you act more independently and responsibly, get better grades at school and (21) _______.\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "A (have more for family and friends time) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "B (family and friends have more time for) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "D (family and friends have for more time) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 22,
+          "stem": "",
+          "options": [
+            "you can become independent.",
+            "her can become independent.",
+            "this they can become independent.",
+            "that they can become independent"
+          ],
+          "answerIndex": 0,
+          "subSkill": "clause_coherence",
+          "evidenceQuote": "Time management skills are not hard to develop; once you master them, you will find out that they are great keys to success and (22) _______.",
+          "explanationVi": "Chọn A (you can become independent.). Chọn mệnh đề giữ nguyên chủ ngữ logic và nối mạch nguyên nhân – hệ quả trực tiếp với câu trước/sau chỗ trống. Ngữ cảnh tại chỗ trống (22): \"Time management skills are not hard to develop; once you master them, you will find out that they are great keys to success and (22) _______.\".",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "B (her can become independent.) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "C (this they can become independent.) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "D (that they can become independent) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        }
+      ],
+      "spiralRole": "primary_70"
+    },
+    {
+      "unitId": "thpt-2025-22_s4-information_filling",
+      "sourceExamId": "thpt-2025-22",
+      "sourceTitle": "Đề Chuẩn Cấu Trúc GDPT 2018 — Bộ Mẫu Số 13",
+      "difficultyBand": "medium",
+      "questionType": "information_filling",
+      "instruction": "Read the following passage about cultural diversity and mark the letter A, B, C or D on your answer sheet to indicate the option that best fits each of the numbered blanks from 18 to 22.",
+      "passageText": "Cultural diversity is a rich tapestry of beliefs, customs, and traditions that shape our world. It is essential to\nembrace and celebrate cultural diversity, as it fosters understanding, tolerance, and innovation. (18)\n_________. From diverse perspectives come unique solutions to global challenges.\nOne of the most significant benefits of cultural diversity is the exchange of ideas and knowledge. (19)\n_________. By interacting with people from different cultures, we can broaden our horizons and challenge our\nown assumptions.\n\nMoreover, cultural diversity can enhance creativity and innovation. (20) _________. When people from\ndifferent backgrounds come together, they bring diverse perspectives and experiences, leading to new and\ninnovative ideas.\nHowever, cultural diversity can also pose challenges. (21) _________. Misunderstandings and conflicts may\narise due to differences in language, customs, and values.\nTo promote cultural understanding and harmony, it is crucial to foster intercultural dialogue and empathy.\n(22) _________. By learning about different cultures and respecting their traditions, we can build bridges and\ncreate a more inclusive world.",
+      "questions": [
+        {
+          "num": 18,
+          "stem": "",
+          "options": [
+            "However, cultural diversity can also lead to misunderstandings.",
+            "It is important to celebrate cultural differences.",
+            "Cultural diversity can lead to conflict and division.",
+            "Diversity is essential for a thriving society."
+          ],
+          "answerIndex": 3,
+          "subSkill": "adverbial_or_connector_clause",
+          "evidenceQuote": "It is essential to embrace and celebrate cultural diversity, as it fosters understanding, tolerance, and innovation.",
+          "explanationVi": "Chọn D (Diversity is essential for a thriving society.). Xác định mệnh đề trạng ngữ chỉ điều kiện/nhượng bộ/thời gian nối mạch ý với câu liền kề. Ngữ cảnh tại chỗ trống (18): \"It is essential to embrace and celebrate cultural diversity, as it fosters understanding, tolerance, and innovation.\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy adverbial_or_connector_clause",
+              "noteVi": "A (However, cultural diversity can also lead to misunderstandings.) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy adverbial_or_connector_clause",
+              "noteVi": "B (It is important to celebrate cultural differences.) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy adverbial_or_connector_clause",
+              "noteVi": "C (Cultural diversity can lead to conflict and division.) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 19,
+          "stem": "",
+          "options": [
+            "Cultural exchange can lead to the spread of harmful stereotypes.",
+            "It is important to maintain our cultural identity.",
+            "Cultural diversity can lead to a loss of traditional values.",
+            "By learning about different cultures, we can develop empathy and tolerance."
+          ],
+          "answerIndex": 3,
+          "subSkill": "clause_coherence",
+          "evidenceQuote": "By learning about different cultures and respecting their traditions, we can build bridges and create a more inclusive world.",
+          "explanationVi": "Chọn D (By learning about different cultures, we can develop empathy and tolerance.). Chọn mệnh đề giữ nguyên chủ ngữ logic và nối mạch nguyên nhân – hệ quả trực tiếp với câu trước/sau chỗ trống. Ngữ cảnh tại chỗ trống (19): \"By learning about different cultures and respecting their traditions, we can build bridges and create a more inclusive world.\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "A (Cultural exchange can lead to the spread of harmful stereotypes.) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "B (It is important to maintain our cultural identity.) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "C (Cultural diversity can lead to a loss of traditional values.) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 20,
+          "stem": "",
+          "options": [
+            "Cultural diversity can stifle creativity.",
+            "It is important to prioritize cultural homogeneity.",
+            "Diversity of thought can lead to innovative solutions.",
+            "Cultural differences can hinder collaboration."
+          ],
+          "answerIndex": 2,
+          "subSkill": "clause_coherence",
+          "evidenceQuote": "When people from different backgrounds come together, they bring diverse perspectives and experiences, leading to new and innovative ideas.",
+          "explanationVi": "Chọn C (Diversity of thought can lead to innovative solutions.). Chọn mệnh đề giữ nguyên chủ ngữ logic và nối mạch nguyên nhân – hệ quả trực tiếp với câu trước/sau chỗ trống. Ngữ cảnh tại chỗ trống (20): \"When people from different backgrounds come together, they bring diverse perspectives and experiences, leading to new and innovative ideas.\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "A (Cultural diversity can stifle creativity.) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "B (It is important to prioritize cultural homogeneity.) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "D (Cultural differences can hinder collaboration.) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 21,
+          "stem": "",
+          "options": [
+            "Cultural diversity can lead to misunderstandings and conflicts.",
+            "It is important to celebrate cultural differences.",
+            "Cultural diversity can lead to a loss of traditional values.",
+            "Diversity is essential for a thriving society."
+          ],
+          "answerIndex": 0,
+          "subSkill": "clause_coherence",
+          "evidenceQuote": "Cultural diversity is a rich tapestry of beliefs, customs, and traditions that shape our world.",
+          "explanationVi": "Chọn A (Cultural diversity can lead to misunderstandings and conflicts.). Chọn mệnh đề giữ nguyên chủ ngữ logic và nối mạch nguyên nhân – hệ quả trực tiếp với câu trước/sau chỗ trống. Ngữ cảnh tại chỗ trống (21): \"Cultural diversity is a rich tapestry of beliefs, customs, and traditions that shape our world.\".",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "B (It is important to celebrate cultural differences.) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "C (Cultural diversity can lead to a loss of traditional values.) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "D (Diversity is essential for a thriving society.) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 22,
+          "stem": "",
+          "options": [
+            "It is important to prioritize our own cultural identity.",
+            "By learning about different cultures, we can develop empathy and tolerance.",
+            "Cultural exchange can lead to the spread of harmful stereotypes.",
+            "Cultural diversity can lead to conflict and division."
+          ],
+          "answerIndex": 1,
+          "subSkill": "clause_coherence",
+          "evidenceQuote": "By learning about different cultures and respecting their traditions, we can build bridges and create a more inclusive world.",
+          "explanationVi": "Chọn B (By learning about different cultures, we can develop empathy and tolerance.). Chọn mệnh đề giữ nguyên chủ ngữ logic và nối mạch nguyên nhân – hệ quả trực tiếp với câu trước/sau chỗ trống. Ngữ cảnh tại chỗ trống (22): \"By learning about different cultures and respecting their traditions, we can build bridges and create a more inclusive world.\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "A (It is important to prioritize our own cultural identity.) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "C (Cultural exchange can lead to the spread of harmful stereotypes.) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "D (Cultural diversity can lead to conflict and division.) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        }
+      ],
+      "spiralRole": "primary_70"
+    },
+    {
+      "unitId": "thpt-2025-14_s1-announcement_cloze",
+      "sourceExamId": "thpt-2025-14",
+      "sourceTitle": "Đề Chuẩn Cấu Trúc GDPT 2018 — Bộ Mẫu Số 03",
+      "difficultyBand": "easy",
+      "questionType": "announcement_cloze",
+      "instruction": "Read the following advertisement and mark the letter A, B, C, or D on your answer sheet to indicate the option that best fits each of the numbered blanks from 1 to 6.",
+      "passageText": "133 TUITION\nDo you love children? We need some tutors (1) ___ students aged 6 and 9 at 133 Duong Ba Trac, Ward 1,\nDistrict 8 this summer.\n● You will work with children full of (2) ___.\n● Good appearance is needed. Don't worry (3) ___ you have tutored before.\n● (4) ___.\nHow (5) ___? Our tutors must provide (6) ___ IDs and criminal records, and they must pass our rigorous\napplication process. If you want to know more about our process, please visit us at www.hcmctutoring.vn.",
+      "questions": [
+        {
+          "num": 1,
+          "stem": "",
+          "options": [
+            "who to assist",
+            "able to assist",
+            "who is able to assist",
+            "be able to assist"
+          ],
+          "answerIndex": 1,
+          "subSkill": "phrasal_or_collocation",
+          "evidenceQuote": "We need some tutors (1) ___ students aged 6 and 9 at 133 Duong Ba Trac, Ward 1, District 8 this summer.",
+          "explanationVi": "Chọn B (able to assist). Kiểm tra cụm động từ (phrasal verb) hoặc collocation cố định hợp ngữ cảnh. Ngữ cảnh tại chỗ trống (1): \"We need some tutors (1) ___ students aged 6 and 9 at 133 Duong Ba Trac, Ward 1, District 8 this summer.\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy phrasal_or_collocation",
+              "noteVi": "A (who to assist) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy phrasal_or_collocation",
+              "noteVi": "C (who is able to assist) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy phrasal_or_collocation",
+              "noteVi": "D (be able to assist) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 2,
+          "stem": "",
+          "options": [
+            "energizer",
+            "energetic",
+            "energy",
+            "energetically"
+          ],
+          "answerIndex": 2,
+          "subSkill": "word_formation",
+          "evidenceQuote": "● You will work with children full of (2) ___.",
+          "explanationVi": "Chọn C (energy). Kiểm tra vị trí cấu trúc (sau mạo từ/tính từ cần danh từ, trước danh từ cần tính từ, bổ nghĩa động từ cần trạng từ) để chia đúng từ loại. Ngữ cảnh tại chỗ trống (2): \"● You will work with children full of (2) ___.\". Đối chiếu từ vựng: Đúng C (energy): năng lượng, sức sống.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy word_formation",
+              "noteVi": "A (energizer) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy word_formation",
+              "noteVi": "B (energetic) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_formation",
+              "noteVi": "D (energetically) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 3,
+          "stem": "",
+          "options": [
+            "about",
+            "that",
+            "unless",
+            "if"
+          ],
+          "answerIndex": 2,
+          "subSkill": "word_choice",
+          "evidenceQuote": "Don't worry (3) ___ you have tutored before.",
+          "explanationVi": "Chọn C (unless). Đối chiếu sắc thái nghĩa của 4 từ cùng từ loại để chọn từ khớp nhất với chủ đề đoạn. Ngữ cảnh tại chỗ trống (3): \"Don't worry (3) ___ you have tutored before.\". Đối chiếu từ vựng: Đúng C (unless): trừ khi (= if ... not) | Nhiễu B (that): kia, người kia.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy word_choice",
+              "noteVi": "A (about) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "B (that): kia, người kia"
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_choice",
+              "noteVi": "D (if) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 4,
+          "stem": "",
+          "options": [
+            "Flexible working hours",
+            "Working flexible hours",
+            "Working hours flexibility",
+            "Flexibly working hours"
+          ],
+          "answerIndex": 0,
+          "subSkill": "word_order_or_collocation",
+          "evidenceQuote": "133 TUITION Do you love children?",
+          "explanationVi": "Chọn A (Flexible working hours). Áp dụng trật tự cụm danh từ / tính từ tự nhiên (OSASCOMP) và ngữ pháp câu. Ngữ cảnh tại chỗ trống (4): \"133 TUITION Do you love children?\".",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Bẫy word_order_or_collocation",
+              "noteVi": "B (Working flexible hours) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy word_order_or_collocation",
+              "noteVi": "C (Working hours flexibility) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_order_or_collocation",
+              "noteVi": "D (Flexibly working hours) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 5,
+          "stem": "",
+          "options": [
+            "you’re applying",
+            "will apply",
+            "you apply",
+            "to apply"
+          ],
+          "answerIndex": 3,
+          "subSkill": "word_choice",
+          "evidenceQuote": "Our tutors must provide (6) ___ IDs and criminal records, and they must pass our rigorous application process.",
+          "explanationVi": "Chọn D (to apply). Đối chiếu sắc thái nghĩa của 4 từ cùng từ loại để chọn từ khớp nhất với chủ đề đoạn. Ngữ cảnh tại chỗ trống (5): \"Our tutors must provide (6) ___ IDs and criminal records, and they must pass our rigorous application process.\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy word_choice",
+              "noteVi": "A (you’re applying) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy word_choice",
+              "noteVi": "B (will apply) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy word_choice",
+              "noteVi": "C (you apply) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 6,
+          "stem": "",
+          "options": [
+            "with us",
+            "us with",
+            "for us",
+            "us for"
+          ],
+          "answerIndex": 1,
+          "subSkill": "phrasal_or_collocation",
+          "evidenceQuote": "Our tutors must provide (6) ___ IDs and criminal records, and they must pass our rigorous application process.",
+          "explanationVi": "Chọn B (us with). Kiểm tra cụm động từ (phrasal verb) hoặc collocation cố định hợp ngữ cảnh. Ngữ cảnh tại chỗ trống (6): \"Our tutors must provide (6) ___ IDs and criminal records, and they must pass our rigorous application process.\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy phrasal_or_collocation",
+              "noteVi": "A (with us) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy phrasal_or_collocation",
+              "noteVi": "C (for us) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy phrasal_or_collocation",
+              "noteVi": "D (us for) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        }
+      ],
+      "spiralRole": "spiral_review_30"
+    },
+    {
+      "unitId": "thpt-2025-14_s2-leaflet_cloze",
+      "sourceExamId": "thpt-2025-14",
+      "sourceTitle": "Đề Chuẩn Cấu Trúc GDPT 2018 — Bộ Mẫu Số 03",
+      "difficultyBand": "easy",
+      "questionType": "leaflet_cloze",
+      "instruction": "Read the following leaflet and mark the letter A, B, C, or D on your answer sheet to indicate the option that best fits each of the numbered blanks from 7 to 12.",
+      "passageText": "ANNOUNCEMENT OF CHINESE SPEAKING CONTEST\nThe (7) ___ would like to announce:\n● We (8) ___ a Chinese Speaking Competition on June 01.\n● All students (9) ___ in speaking Chinese can take part in this exciting contest!\n● Express your ideas confidently, (10) ___ you build your self -assurance in using Chinese.\n● Get ready to share your thoughts (11) ___ our friendly atmosphere.\n● Keep an eye out for more details (12) ___ to participate in the contest!",
+      "questions": [
+        {
+          "num": 7,
+          "stem": "",
+          "options": [
+            "school young union",
+            "school youth union",
+            "young union school",
+            "youth union school"
+          ],
+          "answerIndex": 1,
+          "subSkill": "word_order_or_collocation",
+          "evidenceQuote": "ANNOUNCEMENT OF CHINESE SPEAKING CONTEST The (7) ___ would like to announce: ● We (8) ___ a Chinese Speaking Competition on June 01.",
+          "explanationVi": "Chọn B (school youth union). Áp dụng trật tự cụm danh từ / tính từ tự nhiên (OSASCOMP) và ngữ pháp câu. Ngữ cảnh tại chỗ trống (7): \"ANNOUNCEMENT OF CHINESE SPEAKING CONTEST The (7) ___ would like to announce: ● We (8) ___ a Chinese Speaking Competition on June 01.\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy word_order_or_collocation",
+              "noteVi": "A (school young union) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy word_order_or_collocation",
+              "noteVi": "C (young union school) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_order_or_collocation",
+              "noteVi": "D (youth union school) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 8,
+          "stem": "",
+          "options": [
+            "are hosting",
+            "have hosted",
+            "had hosted",
+            "would host"
+          ],
+          "answerIndex": 0,
+          "subSkill": "word_choice",
+          "evidenceQuote": "ANNOUNCEMENT OF CHINESE SPEAKING CONTEST The (7) ___ would like to announce: ● We (8) ___ a Chinese Speaking Competition on June 01.",
+          "explanationVi": "Chọn A (are hosting). Đối chiếu sắc thái nghĩa của 4 từ cùng từ loại để chọn từ khớp nhất với chủ đề đoạn. Ngữ cảnh tại chỗ trống (8): \"ANNOUNCEMENT OF CHINESE SPEAKING CONTEST The (7) ___ would like to announce: ● We (8) ___ a Chinese Speaking Competition on June 01.\".",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Bẫy word_choice",
+              "noteVi": "B (have hosted) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy word_choice",
+              "noteVi": "C (had hosted) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_choice",
+              "noteVi": "D (would host) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 9,
+          "stem": "",
+          "options": [
+            "interesting",
+            "interested",
+            "interest",
+            "uninteresting"
+          ],
+          "answerIndex": 1,
+          "subSkill": "word_formation",
+          "evidenceQuote": "● All students (9) ___ in speaking Chinese can take part in this exciting contest!",
+          "explanationVi": "Chọn B (interested). Kiểm tra vị trí cấu trúc (sau mạo từ/tính từ cần danh từ, trước danh từ cần tính từ, bổ nghĩa động từ cần trạng từ) để chia đúng từ loại. Ngữ cảnh tại chỗ trống (9): \"● All students (9) ___ in speaking Chinese can take part in this exciting contest!\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy word_formation",
+              "noteVi": "A (interesting) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy word_formation",
+              "noteVi": "C (interest) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_formation",
+              "noteVi": "D (uninteresting) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 10,
+          "stem": "",
+          "options": [
+            "which helps",
+            "which help",
+            "that helps",
+            "that help"
+          ],
+          "answerIndex": 0,
+          "subSkill": "word_choice",
+          "evidenceQuote": "● Express your ideas confidently, (10) ___ you build your self -assurance in using Chinese.",
+          "explanationVi": "Chọn A (which helps). Đối chiếu sắc thái nghĩa của 4 từ cùng từ loại để chọn từ khớp nhất với chủ đề đoạn. Ngữ cảnh tại chỗ trống (10): \"● Express your ideas confidently, (10) ___ you build your self -assurance in using Chinese.\".",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Bẫy word_choice",
+              "noteVi": "B (which help) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy word_choice",
+              "noteVi": "C (that helps) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_choice",
+              "noteVi": "D (that help) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 11,
+          "stem": "",
+          "options": [
+            "just enjoy",
+            "but enjoy",
+            "please enjoy",
+            "and enjoy"
+          ],
+          "answerIndex": 3,
+          "subSkill": "word_choice",
+          "evidenceQuote": "● Get ready to share your thoughts (11) ___ our friendly atmosphere.",
+          "explanationVi": "Chọn D (and enjoy). Đối chiếu sắc thái nghĩa của 4 từ cùng từ loại để chọn từ khớp nhất với chủ đề đoạn. Ngữ cảnh tại chỗ trống (11): \"● Get ready to share your thoughts (11) ___ our friendly atmosphere.\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy word_choice",
+              "noteVi": "A (just enjoy) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy word_choice",
+              "noteVi": "B (but enjoy) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy word_choice",
+              "noteVi": "C (please enjoy) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 12,
+          "stem": "",
+          "options": [
+            "in how",
+            "at how",
+            "on how",
+            "to how"
+          ],
+          "answerIndex": 2,
+          "subSkill": "word_choice",
+          "evidenceQuote": "● Keep an eye out for more details (12) ___ to participate in the contest!",
+          "explanationVi": "Chọn C (on how). Đối chiếu sắc thái nghĩa của 4 từ cùng từ loại để chọn từ khớp nhất với chủ đề đoạn. Ngữ cảnh tại chỗ trống (12): \"● Keep an eye out for more details (12) ___ to participate in the contest!\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy word_choice",
+              "noteVi": "A (in how) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy word_choice",
+              "noteVi": "B (at how) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_choice",
+              "noteVi": "D (to how) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        }
+      ],
+      "spiralRole": "spiral_review_30"
+    }
+  ]
+}

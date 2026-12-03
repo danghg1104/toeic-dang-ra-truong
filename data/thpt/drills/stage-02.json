@@ -1,0 +1,3007 @@
+{
+  "stageNum": 2,
+  "difficultyTarget": "easy",
+  "primaryFormats": [
+    "leaflet_cloze"
+  ],
+  "spiralMix": "70% dạng chính + 30% ôn xoắn ốc",
+  "unitCount": 12,
+  "units": [
+    {
+      "unitId": "thpt-2025-12_s2-leaflet_cloze",
+      "sourceExamId": "thpt-2025-12",
+      "sourceTitle": "Đề Chuẩn Cấu Trúc GDPT 2018 — Bộ Mẫu Số 01",
+      "difficultyBand": "easy",
+      "questionType": "leaflet_cloze",
+      "instruction": "Read the following leaflet and mark the letter A, B, C, or D on your answer sheet to indicate the option that best fits each of the numbered blanks from 7 to 12.",
+      "passageText": "Our natural resources will be (7) ___ unless we save the energy (8) ___.\nFollow these tips to avoid wasting energy:\n● Use a timer on your air-conditioning system. Just set air conditioning to come only (9) ___.\n● Close your curtains to stop heat escaping (10) ___ the windows.\n● Don’t leave the apps on your phones or laptops (11) ___ unnecessarily.\n● If you have a hot water tank, set the cylinder thermostat to 60ºC (140ºF).\n● Don’t use your (12) ___ every day. Hang out washing outside during nice weather.",
+      "questions": [
+        {
+          "num": 7,
+          "stem": "",
+          "options": [
+            "used for",
+            "used in",
+            "used up",
+            "used all"
+          ],
+          "answerIndex": 2,
+          "subSkill": "phrasal_or_collocation",
+          "evidenceQuote": "Our natural resources will be (7) ___ unless we save the energy (8) ___.",
+          "explanationVi": "Chọn C (used up). Kiểm tra cụm động từ (phrasal verb) hoặc collocation cố định hợp ngữ cảnh. Ngữ cảnh tại chỗ trống (7): \"Our natural resources will be (7) ___ unless we save the energy (8) ___.\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy phrasal_or_collocation",
+              "noteVi": "A (used for) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy phrasal_or_collocation",
+              "noteVi": "B (used in) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy phrasal_or_collocation",
+              "noteVi": "D (used all) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 8,
+          "stem": "",
+          "options": [
+            "which is consuming",
+            "we are consumed",
+            "which are consumed",
+            "we are consuming"
+          ],
+          "answerIndex": 3,
+          "subSkill": "word_order_or_collocation",
+          "evidenceQuote": "Our natural resources will be (7) ___ unless we save the energy (8) ___.",
+          "explanationVi": "Chọn D (we are consuming). Áp dụng trật tự cụm danh từ / tính từ tự nhiên (OSASCOMP) và ngữ pháp câu. Ngữ cảnh tại chỗ trống (8): \"Our natural resources will be (7) ___ unless we save the energy (8) ___.\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy word_order_or_collocation",
+              "noteVi": "A (which is consuming) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy word_order_or_collocation",
+              "noteVi": "B (we are consumed) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy word_order_or_collocation",
+              "noteVi": "C (which are consumed) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 9,
+          "stem": "",
+          "options": [
+            "when is required",
+            "when required",
+            "when is requiring",
+            "when requiring"
+          ],
+          "answerIndex": 1,
+          "subSkill": "word_order_or_collocation",
+          "evidenceQuote": "Just set air conditioning to come only (9) ___.",
+          "explanationVi": "Chọn B (when required). Áp dụng trật tự cụm danh từ / tính từ tự nhiên (OSASCOMP) và ngữ pháp câu. Ngữ cảnh tại chỗ trống (9): \"Just set air conditioning to come only (9) ___.\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy word_order_or_collocation",
+              "noteVi": "A (when is required) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy word_order_or_collocation",
+              "noteVi": "C (when is requiring) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_order_or_collocation",
+              "noteVi": "D (when requiring) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 10,
+          "stem": "",
+          "options": [
+            "from",
+            "out",
+            "through",
+            "though"
+          ],
+          "answerIndex": 2,
+          "subSkill": "word_choice",
+          "evidenceQuote": "● Close your curtains to stop heat escaping (10) ___ the windows.",
+          "explanationVi": "Chọn C (through). Đối chiếu sắc thái nghĩa của 4 từ cùng từ loại để chọn từ khớp nhất với chủ đề đoạn. Ngữ cảnh tại chỗ trống (10): \"● Close your curtains to stop heat escaping (10) ___ the windows.\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy word_choice",
+              "noteVi": "A (from) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy word_choice",
+              "noteVi": "B (out) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_choice",
+              "noteVi": "D (though) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 11,
+          "stem": "",
+          "options": [
+            "on standby",
+            "at standby",
+            "for standby",
+            "with standby"
+          ],
+          "answerIndex": 0,
+          "subSkill": "word_choice",
+          "evidenceQuote": "● Don’t leave the apps on your phones or laptops (11) ___ unnecessarily.",
+          "explanationVi": "Chọn A (on standby). Đối chiếu sắc thái nghĩa của 4 từ cùng từ loại để chọn từ khớp nhất với chủ đề đoạn. Ngữ cảnh tại chỗ trống (11): \"● Don’t leave the apps on your phones or laptops (11) ___ unnecessarily.\".",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Bẫy word_choice",
+              "noteVi": "B (at standby) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy word_choice",
+              "noteVi": "C (for standby) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_choice",
+              "noteVi": "D (with standby) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 12,
+          "stem": "",
+          "options": [
+            "washing machine",
+            "drying machine",
+            "cutting machine",
+            "fixing machine"
+          ],
+          "answerIndex": 1,
+          "subSkill": "word_choice",
+          "evidenceQuote": "● Don’t use your (12) ___ every day.",
+          "explanationVi": "Chọn B (drying machine). Đối chiếu sắc thái nghĩa của 4 từ cùng từ loại để chọn từ khớp nhất với chủ đề đoạn. Ngữ cảnh tại chỗ trống (12): \"● Don’t use your (12) ___ every day.\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy word_choice",
+              "noteVi": "A (washing machine) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy word_choice",
+              "noteVi": "C (cutting machine) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_choice",
+              "noteVi": "D (fixing machine) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        }
+      ],
+      "spiralRole": "primary_70"
+    },
+    {
+      "unitId": "thpt-2025-13_s2-leaflet_cloze",
+      "sourceExamId": "thpt-2025-13",
+      "sourceTitle": "Đề Chuẩn Cấu Trúc GDPT 2018 — Bộ Mẫu Số 02",
+      "difficultyBand": "easy",
+      "questionType": "leaflet_cloze",
+      "instruction": "Read the following leaflet and mark the letter A, B, C, or D on your answer sheet to indicate the option that best fits each of the numbered blanks from 7 to 12.",
+      "passageText": "ANNOUNCEMENT OF SCHOOL SPORTS DAY\nThe School Athletics Department is pleased (7) ___:\n● All athletes (8) ___ to report at the school field by 08:00 AM on June 10.\n● Each team must prepare and submit their entry list for each event. Each athlete is allowed to participate (9) ___ three\nevents.\n● The school will (10) ___ trophies and medals for the winners in each category.\n● (11) ___ you have any inquiries regarding the event schedule or rules, please contact the Athletics Department.\nTypically, all the sports (12) ___ are concluded by an award ceremony. After finishing all the activities, custom\nawards, incentives, and more should be given to appreciate the competitors and encourage them to improve.",
+      "questions": [
+        {
+          "num": 7,
+          "stem": "",
+          "options": [
+            "announcing",
+            "to announce",
+            "to be announced",
+            "be announcing"
+          ],
+          "answerIndex": 1,
+          "subSkill": "verb_tense_or_reduced",
+          "evidenceQuote": "ANNOUNCEMENT OF SCHOOL SPORTS DAY The School Athletics Department is pleased (7) ___: ● All athletes (8) ___ to report at the school field by 08:00 AM on June 10.",
+          "explanationVi": "Chọn B (to announce). Xét thì động từ hoặc rút gọn mệnh đề quan hệ (V-ing chủ động / V-ed bị động / to-V mục đích). Ngữ cảnh tại chỗ trống (7): \"ANNOUNCEMENT OF SCHOOL SPORTS DAY The School Athletics Department is pleased (7) ___: ● All athletes (8) ___ to report at the school field by 08:00 AM on June 10.\". Đối chiếu từ vựng: Nhiễu A (announcing): Thông báo, tuyên bố, công bố (tin tức, quyết định, việc sáp nhập).",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "A (announcing): Thông báo, tuyên bố, công bố (tin tức, quyết định, việc sáp nhập)"
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy verb_tense_or_reduced",
+              "noteVi": "C (to be announced) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy verb_tense_or_reduced",
+              "noteVi": "D (be announcing) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 8,
+          "stem": "",
+          "options": [
+            "who expected",
+            "who are expected",
+            "are expected",
+            "expected"
+          ],
+          "answerIndex": 2,
+          "subSkill": "word_order_or_collocation",
+          "evidenceQuote": "ANNOUNCEMENT OF SCHOOL SPORTS DAY The School Athletics Department is pleased (7) ___: ● All athletes (8) ___ to report at the school field by 08:00 AM on June 10.",
+          "explanationVi": "Chọn C (are expected). Áp dụng trật tự cụm danh từ / tính từ tự nhiên (OSASCOMP) và ngữ pháp câu. Ngữ cảnh tại chỗ trống (8): \"ANNOUNCEMENT OF SCHOOL SPORTS DAY The School Athletics Department is pleased (7) ___: ● All athletes (8) ___ to report at the school field by 08:00 AM on June 10.\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy word_order_or_collocation",
+              "noteVi": "A (who expected) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy word_order_or_collocation",
+              "noteVi": "B (who are expected) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_order_or_collocation",
+              "noteVi": "D (expected) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 9,
+          "stem": "",
+          "options": [
+            "in maximum of",
+            "in a maximum of",
+            "in a maximum with",
+            "in maximum"
+          ],
+          "answerIndex": 1,
+          "subSkill": "word_order_or_collocation",
+          "evidenceQuote": "Each athlete is allowed to participate (9) ___ three events.",
+          "explanationVi": "Chọn B (in a maximum of). Áp dụng trật tự cụm danh từ / tính từ tự nhiên (OSASCOMP) và ngữ pháp câu. Ngữ cảnh tại chỗ trống (9): \"Each athlete is allowed to participate (9) ___ three events.\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy word_order_or_collocation",
+              "noteVi": "A (in maximum of) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy word_order_or_collocation",
+              "noteVi": "C (in a maximum with) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_order_or_collocation",
+              "noteVi": "D (in maximum) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 10,
+          "stem": "",
+          "options": [
+            "distribute",
+            "conduct",
+            "organize",
+            "execute"
+          ],
+          "answerIndex": 0,
+          "subSkill": "word_choice",
+          "evidenceQuote": "● The school will (10) ___ trophies and medals for the winners in each category.",
+          "explanationVi": "Chọn A (distribute). Đối chiếu sắc thái nghĩa của 4 từ cùng từ loại để chọn từ khớp nhất với chủ đề đoạn. Ngữ cảnh tại chỗ trống (10): \"● The school will (10) ___ trophies and medals for the winners in each category.\". Đối chiếu từ vựng: Nhiễu B (conduct): tiến hành (cuộc phỏng vấn | Nhiễu C (organize): sắp xếp phân loại hồ sơ | Nhiễu D (execute): thực thi câu lệnh phần mềm.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "B (conduct): tiến hành (cuộc phỏng vấn"
+            },
+            {
+              "idx": 2,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "C (organize): sắp xếp phân loại hồ sơ"
+            },
+            {
+              "idx": 3,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "D (execute): thực thi câu lệnh phần mềm"
+            }
+          ]
+        },
+        {
+          "num": 11,
+          "stem": "",
+          "options": [
+            "Unless",
+            "Whenever",
+            "If",
+            "As"
+          ],
+          "answerIndex": 2,
+          "subSkill": "word_choice",
+          "evidenceQuote": "● (11) ___ you have any inquiries regarding the event schedule or rules, please contact the Athletics Department.",
+          "explanationVi": "Chọn C (If). Đối chiếu sắc thái nghĩa của 4 từ cùng từ loại để chọn từ khớp nhất với chủ đề đoạn. Ngữ cảnh tại chỗ trống (11): \"● (11) ___ you have any inquiries regarding the event schedule or rules, please contact the Athletics Department.\". Đối chiếu từ vựng: Nhiễu A (Unless): trừ khi (= if ... not).",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "A (Unless): trừ khi (= if ... not)"
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy word_choice",
+              "noteVi": "B (Whenever) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_choice",
+              "noteVi": "D (As) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 12,
+          "stem": "",
+          "options": [
+            "which you take part",
+            "you take part",
+            "you take part in",
+            "that you take part"
+          ],
+          "answerIndex": 2,
+          "subSkill": "word_order_or_collocation",
+          "evidenceQuote": "Typically, all the sports (12) ___ are concluded by an award ceremony.",
+          "explanationVi": "Chọn C (you take part in). Áp dụng trật tự cụm danh từ / tính từ tự nhiên (OSASCOMP) và ngữ pháp câu. Ngữ cảnh tại chỗ trống (12): \"Typically, all the sports (12) ___ are concluded by an award ceremony.\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy word_order_or_collocation",
+              "noteVi": "A (which you take part) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy word_order_or_collocation",
+              "noteVi": "B (you take part) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_order_or_collocation",
+              "noteVi": "D (that you take part) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        }
+      ],
+      "spiralRole": "primary_70"
+    },
+    {
+      "unitId": "thpt-2025-14_s2-leaflet_cloze",
+      "sourceExamId": "thpt-2025-14",
+      "sourceTitle": "Đề Chuẩn Cấu Trúc GDPT 2018 — Bộ Mẫu Số 03",
+      "difficultyBand": "easy",
+      "questionType": "leaflet_cloze",
+      "instruction": "Read the following leaflet and mark the letter A, B, C, or D on your answer sheet to indicate the option that best fits each of the numbered blanks from 7 to 12.",
+      "passageText": "ANNOUNCEMENT OF CHINESE SPEAKING CONTEST\nThe (7) ___ would like to announce:\n● We (8) ___ a Chinese Speaking Competition on June 01.\n● All students (9) ___ in speaking Chinese can take part in this exciting contest!\n● Express your ideas confidently, (10) ___ you build your self -assurance in using Chinese.\n● Get ready to share your thoughts (11) ___ our friendly atmosphere.\n● Keep an eye out for more details (12) ___ to participate in the contest!",
+      "questions": [
+        {
+          "num": 7,
+          "stem": "",
+          "options": [
+            "school young union",
+            "school youth union",
+            "young union school",
+            "youth union school"
+          ],
+          "answerIndex": 1,
+          "subSkill": "word_order_or_collocation",
+          "evidenceQuote": "ANNOUNCEMENT OF CHINESE SPEAKING CONTEST The (7) ___ would like to announce: ● We (8) ___ a Chinese Speaking Competition on June 01.",
+          "explanationVi": "Chọn B (school youth union). Áp dụng trật tự cụm danh từ / tính từ tự nhiên (OSASCOMP) và ngữ pháp câu. Ngữ cảnh tại chỗ trống (7): \"ANNOUNCEMENT OF CHINESE SPEAKING CONTEST The (7) ___ would like to announce: ● We (8) ___ a Chinese Speaking Competition on June 01.\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy word_order_or_collocation",
+              "noteVi": "A (school young union) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy word_order_or_collocation",
+              "noteVi": "C (young union school) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_order_or_collocation",
+              "noteVi": "D (youth union school) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 8,
+          "stem": "",
+          "options": [
+            "are hosting",
+            "have hosted",
+            "had hosted",
+            "would host"
+          ],
+          "answerIndex": 0,
+          "subSkill": "word_choice",
+          "evidenceQuote": "ANNOUNCEMENT OF CHINESE SPEAKING CONTEST The (7) ___ would like to announce: ● We (8) ___ a Chinese Speaking Competition on June 01.",
+          "explanationVi": "Chọn A (are hosting). Đối chiếu sắc thái nghĩa của 4 từ cùng từ loại để chọn từ khớp nhất với chủ đề đoạn. Ngữ cảnh tại chỗ trống (8): \"ANNOUNCEMENT OF CHINESE SPEAKING CONTEST The (7) ___ would like to announce: ● We (8) ___ a Chinese Speaking Competition on June 01.\".",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Bẫy word_choice",
+              "noteVi": "B (have hosted) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy word_choice",
+              "noteVi": "C (had hosted) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_choice",
+              "noteVi": "D (would host) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 9,
+          "stem": "",
+          "options": [
+            "interesting",
+            "interested",
+            "interest",
+            "uninteresting"
+          ],
+          "answerIndex": 1,
+          "subSkill": "word_formation",
+          "evidenceQuote": "● All students (9) ___ in speaking Chinese can take part in this exciting contest!",
+          "explanationVi": "Chọn B (interested). Kiểm tra vị trí cấu trúc (sau mạo từ/tính từ cần danh từ, trước danh từ cần tính từ, bổ nghĩa động từ cần trạng từ) để chia đúng từ loại. Ngữ cảnh tại chỗ trống (9): \"● All students (9) ___ in speaking Chinese can take part in this exciting contest!\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy word_formation",
+              "noteVi": "A (interesting) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy word_formation",
+              "noteVi": "C (interest) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_formation",
+              "noteVi": "D (uninteresting) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 10,
+          "stem": "",
+          "options": [
+            "which helps",
+            "which help",
+            "that helps",
+            "that help"
+          ],
+          "answerIndex": 0,
+          "subSkill": "word_choice",
+          "evidenceQuote": "● Express your ideas confidently, (10) ___ you build your self -assurance in using Chinese.",
+          "explanationVi": "Chọn A (which helps). Đối chiếu sắc thái nghĩa của 4 từ cùng từ loại để chọn từ khớp nhất với chủ đề đoạn. Ngữ cảnh tại chỗ trống (10): \"● Express your ideas confidently, (10) ___ you build your self -assurance in using Chinese.\".",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Bẫy word_choice",
+              "noteVi": "B (which help) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy word_choice",
+              "noteVi": "C (that helps) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_choice",
+              "noteVi": "D (that help) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 11,
+          "stem": "",
+          "options": [
+            "just enjoy",
+            "but enjoy",
+            "please enjoy",
+            "and enjoy"
+          ],
+          "answerIndex": 3,
+          "subSkill": "word_choice",
+          "evidenceQuote": "● Get ready to share your thoughts (11) ___ our friendly atmosphere.",
+          "explanationVi": "Chọn D (and enjoy). Đối chiếu sắc thái nghĩa của 4 từ cùng từ loại để chọn từ khớp nhất với chủ đề đoạn. Ngữ cảnh tại chỗ trống (11): \"● Get ready to share your thoughts (11) ___ our friendly atmosphere.\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy word_choice",
+              "noteVi": "A (just enjoy) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy word_choice",
+              "noteVi": "B (but enjoy) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy word_choice",
+              "noteVi": "C (please enjoy) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 12,
+          "stem": "",
+          "options": [
+            "in how",
+            "at how",
+            "on how",
+            "to how"
+          ],
+          "answerIndex": 2,
+          "subSkill": "word_choice",
+          "evidenceQuote": "● Keep an eye out for more details (12) ___ to participate in the contest!",
+          "explanationVi": "Chọn C (on how). Đối chiếu sắc thái nghĩa của 4 từ cùng từ loại để chọn từ khớp nhất với chủ đề đoạn. Ngữ cảnh tại chỗ trống (12): \"● Keep an eye out for more details (12) ___ to participate in the contest!\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy word_choice",
+              "noteVi": "A (in how) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy word_choice",
+              "noteVi": "B (at how) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_choice",
+              "noteVi": "D (to how) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        }
+      ],
+      "spiralRole": "primary_70"
+    },
+    {
+      "unitId": "thpt-2025-15_s2-leaflet_cloze",
+      "sourceExamId": "thpt-2025-15",
+      "sourceTitle": "Đề Chuẩn Cấu Trúc GDPT 2018 — Bộ Mẫu Số 06",
+      "difficultyBand": "easy",
+      "questionType": "leaflet_cloze",
+      "instruction": "Read the following leaflet and mark the letter A, B, C or D on your answer sheet to indicate the option that best fits each of the numbered blanks from 7 to 12.",
+      "passageText": "Boosting Your Confidence\nLooking to improve your self-esteem and feel more confident in your daily life? Here’s how you can make positive\nchanges!\nConfidence Facts: Studies show that only 35% of people report feeling confident in their abilities, while others (7)\n_____ with self-doubt. Building confidence can help improve your performance at work and in social situations.\nTips to Boost Your Confidence:\n\n● Set realistic goals! Start small and (8) _____ yourself when you reach milestones.\n● Surround yourself with positivity! Seek (9) ____ supportive friends and colleagues to boost your self -esteem.\n● Focus on your strengths! (10) _____ dwelling on mistakes, concentrate on what you do well.\n● Practice self-care! Taking time for yourself can (11) _____ your mood and confidence levels.\n● Keep learning! Gaining new skills helps (12) _____ a sense of accomplishment.",
+      "questions": [
+        {
+          "num": 7,
+          "stem": "",
+          "options": [
+            "struggle",
+            "succeed",
+            "excel",
+            "fight"
+          ],
+          "answerIndex": 0,
+          "subSkill": "word_choice",
+          "evidenceQuote": "Confidence Facts: Studies show that only 35% of people report feeling confident in their abilities, while others (7) _____ with self-doubt.",
+          "explanationVi": "Chọn A (struggle). Đối chiếu sắc thái nghĩa của 4 từ cùng từ loại để chọn từ khớp nhất với chủ đề đoạn. Ngữ cảnh tại chỗ trống (7): \"Confidence Facts: Studies show that only 35% of people report feeling confident in their abilities, while others (7) _____ with self-doubt.\". Đối chiếu từ vựng: Nhiễu B (succeed): Thành công; kế nghiệp, kế vị.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "B (succeed): Thành công; kế nghiệp, kế vị"
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy word_choice",
+              "noteVi": "C (excel) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_choice",
+              "noteVi": "D (fight) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 8,
+          "stem": "",
+          "options": [
+            "encourage",
+            "reward",
+            "push",
+            "remind"
+          ],
+          "answerIndex": 1,
+          "subSkill": "word_choice",
+          "evidenceQuote": "Start small and (8) _____ yourself when you reach milestones.",
+          "explanationVi": "Chọn B (reward). Đối chiếu sắc thái nghĩa của 4 từ cùng từ loại để chọn từ khớp nhất với chủ đề đoạn. Ngữ cảnh tại chỗ trống (8): \"Start small and (8) _____ yourself when you reach milestones.\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy word_choice",
+              "noteVi": "A (encourage) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy word_choice",
+              "noteVi": "C (push) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_choice",
+              "noteVi": "D (remind) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 9,
+          "stem": "",
+          "options": [
+            "up",
+            "out",
+            "in",
+            "about"
+          ],
+          "answerIndex": 1,
+          "subSkill": "word_choice",
+          "evidenceQuote": "Seek (9) ____ supportive friends and colleagues to boost your self -esteem.",
+          "explanationVi": "Chọn B (out). Đối chiếu sắc thái nghĩa của 4 từ cùng từ loại để chọn từ khớp nhất với chủ đề đoạn. Ngữ cảnh tại chỗ trống (9): \"Seek (9) ____ supportive friends and colleagues to boost your self -esteem.\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy word_choice",
+              "noteVi": "A (up) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy word_choice",
+              "noteVi": "C (in) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_choice",
+              "noteVi": "D (about) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 10,
+          "stem": "",
+          "options": [
+            "In case of",
+            "On account of",
+            "Instead of",
+            "Because of"
+          ],
+          "answerIndex": 2,
+          "subSkill": "word_order_or_collocation",
+          "evidenceQuote": "(10) _____ dwelling on mistakes, concentrate on what you do well.",
+          "explanationVi": "Chọn C (Instead of). Áp dụng trật tự cụm danh từ / tính từ tự nhiên (OSASCOMP) và ngữ pháp câu. Ngữ cảnh tại chỗ trống (10): \"(10) _____ dwelling on mistakes, concentrate on what you do well.\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy word_order_or_collocation",
+              "noteVi": "A (In case of) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy word_order_or_collocation",
+              "noteVi": "B (On account of) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_order_or_collocation",
+              "noteVi": "D (Because of) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 11,
+          "stem": "",
+          "options": [
+            "reduce",
+            "lift",
+            "harm",
+            "break"
+          ],
+          "answerIndex": 1,
+          "subSkill": "word_choice",
+          "evidenceQuote": "Taking time for yourself can (11) _____ your mood and confidence levels.",
+          "explanationVi": "Chọn B (lift). Đối chiếu sắc thái nghĩa của 4 từ cùng từ loại để chọn từ khớp nhất với chủ đề đoạn. Ngữ cảnh tại chỗ trống (11): \"Taking time for yourself can (11) _____ your mood and confidence levels.\". Đối chiếu từ vựng: Nhiễu A (reduce): cắt giảm bớt | Nhiễu C (harm): gây hại, tổn hại | Nhiễu D (break): giờ giải lao giữa giờ.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "A (reduce): cắt giảm bớt"
+            },
+            {
+              "idx": 2,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "C (harm): gây hại, tổn hại"
+            },
+            {
+              "idx": 3,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "D (break): giờ giải lao giữa giờ"
+            }
+          ]
+        },
+        {
+          "num": 12,
+          "stem": "",
+          "options": [
+            "offer",
+            "achieve",
+            "increase",
+            "create"
+          ],
+          "answerIndex": 3,
+          "subSkill": "word_choice",
+          "evidenceQuote": "Gaining new skills helps (12) _____ a sense of accomplishment.",
+          "explanationVi": "Chọn D (create). Đối chiếu sắc thái nghĩa của 4 từ cùng từ loại để chọn từ khớp nhất với chủ đề đoạn. Ngữ cảnh tại chỗ trống (12): \"Gaining new skills helps (12) _____ a sense of accomplishment.\". Đối chiếu từ vựng: Nhiễu A (offer): lời mời làm việc chính thức.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "A (offer): lời mời làm việc chính thức"
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy word_choice",
+              "noteVi": "B (achieve) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy word_choice",
+              "noteVi": "C (increase) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        }
+      ],
+      "spiralRole": "primary_70"
+    },
+    {
+      "unitId": "thpt-2025-16_s2-leaflet_cloze",
+      "sourceExamId": "thpt-2025-16",
+      "sourceTitle": "Đề Chuẩn Cấu Trúc GDPT 2018 — Bộ Mẫu Số 07",
+      "difficultyBand": "easy",
+      "questionType": "leaflet_cloze",
+      "instruction": "Read the following leaflet and mark the letter A, B, C or D on your answer sheet to indicate the option that bestfits each of the numbered blanks from 7 to 12.",
+      "passageText": "Stress Management Tips\nFeeling overwhelmed? Managing stress is crucial for maintaining both mental and physical health.\nStress Facts: Did you know that over 50% of people (7)_____ from high levels of stress? Chronic stress can\naffect your overall well-being and lead to fatigue.\nSteps to Manage Stress:\n● Practice deep breathing! This simple technique can (8)_____ calmness and lower anxiety.\n● Stay active! Exercise helps reduce stress by releasing endorphins and boosting (9)_____ mood.\n● Get organized! (10)_____ letting stress build up, manage your time and tasks effectively to (11)_____\nfeeling overwhelmed.\n● Seek support! Talk to friends or a counselor if you're feeling (12)_____ by stress.",
+      "questions": [
+        {
+          "num": 7,
+          "stem": "",
+          "options": [
+            "suffer",
+            "enjoy",
+            "recover",
+            "lower"
+          ],
+          "answerIndex": 0,
+          "subSkill": "word_choice",
+          "evidenceQuote": "Stress Facts: Did you know that over 50% of people (7)_____ from high levels of stress?",
+          "explanationVi": "Chọn A (suffer). Đối chiếu sắc thái nghĩa của 4 từ cùng từ loại để chọn từ khớp nhất với chủ đề đoạn. Ngữ cảnh tại chỗ trống (7): \"Stress Facts: Did you know that over 50% of people (7)_____ from high levels of stress?\". Đối chiếu từ vựng: Nhiễu B (enjoy): tận hưởng cuộc sống.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "B (enjoy): tận hưởng cuộc sống"
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy word_choice",
+              "noteVi": "C (recover) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_choice",
+              "noteVi": "D (lower) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 8,
+          "stem": "",
+          "options": [
+            "protect",
+            "promote",
+            "avoid",
+            "decrease"
+          ],
+          "answerIndex": 1,
+          "subSkill": "word_choice",
+          "evidenceQuote": "This simple technique can (8)_____ calmness and lower anxiety.",
+          "explanationVi": "Chọn B (promote). Đối chiếu sắc thái nghĩa của 4 từ cùng từ loại để chọn từ khớp nhất với chủ đề đoạn. Ngữ cảnh tại chỗ trống (8): \"This simple technique can (8)_____ calmness and lower anxiety.\". Đối chiếu từ vựng: Đúng B (promote): Thăng chức, cất nhắc (nhân sự); Đẩy mạnh, quảng bá (sản phẩm, dịch vụ); Thúc đẩy (tăng trưởng) | Nhiễu A (protect): bảo vệ.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "A (protect): bảo vệ"
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy word_choice",
+              "noteVi": "C (avoid) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_choice",
+              "noteVi": "D (decrease) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 9,
+          "stem": "",
+          "options": [
+            "overall",
+            "temporary",
+            "low",
+            "minimal"
+          ],
+          "answerIndex": 0,
+          "subSkill": "word_choice",
+          "evidenceQuote": "Exercise helps reduce stress by releasing endorphins and boosting (9)_____ mood.",
+          "explanationVi": "Chọn A (overall). Đối chiếu sắc thái nghĩa của 4 từ cùng từ loại để chọn từ khớp nhất với chủ đề đoạn. Ngữ cảnh tại chỗ trống (9): \"Exercise helps reduce stress by releasing endorphins and boosting (9)_____ mood.\".",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Bẫy word_choice",
+              "noteVi": "B (temporary) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy word_choice",
+              "noteVi": "C (low) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_choice",
+              "noteVi": "D (minimal) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 10,
+          "stem": "",
+          "options": [
+            "On account of",
+            "Despite",
+            "Instead of",
+            "Due to"
+          ],
+          "answerIndex": 2,
+          "subSkill": "phrasal_or_collocation",
+          "evidenceQuote": "(10)_____ letting stress build up, manage your time and tasks effectively to (11)_____ feeling overwhelmed.",
+          "explanationVi": "Chọn C (Instead of). Kiểm tra cụm động từ (phrasal verb) hoặc collocation cố định hợp ngữ cảnh. Ngữ cảnh tại chỗ trống (10): \"(10)_____ letting stress build up, manage your time and tasks effectively to (11)_____ feeling overwhelmed.\". Đối chiếu từ vựng: Nhiễu B (Despite): bất chấp, mặc cho (+ N/V-ing).",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy phrasal_or_collocation",
+              "noteVi": "A (On account of) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "B (Despite): bất chấp, mặc cho (+ N/V-ing)"
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy phrasal_or_collocation",
+              "noteVi": "D (Due to) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 11,
+          "stem": "",
+          "options": [
+            "avoid",
+            "beg",
+            "delay",
+            "postpone"
+          ],
+          "answerIndex": 0,
+          "subSkill": "word_choice",
+          "evidenceQuote": "(10)_____ letting stress build up, manage your time and tasks effectively to (11)_____ feeling overwhelmed.",
+          "explanationVi": "Chọn A (avoid). Đối chiếu sắc thái nghĩa của 4 từ cùng từ loại để chọn từ khớp nhất với chủ đề đoạn. Ngữ cảnh tại chỗ trống (11): \"(10)_____ letting stress build up, manage your time and tasks effectively to (11)_____ feeling overwhelmed.\". Đối chiếu từ vựng: Nhiễu C (delay): hoãn hoãn chuyến bay | Nhiễu D (postpone): Hoãn lại, dời lại sang một thời điểm sau đó (Động từ).",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Bẫy word_choice",
+              "noteVi": "B (beg) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "C (delay): hoãn hoãn chuyến bay"
+            },
+            {
+              "idx": 3,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "D (postpone): Hoãn lại, dời lại sang một thời điểm sau đó (Động từ)"
+            }
+          ]
+        },
+        {
+          "num": 12,
+          "stem": "",
+          "options": [
+            "defeated",
+            "distracted",
+            "relieved",
+            "relaxed"
+          ],
+          "answerIndex": 0,
+          "subSkill": "verb_tense_or_reduced",
+          "evidenceQuote": "Talk to friends or a counselor if you're feeling (12)_____ by stress.",
+          "explanationVi": "Chọn A (defeated). Xét thì động từ hoặc rút gọn mệnh đề quan hệ (V-ing chủ động / V-ed bị động / to-V mục đích). Ngữ cảnh tại chỗ trống (12): \"Talk to friends or a counselor if you're feeling (12)_____ by stress.\".",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Bẫy verb_tense_or_reduced",
+              "noteVi": "B (distracted) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy verb_tense_or_reduced",
+              "noteVi": "C (relieved) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy verb_tense_or_reduced",
+              "noteVi": "D (relaxed) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        }
+      ],
+      "spiralRole": "primary_70"
+    },
+    {
+      "unitId": "thpt-2025-12_s1-announcement_cloze",
+      "sourceExamId": "thpt-2025-12",
+      "sourceTitle": "Đề Chuẩn Cấu Trúc GDPT 2018 — Bộ Mẫu Số 01",
+      "difficultyBand": "easy",
+      "questionType": "announcement_cloze",
+      "instruction": "Read the following advertisement and mark the letter A, B, C, or D on your answer sheet to indicate the option that best fits each of the numbered blanks from 1 to 6.",
+      "passageText": "FEELING STRESSED?\nHave you ever felt tired and even stressed? Diao Chan therapy and retreat\nhelps you with (1) ___. What you need is just 30 minutes (2) ___ a day. You get (3) ___\nif you need 15 minutes of foot massage. Our service is (4) ___ is convenient for\nbusinessmen. Free hot drinks are also (5) ___. From now on you must remember this\naddress: 123 Lu Bu Street, downtown area. You can (6) ___ a call at 0983850619 in\nadvance.",
+      "questions": [
+        {
+          "num": 1,
+          "stem": "",
+          "options": [
+            "relaxation",
+            "relax",
+            "relaxed",
+            "relaxing"
+          ],
+          "answerIndex": 0,
+          "subSkill": "word_formation",
+          "evidenceQuote": "Diao Chan therapy and retreat helps you with (1) ___.",
+          "explanationVi": "Chọn A (relaxation). Kiểm tra vị trí cấu trúc (sau mạo từ/tính từ cần danh từ, trước danh từ cần tính từ, bổ nghĩa động từ cần trạng từ) để chia đúng từ loại. Ngữ cảnh tại chỗ trống (1): \"Diao Chan therapy and retreat helps you with (1) ___.\". Đối chiếu từ vựng: Nhiễu D (relaxing): mang tính thư giãn.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Bẫy word_formation",
+              "noteVi": "B (relax) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy word_formation",
+              "noteVi": "C (relaxed) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "D (relaxing): mang tính thư giãn"
+            }
+          ]
+        },
+        {
+          "num": 2,
+          "stem": "",
+          "options": [
+            "massage total body",
+            "total massage body",
+            "total body massage",
+            "body massage total"
+          ],
+          "answerIndex": 2,
+          "subSkill": "word_order_or_collocation",
+          "evidenceQuote": "What you need is just 30 minutes (2) ___ a day.",
+          "explanationVi": "Chọn C (total body massage). Áp dụng trật tự cụm danh từ / tính từ tự nhiên (OSASCOMP) và ngữ pháp câu. Ngữ cảnh tại chỗ trống (2): \"What you need is just 30 minutes (2) ___ a day.\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy word_order_or_collocation",
+              "noteVi": "A (massage total body) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy word_order_or_collocation",
+              "noteVi": "B (total massage body) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_order_or_collocation",
+              "noteVi": "D (body massage total) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 3,
+          "stem": "",
+          "options": [
+            "freedom",
+            "duty-free",
+            "free of charge",
+            "feeling free"
+          ],
+          "answerIndex": 2,
+          "subSkill": "word_order_or_collocation",
+          "evidenceQuote": "You get (3) ___ if you need 15 minutes of foot massage.",
+          "explanationVi": "Chọn C (free of charge). Áp dụng trật tự cụm danh từ / tính từ tự nhiên (OSASCOMP) và ngữ pháp câu. Ngữ cảnh tại chỗ trống (3): \"You get (3) ___ if you need 15 minutes of foot massage.\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy word_order_or_collocation",
+              "noteVi": "A (freedom) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy word_order_or_collocation",
+              "noteVi": "B (duty-free) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_order_or_collocation",
+              "noteVi": "D (feeling free) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 4,
+          "stem": "",
+          "options": [
+            "available 24/7 which",
+            "available 24/7, which",
+            "available 24/7",
+            "available 24/7 that"
+          ],
+          "answerIndex": 1,
+          "subSkill": "word_order_or_collocation",
+          "evidenceQuote": "Our service is (4) ___ is convenient for businessmen.",
+          "explanationVi": "Chọn B (available 24/7, which). Áp dụng trật tự cụm danh từ / tính từ tự nhiên (OSASCOMP) và ngữ pháp câu. Ngữ cảnh tại chỗ trống (4): \"Our service is (4) ___ is convenient for businessmen.\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy word_order_or_collocation",
+              "noteVi": "A (available 24/7 which) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy word_order_or_collocation",
+              "noteVi": "C (available 24/7) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_order_or_collocation",
+              "noteVi": "D (available 24/7 that) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 5,
+          "stem": "",
+          "options": [
+            "composing",
+            "including",
+            "composed",
+            "included"
+          ],
+          "answerIndex": 3,
+          "subSkill": "verb_tense_or_reduced",
+          "evidenceQuote": "Free hot drinks are also (5) ___.",
+          "explanationVi": "Chọn D (included). Xét thì động từ hoặc rút gọn mệnh đề quan hệ (V-ing chủ động / V-ed bị động / to-V mục đích). Ngữ cảnh tại chỗ trống (5): \"Free hot drinks are also (5) ___.\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy verb_tense_or_reduced",
+              "noteVi": "A (composing) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy verb_tense_or_reduced",
+              "noteVi": "B (including) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy verb_tense_or_reduced",
+              "noteVi": "C (composed) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 6,
+          "stem": "",
+          "options": [
+            "do",
+            "change",
+            "make",
+            "dial"
+          ],
+          "answerIndex": 2,
+          "subSkill": "word_choice",
+          "evidenceQuote": "You can (6) ___ a call at 0983850619 in advance.",
+          "explanationVi": "Chọn C (make). Đối chiếu sắc thái nghĩa của 4 từ cùng từ loại để chọn từ khớp nhất với chủ đề đoạn. Ngữ cảnh tại chỗ trống (6): \"You can (6) ___ a call at 0983850619 in advance.\". Đối chiếu từ vựng: Nhiễu B (change): tiền thối lại, thay đổi | Nhiễu D (dial): bấm số gọi.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy word_choice",
+              "noteVi": "A (do) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "B (change): tiền thối lại, thay đổi"
+            },
+            {
+              "idx": 3,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "D (dial): bấm số gọi"
+            }
+          ]
+        }
+      ],
+      "spiralRole": "spiral_review_30"
+    },
+    {
+      "unitId": "thpt-2025-13_s1-announcement_cloze",
+      "sourceExamId": "thpt-2025-13",
+      "sourceTitle": "Đề Chuẩn Cấu Trúc GDPT 2018 — Bộ Mẫu Số 02",
+      "difficultyBand": "easy",
+      "questionType": "announcement_cloze",
+      "instruction": "Read the following advertisement and mark the letter A, B, C, or D on your answer sheet to indicate the option that best fits each of the numbered blanks from 1 to 6.",
+      "passageText": "JOIN OUR CREATIVE WRITING WORKSHOP!\nDo you have a passion for (1) ____? Are you between 16 and 25 years old? Join our (2) ____.\n• (3) ____ experience required\n• Exciting weekly sessions\n• Opportunity to publish your work\n• Meet and learn from (4) ____ authors. Register now (5) ____ information.\n• Email: writershub@literature.com\n• Phone: 555-0234\n• Address: 22 Inspiration Drive, Noveltown.\n\nYou’ll get to find great literature, meet fellow scribblers and build a writing habit, (6) ____ your writing journey\nto the next level. Why wait? Enroll in our writing workshop today!",
+      "questions": [
+        {
+          "num": 1,
+          "stem": "",
+          "options": [
+            "storyteller",
+            "telling story",
+            "storytelling",
+            "teller of a story"
+          ],
+          "answerIndex": 2,
+          "subSkill": "word_order_or_collocation",
+          "evidenceQuote": "Do you have a passion for (1) ____?",
+          "explanationVi": "Chọn C (storytelling). Áp dụng trật tự cụm danh từ / tính từ tự nhiên (OSASCOMP) và ngữ pháp câu. Ngữ cảnh tại chỗ trống (1): \"Do you have a passion for (1) ____?\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy word_order_or_collocation",
+              "noteVi": "A (storyteller) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy word_order_or_collocation",
+              "noteVi": "B (telling story) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_order_or_collocation",
+              "noteVi": "D (teller of a story) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 2,
+          "stem": "",
+          "options": [
+            "Creative Writing Workshop",
+            "Writing Creative Workshop",
+            "Workshop Creative Writing",
+            "Workshop Writing Creative"
+          ],
+          "answerIndex": 0,
+          "subSkill": "word_order_or_collocation",
+          "evidenceQuote": "JOIN OUR CREATIVE WRITING WORKSHOP!",
+          "explanationVi": "Chọn A (Creative Writing Workshop). Áp dụng trật tự cụm danh từ / tính từ tự nhiên (OSASCOMP) và ngữ pháp câu. Ngữ cảnh tại chỗ trống (2): \"JOIN OUR CREATIVE WRITING WORKSHOP!\".",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Bẫy word_order_or_collocation",
+              "noteVi": "B (Writing Creative Workshop) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy word_order_or_collocation",
+              "noteVi": "C (Workshop Creative Writing) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_order_or_collocation",
+              "noteVi": "D (Workshop Writing Creative) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 3,
+          "stem": "",
+          "options": [
+            "Never",
+            "Not",
+            "Neither",
+            "No"
+          ],
+          "answerIndex": 3,
+          "subSkill": "word_choice",
+          "evidenceQuote": "• (3) ____ experience required • Exciting weekly sessions • Opportunity to publish your work • Meet and learn from (4) ____ authors.",
+          "explanationVi": "Chọn D (No). Đối chiếu sắc thái nghĩa của 4 từ cùng từ loại để chọn từ khớp nhất với chủ đề đoạn. Ngữ cảnh tại chỗ trống (3): \"• (3) ____ experience required • Exciting weekly sessions • Opportunity to publish your work • Meet and learn from (4) ____ authors.\". Đối chiếu từ vựng: Nhiễu A (Never): không bao giờ.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "A (Never): không bao giờ"
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy word_choice",
+              "noteVi": "B (Not) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy word_choice",
+              "noteVi": "C (Neither) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 4,
+          "stem": "",
+          "options": [
+            "renownedly",
+            "renown",
+            "renowned",
+            "renowning"
+          ],
+          "answerIndex": 2,
+          "subSkill": "word_formation",
+          "evidenceQuote": "• (3) ____ experience required • Exciting weekly sessions • Opportunity to publish your work • Meet and learn from (4) ____ authors.",
+          "explanationVi": "Chọn C (renowned). Kiểm tra vị trí cấu trúc (sau mạo từ/tính từ cần danh từ, trước danh từ cần tính từ, bổ nghĩa động từ cần trạng từ) để chia đúng từ loại. Ngữ cảnh tại chỗ trống (4): \"• (3) ____ experience required • Exciting weekly sessions • Opportunity to publish your work • Meet and learn from (4) ____ authors.\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy word_formation",
+              "noteVi": "A (renownedly) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy word_formation",
+              "noteVi": "B (renown) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_formation",
+              "noteVi": "D (renowning) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 5,
+          "stem": "",
+          "options": [
+            "or more",
+            "no more",
+            "for more",
+            "with more"
+          ],
+          "answerIndex": 2,
+          "subSkill": "word_choice",
+          "evidenceQuote": "Register now (5) ____ information.",
+          "explanationVi": "Chọn C (for more). Đối chiếu sắc thái nghĩa của 4 từ cùng từ loại để chọn từ khớp nhất với chủ đề đoạn. Ngữ cảnh tại chỗ trống (5): \"Register now (5) ____ information.\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy word_choice",
+              "noteVi": "A (or more) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy word_choice",
+              "noteVi": "B (no more) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_choice",
+              "noteVi": "D (with more) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 6,
+          "stem": "",
+          "options": [
+            "that take",
+            "that takes",
+            "which takes",
+            "which take"
+          ],
+          "answerIndex": 2,
+          "subSkill": "word_choice",
+          "evidenceQuote": "You’ll get to find great literature, meet fellow scribblers and build a writing habit, (6) ____ your writing journey to the next level.",
+          "explanationVi": "Chọn C (which takes). Đối chiếu sắc thái nghĩa của 4 từ cùng từ loại để chọn từ khớp nhất với chủ đề đoạn. Ngữ cảnh tại chỗ trống (6): \"You’ll get to find great literature, meet fellow scribblers and build a writing habit, (6) ____ your writing journey to the next level.\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy word_choice",
+              "noteVi": "A (that take) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy word_choice",
+              "noteVi": "B (that takes) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_choice",
+              "noteVi": "D (which take) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        }
+      ],
+      "spiralRole": "spiral_review_30"
+    },
+    {
+      "unitId": "phongtoa_u01_leaflet_cloze",
+      "sourceExamId": "phongtoa_reading_2025",
+      "sourceTitle": "Phong Tỏa Đọc Hiểu & Đọc Điền — Bài 1",
+      "difficultyBand": "medium",
+      "questionType": "leaflet_cloze",
+      "instruction": "Read the following passage and mark the letter A, B, C, or D to indicate the best answer to each question.",
+      "passageText": "The Ancient Mexicans used to respect and fear the sun. They were frightened that the\nsun might stop (1) _______. As a result, they used to make sacrifices (2) _______the sun god\nwould continue to give them day and night and the four seasons.\nFarmers, however, used to worship the rain god almost (3) _______ much as the sun\ngod. Even today there are ruins of great pyramids they used to build the worship the sun and\nthe rain gods.\nAnother popular god was the wind god, which took a (4) _______ of a snake with\nfeathers. This feathered snake was also the god of knowledge for the Ancient Mexicans. (5)\n_______ its influence, civilization spread throughout Mexico, (6) _______ at the time was\nmostly a peaceful country with (7) _______ of skilled craftsmen and traders. Unfortunately,\nnews of this country eventually spread, and Mexico (8) _______ invaded from the far north.\nLater, other people called Aztecs settled in Mexico. (9) _______ first they used to live on island\nin a lake where Mexico City now is. The people used to grow maze and they built beautiful\ntowns and temples, developing theirs (10) _______ one of the most advanced civilizations of\nthe time.",
+      "questions": [
+        {
+          "num": 1,
+          "stem": "",
+          "options": [
+            "to raise",
+            "rising",
+            "to rise",
+            "raising"
+          ],
+          "answerIndex": 1,
+          "subSkill": "verb_tense_or_reduced",
+          "evidenceQuote": "The ancient Mexicans used to respect and fear the sun. They were frightened that the sun might stop rising.",
+          "explanationVi": "Giải thích: Ta có cấu trúc Stop + V-ing: dừng hẳn việc làm gì Rise (v): tăng lên (nội động từ, không cần tân ngữ đi kèm) Raise + O: tăng, nuôi (ngoại động từ, phía sau đi cùng tân ngữ) Thông tin: The ancient Mexicans used to respect and fear the sun. They were frightened that the sun might stop rising. Dịch nghĩa: Những người Mexico cổ đại thường tôn trọng và sợ mặt trời. Họ sợ rằng mặt trời có thể ngừng mọc.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy verb_tense_or_reduced",
+              "noteVi": "A (to raise) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy verb_tense_or_reduced",
+              "noteVi": "C (to rise) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy verb_tense_or_reduced",
+              "noteVi": "D (raising) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 2,
+          "stem": "",
+          "options": [
+            "for",
+            "because",
+            "to",
+            "so that"
+          ],
+          "answerIndex": 3,
+          "subSkill": "word_choice",
+          "evidenceQuote": "As a result, they used to make sacrifices so that the sun god would continue to give them day and night and the four seasons.",
+          "explanationVi": "Giải thích: Because + S + V: bởi vì (chỉ nguyên nhân) So that + S + V: để mà (chỉ mục đích) Thông tin: As a result, they used to make sacrifices so that the sun god would continue to give them day and night and the four seasons. Dịch nghĩa: Kết quả là, họ thường hi sinh để mà thần mặt trời sẽ tiếp tục đem lại ngày và đêm, và cả 4 mùa.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy word_choice",
+              "noteVi": "A (for) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "B (because): bởi vì (chỉ nguyên nhân)"
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy word_choice",
+              "noteVi": "C (to) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 3,
+          "stem": "",
+          "options": [
+            "very",
+            "too",
+            "so",
+            "as"
+          ],
+          "answerIndex": 3,
+          "subSkill": "word_choice",
+          "evidenceQuote": "Farmers, however, used to worship the rain god almost as much as the sun god.",
+          "explanationVi": "Giải thích: Ta có cấu trúc cố định as much as: nhiều như là Các từ còn lại không đi kèm với “much as” Thông tin: Farmers, however, used to worship the rain god almost as much as the sun god. Dịch nghĩa: Những người nông dân, tuy nhiên, từng thờ thần mưa gần nhiều như thần mặt trời.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy word_choice",
+              "noteVi": "A (very) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy word_choice",
+              "noteVi": "B (too) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy word_choice",
+              "noteVi": "C (so) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 4,
+          "stem": "",
+          "options": [
+            "form",
+            "picture",
+            "photo",
+            "painting"
+          ],
+          "answerIndex": 0,
+          "subSkill": "word_choice",
+          "evidenceQuote": "Another popular god was the wind god, which took a form of a snake with feathers.",
+          "explanationVi": "Giải thích: Ta có cụm từ cố định Take form of: thành hình Take a photo: chụp ảnh Thông tin: Another popular god was the wind god, which took a form of a snake with feathers. Dịch nghĩa: Một vị thần phổ biến nữa là thần gió, thần mà có tạo hình là một con rắn cùng với bộ lông.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "B (picture): bức tranh treo tường"
+            },
+            {
+              "idx": 2,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "C (photo): hình ảnh kỹ thuật số"
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_choice",
+              "noteVi": "D (painting) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 5,
+          "stem": "",
+          "options": [
+            "Below",
+            "Beneath",
+            "Under",
+            "Over"
+          ],
+          "answerIndex": 2,
+          "subSkill": "word_choice",
+          "evidenceQuote": "Under its influence,civilization grew throughout Mexico...",
+          "explanationVi": "Giải thích: Ta có cụm từ cố định Under the influence: dưới sự ảnh hưởng Thông tin ở đoạn: Under its influence,civilization grew throughout Mexico... Dịch nghĩa: Dưới sự ảnh hưởng của nó, nền văn minh đã phát triển ở Mexico...",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy word_choice",
+              "noteVi": "A (Below) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy word_choice",
+              "noteVi": "B (Beneath) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_choice",
+              "noteVi": "D (Over) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 6,
+          "stem": "",
+          "options": [
+            "when",
+            "which",
+            "where",
+            "whose"
+          ],
+          "answerIndex": 1,
+          "subSkill": "relative_pronoun",
+          "evidenceQuote": "Under its influence,civilization grew throughout Mexico, which at the time was mostly a peaceful country.",
+          "explanationVi": "Giải thích: Ta cần một đại từ quan hệ đứng sau dấu phẩy, nằm trong mệnh đề quan hệ không xác định, thay thế cho danh từ chỉ tên riêng “Mexico” Thông tin ở đoạn: Under its influence,civilization grew throughout Mexico, which at the time was mostly a peaceful country. Dịch nghĩa: Dưới sự ảnh hưởng của nó, nền văn minh đã phát triển ở Mexico, nơi mà lúc đó là một đất nước yên bình.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy relative_pronoun",
+              "noteVi": "A (when) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy relative_pronoun",
+              "noteVi": "C (where) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy relative_pronoun",
+              "noteVi": "D (whose) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 7,
+          "stem": "",
+          "options": [
+            "lot",
+            "much",
+            "many",
+            "plenty"
+          ],
+          "answerIndex": 2,
+          "subSkill": "word_choice",
+          "evidenceQuote": "Under its influence,civilization grew throughout Mexico, which at the time was mostly a peaceful country with many of skilled craftsmen and traders.",
+          "explanationVi": "Giải thích: Xét các đáp án Much + N(không đếm được) Lots of + N = A lot of + N(nhiều/ không đếm được) Many + N(nhiều) Plenty of + N(nhiều) Thông tin ở đoạn: Under its influence,civilization grew throughout Mexico, which at the time was mostly a peaceful country with many of skilled craftsmen and traders. Dịch nghĩa: Dưới sự ảnh hưởng của nó, nền văn minh đã phát triển ở Mexico, nơi mà lúc đó là một đất nước yên bình với nhiều thợ thủ công và thương nhân lành nghề.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy word_choice",
+              "noteVi": "A (lot) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy word_choice",
+              "noteVi": "B (much) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_choice",
+              "noteVi": "D (plenty) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 8,
+          "stem": "",
+          "options": [
+            "had",
+            "has",
+            "was",
+            "is"
+          ],
+          "answerIndex": 2,
+          "subSkill": "word_choice",
+          "evidenceQuote": "Unfortunately, news of this country eventually spread, and Mexico was invaded from the far north.",
+          "explanationVi": "Giải thích: Câu chia ở thì quá khứ đơn -> Bị động ở thì quá khứ đơn: was/were + P2 Thông tin ở đoạn: Unfortunately, news of this country eventually spread, and Mexico was invaded from the far north. Dịch nghĩa: Thật không may, tin tức về đất nước này cuối cùng cũng lan rộng và Mexico đã bị xâm lược từ phía Bắc xa xôi.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy word_choice",
+              "noteVi": "A (had) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy word_choice",
+              "noteVi": "B (has) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_choice",
+              "noteVi": "D (is) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 9,
+          "stem": "",
+          "options": [
+            "The",
+            "In",
+            "At",
+            "On"
+          ],
+          "answerIndex": 2,
+          "subSkill": "word_choice",
+          "evidenceQuote": "At first they used to live on island in a lake where Mexico City now is.",
+          "explanationVi": "Giải thích: Ta có cụm từ cố định At first = Firstly: đầu tiên Thông tin ở đoạn: At first they used to live on island in a lake where Mexico City now is. Dịch nghĩa: Đầu tiên họ từng sống trên một hòn đảo trên một cái hồ, nơi mà Mexico đang tọa lạc bây giờ.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy word_choice",
+              "noteVi": "A (The) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy word_choice",
+              "noteVi": "B (In) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_choice",
+              "noteVi": "D (On) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 10,
+          "stem": "",
+          "options": [
+            "into",
+            "with",
+            "become",
+            "among"
+          ],
+          "answerIndex": 0,
+          "subSkill": "word_choice",
+          "evidenceQuote": "The people used to grow maze and they built beautifu towns and temples, developing theirs into one of the most advance civilizations of the time.",
+          "explanationVi": "Giải thích: Ta có cụm từ cố định Develop... into: phát triển thành Thông tin ở đoạn: The people used to grow maze and they built beautifu towns and temples, developing theirs into one of the most advance civilizations of the time. Dịch nghĩa: Con người nơi đây thường phát triển mê cung và họ đã xây dựng những thị trấn và những ngôi đền đẹp, phát triển nơi đây thành một trong những khu vực văn minh tiên tiến nhất nhân loại lúc bấy giờ.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Bẫy word_choice",
+              "noteVi": "B (with) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy word_choice",
+              "noteVi": "C (become) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_choice",
+              "noteVi": "D (among) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        }
+      ],
+      "spiralRole": "primary_70"
+    },
+    {
+      "unitId": "phongtoa_u11_leaflet_cloze",
+      "sourceExamId": "phongtoa_reading_2025",
+      "sourceTitle": "Phong Tỏa Đọc Hiểu & Đọc Điền — Bài 11",
+      "difficultyBand": "medium",
+      "questionType": "leaflet_cloze",
+      "instruction": "Read the following passage and mark the letter A, B, C, or D to indicate the best answer to each question.",
+      "passageText": "Carefully conducted (1) ________ that have followed the children of working mothers\nhave not been able to show any long- term problems, compared with children whose mothers\nstayed at home. My personal (2) ________ is that mothers should be allowed to work if they\nwish. Whether we like it or not, there are a number of the mothers who just have to work.\nThere are those who have invested such a big part of their lives in establishing a career that\nthey cannot afford to see it lost. Then there are many who must work out of pure economic (3)\n________. Many mothers are not (4) ________ to be full-time parents. After a few months at\nhome a much loved infant, they feed trapped and isolated.\nThere are a number of options when it (5) ________ to choosing childcare. These range from\nchild minders and nannies though to Granny or the kind of lady (6) ________ the street. (7)\n________, however, many parents do not have not any choice; they have to accept anything\nthey can get. Be prepared! No matter how good the childcare maybe, some children are going\nto protect wildly if they are left. This is a (8) ________ normal stage of child development.\nBabies separate in the first six months, but soon after that they start to get a crush on Mum\nand close family members. Make sure that in the first week, you allow plenty of time to have\nyour child settle in.\nAll children are different. Some are independent, while others are more attached to their\nmothers.\nRemember that if you want to (9) ________ the best for your children, it’s not the quality of\ntime you spend with them, it’s the (10) ________ that matters.",
+      "questions": [
+        {
+          "num": 1,
+          "stem": "",
+          "options": [
+            "researchers",
+            "interviews",
+            "studies",
+            "questionnaires"
+          ],
+          "answerIndex": 2,
+          "subSkill": "word_choice",
+          "evidenceQuote": "Carefully conducted studies that have followed the children of working mothers have not been able to show any long- term problems, compared with children whose mothers stayed at home.",
+          "explanationVi": "Giải thích: Xét các đáp án A. researchers: những nhà nghiên cứu B. interview: bài phỏng vấn C. studies: nghiên cứu D. questionnaire: bảng hỏi (điều tra) Thông tin: Carefully conducted studies that have followed the children of working mothers have not been able to show any long- term problems, compared with children whose mothers stayed at home. Dịch nghĩa: Những nghiên cứu được thực hiện cẩn thận đã chỉ ra rằng con cái có mẹ đi làm xa nhà không có bất cứ vấn đề gì về lâu dài so với con cái có mẹ làm việc tại nhà.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy word_choice",
+              "noteVi": "A (researchers) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "B (interviews): buổi phỏng vấn tuyển chọn"
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_choice",
+              "noteVi": "D (questionnaires) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 2,
+          "stem": "",
+          "options": [
+            "thought",
+            "decision",
+            "view",
+            "idea"
+          ],
+          "answerIndex": 2,
+          "subSkill": "word_choice",
+          "evidenceQuote": "My personal view is that mothers should be allowed to work if they wish.",
+          "explanationVi": "Giải thích: Ta có cụm từ cố định: personal view: quan điểm cá nhân Thông tin: My personal view is that mothers should be allowed to work if they wish. Dịch nghĩa: Quan điểm cá nhân của tôi là các bà mẹ nên được phép đi làm nếu họ muốn.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy word_choice",
+              "noteVi": "A (thought) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy word_choice",
+              "noteVi": "B (decision) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_choice",
+              "noteVi": "D (idea) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 3,
+          "stem": "",
+          "options": [
+            "necessity",
+            "duty",
+            "task",
+            "reason"
+          ],
+          "answerIndex": 0,
+          "subSkill": "word_choice",
+          "evidenceQuote": "Whether we like it or not, there are a number of the mothers who just have to work. There are those who have invested such a big part of their lives in establishing a career that they cannot afford to see it lost. Then there are many who must work out of pure economic necessity.",
+          "explanationVi": "Giải thích: Xét các đáp án A. necessity: nhu cầu B. duty: trách nhiệm C. task: nhiệm vụ D. reason: lý do economic necessity: nhu cầu kinh tế Thông tin: Whether we like it or not, there are a number of the mothers who just have to work. There are those who have invested such a big part of their lives in establishing a career that they cannot afford to see it lost. Then there are many who must work out of pure economic necessity. Dịch nghĩa: Cho dù chúng ta có thích hay khong, có nhiều bà mẹ bắt buộc phải đi làm. Có những người phải làm việc vì nhu cầu kinh tế.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "B (duty): trách nhiệm công việc"
+            },
+            {
+              "idx": 2,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "C (task): nhiệm vụ được giao"
+            },
+            {
+              "idx": 3,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "D (reason): lý do, nguyên nhân"
+            }
+          ]
+        },
+        {
+          "num": 4,
+          "stem": "",
+          "options": [
+            "made out",
+            "born out",
+            "brought out",
+            "cut out"
+          ],
+          "answerIndex": 3,
+          "subSkill": "phrasal_or_collocation",
+          "evidenceQuote": "Many mothers are not cut out to be full-time parents. After a few months at home a much loved infant, they feed trapped and isolated.",
+          "explanationVi": "Giải thích: Ta có cụm từ cố định cut out: cắt đứt Thông tin: Many mothers are not cut out to be full-time parents. After a few months at home a much loved infant, they feed trapped and isolated. Dịch nghĩa: Nhiều bà mẹ không thể cắt đứt với công việc để trở thành bố mẹ ở nhà với con cả ngày. Sau vài tháng ở nhà với đứa con bé bỏng, họ cảm thấy bị tù túng và bị cô lập.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy phrasal_or_collocation",
+              "noteVi": "A (made out) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy phrasal_or_collocation",
+              "noteVi": "B (born out) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy phrasal_or_collocation",
+              "noteVi": "C (brought out) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 5,
+          "stem": "",
+          "options": [
+            "turns",
+            "comes",
+            "refers",
+            "concerns"
+          ],
+          "answerIndex": 1,
+          "subSkill": "word_choice",
+          "evidenceQuote": "There are a number of options when it comes to choosing childcare.",
+          "explanationVi": "Giải thích: Xét các đáp án come to: đến refer to: đề cập đến concern (about): quan tâm Thông tin: There are a number of options when it comes to choosing childcare. Dịch nghĩa: Có nhiều lựa chọn cho việc chăm con.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "A (turns): bật tắt máy"
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy word_choice",
+              "noteVi": "C (refers) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_choice",
+              "noteVi": "D (concerns) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 6,
+          "stem": "",
+          "options": [
+            "of",
+            "next to",
+            "opposite",
+            "across"
+          ],
+          "answerIndex": 0,
+          "subSkill": "phrasal_or_collocation",
+          "evidenceQuote": "These range from child minders and nannies through to Granny of the kind lady across the street.",
+          "explanationVi": "Giải thích: Ta có cụm từ cố định Across the street: dọc đường, dọc các con phố Thông tin: These range from child minders and nannies through to Granny of the kind lady across the street. Dịch nghĩa: Những lựa chọn này đến từ những bà già tốt bụng của khu phố.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Bẫy phrasal_or_collocation",
+              "noteVi": "B (next to) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy phrasal_or_collocation",
+              "noteVi": "C (opposite) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy phrasal_or_collocation",
+              "noteVi": "D (across) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 7,
+          "stem": "",
+          "options": [
+            "In addition",
+            "In fact",
+            "In reality",
+            "In contrast"
+          ],
+          "answerIndex": 2,
+          "subSkill": "word_choice",
+          "evidenceQuote": "In reality, however, many parents don’t have any choice; they have to accept anything they can get.",
+          "explanationVi": "Giải thích: Xét các đáp án A. In addition: thêm vào B. In fact: thực tế C. In reality: ngoài đời thực D. In contrast: trái với Thông tin: In reality, however, many parents don’t have any choice; they have to accept anything they can get. Dịch nghĩa: Tuy nhiên, ở ngoài đời thực, nhiều bố mẹ không có nhiều cơ hội; họ phải chấp nhận những điều họ có thể có.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy word_choice",
+              "noteVi": "A (In addition) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy word_choice",
+              "noteVi": "B (In fact) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_choice",
+              "noteVi": "D (In contrast) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 8,
+          "stem": "",
+          "options": [
+            "certainly",
+            "extremely",
+            "very",
+            "perfectly"
+          ],
+          "answerIndex": 3,
+          "subSkill": "word_choice",
+          "evidenceQuote": "No matter how good the childcare maybe, some children are going to protect wildly if they are left. This is a perfectly normal stage of child development.",
+          "explanationVi": "Giải thích: Xét các đáp án A. certainly: chắc chắn B. extremely: cực kì C. very: rất D. perfectly: một cách hoàn hảo Thông tin: No matter how good the childcare maybe, some children are going to protect wildly if they are left. This is a perfectly normal stage of child development. Dịch nghĩa: Việc chăm bẵm tốt như thế nào đi nữa, nhiều đứa trẻ sẽ phản đối kịch liệt nếu chúng bị bỏ lại. Đây là một bước tiến hoàn hảo cho sự phát triển của trẻ.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy word_choice",
+              "noteVi": "A (certainly) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy word_choice",
+              "noteVi": "B (extremely) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy word_choice",
+              "noteVi": "C (very) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 9,
+          "stem": "",
+          "options": [
+            "make",
+            "have",
+            "do",
+            "give"
+          ],
+          "answerIndex": 2,
+          "subSkill": "word_choice",
+          "evidenceQuote": "Remember that if you want to do the best for your children, it’s not the quantity of time you spend with them, ...",
+          "explanationVi": "Giải thích: Cụm từ cố định Do the best for sb: làm điều gì tốt nhất cho ai Thông tin: Remember that if you want to do the best for your children, it’s not the quantity of time you spend with them, ... Dịch nghĩa: Hãy nhớ rằng nếu bạn muốn làm điều gì đó tốt nhất cho con cái của mình, thì điều đó hoàn toàn không phải là số lượng thời gian bạn chơi với con, ...",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy word_choice",
+              "noteVi": "A (make) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy word_choice",
+              "noteVi": "B (have) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_choice",
+              "noteVi": "D (give) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 10,
+          "stem": "",
+          "options": [
+            "manner",
+            "attitude",
+            "behavior",
+            "quality"
+          ],
+          "answerIndex": 3,
+          "subSkill": "word_choice",
+          "evidenceQuote": "Remember that if you want to do the best for your children, it’s not the quantity of time you spend with them, it is the quality that matters.",
+          "explanationVi": "Giải thích: Xét các đáp án A. manner (n): cách cư xử B. attitude (n): thái độ C. behavior (n): hành vi D. quality (n): chất lượng Thông tin: Remember that if you want to do the best for your children, it’s not the quantity of time you spend with them, it is the quality that matters. Dịch nghĩa: Hãy nhớ rằng nếu bạn muốn làm điều gì đó tốt nhất cho con cái của mình, thì điều đó hoàn toàn không phải là số lượng thời gian bạn chơi với con, đó là chất lượng.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy word_choice",
+              "noteVi": "A (manner) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy word_choice",
+              "noteVi": "B (attitude) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy word_choice",
+              "noteVi": "C (behavior) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        }
+      ],
+      "spiralRole": "primary_70"
+    },
+    {
+      "unitId": "phongtoa_u21_leaflet_cloze",
+      "sourceExamId": "phongtoa_reading_2025",
+      "sourceTitle": "Phong Tỏa Đọc Hiểu & Đọc Điền — Bài 21",
+      "difficultyBand": "medium",
+      "questionType": "leaflet_cloze",
+      "instruction": "Read the following passage and mark the letter A, B, C, or D to indicate the best answer to each question.",
+      "passageText": "A Success Story\nAt 19, Ben Way is already a millionaire and one of a growing number of teenagers who\nhave (1) _________ their fortune through the Internet. What makes Ben's story all the more\nremarkable is that he is dyslexic, and was (2) _________ by teachers at his junior school that\nhe would never be able to read or write properly. \"I wanted to prove them (3) _________\", says\nBen, creator and director of Waysearch, a net search engine which can be used to find goods\nin online shopping malls.\nWhen he was eight, his local authorities (4) _________ him with a PC to help with\nschoolwork. Although he was unable to read the manuals, he had a natural ability with the\ncomputer, and encouraged by his father, he soon began (5) _________ people $10 an hour for\nhis knowledge and skills. At the age of 15 he set up his own computer consultancy, Quad\nComputer, which he ran from his bedroom, two years later he left school to (6) _________ all\nhis time to business.\n\"By this time the company had grown and I needed to take on a (7) _________ of\nemployees to help me,\" says Ben. “That enabled me to start (8) _________ business with bigger\ncompanies.” It was his ability to consistently _______ (9) difficult challenges that led him to\nwin the You Entrepreneur of the Year award in the same year that he formed Way search, and\nhe has recently signed a deal (10) _________ £25 million with a private investment company,\nwhich will finance his search engine.",
+      "questions": [
+        {
+          "num": 1,
+          "stem": "",
+          "options": [
+            "put",
+            "taken",
+            "done",
+            "made"
+          ],
+          "answerIndex": 3,
+          "subSkill": "word_choice",
+          "evidenceQuote": "At 19, Ben Way is already a millionaire and one of a growing number of teenagers who have made their fortune through the Internet.",
+          "explanationVi": "Giải thích: Ta có cụm từ cố định: make a fortune: phát tài Các đáp án còn lại không đi kèm với danh từ “fortune” để tạo thành cụm từ có nghĩa Thông tin ở đoạn: At 19, Ben Way is already a millionaire and one of a growing number of teenagers who have made their fortune through the Internet. Dịch nghĩa: Vào tuổi 19, Ben Way đã trở thành một triệu phú và là một trong số những thiếu niên đã kiếm bội tiền thông qua Internet.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy word_choice",
+              "noteVi": "A (put) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy word_choice",
+              "noteVi": "B (taken) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy word_choice",
+              "noteVi": "C (done) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 2,
+          "stem": "",
+          "options": [
+            "told",
+            "suggested",
+            "said",
+            "reported"
+          ],
+          "answerIndex": 0,
+          "subSkill": "word_choice",
+          "evidenceQuote": "What makes Ben's story all the more remarkable is that he is dyslexic, and was (2) _________ by teachers at his junior school that he would never be able to read or write properly.",
+          "explanationVi": "Giải thích: Ta cần điền một động từ tường thuật vào chỗ trống Động từ tường thuật trong câu gián tiếp khẳng định thường dùng là “said/told” - said + that + clause - told sb + that + clause => Do câu ở dạng bị động (by teachers) nên câu chủ động phải có tân ngữ",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Bẫy word_choice",
+              "noteVi": "B (suggested) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy word_choice",
+              "noteVi": "C (said) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_choice",
+              "noteVi": "D (reported) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 3,
+          "stem": "",
+          "options": [
+            "untrue",
+            "unfair",
+            "wrong",
+            "false"
+          ],
+          "answerIndex": 2,
+          "subSkill": "word_choice",
+          "evidenceQuote": "I wanted to prove them wrong”, says Ben, creator and director of Waysearch,...",
+          "explanationVi": "Giải thích: Ta có cụm từ cố định prove something wrong: chứng minh điều gì đó là sai, nhầm Xét các đáp án khác: A. untrue: không đúng B.unfair: không công bằng D. false: giả mạo (cố tình) Thông tin ở đoạn: \"I wanted to prove them wrong”, says Ben, creator and director of Waysearch,... Dịch nghĩa: “Tôi đã muốn chứng minh rằng họ đã nhầm”, Ben nói, tác giả kiêm giám đốc của công ty Waysearch, ...",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy word_choice",
+              "noteVi": "A (untrue) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy word_choice",
+              "noteVi": "B (unfair) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_choice",
+              "noteVi": "D (false) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 4,
+          "stem": "",
+          "options": [
+            "got",
+            "provided",
+            "offered",
+            "gave"
+          ],
+          "answerIndex": 1,
+          "subSkill": "word_choice",
+          "evidenceQuote": "When he was eight, his local authorities provided him with a PC to help with schoolwork.",
+          "explanationVi": "Giải thích: Ta có cụm từ cố định Provide sb with st: cung cấp cái gì cho ai Các từ còn lại không đi kèm với giới từ “with” để mang nghĩa tương tự Thông tin ở đoạn: When he was eight, his local authorities provided him with a PC to help with schoolwork. Dịch nghĩa: Khi anh ấy lên 8, chính quyền địa phương đã cung cấp cho anh ấy một chiếc máy tính cá nhân để phục vụ việc học trên trường.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy word_choice",
+              "noteVi": "A (got) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy word_choice",
+              "noteVi": "C (offered) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_choice",
+              "noteVi": "D (gave) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 5,
+          "stem": "",
+          "options": [
+            "charging",
+            "borrowing",
+            "owing",
+            "lending"
+          ],
+          "answerIndex": 0,
+          "subSkill": "verb_tense_or_reduced",
+          "evidenceQuote": "Although he was unable to read the manuals, he had a natural ability with the computer, and encouraged by his father, he soon began charging people $10 an hour for his knowledge and skills.",
+          "explanationVi": "Giải thích: Xét các đáp án A. charging: tính tiền, tính giá B. borrowing: mượn C. owing: nợ D. lending: cho vay => began charging: bắt đầu tính giá Thông tin ở đoạn: Although he was unable to read the manuals, he had a natural ability with the computer, and encouraged by his father, he soon began charging people $10 an hour for his knowledge and skills. Dịch nghĩa: Mặc dù anh ấy không thể đọc hướng dẫn sử dụng, anh ấy có khả năng thiên bẩm với máy tính, và được khuyến khích bởi người cha của mình, anh ấy sớm bắt đầu việc tính phí 10$ cho 1 giờ với kiến thức và kĩ năng của mình.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Bẫy verb_tense_or_reduced",
+              "noteVi": "B (borrowing) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy verb_tense_or_reduced",
+              "noteVi": "C (owing) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy verb_tense_or_reduced",
+              "noteVi": "D (lending) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 6,
+          "stem": "",
+          "options": [
+            "invest",
+            "spend",
+            "devote",
+            "pay"
+          ],
+          "answerIndex": 2,
+          "subSkill": "word_choice",
+          "evidenceQuote": "... , two years later he left school to devote all his time to business.",
+          "explanationVi": "Giải thích: Xét các đáp án A. invest (v): đầu tư B. spend (v): dành, sử dụng (spend time + V-ing) C. devote (v): cống hiến (devote one’s time to ....) D. pay (v): trả Thông tin ở đoạn: ... , two years later he left school to devote all his time to business. Dịch nghĩa: ..., hai năm sau anh ấy bỏ học để dành hết thời gian cho việc kinh doanh.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "A (invest): Đầu tư, bỏ vốn"
+            },
+            {
+              "idx": 1,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "B (spend): tiêu xài chi tiêu"
+            },
+            {
+              "idx": 3,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "D (pay): mức thù lao trả"
+            }
+          ]
+        },
+        {
+          "num": 7,
+          "stem": "",
+          "options": [
+            "few",
+            "deal",
+            "couple",
+            "little"
+          ],
+          "answerIndex": 2,
+          "subSkill": "word_choice",
+          "evidenceQuote": "By this time the company had grown and I needed to take on a couple of employees to help me,\" says Ben.",
+          "explanationVi": "Giải thích: Xét các lượng từ A. few + N(nhiều): rất ít, gần như không B. deal + N(không đếm được) [a great deal of water] C. couple + N(nhiều): một vài [a couple of employees] D. little + N(không đếm được): rất ít, hầu như không đủ Thông tin ở đoạn: \"By this time the company had grown and I needed to take on a couple of employees to help me,\" says Ben. Dịch nghĩa: “Trước thời điểm này công ty đã phát triển và tôi cần tuyển thêm một vài nhân viên để phụ giúp công việc” – Ben nói.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy word_choice",
+              "noteVi": "A (few) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "B (deal): thương vụ mua bán"
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_choice",
+              "noteVi": "D (little) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 8,
+          "stem": "",
+          "options": [
+            "having",
+            "bringing",
+            "making",
+            "doing"
+          ],
+          "answerIndex": 3,
+          "subSkill": "verb_tense_or_reduced",
+          "evidenceQuote": "That enabled me to start doing business with bigger companies.",
+          "explanationVi": "Giải thích: Ta có cụm từ cố định do business (col.): việc kinh doanh Thông tin ở đoạn: “That enabled me to start doing business with bigger companies.” Dịch nghĩa: “Nó cho phép tôi bắt đầu việc kinh doanh với các công ty lớn hơn.”",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy verb_tense_or_reduced",
+              "noteVi": "A (having) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy verb_tense_or_reduced",
+              "noteVi": "B (bringing) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy verb_tense_or_reduced",
+              "noteVi": "C (making) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 9,
+          "stem": "",
+          "options": [
+            "overtake",
+            "overdo",
+            "overlook",
+            "overcome"
+          ],
+          "answerIndex": 3,
+          "subSkill": "word_formation",
+          "evidenceQuote": "It was his ability to consistently overcome difficult challenges that led him to win the You Entrepreneur of the Year award in the same year that he formed Way search,...",
+          "explanationVi": "Giải thích: Xét các đáp án A. overtake: vượt, vượt mặt (về số lượng) B. overdo: làm quá lên C. overlook: bỏ qua, bỏ sót D. overcome: vượt qua (khó khăn) Thông tin ở đoạn: It was his ability to consistently overcome difficult challenges that led him to win the You Entrepreneur of the Year award in the same year that he formed Way search,... Dịch nghĩa: Đó là khả năng của anh ấy khi liên tục vượt qua khó khăn và đã dẫn anh ấy chiến thắng giải thưởng “You Entrepreneur” của năm, vào cùng năm anh ấy thành lập Way search,...",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy word_formation",
+              "noteVi": "A (overtake) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy word_formation",
+              "noteVi": "B (overdo) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "C (overlook): bỏ sót, lơ đi không để ý"
+            }
+          ]
+        },
+        {
+          "num": 10,
+          "stem": "",
+          "options": [
+            "estimated",
+            "valuable",
+            "worth",
+            "priced"
+          ],
+          "answerIndex": 2,
+          "subSkill": "word_choice",
+          "evidenceQuote": "...and he has recently signed a deal worth £25 million with a private investment company, which will finance his search engine.",
+          "explanationVi": "Giải thích: Xét các đáp án A. estimated: ước tính B. valuable: đáng giá C. worth: đáng giá (bao nhiêu tiền) [đi cùng giá trị cụ thể] D. priced: có giá Thông tin ở đoạn: ...and he has recently signed a deal worth £25 million with a private investment company, which will finance his search engine. Dịch nghĩa: ... và gần đây anh ấy đã ký kết một hợp đồng trị giá 25 triệu euro với một công ty đầu tư tư nhân, sẽ tài trợ cho công cụ tìm kiếm của anh ấy.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy word_choice",
+              "noteVi": "A (estimated) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy word_choice",
+              "noteVi": "B (valuable) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_choice",
+              "noteVi": "D (priced) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        }
+      ],
+      "spiralRole": "primary_70"
+    },
+    {
+      "unitId": "phongtoa_u31_leaflet_cloze",
+      "sourceExamId": "phongtoa_reading_2025",
+      "sourceTitle": "Phong Tỏa Đọc Hiểu & Đọc Điền — Bài 31",
+      "difficultyBand": "medium",
+      "questionType": "leaflet_cloze",
+      "instruction": "Read the following passage and mark the letter A, B, C, or D to indicate the best answer to each question.",
+      "passageText": "Face-to-face conversation is a two-way process: You speak to me, I reply to you and so\non. Two-way (1) _______ depends on having a coding system that is understood by both (2)\n_______ and receiver, and an agreed convention about (3) _______ the beginning and end of\nthe (4) _______. In speech, the coding system is the language like English or Spanish; the\nconvention that one person speaks at a time may seem too obvious to (5) _______. In fact, the\n(6) _______ in conversation and meetings are often non-verbal. For example, lowering the\npitch of the voice may mean the end of a sentence, a sharp intake of breath may signal the\ndesire to (7) _______, catching the chairman’s (8) _______ may indicate the desire to speak in\na formal setting like a (9) _______, a clenched fist may indicate anger. When these (10) _______\nsignals are not possible, more formal signals may be needed.",
+      "questions": [
+        {
+          "num": 1,
+          "stem": "",
+          "options": [
+            "interchange",
+            "exchange",
+            "correspondence",
+            "communication"
+          ],
+          "answerIndex": 3,
+          "subSkill": "word_choice",
+          "evidenceQuote": "Face-to-face conversation is two-way process: You speak to me, I reply to you and so on. Two-way communication depends on having a coding system…",
+          "explanationVi": "Giải thích: Ta có cụm từ cố định: two-way communication: giao tiếp hai chiều Xét các đáp án khác A. interchange (n): sự xen kẽ B. exchange (n): sự trao đổi C. correspondence (n): sự tương ứng Thông tin: Face-to-face conversation is two-way process: You speak to me, I reply to you and so on. Two-way communication depends on having a coding system… Dịch nghĩa: Giao tiếp mặt đối mặt là một quá trình hai chiều: Bạn nói với tôi, tôi trả lời bạn và ngược lại. Giao tiếp hai chiều phụ thuộc vào việc có một hệ thống giải mã….",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy word_choice",
+              "noteVi": "A (interchange) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "B (exchange): quầy đổi ngoại tệ"
+            },
+            {
+              "idx": 2,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "C (correspondence): thư từ công văn trao đổi qua lại"
+            }
+          ]
+        },
+        {
+          "num": 2,
+          "stem": "",
+          "options": [
+            "announcer",
+            "transmitter",
+            "messenger",
+            "sender"
+          ],
+          "answerIndex": 3,
+          "subSkill": "word_choice",
+          "evidenceQuote": "Two-way communication depends on having a coding system that iss understood by both sender and recevier.",
+          "explanationVi": "Giải thích: Xét các đáp án A. announcer (n): người đọc thông tin trên truyền hình B. transmitter (n): người truyền (bệnh), máy phát (tín hiệu), ống nói (điện thoại) C. messenger (n): sứ giả D. sender (n):người gửi => sender and receiver: người gửi và người nhận Thông tin: Two-way communication depends on having a coding system that iss understood by both sender and recevier. Dịch nghĩa: Giao tiếp hai chiều phụ thuộc vào việc có một hệ thống giải mã được hiểu bởi cả người truyền và người nhận thông tin.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy word_choice",
+              "noteVi": "A (announcer) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy word_choice",
+              "noteVi": "B (transmitter) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy word_choice",
+              "noteVi": "C (messenger) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 3,
+          "stem": "",
+          "options": [
+            "signing",
+            "symbolizing",
+            "signaling",
+            "showing"
+          ],
+          "answerIndex": 2,
+          "subSkill": "verb_tense_or_reduced",
+          "evidenceQuote": "... an agreed convention about signaling the beginning and end...",
+          "explanationVi": "Giải thích: Xét các đáp án A. signing: ký hiệu B. symbolizing: tượng trưng cho C. signaling: ra hiệu, báo hiệu D. showing: chỉ ra Thông tin: ... an agreed convention about signaling the beginning and end... Dịch nghĩa: ... một thoả thuận để báo hiệu sự bắt đầu và kết thúc...",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy verb_tense_or_reduced",
+              "noteVi": "A (signing) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy verb_tense_or_reduced",
+              "noteVi": "B (symbolizing) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy verb_tense_or_reduced",
+              "noteVi": "D (showing) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 4,
+          "stem": "",
+          "options": [
+            "message",
+            "topic",
+            "idea",
+            "theme"
+          ],
+          "answerIndex": 0,
+          "subSkill": "word_choice",
+          "evidenceQuote": "... an agreed convention about signaling the beginning and end of the message.",
+          "explanationVi": "Giải thích: Xét các đáp án A. message (n): tin nhắn B. topic (n): chủ đề, đề tài C. idea (n): ý tưởng D. theme (n): chủ đề Thông tin: ... an agreed convention about signaling the beginning and end of the message. Dịch nghĩa: ... một thỏa thuận để báo hiệu sự bắt đầu và kết thúc của lời nhắn.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "B (topic): chủ đề, đề tài"
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy word_choice",
+              "noteVi": "C (idea) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_choice",
+              "noteVi": "D (theme) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 5,
+          "stem": "",
+          "options": [
+            "judge",
+            "mention",
+            "recognize",
+            "notice"
+          ],
+          "answerIndex": 1,
+          "subSkill": "word_choice",
+          "evidenceQuote": "In speech, the coding system is the language like English or Spanish; the convention that one person speaks at a time may seem too obvious to mention.",
+          "explanationVi": "Giải thích: Xét các đáp án A. judge (v): đánh giá B. mention (v): đề cập C. recognize (v): nhận ra D. notice (v): chú ý Thông tin: In speech, the coding system is the language like English or Spanish; the convention that one person speaks at a time may seem too obvious to mention. Dịch nghĩa: Trong văn nói, hệ thống giải mã là ngôn ngữ như tiếng Anh hay tiếng Tây Ban Nha; thỏa thuận mà người nói ở một thời điểm nào đó có thể quá rõ ràng không cần đề cập nữa.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy word_choice",
+              "noteVi": "A (judge) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy word_choice",
+              "noteVi": "C (recognize) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "D (notice): thông tri dán thông báo"
+            }
+          ]
+        },
+        {
+          "num": 6,
+          "stem": "",
+          "options": [
+            "signals",
+            "symptoms",
+            "symbols",
+            "signs"
+          ],
+          "answerIndex": 0,
+          "subSkill": "word_choice",
+          "evidenceQuote": "In fact, the signals that people use in conversations and meetings are often non-verbal.",
+          "explanationVi": "Giải thích: Phân biệt sự khác nhau giữa: sign/ signal/ symbol/ symptom - signal: tín hiệu/ xi nhan - sign = symbol: dấu hiệu, kí hiệu (một cách thể hiện) VD: a sign of love (dấu hiệu của tình yêu) - symptom: triệu chứng (bệnh) Thông tin: In fact, the signals that people use in conversations and meetings are often non-verbal. Dịch nghĩa: Thực tế, những tín hiệu mà mọi người dùng trong các cuộc đối thoại và cuộc họp thường không phải bằng lời nói.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "B (symptoms): triệu chứng lâm sàng của bệnh"
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy word_choice",
+              "noteVi": "C (symbols) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_choice",
+              "noteVi": "D (signs) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 7,
+          "stem": "",
+          "options": [
+            "interchange",
+            "interfere",
+            "interrupt",
+            "intercept"
+          ],
+          "answerIndex": 2,
+          "subSkill": "word_formation",
+          "evidenceQuote": "For example, lowering the pitch of the voice may mean the end of a sentence, a sharp intake of breath may signal the desire to interrupt…",
+          "explanationVi": "Giải thích: Xét các đáp án A. interchange (v): trao đổi B. interfere (v): can thiệp C. interrupt (v): làm gián đoạn D. intercept (v): chặn, chặn đứng Thông tin: For example, lowering the pitch of the voice may mean the end of a sentence, a sharp intake of breath may signal the desire to interrupt… Dịch nghĩa: Ví dụ, giảm độ cao của giọng nói có thể có nghĩa là kết thúc câu; một tiếng thở dài có thể là tín hiệu mong muốn để ngắt lời…",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy word_formation",
+              "noteVi": "A (interchange) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy word_formation",
+              "noteVi": "B (interfere) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_formation",
+              "noteVi": "D (intercept) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 8,
+          "stem": "",
+          "options": [
+            "elbow",
+            "eye",
+            "shoulder",
+            "hand"
+          ],
+          "answerIndex": 1,
+          "subSkill": "word_choice",
+          "evidenceQuote": "For example, lowering the pitch of the voice may mean the end of a sentence, a sharp intake of breath may signal the desire to interrupt, catching the chairman’s eye may indicate the desire to speak in a formal setting...",
+          "explanationVi": "Giải thích: Ta có cụm từ cố định Catch someone’s eye: thu hút sự chú ý của ai (đặc biệt bằng cách nhìn họ) Thông tin: For example, lowering the pitch of the voice may mean the end of a sentence, a sharp intake of breath may signal the desire to interrupt, catching the chairman’s eye may indicate the desire to speak in a formal setting... Dịch nghĩa: Ví dụ, giảm độ cao của giọng nói có thể có nghĩa là kết thúc câu; một tiếng thở dài có thể là tín hiệu mong muốn để ngắt lời, để gây sự chú ý của ngài chủ tịch, có thể cần phải nói theo một bối cảnh trang trọng...",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy word_choice",
+              "noteVi": "A (elbow) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "C (shoulder): bờ vai"
+            },
+            {
+              "idx": 3,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "D (hand): bàn tay"
+            }
+          ]
+        },
+        {
+          "num": 9,
+          "stem": "",
+          "options": [
+            "chat",
+            "debate",
+            "broadcast",
+            "lecture"
+          ],
+          "answerIndex": 1,
+          "subSkill": "word_choice",
+          "evidenceQuote": "... catching the chairman’s eye may indicate the desire to speak in a formal setting like a debate, a clenched fist may indicate anger.",
+          "explanationVi": "Giải thích: Xét các đáp án A. chat (n): cuộc nói chuyện B. debate (n): cuộc tranh luận C. broadcast (n): chương trình phát thanh D. lecture (n): bài giảng, bài diễn thuyết Thông tin: ... catching the chairman’s eye may indicate the desire to speak in a formal setting like a debate, a clenched fist may indicate anger. Dịch nghĩa: ... để gây sự chú ý của ngài chủ tịch, có thể cần phải nói theo một bối cảnh trang trọng giống như một cuộc tranh luận, một cái siết chặt nắm tay có thể biểu hiện sự giận dữ.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "A (chat): trò chuyện trực tuyến"
+            },
+            {
+              "idx": 2,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "C (broadcast): phát sóng thông tin diện rộng"
+            },
+            {
+              "idx": 3,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "D (lecture): bài giảng đại học"
+            }
+          ]
+        },
+        {
+          "num": 10,
+          "stem": "",
+          "options": [
+            "visual",
+            "auditory",
+            "verbal",
+            "sensory"
+          ],
+          "answerIndex": 0,
+          "subSkill": "word_choice",
+          "evidenceQuote": "When these visual signals are not possible, more formal signals may be needed.",
+          "explanationVi": "Giải thích: Ta có cụm từ cố định Visual signals: những tín hiệu có thể trông thấy được Xét các đáp án khác: B. auditory: bằng tai C. verbal: bằng lời nói D. sensory: giác quan Thông tin: When these visual signals are not possible, more formal signals may be needed. Dịch nghĩa: Khi những tín hiệu nhìn thấy không thể thực hiện, nhiều tín hiệu trang trọng có thể cần thiết.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Bẫy word_choice",
+              "noteVi": "B (auditory) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy word_choice",
+              "noteVi": "C (verbal) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_choice",
+              "noteVi": "D (sensory) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        }
+      ],
+      "spiralRole": "primary_70"
+    },
+    {
+      "unitId": "phongtoa_u41_leaflet_cloze",
+      "sourceExamId": "phongtoa_reading_2025",
+      "sourceTitle": "Phong Tỏa Đọc Hiểu & Đọc Điền — Bài 41",
+      "difficultyBand": "medium",
+      "questionType": "leaflet_cloze",
+      "instruction": "Read the following passage and mark the letter A, B, C, or D to indicate the best answer to each question.",
+      "passageText": "The discovery of DNA\nThe fact that genetic information in animals and plants is carried out by something (1)\n_________ DNA is now regarded as (2) _________ knowledge. Before the 1910s, however, (3)\n_________ was known about NDA or how it worked. One of the (4) _________ moments in\nscience occurred in 1953, when Francis Crick and James Waston at Cambridge University\ndiscovered the structure of DNA. They said that DNA was (5) _________ to two spiral\nstaircases going up and down at the same time. Scientists all over the world (6) _________ this\n“double helix” model immediately. The discovery was, of course, the (7) _________ of years\nof hard work, and Crick and Waston were not the only scientists who had been (8) _________\nout research in attempt to find out what DNA (9) _________ like. Maurine Wilkins and\nRosaline Franklin at King’s college, London, had also been (10) _________ on the problem.",
+      "questions": [
+        {
+          "num": 1,
+          "stem": "",
+          "options": [
+            "called",
+            "known",
+            "refered",
+            "described"
+          ],
+          "answerIndex": 0,
+          "subSkill": "verb_tense_or_reduced",
+          "evidenceQuote": "The fact that genetic information in animals and plants is carried out by something called DNA is now regarded as ...",
+          "explanationVi": "Giải thích: Ta có cụm từ cố định Be called something: được gọi là gì đó Xét các đáp án khác: B. be known as something: được biết đến như là C. be referred to something: được đề cập đến D. be described as something: được miêu tả như Thông tin: The fact that genetic information in animals and plants is carried out by something called DNA is now regarded as ... Dịch nghĩa: Việc thông tin di truyền của động thực vật được thực hiện bởi thứ được gọi là DNA ngày nay được xem như là...",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Bẫy verb_tense_or_reduced",
+              "noteVi": "B (known) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy verb_tense_or_reduced",
+              "noteVi": "C (refered) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy verb_tense_or_reduced",
+              "noteVi": "D (described) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 2,
+          "stem": "",
+          "options": [
+            "normal",
+            "usual",
+            "ordinary",
+            "general"
+          ],
+          "answerIndex": 3,
+          "subSkill": "word_choice",
+          "evidenceQuote": "The discovery of DNA The fact that genetic information in animals and plants is carried out by something (1) _________ DNA is now regarded as (2) _________ knowledge.",
+          "explanationVi": "Giải thích: Ta có cụm từ cố định General knowledge: kiến thức chung Các đáp án còn lại đều mang nghĩa là “thông thường”",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy word_choice",
+              "noteVi": "A (normal) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy word_choice",
+              "noteVi": "B (usual) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy word_choice",
+              "noteVi": "C (ordinary) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 3,
+          "stem": "",
+          "options": [
+            "tiny",
+            "few",
+            "hardly",
+            "little"
+          ],
+          "answerIndex": 3,
+          "subSkill": "word_choice",
+          "evidenceQuote": "Before the 1910s, however, little was known about NDA or how it worked.",
+          "explanationVi": "Giải thích: Xét các đáp án: A. tiny (a): nhỏ bé B. few + N(nhiều): hầu như không có gì C. hardly (adv): hiếm khi D. little (dùng như đại từ): hầu như không có gì Thông tin: Before the 1910s, however, little was known about NDA or how it worked. Dịch nghĩa: Tuy nhiên trước những năm 1910 hầu như không có gì được biết về DNA hay cách hoạt động của nó.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy word_choice",
+              "noteVi": "A (tiny) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy word_choice",
+              "noteVi": "B (few) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy word_choice",
+              "noteVi": "C (hardly) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 4,
+          "stem": "",
+          "options": [
+            "broadest",
+            "largest",
+            "tallest",
+            "greatest"
+          ],
+          "answerIndex": 3,
+          "subSkill": "word_choice",
+          "evidenceQuote": "One of the greatest moments in science occurred in 1953, ...",
+          "explanationVi": "Giải thích: Xét các đáp án A. broadest: rộng nhất, mênh mông nhất B. largest: lớn nhất C. tallest: cao nhất D. greatest: to lớn nhất, tuyệt vời nhất moment (n): thời khắc là danh từ trừu tượng nên không thể đi kèm với các tính từ chỉ kích thước cụ thể như: broadest, largest, tallest Thông tin: One of the greatest moments in science occurred in 1953, ... Dịch nghĩa: Một trong những thời khắc tuyệt vời nhất của khoa học xảy ra vào năm 1953, ...",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy word_choice",
+              "noteVi": "A (broadest) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy word_choice",
+              "noteVi": "B (largest) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy word_choice",
+              "noteVi": "C (tallest) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 5,
+          "stem": "",
+          "options": [
+            "same",
+            "resembled",
+            "similar",
+            "alike"
+          ],
+          "answerIndex": 2,
+          "subSkill": "word_choice",
+          "evidenceQuote": "They said that DNA was similar to two spiral staircases going up and down at the same time.",
+          "explanationVi": "Giải thích: Ta có cụm từ cố định Be similar to: giống với Xét các đáp án khác: A. same: giống nhau (the same ... as). He’s the same weight as me. B. resemble st/sb (v): giống với cái gì/ với ai. She resembles her mother. D. alike (a): rất giống nhau. My brother and I look alike. Thông tin: They said that DNA was similar to two spiral staircases going up and down at the same time. Dịch nghĩa: Họ nói rằng DNA giống với 2 chiếc cầu thang hình xoắn ốc cùng lúc đi lên và đi xuống",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy word_choice",
+              "noteVi": "A (same) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy word_choice",
+              "noteVi": "B (resembled) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_choice",
+              "noteVi": "D (alike) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 6,
+          "stem": "",
+          "options": [
+            "admitted",
+            "allowed",
+            "accepted",
+            "agreed"
+          ],
+          "answerIndex": 2,
+          "subSkill": "verb_tense_or_reduced",
+          "evidenceQuote": "Scientists all over the world accepted this “double helix” model immediately.",
+          "explanationVi": "Giải thích: Xét các đáp án A. admitted (v): thừa nhận B. allowed (v): cho phép C. accepted (v): chấp nhận D. agreed (v): đồng ý Thông tin: Scientists all over the world accepted this “double helix” model immediately. Dịch nghĩa: Các nhà khoa học trên thế giới đã chấp nhận mô hình cấu trúc DNA ngay lập tức.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy verb_tense_or_reduced",
+              "noteVi": "A (admitted) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy verb_tense_or_reduced",
+              "noteVi": "B (allowed) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy verb_tense_or_reduced",
+              "noteVi": "D (agreed) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 7,
+          "stem": "",
+          "options": [
+            "effect",
+            "reason",
+            "finish",
+            "result"
+          ],
+          "answerIndex": 3,
+          "subSkill": "word_choice",
+          "evidenceQuote": "The discovery was, of course, the result of years of hard work, and Crick and Waston were not the only scientists...",
+          "explanationVi": "Giải thích: Xét các đáp án A. effect (n): tác dụng B. reason (n): lý do C. finish (n): sự kết thúc D. result (n): kết quả Ta có cụm: The result of ... (kết quả của ...) * Phân biệt “result” và “effect” Effect on sb/st: tác động lên ai/ cái gì (thường mang nghĩa tiêu cực) Effect of st: ảnh hưởng, tác động của một cái Result of st: kết quả của một quá trình cố gắng, được mong đợi Thông tin: The discovery was, of course, the result of years of hard work, and Crick and Waston were not the only scientists... Dịch nghĩa: Sự khám phá này tất nhiên là kết quả của nhiều năm làm việc gian khổ và Crick và Watson không phải là những nhà khoa học duy nhất...",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy word_choice",
+              "noteVi": "A (effect) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "B (reason): lý do, nguyên nhân"
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy word_choice",
+              "noteVi": "C (finish) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 8,
+          "stem": "",
+          "options": [
+            "holding",
+            "carrying",
+            "making",
+            "doing"
+          ],
+          "answerIndex": 1,
+          "subSkill": "verb_tense_or_reduced",
+          "evidenceQuote": "... and Crick and Waston were not the only scientists who had been carrying out research ...",
+          "explanationVi": "Giải thích: Ta có cụm động từ carry out: tiến hành, thực hiện Ngoài ra, ta còn có cụm: make out st: hiểu được cái gì (I can’t make out what she wants) Thông tin: ... and Crick and Waston were not the only scientists who had been carrying out research ... Dịch nghĩa: ... và Crick và Waston không phải là những nhà khoa học duy nhất đã liên tục tiến hành nghiên cứu...",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy verb_tense_or_reduced",
+              "noteVi": "A (holding) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy verb_tense_or_reduced",
+              "noteVi": "C (making) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy verb_tense_or_reduced",
+              "noteVi": "D (doing) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 9,
+          "stem": "",
+          "options": [
+            "appeared",
+            "existed",
+            "compared",
+            "looked"
+          ],
+          "answerIndex": 3,
+          "subSkill": "verb_tense_or_reduced",
+          "evidenceQuote": "... and Crick and Waston were not the only scientists who had been carrying out research in attempt to find out what DNA looked like.",
+          "explanationVi": "Giải thích: Ta có cụm từ cố định to look like sb/st: trông giống ai/ cái gì to appear like sb/st: xuất hiện như ai/ cái gì => không phù hợp với ngữ cảnh “exist” và “compare” Thông tin: ... and Crick and Waston were not the only scientists who had been carrying out research in attempt to find out what DNA looked like. Dịch nghĩa: ... và Crick và Waston không phải là những nhà khoa học duy nhất đã liên tục tiến hành nghiên cứu để tìm ra DNA trông như thế nào.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy verb_tense_or_reduced",
+              "noteVi": "A (appeared) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy verb_tense_or_reduced",
+              "noteVi": "B (existed) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy verb_tense_or_reduced",
+              "noteVi": "C (compared) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 10,
+          "stem": "",
+          "options": [
+            "thinking",
+            "working",
+            "trying",
+            "seeking"
+          ],
+          "answerIndex": 1,
+          "subSkill": "verb_tense_or_reduced",
+          "evidenceQuote": "Maurine Wilkins and Rosaline Franklin at King’s college, London, had also been working on the problem.",
+          "explanationVi": "Giải thích: Ta có cụm từ cố định to work on st: nghiên cứu, làm cái gì to try on st: thử quần áo “see” và “think” không đi với giới từ “on” Thông tin: Maurine Wilkins and Rosaline Franklin at King’s college, London, had also been working on the problem. Dịch nghĩa: Maurine Wilkins và Rosaline Franklin ở đại học King, London, cũng đã tiến hành nghiên cứu về vấn đề này.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy verb_tense_or_reduced",
+              "noteVi": "A (thinking) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy verb_tense_or_reduced",
+              "noteVi": "C (trying) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy verb_tense_or_reduced",
+              "noteVi": "D (seeking) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        }
+      ],
+      "spiralRole": "primary_70"
+    }
+  ]
+}

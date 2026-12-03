@@ -4,7 +4,7 @@ const fs=require('fs');
 const path=require('path');
 const vm=require('vm');
 const projectRoot=path.resolve(__dirname,'..');
-const store=new Map([['cung_dang_completed_nodes',JSON.stringify(['s1_n1'])]]);
+const store=new Map([['cung_dang_completed_nodes',JSON.stringify(['t1_v1'])]]);
 const localStorage={getItem:k=>store.has(k)?store.get(k):null,setItem:(k,v)=>store.set(k,String(v)),removeItem:k=>store.delete(k)};
 let confirmAnswer=true;
 let posts=[];
@@ -58,33 +58,36 @@ assert.ok(engine,'PersonalizedRoadmapEngine should initialize');
  user.diagnosticResults={estimatedScore:200,pillarScores:{}};
  user.completedNodes=[];
  const accountStates=engine.calculateNodeStates();
- assert.strictEqual(accountStates.currentActiveNodeId,'s1_n1','signed-in account must not merge the shared legacy completion key');
- assert.strictEqual(accountStates.nodeStates.s1_n1.status,'current');
+ assert.strictEqual(accountStates.currentActiveNodeId,'t1_v1','signed-in account must not merge the shared legacy completion key');
+ assert.strictEqual(accountStates.nodeStates.t1_v1.status,'current');
 
  // A guest may read only the new guest-specific store and the legacy guest key.
  const guest={id:'acc-guest-tested',name:'Guest',completedNodes:[],diagnosticResults:{estimatedScore:0,pillarScores:{}}};
  window.currentUserAccount=guest;
- store.set('cung_dang_completed_nodes_guest',JSON.stringify(['s1_n1']));
+ store.set('cung_dang_completed_nodes_guest',JSON.stringify(['t1_v1']));
  const guestStates=engine.calculateNodeStates();
- assert.strictEqual(guestStates.currentActiveNodeId,'s1_n2','guest-scoped completion should advance only the guest progress');
+ assert.strictEqual(guestStates.currentActiveNodeId,'t1_v2','guest-scoped completion should advance only the guest progress');
 
- // Completion requires confirmation and is persisted to server for an authenticated account.
+ // Completion requires passing stage accuracy threshold, confirmation, and syncs to server for an authenticated account.
  window.currentUserAccount=user;
  user.completedNodes=[];
  user.diagnosticResults={estimatedScore:0,pillarScores:{}};
- engine.selectedNodeId='s1_n1';
+ engine.selectedNodeId='t1_v1';
  engine.renderRoadmapView=()=>{};
+ const belowThreshold=await engine.markNodeComplete('t1_v1');
+ assert.strictEqual(belowThreshold,false,'below-threshold accuracy must not complete lesson');
+ engine.saveNodeScore('t1_v1',85);
  confirmAnswer=false;
- const before=await engine.markNodeComplete('s1_n1');
+ const before=await engine.markNodeComplete('t1_v1');
  assert.strictEqual(before,false,'cancel must not complete lesson');
  assert.deepStrictEqual(user.completedNodes,[],'cancel must not write progress');
  confirmAnswer=true;
- const saved=await engine.markNodeComplete('s1_n1');
+ const saved=await engine.markNodeComplete('t1_v1');
  assert.strictEqual(saved,true,'confirmed completion should succeed');
- assert.ok(user.completedNodes.includes('s1_n1'),'completed node should be updated');
+ assert.ok(user.completedNodes.includes('t1_v1'),'completed node should be updated');
  assert.strictEqual(posts.length,1,'signed-in completion should sync to profile endpoint');
  assert.strictEqual(posts[0].url,'/api/user/profile');
  const posted=JSON.parse(posts[0].options.body);
- assert.deepStrictEqual(posted.completedNodes,['s1_n1']);
+ assert.deepStrictEqual(posted.completedNodes,['t1_v1']);
  console.log(JSON.stringify({result:'PASS',strictDates:true,missingScoreIsUnknown:true,measuredZeroIsValid:true,pillarGapIsNotFabricated:true,accountProgressIsolation:true,guestProgressScoped:true,completionNeedsConfirmation:true,completionSyncedToProfile:true},null,2));
 })().catch(e=>{console.error(e.stack||e);process.exitCode=1;});

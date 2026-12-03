@@ -1,0 +1,1325 @@
+{
+  "examId": "thpt-2026-94",
+  "title": "Mục Tiêu 9+ 2026 — Đề VIP Số 12",
+  "year": 2026,
+  "sourceType": "bo_minh_hoa",
+  "pool": "mock",
+  "difficultyBand": "hard",
+  "durationMinutes": 50,
+  "totalQuestions": 40,
+  "fingerprint": "1fb53e18bf97",
+  "sections": [
+    {
+      "sectionId": "s1-announcement_cloze",
+      "questionType": "announcement_cloze",
+      "questionRange": [
+        1,
+        6
+      ],
+      "instruction": "Read the following advertisement and mark the letter A, B, C or D on your answer sheet to indicate the option that best fits each of the numbered blanks from 1 to 6.",
+      "passageText": "PROTECT OUR STUDENTS' RIGHT TO READ!\nSTAND AGAINST A Call to Action for Parents, Educators, and Community Members\nBANNING ie Book (1) ______ has reached alarming levels in American schools today.\n7 , Many of the books that are being removed from libraries tell important stories about\n6 — (2) ______ ; diversity, and real-life experiences.\n: _— > Students (3) ______ restricted access to literature are missing opportunities\nRIGHT TO READ\nto learn about different perspectives and cultures. Political groups have tried to\n(4) ______ hundreds of titles from school shelves, claiming they want to \"protect children.”\n> The controversial decisions have created an educational environment (5) ______ thousands of\nstudents cannot freely choose what to read. A (6) ______ of community organizations are now\nfighting back to defend the freedom to read.\n¢ Join us in protecting intellectual freedom! Contact your local school board today.",
+      "questions": [
+        {
+          "num": 1,
+          "stem": "",
+          "options": [
+            "restriction",
+            "prohibition",
+            "censorship",
+            "banning"
+          ],
+          "answerIndex": 2,
+          "subSkill": "word_choice",
+          "evidenceQuote": "STAND AGAINST A Call to Action for Parents, Educators, and Community Members BANNING ie Book (1) ______ has reached alarming levels in American schools today.",
+          "explanationVi": "censorship — DUNG — Đây là thuật ngữ chính xác nhất 48 chỉ sự kiểm duyệt. \"Censorship\" là hành động kiểm tra và ngăn chặn việc phổ biến các cuốn sách, phim ảnh hoặc tài liệu vì lý do chính trị, đạo đức hoặc tôn giáo. Trong ngữ cảnh bai viết về quyền được doc (\"Right to Read\"), \"Book censorship\" phản ánh đúng thực trạng các tác phẩm bị loại bỏ khỏi thư viện do sự can thiệp có chủ đích vào nội dung.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "A (restriction): sự hạn chế"
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy word_choice",
+              "noteVi": "B (prohibition) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_choice",
+              "noteVi": "D (banning) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 2,
+          "stem": "",
+          "options": [
+            "inequality",
+            "equally",
+            "equality",
+            "equal"
+          ],
+          "answerIndex": 2,
+          "subSkill": "word_formation",
+          "evidenceQuote": "7 , Many of the books that are being removed from libraries tell important stories about 6 — (2) ______ ; diversity, and real-life experiences.",
+          "explanationVi": "equality — DUNG - Day là một danh từ mang nghĩa sự bình đăng. Nó hoàn toàn phù hợp về mặt từ loại để đứng cùng nhóm với \"diversity\" và \"experiences\". Về mặt ngữ nghĩa, các cuốn sách trong trường hoc thường dạy học sinh về sự bình đăng và tôn trọng sự khác biệt, điều này hoàn toàn phù hợp với thông điệp mà tác giả muốn truyền tải trong lời kêu gọi hành động.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "A (inequality): sự bất bình đẳng về thu nhập"
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy word_formation",
+              "noteVi": "B (equally) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_formation",
+              "noteVi": "D (equal) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 3,
+          "stem": "",
+          "options": [
+            "facing",
+            "which faced",
+            "was faced",
+            "have faced"
+          ],
+          "answerIndex": 0,
+          "subSkill": "verb_tense_or_reduced",
+          "evidenceQuote": ": _— > Students (3) ______ restricted access to literature are missing opportunities RIGHT TO READ to learn about different perspectives and cultures.",
+          "explanationVi": "facing — ĐÚNG — Đây là hình thức rút gọn của mệnh đề quan hệ ở dang chủ động. Câu gốc đây đủ là: \"Students who are facing restricted access...\". Khi rút gon, dai từ quan hệ \"who\" và động từ \"be\" được lược bỏ, động từ chính chuyên sang dang V-ing. Việc sử dung \"facing\" ở đây rất tự nhiên đề mô tả trạng thái hiện tại của học sinh khi đang phải đối mặt với sự hạn chế.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Bẫy verb_tense_or_reduced",
+              "noteVi": "B (which faced) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy verb_tense_or_reduced",
+              "noteVi": "C (was faced) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy verb_tense_or_reduced",
+              "noteVi": "D (have faced) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 4,
+          "stem": "",
+          "options": [
+            "pull out",
+            "keep out",
+            "take away",
+            "take down"
+          ],
+          "answerIndex": 2,
+          "subSkill": "phrasal_or_collocation",
+          "evidenceQuote": "Political groups have tried to (4) ______ hundreds of titles from school shelves, claiming they want to \"protect children.” > The controversial decisions have created an educational environment (5) ______ thousands of students cannot freely",
+          "explanationVi": "take away - ĐÚG ~ Cụm động từ này có nghĩa là lay đi hoặc loại bỏ một thứ gì đó khỏi một vị trí. Trong bối cảnh này, \"take away hundreds of titles from school shelves\" diên đạt một cách mạnh mẽ việc tước đi cơ hội đọc của học sinh bằng cách dời bỏ những cuốn sách đó. Đây là lựa chọn phù hợp nhất với sắc thái phê phán hành động kiểm duyệt của các nhóm chính trị.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy phrasal_or_collocation",
+              "noteVi": "A (pull out) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy phrasal_or_collocation",
+              "noteVi": "B (keep out) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy phrasal_or_collocation",
+              "noteVi": "D (take down) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 5,
+          "stem": "",
+          "options": [
+            "which",
+            "who",
+            "where",
+            "when"
+          ],
+          "answerIndex": 2,
+          "subSkill": "relative_pronoun",
+          "evidenceQuote": "Political groups have tried to (4) ______ hundreds of titles from school shelves, claiming they want to \"protect children.” > The controversial decisions have created an educational environment (5) ______ thousands of students cannot freely",
+          "explanationVi": "where — ĐÚNG — \"Where\" là trang từ quan hệ dùng dé thay thé cho danh từ chỉ nơi chén hoặc một bối cảnh, tình huồng (context/environment). Trong trường hop này, \"where\" thay thé cho \"educational environment\", đóng vai trò là nơi mà tai đó (in which) các học sinh không thể tự do chọn sách. Day là cach dang phô biến và chính xác nhất đề kết nổi mệnh đề bỏ nghĩa cho một danh từ chỉ môi trường séng/hoc tập.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy relative_pronoun",
+              "noteVi": "A (which) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "B (who): ai, là người nào"
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy relative_pronoun",
+              "noteVi": "D (when) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 6,
+          "stem": "",
+          "options": [
+            "some",
+            "much",
+            "each",
+            "number"
+          ],
+          "answerIndex": 3,
+          "subSkill": "word_choice",
+          "evidenceQuote": "A (6) ______ of community organizations are now fighting back to defend the freedom to read.",
+          "explanationVi": "number - ĐÚG — \"A number of\" là một cấu trúc có định mang nghĩa là \"nhiêu\" hoặc \"một số lượng nhất định\", đi kèm với danh từ đếm được số nhiều. Nó hoàn toàn phù hợp với ngữ pháp (\"A number of community organizations\") và ngữ nghĩa (chỉ một nhóm nhiều tổ chức đang cùng nhau phản kháng). Đây là cách diễn đạt phổ biến trong văn phong trang trọng để chỉ số lượng. Tạm dịch: A number of community organizations are now fighting back... (“Một số lượng các tổ chức cộng đồng hiện đang quyết liệt đấu trở lại...)",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy word_choice",
+              "noteVi": "A (some) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy word_choice",
+              "noteVi": "B (much) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy word_choice",
+              "noteVi": "C (each) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sectionId": "s2-leaflet_cloze",
+      "questionType": "leaflet_cloze",
+      "questionRange": [
+        7,
+        12
+      ],
+      "instruction": "Read of the following leaflet and mark the letter A, B, C or D on your answer sheet to indicate the option that best fits each of the numbered blanks from 7 to 12.",
+      "passageText": "STOP ONLINE VIOLENCE AGAINST WOMEN!\nProtect Democracy and Women's Rights\nA Critical Warning for Our Digital Age\n> Online attacks against female journalists, activists, (7) ______ politicians are on the rise, and this\ntrend threatens our democratic society. Networked (8) ______ has become a dangerous weapon used\nto silence women in public life.\n> Powerful political leaders and (9) ______ influential figures often encourage this abuse instead of\nstopping it. (10) ______ shows that 42% of female journalists experienced real-world violence\nconnected to online harassment in 2025.\n> Abusers try to (11) ______ truth-tellers by creating fake videos and spreading lies about them on\nsocial media. These attacks are getting out (12) ______ hand, with AI technology making it easier to\nproduce harmful fake content.\n“ We must demand action NOW! Tech companies and governments must be held accountable!",
+      "questions": [
+        {
+          "num": 7,
+          "stem": "",
+          "options": [
+            "so",
+            "and",
+            "but",
+            "for"
+          ],
+          "answerIndex": 1,
+          "subSkill": "conjunction_connector",
+          "evidenceQuote": "Protect Democracy and Women's Rights A Critical Warning for Our Digital Age > Online attacks against female journalists, activists, (7) ______ politicians are on the rise, and this trend threatens our democratic society.",
+          "explanationVi": "and - DUNG - Day là liên từ dùng đề kết nối các yếu tố có cùng chức năng ngữ pháp trong một danh sách liệt kê. Khi liệt kê ba đối tượng trở lên, ta dùng dấu phây giữa các đối tượng dau và liên từ \"and\" trước đối tượng cuối cùng. Việc sử dụng \"and\" ở đây giúp hoàn thiện danh sách những người phụ nữ làm việc trong các lĩnh vực công chúng đang bị tan công trực tuyến.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy conjunction_connector",
+              "noteVi": "A (so) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy conjunction_connector",
+              "noteVi": "C (but) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy conjunction_connector",
+              "noteVi": "D (for) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 8,
+          "stem": "",
+          "options": [
+            "misogyny",
+            "harassment",
+            "abuse",
+            "sexism"
+          ],
+          "answerIndex": 0,
+          "subSkill": "word_choice",
+          "evidenceQuote": "Networked (8) ______ has become a dangerous weapon used to silence women in public life.",
+          "explanationVi": "misogyny — DUNG — Từ này có nghĩa là sự thù ghét phụ nữ (hatred of women). Trong bối cảnh nói vé các cuộc tan công trực tuyến nhắm cụ thể vào phụ nữ để im lặng họ trong đời sông công công (\"silence women in public life\"), \"Networked misogyny” (sự thù ghét phụ nữ trên mạng) là một thuật ngữ học thuật chuyên sâu phản ánh đúng bản chất của vấn đề: sự thù ghét có hệ thống trên không gian mạng.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Bẫy word_choice",
+              "noteVi": "B (harassment) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy word_choice",
+              "noteVi": "C (abuse) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_choice",
+              "noteVi": "D (sexism) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 9,
+          "stem": "",
+          "options": [
+            "other",
+            "another",
+            "others",
+            "the others"
+          ],
+          "answerIndex": 0,
+          "subSkill": "articles_determiners",
+          "evidenceQuote": "> Powerful political leaders and (9) ______ influential figures often encourage this abuse instead of stopping it.",
+          "explanationVi": "other - ĐÚG — \"Other\" đóng vai trò là từ loại bê nghĩa cho danh từ số nhiều theo sau là \"influential figures\" (các nhân vật có tâm ảnh hưởng khác). Cấu trúc \"other + danh từ số nhiều\" là cách dùng chuẩn xác nhất để nhắc đến những đối tượng khác cùng loại trong một nhóm không xác định. Nó tạo nên sự kết nối mượt mà giữa \"political leaders\" và các nhân vật tâm cỡ khác.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Bẫy articles_determiners",
+              "noteVi": "B (another) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy articles_determiners",
+              "noteVi": "C (others) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy articles_determiners",
+              "noteVi": "D (the others) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 10,
+          "stem": "",
+          "options": [
+            "Recent survey data",
+            "Survey data recent",
+            "Data recent survey",
+            "Recent data survey"
+          ],
+          "answerIndex": 0,
+          "subSkill": "word_order_or_collocation",
+          "evidenceQuote": "(10) ______ shows that 42% of female journalists experienced real-world violence connected to online harassment in 2025.",
+          "explanationVi": "Recent survey data - DUNG — Trật tự chuẩn của một cụm danh từ trong tiếng Anh là: Tính từ miêu tả (Recent) + Danh từ đóng vai trò tính từ (Survey) + Danh từ chính (Data). \"Survey data\" là một cụm danh từ ghép mang nghĩa \"dữ liệu khảo sát\", và tính từ \"recent\" (gan đây) đứng trước để bd nghĩa cho ca cụm đó. Đây là cấu trúc mạch lạc và đúng quy tắc sắp xếp từ loại.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Bẫy word_order_or_collocation",
+              "noteVi": "B (Survey data recent) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy word_order_or_collocation",
+              "noteVi": "C (Data recent survey) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_order_or_collocation",
+              "noteVi": "D (Recent data survey) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 11,
+          "stem": "",
+          "options": [
+            "discredit",
+            "defame",
+            "delegitimize",
+            "undermine"
+          ],
+          "answerIndex": 0,
+          "subSkill": "word_choice",
+          "evidenceQuote": "> Abusers try to (11) ______ truth-tellers by creating fake videos and spreading lies about them on social media.",
+          "explanationVi": "điscredit— ĐÚNG — Động từ này có nghĩa là làm mất uy tín, khiến người khác không còn tin tưởng vào ai đó hoặc điều gi đó. Trong ngữ cảnh của câu \"discredit truth-tellers by creating fake videos\", kẻ xấu sử dụng video gia để làm cho những người nói sự thật trở nên không đáng tin trong mắt công chúng. Đây là thuật ngữ pho biến nhất khi nói về việc tấn công vào uy tín cá nhân trên không gian mạng.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Bẫy word_choice",
+              "noteVi": "B (defame) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy word_choice",
+              "noteVi": "C (delegitimize) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "D (undermine): làm suy yếu ngầm, hủy hoại dần"
+            }
+          ]
+        },
+        {
+          "num": 12,
+          "stem": "",
+          "options": [
+            "for",
+            "to",
+            "in",
+            "of"
+          ],
+          "answerIndex": 3,
+          "subSkill": "preposition",
+          "evidenceQuote": "These attacks are getting out (12) ______ hand, with AI technology making it easier to produce harmful fake content.",
+          "explanationVi": "of - ĐÚG — \"Get out of hand\" là một thành ngữ (idiom) cực kỳ phổ biến trong tiếng Anh, mang nghĩa là mất kiểm soát hoặc trở nên không thể quản lý được. Trong ngữ cảnh \"These attacks are getting out of hand\", tác giả muốn nhấn mạnh mạnh các cuộc tấn công này đang bùng phát quá mạnh mẽ và nguy hiểm, vượt khỏi kiểm soát của các biện pháp bảo vệ hiện tại. Tạm dịch: These attacks are getting out of hand, with AI technology making it easier... (“Những cuộc tấn công nay đang trở nên mất kiểm soát, với công nghệ AI làm cho việc tạo ra nội dung giả trở nên dễ dàng...”)",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy preposition",
+              "noteVi": "A (for) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy preposition",
+              "noteVi": "B (to) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy preposition",
+              "noteVi": "C (in) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sectionId": "s3-arrangement",
+      "questionType": "arrangement",
+      "questionRange": [
+        13,
+        17
+      ],
+      "instruction": "Mark the letter A, B, C or D on your answer sheet to indicate the best arrangement of utterances or sentences to make a meaningful exchange or text in each of the following questions from 13 to 17.",
+      "passageText": "",
+      "questions": [
+        {
+          "num": 13,
+          "stem": "a. Tom: I work for a big tech company in Ho Chi Minh City. We help customers all over the world!\nb. Mai: Wow! So, Vietnam is more than beaches and pho?\nc. Mai: Hi Tom! Where do you work now?",
+          "options": [
+            "b-a-c",
+            "c-a-b",
+            "c-b-a",
+            "a-c-b"
+          ],
+          "answerIndex": 1,
+          "subSkill": "dialogue_order",
+          "evidenceQuote": "",
+          "explanationVi": "Giải thích: Kiến thức về sắp xếp câu tạo thành đoạn hội thoại c. Mai mở đâu bang lời chao và câu hỏi về công việc: “Hi Tom! Where do you work now?” Câu này thiết lập chủ đề hội thoại. a. Tom phản hôi bằng cách cung cấp thông tin công việc: “I work for a big tech company...” Câu này giải đáp trực tiếp thắc mắc của Mai. b. Mai kết thúc bang một nhận xét mang tính đúc kết: “Wow! So, Vietnam is more than...” Ý này thể hiện sự ngạc nhiên và khép lại mạch trò chuyện.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "A đặt 'b.' lên đầu trong khi câu này mang lời chào / câu hỏi mở đầu tự nhiên."
+            },
+            {
+              "idx": 2,
+              "tag": "Đứt mạch liên kết",
+              "noteVi": "C đảo sai trật tự chuyển ý sau câu 'c'."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "D đặt 'a.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            }
+          ]
+        },
+        {
+          "num": 14,
+          "stem": "a. Ben: That's great! I study at night because I'm busy in the morning.\nb. Anna: You're right! When we study regularly, we learn faster and remember more.\nce. Anna: I study English every morning, and I feel happy when I do it.\nd. Ben: I study every day because I want to make it a habit.\ne. Anna: Do you study every day, or do you take breaks sometimes?",
+          "options": [
+            "e-d-c-a-b",
+            "c-e-a-b-d",
+            "a-d-e-b-c",
+            "c-a-e-d-b"
+          ],
+          "answerIndex": 3,
+          "subSkill": "dialogue_order",
+          "evidenceQuote": "",
+          "explanationVi": "Giải thích: Kiến thức về sắp xếp câu tạo thành đoạn hội thoại c. Anna mở đầu bằng cách chia sẻ thói quen cá nhân: “I study English every morning...” Câu này dẫn dắt vào chủ đề học tập. a. Ben phản hồi tích cực và chia sẻ thói quen riêng: “That's great! I study at night...” Câu này tạo sự tương tác hai chiêu. e. Anna đặt câu hỏi để tim hiểu sâu hơn: “Do you study every day...?” Cau nay thúc day hội thoại phát triển. d. Ben trả lời câu hỏi và nêu lý do: “I study every day because...” Y nay làm 16 quan điểm về việc duy trì thói quen. b. Anna kết thúc băng nhận xét khẳng định lợi ích: “You're right! When we study regularly...” Câu này chốt lại vấn đề và kết thúc cuộc trao đôi.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "A đặt 'e.' lên đầu trong khi câu này mang lời chào / câu hỏi mở đầu tự nhiên."
+            },
+            {
+              "idx": 1,
+              "tag": "Đứt mạch liên kết",
+              "noteVi": "B đảo sai trật tự chuyển ý sau câu 'c'."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "C đặt 'a.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            }
+          ]
+        },
+        {
+          "num": 15,
+          "stem": "Dear Michael,\na. When tourists visit our national park, they learn about protecting nature, while local people get jobs that\nhelp them earn money for their families.\nb. Before I had this job, I didn't understand that ecotourism helps achieve sustainable development goals\nby reducing poverty and protecting the planet.\nc. I hope you can visit me soon so that you can see how wonderful this work is! Please write back when\nyou have time.\nd. I hope you are doing well! I'm writing to you because I started a new job as an ecotourism guide last\nmonth.\ne. Although tourism can sometimes harm the environment, ecotourism 1s different because it protects\nwildlife and teaches visitors to respect our natural resources.\nBest wishes.\nAL",
+          "options": [
+            "a-b-d-e-c",
+            "b-e-d-a-c",
+            "a-d-c-b-e",
+            "d-a-e-b-c"
+          ],
+          "answerIndex": 3,
+          "subSkill": "paragraph_order",
+          "evidenceQuote": "",
+          "explanationVi": "Giải thích: Kiến thức về viết the d. AL mở dau bang lời hỏi thăm và nêu mục đích viết thư: “I'm writing to you because I started a new job...” Câu này giới thiệu chủ dé chính. a. AL mô tả chi tiết công việc hiện tại: “When tourists visit... they learn about... local people get jobs...” Câu này cung cấp thông tin về tác động của công việc. e. AL thực hiện so sánh để làm rõ tính chất công việc: “Although tourism can... ecotourism is different...” Y nay nhấn mạnh giá trị bảo vệ môi trường của nghề nghiệp mới. b. AL chia sẻ sự thay đôi trong nhận thức cá nhân: “Before I had this job, I didn't understand...” Câu này cho thấy ý nghĩa của công việc đối với người viết. c. AL kết thúc thư bang lời mời và mong đợi: “I hope you can visit me soon...” Đ",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "A đặt 'a.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            },
+            {
+              "idx": 1,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "B đặt 'b.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "C đặt 'a.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            }
+          ]
+        },
+        {
+          "num": 16,
+          "stem": "a. We should be aware of these hidden lessons because digital platforms teach us values and behaviors that\nshape our thinking, even when we don't notice it.\nb. While students use digital platforms for homework, they develop habits of multitasking because they\nswitch between apps, but this reduces their ability to focus deeply.\nc. If young people spend too much time on social media, they may learn that popularity is more important\nthan real knowledge or genuine friendships.\nd. Although we use platforms like YouTube to watch fun videos, we also learn how to compare ourselves\nwith others, which can affect our self-esteem negatively.\ne. When we use social media and digital platforms every day, we learn many things that we don't plan to\nlearn, and these are called unintended learning outcomes.",
+          "options": [
+            "c-b-e-d-a",
+            "d-e-c-b-a",
+            "b-c-d-e-a",
+            "e-d-b-c-a"
+          ],
+          "answerIndex": 3,
+          "subSkill": "paragraph_order",
+          "evidenceQuote": "",
+          "explanationVi": "Giải thích: Kiến thức về sắp xếp câu tạo thành đoạn văn e. Câu chủ đề giới thiệu về khái niệm học tập không định trước: “When we use... we lear many things unintended learning outcomes.” Câu này định hướng toàn đoạn van. d. Tác giả đưa ra ví dụ đầu tiên về nên tang YouTube: “Although we use... YouTube... we also learn how to compare...” Ví dụ này minh họa cho tác động tâm lý. b. Tác giả đưa ra ví dụ thứ hai về thói quen của học sinh: “While students use... they develop habits of multitasking...” Y này minh họa cho tác động đến kỹ năng tư duy. c. Tác giả đưa ra ví dụ thứ ba về hệ lụy từ mang xã hội: “If young people... popularity is more important...” Y này minh hoa cho tác động đến giá trị sông. a. Câu kết luận đưa ra lời khuyên dựa trên cá",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "A đặt 'c.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            },
+            {
+              "idx": 1,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "B đặt 'd.' lên đầu trong khi câu này mang từ nối chuyển ý tương phản (However/Yet...)."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "C đặt 'b.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            }
+          ]
+        },
+        {
+          "num": 17,
+          "stem": "a. When Vietnam became a WTO member in 2007, Vietnamese farmers could export their coffee to more\ncountries, so they earned more money than before.\nb. Vietnam is the second-largest coffee producer in the world, and this success happened because the\ncountry joined many international trade organizations like the WTO.\nc. The coffee industry shows that when countries work together through global organizations, small\nfarmers can reach international markets and improve their living standards successfully.\nd. Although Vietnamese coffee is popular globally, farmers still face challenges because coffee prices\nchange quickly, and they need support from international organizations to survive.\ne. If global organizations help Vietnamese farmers with better technology and fair trade agreements, the\nquality of Vietnamese coffee will improve, which benefits everyone involved.",
+          "options": [
+            "b-d-c-a-e",
+            "b-e-d-a-c",
+            "b-c-d-e-a",
+            "b-a-d-e-c"
+          ],
+          "answerIndex": 3,
+          "subSkill": "paragraph_order",
+          "evidenceQuote": "",
+          "explanationVi": "Giải thích: Kiến thức về sắp xếp câu tạo thành đoạn van b. Câu chủ dé nêu lên vị thé ngành cà phê Việt Nam: “Vietnam is the second-largest coffee producer...” Cau này giới thiệu bối cảnh chung. a. Tác gia đưa ra minh chứng từ lịch sử tham gia WTO: “When Vietnam became a WTO member in 2007...” Ý này Giải thích lý do cho sự thành công đã nêu ở câu b. d. Tác giả trình bay những thách thức hiện tai: “Although Vietnamese coffee is popular... farmers still face challenges...” Y nay tạo ra sự tương phan và nêu van dé can giải quyết. e. Tác giả dé xuất giải pháp cho các thách thức: “If global organizations help... the quality... will improve...” Ý này nối tiếp vấn đề ở câu d bằng một điều kiện giả định. c. Câu kết luận tổng kết tâm quan trọng của h",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Đứt mạch liên kết",
+              "noteVi": "A đảo sai trật tự chuyển ý sau câu 'b'."
+            },
+            {
+              "idx": 1,
+              "tag": "Đứt mạch liên kết",
+              "noteVi": "B đảo sai trật tự chuyển ý sau câu 'b'."
+            },
+            {
+              "idx": 2,
+              "tag": "Đứt mạch liên kết",
+              "noteVi": "C đảo sai trật tự chuyển ý sau câu 'b'."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sectionId": "s4-information_filling",
+      "questionType": "information_filling",
+      "questionRange": [
+        18,
+        22
+      ],
+      "instruction": "Read the following passage about Transforming Industries in 2025 and mark the letter A, B, C or D on your answer sheet to indicate the option that best fits each of the numbered blanks from 18 to 22.",
+      "passageText": "The robotics industry is experiencing great growth as we enter 2025, marking an important changing\ntime in global automation. In 2024 alone, approximately $16.5 billion worth of new industrial robot\ninstallations were recorded, bringing the worldwide working robots to over 4.28 million units. This great\ngrowth (18) ______ ; post-pandemic supply chain problems. and ongoing labor shortages across multiple\nsectors. Artificial intelligence, (19) ______ . 18 creating what experts call a \"ChatGPT moment” for\nautomated systems. Unlike traditional rigid programming methods, modern robots use analytical and\ngenerative AI to learn from large amounts of data and virtual simulations, enabling amazing flexibility and\nefficiency. Significant money investment continues flowing into humanoid robot development;\n\n(20) ______ .\n\nManufacturing uses collaborative robots and Industry 4.0 integration: healthcare sees surgical\nautomation expansion. Logistics operations use autonomous mobile robots for warehouse management;\nagricultural sectors apply drone technology and autonomous machinery. Consumer markets focus mainly on\nhousehold cleaning devices and lawn maintenance equipment. What especially speeds up market expansion,\nhelping smaller businesses to join automation trends, (21) ______ .\n\nHowever, this fast technological progress raises important social questions about workforce\ndisplacement, retraining needs, safety rules, government regulations, and ethical issues. Robotics technology\nis moving from experimental uses to essential infrastructure supporting production, logistics, healthcare\ndelivery, and everyday services. (22) ______ . basically reshaping how industries work and societies\nfunction in an increasingly automated world.",
+      "questions": [
+        {
+          "num": 18,
+          "stem": "",
+          "options": [
+            "that has been fueled by multiple factors, including artificial intelligence improvements",
+            "which has been driven by several reasons, including artificial intelligence improvements",
+            "has been driven by several reasons, including artificial intelligence improvements",
+            "having been driven by several reasons, including artificial intelligence improvements"
+          ],
+          "answerIndex": 2,
+          "subSkill": "clause_coherence",
+          "evidenceQuote": "This great growth (18) ______ ; post-pandemic supply chain problems.",
+          "explanationVi": "has been driven by several reasons, including artificial intelligence improvements - ĐÚG - Đây là lựa chọn chính xác nhất vì nó cung cấp một động từ chính ở thì hiện tại hoàn thành tiếp diễn (has been driven) để hoàn thiện cấu trúc chủ vị với This great growth. Về mặt ngữ nghĩa, đáp án này Giải thích nguyên nhân sau sự tăng trưởng mạnh mẽ của ngành robot, tạo ra sự liên kết logic chặt ché với các yếu tố như vấn đề chuỗi cung ứng và thiếu hụt lao động được nhắc đến ở sau của câu.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "A (that has been fueled by multiple factors, including artificial intelligence improvements) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "B (which has been driven by several reasons, including artificial intelligence improvements) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "D (having been driven by several reasons, including artificial intelligence improvements) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 19,
+          "stem": "",
+          "options": [
+            "will soon be considered the fundamental base of modern robotics development",
+            "which is now considered the fundamental base of modern robotics development",
+            "was until recently considered the fundamental base of modern robotics development",
+            "which is now considered a fundamental base for modern robotics development"
+          ],
+          "answerIndex": 1,
+          "subSkill": "clause_coherence",
+          "evidenceQuote": "Artificial intelligence, (19) ______ .",
+          "explanationVi": "which is now considered the fundamental base of modern robotics development - ĐÚG - Day là mệnh đề quan hệ không xác định, sử dụng đại từ which để bô sung thông tin cho Artificial intelligence. Việc dùng trang từ now và thì hiện tại đơn khớp hoàn toàn với ngữ cảnh hiện tại của bài viết về sự bùng nổ của AI trong năm 2024 và 2025. Cấu trúc này đảm bảo tính liên kết (cohesion) và cung cấp thông tin nền tảng quan trọng về vai trò của AI như một cơ sở hạ tầng thiết yếu cho ngành robot hiện đại.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "A (will soon be considered the fundamental base of modern robotics development) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "C (was until recently considered the fundamental base of modern robotics development) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "D (which is now considered a fundamental base for modern robotics development) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 20,
+          "stem": "",
+          "options": [
+            "nevertheless, large-scale business use will likely happen gradually throughout the 2030s",
+            "however, large-scale business use will likely happen gradually throughout the 2030s",
+            "consequently, large-scale business use will likely happen gradually throughout the 2030s",
+            "meanwhile, large-scale business use will likely happen gradually throughout the 2030s"
+          ],
+          "answerIndex": 1,
+          "subSkill": "adverbial_or_connector_clause",
+          "evidenceQuote": "Significant money investment continues flowing into humanoid robot development; (20) ______ .",
+          "explanationVi": "however, large-scale business use will likely happen gradually throughout the 2030s — DUNG - Từ nối however tạo ra sự tương phản hợp lý giữa mức độ đầu tư tài chính khổng 16 ở hiện tại và thực tế là việc ứng dung thực tiễn ở quy mô lớn cân thời gian dai đề hoàn thiện. Nó giúp người đọc hiéu rằng mac di vốn đang đồ vào rất nhiều, nhưng công nghệ này vẫn cần lộ trình phát triển trong thập ky tới. Đây là cách dùng trạng từ liên kết (conjunctive adverb) phô biến đề cân băng giữa kỳ vọng đầu tư và thực tế triển khai công nghệ.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy adverbial_or_connector_clause",
+              "noteVi": "A (nevertheless, large-scale business use will likely happen gradually throughout the 2030s) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy adverbial_or_connector_clause",
+              "noteVi": "C (consequently, large-scale business use will likely happen gradually throughout the 2030s) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy adverbial_or_connector_clause",
+              "noteVi": "D (meanwhile, large-scale business use will likely happen gradually throughout the 2030s) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 21,
+          "stem": "",
+          "options": [
+            "is the appearance of Robotics-as-a-Service business models despite lower hardware costs",
+            "is the appearance of Robotics-as-a-Service business models combined with lower hardware costs",
+            "is the appearance of Robotics-as-a-Service business models along with lower hardware costs",
+            "is the appearance of Robotics-as-a-Service business models together with lower hardware costs bugs"
+          ],
+          "answerIndex": 1,
+          "subSkill": "verb_predicate_clause",
+          "evidenceQuote": "What especially speeds up market expansion, helping smaller businesses to join automation trends, (21) ______ .",
+          "explanationVi": "is the appearance of Robotics-as-a-Service business models combined with lower hardware costs — DUNG - Cấu trúc này hoàn thiện mệnh đề danh ngữ đóng vai trò chủ ngữ bắt đầu bằng What. Cụm từ combined with (kết hợp với) thể hiện sự cộng hưởng giữa mô hình kinh doanh mới và lợi thé về chi phí phân cứng. Đây là lý do cốt lõi giúp các doanh nghiệp nhỏ có thể tiếp cận công nghệ tự động hóa. Đáp án này đảm bảo tính mach lac (coherence) và phản ánh chính xác các động lực kinh tế đang thúc day sự mở rộng của thị trường robot.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy verb_predicate_clause",
+              "noteVi": "A (is the appearance of Robotics-as-a-Service business models despite lower hardware costs) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy verb_predicate_clause",
+              "noteVi": "C (is the appearance of Robotics-as-a-Service business models along with lower hardware costs) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy verb_predicate_clause",
+              "noteVi": "D (is the appearance of Robotics-as-a-Service business models together with lower hardware costs bugs) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 22,
+          "stem": "",
+          "options": [
+            "Al-driven independence is being pushed forward by this changing wave",
+            "Al-driven independence stands as the main force pushing forward this changing wave",
+            "Al-driven independence stands as the main force reacting to this changing wave",
+            "Al-driven independence stands as the main force expected to push forward this changing wave"
+          ],
+          "answerIndex": 1,
+          "subSkill": "clause_coherence",
+          "evidenceQuote": "The robotics industry is experiencing great growth as we enter 2025, marking an important changing time in global automation.",
+          "explanationVi": "Al-driven independence stands as the main force pushing forward this changing wave — DUNG - Đây là một mệnh đề độc lập hoan chỉnh, sử dung động từ stands as dé khang định vi thé của AI. Cụm từ pushing forward thể hiện sức mạnh chủ động của công nghệ trong việc thúc đẩy làn sóng thay đôi nay. Đáp an nay tạo ra sự kết nối hoàn hảo với về sau của câu (basically reshaping...), tạo thành một cấu trúc song hành về ý nghĩa, nhấn mạnh vai trò kiến tạo của AI đối với tương lai của các ngành công nghiệp và xã hội.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "A (Al-driven independence is being pushed forward by this changing wave) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "C (Al-driven independence stands as the main force reacting to this changing wave) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "D (Al-driven independence stands as the main force expected to push forward this changing wave) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sectionId": "s5-reading_8",
+      "questionType": "reading_8",
+      "questionRange": [
+        23,
+        30
+      ],
+      "instruction": "Read the following passage about The Rise of Translation Earbuds in Global Communication and mark the letter A, B, C or D on your answer sheet to indicate the best answer to each of the following",
+      "passageText": "questions from 23 to 30.\n\nTranslation earbuds are changing how people communicate across different languages worldwide.\nThese modem devices have developed from large translation machines used decades ago into small wireless\nearpieces that provide quick translations. Business experts predict this market will grow beyond 100 billion\ndollars by 2030, supported by improvements in artificial intelligence and growing international business\nneeds. With only twenty percent of people speaking English and over 7,000 languages existing globally, this\ntechnology has shifted from being a luxury item to becoming necessary for international communication.\n\nToday's earbuds use advanced technology, including their sensitive microphones, fast processors, and\ninternet-based programs that translate many languages almost immediately. Popular models such as Google\nPixel Buds and Timekettle devices can identify several speakers at once, understand different accents,\n\nremove background noise, and connect easily with mobile phones. These abilities allow translations between\nforty and one hundred languages, changing how people communicate internationally using natural language\ntechnology that keeps getting better over time.\n\nThese devices serve many different purposes: companies use them in international meetings, travelers\nexplore foreign countries more easily, students learn from global teachers, and doctors treat patients from\nother countries. Emergency workers use these earbuds during disaster relief when quick communication\nmatters most. Concert halls offer seamless translation for international visitors, while customer service\nteams help clients speaking any language, showing how useful these devices are in both work and personal\nsituations.\n\nHowever, important problems still exist, including mistakes with local expressions, needing stable\ninternet connections, privacy concerns, and high prices of several hundred dollars. Some experts worry\nthat people might stop learning languages properly and that cultures could become too similar. Future\nearbuds could predict conversations, work with virtual reality, keep speakers’ original voices, and check\nhealth conditions, possibly changing simple translation devices into complete communication helpers that\nencourage better global connections.",
+      "questions": [
+        {
+          "num": 23,
+          "stem": "According to the passage. all of the following are mentioned about translation earbuds\nEXCEPT .",
+          "options": [
+            "The weight and size specifications of the devices",
+            "They can remove background noise during conversations",
+            "They need stable internet connections to work properly",
+            "They can identify several speakers at once"
+          ],
+          "answerIndex": 0,
+          "subSkill": "negative_fact",
+          "evidenceQuote": "Future earbuds could predict conversations, work with virtual reality, keep speakers’ original voices, and check health conditions, possibly changing simple translation devices into complete communication helpers that encourage better globa",
+          "explanationVi": "The weight and size specifications of the devices — ĐÚNG~ Đáp án này có nghĩa là các thông số kỹ thuật về trọng lượng và kích thước của thiết bị. Mac dù bài đọc có nhắc đến việc thiết bi đã trở thành \"small wireless earpieces\", nhưng tác giả hoàn toàn không đưa ra các số liệu cụ thể về cân nang hay kích thước chi tiết như số gam hay milimet.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Có nhắc trong bài (bị loại vì đề hỏi NOT/EXCEPT)",
+              "noteVi": "B chứa thông tin đã đề cập (remove, background, noise) nên loại."
+            },
+            {
+              "idx": 2,
+              "tag": "Có nhắc trong bài (bị loại vì đề hỏi NOT/EXCEPT)",
+              "noteVi": "C chứa thông tin đã đề cập (stable, internet, connections) nên loại."
+            },
+            {
+              "idx": 3,
+              "tag": "Có nhắc trong bài (bị loại vì đề hỏi NOT/EXCEPT)",
+              "noteVi": "D chứa thông tin đã đề cập (identify, several, speakers) nên loại."
+            }
+          ]
+        },
+        {
+          "num": 24,
+          "stem": "The word “shifted” in paragraph 1 is OPPOSITE in meaning to :",
+          "options": [
+            "transformed",
+            "developed",
+            "remained",
+            "advanced"
+          ],
+          "answerIndex": 2,
+          "subSkill": "opposite_meaning",
+          "evidenceQuote": "With only twenty percent of people speaking English and over 7,000 languages existing globally, this technology has shifted from being a luxury item to becoming necessary for international communication.",
+          "explanationVi": "remained - ĐÚG — Đáp án này có nghĩa là giữ nguyên hoặc duy trì. Trong khi \"shifted\" mang nghĩa là thay đổi hoặc chuyển dịch từ trạng thái này sang trạng thái khác, thì \"remained\" điển tả việc ở lại một vị trí hoặc tình trạng cũ, tạo nên sự đối lập hoàn toàn về mặt logic với động từ.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Đồng nghĩa / Lệch nghĩa (bẫy ngược đề)",
+              "noteVi": "A (transformed) không trái nghĩa với \"shifted\" trong ngữ cảnh."
+            },
+            {
+              "idx": 1,
+              "tag": "Đồng nghĩa / Lệch nghĩa (bẫy ngược đề)",
+              "noteVi": "B (developed) không trái nghĩa với \"shifted\" trong ngữ cảnh."
+            },
+            {
+              "idx": 3,
+              "tag": "Đồng nghĩa / Lệch nghĩa (bẫy ngược đề)",
+              "noteVi": "D (advanced) không trái nghĩa với \"shifted\" trong ngữ cảnh."
+            }
+          ]
+        },
+        {
+          "num": 25,
+          "stem": "The word “their” in paragraph 2 refers to .",
+          "options": [
+            "advanced technology",
+            "popular models",
+            "many languages",
+            "today's earbuds"
+          ],
+          "answerIndex": 3,
+          "subSkill": "reference",
+          "evidenceQuote": "Today's earbuds use advanced technology, including their sensitive microphones, fast processors, and internet-based programs that translate many languages almost immediately.",
+          "explanationVi": "today's earbuds — DUNG - Đáp án này có nghĩa là các tai nghe ngày nay. Dẫn chứng \"Today's earbuds use advanced technology, including their sensitive microphones\" cho thay \"their\" thay thé cho danh từ số nhiều làm chủ ngữ là \"Today's earbuds\", ám chỉ các bộ phan cau thành thuộc về chính những chiếc tai nghe đó.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "A lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 1,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "B lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "C lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 26,
+          "stem": "The word “seamless” in paragraph 3 could be best replaced by .",
+          "options": [
+            "immediate",
+            "accurate",
+            "smooth",
+            "frequent"
+          ],
+          "answerIndex": 2,
+          "subSkill": "closest_meaning",
+          "evidenceQuote": "Concert halls offer seamless translation for international visitors, while customer service teams help clients speaking any language, showing how useful these devices are in both work and personal situations.",
+          "explanationVi": "smooth - ĐÚG — Đáp án này có nghĩa là trôi chảy hoặc mượt mà. Trong ngữ cảnh cung cấp dịch vụ phiên dịch tại các hội trường hòa nhạc (\"Concert halls offer seamless translation\"), từ này diễn tả quá trình chuyển đổi ngôn ngữ diễn ra liên tục, không gây khó chịu hay vấp váp cho khách tham quan.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Trái nghĩa / Lệch sắc thái",
+              "noteVi": "A (immediate) không đồng nghĩa với \"seamless\" trong ngữ cảnh."
+            },
+            {
+              "idx": 1,
+              "tag": "Trái nghĩa / Lệch sắc thái",
+              "noteVi": "B (accurate): chính xác từng chi tiết"
+            },
+            {
+              "idx": 3,
+              "tag": "Trái nghĩa / Lệch sắc thái",
+              "noteVi": "D (frequent): thường xuyên diễn ra"
+            }
+          ]
+        },
+        {
+          "num": 27,
+          "stem": "Which of the following best paraphrases the underlined sentence in paragraph 4?",
+          "options": [
+            "Yet significant issues persist: errors with idioms, internet dependency, privacy risks, and costs of hundreds of dollars.",
+            "Still, technical limitations occur: language processing delays, network requirements, security weaknesses, and premium pricing above hundreds.",
+            "Moreover, serious challenges arise: dialect recognition failures, connectivity demands, data breaches, and expensive subscription models.",
+            "Thus, major difficulties remain: translation inaccuracies, wireless connection needs, confidentiality threats, and luxury pricing standards."
+          ],
+          "answerIndex": 0,
+          "subSkill": "paraphrase_sentence",
+          "evidenceQuote": "Pixel Buds and Timekettle devices can identify several speakers at once, understand different accents,",
+          "explanationVi": "Yet significant issues persist: errors with idioms, internet dependency, privacy risks, and costs of hundreds of dollars. — DUNG — Đáp án nay có nghĩa là tuy nhiên các vấn dé đáng ké vẫn tôn tai: lỗi với thành ngữ, sự phụ thuộc vào internet, rủi ro quyên riêng tư và chi phí hàng trăm đô la. Day là bản diễn đạt lại chính xác nhất băng cách dùng các từ đồng nghĩa sát nghĩa.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "B lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 2,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "C đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 28,
+          "stem": "Which of the following is TRUE according to the passage?",
+          "options": [
+            "Translation earbuds can handle over one hundred fifty languages simultaneously.",
+            "Emergency workers use these earbuds during disaster relief operations worldwide.",
+            "Future earbuds will definitely monitor health conditions and predict conversations.",
+            "Concert halls exclusively provide translation services through these wireless earbuds."
+          ],
+          "answerIndex": 1,
+          "subSkill": "detail_comprehension",
+          "evidenceQuote": "Emergency workers use these earbuds during disaster relief when quick communication matters most.",
+          "explanationVi": "Emergency workers use these earbuds during disaster relief operations worldwide. — DUNG - Đáp án nay có nghĩa là nhân viên cứu hộ khẩn cấp sử dụng những tai nghe này trong các hoạt động cứu trợ thiên tai trên toàn thế giới. Dan chứng cụ thể ở đoạn 3 là \"Emergency workers use these earbuds during disaster relief when quick communication matters most\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "A lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "C lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 29,
+          "stem": "In which paragraph does the writer mention what helps translation earbuds work effectively?",
+          "options": [
+            "Paragraph 1",
+            "Paragraph 4",
+            "Paragraph 3",
+            "Paragraph 2"
+          ],
+          "answerIndex": 3,
+          "subSkill": "detail_comprehension",
+          "evidenceQuote": "Future earbuds could predict conversations, work with virtual reality, keep speakers’ original voices, and check health conditions, possibly changing simple translation devices into complete communication helpers that encourage better globa",
+          "explanationVi": "Paragraph 2 — Đúng - Đáp án này chỉ ra đoạn 2. Tác giả đã liệt kê chỉ ra các yếu tố kỹ thuật giúp thiết bị làm việc hiệu quả bao gồm \"sensitive microphones, fast processors, and intemet-based programs\", đồng thời nhắc đến khả năng khử nhiễu và kết nối điện thoại để tối ưu hóa việc dịch.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "A đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 1,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "B đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 2,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "C đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            }
+          ]
+        },
+        {
+          "num": 30,
+          "stem": "In which paragraph does the writer mention what experts worry about regarding translation\nearbuds?",
+          "options": [
+            "Paragraph 4",
+            "Paragraph 3",
+            "Paragraph 2",
+            "Paragraph 1"
+          ],
+          "answerIndex": 0,
+          "subSkill": "detail_comprehension",
+          "evidenceQuote": "Translation earbuds are changing how people communicate across different languages worldwide.",
+          "explanationVi": "Paragraph 4 — DUNG - Đáp án nay chỉ đoạn 4. Trong đoạn nay, tác giả chỉ rõ \"Some experts worry that people might stop learning languages properly and that cultures could become too similar\", trực tiếp nhắc đến những quan ngại về mặt giáo dục ngôn ngữ và sự hòa tan văn hóa. BẢNG Tạm dịch SONG NGỮ Translation earbuds are changing how people Tai nghe phién dich dang thay đổi cách con người communicate across different languages worldwide. giao tiếp giữa các ngôn ngữ khác nhau trên toàn These modern devices have developed from large thế giới. Những thiết bị hiện đại này đã phát triển translation machines used decades ago into small từ những cỗ máy dịch thuật lớn được sử dụng từ wireless earpieces that provide quick translations. nhiều thập ky t",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "B đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 2,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "C đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 3,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "D đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sectionId": "s6-reading_10",
+      "questionType": "reading_10",
+      "questionRange": [
+        31,
+        40
+      ],
+      "instruction": "Read the following passage about the PARASOCIAL RELATIONSHIPS AND ADOLESCENT MENTAL HEALTH and mark the letter A, B, C or D on your answer sheet to indicate the best",
+      "passageText": "answer to each of the following questions from 31 to 40.\n\nToday, many teenagers develop strong emotional feelings for celebrities, influencers, and fictional\ncharacters they see online. These one-way connections are called parasocial relationships, and they are\nbecoming more common because of social media. Young people often feel these media figures are like real\nfriends, even though they have never met. During the teenage years. when young people are discovering\nwho they are, these connections can affect how they see themselves and what they believe in. [I] However.\nwhen teenagers spend too much time thinking about these media figures. they may lose touch with reality\nand forget about their real friends and family.\n\nParasocial relationships can be both helpful and harmful for teenagers’ mental health. On the good side.\nfollowing someone who talks openly about mental health problems or difficult experiences can make teens\nfeel less alone. [II] On the bad side, becoming too obsessed with a celebrity might lead to feelings of\nloneliness, low confidence, and worries about body image. When teens use too much time and energy on\nmedia figures, they might ignore their schoolwork and real friendships.\n\nDoctors and therapists are starting to pay more attention to these online connections when they work\nwith teenage patients. Research in the Journal of the American Academy of Child and Adolescent Psychiatry\nsuggests that mental health professionals should elicit information from teens about which influencers they\nfollow, how strongly they feel about them, and whether these relationships help or hurt their daily life. [IIT]\n\nLearning about a patient's parasocial relationships can help doctors understand how teenagers deal with\nstress and whether they are at risk of problems like staying away from others or seeing harmful content\nonline.\n\n[IV] When therapists understand teenagers’ parasocial relationships, they can better help young people\nstay mentally healthy. By recognizing which connections are positive and which ones might be causing\nproblems, doctors can use the good relationships as helpful tools while working to fix the unhealthy\nones. This way of looking at parasocial bonds helps healthcare workers guide teenagers toward better habits\nwith social media while making sure they still build real friendships that are important for growing up\nhealthy.",
+      "questions": [
+        {
+          "num": 31,
+          "stem": "The phrase “lose touch with reality” in paragraph 1 has the closest meaning to .",
+          "options": [
+            "drift away from",
+            "catch up with",
+            "look up to",
+            "carry on with"
+          ],
+          "answerIndex": 0,
+          "subSkill": "closest_meaning",
+          "evidenceQuote": "they may lose touch with reality and forget about their real friends and family.",
+          "explanationVi": "drift away from — DUNG - Đáp án này có nghĩa là rời xa hoặc không còn gắn kết với. Trong ngữ cảnh nói về việc thiếu niên đành quá nhiêu thời gian cho thân tượng ảo và quên đi thực tai, \"drift away from reality\" phan ánh chính xác trạng thái mất dân kết nỗi với thực tế khách quan.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Trái nghĩa / Lệch sắc thái",
+              "noteVi": "B (catch up with) không đồng nghĩa với \"lose touch with reality\" trong ngữ cảnh."
+            },
+            {
+              "idx": 2,
+              "tag": "Trái nghĩa / Lệch sắc thái",
+              "noteVi": "C (look up to) không đồng nghĩa với \"lose touch with reality\" trong ngữ cảnh."
+            },
+            {
+              "idx": 3,
+              "tag": "Trái nghĩa / Lệch sắc thái",
+              "noteVi": "D (carry on with) không đồng nghĩa với \"lose touch with reality\" trong ngữ cảnh."
+            }
+          ]
+        },
+        {
+          "num": 32,
+          "stem": "According to the passage. all of the following are possible negative effects EXCEPT",
+          "options": [
+            "Developing better communication skills",
+            "Experiencing feelings of loneliness",
+            "Having low confidence",
+            "Ignoring schoolwork"
+          ],
+          "answerIndex": 0,
+          "subSkill": "negative_fact",
+          "evidenceQuote": "[IV] When therapists understand teenagers’ parasocial relationships, they can better help young people stay mentally healthy.",
+          "explanationVi": "Developing better communication skills — DUNG -— Đáp án nay có nghĩa là phát triển kỹ năng giao tiếp tốt hơn. Day là một tác động tích cực, trong khi câu hỏi yêu câu tìm yếu tố không phải là tác động tiêu cực. Bai viết còn chỉ ra rang môi quan hệ ảo có thể khiến teen bỏ bê tình bạn thật.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Có nhắc trong bài (bị loại vì đề hỏi NOT/EXCEPT)",
+              "noteVi": "B chứa thông tin đã đề cập (feelings, loneliness) nên loại."
+            },
+            {
+              "idx": 2,
+              "tag": "Thông tin xuất hiện trong đoạn văn",
+              "noteVi": "C thuộc nhóm chi tiết có căn cứ trong bài đọc."
+            },
+            {
+              "idx": 3,
+              "tag": "Thông tin xuất hiện trong đoạn văn",
+              "noteVi": "D thuộc nhóm chi tiết có căn cứ trong bài đọc."
+            }
+          ]
+        },
+        {
+          "num": 33,
+          "stem": "Where in the paragraph does the following sentence best fit?\nThese online role models can give teenagers hope and help them understand their own feelings better.",
+          "options": [
+            "[I]",
+            "[II]",
+            "[II]",
+            "[IV]"
+          ],
+          "answerIndex": 1,
+          "subSkill": "sentence_insertion",
+          "evidenceQuote": "[II] On the bad side, becoming too obsessed with a celebrity might lead to feelings of loneliness, low confidence, and worries about body image.",
+          "explanationVi": "[II] - DUNG - Đáp án nay chỉ vị trí trong đoạn 2. Câu đứng trước đó đang nói vé mặt tốt (\"On the good side\") của việc theo dõi những người cởi mở về sức khỏe tâm thân. Câu cân chèn bé sung ý nghĩa cho khía cạnh tích cực này bang cách Giải thích cách họ mang lại hy vọng.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "A đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 2,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "C đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 3,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "D đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            }
+          ]
+        },
+        {
+          "num": 34,
+          "stem": "The word “their” in paragraph 2 refers to .",
+          "options": [
+            "media figures",
+            "teens",
+            "doctors",
+            "role models"
+          ],
+          "answerIndex": 1,
+          "subSkill": "reference",
+          "evidenceQuote": "they may lose touch with reality and forget about their real friends and family.",
+          "explanationVi": "teens — DUNG — Đáp án này có nghĩa là thanh thiếu niên. Dẫn chứng \"When teens use too much time and energy... they might ignore their schoolwork\" cho thay \"their\" bê nghĩa cho \"schoolwork\" thuộc về chủ ngữ \"teens\" đã được nhắc đến ở ngay về trước của câu.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "A lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 2,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "C đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 3,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "D đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            }
+          ]
+        },
+        {
+          "num": 35,
+          "stem": "Which of the following best summarises paragraph 3?",
+          "options": [
+            "Doctors study which social media platforms teenagers use most frequently for entertainment.",
+            "Therapists believe all parasocial relationships cause harmful effects on teenage mental health.",
+            "Healthcare providers examine parasocial relationships to understand teens’ stress and identify risks.",
+            "Research shows teenagers must avoid online influencers to maintain healthy real-life friendships."
+          ],
+          "answerIndex": 2,
+          "subSkill": "main_idea_summary",
+          "evidenceQuote": "Parasocial relationships can be both helpful and harmful for teenagers’ mental health.",
+          "explanationVi": "Healthcare providers examine parasocial relationships to understand teens' stress and identify risks. — DUNG — Đáp án nay có nghĩa là các nhà cung cấp dich vụ y tế kiểm tra các mối quan hệ ao để hiểu sự căng thăng của teen và xác định rủi ro. Dẫn chứng: \"can help doctors understand how teenagers deal with stress... risk of problems”.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "A lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy tuyệt đối hóa (Extreme)",
+              "noteVi": "B dùng từ khẳng định tuyệt đối (only/always/never/all...) vượt mức đoạn văn."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 36,
+          "stem": "The word “elicit” in paragraph 3 is OPPOSITE in meaning to .",
+          "options": [
+            "obtain",
+            "conceal",
+            "reveal",
+            "gather"
+          ],
+          "answerIndex": 1,
+          "subSkill": "opposite_meaning",
+          "evidenceQuote": "Research in the Journal of the American Academy of Child and Adolescent Psychiatry suggests that mental health professionals should elicit information from teens about which influencers they follow, how strongly they feel about them, and wh",
+          "explanationVi": "conceal — ĐÚNG — Đáp án này có nghĩa là che giấu. \"Elicit\" có nghĩa là khơi gợi ra, làm cho thông tin hiện rõ hoặc được nói ra, trong khi \"conceal\" mang nghĩa giữ kín hoặc giấu đi, tạo nên một cặp từ phản nghĩa hoàn hảo về mặt hành động đối với thông tin.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Đồng nghĩa / Lệch nghĩa (bẫy ngược đề)",
+              "noteVi": "A (obtain) không trái nghĩa với \"elicit\" trong ngữ cảnh."
+            },
+            {
+              "idx": 2,
+              "tag": "Đồng nghĩa / Lệch nghĩa (bẫy ngược đề)",
+              "noteVi": "C (reveal) không trái nghĩa với \"elicit\" trong ngữ cảnh."
+            },
+            {
+              "idx": 3,
+              "tag": "Đồng nghĩa / Lệch nghĩa (bẫy ngược đề)",
+              "noteVi": "D (gather): tụ họp, quây quần"
+            }
+          ]
+        },
+        {
+          "num": 37,
+          "stem": "Which of the following best paraphrases the underlined sentence in paragraph 4?",
+          "options": [
+            "Doctors eliminate all parasocial relationships to help teenagers focus only on real-life friendships and family connections.",
+            "Healthcare professionals encourage teens to avoid social media completely while they learn to develop healthier relationship patterns.",
+            "Therapists separate positive online connections from negative ones but avoid using either type during their treatment sessions.",
+            "Healthcare professionals identify helpful parasocial bonds to use therapeutically while addressing the ones causing harm to patients."
+          ],
+          "answerIndex": 3,
+          "subSkill": "paraphrase_sentence",
+          "evidenceQuote": "Doctors and therapists are starting to pay more attention to these online connections when they work with teenage patients.",
+          "explanationVi": "Healthcare professionals identify helpful parasocial bonds to use therapeutically while addressing the ones causing harm to patients. — DUNG -— Đáp án này có nghĩa là chuyên gia y tế xác định các môi liên kết ảo có ích dé sử dung trong trị liệu trong khi giải quyết những cái gây hại. Đây là bản dich thoát ý và chính xác nhất cho câu gốc.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy tuyệt đối hóa (Extreme)",
+              "noteVi": "A dùng từ khẳng định tuyệt đối (only/always/never/all...) vượt mức đoạn văn."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy tuyệt đối hóa (Extreme)",
+              "noteVi": "B dùng từ khẳng định tuyệt đối (only/always/never/all...) vượt mức đoạn văn."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "C lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 38,
+          "stem": "Which of the following is TRUE according to the passage?",
+          "options": [
+            "Parasocial relationships always prevent teenagers from maintaining real friendships and family connections completely.",
+            "Mental health professionals recommend eliminating all parasocial bonds to ensure proper teenage development.",
+            "Understanding parasocial connections helps doctors assess how teenagers handle stress and identify potential risks.",
+            "Teenagers following mental health influencers will definitely experience loneliness and severe confidence issues."
+          ],
+          "answerIndex": 2,
+          "subSkill": "detail_comprehension",
+          "evidenceQuote": "[IIT] Learning about a patient's parasocial relationships can help doctors understand how teenagers deal with stress and whether they are at risk of problems like staying away from others or seeing harmful content online.",
+          "explanationVi": "Understanding parasocial connections helps doctors assess how teenagers handle stress and identify potential risks. — DUNG - Đáp án nay có nghĩa là hiểu các kết nối ảo giúp bác sĩ đánh giá cách teen xử lý căng thăng và xác định rủi ro. Dẫn chứng: \"can help doctors understand how teenagers deal with stress... at risk of problems\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy tuyệt đối hóa (Extreme)",
+              "noteVi": "A dùng từ khẳng định tuyệt đối (only/always/never/all...) vượt mức đoạn văn."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy tuyệt đối hóa (Extreme)",
+              "noteVi": "B dùng từ khẳng định tuyệt đối (only/always/never/all...) vượt mức đoạn văn."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 39,
+          "stem": "Which of the following can be inferred from the passage?",
+          "options": [
+            "Teenagers with parasocial relationships will eventually abandon all their real-world connections and personal responsibilities.",
+            "Social media platforms should be banned completely for teenagers to prevent any development of parasocial attachments.",
+            "Mental health professionals consider parasocial relationships as purely negative influences that require immediate intervention.",
+            "The therapeutic approach to parasocial relationships involves distinguishing beneficial connections from harmful ones strategically."
+          ],
+          "answerIndex": 3,
+          "subSkill": "inference",
+          "evidenceQuote": "[IIT] Learning about a patient's parasocial relationships can help doctors understand how teenagers deal with stress and whether they are at risk of problems like staying away from others or seeing harmful content online.",
+          "explanationVi": "The therapeutic approach to parasocial relationships involves distinguishing beneficial connections from harmful ones strategically. — DUNG - Đáp án này có nghĩa là phương pháp trị liệu đối với quan hệ ao bao gom việc phân biệt các kết nối có lợi và có hại một cách chiến lược. Điêu này hoàn toàn có thể suy 1a từ việc bác sĩ phân loại để \"use\" cái tốt và \"fix\" cái xấu.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy tuyệt đối hóa (Extreme)",
+              "noteVi": "A dùng từ khẳng định tuyệt đối (only/always/never/all...) vượt mức đoạn văn."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy tuyệt đối hóa (Extreme)",
+              "noteVi": "B dùng từ khẳng định tuyệt đối (only/always/never/all...) vượt mức đoạn văn."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "C lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 40,
+          "stem": "Which of the following best summarises the passage?",
+          "options": [
+            "Parasocial relationships are dangerous one-way connections that always harm teenagers’ mental health and academic performance significantly.",
+            "Social media platforms create parasocial bonds that distract teenagers from reality and should be strictly limited by parents.",
+            "Teenagers form emotional attachments to online figures during identity development, which primarily causes isolation and low self-esteem.",
+            "Parasocial relationships have both positive and negative impacts on teenagers, requiring mental health professionals’ balanced therapeutic intervention."
+          ],
+          "answerIndex": 3,
+          "subSkill": "main_idea_summary",
+          "evidenceQuote": "Parasocial relationships can be both helpful and harmful for teenagers’ mental health.",
+          "explanationVi": "Parasocial relationships have both positive and negative impacts on teenagers, requiring mental health professionals’ balanced therapeutic intervention. — DUNG - Đáp án nay có nghĩa là quan hệ ao có ca tác động tích cực và tiêu cực, đòi hỏi sự can thiệp trị liệu cân bằng từ chuyên gia. Đây là câu tóm tat day đủ, khách quan và chính xác nhất. Enatsh Ngày nay, nhiều thanh thiéu niên nay sinh tình cảm sâu sắc đối với những người nội tiếng, những Today, many teenagers develop strong emotional - - . người có sức anh hương và các nhân vật hư câu mà feelings for celebrities, influencers, and fictional a Khu es - họ thây trên mạng. Những môi liên kết một chiêu. characters they see online. These one-way - ¬ 7 - - - - nay được gọi là moi quan hệ para",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy tuyệt đối hóa (Extreme)",
+              "noteVi": "A dùng từ khẳng định tuyệt đối (only/always/never/all...) vượt mức đoạn văn."
+            },
+            {
+              "idx": 1,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "B lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "C lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

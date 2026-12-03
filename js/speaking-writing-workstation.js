@@ -33,6 +33,38 @@
             sample: 'Hi Lan, are you free for lunch today? Let us meet at twelve thirty near our office gate. The small noodle shop on the corner is quiet and clean. Please reply before noon. Thanks!'
         },
         {
+            id: 'wr_a1_3', level: 'A1', category: 'Mua sắm & Cửa hàng',
+            title: 'Viết danh sách & lời nhắn nhờ bạn mua đồ dùng',
+            instruction: 'Viết 30–55 từ nhờ người bạn cùng phòng ghé siêu thị mua giúp 3 món đồ và dặn giá.',
+            minWords: 25, targetMaxWords: 60,
+            keywords: ['buy', 'milk', 'bread', 'market', 'home', 'money', 'please', 'thank'],
+            sample: 'Hi Hoa, I am still at work tonight. Could you please stop by the market on your way home and buy some milk, fresh bread, and apples? I will give you the money later. Thank you so much!'
+        },
+        {
+            id: 'wr_a1_4', level: 'A1', category: 'Gia đình & Cuối tuần',
+            title: 'Kể ngắn gọn kế hoạch ngày Chủ nhật của gia đình',
+            instruction: 'Viết 3–5 câu đơn giản về nơi bạn sẽ đi, đi với ai và làm gì vào cuối tuần.',
+            minWords: 25, targetMaxWords: 60,
+            keywords: ['sunday', 'family', 'park', 'morning', 'walk', 'dinner', 'happy', 'together'],
+            sample: 'On Sunday morning, I usually go to the city park with my family. We walk around the lake and take photos under the trees. In the evening, we cook a warm dinner at home and talk together.'
+        },
+        {
+            id: 'wr_a1_5', level: 'A1', category: 'Chỉ đường cơ bản',
+            title: 'Nhắn chỉ đường từ bến xe buýt vào văn phòng',
+            instruction: 'Viết 30–55 từ hướng dẫn đồng nghiệp mới đi thẳng, rẽ trái và nhận biết tòa nhà.',
+            minWords: 25, targetMaxWords: 60,
+            keywords: ['bus', 'straight', 'left', 'street', 'building', 'green', 'minutes', 'call'],
+            sample: 'Welcome to our team! Walk out of the bus stop and go straight for two minutes. Turn left at the corner street near a small cafe. Our office is inside the tall green building on your right. Call me if needed.'
+        },
+        {
+            id: 'wr_a1_6', level: 'A1', category: 'Sức khỏe & Nghỉ phép',
+            title: 'Nhắn xin nghỉ buổi sáng vì bị cảm nhẹ',
+            instruction: 'Viết 25–55 từ báo quản lý lý do nghỉ buổi sáng và hẹn chiều quay lại làm.',
+            minWords: 25, targetMaxWords: 60,
+            keywords: ['sorry', 'sick', 'morning', 'doctor', 'rest', 'afternoon', 'email', 'today'],
+            sample: 'Dear Manager, I am sorry because I feel sick with a mild fever this morning. I need to see a doctor and rest at home today. I will check my email and join the afternoon tasks if I feel better.'
+        },
+        {
             id: 'wr_a2_1', level: 'A2', category: 'Email công việc ngắn',
             title: 'Viết email xin dời lịch họp sang ngày mai',
             instruction: 'Viết 45–80 từ nêu lý do bận đột xuất, đề xuất khung giờ mới và xác nhận lại.',
@@ -47,6 +79,38 @@
             minWords: 45, targetMaxWords: 90,
             keywords: ['order', 'delivery', 'missing', 'box', 'received', 'please', 'send', 'refund'],
             sample: 'Hello Customer Support, I received my order yesterday afternoon, but two printer ink boxes were missing from the package. I checked the invoice carefully inside the carton. Please send the remaining items this week or arrange a partial refund. Look forward to your reply.'
+        },
+        {
+            id: 'wr_a2_3', level: 'A2', category: 'Du lịch & Khách sạn',
+            title: 'Viết email hỏi đặt phòng & nhận phòng sớm',
+            instruction: 'Viết 45–85 từ hỏi phòng đôi 2 đêm, yêu cầu nhận phòng lúc 11 giờ và hỏi giá bữa sáng.',
+            minWords: 45, targetMaxWords: 90,
+            keywords: ['hotel', 'room', 'nights', 'early', 'breakfast', 'price', 'confirm', 'station'],
+            sample: 'Dear Front Desk, I would like to book one quiet double room for two nights starting next Friday. Since my train arrives at ten, could I request early check-in around eleven o’clock? Also, please tell me if daily breakfast is included in the room price. Thanks!'
+        },
+        {
+            id: 'wr_a2_4', level: 'A2', category: 'Sự kiện nội bộ',
+            title: 'Viết thông báo mời đồng nghiệp dự tiệc chia tay',
+            instruction: 'Viết 45–85 từ mời mọi người dự tiệc nhỏ vào thứ Sáu, nêu địa điểm và cách đóng góp.',
+            minWords: 45, targetMaxWords: 90,
+            keywords: ['friday', 'party', 'team', 'room', 'snack', 'join', 'gift', 'reply'],
+            sample: 'Hi everyone, this Friday at five o’clock we are holding a small farewell party for Linh in Meeting Room B before she moves to Hanoi. Light snacks and fruit juice will be ready for the whole team. If you want to join or sign her card, please reply by Thursday.'
+        },
+        {
+            id: 'wr_a2_5', level: 'A2', category: 'Học tập & Kỹ năng',
+            title: 'Chia sẻ thói quen học tiếng Anh 20 phút mỗi ngày',
+            instruction: 'Viết 45–85 từ mô tả cách bạn nghe audio, ghi chú từ mới và tự thu âm giọng mình.',
+            minWords: 45, targetMaxWords: 90,
+            keywords: ['practice', 'listen', 'words', 'notebook', 'record', 'evening', 'habit', 'better'],
+            sample: 'Every evening after dinner, I spend twenty minutes practicing English at my desk. First, I listen to a short dialogue twice without looking at the script. Then I write five useful words in my notebook and record my own voice to check clarity. This simple habit helps me speak better.'
+        },
+        {
+            id: 'wr_a2_6', level: 'A2', category: 'Bảo trì văn phòng',
+            title: 'Báo hỏng máy lạnh phòng họp cho bộ phận kỹ thuật',
+            instruction: 'Viết 45–85 từ báo sự cố máy lạnh chảy nước ở tầng 3 và đề nghị kiểm tra trước giờ họp.',
+            minWords: 45, targetMaxWords: 90,
+            keywords: ['air', 'broken', 'floor', 'water', 'meeting', 'repair', 'morning', 'help'],
+            sample: 'Hello Maintenance Team, the air conditioner in Conference Room 3 on the third floor stopped cooling this morning and is leaking water near the wall. Because we have a client presentation there at two o’clock, could a technician inspect and repair it before noon? Thank you for your quick help.'
         },
         {
             id: 'wr_b1_1', level: 'B1', category: 'Đề xuất cải tiến công việc',
@@ -65,6 +129,38 @@
             sample: 'Although your ticket platform displays clear departure times, several passengers struggle during checkout on mobile screens. Specifically, the payment button disappears whenever the keyboard opens, forcing users to restart the booking form. In addition, confirmation emails sometimes arrive ten minutes late. Consequently, I recommend keeping the pay button pinned at the bottom and upgrading the mail queue to improve conversion.'
         },
         {
+            id: 'wr_b1_3', level: 'B1', category: 'Lối sống & Sức khỏe đô thị',
+            title: 'Phân tích lý do người trẻ chuyển sang đi làm bằng tàu điện/xe buýt',
+            instruction: 'Viết 80–130 từ nêu 2 lý do tài chính/thời gian và 1 điều kiện để phương tiện công cộng hấp dẫn hơn.',
+            minWords: 75, targetMaxWords: 140,
+            keywords: ['transit', 'traffic', 'cost', 'stress', 'because', 'moreover', 'reliable', 'clean'],
+            sample: 'More young commuters in crowded cities are leaving motorbikes at home in favor of public transit. First, rising fuel and parking costs make monthly rail passes far cheaper over a full year. Moreover, riding a quiet train lets passengers read news or rest instead of fighting heavy traffic stress. However, ridership will only grow quickly if feeder buses stay reliable, safe, and clean during rainy evenings. Therefore, consistent last-mile connections remain essential.'
+        },
+        {
+            id: 'wr_b1_4', level: 'B1', category: 'Nhân sự & Đào tạo nội bộ',
+            title: 'Đề xuất chương trình kèm cặp (Mentorship) cho nhân viên mới',
+            instruction: 'Viết 80–130 từ giải thích khó khăn tuần đầu của nhân viên mới và lợi ích ghép đôi với người hướng dẫn.',
+            minWords: 75, targetMaxWords: 140,
+            keywords: ['onboarding', 'mentor', 'confident', 'questions', 'although', 'furthermore', 'support', 'turnover'],
+            sample: 'During their first two weeks, newly hired staff often hesitate to ask routine questions because they worry about interrupting busy supervisors. Although digital handbooks explain official rules, real workflow habits take time to learn. Matching each newcomer with a peer mentor creates a safe space for daily support and fast feedback. Furthermore, new employees feel valued and become confident much earlier, which ultimately lowers early turnover across departments.'
+        },
+        {
+            id: 'wr_b1_5', level: 'B1', category: 'Tiêu dùng xanh & Bao bì',
+            title: 'Viết ý kiến về việc thu phí túi ni-lông tại siêu thị địa phương',
+            instruction: 'Viết 80–130 từ nêu quan điểm ủng hộ kèm giải pháp chuyển đổi mềm cho người mua sắm quên túi.',
+            minWords: 75, targetMaxWords: 140,
+            keywords: ['plastic', 'bag', 'charge', 'reusable', 'however', 'encourage', 'habit', 'environment'],
+            sample: 'Charging a small fee for single-use plastic bags at checkout counters is a practical way to reduce daily waste. At first, a few shoppers complain when they forget their own totes; however, the modest fee quickly reminds people to keep reusable bags inside their backpacks or scooters. In addition, supermarkets can encourage this green habit by awarding loyalty points whenever customers skip disposable packaging, turning small daily choices into lasting protection for the local environment.'
+        },
+        {
+            id: 'wr_b1_6', level: 'B1', category: 'Quản lý thời gian học tập',
+            title: 'So sánh học dồn trước kỳ thi và chia nhỏ ôn tập hằng ngày (SRS)',
+            instruction: 'Viết 80–130 từ phân tích vì sao học dồn dễ quên và cách lặp lại ngắt quãng giúp nhớ lâu hơn.',
+            minWords: 75, targetMaxWords: 140,
+            keywords: ['cramming', 'memory', 'review', 'spaced', 'therefore', 'although', 'retain', 'exam'],
+            sample: 'Although late-night cramming before an exam can create temporary confidence, most memorized facts fade within seventy-two hours. When learners overload their working memory in one long session, tired brains rarely organize words into lasting patterns. By contrast, spaced review forces students to recall vocabulary just as it starts slipping away, strengthening long-term neural links. Therefore, twenty focused minutes every day helps learners retain skills far more reliably on exam day.'
+        },
+        {
             id: 'wr_b2_1', level: 'B2', category: 'Báo cáo rủi ro & Đàm phán',
             title: 'Viết bản ghi nhớ (Memo) đề xuất phương án dự phòng chuỗi cung ứng',
             instruction: 'Viết 110–170 từ phân tích rủi ro phụ thuộc 1 nhà cung cấp duy nhất, đưa giải pháp đa nguồn và chi phí kiểm soát.',
@@ -79,6 +175,38 @@
             minWords: 105, targetMaxWords: 185,
             keywords: ['assessment', 'memorization', 'practical', 'evidence', 'furthermore', 'nonetheless', 'skills', 'evaluate'],
             sample: 'Standardized multiple-choice tests allow institutions to score thousands of papers quickly; nonetheless, they often reward short-term memorization rather than deep comprehension. When learners face authentic workplace tasks, such as drafting concise briefs or verifying data discrepancies, examiners gain stronger evidence of transferable skills. Furthermore, practical portfolios encourage steady weekly practice instead of last-minute cramming. Therefore, training programs should combine timed accuracy checks with structured project evaluation.'
+        },
+        {
+            id: 'wr_b2_3', level: 'B2', category: 'Chính sách Bảo mật & Làm việc từ xa',
+            title: 'Soạn khuyến nghị nâng cấp quy chuẩn an toàn dữ liệu cho đội ngũ từ xa',
+            instruction: 'Viết 110–170 từ phân tích rủi ro Wi-Fi công cộng, đề xuất xác thực đa lớp (MFA) và đào tạo định kỳ.',
+            minWords: 105, targetMaxWords: 185,
+            keywords: ['security', 'phishing', 'remote', 'authentication', 'whereas', 'mandatory', 'breach', 'compliance'],
+            sample: 'As distributed teams access client dashboards from home routers and shared cafes, perimeter firewalls alone no longer guarantee enterprise security. Whereas hardware encryption protects laptops in transit, human error during convincing phishing campaigns remains the most frequent entry point for a costly breach. Consequently, IT recommends enforcing hardware-backed multi-factor authentication alongside quarterly simulated drills across every remote unit. Although mandatory verification adds ten seconds to morning logins, full compliance prevents operational shutdowns and preserves client confidence.'
+        },
+        {
+            id: 'wr_b2_4', level: 'B2', category: 'Kinh tế chia sẻ & Quy hoạch đô thị',
+            title: 'Đánh giá tác động của căn hộ cho thuê ngắn hạn lên khu dân cư trung tâm',
+            instruction: 'Viết 110–170 từ cân bằng giữa nguồn thu du lịch với áp lực giá thuê dài hạn và quy chế quản lý.',
+            minWords: 105, targetMaxWords: 185,
+            keywords: ['housing', 'tourism', 'residents', 'regulation', 'however', 'affordability', 'balance', 'revenue'],
+            sample: 'Short-term vacation rentals have revitalized historic neighborhoods by bringing steady visitor spending to family bakeries and local guides. However, unchecked conversion of entire apartment blocks reduces long-term housing supply, driving up rent and eroding affordability for teachers, nurses, and young families. Simply banning digital booking platforms would needlessly hurt seasonal tourism revenue; instead, municipal authorities should require host registration, enforce annual night caps, and tax commercial multi-unit operators to fund resident infrastructure.'
+        },
+        {
+            id: 'wr_b2_5', level: 'B2', category: 'Phân tích Dữ liệu Khách hàng',
+            title: 'Viết báo cáo giải thích vì sao tỉ lệ rời bỏ (Churn) tăng ở tháng thứ hai',
+            instruction: 'Viết 110–170 từ phân biệt nguyên nhân thiếu giá trị thực với thiếu hướng dẫn kích hoạt, đề xuất KPI theo dõi.',
+            minWords: 105, targetMaxWords: 185,
+            keywords: ['retention', 'onboarding', 'metrics', 'drop', 'moreover', 'feedback', 'cohort', 'intervention'],
+            sample: 'Cohort metrics from Q1 reveal a sharp retention drop during week five, even among subscribers who praised our core features at sign-up. Exit interviews confirm that many users never completed the three-step setup checklist; moreover, automated reminders arrived too late after momentum faded. Rather than discounting annual plans immediately, product teams should deploy an interactive guided tour within twenty-four hours of registration and track seven-day activation as our primary intervention metric.'
+        },
+        {
+            id: 'wr_b2_6', level: 'B2', category: 'Năng lượng & Hạ tầng lưới điện',
+            title: 'Phân tích thách thức lưu trữ khi mở rộng điện mặt trời và điện gió',
+            instruction: 'Viết 110–170 từ lý giải lệch pha cung-cầu giờ cao điểm và vai trò pin lưu trữ quy mô lớn.',
+            minWords: 105, targetMaxWords: 185,
+            keywords: ['renewable', 'grid', 'storage', 'peak', 'whereas', 'therefore', 'capacity', 'transmission'],
+            sample: 'Expanding solar and wind generation has lowered daytime wholesale electricity prices across coastal provinces. Whereas peak solar output occurs at midday, household cooling demand surges after sunset, forcing operators to curtail clean capacity or restart expensive backup turbines. Therefore, grid planners must pair new renewable farms with utility-scale battery storage and upgraded high-voltage transmission lines. Coordinating flexible demand tariffs alongside storage investment stabilizes supply without sacrificing decarbonization targets.'
         },
         {
             id: 'wr_c1_1', level: 'C1', category: 'Tổng hợp chính sách Học thuật',
@@ -97,6 +225,38 @@
             sample: 'Rapid predictive systems trained on decades of archival telemetry can condense hours of manual modeling into minutes, thereby granting coastal planners precious lead time before severe storms make landfall. Nevertheless, treating statistical probability as infallible authority introduces serious vulnerability whenever rare climate anomalies deviate from historical baselines. Because neural models extrapolate primarily from densely sampled past patterns, unprecedented extremes tend to receive overly conservative estimates unless calibrated against physical constraints. Consequently, retaining seasoned human oversight is neither redundant nor nostalgic; rather, pairing rapid algorithmic screening with critical domain verification produces far more reliable public warnings.'
         },
         {
+            id: 'wr_c1_3', level: 'C1', category: 'Quy hoạch Đô thị & Tiếng ồn',
+            title: 'Phân tích chi phí ẩn của ô nhiễm tiếng ồn ban đêm với năng suất lao động',
+            instruction: 'Viết 140–210 từ kết nối bằng chứng sinh học thần kinh với bài toán phân vùng giao thông và vật liệu cách âm.',
+            minWords: 130, targetMaxWords: 225,
+            keywords: ['acoustic', 'sleep', 'cognitive', 'infrastructure', 'consequently', 'whereas', 'chronic', 'mitigation'],
+            sample: 'Public health budgets routinely quantify airborne particulates while underestimating the silent economic drag of chronic nocturnal noise. Experimental sleep telemetry demonstrates that low-frequency freight rumble elevates cortisol and fragments deep REM cycles even when residents report no conscious awakening. Over successive weeks, these subtle physiological disruptions erode executive attention, slow reaction times, and elevate cardiovascular risk across dense transit corridors. Whereas individual earplugs place the mitigation burden unfairly on low-income tenants, targeted municipal investments—such as continuous welded rail joints, porous asphalt, and night freight curfews—yield measurable cognitive and healthcare dividends across entire districts.'
+        },
+        {
+            id: 'wr_c1_4', level: 'C1', category: 'Giáo dục & Đánh giá ngôn ngữ',
+            title: 'Bàn về "ảo giác thông thạo" khi người học chỉ luyện đọc hiểu thụ động',
+            instruction: 'Viết 140–210 từ giải thích khoảng cách giữa nhận diện thụ động và sản xuất ngôn ngữ chủ động dưới áp lực thời gian.',
+            minWords: 130, targetMaxWords: 225,
+            keywords: ['illusion', 'recognition', 'retrieval', 'productive', 'nonetheless', 'conversely', 'fluency', 'scaffold'],
+            sample: 'Intermediate language learners frequently encounter an unsettling paradox: after hundreds of hours reading articles smoothly, they still freeze during spontaneous dialogue. Cognitive psychologists attribute this gap to the illusion of competence created by passive recognition cues, which provide rich context absent when one must generate original syntax under time pressure. Nonetheless, discarding extensive input altogether would starve vocabulary acquisition of nuanced collocations. Conversely, alternating comprehension sessions with active retrieval—timed speaking sprints, paraphrased summaries, and error-driven spaced review—forces neural pathways to bridge recognition and productive fluency reliably.'
+        },
+        {
+            id: 'wr_c1_5', level: 'C1', category: 'Tài chính Xanh & Minh bạch ESG',
+            title: 'Phê bình hiện tượng "tẩy xanh" (Greenwashing) trong báo cáo bền vững doanh nghiệp',
+            instruction: 'Viết 140–210 từ phân tích lỗ hổng của chỉ số tự nguyện so với kiểm toán chuỗi giá trị có thể kiểm chứng.',
+            minWords: 130, targetMaxWords: 225,
+            keywords: ['disclosure', 'auditable', 'metrics', 'offsets', 'albeit', 'however', 'credibility', 'upstream'],
+            sample: 'Corporate sustainability brochures increasingly feature ambitious net-zero pledges, albeit anchored in selective baselines and inexpensive carbon offsets of dubious permanence. When firms highlight minor energy savings at headquarters while omitting upstream manufacturing emissions, glossy voluntary disclosure obscures rather than clarifies ecological risk. Institutional investors, however, have begun discounting unverified narratives in favor of standardized, auditable metrics verified by independent third parties. Only when executive compensation ties directly to absolute supply-chain reductions will sustainability reporting recover analytical credibility.'
+        },
+        {
+            id: 'wr_c1_6', level: 'C1', category: 'Quản trị Nghiên cứu & Khoa học mở',
+            title: 'Cân nhắc giữa tốc độ công bố bản thảo tiền ấn (Preprints) và thẩm định bình duyệt',
+            instruction: 'Viết 140–210 từ nêu lợi ích chia sẻ sớm phát hiện khoa học cùng cơ chế gắn nhãn rủi ro cho công chúng.',
+            minWords: 130, targetMaxWords: 225,
+            keywords: ['preprint', 'peer', 'verification', 'velocity', 'whereas', 'therefore', 'scrutiny', 'premature'],
+            sample: 'Rapid preprint repositories dramatically accelerate scientific collaboration, enabling independent laboratories to scrutinize experimental protocols months before traditional journal publication. During fast-moving public health emergencies, such velocity allows clinicians to refine treatments without awaiting protracted editorial cycles. Whereas open dissemination empowers peer verification, unvetted manuscripts picked up by sensational media outlets risk amplifying premature or statistically fragile claims. Therefore, transparent prominence banners distinguishing preliminary preprints from peer-reviewed consensus strike an indispensable balance between speed and epistemic rigor.'
+        },
+        {
             id: 'wr_c2_1', level: 'C2', category: 'Diễn ngôn Pháp lý & Quản trị',
             title: 'Viết đoạn phản biện về trách nhiệm giải trình trước rủi ro hệ thống',
             instruction: 'Viết 160–240 từ vận dụng văn phong trang trọng C2, đảo ngữ/câu phức tinh gọn và độ chính xác thuật ngữ cao.',
@@ -111,6 +271,38 @@
             minWords: 150, targetMaxWords: 255,
             keywords: ['clarity', 'precision', 'rhetoric', 'superficial', 'conversely', 'rather', 'nuance', 'scrutiny'],
             sample: 'Academic prose is frequently mistaken for an exercise in ornamental complexity, as though stacking Latinate nouns could substitute for rigorous argument. Upon closer scrutiny, however, inflated diction often conceals superficial reasoning and shifts the interpretive burden unfairly onto the reader. Conversely, genuine lexical precision preserves subtle analytical nuance precisely because every clause performs necessary logical work. Were writers to reserve specialized terminology strictly for distinctions ordinary words cannot carry, scholarly debate would grow both wider in reach and sharper in substance. Clarity, far from signaling intellectual simplicity, remains the clearest hallmark of mastery over one’s subject matter.'
+        },
+        {
+            id: 'wr_c2_3', level: 'C2', category: 'Triết học Công nghệ & Chủ quyền nhận thức',
+            title: 'Luận giải giới hạn của "tối ưu hóa thuật toán" trong lựa chọn giá trị xã hội',
+            instruction: 'Viết 160–240 từ đối chiếu tính hiệu quả toán học với tính chính danh dân chủ khi phân bổ nguồn lực công.',
+            minWords: 150, targetMaxWords: 255,
+            keywords: ['optimization', 'normative', 'legitimacy', 'tradeoff', 'notwithstanding', 'consequently', 'pluralism', 'criterion'],
+            sample: 'Whenever public institutions delegate resource allocation to predictive optimization, technical efficiency quietly masquerades as moral neutrality. Notwithstanding the elegance of mathematical objective functions, every weighting choice embeds normative assumptions about whose hardship counts as acceptable collateral tradeoff. What passes for an unbiased baseline frequently encodes historical disparities while insulating decision-makers behind opaque proprietary scores. Were civic legitimacy rooted solely in algorithmic accuracy, democratic deliberation would shrink into mere parameter tuning; rather, durable policy demands contestable reasoning in which citizens debate the ethical criterion itself before engineers formalize it.'
+        },
+        {
+            id: 'wr_c2_4', level: 'C2', category: 'Lịch sử Kinh tế & Chu kỳ Tín dụng',
+            title: 'Phân tích tâm lý tập thể khiến các cú sốc thanh khoản lặp lại qua nhiều thế kỷ',
+            instruction: 'Viết 160–240 từ liên kết đổi mới tài chính với chứng quên lịch sử (institutional amnesia) ở giai đoạn hưng phấn.',
+            minWords: 150, targetMaxWords: 255,
+            keywords: ['liquidity', 'amnesia', 'euphoria', 'fragility', 'whereas', 'nonetheless', 'leverage', 'discipline'],
+            sample: 'Financial historians observe with wry regularity that each generation of credit expansion invents persuasive vocabulary to argue why old cycles no longer apply. During prolonged liquidity euphoria, collateral haircuts narrow and prudent skepticism looks needlessly timid compared with peers booking effortless paper gains. Whereas engineering sophistication alters the legal wrappers around debt, the underlying fragility forged by maturity mismatch remains remarkably invariant. Nonetheless, institutional amnesia routinely outlasts regulatory memory, ensuring that discipline returns not through foresight alone but only after sudden illiquidity prices risk anew.'
+        },
+        {
+            id: 'wr_c2_5', level: 'C2', category: 'Diễn ngôn Văn hóa & Dịch thuật',
+            title: 'Bàn về nghịch lý "trung thành với nguyên tác" trong dịch thuật văn học',
+            instruction: 'Viết 160–240 từ phân tích sự đánh đổi giữa sát nghĩa từ vựng và giữ nguyên nhịp điệu/hàm ý văn hóa.',
+            minWords: 150, targetMaxWords: 255,
+            keywords: ['fidelity', 'cadence', 'idiom', 'resonance', 'albeit', 'conversely', 'paradox', 'register'],
+            sample: 'Literary translators inhabit an inescapable paradox: strict lexical fidelity to syntax frequently produces wooden prose that betrays the living cadence of the original work. Because emotional resonance resides in subtle register shifts, unspoken cultural allusions, and idiomatic rhythm, literal word-for-word equivalence can flatten irony into banality. Conversely, unbridled domestication risks erasing the historical distance that makes foreign literature illuminating, albeit rendering the text effortlessly readable. Enduring translations therefore negotiate an exacting truce—honoring the source author’s intellectual texture while crafting English prose supple enough to breathe on its own.'
+        },
+        {
+            id: 'wr_c2_6', level: 'C2', category: 'Khoa học Môi trường & Công lý liên thế hệ',
+            title: 'Đánh giá thiên kiến chiết khấu tương lai (Hyperbolic Discounting) trong chính sách khí hậu',
+            instruction: 'Viết 160–240 từ biện luận về bất đối xứng quyền lực giữa cử tri hiện tại và thế hệ chưa sinh.',
+            minWords: 150, targetMaxWords: 255,
+            keywords: ['intergenerational', 'discount', 'irreversible', 'stewardship', 'nevertheless', 'thereby', 'asymmetry', 'mandate'],
+            sample: 'Conventional cost-benefit frameworks routinely apply steep discount rates that render catastrophic risks fifty years hence negligible in present ledger terms. Built upon an acute political asymmetry—wherein living voters bear visible transition taxes while unborn citizens possess neither voice nor ballot—short electoral horizons encourage deferring structural adaptation. Nevertheless, tipping points in cryosphere loss and biodiversity collapse impose irreversible physical thresholds indifferent to fiscal accounting conventions. Only by embedding long-horizon stewardship mandates into constitutional fiscal rules can democratic societies prevent present convenience from foreclosing future livability.'
         }
     ];
 
@@ -138,6 +330,60 @@
             tip: 'Với số -teen nhấn mạnh âm tiết sau (thir-TEEN); với số -ty nhấn âm đầu (THIR-ty).'
         },
         {
+            id: 'sp_a1_3', level: 'A1', topic: 'Đặt đồ uống & Hỏi giá',
+            title: 'Phát âm rõ cụm thanh toán và âm cuối /p/, /k/, /t/',
+            ipaNotes: ['cup /kʌp/', 'milk /mɪlk/', 'price /praɪs/'],
+            lines: [
+                'Hello, / I would like one hot coffee / with fresh milk, please.',
+                'How much is / this small cup / and the banana cake?',
+                'Here is fifty thousand; / keep the receipt / in the bag.'
+            ],
+            tip: 'Không nuốt âm /k/ trong “milk” và bật rõ phụ âm cuối /s/ trong “price” khi hỏi giá.'
+        },
+        {
+            id: 'sp_a1_4', level: 'A1', topic: 'Giới thiệu gia đình & Sở thích',
+            title: 'Giữ nhịp đều câu đơn Thì Hiện tại đơn',
+            ipaNotes: ['sister /ˈsɪs.tər/', 'cooks /kʊks/', 'weekend /ˈwiːk.end/'],
+            lines: [
+                'I live with my parents / and one younger sister / near the park.',
+                'My father reads newspapers, / and my mother cooks dinner / at six.',
+                'Every weekend, / we ride bikes / and visit our grandparents.'
+            ],
+            tip: 'Chia rõ s/es ở động từ ngôi ba số ít (cooks, reads) để không mất âm cuối.'
+        },
+        {
+            id: 'sp_a1_5', level: 'A1', mode: 'impromptu',
+            topic: 'Phản xạ: Tự giới thiệu bản thân',
+            title: 'Nói 30 giây giới thiệu tên, công việc/học tập & thói quen sáng',
+            prepSec: 15, speakSec: 30, minWords: 20,
+            situation: 'Bạn gặp một đồng nghiệp quốc tế mới trong buổi cà phê sáng. Hãy giới thiệu nhanh về bạn và lịch buổi sáng.',
+            cuePoints: [
+                'Tên của bạn và thành phố đang sống',
+                'Bạn đang làm nghề gì hoặc học ngành nào',
+                '2 việc bạn thường làm vào mỗi sáng'
+            ],
+            targetKeywords: ['name', 'live', 'work', 'study', 'morning', 'usually', 'coffee', 'breakfast'],
+            ipaNotes: ['morning /ˈmɔːr.nɪŋ/', 'usually /ˈjuː.ʒu.ə.li/'],
+            tip: 'Dùng câu ngắn rõ chủ ngữ + động từ, nói chậm rãi đều hơi trong 30 giây.',
+            sample: 'Hello, my name is Linh and I live in Da Nang. I work in an office near the river. Every morning, I usually wake up at six thirty, drink coffee, eat a quick breakfast, and go to work by bus.'
+        },
+        {
+            id: 'sp_a1_6', level: 'A1', mode: 'impromptu',
+            topic: 'Phản xạ: Hẹn ăn trưa & Chỉ đường ngắn',
+            title: 'Nói 30 giây rủ bạn đi ăn trưa và chỉ chỗ quán gần công ty',
+            prepSec: 15, speakSec: 30, minWords: 20,
+            situation: 'Giờ nghỉ trưa sắp tới, bạn rủ bạn cùng nhóm ra quán quen gần văn phòng.',
+            cuePoints: [
+                'Mấy giờ bắt đầu đi ăn trưa hôm nay',
+                'Quán nằm ở đâu (thẳng, rẽ trái/phải)',
+                'Món gì ngon hoặc giá hợp lý ở đó'
+            ],
+            targetKeywords: ['lunch', 'today', 'clock', 'walk', 'straight', 'left', 'near', 'noodles'],
+            ipaNotes: ['straight /streɪt/', 'lunch /lʌntʃ/'],
+            tip: 'Chú ý âm /tʃ/ ở cuối từ “lunch” và âm /str/ ở đầu từ “straight”.',
+            sample: 'Hi, are you free for lunch today? Let us meet at twelve o’clock near the main gate. Just walk straight for two minutes and turn left. There is a clean noodle shop next to the bank with fresh food.'
+        },
+        {
             id: 'sp_a2_1', level: 'A2', topic: 'Hội thoại Đặt hẹn & Nối âm',
             title: 'Luyện nối âm phụ âm–nguyên âm trong yêu cầu lịch sự',
             ipaNotes: ['check in /tʃek‿ɪn/', 'pick it up /pɪk‿ɪt‿ʌp/', 'turn it off /tɜːrn‿ɪt‿ɒf/'],
@@ -158,6 +404,60 @@
                 'Everything fits nicely; / I’ll pay by card, please.'
             ],
             tip: 'Chú ý chữ “p” câm trong “receipt” (/rɪˈsiːt/) và xuống giọng ở cuối câu Wh-question.'
+        },
+        {
+            id: 'sp_a2_3', level: 'A2', topic: 'Hỏi thông tin chuyến đi & Hành lý',
+            title: 'Đọc mạch lạc cặp câu hỏi kiểm tra cổng lên máy bay',
+            ipaNotes: ['luggage /ˈlʌɡ.ɪdʒ/', 'boarding /ˈbɔːr.dɪŋ/', 'aisle /aɪl/ (s câm)'],
+            lines: [
+                'Excuse me, / which gate does the flight / to Tokyo leave from?',
+                'Could I choose a window seat / instead of an aisle seat?',
+                'My luggage is under ten kilos, / so I can carry it onboard.'
+            ],
+            tip: 'Không đọc âm /s/ trong “aisle” (/aɪl/) và bật rõ đuôi /dʒ/ của “luggage”.'
+        },
+        {
+            id: 'sp_a2_4', level: 'A2', topic: 'Mô tả sự cố giao hàng nhanh',
+            title: 'Nhấn âm trọng tâm khi báo sai sót đơn hàng qua điện thoại',
+            ipaNotes: ['package /ˈpæk.ɪdʒ/', 'damaged /ˈdæm.ɪdʒd/', 'replace /rɪˈpleɪs/'],
+            lines: [
+                'I ordered two glass bottles online, / but one arrived damaged yesterday.',
+                'I already took clear photos / of the box and shipping label.',
+                'Could your store send a replacement / before this Saturday?'
+            ],
+            tip: 'Tách rõ đuôi -ed trong “ordered” (/d/) và “damaged” (/dʒd/) khi tường thuật quá khứ.'
+        },
+        {
+            id: 'sp_a2_5', level: 'A2', mode: 'impromptu',
+            topic: 'Phản xạ: Xin đổi lịch hẹn bác sĩ / họp nhóm',
+            title: 'Nói 30 giây xin dời lịch hẹn sang ngày khác lịch sự',
+            prepSec: 15, speakSec: 30, minWords: 30,
+            situation: 'Chiều nay bạn có việc đột xuất không thể tới lịch hẹn lúc 3 giờ. Gọi điện báo trước và hẹn lại sáng mai.',
+            cuePoints: [
+                'Lời xin lỗi và nói rõ lịch hẹn lúc mấy giờ hôm nay',
+                'Lý do bận đột xuất ngắn gọn',
+                'Đề xuất khung giờ mới sáng mai và hỏi xác nhận'
+            ],
+            targetKeywords: ['sorry', 'meeting', 'today', 'because', 'busy', 'tomorrow', 'morning', 'confirm'],
+            ipaNotes: ['tomorrow /təˈmɒr.əʊ/', 'confirm /kənˈfɜːrm/'],
+            tip: 'Giữ tông giọng lịch sự, dùng “Could we move...” hoặc “Would tomorrow morning work?”.',
+            sample: 'Hello, I am very sorry, but I cannot attend our meeting at three o’clock today because a client asked for urgent support. Could we move our schedule to ten tomorrow morning instead? Please call back to confirm if that time is okay for you.'
+        },
+        {
+            id: 'sp_a2_6', level: 'A2', mode: 'impromptu',
+            topic: 'Phản xạ: Kể lại một ngày cuối tuần đáng nhớ',
+            title: 'Nói 30 giây kể chuyện quá khứ với thì Quá khứ đơn chuẩn',
+            prepSec: 15, speakSec: 30, minWords: 30,
+            situation: 'Sáng thứ Hai đồng nghiệp hỏi cuối tuần vừa rồi bạn đã làm gì. Hãy kể lại 2–3 hoạt động bằng Quá khứ đơn.',
+            cuePoints: [
+                'Bạn đã đi đâu và đi cùng ai cuối tuần qua',
+                'Hoạt động ấn tượng nhất đã làm',
+                'Cảm giác của bạn khi kết thúc chuyến đi'
+            ],
+            targetKeywords: ['weekend', 'went', 'friends', 'visited', 'food', 'weather', 'enjoyed', 'great'],
+            ipaNotes: ['visited /ˈvɪz.ɪ.tɪd/', 'enjoyed /ɪnˈdʒɔɪd/'],
+            tip: 'Kiểm soát động từ quá khứ bất quy tắc (went, ate, saw) và đuôi /ɪd/ ở “visited”.',
+            sample: 'Last weekend I went to a quiet beach town with two close friends. We visited an old market in the morning and tried fresh seafood for lunch. The weather stayed cool and sunny all afternoon, so we really enjoyed our short trip and felt great.'
         },
         {
             id: 'sp_b1_1', level: 'B1', topic: 'Thuyết trình ngắn Văn phòng',
@@ -182,6 +482,60 @@
             tip: 'Nghỉ nửa nhịp ở dấu phẩy giữa vế phụ và vế chính để giọng nói rành mạch, không hụt hơi.'
         },
         {
+            id: 'sp_b1_3', level: 'B1', topic: 'Giải thích quy trình đào tạo nhân sự mới',
+            title: 'Liên kết bước trình tự bằng First / Next / Finally rõ ràng',
+            ipaNotes: ['checklist /ˈtʃek.lɪst/', 'mentor /ˈmen.tɔːr/', 'feedback /ˈfiːd.bæk/'],
+            lines: [
+                'First, / every new team member receives / a concise first-week checklist.',
+                'Next, / they shadow a senior colleague / during two live customer calls.',
+                'Finally, / we gather weekly feedback / so nobody feels overwhelmed on the job.'
+            ],
+            tip: 'Ngắt nhẹ 0.3s sau các từ nối chuyển bước (First, Next, Finally) để người nghe dễ theo dõi.'
+        },
+        {
+            id: 'sp_b1_4', level: 'B1', topic: 'Thảo luận thói quen di chuyển xanh',
+            title: 'Cân bằng câu điều kiện & câu so sánh mượt mà',
+            ipaNotes: ['commute /kəˈmjuːt/', 'reliable /rɪˈlaɪ.ə.bəl/', 'emission /ɪˈmɪʃ.ən/'],
+            lines: [
+                'If city buses arrive every ten minutes, / more drivers will switch willingly.',
+                'Taking the train is noticeably calmer / than fighting evening traffic alone.',
+                'Even small weekly shifts / lower fuel bills and neighborhood noise together.'
+            ],
+            tip: 'Nhấn mạnh từ so sánh “noticeably CALMER” để làm nổi bật tương phản ý.'
+        },
+        {
+            id: 'sp_b1_5', level: 'B1', mode: 'impromptu',
+            topic: 'Phản xạ: Đề xuất làm việc kết hợp (Hybrid Work)',
+            title: 'Nói 45 giây nêu quan điểm về làm việc từ xa 2 ngày/tuần',
+            prepSec: 15, speakSec: 45, minWords: 45,
+            situation: 'Quản lý hỏi ý kiến nhóm về việc thử nghiệm làm việc tại nhà thứ Ba và thứ Năm. Hãy nêu 2 lợi ích và 1 quy tắc phối hợp.',
+            cuePoints: [
+                'Lợi ích tiết kiệm thời gian di chuyển & tập trung sâu',
+                'Cách đảm bảo trao đổi nhanh giữa các thành viên (check-in)',
+                'Kết luận ngắn gọn kêu gọi thử nghiệm 1 tháng'
+            ],
+            targetKeywords: ['remote', 'commute', 'focus', 'however', 'therefore', 'flexible', 'meeting', 'team'],
+            ipaNotes: ['flexible /ˈflek.sə.bəl/', 'commute /kəˈmjuːt/'],
+            tip: 'Dùng cấu trúc: Quan điểm → 2 lý do (First / Moreover) → Lưu ý (However) → Chốt (Therefore).',
+            sample: 'In my opinion, working remote two days a week offers huge benefits for our team. First, staff save nearly an hour of daily commute time and begin focused work earlier. Moreover, a flexible schedule reduces stress before tight deadlines. However, we should keep a ten-minute morning meeting online so everyone stays aligned. Therefore, I suggest testing this plan for one month.'
+        },
+        {
+            id: 'sp_b1_6', level: 'B1', mode: 'impromptu',
+            topic: 'Phản xạ: Góp ý cải thiện quy trình phục vụ khách',
+            title: 'Nói 45 giây chỉ ra 1 điểm nghẽn và đề xuất giải pháp thực tế',
+            prepSec: 15, speakSec: 45, minWords: 45,
+            situation: 'Khách hàng phàn nàn màn hình thanh toán di động hay bị lỗi và chậm phản hồi. Hãy trình bày vấn đề và cách sửa.',
+            cuePoints: [
+                'Mô tả tình trạng khách hàng gặp phải trên điện thoại',
+                'Ảnh hưởng đến tỷ lệ hoàn tất đơn hàng',
+                'Đề xuất 2 bước khắc phục cụ thể cho đội kỹ thuật'
+            ],
+            targetKeywords: ['customer', 'mobile', 'payment', 'problem', 'because', 'recommend', 'improve', 'faster'],
+            ipaNotes: ['recommend /ˌrek.əˈmend/', 'payment /ˈpeɪ.mənt/'],
+            tip: 'Nhấn mạnh động từ hành động “recommend” và “improve” khi chuyển sang phần giải pháp.',
+            sample: 'Recently, several customers told us that our mobile payment screen becomes very slow during evening hours. Because the confirm button moves off the screen, many buyers quit before finishing their order. Although our product catalog looks clean, this checkout problem lowers daily sales. Therefore, I recommend keeping the pay button fixed at the bottom to improve user speed and conversion.'
+        },
+        {
             id: 'sp_b2_1', level: 'B2', topic: 'Đàm phán hợp đồng & Thương lượng',
             title: 'Giữ ngữ điệu bình tĩnh, chắc chắn khi đề xuất nhượng bộ',
             ipaNotes: ['compromise /ˈkɒm.prə.maɪz/', 'warranty /ˈwɒr.ən.ti/', 'guarantee /ˌɡær.ənˈtiː/'],
@@ -202,6 +556,60 @@
                 'As a result, / operating margins stabilized / ahead of winter demand.'
             ],
             tip: 'Trọng âm từ “revenue” rơi vào âm tiết đầu (/ˈRE-və-njuː/), không nhấn âm hai.'
+        },
+        {
+            id: 'sp_b2_3', level: 'B2', topic: 'Thuyết phục nâng cấp bảo mật nội bộ',
+            title: 'Nhấn logic nhân quả và đánh đổi thời gian vs rủi ro',
+            ipaNotes: ['authentication /ɔːˌθen.tɪˈkeɪ.ʃən/', 'vulnerability /ˌvʌl.nər.əˈbɪl.ə.ti/', 'breach /briːtʃ/'],
+            lines: [
+                'Whereas strong passwords used to suffice, / remote dashboards now demand multi-factor authentication.',
+                'Yes, / signing in takes an extra ten seconds; / nevertheless, one credential breach costs far more.',
+                'Once automated alerts roll out, / teams can detect unusual access before damage spreads.'
+            ],
+            tip: 'Tạo độ dừng ngắn sau “Yes,” để thừa nhận sự bất tiện trước khi phản biện bằng “nevertheless”.'
+        },
+        {
+            id: 'sp_b2_4', level: 'B2', topic: 'Đánh giá chỉ số giữ chân người dùng',
+            title: 'Phân biệt dữ liệu bề mặt và nguyên nhân gốc rễ',
+            ipaNotes: ['onboarding /ˈɒn.bɔːr.dɪŋ/', 'retention /rɪˈten.ʃən/', 'discrepancy /dɪˈskrep.ən.si/'],
+            lines: [
+                'Surface sign-ups doubled last quarter; / consequently, early reports sounded overly optimistic.',
+                'Digging into week-five retention, / however, revealed an alarming drop after trial expiration.',
+                'By simplifying first-day onboarding, / we directly address why promising users drifted away.'
+            ],
+            tip: 'Giữ trọng âm rõ ở các danh từ ghép “week-FIVE reTENtion” và “FIRST-day ONboarding”.'
+        },
+        {
+            id: 'sp_b2_5', level: 'B2', mode: 'impromptu',
+            topic: 'Phản xạ: Đề xuất phương án dự phòng nhà cung ứng',
+            title: 'Nói 45 giây trình bày rủi ro đứt gãy nguồn cung & cách phòng ngừa',
+            prepSec: 15, speakSec: 45, minWords: 60,
+            situation: 'Trong cuộc họp điều hành, bạn báo cáo nguy cơ phụ thuộc 1 nhà cung cấp duy nhất sau sự cố kẹt cảng tuần trước.',
+            cuePoints: [
+                'Hậu quả khi chỉ dùng 1 nhà cung cấp duy nhất',
+                'Đề xuất chia tỷ lệ đơn cho nhà cung cấp dự phòng + tồn kho đệm',
+                'Lập luận tại sao chi phí tăng nhẹ vẫn đáng để bảo vệ ngân sách'
+            ],
+            targetKeywords: ['supplier', 'bottleneck', 'inventory', 'mitigate', 'whereas', 'consequently', 'backup', 'budget'],
+            ipaNotes: ['mitigate /ˈmɪt.ɪ.ɡeɪt/', 'inventory /ˈɪn.vən.tɔːr.i/'],
+            tip: 'Dùng từ nối đối lập “Whereas / Although” để thuyết phục ban giám đốc về bài toán chi phí.',
+            sample: 'Last week’s port delay proved how vulnerable our assembly line becomes when relying on one regional supplier. Whereas lean inventory saved warehouse costs last year, a single bottleneck nearly triggered contract penalties. Consequently, we should qualify a backup vendor and keep ten days of safety inventory. Although dual-sourcing slightly lifts unit prices, it mitigates disruption risk and protects our annual budget.'
+        },
+        {
+            id: 'sp_b2_6', level: 'B2', mode: 'impromptu',
+            topic: 'Phản xạ: Tranh luận về học thực hành vs học thuộc lòng',
+            title: 'Nói 45 giây bảo vệ mô hình đánh giá năng lực thực tế',
+            prepSec: 15, speakSec: 45, minWords: 60,
+            situation: 'Một đồng nghiệp cho rằng kiểm tra trắc nghiệm nhanh là đủ. Hãy phản biện nhẹ nhàng và đề xuất kết hợp thực hành.',
+            cuePoints: [
+                'Thừa nhận ưu điểm chấm nhanh của trắc nghiệm (nhượng bộ)',
+                'Chỉ ra hạn chế của trí nhớ ngắn hạn khi gặp việc thật',
+                'Đề xuất kết hợp kiểm tra phản xạ ngắn và bài tập tình huống'
+            ],
+            targetKeywords: ['assessment', 'memorization', 'practical', 'evidence', 'nonetheless', 'furthermore', 'skills', 'evaluate'],
+            ipaNotes: ['memorization /ˌmem.ər.aɪˈzeɪ.ʃən/', 'evaluate /ɪˈvæl.ju.eɪt/'],
+            tip: 'Dùng “nonetheless” hoặc “however” ngay sau câu thừa nhận ưu điểm để giữ lập luận cân bằng.',
+            sample: 'Multiple-choice quizzes certainly let training teams grade hundreds of papers quickly; nonetheless, high test scores often reflect short-term memorization rather than genuine workplace capability. When learners complete practical tasks such as resolving client data errors, reviewers see clear evidence of transferable skills. Furthermore, real simulations discourage last-minute cramming. Therefore, we should evaluate candidates using both timed checks and applied projects.'
         },
         {
             id: 'sp_c1_1', level: 'C1', topic: 'Bài giảng Kinh tế Hành vi',
@@ -226,6 +634,60 @@
             tip: 'Luyện riêng các từ dài 4–5 âm tiết trước (“de-sal-i-NA-tion”, “car-di-o-VAS-cu-lar”) rồi ghép vào câu.'
         },
         {
+            id: 'sp_c1_3', level: 'C1', topic: 'Phân tích Minh bạch ESG & Kiểm toán',
+            title: 'Điều tiết nhịp điệu câu phức nhiều mệnh đề quan hệ',
+            ipaNotes: ['auditable /ˈɔː.dɪ.tə.bəl/', 'credibility /ˌkred.əˈbɪl.ə.ti/', 'albeit /ɔːlˈbiː.ɪt/'],
+            lines: [
+                'Ambitious net-zero pledges attract headlines, / albeit resting frequently / on unverifiable offsets.',
+                'Institutional analysts increasingly discount glossy claims / unless backed by auditable upstream metrics.',
+                'Only enforceable supply-chain targets / can restore genuine analytical credibility.'
+            ],
+            tip: 'Giữ trường độ ổn định qua mệnh đề rào đón “albeit resting frequently...” tránh nói liến thoáng.'
+        },
+        {
+            id: 'sp_c1_4', level: 'C1', topic: 'Giáo dục Ngôn ngữ & Truy xuất Chủ động',
+            title: 'Truyền đạt sự tương phản rõ giữa thụ động và sản xuất chủ động',
+            ipaNotes: ['retrieval /rɪˈtriː.vəl/', 'spontaneous /spɒnˈteɪ.ni.əs/', 'paradox /ˈpær.ə.dɒks/'],
+            lines: [
+                'Extensive reading builds passive recognition; / conversely, / fluent speech demands rapid active retrieval.',
+                'Without timed speaking sprints, / rich contextual cues disguise / how fragile word recall remains.',
+                'Interleaving comprehension with spaced production / bridges recognition and spontaneous expression.'
+            ],
+            tip: 'Nhấn mạnh cặp đối lập PASSIVE recognition vs ACTIVE retrieval.'
+        },
+        {
+            id: 'sp_c1_5', level: 'C1', mode: 'impromptu',
+            topic: 'Phản xạ Học thuật: Giám sát con người với AI dự báo',
+            title: 'Nói 60 giây phân tích ranh giới tin cậy của mô hình dự báo tự động',
+            prepSec: 15, speakSec: 60, minWords: 75,
+            situation: 'Hội đồng kỹ thuật thảo luận có nên tự động hóa hoàn toàn cảnh báo bão dựa trên mô hình học sâu hay giữ khâu kiểm duyệt chuyên gia.',
+            cuePoints: [
+                'Lợi thế tốc độ xử lý dữ liệu lớn của thuật toán',
+                'Điểm mù khi gặp hiện tượng thời tiết cực đoan chưa từng có tiền lệ',
+                'Kiến nghị mô hình phối hợp người–máy (human-in-the-loop) để nâng độ tin cậy'
+            ],
+            targetKeywords: ['algorithmic', 'historical', 'anomalies', 'oversight', 'nevertheless', 'consequently', 'calibration', 'reliable'],
+            ipaNotes: ['anomalies /əˈnɒm.ə.liz/', 'calibration /ˌkæl.ɪˈbreɪ.ʃən/'],
+            tip: 'Dùng ngôn ngữ rào đón học thuật (“tend to”, “appear to”) và kết nối mượt giữa luận điểm kỹ thuật với trách nhiệm công.',
+            sample: 'Rapid algorithmic forecasting offers undeniable speed advantages by processing decades of coastal telemetry in minutes. Because emergency teams gain critical lead time, automation strongly supports early alerts. Nevertheless, statistical systems learn mainly from historical patterns, so rare climate anomalies tend to trigger underestimated projections without physical calibration. Consequently, retaining experienced human oversight is far from redundant; pairing machine screening with domain verification ensures far more reliable public warnings.'
+        },
+        {
+            id: 'sp_c1_6', level: 'C1', mode: 'impromptu',
+            topic: 'Phản xạ Học thuật: Ảo giác thông thạo & Học chủ động',
+            title: 'Nói 60 giây lý giải vì sao đọc hiểu tốt nhưng vẫn ngập ngừng khi nói',
+            prepSec: 15, speakSec: 60, minWords: 75,
+            situation: 'Bạn trình bày trước nhóm học viên trung cấp giải thích nguyên nhân tâm lý của hiện tượng "hiểu hết khi đọc nhưng bí từ khi nói".',
+            cuePoints: [
+                'Cơ chế nhận diện thụ động nhờ ngữ cảnh văn bản (illusion of competence)',
+                'Áp lực truy xuất chủ động dưới giới hạn thời gian khi giao tiếp',
+                'Chiến lược kết hợp đầu vào và truy xuất ngắt quãng (active retrieval)'
+            ],
+            targetKeywords: ['illusion', 'recognition', 'retrieval', 'productive', 'conversely', 'nonetheless', 'fluency', 'context'],
+            ipaNotes: ['recognition /ˌrek.əɡˈnɪʃ.ən/', 'spontaneous /spɒnˈteɪ.ni.əs/'],
+            tip: 'Giữ tốc độ 110–145 WPM vừa phải, đặt khoảng nghỉ rõ giữa nguyên nhân và giải pháp.',
+            sample: 'Many intermediate learners feel frustrated because they understand articles easily yet freeze during live conversations. Psychologists explain this gap through the illusion of competence: reading offers rich visual context that triggers passive recognition without training active recall. Conversely, speaking under time pressure requires rapid productive retrieval. Nonetheless, reading remains valuable; learners simply need to alternate comprehension with timed speaking sprints and spaced review to build genuine fluency.'
+        },
+        {
             id: 'sp_c2_1', level: 'C2', topic: 'Tranh biện Điều hành & Chính sách',
             title: 'Làm chủ nhịp ngắt nhấn ở câu đảo ngữ & sắc thái phản biện',
             ipaNotes: ['notwithstanding /ˌnɒt.wɪθˈstæn.dɪŋ/', 'precedent /ˈpres.ɪ.dənt/', 'scrutiny /ˈskruː.tɪ.ni/'],
@@ -246,6 +708,686 @@
                 'Every clause in rigorous prose / ought to earn its keep / through analytical clarity.'
             ],
             tip: 'Hạ tốc độ nhẹ (~0.9x) ở cụm đặt trong ngoặc kép để làm nổi bật sắc thái ngụ ý.'
+        },
+        {
+            id: 'sp_c2_3', level: 'C2', topic: 'Chủ quyền Nhận thức & Tối ưu hóa Công',
+            title: 'Giữ độ vang chắc khi phân biệt hiệu quả toán học và tính chính danh',
+            ipaNotes: ['normative /ˈnɔːr.mə.tɪv/', 'legitimacy /lɪˈdʒɪt.ə.mə.si/', 'pluralism /ˈplʊr.ə.lɪ.zəm/'],
+            lines: [
+                'Whenever civic allocation bows solely to predictive optimization, / technical efficiency masquerades as neutrality.',
+                'Every mathematical objective function / silently encodes normative tradeoffs / about whose hardship matters.',
+                'Durable policy demands contestable reasoning / rather than opaque proprietary scores.'
+            ],
+            tip: 'Tách rõ phụ âm đầu cụm “technical efficiency MASQUERADES” và giữ nhịp trang trọng.'
+        },
+        {
+            id: 'sp_c2_4', level: 'C2', topic: 'Dịch thuật Văn học & Nhịp điệu Ngôn từ',
+            title: 'Cân bằng đối xứng ngữ pháp trong lập luận tu từ bậc cao',
+            ipaNotes: ['cadence /ˈkeɪ.dəns/', 'fidelity /fɪˈdel.ə.ti/', 'banality /bəˈnæl.ə.ti/'],
+            lines: [
+                'Strict lexical fidelity / frequently yields wooden syntax / that betrays living cadence.',
+                'Conversely, / unbridled domestication risks erasing / the historical distance of foreign literature.',
+                'Enduring translation negotiates an exacting truce / between foreign texture and supple English.'
+            ],
+            tip: 'Hạ nhẹ giọng ở cuối hai vế song song để làm rõ cấu trúc đối xứng C2.'
+        },
+        {
+            id: 'sp_c2_5', level: 'C2', mode: 'impromptu',
+            topic: 'Phản xạ C2: Trách nhiệm giải trình trước rủi ro hệ thống',
+            title: 'Nói 60 giây phản biện lỗ hổng ủy ban phân tán trong quản trị rủi ro',
+            prepSec: 15, speakSec: 60, minWords: 85,
+            situation: 'Tại phiên điều trần hội đồng quản trị, bạn phản biện thói quen chia nhỏ trách nhiệm khiến không ai cảnh báo sớm rủi ro tích tụ.',
+            cuePoints: [
+                'Nghịch lý ủy ban càng đông, trách nhiệm cá nhân càng mờ nhạt',
+                'Dùng ít nhất 1 cấu trúc trang trọng (Not until / Notwithstanding / Had...)',
+                'Đề xuất cơ chế leo thang độc lập buộc phải xem xét chứng cứ khó nghe'
+            ],
+            targetKeywords: ['accountability', 'systemic', 'oversight', 'ambiguous', 'notwithstanding', 'whereas', 'prudence', 'precedent'],
+            ipaNotes: ['notwithstanding /ˌnɒt.wɪθˈstæn.dɪŋ/', 'accountability /əˌkaʊn.təˈbɪl.ə.ti/'],
+            tip: 'Khởi đầu bằng một câu đảo ngữ sắc bén hoặc cụm tương phản “Notwithstanding...” để tạo uy lực diễn ngôn.',
+            sample: 'Notwithstanding formal declarations of institutional prudence, dispersed committee oversight routinely dilutes personal accountability until no single officer owns emerging systemic risk. Whereas routine operational variances belong on automated dashboards, ambiguous strategic exposures demand unambiguous lines of escalation. Had early warning thresholds mandated independent review rather than discretionary memos, both regulatory precedent and public distrust might have been averted. Credible governance ultimately depends on enforceable incentives to confront uncomfortable evidence before crisis strikes.'
+        },
+        {
+            id: 'sp_c2_6', level: 'C2', mode: 'impromptu',
+            topic: 'Phản xạ C2: Thiên kiến hiện tại trong chính sách khí hậu',
+            title: 'Nói 60 giây biện luận về công lý liên thế hệ và ngưỡng không thể đảo ngược',
+            prepSec: 15, speakSec: 60, minWords: 85,
+            situation: 'Bạn tranh biện ở diễn đàn chính sách phản đối việc áp tỷ lệ chiết khấu quá cao khiến thiệt hại khí hậu tương lai bị xem nhẹ.',
+            cuePoints: [
+                'Bất đối xứng giữa cử tri hôm nay và thế hệ chưa sinh',
+                'Điểm gãy vật lý không tuân theo quy ước kế toán tài chính',
+                'Khuyến nghị ràng buộc hiến định bảo vệ lợi ích dài hạn'
+            ],
+            targetKeywords: ['intergenerational', 'discount', 'irreversible', 'asymmetry', 'nevertheless', 'stewardship', 'mandate', 'threshold'],
+            ipaNotes: ['irreversible /ˌɪr.ɪˈvɜːr.sə.bəl/', 'asymmetry /eɪˈsɪm.ə.tri/'],
+            tip: 'Duy trì nhịp tự tin, tránh vấp ở các từ đa âm tiết (“in-ter-gen-e-RA-tion-al”, “ir-re-VER-si-ble”).',
+            sample: 'Conventional fiscal models routinely apply steep discount rates that make catastrophic climate damage fifty years ahead appear negligible on today’s balance sheet. Built on a stark political asymmetry—wherein current voters bear transition costs while future citizens hold no ballot—short electoral horizons reward delay. Nevertheless, irreversible physical thresholds in sea-level rise care nothing for accounting convenience. Only enforceable long-horizon stewardship mandates can stop present comfort from foreclosing future livability.'
+        },
+        // --- INTERACTIVE 3-TURN BRANCHING ROLEPLAYS (A1 -> C2, 2 PER LEVEL) ---
+        {
+            id: 'sp_a1_7',
+            level: 'A1',
+            mode: 'roleplay',
+            topic: 'Giao tiếp quán cà phê',
+            title: 'Hội thoại 3 lượt: Gọi đồ uống & thanh toán',
+            partnerName: 'Barista (Nhân viên quán)',
+            prepSec: 10,
+            speakSec: 20,
+            ipaNotes: ['coffee /ˈkɔː.fi/', 'please /pliːz/', 'receipt /rɪˈsiːt/'],
+            tip: 'Trả lời ngắn gọn, lịch sự bằng “I would like…”, “please” và chú ý máy sẽ hỏi vặn theo đúng lựa chọn của bạn.',
+            turns: [
+                {
+                    partnerLine: 'Good morning! Welcome to Green Leaf Cafe. What would you like to order today?',
+                    cuePoints: ['Nói đồ uống bạn muốn (coffee / tea / juice)', 'Chọn nóng hay đá (hot / iced)'],
+                    minWords: 7,
+                    targetKeywords: ['like', 'please', 'coffee', 'tea', 'iced', 'hot'],
+                    branches: [
+                        { id: 'tea', label: 'Chọn trà', matchAny: ['tea', 'matcha', 'juice'], partnerReply: 'Nice choice! Our tea and juice are freshly made every morning.', followUpHint: 'Bạn vừa chọn trà/nước ép, barista hỏi thêm về cỡ ly & đường.' },
+                        { id: 'coffee', label: 'Chọn cà phê', matchAny: ['coffee', 'latte', 'espresso', 'americano'], partnerReply: 'Great, fresh espresso beans today! Coffee is our most popular drink.', followUpHint: 'Barista khen bạn chọn đúng món nổi tiếng và hỏi cỡ ly.' }
+                    ],
+                    defaultBranch: { partnerReply: 'Sure, we can make that right away for you.', followUpHint: 'Barista xác nhận món và chuyển sang hỏi kích cỡ.' },
+                    sampleReply: 'Good morning. I would like one iced coffee, please.'
+                },
+                {
+                    partnerLine: 'Would you like a medium or large size, and is it for here or to go?',
+                    cuePoints: ['Chọn size (medium / large)', 'Nói uống tại quán (for here) hoặc mang đi (to go)'],
+                    minWords: 7,
+                    targetKeywords: ['medium', 'large', 'here', 'go', 'cup', 'please'],
+                    branches: [
+                        { id: 'togo', label: 'Mang đi (To go)', matchAny: ['to go', 'takeaway', 'take away'], partnerReply: 'Got it, I will pack it in a takeaway cup with a lid for you.', followUpHint: 'Khách chọn mang đi → quán chuẩn bị ly nắp đậy.' },
+                        { id: 'here', label: 'Uống tại quán', matchAny: ['for here', 'sit', 'stay'], partnerReply: 'Wonderful! Feel free to take a seat by the window.', followUpHint: 'Khách ngồi lại → quán mời ra bàn gần cửa sổ.' }
+                    ],
+                    defaultBranch: { partnerReply: 'No problem, I have noted your size preference.', followUpHint: 'Xong phần gọi món, chuyển sang thanh toán.' },
+                    sampleReply: 'Medium size, please. And it is to go because I have a class soon.'
+                },
+                {
+                    partnerLine: 'Your total is four dollars and fifty cents. How would you like to pay, cash or card?',
+                    cuePoints: ['Chọn tiền mặt (cash) hoặc thẻ (card)', 'Xin hóa đơn nếu cần & cảm ơn'],
+                    minWords: 7,
+                    targetKeywords: ['cash', 'card', 'pay', 'thank', 'receipt', 'keep'],
+                    branches: [
+                        { id: 'card', label: 'Trả thẻ', matchAny: ['card', 'tap', 'credit'], partnerReply: 'Please tap your card on the screen here. All set—have a lovely day!', followUpHint: 'Thanh toán thẻ thành công.' },
+                        { id: 'cash', label: 'Trả tiền mặt', matchAny: ['cash', 'money', 'dollars'], partnerReply: 'Thank you, here is your change and receipt. Enjoy your drink!', followUpHint: 'Trả tiền mặt và nhận tiền thừa thành công.' }
+                    ],
+                    defaultBranch: { partnerReply: 'Thank you very much! Your drink will be ready at the counter in two minutes.', followUpHint: 'Hoàn tất giao dịch.' },
+                    sampleReply: 'I will pay by card, please. No receipt needed, thank you!'
+                }
+            ]
+        },
+        {
+            id: 'sp_a1_8',
+            level: 'A1',
+            mode: 'roleplay',
+            topic: 'Hỏi đường & di chuyển',
+            title: 'Hội thoại 3 lượt: Hỏi đường ra ga tàu điện',
+            partnerName: 'Local Resident (Người dân)',
+            prepSec: 10,
+            speakSec: 20,
+            ipaNotes: ['station /ˈsteɪ.ʃən/', 'straight /streɪt/', 'minutes /ˈmɪn.ɪts/'],
+            tip: 'Dùng cấu trúc “Excuse me, how can I get to…” và lặp lại mốc rẽ để chắc chắn mình nghe đúng.',
+            turns: [
+                {
+                    partnerLine: 'Hi there! You look a bit lost. Can I help you find a place nearby?',
+                    cuePoints: ['Hỏi đường tới ga tàu / trạm xe buýt (train station / bus stop)', 'Nói tên tuyến hoặc địa điểm'],
+                    minWords: 7,
+                    targetKeywords: ['excuse', 'station', 'bus', 'where', 'please', 'near'],
+                    branches: [
+                        { id: 'train', label: 'Tìm ga tàu', matchAny: ['train', 'station', 'subway', 'metro'], partnerReply: 'Oh, Central Station is actually quite close to this street.', followUpHint: 'Người dân chỉ mốc đường đi tới ga tàu.' },
+                        { id: 'bus', label: 'Tìm trạm xe buýt', matchAny: ['bus', 'stop', 'market'], partnerReply: 'Sure! The main bus stop is right near the city square.', followUpHint: 'Người dân hướng dẫn tới trạm xe buýt trung tâm.' }
+                    ],
+                    defaultBranch: { partnerReply: 'Of course! That place is easy to reach from here.', followUpHint: 'Chuyển sang mô tả khoảng cách và hướng đi.' },
+                    sampleReply: 'Excuse me, yes! Could you tell me where the nearest train station is, please?'
+                },
+                {
+                    partnerLine: 'Walk straight for two blocks, then turn left at the big bank. Would you prefer walking or taking a taxi?',
+                    cuePoints: ['Xác nhận lại 2 ngã tư và rẽ trái ở ngân hàng', 'Chọn đi bộ (walk) hay taxi'],
+                    minWords: 7,
+                    targetKeywords: ['walk', 'taxi', 'straight', 'left', 'bank', 'minutes'],
+                    branches: [
+                        { id: 'walk', label: 'Đi bộ', matchAny: ['walk', 'foot', 'minutes'], partnerReply: 'Walking is great today—it takes only five minutes on foot!', followUpHint: 'Hỏi thêm xem có cần lưu ý gì trên đường không.' },
+                        { id: 'taxi', label: 'Bắt taxi', matchAny: ['taxi', 'cab', 'grab'], partnerReply: 'If you have heavy bags, a taxi right at the corner takes two minutes.', followUpHint: 'Gợi ý chỗ bắt taxi nhanh.' }
+                    ],
+                    defaultBranch: { partnerReply: 'Yes, just follow the main road and look for the blue sign.', followUpHint: 'Chốt hướng dẫn đường đi.' },
+                    sampleReply: 'Okay, straight for two blocks and left at the bank. I will walk there today.'
+                },
+                {
+                    partnerLine: 'You will see a green clock tower right next to the entrance. Anything else I can help with?',
+                    cuePoints: ['Cảm ơn nhiệt tình', 'Chúc một ngày tốt lành'],
+                    minWords: 6,
+                    targetKeywords: ['thank', 'help', 'great', 'day', 'clear', 'appreciate'],
+                    branches: [
+                        { id: 'thanks', label: 'Cảm ơn & chào tạm biệt', matchAny: ['thank', 'help', 'day'], partnerReply: 'You are very welcome! Have a safe and pleasant trip!', followUpHint: 'Kết thúc hội thoại tự nhiên.' }
+                    ],
+                    defaultBranch: { partnerReply: 'No problem at all. Enjoy your stay in our city!', followUpHint: 'Hoàn tất hỏi đường.' },
+                    sampleReply: 'No, that is very clear now. Thank you so much for your help and have a great day!'
+                }
+            ]
+        },
+        {
+            id: 'sp_a2_7',
+            level: 'A2',
+            mode: 'roleplay',
+            topic: 'Du lịch & khách sạn',
+            title: 'Hội thoại 3 lượt: Nhận phòng khách sạn & đổi phòng yên tĩnh',
+            partnerName: 'Receptionist (Lễ tân)',
+            prepSec: 12,
+            speakSec: 20,
+            ipaNotes: ['reservation /ˌrez.əˈveɪ.ʃən/', 'quiet /ˈkwaɪ.ət/', 'breakfast /ˈbrek.fəst/'],
+            tip: 'Dùng thì quá khứ đơn khi nhắc việc đặt phòng trước đó (“I booked online yesterday”) và lịch sự nêu yêu cầu cụ thể.',
+            turns: [
+                {
+                    partnerLine: 'Good afternoon, welcome to Harbor Hotel! How may I assist you with check-in today?',
+                    cuePoints: ['Nói bạn có đặt phòng trước (reservation / booked)', 'Nêu loại phòng & số đêm lưu trú'],
+                    minWords: 9,
+                    targetKeywords: ['reservation', 'booked', 'name', 'nights', 'room', 'check'],
+                    branches: [
+                        { id: 'single', label: 'Phòng đơn / tiêu chuẩn', matchAny: ['single', 'standard', 'one person'], partnerReply: 'Thank you! I see your standard room reservation for two nights here.', followUpHint: 'Lễ tân thấy mã đặt phòng và kiểm tra yêu cầu đặc biệt.' },
+                        { id: 'double', label: 'Phòng đôi / gia đình', matchAny: ['double', 'family', 'view'], partnerReply: 'Found it! Your double room is ready on the second floor.', followUpHint: 'Lễ tân chuẩn bị xong phòng tầng 2.' }
+                    ],
+                    defaultBranch: { partnerReply: 'Let me check your name in our booking list—yes, here it is!', followUpHint: 'Chuyển sang nhu cầu đặc biệt về phòng.' },
+                    sampleReply: 'Good afternoon. I have a reservation under Minh for two nights in a double room.'
+                },
+                {
+                    partnerLine: 'Your current room faces the main street. Is that okay, or do you have any special room request?',
+                    cuePoints: ['Xin đổi sang phòng yên tĩnh hơn (quiet / garden side)', 'Giải thích lý do (dễ ngủ / làm việc)'],
+                    minWords: 10,
+                    targetKeywords: ['quiet', 'noise', 'street', 'change', 'higher', 'sleep'],
+                    branches: [
+                        { id: 'quiet', label: 'Đổi phòng yên tĩnh', matchAny: ['quiet', 'noise', 'loud', 'sleep', 'back'], partnerReply: 'Certainly! We have a quiet room facing the garden on the fifth floor.', followUpHint: 'Khách yêu cầu yên tĩnh → đổi lên tầng 5 hướng vườn.' },
+                        { id: 'keep', label: 'Giữ nguyên phòng', matchAny: ['okay', 'fine', 'view', 'street'], partnerReply: 'Alright, the city view from the street side is actually lovely at night.', followUpHint: 'Khách đồng ý phòng hướng phố.' }
+                    ],
+                    defaultBranch: { partnerReply: 'Let me move you to a calmer wing on a higher floor at no extra cost.', followUpHint: 'Chốt phương án đổi phòng.' },
+                    sampleReply: 'Could I change to a quiet room, please? The street noise makes it hard for me to sleep.'
+                },
+                {
+                    partnerLine: 'Done! Here is your key card. Do you need breakfast hours or Wi-Fi information?',
+                    cuePoints: ['Hỏi giờ ăn sáng hoặc mật khẩu Wi-Fi', 'Cảm ơn lễ tân'],
+                    minWords: 8,
+                    targetKeywords: ['breakfast', 'wifi', 'time', 'morning', 'thank', 'floor'],
+                    branches: [
+                        { id: 'breakfast', label: 'Hỏi giờ ăn sáng', matchAny: ['breakfast', 'eat', 'morning', 'food'], partnerReply: 'Breakfast is served from 6:30 to 9:30 AM on the ground floor.', followUpHint: 'Cung cấp giờ ăn sáng xong xuôi.' },
+                        { id: 'wifi', label: 'Hỏi Wi-Fi', matchAny: ['wifi', 'internet', 'password'], partnerReply: 'The Wi-Fi password is printed inside your key folder. Enjoy your stay!', followUpHint: 'Cung cấp thông tin Wi-Fi xong xuôi.' }
+                    ],
+                    defaultBranch: { partnerReply: 'Breakfast starts at 6:30 AM and Wi-Fi details are on the card. Enjoy your stay!', followUpHint: 'Hoàn tất nhận phòng.' },
+                    sampleReply: 'Yes, what time is breakfast served tomorrow morning, and could I get the Wi-Fi password? Thank you!'
+                }
+            ]
+        },
+        {
+            id: 'sp_a2_8',
+            level: 'A2',
+            mode: 'roleplay',
+            topic: 'Mua sắm & đổi trả',
+            title: 'Hội thoại 3 lượt: Đổi áo bị lỗi / sai cỡ tại cửa hàng',
+            partnerName: 'Store Clerk (Nhân viên cửa hàng)',
+            prepSec: 12,
+            speakSec: 20,
+            ipaNotes: ['exchange /ɪksˈtʃeɪndʒ/', 'size /saɪz/', 'refund /ˈriː.fʌnd/'],
+            tip: 'Trình bày rõ vấn đề của sản phẩm (quá chật / bị rách đường chỉ) và nêu rõ bạn muốn đổi cỡ hay hoàn tiền.',
+            turns: [
+                {
+                    partnerLine: 'Hello! Welcome back to Urban Wear. Are you looking to buy something new or return an item?',
+                    cuePoints: ['Nói bạn muốn đổi hoặc trả chiếc áo mua hôm qua', 'Nhắc có mang theo hóa đơn (receipt)'],
+                    minWords: 9,
+                    targetKeywords: ['exchange', 'return', 'shirt', 'jacket', 'bought', 'receipt'],
+                    branches: [
+                        { id: 'exchange', label: 'Muốn đổi cỡ/mẫu', matchAny: ['exchange', 'change', 'size', 'different'], partnerReply: 'Of course, we can check another size for you right away.', followUpHint: 'Nhân viên hỏi chi tiết vấn đề.' },
+                        { id: 'refund', label: 'Muốn hoàn tiền', matchAny: ['refund', 'money back', 'return'], partnerReply: 'I understand. Let me check the item and your receipt first.', followUpHint: 'Nhân viên kiểm tra hóa đơn để hoàn tiền.' }
+                    ],
+                    defaultBranch: { partnerReply: 'Sure, please show me the item and the receipt.', followUpHint: 'Chuyển sang hỏi lý do đổi trả.' },
+                    sampleReply: 'Hi, I bought this jacket yesterday and I would like to exchange it. Here is my receipt.'
+                },
+                {
+                    partnerLine: 'Thank you for the receipt. May I ask what the problem is—wrong size or a defect?',
+                    cuePoints: ['Giải thích lý do: quá chật (too small/tight) hoặc bị lỗi đường may (broken zipper / stain)', 'Nêu rõ cỡ/màu muốn đổi'],
+                    minWords: 10,
+                    targetKeywords: ['small', 'tight', 'large', 'medium', 'zipper', 'broken'],
+                    branches: [
+                        { id: 'size_issue', label: 'Vấn đề kích cỡ', matchAny: ['size', 'small', 'tight', 'big', 'large', 'medium'], partnerReply: 'No worries! Let me grab a larger size from the shelf to see if it fits better.', followUpHint: 'Đổi sang size phù hợp.' },
+                        { id: 'defect', label: 'Sản phẩm bị lỗi', matchAny: ['broken', 'hole', 'stain', 'defect', 'zipper'], partnerReply: 'Oh, sorry about that quality issue! We will definitely replace it immediately.', followUpHint: 'Xử lý lỗi sản phẩm nhanh chóng.' }
+                    ],
+                    defaultBranch: { partnerReply: 'Thanks for telling us—let me bring a fresh one from our stockroom.', followUpHint: 'Chuẩn bị hàng mới cho khách.' },
+                    sampleReply: 'It is a little too tight around the shoulders, so I need a medium size instead of small.'
+                },
+                {
+                    partnerLine: 'We only have medium in dark blue, or I can issue a full refund to your card. Which works better for you?',
+                    cuePoints: ['Chốt lựa chọn: lấy màu xanh đậm (dark blue) hoặc chọn hoàn tiền (refund)', 'Cảm ơn nhân viên'],
+                    minWords: 9,
+                    targetKeywords: ['blue', 'refund', 'card', 'fine', 'take', 'thank'],
+                    branches: [
+                        { id: 'take_blue', label: 'Chấp nhận màu mới', matchAny: ['blue', 'color', 'take it', 'try'], partnerReply: 'Great choice! Dark blue looks very sharp. Here is your new bag.', followUpHint: 'Đổi thành công sang màu mới.' },
+                        { id: 'take_refund', label: 'Chọn hoàn tiền', matchAny: ['refund', 'money', 'card', 'back'], partnerReply: 'All done—the full refund will appear on your card within two days.', followUpHint: 'Hoàn tiền thành công.' }
+                    ],
+                    defaultBranch: { partnerReply: 'All processed for you! Thank you for shopping with us.', followUpHint: 'Hoàn tất đổi trả.' },
+                    sampleReply: 'Dark blue in medium sounds great to me! Let me take that one, thank you.'
+                }
+            ]
+        },
+        {
+            id: 'sp_b1_7',
+            level: 'B1',
+            mode: 'roleplay',
+            topic: 'Phỏng vấn xin việc',
+            title: 'Hội thoại 4 lượt: Phỏng vấn vị trí nhân viên vận hành / điều phối',
+            partnerName: 'Hiring Manager (Trưởng phòng tuyển dụng)',
+            prepSec: 15,
+            speakSec: 20,
+            ipaNotes: ['experience /ɪkˈspɪr.i.əns/', 'deadline /ˈded.laɪn/', 'coordinate /koʊˈɔːr.dɪ.neɪt/'],
+            tip: 'Dùng thì quá khứ khi kể thành tích cụ thể (“Last year I managed…”) và cấu trúc STAR ngắn ở lượt xử lý áp lực.',
+            turns: [
+                {
+                    partnerLine: 'Thanks for coming in today. Could you briefly introduce your background and why this role interests you?',
+                    cuePoints: ['Giới thiệu kinh nghiệm chính (1–2 năm / dự án từng làm)', 'Nêu lý do bạn hợp với công việc điều phối'],
+                    minWords: 14,
+                    targetKeywords: ['experience', 'team', 'project', 'organized', 'role', 'skills'],
+                    branches: [
+                        { id: 'tech_ops', label: 'Thiên về quy trình & dữ liệu', matchAny: ['data', 'schedule', 'process', 'system', 'report'], partnerReply: 'Strong process habits are exactly what our operations desk needs right now.', followUpHint: 'Nhà tuyển dụng đánh giá cao tư duy quy trình.' },
+                        { id: 'people_ops', label: 'Thiên về phối hợp đội nhóm', matchAny: ['team', 'client', 'communicate', 'support', 'customer'], partnerReply: 'Cross-team communication is critical here, especially during peak weeks.', followUpHint: 'Nhà tuyển dụng chú ý kỹ năng giao tiếp.' }
+                    ],
+                    defaultBranch: { partnerReply: 'Thank you, that gives me a clear picture of your background.', followUpHint: 'Chuyển sang câu hỏi tình huống áp lực.' },
+                    sampleReply: 'I have two years of experience coordinating schedules for a small team. I enjoy solving daily bottlenecks and keeping projects organized.'
+                },
+                {
+                    partnerLine: 'Tell me about a time you faced a tight deadline. How did you handle the pressure without dropping quality?',
+                    cuePoints: ['Nêu tình huống thực tế (sự cố / dồn đơn)', 'Nói rõ hành động ưu tiên việc quan trọng (prioritize) & kết quả'],
+                    minWords: 15,
+                    targetKeywords: ['deadline', 'prioritize', 'calm', 'split', 'delivered', 'quality'],
+                    branches: [
+                        { id: 'prioritize', label: 'Chia nhỏ & ưu tiên việc', matchAny: ['prioritize', 'urgent', 'first', 'split', 'checklist'], partnerReply: 'Breaking urgent tasks down cleanly shows great practical judgment.', followUpHint: 'Hỏi tiếp về thói quen báo cáo rủi ro.' },
+                        { id: 'delegate', label: 'Nhờ hỗ trợ & phối hợp', matchAny: ['asked', 'colleague', 'team', 'help', 'shared'], partnerReply: 'Knowing when to escalate or share workload prevents silent delays.', followUpHint: 'Đánh giá cao việc chủ động phối hợp.' }
+                    ],
+                    defaultBranch: { partnerReply: 'Staying calm and communicating early is always valuable under pressure.', followUpHint: 'Chuyển sang lượt hỏi về cách làm việc nhóm.' },
+                    sampleReply: 'Last quarter, a supplier delayed delivery by two days. I prioritized urgent client orders first and updated everyone early so we still met the deadline.'
+                },
+                {
+                    partnerLine: 'What if a teammate disagrees with your schedule plan during a busy week? How would you resolve it?',
+                    cuePoints: ['Lắng nghe lý do của đồng nghiệp', 'Đối chiếu số liệu / mục tiêu chung để thống nhất phương án'],
+                    minWords: 14,
+                    targetKeywords: ['listen', 'perspective', 'data', 'compromise', 'goal', 'solution'],
+                    branches: [
+                        { id: 'data_align', label: 'Giải quyết bằng dữ liệu chung', matchAny: ['data', 'facts', 'priority', 'evidence', 'deadline'], partnerReply: 'Focusing on facts instead of ego keeps meetings constructive and fast.', followUpHint: 'Chốt sang lượt hỏi cuối về kỳ vọng cá nhân.' },
+                        { id: 'empathy_align', label: 'Lắng nghe & dung hòa', matchAny: ['listen', 'understand', 'compromise', 'together'], partnerReply: 'Respectful listening builds long-term trust inside the team.', followUpHint: 'Chuẩn bị kết thúc phỏng vấn.' }
+                    ],
+                    defaultBranch: { partnerReply: 'That sounds like a balanced, professional approach to disagreement.', followUpHint: 'Chuyển sang câu hỏi chốt buổi phỏng vấn.' },
+                    sampleReply: 'I would listen to their concerns first, compare our workload data together, and find a compromise that protects the main team goal.'
+                },
+                {
+                    partnerLine: 'Finally, when could you start if selected, and do you have one quick question for us?',
+                    cuePoints: ['Nói rõ thời gian có thể nhận việc (two weeks / next month)', 'Đặt 1 câu hỏi thông minh về mục tiêu 90 ngày đầu'],
+                    minWords: 12,
+                    targetKeywords: ['start', 'weeks', 'notice', 'first', 'training', 'expectations'],
+                    branches: [
+                        { id: 'ask_goals', label: 'Hỏi mục tiêu 90 ngày', matchAny: ['goal', 'success', 'expect', 'ninety', 'months', 'priority'], partnerReply: 'Great question! Success in the first three months means cutting handoff delays by half. We will be in touch soon!', followUpHint: 'Ghi điểm nhờ câu hỏi định hướng kết quả.' }
+                    ],
+                    defaultBranch: { partnerReply: 'Thank you for your time today—our HR team will follow up by Friday!', followUpHint: 'Hoàn tất phỏng vấn.' },
+                    sampleReply: 'I can start after a two-week notice. Could you share what top priority you expect for this role in the first three months?'
+                }
+            ]
+        },
+        {
+            id: 'sp_b1_8',
+            level: 'B1',
+            mode: 'roleplay',
+            topic: 'Thương lượng deadline',
+            title: 'Hội thoại 3 lượt: Xin dời hạn nộp dự án với quản lý',
+            partnerName: 'Team Lead (Trưởng nhóm)',
+            prepSec: 15,
+            speakSec: 20,
+            ipaNotes: ['extension /ɪkˈsten.ʃən/', 'unexpected /ˌʌn.ɪkˈspek.tɪd/', 'deliver /dɪˈlɪv.ər/'],
+            tip: 'Báo sớm trước khi trễ hạn, đưa ra phương án giao trước phần cốt lõi (MVP) thay vì chỉ xin lùi vô điều kiện.',
+            turns: [
+                {
+                    partnerLine: 'Hey! Just checking in—are we still on track to submit the Q3 client report by tomorrow at 5 PM?',
+                    cuePoints: ['Nói thẳng tiến độ hiện tại đang vướng một phát sinh', 'Giữ giọng điệu chủ động, có trách nhiệm'],
+                    minWords: 12,
+                    targetKeywords: ['actually', 'delay', 'missing', 'data', 'extension', 'honest'],
+                    branches: [
+                        { id: 'vendor_wait', label: 'Chờ dữ liệu đối tác', matchAny: ['data', 'client', 'missing', 'waiting', 'numbers'], partnerReply: 'Ah, missing raw numbers from the partner is tricky. How much is already written?', followUpHint: 'Quản lý hỏi phần nào đã hoàn thành.' },
+                        { id: 'bug_scope', label: 'Lỗi kỹ thuật / phát sinh khối lượng', matchAny: ['bug', 'error', 'fix', 'testing', 'extra'], partnerReply: 'If testing caught a major error, rushing it out would hurt client trust. What is the gap?', followUpHint: 'Quản lý ưu tiên chất lượng nhưng muốn biết lộ trình cụ thể.' }
+                    ],
+                    defaultBranch: { partnerReply: 'Thanks for flagging this early instead of waiting until 4:59 PM tomorrow.', followUpHint: 'Chuyển sang bàn giải pháp giao hàng theo chặng.' },
+                    sampleReply: 'To be honest, we hit an unexpected delay waiting for verified sales data, so I need to request a short extension.'
+                },
+                {
+                    partnerLine: 'The client board meets Thursday morning. What realistic timeline and backup plan can you commit to?',
+                    cuePoints: ['Đề xuất giao phần nháp hoàn chỉnh trước hạn cũ', 'Xin thêm 24 giờ cho phần số liệu cuối để kịp họp sáng thứ Năm'],
+                    minWords: 14,
+                    targetKeywords: ['draft', 'Wednesday', 'deliver', 'tomorrow', 'priority', 'review'],
+                    branches: [
+                        { id: 'phased_delivery', label: 'Giao 2 chặng (Draft trước)', matchAny: ['draft', 'first', 'summary', 'sections', 'part'], partnerReply: 'Sending the core summary tomorrow lets me review the story early. That helps a lot!', followUpHint: 'Quản lý đồng ý phương án giao 2 bước.' }
+                    ],
+                    defaultBranch: { partnerReply: 'Okay, locking in Wednesday afternoon still gives us buffer before Thursday morning.', followUpHint: 'Chốt mốc thời gian mới.' },
+                    sampleReply: 'I can deliver the executive summary draft by tomorrow afternoon, and send the final verified charts by Wednesday at 3 PM for your review.'
+                },
+                {
+                    partnerLine: 'Deal. Is there any blocker I should help unblock right now so Wednesday at 3 PM is 100% locked?',
+                    cuePoints: ['Nhờ quản lý nhắc nhẹ bên liên quan hoặc phê duyệt khung mẫu', 'Cam kết cập nhật tiến độ giữa buổi'],
+                    minWords: 11,
+                    targetKeywords: ['appreciate', 'follow up', 'confirm', 'update', 'noon', 'guarantee'],
+                    branches: [
+                        { id: 'need_ping', label: 'Nhờ quản lý thúc giục đầu mối', matchAny: ['ping', 'remind', 'email', 'finance', 'partner', 'follow'], partnerReply: 'On it—I will email their manager right after this call and check your noon update.', followUpHint: 'Quản lý hỗ trợ gỡ nút thắt ngay.' }
+                    ],
+                    defaultBranch: { partnerReply: 'Great, ping me at noon tomorrow with your progress. Thanks for owning this!', followUpHint: 'Thương lượng thành công.' },
+                    sampleReply: 'If you could follow up with the finance team today, that would be huge. I will send you an update at noon tomorrow.'
+                }
+            ]
+        },
+        {
+            id: 'sp_b2_7',
+            level: 'B2',
+            mode: 'roleplay',
+            topic: 'Xử lý khiếu nại khách hàng',
+            title: 'Hội thoại 4 lượt: Xoa dịu khách hàng doanh nghiệp bị gián đoạn dịch vụ',
+            partnerName: 'Enterprise Client (Khách hàng VIP)',
+            prepSec: 15,
+            speakSec: 20,
+            ipaNotes: ['apologize /əˈpɑː.lə.dʒaɪz/', 'disruption /dɪsˈrʌp.ʃən/', 'compensation /ˌkɑːm.penˈseɪ.ʃən/'],
+            tip: 'Đi qua đúng 4 bước: Thừa nhận thiệt hại → Nêu nguyên nhân kỹ thuật rõ ràng → Đưa phương án khắc phục/đền bù → Cam kết ngăn tái diễn.',
+            turns: [
+                {
+                    partnerLine: 'Your platform went down for ninety minutes during our live sales campaign! This cost us real revenue. What is going on?',
+                    cuePoints: ['Xin lỗi thẳng thắn & công nhận thiệt hại của khách', 'Tránh đổ lỗi cho khách hoặc né tránh'],
+                    minWords: 15,
+                    targetKeywords: ['apologize', 'inconvenience', 'understand', 'impact', 'priority', 'campaign'],
+                    branches: [
+                        { id: 'empathetic', label: 'Đồng cảm sâu & nhận trách nhiệm', matchAny: ['apologize', 'sorry', 'understand', 'impact', 'revenue', 'responsibility'], partnerReply: 'I appreciate you owning it instead of making excuses, but I need concrete answers now.', followUpHint: 'Khách dịu giọng đôi chút nhưng đòi câu trả lời rõ nguyên nhân.' }
+                    ],
+                    defaultBranch: { partnerReply: 'Apologies alone will not recover our lost orders. Tell me what actually failed.', followUpHint: 'Khách hỏi sâu nguyên nhân kỹ thuật.' },
+                    sampleReply: 'I sincerely apologize for this disruption during your live campaign. I completely understand the financial impact this caused your team.'
+                },
+                {
+                    partnerLine: 'Specifically, why did it happen and why did status alerts take twenty minutes to appear?',
+                    cuePoints: ['Giải thích ngắn gọn nguyên nhân (nâng cấp CSDL / quá tải định tuyến)', 'Nêu cách đã khôi phục ổn định hoàn toàn'],
+                    minWords: 15,
+                    targetKeywords: ['database', 'traffic', 'resolved', 'backup', 'monitoring', 'cause'],
+                    branches: [
+                        { id: 'root_cause', label: 'Nêu rõ root cause & vá lỗi', matchAny: ['database', 'server', 'spike', 'routing', 'resolved', 'restored'], partnerReply: 'Okay, at least the engineering root cause makes sense. Now what about our losses today?', followUpHint: 'Khách chuyển sang yêu cầu đền bù.' }
+                    ],
+                    defaultBranch: { partnerReply: 'Your alerting delay still worries me. What are you offering to make this right?', followUpHint: 'Khách đòi bồi thường cụ thể.' },
+                    sampleReply: 'A routine database update triggered a routing bottleneck under peak traffic. Our engineers rolled it back and services are fully restored now.'
+                },
+                {
+                    partnerLine: 'Fair enough, services are back. Still, we expect an SLA credit or extension on our annual plan.',
+                    cuePoints: ['Đề xuất tín dụng SLA / miễn phí tháng sử dụng', 'Tặng thêm kiểm tra kỹ thuật ưu tiên'],
+                    minWords: 14,
+                    targetKeywords: ['credit', 'invoice', 'extend', 'compensation', 'support', 'approve'],
+                    branches: [
+                        { id: 'credit_offer', label: 'Tặng SLA credit + hỗ trợ riêng', matchAny: ['credit', 'discount', 'month', 'refund', 'invoice'], partnerReply: 'A fifteen percent billing credit on this quarter’s invoice is reasonable. How do we prevent a repeat?', followUpHint: 'Khách chấp nhận mức đền bù, hỏi bước phòng ngừa.' }
+                    ],
+                    defaultBranch: { partnerReply: 'Please send that compensation proposal in writing today. What about long-term safeguards?', followUpHint: 'Hỏi giải pháp dài hạn.' },
+                    sampleReply: 'We would like to apply a credit to your next invoice and assign a dedicated engineer to monitor your peak campaign hours.'
+                },
+                {
+                    partnerLine: 'Send me the post-incident report by Friday. Can you guarantee automated failover before next month’s launch?',
+                    cuePoints: ['Cam kết gửi báo cáo sự cố (post-mortem) đúng hạn', 'Nêu rõ cơ chế dự phòng tự động (failover) & kiểm thử tải'],
+                    minWords: 14,
+                    targetKeywords: ['guarantee', 'failover', 'report', 'Friday', 'redundant', 'prevent'],
+                    branches: [
+                        { id: 'locked_plan', label: 'Cam kết failover & báo cáo', matchAny: ['failover', 'report', 'friday', 'testing', 'redundant'], partnerReply: 'Good—deliver that report on Friday and we will keep our renewal on schedule.', followUpHint: 'Giữ chân khách hàng thành công.' }
+                    ],
+                    defaultBranch: { partnerReply: 'Alright, I will look for your email this Friday. Thanks for jumping on promptly.', followUpHint: 'Hoàn tất xử lý khủng hoảng.' },
+                    sampleReply: 'Yes, you will have the full report by Friday afternoon, and we are adding automated failover plus load testing before next month.'
+                }
+            ]
+        },
+        {
+            id: 'sp_b2_8',
+            level: 'B2',
+            mode: 'roleplay',
+            topic: 'Đàm phán ngân sách',
+            title: 'Hội thoại 3 lượt: Bảo vệ ngân sách đào tạo nhân sự trước CFO',
+            partnerName: 'Chief Financial Officer (CFO)',
+            prepSec: 15,
+            speakSec: 20,
+            ipaNotes: ['return on investment', 'retention /rɪˈten.ʃən/', 'pilot /ˈpaɪ.lət/'],
+            tip: 'Nói ngôn ngữ tài chính với CFO: so sánh chi phí đào tạo với chi phí tuyển mới/nghỉ việc, và đề xuất thí điểm (pilot) trước khi nhân rộng.',
+            turns: [
+                {
+                    partnerLine: 'We are freezing non-essential spending this quarter. Why should I approve thirty thousand dollars for staff training now?',
+                    cuePoints: ['Thừa nhận bối cảnh thắt chặt chi tiêu', 'Gắn đào tạo với giảm tỷ lệ nghỉ việc hoặc tăng năng suất (ROI)'],
+                    minWords: 15,
+                    targetKeywords: ['turnover', 'productivity', 'cost', 'retention', 'investment', 'measurable'],
+                    branches: [
+                        { id: 'cost_saving', label: 'Nhấn mạnh tiết kiệm chi phí tuyển dụng', matchAny: ['turnover', 'replace', 'hiring', 'retention', 'leave'], partnerReply: 'Replacing senior engineers does cost far more than training—show me the numbers.', followUpHint: 'CFO quan tâm bài toán chi phí thay thế nhân sự.' },
+                        { id: 'revenue_lift', label: 'Nhấn mạnh tăng tốc độ ra sản phẩm', matchAny: ['productivity', 'speed', 'errors', 'output', 'efficiency'], partnerReply: 'Efficiency gains are promising, provided they are not vague soft-skill workshops.', followUpHint: 'CFO đòi chỉ số đo lường cứng.' }
+                    ],
+                    defaultBranch: { partnerReply: 'Every department claims high ROI. How can we limit our upfront risk?', followUpHint: 'CFO hỏi cách giảm rủi ro ngân sách.' },
+                    sampleReply: 'While I respect the freeze, replacing just two departing specialists costs more than this program. Targeted upskilling improves retention and cuts costly errors.'
+                },
+                {
+                    partnerLine: 'Still, thirty thousand upfront is steep. Would you accept scaling it down or tying it to KPIs?',
+                    cuePoints: ['Đề xuất giai đoạn thí điểm (pilot) với 1/3 ngân sách cho nhóm nòng cốt', 'Chốt KPI rõ ràng sau 8 tuần'],
+                    minWords: 15,
+                    targetKeywords: ['pilot', 'phase', 'budget', 'metrics', 'measure', 'weeks'],
+                    branches: [
+                        { id: 'pilot_phase', label: 'Đề xuất Pilot 1/3 ngân sách', matchAny: ['pilot', 'phase', 'small', 'ten', 'half', 'trial'], partnerReply: 'Starting with a smaller pilot cohort limits downside risk. What KPIs will prove it worked?', followUpHint: 'CFO cởi mở với phương án Pilot.' }
+                    ],
+                    defaultBranch: { partnerReply: 'A phased release makes much more financial sense. Define your success metrics.', followUpHint: 'Hỏi chỉ số đánh giá KPI.' },
+                    sampleReply: 'Yes! Let us run a focused pilot with one-third of the budget for two product teams, measured against sprint error rates over eight weeks.'
+                },
+                {
+                    partnerLine: 'If error rates drop by 15% in the pilot, I will unlock the rest. When do we review results?',
+                    cuePoints: ['Chấp nhận ngưỡng 15% KPI', 'Hẹn ngày báo cáo đối soát cùng phòng Tài chính'],
+                    minWords: 13,
+                    targetKeywords: ['agree', 'benchmark', 'review', 'finance', 'report', 'weeks'],
+                    branches: [
+                        { id: 'kpi_locked', label: 'Chốt mốc đối soát với Tài chính', matchAny: ['review', 'eight', 'finance', 'data', 'track'], partnerReply: 'Approved for Phase One. Send the pilot charter over and let us check back in eight weeks.', followUpHint: 'Chốt phê duyệt ngân sách giai đoạn 1.' }
+                    ],
+                    defaultBranch: { partnerReply: 'Sounds disciplined. Go ahead and submit the pilot request today.', followUpHint: 'Hoàn tất đàm phán.' },
+                    sampleReply: 'Agreed—15% is a fair benchmark. Let us schedule a joint review with Finance in week nine to verify the savings before Phase Two.'
+                }
+            ]
+        },
+        {
+            id: 'sp_c1_7',
+            level: 'C1',
+            mode: 'roleplay',
+            topic: 'Quản trị công nghệ & AI',
+            title: 'Hội thoại 4 lượt: Phản biện triển khai AI tự động chấm hồ sơ nhân sự',
+            partnerName: 'VP of People & Legal Counsel',
+            prepSec: 15,
+            speakSec: 20,
+            ipaNotes: ['algorithmic bias', 'accountability /əˌkaʊn.təˈbɪl.ə.ti/', 'auditability'],
+            tip: 'Dùng ngôn ngữ điều hành sắc sảo (albeit, safeguard, human-in-the-loop) và biết cách nhượng bộ chiến lược thay vì tranh cãi cực đoan.',
+            turns: [
+                {
+                    partnerLine: 'Automated resume screening could cut our hiring cycle by 60%. Do you think we should roll it out company-wide next month?',
+                    cuePoints: ['Công nhận lợi ích tốc độ nhưng cảnh báo rủi ro thiên kiến thuật toán (algorithmic bias)', 'Đề xuất kiểm định trước khi triển khai đại trà'],
+                    minWords: 17,
+                    targetKeywords: ['efficiency', 'bias', 'historical', 'audit', 'albeit', 'cautious'],
+                    branches: [
+                        { id: 'bias_focus', label: 'Cảnh báo thiên kiến dữ liệu cũ', matchAny: ['bias', 'discriminate', 'historical', 'fairness', 'blind'], partnerReply: 'Good catch—our past hiring records skew heavily toward certain universities.', followUpHint: 'Hội đồng đồng ý cần rà thiên kiến dữ liệu lịch sử.' },
+                        { id: 'legal_focus', label: 'Nhấn mạnh rủi ro pháp lý & minh bạch', matchAny: ['legal', 'regulation', 'compliance', 'explain', 'liability'], partnerReply: 'Regulatory compliance in automated hiring is tightening fast this year.', followUpHint: 'Pháp chế quan tâm nghĩa vụ giải trình.' }
+                    ],
+                    defaultBranch: { partnerReply: 'Speed alone cannot justify blind automation. What guardrail would you put first?', followUpHint: 'Chuyển sang hỏi rào chắn kiểm soát.' },
+                    sampleReply: 'While a 60% speedup is compelling, rolling it out unverified risks amplifying historical bias in our past hires. We need an external fairness audit first.'
+                },
+                {
+                    partnerLine: 'Suppose our vendor claims their black-box model is validated. Should we still require human review on rejections?',
+                    cuePoints: ['Khẳng định cần Human-in-the-loop với quyết định loại hồ sơ', 'Chỉ dùng máy để xếp hạng gợi ý, không tự động từ chối'],
+                    minWords: 17,
+                    targetKeywords: ['human', 'oversight', 'black-box', 'accountability', 'reject', 'transparent'],
+                    branches: [
+                        { id: 'human_loop', label: 'Giữ con người quyết định cuối', matchAny: ['human', 'oversight', 'final', 'reject', 'decision'], partnerReply: 'Using the tool strictly for shortlisting—never automatic rejection—protects accountability.', followUpHint: 'Đồng thuận giữ quyền quyết định cho con người.' }
+                    ],
+                    defaultBranch: { partnerReply: 'Fair point: vendor claims do not shield us from accountability if candidates challenge rejections.', followUpHint: 'Chuyển sang chi phí triển khai.' },
+                    sampleReply: 'Absolutely. Vendor validation never substitutes for internal accountability, so recruiters should use scores strictly as guidance rather than auto-rejecting applicants.'
+                },
+                {
+                    partnerLine: 'Wouldn’t manual checks erase half of those projected time savings for recruiters?',
+                    cuePoints: ['Phân biệt: máy gom nhóm + trích kỹ năng vẫn tiết kiệm 70% thời gian đọc lướt', 'Con người chỉ kiểm mẫu biên (borderline candidates)'],
+                    minWords: 16,
+                    targetKeywords: ['borderline', 'sampling', 'net', 'preserve', 'whereas', 'quality'],
+                    branches: [
+                        { id: 'tier_triage', label: 'Phân tầng: lọc nhanh + rà nhóm biên', matchAny: ['borderline', 'threshold', 'summarize', 'triage', 'sample'], partnerReply: 'Auditing borderline rejections specifically gives us speed where scores are clear and caution where they are not.', followUpHint: 'Giải pháp cân bằng tốc độ & công bằng.' }
+                    ],
+                    defaultBranch: { partnerReply: 'Smart distinction—targeted review costs far less than rebuilding trust after a bad PR incident.', followUpHint: 'Chuẩn bị chốt chính sách.' },
+                    sampleReply: 'Not necessarily: automating formatting and skill extraction still preserves major gains, whereas targeted human review focuses specifically on borderline cases.'
+                },
+                {
+                    partnerLine: 'What single condition would make you sign off on a 60-day shadow pilot next Monday?',
+                    cuePoints: ['Chế độ chạy song song (shadow mode) + báo cáo so khớp quyết định của máy và người', 'Quyền dừng ngay lập tức nếu sai lệch vượt ngưỡng'],
+                    minWords: 15,
+                    targetKeywords: ['shadow', 'disparity', 'benchmark', 'halt', 'consent', 'criteria'],
+                    branches: [
+                        { id: 'shadow_gate', label: 'Chạy Shadow Mode + ngưỡng dừng', matchAny: ['shadow', 'parallel', 'disparity', 'stop', 'halt', 'threshold'], partnerReply: 'Shadow mode with a strict disparity ceiling is airtight. Let us put that in the charter!', followUpHint: 'Đề xuất được thông qua.' }
+                    ],
+                    defaultBranch: { partnerReply: 'Excellent condition—clear stop criteria keep everyone honest during the pilot.', followUpHint: 'Hoàn tất phiên phản biện.' },
+                    sampleReply: 'Running the model in silent shadow mode alongside human reviewers, with an automatic halt trigger if demographic disparity exceeds three percent.'
+                }
+            ]
+        },
+        {
+            id: 'sp_c1_8',
+            level: 'C1',
+            mode: 'roleplay',
+            topic: 'Chuyển đổi xanh & ESG',
+            title: 'Hội thoại 3 lượt: Thuyết phục nhà cung ứng giảm phát thải chuỗi cung ứng',
+            partnerName: 'Manufacturing Supplier Director',
+            prepSec: 15,
+            speakSec: 20,
+            ipaNotes: ['decarbonization /diːˌkɑːr.bə.naɪˈzeɪ.ʃən/', 'transition', 'incentive /ɪnˈsen.tɪv/'],
+            tip: 'Cân bằng giữa áp lực chuẩn ESG châu Âu/Mỹ và lợi ích hợp đồng dài hạn để nhà cung ứng không thấy mình bị ép một chiều.',
+            turns: [
+                {
+                    partnerLine: 'Your new Scope 3 emissions mandate asks us to switch to clean energy by 2028. Small factories like ours cannot afford those capital costs alone.',
+                    cuePoints: ['Đồng cảm chi phí đầu tư ban đầu', 'Nhấn mạnh hợp đồng bao tiêu dài hạn (multi-year commitment) nếu đạt lộ trình'],
+                    minWords: 17,
+                    targetKeywords: ['transition', 'afford', 'multi-year', 'co-invest', 'competitiveness', 'gradual'],
+                    branches: [
+                        { id: 'co_finance', label: 'Đề xuất đồng tài trợ / hợp đồng dài hạn', matchAny: ['contract', 'multi-year', 'finance', 'loan', 'commit', 'guarantee'], partnerReply: 'Long-term volume guarantees change the math—our bank will actually lend against a five-year order.', followUpHint: 'Nhà cung ứng thấy điểm sáng tài chính.' }
+                    ],
+                    defaultBranch: { partnerReply: 'We share the sustainability goal, provided there is a practical bridge for upfront machinery costs.', followUpHint: 'Bàn về mốc thời gian và hỗ trợ kỹ thuật.' },
+                    sampleReply: 'We recognize the upfront capital burden, which is why we pair strict milestones with five-year purchase commitments so your lenders see stable cash flow.'
+                },
+                {
+                    partnerLine: 'Even with bank financing, reporting monthly carbon telemetry requires technical specialists we currently lack.',
+                    cuePoints: ['Cung cấp bộ công cụ đo chuẩn hóa miễn phí & tập huấn kỹ sư', 'Cho phép báo cáo theo quý trong năm đầu chuyển tiếp'],
+                    minWords: 16,
+                    targetKeywords: ['template', 'training', 'quarterly', 'audit', 'support', 'streamline'],
+                    branches: [
+                        { id: 'tech_support', label: 'Hỗ trợ kỹ thuật & báo cáo theo quý', matchAny: ['quarterly', 'training', 'template', 'engineer', 'software'], partnerReply: 'Starting quarterly using your shared template removes a huge administrative headache for our plant team.', followUpHint: 'Tháo gỡ rào cản kỹ thuật.' }
+                    ],
+                    defaultBranch: { partnerReply: 'Standardized reporting tools and quarterly intervals make this far more realistic on our end.', followUpHint: 'Chốt cam kết hành động.' },
+                    sampleReply: 'We can supply our standardized reporting software at zero cost, run onsite training, and accept quarterly submissions throughout the transition year.'
+                },
+                {
+                    partnerLine: 'Fair deal. If we cut energy waste by 20% in year one, what concrete commercial advantage do we earn?',
+                    cuePoints: ['Ưu tiên phân bổ đơn hàng (preferred supplier status)', 'Giảm bớt thanh tra trùng lặp khi đạt chứng nhận chuẩn'],
+                    minWords: 15,
+                    targetKeywords: ['preferred', 'volume', 'margin', 'priority', 'partnership', 'reward'],
+                    branches: [
+                        { id: 'preferred_tier', label: 'Cấp hạng nhà cung cấp ưu tiên', matchAny: ['preferred', 'priority', 'bonus', 'volume', 'share'], partnerReply: 'Preferred tier status with priority volume makes clean investment pay for itself. Let us sign the addendum!', followUpHint: 'Ký kết lộ trình ESG song phương.' }
+                    ],
+                    defaultBranch: { partnerReply: 'That gives our board a strong commercial reason to prioritize energy upgrades right away.', followUpHint: 'Hoàn tất đàm phán ESG.' },
+                    sampleReply: 'Hitting that 20% mark moves you into our preferred supplier tier with priority order allocation and fewer redundant annual inspections.'
+                }
+            ]
+        },
+        {
+            id: 'sp_c2_7',
+            level: 'C2',
+            mode: 'roleplay',
+            topic: 'Điều trần chính sách công',
+            title: 'Hội thoại 4 lượt: Điều trần trước ủy ban về thuế carbon biên giới & người thu nhập thấp',
+            partnerName: 'Policy Committee Chair (Chủ tọa ủy ban)',
+            prepSec: 15,
+            speakSec: 20,
+            ipaNotes: ['regressive /rɪˈɡres.ɪv/', 'rebate /ˈriː.beɪt/', 'distributional'],
+            tip: 'Dùng cấu trúc nhượng bộ tinh tế (“Notwithstanding legitimate concerns about…”) và trình bày cơ chế hoàn trả doanh thu rõ nét.',
+            turns: [
+                {
+                    partnerLine: 'Critics argue your proposed carbon pricing bill is inherently regressive, disproportionately squeezing rural commuters and low-income households. How do you defend it?',
+                    cuePoints: ['Thừa nhận tác động lũy thoái (regressive incidence) nếu chỉ đánh thuế suông', 'Đề xuất cơ chế hoàn thuế đồng đều (carbon dividend / rebate)'],
+                    minWords: 20,
+                    targetKeywords: ['regressive', 'dividend', 'rebate', 'redistribute', 'albeit', 'vulnerable'],
+                    branches: [
+                        { id: 'dividend', label: 'Đề xuất hoàn cổ tức carbon trực tiếp', matchAny: ['dividend', 'rebate', 'cash', 'redistribute', 'voucher'], partnerReply: 'Returning revenue via flat household rebates shifts the distributional math sharply—how quickly do checks arrive?', followUpHint: 'Chủ tọa chất vấn độ trễ hành chính khi hoàn tiền.' }
+                    ],
+                    defaultBranch: { partnerReply: 'Without binding redistribution rules, future budgets could divert those funds elsewhere.', followUpHint: 'Chất vấn cơ chế bảo vệ ngân sách.' },
+                    sampleReply: 'Left uncompensated, a carbon levy is indeed regressive; however, pairing it with quarterly household dividends leaves the bottom two income quintiles net positive.'
+                },
+                {
+                    partnerLine: 'Quarterly checks still lag behind weekly fuel bills! How do rural drivers survive the cash-flow gap before rebates land?',
+                    cuePoints: ['Cấp tín dụng ứng trước trước ngày áp giá (pre-bates)', 'Miễn/giảm phụ thu trong giai đoạn đầu chuyển đổi giao thông công cộng'],
+                    minWords: 18,
+                    targetKeywords: ['pre-bate', 'liquidity', 'rural', 'advance', 'bridge', 'disproportionate'],
+                    branches: [
+                        { id: 'prebate', label: 'Ứng trước hoàn trả (Pre-bate) trước kỳ thu', matchAny: ['advance', 'before', 'upfront', 'pre-bate', 'first'], partnerReply: 'Issuing an advance credit before price adjustments take effect directly answers the liquidity bottleneck.', followUpHint: 'Thuyết phục được bài toán dòng tiền.' }
+                    ],
+                    defaultBranch: { partnerReply: 'Bridging immediate fuel costs is essential if the policy is to retain public legitimacy.', followUpHint: 'Chuyển sang rủi ro cạnh tranh công nghiệp.' },
+                    sampleReply: 'By issuing the initial rebate two weeks in advance of the tariff start date, households receive liquidity upfront rather than financing the transition out of pocket.'
+                },
+                {
+                    partnerLine: 'Turning to industry: won’t domestic steel and cement makers simply relocate plants to jurisdictions with zero carbon rules?',
+                    cuePoints: ['Nêu cơ chế điều chỉnh biên giới (carbon border adjustment)', 'Ngăn “rò rỉ phát thải” (carbon leakage) bằng phí nhập khẩu tương ứng'],
+                    minWords: 18,
+                    targetKeywords: ['leakage', 'border', 'adjustment', 'parity', 'domestic', 'tariff'],
+                    branches: [
+                        { id: 'cbam', label: 'Áp cơ chế điều chỉnh biên giới', matchAny: ['border', 'leakage', 'import', 'parity', 'offshore'], partnerReply: 'Equalizing carbon costs at the border neutralizes the incentive to offshore heavy emissions.', followUpHint: 'Khép lại câu hỏi rò rỉ phát thải.' }
+                    ],
+                    defaultBranch: { partnerReply: 'Border parity keeps domestic producers competitive while preserving climate integrity.', followUpHint: 'Chuyển sang câu hỏi chốt phiên điều trần.' },
+                    sampleReply: 'A companion border carbon adjustment taxes imported steel on embedded emissions, establishing competitive parity and preventing industrial carbon leakage offshore.'
+                },
+                {
+                    partnerLine: 'In one closing sentence for the committee record: what metric proves this policy succeeded five years from now?',
+                    cuePoints: ['Kép: tốc độ giảm phát thải thực + thu nhập khả dụng nhóm thu nhập thấp không giảm'],
+                    minWords: 16,
+                    targetKeywords: ['decouple', 'disposable', 'trajectory', 'verify', 'simultaneously', 'equity'],
+                    branches: [
+                        { id: 'dual_metric', label: 'Chỉ số kép giảm thải & công bằng', matchAny: ['income', 'emission', 'both', 'simultaneously', 'poverty', 'equity'], partnerReply: 'Dual accountability on emissions and household equity sets an exemplary standard. Thank you for your testimony.', followUpHint: 'Phiên điều trần thành công xuất sắc.' }
+                    ],
+                    defaultBranch: { partnerReply: 'Thank you for a rigorous, empirically grounded defense of the bill.', followUpHint: 'Hoàn tất phiên điều trần.' },
+                    sampleReply: 'We succeed only when verified emissions follow a steep downward trajectory while median and lower-income households simultaneously retain higher real disposable income.'
+                }
+            ]
+        },
+        {
+            id: 'sp_c2_8',
+            level: 'C2',
+            mode: 'roleplay',
+            topic: 'Thương thảo pháp lý & IP',
+            title: 'Hội thoại 3 lượt: Thương thảo điều khoản sở hữu trí tuệ trong hợp đồng cấp phép',
+            partnerName: 'Opposing General Counsel (Luật sư đối tác)',
+            prepSec: 15,
+            speakSec: 20,
+            ipaNotes: ['indemnification /ɪnˌdem.nɪ.fɪˈkeɪ.ʃən/', 'derivative', 'background IP'],
+            tip: 'Tách bạch rành mạch Background IP (nền tảng sẵn có) và Foreground IP (phát sinh chung), giữ lập trường bình tĩnh, chuẩn xác thuật ngữ.',
+            turns: [
+                {
+                    partnerLine: 'Our draft stipulates that any algorithm improvements generated during this joint project vest exclusively with us. Is that acceptable?',
+                    cuePoints: ['Từ chối chuyển nhượng toàn bộ và tách Background IP với Foreground IP', 'Đề xuất quyền cấp phép chéo (cross-license) thay vì độc quyền'],
+                    minWords: 20,
+                    targetKeywords: ['background', 'foreground', 'severable', 'cross-license', 'overreach', 'proportionate'],
+                    branches: [
+                        { id: 'split_ip', label: 'Tách Background / Foreground IP', matchAny: ['background', 'foreground', 'joint', 'cross', 'share'], partnerReply: 'Carving out pre-existing background IP makes sense, though we still need commercial exclusivity in banking.', followUpHint: 'Đối tác thu hẹp yêu cầu sang độc quyền theo ngành hẹp.' }
+                    ],
+                    defaultBranch: { partnerReply: 'Unconditional transfer is rarely realistic; let us discuss field-of-use boundaries instead.', followUpHint: 'Chuyển sang đàm phán phạm vi lĩnh vực & trách nhiệm pháp lý.' },
+                    sampleReply: 'Unconditional assignment overreaches here. Each party must retain its pre-existing background IP, while joint foreground improvements can operate under a scoped cross-license.'
+                },
+                {
+                    partnerLine: 'Suppose we grant you non-exclusive reuse outside financial services, but demand uncapped indemnification against third-party patent claims.',
+                    cuePoints: ['Chấp nhận giới hạn lĩnh vực sử dụng (field-of-use)', 'Bác bỏ bồi thường không giới hạn (uncapped liability) và đề xuất mức trần hợp đồng'],
+                    minWords: 19,
+                    targetKeywords: ['uncapped', 'cap', 'liability', 'indemnification', 'negligence', 'proportionate'],
+                    branches: [
+                        { id: 'liability_cap', label: 'Áp trần trách nhiệm bồi thường', matchAny: ['cap', 'limit', 'ceiling', 'multiplier', 'fees', 'insurable'], partnerReply: 'A liability ceiling set at twice the annual license fees is workable if gross negligence remains uncapped.', followUpHint: 'Thống nhất được nguyên tắc trần trách nhiệm.' }
+                    ],
+                    defaultBranch: { partnerReply: 'No commercial counsel signs blank checks easily—propose a balanced cap structure.', followUpHint: 'Chốt điều khoản hợp đồng.' },
+                    sampleReply: 'Field-of-use exclusivity in banking is fair, yet uncapped indemnification is uninsurable; we can offer a ceiling capped at two times annual fees.'
+                },
+                {
+                    partnerLine: 'Two-times fees plus carve-outs for willful misconduct works. How should we govern dispute resolution before litigation?',
+                    cuePoints: ['Yêu cầu hòa giải điều hành (executive escalation) trong 15–30 ngày rồi mới trọng tài', 'Giữ bảo mật thương mại'],
+                    minWords: 16,
+                    targetKeywords: ['escalation', 'arbitration', 'mediation', 'confidential', 'remedy', 'amicable'],
+                    branches: [
+                        { id: 'adr_step', label: 'Leo thang nội bộ rồi trọng tài', matchAny: ['arbitration', 'mediation', 'escalate', 'executive', 'confidential'], partnerReply: 'Mandatory executive mediation followed by confidential arbitration saves both sides courtroom leakage. Agreed!', followUpHint: 'Chốt toàn bộ khung pháp lý.' }
+                    ],
+                    defaultBranch: { partnerReply: 'Agreed—let our teams circulate clean redlines for signature tomorrow.', followUpHint: 'Hoàn tất thương thảo hợp đồng.' },
+                    sampleReply: 'Let us mandate a thirty-day executive escalation and confidential mediation window prior to binding arbitration so proprietary trade secrets never enter public court filings.'
+                }
+            ]
         }
     ];
 
@@ -272,6 +1414,8 @@
             this.drafts = this._loadDoneMap('cefr_sww_drafts_v1');
             this.showSample = false;
             this.lastEvaluation = null;
+            this.activeAnnotationIdx = null;
+            this.harperStatus = 'idle';
             this.statusMessage = '';
 
             // Mic recording & Speech-to-Text + AnalyserNode acoustic tracking (0% AI voice)
@@ -291,15 +1435,40 @@
             this.spokenTranscript = '';
             this.lastSpeakingEval = null;
             this.aiWritingCritique = null;
+            this.prepTimer = null;
+            this.prepRemainingSec = 0;
+
+            // Interactive 3-4 turn Roleplay session state
+            this.roleplayTurnIdx = 0;
+            this.roleplayHistory = [];
+            this.roleplayChecklist = {};
+            this.roleplayDraft = '';
 
             this.writingDone = this._loadDoneMap('cefr_writing_done_v1');
             this.speakingDone = this._loadDoneMap('cefr_speaking_done_v1');
             this.history = this._loadHistory();
+            this._activeScopedDraftKey = this._scopedKey('cefr_sww_drafts_v1');
+
+            // IELTS Task 1 & Task 2 lazy bank & exam countdown timer (20m / 40m)
+            this.examTimer = null;
+            this.examRemainingSec = 0;
+            this.examRunning = false;
+            this.examTimerPromptId = null;
+            this._loadingIeltsBank = false;
+            this.semanticAudit = null;
+            this.ieltsHistoryFilter = 'all';
+            this._lastIeltsAttemptMeta = null;
+        }
+
+        _scopedKey(key) {
+            return (window.ScopedStorage && typeof window.ScopedStorage.getKey === 'function')
+                ? window.ScopedStorage.getKey(key)
+                : key;
         }
 
         _loadDoneMap(key) {
             try {
-                const raw = JSON.parse(localStorage.getItem(key) || '{}');
+                const raw = JSON.parse(localStorage.getItem(this._scopedKey(key)) || '{}');
                 return raw && typeof raw === 'object' ? raw : {};
             } catch (e) {
                 return {};
@@ -308,7 +1477,7 @@
 
         _saveDoneMap(key, map) {
             try {
-                localStorage.setItem(key, JSON.stringify(map));
+                localStorage.setItem(this._scopedKey(key), JSON.stringify(map));
             } catch (e) {}
         }
 
@@ -318,8 +1487,42 @@
                 bestWriting: (h.bestWriting && typeof h.bestWriting === 'object') ? h.bestWriting : {},
                 bestSpeaking: (h.bestSpeaking && typeof h.bestSpeaking === 'object') ? h.bestSpeaking : {},
                 mistakeCounts: (h.mistakeCounts && typeof h.mistakeCounts === 'object') ? h.mistakeCounts : {},
-                recent: Array.isArray(h.recent) ? h.recent : []
+                recent: Array.isArray(h.recent) ? h.recent : [],
+                ieltsAttempts: Array.isArray(h.ieltsAttempts) ? h.ieltsAttempts : []
             };
+        }
+
+        reloadForActiveUser() {
+            const nextScopedDraftKey = this._scopedKey('cefr_sww_drafts_v1');
+            const sameUser = this._activeScopedDraftKey === nextScopedDraftKey;
+            this._activeScopedDraftKey = nextScopedDraftKey;
+
+            this.writingDone = this._loadDoneMap('cefr_writing_done_v1');
+            this.speakingDone = this._loadDoneMap('cefr_speaking_done_v1');
+            this.history = this._loadHistory();
+
+            if (!sameUser) {
+                this.cancelPrepTimer();
+                this.stopRecording(true);
+                this.lastEvaluation = null;
+                this.activeAnnotationIdx = null;
+                this.aiWritingCritique = null;
+                this._resetSpeakingSession();
+                this.statusMessage = '';
+                this.drafts = this._loadDoneMap('cefr_sww_drafts_v1');
+            } else {
+                const storedDrafts = this._loadDoneMap('cefr_sww_drafts_v1');
+                this.drafts = Object.assign({}, storedDrafts, this.drafts);
+            }
+
+            const isEditingDraft = typeof document !== 'undefined' && document.activeElement && (
+                document.activeElement.id === 'swwWritingArea' ||
+                document.activeElement.id === 'swwRoleplayInput' ||
+                document.activeElement.id === 'swwSpokenInput'
+            );
+            if ((!sameUser || !isEditingDraft) && typeof document !== 'undefined' && document.getElementById('speakingWritingContainer')) {
+                this.render();
+            }
         }
 
         _recordAttempt(kind, promptId, totalScore, mistakeLabels = []) {
@@ -331,18 +1534,287 @@
             this.history.recent.unshift({ kind, id: promptId, score: totalScore, ts: Date.now() });
             this.history.recent = this.history.recent.slice(0, 30);
             this._saveDoneMap('cefr_sww_history_v1', this.history);
+            this._notifySync();
+        }
+
+        _notifySync() {
+            if (typeof window !== 'undefined' && window.AuthSyncManager && typeof window.AuthSyncManager.saveUserData === 'function') {
+                window.AuthSyncManager.saveUserData();
+            }
+        }
+
+        _recordIeltsAttempt(prompt, result) {
+            if (!prompt || !result || !result.ielts || !result.ielts.criteria) return;
+            const c = result.ielts.criteria;
+            const entry = {
+                id: prompt.id,
+                title: prompt.title || prompt.id,
+                taskType: prompt.taskType || (prompt.chart ? 'task1' : 'task2'),
+                subtype: (prompt.chart && prompt.chart.type) || prompt.questionType || 'opinion',
+                overall: Number(result.ielts.overallBand || 0),
+                ta: Number(c.taskResponse || 0),
+                cc: Number(c.coherenceCohesion || 0),
+                lr: Number(c.lexicalResource || 0),
+                gra: Number(c.grammaticalRange || 0),
+                words: Number(result.wordCount || 0),
+                ts: Date.now()
+            };
+            if (!Array.isArray(this.history.ieltsAttempts)) this.history.ieltsAttempts = [];
+            this.history.ieltsAttempts.unshift(entry);
+            this.history.ieltsAttempts = this.history.ieltsAttempts.slice(0, 50);
+            this._lastIeltsAttemptMeta = { id: entry.id, ts: entry.ts };
+            this._saveDoneMap('cefr_sww_history_v1', this.history);
+            this._notifySync();
+        }
+
+        _updateLatestIeltsAttempt(prompt, result) {
+            if (!prompt || !result || !result.ielts || !result.ielts.criteria || !this._lastIeltsAttemptMeta) return;
+            if (this._lastIeltsAttemptMeta.id !== prompt.id) return;
+            const list = Array.isArray(this.history.ieltsAttempts) ? this.history.ieltsAttempts : [];
+            const target = list.find(it => it && it.id === prompt.id && it.ts === this._lastIeltsAttemptMeta.ts);
+            if (!target) return;
+            const c = result.ielts.criteria;
+            target.overall = Number(result.ielts.overallBand || 0);
+            target.ta = Number(c.taskResponse || 0);
+            target.cc = Number(c.coherenceCohesion || 0);
+            target.lr = Number(c.lexicalResource || 0);
+            target.gra = Number(c.grammaticalRange || 0);
+            target.words = Number(result.wordCount || 0);
+            this._saveDoneMap('cefr_sww_history_v1', this.history);
+            this._notifySync();
+        }
+
+        setIeltsHistoryFilter(filter) {
+            this.ieltsHistoryFilter = String(filter || 'all');
+            this.render();
+        }
+
+        _getIeltsProfileSummary(ieltsPool = []) {
+            const doneIds = new Set(Array.isArray(this.writingDone?.IELTS) ? this.writingDone.IELTS : []);
+            const t1Pool = ieltsPool.filter(p => p.taskType === 'task1' || !!p.chart);
+            const t2Pool = ieltsPool.filter(p => p.taskType === 'task2' && !p.chart);
+            const t1Done = t1Pool.length ? t1Pool.filter(p => doneIds.has(p.id)).length : Array.from(doneIds).filter(id => id.includes('_t1_')).length;
+            const t2Done = t2Pool.length ? t2Pool.filter(p => doneIds.has(p.id)).length : Array.from(doneIds).filter(id => id.includes('_t2_')).length;
+
+            const allAttempts = Array.isArray(this.history?.ieltsAttempts) ? this.history.ieltsAttempts : [];
+            const f = this.ieltsHistoryFilter || 'all';
+            const filtered = allAttempts.filter(it => {
+                if (!it) return false;
+                if (f === 'all') return true;
+                if (f === 'task1' || f === 'task2') return it.taskType === f;
+                return it.subtype === f;
+            });
+            const roundHalf = n => Math.round(n * 2) / 2;
+            const avg = key => filtered.length
+                ? roundHalf(filtered.reduce((s, it) => s + Number(it[key] || 0), 0) / filtered.length)
+                : 0;
+            return {
+                t1Done,
+                t1Total: t1Pool.length || 6,
+                t2Done,
+                t2Total: t2Pool.length || 8,
+                totalAttempts: allAttempts.length,
+                filteredCount: filtered.length,
+                avgOverall: avg('overall'),
+                avgTa: avg('ta'),
+                avgCc: avg('cc'),
+                avgLr: avg('lr'),
+                avgGra: avg('gra'),
+                recent: filtered.slice(0, 4)
+            };
+        }
+
+        _ensureWritingNlpLoaded() {
+            if (typeof window === 'undefined') return;
+            const viewEl = typeof document !== 'undefined' ? document.getElementById('view-noi-viet') : null;
+            if (viewEl && viewEl.classList.contains('hidden')) return;
+            const toolkit = window.DocumentToolkit;
+            if (!toolkit) return;
+
+            if (!window.nlp && !this._loadingCompromisePromise && typeof toolkit.ensureCompromise === 'function') {
+                this._loadingCompromisePromise = Promise.resolve(toolkit.ensureCompromise())
+                    .then(nlpFn => {
+                        if (nlpFn && this.mode === 'writing' && this.lastEvaluation && this.lastEvaluation.ielts && !this.lastEvaluation.ielts.usedNlp) {
+                            const activeW = this.getActiveWritingPrompt();
+                            const curDraft = activeW ? (this.drafts[activeW.id] || '') : '';
+                            if (curDraft.trim()) {
+                                const nextRes = this.evaluateWritingText(curDraft, activeW);
+                                this._applyEvaluationResult(nextRes, activeW, { recordHistory: false });
+                                if (document.getElementById('swwRubricResult')) {
+                                    this.render();
+                                }
+                            }
+                        }
+                        return nlpFn;
+                    })
+                    .catch(() => null)
+                    .finally(() => {
+                        this._loadingCompromisePromise = null;
+                    });
+            }
+
+            if (!window.HarperWasmClient && !this._loadingHarperPromise && this.harperStatus !== 'error' && typeof toolkit.ensureHarper === 'function') {
+                this.harperStatus = 'loading';
+                this._loadingHarperPromise = Promise.resolve(toolkit.ensureHarper())
+                    .then(client => {
+                        this.harperStatus = client ? 'ready' : 'error';
+                        if (client && this.mode === 'writing' && this.lastEvaluation && !this.lastEvaluation.harperUsed) {
+                            const activeW = this.getActiveWritingPrompt();
+                            const curDraft = activeW ? (this.drafts[activeW.id] || '') : '';
+                            if (curDraft.trim()) {
+                                this._runHarperPass(curDraft, activeW);
+                            }
+                        } else if (client && document.getElementById('swwInlineAnnotator')) {
+                            this.render();
+                        }
+                        return client;
+                    })
+                    .catch(() => {
+                        this.harperStatus = 'error';
+                        return null;
+                    })
+                    .finally(() => {
+                        this._loadingHarperPromise = null;
+                    });
+            }
+        }
+
+        _runHarperPass(text, prompt) {
+            const client = typeof window !== 'undefined' ? window.HarperWasmClient : null;
+            const grader = typeof window !== 'undefined' ? window.LocalWritingSpeakingGrader : null;
+            if (!client || typeof client.lintText !== 'function' || !grader || typeof grader.mergeHarperResults !== 'function') {
+                return Promise.resolve(null);
+            }
+            const targetText = String(text || '');
+            const targetPromptId = prompt && prompt.id;
+            if (!targetText.trim() || !targetPromptId) return Promise.resolve(null);
+
+            const seq = (this._harperRunSeq = (this._harperRunSeq || 0) + 1);
+            return Promise.resolve(client.lintText(targetText, { dialect: 'American' }))
+                .then(harperLints => {
+                    if (seq !== this._harperRunSeq || this.mode !== 'writing') return null;
+                    const activeW = this.getActiveWritingPrompt();
+                    const curDraft = activeW ? String(this.drafts[activeW.id] || '') : '';
+                    if (!activeW || activeW.id !== targetPromptId || curDraft !== targetText || !this.lastEvaluation) {
+                        return null;
+                    }
+                    const merged = grader.mergeHarperResults(this.lastEvaluation, targetText, harperLints, activeW);
+                    this._applyEvaluationResult(merged, activeW, { recordHistory: false });
+                    this.render();
+                    return merged;
+                })
+                .catch(() => null);
+        }
+
+        _getIeltsWritingPool() {
+            return (typeof window !== 'undefined' && Array.isArray(window.IELTS_WRITING_PROMPTS))
+                ? window.IELTS_WRITING_PROMPTS
+                : [];
+        }
+
+        _ensureIeltsBankLoaded() {
+            if (typeof window === 'undefined' || Array.isArray(window.IELTS_WRITING_PROMPTS)) return;
+            const toolkit = window.DocumentToolkit;
+            if (!toolkit || typeof toolkit.ensureIeltsWritingBank !== 'function' || this._loadingIeltsBankPromise) return;
+            this._loadingIeltsBank = true;
+            this._loadingIeltsBankPromise = Promise.resolve(toolkit.ensureIeltsWritingBank())
+                .then(bank => {
+                    this._loadingIeltsBank = false;
+                    const pool = this._getIeltsWritingPool();
+                    if (this.level === 'IELTS' && pool.length && !pool.some(p => p.id === this.selectedWritingId)) {
+                        this.selectedWritingId = pool[0].id;
+                        this._syncExamTimerForPrompt(pool[0]);
+                    }
+                    if (document.getElementById('speakingWritingContainer')) {
+                        this.render();
+                    }
+                    return bank;
+                })
+                .catch(() => {
+                    this._loadingIeltsBank = false;
+                    return null;
+                })
+                .finally(() => {
+                    this._loadingIeltsBankPromise = null;
+                });
+        }
+
+        _stopExamTimer() {
+            if (this.examTimer) {
+                clearInterval(this.examTimer);
+                this.examTimer = null;
+            }
+            this.examRunning = false;
+        }
+
+        _syncExamTimerForPrompt(prompt) {
+            this._stopExamTimer();
+            if (prompt && prompt.level === 'IELTS') {
+                this.examRemainingSec = (Number(prompt.timeMinutes) || 20) * 60;
+                this.examTimerPromptId = prompt.id;
+            } else {
+                this.examRemainingSec = 0;
+                this.examTimerPromptId = null;
+            }
+        }
+
+        startExamTimer() {
+            const prompt = this.getActiveWritingPrompt();
+            if (!prompt || prompt.level !== 'IELTS') return;
+            if (this.examTimerPromptId !== prompt.id || this.examRemainingSec <= 0) {
+                this.examRemainingSec = (Number(prompt.timeMinutes) || 20) * 60;
+                this.examTimerPromptId = prompt.id;
+            }
+            this._stopExamTimer();
+            this.examRunning = true;
+            this.examTimer = setInterval(() => {
+                this.examRemainingSec = Math.max(0, this.examRemainingSec - 1);
+                const el = document.getElementById('swwExamTimerDisplay');
+                if (el) {
+                    const mm = String(Math.floor(this.examRemainingSec / 60)).padStart(2, '0');
+                    const ss = String(this.examRemainingSec % 60).padStart(2, '0');
+                    el.textContent = `${mm}:${ss}`;
+                }
+                if (this.examRemainingSec <= 0) {
+                    this._stopExamTimer();
+                    this.statusMessage = '⏱ Hết thời gian làm bài IELTS! Hãy bấm Chấm Điểm Rubric để xem kết quả.';
+                    this.render();
+                }
+            }, 1000);
+            this.render();
+        }
+
+        pauseExamTimer() {
+            this._stopExamTimer();
+            this.render();
+        }
+
+        resetExamTimer() {
+            const prompt = this.getActiveWritingPrompt();
+            this._syncExamTimerForPrompt(prompt);
+            this.render();
         }
 
         open(opts = {}) {
             if (opts.mode === 'writing' || opts.mode === 'speaking') {
                 this.mode = opts.mode;
             }
-            if (opts.level && LEVELS.includes(String(opts.level).toUpperCase())) {
-                this.level = String(opts.level).toUpperCase();
-                const firstW = WRITING_PROMPTS.find(p => p.level === this.level);
-                if (firstW) this.selectedWritingId = firstW.id;
-                const firstS = SPEAKING_PROMPTS.find(p => p.level === this.level);
-                if (firstS) this.selectedSpeakingId = firstS.id;
+            const reqLvl = opts.level ? String(opts.level).toUpperCase() : '';
+            if (reqLvl && (LEVELS.includes(reqLvl) || (reqLvl === 'IELTS' && this.mode === 'writing'))) {
+                this.level = reqLvl;
+                if (reqLvl === 'IELTS') {
+                    this._ensureIeltsBankLoaded();
+                    const firstIelts = this._getIeltsWritingPool()[0];
+                    if (firstIelts) {
+                        this.selectedWritingId = firstIelts.id;
+                        this._syncExamTimerForPrompt(firstIelts);
+                    }
+                } else {
+                    const firstW = WRITING_PROMPTS.find(p => p.level === this.level);
+                    if (firstW) this.selectedWritingId = firstW.id;
+                    const firstS = SPEAKING_PROMPTS.find(p => p.level === this.level);
+                    if (firstS) this.selectedSpeakingId = firstS.id;
+                }
             }
             if (!opts.keepCustomTrack) {
                 this.customTranscriptTrack = null;
@@ -362,47 +1834,143 @@
             this.open({ mode: 'speaking', level: this.level, keepCustomTrack: true });
         }
 
+        cancelPrepTimer() {
+            if (this.prepTimer) {
+                clearInterval(this.prepTimer);
+                this.prepTimer = null;
+            }
+            this.prepRemainingSec = 0;
+        }
+
+        startPrepTimer() {
+            this.stopRecording(true);
+            this.cancelPrepTimer();
+            const prompt = this.getActiveSpeakingPrompt();
+            this.prepRemainingSec = Number(prompt?.prepSec) || 15;
+            this.statusMessage = '⏱ Đang đếm ngược chuẩn bị — đọc nhanh 3 gợi ý ý chính rồi sẵn sàng nói!';
+            this.render();
+            this.prepTimer = setInterval(() => {
+                this.prepRemainingSec = Math.max(0, this.prepRemainingSec - 1);
+                const badgeEl = document.getElementById('swwPrepBadge');
+                if (badgeEl) {
+                    badgeEl.textContent = `Chuẩn bị: ${this.prepRemainingSec}s`;
+                }
+                if (this.prepRemainingSec <= 0) {
+                    this.cancelPrepTimer();
+                    this.startRecording();
+                }
+            }, 1000);
+        }
+
+        getSpeechCapabilities() {
+            const hasSpeechRec = typeof window !== 'undefined' && !!(window.SpeechRecognition || window.webkitSpeechRecognition);
+            const hasMicRecorder = typeof navigator !== 'undefined' && !!(navigator.mediaDevices && navigator.mediaDevices.getUserMedia && typeof MediaRecorder !== 'undefined');
+            const ua = (typeof navigator !== 'undefined' && navigator.userAgent) ? navigator.userAgent : '';
+            const isIOS = /iPad|iPhone|iPod/i.test(ua);
+            return { hasSpeechRec, hasMicRecorder, isIOS };
+        }
+
+        _resetSpeakingSession() {
+            if (this.recordedUrl) {
+                try { URL.revokeObjectURL(this.recordedUrl); } catch (e) {}
+            }
+            this.recordedUrl = '';
+            this.recordElapsedSec = 0;
+            this.micRmsPeak = 0;
+            this.lastSpeakingEval = null;
+            this.spokenTranscript = '';
+            this.showSample = false;
+            this.roleplayTurnIdx = 0;
+            this.roleplayHistory = [];
+            this.roleplayChecklist = {};
+            this.roleplayDraft = '';
+        }
+
         setMode(mode) {
+            this.cancelPrepTimer();
+            this._stopExamTimer();
             this.stopRecording(true);
             this.mode = mode === 'speaking' ? 'speaking' : 'writing';
+            if (this.mode === 'speaking' && this.level === 'IELTS') {
+                this.level = 'B2';
+                const s = SPEAKING_PROMPTS.find(p => p.level === 'B2');
+                if (s) this.selectedSpeakingId = s.id;
+            }
             this.statusMessage = '';
             this.render();
         }
 
         setLevel(level) {
-            if (!LEVELS.includes(level)) return;
+            const validWritingLevel = this.mode === 'writing' && level === 'IELTS';
+            if (!LEVELS.includes(level) && !validWritingLevel) return;
+            this.cancelPrepTimer();
+            this._stopExamTimer();
             this.stopRecording(true);
             this.level = level;
             this.customTranscriptTrack = null;
-            const w = WRITING_PROMPTS.find(p => p.level === level);
-            if (w) this.selectedWritingId = w.id;
-            const s = SPEAKING_PROMPTS.find(p => p.level === level);
-            if (s) this.selectedSpeakingId = s.id;
+            if (level === 'IELTS') {
+                this._ensureIeltsBankLoaded();
+                const pool = this._getIeltsWritingPool();
+                if (pool.length) {
+                    this.selectedWritingId = pool[0].id;
+                    this._syncExamTimerForPrompt(pool[0]);
+                }
+            } else {
+                this._syncExamTimerForPrompt(null);
+                const w = WRITING_PROMPTS.find(p => p.level === level);
+                if (w) this.selectedWritingId = w.id;
+                const s = SPEAKING_PROMPTS.find(p => p.level === level);
+                if (s) this.selectedSpeakingId = s.id;
+            }
             this.lastEvaluation = null;
-            this.lastSpeakingEval = null;
+            this.activeAnnotationIdx = null;
+            this.semanticAudit = null;
             this.aiWritingCritique = null;
-            this.showSample = false;
+            this._resetSpeakingSession();
             this.statusMessage = '';
             this.render();
         }
 
         selectPrompt(id) {
+            this.cancelPrepTimer();
             this.stopRecording(true);
             if (this.mode === 'writing') {
                 this.selectedWritingId = id;
                 this.lastEvaluation = null;
+                this.activeAnnotationIdx = null;
+                this.semanticAudit = null;
                 this.aiWritingCritique = null;
                 this.showSample = false;
+                const p = this.getActiveWritingPrompt();
+                this._syncExamTimerForPrompt(p);
             } else {
                 this.customTranscriptTrack = null;
                 this.selectedSpeakingId = id;
-                this.lastSpeakingEval = null;
-                this.spokenTranscript = '';
+                this._resetSpeakingSession();
             }
+            this.statusMessage = '';
             this.render();
         }
 
         getActiveWritingPrompt() {
+            const ieltsPool = this._getIeltsWritingPool();
+            if (this.level === 'IELTS') {
+                const match = ieltsPool.find(p => p.id === this.selectedWritingId) || ieltsPool[0];
+                if (match) return match;
+                return {
+                    id: 'ielts_loading',
+                    level: 'IELTS',
+                    taskType: 'task2',
+                    timeMinutes: 40,
+                    minWords: 250,
+                    targetMaxWords: 340,
+                    category: 'Kho đề IELTS',
+                    title: 'Đang tải kho đề IELTS Task 1 & Task 2...',
+                    instruction: 'Hệ thống đang nạp 14 đề thi IELTS Task 1 (SVG) & Task 2 chuẩn...',
+                    keywords: ['overall', 'however'],
+                    sample: ''
+                };
+            }
             return WRITING_PROMPTS.find(p => p.id === this.selectedWritingId) || WRITING_PROMPTS.find(p => p.level === this.level) || WRITING_PROMPTS[0];
         }
 
@@ -433,11 +2001,43 @@
         handleWritingInput(value) {
             const prompt = this.getActiveWritingPrompt();
             this.drafts[prompt.id] = value;
+            this.activeAnnotationIdx = null;
             this._saveDoneMap('cefr_sww_drafts_v1', this.drafts);
             const counterEl = document.getElementById('swwWordCounter');
             if (counterEl) {
                 const count = String(value || '').trim() ? String(value || '').trim().split(/\s+/).filter(Boolean).length : 0;
                 counterEl.textContent = `${count} / tối thiểu ${prompt.minWords} từ`;
+            }
+        }
+
+        _applyEvaluationResult(result, prompt, { recordHistory = true } = {}) {
+            this.lastEvaluation = result;
+            if (recordHistory) {
+                this._recordAttempt('writing', prompt.id, result.total, (result.diagnostics || []).map(d => d.msg));
+                if (prompt && prompt.level === 'IELTS' && result && result.ielts) {
+                    this._recordIeltsAttempt(prompt, result);
+                }
+            } else if (prompt && prompt.level === 'IELTS' && result && result.ielts) {
+                this._updateLatestIeltsAttempt(prompt, result);
+            }
+            this.aiWritingCritique = {
+                loading: false,
+                engine: result.engine || 'Local Grammar & Rubric Engine (0% API)',
+                feedback: result.feedback || ''
+            };
+
+            if (result.passed) {
+                const arr = new Set(Array.isArray(this.writingDone[prompt.level]) ? this.writingDone[prompt.level] : []);
+                arr.add(prompt.id);
+                this.writingDone[prompt.level] = Array.from(arr);
+                this._saveDoneMap('cefr_writing_done_v1', this.writingDone);
+                this._notifySync();
+                this.statusMessage = `Đạt ${result.total}/100 điểm Rubric (${prompt.level}) — Đã ghi nhận tín chỉ Luyện Viết!`;
+                if (window.PersonalizedRoadmapEngine && typeof window.PersonalizedRoadmapEngine.syncCefrCredits === 'function') {
+                    window.PersonalizedRoadmapEngine.syncCefrCredits();
+                }
+            } else {
+                this.statusMessage = `Đạt ${result.total}/100 điểm — Bổ sung thêm độ dài (≥ ${prompt.minWords} từ) hoặc sửa lỗi ngữ pháp để qua mức 65 điểm.`;
             }
         }
 
@@ -447,6 +2047,8 @@
             const area = document.getElementById('swwWritingArea');
             const text = area ? area.value : (this.drafts[prompt.id] || '');
             this.drafts[prompt.id] = text;
+            this.activeAnnotationIdx = null;
+            this.semanticAudit = null;
             this._saveDoneMap('cefr_sww_drafts_v1', this.drafts);
 
             if (!text.trim()) {
@@ -460,28 +2062,144 @@
             }
 
             const result = this.evaluateWritingText(text, prompt);
-            this.lastEvaluation = result;
-            this._recordAttempt('writing', prompt.id, result.total, (result.diagnostics || []).map(d => d.msg));
-            this.aiWritingCritique = {
-                loading: false,
-                engine: result.engine || 'Local Grammar & Rubric Engine (0% API)',
-                feedback: result.feedback || ''
-            };
+            this._applyEvaluationResult(result, prompt, { recordHistory: true });
+            this.render();
 
-            if (result.passed) {
-                const arr = new Set(Array.isArray(this.writingDone[prompt.level]) ? this.writingDone[prompt.level] : []);
-                arr.add(prompt.id);
-                this.writingDone[prompt.level] = Array.from(arr);
-                this._saveDoneMap('cefr_writing_done_v1', this.writingDone);
-                this.statusMessage = `Đạt ${result.total}/100 điểm Rubric (${prompt.level}) — Đã ghi nhận tín chỉ Luyện Viết!`;
-                if (window.PersonalizedRoadmapEngine && typeof window.PersonalizedRoadmapEngine.syncCefrCredits === 'function') {
-                    window.PersonalizedRoadmapEngine.syncCefrCredits();
-                }
+            if (typeof window !== 'undefined' && window.HarperWasmClient) {
+                this._runHarperPass(text, prompt);
             } else {
-                this.statusMessage = `Đạt ${result.total}/100 điểm — Bổ sung thêm độ dài (≥ ${prompt.minWords} từ) hoặc sửa lỗi ngữ pháp để qua mức 65 điểm.`;
+                this._ensureWritingNlpLoaded();
+            }
+        }
+
+        async runDeepSemanticCheck() {
+            const prompt = this.getActiveWritingPrompt();
+            const curText = String((prompt && this.drafts[prompt.id]) || '').trim();
+            if (!prompt || !curText) return null;
+            const paragraphs = curText.split(/\r?\n+/).map(p => p.trim()).filter(p => p.length >= 20);
+            const grader = typeof window !== 'undefined' ? window.LocalWritingSpeakingGrader : null;
+
+            this.semanticAudit = { loading: true, progress: 0, message: 'Đang nạp Transformers.js ONNX (0% API)...' };
+            this.render();
+
+            let res = null;
+            const toolkit = typeof window !== 'undefined' ? window.DocumentToolkit : null;
+            if (toolkit && typeof toolkit.ensureSemanticGrader === 'function') {
+                try {
+                    const aligner = await toolkit.ensureSemanticGrader();
+                    if (aligner && typeof aligner.analyzeTopicAlignment === 'function') {
+                        res = await aligner.analyzeTopicAlignment(
+                            `${prompt.title}. ${prompt.instruction}`,
+                            curText,
+                            paragraphs,
+                            pct => {
+                                if (this.semanticAudit && this.semanticAudit.loading) {
+                                    this.semanticAudit.progress = pct;
+                                    const bar = document.getElementById('swwSemanticProgressText');
+                                    if (bar) bar.textContent = `Đang tải mô hình ONNX all-MiniLM-L6-v2 (~23 MB): ${pct}%`;
+                                }
+                            }
+                        );
+                    }
+                } catch (err) {
+                    res = null;
+                }
             }
 
+            if (!res && grader && typeof grader.analyzeTopicAlignmentFallback === 'function') {
+                res = grader.analyzeTopicAlignmentFallback(prompt, curText);
+                res.fallbackNotice = 'Không tải được ONNX CDN — đã dùng đối chiếu ngữ nghĩa gốc từ cục bộ (0% API).';
+            }
+
+            const activeNow = this.getActiveWritingPrompt();
+            if (!activeNow || activeNow.id !== prompt.id) return null;
+
+            this.semanticAudit = Object.assign({ loading: false }, res || {
+                engine: 'Offline Check',
+                usedOnnx: false,
+                overallScore: 0,
+                paragraphScores: []
+            });
+            if (this.lastEvaluation && typeof this.evaluateWritingText === 'function' && res) {
+                const updated = grader && typeof grader.gradeWriting === 'function'
+                    ? grader.gradeWriting(curText, prompt, { semanticAudit: this.semanticAudit })
+                    : null;
+                if (updated) {
+                    if (this.lastEvaluation.annotations && this.lastEvaluation.harperUsed) {
+                        updated.annotations = this.lastEvaluation.annotations;
+                        updated.harperUsed = true;
+                        updated.harperLintCount = this.lastEvaluation.harperLintCount;
+                    }
+                    this._applyEvaluationResult(updated, prompt, { recordHistory: false });
+                }
+            }
             this.render();
+            return this.semanticAudit;
+        }
+
+        selectAnnotation(idx) {
+            const annos = this.lastEvaluation && Array.isArray(this.lastEvaluation.annotations) ? this.lastEvaluation.annotations : [];
+            if (!annos[idx]) {
+                this.activeAnnotationIdx = null;
+            } else {
+                this.activeAnnotationIdx = this.activeAnnotationIdx === idx ? null : idx;
+            }
+            this.render();
+        }
+
+        applyAnnotationFix(idx, fixIdx = 0) {
+            const prompt = this.getActiveWritingPrompt();
+            const ev = this.lastEvaluation;
+            const anno = ev && Array.isArray(ev.annotations) ? ev.annotations[idx] : null;
+            const opt = anno && Array.isArray(anno.fixOptions) ? anno.fixOptions[fixIdx] : null;
+            if (!prompt || !anno || !opt) return;
+
+            const curText = String(this.drafts[prompt.id] || '');
+            if (curText.slice(anno.start, anno.end) !== anno.problemText) {
+                this.activeAnnotationIdx = null;
+                this.render();
+                return;
+            }
+
+            const nextText = curText.slice(0, anno.start) + String(opt.replacement ?? '') + curText.slice(anno.end);
+            this.drafts[prompt.id] = nextText;
+            this._saveDoneMap('cefr_sww_drafts_v1', this.drafts);
+            this.activeAnnotationIdx = null;
+            this.semanticAudit = null;
+
+            const nextRes = this.evaluateWritingText(nextText, prompt);
+            this._applyEvaluationResult(nextRes, prompt, { recordHistory: false });
+            this.render();
+
+            if (typeof window !== 'undefined' && window.HarperWasmClient) {
+                this._runHarperPass(nextText, prompt);
+            }
+        }
+
+        applySentenceUpgrade(upIdx) {
+            const prompt = this.getActiveWritingPrompt();
+            const ev = this.lastEvaluation;
+            const list = ev && ev.ielts && Array.isArray(ev.ielts.sentenceUpgrades) ? ev.ielts.sentenceUpgrades : [];
+            const item = list[upIdx];
+            if (!prompt || !item || !item.original || !item.upgraded) return;
+
+            const curText = String(this.drafts[prompt.id] || '');
+            const idx = curText.indexOf(item.original);
+            if (idx < 0) return;
+
+            const nextText = curText.slice(0, idx) + item.upgraded + curText.slice(idx + item.original.length);
+            this.drafts[prompt.id] = nextText;
+            this._saveDoneMap('cefr_sww_drafts_v1', this.drafts);
+            this.activeAnnotationIdx = null;
+            this.semanticAudit = null;
+
+            const nextRes = this.evaluateWritingText(nextText, prompt);
+            this._applyEvaluationResult(nextRes, prompt, { recordHistory: false });
+            this.render();
+
+            if (typeof window !== 'undefined' && window.HarperWasmClient) {
+                this._runHarperPass(nextText, prompt);
+            }
         }
 
         toggleSample() {
@@ -489,8 +2207,162 @@
             this.render();
         }
 
+        toggleRoleplayChecklist(cueIdx) {
+            const prompt = this.getActiveSpeakingPrompt();
+            if (!prompt) return;
+            const key = `${prompt.id}_${this.roleplayTurnIdx}`;
+            if (!this.roleplayChecklist[key] || typeof this.roleplayChecklist[key] !== 'object') {
+                this.roleplayChecklist[key] = {};
+            }
+            this.roleplayChecklist[key][cueIdx] = !this.roleplayChecklist[key][cueIdx];
+            this.render();
+        }
+
+        resetRoleplaySession() {
+            this.cancelPrepTimer();
+            this.stopRecording(true);
+            this._resetSpeakingSession();
+            this.statusMessage = 'Đã làm mới hội thoại — bắt đầu lại từ Lượt 1.';
+            this.render();
+        }
+
+        submitRoleplayTurn(rawText, elapsedSec = 0) {
+            const prompt = this.getActiveSpeakingPrompt();
+            if (!prompt || prompt.mode !== 'roleplay' || !Array.isArray(prompt.turns)) return null;
+            const turns = prompt.turns;
+            if (this.roleplayTurnIdx >= turns.length) {
+                this.statusMessage = 'Bạn đã hoàn tất toàn bộ lượt hội thoại. Bấm "Luyện lại hội thoại" nếu muốn thử nhánh trả lời khác.';
+                this.render();
+                return null;
+            }
+            const turn = turns[this.roleplayTurnIdx];
+            const caps = this.getSpeechCapabilities();
+            const spoken = String(rawText !== undefined ? rawText : (this.spokenTranscript || this.roleplayDraft || '')).trim();
+            const hasValidMic = !!(this.recordedUrl && this.recordElapsedSec >= 6 && (this.micRmsPeak === 0 || this.micRmsPeak >= 0.012));
+
+            if (!spoken && !(!caps.hasSpeechRec && hasValidMic)) {
+                this.statusMessage = 'Hãy thu âm qua Micro hoặc gõ/dán câu trả lời tiếng Anh cho lượt này trước khi gửi.';
+                this.render();
+                return null;
+            }
+
+            let evalRes;
+            if (!spoken && !caps.hasSpeechRec && hasValidMic) {
+                const def = (turn.defaultBranch && typeof turn.defaultBranch === 'object') ? turn.defaultBranch : {};
+                evalRes = {
+                    engine: 'Safari Real-Mic Fallback (0% AI Voice)',
+                    mode: 'roleplay',
+                    total: 72,
+                    passed: true,
+                    spoken: `(Bản thu Micro thật ${this.recordElapsedSec}s — tự rà ý trình duyệt không SpeechRecognition)`,
+                    wpm: 0,
+                    accuracyScore: 28,
+                    completenessScore: 28,
+                    fluencyScore: 16,
+                    hits: 0,
+                    nears: 0,
+                    totalTarget: Math.max(1, (turn.targetKeywords || []).length),
+                    wordTokens: [],
+                    missedEndings: [],
+                    numberSwaps: [],
+                    missedWords: [],
+                    branchId: 'mic_fallback',
+                    branchLabel: 'Xác thực qua Micro thật',
+                    branchMatched: false,
+                    matchedTriggers: [],
+                    partnerReply: String(def.partnerReply || 'Thank you! Let us continue to the next point.').trim(),
+                    followUpHint: String(def.followUpHint || '').trim()
+                };
+            } else {
+                const acoustic = this.micStats && this.micStats.samples >= 3 ? { ...this.micStats } : null;
+                evalRes = (window.LocalWritingSpeakingGrader && typeof window.LocalWritingSpeakingGrader.gradeRoleplayTurn === 'function')
+                    ? window.LocalWritingSpeakingGrader.gradeRoleplayTurn(spoken, turn, { elapsedSec: Number(elapsedSec || this.recordElapsedSec || 0), acousticStats: acoustic })
+                    : { mode: 'roleplay', total: 0, passed: false, spoken, wpm: 0, accuracyScore: 0, completenessScore: 0, fluencyScore: 0, hits: 0, totalTarget: 1, wordTokens: [], missedWords: [], missedEndings: [], numberSwaps: [], partnerReply: 'Got it, please continue.', followUpHint: '', branchId: 'default', branchLabel: '', branchMatched: false, matchedTriggers: [], feedback: '' };
+            }
+            this.micStats = null;
+
+            if (spoken && evalRes.total < 45 && !hasValidMic) {
+                this.lastSpeakingEval = evalRes;
+                this.spokenTranscript = spoken;
+                this.roleplayDraft = spoken;
+                this.statusMessage = `Lượt ${this.roleplayTurnIdx + 1} mới đạt ${evalRes.total}/100 — cần trả lời đầy đủ hơn (ít nhất ~${turn.minWords || 10} từ và lồng từ khóa gợi ý) để đối tác tiếp tục hội thoại.`;
+                this.render();
+                return evalRes;
+            }
+
+            this.roleplayHistory.push({
+                turnIdx: this.roleplayTurnIdx,
+                partnerLine: turn.partnerLine,
+                userText: spoken || evalRes.spoken,
+                evalRes,
+                partnerReply: evalRes.partnerReply,
+                followUpHint: evalRes.followUpHint
+            });
+
+            // Reset turn-level scratch buffers so the learner answers the next turn fresh
+            this.spokenTranscript = '';
+            this.roleplayDraft = '';
+            this.showSample = false;
+            if (this.recordedUrl) {
+                try { URL.revokeObjectURL(this.recordedUrl); } catch (e) {}
+            }
+            this.recordedUrl = '';
+            this.recordElapsedSec = 0;
+            this.micRmsPeak = 0;
+
+            this.roleplayTurnIdx += 1;
+
+            if (this.roleplayTurnIdx >= turns.length) {
+                const count = Math.max(1, this.roleplayHistory.length);
+                const avgScore = Math.round(this.roleplayHistory.reduce((s, h) => s + Number(h.evalRes?.total || 0), 0) / count);
+                const passedTurns = this.roleplayHistory.filter(h => (h.evalRes?.total || 0) >= 60).length;
+                const sessionPassed = avgScore >= 65 || passedTurns >= Math.ceil(turns.length * 0.67);
+
+                const allTokens = [];
+                let totalHits = 0;
+                let totalTarget = 0;
+                this.roleplayHistory.forEach(h => {
+                    if (Array.isArray(h.evalRes?.wordTokens)) allTokens.push(...h.evalRes.wordTokens);
+                    totalHits += Number(h.evalRes?.hits || 0);
+                    totalTarget += Number(h.evalRes?.totalTarget || 0);
+                });
+
+                this.lastSpeakingEval = {
+                    ...evalRes,
+                    mode: 'roleplay',
+                    total: avgScore,
+                    passed: sessionPassed,
+                    accuracyScore: Math.round(this.roleplayHistory.reduce((s, h) => s + Number(h.evalRes?.accuracyScore || 0), 0) / count),
+                    completenessScore: Math.round(this.roleplayHistory.reduce((s, h) => s + Number(h.evalRes?.completenessScore || 0), 0) / count),
+                    fluencyScore: Math.round(this.roleplayHistory.reduce((s, h) => s + Number(h.evalRes?.fluencyScore || 0), 0) / count),
+                    hits: totalHits,
+                    totalTarget: Math.max(1, totalTarget),
+                    wordTokens: allTokens,
+                    feedback: sessionPassed
+                        ? `Hoàn thành xuất sắc ${turns.length}/${turns.length} lượt hội thoại phân nhánh (${passedTurns}/${turns.length} lượt đạt chuẩn).`
+                        : `Đã đi hết ${turns.length} lượt nhưng điểm trung bình (${avgScore}/100) chưa đạt 65. Hãy bấm "Luyện lại hội thoại" để dùng trọn từ khóa và trả lời rõ ý hơn.`
+                };
+                this._recordAttempt('speaking', prompt.id, avgScore);
+                if (sessionPassed) {
+                    this.markSpeakingDone(true);
+                    this.statusMessage = `Hoàn tất hội thoại ${turns.length} lượt (${avgScore}/100 điểm) — Đã ghi nhận tín chỉ Luyện Nói!`;
+                } else {
+                    this.statusMessage = `Kết thúc hội thoại với ${avgScore}/100 điểm (cần ≥ 65 điểm hoặc đạt ${Math.ceil(turns.length * 0.67)}/${turns.length} lượt). Hãy luyện lại!`;
+                }
+            } else {
+                this.lastSpeakingEval = evalRes;
+                this.statusMessage = `Lượt ${this.roleplayTurnIdx}/${turns.length} (${evalRes.total}/100đ) — Đối tác đã phản hồi theo ý bạn! Mời trả lời Lượt ${this.roleplayTurnIdx + 1}.`;
+            }
+
+            this.render();
+            return evalRes;
+        }
+
         evaluateSpeakingTranscript(rawSpoken, elapsedSec = 0) {
             const prompt = this.getActiveSpeakingPrompt();
+            if (prompt && prompt.mode === 'roleplay') {
+                return this.submitRoleplayTurn(rawSpoken, elapsedSec);
+            }
             const spoken = String(rawSpoken || this.spokenTranscript || '').trim();
             this.spokenTranscript = spoken;
             const acoustic = this.micStats && this.micStats.samples >= 3 ? { ...this.micStats } : null;
@@ -502,10 +2374,12 @@
             if (spoken) this._recordAttempt('speaking', prompt.id, evalRes.total);
             if (evalRes.passed) {
                 this.markSpeakingDone(true);
-                this.statusMessage = `Chuẩn phát âm ${evalRes.total}/100 (${evalRes.hits}/${evalRes.totalTarget} từ khớp, ${evalRes.wpm} WPM) — Đã đạt tín chỉ Luyện Nói!`;
+                const unitLabel = evalRes.mode === 'impromptu' ? 'từ khóa mục tiêu' : 'từ khớp';
+                this.statusMessage = `Chuẩn ${evalRes.mode === 'impromptu' ? 'phản xạ' : 'phát âm'} ${evalRes.total}/100 (${evalRes.hits}/${evalRes.totalTarget} ${unitLabel}, ${evalRes.wpm} WPM) — Đã đạt tín chỉ Luyện Nói!`;
             } else {
+                const unitLabel = evalRes.mode === 'impromptu' ? 'từ khóa' : 'từ khớp';
                 this.statusMessage = spoken
-                    ? `Đạt ${evalRes.total}/100 (${evalRes.hits}/${evalRes.totalTarget} từ khớp, ${evalRes.wpm} WPM) — Tập trung rà lại các từ màu cam/đỏ để vượt 65 điểm.`
+                    ? `Đạt ${evalRes.total}/100 (${evalRes.hits}/${evalRes.totalTarget} ${unitLabel}, ${evalRes.wpm} WPM) — Bổ sung ý & từ khóa đánh dấu đỏ để vượt 65 điểm.`
                     : 'Chưa nhận được giọng nói tiếng Anh rõ ràng — Hãy nói gần Micro hoặc nhập câu bạn đọc vào ô kiểm tra bên dưới.';
             }
             this.render();
@@ -514,6 +2388,7 @@
 
         async startRecording() {
             if (this.isRecording) return;
+            this.cancelPrepTimer();
             if (!navigator.mediaDevices || !navigator.mediaDevices.getUserMedia || typeof MediaRecorder === 'undefined') {
                 this.statusMessage = 'Trình duyệt hoặc môi trường hiện tại không có Micro thật. Nhập câu vào ô kiểm tra hoặc bấm "Đánh dấu đã luyện nói".';
                 this.render();
@@ -536,6 +2411,7 @@
                     }
                 } catch (e) {}
 
+                const caps = this.getSpeechCapabilities();
                 const SpeechRec = window.SpeechRecognition || window.webkitSpeechRecognition;
                 if (SpeechRec) {
                     try {
@@ -573,12 +2449,19 @@
                     const elapsed = Math.max(1, Math.floor((Date.now() - this.recordStartTs) / 1000));
                     this._cleanupStream();
                     this.isRecording = false;
+                    const activePrompt = this.getActiveSpeakingPrompt();
                     if (this.spokenTranscript.trim()) {
-                        this.evaluateSpeakingTranscript(this.spokenTranscript, elapsed);
+                        if (activePrompt && activePrompt.mode === 'roleplay') {
+                            this.submitRoleplayTurn(this.spokenTranscript, elapsed);
+                        } else {
+                            this.evaluateSpeakingTranscript(this.spokenTranscript, elapsed);
+                        }
                         return;
                     }
                     this.statusMessage = this.recordedUrl
-                        ? 'Đã lưu bản thu giọng chính bạn! Bấm Play bên dưới để tự kiểm âm hoặc dán transcript vừa đọc để AI chấm từng từ.'
+                        ? (caps.hasSpeechRec
+                            ? 'Đã lưu bản thu giọng chính bạn! Bấm Play bên dưới để tự kiểm âm hoặc dán transcript vừa đọc để chấm điểm.'
+                            : 'Đã lưu bản thu Micro thật! Trình duyệt này không hỗ trợ chép lời tự động — bạn có thể nghe lại, gõ/dán câu trả lời hoặc tích rà ý để tiếp tục.')
                         : 'Không thu được tín hiệu âm thanh từ Micro.';
                     this.render();
                 };
@@ -586,7 +2469,9 @@
                 this.isRecording = true;
                 this.recordStartTs = Date.now();
                 this.recordElapsedSec = 0;
-                this.statusMessage = 'Đang thu âm qua Micro... Đọc rõ theo từng cụm vạch ngắt (/).';
+                this.statusMessage = caps.hasSpeechRec
+                    ? 'Đang thu âm qua Micro... Hãy nói tiếng Anh tự nhiên và rõ ràng.'
+                    : 'Đang thu âm Micro thật (chế độ Safari/không Speech-to-Text — gõ hoặc dùng Checklist sau khi dừng).';
                 this.render();
                 if (this.recordTimer) clearInterval(this.recordTimer);
                 this.recordTimer = setInterval(() => {
@@ -649,6 +2534,7 @@
         }
 
         stopRecording(silent = false) {
+            this.cancelPrepTimer();
             if (this.recognition) {
                 try { this.recognition.stop(); } catch (e) {}
             }
@@ -668,6 +2554,24 @@
 
         markSpeakingDone(skipRender = false) {
             const prompt = this.getActiveSpeakingPrompt();
+            if (!skipRender) {
+                if (prompt && prompt.mode === 'roleplay') {
+                    const totalTurns = Array.isArray(prompt.turns) ? prompt.turns.length : 3;
+                    const completedAllTurns = this.roleplayTurnIdx >= totalTurns && this.roleplayHistory.length >= totalTurns;
+                    if (!completedAllTurns) {
+                        this.statusMessage = `🔒 Cần hoàn thành đủ ${totalTurns} lượt hội thoại phân nhánh (hiện tại ${Math.min(this.roleplayTurnIdx, totalTurns)}/${totalTurns} lượt) trước khi ghi nhận tín chỉ.`;
+                        this.render();
+                        return false;
+                    }
+                }
+                const passedByGrader = !!(this.lastSpeakingEval && this.lastSpeakingEval.passed);
+                const passedByRealMic = !!(this.recordedUrl && this.recordElapsedSec >= 6 && (this.micRmsPeak === 0 || this.micRmsPeak >= 0.012));
+                if (!passedByGrader && !passedByRealMic) {
+                    this.statusMessage = '🔒 Cần thu âm Micro thật tối thiểu 6 giây hoặc Chấm Phát Âm đạt ≥ 65/100 điểm trước khi ghi nhận tín chỉ bài nói.';
+                    this.render();
+                    return false;
+                }
+            }
             const lvl = LEVELS.includes(prompt.level) ? prompt.level : this.level;
             const arr = new Set(Array.isArray(this.speakingDone[lvl]) ? this.speakingDone[lvl] : []);
             arr.add(prompt.id);
@@ -678,6 +2582,7 @@
                 window.PersonalizedRoadmapEngine.syncCefrCredits();
             }
             if (!skipRender) this.render();
+            return true;
         }
 
         handleTabKeydown(ev) {
@@ -695,60 +2600,86 @@
             const container = document.getElementById('speakingWritingContainer');
             if (!container) return;
 
-            const writingList = WRITING_PROMPTS.filter(p => p.level === this.level);
+            if (this.mode === 'writing') {
+                this._ensureWritingNlpLoaded();
+                if (this.level === 'IELTS') {
+                    this._ensureIeltsBankLoaded();
+                }
+            }
+
+            const ieltsPool = this._getIeltsWritingPool();
+            const writingList = this.level === 'IELTS' ? ieltsPool : WRITING_PROMPTS.filter(p => p.level === this.level);
             const speakingList = SPEAKING_PROMPTS.filter(p => p.level === this.level);
             const activeW = this.getActiveWritingPrompt();
             const activeS = this.getActiveSpeakingPrompt();
             const curDraft = this.drafts[activeW.id] || '';
             const wordCountNow = curDraft.trim() ? curDraft.trim().split(/\s+/).filter(Boolean).length : 0;
 
-            const totalWritingDone = Object.values(this.writingDone).reduce((s, a) => s + (Array.isArray(a) ? a.length : 0), 0);
-            const totalSpeakingDone = Object.values(this.speakingDone).reduce((s, a) => s + (Array.isArray(a) ? a.length : 0), 0);
+            const totalWritingDone = LEVELS.reduce((s, lvl) => s + (Array.isArray(this.writingDone[lvl]) ? this.writingDone[lvl].length : 0), 0);
+            const totalIeltsDone = Array.isArray(this.writingDone.IELTS) ? this.writingDone.IELTS.length : 0;
+            const totalSpeakingDone = LEVELS.reduce((s, lvl) => s + (Array.isArray(this.speakingDone[lvl]) ? this.speakingDone[lvl].length : 0), 0);
 
             container.innerHTML = `
-                <div class="max-w-5xl mx-auto p-3 sm:p-5 space-y-4">
-                    <!-- Header Banner -->
-                    <section class="rounded-3xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-5 space-y-4 shadow-2xs">
-                        <div class="flex flex-wrap items-start justify-between gap-3">
-                            <div>
-                                <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emerald-50 dark:bg-emerald-950/50 text-emerald-700 dark:text-emerald-300 text-[11px] font-bold uppercase tracking-wider border border-emerald-200/80 dark:border-emerald-900">
-                                    <i class="fa-solid fa-microphone-lines"></i>
-                                    <span>Xưởng Viết &amp; Nói CEFR A1 → C2 · 0% Giọng AI</span>
+                <div class="w-full space-y-4">
+                    <!-- Clean Minimalist Studio Topbar (Chrome-free Deep Practice Mode) -->
+                    <section class="rounded-2xl border border-slate-200/80 dark:border-slate-800 bg-white/95 dark:bg-slate-900/95 px-4 sm:px-5 py-3.5 space-y-3 shadow-2xs">
+                        <div class="flex flex-wrap items-center justify-between gap-3">
+                            <div class="flex flex-wrap items-center gap-2 sm:gap-3 min-w-0">
+                                <button type="button" id="swwBackHomeBtn" onclick="if(typeof switchTab==='function') switchTab('hom-nay');" class="px-3 py-1.5 rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 text-xs font-bold text-slate-700 dark:text-slate-200 hover:border-slate-400 transition cursor-pointer flex items-center gap-1.5 shrink-0">
+                                    <i class="fa-solid fa-arrow-left text-[11px]"></i>
+                                    <span>Tổng quan</span>
+                                </button>
+                                <button type="button" id="swwBackRoadmapBtn" onclick="if(typeof switchTab==='function') switchTab('lo-trinh');" class="px-2.5 py-1.5 rounded-xl border border-slate-200/80 dark:border-slate-700 bg-white dark:bg-slate-900 text-xs font-semibold text-slate-600 dark:text-slate-300 hover:border-slate-400 transition cursor-pointer shrink-0">
+                                    Lộ trình
+                                </button>
+                                <div class="min-w-0 pl-1">
+                                    <div class="flex items-center gap-2 flex-wrap">
+                                        <h1 class="text-base sm:text-lg font-extrabold text-slate-900 dark:text-white tracking-tight truncate">
+                                            Phòng Thực Hành Viết &amp; Tự Thu Âm Luyện Nói
+                                        </h1>
+                                        <span class="px-2 py-0.5 rounded-full bg-emerald-50 dark:bg-emerald-950/50 text-emerald-700 dark:text-emerald-300 text-[10px] font-bold uppercase tracking-wider border border-emerald-200/80 dark:border-emerald-900 shrink-0">
+                                            A1 → C2 · 0% AI
+                                        </span>
+                                    </div>
                                 </div>
-                                <h1 class="text-xl sm:text-2xl font-extrabold text-slate-900 dark:text-white mt-2 tracking-tight">
-                                    Phòng Thực Hành Viết &amp; Tự Thu Âm Luyện Nói
-                                </h1>
-                                <p class="text-xs sm:text-sm text-slate-600 dark:text-slate-400 mt-1">
-                                    Chấm bài viết theo Rubric 4 tiêu chí &amp; tự thu âm Micro nghe lại để chỉnh âm (không dùng giọng AI).
-                                </p>
                             </div>
-                            <div class="flex items-center gap-3 text-xs">
-                                <div class="px-3 py-2 rounded-2xl bg-slate-50 dark:bg-slate-800 border border-slate-200/80 dark:border-slate-700 text-center">
-                                    <div class="text-[10px] font-bold uppercase text-slate-400">Viết đạt chuẩn</div>
-                                    <div class="text-base font-extrabold text-slate-900 dark:text-white tabular-nums">${totalWritingDone}/${WRITING_PROMPTS.length}</div>
-                                </div>
-                                <div class="px-3 py-2 rounded-2xl bg-slate-50 dark:bg-slate-800 border border-slate-200/80 dark:border-slate-700 text-center">
-                                    <div class="text-[10px] font-bold uppercase text-slate-400">Nói hoàn thành</div>
-                                    <div class="text-base font-extrabold text-slate-900 dark:text-white tabular-nums">${totalSpeakingDone}/${SPEAKING_PROMPTS.length}</div>
-                                </div>
+
+                            <div class="flex items-center gap-2 text-xs shrink-0">
+                                <span class="px-2.5 py-1 rounded-xl bg-slate-50 dark:bg-slate-800 border border-slate-200/80 dark:border-slate-700 font-bold text-slate-700 dark:text-slate-200 tabular-nums">
+                                    Viết ${totalWritingDone}/${WRITING_PROMPTS.length}
+                                </span>
+                                ${this.level === 'IELTS' && ieltsPool.length ? `
+                                    <span class="px-2.5 py-1 rounded-xl bg-indigo-50 dark:bg-indigo-950/60 border border-indigo-200/80 dark:border-indigo-800 font-bold text-indigo-700 dark:text-indigo-200 tabular-nums">
+                                        IELTS ${totalIeltsDone}/${ieltsPool.length}
+                                    </span>
+                                ` : ''}
+                                <span class="px-2.5 py-1 rounded-xl bg-slate-50 dark:bg-slate-800 border border-slate-200/80 dark:border-slate-700 font-bold text-slate-700 dark:text-slate-200 tabular-nums">
+                                    Nói ${totalSpeakingDone}/${SPEAKING_PROMPTS.length}
+                                </span>
+                                <button type="button" id="swwDarkToggleBtn" onclick="if(typeof toggleDarkMode==='function') toggleDarkMode();" title="Đổi giao diện Sáng / Tối" aria-label="Đổi giao diện Sáng Tối" class="w-8 h-8 rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 text-slate-700 dark:text-slate-200 hover:border-slate-400 inline-flex items-center justify-center cursor-pointer transition">
+                                    <i class="fa-solid fa-circle-half-stroke text-xs"></i>
+                                </button>
                             </div>
                         </div>
 
                         <!-- Skill Mode Tabs + Level Filter -->
-                        <div class="flex flex-wrap items-center justify-between gap-3 pt-1 border-t border-slate-100 dark:border-slate-800">
-                            <div role="tablist" aria-label="Chọn chế độ luyện Viết hoặc Nói" onkeydown="SpeakingWritingWorkstation.handleTabKeydown(event)" class="inline-flex p-1 rounded-2xl bg-slate-100 dark:bg-slate-800 gap-1">
-                                <button id="swwTabWriting" type="button" role="tab" aria-selected="${this.mode === 'writing'}" tabindex="${this.mode === 'writing' ? '0' : '-1'}" onclick="SpeakingWritingWorkstation.setMode('writing')" class="px-4 py-2 rounded-xl text-xs font-bold transition cursor-pointer ${this.mode === 'writing' ? 'bg-slate-900 text-white dark:bg-teal-600 shadow-xs' : 'text-slate-600 dark:text-slate-300 hover:text-slate-900'}">
+                        <div class="flex flex-wrap items-center justify-between gap-2.5 pt-2 border-t border-slate-100 dark:border-slate-800">
+                            <div role="tablist" aria-label="Chọn chế độ luyện Viết hoặc Nói" onkeydown="SpeakingWritingWorkstation.handleTabKeydown(event)" class="inline-flex p-1 rounded-xl bg-slate-100 dark:bg-slate-800 gap-1">
+                                <button id="swwTabWriting" type="button" role="tab" aria-selected="${this.mode === 'writing'}" tabindex="${this.mode === 'writing' ? '0' : '-1'}" onclick="SpeakingWritingWorkstation.setMode('writing')" class="px-3.5 py-1.5 rounded-lg text-xs font-bold transition cursor-pointer ${this.mode === 'writing' ? 'bg-slate-900 text-white dark:bg-teal-600 shadow-xs' : 'text-slate-600 dark:text-slate-300 hover:text-slate-900'}">
                                     <i class="fa-solid fa-pen-nib mr-1.5"></i>Luyện Viết (Writing Lab)
                                 </button>
-                                <button id="swwTabSpeaking" type="button" role="tab" aria-selected="${this.mode === 'speaking'}" tabindex="${this.mode === 'speaking' ? '0' : '-1'}" onclick="SpeakingWritingWorkstation.setMode('speaking')" class="px-4 py-2 rounded-xl text-xs font-bold transition cursor-pointer ${this.mode === 'speaking' ? 'bg-slate-900 text-white dark:bg-teal-600 shadow-xs' : 'text-slate-600 dark:text-slate-300 hover:text-slate-900'}">
+                                <button id="swwTabSpeaking" type="button" role="tab" aria-selected="${this.mode === 'speaking'}" tabindex="${this.mode === 'speaking' ? '0' : '-1'}" onclick="SpeakingWritingWorkstation.setMode('speaking')" class="px-3.5 py-1.5 rounded-lg text-xs font-bold transition cursor-pointer ${this.mode === 'speaking' ? 'bg-slate-900 text-white dark:bg-teal-600 shadow-xs' : 'text-slate-600 dark:text-slate-300 hover:text-slate-900'}">
                                     <i class="fa-solid fa-microphone mr-1.5"></i>Luyện Nói (Micro Mirror)
                                 </button>
                             </div>
 
-                            <div role="group" aria-label="Chọn cấp độ CEFR" class="flex flex-wrap items-center gap-1.5">
+                            <div role="group" aria-label="Chọn cấp độ CEFR hoặc IELTS" class="flex flex-wrap items-center gap-1.5">
                                 ${LEVELS.map(lvl => `
-                                    <button type="button" aria-pressed="${this.level === lvl}" onclick="SpeakingWritingWorkstation.setLevel('${lvl}')" class="px-3 py-1.5 rounded-xl text-xs font-bold border transition cursor-pointer ${this.level === lvl ? 'bg-teal-600 text-white border-teal-600' : 'bg-white dark:bg-slate-800 border-slate-200 dark:border-slate-700 text-slate-700 dark:text-slate-300 hover:border-slate-400'}">${lvl}</button>
+                                    <button type="button" aria-pressed="${this.level === lvl}" onclick="SpeakingWritingWorkstation.setLevel('${lvl}')" class="px-3 py-1 rounded-lg text-xs font-bold border transition cursor-pointer ${this.level === lvl ? 'bg-teal-600 text-white border-teal-600' : 'bg-white dark:bg-slate-800 border-slate-200 dark:border-slate-700 text-slate-700 dark:text-slate-300 hover:border-slate-400'}">${lvl}</button>
                                 `).join('')}
+                                ${this.mode === 'writing' ? `
+                                    <button id="swwLevelIeltsBtn" type="button" aria-pressed="${this.level === 'IELTS'}" onclick="SpeakingWritingWorkstation.setLevel('IELTS')" class="px-3 py-1 rounded-lg text-xs font-extrabold border transition cursor-pointer ${this.level === 'IELTS' ? 'bg-indigo-600 text-white border-indigo-600 shadow-xs' : 'bg-indigo-50/80 dark:bg-indigo-950/50 border-indigo-200 dark:border-indigo-800 text-indigo-700 dark:text-indigo-200 hover:border-indigo-400'}">IELTS T1/T2</button>
+                                ` : ''}
                             </div>
                         </div>
 
@@ -756,12 +2687,12 @@
                         <p id="swwStatus" role="status" aria-live="polite" class="${this.statusMessage ? 'text-xs font-semibold px-3.5 py-2 rounded-xl bg-teal-50 dark:bg-teal-950/40 text-teal-800 dark:text-teal-200 border border-teal-200 dark:border-teal-800' : 'sr-only'}">${esc(this.statusMessage)}</p>
                     </section>
 
-                    <!-- Main Split Grid -->
-                    <div class="grid grid-cols-1 lg:grid-cols-12 gap-4 items-start">
+                    <!-- Main Split Grid (Airy 3:9 Studio Proportion) -->
+                    <div class="grid grid-cols-1 lg:grid-cols-12 gap-5 items-start">
                         <!-- Left Prompt Picker -->
-                        <aside class="lg:col-span-4 rounded-3xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-4 space-y-2">
-                            <h2 class="text-xs font-extrabold uppercase tracking-wider text-slate-500 px-1">
-                                ${this.mode === 'writing' ? `Đề Viết CEFR ${this.level}` : `Bài Nói CEFR ${this.level}`}
+                        <aside class="lg:col-span-3 rounded-2xl border border-slate-200/80 dark:border-slate-800 bg-white/95 dark:bg-slate-900/95 p-3.5 space-y-2 lg:max-h-[calc(100dvh-180px)] lg:overflow-y-auto">
+                            <h2 class="text-[11px] font-extrabold uppercase tracking-wider text-slate-500 px-1.5">
+                                ${this.mode === 'writing' ? (this.level === 'IELTS' ? 'Kho Đề IELTS Task 1 & Task 2' : `Đề Viết CEFR ${this.level}`) : `Bài Nói CEFR ${this.level}`}
                             </h2>
                             <div class="space-y-1.5">
                                 ${(this.mode === 'writing' ? writingList : speakingList).map(item => {
@@ -770,12 +2701,12 @@
                                     const isDone = Array.isArray(doneArr) && doneArr.includes(item.id);
                                     const best = (this.mode === 'writing' ? this.history.bestWriting[item.id] : this.history.bestSpeaking[item.id]) || 0;
                                     return `
-                                        <button type="button" onclick="SpeakingWritingWorkstation.selectPrompt('${item.id}')" class="w-full text-left p-3 rounded-2xl border transition cursor-pointer ${isActive ? 'bg-slate-900 text-white border-slate-900 dark:bg-teal-600 dark:border-teal-600' : 'bg-slate-50/70 dark:bg-slate-800/60 border-slate-200/80 dark:border-slate-700 text-slate-800 dark:text-slate-200 hover:border-slate-400'}">
-                                            <div class="flex items-center justify-between gap-2 text-[10.5px] font-bold opacity-80">
-                                                <span>${esc(this.mode === 'writing' ? item.category : item.topic)}</span>
-                                                <span class="flex items-center gap-1">${best > 0 ? `<span class="opacity-75">${best}đ</span>` : ''}${isDone ? '<span class="px-1.5 py-0.5 rounded bg-emerald-500/20 text-emerald-300">✓ Đạt</span>' : ''}</span>
+                                        <button type="button" onclick="SpeakingWritingWorkstation.selectPrompt('${item.id}')" class="w-full text-left p-2.5 rounded-xl border transition cursor-pointer ${isActive ? 'bg-slate-900 text-white border-slate-900 dark:bg-teal-600 dark:border-teal-600' : 'bg-slate-50/70 dark:bg-slate-800/60 border-slate-200/80 dark:border-slate-700 text-slate-800 dark:text-slate-200 hover:border-slate-400'}">
+                                            <div class="flex items-center justify-between gap-1.5 text-[10px] font-bold opacity-80">
+                                                <span class="truncate">${esc(this.mode === 'writing' ? item.category : item.topic)}${this.mode === 'speaking' ? ` · <span class="${item.mode === 'roleplay' ? (isActive ? 'text-indigo-200' : 'text-indigo-600 dark:text-indigo-300') : item.mode === 'impromptu' ? (isActive ? 'text-amber-300' : 'text-amber-600 dark:text-amber-300') : (isActive ? 'text-teal-200' : 'text-teal-700 dark:text-teal-300')}">${item.mode === 'roleplay' ? `Hội thoại ${(item.turns || []).length} lượt` : item.mode === 'impromptu' ? 'Phản xạ' : 'Shadowing'}</span>` : ''}</span>
+                                                <span class="flex items-center gap-1 shrink-0">${best > 0 ? `<span class="opacity-75">${best}đ</span>` : ''}${isDone ? '<span class="px-1.5 py-0.5 rounded bg-emerald-500/20 text-emerald-300">✓ Đạt</span>' : ''}</span>
                                             </div>
-                                            <div class="text-xs font-bold leading-snug mt-1">${esc(item.title)}</div>
+                                            <div class="text-xs font-bold leading-snug mt-0.5">${esc(item.title)}</div>
                                         </button>
                                     `;
                                 }).join('')}
@@ -783,7 +2714,7 @@
                         </aside>
 
                         <!-- Right Workspace -->
-                        <section class="lg:col-span-8 rounded-3xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-5 space-y-4">
+                        <section class="lg:col-span-9 rounded-2xl border border-slate-200/80 dark:border-slate-800 bg-white/95 dark:bg-slate-900/95 p-5 sm:p-6 space-y-5">
                             ${this.mode === 'writing' ? this._renderWritingPane(activeW, curDraft, wordCountNow) : this._renderSpeakingPane(activeS)}
                         </section>
                     </div>
@@ -794,7 +2725,69 @@
         _renderWritingPane(prompt, curDraft, wordCountNow) {
             const ev = this.lastEvaluation;
             const topMistakes = Object.entries(this.history.mistakeCounts || {}).sort((a, b) => b[1] - a[1]).slice(0, 2);
+            const isIelts = prompt && prompt.level === 'IELTS';
+            const timerSec = isIelts
+                ? (this.examTimerPromptId === prompt.id && this.examRemainingSec > 0 ? this.examRemainingSec : (Number(prompt.timeMinutes) || 20) * 60)
+                : 0;
+            const timerMm = String(Math.floor(timerSec / 60)).padStart(2, '0');
+            const timerSs = String(timerSec % 60).padStart(2, '0');
+            const chartHtml = (prompt && prompt.chart && typeof window !== 'undefined' && window.IeltsWritingBank && typeof window.IeltsWritingBank.renderIeltsTask1Visual === 'function')
+                ? window.IeltsWritingBank.renderIeltsTask1Visual(prompt.chart)
+                : '';
+            const ieltsProf = isIelts ? this._getIeltsProfileSummary(this._getIeltsWritingPool()) : null;
+            const curFilter = this.ieltsHistoryFilter || 'all';
             return `
+                ${isIelts && ieltsProf ? `
+                    <div id="swwIeltsProfileCard" class="sww-ielts-pill p-3 rounded-xl border space-y-2">
+                        <div class="flex flex-wrap items-center justify-between gap-2">
+                            <div class="flex flex-wrap items-center gap-2 text-xs font-extrabold text-indigo-800 dark:text-indigo-200">
+                                <span>Hồ sơ Band IELTS (${ieltsProf.totalAttempts} lượt)</span>
+                                <span class="px-2 py-0.5 rounded-md bg-white/80 dark:bg-slate-800 border border-indigo-200/70 dark:border-indigo-700 text-[11px] font-bold tabular-nums">Task 1: ${ieltsProf.t1Done}/${ieltsProf.t1Total}</span>
+                                <span class="px-2 py-0.5 rounded-md bg-white/80 dark:bg-slate-800 border border-indigo-200/70 dark:border-indigo-700 text-[11px] font-bold tabular-nums">Task 2: ${ieltsProf.t2Done}/${ieltsProf.t2Total}</span>
+                            </div>
+                            <div class="flex flex-wrap items-center gap-1.5 text-[11px]">
+                                ${[
+                                    ['all', 'Tất cả'],
+                                    ['task1', 'Task 1'],
+                                    ['task2', 'Task 2']
+                                ].map(([val, lbl]) => `
+                                    <button type="button" data-ielts-filter="${val}" onclick="SpeakingWritingWorkstation.setIeltsHistoryFilter('${val}')" class="px-2 py-0.5 rounded-md font-bold border transition cursor-pointer ${curFilter === val ? 'bg-indigo-600 text-white border-indigo-600' : 'bg-white dark:bg-slate-800 border-slate-200 dark:border-slate-700 text-slate-600 dark:text-slate-300'}">${lbl}</button>
+                                `).join('')}
+                                <select aria-label="Lọc lịch sử theo dạng bài IELTS" onchange="SpeakingWritingWorkstation.setIeltsHistoryFilter(this.value)" class="px-2 py-0.5 rounded-md border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 text-[11px] font-bold text-slate-700 dark:text-slate-200">
+                                    <option value="all" ${curFilter === 'all' ? 'selected' : ''}>Mọi dạng bài</option>
+                                    <option value="line" ${curFilter === 'line' ? 'selected' : ''}>Task 1 · Line</option>
+                                    <option value="bar" ${curFilter === 'bar' ? 'selected' : ''}>Task 1 · Bar</option>
+                                    <option value="pie" ${curFilter === 'pie' ? 'selected' : ''}>Task 1 · Pie</option>
+                                    <option value="table" ${curFilter === 'table' ? 'selected' : ''}>Task 1 · Table</option>
+                                    <option value="opinion" ${curFilter === 'opinion' ? 'selected' : ''}>Task 2 · Opinion</option>
+                                    <option value="discussion" ${curFilter === 'discussion' ? 'selected' : ''}>Task 2 · Discussion</option>
+                                    <option value="problem_solution" ${curFilter === 'problem_solution' ? 'selected' : ''}>Task 2 · Problem/Sol</option>
+                                    <option value="adv_disadv" ${curFilter === 'adv_disadv' ? 'selected' : ''}>Task 2 · Adv/Disadv</option>
+                                    <option value="two_part" ${curFilter === 'two_part' ? 'selected' : ''}>Task 2 · Two-Part</option>
+                                </select>
+                            </div>
+                        </div>
+                        ${ieltsProf.filteredCount > 0 ? `
+                            <div class="flex flex-wrap items-center gap-2 text-xs">
+                                <span class="px-2.5 py-0.5 rounded-lg bg-indigo-600 text-white font-black tabular-nums">Band TB ${ieltsProf.avgOverall.toFixed(1)}</span>
+                                <span class="px-2 py-0.5 rounded-md bg-white/80 dark:bg-slate-800 border border-slate-200/80 dark:border-slate-700 font-bold text-slate-700 dark:text-slate-200 tabular-nums">TA ${ieltsProf.avgTa.toFixed(1)}</span>
+                                <span class="px-2 py-0.5 rounded-md bg-white/80 dark:bg-slate-800 border border-slate-200/80 dark:border-slate-700 font-bold text-slate-700 dark:text-slate-200 tabular-nums">CC ${ieltsProf.avgCc.toFixed(1)}</span>
+                                <span class="px-2 py-0.5 rounded-md bg-white/80 dark:bg-slate-800 border border-slate-200/80 dark:border-slate-700 font-bold text-slate-700 dark:text-slate-200 tabular-nums">LR ${ieltsProf.avgLr.toFixed(1)}</span>
+                                <span class="px-2 py-0.5 rounded-md bg-white/80 dark:bg-slate-800 border border-slate-200/80 dark:border-slate-700 font-bold text-slate-700 dark:text-slate-200 tabular-nums">GRA ${ieltsProf.avgGra.toFixed(1)}</span>
+                            </div>
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-1.5">
+                                ${ieltsProf.recent.map(att => `
+                                    <button type="button" onclick="SpeakingWritingWorkstation.selectPrompt('${esc(att.id)}')" class="text-left px-2.5 py-1.5 rounded-lg bg-white/85 dark:bg-slate-900/80 border border-slate-200/80 dark:border-slate-700 hover:border-indigo-400 flex items-center justify-between gap-2 text-[11px] cursor-pointer transition">
+                                        <span class="truncate font-bold text-slate-700 dark:text-slate-200">${esc(att.title || att.id)}</span>
+                                        <span class="shrink-0 font-black tabular-nums text-indigo-700 dark:text-indigo-300">${Number(att.overall || 0).toFixed(1)} <span class="font-semibold text-[10px] text-slate-500">(${att.ta}/${att.cc}/${att.lr}/${att.gra})</span></span>
+                                    </button>
+                                `).join('')}
+                            </div>
+                        ` : `
+                            <p class="text-[11px] text-slate-500 dark:text-slate-400">Chưa có lượt chấm IELTS cho bộ lọc này — hãy viết bài và bấm Chấm Điểm Rubric.</p>
+                        `}
+                    </div>
+                ` : ''}
                 <div class="space-y-2 border-b border-slate-100 dark:border-slate-800 pb-3">
                     <div class="flex flex-wrap items-center justify-between gap-2">
                         <span class="px-2.5 py-1 rounded-full bg-indigo-50 dark:bg-indigo-950/60 text-indigo-700 dark:text-indigo-300 text-[11px] font-bold">${esc(prompt.level)} · ${esc(prompt.category)}</span>
@@ -809,11 +2802,32 @@
                     ${topMistakes.length ? `<p class="text-[11px] text-amber-700 dark:text-amber-300 pt-0.5"><strong>Lỗi hay lặp lại của bạn:</strong> ${topMistakes.map(([m, c]) => `${esc(m)} (${c} lần)`).join(' · ')}</p>` : ''}
                 </div>
 
+                ${chartHtml ? `<div id="swwIeltsChartContainer">${chartHtml}</div>` : ''}
+
+                ${isIelts ? `
+                    <div id="swwIeltsTimerBar" class="sww-timer-bar flex flex-wrap items-center justify-between gap-2 px-3.5 py-2.5 rounded-xl border text-xs">
+                        <div class="flex items-center gap-2">
+                            <span class="font-extrabold text-indigo-700 dark:text-indigo-300 uppercase tracking-wide">
+                                ${prompt.taskType === 'task1' ? 'IELTS Academic Task 1 · 20 phút · ≥150 từ' : 'IELTS Writing Task 2 · 40 phút · ≥250 từ'}
+                            </span>
+                        </div>
+                        <div class="flex items-center gap-2">
+                            <span id="swwExamTimerDisplay" class="font-mono text-sm font-black tabular-nums text-slate-900 dark:text-white">${timerMm}:${timerSs}</span>
+                            ${!this.examRunning ? `
+                                <button type="button" id="swwExamTimerStartBtn" onclick="SpeakingWritingWorkstation.startExamTimer()" class="px-2.5 py-1 rounded-lg bg-indigo-600 hover:bg-indigo-700 text-white text-[11px] font-bold cursor-pointer">Bắt đầu bấm giờ</button>
+                            ` : `
+                                <button type="button" id="swwExamTimerPauseBtn" onclick="SpeakingWritingWorkstation.pauseExamTimer()" class="px-2.5 py-1 rounded-lg bg-amber-600 hover:bg-amber-700 text-white text-[11px] font-bold cursor-pointer">Tạm dừng</button>
+                            `}
+                            <button type="button" id="swwExamTimerResetBtn" onclick="SpeakingWritingWorkstation.resetExamTimer()" class="px-2 py-1 rounded-lg border border-slate-300 dark:border-slate-600 text-[11px] font-bold text-slate-700 dark:text-slate-200 cursor-pointer">Đặt lại</button>
+                        </div>
+                    </div>
+                ` : ''}
+
                 <form id="swwWritingForm" onsubmit="SpeakingWritingWorkstation.submitWriting(event)" class="space-y-3">
                     <label for="swwWritingArea" class="block text-xs font-bold text-slate-800 dark:text-slate-200">
                         Bài viết của bạn (nhấn Ctrl + Enter để chấm nhanh):
                     </label>
-                    <textarea id="swwWritingArea" name="writingDraft" rows="7" aria-describedby="swwWritingGuide" oninput="SpeakingWritingWorkstation.handleWritingInput(this.value)" onkeydown="if(!event.isComposing && event.ctrlKey && event.key==='Enter'){event.preventDefault();SpeakingWritingWorkstation.submitWriting();}" placeholder="Write your English response here..." style="field-sizing: content; width: 100%; min-block-size: 7lh; max-block-size: 16lh; font-size: max(1rem, 1em);" class="rounded-2xl border-2 border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 p-4 text-slate-900 dark:text-white focus:outline-none focus:border-teal-600 transition">${esc(curDraft)}</textarea>
+                    <textarea id="swwWritingArea" name="writingDraft" rows="9" aria-describedby="swwWritingGuide" oninput="SpeakingWritingWorkstation.handleWritingInput(this.value)" onkeydown="if(!event.isComposing && event.ctrlKey && event.key==='Enter'){event.preventDefault();SpeakingWritingWorkstation.submitWriting();}" placeholder="Write your English response here..." style="field-sizing: content; width: 100%; min-block-size: 9lh; max-block-size: 18lh; font-size: max(1rem, 1em);" class="rounded-2xl border border-slate-200 dark:border-slate-700 bg-slate-50/70 dark:bg-slate-800 p-4 text-slate-900 dark:text-white focus:outline-none focus:border-teal-600 transition leading-relaxed">${esc(curDraft)}</textarea>
 
                     <div class="flex flex-wrap items-center justify-between gap-2">
                         <button type="submit" id="swwSubmitWritingBtn" class="px-5 py-2.5 rounded-xl bg-slate-900 hover:bg-slate-800 dark:bg-teal-600 text-white text-xs sm:text-sm font-bold transition cursor-pointer">
@@ -851,6 +2865,206 @@
                                 <div class="font-extrabold text-slate-900 dark:text-white">${ev.mechanicsScore}/15</div>
                             </div>
                         </div>
+                        ${ev.ielts ? (() => {
+                            const ie = ev.ielts;
+                            const cr = ie.criteria || {};
+                            const st = ie.stats || {};
+                            const upg = Array.isArray(ie.upgradeSuggestions) ? ie.upgradeSuggestions : [];
+                            const gramTags = [];
+                            if (st.passiveCount > 0) gramTags.push(`${st.passiveCount} bị động`);
+                            if (st.relativeClauseCount > 0) gramTags.push(`${st.relativeClauseCount} mệnh đề quan hệ`);
+                            if (st.conditionalCount > 0) gramTags.push(`${st.conditionalCount} câu điều kiện`);
+                            if (st.participleCount > 0) gramTags.push(`${st.participleCount} phân từ`);
+                            if (st.inversionCount > 0) gramTags.push(`${st.inversionCount} đảo ngữ`);
+                            return `
+                                <div id="swwIeltsBandPanel" class="sww-ielts-panel p-3 rounded-xl border space-y-2.5">
+                                    <div class="flex flex-wrap items-center justify-between gap-2">
+                                        <div class="flex items-center gap-2">
+                                            <span class="text-[11px] font-extrabold uppercase tracking-wide text-indigo-700 dark:text-indigo-300">Ước lượng IELTS Writing Band</span>
+                                            <span class="text-[10px] font-semibold text-slate-500 dark:text-slate-400">(${ie.usedNlp ? 'POS Compromise + Luật IELTS' : 'Luật cục bộ'}${ev.wordCount < 45 ? ' · Bài ngắn tham khảo sơ bộ' : ''})</span>
+                                        </div>
+                                        <span class="sww-ielts-badge px-2.5 py-0.5 rounded-full text-sm font-black tabular-nums">Band ${Number(ie.overallBand || 0).toFixed(1)}</span>
+                                    </div>
+                                    <div class="grid grid-cols-2 sm:grid-cols-4 gap-2 text-xs">
+                                        <div class="sww-ielts-pill p-2 rounded-lg border">
+                                            <div class="text-[10px] font-bold text-slate-500 dark:text-slate-400 uppercase">TA / TR</div>
+                                            <div class="font-black text-slate-900 dark:text-white tabular-nums">${Number(cr.taskResponse || 0).toFixed(1)}</div>
+                                        </div>
+                                        <div class="sww-ielts-pill p-2 rounded-lg border">
+                                            <div class="text-[10px] font-bold text-slate-500 dark:text-slate-400 uppercase">CC (Mạch lạc)</div>
+                                            <div class="font-black text-slate-900 dark:text-white tabular-nums">${Number(cr.coherenceCohesion || 0).toFixed(1)}</div>
+                                        </div>
+                                        <div class="sww-ielts-pill p-2 rounded-lg border">
+                                            <div class="text-[10px] font-bold text-slate-500 dark:text-slate-400 uppercase">LR (Từ vựng)</div>
+                                            <div class="font-black text-slate-900 dark:text-white tabular-nums">${Number(cr.lexicalResource || 0).toFixed(1)}</div>
+                                        </div>
+                                        <div class="sww-ielts-pill p-2 rounded-lg border">
+                                            <div class="text-[10px] font-bold text-slate-500 dark:text-slate-400 uppercase">GRA (Ngữ pháp)</div>
+                                            <div class="font-black text-slate-900 dark:text-white tabular-nums">${Number(cr.grammaticalRange || 0).toFixed(1)}</div>
+                                        </div>
+                                    </div>
+                                    <div class="text-[11px] font-medium text-slate-600 dark:text-slate-300">
+                                        ${Number(st.complexRatio || 0)}% câu phức · ${Number(st.academicWordCount || 0)} từ học thuật (AWL) · ${Number(st.paragraphCount || 0)} đoạn${gramTags.length ? ` · ${gramTags.join(' · ')}` : ''}
+                                    </div>
+                                    ${ie.taskAudit ? (() => {
+                                        const ta = ie.taskAudit;
+                                        if (ta.taskType === 'task1') {
+                                            return `
+                                                <div id="swwTaskAuditBar" class="flex flex-wrap gap-1.5 text-[11px] font-bold">
+                                                    <span class="sww-audit-chip px-2 py-0.5 rounded-md border ${ta.hasOverview ? 'sww-audit-ok' : 'sww-audit-bad'}">Overview ${ta.hasOverview ? '✓' : '✕ Thiếu (TA ≤ 5.5)'}</span>
+                                                    <span class="sww-audit-chip px-2 py-0.5 rounded-md border ${ta.verifiedNumbers.length >= 3 ? 'sww-audit-ok' : 'sww-audit-warn'}">Số khớp biểu đồ: ${ta.verifiedNumbers.length}</span>
+                                                    ${ta.unverifiedNumbers.length ? `<span class="sww-audit-chip px-2 py-0.5 rounded-md border sww-audit-bad">Số lạ: ${esc(ta.unverifiedNumbers.slice(0, 3).join(', '))}</span>` : ''}
+                                                    <span class="sww-audit-chip px-2 py-0.5 rounded-md border ${ta.prepTrendErrors.length === 0 ? 'sww-audit-ok' : 'sww-audit-bad'}">Giới từ to/by ${ta.prepTrendErrors.length === 0 ? '✓' : `✕ (${ta.prepTrendErrors.length} lỗi)`}</span>
+                                                </div>
+                                            `;
+                                        }
+                                        return `
+                                            <div id="swwTaskAuditBar" class="flex flex-wrap gap-1.5 text-[11px] font-bold">
+                                                <span class="sww-audit-chip px-2 py-0.5 rounded-md border ${ta.hasFourParagraphs ? 'sww-audit-ok' : 'sww-audit-warn'}">Đoạn: ${ta.paragraphCount}/4</span>
+                                                <span class="sww-audit-chip px-2 py-0.5 rounded-md border ${ta.hasThesis ? 'sww-audit-ok' : 'sww-audit-bad'}">Thesis mở bài ${ta.hasThesis ? '✓' : '✕ Thiếu'}</span>
+                                                <span class="sww-audit-chip px-2 py-0.5 rounded-md border ${ta.allPartsCovered !== false ? 'sww-audit-ok' : 'sww-audit-bad'}">${ta.allPartsCovered !== false ? 'Đủ vế đề ✓' : `Thiếu vế: ${esc((ta.missingParts || []).join(', '))}`}</span>
+                                                ${ta.peelBodyCount > 0 ? `<span class="sww-audit-chip px-2 py-0.5 rounded-md border ${ta.peelCompleteCount > 0 ? 'sww-audit-ok' : 'sww-audit-warn'}">Lập luận PEEL: ${ta.peelCompleteCount}/${ta.peelBodyCount} đoạn</span>` : ''}
+                                                ${ta.bodyBalanceChecked ? `<span class="sww-audit-chip px-2 py-0.5 rounded-md border ${ta.bodyBalanced ? 'sww-audit-ok' : 'sww-audit-warn'}">Thân bài 1/2: ${ta.bodyWords[0]}/${ta.bodyWords[1]}w ${ta.bodyBalanced ? '✓' : 'Lệch'}</span>` : ''}
+                                                <span class="sww-audit-chip px-2 py-0.5 rounded-md border ${ta.mechanicalOveruse ? 'sww-audit-warn' : 'sww-audit-ok'}">Từ nối cơ học: ${Number(st.mechanicalRatio || 0)}%</span>
+                                            </div>
+                                        `;
+                                    })() : ''}
+                                    ${Array.isArray(ie.sentenceUpgrades) && ie.sentenceUpgrades.length ? `
+                                        <div id="swwSentenceUpgradesBox" class="sww-ielts-pill p-2.5 rounded-lg border space-y-2">
+                                            <div class="text-[10px] font-extrabold uppercase tracking-wide text-indigo-700 dark:text-indigo-300">Gợi ý viết lại câu nâng Band (Local Rewriter):</div>
+                                            <div class="space-y-2 text-xs">
+                                                ${ie.sentenceUpgrades.map((su, uIdx) => `
+                                                    <div class="p-2 rounded-lg bg-slate-50/90 dark:bg-slate-800/70 border border-slate-200/80 dark:border-slate-700 space-y-1">
+                                                        <div class="text-[10px] font-bold text-indigo-600 dark:text-indigo-300">${esc(su.technique)}</div>
+                                                        <div class="text-[11px] text-rose-700 dark:text-rose-300 line-through opacity-85">${esc(su.original)}</div>
+                                                        <div class="text-xs font-semibold text-emerald-700 dark:text-emerald-300">→ ${esc(su.upgraded)}</div>
+                                                        <button type="button" data-upgrade-idx="${uIdx}" onclick="SpeakingWritingWorkstation.applySentenceUpgrade(${uIdx})" class="sww-anno-fix-btn px-2.5 py-1 rounded-md text-[11px] font-extrabold cursor-pointer transition">✓ Áp dụng câu nâng Band</button>
+                                                    </div>
+                                                `).join('')}
+                                            </div>
+                                        </div>
+                                    ` : ''}
+                                    ${upg.length ? `
+                                        <div class="sww-ielts-upgrades p-2.5 rounded-lg border space-y-1">
+                                            <div class="text-[10px] font-extrabold uppercase tracking-wide text-amber-800 dark:text-amber-300">Nâng cấp từ vựng học thuật (Lexical Upgrade):</div>
+                                            <ul class="text-xs text-slate-700 dark:text-slate-200 list-disc pl-4 space-y-0.5">
+                                                ${upg.slice(0, 4).map(u => `<li><code>${esc(u.found)}</code> → <code>${esc(u.upgrade)}</code>${u.reason ? ` <span class="text-[11px] text-slate-500 dark:text-slate-400">(${esc(u.reason)})</span>` : ''}</li>`).join('')}
+                                            </ul>
+                                        </div>
+                                    ` : ''}
+                                    ${ev.wordCount >= 25 ? `
+                                        <div class="pt-1 border-t border-indigo-200/60 dark:border-indigo-800/60 space-y-2">
+                                            <div class="flex flex-wrap items-center justify-between gap-2">
+                                                <button type="button" id="swwDeepSemanticBtn" onclick="SpeakingWritingWorkstation.runDeepSemanticCheck()" ${this.semanticAudit?.loading ? 'disabled' : ''} class="px-3 py-1.5 rounded-lg bg-indigo-600 hover:bg-indigo-700 disabled:opacity-60 text-white text-[11px] font-extrabold inline-flex items-center gap-1.5 cursor-pointer transition">
+                                                    <i class="fa-solid fa-brain"></i>
+                                                    <span>${this.semanticAudit?.loading ? 'Đang phân tích ngữ nghĩa...' : 'Soi bám đề sâu (Local AI · 0% API)'}</span>
+                                                </button>
+                                                <span class="text-[10px] text-slate-500 dark:text-slate-400">Tùy chọn: chỉ tải mô hình all-MiniLM (~23 MB cache máy) khi bấm</span>
+                                            </div>
+                                            ${this.semanticAudit ? (() => {
+                                                const sa = this.semanticAudit;
+                                                if (sa.loading) {
+                                                    return `<div id="swwSemanticResultBox" class="p-2.5 rounded-lg bg-white/80 dark:bg-slate-900/80 border border-indigo-200 dark:border-indigo-800 text-xs text-indigo-700 dark:text-indigo-300 font-semibold"><span id="swwSemanticProgressText">${esc(sa.message || 'Đang nạp ONNX...')}</span></div>`;
+                                                }
+                                                const pct = Math.round(Number(sa.overallScore || 0) * 100);
+                                                const isOffTopic = sa.usedOnnx ? pct < 28 : pct < 12;
+                                                const isStrong = sa.usedOnnx ? pct >= 42 : pct >= 25;
+                                                return `
+                                                    <div id="swwSemanticResultBox" class="p-2.5 rounded-lg bg-white/90 dark:bg-slate-900/90 border border-indigo-200 dark:border-indigo-800 space-y-1.5 text-xs">
+                                                        <div class="flex flex-wrap items-center justify-between gap-2">
+                                                            <span class="font-extrabold ${isOffTopic ? 'text-rose-700 dark:text-rose-300' : isStrong ? 'text-emerald-700 dark:text-emerald-300' : 'text-amber-700 dark:text-amber-300'}">
+                                                                Độ bám đề: ${pct}% (${isOffTopic ? 'Cảnh báo lạc đề' : isStrong ? 'Bám sát trọng tâm' : 'Bám đề trung bình'})
+                                                            </span>
+                                                            <span class="text-[10px] text-slate-500 dark:text-slate-400">${esc(sa.engine || '')}</span>
+                                                        </div>
+                                                        ${sa.fallbackNotice ? `<p class="text-[10px] text-amber-700 dark:text-amber-300">${esc(sa.fallbackNotice)}</p>` : ''}
+                                                        ${Array.isArray(sa.paragraphScores) && sa.paragraphScores.length ? `
+                                                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-1.5 pt-0.5">
+                                                                ${sa.paragraphScores.map(ps => {
+                                                                    const pPct = Math.round(Number(ps.score || 0) * 100);
+                                                                    return `<div class="px-2 py-1 rounded border border-slate-200/80 dark:border-slate-700 flex items-center justify-between gap-2 text-[11px]"><span class="truncate text-slate-600 dark:text-slate-300">Đoạn ${ps.index}: ${esc(ps.preview)}</span><span class="font-black tabular-nums ${ps.status === 'aligned' ? 'text-emerald-600 dark:text-emerald-300' : ps.status === 'partial' ? 'text-amber-600 dark:text-amber-300' : 'text-rose-600 dark:text-rose-300'}">${pPct}%</span></div>`;
+                                                                }).join('')}
+                                                            </div>
+                                                        ` : ''}
+                                                    </div>
+                                                `;
+                                            })() : ''}
+                                        </div>
+                                    ` : ''}
+                                </div>
+                            `;
+                        })() : ''}
+                        ${(() => {
+                            const annos = Array.isArray(ev.annotations) ? ev.annotations : [];
+                            const rawText = String(ev.rawText ?? curDraft ?? '');
+                            if (!rawText.trim()) return '';
+                            const errCount = annos.filter(a => a.tier === 'error').length;
+                            const warnCount = annos.filter(a => a.tier !== 'error').length;
+                            let cursor = 0;
+                            const chunks = [];
+                            annos.forEach((a, idx) => {
+                                if (a.start > cursor) {
+                                    chunks.push(esc(rawText.slice(cursor, a.start)));
+                                }
+                                const cls = a.tier === 'error' ? 'sww-anno-error' : 'sww-anno-warn';
+                                const activeCls = this.activeAnnotationIdx === idx ? 'sww-anno-active' : '';
+                                chunks.push(
+                                    `<button type="button" data-anno-idx="${idx}" onclick="SpeakingWritingWorkstation.selectAnnotation(${idx})" class="sww-anno-mark ${cls} ${activeCls}" title="${esc(a.labelVi || a.messageVi || '')}">${esc(rawText.slice(a.start, a.end))}</button>`
+                                );
+                                cursor = Math.max(cursor, a.end);
+                            });
+                            if (cursor < rawText.length) {
+                                chunks.push(esc(rawText.slice(cursor)));
+                            }
+                            const activeAnno = this.activeAnnotationIdx !== null ? annos[this.activeAnnotationIdx] : null;
+                            const engineBadge = ev.harperUsed
+                                ? 'Harper WASM + Luật EN-VN'
+                                : (this.harperStatus === 'loading' ? 'Đang tải Harper WASM...' : 'Local NLP');
+                            return `
+                                <div id="swwInlineAnnotator" class="sww-anno-box p-3 rounded-xl border space-y-2.5">
+                                    <div class="flex flex-wrap items-center justify-between gap-2">
+                                        <div class="flex flex-wrap items-center gap-2">
+                                            <span class="text-[11px] font-extrabold uppercase tracking-wide text-slate-800 dark:text-slate-100">
+                                                Soi lỗi trực tiếp trên bài viết
+                                            </span>
+                                            <span class="text-[10px] font-semibold px-2 py-0.5 rounded-full bg-slate-200/80 dark:bg-slate-800 text-slate-700 dark:text-slate-300">
+                                                ${engineBadge}
+                                            </span>
+                                        </div>
+                                        <div class="flex flex-wrap items-center gap-1.5 text-[11px] font-bold">
+                                            <span class="px-2 py-0.5 rounded-full bg-rose-100 text-rose-800 dark:bg-rose-950/60 dark:text-rose-200">${errCount} lỗi đỏ</span>
+                                            <span class="px-2 py-0.5 rounded-full bg-amber-100 text-amber-800 dark:bg-amber-950/60 dark:text-amber-200">${warnCount} nâng band</span>
+                                        </div>
+                                    </div>
+                                    <div id="swwAnnotatedBody" class="sww-anno-text p-3 rounded-lg border text-sm leading-7 whitespace-pre-wrap">${chunks.join('')}</div>
+                                    ${activeAnno ? `
+                                        <div id="swwAnnoPopover" class="sww-anno-popover p-3 rounded-lg border space-y-2 text-xs">
+                                            <div class="flex items-start justify-between gap-2">
+                                                <div class="space-y-0.5">
+                                                    <span class="inline-block px-2 py-0.5 rounded text-[10px] font-extrabold uppercase ${activeAnno.tier === 'error' ? 'bg-rose-600 text-white' : 'bg-amber-500 text-white'}">${esc(activeAnno.labelVi || activeAnno.kind)}</span>
+                                                    <div class="font-bold text-slate-900 dark:text-white pt-1">
+                                                        Chỗ đang chọn: <code>${esc(activeAnno.problemText)}</code>
+                                                    </div>
+                                                </div>
+                                                <button type="button" onclick="SpeakingWritingWorkstation.selectAnnotation(${this.activeAnnotationIdx})" class="text-[11px] font-bold text-slate-500 hover:text-slate-800 dark:text-slate-400 cursor-pointer">Đóng ✕</button>
+                                            </div>
+                                            <p class="text-slate-700 dark:text-slate-200 leading-relaxed">${esc(activeAnno.messageVi || '')}</p>
+                                            ${activeAnno.message && activeAnno.message !== activeAnno.messageVi ? `<p class="text-[11px] text-slate-500 dark:text-slate-400">${esc(activeAnno.message)}</p>` : ''}
+                                            ${Array.isArray(activeAnno.fixOptions) && activeAnno.fixOptions.length ? `
+                                                <div class="flex flex-wrap items-center gap-1.5 pt-1">
+                                                    <span class="text-[11px] font-bold text-slate-600 dark:text-slate-300">Sửa 1 chạm:</span>
+                                                    ${activeAnno.fixOptions.map((opt, fi) => `
+                                                        <button type="button" data-fix-idx="${fi}" onclick="SpeakingWritingWorkstation.applyAnnotationFix(${this.activeAnnotationIdx}, ${fi})" class="sww-anno-fix-btn px-2.5 py-1 rounded-lg text-xs font-extrabold cursor-pointer transition">
+                                                            ✓ ${esc(opt.label)}
+                                                        </button>
+                                                    `).join('')}
+                                                </div>
+                                            ` : ''}
+                                        </div>
+                                    ` : annos.length ? `<p class="text-[11px] text-slate-500 dark:text-slate-400">Nhấp vào từng chữ gạch chân đỏ/vàng phía trên để xem giải thích &amp; sửa nhanh 1 chạm.</p>` : `<p class="text-[11px] font-semibold text-emerald-700 dark:text-emerald-300">✓ Chưa phát hiện lỗi gạch chân trực tiếp nào trong đoạn văn này.</p>`}
+                                </div>
+                            `;
+                        })()}
                         ${ev.missingKeywords.length ? `<p class="text-xs text-slate-600 dark:text-slate-300"><strong>Gợi ý bổ sung từ khóa:</strong> ${ev.missingKeywords.map(k => `<code>${esc(k)}</code>`).join(', ')}</p>` : ''}
                         ${Array.isArray(ev.diagnostics) && ev.diagnostics.length ? `
                             <div class="p-3 rounded-xl bg-rose-50/80 dark:bg-rose-950/30 border border-rose-200 dark:border-rose-800 space-y-1">
@@ -883,15 +3097,47 @@
         _renderSpeakingPane(prompt) {
             const mm = String(Math.floor(this.recordElapsedSec / 60)).padStart(2, '0');
             const ss = String(this.recordElapsedSec % 60).padStart(2, '0');
+            const isRoleplay = prompt.mode === 'roleplay';
+            const isImpromptu = prompt.mode === 'impromptu';
+            const turns = isRoleplay && Array.isArray(prompt.turns) ? prompt.turns : [];
+            const activeTurn = isRoleplay ? (turns[this.roleplayTurnIdx] || null) : null;
+            const prepSec = Number(prompt.prepSec) || 15;
+            const speakSec = Number(prompt.speakSec) || (isRoleplay ? 20 : 30);
+            const caps = this.getSpeechCapabilities();
+            const rpFinished = isRoleplay && turns.length > 0 && this.roleplayTurnIdx >= turns.length;
+            const checklistKey = `${prompt.id}_${this.roleplayTurnIdx}`;
+            const curChecklist = (this.roleplayChecklist && this.roleplayChecklist[checklistKey]) || {};
+
             return `
                 <div class="space-y-2 border-b border-slate-100 dark:border-slate-800 pb-3">
                     <div class="flex flex-wrap items-center justify-between gap-2">
-                        <span class="px-2.5 py-1 rounded-full bg-teal-50 dark:bg-teal-950/60 text-teal-700 dark:text-teal-300 text-[11px] font-bold">${esc(prompt.level)} · ${esc(prompt.topic)}</span>
-                        <span class="text-[11px] font-bold text-emerald-700 dark:text-emerald-300">100% Thu âm Micro thật · 0% Giọng AI</span>
+                        <div class="flex flex-wrap items-center gap-1.5">
+                            <span class="px-2.5 py-1 rounded-full bg-teal-50 dark:bg-teal-950/60 text-teal-700 dark:text-teal-300 text-[11px] font-bold">${esc(prompt.level)} · ${esc(prompt.topic)}</span>
+                            <span class="px-2.5 py-1 rounded-full text-[11px] font-bold ${isRoleplay ? 'bg-indigo-50 dark:bg-indigo-950/50 text-indigo-700 dark:text-indigo-300 border border-indigo-200/80 dark:border-indigo-800' : isImpromptu ? 'bg-amber-50 dark:bg-amber-950/50 text-amber-700 dark:text-amber-300 border border-amber-200/80 dark:border-amber-800' : 'bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300'}">
+                                ${isRoleplay ? `Hội thoại phân nhánh ${turns.length} lượt · ${speakSec}s/lượt` : isImpromptu ? `Phản xạ bấm giờ · ${prepSec}s chuẩn bị / ${speakSec}s nói` : 'Shadowing theo cụm'}
+                            </span>
+                        </div>
+                        <span class="text-[11px] font-bold text-emerald-700 dark:text-emerald-300">100% Cục bộ (0% API) · 0% Giọng AI</span>
                     </div>
                     <h3 class="text-base sm:text-lg font-extrabold text-slate-900 dark:text-white">${esc(prompt.title)}</h3>
                     <p class="text-xs text-slate-600 dark:text-slate-300">${esc(prompt.tip)}</p>
                 </div>
+
+                ${!caps.hasSpeechRec ? `
+                    <div id="swwBrowserFallbackNotice" class="sww-rp-fallback-banner">
+                        <div class="flex items-start gap-2.5">
+                            <i class="fa-solid fa-circle-info text-amber-600 mt-0.5 shrink-0"></i>
+                            <div class="space-y-1 text-xs">
+                                <div class="font-extrabold">Chế độ tương thích Safari / iOS / Trình duyệt không hỗ trợ Speech-to-Text trực tiếp</div>
+                                <p class="leading-relaxed opacity-90">
+                                    Trình duyệt hiện tại không bật Web Speech API tự chép lời. Bạn vẫn luyện bình thường bằng 2 cách:
+                                    <strong>(1) Bấm Micro thật ≥ 6 giây</strong> để thu âm tự kiểm âm${isRoleplay ? ' (kèm tích Checklist tự rà ý để qua lượt)' : ''}, hoặc
+                                    <strong>(2) Gõ / Dùng micro bàn phím iOS nhập câu tiếng Anh</strong> vào khung bên dưới để chấm từ khóa &amp; rẽ nhánh tức thì.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                ` : ''}
 
                 ${prompt.audioUrl ? `
                     <div class="p-3 rounded-2xl bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 space-y-1.5">
@@ -912,27 +3158,147 @@
                     </div>
                 ` : ''}
 
-                <!-- Lines to read aloud -->
-                <div class="p-4 rounded-2xl bg-slate-50 dark:bg-slate-800/70 border border-slate-200/80 dark:border-slate-700 space-y-2.5">
-                    <div class="text-[11px] font-extrabold uppercase tracking-wider text-slate-500">Văn bản luyện nói (ngắt nhịp tại dấu /)</div>
-                    ${(prompt.lines || []).map((ln, idx) => `
-                        <p class="text-sm sm:text-base font-semibold text-slate-900 dark:text-white leading-relaxed">
-                            <span class="text-xs font-bold text-teal-600 mr-1.5">${idx + 1}.</span>${esc(ln)}
-                        </p>
-                    `).join('')}
-                </div>
+                ${isRoleplay ? `
+                    <!-- Interactive Multi-Turn Branching Roleplay Stage -->
+                    <div id="swwRoleplayStage" class="sww-rp-stage">
+                        <div class="flex flex-wrap items-center justify-between gap-2 border-b border-slate-200/70 dark:border-slate-700 pb-2.5">
+                            <div class="flex items-center gap-2">
+                                <span class="px-2.5 py-1 rounded-full bg-indigo-600 text-white text-[11px] font-extrabold">
+                                    ${rpFinished ? `Hoàn tất ${turns.length}/${turns.length} lượt` : `Lượt ${this.roleplayTurnIdx + 1}/${turns.length}`}
+                                </span>
+                                <span class="text-xs font-bold text-slate-700 dark:text-slate-200">Đối tác: ${esc(prompt.partnerName || 'Partner')}</span>
+                            </div>
+                            <div class="flex items-center gap-2">
+                                ${this.prepRemainingSec > 0 ? `<span id="swwPrepBadge" class="px-2.5 py-1 rounded-full bg-amber-600 text-white text-xs font-extrabold tabular-nums">Chuẩn bị: ${this.prepRemainingSec}s</span>` : ''}
+                                <button type="button" id="swwRoleplayResetBtn" onclick="SpeakingWritingWorkstation.resetRoleplaySession()" class="px-2.5 py-1 rounded-lg border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 text-[11px] font-bold text-slate-700 dark:text-slate-200 hover:border-indigo-500 cursor-pointer">
+                                    <i class="fa-solid fa-rotate-left mr-1"></i>Luyện lại hội thoại
+                                </button>
+                            </div>
+                        </div>
+
+                        ${this.roleplayHistory.length ? `
+                            <div id="swwRoleplayThread" class="space-y-2.5 max-h-[320px] overflow-y-auto pr-1">
+                                ${this.roleplayHistory.map(h => `
+                                    <div class="space-y-1.5">
+                                        <div class="sww-rp-bubble sww-rp-partner">
+                                            <div class="sww-rp-meta">Lượt ${h.turnIdx + 1} · ${esc(prompt.partnerName || 'Partner')}</div>
+                                            <div>${esc(h.partnerLine)}</div>
+                                        </div>
+                                        <div class="sww-rp-bubble sww-rp-user">
+                                            <div class="sww-rp-meta flex items-center justify-between gap-2">
+                                                <span>Bạn trả lời</span>
+                                                <span class="px-1.5 py-0.5 rounded font-extrabold ${(h.evalRes?.total || 0) >= 60 ? 'bg-emerald-500/20 text-emerald-700 dark:text-emerald-300' : 'bg-amber-500/20 text-amber-700 dark:text-amber-300'}">${h.evalRes?.total || 0}/100đ</span>
+                                            </div>
+                                            <div>${esc(h.userText)}</div>
+                                        </div>
+                                        <div class="sww-rp-bubble sww-rp-branch">
+                                            <div class="sww-rp-meta">
+                                                ↳ Phản hồi rẽ nhánh (${esc(h.evalRes?.branchLabel || 'Tiếp nối')})${h.evalRes?.matchedTriggers?.length ? ` · Khớp: ${esc(h.evalRes.matchedTriggers.join(', '))}` : ''}
+                                            </div>
+                                            <div class="font-semibold">${esc(h.partnerReply)}</div>
+                                            ${h.followUpHint ? `<div class="text-[11px] opacity-80 mt-0.5">${esc(h.followUpHint)}</div>` : ''}
+                                        </div>
+                                    </div>
+                                `).join('')}
+                            </div>
+                        ` : ''}
+
+                        ${activeTurn ? `
+                            <div id="swwRoleplayActiveTurn" class="sww-rp-active-card">
+                                <div class="text-[11px] font-extrabold uppercase tracking-wider text-indigo-700 dark:text-indigo-300">
+                                    Câu hỏi Lượt ${this.roleplayTurnIdx + 1} từ ${esc(prompt.partnerName || 'Đối tác')}
+                                </div>
+                                <p class="text-sm font-bold text-slate-900 dark:text-white leading-relaxed">“${esc(activeTurn.partnerLine)}”</p>
+
+                                ${Array.isArray(activeTurn.cuePoints) && activeTurn.cuePoints.length ? `
+                                    <div class="space-y-1.5 pt-1">
+                                        <div class="text-[11px] font-bold text-slate-500 dark:text-slate-300">Tự rà ý chính cho lượt này (Checklist tương tác):</div>
+                                        <div class="space-y-1">
+                                            ${activeTurn.cuePoints.map((c, idx) => `
+                                                <label class="flex items-start gap-2 text-xs text-slate-700 dark:text-slate-200 cursor-pointer">
+                                                    <input type="checkbox" ${curChecklist[idx] ? 'checked' : ''} onchange="SpeakingWritingWorkstation.toggleRoleplayChecklist(${idx})" class="mt-0.5 rounded border-slate-300 text-indigo-600 focus:ring-indigo-500" />
+                                                    <span>${esc(c)}</span>
+                                                </label>
+                                            `).join('')}
+                                        </div>
+                                    </div>
+                                ` : ''}
+
+                                ${Array.isArray(activeTurn.targetKeywords) && activeTurn.targetKeywords.length ? `
+                                    <div class="flex flex-wrap items-center gap-1.5 pt-1">
+                                        <span class="text-[11px] font-bold text-slate-500">Từ khóa rẽ nhánh nên cài (~${Number(activeTurn.minWords) || 12}+ từ):</span>
+                                        ${activeTurn.targetKeywords.map(k => `<span class="px-2 py-0.5 rounded-lg bg-white dark:bg-slate-900 border border-indigo-200/80 dark:border-slate-700 text-xs font-semibold text-slate-800 dark:text-slate-200">${esc(k)}</span>`).join('')}
+                                    </div>
+                                ` : ''}
+
+                                ${activeTurn.sampleReply ? `
+                                    <div class="pt-1">
+                                        <button type="button" onclick="SpeakingWritingWorkstation.toggleSample()" aria-expanded="${this.showSample}" class="px-3 py-1.5 rounded-xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 text-slate-700 dark:text-slate-200 text-xs font-bold hover:border-slate-400 transition cursor-pointer">
+                                            <i class="fa-regular ${this.showSample ? 'fa-eye-slash' : 'fa-eye'} mr-1"></i>${this.showSample ? 'Ẩn gợi ý trả lời lượt này' : 'Xem gợi ý trả lời lượt này'}
+                                        </button>
+                                        ${this.showSample ? `<p class="mt-2 p-3 rounded-xl bg-white/90 dark:bg-slate-900 border border-slate-200 dark:border-slate-700 text-xs text-slate-700 dark:text-slate-200 leading-relaxed">${esc(activeTurn.sampleReply)}</p>` : ''}
+                                    </div>
+                                ` : ''}
+                            </div>
+                        ` : ''}
+                    </div>
+                ` : isImpromptu ? `
+                    <!-- Timed Impromptu Prompt Card -->
+                    <div class="p-4 rounded-2xl bg-amber-50/60 dark:bg-amber-950/20 border border-amber-200/80 dark:border-amber-800/70 space-y-3">
+                        <div class="flex flex-wrap items-center justify-between gap-2">
+                            <div class="text-[11px] font-extrabold uppercase tracking-wider text-amber-800 dark:text-amber-300">Tình huống phản xạ (${speakSec}s · Tối thiểu ${Number(prompt.minWords) || 25} từ)</div>
+                            ${this.prepRemainingSec > 0 ? `<span id="swwPrepBadge" class="px-2.5 py-1 rounded-full bg-amber-600 text-white text-xs font-extrabold tabular-nums">Chuẩn bị: ${this.prepRemainingSec}s</span>` : ''}
+                        </div>
+                        <p class="text-xs sm:text-sm font-semibold text-slate-900 dark:text-white leading-relaxed">${esc(prompt.situation || '')}</p>
+                        ${Array.isArray(prompt.cuePoints) && prompt.cuePoints.length ? `
+                            <ul class="text-xs text-slate-700 dark:text-slate-200 list-disc pl-5 space-y-1">
+                                ${prompt.cuePoints.map(c => `<li>${esc(c)}</li>`).join('')}
+                            </ul>
+                        ` : ''}
+                        ${Array.isArray(prompt.targetKeywords) && prompt.targetKeywords.length ? `
+                            <div class="flex flex-wrap items-center gap-1.5 pt-1">
+                                <span class="text-[11px] font-bold text-slate-500">Từ khóa nên dùng:</span>
+                                ${prompt.targetKeywords.map(k => `<span class="px-2 py-0.5 rounded-lg bg-white dark:bg-slate-900 border border-amber-200/80 dark:border-slate-700 text-xs font-semibold text-slate-800 dark:text-slate-200">${esc(k)}</span>`).join('')}
+                            </div>
+                        ` : ''}
+                        ${prompt.sample ? `
+                            <div class="pt-1">
+                                <button type="button" onclick="SpeakingWritingWorkstation.toggleSample()" aria-expanded="${this.showSample}" class="px-3 py-1.5 rounded-xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 text-slate-700 dark:text-slate-200 text-xs font-bold hover:border-slate-400 transition cursor-pointer">
+                                    <i class="fa-regular ${this.showSample ? 'fa-eye-slash' : 'fa-eye'} mr-1"></i>${this.showSample ? 'Ẩn gợi ý bài nói mẫu' : 'Xem gợi ý bài nói mẫu'}
+                                </button>
+                                ${this.showSample ? `<p class="mt-2 p-3 rounded-xl bg-white/90 dark:bg-slate-900 border border-slate-200 dark:border-slate-700 text-xs text-slate-700 dark:text-slate-200 leading-relaxed">${esc(prompt.sample)}</p>` : ''}
+                            </div>
+                        ` : ''}
+                    </div>
+                ` : `
+                    <!-- Lines to read aloud -->
+                    <div class="p-4 rounded-2xl bg-slate-50 dark:bg-slate-800/70 border border-slate-200/80 dark:border-slate-700 space-y-2.5">
+                        <div class="text-[11px] font-extrabold uppercase tracking-wider text-slate-500">Văn bản luyện nói (ngắt nhịp tại dấu /)</div>
+                        ${(prompt.lines || []).map((ln, idx) => `
+                            <p class="text-sm sm:text-base font-semibold text-slate-900 dark:text-white leading-relaxed">
+                                <span class="text-xs font-bold text-teal-600 mr-1.5">${idx + 1}.</span>${esc(ln)}
+                            </p>
+                        `).join('')}
+                    </div>
+                `}
 
                 <!-- Native Microphone Recorder Toolbar -->
                 <div role="toolbar" aria-label="Điều khiển ghi âm Micro" class="flex flex-wrap items-center gap-2.5 p-3.5 rounded-2xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900">
+                    ${(isImpromptu || (isRoleplay && !rpFinished)) && !this.isRecording ? `
+                        <button type="button" id="swwPrepStartBtn" onclick="SpeakingWritingWorkstation.startPrepTimer()" class="px-4 py-2.5 rounded-xl bg-amber-600 hover:bg-amber-700 text-white text-xs font-bold flex items-center gap-2 transition cursor-pointer">
+                            <i class="fa-solid fa-stopwatch"></i>
+                            <span>Bấm giờ chuẩn bị ${prepSec}s → Tự thu âm</span>
+                        </button>
+                    ` : ''}
                     ${!this.isRecording ? `
                         <button type="button" id="swwRecordStartBtn" onclick="SpeakingWritingWorkstation.startRecording()" class="px-4 py-2.5 rounded-xl bg-rose-600 hover:bg-rose-700 text-white text-xs font-bold flex items-center gap-2 transition cursor-pointer">
                             <i class="fa-solid fa-microphone"></i>
-                            <span>Bắt đầu thu âm (Micro thật)</span>
+                            <span>${isRoleplay ? 'Trả lời qua Micro thật' : 'Bắt đầu thu âm (Micro thật)'}</span>
                         </button>
                     ` : `
                         <button type="button" id="swwRecordStopBtn" onclick="SpeakingWritingWorkstation.stopRecording()" class="px-4 py-2.5 rounded-xl bg-slate-900 hover:bg-slate-800 text-white text-xs font-bold flex items-center gap-2 transition cursor-pointer">
                             <i class="fa-solid fa-stop"></i>
-                            <span>Dừng &amp; Nghe lại (<span id="swwMicTimer">${mm}:${ss}</span>)</span>
+                            <span>Dừng &amp; ${isRoleplay ? 'Gửi lượt' : 'Nghe lại'} (<span id="swwMicTimer">${mm}:${ss}</span>)</span>
                         </button>
                     `}
 
@@ -944,36 +3310,62 @@
 
                 ${this.isRecording ? `
                     <div class="p-3 rounded-2xl bg-indigo-50/70 dark:bg-indigo-950/30 border border-indigo-200 dark:border-indigo-800 text-xs">
-                        <div class="font-bold text-indigo-700 dark:text-indigo-300 mb-1">🎙️ Nhận diện giọng nói trực tiếp (en-US):</div>
-                        <div id="swwLiveTranscript" class="text-slate-800 dark:text-slate-200 font-mono">${esc(this.spokenTranscript || 'Đang lắng nghe tiếng Anh của bạn...')}</div>
+                        <div class="font-bold text-indigo-700 dark:text-indigo-300 mb-1">
+                            ${caps.hasSpeechRec ? '🎙️ Nhận diện giọng nói trực tiếp (en-US):' : '🎙️ Đang thu âm Micro thật (chế độ Safari/không Speech-to-Text):'}
+                        </div>
+                        <div id="swwLiveTranscript" class="text-slate-800 dark:text-slate-200 font-mono">
+                            ${esc(this.spokenTranscript || (caps.hasSpeechRec ? 'Đang lắng nghe tiếng Anh của bạn...' : 'Cứ nói bình thường vào Micro — sau khi bấm Dừng bạn có thể nghe lại hoặc gửi câu trả lời.'))}
+                        </div>
                     </div>
                 ` : ''}
 
-                <div class="p-3.5 rounded-2xl bg-slate-50 dark:bg-slate-800/70 border border-slate-200/80 dark:border-slate-700 space-y-2">
-                    <label for="swwSpokenInput" class="block text-[11px] font-bold text-slate-600 dark:text-slate-300">
-                        Chấm phát âm tự động từng từ &amp; âm cuối (0% giọng AI — tự điền từ Micro hoặc gõ/dán để kiểm tra):
-                    </label>
-                    <div class="flex flex-wrap gap-2">
-                        <input id="swwSpokenInput" type="text" value="${esc(this.spokenTranscript || '')}" oninput="SpeakingWritingWorkstation.spokenTranscript = this.value" placeholder="Giọng nói nhận diện hoặc nhập câu bạn vừa đọc..." class="flex-1 min-w-[200px] px-3 py-2 rounded-xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 text-xs font-medium text-slate-900 dark:text-white" />
-                        <button type="button" id="swwGradeSpeakingBtn" onclick="SpeakingWritingWorkstation.evaluateSpeakingTranscript(document.getElementById('swwSpokenInput')?.value)" class="px-4 py-2 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white text-xs font-bold cursor-pointer">
-                            Chấm Phát Âm
-                        </button>
+                ${isRoleplay && !rpFinished ? `
+                    <div class="p-3.5 rounded-2xl bg-slate-50 dark:bg-slate-800/70 border border-slate-200/80 dark:border-slate-700 space-y-2">
+                        <label for="swwRoleplayInput" class="block text-[11px] font-bold text-slate-600 dark:text-slate-300">
+                            ${caps.hasSpeechRec
+                                ? `Phản hồi Lượt ${this.roleplayTurnIdx + 1}/${turns.length} (tự điền từ Micro hoặc gõ/dán để máy rẽ nhánh câu hỏi tiếp theo):`
+                                : `Gõ / Dán câu trả lời nhanh (Safari iOS — Lượt ${this.roleplayTurnIdx + 1}/${turns.length}), hoặc dùng bản thu Micro ≥ 6s + bấm Gửi lượt:`}
+                        </label>
+                        <div class="flex flex-wrap gap-2">
+                            <input id="swwRoleplayInput" type="text" value="${esc(this.spokenTranscript || this.roleplayDraft || '')}" oninput="SpeakingWritingWorkstation.spokenTranscript = this.value; SpeakingWritingWorkstation.roleplayDraft = this.value" placeholder="Nhập hoặc đọc câu trả lời tiếng Anh cho lượt ${this.roleplayTurnIdx + 1}..." class="flex-1 min-w-[200px] px-3 py-2 rounded-xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 text-xs font-medium text-slate-900 dark:text-white" />
+                            <button type="button" id="swwRoleplaySubmitBtn" onclick="SpeakingWritingWorkstation.submitRoleplayTurn(document.getElementById('swwRoleplayInput')?.value)" class="px-4 py-2 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white text-xs font-bold cursor-pointer">
+                                Gửi Lượt ${this.roleplayTurnIdx + 1}/${turns.length}
+                            </button>
+                        </div>
                     </div>
-                </div>
+                ` : !isRoleplay ? `
+                    <div class="p-3.5 rounded-2xl bg-slate-50 dark:bg-slate-800/70 border border-slate-200/80 dark:border-slate-700 space-y-2">
+                        <label for="swwSpokenInput" class="block text-[11px] font-bold text-slate-600 dark:text-slate-300">
+                            Chấm phát âm tự động từng từ &amp; âm cuối (0% giọng AI — tự điền từ Micro hoặc gõ/dán để kiểm tra):
+                        </label>
+                        <div class="flex flex-wrap gap-2">
+                            <input id="swwSpokenInput" type="text" value="${esc(this.spokenTranscript || '')}" oninput="SpeakingWritingWorkstation.spokenTranscript = this.value" placeholder="Giọng nói nhận diện hoặc nhập câu bạn vừa nói..." class="flex-1 min-w-[200px] px-3 py-2 rounded-xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 text-xs font-medium text-slate-900 dark:text-white" />
+                            <button type="button" id="swwGradeSpeakingBtn" onclick="SpeakingWritingWorkstation.evaluateSpeakingTranscript(document.getElementById('swwSpokenInput')?.value)" class="px-4 py-2 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white text-xs font-bold cursor-pointer">
+                                Chấm Phát Âm
+                            </button>
+                        </div>
+                    </div>
+                ` : ''}
 
                 ${this.lastSpeakingEval ? (() => {
                     const se = this.lastSpeakingEval;
+                    const isImpRes = se.mode === 'impromptu' || se.mode === 'roleplay';
+                    const titleText = se.mode === 'roleplay'
+                        ? (rpFinished
+                            ? (se.passed ? '✓ Đạt chuẩn Hội thoại phân nhánh' : 'Cần luyện lại để đạt ≥ 65/100 điểm')
+                            : `Nhịp Lượt ${this.roleplayTurnIdx}/${turns.length}: ${se.passed ? '✓ Hợp ngữ cảnh' : 'Nên bổ sung từ khóa'}`)
+                        : (se.passed ? (isImpRes ? '✓ Đạt chuẩn Phản xạ & Từ khóa' : '✓ Đạt chuẩn Phát âm & Lưu loát') : 'Cần luyện lại các mục đánh dấu đỏ/cam (Cần ≥ 65 điểm)');
                     return `
                         <div id="swwSpeakingResult" class="p-4 rounded-2xl border ${se.passed ? 'border-emerald-300 bg-emerald-50/70 dark:bg-emerald-950/30 dark:border-emerald-800' : 'border-amber-300 bg-amber-50/70 dark:bg-amber-950/30 dark:border-amber-800'} space-y-3">
                             <div class="flex items-center justify-between gap-2">
                                 <span class="text-sm font-extrabold ${se.passed ? 'text-emerald-800 dark:text-emerald-200' : 'text-amber-800 dark:text-amber-200'}">
-                                    ${se.passed ? '✓ Đạt chuẩn Phát âm & Lưu loát' : 'Cần luyện lại các từ đánh dấu đỏ/cam (Cần ≥ 65 điểm)'}
+                                    ${titleText}
                                 </span>
                                 <span class="text-xl font-black tabular-nums text-slate-900 dark:text-white">${se.total}/100</span>
                             </div>
                             <div class="grid grid-cols-3 gap-2 text-xs">
-                                <div class="p-2 rounded-xl bg-white/90 dark:bg-slate-900 border border-slate-200/70 dark:border-slate-700"><div class="text-[10px] font-bold text-slate-400 uppercase">Chuẩn từ &amp; âm cuối</div><div class="font-extrabold">${se.accuracyScore}/50</div></div>
-                                <div class="p-2 rounded-xl bg-white/90 dark:bg-slate-900 border border-slate-200/70 dark:border-slate-700"><div class="text-[10px] font-bold text-slate-400 uppercase">Độ đầy đủ (${se.hits}/${se.totalTarget})</div><div class="font-extrabold">${se.completenessScore}/30</div></div>
+                                <div class="p-2 rounded-xl bg-white/90 dark:bg-slate-900 border border-slate-200/70 dark:border-slate-700"><div class="text-[10px] font-bold text-slate-400 uppercase">${isImpRes ? `Từ khóa mục tiêu (${se.hits}/${se.totalTarget})` : 'Chuẩn từ &amp; âm cuối'}</div><div class="font-extrabold">${se.accuracyScore}/${isImpRes ? 40 : 50}</div></div>
+                                <div class="p-2 rounded-xl bg-white/90 dark:bg-slate-900 border border-slate-200/70 dark:border-slate-700"><div class="text-[10px] font-bold text-slate-400 uppercase">${isImpRes ? 'Độ đầy đủ &amp; Ý' : `Độ đầy đủ (${se.hits}/${se.totalTarget})`}</div><div class="font-extrabold">${se.completenessScore}/${isImpRes ? 40 : 30}</div></div>
                                 <div class="p-2 rounded-xl bg-white/90 dark:bg-slate-900 border border-slate-200/70 dark:border-slate-700"><div class="text-[10px] font-bold text-slate-400 uppercase">Tốc độ (${se.wpm} WPM)</div><div class="font-extrabold">${se.fluencyScore}/20</div></div>
                             </div>
                             <div class="flex flex-wrap gap-1.5 leading-relaxed">

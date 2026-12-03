@@ -29,7 +29,23 @@
         cursorNormY: 0,
         particles: [],
         ambientNodes: [],
-        reducedMotion: false
+        reducedMotion: false,
+        boxW: 480,
+        boxH: 380,
+        winW: 1280,
+        winH: 720,
+        heroCanvas: null,
+        heroCtx: null,
+        ambCanvas: null,
+        ambCtx: null,
+        haloEl: null,
+        spinTimer: 0,
+        openRafId: 0,
+        bindTimer: 0,
+        hasOpenedBefore: false,
+        interactionsBound: false,
+        lastDrawTs: 0,
+        pointerMoveAt: 0
     };
 
     const ROOT_ID = 'vnPortfolio3dRoot';
@@ -45,7 +61,7 @@
             <div class="vn3d-shell">
                 <nav class="vn3d-topbar" aria-label="Điều hướng Portfolio 3D">
                     <div class="vn3d-brand">
-                        <img src="/assets/vn/logo-vietnam.png" alt="Biểu tượng TOEIC Việt Nam" class="vn3d-brand-logo">
+                        <img src="/assets/vn/logo-vietnam-sm.webp?v=vn4" alt="Biểu tượng TOEIC &amp; THPT Việt Nam" width="34" height="24" class="vn3d-brand-logo" decoding="async">
                         <div class="min-w-0">
                             <div class="vn3d-brand-title">VieNT-U · Việt Nam</div>
                             <div class="vn3d-brand-sub">Học thuật Tự chủ · 0% API Phụ thuộc</div>
@@ -71,10 +87,10 @@
                             TỰ HÀO VIỆT NAM · HỌC THUẬT TỰ CHỦ
                         </span>
                         <h1 class="vn3d-hero-title">
-                            Chinh phục <span class="vn3d-hero-title-accent">990 TOEIC &amp; C2 CEFR</span> theo cách giản đơn và vững chắc
+                            Chinh phục <span class="vn3d-hero-title-accent">990 TOEIC, C2 CEFR &amp; 10.0 THPT</span> theo cách vững chắc
                         </h1>
                         <p class="vn3d-hero-desc">
-                            Hai hệ lộ trình riêng biệt theo đúng mục tiêu của bạn, tự chấm Nói &amp; Viết ngay trên trình duyệt không tốn API ngoài, cùng kho đề ETS 2026 học mượt cả khi ngoại tuyến.
+                            Ba hệ lộ trình độc lập theo đúng mục tiêu của bạn, từ vựng học thuật B2–C2 chuyên sâu, tự chấm Nói &amp; Viết ngay trên trình duyệt không tốn API ngoài.
                         </p>
                         <div class="vn3d-hero-cta-row">
                             <button type="button" id="vn3dHeroRegisterBtn" class="vn3d-btn vn3d-btn--crimson vn3d-btn-lg" onclick="window.VnPortfolio3D.triggerAuth('register')">
@@ -82,6 +98,9 @@
                             </button>
                             <button type="button" id="vn3dHeroLoginBtn" class="vn3d-btn vn3d-btn--ghost vn3d-btn-lg" onclick="window.VnPortfolio3D.triggerAuth('login')">
                                 <span>Đã có tài khoản · Đăng nhập</span>
+                            </button>
+                            <button type="button" id="vn3dHeroGuestTrialBtn" class="vn3d-btn vn3d-btn--ghost vn3d-btn-lg" onclick="window.VnPortfolio3D.enterGuestTrial()">
+                                <span>Học thử ngay (không cần đăng nhập) →</span>
                             </button>
                         </div>
                     </div>
@@ -104,11 +123,11 @@
                         <article class="vn3d-tilt-card">
                             <div class="vn3d-pop">
                                 <div class="vn3d-card-top">
-                                    <span class="vn3d-card-badge">Lựa chọn 1 &amp; 2</span>
+                                    <span class="vn3d-card-badge">3 Trục Đào Tạo</span>
                                     <span class="vn3d-card-icon"><i class="fa-solid fa-route" aria-hidden="true"></i></span>
                                 </div>
-                                <h3 class="vn3d-card-title">2 Lộ trình Độc lập: TOEIC &amp; CEFR</h3>
-                                <p class="vn3d-card-desc">Chọn 1 trong 2 hệ học rõ ràng: Lộ trình TOEIC 10 chặng (0 → 990 · 240 bài) hoặc Lộ trình Xây gốc CEFR 6 chặng (A1 → C2 · 178 bước).</p>
+                                <h3 class="vn3d-card-title">3 Lộ trình Độc lập: TOEIC · CEFR · THPT</h3>
+                                <p class="vn3d-card-desc">Chọn 1 trong 3 hệ học rõ ràng: TOEIC 10 chặng (0 → 990 · 254 bài), CEFR 6 chặng (A1 → C2 · 192 bước) hoặc Tốt nghiệp THPT 10 chặng (360 bước lặp xoắn ốc).</p>
                             </div>
                         </article>
 
@@ -155,28 +174,28 @@
                     <div class="vn3d-heritage-grid">
                         <div class="vn3d-heritage-card">
                             <div class="vn3d-heritage-img-wrap">
-                                <img src="/assets/vn/sticker-dongson.png" alt="Cổ vật Lạc Việt" class="vn3d-heritage-img">
+                                <img src="/assets/vn/sticker-dongson.png" alt="Cổ vật Lạc Việt" class="vn3d-heritage-img" loading="lazy" decoding="async">
                             </div>
                             <div class="vn3d-heritage-name">Bản lĩnh Lạc Việt</div>
                             <div class="vn3d-heritage-sub">Vững bước qua 10 chặng TOEIC.</div>
                         </div>
                         <div class="vn3d-heritage-card">
                             <div class="vn3d-heritage-img-wrap">
-                                <img src="/assets/vn/sticker-cay.png" alt="Di sản ngàn năm" class="vn3d-heritage-img">
+                                <img src="/assets/vn/sticker-cay.png" alt="Di sản ngàn năm" class="vn3d-heritage-img" loading="lazy" decoding="async">
                             </div>
                             <div class="vn3d-heritage-name">Gốc rễ Di sản</div>
                             <div class="vn3d-heritage-sub">Chắc nền CEFR từ A1 đến C2.</div>
                         </div>
                         <div class="vn3d-heritage-card">
                             <div class="vn3d-heritage-img-wrap">
-                                <img src="/assets/vn/sticker-caphe.png" alt="Cà phê sữa đá luyện đề" class="vn3d-heritage-img">
+                                <img src="/assets/vn/sticker-caphe.png" alt="Cà phê sữa đá luyện đề" class="vn3d-heritage-img" loading="lazy" decoding="async">
                             </div>
                             <div class="vn3d-heritage-name">Cà phê Luyện đề</div>
                             <div class="vn3d-heritage-sub">5 nhiệm vụ ngắn gọn mỗi ngày.</div>
                         </div>
                         <div class="vn3d-heritage-card">
                             <div class="vn3d-heritage-img-wrap">
-                                <img src="/assets/vn/sticker-mucoi.png" alt="Mũ cối kiên cường" class="vn3d-heritage-img">
+                                <img src="/assets/vn/sticker-mucoi.png" alt="Mũ cối kiên cường" class="vn3d-heritage-img" loading="lazy" decoding="async">
                             </div>
                             <div class="vn3d-heritage-name">Mũ cối Kiên cường</div>
                             <div class="vn3d-heritage-sub">Tự tin chinh phục chuẩn đầu ra.</div>
@@ -186,8 +205,8 @@
 
                 <section class="vn3d-footer-cta vn3d-scroll-reveal">
                     <div>
-                        <h2 class="vn3d-footer-title">Sẵn sàng bắt đầu lộ trình TOEIC hoặc CEFR của bạn?</h2>
-                        <p class="vn3d-footer-sub">Đăng ký nhanh để lưu tiến độ 240 bài TOEIC, 178 bước CEFR và lịch sử chấm Nói/Viết.</p>
+                        <h2 class="vn3d-footer-title">Sẵn sàng bắt đầu lộ trình TOEIC, CEFR hoặc THPT của bạn?</h2>
+                        <p class="vn3d-footer-sub">Đăng ký nhanh để lưu tiến độ 254 bài TOEIC, 192 bước CEFR và 360 bước THPT Quốc gia.</p>
                     </div>
                     <div class="vn3d-nav-actions">
                         <button type="button" class="vn3d-btn vn3d-btn--bronze vn3d-btn-lg" onclick="window.VnPortfolio3D.triggerAuth('login')">
@@ -204,7 +223,7 @@
 
     function initParticles() {
         const list = [];
-        for (let i = 0; i < 42; i++) {
+        for (let i = 0; i < 20; i++) {
             const theta = Math.random() * Math.PI * 2;
             const phi = Math.acos(2 * Math.random() - 1);
             const r = 132 + Math.random() * 75;
@@ -212,14 +231,14 @@
                 x: r * Math.sin(phi) * Math.cos(theta),
                 y: r * Math.sin(phi) * Math.sin(theta),
                 z: r * Math.cos(phi),
-                size: 1.0 + Math.random() * 1.8,
+                size: 1.1 + Math.random() * 1.7,
                 red: i % 5 === 0
             });
         }
         STATE.particles = list;
 
         const amb = [];
-        for (let i = 0; i < 42; i++) {
+        for (let i = 0; i < 28; i++) {
             amb.push({
                 x: (Math.random() - 0.5) * 1400,
                 y: (Math.random() - 0.5) * 900,
@@ -231,6 +250,45 @@
             });
         }
         STATE.ambientNodes = amb;
+    }
+
+    function measureLayout() {
+        const hc = STATE.heroCanvas || document.getElementById('vnPortfolio3dCanvas');
+        const ac = STATE.ambCanvas || document.getElementById('vnPortfolio3dAmbientCanvas');
+        if (hc) {
+            STATE.heroCanvas = hc;
+            if (!STATE.heroCtx) STATE.heroCtx = hc.getContext('2d');
+            const box = hc.parentElement;
+            const w = Math.max(280, box && box.clientWidth ? box.clientWidth : (window.innerWidth < 600 ? 320 : 480));
+            const h = Math.max(240, box && box.clientHeight ? box.clientHeight : (window.innerWidth < 600 ? 270 : 380));
+            const dpr = Math.min(window.devicePixelRatio || 1, 1.5);
+            STATE.boxW = w;
+            STATE.boxH = h;
+            const tw = Math.round(w * dpr);
+            const th = Math.round(h * dpr);
+            if (hc.width !== tw || hc.height !== th) {
+                hc.width = tw;
+                hc.height = th;
+            }
+        }
+        if (ac) {
+            STATE.ambCanvas = ac;
+            if (!STATE.ambCtx) STATE.ambCtx = ac.getContext('2d');
+            const ww = Math.max(320, window.innerWidth || 1280);
+            const wh = Math.max(320, window.innerHeight || 720);
+            const adpr = Math.min(window.devicePixelRatio || 1, 1.25);
+            STATE.winW = ww;
+            STATE.winH = wh;
+            const atw = Math.round(ww * adpr);
+            const ath = Math.round(wh * adpr);
+            if (ac.width !== atw || ac.height !== ath) {
+                ac.width = atw;
+                ac.height = ath;
+            }
+        }
+        if (!STATE.haloEl) {
+            STATE.haloEl = document.getElementById('vn3dCursorHalo');
+        }
     }
 
     function rotatePoint3D(x, y, z, yaw, pitch) {
@@ -255,20 +313,12 @@
     }
 
     function renderCanvasFrame(dt) {
-        const canvas = document.getElementById('vnPortfolio3dCanvas');
-        if (!canvas) return;
-        const box = canvas.parentElement;
-        const w = Math.max(280, box ? box.clientWidth : 480);
-        const h = Math.max(240, box ? box.clientHeight : 380);
-        const dpr = Math.min(window.devicePixelRatio || 1, 2);
-
-        if (canvas.width !== Math.round(w * dpr) || canvas.height !== Math.round(h * dpr)) {
-            canvas.width = Math.round(w * dpr);
-            canvas.height = Math.round(h * dpr);
-        }
-
-        const ctx = canvas.getContext('2d');
-        if (!ctx) return;
+        const canvas = STATE.heroCanvas;
+        const ctx = STATE.heroCtx;
+        if (!canvas || !ctx) return;
+        const w = STATE.boxW || 480;
+        const h = STATE.boxH || 380;
+        const dpr = canvas.width / w || 1;
 
         ctx.save();
         ctx.scale(dpr, dpr);
@@ -279,8 +329,8 @@
         }
         const hoverYawOffset = STATE.reducedMotion ? 0 : STATE.cursorNormX * 0.38;
         const hoverPitchOffset = STATE.reducedMotion ? 0 : STATE.cursorNormY * 0.24;
-        STATE.yaw += ((STATE.targetYaw + hoverYawOffset) - STATE.yaw) * 0.1;
-        STATE.pitch += ((STATE.targetPitch + hoverPitchOffset) - STATE.pitch) * 0.1;
+        STATE.yaw += ((STATE.targetYaw + hoverYawOffset) - STATE.yaw) * 0.14;
+        STATE.pitch += ((STATE.targetPitch + hoverPitchOffset) - STATE.pitch) * 0.14;
 
         const cx = w * 0.5;
         const cy = h * 0.5;
@@ -320,7 +370,7 @@
 
         // 2. Antique Bronze Dong Son Drum Shell & Rings on Warm Parchment
         const drumThickness = STATE.preset === 'dual' ? 26 : 18;
-        const rimSegments = 44;
+        const rimSegments = 28;
         const rimPtsFront = [];
         const rimPtsBack = [];
         for (let i = 0; i < rimSegments; i++) {
@@ -331,30 +381,28 @@
             rimPtsBack.push(projectPoint(rotatePoint3D(x, y, -drumThickness * 0.5, STATE.yaw, STATE.pitch), cx, cy, fov));
         }
 
-        for (let i = 0; i < rimSegments; i++) {
-            const next = (i + 1) % rimSegments;
-            const avgZ = (rimPtsFront[i].z + rimPtsBack[i].z + rimPtsFront[next].z + rimPtsBack[next].z) * 0.25;
-            drawOps.push({
-                z: avgZ - 12,
-                draw: () => {
-                    ctx.beginPath();
+        drawOps.push({
+            z: 10,
+            draw: () => {
+                ctx.beginPath();
+                for (let i = 0; i < rimSegments; i++) {
+                    const next = (i + 1) % rimSegments;
                     ctx.moveTo(rimPtsFront[i].sx, rimPtsFront[i].sy);
                     ctx.lineTo(rimPtsFront[next].sx, rimPtsFront[next].sy);
                     ctx.lineTo(rimPtsBack[next].sx, rimPtsBack[next].sy);
                     ctx.lineTo(rimPtsBack[i].sx, rimPtsBack[i].sy);
-                    ctx.closePath();
-                    ctx.fillStyle = 'rgba(180, 83, 9, 0.14)';
-                    ctx.strokeStyle = 'rgba(146, 64, 14, 0.24)';
-                    ctx.lineWidth = 0.85;
-                    ctx.fill();
-                    ctx.stroke();
                 }
-            });
-        }
+                ctx.fillStyle = 'rgba(180, 83, 9, 0.14)';
+                ctx.strokeStyle = 'rgba(146, 64, 14, 0.24)';
+                ctx.lineWidth = 0.85;
+                ctx.fill();
+                ctx.stroke();
+            }
+        });
 
         const ringRatios = STATE.preset === 'dual' ? [0.98, 0.78, 0.58, 0.36] : [1.0, 0.84, 0.68, 0.52, 0.34];
         ringRatios.forEach((ratio, idx) => {
-            const segs = 48;
+            const segs = 32;
             const zLift = (idx % 2 === 0 ? 1 : -1) * 2.5 + drumThickness * 0.5;
             const pts = [];
             let zSum = 0;
@@ -457,18 +505,15 @@
         ctx.restore();
     }
 
-    function renderAmbientFrame() {
-        const canvas = document.getElementById('vnPortfolio3dAmbientCanvas');
-        if (!canvas) return;
-        const w = Math.max(320, window.innerWidth || 1280);
-        const h = Math.max(320, window.innerHeight || 720);
-        const dpr = Math.min(window.devicePixelRatio || 1, 1.75);
-        if (canvas.width !== Math.round(w * dpr) || canvas.height !== Math.round(h * dpr)) {
-            canvas.width = Math.round(w * dpr);
-            canvas.height = Math.round(h * dpr);
-        }
-        const ctx = canvas.getContext('2d');
-        if (!ctx) return;
+    function renderAmbientFrame(forceStatic) {
+        const canvas = STATE.ambCanvas;
+        const ctx = STATE.ambCtx;
+        if (!canvas || !ctx) return;
+        const w = STATE.winW || 1280;
+        const h = STATE.winH || 720;
+        const dpr = canvas.width / w || 1;
+        const pointerFresh = (performance.now() - STATE.pointerMoveAt) < 180;
+        if (!forceStatic && !pointerFresh) return;
 
         ctx.save();
         ctx.scale(dpr, dpr);
@@ -479,12 +524,11 @@
                 STATE.smoothCursorX = STATE.cursorX;
                 STATE.smoothCursorY = STATE.cursorY;
             } else {
-                STATE.smoothCursorX += (STATE.cursorX - STATE.smoothCursorX) * 0.16;
-                STATE.smoothCursorY += (STATE.cursorY - STATE.smoothCursorY) * 0.16;
+                STATE.smoothCursorX += (STATE.cursorX - STATE.smoothCursorX) * 0.22;
+                STATE.smoothCursorY += (STATE.cursorY - STATE.smoothCursorY) * 0.22;
             }
-            const halo = document.getElementById('vn3dCursorHalo');
-            if (halo && !STATE.reducedMotion) {
-                halo.style.transform = `translate3d(${(STATE.smoothCursorX - 190).toFixed(1)}px, ${(STATE.smoothCursorY - 190).toFixed(1)}px, 0)`;
+            if (STATE.haloEl && !STATE.reducedMotion) {
+                STATE.haloEl.style.transform = `translate3d(${(STATE.smoothCursorX - 190).toFixed(1)}px, ${(STATE.smoothCursorY - 190).toFixed(1)}px, 0)`;
             }
         }
 
@@ -495,7 +539,7 @@
 
         for (let i = 0; i < STATE.ambientNodes.length; i++) {
             const n = STATE.ambientNodes[i];
-            if (!STATE.reducedMotion) {
+            if (!STATE.reducedMotion && pointerFresh) {
                 n.x += n.vx;
                 n.y += n.vy;
                 if (n.x > 740) n.x = -740;
@@ -508,7 +552,6 @@
             projected.push({ sx: pr.sx, sy: pr.sy, scale: pr.scale, size: n.size, red: n.red });
         }
 
-        // Delicate perspective 3D constellation links near cursor
         for (let i = 0; i < projected.length; i++) {
             const a = projected[i];
             if (STATE.cursorX > -500 && !STATE.reducedMotion) {
@@ -534,25 +577,76 @@
         ctx.restore();
     }
 
-    function startLoop() {
-        stopLoop();
-        STATE.reducedMotion = false;
-        renderAmbientFrame();
-        renderCanvasFrame(16.6);
-
+    function beginLiveCanvasAnimation() {
+        if (!STATE.isOpen || document.hidden || STATE.rafId || STATE.reducedMotion) return;
+        renderAmbientFrame(true);
         STATE.lastTs = performance.now();
+        STATE.lastDrawTs = STATE.lastTs;
         const tick = (ts) => {
-            if (!STATE.isOpen) return;
-            const dt = Math.min(48, Math.max(8, ts - STATE.lastTs));
-            STATE.lastTs = ts;
-            renderAmbientFrame();
-            renderCanvasFrame(dt);
+            if (!STATE.isOpen || document.hidden) {
+                STATE.rafId = 0;
+                return;
+            }
             STATE.rafId = window.requestAnimationFrame(tick);
+            const elapsed = ts - STATE.lastDrawTs;
+            if (!STATE.dragging && elapsed < 48) return;
+            const dt = Math.min(64, Math.max(16, ts - STATE.lastTs));
+            STATE.lastTs = ts;
+            STATE.lastDrawTs = ts;
+            renderAmbientFrame(false);
+            renderCanvasFrame(dt);
         };
         STATE.rafId = window.requestAnimationFrame(tick);
     }
 
+    function startLoop() {
+        stopLoop();
+        STATE.reducedMotion = isReducedMotion();
+        measureLayout();
+        renderCanvasFrame(16.6);
+        if (STATE.reducedMotion) {
+            renderAmbientFrame(true);
+            return;
+        }
+
+        // Start continuous 20fps spin only after pointer/touch interaction or post-TTI idle so initial TBT stays low.
+        const wakeAnimation = () => {
+            if (STATE.spinTimer) {
+                window.clearTimeout(STATE.spinTimer);
+                STATE.spinTimer = 0;
+            }
+            beginLiveCanvasAnimation();
+        };
+        const root = document.getElementById(ROOT_ID);
+        if (root && !root._vn3dWakeBound) {
+            root._vn3dWakeBound = true;
+            ['pointerdown', 'touchstart', 'wheel'].forEach((evt) => {
+                root.addEventListener(evt, wakeAnimation, { once: true, passive: true });
+            });
+        }
+        STATE.spinTimer = window.setTimeout(() => {
+            STATE.spinTimer = 0;
+            if (typeof window.requestIdleCallback === 'function') {
+                window.requestIdleCallback(() => beginLiveCanvasAnimation(), { timeout: 1500 });
+            } else {
+                beginLiveCanvasAnimation();
+            }
+        }, 4200);
+    }
+
     function stopLoop() {
+        if (STATE.openRafId) {
+            window.cancelAnimationFrame(STATE.openRafId);
+            STATE.openRafId = 0;
+        }
+        if (STATE.bindTimer) {
+            window.clearTimeout(STATE.bindTimer);
+            STATE.bindTimer = 0;
+        }
+        if (STATE.spinTimer) {
+            window.clearTimeout(STATE.spinTimer);
+            STATE.spinTimer = 0;
+        }
         if (STATE.rafId) {
             window.cancelAnimationFrame(STATE.rafId);
             STATE.rafId = 0;
@@ -561,15 +655,33 @@
 
     function bindInteractions(root) {
         const onRootMove = (e) => {
-            const w = Math.max(1, window.innerWidth || 1280);
-            const h = Math.max(1, window.innerHeight || 720);
+            const w = STATE.winW || window.innerWidth || 1280;
+            const h = STATE.winH || window.innerHeight || 720;
             STATE.cursorX = e.clientX;
             STATE.cursorY = e.clientY;
             STATE.cursorNormX = ((e.clientX / w) - 0.5) * 2;
             STATE.cursorNormY = ((e.clientY / h) - 0.5) * 2;
+            STATE.pointerMoveAt = performance.now();
         };
-        root.addEventListener('pointermove', onRootMove);
-        root.addEventListener('mousemove', onRootMove);
+        root.addEventListener('pointermove', onRootMove, { passive: true });
+
+        let resizeTimer = 0;
+        window.addEventListener('resize', () => {
+            if (!STATE.isOpen) return;
+            if (resizeTimer) window.clearTimeout(resizeTimer);
+            resizeTimer = window.setTimeout(() => {
+                measureLayout();
+                renderAmbientFrame(true);
+                renderCanvasFrame(16.6);
+            }, 120);
+        }, { passive: true });
+        document.addEventListener('visibilitychange', () => {
+            if (document.hidden) {
+                stopLoop();
+            } else if (STATE.isOpen) {
+                startLoop();
+            }
+        });
 
         const canvas = document.getElementById('vnPortfolio3dCanvas');
         if (canvas) {
@@ -649,7 +761,6 @@
             if (!STATE.mounted) {
                 root.innerHTML = buildMarkup();
                 initParticles();
-                bindInteractions(root);
                 STATE.mounted = true;
             }
             return true;
@@ -694,19 +805,58 @@
             STATE.mode = nextMode;
             STATE.isOpen = true;
             root.classList.remove('hidden');
-            root.scrollTop = 0;
+            if (STATE.hasOpenedBefore) {
+                root.scrollTop = 0;
+            }
+            STATE.hasOpenedBefore = true;
 
             const closeBtn = document.getElementById('vn3dClosePreviewBtn');
             if (closeBtn) {
-                closeBtn.classList.toggle('hidden', STATE.mode === 'gate');
+                closeBtn.classList.remove('hidden');
+                const spanEl = closeBtn.querySelector('span');
+                if (spanEl) {
+                    spanEl.textContent = STATE.mode === 'gate' ? 'Vào học thử →' : 'Vào app →';
+                }
             }
             document.body.style.overflow = 'hidden';
-            startLoop();
+            if (STATE.openRafId) window.cancelAnimationFrame(STATE.openRafId);
+            STATE.openRafId = window.requestAnimationFrame(() => {
+                STATE.openRafId = 0;
+                if (!STATE.isOpen) return;
+                startLoop();
+                if (!STATE.interactionsBound) {
+                    STATE.bindTimer = window.setTimeout(() => {
+                        STATE.bindTimer = 0;
+                        if (!STATE.interactionsBound && STATE.isOpen) {
+                            STATE.interactionsBound = true;
+                            bindInteractions(root);
+                        }
+                    }, 180);
+                }
+            });
+        },
+
+        enterGuestTrial() {
+            try {
+                sessionStorage.setItem('vn3d_guest_trial_dismissed', '1');
+            } catch (e) {}
+            this.close();
+            if (typeof window.switchTab === 'function') {
+                window.switchTab('hom-nay');
+            }
+            if (typeof window.showToast === 'function') {
+                window.showToast('✨ Chế độ Học thử: bạn có thể học mọi bài miễn phí, đăng nhập khi muốn lưu tiến độ!');
+            }
         },
 
         close() {
             const root = document.getElementById(ROOT_ID);
             if (!root) return;
+            if (STATE.mode === 'gate') {
+                try {
+                    sessionStorage.setItem('vn3d_guest_trial_dismissed', '1');
+                } catch (e) {}
+            }
             STATE.isOpen = false;
             stopLoop();
             root.classList.add('hidden');
@@ -741,12 +891,8 @@
     };
 
     if (document.readyState === 'loading') {
-        document.addEventListener('DOMContentLoaded', () => {
-            VnPortfolio3D.init();
-            handleHash();
-        });
+        document.addEventListener('DOMContentLoaded', handleHash);
     } else {
-        VnPortfolio3D.init();
         handleHash();
     }
     window.addEventListener('hashchange', handleHash);

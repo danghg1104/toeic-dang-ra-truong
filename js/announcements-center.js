@@ -218,9 +218,16 @@
         renderList(list);
     };
 
+    const schedulePrefetch = () => {
+        if (typeof window.requestIdleCallback === 'function') {
+            window.requestIdleCallback(() => loadAnnouncements().then(syncUnreadDot), { timeout: 1200 });
+        } else {
+            setTimeout(() => loadAnnouncements().then(syncUnreadDot), 500);
+        }
+    };
     if (document.readyState === 'loading') {
-        document.addEventListener('DOMContentLoaded', () => loadAnnouncements().then(syncUnreadDot));
+        document.addEventListener('DOMContentLoaded', schedulePrefetch);
     } else {
-        loadAnnouncements().then(syncUnreadDot);
+        schedulePrefetch();
     }
 })();

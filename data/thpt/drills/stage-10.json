@@ -1,0 +1,2534 @@
+{
+  "stageNum": 10,
+  "difficultyTarget": "hard",
+  "primaryFormats": [
+    "reading_10",
+    "information_filling",
+    "arrangement"
+  ],
+  "spiralMix": "70% dạng chính + 30% ôn xoắn ốc",
+  "unitCount": 11,
+  "units": [
+    {
+      "unitId": "thpt-2025-24_s3-arrangement",
+      "sourceExamId": "thpt-2025-24",
+      "sourceTitle": "Đề Chuẩn Cấu Trúc GDPT 2018 — Bộ Mẫu Số 15",
+      "difficultyBand": "hard",
+      "questionType": "arrangement",
+      "instruction": "Mark the letter A, B, C or D on your answer sheet to indicate the best arrangement of utterances or sentences to make a meaningful exchange or text in each of the following questions from 13 to 17.",
+      "passageText": "",
+      "questions": [
+        {
+          "num": 13,
+          "stem": "a. Ethan: Hi, Mia! Yes, I went there last weekend. The coffee was fantastic!\nb. Mia: That’s great to hear! I’ll have to check it out soon.\nc. Mia: Hey, Ethan! Have you tried that new café on Maple Street?",
+          "options": [
+            "a-b-c",
+            "c-a-b.",
+            "a-c-b",
+            "c-b-a"
+          ],
+          "answerIndex": 1,
+          "subSkill": "dialogue_order",
+          "evidenceQuote": "",
+          "explanationVi": "Đáp án đúng là B (c-a-b.). Câu 'c' đứng đầu vì có lời chào / câu hỏi mở đầu tự nhiên; nối tiếp theo a. (câu triển khai chi tiết mạch ý liền trước) → b. (câu triển khai chi tiết mạch ý liền trước). Loại các phương án mở bằng (a) vì không phù hợp làm câu dẫn đầu đoạn.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "A đặt 'a.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "C đặt 'a.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            },
+            {
+              "idx": 3,
+              "tag": "Đứt mạch liên kết",
+              "noteVi": "D đảo sai trật tự chuyển ý sau câu 'c'."
+            }
+          ]
+        },
+        {
+          "num": 14,
+          "stem": "a. Robert: No, I haven’t, but I really want to try.\nb. Sarah: You should definitely take lessons; it’s easier with guidance.\nc. Robert: Good idea! I’ll look for a teacher in my area.\nd. Robert: I’m thinking about learning to play the piano.\ne. Sarah: That sounds like a fun challenge! Have you ever played before?",
+          "options": [
+            "a-b-c-d-e",
+            "d-e-c-a-b",
+            "d-e-a-b-c.",
+            "a-b-e-d-c"
+          ],
+          "answerIndex": 2,
+          "subSkill": "dialogue_order",
+          "evidenceQuote": "",
+          "explanationVi": "Đáp án đúng là C (d-e-a-b-c.). Câu 'd' đứng đầu vì có câu giới thiệu chủ đề / bối cảnh mở đầu; nối tiếp theo e. (lời chào / câu hỏi mở đầu tự nhiên) → a. (câu triển khai chi tiết mạch ý liền trước). Loại các phương án mở bằng (a) vì không phù hợp làm câu dẫn đầu đoạn.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "A đặt 'a.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            },
+            {
+              "idx": 1,
+              "tag": "Đứt mạch liên kết",
+              "noteVi": "B đảo sai trật tự chuyển ý sau câu 'd'."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "D đặt 'a.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            }
+          ]
+        },
+        {
+          "num": 15,
+          "stem": "Hi Daniel,\na. I had a fantastic time meeting everyone.\nb. The food was delicious, and the games were so much fun!\nc. I wanted to thank you for inviting me to your party last weekend.\nd. Let’s plan to get together again soon.\ne. I really appreciate your hospitality!\nBest,\nJulia",
+          "options": [
+            "c-d-e-b-a",
+            "c-a-b-e-d.",
+            "a-b-d-c-e",
+            "c-e-a-d-b"
+          ],
+          "answerIndex": 1,
+          "subSkill": "paragraph_order",
+          "evidenceQuote": "",
+          "explanationVi": "Đáp án đúng là B (c-a-b-e-d.). Câu 'c' đứng đầu vì có câu giới thiệu chủ đề / bối cảnh mở đầu; nối tiếp theo a. (câu triển khai chi tiết mạch ý liền trước) → b. (câu triển khai chi tiết mạch ý liền trước). Loại các phương án mở bằng (a) vì không phù hợp làm câu dẫn đầu đoạn.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Đứt mạch liên kết",
+              "noteVi": "A đảo sai trật tự chuyển ý sau câu 'c'."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "C đặt 'a.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            },
+            {
+              "idx": 3,
+              "tag": "Đứt mạch liên kết",
+              "noteVi": "D đảo sai trật tự chuyển ý sau câu 'c'."
+            }
+          ]
+        },
+        {
+          "num": 16,
+          "stem": "a. Carrying a water bottle can help you remember to drink regularly.\nb. Staying hydrated is crucial for maintaining good health.\nc. Aim to drink at least eight glasses of water each day.\nd. Proper hydration improves your concentration and energy levels.\ne. It’s a simple yet effective way to boost your overall well-being.",
+          "options": [
+            "b-c-a-d-e.",
+            "b-a-c-d-e",
+            "a-d-c-b-e",
+            "a-b-d-c-e"
+          ],
+          "answerIndex": 0,
+          "subSkill": "paragraph_order",
+          "evidenceQuote": "",
+          "explanationVi": "Đáp án đúng là A (b-c-a-d-e.). Câu 'b' đứng đầu vì có câu giới thiệu chủ đề / bối cảnh mở đầu; nối tiếp theo c. (câu triển khai chi tiết mạch ý liền trước) → a. (câu triển khai chi tiết mạch ý liền trước). Loại các phương án mở bằng (a) vì không phù hợp làm câu dẫn đầu đoạn.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Đứt mạch liên kết",
+              "noteVi": "B đảo sai trật tự chuyển ý sau câu 'b'."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "C đặt 'a.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "D đặt 'a.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            }
+          ]
+        },
+        {
+          "num": 17,
+          "stem": "a. The annual arts festival is just around the corner.\nb. It’s a wonderful opportunity for the community to support local talent.\nc. I can’t wait to attend and see everything that’s being offered!\nd. Local artists will showcase their work, including paintings and sculptures.\ne. There will also be live music and food stalls featuring local cuisine.",
+          "options": [
+            "a-d-c-b-e",
+            "c-d-b-a-e",
+            "e-b-d-c-a",
+            "a-b-d-e-c."
+          ],
+          "answerIndex": 3,
+          "subSkill": "paragraph_order",
+          "evidenceQuote": "",
+          "explanationVi": "Đáp án đúng là D (a-b-d-e-c.). Câu 'a' đứng đầu vì có câu giới thiệu chủ đề / bối cảnh mở đầu; nối tiếp theo b. (cụm/đại từ hồi chỉ quy chiếu về danh từ vừa nêu) → d. (câu triển khai chi tiết mạch ý liền trước). Loại các phương án mở bằng (c, e) vì không phù hợp làm câu dẫn đầu đoạn.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Đứt mạch liên kết",
+              "noteVi": "A đảo sai trật tự chuyển ý sau câu 'a'."
+            },
+            {
+              "idx": 1,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "B đặt 'c.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "C đặt 'e.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            }
+          ]
+        }
+      ],
+      "spiralRole": "primary_70"
+    },
+    {
+      "unitId": "thpt-2025-24_s4-information_filling",
+      "sourceExamId": "thpt-2025-24",
+      "sourceTitle": "Đề Chuẩn Cấu Trúc GDPT 2018 — Bộ Mẫu Số 15",
+      "difficultyBand": "hard",
+      "questionType": "information_filling",
+      "instruction": "Read the following passage about the media and mark the letter A, B, C or D on your answer sheet to indicate the option that best fits each of the numbered blanks from 18 to 22.",
+      "passageText": "The media plays a crucial role in shaping public opinion and influencing societal norms. (18) _________.\nFrom traditional media like newspapers and television to digital platforms, the media has the power to inform,\nentertain, and persuade.\nOne of the primary functions of the media is to provide information. (19) _________. By reporting on\ncurrent events, the media keeps the public informed and helps to hold those in power accountable.\nIn addition to informing, the media also entertains. (20) _________. Whether it's through movies, music, or\nvideo games, the media offers a variety of forms of entertainment that can help people relax, escape, and\nconnect with others.\nHowever, the media also has the potential to be misused. (21) _________. Sensationalism, bias, and\nmisinformation can all distort the truth and mislead the public.\nTo ensure the media's positive impact on society, it is important to be a critical consumer of media. (22)\n_________. By evaluating the credibility of sources, identifying biases, and seeking diverse perspectives,\nindividuals can make informed decisions and avoid being manipulated.",
+      "questions": [
+        {
+          "num": 18,
+          "stem": "",
+          "options": [
+            "However, the media can also be biased and misleading.",
+            "The media is a powerful tool for social change.",
+            "The media can influence people's attitudes and behaviors.",
+            "The media is essential for democracy."
+          ],
+          "answerIndex": 2,
+          "subSkill": "adverbial_or_connector_clause",
+          "evidenceQuote": "Whether it's through movies, music, or video games, the media offers a variety of forms of entertainment that can help people relax, escape, and connect with others.",
+          "explanationVi": "Chọn C (The media can influence people's attitudes and behaviors.). Xác định mệnh đề trạng ngữ chỉ điều kiện/nhượng bộ/thời gian nối mạch ý với câu liền kề. Ngữ cảnh tại chỗ trống (18): \"Whether it's through movies, music, or video games, the media offers a variety of forms of entertainment that can help people relax, escape, and connect with others.\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy adverbial_or_connector_clause",
+              "noteVi": "A (However, the media can also be biased and misleading.) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy adverbial_or_connector_clause",
+              "noteVi": "B (The media is a powerful tool for social change.) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy adverbial_or_connector_clause",
+              "noteVi": "D (The media is essential for democracy.) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 19,
+          "stem": "",
+          "options": [
+            "By reporting on current events, the media can shape public opinion.",
+            "The media can also be used to spread propaganda.",
+            "The media can be a source of entertainment.",
+            "The media can be a tool for social justice."
+          ],
+          "answerIndex": 0,
+          "subSkill": "clause_coherence",
+          "evidenceQuote": "By reporting on current events, the media keeps the public informed and helps to hold those in power accountable.",
+          "explanationVi": "Chọn A (By reporting on current events, the media can shape public opinion.). Chọn mệnh đề giữ nguyên chủ ngữ logic và nối mạch nguyên nhân – hệ quả trực tiếp với câu trước/sau chỗ trống. Ngữ cảnh tại chỗ trống (19): \"By reporting on current events, the media keeps the public informed and helps to hold those in power accountable.\".",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "B (The media can also be used to spread propaganda.) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "C (The media can be a source of entertainment.) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "D (The media can be a tool for social justice.) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 20,
+          "stem": "",
+          "options": [
+            "The media can be used to promote harmful stereotypes.",
+            "The media can be used to educate the public.",
+            "The media can be used to entertain and inspire.",
+            "The media can be used to manipulate public opinion."
+          ],
+          "answerIndex": 1,
+          "subSkill": "clause_coherence",
+          "evidenceQuote": "The media plays a crucial role in shaping public opinion and influencing societal norms.",
+          "explanationVi": "Chọn B (The media can be used to educate the public.). Chọn mệnh đề giữ nguyên chủ ngữ logic và nối mạch nguyên nhân – hệ quả trực tiếp với câu trước/sau chỗ trống. Ngữ cảnh tại chỗ trống (20): \"The media plays a crucial role in shaping public opinion and influencing societal norms.\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "A (The media can be used to promote harmful stereotypes.) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "C (The media can be used to entertain and inspire.) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "D (The media can be used to manipulate public opinion.) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 21,
+          "stem": "",
+          "options": [
+            "The media is always accurate and unbiased.",
+            "The media is a powerful tool for good.",
+            "The media can be used to promote positive social change.",
+            "The media can be used to spread misinformation and disinformation."
+          ],
+          "answerIndex": 3,
+          "subSkill": "clause_coherence",
+          "evidenceQuote": "However, the media also has the potential to be misused.",
+          "explanationVi": "Chọn D (The media can be used to spread misinformation and disinformation.). Chọn mệnh đề giữ nguyên chủ ngữ logic và nối mạch nguyên nhân – hệ quả trực tiếp với câu trước/sau chỗ trống. Ngữ cảnh tại chỗ trống (21): \"However, the media also has the potential to be misused.\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "A (The media is always accurate and unbiased.) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "B (The media is a powerful tool for good.) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "C (The media can be used to promote positive social change.) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 22,
+          "stem": "",
+          "options": [
+            "It is important to rely solely on mainstream media sources.",
+            "It is important to be critical of the information we consume.",
+            "It is important to avoid social media.",
+            "It is important to trust everything we read online."
+          ],
+          "answerIndex": 1,
+          "subSkill": "clause_coherence",
+          "evidenceQuote": "To ensure the media's positive impact on society, it is important to be a critical consumer of media.",
+          "explanationVi": "Chọn B (It is important to be critical of the information we consume.). Chọn mệnh đề giữ nguyên chủ ngữ logic và nối mạch nguyên nhân – hệ quả trực tiếp với câu trước/sau chỗ trống. Ngữ cảnh tại chỗ trống (22): \"To ensure the media's positive impact on society, it is important to be a critical consumer of media.\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "A (It is important to rely solely on mainstream media sources.) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "C (It is important to avoid social media.) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "D (It is important to trust everything we read online.) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        }
+      ],
+      "spiralRole": "primary_70"
+    },
+    {
+      "unitId": "thpt-2025-24_s6-reading_10",
+      "sourceExamId": "thpt-2025-24",
+      "sourceTitle": "Đề Chuẩn Cấu Trúc GDPT 2018 — Bộ Mẫu Số 15",
+      "difficultyBand": "hard",
+      "questionType": "reading_10",
+      "instruction": "Read the following passage about green living and mark the letter A, B, C, or D on your answer sheet to indicate the best answer to each of the following questions from 31 to 40.",
+      "passageText": "[I] Green living, often referred to as sustainable living, encourages individuals to adopt environmentally\nfriendly practices in their daily lives. [II] This lifestyle includes reducing waste, conserving natural resources,\nand promoting eco-friendly habits, which collectively help to minimize the negative impact on the\nenvironment (Davies & Mulligan, 2017). [III] Although green living requires effort and adjustment, its benefits\nfor the planet and future generations are substantial. [IV]\nOne of the fundamental aspects of green living is waste reduction. This can be achieved through practices\nlike recycling, composting, and reducing single-use plastics. According to a report by the Environmental\nProtection Agency (EPA), recycling and composting can significantly decrease the amount of waste sent to\nlandfills, which helps reduce greenhouse gas emissions and pollution (EPA, 2021). Additionally, adopting\n\nreusable items such as water bottles and shopping bags minimizes reliance on plastic, which is crucial for\nprotecting ecosystems and wildlife.\nAnother key component of green living is energy conservation. Simple changes, like switching to LED light\nbulbs and using public transportation, can reduce an individual's carbon footprint. A study by the International\nEnergy Agency (IEA) shows that energy efficiency improvements, if widely implemented, could decrease\nglobal energy demand by up to 40% by 2050 (IEA, 2019). By conserving energy, individuals not only lower\ntheir utility bills but also contribute to the reduction of carbon emissions, which is essential for mitigating\nclimate change.\nGreen living also involves making conscious choices about the products we consume. This includes opting\nfor sustainably sourced goods, supporting local businesses, and choosing organic produce. Sustainable\nagriculture practices reduce the need for chemical pesticides and fertilizers, which can harm both the soil and\nwater sources (Smith & Taylor, 2020). By making informed purchases, consumers can support eco-friendly\nindustries and help create a demand for greener alternatives.\n(Adapted from The Impact of Green Living by Davies, Mulligan, and others)",
+      "questions": [
+        {
+          "num": 31,
+          "stem": "Where in paragraph I does the following sentence best fit?\nGreen living practices are gaining popularity as people become more aware of environmental issues.",
+          "options": [
+            "[I]",
+            "[II]",
+            "[III]",
+            "[IV]"
+          ],
+          "answerIndex": 1,
+          "subSkill": "sentence_insertion",
+          "evidenceQuote": "[II] This lifestyle includes reducing waste, conserving natural resources, and promoting eco-friendly habits, which collectively help to minimize the negative impact on the environment (Davies & Mulligan, 2017).",
+          "explanationVi": "Đáp án đúng là B ([II]). Dẫn chứng: \"[II] This lifestyle includes reducing waste, conserving natural resources, and promoting eco-friendly habits, which collectively help to minimize the negative impact on the environment (Davies & Mulligan, 2017).\". Phân tích bẫy loại trừ: A: Suy diễn ngoài phạm vi bài · C: Suy diễn ngoài phạm vi bài · D: Suy diễn ngoài phạm vi bài.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "A đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 2,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "C đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 3,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "D đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            }
+          ]
+        },
+        {
+          "num": 32,
+          "stem": "The phrase \"carbon footprint\" in paragraph 3 could be best replaced by ____.",
+          "options": [
+            "environmental awareness",
+            "carbon emissions",
+            "personal waste",
+            "air quality"
+          ],
+          "answerIndex": 1,
+          "subSkill": "closest_meaning",
+          "evidenceQuote": "Simple changes, like switching to LED light bulbs and using public transportation, can reduce an individual's carbon footprint.",
+          "explanationVi": "Đáp án đúng là B (carbon emissions). Từ gốc \"carbon footprint\". Câu gốc: \"Simple changes, like switching to LED light bulbs and using public transportation, can reduce an individual's carbon footprint.\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Trái nghĩa / Lệch sắc thái",
+              "noteVi": "A (environmental awareness) không đồng nghĩa với \"carbon footprint\" trong ngữ cảnh."
+            },
+            {
+              "idx": 2,
+              "tag": "Trái nghĩa / Lệch sắc thái",
+              "noteVi": "C (personal waste) không đồng nghĩa với \"carbon footprint\" trong ngữ cảnh."
+            },
+            {
+              "idx": 3,
+              "tag": "Trái nghĩa / Lệch sắc thái",
+              "noteVi": "D (air quality) không đồng nghĩa với \"carbon footprint\" trong ngữ cảnh."
+            }
+          ]
+        },
+        {
+          "num": 33,
+          "stem": "The word \"their\" in paragraph 3 refers to ____.",
+          "options": [
+            "individuals",
+            "LED light bulbs",
+            "utility bills",
+            "carbon emissions"
+          ],
+          "answerIndex": 0,
+          "subSkill": "reference",
+          "evidenceQuote": "[I] Green living, often referred to as sustainable living, encourages individuals to adopt environmentally friendly practices in their daily lives.",
+          "explanationVi": "Đáp án đúng là A (individuals). Dẫn chứng: \"[I] Green living, often referred to as sustainable living, encourages individuals to adopt environmentally friendly practices in their daily lives.\". Phân tích bẫy loại trừ: B: Sai lệch / Đảo cực chi tiết · C: Sai lệch / Đảo cực chi tiết · D: Sai lệch / Đảo cực chi tiết.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "B lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "C lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 34,
+          "stem": "According to paragraph 2, which of the following is NOT a way to reduce waste?",
+          "options": [
+            "Using compost bins",
+            "Recycling plastic",
+            "Adopting single-use items",
+            "Using reusable shopping bags"
+          ],
+          "answerIndex": 2,
+          "subSkill": "detail_comprehension",
+          "evidenceQuote": "According to a report by the Environmental",
+          "explanationVi": "Đáp án đúng là C (Adopting single-use items). Dẫn chứng: \"According to a report by the Environmental\". Phân tích bẫy loại trừ: A: Sai lệch / Đảo cực chi tiết · B: Sai lệch / Đảo cực chi tiết · D: Sai lệch / Đảo cực chi tiết.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "A lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 1,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "B lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 35,
+          "stem": "Which of the following best summarizes paragraph 3?",
+          "options": [
+            "Green living promotes increased energy usage through renewable sources.",
+            "Energy conservation is vital for green living, helping to reduce carbon emissions and mitigate climate change.",
+            "Individuals can conserve energy by relying on single-use plastics.",
+            "Switching to LED bulbs and increasing personal car use promotes energy conservation."
+          ],
+          "answerIndex": 1,
+          "subSkill": "main_idea_summary",
+          "evidenceQuote": "Protection Agency (EPA), recycling and composting can significantly decrease the amount of waste sent to landfills, which helps reduce greenhouse gas emissions and pollution (EPA, 2021).",
+          "explanationVi": "Đáp án đúng là B (Energy conservation is vital for green living, helping to reduce carbon emissions and mitigate climate change.). Dẫn chứng: \"Protection Agency (EPA), recycling and composting can significantly decrease the amount of waste sent to landfills, which helps reduce greenhouse gas emissions and pollution (EPA, 2021).\". Phân tích bẫy loại trừ: A: Sai lệch / Đảo cực chi tiết · C: Sai lệch / Đảo cực chi tiết · D: Sai lệch / Đảo cực chi tiết.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "A lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "C lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 36,
+          "stem": "The word \"mitigating\" in paragraph 3 is CLOSEST in meaning to ____.",
+          "options": [
+            "worsening",
+            "reducing",
+            "increasing",
+            "ignoring"
+          ],
+          "answerIndex": 1,
+          "subSkill": "closest_meaning",
+          "evidenceQuote": "By conserving energy, individuals not only lower their utility bills but also contribute to the reduction of carbon emissions, which is essential for mitigating climate change.",
+          "explanationVi": "Đáp án đúng là B (reducing). Từ gốc \"mitigating\" (có tác dụng giảm nhẹ (tình tiết/thiệt hại)). Câu gốc: \"By conserving energy, individuals not only lower their utility bills but also contribute to the reduction of carbon emissions, which is essential for mitigating climate change.\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Trái nghĩa / Lệch sắc thái",
+              "noteVi": "A (worsening) không đồng nghĩa với \"mitigating\" trong ngữ cảnh."
+            },
+            {
+              "idx": 2,
+              "tag": "Trái nghĩa / Lệch sắc thái",
+              "noteVi": "C (increasing) không đồng nghĩa với \"mitigating\" trong ngữ cảnh."
+            },
+            {
+              "idx": 3,
+              "tag": "Trái nghĩa / Lệch sắc thái",
+              "noteVi": "D (ignoring) không đồng nghĩa với \"mitigating\" trong ngữ cảnh."
+            }
+          ]
+        },
+        {
+          "num": 37,
+          "stem": "Which of the following is TRUE according to the passage?",
+          "options": [
+            "Single-use plastics are preferred for green living practices.",
+            "Supporting local businesses can be a part of sustainable consumption.",
+            "Recycling increases the amount of waste in landfills.",
+            "Green living does not impact the carbon footprint."
+          ],
+          "answerIndex": 1,
+          "subSkill": "detail_comprehension",
+          "evidenceQuote": "This includes opting for sustainably sourced goods, supporting local businesses, and choosing organic produce.",
+          "explanationVi": "Đáp án đúng là B (Supporting local businesses can be a part of sustainable consumption.). Dẫn chứng: \"This includes opting for sustainably sourced goods, supporting local businesses, and choosing organic produce.\". Phân tích bẫy loại trừ: A: Sai lệch / Đảo cực chi tiết · C: Sai lệch / Đảo cực chi tiết · D: Sai lệch / Đảo cực chi tiết.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "A lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "C lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 38,
+          "stem": "Which of the following best paraphrases the underlined sentence in paragraph 4?",
+          "options": [
+            "Environmentally conscious choices harm the soil and water sources.",
+            "Choosing sustainable products can support eco-friendly industries and reduce pollution.",
+            "Sustainable agriculture increases the need for chemical fertilizers.",
+            "Local businesses rarely provide organic produce."
+          ],
+          "answerIndex": 1,
+          "subSkill": "paraphrase_sentence",
+          "evidenceQuote": "reusable items such as water bottles and shopping bags minimizes reliance on plastic, which is crucial for protecting ecosystems and wildlife.",
+          "explanationVi": "Đáp án đúng là B (Choosing sustainable products can support eco-friendly industries and reduce pollution.). Dẫn chứng: \"reusable items such as water bottles and shopping bags minimizes reliance on plastic, which is crucial for protecting ecosystems and wildlife.\". Phân tích bẫy loại trừ: A: Sai lệch / Đảo cực chi tiết · C: Sai lệch / Đảo cực chi tiết · D: Sai lệch / Đảo cực chi tiết.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "A lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "C lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 39,
+          "stem": "Which of the following can be inferred from the passage?",
+          "options": [
+            "Green living requires only minor adjustments with no significant impact on daily habits.",
+            "Energy conservation can significantly impact global carbon emissions.",
+            "Using single-use plastics is essential for a sustainable lifestyle.",
+            "Chemical pesticides are encouraged in sustainable agriculture practices."
+          ],
+          "answerIndex": 1,
+          "subSkill": "inference",
+          "evidenceQuote": "According to a report by the Environmental Protection Agency (EPA), recycling and composting can significantly decrease the amount of waste sent to landfills, which helps reduce greenhouse gas emissions and pollution (EPA, 2021).",
+          "explanationVi": "Đáp án đúng là B (Energy conservation can significantly impact global carbon emissions.). Dẫn chứng: \"According to a report by the Environmental Protection Agency (EPA), recycling and composting can significantly decrease the amount of waste sent to landfills, which helps reduce greenhouse gas emissions and pollution (EPA, 2021).\". Phân tích bẫy loại trừ: A: Bẫy tuyệt đối hóa (Extreme) · C: Sai lệch / Đảo cực chi tiết · D: Sai lệch / Đảo cực chi tiết.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy tuyệt đối hóa (Extreme)",
+              "noteVi": "A dùng từ khẳng định tuyệt đối (only/always/never/all...) vượt mức đoạn văn."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "C lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 40,
+          "stem": "Which of the following best summarizes the passage?",
+          "options": [
+            "Green living focuses solely on recycling and energy conservation to reduce waste.",
+            "Adopting a green lifestyle encourages waste reduction, energy conservation, and conscious consumption, which collectively help protect the environment.",
+            "Green living relies on individuals buying only organic produce from large corporations.",
+            "A sustainable lifestyle requires no effort but provides minor environmental benefits."
+          ],
+          "answerIndex": 1,
+          "subSkill": "main_idea_summary",
+          "evidenceQuote": "[II] This lifestyle includes reducing waste, conserving natural resources, and promoting eco-friendly habits, which collectively help to minimize the negative impact on the environment (Davies & Mulligan, 2017).",
+          "explanationVi": "Đáp án đúng là B (Adopting a green lifestyle encourages waste reduction, energy conservation, and conscious consumption, which collectively help protect the environment.). Dẫn chứng: \"[II] This lifestyle includes reducing waste, conserving natural resources, and promoting eco-friendly habits, which collectively help to minimize the negative impact on the environment (Davies & Mulligan, 2017).\". Phân tích bẫy loại trừ: A: Bẫy tuyệt đối hóa (Extreme) · C: Bẫy tuyệt đối hóa (Extreme) · D: Sai lệch / Đảo cực chi tiết.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy tuyệt đối hóa (Extreme)",
+              "noteVi": "A dùng từ khẳng định tuyệt đối (only/always/never/all...) vượt mức đoạn văn."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy tuyệt đối hóa (Extreme)",
+              "noteVi": "C dùng từ khẳng định tuyệt đối (only/always/never/all...) vượt mức đoạn văn."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        }
+      ],
+      "spiralRole": "primary_70"
+    },
+    {
+      "unitId": "thpt-2025-25_s3-arrangement",
+      "sourceExamId": "thpt-2025-25",
+      "sourceTitle": "Đề Chuẩn Cấu Trúc GDPT 2018 — Bộ Mẫu Số 16",
+      "difficultyBand": "hard",
+      "questionType": "arrangement",
+      "instruction": "Mark the letter A, B, C or D on your answer sheet to indicate the best arrangement of utterances or sentences to make a meaningful exchange or text in each of the following questions from 13 to 17.",
+      "passageText": "",
+      "questions": [
+        {
+          "num": 13,
+          "stem": "a. Jason: That’s awesome! I wish I could have gone with you.\nb. Jason: Hi, Emma! Did you enjoy the concert last night?\nc. Emma: Hey, Jason! It was incredible! The band played all my favorite songs.",
+          "options": [
+            "a-c-b",
+            "b-a-c",
+            "b-c-a",
+            "c-b-a"
+          ],
+          "answerIndex": 2,
+          "subSkill": "dialogue_order",
+          "evidenceQuote": "",
+          "explanationVi": "Đáp án đúng là C (b-c-a). Câu 'b' đứng đầu vì có lời chào / câu hỏi mở đầu tự nhiên; nối tiếp theo c. (câu triển khai chi tiết mạch ý liền trước) → a. (câu triển khai chi tiết mạch ý liền trước). Loại các phương án mở bằng (a, c) vì không phù hợp làm câu dẫn đầu đoạn.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "A đặt 'a.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            },
+            {
+              "idx": 1,
+              "tag": "Đứt mạch liên kết",
+              "noteVi": "B đảo sai trật tự chuyển ý sau câu 'b'."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "D đặt 'c.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            }
+          ]
+        },
+        {
+          "num": 14,
+          "stem": "a. Sarah: You should join me next time; it’s a lot of fun!\nb. Sarah: I just started a new painting class at the community center.\nc. Sarah: We’re focusing on watercolors right now.\nd. James: I’ve always wanted to try that!\ne. James: That’s exciting! What style are you learning?",
+          "options": [
+            "b-e-c-d-a",
+            "a-c-b-d-e",
+            "b-d-a-e-c",
+            "a-b-c-e-d"
+          ],
+          "answerIndex": 0,
+          "subSkill": "dialogue_order",
+          "evidenceQuote": "",
+          "explanationVi": "Đáp án đúng là A (b-e-c-d-a). Câu 'b' đứng đầu vì có câu giới thiệu chủ đề / bối cảnh mở đầu; nối tiếp theo e. (lời chào / câu hỏi mở đầu tự nhiên) → c. (câu triển khai chi tiết mạch ý liền trước). Loại các phương án mở bằng (a) vì không phù hợp làm câu dẫn đầu đoạn.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "B đặt 'a.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            },
+            {
+              "idx": 2,
+              "tag": "Đứt mạch liên kết",
+              "noteVi": "C đảo sai trật tự chuyển ý sau câu 'b'."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "D đặt 'a.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            }
+          ]
+        },
+        {
+          "num": 15,
+          "stem": "Hi Karen,\na. I feel much more confident about it now.\nb. Let’s grab coffee soon so I can catch you up on everything!\nc. I really appreciate your support.\nd. I wanted to say thanks for your help with my project last week.\ne. Your insights made a huge difference in my presentation.\nBest,\nNina",
+          "options": [
+            "d-e-a-c-b.",
+            "a-d-b-c-e",
+            "d-c-a-b-e",
+            "a-c-b-d-e"
+          ],
+          "answerIndex": 0,
+          "subSkill": "paragraph_order",
+          "evidenceQuote": "",
+          "explanationVi": "Đáp án đúng là A (d-e-a-c-b.). Câu 'd' đứng đầu vì có câu giới thiệu chủ đề / bối cảnh mở đầu; nối tiếp theo e. (câu triển khai chi tiết mạch ý liền trước) → a. (câu triển khai chi tiết mạch ý liền trước). Loại các phương án mở bằng (a) vì không phù hợp làm câu dẫn đầu đoạn.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "B đặt 'a.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            },
+            {
+              "idx": 2,
+              "tag": "Đứt mạch liên kết",
+              "noteVi": "C đảo sai trật tự chuyển ý sau câu 'd'."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "D đặt 'a.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            }
+          ]
+        },
+        {
+          "num": 16,
+          "stem": "a. It helps improve your mood and boosts your energy levels.\nb. Try to find an activity you enjoy, whether it’s jogging, dancing, or swimming.\nc. Consistency is crucial; aim to be active most days of the week.\nd. Regular exercise is vital for maintaining a healthy lifestyle.\ne. Remember to listen to your body and rest when needed.",
+          "options": [
+            "d-e-c-a-b",
+            "b-a-d-c-e",
+            "a-d-b-c-e",
+            "d-a-b-c-e."
+          ],
+          "answerIndex": 3,
+          "subSkill": "paragraph_order",
+          "evidenceQuote": "",
+          "explanationVi": "Đáp án đúng là D (d-a-b-c-e.). Câu 'd' đứng đầu vì có câu giới thiệu chủ đề / bối cảnh mở đầu; nối tiếp theo a. (cụm/đại từ hồi chỉ quy chiếu về danh từ vừa nêu) → b. (câu triển khai chi tiết mạch ý liền trước). Loại các phương án mở bằng (b, a) vì không phù hợp làm câu dẫn đầu đoạn.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Đứt mạch liên kết",
+              "noteVi": "A đảo sai trật tự chuyển ý sau câu 'd'."
+            },
+            {
+              "idx": 1,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "B đặt 'b.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "C đặt 'a.' lên đầu trong khi câu này mang cụm/đại từ hồi chỉ quy chiếu về danh từ vừa nêu."
+            }
+          ]
+        },
+        {
+          "num": 17,
+          "stem": "a. It will feature artifacts and interactive displays for visitors.\nb. The opening ceremony is scheduled for next Saturday.\nc. The local museum is hosting a special exhibit on ancient civilizations.\nd. This exhibit promises to be an educational experience for all ages.\ne. Everyone is invited to attend and learn more about our history.",
+          "options": [
+            "b-c-d-e-a",
+            "a-d-b-c-e",
+            "c-a-d-e-b.",
+            "a-c-b-d-e"
+          ],
+          "answerIndex": 2,
+          "subSkill": "paragraph_order",
+          "evidenceQuote": "",
+          "explanationVi": "Đáp án đúng là C (c-a-d-e-b.). Câu 'c' đứng đầu vì có câu giới thiệu chủ đề / bối cảnh mở đầu; nối tiếp theo a. (cụm/đại từ hồi chỉ quy chiếu về danh từ vừa nêu) → d. (cụm/đại từ hồi chỉ quy chiếu về danh từ vừa nêu). Loại các phương án mở bằng (b, a) vì không phù hợp làm câu dẫn đầu đoạn.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "A đặt 'b.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            },
+            {
+              "idx": 1,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "B đặt 'a.' lên đầu trong khi câu này mang cụm/đại từ hồi chỉ quy chiếu về danh từ vừa nêu."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "D đặt 'a.' lên đầu trong khi câu này mang cụm/đại từ hồi chỉ quy chiếu về danh từ vừa nêu."
+            }
+          ]
+        }
+      ],
+      "spiralRole": "primary_70"
+    },
+    {
+      "unitId": "thpt-2025-25_s4-information_filling",
+      "sourceExamId": "thpt-2025-25",
+      "sourceTitle": "Đề Chuẩn Cấu Trúc GDPT 2018 — Bộ Mẫu Số 16",
+      "difficultyBand": "hard",
+      "questionType": "information_filling",
+      "instruction": "Read the following passage about choosing a career and mark the letter A, B, C or D on your answer sheet to indicate the option that best fits each of the numbered blanks from 18 to 22.",
+      "passageText": "Choosing a career is a significant decision that can impact one's life in many ways. (18) _________. To\nmake an informed decision, it is essential to consider various factors, such as personal interests, skills, and\nvalues.\nOne of the most important factors to consider is personal interests. (19) _________. By pursuing a career\nthat aligns with your passions, you are more likely to be motivated and satisfied.\nAnother important factor is skills and abilities. (20) _________. Identifying your strengths and weaknesses\ncan help you choose a career path that suits your skills and talents.\nIn addition to personal interests and skills, it is crucial to consider the job market and industry trends. (21)\n_________. Researching different career paths and staying up-to-date on industry developments can help you\nmake informed decisions.\nTo make the most of your career journey, it is essential to be proactive and take steps to develop your skills\nand network with professionals in your desired field. (22) _________. By continuously learning and adapting,\nyou can increase your chances of success.",
+      "questions": [
+        {
+          "num": 18,
+          "stem": "",
+          "options": [
+            "However, choosing a career can be a daunting task.",
+            "It is important to choose a high-paying career.",
+            "Most people find their dream job early in life.",
+            "A college degree is necessary for success."
+          ],
+          "answerIndex": 0,
+          "subSkill": "adverbial_or_connector_clause",
+          "evidenceQuote": "Choosing a career is a significant decision that can impact one's life in many ways.",
+          "explanationVi": "Chọn A (However, choosing a career can be a daunting task.). Xác định mệnh đề trạng ngữ chỉ điều kiện/nhượng bộ/thời gian nối mạch ý với câu liền kề. Ngữ cảnh tại chỗ trống (18): \"Choosing a career is a significant decision that can impact one's life in many ways.\".",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Bẫy adverbial_or_connector_clause",
+              "noteVi": "B (It is important to choose a high-paying career.) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy adverbial_or_connector_clause",
+              "noteVi": "C (Most people find their dream job early in life.) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy adverbial_or_connector_clause",
+              "noteVi": "D (A college degree is necessary for success.) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 19,
+          "stem": "",
+          "options": [
+            "A fulfilling career should provide financial security.",
+            "A successful career requires hard work and dedication.",
+            "Your career should align with your passions and values.",
+            "It is important to choose a career that is in high demand."
+          ],
+          "answerIndex": 2,
+          "subSkill": "clause_coherence",
+          "evidenceQuote": "By pursuing a career that aligns with your passions, you are more likely to be motivated and satisfied.",
+          "explanationVi": "Chọn C (Your career should align with your passions and values.). Chọn mệnh đề giữ nguyên chủ ngữ logic và nối mạch nguyên nhân – hệ quả trực tiếp với câu trước/sau chỗ trống. Ngữ cảnh tại chỗ trống (19): \"By pursuing a career that aligns with your passions, you are more likely to be motivated and satisfied.\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "A (A fulfilling career should provide financial security.) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "B (A successful career requires hard work and dedication.) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "D (It is important to choose a career that is in high demand.) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 20,
+          "stem": "",
+          "options": [
+            "Your education level is the most important factor in choosing a career.",
+            "Soft skills are less important than hard skills.",
+            "Self-awareness is key to making informed career decisions.",
+            "It is important to have a clear career plan from a young age."
+          ],
+          "answerIndex": 2,
+          "subSkill": "clause_coherence",
+          "evidenceQuote": "Researching different career paths and staying up-to-date on industry developments can help you make informed decisions.",
+          "explanationVi": "Chọn C (Self-awareness is key to making informed career decisions.). Chọn mệnh đề giữ nguyên chủ ngữ logic và nối mạch nguyên nhân – hệ quả trực tiếp với câu trước/sau chỗ trống. Ngữ cảnh tại chỗ trống (20): \"Researching different career paths and staying up-to-date on industry developments can help you make informed decisions.\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "A (Your education level is the most important factor in choosing a career.) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "B (Soft skills are less important than hard skills.) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "D (It is important to have a clear career plan from a young age.) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 21,
+          "stem": "",
+          "options": [
+            "The job market is stable and predictable.",
+            "The job market is constantly changing.",
+            "It is important to choose a career that is recession-proof.",
+            "Most jobs require specialized skills."
+          ],
+          "answerIndex": 1,
+          "subSkill": "clause_coherence",
+          "evidenceQuote": "In addition to personal interests and skills, it is crucial to consider the job market and industry trends.",
+          "explanationVi": "Chọn B (The job market is constantly changing.). Chọn mệnh đề giữ nguyên chủ ngữ logic và nối mạch nguyên nhân – hệ quả trực tiếp với câu trước/sau chỗ trống. Ngữ cảnh tại chỗ trống (21): \"In addition to personal interests and skills, it is crucial to consider the job market and industry trends.\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "A (The job market is stable and predictable.) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "C (It is important to choose a career that is recession-proof.) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "D (Most jobs require specialized skills.) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 22,
+          "stem": "",
+          "options": [
+            "Networking is not important for career success.",
+            "It is important to focus on one's own strengths and weaknesses.",
+            "Lifelong learning is essential for career advancement.",
+            "It is important to choose a career that offers job security."
+          ],
+          "answerIndex": 2,
+          "subSkill": "clause_coherence",
+          "evidenceQuote": "To make the most of your career journey, it is essential to be proactive and take steps to develop your skills and network with professionals in your desired field.",
+          "explanationVi": "Chọn C (Lifelong learning is essential for career advancement.). Chọn mệnh đề giữ nguyên chủ ngữ logic và nối mạch nguyên nhân – hệ quả trực tiếp với câu trước/sau chỗ trống. Ngữ cảnh tại chỗ trống (22): \"To make the most of your career journey, it is essential to be proactive and take steps to develop your skills and network with professionals in your desired field.\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "A (Networking is not important for career success.) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "B (It is important to focus on one's own strengths and weaknesses.) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "D (It is important to choose a career that offers job security.) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        }
+      ],
+      "spiralRole": "primary_70"
+    },
+    {
+      "unitId": "thpt-2025-17_s2-leaflet_cloze",
+      "sourceExamId": "thpt-2025-17",
+      "sourceTitle": "Đề Chuẩn Cấu Trúc GDPT 2018 — Bộ Mẫu Số 08",
+      "difficultyBand": "easy",
+      "questionType": "leaflet_cloze",
+      "instruction": "Read the following leaflet and mark the letter A, B, C or D on your answer sheet to indicate the option that bestfits each of the numbered blanks from 7 to 12.",
+      "passageText": "Tips for Better Time Management\nWant to get more done in less time? Follow these strategies for improving your productivity and focus!\nCommon Struggles:\nMany people (7)_____ effective time management, leading to stress and unfinished tasks. Research\nshows that nearly 70% of workers feel overwhelmed by their workload.\nActionable Solutions!\n● Prioritize your tasks! Start by making a to-do list and (8)_____ the most important tasks first.\n● Break down big projects! Tackling a large project can be daunting, but breaking it into smaller, manageable\nparts helps (9)_____ progress without feeling overwhelmed.\n● Avoid distractions! (10)_____ multitasking, focus on one task at a time to (11)_____ your efficiency.\n● Take breaks! Give yourself regular breaks to rest and recharge, which can help maintain a higher (12)_____\nof productivity.",
+      "questions": [
+        {
+          "num": 7,
+          "stem": "",
+          "options": [
+            "lack",
+            "excel",
+            "organize",
+            "have"
+          ],
+          "answerIndex": 0,
+          "subSkill": "word_choice",
+          "evidenceQuote": "Common Struggles: Many people (7)_____ effective time management, leading to stress and unfinished tasks.",
+          "explanationVi": "Chọn A (lack). Đối chiếu sắc thái nghĩa của 4 từ cùng từ loại để chọn từ khớp nhất với chủ đề đoạn. Ngữ cảnh tại chỗ trống (7): \"Common Struggles: Many people (7)_____ effective time management, leading to stress and unfinished tasks.\". Đối chiếu từ vựng: Nhiễu C (organize): sắp xếp phân loại hồ sơ.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Bẫy word_choice",
+              "noteVi": "B (excel) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "C (organize): sắp xếp phân loại hồ sơ"
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_choice",
+              "noteVi": "D (have) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 8,
+          "stem": "",
+          "options": [
+            "skip",
+            "compete",
+            "avoid",
+            "tackle"
+          ],
+          "answerIndex": 3,
+          "subSkill": "word_choice",
+          "evidenceQuote": "Start by making a to-do list and (8)_____ the most important tasks first.",
+          "explanationVi": "Chọn D (tackle). Đối chiếu sắc thái nghĩa của 4 từ cùng từ loại để chọn từ khớp nhất với chủ đề đoạn. Ngữ cảnh tại chỗ trống (8): \"Start by making a to-do list and (8)_____ the most important tasks first.\". Đối chiếu từ vựng: Nhiễu B (compete): Cạnh tranh, đua tài, ganh đua.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy word_choice",
+              "noteVi": "A (skip) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "B (compete): Cạnh tranh, đua tài, ganh đua"
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy word_choice",
+              "noteVi": "C (avoid) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 9,
+          "stem": "",
+          "options": [
+            "install",
+            "pause",
+            "ensure",
+            "discourage"
+          ],
+          "answerIndex": 2,
+          "subSkill": "word_choice",
+          "evidenceQuote": "Tackling a large project can be daunting, but breaking it into smaller, manageable parts helps (9)_____ progress without feeling overwhelmed.",
+          "explanationVi": "Chọn C (ensure). Đối chiếu sắc thái nghĩa của 4 từ cùng từ loại để chọn từ khớp nhất với chủ đề đoạn. Ngữ cảnh tại chỗ trống (9): \"Tackling a large project can be daunting, but breaking it into smaller, manageable parts helps (9)_____ progress without feeling overwhelmed.\". Đối chiếu từ vựng: Nhiễu A (install): cài đặt chương trình.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "A (install): cài đặt chương trình"
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy word_choice",
+              "noteVi": "B (pause) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_choice",
+              "noteVi": "D (discourage) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 10,
+          "stem": "",
+          "options": [
+            "Instead of",
+            "Due to",
+            "While",
+            "In case of"
+          ],
+          "answerIndex": 0,
+          "subSkill": "phrasal_or_collocation",
+          "evidenceQuote": "(10)_____ multitasking, focus on one task at a time to (11)_____ your efficiency.",
+          "explanationVi": "Chọn A (Instead of). Kiểm tra cụm động từ (phrasal verb) hoặc collocation cố định hợp ngữ cảnh. Ngữ cảnh tại chỗ trống (10): \"(10)_____ multitasking, focus on one task at a time to (11)_____ your efficiency.\". Đối chiếu từ vựng: Nhiễu C (While): trong khi, trong lúc.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Bẫy phrasal_or_collocation",
+              "noteVi": "B (Due to) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "C (While): trong khi, trong lúc"
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy phrasal_or_collocation",
+              "noteVi": "D (In case of) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 11,
+          "stem": "",
+          "options": [
+            "slow",
+            "boost",
+            "limit",
+            "stop"
+          ],
+          "answerIndex": 1,
+          "subSkill": "word_choice",
+          "evidenceQuote": "(10)_____ multitasking, focus on one task at a time to (11)_____ your efficiency.",
+          "explanationVi": "Chọn B (boost). Đối chiếu sắc thái nghĩa của 4 từ cùng từ loại để chọn từ khớp nhất với chủ đề đoạn. Ngữ cảnh tại chỗ trống (11): \"(10)_____ multitasking, focus on one task at a time to (11)_____ your efficiency.\". Đối chiếu từ vựng: Nhiễu D (stop): điểm dừng đỗ xe.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy word_choice",
+              "noteVi": "A (slow) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy word_choice",
+              "noteVi": "C (limit) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "D (stop): điểm dừng đỗ xe"
+            }
+          ]
+        },
+        {
+          "num": 12,
+          "stem": "",
+          "options": [
+            "level",
+            "drop",
+            "decrease",
+            "soar"
+          ],
+          "answerIndex": 0,
+          "subSkill": "word_choice",
+          "evidenceQuote": "Give yourself regular breaks to rest and recharge, which can help maintain a higher (12)_____ of productivity.",
+          "explanationVi": "Chọn A (level). Đối chiếu sắc thái nghĩa của 4 từ cùng từ loại để chọn từ khớp nhất với chủ đề đoạn. Ngữ cảnh tại chỗ trống (12): \"Give yourself regular breaks to rest and recharge, which can help maintain a higher (12)_____ of productivity.\". Đối chiếu từ vựng: Đúng A (level): cấp độ, trình độ | Nhiễu D (soar): bay vút lên, tăng vọt.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Bẫy word_choice",
+              "noteVi": "B (drop) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy word_choice",
+              "noteVi": "C (decrease) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "D (soar): bay vút lên, tăng vọt"
+            }
+          ]
+        }
+      ],
+      "spiralRole": "spiral_review_30"
+    },
+    {
+      "unitId": "thpt-2025-17_s5-reading_8",
+      "sourceExamId": "thpt-2025-17",
+      "sourceTitle": "Đề Chuẩn Cấu Trúc GDPT 2018 — Bộ Mẫu Số 08",
+      "difficultyBand": "easy",
+      "questionType": "reading_8",
+      "instruction": "Read the following passage about career paths and mark the letter A, B, C, or D on your answer sheet to indicate the best answer to each of the following questions from 23 to 30.",
+      "passageText": "Choosing a career path is a significant decision that can impact an individual's life in various ways. Many\nfactors influence this decision, including personal interests, skills, and market demand. It's essential to find a\ncareer that aligns with one's passions and strengths to ensure long-term satisfaction and success.\nOne popular career path is in the field of technology. With the rapid advancement of technology, there is a\ngrowing demand for professionals with expertise in areas such as software development, cybersecurity, and\ndata analysis. These careers not only offer high salaries but also opportunities for continuous learning and\ngrowth.\nAnother promising field is healthcare. Careers in healthcare, such as nursing, medical research, and\nhealthcare administration, provide a chance to make a meaningful impact on people's lives. The healthcare\nindustry is also known for its job stability and growth potential.\nEducation is another vital sector that offers rewarding career paths. Teachers, school administrators, and\neducation consultants play a crucial role in shaping the future by educating the next generation. Despite the\nchallenges, careers in education are fulfilling and offer opportunities for professional development.\nEntrepreneurship is an alternative career path that attracts many individuals. Starting a business involves\nrisks but also offers the potential for significant rewards. Entrepreneurs have the freedom to innovate and\ncreate solutions that can benefit society.",
+      "questions": [
+        {
+          "num": 23,
+          "stem": "Which of the following is NOT mentioned as a factor influencing career choice?",
+          "options": [
+            "Personal interests",
+            "Market demand",
+            "Job location",
+            "Skills"
+          ],
+          "answerIndex": 2,
+          "subSkill": "negative_fact",
+          "evidenceQuote": "Choosing a career path is a significant decision that can impact an individual's life in various ways.",
+          "explanationVi": "Đáp án đúng là C (Job location). Dẫn chứng: \"Choosing a career path is a significant decision that can impact an individual's life in various ways.\". Phân tích bẫy loại trừ: A: Có nhắc trong bài (bị loại vì đề hỏi NOT/EXCEPT) · B: Có nhắc trong bài (bị loại vì đề hỏi NOT/EXCEPT) · D: Thông tin xuất hiện trong đoạn văn.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Có nhắc trong bài (bị loại vì đề hỏi NOT/EXCEPT)",
+              "noteVi": "A chứa thông tin đã đề cập (personal, interests) nên loại."
+            },
+            {
+              "idx": 1,
+              "tag": "Có nhắc trong bài (bị loại vì đề hỏi NOT/EXCEPT)",
+              "noteVi": "B chứa thông tin đã đề cập (market, demand) nên loại."
+            },
+            {
+              "idx": 3,
+              "tag": "Thông tin xuất hiện trong đoạn văn",
+              "noteVi": "D thuộc nhóm chi tiết có căn cứ trong bài đọc."
+            }
+          ]
+        },
+        {
+          "num": 24,
+          "stem": "The word \"rapid\" in paragraph 2 is closest in meaning to:",
+          "options": [
+            "slow",
+            "fast",
+            "steady",
+            "brief"
+          ],
+          "answerIndex": 1,
+          "subSkill": "closest_meaning",
+          "evidenceQuote": "With the rapid advancement of technology, there is a growing demand for professionals with expertise in areas such as software development, cybersecurity, and data analysis.",
+          "explanationVi": "Đáp án đúng là B (fast). Từ gốc \"rapid\". Câu gốc: \"With the rapid advancement of technology, there is a growing demand for professionals with expertise in areas such as software development, cybersecurity, and data analysis.\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Trái nghĩa / Lệch sắc thái",
+              "noteVi": "A (slow) không đồng nghĩa với \"rapid\" trong ngữ cảnh."
+            },
+            {
+              "idx": 2,
+              "tag": "Trái nghĩa / Lệch sắc thái",
+              "noteVi": "C (steady) không đồng nghĩa với \"rapid\" trong ngữ cảnh."
+            },
+            {
+              "idx": 3,
+              "tag": "Trái nghĩa / Lệch sắc thái",
+              "noteVi": "D (brief) không đồng nghĩa với \"rapid\" trong ngữ cảnh."
+            }
+          ]
+        },
+        {
+          "num": 25,
+          "stem": "The word \"its\" in paragraph 3 refers to:",
+          "options": [
+            "career paths",
+            "healthcare industry",
+            "meaningful impacts",
+            "opportunities"
+          ],
+          "answerIndex": 1,
+          "subSkill": "reference",
+          "evidenceQuote": "The healthcare industry is also known for its job stability and growth potential.",
+          "explanationVi": "Đáp án đúng là B (healthcare industry). Dẫn chứng: \"The healthcare industry is also known for its job stability and growth potential.\". Phân tích bẫy loại trừ: A: Sai lệch / Đảo cực chi tiết · C: Suy diễn ngoài phạm vi bài · D: Suy diễn ngoài phạm vi bài.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "A lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 2,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "C đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 3,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "D đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            }
+          ]
+        },
+        {
+          "num": 26,
+          "stem": "The word \"vital\" in paragraph 4 could be best replaced by:",
+          "options": [
+            "insignificant",
+            "minor",
+            "essential",
+            "optional"
+          ],
+          "answerIndex": 2,
+          "subSkill": "closest_meaning",
+          "evidenceQuote": "Education is another vital sector that offers rewarding career paths.",
+          "explanationVi": "Đáp án đúng là C (essential). Từ gốc \"vital\" (thiết yếu, sống còn). Câu gốc: \"Education is another vital sector that offers rewarding career paths.\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Trái nghĩa / Lệch sắc thái",
+              "noteVi": "A (insignificant) không đồng nghĩa với \"vital\" trong ngữ cảnh."
+            },
+            {
+              "idx": 1,
+              "tag": "Trái nghĩa / Lệch sắc thái",
+              "noteVi": "B (minor) không đồng nghĩa với \"vital\" trong ngữ cảnh."
+            },
+            {
+              "idx": 3,
+              "tag": "Trái nghĩa / Lệch sắc thái",
+              "noteVi": "D (optional) không đồng nghĩa với \"vital\" trong ngữ cảnh."
+            }
+          ]
+        },
+        {
+          "num": 27,
+          "stem": "Which of the following best paraphrases the underlined sentence in paragraph 5?",
+          "options": [
+            "Entrepreneurship is the only viable career path.",
+            "Starting a business is risk-free and always successful.",
+            "Entrepreneurship offers the potential for significant rewards despite the risks.",
+            "Entrepreneurs cannot create solutions that benefit society."
+          ],
+          "answerIndex": 2,
+          "subSkill": "paraphrase_sentence",
+          "evidenceQuote": "Starting a business involves risks but also offers the potential for significant rewards.",
+          "explanationVi": "Đáp án đúng là C (Entrepreneurship offers the potential for significant rewards despite the risks.). Dẫn chứng: \"Starting a business involves risks but also offers the potential for significant rewards.\". Phân tích bẫy loại trừ: A: Bẫy tuyệt đối hóa (Extreme) · B: Bẫy tuyệt đối hóa (Extreme) · D: Sai lệch / Đảo cực chi tiết.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy tuyệt đối hóa (Extreme)",
+              "noteVi": "A dùng từ khẳng định tuyệt đối (only/always/never/all...) vượt mức đoạn văn."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy tuyệt đối hóa (Extreme)",
+              "noteVi": "B dùng từ khẳng định tuyệt đối (only/always/never/all...) vượt mức đoạn văn."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 28,
+          "stem": "Which of the following is TRUE according to the passage?",
+          "options": [
+            "Technology careers offer limited opportunities for growth.",
+            "Healthcare careers lack job stability.",
+            "Careers in education are fulfilling and offer professional development.",
+            "Entrepreneurship is a risk-free career path."
+          ],
+          "answerIndex": 2,
+          "subSkill": "detail_comprehension",
+          "evidenceQuote": "Despite the challenges, careers in education are fulfilling and offer opportunities for professional development.",
+          "explanationVi": "Đáp án đúng là C (Careers in education are fulfilling and offer professional development.). Dẫn chứng: \"Despite the challenges, careers in education are fulfilling and offer opportunities for professional development.\". Phân tích bẫy loại trừ: A: Sai lệch / Đảo cực chi tiết · B: Sai lệch / Đảo cực chi tiết · D: Sai lệch / Đảo cực chi tiết.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "A lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 1,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "B lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 29,
+          "stem": "In which paragraph does the writer mention the importance of continuous learning?",
+          "options": [
+            "Paragraph 1",
+            "Paragraph 2",
+            "Paragraph 3",
+            "Paragraph 4"
+          ],
+          "answerIndex": 1,
+          "subSkill": "detail_comprehension",
+          "evidenceQuote": "These careers not only offer high salaries but also opportunities for continuous learning and growth.",
+          "explanationVi": "Đáp án đúng là B (Paragraph 2). Dẫn chứng: \"These careers not only offer high salaries but also opportunities for continuous learning and growth.\". Phân tích bẫy loại trừ: A: Suy diễn ngoài phạm vi bài · C: Suy diễn ngoài phạm vi bài · D: Suy diễn ngoài phạm vi bài.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "A đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 2,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "C đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 3,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "D đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            }
+          ]
+        },
+        {
+          "num": 30,
+          "stem": "In which paragraph does the writer explore the role of educators?",
+          "options": [
+            "Paragraph 1",
+            "Paragraph 2",
+            "Paragraph 3",
+            "Paragraph 4"
+          ],
+          "answerIndex": 3,
+          "subSkill": "detail_comprehension",
+          "evidenceQuote": "Teachers, school administrators, and education consultants play a crucial role in shaping the future by educating the next generation.",
+          "explanationVi": "Đáp án đúng là D (Paragraph 4). Dẫn chứng: \"Teachers, school administrators, and education consultants play a crucial role in shaping the future by educating the next generation.\". Phân tích bẫy loại trừ: A: Suy diễn ngoài phạm vi bài · B: Suy diễn ngoài phạm vi bài · C: Suy diễn ngoài phạm vi bài.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "A đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 1,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "B đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 2,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "C đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            }
+          ]
+        }
+      ],
+      "spiralRole": "spiral_review_30"
+    },
+    {
+      "unitId": "phongtoa_u03_reading_8_sp10",
+      "sourceExamId": "phongtoa_reading_2025",
+      "sourceTitle": "Phong Tỏa Đọc Hiểu & Đọc Điền — Bài 3",
+      "difficultyBand": "medium",
+      "questionType": "reading_8",
+      "instruction": "Read the following passage and mark the letter A, B, C, or D on your answer sheet",
+      "passageText": "to indicate\nthe correct answer to each of the questions\nBecause writing has become so important in our culture, we sometimes think of it as\nmore real than speech. A little thought, however, will show why speech is primary and writing\nsecondary to language. Human beings have been writing (as far as we can tell from surviving\nevidence) for at least 5000 years; but they have been talking for much longer, doubtless ever\nsince there have been human beings.\nWhen writing did develop, it was derived from and represented speech, although\nimperfectly. Even today there are spoken languages that have no written form. Furthermore,\nwe all learn to talk well before we learn to write; any human child who is not severely\nhandicapped physically or mentally will learn to talk: a normal human being cannot be\nprevented from doing so. On the other hand, it takes a special effort to learn to write. In the\npast many intelligent and useful members of society did not acquire the skill, and even today\nmany who speak languages with writing systems never learn to read or write, while some\nwho learn the rudiments of those skills do so only imperfectly.\nTo affirm the primacy of speech over writing is not, however, to disparage the latter.\nOne advantage writing has over speech is that it is more permanent and makes possible the\nrecords that any civilization must have. Thus, if speaking makes us human, writing makes us\ncivilized.",
+      "passageVi": "Bởi vì viết trở nên rất quan trọng trong nền văn hóa của chúng ta, đôi khi chúng ta nghĩ về nó thực hơn lời nói. Tuy nhiên, suy nghĩ một chút sẽ thấy tại sao lời nói lại là chủ yếu và viết là thứ yếu với ngôn ngữ. Con người đã viết (như chúng ta có thể nói từ bằng chứng còn sót lại) ít nhất 5000 năm; nhưng học đã nói chuyện lâu hơn thế, chắc chắn kể từ khi có con người. Khi viết đã phát triển, nó được bắt nguồn từ và thể hiện lời nói, mặc dù không hoàn hảo. Thậm chí ngày nay, có ngôn ngữ nói được mà không có hình thức viết. Hơn nữa, tất cả chúng ta học cách nói tốt trước khi chúng ta học viết; bất kỳ đứa trẻ nào mà không bị khuyết tật nghiêm trọng về thể chất hay tinh thần sẽ học nói: một người bình thường không thể bị ngăn cản làm việc đó. Mặt khác, nó cần một nỗ lực đặc biệt để học viết. Trong quá khứ nhiều thành viên thông minh và hữu ích của xã hội đã không có được kỹ năng đó, và ngay cả ngày nay nhiều người nói ngôn ngữ với hệ thống viết cũng không bao giờ học đọc hoặc viết, trong khi một số người tìm hiểu những nguyên lý cơ bản của những kỹ năng này làm như vậy chỉ không hoàn hảo. Tuy nhiên, để khẳng định tính ưu việt của lời nói vượt trên viết không phải là chê bai cái sau. Một lợi thế mà viết có trên lời nói là nó lâu dài hơn và làm có thể các ghi chép mà bất kỳ nền văn minh nào cũng phải có. Do đó, nếu nói làm chúng ta người hơn, viết lại làm cho chúng ta văn minh.",
+      "questions": [
+        {
+          "num": 1,
+          "stem": "We sometimes think of writing as more real than speech because __________.",
+          "options": [
+            "writing is secondary to language",
+            "human beings have been writing for at least 5000 years",
+            "it has become very important in our culture",
+            "people have been writing since there have been human beings"
+          ],
+          "answerIndex": 2,
+          "subSkill": "detail_comprehension",
+          "evidenceQuote": "Because writing has become so important in our culture, we sometimes think of it as more real than speech.",
+          "explanationVi": "Giải thích: Thông tin ở đoạn: Because writing has become so important in our culture, we sometimes think of it as more real than speech. Dịch nghĩa: Bởi vì viết trở nên rất quan trọng trong nền văn hóa của chúng ta, đôi khi chúng ta nghĩ về nó thực hơn lời nói.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "A lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 1,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "B lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 2,
+          "stem": "The author of the passage argues that __________.",
+          "options": [
+            "speech is more basic to language than writing",
+            "writing has become too important in today’s society",
+            "everyone who learns to speak must learn to write",
+            "all languages should have a written form"
+          ],
+          "answerIndex": 0,
+          "subSkill": "detail_comprehension",
+          "evidenceQuote": "Furthermore, we all learn to talk well before we learn to write; any human child who is not severely handicapped physically or mentally will learn to talk: a normal human being cannot be prevented from doing so.",
+          "explanationVi": "Giải thích: Thông tin ở đoạn: Furthermore, we all learn to talk well before we learn to write; any human child who is not severely handicapped physically or mentally will learn to talk: a normal human being cannot be prevented from doing so. Dịch nghĩa: Hơn nữa, tất cả chúng ta học cách nói tốt trước khi chúng ta học viết; bất kỳ đứa trẻ nào mà không bị khuyết tật nghiêm trọng về thể chất hay tinh thần sẽ học nói: một người bình thường không thể bị ngăn cản làm việc đó.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "B lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "C lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 3,
+          "stem": "According to the passage, writing __________.",
+          "options": [
+            "is represented perfectly by speech",
+            "represents speech, but not perfectly",
+            "developed from imperfect speech",
+            "is imperfect, but less so than speech"
+          ],
+          "answerIndex": 1,
+          "subSkill": "detail_comprehension",
+          "evidenceQuote": "When writing did develop, it was derived from and represented speech, although imperfectly.",
+          "explanationVi": "Giải thích: Thông tin ở đoạn: When writing did develop, it was derived from and represented speech, although imperfectly. Dịch nghĩa: Khi chữ viết phát triển, nó được lấy từ và đại diện cho tiếng nói, dù không hoàn chỉnh.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "A lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "C lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 4,
+          "stem": "Normal human beings __________.",
+          "options": [
+            "learn to talk after learning to write",
+            "learn to write before learning to talk",
+            "learn to write and to talk at the same time",
+            "learn to talk before learning to write"
+          ],
+          "answerIndex": 3,
+          "subSkill": "detail_comprehension",
+          "evidenceQuote": "Furthermore, we all learn to talk well before we learn to write;...",
+          "explanationVi": "Giải thích: Thông tin ở đoạn: Furthermore, we all learn to talk well before we learn to write;... Dịch nghĩa: Hơn nữa, tất cả chúng ta đều học cách nói thành thạo trước khi học viết...",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "A lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 1,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "B lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "C lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 5,
+          "stem": "Learning to write is __________.",
+          "options": [
+            "easy",
+            "too difficult",
+            "not easy",
+            "very easy"
+          ],
+          "answerIndex": 2,
+          "subSkill": "detail_comprehension",
+          "evidenceQuote": "On the other hand, it takes a special effort to learn to write.",
+          "explanationVi": "Giải thích: Thông tin ở đoạn: On the other hand, it takes a special effort to learn to write. Dịch nghĩa: Mặt khác, cần một nỗ lực rất lớn để có thể học viết.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "A đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 1,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "B đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 3,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "D đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            }
+          ]
+        },
+        {
+          "num": 6,
+          "stem": "In order to show that learning to write requires effort, the author gives the example of __________.",
+          "options": [
+            "people who learn the rudiments of speech",
+            "severely handicapped children",
+            "intelligent people who couldn’t write",
+            "people who speak many languages"
+          ],
+          "answerIndex": 2,
+          "subSkill": "detail_comprehension",
+          "evidenceQuote": "On the other hand, it takes a special effort to learn to write. In the past many intelligent and useful members of society did not acquire the skill…",
+          "explanationVi": "Giải thích: Thông tin ở đoạn: On the other hand, it takes a special effort to learn to write. In the past many intelligent and useful members of society did not acquire the skill… Dịch nghĩa: Mặt khác, cần một nỗ lực rất lớn để có thể học viết. Trong quá khứ nhiều thành viên thông minh và hữu ích của xã hội đã không có được kỹ năng đó…",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "A lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 1,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "B lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 7,
+          "stem": "In the author’s judgment, __________.",
+          "options": [
+            "writing has more advantages than speech",
+            "writing is more real than speech",
+            "speech conveys ideas less accurately than writing does",
+            "speech is essential but writing has important benefits"
+          ],
+          "answerIndex": 3,
+          "subSkill": "detail_comprehension",
+          "evidenceQuote": "Thus, if speaking makes us human, writing makes us civilized.",
+          "explanationVi": "Giải thích: Thông tin ở đoạn: Thus, if speaking makes us human, writing makes us civilized. Dịch nghĩa: Do đó, nếu nói làm chúng ta “người” hơn, viết lại làm cho chúng ta trở nên văn minh => Tác giả đề cập tới tầm quan trọng của cả việc nói và viết",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "A lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 1,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "B lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "C lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 8,
+          "stem": "The word “advantage” in the last paragraph most closely means __________.",
+          "options": [
+            "“rudiments”",
+            "“skill”",
+            "“domination”",
+            "“benefit”"
+          ],
+          "answerIndex": 3,
+          "subSkill": "detail_comprehension",
+          "evidenceQuote": "One advantage writing has over speech is that it is more permanent and makes possible the records that any civilization must have.",
+          "explanationVi": "Giải thích: advantage = benefit: lợi ích, thuận lợi. Thông tin ở đoạn: One advantage writing has over speech is that it is more permanent and makes possible the records that any civilization must have. Dịch nghĩa: Một lợi thế mà viết có so với lời nói là nó trở nên lâu dài hơn và có thể sử dụng cho các ghi chép mà bất cứ nền văn minh nào cũng phải có. Dịch bài đọc: Bởi vì viết trở nên rất quan trọng trong nền văn hóa của chúng ta, đôi khi chúng ta nghĩ về nó thực hơn lời nói. Tuy nhiên, suy nghĩ một chút sẽ thấy tại sao lời nói lại là chủ yếu và viết là thứ yếu với ngôn ngữ. Con người đã viết (như chúng ta có thể nói từ bằng chứng còn sót lại) ít nhất 5000 năm; nhưng học đã nói chuyện lâu hơn thế, chắc chắn kể ",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "A đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 1,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "B đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 2,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "C đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            }
+          ]
+        }
+      ],
+      "spiralRole": "spiral_review_30"
+    },
+    {
+      "unitId": "phongtoa_u06_reading_8_sp10",
+      "sourceExamId": "phongtoa_reading_2025",
+      "sourceTitle": "Phong Tỏa Đọc Hiểu & Đọc Điền — Bài 6",
+      "difficultyBand": "medium",
+      "questionType": "reading_8",
+      "instruction": "Read the following passage and mark the letter A, B, C, or D on your answer sheet",
+      "passageText": "to indicate\nthe correct answer to each of the questions\nModern life is characterized not only by the conveniences made possible by\ntechnological advances but also by greater mobility in search of still greater opportunities.\nThese major life changes, however, expose individuals to many novelties in a new culture,\nwhich are the causes of culture shock. Culture shock is a process through which most people\nwho enter a new culture pass through before they adjust to life in their new environment.\nCulture shock begins with the “honeymoon stage”. This is the period of time when we\nfirst arrive in which everything about the new culture is strange and exciting. Unfortunately,\nthe second stage “rejection stage” can be quite dangerous because the visitor may develop\nunhealthy habits (smoking and drinking). This can lead to the person getting sick or\ndeveloping skin infections or rashes, which then makes the person feel even more scared and\nconfused and helpless. This stage is considered a crisis in the process of cultural adjustment\nand many people choose to go back to their homeland or spend all their time with people from\ntheir own culture speaking their native language. The third stage of culture shock is called the\n“adjustment stage”. This is when you begin to realize that things are not so bad in the host\nculture. You are becoming stronger by learning to take care of yourself in the new place. The\nfourth stage can be called “at ease at last”. Now you feel quite comfortable in your new\nsurroundings. You can cope with most problems that occur. You may still have problems with\nthe language, but you know you are strong enough to deal with them. The last stage of culture\nshock, which many people don’t know about, is called “reverse culture shock”. Surprisingly,\nthis occurs when you go back to your native culture and find that you have changed and that\nthings there have changed while you have been away. Now you feel a little uncomfortable\nback home. Life is a struggle!",
+      "questions": [
+        {
+          "num": 1,
+          "stem": "Which sentence best explains the main idea of paragraph 1?",
+          "options": [
+            "Culture shock, experienced by people living in a new culture, consists of five basic stages.",
+            "People immigrate to other countries in search of better opportunities.",
+            "Modern life is characterized by many technological advances and greater mobility.",
+            "These major life changes are the causes of culture shock."
+          ],
+          "answerIndex": 0,
+          "subSkill": "main_idea_summary",
+          "evidenceQuote": "These major life changes, however, expose individuals to many novelties in a new culture, which are the causes of culture shock. Culture shock is a process through which most people who enter a new culture pass through before they adjust to life in their new environment.",
+          "explanationVi": "Giải thích: Thông tin ở đoạn: These major life changes, however, expose individuals to many novelties in a new culture, which are the causes of culture shock. Culture shock is a process through which most people who enter a new culture pass through before they adjust to life in their new environment. Dịch nghĩa: Những thay đổi lớn trong cuộc sống, tuy nhiên, đưa các cá nhân đến nhiều điều mới lạ trong một nền văn hóa mới, đó là nguyên nhân gây sốc văn hóa. Sốc văn hóa là một quá trình mà hầu hết những người bước vào một nền văn hóa mới đều đi qua trước khi họ điều chỉnh cuộc sống trong môi trường mới.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "B lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "C lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 2,
+          "stem": "It is stated that the “honeymoon stage” ________.",
+          "options": [
+            "is involved in developing healthy habits",
+            "is exciting with the new sights, sounds, language and foods",
+            "is the initial period of culture shock",
+            "got its name because everything is new and exciting for the newcormer"
+          ],
+          "answerIndex": 2,
+          "subSkill": "detail_comprehension",
+          "evidenceQuote": "Culture shock begins with the “honeymoon stage”. This is the period of time when we first arrive in which everything about the new culture is strange and exciting",
+          "explanationVi": "Giải thích: Thông tin ở đoạn: Culture shock begins with the “honeymoon stage”. This is the period of time when we first arrive in which everything about the new culture is strange and exciting Dịch nghĩa: Sốc văn hóa bắt đầu với giai đoạn trăng mật. Đây là khoảng thời gian khi chúng tôi lần đầu tiên đến nơi mọi thứ về văn hóa mới thật kỳ lạ và thú vị",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "A lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 1,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "B lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 3,
+          "stem": "In paragraph 1, the word “novelties” probably means ________.",
+          "options": [
+            "things which are new or unusual",
+            "things which are difficult to deal with",
+            "things which have to do with novels",
+            "things which are very young or recent in age"
+          ],
+          "answerIndex": 0,
+          "subSkill": "detail_comprehension",
+          "evidenceQuote": "These major life changes, however, expose individuals to many novelties in a new culture, which are the causes of culture shock.",
+          "explanationVi": "Giải thích: novelty (n): những điều mới lạ = things which are new or unusual Thông tin ở đoạn: These major life changes, however, expose individuals to many novelties in a new culture, which are the causes of culture shock. Dịch nghĩa: Những thay đổi lớn trong cuộc đời này, tuy nhiên, khiến nhiều người đối mặt với những điều mới lạ trong nền văn hóa mới, cũng chính là nguyên nhân của việc sốc văn hóa.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "B lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "C lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 4,
+          "stem": "In paragraph 2, the word host probably means ________.",
+          "options": [
+            "the dominant country",
+            "the largest country",
+            "the newcomer’s native country",
+            "the receiving country"
+          ],
+          "answerIndex": 3,
+          "subSkill": "detail_comprehension",
+          "evidenceQuote": "The third stage of culture shock is called the “adjustment stage”. This is when you begin to realize that things are not so bad in the host culture. You are becoming stronger by learning to take care of yourself in the new place.",
+          "explanationVi": "Giải thích: Thông tin ở đoạn: The third stage of culture shock is called the “adjustment stage”. This is when you begin to realize that things are not so bad in the host culture. You are becoming stronger by learning to take care of yourself in the new place. Dịch nghĩa: Giai đoạn thứ ba của cú sốc văn hóa được gọi là giai đoạn điều chỉnh. Đây là khi bạn bắt đầu nhận ra rằng mọi thứ không quá tệ trong văn hóa chủ nhà. Bạn đang trở nên mạnh mẽ hơn bằng cách học cách chăm sóc bản thân ở nơi mới.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "A đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 1,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "B đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 2,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "C đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            }
+          ]
+        },
+        {
+          "num": 5,
+          "stem": "Which of the following is NOT true according the passage?",
+          "options": [
+            "At forth stage, newcomers have overcome all problems in the new culture.",
+            "Immigrants may suffer from “reverse culture shock” when going back to native culture.",
+            "New arrivals in the second stage, “reject” the new culture by returning to their country or blinding even more with other people from their culture.",
+            "The “rejection stage” is the most difficult stage in the process of cultural adjustment"
+          ],
+          "answerIndex": 0,
+          "subSkill": "negative_fact",
+          "evidenceQuote": "The fourth stage can be called “at ease at last”. Now you feel quite comfortable in your new surroundings. You can cope with most problems that occur. You may still have problems with the language, but you know you are strong enough to deal with them.",
+          "explanationVi": "Giải thích: Thông tin ở đoạn: The fourth stage can be called “at ease at last”. Now you feel quite comfortable in your new surroundings. You can cope with most problems that occur. You may still have problems with the language, but you know you are strong enough to deal with them. Dịch nghĩa: Giai đoạn thứ tư có thể được gọi là thoải mái . Bây giờ bạn cảm thấy khá thoải mái trong môi trường xung quanh mới của bạn. Bạn có thể đối phó với hầu hết các vấn đề xảy ra. Bạn vẫn có thể có vấn đề với ngôn ngữ, nhưng bạn biết bạn đủ mạnh để đối phó với chúng.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Có nhắc trong bài (bị loại vì đề hỏi NOT/EXCEPT)",
+              "noteVi": "B chứa thông tin đã đề cập (reverse, culture, shock) nên loại."
+            },
+            {
+              "idx": 2,
+              "tag": "Có nhắc trong bài (bị loại vì đề hỏi NOT/EXCEPT)",
+              "noteVi": "C chứa thông tin đã đề cập (second, stage, reject) nên loại."
+            },
+            {
+              "idx": 3,
+              "tag": "Có nhắc trong bài (bị loại vì đề hỏi NOT/EXCEPT)",
+              "noteVi": "D chứa thông tin đã đề cập (rejection, stage, stage) nên loại."
+            }
+          ]
+        }
+      ],
+      "spiralRole": "spiral_review_30"
+    },
+    {
+      "unitId": "phongtoa_u20_reading_10",
+      "sourceExamId": "phongtoa_reading_2025",
+      "sourceTitle": "Phong Tỏa Đọc Hiểu & Đọc Điền — Bài 20",
+      "difficultyBand": "hard",
+      "questionType": "reading_10",
+      "instruction": "Read the following passage and mark the letter A, B, C, or D on your answer sheet",
+      "passageText": "to indicate\nthe correct answer to each of the questions\n\nPsychologists have debated a long time about whether a child’s upbringing can give it\nthe ability to do outstandingly well. Some think that it is impossible to develop genius and say\nthat it is simply something a person is born with. Others, however, argue that the potential\nfor great achievement can be developed. The truth lies somewhere between these two\nextremes.\nIt seems very obvious that being born with the right qualities from gifted parents will\nincrease a child’s ability to do well. However, this ability will be fully realized only with the\nright upbringing and opportunities. As one psychologist says ”To have a fast car, you need\nboth a good engine and fuel. “Scientists have recently assessed intelligence, achievement, and\nability in 50 sets of identical twins that were separated shortly after birth and brought up by\ndifferent parents. They found that achievement was based on intelligence, and later influenced\nby the child’s environment.\nOne case involving very intelligent twins was quoted. One of the twins received a\nnormal upbringing, performed well. The other twin, however, was brought up by extremely\nsupportive parents and given every possible opportunity to develop its abilities. That twin,\nthough starting out with the same degree of intelligence as the other, performed even better.\nThis case reflects the general principle of intelligence and ability. The more favorable\nthe environment, the more a child’s intelligence and ability are developed. However, there is\nno link between intelligence and the socioeconomic level of a child’s family. In other words, it\ndoes not matter how poor or how rich a family is, as this does not affect intelligence.\nGifted people cannot be created by supportive parents, but they can be developed by\nthem. One professor of music said that outstanding musicians usually started two or three\nyears earlier than ordinary performers, often because their parents had recognized their\nability. These musicians then needed at least ten years’hard work and training in order to\nreach the level they were capable of attaining.\nPeople who want to have very gifted children are given the following advice:\n• Marry an intelligent person.\n• Allow children to follow their own interests rather than the interests of the parents.\n• Start a child’s education early but avoid pushing the child too hard.\n• Encourage children to play; for example, playing with musical instruments is essential\nfor child who wants to become an outstanding musician.",
+      "passageVi": "Các nhà tâm lý học đã tranh luận một thời gian dài về việc liệu việc nuôi dạy một đứa trẻ có thể tạo cho nó khả năng làm việc một cách xuất sắc không. Một số người nghĩ rằng không thể tạo ra thiên tài và nói rằng đó chỉ đơn giản là bẩm sinh. Tuy nhiên, những người khác cho rằng khả năng để có một thành tích tốt có thể được phát triển. Sự thật nằm ở đâu đó giữa hai ý kiến trái chiều này. Có vẻ rất rõ ràng rằng được sinh ra với những phẩm chất kế thừa từ những cha mẹ có tài sẽ làm tăng khả năng để một đứa trẻ làm việc một cách xuất sắc. Tuy nhiên, khả năng này sẽ hoàn thiện chỉ khi có sự giáo dục đúng đắn và những cơ hội. Như một trong những nhà tâm lý học cho biết: “Để có một chiếc xe chạy nhanh, bạn cần cả một động cơ tốt và nhiên liệu.” Các nhà khoa học gần đây đã đánh giá trí thông minh, thành tích và khả năng ở 50 cặp song sinh đồng trứng đã được tách ra ngay sau khi sinh và được các cha mẹ khác nhau nuôi dưỡng. Họ phát hiện ra rằng thành tích này phụ thuộc vào trí thông minh, và sau đó chịu sự ảnh hưởng của môi trường sống. Một trường hợp liên quan đến cặp song sinh rất thông minh cũng được đưa ra. Một đứa trong cặp song sinh sinh đã nhận được một sự giáo dục bình thường, và thể hiện tốt. Tuy nhiên đứa còn lại thì được các cha mẹ nuôi dưỡng rất ủng hộ và tạo mọi cơ hội có thể phát triển khả năng của mình. Đứa trẻ song sinh đó, mặc dù có xuất phát điểm về mức độ thông minh như đứa kia nhưng thậm chí lại thể hiện tốt hơn. Trường hợp này đã phản ánh những nguyên tắc chung về trí thông minh và khả năng. Môi trường sống càng thuận lợi, trí thông minh và khả năng của một đứa trẻ càng được phát triển. Tuy nhiên, không có mối liên hệ nào giữa trí thông minh và mức độ kinh tế xã hội trong gia đình của một đứa trẻ. Nói cách khác, cho dù gia đình có giàu hay nghèo đi chăng nữa thì cũng không ảnh hưởng đến trí thông minh. Những người tài không thể được tạo ra bởi những cha mẹ ủng hộ con cái, nhưng họ có thể được phát triển nhờ đó. Một giáo sư âm nhạc cho rằng những nhạc sĩ xuất sắc thường bắt đầu sớm hơn hai hoặc ba năm so với người bình thường, thường là do cha mẹ của họ đã nhận ra được khả năng của con cái. Những nhạc sĩ sau đó cần học tập chăm chỉ và được đào tạo ít nhất là mười năm để vươn tới trình độ họ có khả năng đạt được. Những người muốn có con tài giỏi nên làm theo những lời khuyên sau đây: • Kết hôn với một người thông minh. • Cho phép con cái theo đuổi sở thích của riêng mình chứ không phải vì sở thích của các bậc cha mẹ. • Bắt đầu việc giáo dục con cái sớm nhưng tránh thúc ép. • Khuyến khích trẻ em chơi; ví dụ như, việc chơi với các nhạc cụ là điều cần thiết cho một đứa trẻ muốn trở thành một nhạc sĩ xuất sắc.",
+      "questions": [
+        {
+          "num": 1,
+          "stem": "The upbringing of highly intelligent children requires _________.",
+          "options": [
+            "an expensive education",
+            "good musical instruments",
+            "parental support and encouragement",
+            "wealthy and loving parents"
+          ],
+          "answerIndex": 2,
+          "subSkill": "detail_comprehension",
+          "evidenceQuote": "Gifted people cannot be created by supportive parents, but they can be developed by them.",
+          "explanationVi": "Giải thích: Thông tin ở đoạn: Gifted people cannot be created by supportive parents, but they can be developed by them. Dịch nghĩa: Những người tài không thể được tạo ra bởi những cha mẹ ủng hộ con cái, nhưng chúng có thể được phát triển nhờ đó.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "A đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 1,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "B lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 2,
+          "stem": "The word “Others” used in the first paragraph refers to _________.",
+          "options": [
+            "other people",
+            "other scientists",
+            "other children",
+            "other geniuses"
+          ],
+          "answerIndex": 1,
+          "subSkill": "reference",
+          "evidenceQuote": "Psychologists have debated... Some think that... others, however, argue that...",
+          "explanationVi": "Giải thích: Thông tin ở đoạn: Psychologists have debated... Some think that... others, however, argue that... Dịch nghĩa: Các nhà tâm lý học đã tranh luận... Một số người nghĩ rằng... Tuy nhiên, những người khác cho rằng... => Vậy từ “Others” dùng để thay thế cho “psychologists” (các nhà tâm lí học) hay nói cách khác đó là “scientists” (các nhà khoa học)",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "A lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "C lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "D đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            }
+          ]
+        },
+        {
+          "num": 3,
+          "stem": "When scientists studied intelligence and ability in twins, they found that _________.",
+          "options": [
+            "ability depends mainly on intelligence and achievement",
+            "intelligence and development are irrelevant to ability",
+            "ability depends both on intelligence and on environment",
+            "different twins generally have different levels of ability"
+          ],
+          "answerIndex": 2,
+          "subSkill": "detail_comprehension",
+          "evidenceQuote": "They found that achievement was based on intelligence, and later influenced by the child’s environment.",
+          "explanationVi": "Giải thích: Thông tin ở đoạn: They found that achievement was based on intelligence, and later influenced by the child’s environment. Dịch nghĩa: Họ phát hiện ra rằng thành tích này phụ thuộc vào trí thông minh, và sau đó chịu sự ảnh hưởng của môi trường sống.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "A lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 1,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "B lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 4,
+          "stem": "Scientists chose twins for their study because _________.",
+          "options": [
+            "each twin has the same environment as his/her twin",
+            "they are born into the same family, hence the same upbringing",
+            "they have the same economic background and hence the same opportunities",
+            "they have the same genetic background, usually with similar intelligence"
+          ],
+          "answerIndex": 3,
+          "subSkill": "detail_comprehension",
+          "evidenceQuote": "That twin,... starting out with the same degree of intelligence as the other,...",
+          "explanationVi": "Giải thích: Thông tin ở đoạn: That twin,... starting out with the same degree of intelligence as the other,... Dịch nghĩa: Đứa trẻ song sinh đó,... có xuất phát điểm về mức độ thông minh như đứa kia,.. .",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "A đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 1,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "B lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "C lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 5,
+          "stem": "How were great musicians different from ordinary musicians in their development?",
+          "options": [
+            "Their ability was realized at an early stage and then matured",
+            "They practice playing their instruments for many years.",
+            "They concentrated on music to the exclusion of other areas",
+            "They were exceptionally intelligence and artistic"
+          ],
+          "answerIndex": 0,
+          "subSkill": "detail_comprehension",
+          "evidenceQuote": "outstanding musicians usually started two or three years earlier than ordinary performers, often because their parents had recognized their ability. These musicians then needed at least ten years’ hard work and training in order to reach the level they were capable of attaining.",
+          "explanationVi": "Giải thích: Thông tin ở đoạn: outstanding musicians usually started two or three years earlier than ordinary performers, often because their parents had recognized their ability. These musicians then needed at least ten years’ hard work and training in order to reach the level they were capable of attaining. Dịch nghĩa: ..những nhạc sĩ xuất sắc thường bắt đầu sớm hơn hai hoặc ba năm so với người bình thường, thường là do cha mẹ của họ đã nhận ra được khả năng của con cái. Những nhạc sĩ sau đó cần học tập chăm chỉ và được đào tạo ít nhất là mười năm để vươn tới trình độ họ có khả năng đạt được.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "B lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "C lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "D đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            }
+          ]
+        },
+        {
+          "num": 6,
+          "stem": "The writer advised that gifted children should be allowed to follow _________.",
+          "options": [
+            "only their interests in musical instruments",
+            "their parents’ interests",
+            "their own interests",
+            "only their interests in computer games"
+          ],
+          "answerIndex": 2,
+          "subSkill": "detail_comprehension",
+          "evidenceQuote": "Allow children to follow their own interests rather than the interests of the parents.",
+          "explanationVi": "Giải thích: Thông tin ở đoạn: Allow children to follow their own interests rather than the interests of the parents. Dịch nghĩa: Cho phép con cái theo đuổi sở thích của riêng mình chứ không phải vì sở thích của các bậc cha mẹ.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy tuyệt đối hóa (Extreme)",
+              "noteVi": "A dùng từ khẳng định tuyệt đối (only/always/never/all...) vượt mức đoạn văn."
+            },
+            {
+              "idx": 1,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "B lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy tuyệt đối hóa (Extreme)",
+              "noteVi": "D dùng từ khẳng định tuyệt đối (only/always/never/all...) vượt mức đoạn văn."
+            }
+          ]
+        },
+        {
+          "num": 7,
+          "stem": "When encouraging their gifted children, parents should avoid _________.",
+          "options": [
+            "pushing their children too hard",
+            "letting them play their own way",
+            "permitting them to follow their own interests",
+            "starting their education at an early age"
+          ],
+          "answerIndex": 0,
+          "subSkill": "detail_comprehension",
+          "evidenceQuote": "Start a child’s education early but avoid pushing the child too hard.",
+          "explanationVi": "Giải thích: Thông tin ở đoạn: Start a child’s education early but avoid pushing the child too hard. Dịch nghĩa: Bắt đầu việc giáo dục con cái sớm nhưng tránh thúc ép chúng.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "B đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "C lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 8,
+          "stem": "The remark: “To have a fast car, you need both a good engine and fuel” in the passage means that in order to become a genius _________.",
+          "options": [
+            "you need to have good health and good nourishment.",
+            "you need intelligence and you need to develop it",
+            "you should try to move quickly and efficiently",
+            "you must nourish your brain and train your muscles hard"
+          ],
+          "answerIndex": 1,
+          "subSkill": "detail_comprehension",
+          "evidenceQuote": "As one psychologist says ”To have a fast car, you need both a good engine and fuel.",
+          "explanationVi": "Giải thích: Trong câu in đậm ta có thể thấy điều kiện cần để có một chiếc xe chạy nhanh (a fast car) là nhiên liệu, chính là cái có sẵn; và điều kiện đủ đó là một động cơ tốt (sự xúc tác, khuyến khích). Cũng hiểu như vậy, những tố chất để tạo nên một thiên tài (a genius) là một nền tảng thông minh sẵn có và những điều kiện phát triển như sự khuyến khích, những cơ hội, sự luyện tập...",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "A đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 2,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "C đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 3,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "D đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            }
+          ]
+        },
+        {
+          "num": 9,
+          "stem": "The word “favorable” in the passage mostly means _________.",
+          "options": [
+            "“good for someone and making him/her likely to be successful”",
+            "“helping somebody to be more intelligent compared to other people”",
+            "“of high quality or an acceptable standard”",
+            "“under the control or in the power of somebody else”"
+          ],
+          "answerIndex": 0,
+          "subSkill": "detail_comprehension",
+          "evidenceQuote": "The more favorable the environment, the more a child’s intelligence and ability are developed.",
+          "explanationVi": "Giải thích: favorable (adj): ủng hộ, tạo điều kiện thuận lợi = good for someone and making him/her likely to be successful (tốt cho ai đó và khiến cho anh ấy/cô ấy có thể thành công)",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "B lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 2,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "C đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 3,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "D đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            }
+          ]
+        },
+        {
+          "num": 10,
+          "stem": "All of the following statements are true EXCEPT _________.",
+          "options": [
+            "A child’s intelligence is influenced by that of his/her parents",
+            "To become successful, a child needs both native intelligence and development",
+            "Studying different twins is a useful scientific procedure",
+            "Educational development depends completely on economic well-being"
+          ],
+          "answerIndex": 3,
+          "subSkill": "negative_fact",
+          "evidenceQuote": "However, there is no link between intelligence and the socioeconomic level of a child’s family. In other words, it does not matter how poor or how rich a family is, as this does...",
+          "explanationVi": "Giải thích: Thông tin ở đoạn: However, there is no link between intelligence and the socioeconomic level of a child’s family. In other words, it does not matter how poor or how rich a family is, as this does... Dịch nghĩa: Tuy nhiên, không có mối liên hệ nào giữa trí thông minh và mức độ kinh tế xã hội trong gia đình của một đứa trẻ. Nói cách khác, cho dù gia đình có giàu hay nghèo đi chăng nữa... Dịch bài đọc: Các nhà tâm lý học đã tranh luận một thời gian dài về việc liệu việc nuôi dạy một đứa trẻ có thể tạo cho nó khả năng làm việc một cách xuất sắc không. Một số người nghĩ rằng không thể tạo ra thiên tài và nói rằng đó chỉ đơn giản là bẩm sinh. Tuy nhiên, những người khác cho rằng khả năng để có một thành t",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Có nhắc trong bài (bị loại vì đề hỏi NOT/EXCEPT)",
+              "noteVi": "A chứa thông tin đã đề cập (child, intelligence, influenced) nên loại."
+            },
+            {
+              "idx": 1,
+              "tag": "Có nhắc trong bài (bị loại vì đề hỏi NOT/EXCEPT)",
+              "noteVi": "B chứa thông tin đã đề cập (become, child, intelligence) nên loại."
+            },
+            {
+              "idx": 2,
+              "tag": "Có nhắc trong bài (bị loại vì đề hỏi NOT/EXCEPT)",
+              "noteVi": "C chứa thông tin đã đề cập (different, twins) nên loại."
+            }
+          ]
+        }
+      ],
+      "spiralRole": "primary_70"
+    },
+    {
+      "unitId": "phongtoa_u40_reading_10",
+      "sourceExamId": "phongtoa_reading_2025",
+      "sourceTitle": "Phong Tỏa Đọc Hiểu & Đọc Điền — Bài 40",
+      "difficultyBand": "hard",
+      "questionType": "reading_10",
+      "instruction": "Read the following passage and mark the letter A, B, C, or D on your answer sheet",
+      "passageText": "to indicate\nthe correct answer to each of the questions\nJust as optical fibers have transformed communication, they are also revolutionizing\nmedicine. These ultra - thin, flxible fiers have opened a window into the living tissues of the\nbody. By inserting optical fibers through natural openings or small incisions and the\nthreading them along the body’s established pathways, physicians can look into the lungs,\nintestines, heart and other areas that were formerly inaccessible to them.\nThe basic fiber-optics system is called fiberscope, which consists of two bundles of\nfibers. One, the illuminating bundle, carries light to the tissues. It is coupled to a high-intensity\nlight source. Light enters the cores of the high-purity silicon glass and travels along the fibers.\nA lens at the end of the bundle collects the light and focuses it into the other bundle, the\nimaging bundle. Each fibers in the bundle transmits only a tiny fraction of the total image. The\nreconstructed image can be viewed through an eyepiece or displayed on a television screen.\nDuring the last five years, improved methods of fabricating optical fibers have led to a\nreduction in fiberscope diameter and an increase in the number of fibers, which in turn has\nincreased resolution.\nOptical fibers can also be used to deliver laser light. By use of laser beams, physicians\ncan perform surgery inside the body, sometimes eliminating the need of invasive procedures\nin which healthy tissue must be cut through to reach the site of disease. Many of these\n\nprocedures do not require anesthesia and can be performed in a physician’s office. These\ntechniques have reduced the risk and the cost of medical care.",
+      "questions": [
+        {
+          "num": 1,
+          "stem": "What is the main topic of the passage?",
+          "options": [
+            "A revolution in communication.",
+            "The invention of optical fibers",
+            "New surgical techniques",
+            "The roles of optical fibers in medicine"
+          ],
+          "answerIndex": 3,
+          "subSkill": "detail_comprehension",
+          "evidenceQuote": "to indicate the correct answer to each of the questions Just as optical fibers have transformed communication, they are also revolutionizing medicine.",
+          "explanationVi": "Giải thích: Câu đầu tiên đã nói lên chủ đề của toàn bài: “Just as optical fibers have transformed communication, they are also revolutionizing medicine” (Chúng cải tiến y học). Những câu tiếp theo giải thích rõ vai trò của chúng ”...have open a window into the living tissiues of the body”. “By inserting optical fibers..., physicians can look into the lungs, intestines, heart and other areas”. “used to deliver laser light”. “These techniques have reduced the risk and the cost of medical care”...",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "A lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 1,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "B lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 2,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "C đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            }
+          ]
+        },
+        {
+          "num": 2,
+          "stem": "The author uses the expression “have opened a window” to indicate that the use optical fibers _________.",
+          "options": [
+            "has enabled scientists to make amazing discoveries",
+            "sometimes requires a surgical incision",
+            "allow doctors to see inside the body without major surgery",
+            "has been unknown to the general public until quite recently"
+          ],
+          "answerIndex": 2,
+          "subSkill": "detail_comprehension",
+          "evidenceQuote": "These ultra - thin, flxible fiers have opened a window into the living tissues of the body... physicians can look into the lungs, intestines, heart and other areas that were formerly inaccessible to them.",
+          "explanationVi": "Giải thích: (to) open a window: tạo cơ hội cho điều gì đó xảy ra, cho phép ai đó làm gì, mở ra tri thức về điều gì. Thông tin ở đoạn: These ultra - thin, flxible fiers have opened a window into the living tissues of the body... physicians can look into the lungs, intestines, heart and other areas that were formerly inaccessible to them. Dịch nghĩa: Những sợi siêu mỏng, linh hoạt này đã “mở ra một cửa sổ” vào các mô sống của cơ thể ... các bác sĩ có thể nhìn vào phổi, ruột, tim và các khu vực khác mà trước đây họ không thể tiếp cận được.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "A đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 1,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "B lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "D đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            }
+          ]
+        },
+        {
+          "num": 3,
+          "stem": "Which of the following is closest in meaning to the word “formerly”?",
+          "options": [
+            "previously",
+            "completely",
+            "usually",
+            "theoretically"
+          ],
+          "answerIndex": 0,
+          "subSkill": "closest_meaning",
+          "evidenceQuote": "By inserting optical fibers through natural openings or small incisions and the threading them along the body’s established pathways, physicians can look into the lungs, intestines, heart and other areas that were formerly inaccessible to t",
+          "explanationVi": "Giải thích: previously (adv) = formerly (adv) = in the past: trước kia, trước đó",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Trái nghĩa / Lệch sắc thái",
+              "noteVi": "B (completely) không đồng nghĩa với \"formerly\" trong ngữ cảnh."
+            },
+            {
+              "idx": 2,
+              "tag": "Trái nghĩa / Lệch sắc thái",
+              "noteVi": "C (usually): thường xuyên"
+            },
+            {
+              "idx": 3,
+              "tag": "Trái nghĩa / Lệch sắc thái",
+              "noteVi": "D (theoretically) không đồng nghĩa với \"formerly\" trong ngữ cảnh."
+            }
+          ]
+        },
+        {
+          "num": 4,
+          "stem": "The word “them” in paragraph 1 refers to _________.",
+          "options": [
+            "optical fibers",
+            "pathways",
+            "physicians",
+            "other areas of the body"
+          ],
+          "answerIndex": 0,
+          "subSkill": "reference",
+          "evidenceQuote": "By inserting optical fibers through natural openings or small incisions and then threading them along the body’s established pathways, physicians can look into the lungs, intestines, heart and other areas that were formerly inaccessible to them.",
+          "explanationVi": "Giải thích: Thông tin ở đoạn: By inserting optical fibers through natural openings or small incisions and then threading them along the body’s established pathways, physicians can look into the lungs, intestines, heart and other areas that were formerly inaccessible to them. Dịch nghĩa: Bằng cách chèn các sợi quang học qua các khe hở tự nhiên hoặc các vết rạch nhỏ và sau đó luồn chúng dọc theo các đường dẫn đã được thiết lập của cơ thể, bác sĩ có thể tìm hiểu về phổi, ruột, tim và các bộ phận khác mà trước đây họ không tiếp cận được.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "B lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "C lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 5,
+          "stem": "According to the passage, what is the purpose of the illuminating bundle in a fiberscope?",
+          "options": [
+            "To carry light into the body.",
+            "To collect and focus light.",
+            "To reconstruct images.",
+            "To perform surgery inside the body."
+          ],
+          "answerIndex": 0,
+          "subSkill": "detail_comprehension",
+          "evidenceQuote": "One, the illuminating bundle, carries light to the tissues.",
+          "explanationVi": "Giải thích: Thông tin ở đoạn: One, the illuminating bundle, carries light to the tissues. Dịch nghĩa: Một, bó chiếu sáng, mang ánh sáng đến các mô.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "B lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 2,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "C đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 6,
+          "stem": "Which of the following is closest in meaning to the word “cores”?",
+          "options": [
+            "tips",
+            "centers",
+            "clusters",
+            "lines"
+          ],
+          "answerIndex": 1,
+          "subSkill": "closest_meaning",
+          "evidenceQuote": "Light enters the cores of the high-purity silicon glass and travels along the fibers",
+          "explanationVi": "Giải thích: core (n) = center (n): trung tâm, phần lõi Thông tin ở đoạn: Light enters the cores of the high-purity silicon glass and travels along the fibers Dịch nghĩa: Ánh sáng đi vào lõi của thủy tinh silicon có độ tinh khiết cao và truyền dọc theo các sợi.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Trái nghĩa / Lệch sắc thái",
+              "noteVi": "A (tips) không đồng nghĩa với \"cores\" trong ngữ cảnh."
+            },
+            {
+              "idx": 2,
+              "tag": "Trái nghĩa / Lệch sắc thái",
+              "noteVi": "C (clusters): cụm máy chủ xử lý phân tán"
+            },
+            {
+              "idx": 3,
+              "tag": "Trái nghĩa / Lệch sắc thái",
+              "noteVi": "D (lines) không đồng nghĩa với \"cores\" trong ngữ cảnh."
+            }
+          ]
+        },
+        {
+          "num": 7,
+          "stem": "According to the passage, how do the fiberscopes used today differ from those used in five years ago?",
+          "options": [
+            "They are larger in diameter.",
+            "They are longer.",
+            "They contain more fibers.",
+            "They are larger in diameter."
+          ],
+          "answerIndex": 2,
+          "subSkill": "detail_comprehension",
+          "evidenceQuote": "During the last five years, improved methods of fabricating optical fibers have led to a reduction in fiberscope diameter and an increase in the number of fibers",
+          "explanationVi": "Giải thích: Thông tin ở đoạn: During the last five years, improved methods of fabricating optical fibers have led to a reduction in fiberscope diameter and an increase in the number of fibers Dịch nghĩa: Trong vòng 5 năm qua công nghệ được cải tiến dẫn đến việc giảm kích thước đường kính và tăng số lượng của các ống dây",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "A lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 1,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "B đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 8,
+          "stem": "The word “resolution” is closest in meaning to which of the following?",
+          "options": [
+            "strength",
+            "sharpness",
+            "inconvenience",
+            "efficiency"
+          ],
+          "answerIndex": 1,
+          "subSkill": "closest_meaning",
+          "evidenceQuote": "During the last five years, improved methods of fabricating optical fibers have led to a reduction in fiberscope diameter and an increase in the number of fibers, which in turn has increased resolution.",
+          "explanationVi": "Giải thích: resolution (n) = sharpness (n): độ phân giải, độ sắc nét Thông tin ở đoạn: During the last five years, improved methods of fabricating optical fibers have led to a reduction in fiberscope diameter and an increase in the number of fibers, which in turn has increased resolution. Dịch nghĩa: Trong 5 năm qua, các phương pháp chế tạo sợi quang học được cải tiến đã làm giảm đường ống kính soi và tăng số lượng sợi, do đó độ phân giải tăng lên.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Trái nghĩa / Lệch sắc thái",
+              "noteVi": "A (strength): điểm mạnh nổi trội"
+            },
+            {
+              "idx": 2,
+              "tag": "Trái nghĩa / Lệch sắc thái",
+              "noteVi": "C (inconvenience) không đồng nghĩa với \"resolution\" trong ngữ cảnh."
+            },
+            {
+              "idx": 3,
+              "tag": "Trái nghĩa / Lệch sắc thái",
+              "noteVi": "D (efficiency): hiệu suất làm việc tối ưu"
+            }
+          ]
+        },
+        {
+          "num": 9,
+          "stem": "Which of the following is NOT mentioned by the author as one of the advantages of laser surgery techniques?",
+          "options": [
+            "They can be performed in a physician’s office.",
+            "They are safer than conventional surgery.",
+            "They can often be performed without anesthesia.",
+            "They are relatively easy to teach to physicians."
+          ],
+          "answerIndex": 1,
+          "subSkill": "negative_fact",
+          "evidenceQuote": "Many of these procedures do not require anesthesia (không cần thuốc gây mê => (C) and can be performed in a physician’s office => (A). These techniques have reduced the risk and the cost of medical care => (B).",
+          "explanationVi": "Giải thích: Thông tin ở đoạn: Many of these procedures do not require anesthesia (không cần thuốc gây mê => (C) and can be performed in a physician’s office => (A). These techniques have reduced the risk and the cost of medical care => (B). Dịch nghĩa: Nhiều quy trình trong số này không cần gây mê và có thể được thực hiện tại phòng khám của bác sĩ. Những kỹ thuật này đã làm giảm rủi ro và chi phí chăm sóc y tế.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Có nhắc trong bài (bị loại vì đề hỏi NOT/EXCEPT)",
+              "noteVi": "A chứa thông tin đã đề cập (performed, physician, office) nên loại."
+            },
+            {
+              "idx": 2,
+              "tag": "Có nhắc trong bài (bị loại vì đề hỏi NOT/EXCEPT)",
+              "noteVi": "C chứa thông tin đã đề cập (performed, anesthesia) nên loại."
+            },
+            {
+              "idx": 3,
+              "tag": "Thông tin xuất hiện trong đoạn văn",
+              "noteVi": "D thuộc nhóm chi tiết có căn cứ trong bài đọc."
+            }
+          ]
+        },
+        {
+          "num": 10,
+          "stem": "Where in the passage does the author provide a basic description of a fiberscope?",
+          "options": [
+            "line 1-2",
+            "line 7",
+            "line 10",
+            "line 14"
+          ],
+          "answerIndex": 1,
+          "subSkill": "detail_comprehension",
+          "evidenceQuote": "The basic fiber-optics system is called fiberscope, which consists of two bundles of fibers.",
+          "explanationVi": "Giải thích: Thông tin ở đoạn: The basic fiber-optics system is called fiberscope, which consists of two bundles of fibers. Dịch nghĩa: Hệ thống sợi quang cơ bản được gọi là sợi quang, bao gồm hai bó sợi.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "A đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 2,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "C đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 3,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "D đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            }
+          ]
+        }
+      ],
+      "spiralRole": "primary_70"
+    }
+  ]
+}

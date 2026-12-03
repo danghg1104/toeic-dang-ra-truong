@@ -1,0 +1,1325 @@
+{
+  "examId": "thpt-2026-07",
+  "title": "Đề Khảo Sát & Thi Thử THPT 2026 — Đề luyện THPT Tiếng Anh — Truong THPT chuyen Bac Giang",
+  "year": 2026,
+  "sourceType": "truong_chuyen",
+  "difficultyBand": "hard",
+  "durationMinutes": 50,
+  "totalQuestions": 40,
+  "fingerprint": "9d8fa4c1ce24",
+  "sections": [
+    {
+      "sectionId": "s1-leaflet_cloze",
+      "questionType": "leaflet_cloze",
+      "questionRange": [
+        1,
+        6
+      ],
+      "instruction": "Read the leaflet about medical tourism and mark the letter A, B, C, or D on the answer sheet to indicate the option that best fits each of the numbered blanks from 1 to 6.",
+      "passageText": "Your Journey to World-Class Healthcare Starts with YouMec! Discover a superior healthcare experience at\nYouMec International Hospital, an (1) ____________ leader in medical tourism! Our JCI - accredited facilities\noffer (2) ____________ cutting-edge treatments in cardiology, oncology, and aesthetics, powered by stronger\npartnerships with global (3) ____________ like The John Hopkins Hospital or Cleveland Clinic. (4)\n____________ our commitment to excellence, we provide seamless support with multilingual interpreters,\ntailored diets, and (5) ____________ high-end services. Moreover, our advanced technology and compassionate\ncare will deliver the best outcomes at affordable costs. Choose YouMec for a better and healthier version of you,\nbacked by world-class expertise and personalized attention. Let's (6) ____________ your strength and start your\ntransformative medical journey from today!",
+      "questions": [
+        {
+          "num": 1,
+          "stem": "",
+          "options": [
+            "unrivaled",
+            "unbothered",
+            "underscored",
+            "underlined"
+          ],
+          "answerIndex": 0,
+          "subSkill": "verb_tense_or_reduced",
+          "evidenceQuote": "Discover a superior healthcare experience at YouMec International Hospital, an (1) ____________ leader in medical tourism!",
+          "explanationVi": "Chọn A (unrivaled). Xét thì động từ hoặc rút gọn mệnh đề quan hệ (V-ing chủ động / V-ed bị động / to-V mục đích). Ngữ cảnh tại chỗ trống (1): \"Discover a superior healthcare experience at YouMec International Hospital, an (1) ____________ leader in medical tourism!\".",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Bẫy verb_tense_or_reduced",
+              "noteVi": "B (unbothered) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy verb_tense_or_reduced",
+              "noteVi": "C (underscored) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy verb_tense_or_reduced",
+              "noteVi": "D (underlined) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 2,
+          "stem": "",
+          "options": [
+            "much",
+            "few",
+            "many",
+            "a little"
+          ],
+          "answerIndex": 2,
+          "subSkill": "articles_determiners",
+          "evidenceQuote": "Our JCI - accredited facilities offer (2) ____________ cutting-edge treatments in cardiology, oncology, and aesthetics, powered by stronger partnerships with global (3) ____________ like The John Hopkins Hospital or Cleveland Clinic.",
+          "explanationVi": "Chọn C (many). Xét danh từ đếm được số ít/nhiều/xác định phía sau chỗ trống để chọn đúng mạo từ hoặc lượng từ. Ngữ cảnh tại chỗ trống (2): \"Our JCI - accredited facilities offer (2) ____________ cutting-edge treatments in cardiology, oncology, and aesthetics, powered by stronger partnerships with global (3) ____________ like The John Hopkins Hospital or Cleveland Clinic.\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy articles_determiners",
+              "noteVi": "A (much) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy articles_determiners",
+              "noteVi": "B (few) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy articles_determiners",
+              "noteVi": "D (a little) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 3,
+          "stem": "",
+          "options": [
+            "founders",
+            "initiators",
+            "giants",
+            "bosses"
+          ],
+          "answerIndex": 2,
+          "subSkill": "word_choice",
+          "evidenceQuote": "Our JCI - accredited facilities offer (2) ____________ cutting-edge treatments in cardiology, oncology, and aesthetics, powered by stronger partnerships with global (3) ____________ like The John Hopkins Hospital or Cleveland Clinic.",
+          "explanationVi": "Chọn C (giants). Đối chiếu sắc thái nghĩa của 4 từ cùng từ loại để chọn từ khớp nhất với chủ đề đoạn. Ngữ cảnh tại chỗ trống (3): \"Our JCI - accredited facilities offer (2) ____________ cutting-edge treatments in cardiology, oncology, and aesthetics, powered by stronger partnerships with global (3) ____________ like The John Hopkins Hospital or Cleveland Clinic.\". Đối chiếu từ vựng: Đúng C (giants): khổng lồ nhưng hiền hậu.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy word_choice",
+              "noteVi": "A (founders) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy word_choice",
+              "noteVi": "B (initiators) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_choice",
+              "noteVi": "D (bosses) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 4,
+          "stem": "",
+          "options": [
+            "In comparison with",
+            "In line with",
+            "In place of",
+            "In search of"
+          ],
+          "answerIndex": 1,
+          "subSkill": "word_order_or_collocation",
+          "evidenceQuote": "(4) ____________ our commitment to excellence, we provide seamless support with multilingual interpreters, tailored diets, and (5) ____________ high-end services.",
+          "explanationVi": "Chọn B (In line with). Áp dụng trật tự cụm danh từ / tính từ tự nhiên (OSASCOMP) và ngữ pháp câu. Ngữ cảnh tại chỗ trống (4): \"(4) ____________ our commitment to excellence, we provide seamless support with multilingual interpreters, tailored diets, and (5) ____________ high-end services.\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy word_order_or_collocation",
+              "noteVi": "A (In comparison with) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy word_order_or_collocation",
+              "noteVi": "C (In place of) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_order_or_collocation",
+              "noteVi": "D (In search of) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 5,
+          "stem": "",
+          "options": [
+            "the other",
+            "the others",
+            "another",
+            "other"
+          ],
+          "answerIndex": 3,
+          "subSkill": "articles_determiners",
+          "evidenceQuote": "(4) ____________ our commitment to excellence, we provide seamless support with multilingual interpreters, tailored diets, and (5) ____________ high-end services.",
+          "explanationVi": "Chọn D (other). Xét danh từ đếm được số ít/nhiều/xác định phía sau chỗ trống để chọn đúng mạo từ hoặc lượng từ. Ngữ cảnh tại chỗ trống (5): \"(4) ____________ our commitment to excellence, we provide seamless support with multilingual interpreters, tailored diets, and (5) ____________ high-end services.\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy articles_determiners",
+              "noteVi": "A (the other) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy articles_determiners",
+              "noteVi": "B (the others) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy articles_determiners",
+              "noteVi": "C (another) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 6,
+          "stem": "",
+          "options": [
+            "build up",
+            "turn up",
+            "buckle up",
+            "glow up"
+          ],
+          "answerIndex": 0,
+          "subSkill": "phrasal_or_collocation",
+          "evidenceQuote": "Let's (6) ____________ your strength and start your transformative medical journey from today!",
+          "explanationVi": "Chọn A (build up). Kiểm tra cụm động từ (phrasal verb) hoặc collocation cố định hợp ngữ cảnh. Ngữ cảnh tại chỗ trống (6): \"Let's (6) ____________ your strength and start your transformative medical journey from today!\".",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Bẫy phrasal_or_collocation",
+              "noteVi": "B (turn up) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy phrasal_or_collocation",
+              "noteVi": "C (buckle up) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy phrasal_or_collocation",
+              "noteVi": "D (glow up) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sectionId": "s2-leaflet_cloze",
+      "questionType": "leaflet_cloze",
+      "questionRange": [
+        7,
+        12
+      ],
+      "instruction": "Read the instructions on how to prepare for solo travel and mark the letter A, B, C, or D on your answer sheet to indicate the best word or phrase to fill in the blanks from 7 to 12.",
+      "passageText": "TIPS FOR SOLO TRAVELLING\nFor those intending to embark on a solo journey, careful preparation is essential to ensure both safety and\nthe (7) ____________ of authentic experiences. The first step is choosing a destination that is welcoming but not\n(8) ____________ by mass tourism. Solo travelers might consider smaller, walkable towns that allow for easy\nnavigation and deeper cultural immersion. Before departure, it is also advisable to share the itinerary with family\nor friends, download offline maps to reduce travel stress, and pack lightly to remain self - reliant. Once abroad,\nbeing mindful (9) ____________ local customs, including dress codes, is crucial, as this not only ensures respect\nbut also enriches the overall experience and fosters connections with locals. Upon arrival, travelers should seek\n(10) ____________ from hostel staff. To safeguard finances, only one bank card should be carried, cash should\nbe kept in separate pockets, and real-time location sharing should be avoided. Finally, travelers should consider\n(11) ____________ local events or small group activities, which enables them to engage (12) ____________\nwith other people while still uncovering hidden gems off the beaten path.",
+      "questions": [
+        {
+          "num": 7,
+          "stem": "",
+          "options": [
+            "chase",
+            "hunt",
+            "pursuit",
+            "purchase"
+          ],
+          "answerIndex": 2,
+          "subSkill": "word_choice",
+          "evidenceQuote": "TIPS FOR SOLO TRAVELLING For those intending to embark on a solo journey, careful preparation is essential to ensure both safety and the (7) ____________ of authentic experiences.",
+          "explanationVi": "Chọn C (pursuit). Đối chiếu sắc thái nghĩa của 4 từ cùng từ loại để chọn từ khớp nhất với chủ đề đoạn. Ngữ cảnh tại chỗ trống (7): \"TIPS FOR SOLO TRAVELLING For those intending to embark on a solo journey, careful preparation is essential to ensure both safety and the (7) ____________ of authentic experiences.\". Đối chiếu từ vựng: Nhiễu D (purchase): mua sắm đơn hàng.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy word_choice",
+              "noteVi": "A (chase) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy word_choice",
+              "noteVi": "B (hunt) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "D (purchase): mua sắm đơn hàng"
+            }
+          ]
+        },
+        {
+          "num": 8,
+          "stem": "",
+          "options": [
+            "mitigated",
+            "overwhelmed",
+            "enhanced",
+            "worsened"
+          ],
+          "answerIndex": 1,
+          "subSkill": "verb_tense_or_reduced",
+          "evidenceQuote": "The first step is choosing a destination that is welcoming but not (8) ____________ by mass tourism.",
+          "explanationVi": "Chọn B (overwhelmed). Xét thì động từ hoặc rút gọn mệnh đề quan hệ (V-ing chủ động / V-ed bị động / to-V mục đích). Ngữ cảnh tại chỗ trống (8): \"The first step is choosing a destination that is welcoming but not (8) ____________ by mass tourism.\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy verb_tense_or_reduced",
+              "noteVi": "A (mitigated) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy verb_tense_or_reduced",
+              "noteVi": "C (enhanced) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy verb_tense_or_reduced",
+              "noteVi": "D (worsened) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 9,
+          "stem": "",
+          "options": [
+            "of",
+            "with",
+            "for",
+            "in"
+          ],
+          "answerIndex": 0,
+          "subSkill": "preposition",
+          "evidenceQuote": "Once abroad, being mindful (9) ____________ local customs, including dress codes, is crucial, as this not only ensures respect but also enriches the overall experience and fosters connections with locals.",
+          "explanationVi": "Chọn A (of). Cụm giới từ cố định đi kèm danh từ hoặc tính/động từ ngay trước hoặc sau chỗ trống. Ngữ cảnh tại chỗ trống (9): \"Once abroad, being mindful (9) ____________ local customs, including dress codes, is crucial, as this not only ensures respect but also enriches the overall experience and fosters connections with locals.\".",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Bẫy preposition",
+              "noteVi": "B (with) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy preposition",
+              "noteVi": "C (for) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy preposition",
+              "noteVi": "D (in) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 10,
+          "stem": "",
+          "options": [
+            "safety advice practical",
+            "advice safety practical",
+            "practical advice safety",
+            "practical safety advice"
+          ],
+          "answerIndex": 3,
+          "subSkill": "word_order_or_collocation",
+          "evidenceQuote": "Upon arrival, travelers should seek (10) ____________ from hostel staff.",
+          "explanationVi": "Chọn D (practical safety advice). Áp dụng trật tự cụm danh từ / tính từ tự nhiên (OSASCOMP) và ngữ pháp câu. Ngữ cảnh tại chỗ trống (10): \"Upon arrival, travelers should seek (10) ____________ from hostel staff.\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy word_order_or_collocation",
+              "noteVi": "A (safety advice practical) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy word_order_or_collocation",
+              "noteVi": "B (advice safety practical) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy word_order_or_collocation",
+              "noteVi": "C (practical advice safety) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 11,
+          "stem": "",
+          "options": [
+            "join",
+            "joining",
+            "to join",
+            "to joining"
+          ],
+          "answerIndex": 1,
+          "subSkill": "verb_tense_or_reduced",
+          "evidenceQuote": "Finally, travelers should consider (11) ____________ local events or small group activities, which enables them to engage (12) ____________ with other people while still uncovering hidden gems off the beaten path.",
+          "explanationVi": "Chọn B (joining). Xét thì động từ hoặc rút gọn mệnh đề quan hệ (V-ing chủ động / V-ed bị động / to-V mục đích). Ngữ cảnh tại chỗ trống (11): \"Finally, travelers should consider (11) ____________ local events or small group activities, which enables them to engage (12) ____________ with other people while still uncovering hidden gems off the beaten path.\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy verb_tense_or_reduced",
+              "noteVi": "A (join) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy verb_tense_or_reduced",
+              "noteVi": "C (to join) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy verb_tense_or_reduced",
+              "noteVi": "D (to joining) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 12,
+          "stem": "",
+          "options": [
+            "mean",
+            "meaningfully",
+            "meaning",
+            "meaningful"
+          ],
+          "answerIndex": 1,
+          "subSkill": "word_formation",
+          "evidenceQuote": "Finally, travelers should consider (11) ____________ local events or small group activities, which enables them to engage (12) ____________ with other people while still uncovering hidden gems off the beaten path.",
+          "explanationVi": "Chọn B (meaningfully). Kiểm tra vị trí cấu trúc (sau mạo từ/tính từ cần danh từ, trước danh từ cần tính từ, bổ nghĩa động từ cần trạng từ) để chia đúng từ loại. Ngữ cảnh tại chỗ trống (12): \"Finally, travelers should consider (11) ____________ local events or small group activities, which enables them to engage (12) ____________ with other people while still uncovering hidden gems off the beaten path.\". Đối chiếu từ vựng: Nhiễu C (meaning): ý nghĩa của từ.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy word_formation",
+              "noteVi": "A (mean) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "C (meaning): ý nghĩa của từ"
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_formation",
+              "noteVi": "D (meaningful) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sectionId": "s3-arrangement",
+      "questionType": "arrangement",
+      "questionRange": [
+        13,
+        17
+      ],
+      "instruction": "Mark the letter A, B, C or D on your answer sheet to indicate the best arrangement of utterances or sentences to make a meaningful exchange or text in each of the following questions from 13 to 17.",
+      "passageText": "",
+      "questions": [
+        {
+          "num": 13,
+          "stem": "a. Customer: Could I get a matcha latte with salted cream on top, please?\nb. Customer: It's June, so I'm definitely treating myself to a cold one.\nc. Barista: No problem! Do you want it iced or hot?",
+          "options": [
+            "c - b - a",
+            "a - c - b",
+            "a - b - c",
+            "b - c - a"
+          ],
+          "answerIndex": 1,
+          "subSkill": "dialogue_order",
+          "evidenceQuote": "",
+          "explanationVi": "Đáp án đúng là B (a - c - b). Câu 'a' đứng đầu vì có lời chào / câu hỏi mở đầu tự nhiên; nối tiếp theo c. (lời chào / câu hỏi mở đầu tự nhiên) → b. (câu triển khai chi tiết mạch ý liền trước). Loại các phương án mở bằng (c, b) vì không phù hợp làm câu dẫn đầu đoạn.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "A đặt 'c.' lên đầu trong khi câu này mang lời chào / câu hỏi mở đầu tự nhiên."
+            },
+            {
+              "idx": 2,
+              "tag": "Đứt mạch liên kết",
+              "noteVi": "C đảo sai trật tự chuyển ý sau câu 'a'."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "D đặt 'b.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            }
+          ]
+        },
+        {
+          "num": 14,
+          "stem": "a. Mia: Hey, have you started revising for the graduation exam yet?\nb. Sam: That'd be awesome. We could quiz each other and sort out the tricky topics.\nc. Mia: Perfect! Let's meet at my place on Saturday and power through those practice tests.\nd. Sam: Yeah, I've been hitting the books hard, especially for math. It's tougher than I thought!\ne. Mia: Tell me about it! I'm freaking out over chemistry. Want to study together this weekend?",
+          "options": [
+            "a - d - e - b - c",
+            "a - d - c - b - e",
+            "e - d - a - b - c",
+            "e - b - a - d - c"
+          ],
+          "answerIndex": 0,
+          "subSkill": "dialogue_order",
+          "evidenceQuote": "",
+          "explanationVi": "Đáp án đúng là A (a - d - e - b - c). Câu 'a' đứng đầu vì có lời chào / câu hỏi mở đầu tự nhiên; nối tiếp theo d. (câu triển khai chi tiết mạch ý liền trước) → e. (câu triển khai chi tiết mạch ý liền trước). Loại các phương án mở bằng (e) vì không phù hợp làm câu dẫn đầu đoạn.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Đứt mạch liên kết",
+              "noteVi": "B đảo sai trật tự chuyển ý sau câu 'a'."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "C đặt 'e.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "D đặt 'e.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            }
+          ]
+        },
+        {
+          "num": 15,
+          "stem": "Dear Dr. Holmes, Principal of ABC Highschool\na. We believe this event will foster community spirit and allow students to contribute meaningfully to Heart of\nGold, helping many disadvantaged children get better access to healthcare.\nb. On behalf of the Music Club, I am writing to respectfully request your permission to organize a musical event\non school premises to raise funds for Heart of Gold.\nc. We commit to handling all logistics, including supervision and financial reporting, responsibly.\nd. We propose holding this event on 15th December in the school's auditorium, aiming to showcase our students'\nmusical talent for a worthy cause.\ne. For further information, I am available to meet at your convenience to discuss this further. Thank you for\nconsidering our request.\nSincerely,",
+          "options": [
+            "b - d - a - e - c",
+            "b - d - a - c - e",
+            "b - a - c - d - e",
+            "b - e - a - d - c"
+          ],
+          "answerIndex": 1,
+          "subSkill": "paragraph_order",
+          "evidenceQuote": "",
+          "explanationVi": "Đáp án đúng là B (b - d - a - c - e). Câu 'b' đứng đầu vì có câu giới thiệu chủ đề / bối cảnh mở đầu; nối tiếp theo d. (câu triển khai chi tiết mạch ý liền trước) → a. (câu triển khai chi tiết mạch ý liền trước). Các phương án còn lại làm đứt quy chiếu giữa câu trước và câu sau.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Đứt mạch liên kết",
+              "noteVi": "A đảo sai trật tự chuyển ý sau câu 'b'."
+            },
+            {
+              "idx": 2,
+              "tag": "Đứt mạch liên kết",
+              "noteVi": "C đảo sai trật tự chuyển ý sau câu 'b'."
+            },
+            {
+              "idx": 3,
+              "tag": "Đứt mạch liên kết",
+              "noteVi": "D đảo sai trật tự chuyển ý sau câu 'b'."
+            }
+          ]
+        },
+        {
+          "num": 16,
+          "stem": "a. However, this sudden exposure can be overwhelming, placing immense pressure on its delicate ecosystems\nand resources.\nb. Once considered a hidden gem, known only to a few locals and accessible via an unmarked trail in the early\n1990s, its visitor numbers have dramatically surged.\nc. A prime example is Horseshoe Bend, a spectacular U-shaped curve in the Colorado River.\nd. Social networking platforms, particularly Instagram, have acted as a powerful catalyst for this transformation.\ne. The rise of social media has profoundly transformed how natural landmarks are discovered and experienced.",
+          "options": [
+            "d - e - c - b – a",
+            "e - b - d - a - c",
+            "e - c - a - d - b",
+            "e - c - b - d - a"
+          ],
+          "answerIndex": 3,
+          "subSkill": "paragraph_order",
+          "evidenceQuote": "",
+          "explanationVi": "Đáp án đúng là D (e - c - b - d - a). Câu 'e' đứng đầu vì có câu giới thiệu chủ đề / bối cảnh mở đầu; nối tiếp theo c. (câu triển khai chi tiết mạch ý liền trước) → b. (câu triển khai chi tiết mạch ý liền trước). Loại các phương án mở bằng (d) vì không phù hợp làm câu dẫn đầu đoạn.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "A đặt 'd.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            },
+            {
+              "idx": 1,
+              "tag": "Đứt mạch liên kết",
+              "noteVi": "B đảo sai trật tự chuyển ý sau câu 'e'."
+            },
+            {
+              "idx": 2,
+              "tag": "Đứt mạch liên kết",
+              "noteVi": "C đảo sai trật tự chuyển ý sau câu 'e'."
+            }
+          ]
+        },
+        {
+          "num": 17,
+          "stem": "a. However, despite this increase in opportunities, many fields still lack sufficient training programs, especially\nin smaller towns.\nb. Career paths have evolved dramatically over the years, with more options available than ever before.\nc. The rise of digital technologies has also created new jobs, especially in fields like IT, marketing, and online\nbusiness.\nd. This shift in the job market has led to a surge in specialized education and training, giving people a chance to\npursue various career interests.\ne. As a result, more young people are seeking out non-traditional careers that allow for remote work and flexible\nschedules.",
+          "options": [
+            "b - c - d - a - e",
+            "b - d - c - a - e",
+            "b - d - e - c - a",
+            "d - b - e - c - a"
+          ],
+          "answerIndex": 0,
+          "subSkill": "paragraph_order",
+          "evidenceQuote": "",
+          "explanationVi": "Đáp án đúng là A (b - c - d - a - e). Câu 'b' đứng đầu vì có câu giới thiệu chủ đề / bối cảnh mở đầu; nối tiếp theo c. (câu triển khai chi tiết mạch ý liền trước) → d. (cụm/đại từ hồi chỉ quy chiếu về danh từ vừa nêu). Loại các phương án mở bằng (d) vì không phù hợp làm câu dẫn đầu đoạn.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Đứt mạch liên kết",
+              "noteVi": "B đảo sai trật tự chuyển ý sau câu 'b'."
+            },
+            {
+              "idx": 2,
+              "tag": "Đứt mạch liên kết",
+              "noteVi": "C đảo sai trật tự chuyển ý sau câu 'b'."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "D đặt 'd.' lên đầu trong khi câu này mang cụm/đại từ hồi chỉ quy chiếu về danh từ vừa nêu."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sectionId": "s4-information_filling",
+      "questionType": "information_filling",
+      "questionRange": [
+        18,
+        22
+      ],
+      "instruction": "Read the following passage and mark the letter A, B, C or D on your answer sheet to indicate the option that best fits each of the numbered blanks from 18 to 22.",
+      "passageText": "Preserving the Night Sky: The Fight Against Light Pollution\nAt a time when interest in astronomy is on the increase, amateur astronomers (18) ____________. The\nreason for this is that the night sky is gradually being lost due to light pollution, (19) ____________. In response\nto this growing threat, the International Dark Sky Association has decided to award Dark Sky Reserve status to\nplaces that have so far escaped the adverse effects of light pollution. (20) ____________. Up to now, only a\nhandful of places have been granted Dark Sky Reserve Status, but there are plans for others to be added so that\namateur astronomers can continue to enjoy the night sky just as much as their professional counterparts. (21)\n____________. Additionally, educational programs are also being developed to raise awareness among\ncommunities about the importance of reducing light pollution. If consistently supported by the governments and\ncitizens, (22) ____________.",
+      "questions": [
+        {
+          "num": 18,
+          "stem": "",
+          "options": [
+            "those who observe the Milky Way from their back gardens face a tough challenge",
+            "from their back gardens, experiencing difficulty growing in observing the Milky Way",
+            "who struggle with watching the Milky Way clearly from their back gardens",
+            "are finding it increasingly difficult to observe the Milky Way from their back gardens"
+          ],
+          "answerIndex": 3,
+          "subSkill": "clause_coherence",
+          "evidenceQuote": "Preserving the Night Sky: The Fight Against Light Pollution At a time when interest in astronomy is on the increase, amateur astronomers (18) ____________.",
+          "explanationVi": "Chọn D (are finding it increasingly difficult to observe the Milky Way from their back gardens). Chọn mệnh đề giữ nguyên chủ ngữ logic và nối mạch nguyên nhân – hệ quả trực tiếp với câu trước/sau chỗ trống. Ngữ cảnh tại chỗ trống (18): \"Preserving the Night Sky: The Fight Against Light Pollution At a time when interest in astronomy is on the increase, amateur astronomers (18) ____________.\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "A (those who observe the Milky Way from their back gardens face a tough challenge) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "B (from their back gardens, experiencing difficulty growing in observing the Milky Way) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "C (who struggle with watching the Milky Way clearly from their back gardens) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 19,
+          "stem": "",
+          "options": [
+            "threatening to make astronomy a privilege that only scientists can enjoy",
+            "that poses a threat to limit astronomy as a benefit exclusive to scientists",
+            "to make astronomy a privilege reserved just for scientific professionals",
+            "potentially restricts astronomy to an enjoyment available only to scientists"
+          ],
+          "answerIndex": 0,
+          "subSkill": "clause_coherence",
+          "evidenceQuote": "The reason for this is that the night sky is gradually being lost due to light pollution, (19) ____________.",
+          "explanationVi": "Chọn A (threatening to make astronomy a privilege that only scientists can enjoy). Chọn mệnh đề giữ nguyên chủ ngữ logic và nối mạch nguyên nhân – hệ quả trực tiếp với câu trước/sau chỗ trống. Ngữ cảnh tại chỗ trống (19): \"The reason for this is that the night sky is gradually being lost due to light pollution, (19) ____________.\".",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "B (that poses a threat to limit astronomy as a benefit exclusive to scientists) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "C (to make astronomy a privilege reserved just for scientific professionals) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "D (potentially restricts astronomy to an enjoyment available only to scientists) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 20,
+          "stem": "",
+          "options": [
+            "When such a place is given this award, in recognition of its exceptional night skies, it is protected by regulations to prevent light pollution",
+            "Furthermore, this award can serve as a marketing tactic to draw in more investors for developing lighting equipment, thereby increasing the number of tourists",
+            "After receiving this award in recognition of its remarkable night skies, such a location remains susceptible to light pollution because of inadequate infrastructure",
+            "This recognition serves as proof of its exceptional night skies, notwithstanding its being protected by local authorities from light pollution"
+          ],
+          "answerIndex": 0,
+          "subSkill": "adverbial_or_connector_clause",
+          "evidenceQuote": "In response to this growing threat, the International Dark Sky Association has decided to award Dark Sky Reserve status to places that have so far escaped the adverse effects of light pollution.",
+          "explanationVi": "Chọn A (When such a place is given this award, in recognition of its exceptional night skies, it is protected by regulations to prevent light pollution). Xác định mệnh đề trạng ngữ chỉ điều kiện/nhượng bộ/thời gian nối mạch ý với câu liền kề. Ngữ cảnh tại chỗ trống (20): \"In response to this growing threat, the International Dark Sky Association has decided to award Dark Sky Reserve status to places that have so far escaped the adverse effects of light pollution.\".",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Bẫy adverbial_or_connector_clause",
+              "noteVi": "B (Furthermore, this award can serve as a marketing tactic to draw in more investors for developing lighting equipment, thereby increasing the number of tourists) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy adverbial_or_connector_clause",
+              "noteVi": "C (After receiving this award in recognition of its remarkable night skies, such a location remains susceptible to light pollution because of inadequate infrastructure) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy adverbial_or_connector_clause",
+              "noteVi": "D (This recognition serves as proof of its exceptional night skies, notwithstanding its being protected by local authorities from light pollution) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 21,
+          "stem": "",
+          "options": [
+            "Some cities' authorities in the world have already implemented very strict lighting rules: outdoor lights must be fully shielded so light doesn't go upward",
+            "This raises the question of whether it is important to put efforts into preserving the dark sky while cities continue to expand at a fast pace",
+            "In order to protect the dark sky from disappearing from the public's eyes, it is more important than ever to encourage cities to expand their areas",
+            "These efforts are crucial as increasing urbanization continues to worsen the problem, making dark sky preservation a global priority"
+          ],
+          "answerIndex": 3,
+          "subSkill": "clause_coherence",
+          "evidenceQuote": "In response to this growing threat, the International Dark Sky Association has decided to award Dark Sky Reserve status to places that have so far escaped the adverse effects of light pollution.",
+          "explanationVi": "Chọn D (These efforts are crucial as increasing urbanization continues to worsen the problem, making dark sky preservation a global priority). Chọn mệnh đề giữ nguyên chủ ngữ logic và nối mạch nguyên nhân – hệ quả trực tiếp với câu trước/sau chỗ trống. Ngữ cảnh tại chỗ trống (21): \"In response to this growing threat, the International Dark Sky Association has decided to award Dark Sky Reserve status to places that have so far escaped the adverse effects of light pollution.\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "A (Some cities' authorities in the world have already implemented very strict lighting rules: outdoor lights must be fully shielded so light doesn't go upward) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "B (This raises the question of whether it is important to put efforts into preserving the dark sky while cities continue to expand at a fast pace) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "C (In order to protect the dark sky from disappearing from the public's eyes, it is more important than ever to encourage cities to expand their areas) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 22,
+          "stem": "",
+          "options": [
+            "future generations will also be able to marvel at the stars, thanks to this initiative",
+            "these initiatives will ensure that future generations can also marvel at the stars",
+            "the ability to marvel at the stars for future generations is a key goal of these initiatives",
+            "the stars can be marveled from anywhere for future generations"
+          ],
+          "answerIndex": 1,
+          "subSkill": "clause_coherence",
+          "evidenceQuote": "If consistently supported by the governments and citizens, (22) ____________.",
+          "explanationVi": "Chọn B (these initiatives will ensure that future generations can also marvel at the stars). Chọn mệnh đề giữ nguyên chủ ngữ logic và nối mạch nguyên nhân – hệ quả trực tiếp với câu trước/sau chỗ trống. Ngữ cảnh tại chỗ trống (22): \"If consistently supported by the governments and citizens, (22) ____________.\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "A (future generations will also be able to marvel at the stars, thanks to this initiative) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "C (the ability to marvel at the stars for future generations is a key goal of these initiatives) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "D (the stars can be marveled from anywhere for future generations) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sectionId": "s5-reading_8",
+      "questionType": "reading_8",
+      "questionRange": [
+        23,
+        30
+      ],
+      "instruction": "Read the following passage and mark the letter A, B, C or D on your answer sheet to indicate the best answer to each of the following questions from 23 to 30.",
+      "passageText": "The contemporary employment landscape is witnessing a notable shift in employee behavior, moving\naway from the previously prevalent trend of 'job hopping'. For years, frequent job changes were often perceived\nnegatively, sometimes even discrediting an employee's commitment. However, recent data suggests a significant\ndecline in voluntary resignations. This new phenomenon, termed 'job hugging', describes a situation where\nemployees opt to remain in their current positions, effectively 'holding tight' to their jobs.\nStatistics from the American labor market indicate a substantial decrease in the number of\nworkers quitting their jobs compared to previous years, highlighting this evolving trend. Data from 2024\nshows that 39.6 million Americans resigned from their jobs, an 11% drop from 2023 and a significant 22%\ndecrease compared to 2022. This sharp decline reflects a major shift in employee attitudes, with many\nindividuals choosing to \"hug\" their current jobs rather than risk changing roles.\nThis hesitation to switch roles is primarily driven by shifting economic realities rather than increased\ncorporate loyalty. Tougher economic conditions, including financial instability, widespread layoffs and a general\nfear of unemployment, have made job security a paramount concern for many. Consequently, the perceived risks\nassociated with seeking new opportunities often outweigh the potential benefits, such as higher salaries or career\nadvancement. Employees are, therefore, prioritizing stability within their existing companies over the uncertainty\nof the external job market.\nA common characteristic of individuals engaged in 'job hugging' is a heightened aversion to risk- taking\nin their career decisions. They may continue in roles even when experiencing dissatisfaction, choosing to endure\nfamiliar challenges rather than venturing into the unknown. This often involves valuing job security above\n\npersonal growth or exploring new career paths. For these employees, the fear of a worse outcome in a new\nenvironment often compels them to stay put, even when other opportunities might exist. This pattern suggests a\nstrategic decision to minimize exposure to market volatility.",
+      "questions": [
+        {
+          "num": 23,
+          "stem": "The word “discrediting” in paragraph 1 is CLOSEST in meaning to ____________.",
+          "options": [
+            "displacing",
+            "confirming",
+            "degrading",
+            "undermining"
+          ],
+          "answerIndex": 3,
+          "subSkill": "closest_meaning",
+          "evidenceQuote": "For years, frequent job changes were often perceived negatively, sometimes even discrediting an employee's commitment.",
+          "explanationVi": "Đáp án đúng là D (undermining). Từ gốc \"discrediting\". Câu gốc: \"For years, frequent job changes were often perceived negatively, sometimes even discrediting an employee's commitment.\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Trái nghĩa / Lệch sắc thái",
+              "noteVi": "A (displacing) không đồng nghĩa với \"discrediting\" trong ngữ cảnh."
+            },
+            {
+              "idx": 1,
+              "tag": "Trái nghĩa / Lệch sắc thái",
+              "noteVi": "B (confirming): Xác nhận, chứng thực, phê chuẩn (cuộc hẹn, vé máy bay, hợp đồng)"
+            },
+            {
+              "idx": 2,
+              "tag": "Trái nghĩa / Lệch sắc thái",
+              "noteVi": "C (degrading) không đồng nghĩa với \"discrediting\" trong ngữ cảnh."
+            }
+          ]
+        },
+        {
+          "num": 24,
+          "stem": "Which of the following best paraphrases the underlined sentence in paragraph 1?\n“Statistics from the American labor market indicate a substantial decrease in the number of workers quitting\ntheir jobs compared to previous years, highlighting this evolving trend.”",
+          "options": [
+            "The American labor market shows that fewer people are leaving their jobs now than before, reflecting a new trend.",
+            "The evolving trend in the American labor market is a decrease in job hugging due to new statistics recorded over the previous years.",
+            "In the last couple of years, the number of workers quitting jobs has soared, indicating a new trend in the American labor market.",
+            "There are more workers deciding to commit to their jobs in the American labor market, changing the employment trend."
+          ],
+          "answerIndex": 0,
+          "subSkill": "paraphrase_sentence",
+          "evidenceQuote": "The contemporary employment landscape is witnessing a notable shift in employee behavior, moving away from the previously prevalent trend of 'job hopping'.",
+          "explanationVi": "Đáp án đúng là A (The American labor market shows that fewer people are leaving their jobs now than before, reflecting a new trend.). Dẫn chứng: \"The contemporary employment landscape is witnessing a notable shift in employee behavior, moving away from the previously prevalent trend of 'job hopping'.\". Phân tích bẫy loại trừ: B: Sai lệch / Đảo cực chi tiết · C: Sai lệch / Đảo cực chi tiết · D: Sai lệch / Đảo cực chi tiết.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "B lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "C lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 25,
+          "stem": "Which of the following is NOT mentioned in paragraph 3 as a factor contributing to job hugging?",
+          "options": [
+            "widespread layoffs",
+            "fear of unemployment",
+            "career advancement",
+            "financial instability"
+          ],
+          "answerIndex": 2,
+          "subSkill": "negative_fact",
+          "evidenceQuote": "Consequently, the perceived risks associated with seeking new opportunities often outweigh the potential benefits, such as higher salaries or career advancement.",
+          "explanationVi": "Đáp án đúng là C (career advancement). Dẫn chứng: \"Consequently, the perceived risks associated with seeking new opportunities often outweigh the potential benefits, such as higher salaries or career advancement.\". Phân tích bẫy loại trừ: A: Có nhắc trong bài (bị loại vì đề hỏi NOT/EXCEPT) · B: Thông tin xuất hiện trong đoạn văn · D: Có nhắc trong bài (bị loại vì đề hỏi NOT/EXCEPT).",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Có nhắc trong bài (bị loại vì đề hỏi NOT/EXCEPT)",
+              "noteVi": "A chứa thông tin đã đề cập (widespread, layoffs) nên loại."
+            },
+            {
+              "idx": 1,
+              "tag": "Thông tin xuất hiện trong đoạn văn",
+              "noteVi": "B thuộc nhóm chi tiết có căn cứ trong bài đọc."
+            },
+            {
+              "idx": 3,
+              "tag": "Có nhắc trong bài (bị loại vì đề hỏi NOT/EXCEPT)",
+              "noteVi": "D chứa thông tin đã đề cập (financial, instability) nên loại."
+            }
+          ]
+        },
+        {
+          "num": 26,
+          "stem": "Which of the following is TRUE according to paragraph 3?",
+          "options": [
+            "Job security is less important than personal growth for job huggers",
+            "Job huggers often leave their jobs if they are dissatisfied.",
+            "Job huggers are usually eager to take risks in their careers.",
+            "Job huggers may stay in roles despite feeling unhappy."
+          ],
+          "answerIndex": 3,
+          "subSkill": "detail_comprehension",
+          "evidenceQuote": "This hesitation to switch roles is primarily driven by shifting economic realities rather than increased corporate loyalty.",
+          "explanationVi": "Đáp án đúng là D (Job huggers may stay in roles despite feeling unhappy.). Dẫn chứng: \"This hesitation to switch roles is primarily driven by shifting economic realities rather than increased corporate loyalty.\". Phân tích bẫy loại trừ: A: Sai lệch / Đảo cực chi tiết · B: Sai lệch / Đảo cực chi tiết · C: Sai lệch / Đảo cực chi tiết.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "A lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 1,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "B lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "C lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 27,
+          "stem": "The word “aversion” in paragraph 4 is OPPOSITE in meaning to ____________.",
+          "options": [
+            "commitment",
+            "preference",
+            "trend",
+            "negligence"
+          ],
+          "answerIndex": 1,
+          "subSkill": "opposite_meaning",
+          "evidenceQuote": "A common characteristic of individuals engaged in 'job hugging' is a heightened aversion to risk- taking in their career decisions.",
+          "explanationVi": "Đáp án đúng là B (preference). Từ gốc \"aversion\". Câu gốc: \"A common characteristic of individuals engaged in 'job hugging' is a heightened aversion to risk- taking in their career decisions.\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Đồng nghĩa / Lệch nghĩa (bẫy ngược đề)",
+              "noteVi": "A (commitment) không trái nghĩa với \"aversion\" trong ngữ cảnh."
+            },
+            {
+              "idx": 2,
+              "tag": "Đồng nghĩa / Lệch nghĩa (bẫy ngược đề)",
+              "noteVi": "C (trend) không trái nghĩa với \"aversion\" trong ngữ cảnh."
+            },
+            {
+              "idx": 3,
+              "tag": "Đồng nghĩa / Lệch nghĩa (bẫy ngược đề)",
+              "noteVi": "D (negligence) không trái nghĩa với \"aversion\" trong ngữ cảnh."
+            }
+          ]
+        },
+        {
+          "num": 28,
+          "stem": "The word “They” in paragraph 3 refers to ____________.",
+          "options": [
+            "familiar challenges",
+            "individuals",
+            "career decisions",
+            "career paths"
+          ],
+          "answerIndex": 1,
+          "subSkill": "reference",
+          "evidenceQuote": "They may continue in roles even when experiencing dissatisfaction, choosing to endure familiar challenges rather than venturing into the unknown.",
+          "explanationVi": "Đáp án đúng là B (individuals). Dẫn chứng: \"They may continue in roles even when experiencing dissatisfaction, choosing to endure familiar challenges rather than venturing into the unknown.\". Phân tích bẫy loại trừ: A: Sai lệch / Đảo cực chi tiết · C: Sai lệch / Đảo cực chi tiết · D: Sai lệch / Đảo cực chi tiết.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "A lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "C lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 29,
+          "stem": "Which paragraph provides data to show the increasing trend of “job hugging”?",
+          "options": [
+            "Paragraph 4",
+            "Paragraph 1",
+            "Paragraph 3",
+            "Paragraph 2"
+          ],
+          "answerIndex": 3,
+          "subSkill": "detail_comprehension",
+          "evidenceQuote": "This new phenomenon, termed 'job hugging', describes a situation where employees opt to remain in their current positions, effectively 'holding tight' to their jobs.",
+          "explanationVi": "Đáp án đúng là D (Paragraph 2). Dẫn chứng: \"This new phenomenon, termed 'job hugging', describes a situation where employees opt to remain in their current positions, effectively 'holding tight' to their jobs.\". Phân tích bẫy loại trừ: A: Suy diễn ngoài phạm vi bài · B: Suy diễn ngoài phạm vi bài · C: Suy diễn ngoài phạm vi bài.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "A đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 1,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "B đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 2,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "C đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            }
+          ]
+        },
+        {
+          "num": 30,
+          "stem": "Which paragraph mentions the definition of “job hugging”?",
+          "options": [
+            "Paragraph 1",
+            "Paragraph 2",
+            "Paragraph 3",
+            "Paragraph 4"
+          ],
+          "answerIndex": 0,
+          "subSkill": "detail_comprehension",
+          "evidenceQuote": "This new phenomenon, termed 'job hugging', describes a situation where employees opt to remain in their current positions, effectively 'holding tight' to their jobs.",
+          "explanationVi": "Đáp án đúng là A (Paragraph 1). Dẫn chứng: \"This new phenomenon, termed 'job hugging', describes a situation where employees opt to remain in their current positions, effectively 'holding tight' to their jobs.\". Phân tích bẫy loại trừ: B: Suy diễn ngoài phạm vi bài · C: Suy diễn ngoài phạm vi bài · D: Suy diễn ngoài phạm vi bài.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "B đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 2,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "C đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 3,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "D đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sectionId": "s6-reading_10",
+      "questionType": "reading_10",
+      "questionRange": [
+        31,
+        40
+      ],
+      "instruction": "Read the passage and mark the letter A, B, C, or D on your answer sheet to indicate the best answer to each of the following questions from 31 to 40.",
+      "passageText": "The rapid proliferation of artificial intelligence (AI) tools, particularly generative AI, has sparked a\nprofound debate concerning their impact on human cognition. While celebrated for their capacity to enhance\nproductivity and automate complex tasks, a growing body of research suggests that an over- reliance on these\ntechnologies might inadvertently blunt our thinking skills. This apprehension echoes historical concerns, such\nas Socrates's distrust of the written word, which he feared would diminish memory and intellectual rigor. Though\nthe great philosopher's specific fears about writing proved unfounded, the underlying anxiety about new\ncognitive technologies and their potential to reshape our mental faculties persists in the age of AI.\nEmpirical studies are now providing concrete evidence for these contemporary worries. Researchers have\nobserved that even seasoned professionals tend to disengage their critical thinking skills when routinely using\ngenerative AI for tasks requiring analysis or synthesis. Furthermore, excessive dependence on AI during learning\nprocesses has been linked to reduced brain connectivity and a decrease in the memorability of information. This\nphenomenon is often attributed to a maladaptive form of \"cognitive offloading,\" where instead of using AI to\nfree up mental resources for higher-order thinking, individuals delegate fundamental cognitive processes entirely.\nSuch delegation, when unchecked, hinders the development and maintenance of essential mental muscles,\npotentially transforming our minds into mere passive recipients rather than active processors of\ninformation.\n[I] However, the narrative is not entirely one of decline. Many experts propose that AI, when leveraged\njudiciously, can serve as a powerful tool for human intelligence. The key lies in shifting from passive\n\nconsumption to active, critical engagement. [II] Instead of asking AI for complete answers, users can employ it\nto generate diverse perspectives, identify potential biases, or even challenge their own assumptions. This\napproach transforms AI from a crutch into a sparring partner, fostering a dynamic interaction that can sharpen\nreasoning and deepen understanding. [III] Strategies include fact-checking AI outputs, iteratively refining\nprompts to encourage deeper processing, and dedicating mental effort to understanding why AI provides certain\ninformation. The challenge, therefore, is not to reject AI, but to cultivate a mindful approach to its integration\ninto our daily lives and professional practices. [IV]\nBy understanding the mechanisms of cognitive offloading and consciously designing interactions that\npromote active learning and critical evaluation, we can harness AI's immense potential without succumbing to\nits pitfalls. This requires a concerted effort from individuals, educators, and developers to foster \"AI literacy\" -\nthe ability to effectively and ethically engage with AI technologies. Ultimately, the future impact of AI on human\ncognition will be less about the technology's inherent nature and more about how we choose to interact with it.",
+      "questions": [
+        {
+          "num": 31,
+          "stem": "The author mentions Socrates's historical concerns in paragraph 1 primarily to ____________.",
+          "options": [
+            "highlight the philosophical debate between ancient and modern thinkers",
+            "prove that historical anxieties about technology are always misplaced",
+            "suggest that writing, like AI, ultimately harms human memory",
+            "demonstrate a constant fear surrounding innovative cognitive technologies"
+          ],
+          "answerIndex": 3,
+          "subSkill": "main_idea_summary",
+          "evidenceQuote": "This apprehension echoes historical concerns, such as Socrates's distrust of the written word, which he feared would diminish memory and intellectual rigor.",
+          "explanationVi": "Đáp án đúng là D (demonstrate a constant fear surrounding innovative cognitive technologies). Dẫn chứng: \"This apprehension echoes historical concerns, such as Socrates's distrust of the written word, which he feared would diminish memory and intellectual rigor.\". Phân tích bẫy loại trừ: A: Suy diễn ngoài phạm vi bài · B: Bẫy tuyệt đối hóa (Extreme) · C: Sai lệch / Đảo cực chi tiết.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "A đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy tuyệt đối hóa (Extreme)",
+              "noteVi": "B dùng từ khẳng định tuyệt đối (only/always/never/all...) vượt mức đoạn văn."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "C lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 32,
+          "stem": "Which of the following best summarizes the main idea of paragraph 2?",
+          "options": [
+            "Experienced professionals are more susceptible to the negative cognitive effects of AI than other people due to the nature of their work.",
+            "Empirical evidence suggests over-reliance on AI can impair critical thinking and memory due to improper cognitive offloading.",
+            "It has been argued among researchers whether AI tools are inherently detrimental to brain connectivity and memory formation when used constantly.",
+            "Cognitive offloading is the use of external tools such as AI to reduce the mental effort needed for a task, thereby lowering cognitive load."
+          ],
+          "answerIndex": 1,
+          "subSkill": "main_idea_summary",
+          "evidenceQuote": "This phenomenon is often attributed to a maladaptive form of \"cognitive offloading,\" where instead of using AI to free up mental resources for higher-order thinking, individuals delegate fundamental cognitive processes entirely.",
+          "explanationVi": "Đáp án đúng là B (Empirical evidence suggests over-reliance on AI can impair critical thinking and memory due to improper cognitive offloading.). Dẫn chứng: \"This phenomenon is often attributed to a maladaptive form of \"cognitive offloading,\" where instead of using AI to free up mental resources for higher-order thinking, individuals delegate fundamental cognitive processes entirely.\". Phân tích bẫy loại trừ: A: Sai lệch / Đảo cực chi tiết · C: Sai lệch / Đảo cực chi tiết · D: Sai lệch / Đảo cực chi tiết.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "A lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "C lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 33,
+          "stem": "Which of the following is NOT mentioned in the passage as a potential negative consequence of\nusing generative AI excessively?",
+          "options": [
+            "Reduced brain connectivity.",
+            "Lowered interpersonal competence.",
+            "Weakened mental muscles",
+            "Decreased memorability of information."
+          ],
+          "answerIndex": 1,
+          "subSkill": "negative_fact",
+          "evidenceQuote": "Researchers have observed that even seasoned professionals tend to disengage their critical thinking skills when routinely using generative AI for tasks requiring analysis or synthesis.",
+          "explanationVi": "Đáp án đúng là B (Lowered interpersonal competence.). Dẫn chứng: \"Researchers have observed that even seasoned professionals tend to disengage their critical thinking skills when routinely using generative AI for tasks requiring analysis or synthesis.\". Phân tích bẫy loại trừ: A: Có nhắc trong bài (bị loại vì đề hỏi NOT/EXCEPT) · C: Có nhắc trong bài (bị loại vì đề hỏi NOT/EXCEPT) · D: Có nhắc trong bài (bị loại vì đề hỏi NOT/EXCEPT).",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Có nhắc trong bài (bị loại vì đề hỏi NOT/EXCEPT)",
+              "noteVi": "A chứa thông tin đã đề cập (reduced, brain, connectivity) nên loại."
+            },
+            {
+              "idx": 2,
+              "tag": "Có nhắc trong bài (bị loại vì đề hỏi NOT/EXCEPT)",
+              "noteVi": "C chứa thông tin đã đề cập (mental, muscles) nên loại."
+            },
+            {
+              "idx": 3,
+              "tag": "Có nhắc trong bài (bị loại vì đề hỏi NOT/EXCEPT)",
+              "noteVi": "D chứa thông tin đã đề cập (memorability, information) nên loại."
+            }
+          ]
+        },
+        {
+          "num": 34,
+          "stem": "The phrase “apprehension” in paragraph 1 most likely means ____________.",
+          "options": [
+            "worry",
+            "uncertainty",
+            "adversity",
+            "argument"
+          ],
+          "answerIndex": 0,
+          "subSkill": "inference",
+          "evidenceQuote": "This apprehension echoes historical concerns, such as Socrates's distrust of the written word, which he feared would diminish memory and intellectual rigor.",
+          "explanationVi": "Đáp án đúng là A (worry). Dẫn chứng: \"This apprehension echoes historical concerns, such as Socrates's distrust of the written word, which he feared would diminish memory and intellectual rigor.\". Phân tích bẫy loại trừ: B: Suy diễn ngoài phạm vi bài · C: Suy diễn ngoài phạm vi bài · D: Suy diễn ngoài phạm vi bài.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "B đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 2,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "C đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 3,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "D đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            }
+          ]
+        },
+        {
+          "num": 35,
+          "stem": "The word “their” in paragraph 3 refers to ____________.",
+          "options": [
+            "biases'",
+            "professionals'",
+            "users'",
+            "perspectives'"
+          ],
+          "answerIndex": 2,
+          "subSkill": "reference",
+          "evidenceQuote": "The rapid proliferation of artificial intelligence (AI) tools, particularly generative AI, has sparked a profound debate concerning their impact on human cognition.",
+          "explanationVi": "Đáp án đúng là C (users'). Dẫn chứng: \"The rapid proliferation of artificial intelligence (AI) tools, particularly generative AI, has sparked a profound debate concerning their impact on human cognition.\". Phân tích bẫy loại trừ: A: Suy diễn ngoài phạm vi bài · B: Suy diễn ngoài phạm vi bài · D: Suy diễn ngoài phạm vi bài.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "A đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 1,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "B đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 3,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "D đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            }
+          ]
+        },
+        {
+          "num": 36,
+          "stem": "Which of the following best paraphrases the underlined sentence in paragraph 2?\n“Such delegation, when unchecked, hinders the development and maintenance of essential mental muscles,\npotentially transforming our minds into mere passive recipients rather than active processors of information.”",
+          "options": [
+            "If left unregulated, delegating tasks to AI might prevent us from staying active, causing the brain to lose certain cognitive functions assisting with processing information.",
+            "The uncontrolled usage of AI for mental tasks will inevitably impede cognitive growth, making individuals less active in processing information.",
+            "Giving mental tasks to AI, without proper oversight, can weaken cognitive development, leading to a state where minds passively accept information instead of actively engaging with it.",
+            "The unchecked delegation of mental responsibilities to AI has been reported to lead to a decline in cognitive functions, turning individuals into passive receivers of data."
+          ],
+          "answerIndex": 2,
+          "subSkill": "paraphrase_sentence",
+          "evidenceQuote": "This phenomenon is often attributed to a maladaptive form of \"cognitive offloading,\" where instead of using AI to free up mental resources for higher-order thinking, individuals delegate fundamental cognitive processes entirely.",
+          "explanationVi": "Đáp án đúng là C (Giving mental tasks to AI, without proper oversight, can weaken cognitive development, leading to a state where minds passively accept information instead of actively engaging with it.). Dẫn chứng: \"This phenomenon is often attributed to a maladaptive form of \"cognitive offloading,\" where instead of using AI to free up mental resources for higher-order thinking, individuals delegate fundamental cognitive processes entirely.\". Phân tích bẫy loại trừ: A: Sai lệch / Đảo cực chi tiết · B: Sai lệch / Đảo cực chi tiết · D: Sai lệch / Đảo cực chi tiết.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "A lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 1,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "B lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 37,
+          "stem": "The phrase “succumbing to its pitfalls” in paragraph 4 is OPPOSITE in meaning to\n____________.",
+          "options": [
+            "falling into traps",
+            "overcoming obstacles",
+            "giving in to hazards",
+            "yielding to challenges"
+          ],
+          "answerIndex": 1,
+          "subSkill": "opposite_meaning",
+          "evidenceQuote": "[IV] By understanding the mechanisms of cognitive offloading and consciously designing interactions that promote active learning and critical evaluation, we can harness AI's immense potential without succumbing to its pitfalls.",
+          "explanationVi": "Đáp án đúng là B (overcoming obstacles). Từ gốc \"succumbing to its pitfalls\". Câu gốc: \"[IV] By understanding the mechanisms of cognitive offloading and consciously designing interactions that promote active learning and critical evaluation, we can harness AI's immense potential without succumbing to its pitfalls.\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Đồng nghĩa / Lệch nghĩa (bẫy ngược đề)",
+              "noteVi": "A (falling into traps) không trái nghĩa với \"succumbing to its pitfalls\" trong ngữ cảnh."
+            },
+            {
+              "idx": 2,
+              "tag": "Đồng nghĩa / Lệch nghĩa (bẫy ngược đề)",
+              "noteVi": "C (giving in to hazards) không trái nghĩa với \"succumbing to its pitfalls\" trong ngữ cảnh."
+            },
+            {
+              "idx": 3,
+              "tag": "Đồng nghĩa / Lệch nghĩa (bẫy ngược đề)",
+              "noteVi": "D (yielding to challenges) không trái nghĩa với \"succumbing to its pitfalls\" trong ngữ cảnh."
+            }
+          ]
+        },
+        {
+          "num": 38,
+          "stem": "It can be inferred from the passage that developing ‘AI literacy’ would primarily involve\n____________.",
+          "options": [
+            "focusing solely on the technical aspects of AI development and programming",
+            "learning to critically evaluate, actively engage with, and ethically use AI technologies",
+            "passively accepting AI outputs to maximize efficiency and productivity",
+            "completely avoiding the use of generative AI tools in academic and professional settings"
+          ],
+          "answerIndex": 1,
+          "subSkill": "inference",
+          "evidenceQuote": "This requires a concerted effort from individuals, educators, and developers to foster \"AI literacy\" - the ability to effectively and ethically engage with AI technologies.",
+          "explanationVi": "Đáp án đúng là B (learning to critically evaluate, actively engage with, and ethically use AI technologies). Dẫn chứng: \"This requires a concerted effort from individuals, educators, and developers to foster \"AI literacy\" - the ability to effectively and ethically engage with AI technologies.\". Phân tích bẫy loại trừ: A: Bẫy tuyệt đối hóa (Extreme) · C: Sai lệch / Đảo cực chi tiết · D: Bẫy tuyệt đối hóa (Extreme).",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy tuyệt đối hóa (Extreme)",
+              "noteVi": "A dùng từ khẳng định tuyệt đối (only/always/never/all...) vượt mức đoạn văn."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "C lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy tuyệt đối hóa (Extreme)",
+              "noteVi": "D dùng từ khẳng định tuyệt đối (only/always/never/all...) vượt mức đoạn văn."
+            }
+          ]
+        },
+        {
+          "num": 39,
+          "stem": "Where in the passage does the following sentence best fit?\n“This means that users must consciously adopt strategies that encourage active thought rather than simply\naccepting AI-generated content.”",
+          "options": [
+            "[III]",
+            "[IV]",
+            "[II]",
+            "[I]"
+          ],
+          "answerIndex": 2,
+          "subSkill": "sentence_insertion",
+          "evidenceQuote": "[II] Instead of asking AI for complete answers, users can employ it to generate diverse perspectives, identify potential biases, or even challenge their own assumptions.",
+          "explanationVi": "Đáp án đúng là C ([II]). Dẫn chứng: \"[II] Instead of asking AI for complete answers, users can employ it to generate diverse perspectives, identify potential biases, or even challenge their own assumptions.\". Phân tích bẫy loại trừ: A: Suy diễn ngoài phạm vi bài · B: Suy diễn ngoài phạm vi bài · D: Suy diễn ngoài phạm vi bài.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "A đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 1,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "B đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 3,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "D đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            }
+          ]
+        },
+        {
+          "num": 40,
+          "stem": "Which of the following best summarizes the main idea of the passage?",
+          "options": [
+            "Cognitive offloading, a millennial-old strategy, is now being misused with AI, requiring a complete overhaul of educational systems in order to prevent people from over-relying on it.",
+            "The debate surrounding AI's impact on human cognition is complex, but current research has supported its negative effects, urging people to refrain from this risky technology.",
+            "While AI presents risks to cognitive function through over-reliance, mindful and active engagement can transform it into a powerful tool for intellectual augmentation.",
+            "Generative AI tools are fundamentally detrimental to human cognitive abilities, echoing ancient philosophical warnings. THE END"
+          ],
+          "answerIndex": 2,
+          "subSkill": "main_idea_summary",
+          "evidenceQuote": "While celebrated for their capacity to enhance productivity and automate complex tasks, a growing body of research suggests that an over- reliance on these technologies might inadvertently blunt our thinking skills.",
+          "explanationVi": "Đáp án đúng là C (While AI presents risks to cognitive function through over-reliance, mindful and active engagement can transform it into a powerful tool for intellectual augmentation.). Dẫn chứng: \"While celebrated for their capacity to enhance productivity and automate complex tasks, a growing body of research suggests that an over- reliance on these technologies might inadvertently blunt our thinking skills.\". Phân tích bẫy loại trừ: A: Sai lệch / Đảo cực chi tiết · B: Sai lệch / Đảo cực chi tiết · D: Sai lệch / Đảo cực chi tiết.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "A lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 1,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "B lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "pool": "mock"
+}

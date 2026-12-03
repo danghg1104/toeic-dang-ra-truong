@@ -1,0 +1,1330 @@
+{
+  "examId": "thpt-2026-60",
+  "title": "Bộ Đề Thi Nâng Cao B2–C2 THPT 2026 — Đề Thi Thử Số 01",
+  "year": 2026,
+  "sourceType": "bo_minh_hoa",
+  "pool": "mock",
+  "difficultyBand": "hard",
+  "durationMinutes": 50,
+  "totalQuestions": 40,
+  "fingerprint": "4fa27f78b65a",
+  "sections": [
+    {
+      "sectionId": "s1-announcement_cloze",
+      "questionType": "announcement_cloze",
+      "questionRange": [
+        1,
+        6
+      ],
+      "instruction": "Read the following article and mark the letter A, B, C or D, or D to indicate the correct option that best fits each of the numbered blanks from 1 to 6.",
+      "passageText": "The Phenomenon of Social Media Addiction\n\nContemporary research has revealed disturbing patterns regarding digital dependency,\nparticularly among younger demographics. The (1) ______ concerning nature of social media\naddiction has prompted psychologists worldwide to investigate its underlying mechanisms. Social\nmedia platforms are deliberately designed to trigger dopamine releases through intermittent\nreinforcement schedules, (2) ______ creating powerful psychological dependencies that\nmirror traditional addiction patterns.\n\nThe neurochemical processes involved are remarkably sophisticated. When users receive\nnotifications or positive feedback, their brains release dopamine in anticipation of rewards. This\nbiological response compels individuals (3) ______ compulsive checking behaviors, often\ndisrupting sleep patterns, academic performance, and interpersonal relationships. Mental health\nprofessionals emphasize the urgency of addressing this epidemic before it becomes irreversible.\n\nRehabilitation requires multifaceted approaches. Therapists recommend that individuals\nshould (4) ______ decisive action by establishing digital boundaries and engaging in\nalternative activities. Additionally, they advocate for the implementation of applications (5) ______ screen time and sending periodic reminders about usage limits. Finally, creating\nsupportive environments using natural (6) ______ rather than artificial stimulation can\nsignificantly enhance recovery prospects.",
+      "passageVi": "Các nghiên cứu đương đại đã phát hiện ra những mô hình đáng lo ngại liên quan đến sự phụ thuộc kỹ thuật số, đặc biệt là ở nhóm dân số trẻ hơn. Bản chất (1) ngày càng đáng lo ngại của chứng nghiện mạng xã hội đã thúc đẩy các nhà tâm lý học trên thế giới cơ chế tiêm ân của nó. Các trang mạng xã hội được thiết kế để kích hoạt sự giải phóng dopamine thông qua các lịch trình củng reinforce ngắt quãng, (2) từ đó tạo ra sự phụ thuộc tâm lý mạnh mẽ phản chiếu các mô hình nghiện truyền thống. Các quá trình than kinh — hóa học liên quan rất tinh vi. Khi người dùng nhận được thông báo hoặc phản hồi tích cực, não của họ giải phóng dopamine để dự đoán phần thưởng. Phản ứng sinh học này buộc cá nhân (3) phải thực hiện các hành vi kiểm tra một cách cưỡng bức, thường làm gián đoạn giấc ngủ, kết quả học tập và các mối quan hệ xã hội. Sức khỏe tâm thần nhấn mạnh sự cần bách trong việc giải quyết dịch bệnh này trước khi Việc phục hồi đòi hỏi những cách tiếp cận phương diện. Các nhà trị liệu khuyến nghị cá nhân nên (4) thực hiện hành động dứt khoát bằng cách thiết lập ranh giới kỹ thuật số và tham gia vào các hoạt động thay thế. Ngoài ra, họ ủng hộ việc triển khai các ứng dụng (5) để giám sát thời gian sử dụng và gửi lời nhắc định kỳ về giới hạn sử dụng. Cùng như, việc tạo ra các môi trường hỗ trợ sử dụng (6) các kích thích tự nhiên thay vì kích thích nhân tạo có thể cải thiện đáng kể triển vọng phục hồi.",
+      "questions": [
+        {
+          "num": 1,
+          "stem": "",
+          "options": [
+            "increasingly",
+            "increase",
+            "increased",
+            "increasing"
+          ],
+          "answerIndex": 0,
+          "subSkill": "word_formation",
+          "evidenceQuote": "The (1) ______ concerning nature of social media addiction has prompted psychologists worldwide to investigate its underlying mechanisms.",
+          "explanationVi": "Đáp án “increasingly” là trang từ, phù hợp về mặt ngữ pháp và nghĩa, diễn tả mức độ “ngày càng” đáng lo ngại của tình trạng nghiện mạng xã hội. Trong câu, từ này có nghĩa cho tính từ “concerning” tạo thành cụm “increasingly concerning nature” nghĩa là “ban chất ngày càng đáng lo ngại”. Các đáp án khác không phù hợp: “increase” (động từ hoặc danh từ) không đúng ngữ pháp ở đây; “increased” (tính từ hoặc quá khứ phân từ) sẽ mang nghĩa “đã tăng”, không thể hiện mức độ tăng; “increasing” (tính từ) thì cần cấu trúc khác, không kết hợp trực tiếp với “concerning” để diễn tả mức độ.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Bẫy word_formation",
+              "noteVi": "B (increase) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy word_formation",
+              "noteVi": "C (increased) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_formation",
+              "noteVi": "D (increasing) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 2,
+          "stem": "",
+          "options": [
+            "in contrast to",
+            "thereby",
+            "nevertheless",
+            "furthermore"
+          ],
+          "answerIndex": 1,
+          "subSkill": "word_order_or_collocation",
+          "evidenceQuote": "Social media platforms are deliberately designed to trigger dopamine releases through intermittent reinforcement schedules, (2) ______ creating powerful psychological dependencies that mirror traditional addiction patterns.",
+          "explanationVi": "Đáp án “thereby” mang nghĩa “và do đó” hoặc “từ đó mà”, chỉ kết quả trực tiếp của hành động trước đó. Câu này mô tả việc các nạn xã hội được thiết kế để kích hoạt dopamine qua lịch trình thưởng ngẫu nhiên, từ đó (thereby) tạo ra sự phụ thuộc tâm lý mạnh. “In contrast to” (trái ngược với) không hợp logic vì câu không so sánh; “nevertheless” (tuy nhiên) mang nghĩa đối lập nên không khớp; “furthermore” (hơn nữa) chỉ thêm thông tin, không nhấn mạnh quan hệ nguyên nhân - kết quả.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy word_order_or_collocation",
+              "noteVi": "A (in contrast to) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "C (nevertheless): tuy nhiên, dẫu vậy"
+            },
+            {
+              "idx": 3,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "D (furthermore): vả lại, ngoài ra còn"
+            }
+          ]
+        },
+        {
+          "num": 3,
+          "stem": "",
+          "options": [
+            "with",
+            "for",
+            "to",
+            "in"
+          ],
+          "answerIndex": 2,
+          "subSkill": "preposition",
+          "evidenceQuote": "This biological response compels individuals (3) ______ compulsive checking behaviors, often disrupting sleep patterns, academic performance, and interpersonal relationships.",
+          "explanationVi": "Đáp án “to” phù hợp vì cụm “compel someone to do something” (khiến ai đó làm gì) là cấu trúc chuân. Câu này diễn tả phản ứng sinh học thúc đẩy cá nhân phải thực hiện hành vi kiểm tra thông báo một cách cưỡng bức. Các đáp án khác sai ngữ pháp: “with”, “for”, “in” không đi với “compel” dé tạo nghĩa đúng.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy preposition",
+              "noteVi": "A (with) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy preposition",
+              "noteVi": "B (for) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy preposition",
+              "noteVi": "D (in) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 4,
+          "stem": "",
+          "options": [
+            "make",
+            "take",
+            "do",
+            "have"
+          ],
+          "answerIndex": 1,
+          "subSkill": "word_choice",
+          "evidenceQuote": "Therapists recommend that individuals should (4) ______ decisive action by establishing digital boundaries and engaging in alternative activities.",
+          "explanationVi": "Đáp án “take” là đúng vì cụm “take decisive action” là collocation chuẩn trong tiếng Anh, nghĩa là “thực hiện hành động dứt khoát”. “Make decisive action” không đúng collocation (thường là “make a decision” chứ không “make action”); “do” thường dùng với hoạt động chung hoặc công việc, không kết hợp tự nhiên với “action” trong nghĩa nay; “have decisive action” không chuẩn.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy word_choice",
+              "noteVi": "A (make) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy word_choice",
+              "noteVi": "C (do) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_choice",
+              "noteVi": "D (have) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 5,
+          "stem": "",
+          "options": [
+            "monitor",
+            "monitoring",
+            "to monitor",
+            "monitored"
+          ],
+          "answerIndex": 2,
+          "subSkill": "verb_tense_or_reduced",
+          "evidenceQuote": "Additionally, they advocate for the implementation of applications (5) ______ screen time and sending periodic reminders about usage limits.",
+          "explanationVi": "Đáp án “to monitor” được chọn vì cấu trúc “advocate for the implementation of applications to monitor ...” sử dụng động từ nguyên mẫu để diễn tả mục đích của các ứng dụng. “Monitor” (động từ nguyên thể) đứng một mình không phù hợp với ngữ pháp sau “implementation of applications”; “monitoring” (danh động từ) sẽ thay đổi nghĩa, nhấn vào hành động giám sát nói chung chứ không chỉ mục đích của ứng dụng; “monitored” (quá khứ phân từ) sai vì không hợp ngữ pháp trong mệnh đề này.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "A (monitor): màn hình máy tính"
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy verb_tense_or_reduced",
+              "noteVi": "B (monitoring) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy verb_tense_or_reduced",
+              "noteVi": "D (monitored) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 6,
+          "stem": "",
+          "options": [
+            "stimuli",
+            "responses",
+            "reactions",
+            "influences"
+          ],
+          "answerIndex": 0,
+          "subSkill": "word_choice",
+          "evidenceQuote": "Finally, creating supportive environments using natural (6) ______ rather than artificial stimulation can significantly enhance recovery prospects.",
+          "explanationVi": "Đáp án “stimuli” là số nhiều của “stimulus”, nghĩa là “các kích thích” (thường dùng trong sinh học, tâm lý). Câu này nói về việc tạo môi trường hỗ trợ sử dụng các kích thích tự nhiên thay vì kích thích nhân tạo, để cải thiện khả năng phục hồi. “Responses” (phản ứng), “reactions” (phản ứng, sự đáp trả), và “influences” (ảnh hưởng) không hợp vì câu nhấn mạnh vào nguồn gây tác động (stimuli), chứ không phải phản ứng hay ảnh hưởng của con người. 1",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Bẫy word_choice",
+              "noteVi": "B (responses) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "C (reactions): phản ứng đáp lại tự nhiên"
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_choice",
+              "noteVi": "D (influences) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sectionId": "s2-leaflet_cloze",
+      "questionType": "leaflet_cloze",
+      "questionRange": [
+        7,
+        12
+      ],
+      "instruction": "Read the following article and mark the letter A, B, C or D, or D to indicate the correct option that best fits each of the numbered blanks from 7 to 12.",
+      "passageText": "The Renaissance of Artisanal Craftsmanship\n\nIn our increasingly digitized world, many consumers are beginning to (7) ______ the\nintrinsic value of handcrafted goods over mass-produced alternatives. This cultural shift represents\na fundamental rejection of disposable consumer culture in favor of sustainable, meaningful\nownership. Artisans report experiencing unprecedented demand for their meticulously crafted\nproducts.\n\nContemporary craftspeople invest a tremendous (8) ______ of time mastering\ntraditional techniques that have been transmitted through generations. When they are (9) ______ these ancient methods, artisans often discover profound connections to historical\ncultures and communities. This process requires extraordinary patience and dedication.\n\nDifferent artisans specialize in (10) ______ techniques and materials. For instance,\none craftsperson might excel at metalworking while struggling with textile arts. Meanwhile, they can\n(11) ______ the knowledge immediately when observing demonstrations of unfamiliar\ntechniques. The learning process varies significantly among individuals.\nConsumers increasingly appreciate the authenticity that handcrafted items represent. (12) ______ individuals seek mass-produced alternatives, but the majority now prioritize quality,\nuniqueness, and the personal stories embedded within artisanal creations.",
+      "passageVi": "Trong thế giới ngày càng số hóa, nhiều người tiêu dùng bắt đầu (7) nhận ra giá trị vốn có của hàng thủ công so với các sản phẩm sản xuất hàng loạt. Sự thay đổi văn hóa này thể hiện sự từ chối căn bản đối với nền văn hóa tiêu dùng dùng một lần, hướng tới quyền sở hữu bền vững và ý nghĩa. Các nghệ nhân cho biết họ đang chứng kiến nhu cầu chưa từng có Các nghệ nhân đương đại dành một (8) lượng thời gian lớn để thành thạo các kỹ thuật truyền thống được truyền qua nhiều thế hệ. Khi họ (9) đang thành thạo những phương pháp cô xưa này, các nghệ nhân thường khám phá ra những mối liên hệ sâu sắc với các nền văn hóa và cộng đồng trong lịch sử. Quá trình này đòi hỏi sự kiên nhẫn và cống hiến phi thường. Các nghệ nhân khác nhau chuyên về các kỹ thuật và vật liệu (10) khác nhau, cổ xưa, truyền thống. Ví dụ, một người có thể xuất sắc trong nghé rèn kim loại nhưng lại gặp khó khăn với nghệ thuật dệt may. Trong khi đó, họ có thể (11) tiếp thu kiến thức ngay khi quan sát các buổi trình diễn những kỹ thuật chưa quen thuộc. Quá trình học hỏi khác nhau đáng chú ý Người tiêu dùng ngày càng trân trọng tính xác thực mà các sản phẩm thủ công hiện. Chi (12) rất ít người tìm kiếm các sản phẩm thay thế sản xuất hàng loạt, nhưng dữ số hiện nay ưu tiên chất lượng, sự độc đáo và những câu",
+      "questions": [
+        {
+          "num": 7,
+          "stem": "",
+          "options": [
+            "comprehend",
+            "perceive",
+            "acknowledge",
+            "recognize"
+          ],
+          "answerIndex": 3,
+          "subSkill": "word_choice",
+          "evidenceQuote": "The Renaissance of Artisanal Craftsmanship In our increasingly digitized world, many consumers are beginning to (7) ______ the intrinsic value of handcrafted goods over mass-produced alternatives.",
+          "explanationVi": "Đáp án “recognize” phù hợp nhất vì cụm “begin to recognize the intrinsic value” là cách diễn đạt nhận biết, mang nghĩa “bắt đầu nhận ra giá trị vốn có”. “Acknowledge” (thừa nhận) thường dùng khi công nhận điều gì đó đã rõ ràng hoặc được chỉ ra, không phù hợp với ngữ cảnh thay đổi nhận thức dẫn. “Perceive” (cảm nhận) và “comprehend” (hiểu, nắm vững) thiên về quá trình nhận thức sâu hơn hoặc chủ quan, không khớp bằng “recognize”. 2",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy word_choice",
+              "noteVi": "A (comprehend) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy word_choice",
+              "noteVi": "B (perceive) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy word_choice",
+              "noteVi": "C (acknowledge) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 8,
+          "stem": "",
+          "options": [
+            "amount",
+            "number",
+            "quantity",
+            "volume"
+          ],
+          "answerIndex": 0,
+          "subSkill": "word_choice",
+          "evidenceQuote": "Contemporary craftspeople invest a tremendous (8) ______ of time mastering traditional techniques that have been transmitted through generations.",
+          "explanationVi": "Đáp án “amount” dung vi “amount of time” 1a collocation chuẩn dé chỉ “một lượng thời gian”. “Number of time” sai vì “time” không đêm được; “quantity” nghe máy móc và ít tự nhiên trong văn cảnh miêu tả công sức; “volume” thường dùng cho âm lượng hoặc khôi lượng vật chât, không phù hợp ở đây.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "B (number): số điện thoại, con số"
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy word_choice",
+              "noteVi": "C (quantity) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_choice",
+              "noteVi": "D (volume) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 9,
+          "stem": "",
+          "options": [
+            "to master",
+            "mastering",
+            "mastered",
+            "master"
+          ],
+          "answerIndex": 1,
+          "subSkill": "verb_tense_or_reduced",
+          "evidenceQuote": "When they are (9) ______ these ancient methods, artisans often discover profound connections to historical cultures and communities.",
+          "explanationVi": "Đáp án “mastering” hợp lý vì sau “are” cần một dạng V-ing dé diễn tả hành động đang diễn ra (“are mastering these ancient methods”). Nếu dùng “to master” sẽ thay đôi nghĩa thành mục đích, không diễn tả trạng thái hiện tại; “mastered” là bị động hoặc quá khứ hoàn thành, không khớp; “master” (nguyên thé) sai ngữ pháp.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy verb_tense_or_reduced",
+              "noteVi": "A (to master) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy verb_tense_or_reduced",
+              "noteVi": "C (mastered) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy verb_tense_or_reduced",
+              "noteVi": "D (master) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 10,
+          "stem": "",
+          "options": [
+            "traditional different ancient",
+            "different ancient traditional",
+            "ancient traditional different",
+            "traditional ancient different"
+          ],
+          "answerIndex": 1,
+          "subSkill": "word_order_or_collocation",
+          "evidenceQuote": "Different artisans specialize in (10) ______ techniques and materials.",
+          "explanationVi": "Đáp án “different ancient traditional” tuân theo trật tự tính từ trong tiếng Anh: ý kiến/loại (“different”) —› tuổi (“ancient”) — loại cụ thé/kiéu (“traditional”) —> danh từ (“techniques”). Đây là cách sắp xếp hợp lý khi miêu tả kỹ thuật thủ công có sự khác nhau, lâu đời và theo truyền thông. Các đáp án khác đảo trật tự không tự nhiên bằng.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy word_order_or_collocation",
+              "noteVi": "A (traditional different ancient) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy word_order_or_collocation",
+              "noteVi": "C (ancient traditional different) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_order_or_collocation",
+              "noteVi": "D (traditional ancient different) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 11,
+          "stem": "",
+          "options": [
+            "pick up",
+            "take over",
+            "put forward",
+            "bring about"
+          ],
+          "answerIndex": 0,
+          "subSkill": "phrasal_or_collocation",
+          "evidenceQuote": "Meanwhile, they can (11) ______ the knowledge immediately when observing demonstrations of unfamiliar techniques.",
+          "explanationVi": "Đáp án “pick up” là đúng vi cum “pick up knowledge” nghĩa là “hoc được, tiếp thu” kiến thức một cách tình cờ hoặc qua quan sát, rat phù hợp với ngữ cảnh “when observing demonstrations of unfamiliar techniques”. “Take over” là tiép quan; “put forward” là đê xuất; “bring about” là mang lại (hậu quả/kết quả), đều không hợp.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Bẫy phrasal_or_collocation",
+              "noteVi": "B (take over) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy phrasal_or_collocation",
+              "noteVi": "C (put forward) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy phrasal_or_collocation",
+              "noteVi": "D (bring about) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 12,
+          "stem": "",
+          "options": [
+            "Few",
+            "A few",
+            "Little",
+            "A little"
+          ],
+          "answerIndex": 0,
+          "subSkill": "articles_determiners",
+          "evidenceQuote": "(12) ______ individuals seek mass-produced alternatives, but the majority now prioritize quality, uniqueness, and the personal stories embedded within artisanal creations.",
+          "explanationVi": "Đáp án “Few” hợp lý vì câu đối lap với phan sau: “but the majority now prioritize...”. “Few” nghĩa là “rat it” (mang nghĩa phủ định), phù hợp khi nói chỉ một số rat ít người tìm đên hang sản xuât hàng loạt. “A few” mang nghĩa tích cực “một vài” sẽ không tạo được sự đối lập mạnh; “Little” và “A little” dùng cho danh từ không đếm được, không áp dụng cho “individuals”.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Bẫy articles_determiners",
+              "noteVi": "B (A few) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy articles_determiners",
+              "noteVi": "C (Little) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy articles_determiners",
+              "noteVi": "D (A little) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sectionId": "s3-arrangement",
+      "questionType": "arrangement",
+      "questionRange": [
+        13,
+        17
+      ],
+      "instruction": "Mark the letter A, B, C or D to indicate the best arrangement of utterances or sentences to make a meaningful exchange or text in each of the following questions from 13 to 17.",
+      "passageText": "",
+      "questions": [
+        {
+          "num": 13,
+          "stem": "Dear Professor Williams,\na. I have been struggling with the advanced statistical concepts we discussed last\nweek.\nb. Thank you for taking the time to meet with me yesterday afternoon.\nc. Your explanations regarding regression analysis have significantly clarified my\nunderstanding.\nd. I was particularly confused about the interpretation of correlation coefficients\nbefore our discussion.\ne. Would it be possible to schedule another appointment next week to discuss my\nresearch proposal?\nSincerely,\nSarah",
+          "options": [
+            "b-d-a-c-e",
+            "a-d-c-b-e",
+            "b-a-d-c-e",
+            "c-a-e-d-b"
+          ],
+          "answerIndex": 2,
+          "subSkill": "paragraph_order",
+          "evidenceQuote": "",
+          "explanationVi": "Đáp án đúng là b — a — d —c — e. Thu mở dau bằng lời cảm ơn giáo su (b), tiếp theo là việc nêu khó khăn hiện tai (a), rồi mô tả sự bối rồi trước đây (d), sau đó nói rằng lời Giải thích của giáo su đã giúp hiéu rõ hon (c), và kết thúc bằng đề nghị hen gặp tiếp theo (e).",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Đứt mạch liên kết",
+              "noteVi": "A đảo sai trật tự chuyển ý sau câu 'b'."
+            },
+            {
+              "idx": 1,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "B đặt 'a.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "D đặt 'c.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            }
+          ]
+        },
+        {
+          "num": 14,
+          "stem": "a. Consequently, urban planners must integrate sustainable technologies while\npreserving historical architectural heritage.\nb. Modern cities face unprecedented challenges balancing rapid population growth\nwith environmental sustainability requirements.\nc. Furthermore, transportation infrastructure must accommodate increasing\nmobility demands without compromising air quality standards.\nd. As populations concentrate in metropolitan areas, housing shortages and\ninfrastructure strain become increasingly problematic.\ne. However, innovative solutions such as vertical farming and renewable energy\nintegration offer promising alternatives for future development.",
+          "options": [
+            "b-d-c-a-e",
+            "a-—b-d-e-c",
+            "b-a-d-c-e",
+            "d-—b-a-e-c"
+          ],
+          "answerIndex": 0,
+          "subSkill": "paragraph_order",
+          "evidenceQuote": "",
+          "explanationVi": "unprecedented challenges balancing rapid | những thách thức chưa từng có khi phải cân population growth with environmental | bằng giữa tăng trưởng dân số nhanh chóng sustainability requirements. và yêu cầu về bền vững môi trường. Question 14 — d As populations concentrate in | Khi dân s6 tập trung tại các khu đô thị lớn, metropolitan areas, housing shortages and | tình trạng thiếu nhà ở và quá tải hạ tang ngày infrastructure strain become increasingly | càng trở nên nghiêm trọng. problematic. Question 14 — c Furthermore, transportation | Hon nữa, ha tang giao thong phải đáp ứng infrastructure must accommodate increasing | nhu cầu di chuyền ngày càng tăng mà không mobility demands without compromising air | làm suy giảm chất lượng không khí.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "B đặt 'a.' lên đầu trong khi câu này mang quan hệ nguyên nhân – hệ quả từ ý đứng trước."
+            },
+            {
+              "idx": 2,
+              "tag": "Đứt mạch liên kết",
+              "noteVi": "C đảo sai trật tự chuyển ý sau câu 'b'."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "D đặt 'd.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            }
+          ]
+        },
+        {
+          "num": 15,
+          "stem": "a. Marcus: That sounds fascinating! Have you considered the ethical implications\nof artificial intelligence in healthcare?\nb. Elena: I'm researching machine learning applications in medical diagnosis for\nmy dissertation.\nc. Elena: Absolutely. Patient privacy and algorithmic bias are major concerns that\nneed addressing.",
+          "options": [
+            "b-a-c",
+            "a-—b-c",
+            "c-a-b",
+            "b-c-a"
+          ],
+          "answerIndex": 0,
+          "subSkill": "dialogue_order",
+          "evidenceQuote": "",
+          "explanationVi": "machine learning applications in medical | hoc máy trong chẩn đoán y khoa cho luận án diagnosis for my dissertation. của mình. Question 15 -— a Marcus: That sounds | Marcus: Nghe thật thú vị! Bạn đã cân nhắc fascinating! Have you considered the ethical để những tác động đạo đức của trí tuệ nhân implications of artificial intelligence in | tao trong chăm sóc sức khỏe chưa? healthcare? Question 15 — ¢ Elena: Absolutely. Patient | Elena: Chắc chắn rồi. Quyền riêng tư của privacy and algorithmic bias are major | bệnh nhân và sự thiên vị trong thuật toán là concerns that need addressing. Những mối lo ngại lớn cần được giải quyết. Question 16 — ¢ Traditional pharmaceutical | Các phương pháp dược phẩm thông thường approaches often rely on broad-s",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "B đặt 'a.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "C đặt 'c.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            },
+            {
+              "idx": 3,
+              "tag": "Đứt mạch liên kết",
+              "noteVi": "D đảo sai trật tự chuyển ý sau câu 'b'."
+            }
+          ]
+        },
+        {
+          "num": 16,
+          "stem": "a. Revolutionary biotechnology companies are developing personalized medicine\napproaches based on individual genetic profiles.\nb. These innovations promise to transform healthcare delivery by enabling precise\ntreatment protocols tailored to specific patients.\nc. Traditional pharmaceutical approaches often rely on broad-spectrum treatments\nthat may prove ineffective for certain individuals.\nd. Unfortunately, regulatory frameworks have not yet adapted to accommodate\nthese revolutionary therapeutic methodologies.\ne. If implemented successfully, personalized medicine could dramatically reduce\nadverse drug reactions and improve treatment outcomes.",
+          "options": [
+            "a-b-c-d-e",
+            "c-a-—b-e-d",
+            "a-—c-—b-e-d",
+            "c-b-a-d-e"
+          ],
+          "answerIndex": 1,
+          "subSkill": "paragraph_order",
+          "evidenceQuote": "",
+          "explanationVi": "Đáp án đúng lac -a—b—e-d. Mở đầu với hạn chế của phương pháp dược phẩm truyền thông (c), sau đó giới thiệu y học cá nhân hóa (a), tiếp theo là tiêm năng của công nghệ này (b), rồi nêu lợi ích cụ thể (e), và kết thúc bằng khó khăn từ khung pháp lý (d).",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "A đặt 'a.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "C đặt 'a.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            },
+            {
+              "idx": 3,
+              "tag": "Đứt mạch liên kết",
+              "noteVi": "D đảo sai trật tự chuyển ý sau câu 'c'."
+            }
+          ]
+        },
+        {
+          "num": 17,
+          "stem": "a. Dr. Chen: Climate change is accelerating at unprecedented rates, causing severe\ndisruptions to global ecosystems.\nb. Professor Johnson: Indeed. Rising sea levels threaten coastal communities while\nextreme weather patterns become increasingly frequent.\nc. Dr. Chen: Exactly. International cooperation is essential for implementing effective\nmitigation strategies.\nd. Professor Johnson: What specific measures do you believe governments should\nprioritize immediately?\ne. Dr. Chen: Carbon taxation, renewable energy subsidies, and reforestation\ninitiatives represent crucial first steps.",
+          "options": [
+            "a-b-c-d-e",
+            "a-d-e-b-c",
+            "d-a-b-e-c",
+            "a-—b-d-c-e"
+          ],
+          "answerIndex": 0,
+          "subSkill": "dialogue_order",
+          "evidenceQuote": "",
+          "explanationVi": "Đáp án đúng là a — b — e— d— e. Bắt đầu bằng nhận định của Dr. Chen về tốc độ và tác động của biên đôi khí hậu (a), Professor Johnson đồng tinh và bô sung (b), Dr. Chen nhấn mạnh sự cần thiết của hợp tác quốc tế (c). tiếp theo là câu hỏi của Professor Johnson về các biện pháp ưu tiên (d), và Dr. Chen kết thúc bằng việc đưa ra các giải pháp cụ thé (e). to meet with me yesterday afternoon. chiéu hém qua. 4",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Đứt mạch liên kết",
+              "noteVi": "B đảo sai trật tự chuyển ý sau câu 'a'."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "C đặt 'd.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            },
+            {
+              "idx": 3,
+              "tag": "Đứt mạch liên kết",
+              "noteVi": "D đảo sai trật tự chuyển ý sau câu 'a'."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sectionId": "s4-information_filling",
+      "questionType": "information_filling",
+      "questionRange": [
+        18,
+        22
+      ],
+      "instruction": "Read the following passage about cryptocurrency and mark the letter A, B, C or D, or D to indicate the correct option that best fits each of the numbered blanks from 18 to 22.",
+      "passageText": "Cryptocurrency represents a paradigm shift in financial systems, challenging traditional\nmonetary institutions globally. (18) ______ . Financial experts debate whether digital\ncurrencies will eventually replace conventional banking systems or remain complementary\nalternatives.\n\nBitcoin, the pioneering cryptocurrency, demonstrated blockchain technology's potential for\nsecure, decentralized transactions. (19) ______ . However, volatility concerns and regulatory\nuncertainties continue hampering widespread adoption among conservative investors and\ninstitutions.\n\n(20) ______ ; governments worldwide are developing regulatory frameworks to\naddress cryptocurrency challenges. These regulations aim to prevent money laundering while\nencouraging technological innovation. Some nations embrace digital currencies enthusiastically,\nwhile others impose strict restrictions.\n\nEnvironmental concerns surrounding cryptocurrency mining have sparked intense debate\ndue to the fact that (21) ______ . Renewable energy solutions are being explored to address\nthese sustainability issues.\n\nDespite challenges, cryptocurrency adoption continues expanding rapidly. Major\ncorporations now accept digital payments, and institutional investors are allocating significant\nportfolios to cryptocurrencies. (22) ______ .\n\n(Adapted from Lexiverse: Advanced Materials for National High School Exam)",
+      "passageVi": "Tiên điện tử dai diện cho một su thay đôi mô hình trong các hệ thong tài chính, thách thức các tô chức tiên tệ truyền thông trên toàn câu. (18) Công nghệ blockchain, được tao ra thông qua các thuật toán toán hoc phức tạp, đảm bảo tính bao mật và minh bach cho các giao dịch. Các chuyên gia tài chính tranh luận liệu tiên kỹ thuật số cuôi cùng có thay thê các hệ thống ngân hàng truyền thống hay chỉ tồn tại Bitcoin, loại tiền điện tử tiên phong, đã chứng minh tiềm năng của công nghệ blockchain cho các giao dich an toàn và phi tập trung. (19) Bitcoin đã tạo ra lợi nhuận phi thường cho những nhà đầu tư ban đầu mua nó với giá thấp. Tuy nhiên, những lo ngại về biến động giá và sự không chắc chắn về quy định tiếp tục cản trở việc áp dung rộng rãi trong giới dau tư và các tô chức bảo thủ. (20) Dé dap lại những lo ngại chính dang ve việc quản lý tiền điện tử, các chính phủ trên toàn thế giới đang xây dựng khung pháp ly nhằm giải quyết những thách thức của tiền điện tử. Những quy định này nhằm ngăn chặn rửa tiền đồng thời khuyến khích đổi mới công nghệ. Một số quốc gia đón nhận tiền kỹ thuật sé một cách nhiệt tình, trong khi những quốc gia khác áp đặt các hạn chế nghiêm ngặt. Những lo ngại về môi trường xung quanh việc khai thác tiền điện tử đã làm dấy lên nhiều tranh luận gay gắt vì (21) việc tiêu thụ một lượng điện khong lồ xảy ra trong quá trình khai thác. Các giải pháp năng lượng tái tạo đang được nghiên cứu đê giải quyét các van đê bên vững này. Bat chap những thách thức, việc ap dụng tiên điện tir van tiếp tục mở rộng nhanh chóng. Các tập đoàn lớn hiện đã chấp nhận thanh toán kỹ thuật số và các nhà đầu tư tổ chức đang phân bo một phan đáng ké danh mục đầu tu của họ vào khả năng sẽ được định hình bởi sự phát triển",
+      "questions": [
+        {
+          "num": 18,
+          "stem": "",
+          "options": [
+            "Creating through complex mathematical algorithms, blockchain technology ensures transaction security and transparency",
+            "Blockchain technology, which is created through complex mathematical algorithms, ensures transaction security and transparency",
+            "The creation of blockchain technology through complex mathematical algorithms have ensured transaction security and transparency",
+            "Having been created through complex mathematical algorithms, blockchain technology ensure transaction security and transparency"
+          ],
+          "answerIndex": 1,
+          "subSkill": "clause_coherence",
+          "evidenceQuote": "Bitcoin, the pioneering cryptocurrency, demonstrated blockchain technology's potential for secure, decentralized transactions.",
+          "explanationVi": "Đáp án “Blockchain technology, which is created through complex mathematical algorithms, ensures transaction security and transparency” là chính xác vì đây là mệnh dé quan hệ không xác định (non-restrictive relative clause) bổ sung thông tin cho danh từ “Blockchain technology”. Cấu trúc “which is created...” ở thì hiện tại đơn bi động diễn tả một sự thật chung, phù hợp với nội dung khái quát trong đoạn. Các phương án khác sai ở chỗ: A thiếu mệnh đề chính; C sai hòa hợp chủ-vị khi dùng “have” cho chủ ngữ số ít; D sai vi “ensure” không hòa hợp với chủ ngữ số it “technology”.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "A (Creating through complex mathematical algorithms, blockchain technology ensures transaction security and transparency) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "C (The creation of blockchain technology through complex mathematical algorithms have ensured transaction security and transparency) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "D (Having been created through complex mathematical algorithms, blockchain technology ensure transaction security and transparency) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 19,
+          "stem": "",
+          "options": [
+            "Early investors who purchase Bitcoin at low prices have realized extraordinary profits",
+            "Bitcoin has generated extraordinary profits for early investors who purchased it at low prices",
+            "Extraordinary profits have realized by early investors who purchasing Bitcoin at low prices",
+            "The early investor purchasing Bitcoin at low prices realize extraordinary profits"
+          ],
+          "answerIndex": 1,
+          "subSkill": "clause_coherence",
+          "evidenceQuote": "Bitcoin, the pioneering cryptocurrency, demonstrated blockchain technology's potential for secure, decentralized transactions.",
+          "explanationVi": "Đáp án “Bitcoin has generated extraordinary profits for early investors who purchased it at low prices” đúng vì dùng thì hiện tại hoàn thành dé nhan mạnh kết quả kéo dài tới hiện tại và cấu trúc mach lạc. Mệnh dé quan hệ “who purchased it at low prices” xác định nhóm nhà đầu tư được đề cập. Phương án A tuy ngữ pháp đúng nhưng kém tự nhiên vì đưa cụm chủ ngữ dài ra đầu câu; C sai ngữ pháp (“have realized” và “purchasing” không đúng cấu trúc); D sai do không hòa hợp chủ-vị và chia thì.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "A (Early investors who purchase Bitcoin at low prices have realized extraordinary profits) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "C (Extraordinary profits have realized by early investors who purchasing Bitcoin at low prices) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "D (The early investor purchasing Bitcoin at low prices realize extraordinary profits) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 20,
+          "stem": "",
+          "options": [
+            "Recognized these legitimate concerns about cryptocurrency regulation",
+            "In response to these legitimate concerns about cryptocurrency regulation",
+            "These legitimate concerns about cryptocurrency having been recognized",
+            "Having recognized these legitimate concerns about cryptocurrency regulation"
+          ],
+          "answerIndex": 1,
+          "subSkill": "clause_coherence",
+          "evidenceQuote": "(20) ______ ; governments worldwide are developing regulatory frameworks to address cryptocurrency challenges.",
+          "explanationVi": "Đáp án “In response to these legitimate concerns about cryptocurrency regulation” hợp lý vì cụm giới từ nay kết nối logic với câu sau, thể hiện nguyên nhân dan đến hành động của các chính phủ. Đây là cách mở câu phù hợp đề Giải thích lý do tại sao họ xây dựng khung pháp lý. Các phương án khác sai vì A và D không có mệnh đề chính, còn C (“having been recognized”) khiến câu dai dòng và thiếu tự nhiên.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "A (Recognized these legitimate concerns about cryptocurrency regulation) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "C (These legitimate concerns about cryptocurrency having been recognized) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "D (Having recognized these legitimate concerns about cryptocurrency regulation) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 21,
+          "stem": "",
+          "options": [
+            "the consumption of enormous amounts of electricity during the mining process",
+            "it was consumed enormous amounts of electricity during the mining process",
+            "it will consume enormous amounts of electricity during the mining process",
+            "the consumption of enormous amounts of electricity occurs during the mining process"
+          ],
+          "answerIndex": 3,
+          "subSkill": "clause_coherence",
+          "evidenceQuote": "Environmental concerns surrounding cryptocurrency mining have sparked intense debate due to the fact that (21) ______ .",
+          "explanationVi": "Đáp án “the consumption of enormous amounts of electricity occurs during the mining process” đúng vì sau “due to the fact that” can một mệnh dé khi muốn dé cập trực tiếp đến hành vi hoặc hiện tượng. này mô tả rõ vấn đề môi trường: việc tiêu thụ lượng điện không lồ trong quá trình khai thác tiền điện tử. Các phương án khác B, C dùng “it” gây mơ hô (không rõ “it” chỉ gì) và thiêu tính khái quát. Phuong án A tuy dài nhưng chỉ là một cụm danh từ, không phải mệnh đề.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "A (the consumption of enormous amounts of electricity during the mining process) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "B (it was consumed enormous amounts of electricity during the mining process) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "C (it will consume enormous amounts of electricity during the mining process) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 22,
+          "stem": "",
+          "options": [
+            "The future of finance will likely be shaped by continued cryptocurrency evolution and mainstream integration",
+            "Continued cryptocurrency evolution and mainstream integration will hardly shape the future of finance",
+            "It is likely that the future of finance will shape by continued cryptocurrency evolution and mainstream integration",
+            "Shaping the future of finance, continued cryptocurrency evolution and mainstream integration are hardly"
+          ],
+          "answerIndex": 0,
+          "subSkill": "clause_coherence",
+          "evidenceQuote": "Cryptocurrency represents a paradigm shift in financial systems, challenging traditional monetary institutions globally.",
+          "explanationVi": "Đáp án “The future of finance will likely be shaped by continued cryptocurrency evolution and mainstream integration” chính xác vi sử dung thi tương lai bi động dé du đoán xu hướng tai chính sẽ chịu ảnh hưởng từ sự phát trién và hội nhập của tiền điện tử. B và D dùng “hardly” trái nghĩa với nội dung tích cực của đoạn; C sai câu trúc bị động vì thiếu “be” trong “will shape by”.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "B (Continued cryptocurrency evolution and mainstream integration will hardly shape the future of finance) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "C (It is likely that the future of finance will shape by continued cryptocurrency evolution and mainstream integration) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "D (Shaping the future of finance, continued cryptocurrency evolution and mainstream integration are hardly) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sectionId": "s5-reading_8",
+      "questionType": "reading_8",
+      "questionRange": [
+        23,
+        30
+      ],
+      "instruction": "Read the following passage about remote work and mark the letter A, B, C or D, or D to indicate the correct answer to each of the questions from 23 to 30.",
+      "passageText": "The COVID-19 pandemic fundamentally transformed workplace dynamics, accelerating\nremote work adoption across industries globally. What initially began as an emergency measure\nhas evolved into a permanent shift in employment practices. with many organizations\ndiscovering unexpected benefits from distributed workforce models.\n\nRemote work offers numerous advantages for both employees and employers. Workers\nenjoy increased flexibility, eliminated commuting time, and improved work-life balance. Companies\nbenefit from reduced overhead costs, access to global talent pools, and often increased productivity\nlevels. However, these benefits come with significant challenges that require careful management\nand innovative solutions.\n\nCommunication barriers represent the most significant obstacle in remote work\nenvironments. Face-to-face interactions facilitate natural collaboration, spontaneous\nbrainstorming, and relationship building that virtual meetings struggle to replicate. Additionally,\nmaintaining company culture becomes increasingly difficult when employees work in isolation.\nMany workers report feeling disconnected from colleagues and struggling with motivation without\ndirect supervision.\n\nTechnology plays a crucial role in remote work success. Advanced collaboration platforms,\ncloud-based storage systems, and virtual reality meeting spaces are revolutionizing how distributed\nteams interact. Companies investing in comprehensive digital infrastructure often experience\nsmoother transitions to remote work models. Nevertheless, not all roles are suitable for remote\nwork, particularly those requiring physical presence or specialized equipment access.\n\n(Adapted from Lexiverse: Advanced Materials for National High School Exam)",
+      "passageVi": "nói về ảnh hưởng của đại dịch COVID-19 đến cách thức làm việc, nhấn mạnh Đại dịch COVID-19 đã làm thay đôi căn bản động luc nơi làm việc, thúc day việc áp dung làm việc từ xa trên khắp các ngành nghề toàn cầu. Điều ban đầu chi là một biện pháp khan cap da phát triên thành một sự chuyên dich lâu dài trong cách thức tuyén dụng, với nhiều tô chức phát hiện ra những lợi ích bất ngờ từ mô hình lực lượng lao động phân tán. Làm việc từ xa mang lại nhiều lợi ích cho cả nhân viên và nhà tuyên dụng. Người lao động được hưởng sự linh hoạt cao hơn, không phải mất thời gian di chuyển và cải thiện cân bằng giữa công việc và cuộc sống. Các công ty được hưởng lợi từ việc giảm chi phí vận hành, tiếp cận nguồn nhân lực toàn cầu và thường dat năng suất cao hơn. Tuy nhiên, những lợi ích này đi kèm với những thách thức lớn đòi hỏi sự Rao can giao tiép là trở ngại lớn nhat trong môi trường làm việc từ xa. Các tương tac trực tiếp tạo điêu kiện cho sự hợp tác tự nhiên, các buôi động não ngẫu hứng và xây dựng mối quan hệ mà các cuộc họp trực tuyến khó có thê tái tạo. Ngoài ra, việc duy trì văn hóa công ty trở nên ngày càng khó khăn khi nhân viên làm việc một mình. Nhiều người lao động cho biết họ cảm thay mat kết nối với đồng nghiệp và khó duy trì động lực khi không có sự giám sát trực tiếp. Công nghệ đóng vai trò then chốt trong thành công của làm việc từ xa. Các nền tảng cộng tác tiên tiến, hệ thống lưu trữ trên nền tảng đám mây và không gian họp thực tế ao đang cách mạng hóa cách các nhóm làm việc phân tan tương tac. Các công ty đầu tư vào co sở ha tang kỹ thuật số toàn diện thường có quá trình chuyên đổi sang mô hình làm việc từ xa suôn sẻ hơn. Tuy nhiên, không phải mọi vị trí đều phù hợp dé làm việc từ xa, đặc biệt là những vị trí yêu cau sự hiện diện trực tiếp hoặc sử dung",
+      "questions": [
+        {
+          "num": 23,
+          "stem": "Which of the following best paraphrases the underlined sentence in paragraph 1?",
+          "options": [
+            "Emergency measures during the pandemic have temporarily changed how people work.",
+            "What started as a crisis response has become a lasting transformation in work arrangements.",
+            "Employment practices changed permanently because of emergency measures implemented initially.",
+            "The initial emergency response to the pandemic has evolved into permanent employment practices."
+          ],
+          "answerIndex": 1,
+          "subSkill": "paraphrase_sentence",
+          "evidenceQuote": "The COVID-19 pandemic fundamentally transformed workplace dynamics, accelerating remote work adoption across industries globally.",
+          "explanationVi": "Đáp án “What started as a crisis response has become a lasting transformation in work arrangements” diễn đạt chính xác ý của câu gốc: ban đầu làm việc từ xa chi là biện pháp khan cấp dé ứng phó với dịch bệnh, nhưng sau đó lại trở thành một sự thay đồi lâu dài trong cách sắp xếp công việc. Các lựa chọn C và D nghe gần nghĩa nhưng không bao quát được đây đủ ý “bat dau là phan ứng khan cap” và “tiên hóa thành thay đôi lâu dài”; A sai vì nói “tạm thời thay đôi” trong khi bài nhắn mạnh tinh lâu dài.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "A lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "C lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 24,
+          "stem": "Which of the following is NOT mentioned as a benefit of remote work for employees?",
+          "options": [
+            "greater schedule flexibility",
+            "no commuting requirements",
+            "better work-life balance",
+            "increased salary compensation"
+          ],
+          "answerIndex": 3,
+          "subSkill": "negative_fact",
+          "evidenceQuote": "Remote work offers numerous advantages for both employees and employers.",
+          "explanationVi": "Đáp án “increased salary compensation” là chính xác vì trong đoạn văn, lợi ích của nhân viên được liệt kê là tăng tính linh hoạt, không cần đi lại và cân bằng công việc — cuộc sống tốt hơn, nhưng không hè dé cập tới việc tăng lương. Các phương án A, B, C đều được đê cập trực tiép trong đoạn 2.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Thông tin xuất hiện trong đoạn văn",
+              "noteVi": "A thuộc nhóm chi tiết có căn cứ trong bài đọc."
+            },
+            {
+              "idx": 1,
+              "tag": "Thông tin xuất hiện trong đoạn văn",
+              "noteVi": "B thuộc nhóm chi tiết có căn cứ trong bài đọc."
+            },
+            {
+              "idx": 2,
+              "tag": "Thông tin xuất hiện trong đoạn văn",
+              "noteVi": "C thuộc nhóm chi tiết có căn cứ trong bài đọc."
+            }
+          ]
+        },
+        {
+          "num": 25,
+          "stem": "The word facilitate in paragraph 3 can be best replaced by .",
+          "options": [
+            "enable",
+            "prevent",
+            "Complicate",
+            "require"
+          ],
+          "answerIndex": 0,
+          "subSkill": "closest_meaning",
+          "evidenceQuote": "Face-to-face interactions facilitate natural collaboration, spontaneous brainstorming, and relationship building that virtual meetings struggle to replicate.",
+          "explanationVi": "Tir “facilitate” trong đoạn 3 có nghĩa là “tạo điều kiện cho” hoặc “làm cho điều gì đó dễ dang hơn”, vì câu nói “Face-to-face interactions facilitate natural collaboration...” nghĩa là tương tác trực tiếp giúp việc hợp tác, động não và xây dựng quan hệ diễn ra dé dàng. § A “enable” 1a đồng nghĩa gan nhất. Các lựa chọn B “prevent”, C “complicate”, D “require” đêu trái hoặc không đúng nghĩa.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Trái nghĩa / Lệch sắc thái",
+              "noteVi": "B (prevent) không đồng nghĩa với \"facilitate\" trong ngữ cảnh."
+            },
+            {
+              "idx": 2,
+              "tag": "Trái nghĩa / Lệch sắc thái",
+              "noteVi": "C (Complicate) không đồng nghĩa với \"facilitate\" trong ngữ cảnh."
+            },
+            {
+              "idx": 3,
+              "tag": "Trái nghĩa / Lệch sắc thái",
+              "noteVi": "D (require): Yêu cầu, đòi hỏi, bắt buộc"
+            }
+          ]
+        },
+        {
+          "num": 26,
+          "stem": "The word struggle in paragraph 3 is opposite in meaning to :",
+          "options": [
+            "attempt",
+            "succeed",
+            "compete",
+            "manage"
+          ],
+          "answerIndex": 1,
+          "subSkill": "opposite_meaning",
+          "evidenceQuote": "Face-to-face interactions facilitate natural collaboration, spontaneous brainstorming, and relationship building that virtual meetings struggle to replicate.",
+          "explanationVi": "Từ “struggle” ở đây nghĩa là “gặp khó khăn dé làm điều gì đó thành công”, nên từ trái nghĩa sẽ là “succeed” (thành công). Trong cau, “struggling with motivation” nghĩa là khó duy trì động lực, trái nghĩa là duy trì động lực thành công. Các phương án A “attempt” (cô găng), C “compete” (cạnh tranh), D “manage” (quản lý/giải quyet) không phải trái nghĩa trực tiép.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Đồng nghĩa / Lệch nghĩa (bẫy ngược đề)",
+              "noteVi": "A (attempt) không trái nghĩa với \"struggle\" trong ngữ cảnh."
+            },
+            {
+              "idx": 2,
+              "tag": "Đồng nghĩa / Lệch nghĩa (bẫy ngược đề)",
+              "noteVi": "C (compete): Cạnh tranh, đua tài, ganh đua"
+            },
+            {
+              "idx": 3,
+              "tag": "Đồng nghĩa / Lệch nghĩa (bẫy ngược đề)",
+              "noteVi": "D (manage): Quản lý, điều hành; xoay sở thành công"
+            }
+          ]
+        },
+        {
+          "num": 27,
+          "stem": "The word those in paragraph 4 refers to :",
+          "options": [
+            "companies",
+            "roles",
+            "systems",
+            "teams"
+          ],
+          "answerIndex": 1,
+          "subSkill": "reference",
+          "evidenceQuote": "Nevertheless, not all roles are suitable for remote work, particularly those requiring physical presence or specialized equipment access.",
+          "explanationVi": "Từ “those” trong đoạn 4 thay thế cho “roles” trong cụm “not all roles are suitable for remote work”, vì câu sau Giải thích về một số công việc cần sự hiện diện trực tiếp hoặc thiết bị chuyên dụng, nên “those” ở đây ám chỉ các loại công việc đó.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "A đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 2,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "C đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 3,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "D đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            }
+          ]
+        },
+        {
+          "num": 28,
+          "stem": "Which of the following is TRUE according to the passage?",
+          "options": [
+            "All types of jobs can be performed effectively through remote work arrangements.",
+            "Companies universally prefer remote work models due to reduced operational costs.",
+            "Virtual meetings completely replace the need for face-to-face workplace interactions.",
+            "Communication challenges pose significant difficulties for remote work implementation."
+          ],
+          "answerIndex": 3,
+          "subSkill": "detail_comprehension",
+          "evidenceQuote": "Communication barriers represent the most significant obstacle in remote work environments.",
+          "explanationVi": "Đáp án “Communication challenges pose significant difficulties for remote work implementation” đúng vì đoạn 3 nói rõ rằng rào can giao tiếp là trở ngại lớn nhất trong môi trường làm việc từ xa. A sai vì tác giả nói không phải tất cả công việc đều phù hợp; B sai vì không phải công ty nào cũng thích mô hình này; C sai vì bài nói rằng ho “struggle to replicate” chứ không thay thế hoàn toàn.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy tuyệt đối hóa (Extreme)",
+              "noteVi": "A dùng từ khẳng định tuyệt đối (only/always/never/all...) vượt mức đoạn văn."
+            },
+            {
+              "idx": 1,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "B lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy tuyệt đối hóa (Extreme)",
+              "noteVi": "C dùng từ khẳng định tuyệt đối (only/always/never/all...) vượt mức đoạn văn."
+            }
+          ]
+        },
+        {
+          "num": 29,
+          "stem": "In which paragraph does the writer discuss technological solutions for remote work?",
+          "options": [
+            "Paragraph 1",
+            "Paragraph 2",
+            "Paragraph 3",
+            "Paragraph 4"
+          ],
+          "answerIndex": 3,
+          "subSkill": "detail_comprehension",
+          "evidenceQuote": "The COVID-19 pandemic fundamentally transformed workplace dynamics, accelerating remote work adoption across industries globally.",
+          "explanationVi": "Đoạn 4 bàn về vai trò của công nghệ trong thành công của làm việc từ xa, nêu các giải pháp như nền tảng cộng tác nâng cao, lưu trữ đám mây và phòng họp thực tế ảo, vì vậy đáp án đúng là “Paragraph 4”.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "A đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 1,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "B đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 2,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "C đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            }
+          ]
+        },
+        {
+          "num": 30,
+          "stem": "In which paragraph does the writer mention the pandemic's impact on work\npractices?",
+          "options": [
+            "Paragraph 1",
+            "Paragraph 2",
+            "Paragraph 3",
+            "Paragraph 4"
+          ],
+          "answerIndex": 0,
+          "subSkill": "detail_comprehension",
+          "evidenceQuote": "The COVID-19 pandemic fundamentally transformed workplace dynamics, accelerating remote work adoption across industries globally.",
+          "explanationVi": "Doan | nói về ảnh hưởng của đại dịch COVID-19 đến cách thức làm việc, nhấn mạnh rằng nó đã thúc đẩy việc áp dụng làm việc từ xa trên toàn cầu và biến nó thành một sự thay đôi lâu đài, nên đáp án đúng là “Paragraph 1”. The COVID-19 pandemic fundamentally | Đại dịch COVID-19 đã làm thay đôi căn bản transformed workplace dynamics, | động luc nơi làm việc, thúc day việc áp dung accelerating remote work adoption across | làm việc từ xa trên khắp các ngành nghề toàn industries globally. What initially began as | cầu. Điều ban đầu chi là một biện pháp khan an emergency measure has evolved into a | cap da phát triên thành một sự chuyên dich lâu permanent shift in employment practices, | dài trong cách thức tuyén dụng, với nhiều tô with many organiz",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "B đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 2,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "C đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 3,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "D đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sectionId": "s6-reading_10",
+      "questionType": "reading_10",
+      "questionRange": [
+        31,
+        40
+      ],
+      "instruction": "Read the following passage about artificial intelligence ethics and mark the letter A, B, C or D, or D to indicate the correct answer to each of the questions from 31 to 40.",
+      "passageText": "[I] Artificial intelligence development has reached unprecedented sophistication levels,\nraising profound ethical questions about humanity's relationship with intelligent machines. [II] As\nAI systems become increasingly autonomous and capable of making decisions that affect human\nlives, society must establish comprehensive ethical frameworks. [III] The stakes could not be higher\nin this technological revolution. [IV]\n\nLeading technology companies are investing billions of dollars in AI research while\nsimultaneously grappling with moral implications of their innovations. These organizations face\nmounting pressure from governments, advocacy groups, and the general public to ensure AI\ndevelopment serves humanity's best interests. However, defining \"humanity's best interests\"\nproves remarkably complex when considering diverse cultural values, economic systems, and\nphilosophical perspectives across global communities.\n\nAlgorithmic bias represents one of the most pressing concerns in AI ethics. Machine\nlearning systems trained on historical data often perpetuate and amplify existing societal\nprejudices. For instance, AI recruitment tools have demonstrated gender bias, while facial\nrecognition systems show racial discrimination. These biases can have devastating\nconsequences when implemented in critical applications such as criminal justice, healthcare, and\nfinancial services.\n\nPrivacy concerns compound these ethical challenges. Modern AI systems require vast\namounts of personal data to function effectively, raising questions about surveillance, consent, and\nindividual autonomy. Tech giants collect and analyze unprecedented quantities of user\ninformation, creating detailed behavioral profiles that can predict and influence human\ndecisions. Critics argue that such practices threaten fundamental democratic principles and\nhuman dignity, while supporters maintain that data utilization enables beneficial personalized\nservices and medical breakthroughs.\n\n(Adapted from Lexiverse: Advanced Materials for National High School Exam)",
+      "passageVi": "Sự phát triển của trí tuệ nhân tạo đã đạt đến mức độ tinh vi chưa từng có, đặt ra những câu hỏi đạo đức sâu sắc về mối quan hệ giữa con người và các cỗ máy thông minh. Khi các hệ thống AI ngày càng tự chủ và có khả năng đưa ra quyết định ảnh hưởng đến đời sống con người, xã hội phải xây dựng các khuôn khổ đạo đức toàn diện. Hệ quả của những lựa chọn ngày hôm nay sẽ định hình quỹ đạo của nền văn minh trong nhiều thế hệ tới. Chưa bao giờ cuộc cách mạng công nghệ này lại có mức độ Các công ty công nghệ hàng đầu đang đầu tư hàng tỷ đô la vào nghiên cứu AI đồng thời phải đối mặt với những hệ lụy đạo đức từ các đổi mới của mình. Những tổ chức này chịu áp lực ngày càng lớn từ các chính phủ, nhóm vận động và công chúng nhằm đảm bảo sự phát triển Tuy nhiên, việc xác định “lợi ích tốt nhất của nhân loại” tỏ ra vô cùng phức tạp khi xét đến sự đa dạng về giá trị văn hóa, hệ thống kinh tế và quan điểm triết học trên cấp các cộng đồng toàn cầu. Thiên vị thuật toán là một trong những môi quan ngại cấp bách nhất trong lĩnh vực đạo đức AI. Các hệ thống học máy được huấn luyện trên dữ liệu lịch sử thường duy trì và khuếch đại những thành kiến xã hội sẵn có. Ví dụ, các công cụ tuyên truyền AI đã hiện thành kiến giới tính, trong khi các hệ thống nhận dạng khuôn mặt cho thay thế sự phân biệt chủng tộc. Những thiên vị này có thể gây ra hậu quả nghiêm trọng khi được áp dụng trong Các lo ngại về quyền riêng tư làm trầm trọng thêm những thách thức đạo đức này. Các hệ lý cá nhân để hoạt động hiệu quả, đặt ra các câu hỏi về giám sát, sự đồng ý và quyền tự chủ cá nhân. Các tập đoàn công nghệ lớn thu thập và phân tích lượng thông tin người dùng chưa từng có, tạo ra các hồ sơ hành vi chỉ định có thể dự đoán và ảnh hưởng đến quyết định của con người. Những người chỉ trích cho rằng các hoạt động này đe dọa các nguyên tắc dân chủ cơ bản và phẩm giá con người, trong khi những người ủng hộ cho rằng việc sử dụng dữ liệu mang lại các dịch vụ cá nhân hóa có lợi",
+      "questions": [
+        {
+          "num": 31,
+          "stem": "Where in paragraph 1 does the following sentence best fit?\nThe consequences of our choices today will shape civilization's trajectory for generations.",
+          "options": [
+            "[I]",
+            "[II]",
+            "[III]",
+            "[IV]"
+          ],
+          "answerIndex": 2,
+          "subSkill": "sentence_insertion",
+          "evidenceQuote": "[III] The stakes could not be higher in this technological revolution.",
+          "explanationVi": "Câu “The consequences of our choices today will shape civilization's trajectory for generations” nhấn mạnh hệ quả dài hạn của những quyết định hiện tại. Trong đoạn 1, câu này phù hợp nhất ở vị trí [III], ngay sau khi nói về sự cần thiết của các khuôn khổ đạo đức, và trước câu “The stakes could not be higher in this technological revolution” dé tạo sức nặng và mach logic.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "A đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 1,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "B đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 3,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "D đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            }
+          ]
+        },
+        {
+          "num": 32,
+          "stem": "According to paragraph 2, which of the following is NOT mentioned as a factor\ncomplicating the definition of \"humanity's best interests\"?",
+          "options": [
+            "cultural value differences",
+            "economic system variations",
+            "technological advancement rates",
+            "philosophical perspective diversity"
+          ],
+          "answerIndex": 2,
+          "subSkill": "negative_fact",
+          "evidenceQuote": "These organizations face mounting pressure from governments, advocacy groups, and the general public to ensure AI development serves humanity's best interests.",
+          "explanationVi": "Đoạn 2 liét ké cac yéu tố làm phức tạp định nghĩa “lợi ích tốt nhất của nhân loại” gồm: sự khác biệt về giá trị văn hóa, sự đa dạng của hệ thống kinh tế, và quan điểm triết học khác nhau. Không có yếu tô nao đề cập đến “tốc độ phát triển công nghệ”, nên đây là lựa chọn không được nhắc đến.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Có nhắc trong bài (bị loại vì đề hỏi NOT/EXCEPT)",
+              "noteVi": "A chứa thông tin đã đề cập (cultural, value) nên loại."
+            },
+            {
+              "idx": 1,
+              "tag": "Có nhắc trong bài (bị loại vì đề hỏi NOT/EXCEPT)",
+              "noteVi": "B chứa thông tin đã đề cập (economic, system) nên loại."
+            },
+            {
+              "idx": 3,
+              "tag": "Có nhắc trong bài (bị loại vì đề hỏi NOT/EXCEPT)",
+              "noteVi": "D chứa thông tin đã đề cập (philosophical, perspective) nên loại."
+            }
+          ]
+        },
+        {
+          "num": 33,
+          "stem": "Which of the following best summarises paragraph 3?",
+          "options": [
+            "AI systems demonstrate bias in recruitment and facial recognition, but these issues can be resolved through better training data and algorithmic improvements.",
+            "Algorithmic bias in AI systems, particularly evident in recruitment and facial recognition, perpetuates societal prejudices with potentially devastating consequences in critical applications.",
+            "Machine learning systems trained on historical data show bias, especially in recruitment tools and facial recognition, requiring immediate governmental intervention.",
+            "The most pressing concern in AI ethics is algorithmic bias, which affects recruitment tools and facial recognition systems but rarely impacts other applications."
+          ],
+          "answerIndex": 1,
+          "subSkill": "main_idea_summary",
+          "evidenceQuote": "However, defining \"humanity's best interests\" proves remarkably complex when considering diverse cultural values, economic systems, and philosophical perspectives across global communities.",
+          "explanationVi": "Đoạn 3 nói về “algorithmic bias” (thiên vị thuật toán) trong các hệ thống Al, đặc biệt trong công cụ tuyên dụng và nhận dạng khuôn mặt, dẫn đến việc duy trì và khuếch đại thành kiến xã hội, với hậu quả nghiêm trọng khi áp dụng vào các lĩnh vực quan trọng. Đây đúng với nội dung lựa chọn B.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "A lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "C lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 34,
+          "stem": "The word these in paragraph 2 refers to .",
+          "options": [
+            "governments",
+            "organizations",
+            "implications",
+            "communities"
+          ],
+          "answerIndex": 1,
+          "subSkill": "reference",
+          "evidenceQuote": "These organizations face mounting pressure from governments, advocacy groups, and the general public to ensure AI development serves humanity's best interests.",
+          "explanationVi": "Từ “these” trong câu “These organizations face mounting pressure...” ám chỉ “Leading technology companies” ở câu trước, tức là các tổ chức/công ty công nghệ hàng dau. 10",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "A lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 2,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "C đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 3,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "D đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            }
+          ]
+        },
+        {
+          "num": 35,
+          "stem": "The word devastating in paragraph 3 is opposite in meaning to 7",
+          "options": [
+            "beneficial",
+            "significant",
+            "obvious",
+            "immediate"
+          ],
+          "answerIndex": 0,
+          "subSkill": "opposite_meaning",
+          "evidenceQuote": "These biases can have devastating consequences when implemented in critical applications such as criminal justice, healthcare, and financial services.",
+          "explanationVi": "Từ “devastating” nghĩa là “gây thiệt hai nghiêm trọng” nên từ trái nghĩa là “beneficial” (mang lại lợi ích). Các phương án khác không đôi lập trực tiép về nghĩa.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Đồng nghĩa / Lệch nghĩa (bẫy ngược đề)",
+              "noteVi": "B (significant): đáng kể, quan trọng lớn"
+            },
+            {
+              "idx": 2,
+              "tag": "Đồng nghĩa / Lệch nghĩa (bẫy ngược đề)",
+              "noteVi": "C (obvious) không trái nghĩa với \"devastating\" trong ngữ cảnh."
+            },
+            {
+              "idx": 3,
+              "tag": "Đồng nghĩa / Lệch nghĩa (bẫy ngược đề)",
+              "noteVi": "D (immediate) không trái nghĩa với \"devastating\" trong ngữ cảnh."
+            }
+          ]
+        },
+        {
+          "num": 36,
+          "stem": "Which of the following best paraphrases the underlined sentence in paragraph 4?",
+          "options": [
+            "Technology companies gather vast amounts of user data to create profiles that both predict and shape human behavior.",
+            "Large technology firms collect user information in unprecedented quantities, enabling them to predict human decisions accurately.",
+            "Tech giants analyze user data to create behavioral profiles, though these rarely influence actual human decision-making processes.",
+            "Unprecedented data collection by technology companies creates detailed profiles, but these cannot reliably predict human behavior."
+          ],
+          "answerIndex": 0,
+          "subSkill": "paraphrase_sentence",
+          "evidenceQuote": "Machine learning systems trained on historical data often perpetuate and amplify existing societal prejudices.",
+          "explanationVi": "Câu gạch chân nói răng các công ty công nghệ thu thập và phân tích lượng dữ liệu người dùng chưa từng có dé tạo hồ sơ hành vi có thể dự đoán và ảnh hưởng đến quyết định con người. Lựa chọn A diễn đạt day đủ ý “predict” và “shape” (ảnh hưởng) hành vi.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "B lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "C lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 37,
+          "stem": "The word compound in paragraph 4 mostly means .",
+          "options": [
+            "simplify",
+            "Worsen",
+            "resolve",
+            "analyze"
+          ],
+          "answerIndex": 1,
+          "subSkill": "detail_comprehension",
+          "evidenceQuote": "Privacy concerns compound these ethical challenges.",
+          "explanationVi": "Từ “compound” trong “Privacy concerns compound these ethical challenges” nghĩa là “làm tram trong thêm” hoặc “làm xấu di” các thách thức dao đức. Do đó nghĩa đúng là “worsen”.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "A đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 2,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "C đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 3,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "D đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            }
+          ]
+        },
+        {
+          "num": 38,
+          "stem": "Which of the following is TRUE according to the passage?",
+          "options": [
+            "AI systems trained on historical data effectively eliminate societal prejudices through objective analysis.",
+            "Technology companies universally prioritize ethical considerations over profit maximization in AI development.",
+            "Facial recognition systems and AI recruitment tools have exhibited discriminatory behavior patterns.",
+            "Privacy concerns about AI data collection are primarily theoretical rather than practical issues."
+          ],
+          "answerIndex": 2,
+          "subSkill": "detail_comprehension",
+          "evidenceQuote": "For instance, AI recruitment tools have demonstrated gender bias, while facial recognition systems show racial discrimination.",
+          "explanationVi": "Đoạn 3 nêu rõ công cụ tuyển dung AI có thành kiến giới và hệ thống nhận dạng khuôn mặt có phân biệt chủng tộc, nghĩa là cả hai đã thể hiện hành vi mang tính phân biệt đối xử.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "A lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 1,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "B lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 39,
+          "stem": "Which of the following can be inferred from the passage?",
+          "options": [
+            "Resolving Al ethical dilemmas requires balancing competing interests and values across diverse stakeholders.",
+            "Historical data always provides the most reliable foundation for training unbiased AI systems.",
+            "Democratic principles are inherently incompatible with advanced AI technological development.",
+            "Personalized services enabled by data collection are universally beneficial for society."
+          ],
+          "answerIndex": 0,
+          "subSkill": "inference",
+          "evidenceQuote": "However, defining \"humanity's best interests\" proves remarkably complex when considering diverse cultural values, economic systems, and philosophical perspectives across global communities.",
+          "explanationVi": "Toàn bài cho thay việc giải quyết các van dé dao đức của AI đòi hỏi cân bằng giữa nhiều lợi ích và giá trị của các bên liên quan khác nhau trên toàn cầu, đây là điều có thé suy ra từ sự đa dạng vê giá trị văn hóa, hệ thông kinh tê và quan điêm triệt học.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Bẫy tuyệt đối hóa (Extreme)",
+              "noteVi": "B dùng từ khẳng định tuyệt đối (only/always/never/all...) vượt mức đoạn văn."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "C lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 40,
+          "stem": "Which of the following best summarises the passage?",
+          "options": [
+            "AI development raises complex ethical questions about bias and privacy, with technology companies facing pressure to balance innovation with moral considerations while navigating diverse global perspectives on humanity's best interests.",
+            "Artificial intelligence systems demonstrate significant bias problems, particularly in recruitment and facial recognition, while privacy concerns about data collection threaten democratic principles despite enabling beneficial services.",
+            "Technology companies invest heavily in AI research while governments and advocacy groups demand ethical frameworks, but defining humanity's best interests proves difficult due to cultural and philosophical differences.",
+            "AI ethics focuses primarily on algorithmic bias and privacy concerns, with tech giants collecting vast user data to create behavioral profiles that critics argue threaten human dignity."
+          ],
+          "answerIndex": 0,
+          "subSkill": "main_idea_summary",
+          "evidenceQuote": "However, defining \"humanity's best interests\" proves remarkably complex when considering diverse cultural values, economic systems, and philosophical perspectives across global communities.",
+          "explanationVi": "Tóm tắt toàn văn: Phat triển AI dat ra các câu hỏi dao đức phức tạp về thiên vị và quyền riêng tư, các công ty công nghệ phải chịu áp lực cân bằng giữa đôi mới và cân nhắc đạo đức, đồng thời phải điều hướng các quan điểm toàn cầu đa dạng về “lợi ích tốt nhất của nhân loại”. Lựa chọn A bao quát đầy đủ nội dung này.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "B lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "C lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1325 @@
+{
+  "examId": "thpt-2025-54",
+  "title": "Đề Thi Thử THPT 2025 — Sở GD&ĐT Thái Bình",
+  "year": 2025,
+  "sourceType": "so_gd",
+  "pool": "mock",
+  "difficultyBand": "medium",
+  "durationMinutes": 50,
+  "totalQuestions": 40,
+  "fingerprint": "dc3972c451a7",
+  "sections": [
+    {
+      "sectionId": "s1-announcement_cloze",
+      "questionType": "announcement_cloze",
+      "questionRange": [
+        1,
+        6
+      ],
+      "instruction": "Read the following announcement and mark the letter A, B, C and D on your answer sheet to indicate the option that best fits each of the numbered blanks from 1 to 6.",
+      "passageText": "EARTH DAY 2025: TAKING ACTION NOW!\nJoin us on April 22 to celebrate Earth Day and contribute (1) ______ a cleaner, greener planet! This\nyear's theme, sustainable energy solutions, highlights the importance of reducing waste, conserving\nresources, and embracing renewable energy. We have organized (2) ______ activities such as a tree-planting\ncampaign, community clean-up, and recycling workshops, (3) ______ to raise awareness and inspire\npositive change. Experts will also share insights on climate change and practical steps to protect the\nenvironment.\nEveryone is encouraged (4) ______ by making small but impactful changes - using reusable bags,\nconserving electricity, and reducing plastic waste. To join any event, register with your class representative\nby April 18. By working together, we can raise (5) ______ and ensure a healthier planet for future\ngenerations. Let's (6) ______ action and show our commitment to protecting nature. Together, we can create\na sustainable future!",
+      "questions": [
+        {
+          "num": 1,
+          "stem": "",
+          "options": [
+            "of",
+            "for",
+            "with",
+            "to"
+          ],
+          "answerIndex": 3,
+          "subSkill": "preposition",
+          "evidenceQuote": "Join us on April 22 to celebrate Earth Day and contribute (1) ______ a cleaner, greener planet!",
+          "explanationVi": "Cấu trúc “contribute to something” (góp phần vào điều gì). Chọn D Giới từ",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy preposition",
+              "noteVi": "A (of) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy preposition",
+              "noteVi": "B (for) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy preposition",
+              "noteVi": "C (with) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 2,
+          "stem": "",
+          "options": [
+            "excitingly",
+            "exciting",
+            "excitement",
+            "excited"
+          ],
+          "answerIndex": 1,
+          "subSkill": "word_formation",
+          "evidenceQuote": "We have organized (2) ______ activities such as a tree-planting campaign, community clean-up, and recycling workshops, (3) ______ to raise awareness and inspire positive change.",
+          "explanationVi": "A. excitingly (trạng từ) → không thể bổ nghĩa cho danh từ “activities”. B. exciting (tính từ) → đúng vì bổ nghĩa cho danh từ “activities”. C. excitement (danh từ) → sai về loại từ. D. excited (tính từ chỉ cảm xúc người) → không dùng để mô tả sự vật. Chọn B Từ vựng",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy word_formation",
+              "noteVi": "A (excitingly) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy word_formation",
+              "noteVi": "C (excitement) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_formation",
+              "noteVi": "D (excited) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 3,
+          "stem": "",
+          "options": [
+            "arranged",
+            "which arranged",
+            "are arranged",
+            "arranging"
+          ],
+          "answerIndex": 0,
+          "subSkill": "verb_tense_or_reduced",
+          "evidenceQuote": "We have organized (2) ______ activities such as a tree-planting campaign, community clean-up, and recycling workshops, (3) ______ to raise awareness and inspire positive change.",
+          "explanationVi": "A. arranged → là phân từ II, rút gọn mệnh đề bị động “activities which are arranged to&#8230;”, đúng ngữ pháp. B. which arranged → sai vì “which” là chủ ngữ mà &#8220;arranged&#8221; không chia thì. C. are arranged → không phù hợp vì thiếu mệnh đề chính hoặc dấu phẩy trước đó. D. arranging → mang nghĩa chủ động (các hoạt động tự sắp xếp?), không hợp lý. Chọn A Rút gọn mệnh đề quan hệ",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Bẫy verb_tense_or_reduced",
+              "noteVi": "B (which arranged) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy verb_tense_or_reduced",
+              "noteVi": "C (are arranged) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy verb_tense_or_reduced",
+              "noteVi": "D (arranging) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 4,
+          "stem": "",
+          "options": [
+            "to participate",
+            "participate",
+            "participating",
+            "to participating"
+          ],
+          "answerIndex": 0,
+          "subSkill": "verb_tense_or_reduced",
+          "evidenceQuote": "Everyone is encouraged (4) ______ by making small but impactful changes - using reusable bags, conserving electricity, and reducing plastic waste.",
+          "explanationVi": "Cấu trúc “be encouraged + to V” Chọn A Cụm từ",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Bẫy verb_tense_or_reduced",
+              "noteVi": "B (participate) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy verb_tense_or_reduced",
+              "noteVi": "C (participating) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy verb_tense_or_reduced",
+              "noteVi": "D (to participating) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 5,
+          "stem": "",
+          "options": [
+            "global awareness environmental",
+            "environmental global awareness",
+            "awareness global environmental",
+            "global environmental awareness"
+          ],
+          "answerIndex": 3,
+          "subSkill": "word_order_or_collocation",
+          "evidenceQuote": "By working together, we can raise (5) ______ and ensure a healthier planet for future generations.",
+          "explanationVi": "Cụm từ đúng phải là &#8220;global environmental awareness&#8221; để diễn đạt &#8220;nhận thức về môi trường toàn cầu&#8221;. Cấu trúc này đúng về ngữ pháp khi danh từ &#8220;environmental awareness&#8221; được miêu tả bởi tính từ &#8220;global&#8221;. Chọn D Trật tự từ",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy word_order_or_collocation",
+              "noteVi": "A (global awareness environmental) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy word_order_or_collocation",
+              "noteVi": "B (environmental global awareness) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy word_order_or_collocation",
+              "noteVi": "C (awareness global environmental) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 6,
+          "stem": "",
+          "options": [
+            "take",
+            "give",
+            "carry",
+            "make"
+          ],
+          "answerIndex": 0,
+          "subSkill": "word_choice",
+          "evidenceQuote": "Let's (6) ______ action and show our commitment to protecting nature.",
+          "explanationVi": "Take action: thực hiện hành động Chọn A Cụm từ cố định",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Bẫy word_choice",
+              "noteVi": "B (give) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy word_choice",
+              "noteVi": "C (carry) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_choice",
+              "noteVi": "D (make) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sectionId": "s2-leaflet_cloze",
+      "questionType": "leaflet_cloze",
+      "questionRange": [
+        7,
+        12
+      ],
+      "instruction": "Read the following advertisement and mark the letter A, B, C or D on your answer sheet to indicate the option that best fits each of the numbered blanks from 7 to 12.",
+      "passageText": "MASTER COMPUTING AT YOUR OWN PACE!\nLooking to enhance your computer skills? Our Self-Study Computer Course is designed for learners\n(7) ______ their experience. Whether you're a beginner or an advanced user, this flexible course covers\nsoftware navigation, coding, cybersecurity, and (8) ______ essential IT skills. Learn at your own speed with\ninteractive lessons, expert guidance, and practical exercises.\nThis course allows you to (9) ______ your digital knowledge with real-world applications. (10)\n______ you need to brush up on basics or dive into advanced topics, our structured modules will help you\ngain confidence and efficiency. With lifetime access to learning materials, you can revisit lessons anytime.\nSign up today and take control of your learning journey! (11) ______ your career opportunities,\nimprove productivity, and stay ahead in the digital world. Don't miss this chance to develop valuable IT\nskills from the (12) ______ of your home!",
+      "questions": [
+        {
+          "num": 7,
+          "stem": "",
+          "options": [
+            "irrespective of",
+            "in light of",
+            "instead of",
+            "on behalf of"
+          ],
+          "answerIndex": 0,
+          "subSkill": "word_order_or_collocation",
+          "evidenceQuote": "Our Self-Study Computer Course is designed for learners (7) ______ their experience.",
+          "explanationVi": "Cụm từ &#8220;irrespective of&#8221; có nghĩa là &#8220;bất chấp, không phân biệt&#8221;. Trong ngữ cảnh này, &#8220;irrespective of their experience&#8221; có nghĩa là khóa học này dành cho mọi người, bất kể trình độ của họ như thế nào. B. in light of có nghĩa là &#8220;dựa trên, xét về&#8221;, không phù hợp với ngữ cảnh này. C. instead of có nghĩa là &#8220;thay vì&#8221;, không phù hợp với câu. D. on behalf of có nghĩa là &#8220;thay mặt ai đó&#8221;, không phù hợp với ngữ cảnh. Chọn A Từ vựng",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Bẫy word_order_or_collocation",
+              "noteVi": "B (in light of) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy word_order_or_collocation",
+              "noteVi": "C (instead of) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_order_or_collocation",
+              "noteVi": "D (on behalf of) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 8,
+          "stem": "",
+          "options": [
+            "the others",
+            "others",
+            "other",
+            "another"
+          ],
+          "answerIndex": 2,
+          "subSkill": "articles_determiners",
+          "evidenceQuote": "Whether you're a beginner or an advanced user, this flexible course covers software navigation, coding, cybersecurity, and (8) ______ essential IT skills.",
+          "explanationVi": "A. the others: không có danh từ theo sau B. others: không có danh từ theo sau C. other + N số nhiều D. another + N danh từ đếm được số ít Chọn C Other(s), Another, The Other(s)",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy articles_determiners",
+              "noteVi": "A (the others) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy articles_determiners",
+              "noteVi": "B (others) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy articles_determiners",
+              "noteVi": "D (another) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 9,
+          "stem": "",
+          "options": [
+            "take out",
+            "step up",
+            "put up",
+            "make out"
+          ],
+          "answerIndex": 1,
+          "subSkill": "phrasal_or_collocation",
+          "evidenceQuote": "This course allows you to (9) ______ your digital knowledge with real-world applications.",
+          "explanationVi": "&#8220;Step up&#8221; có nghĩa là &#8220;tăng cường&#8221;, &#8220;nâng cao&#8221; cái gì đó. Ở đây, &#8220;step up your digital knowledge&#8221; có nghĩa là &#8220;nâng cao kiến thức số của bạn&#8221;. A. take out có nghĩa là &#8220;lấy ra&#8221;, không phù hợp với ngữ cảnh. C. put up có nghĩa là &#8220;dựng lên, đặt lên&#8221;, không phù hợp trong ngữ cảnh này. D. make out có nghĩa là &#8220;hiểu được&#8221;, cũng không phù hợp trong câu này. Chọn B Cụm từ",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy phrasal_or_collocation",
+              "noteVi": "A (take out) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy phrasal_or_collocation",
+              "noteVi": "C (put up) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy phrasal_or_collocation",
+              "noteVi": "D (make out) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 10,
+          "stem": "",
+          "options": [
+            "While",
+            "Though",
+            "Unless",
+            "Whether"
+          ],
+          "answerIndex": 3,
+          "subSkill": "word_choice",
+          "evidenceQuote": "(10) ______ you need to brush up on basics or dive into advanced topics, our structured modules will help you gain confidence and efficiency.",
+          "explanationVi": "&#8220;Whether&#8221; được dùng trong câu điều kiện để diễn tả sự lựa chọn giữa hai khả năng hoặc hơn. Câu này nói về việc bạn có cần ôn lại kiến thức cơ bản hay tìm hiểu các chủ đề nâng cao. A. While có nghĩa là &#8220;trong khi&#8221;, không phù hợp ở đây. B. Though có nghĩa là &#8220;mặc dù&#8221;, không hợp trong ngữ cảnh này. C. Unless có nghĩa là &#8220;trừ khi&#8221;, không phù hợp với câu. Chọn D Từ vựng",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "A (While): trong khi, trong lúc"
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy word_choice",
+              "noteVi": "B (Though) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "C (Unless): trừ khi (= if ... not)"
+            }
+          ]
+        },
+        {
+          "num": 11,
+          "stem": "",
+          "options": [
+            "Extend",
+            "Stretch",
+            "Expand",
+            "Enlarge"
+          ],
+          "answerIndex": 2,
+          "subSkill": "word_choice",
+          "evidenceQuote": "(11) ______ your career opportunities, improve productivity, and stay ahead in the digital world.",
+          "explanationVi": "&#8220;Expand&#8221; có nghĩa là &#8220;mở rộng&#8221;, phù hợp với ngữ cảnh câu này khi nói về việc mở rộng cơ hội nghề nghiệp. A. Extend có nghĩa là &#8220;kéo dài&#8221;, không phù hợp trong ngữ cảnh này. B. Stretch có nghĩa là &#8220;kéo dài ra&#8221;, không hợp trong câu này. D. Enlarge có nghĩa là &#8220;mở rộng kích thước&#8221;, không đúng trong ngữ cảnh này. Chọn C Từ vựng",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy word_choice",
+              "noteVi": "A (Extend) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "B (Stretch): giãn cơ, duỗi người"
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_choice",
+              "noteVi": "D (Enlarge) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 12,
+          "stem": "",
+          "options": [
+            "availability",
+            "coziness",
+            "enjoyment",
+            "comfort"
+          ],
+          "answerIndex": 3,
+          "subSkill": "word_choice",
+          "evidenceQuote": "Don't miss this chance to develop valuable IT skills from the (12) ______ of your home!",
+          "explanationVi": "&#8220;Comfort&#8221; có nghĩa là &#8220;sự thoải mái&#8221;, rất hợp với ngữ cảnh câu này, khi đề cập đến việc học tại nhà trong một môi trường thoải mái. A. availability có nghĩa là &#8220;tính khả dụng&#8221;, không phù hợp với ngữ cảnh này. B. coziness có nghĩa là &#8220;sự ấm cúng&#8221;, tuy gần nghĩa nhưng &#8220;comfort&#8221; là từ phù hợp hơn. C. enjoyment có nghĩa là &#8220;sự thích thú&#8221;, không phù hợp trong ngữ cảnh này. Chọn D Từ vựng",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy word_choice",
+              "noteVi": "A (availability) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy word_choice",
+              "noteVi": "B (coziness) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy word_choice",
+              "noteVi": "C (enjoyment) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sectionId": "s3-arrangement",
+      "questionType": "arrangement",
+      "questionRange": [
+        13,
+        17
+      ],
+      "instruction": "Mark the letter A, B, C or D on your answer sheet to indicate the best arrangement of utterances or sentences to make a meaningful exchange or text in each of the following questions from 13 to 17.",
+      "passageText": "",
+      "questions": [
+        {
+          "num": 13,
+          "stem": "Hi Alex,\na. But it was really exciting to try out these new recipes.\nb. Thanks so much for the cooking videos you shared with me last week.\nc. You know, we should cook together sometime. What do you think?\nd. Thanks also for the suggestion about the free recipe websites - they have much better ideas than the ones\nI usually use.\ne. Cooking is a great skill to learn, but I'm quite busy right now, so I'm just sticking to quick meals.\nWrite back soon.\nJamie",
+          "options": [
+            "d-b-a-c-e",
+            "a-c-d-b-e",
+            "a-d-b-c-e",
+            "b-e-a-d-c"
+          ],
+          "answerIndex": 3,
+          "subSkill": "paragraph_order",
+          "evidenceQuote": "",
+          "explanationVi": "Giải thích ý nghĩa: Chào Alex, b: Cảm ơn rất nhiều vì những video nấu ăn mà bạn đã chia sẻ với tôi tuần trước. e: Nấu ăn là một kỹ năng tuyệt vời để học, nhưng tôi khá bận vào lúc này, vì vậy tôi chỉ nấu những bữa ăn nhanh. a: Nhưng thật sự rất thú vị khi thử các công thức mới này. d: Cảm ơn bạn cũng vì gợi ý về các trang web công thức miễn phí – chúng có nhiều ý tưởng hay hơn những gì tôi thường dùng. c: Bạn biết đấy, chúng ta nên nấu ăn cùng nhau vào một lúc nào đó. Bạn nghĩ sao? Viết thư lại cho tôi sớm nhé. Jamie Chọn D",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "A đặt 'd.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            },
+            {
+              "idx": 1,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "B đặt 'a.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "C đặt 'a.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            }
+          ]
+        },
+        {
+          "num": 14,
+          "stem": "a. More people are moving to cities to find better jobs, education, and healthcare.\nb. However, urbanization also brings challenges such as traffic congestion, pollution, and higher living costs.\nc. As a result, cities are growing quickly, and new buildings and roads are being constructed.\nd. Urbanization is changing the way people live and work around the world.\ne. To solve these problems, governments need to improve public transportation and create more green\nspaces.",
+          "options": [
+            "a-e-c-b-d",
+            "d-a-c-b-e",
+            "b-a-d-c-e",
+            "d-c-a-e-b"
+          ],
+          "answerIndex": 1,
+          "subSkill": "paragraph_order",
+          "evidenceQuote": "",
+          "explanationVi": "d: Đô thị hóa đang thay đổi cách mà mọi người sống và làm việc trên toàn thế giới. a: Nhiều người đang chuyển đến các thành phố để tìm kiếm công việc, giáo dục và chăm sóc sức khỏe tốt hơn. c: Kết quả là, các thành phố đang phát triển nhanh chóng và các tòa nhà cũng như đường sá mới đang được xây dựng. b: Tuy nhiên, đô thị hóa cũng mang lại những thách thức như tắc nghẽn giao thông, ô nhiễm và chi phí sinh hoạt cao hơn. e: Để giải quyết những vấn đề này, các chính phủ cần cải thiện giao thông công cộng và tạo ra nhiều không gian xanh hơn. Chọn B",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "A đặt 'a.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "C đặt 'b.' lên đầu trong khi câu này mang từ nối chuyển ý tương phản (However/Yet...)."
+            },
+            {
+              "idx": 3,
+              "tag": "Đứt mạch liên kết",
+              "noteVi": "D đảo sai trật tự chuyển ý sau câu 'd'."
+            }
+          ]
+        },
+        {
+          "num": 15,
+          "stem": "a. Tom: That's true. Also, people should stop hunting endangered animals.\nb. Tom: Exactly! Even small actions, like reducing plastic waste, can protect animals.\nc. Tom: Did you know that many animal species are in danger because of deforestation?\nd. John: I agree! Instead, we can support wildlife conservation programs.\ne. John: Yes! Cutting down trees destroys their homes. We should plant more trees to help.",
+          "options": [
+            "a-e-d-b-c",
+            "d-a-e-c-b",
+            "c-e-a-d-b",
+            "c-b-a-e-d"
+          ],
+          "answerIndex": 2,
+          "subSkill": "dialogue_order",
+          "evidenceQuote": "",
+          "explanationVi": "c: Tom: Bạn có biết rằng nhiều loài động vật đang gặp nguy hiểm vì nạn phá rừng không? e: John: Đúng rồi! Chặt cây phá hủy nhà của chúng. Chúng ta nên trồng thêm cây để giúp đỡ. a: Tom: Đúng vậy. Ngoài ra, mọi người cũng nên ngừng săn bắt động vật nguy cấp. d: John: Tôi đồng ý! Thay vào đó, chúng ta có thể hỗ trợ các chương trình bảo tồn động vật hoang dã. b: Tom: Chính xác! Những hành động nhỏ, như giảm rác thải nhựa, cũng có thể bảo vệ động vật. Chọn C",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "A đặt 'a.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            },
+            {
+              "idx": 1,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "B đặt 'd.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            },
+            {
+              "idx": 3,
+              "tag": "Đứt mạch liên kết",
+              "noteVi": "D đảo sai trật tự chuyển ý sau câu 'c'."
+            }
+          ]
+        },
+        {
+          "num": 16,
+          "stem": "a. Jake: Hey, Anna! I had a long day. I woke up early, went to work, and then did some shopping. What\nabout you?\nb. Anna: Hi, Jake! You look tired. What have you been doing today?\nc. Jake: I stayed at home most of the day, but I cleaned my room and cooked dinner. Do you want to join\nme for a walk later?",
+          "options": [
+            "c-a-b",
+            "b-a-c",
+            "c-b-a",
+            "b-c-a"
+          ],
+          "answerIndex": 1,
+          "subSkill": "dialogue_order",
+          "evidenceQuote": "",
+          "explanationVi": "b: Anna: Chào Jake! Bạn trông có vẻ mệt. Bạn đã làm gì hôm nay vậy? a: Jake: Chào Anna! Tôi đã có một ngày dài. Tôi thức dậy sớm, đi làm và sau đó đi mua sắm. Còn bạn thì sao? c: Jake: Tôi ở nhà hầu hết cả ngày, nhưng tôi đã dọn dẹp phòng và nấu bữa tối. Bạn có muốn đi dạo cùng tôi sau không? Chọn B",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "A đặt 'c.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "C đặt 'c.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            },
+            {
+              "idx": 3,
+              "tag": "Đứt mạch liên kết",
+              "noteVi": "D đảo sai trật tự chuyển ý sau câu 'b'."
+            }
+          ]
+        },
+        {
+          "num": 17,
+          "stem": "a. For example, find out whether there are full-time or part-time jobs, and whether they require previous\nexperience or training so that you can feel confident about applying.\nb. Then you should plan to apply for jobs two to three months before the start of your summer break.\nc. After that you need to learn about the types of jobs that are available.\nd. Firstly, you should find out when your school will close for the summer.\ne. This can help ensure that you have a job already lined up when summer arrives.",
+          "options": [
+            "d-e-b-a-c",
+            "d-b-e-a-c",
+            "d-a-e-b-c",
+            "d-b-e-c-a"
+          ],
+          "answerIndex": 3,
+          "subSkill": "paragraph_order",
+          "evidenceQuote": "",
+          "explanationVi": "d: Đầu tiên, bạn nên tìm hiểu khi nào trường của bạn sẽ nghỉ hè. b: Sau đó, bạn nên lên kế hoạch nộp đơn xin việc hai đến ba tháng trước khi kỳ nghỉ hè bắt đầu. e: Điều này giúp đảm bảo rằng bạn đã có công việc sẵn sàng khi hè đến. c: Sau đó, bạn cần tìm hiểu về các loại công việc có sẵn. a: Ví dụ, tìm hiểu xem có công việc toàn thời gian hay bán thời gian, và liệu chúng có yêu cầu kinh nghiệm hoặc đào tạo trước đó để bạn có thể tự tin khi nộp đơn. Chọn D",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Đứt mạch liên kết",
+              "noteVi": "A đảo sai trật tự chuyển ý sau câu 'd'."
+            },
+            {
+              "idx": 1,
+              "tag": "Đứt mạch liên kết",
+              "noteVi": "B đảo sai trật tự chuyển ý sau câu 'd'."
+            },
+            {
+              "idx": 2,
+              "tag": "Đứt mạch liên kết",
+              "noteVi": "C đảo sai trật tự chuyển ý sau câu 'd'."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sectionId": "s4-information_filling",
+      "questionType": "information_filling",
+      "questionRange": [
+        18,
+        22
+      ],
+      "instruction": "Read the following passage and mark the letter A, B, C or D on your answer sheet to indicate the option that best fits each of the numbered blanks from 18 to 22.",
+      "passageText": "Robots are useful for exploring and working in space. (18) ________. Such robots have usually\nlooked like a box with wheels. Though these robots are useful, by their very nature they are unreliable,\nextremely expensive, and they break easily. Also, they cannot do very many tasks. Because of these\nproblems, (19) ________. These new robots move like snakes, so they have been given the name\n\"snakebots.\"\nThe way a snake is shaped lets it get into very small spaces, like cracks in rocks. It can also push its\nway below the ground or climb up different kinds of objects, like high rocks and trees. (20) ________. A\nsnakebot would be able to do these things, too, making it much more effective than regular robots with\nwheels, which easily get stuck or fall over. Since they can carry tools, snakebots would be able to work in\nspace, as well. (21) ________.\nBut how can such a robot shape be made? A snakebot is built like a chain made of about thirty parts,\nor modules. Each module is basically the same (22) ________. The large computer in the \"head\" of the\nsnake makes all of the modules in a snakebot work together.",
+      "questions": [
+        {
+          "num": 18,
+          "stem": "",
+          "options": [
+            "In particular, robots have completely replaced humans to explore Mars",
+            "For example, Mars have been explored by robots recently",
+            "In particular, many robots have been sent to explore Mars",
+            "In general, Mars has witnessed robots explore it so far"
+          ],
+          "answerIndex": 2,
+          "subSkill": "clause_coherence",
+          "evidenceQuote": "These new robots move like snakes, so they have been given the name \"snakebots.\" The way a snake is shaped lets it get into very small spaces, like cracks in rocks.",
+          "explanationVi": "Câu văn này đề cập đến việc gửi robot vào không gian để khám phá. &#8220;In particular&#8221; được sử dụng để chỉ rõ một ví dụ cụ thể, trong đó việc khám phá sao Hỏa bằng robot là một ví dụ điển hình. Chọn C Đọc điền",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "A (In particular, robots have completely replaced humans to explore Mars) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "B (For example, Mars have been explored by robots recently) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "D (In general, Mars has witnessed robots explore it so far) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 19,
+          "stem": "",
+          "options": [
+            "scientists have been discovering a new and unusual kind of robot",
+            "scientists have been developing a new and unusual kind of robot",
+            "a new and unusual kind of robot has helped humans handle their tasks",
+            "a new and unique kind of robot has been putting into good use"
+          ],
+          "answerIndex": 1,
+          "subSkill": "clause_coherence",
+          "evidenceQuote": "Because of these problems, (19) ________.",
+          "explanationVi": "Câu này nói về việc các nhà khoa học đang phát triển một loại robot mới và đặc biệt. &#8220;Developing&#8221; là động từ phù hợp vì chúng ta đang nói về quá trình nghiên cứu và phát triển một công nghệ mới. Chọn B Đọc điền",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "A (scientists have been discovering a new and unusual kind of robot) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "C (a new and unusual kind of robot has helped humans handle their tasks) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "D (a new and unique kind of robot has been putting into good use) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 20,
+          "stem": "",
+          "options": [
+            "This ability makes the snake a perfect model for robots",
+            "Therefore, it can navigate through all kinds of surfaces",
+            "Such abilities account for the usefulness of a robot designed like a snake",
+            "Robots can imitate such abilities of the snake, making them very useful inventions"
+          ],
+          "answerIndex": 0,
+          "subSkill": "adverbial_or_connector_clause",
+          "evidenceQuote": "These new robots move like snakes, so they have been given the name \"snakebots.\" The way a snake is shaped lets it get into very small spaces, like cracks in rocks.",
+          "explanationVi": "Câu này muốn nói về khả năng của loài rắn trong việc di chuyển qua các không gian hẹp và điều này làm cho nó trở thành mô hình hoàn hảo để thiết kế robot. Chọn A Đọc điền",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Bẫy adverbial_or_connector_clause",
+              "noteVi": "B (Therefore, it can navigate through all kinds of surfaces) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy adverbial_or_connector_clause",
+              "noteVi": "C (Such abilities account for the usefulness of a robot designed like a snake) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy adverbial_or_connector_clause",
+              "noteVi": "D (Robots can imitate such abilities of the snake, making them very useful inventions) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 21,
+          "stem": "",
+          "options": [
+            "For example, they are able to improve the International Space Station",
+            "The damaged International Space Station could be repaired easily",
+            "They could, for example, help repair the International Space Station",
+            "Complicated experiments used to be conducted in the absence of human control"
+          ],
+          "answerIndex": 2,
+          "subSkill": "clause_coherence",
+          "evidenceQuote": "These new robots move like snakes, so they have been given the name \"snakebots.\" The way a snake is shaped lets it get into very small spaces, like cracks in rocks.",
+          "explanationVi": "Câu này nêu ra ví dụ về việc các robot có thể giúp sửa chữa Trạm Vũ trụ Quốc tế (ISS), điều này phù hợp với thông tin trong bài về khả năng của robot trong không gian. Chọn C Đọc điền",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "A (For example, they are able to improve the International Space Station) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "B (The damaged International Space Station could be repaired easily) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "D (Complicated experiments used to be conducted in the absence of human control) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 22,
+          "stem": "",
+          "options": [
+            "so that they can support each other in case of emergency",
+            "that ensures robots can work as efficiently as they can on land",
+            "in which they all have a small computer and a wheel to aid movement",
+            "in that they all have a small computer and a wheel to aid movement"
+          ],
+          "answerIndex": 3,
+          "subSkill": "clause_coherence",
+          "evidenceQuote": "Each module is basically the same (22) ________.",
+          "explanationVi": "Câu này nói về cách các mô-đun trong robot đều có một máy tính nhỏ và bánh xe để giúp chúng di chuyển. &#8220;In that&#8221; là cụm từ hợp lý nhất để giải thích lý do tại sao các mô-đun giống nhau. Chọn D Đọc điền",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "A (so that they can support each other in case of emergency) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "B (that ensures robots can work as efficiently as they can on land) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "C (in which they all have a small computer and a wheel to aid movement) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sectionId": "s5-reading_8",
+      "questionType": "reading_8",
+      "questionRange": [
+        23,
+        30
+      ],
+      "instruction": "Read the following passage and mark the letter A, B, C or D on your answer sheet to indicate the best answer to each of the following questions from 23 to 30.",
+      "passageText": "Japan is facing a serious worker shortage. With an unemployment rate of just 2.5%, an ageing\npopulation, and a declining birth rate, the country struggles to find enough workers for jobs such as\ntaxi drivers, baristas, and waiters. This labor shortage is becoming a major challenge for Japan's economy,\naffecting businesses that rely on service workers.\n\nTo help solve this issue, an inventor has created a unique solution. His idea not only gives disabled\npeople better access to the workplace but also helps elderly people stay active as they age. It may even help\nreduce loneliness among those who find it difficult to leave their homes, improving their quality of life.\nAt the Dawn Cafe in Tokyo, visitors are welcomed not by human staff, but by robot avatars. These\nrobots have a friendly voice, two arms for gestures, and a smooth face inspired by Noh masks from\ntraditional Japanese theatre. They are designed to create a warm and engaging experience for customers.\nThe cafe has different robots for different tasks. One greets customers at the entrance, another takes\ntheir orders and chats with them, and a third one serves their drinks. This system ensures a smooth and\nefficient service.\nUnlike other robot cafes in Japan, which use artificial intelligence (AI) for automation, Dawn Cafe\nworks differently. Instead of operating on their own, these robots are controlled by people - called pilots -\nwho may be in another part of Japan or even in another country. Using a phone, tablet, or eye-tracking\ntechnology, these pilots can communicate with customers and navigate the cafe's floorspace, creating\nmeaningful interactions.\nThe creator, Kentaro Yoshifuji, believes his invention is more than just a robot. He calls it a form of\n\"teleportation\", allowing people to interact with the world through a robotic body, no matter where they are.",
+      "questions": [
+        {
+          "num": 23,
+          "stem": "Which of the following challenges is NOT mentioned as a cause of Japan's worker shortage?",
+          "options": [
+            "A declining birth rate",
+            "An ageing population",
+            "High unemployment rate",
+            "Low service industry wages"
+          ],
+          "answerIndex": 3,
+          "subSkill": "negative_fact",
+          "evidenceQuote": "This labor shortage is becoming a major challenge for Japan's economy, affecting businesses that rely on service workers.",
+          "explanationVi": "Câu trong đoạn 1: “. With an unemployment rate of just 2.5% (C),an ageing population (B), and a declining birth rate (A), the country struggles to find enough workers for jobs such as taxi drivers, baristas, and waiters.” Bài đọc không đề cập đến vấn đề &#8220;Low service industry wages&#8221; (mức lương thấp trong ngành dịch vụ) là một nguyên nhân của thiếu lao động. Chọn D Đọc hiểu",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Có nhắc trong bài (bị loại vì đề hỏi NOT/EXCEPT)",
+              "noteVi": "A chứa thông tin đã đề cập (declining, birth) nên loại."
+            },
+            {
+              "idx": 1,
+              "tag": "Có nhắc trong bài (bị loại vì đề hỏi NOT/EXCEPT)",
+              "noteVi": "B chứa thông tin đã đề cập (ageing, population) nên loại."
+            },
+            {
+              "idx": 2,
+              "tag": "Thông tin xuất hiện trong đoạn văn",
+              "noteVi": "C thuộc nhóm chi tiết có căn cứ trong bài đọc."
+            }
+          ]
+        },
+        {
+          "num": 24,
+          "stem": "The word \" engaging\" in paragraph 3 is OPPOSITE in meaning to ___________.",
+          "options": [
+            "exciting",
+            "boring",
+            "friendly",
+            "interesting"
+          ],
+          "answerIndex": 1,
+          "subSkill": "opposite_meaning",
+          "evidenceQuote": "They are designed to create a warm and engaging experience for customers.",
+          "explanationVi": "Từ &#8220;engaging&#8221; có nghĩa là &#8220;lôi cuốn&#8221; hoặc &#8220;hấp dẫn&#8221; A. exciting: Từ này có nghĩa là &#8220;hào hứng&#8221; hoặc &#8220;thú vị&#8221;. B. boring: Từ này có nghĩa là &#8220;nhàm chán&#8221; >< &#8220;engaging&#8221;. C. friendly: có nghĩa là &#8220;thân thiện&#8221; D. interesting: &#8220;Interesting&#8221; có nghĩa là &#8220;thú vị&#8221;, Chọn B Từ vựng",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Đồng nghĩa / Lệch nghĩa (bẫy ngược đề)",
+              "noteVi": "A (exciting) không trái nghĩa với \"engaging\" trong ngữ cảnh."
+            },
+            {
+              "idx": 2,
+              "tag": "Đồng nghĩa / Lệch nghĩa (bẫy ngược đề)",
+              "noteVi": "C (friendly): thân thiện chan hòa mến khách"
+            },
+            {
+              "idx": 3,
+              "tag": "Đồng nghĩa / Lệch nghĩa (bẫy ngược đề)",
+              "noteVi": "D (interesting) không trái nghĩa với \"engaging\" trong ngữ cảnh."
+            }
+          ]
+        },
+        {
+          "num": 25,
+          "stem": "In which paragraph can you find information about how the robots are controlled?",
+          "options": [
+            "Paragraph 3",
+            "Paragraph 5",
+            "Paragraph 1",
+            "Paragraph 2"
+          ],
+          "answerIndex": 1,
+          "subSkill": "detail_comprehension",
+          "evidenceQuote": "Instead of operating on their own, these robots are controlled by people - called pilots - who may be in another part of Japan or even in another country.",
+          "explanationVi": "Câu hỏi yêu cầu chúng ta tìm đoạn văn mô tả cách điều khiển các robot. Đoạn 5 giải thích rằng các robot tại Dawn Cafe không tự động mà được điều khiển từ xa bởi những người &#8220;pilots&#8221; (người điều khiển) sử dụng điện thoại, máy tính bảng hoặc công nghệ theo dõi mắt. “, these robots are controlled by people &#8211; called pilots &#8211; who may be in another part of Japan or even in another country. Using a phone, tablet, or eye-tracking technology, these pilots can communicate with customers and navigate the cafe&#8217;s floorspace, creating meaningful interactions.” Chọn B Đọc hiểu",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "A đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 2,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "C đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 3,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "D đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            }
+          ]
+        },
+        {
+          "num": 26,
+          "stem": "Which of the following best paraphrases the underlined sentence in the first paragraph?",
+          "options": [
+            "The country is experiencing high unemployment and population growth, leading to fewer people working as taxi drivers and waiters.",
+            "Because of a low unemployment rate, an ageing society, and fewer births, the country is facing a shortage of workers in jobs like taxi drivers and baristas.",
+            "Since there are more young workers available, the country is struggling to find enough people for jobs in transportation and hospitality.",
+            "Due to a growing economy and high demand for workers, the country has difficulty filling jobs in service industries."
+          ],
+          "answerIndex": 1,
+          "subSkill": "paraphrase_sentence",
+          "evidenceQuote": "With an unemployment rate of just 2.5%, an ageing population, and a declining birth rate, the country struggles to find enough workers for jobs such as taxi drivers, baristas, and waiters.",
+          "explanationVi": "Câu này chính là sự diễn đạt lại của câu đầu tiên trong đoạn văn đầu tiên. Nhật Bản đang gặp khó khăn trong việc tìm kiếm đủ lao động cho các công việc như lái xe taxi, pha chế cà phê hay phục vụ nhà hàng do tỷ lệ thất nghiệp thấp, dân số già và tỷ lệ sinh giảm. Chọn B Đọc hiểu",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "A lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "C lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 27,
+          "stem": "Which of the following statements is TRUE according to the passage?",
+          "options": [
+            "The robots at Dawn Cafe are not autonomous; they are remotely controlled by individuals using devices like phones, tablets, or eye-tracking technology.",
+            "Dawn Cafe's robots rely entirely on artificial intelligence (AI) to take orders, serve drinks, and interact with customers.",
+            "The primary goal of the robot system at Dawn Cafe is to reduce business costs by replacing human workers with fully automated service robots.",
+            "The design of the robots at Dawn Cafe is based on Western theatrical masks rather than traditional Japanese theatre."
+          ],
+          "answerIndex": 0,
+          "subSkill": "detail_comprehension",
+          "evidenceQuote": "Using a phone, tablet, or eye-tracking technology, these pilots can communicate with customers and navigate the cafe's floorspace, creating meaningful interactions.",
+          "explanationVi": "Trong đoạn 5, bài đọc giải thích rằng các robot tại Dawn Cafe không tự động (autonomous) mà được điều khiển từ xa bởi người &#8220;pilots&#8221; thông qua các thiết bị như điện thoại, máy tính bảng hoặc công nghệ theo dõi mắt. Chọn A Đọc hiểu",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "B lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "C lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 28,
+          "stem": "In which paragraph can you find information about the different roles of the robots at the\nDawn Cafe?",
+          "options": [
+            "Paragraph 4",
+            "Paragraph 2",
+            "Paragraph 5",
+            "Paragraph 3"
+          ],
+          "answerIndex": 0,
+          "subSkill": "detail_comprehension",
+          "evidenceQuote": "The cafe has different robots for different tasks.",
+          "explanationVi": "Đoạn 4 mô tả các vai trò khác nhau của các robot tại Dawn Cafe, như robot chào khách, robot nhận đơn và trò chuyện, và robot phục vụ đồ uống. “One greets customers at the entrance, another takes their orders and chats with them, and a third one serves their drinks.” Chọn A Đọc hiểu",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "B đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 2,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "C đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 3,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "D đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            }
+          ]
+        },
+        {
+          "num": 29,
+          "stem": "What does the word \" it\" in the last sentence refer to?",
+          "options": [
+            "the invention",
+            "the teleportation system",
+            "the robot",
+            "the café"
+          ],
+          "answerIndex": 0,
+          "subSkill": "reference",
+          "evidenceQuote": "With an unemployment rate of just 2.5%, an ageing population, and a declining birth rate, the country struggles to find enough workers for jobs such as taxi drivers, baristas, and waiters.",
+          "explanationVi": "Câu cuối cùng trong bài viết nói về việc Kentaro Yoshifuji gọi sáng chế của mình là một hình thức &#8220;teleportation&#8221; (di chuyển tức thời), cho phép mọi người tương tác với thế giới qua một cơ thể robot. &#8220;It&#8221; ở đây ám chỉ chính sáng chế này. Chọn A Đọc hiểu",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "B lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 2,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "C đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 3,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "D đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            }
+          ]
+        },
+        {
+          "num": 30,
+          "stem": "The word “operating” in paragraph 5 is CLOSEST in meaning to ___________.",
+          "options": [
+            "pausing",
+            "functioning",
+            "collapsing",
+            "dismissing"
+          ],
+          "answerIndex": 1,
+          "subSkill": "closest_meaning",
+          "evidenceQuote": "Instead of operating on their own, these robots are controlled by people - called pilots - who may be in another part of Japan or even in another country.",
+          "explanationVi": "Từ &#8220;operating&#8221; trong bài có nghĩa là &#8220;hoạt động&#8221; hay &#8220;vận hành&#8221;. Từ gần nghĩa nhất với &#8220;operating&#8221; là &#8220;functioning&#8221;, có nghĩa là hoạt động hoặc làm việc. A &#8220;pausing&#8221; có nghĩa là tạm dừng, không phù hợp với ngữ cảnh. C &#8220;collapsing&#8221; có nghĩa là sụp đổ, không phải là nghĩa của &#8220;operating&#8221;. D &#8220;dismissing&#8221; có nghĩa là sa thải, không liên quan đến việc hoạt động của robot. Chọn B Từ vựng",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Trái nghĩa / Lệch sắc thái",
+              "noteVi": "A (pausing) không đồng nghĩa với \"operating\" trong ngữ cảnh."
+            },
+            {
+              "idx": 2,
+              "tag": "Trái nghĩa / Lệch sắc thái",
+              "noteVi": "C (collapsing) không đồng nghĩa với \"operating\" trong ngữ cảnh."
+            },
+            {
+              "idx": 3,
+              "tag": "Trái nghĩa / Lệch sắc thái",
+              "noteVi": "D (dismissing) không đồng nghĩa với \"operating\" trong ngữ cảnh."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sectionId": "s6-reading_10",
+      "questionType": "reading_10",
+      "questionRange": [
+        31,
+        40
+      ],
+      "instruction": "Read the following passage and mark the letter A, B, C or D on your answer sheet to indicate the best answer to each of the following questions from 31 to 40.",
+      "passageText": "Oil-producing countries, including Saudi Arabia, Iran, Kuwait and Russia, refused to sign up to a\nclause calling for the world to reduce its production of plastics. [I]. As clean energy technologies like electric\nvehicles gain traction worldwide, these economies are counting on continued and even increased plastic\nproduction to buffer them from the economic blow of reduced demand for oil.\n[II] The Conversation Weekly podcast sat down with Mark Miodowonik, professor of materials and\nsociety at UCL in the UK, to understand the history of plastic, how it's shaped our lives, and what can be\ndone to make sure more plastic is recycled and less ends up polluting the planet. [III]\n[IV] In 1907 a chemist called Leo Bakerland invented a new type of rigid, synthetic plastic. He\ncalled it bakelite, and it was quickly seized upon by the modernism movement.\n\"You can start mass producing items in a particular shape and they're all the same,\" explains\nMiodowonik, who leads the Plastic Waste Innovation Hub at UCL. First telephones, and then radios are\n\nmanufactured using bakelite. \"It's a huge revolution in the way people think about themselves, how they\ncommunicate with the world, who they are. Plastic becomes the material of this new era and everyone goes\nto town with it.\"\nBecause plastic is a big business, the price comes down and it goes from a somewhat luxurious item\nto an everyday one. Suddenly everything is made of different types of plastic, including disposable\npackaging for fast food that people are encouraged to throw away.\nAs a result of environmental activists raising the alarm in the 1980s and 1990s, governments and\ncompanies slowly started to at least pay lip service to plastic recycling. And these days, there has been a\nshift in our attitudes toward plastics as people are starting to realise the scale of plastic pollution.\nFew plastic manufacturers have faced consequences for their inaction, though these days, there\nseems to be more of a collective will to take action against them. In September 2024, the US federal\ngovernment successfully sued Keurig, the company that makes those little plastic pods that produce one cup\nof coffee or tea, for claiming that those pods are recyclable when they're not. Keurig paid US$1.5 million\n(£1.2m) in penalties.",
+      "questions": [
+        {
+          "num": 31,
+          "stem": "Which of the following statements is TRUE according to the passage?",
+          "options": [
+            "Plastic has always been an inexpensive and widely available material.",
+            "Oil-producing countries agreed to reduce plastic production to help the environment.",
+            "The Conversation Weekly podcast focused on how to ban plastic entirely.",
+            "The US government took legal action against Keurig for misleading claims about recyclability."
+          ],
+          "answerIndex": 3,
+          "subSkill": "detail_comprehension",
+          "evidenceQuote": "Few plastic manufacturers have faced consequences for their inaction, though these days, there seems to be more of a collective will to take action against them.",
+          "explanationVi": "Trong đoạn văn cuối cùng, bài viết đề cập đến việc chính phủ Mỹ đã kiện công ty Keurig vì tuyên bố sai sự thật rằng các viên pod nhựa của họ có thể tái chế được, nhưng thực tế chúng không thể. Keurig đã phải trả 1,5 triệu USD tiền phạt vì hành động này. Chọn D Đọc hiểu",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy tuyệt đối hóa (Extreme)",
+              "noteVi": "A dùng từ khẳng định tuyệt đối (only/always/never/all...) vượt mức đoạn văn."
+            },
+            {
+              "idx": 1,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "B lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "C lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 32,
+          "stem": "Which of the following sentence best paraphrases the underlined one in the last paragraph?",
+          "options": [
+            "Governments have already solved the plastic waste problem, and manufacturers are no longer involved in pollution-related issues.",
+            "Many plastic companies have taken significant steps to reduce pollution, and people are supporting their efforts.",
+            "Most plastic manufacturers have been heavily fined for not addressing plastic waste, but people are no longer concerned about the issue.",
+            "While plastic manufacturers have rarely been punished for their lack of action, there is now a stronger effort to hold them accountable."
+          ],
+          "answerIndex": 3,
+          "subSkill": "paraphrase_sentence",
+          "evidenceQuote": "Few plastic manufacturers have faced consequences for their inaction, though these days, there seems to be more of a collective will to take action against them.",
+          "explanationVi": "Đoạn văn đề cập rằng các nhà sản xuất nhựa hiếm khi bị xử phạt vì thiếu hành động, nhưng hiện nay có sự nỗ lực lớn hơn để buộc họ phải chịu trách nhiệm, thể hiện qua vụ kiện Keurig của chính phủ Mỹ. Chọn D Đọc hiểu",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "A lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 1,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "B lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "C lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 33,
+          "stem": "The word \"rigid\" in paragraph 3 is OPPOSITE in meaning to ____________.",
+          "options": [
+            "flexible",
+            "durable",
+            "strong",
+            "hard"
+          ],
+          "answerIndex": 0,
+          "subSkill": "opposite_meaning",
+          "evidenceQuote": "[III] [IV] In 1907 a chemist called Leo Bakerland invented a new type of rigid, synthetic plastic.",
+          "explanationVi": "Từ &#8220;rigid&#8221; có nghĩa là &#8220;cứng&#8221;, &#8220;không linh hoạt&#8221;. Điều này đối lập với từ &#8220;flexible&#8221;, có nghĩa là &#8220;dẻo dai&#8221; hoặc &#8220;linh hoạt&#8221;. B &#8220;durable&#8221; có nghĩa là &#8220;bền&#8221;, không phải là đối nghĩa của &#8220;rigid&#8221;. C &#8220;strong&#8221; có nghĩa là &#8220;mạnh&#8221;, không phải là đối nghĩa của &#8220;rigid&#8221;. D &#8220;hard&#8221; có nghĩa là &#8220;cứng&#8221; Chọn A Từ vựng",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Đồng nghĩa / Lệch nghĩa (bẫy ngược đề)",
+              "noteVi": "B (durable) không trái nghĩa với \"rigid\" trong ngữ cảnh."
+            },
+            {
+              "idx": 2,
+              "tag": "Đồng nghĩa / Lệch nghĩa (bẫy ngược đề)",
+              "noteVi": "C (strong): khỏe mạnh, mạnh mẽ"
+            },
+            {
+              "idx": 3,
+              "tag": "Đồng nghĩa / Lệch nghĩa (bẫy ngược đề)",
+              "noteVi": "D (hard) không trái nghĩa với \"rigid\" trong ngữ cảnh."
+            }
+          ]
+        },
+        {
+          "num": 34,
+          "stem": "Which of the following best summarizes the passage?",
+          "options": [
+            "The invention of plastic and why people have always been aware of its environmental harm.",
+            "A discussion about the legal actions taken against plastic manufacturers worldwide.",
+            "The history of plastic, its impact on modern life, and growing concerns about plastic pollution.",
+            "How oil-producing countries are investing in new clean energy sources to reduce pollution."
+          ],
+          "answerIndex": 2,
+          "subSkill": "main_idea_summary",
+          "evidenceQuote": "[II] The Conversation Weekly podcast sat down with Mark Miodowonik, professor of materials and society at UCL in the UK, to understand the history of plastic, how it's shaped our lives, and what can be done to make sure more plastic is recy",
+          "explanationVi": "Bài viết bao gồm ba phần chính: lịch sử của nhựa, ảnh hưởng của nó đến cuộc sống hiện đại, và mối quan ngại ngày càng tăng về ô nhiễm nhựa. Chọn C Đọc hiểu",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy tuyệt đối hóa (Extreme)",
+              "noteVi": "A dùng từ khẳng định tuyệt đối (only/always/never/all...) vượt mức đoạn văn."
+            },
+            {
+              "idx": 1,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "B lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 35,
+          "stem": "The word \" buffer\" in paragraph 1 is CLOSEST in meaning to ____________.",
+          "options": [
+            "increase",
+            "ignore",
+            "protect",
+            "reduce"
+          ],
+          "answerIndex": 0,
+          "subSkill": "closest_meaning",
+          "evidenceQuote": "As clean energy technologies like electric vehicles gain traction worldwide, these economies are counting on continued and even increased plastic production to buffer them from the economic blow of reduced demand for oil.",
+          "explanationVi": "Từ &#8220;buffer&#8221; trong ngữ cảnh này có nghĩa là &#8220;bảo vệ&#8221; hoặc &#8220;giảm thiểu tác động xấu&#8221;. Nó được sử dụng để chỉ sự giảm thiểu tác động tiêu cực. A &#8220;increase&#8221; là &#8220;tăng lên&#8221;, trái nghĩa với ý nghĩa của từ &#8220;buffer&#8221; trong ngữ cảnh bảo vệ và giảm thiểu. B &#8220;ignore&#8221; có nghĩa là &#8220;lờ đi&#8221; D &#8220;reduce&#8221; có nghĩa là &#8220;giảm&#8221; Chọn A Từ vựng",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Trái nghĩa / Lệch sắc thái",
+              "noteVi": "B (ignore) không đồng nghĩa với \"buffer\" trong ngữ cảnh."
+            },
+            {
+              "idx": 2,
+              "tag": "Trái nghĩa / Lệch sắc thái",
+              "noteVi": "C (protect): bảo vệ"
+            },
+            {
+              "idx": 3,
+              "tag": "Trái nghĩa / Lệch sắc thái",
+              "noteVi": "D (reduce): cắt giảm bớt"
+            }
+          ]
+        },
+        {
+          "num": 36,
+          "stem": "What can be inferred about the role of plastics in modern society?",
+          "options": [
+            "Plastic was initially an expensive material but later became widely available.",
+            "Plastic manufacturing has significantly decreased due to recycling efforts.",
+            "Governments have completely banned the production of single-use plastics.",
+            "Plastic pollution was recognized as a major issue in the early 20th century."
+          ],
+          "answerIndex": 0,
+          "subSkill": "inference",
+          "evidenceQuote": "[II] The Conversation Weekly podcast sat down with Mark Miodowonik, professor of materials and society at UCL in the UK, to understand the history of plastic, how it's shaped our lives, and what can be done to make sure more plastic is recy",
+          "explanationVi": "Bài viết đề cập rằng nhựa, khi mới được phát minh, là một vật liệu đắt tiền (bakelite), nhưng sau đó trở nên phổ biến và giá rẻ hơn, được sử dụng rộng rãi trong sản xuất hàng loạt. Chọn A Đọc hiểu",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "B lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy tuyệt đối hóa (Extreme)",
+              "noteVi": "C dùng từ khẳng định tuyệt đối (only/always/never/all...) vượt mức đoạn văn."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 37,
+          "stem": "What does the word \" They\" in paragraph 4 refer to?",
+          "options": [
+            "telephones and radios",
+            "modernism movements",
+            "people who use plastic",
+            "scientists and inventors"
+          ],
+          "answerIndex": 0,
+          "subSkill": "reference",
+          "evidenceQuote": "\"You can start mass producing items in a particular shape and they're all the same,\" explains Miodowonik, who leads the Plastic Waste Innovation Hub at UCL.",
+          "explanationVi": "Từ &#8220;They&#8221; trong câu &#8220;First telephones, and then radios are manufactured using bakelite.&#8221; chỉ đến &#8220;telephones and radios&#8221; (điện thoại và radio). Chọn A Đọc hiểu",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "B đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "C lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "D đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            }
+          ]
+        },
+        {
+          "num": 38,
+          "stem": "Which of the following statements is NOT true according to the passage?",
+          "options": [
+            "Telephones and radios were among the first products made with bakelite.",
+            "Plastic allowed for the mass production of identical items.",
+            "Plastic was first invented in the 21st century.",
+            "Bakelite was one of the first synthetic plastics."
+          ],
+          "answerIndex": 2,
+          "subSkill": "negative_fact",
+          "evidenceQuote": "[III] [IV] In 1907 a chemist called Leo Bakerland invented a new type of rigid, synthetic plastic.",
+          "explanationVi": "Bài viết nói rằng nhựa (bakelite) được phát minh vào năm 1907, không phải thế kỷ 21. Vì vậy, câu C là sai. A đúng vì điện thoại và radio là những sản phẩm đầu tiên được sản xuất bằng bakelite. B đúng vì nhựa cho phép sản xuất hàng loạt các sản phẩm giống nhau. D đúng vì bakelite là một trong những nhựa tổng hợp đầu tiên được phát minh. Chọn C Đọc hiểu",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Có nhắc trong bài (bị loại vì đề hỏi NOT/EXCEPT)",
+              "noteVi": "A chứa thông tin đã đề cập (telephones, radios, first) nên loại."
+            },
+            {
+              "idx": 1,
+              "tag": "Có nhắc trong bài (bị loại vì đề hỏi NOT/EXCEPT)",
+              "noteVi": "B chứa thông tin đã đề cập (plastic, production, items) nên loại."
+            },
+            {
+              "idx": 3,
+              "tag": "Có nhắc trong bài (bị loại vì đề hỏi NOT/EXCEPT)",
+              "noteVi": "D chứa thông tin đã đề cập (bakelite, first, synthetic) nên loại."
+            }
+          ]
+        },
+        {
+          "num": 39,
+          "stem": "Where in the passage does the following sentence best fit?\nSo what can we really do about the plastics pollution problem?",
+          "options": [
+            "[I]",
+            "[II]",
+            "[III]",
+            "[IV]"
+          ],
+          "answerIndex": 1,
+          "subSkill": "sentence_insertion",
+          "evidenceQuote": "[II] The Conversation Weekly podcast sat down with Mark Miodowonik, professor of materials and society at UCL in the UK, to understand the history of plastic, how it's shaped our lives, and what can be done to make sure more plastic is recy",
+          "explanationVi": "Câu &#8220;So what can we really do about the plastics pollution problem?&#8221; là một câu hỏi mở về giải pháp cho vấn đề ô nhiễm nhựa, và nó phù hợp nhất với đoạn [II], nơi bài viết chuyển sang thảo luận về các biện pháp giải quyết ô nhiễm nhựa. Chọn B Đọc hiểu",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "A đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 2,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "C đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 3,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "D đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            }
+          ]
+        },
+        {
+          "num": 40,
+          "stem": "Which of the following best summarizes paragraph 3?",
+          "options": [
+            "The use of plastic in manufacturing created more job opportunities and improved people's social lives.",
+            "The development of plastic revolutionized only the technology industry, particularly in the production of telephones and radios.",
+            "The invention of plastic allowed for mass production, leading to a major shift in how people communicate and interact with the world.",
+            "Plastic was first used to manufacture telephones and radios, but later became too expensive for mass production."
+          ],
+          "answerIndex": 2,
+          "subSkill": "main_idea_summary",
+          "evidenceQuote": "\"It's a huge revolution in the way people think about themselves, how they communicate with the world, who they are.",
+          "explanationVi": "Đoạn 3 giải thích rằng sự phát minh của nhựa (bakelite) đã dẫn đến sản xuất hàng loạt, tạo ra một sự thay đổi lớn trong cách con người giao tiếp và tương tác với thế giới. Chọn C Đọc hiểu",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "A lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy tuyệt đối hóa (Extreme)",
+              "noteVi": "B dùng từ khẳng định tuyệt đối (only/always/never/all...) vượt mức đoạn văn."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

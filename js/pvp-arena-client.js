@@ -1719,8 +1719,16 @@
 
     window.PvPArenaClient = new PvPArenaClientClass();
 
-    document.addEventListener('DOMContentLoaded', () => {
-        window.PvPArenaClient.init();
-    });
+    const initPvPArenaClient = () => {
+        if (window.PvPArenaClient && !window.PvPArenaClient._inited) {
+            window.PvPArenaClient._inited = true;
+            window.PvPArenaClient.init();
+        }
+    };
+    if (document.readyState === 'loading') {
+        document.addEventListener('DOMContentLoaded', initPvPArenaClient);
+    } else {
+        initPvPArenaClient();
+    }
 
 })(window, document);

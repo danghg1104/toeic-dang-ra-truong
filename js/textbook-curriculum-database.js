@@ -628,7 +628,7 @@
         },
 
         // =====================================================================
-        // TIẾNG ANH 10 (GLOBAL SUCCESS / BỘ GD&ĐT)
+        // TIẾNG ANH 10 (GLOBAL SUCCESS / BỘ GD&ĐT - ĐỦ 10 UNITS)
         // =====================================================================
         'sgk_lop_10_global_success': {
             id: 'sgk_lop_10_global_success',
@@ -636,24 +636,147 @@
             shortTitle: 'Tiếng Anh 10 (Global Success)',
             grade: 10,
             series: 'Global Success',
-            level: 'B1',
-            badge: 'Lớp 10 (THPT - B1/B2)',
+            level: 'B1–B2',
+            badge: 'Lớp 10 (THPT - Nền Tảng 10 Units)',
+            description: 'Trọn bộ 10 Units Tiếng Anh 10 Global Success của Bộ GD&ĐT (Gia đình, Môi trường, Âm nhạc, Cộng đồng, Phát minh, Bình đẳng giới, Tổ chức quốc tế, Học tập số & Du lịch sinh thái).',
             aliases: ['tieng anh 10', 'sgk tieng anh 10', 'lop 10', 'grade 10'],
-            units: ['Unit 1: Family life', 'Unit 2: Humans and the environment', 'Unit 3: Music', 'Unit 4: For a better community'],
+            units: [
+                'Unit 1: Family life',
+                'Unit 2: Humans and the environment',
+                'Unit 3: Music',
+                'Unit 4: For a better community',
+                'Unit 5: Inventions',
+                'Unit 6: Gender equality',
+                'Unit 7: Viet Nam and international organisations',
+                'Unit 8: New ways to learn',
+                'Unit 9: Protecting the environment',
+                'Unit 10: Ecotourism'
+            ],
             words: [
-                { word: 'breadwinner', meaning: 'trụ cột kinh tế gia đình', phonetic: '/ˈbredwɪnər/', level: 'B1' },
-                { word: 'homemaker', meaning: 'người nội trợ quán xuyến', phonetic: '/ˈhəʊmmeɪkər/', level: 'B1' },
-                { word: 'carbon footprint', meaning: 'lượng dấu chân carbon', phonetic: '/ˌkɑːbən ˈfʊtprɪnt/', level: 'B1' },
-                { word: 'eco-friendly', meaning: 'thân thiện với môi trường', phonetic: '/ˌiːkəʊ ˈfrendli/', level: 'B1' },
-                { word: 'audition', meaning: 'buổi thử giọng biểu diễn', phonetic: '/ɔːˈdɪʃn/', level: 'B1' },
-                { word: 'disadvantaged', meaning: 'thiệt thòi, hoàn cảnh khó khăn', phonetic: '/ˌdɪsədˈvɑːntɪdʒd/', level: 'B1' },
-                { word: 'gender equality', meaning: 'bình đẳng giới tính', phonetic: '/ˈdʒendər iˈkwɒləti/', level: 'B2' },
-                { word: 'sustainable', meaning: 'phát triển bền vững', phonetic: '/səˈsteɪnəbl/', level: 'B2' }
+                // Unit 1: Family life
+                { word: 'breadwinner', meaning: 'trụ cột kinh tế gia đình', phonetic: '/ˈbredwɪnər/', level: 'B1', unit: 'Unit 1: Family life' },
+                { word: 'homemaker', meaning: 'người nội trợ quán xuyến gia đình', phonetic: '/ˈhəʊmmeɪkər/', level: 'B1', unit: 'Unit 1: Family life' },
+                { word: 'household chores', meaning: 'việc vặt trong gia đình', phonetic: '/ˈhaʊshəʊld tʃɔːrz/', level: 'B1', unit: 'Unit 1: Family life' },
+                { word: 'heavy lifting', meaning: 'công việc khuân vác nặng nhọc', phonetic: '/ˌhevi ˈlɪftɪŋ/', level: 'B1', unit: 'Unit 1: Family life' },
+                { word: 'gratitude', meaning: 'lòng biết ơn trân trọng', phonetic: '/ˈɡrætɪtjuːd/', level: 'B2', unit: 'Unit 1: Family life' },
+                { word: 'strengthen', meaning: 'củng cố, thắt chặt (gắn kết)', phonetic: '/ˈstreŋθn/', level: 'B2', unit: 'Unit 1: Family life' },
+                { word: 'responsibility', meaning: 'trách nhiệm, bổn phận', phonetic: '/rɪˌspɒnsəˈbɪləti/', level: 'B1', unit: 'Unit 1: Family life' },
+                { word: 'character', meaning: 'tính cách, phẩm chất đạo đức', phonetic: '/ˈkærəktər/', level: 'B1', unit: 'Unit 1: Family life' },
+                { word: 'supportive', meaning: 'luôn ủng hộ, khích lệ', phonetic: '/səˈpɔːtɪv/', level: 'B2', unit: 'Unit 1: Family life' },
+                { word: 'bond', meaning: 'mối liên kết tình cảm gắn bó', phonetic: '/bɒnd/', level: 'B2', unit: 'Unit 1: Family life' },
+
+                // Unit 2: Humans and the environment
+                { word: 'carbon footprint', meaning: 'dấu chân các-bon (lượng khí thải)', phonetic: '/ˌkɑːbən ˈfʊtprɪnt/', level: 'B1', unit: 'Unit 2: Humans and the environment' },
+                { word: 'eco-friendly', meaning: 'thân thiện với môi trường', phonetic: '/ˌiːkəʊ ˈfrendli/', level: 'B1', unit: 'Unit 2: Humans and the environment' },
+                { word: 'appliance', meaning: 'thiết bị gia dụng', phonetic: '/əˈplaɪəns/', level: 'B1', unit: 'Unit 2: Humans and the environment' },
+                { word: 'litter', meaning: 'rác vứt bừa bãi; xả rác', phonetic: '/ˈlɪtər/', level: 'B1', unit: 'Unit 2: Humans and the environment' },
+                { word: 'adopt', meaning: 'áp dụng (lối sống xanh)', phonetic: '/əˈdɒpt/', level: 'B2', unit: 'Unit 2: Humans and the environment' },
+                { word: 'emission', meaning: 'khí thải, sự phát thải', phonetic: '/ɪˈmɪʃn/', level: 'B2', unit: 'Unit 2: Humans and the environment' },
+                { word: 'raw material', meaning: 'nguyên liệu thô', phonetic: '/rɔː məˈtɪəriəl/', level: 'B2', unit: 'Unit 2: Humans and the environment' },
+                { word: 'energy-saving', meaning: 'tiết kiệm năng lượng', phonetic: '/ˈenədʒi ˌseɪvɪŋ/', level: 'B1', unit: 'Unit 2: Humans and the environment' },
+                { word: 'organic', meaning: 'hữu cơ, không hóa chất độc hại', phonetic: '/ɔːˈɡænɪk/', level: 'B1', unit: 'Unit 2: Humans and the environment' },
+                { word: 'calculate', meaning: 'tính toán, ước lượng', phonetic: '/ˈkælkjuleɪt/', level: 'B1', unit: 'Unit 2: Humans and the environment' },
+
+                // Unit 3: Music
+                { word: 'audition', meaning: 'buổi thử giọng biểu diễn', phonetic: '/ɔːˈdɪʃn/', level: 'B1', unit: 'Unit 3: Music' },
+                { word: 'judge', meaning: 'giám khảo chấm thi; đánh giá', phonetic: '/dʒʌdʒ/', level: 'B1', unit: 'Unit 3: Music' },
+                { word: 'perform', meaning: 'biểu diễn trước công chúng', phonetic: '/pəˈfɔːm/', level: 'B1', unit: 'Unit 3: Music' },
+                { word: 'runner-up', meaning: 'á quân (hạng nhì cuộc thi)', phonetic: '/ˌrʌnər ˈʌp/', level: 'B2', unit: 'Unit 3: Music' },
+                { word: 'talented', meaning: 'có tài năng bẩm sinh', phonetic: '/ˈtæləntɪd/', level: 'B1', unit: 'Unit 3: Music' },
+                { word: 'single', meaning: 'đĩa đơn ca nhạc', phonetic: '/ˈsɪŋɡl/', level: 'B1', unit: 'Unit 3: Music' },
+                { word: 'audience', meaning: 'khán giả theo dõi', phonetic: '/ˈɔːdiəns/', level: 'B1', unit: 'Unit 3: Music' },
+                { word: 'trumpet', meaning: 'kèn đồng trumpet', phonetic: '/ˈtrʌmpɪt/', level: 'B1', unit: 'Unit 3: Music' },
+                { word: 'upload', meaning: 'tải lên mạng internet', phonetic: '/ˌʌpˈləʊd/', level: 'B1', unit: 'Unit 3: Music' },
+                { word: 'traditional', meaning: 'mang tính truyền thống', phonetic: '/trəˈdɪʃənl/', level: 'B1', unit: 'Unit 3: Music' },
+
+                // Unit 4: For a better community
+                { word: 'disadvantaged', meaning: 'thiệt thòi, hoàn cảnh khó khăn', phonetic: '/ˌdɪsədˈvɑːntɪdʒd/', level: 'B2', unit: 'Unit 4: For a better community' },
+                { word: 'donate', meaning: 'quyên góp, hiến tặng', phonetic: '/dəʊˈneɪt/', level: 'B1', unit: 'Unit 4: For a better community' },
+                { word: 'orphanage', meaning: 'trại trẻ mồ côi', phonetic: '/ˈɔːfənɪdʒ/', level: 'B1', unit: 'Unit 4: For a better community' },
+                { word: 'remote', meaning: 'xa xôi hẻo lánh', phonetic: '/rɪˈməʊt/', level: 'B1', unit: 'Unit 4: For a better community' },
+                { word: 'benefit', meaning: 'lợi ích; hưởng lợi từ', phonetic: '/ˈbenɪfɪt/', level: 'B1', unit: 'Unit 4: For a better community' },
+                { word: 'charity', meaning: 'tổ chức từ thiện, lòng nhân ái', phonetic: '/ˈtʃærəti/', level: 'B1', unit: 'Unit 4: For a better community' },
+                { word: 'non-profit', meaning: 'phi lợi nhuận', phonetic: '/ˌnɒn ˈprɒfɪt/', level: 'B2', unit: 'Unit 4: For a better community' },
+                { word: 'access', meaning: 'tiếp cận; quyền truy cập', phonetic: '/ˈækses/', level: 'B2', unit: 'Unit 4: For a better community' },
+                { word: 'delivery', meaning: 'sự giao phát, phân phối hàng', phonetic: '/dɪˈlɪvəri/', level: 'B1', unit: 'Unit 4: For a better community' },
+                { word: 'hardship', meaning: 'sự gian khổ, thiếu thốn', phonetic: '/ˈhɑːdʃɪp/', level: 'B2', unit: 'Unit 4: For a better community' },
+
+                // Unit 5: Inventions
+                { word: 'artificial intelligence', meaning: 'trí tuệ nhân tạo', phonetic: '/ˌɑːtɪˈfɪʃl ɪnˈtelɪdʒəns/', level: 'B2', unit: 'Unit 5: Inventions' },
+                { word: 'device', meaning: 'thiết bị, dụng cụ công nghệ', phonetic: '/dɪˈvaɪs/', level: 'B1', unit: 'Unit 5: Inventions' },
+                { word: 'experiment', meaning: 'thí nghiệm; làm thử nghiệm', phonetic: '/ɪkˈsperɪmənt/', level: 'B1', unit: 'Unit 5: Inventions' },
+                { word: 'hardware', meaning: 'phần cứng máy tính', phonetic: '/ˈhɑːdweər/', level: 'B1', unit: 'Unit 5: Inventions' },
+                { word: 'processor', meaning: 'bộ vi xử lý', phonetic: '/ˈprəʊsesər/', level: 'B2', unit: 'Unit 5: Inventions' },
+                { word: 'storage space', meaning: 'dung lượng lưu trữ', phonetic: '/ˈstɔːrɪdʒ speɪs/', level: 'B1', unit: 'Unit 5: Inventions' },
+                { word: 'valuable', meaning: 'có giá trị cao, hữu ích', phonetic: '/ˈvæljuəbl/', level: 'B1', unit: 'Unit 5: Inventions' },
+                { word: 'communicate', meaning: 'giao tiếp, truyền đạt', phonetic: '/kəˈmjuːnɪkeɪt/', level: 'B1', unit: 'Unit 5: Inventions' },
+                { word: 'driverless', meaning: 'tự hành không người lái', phonetic: '/ˈdraɪvələs/', level: 'B2', unit: 'Unit 5: Inventions' },
+                { word: 'apply', meaning: 'ứng dụng vào thực tế; nộp đơn', phonetic: '/əˈplaɪ/', level: 'B1', unit: 'Unit 5: Inventions' },
+
+                // Unit 6: Gender equality
+                { word: 'gender equality', meaning: 'bình đẳng giới tính', phonetic: '/ˈdʒendər iˈkwɒləti/', level: 'B2', unit: 'Unit 6: Gender equality' },
+                { word: 'surgeon', meaning: 'bác sĩ phẫu thuật', phonetic: '/ˈsɜːdʒən/', level: 'B2', unit: 'Unit 6: Gender equality' },
+                { word: 'parachutist', meaning: 'vận động viên / lính nhảy dù', phonetic: '/ˈpærəʃuːtɪst/', level: 'B2', unit: 'Unit 6: Gender equality' },
+                { word: 'persuasion', meaning: 'sự thuyết phục', phonetic: '/pəˈsweɪʒn/', level: 'B2', unit: 'Unit 6: Gender equality' },
+                { word: 'medical', meaning: 'thuộc về y học, y tế', phonetic: '/ˈmedɪkl/', level: 'B1', unit: 'Unit 6: Gender equality' },
+                { word: 'equal', meaning: 'bình đẳng, ngang bằng', phonetic: '/ˈiːkwəl/', level: 'B1', unit: 'Unit 6: Gender equality' },
+                { word: 'promote', meaning: 'thúc đẩy; thăng chức', phonetic: '/prəˈməʊt/', level: 'B2', unit: 'Unit 6: Gender equality' },
+                { word: 'discrimination', meaning: 'sự phân biệt đối xử', phonetic: '/dɪˌskrɪmɪˈneɪʃn/', level: 'B2', unit: 'Unit 6: Gender equality' },
+                { word: 'domestic violence', meaning: 'bạo lực gia đình', phonetic: '/dəˈmestɪk ˈvaɪələns/', level: 'B2', unit: 'Unit 6: Gender equality' },
+                { word: 'career', meaning: 'sự nghiệp lâu dài', phonetic: '/kəˈrɪər/', level: 'B1', unit: 'Unit 6: Gender equality' },
+
+                // Unit 7: Viet Nam and international organisations
+                { word: 'peacekeeping', meaning: 'gìn giữ hòa bình quốc tế', phonetic: '/ˈpiːskiːpɪŋ/', level: 'B2', unit: 'Unit 7: Viet Nam and international organisations' },
+                { word: 'poverty', meaning: 'sự nghèo đói, thiếu thốn', phonetic: '/ˈpɒvəti/', level: 'B1', unit: 'Unit 7: Viet Nam and international organisations' },
+                { word: 'commit', meaning: 'cam kết thực hiện (+ to)', phonetic: '/kəˈmɪt/', level: 'B2', unit: 'Unit 7: Viet Nam and international organisations' },
+                { word: 'essential', meaning: 'thiết yếu, cốt lõi', phonetic: '/ɪˈsenʃl/', level: 'B1', unit: 'Unit 7: Viet Nam and international organisations' },
+                { word: 'economic', meaning: 'thuộc nền kinh tế', phonetic: '/ˌekəˈnɒmɪk/', level: 'B2', unit: 'Unit 7: Viet Nam and international organisations' },
+                { word: 'investor', meaning: 'nhà đầu tư tài chính', phonetic: '/ɪnˈvestər/', level: 'B2', unit: 'Unit 7: Viet Nam and international organisations' },
+                { word: 'competitive', meaning: 'có sức cạnh tranh cao', phonetic: '/kəmˈpetətɪv/', level: 'B2', unit: 'Unit 7: Viet Nam and international organisations' },
+                { word: 'vaccinate', meaning: 'tiêm phòng vắc-xin', phonetic: '/ˈvæksɪneɪt/', level: 'B2', unit: 'Unit 7: Viet Nam and international organisations' },
+                { word: 'enter', meaning: 'gia nhập, tham gia thị trường', phonetic: '/ˈentər/', level: 'B1', unit: 'Unit 7: Viet Nam and international organisations' },
+                { word: 'respect', meaning: 'tôn trọng; khía cạnh', phonetic: '/rɪˈspekt/', level: 'B1', unit: 'Unit 7: Viet Nam and international organisations' },
+
+                // Unit 8: New ways to learn
+                { word: 'blended learning', meaning: 'học tập kết hợp trực tiếp & trực tuyến', phonetic: '/ˌblendɪd ˈlɜːnɪŋ/', level: 'B2', unit: 'Unit 8: New ways to learn' },
+                { word: 'face-to-face', meaning: 'trực tiếp mặt đối mặt', phonetic: '/ˌfeɪs tə ˈfeɪs/', level: 'B1', unit: 'Unit 8: New ways to learn' },
+                { word: 'original', meaning: 'nguyên bản, độc đáo sáng tạo', phonetic: '/əˈrɪdʒənl/', level: 'B1', unit: 'Unit 8: New ways to learn' },
+                { word: 'distraction', meaning: 'yếu tố gây sao nhãng mất tập trung', phonetic: '/dɪˈstrækʃn/', level: 'B2', unit: 'Unit 8: New ways to learn' },
+                { word: 'strategy', meaning: 'chiến lược học tập hiệu quả', phonetic: '/ˈstrætədʒi/', level: 'B2', unit: 'Unit 8: New ways to learn' },
+                { word: 'focus', meaning: 'tập trung chú ý (+ on)', phonetic: '/ˈfəʊkəs/', level: 'B1', unit: 'Unit 8: New ways to learn' },
+                { word: 'exchange', meaning: 'trao đổi ý kiến / thông tin', phonetic: '/ɪksˈtʃeɪndʒ/', level: 'B1', unit: 'Unit 8: New ways to learn' },
+                { word: 'voice recognition', meaning: 'nhận diện giọng nói', phonetic: '/vɔɪs ˌrekəɡˈnɪʃn/', level: 'B2', unit: 'Unit 8: New ways to learn' },
+                { word: 'download', meaning: 'tải dữ liệu về máy', phonetic: '/ˌdaʊnˈləʊd/', level: 'B1', unit: 'Unit 8: New ways to learn' },
+                { word: 'teamwork', meaning: 'làm việc nhóm phối hợp', phonetic: '/ˈtiːmwɜːk/', level: 'B1', unit: 'Unit 8: New ways to learn' },
+
+                // Unit 9: Protecting the environment
+                { word: 'biodiversity', meaning: 'đa dạng sinh học tự nhiên', phonetic: '/ˌbaɪəʊdaɪˈvɜːsəti/', level: 'B2', unit: 'Unit 9: Protecting the environment' },
+                { word: 'climate change', meaning: 'biến đổi khí hậu toàn cầu', phonetic: '/ˈklaɪmət tʃeɪndʒ/', level: 'B1', unit: 'Unit 9: Protecting the environment' },
+                { word: 'deforestation', meaning: 'nạn chặt phá rừng', phonetic: '/ˌdiːˌfɒrɪˈsteɪʃn/', level: 'B2', unit: 'Unit 9: Protecting the environment' },
+                { word: 'endangered', meaning: 'đang bị đe dọa tuyệt chủng', phonetic: '/ɪnˈdeɪndʒəd/', level: 'B2', unit: 'Unit 9: Protecting the environment' },
+                { word: 'ecosystem', meaning: 'hệ sinh thái tự nhiên', phonetic: '/ˈiːkəʊsɪstəm/', level: 'B2', unit: 'Unit 9: Protecting the environment' },
+                { word: 'habitat', meaning: 'môi trường sống bản địa', phonetic: '/ˈhæbɪtæt/', level: 'B2', unit: 'Unit 9: Protecting the environment' },
+                { word: 'respiratory', meaning: 'thuộc về đường hô hấp', phonetic: '/rəˈspɪrətri/', level: 'C1', unit: 'Unit 9: Protecting the environment' },
+                { word: 'illegal hunting', meaning: 'săn bắt động vật trái phép', phonetic: '/ɪˈliːɡl ˈhʌntɪŋ/', level: 'B2', unit: 'Unit 9: Protecting the environment' },
+                { word: 'global warming', meaning: 'hiện tượng nóng lên toàn cầu', phonetic: '/ˌɡləʊbl ˈwɔːmɪŋ/', level: 'B1', unit: 'Unit 9: Protecting the environment' },
+                { word: 'upset', meaning: 'làm xáo trộn (cân bằng sinh thái)', phonetic: '/ʌpˈset/', level: 'B2', unit: 'Unit 9: Protecting the environment' },
+
+                // Unit 10: Ecotourism
+                { word: 'sustainable', meaning: 'phát triển bền vững lâu dài', phonetic: '/səˈsteɪnəbl/', level: 'B2', unit: 'Unit 10: Ecotourism' },
+                { word: 'ecotourism', meaning: 'du lịch sinh thái bảo tồn', phonetic: '/ˈiːkəʊtʊərɪzəm/', level: 'B2', unit: 'Unit 10: Ecotourism' },
+                { word: 'mass tourism', meaning: 'du lịch đại trà gây quá tải', phonetic: '/mæs ˈtʊərɪzəm/', level: 'B2', unit: 'Unit 10: Ecotourism' },
+                { word: 'brochure', meaning: 'tờ gấp quảng cáo du lịch', phonetic: '/ˈbrəʊʃər/', level: 'B1', unit: 'Unit 10: Ecotourism' },
+                { word: 'craft', meaning: 'đồ thủ công mỹ nghệ', phonetic: '/krɑːft/', level: 'B1', unit: 'Unit 10: Ecotourism' },
+                { word: 'stalactite', meaning: 'thạch nhũ hang động', phonetic: '/ˈstæləktaɪt/', level: 'C1', unit: 'Unit 10: Ecotourism' },
+                { word: 'profit', meaning: 'lợi nhuận kinh tế', phonetic: '/ˈprɒfɪt/', level: 'B1', unit: 'Unit 10: Ecotourism' },
+                { word: 'impact', meaning: 'tác động ảnh hưởng (+ on)', phonetic: '/ˈɪmpækt/', level: 'B2', unit: 'Unit 10: Ecotourism' },
+                { word: 'destination', meaning: 'điểm đến du lịch', phonetic: '/ˌdestɪˈneɪʃn/', level: 'B1', unit: 'Unit 10: Ecotourism' },
+                { word: 'aware', meaning: 'nhận thức rõ về (+ of)', phonetic: '/əˈweər/', level: 'B1', unit: 'Unit 10: Ecotourism' }
             ]
         },
 
         // =====================================================================
-        // TIẾNG ANH 11 (GLOBAL SUCCESS / BỘ GD&ĐT)
+        // TIẾNG ANH 11 (GLOBAL SUCCESS / BỘ GD&ĐT - ĐỦ 10 UNITS)
         // =====================================================================
         'sgk_lop_11_global_success': {
             id: 'sgk_lop_11_global_success',
@@ -662,23 +785,146 @@
             grade: 11,
             series: 'Global Success',
             level: 'B2',
-            badge: 'Lớp 11 (THPT - B2)',
+            badge: 'Lớp 11 (THPT - Chuẩn 10 Units)',
+            description: 'Trọn bộ 10 Units Tiếng Anh 11 Global Success của Bộ GD&ĐT (Sức khỏe, Thế hệ, Đô thị tương lai, ASEAN, Nóng lên toàn cầu, Di sản, Hướng nghiệp, Tự lập, Vấn đề xã hội & Hệ sinh thái).',
             aliases: ['tieng anh 11', 'sgk tieng anh 11', 'lop 11', 'grade 11'],
-            units: ['Unit 1: A long and healthy life', 'Unit 2: The generation gap', 'Unit 3: Cities of the future', 'Unit 4: ASEAN and Viet Nam'],
+            units: [
+                'Unit 1: A long and healthy life',
+                'Unit 2: The generation gap',
+                'Unit 3: Cities of the future',
+                'Unit 4: ASEAN and Viet Nam',
+                'Unit 5: Global warming',
+                'Unit 6: Preserving our heritage',
+                'Unit 7: Education options for school-leavers',
+                'Unit 8: Becoming independent',
+                'Unit 9: Social issues',
+                'Unit 10: The ecosystem'
+            ],
             words: [
-                { word: 'longevity', meaning: 'sự sống lâu trường thọ', phonetic: '/lɒnˈdʒevəti/', level: 'B2' },
-                { word: 'immune system', meaning: 'hệ thống miễn dịch cơ thể', phonetic: '/ɪˈmjuːn ˌsɪstəm/', level: 'B2' },
-                { word: 'generation gap', meaning: 'khoảng cách giữa các thế hệ', phonetic: '/ˌdʒenəˈreɪʃn ɡæp/', level: 'B2' },
-                { word: 'nuclear family', meaning: 'gia đình hạt nhân hai thế hệ', phonetic: '/ˌnjuːkliər ˈfæməli/', level: 'B2' },
-                { word: 'infrastructure', meaning: 'cơ sở hạ tầng đô thị', phonetic: '/ˈɪnfrəstrʌktʃər/', level: 'B2' },
-                { word: 'carbon neutral', meaning: 'trung hòa khí thải carbon', phonetic: '/ˌkɑːbən ˈnjuːtrəl/', level: 'B2' },
-                { word: 'intangible', meaning: 'phi vật thể (di sản)', phonetic: '/ɪnˈtændʒəbl/', level: 'B2' },
-                { word: 'independent', meaning: 'độc lập tự chủ', phonetic: '/ˌɪndɪˈpendənt/', level: 'B2' }
+                // Unit 1: A long and healthy life
+                { word: 'longevity', meaning: 'tuổi thọ cao, sự sống lâu', phonetic: '/lɒnˈdʒevəti/', level: 'C1', unit: 'Unit 1: A long and healthy life' },
+                { word: 'immune system', meaning: 'hệ thống miễn dịch cơ thể', phonetic: '/ɪˈmjuːn ˌsɪstəm/', level: 'B2', unit: 'Unit 1: A long and healthy life' },
+                { word: 'life expectancy', meaning: 'tuổi thọ trung bình', phonetic: '/laɪf ɪkˈspektənsi/', level: 'B2', unit: 'Unit 1: A long and healthy life' },
+                { word: 'antibiotic', meaning: 'thuốc kháng sinh', phonetic: '/ˌæntibaɪˈɒtɪk/', level: 'B2', unit: 'Unit 1: A long and healthy life' },
+                { word: 'bacteria', meaning: 'vi khuẩn gây bệnh', phonetic: '/bækˈtɪəriə/', level: 'B2', unit: 'Unit 1: A long and healthy life' },
+                { word: 'infectious', meaning: 'dễ lây nhiễm', phonetic: '/ɪnˈfekʃəs/', level: 'B2', unit: 'Unit 1: A long and healthy life' },
+                { word: 'ingredient', meaning: 'thành phần, nguyên liệu', phonetic: '/ɪnˈɡriːdiənt/', level: 'B1', unit: 'Unit 1: A long and healthy life' },
+                { word: 'nutrient', meaning: 'chất dinh dưỡng nuôi cơ thể', phonetic: '/ˈnjuːtriənt/', level: 'B2', unit: 'Unit 1: A long and healthy life' },
+                { word: 'star jump', meaning: 'động tác bật nhảy dang tay chân', phonetic: '/ˈstɑː dʒʌmp/', level: 'B1', unit: 'Unit 1: A long and healthy life' },
+                { word: 'work out', meaning: 'tập luyện thể dục thể thao', phonetic: '/wɜːk aʊt/', level: 'B1', unit: 'Unit 1: A long and healthy life' },
+
+                // Unit 2: The generation gap
+                { word: 'generation gap', meaning: 'khoảng cách giữa các thế hệ', phonetic: '/ˌdʒenəˈreɪʃn ɡæp/', level: 'B2', unit: 'Unit 2: The generation gap' },
+                { word: 'nuclear family', meaning: 'gia đình hạt nhân hai thế hệ', phonetic: '/ˌnjuːkliər ˈfæməli/', level: 'B2', unit: 'Unit 2: The generation gap' },
+                { word: 'extended family', meaning: 'đại gia đình nhiều thế hệ', phonetic: '/ɪkˌstendɪd ˈfæməli/', level: 'B2', unit: 'Unit 2: The generation gap' },
+                { word: 'characteristic', meaning: 'đặc điểm nổi bật', phonetic: '/ˌkærəktəˈrɪstɪk/', level: 'B2', unit: 'Unit 2: The generation gap' },
+                { word: 'conflict', meaning: 'xung đột, bất đồng quan điểm', phonetic: '/ˈkɒnflɪkt/', level: 'B2', unit: 'Unit 2: The generation gap' },
+                { word: 'curious', meaning: 'tò mò muốn tìm hiểu', phonetic: '/ˈkjʊəriəs/', level: 'B1', unit: 'Unit 2: The generation gap' },
+                { word: 'digital native', meaning: 'thế hệ sinh ra trong kỷ nguyên số', phonetic: '/ˌdɪdʒɪtl ˈneɪtɪv/', level: 'C1', unit: 'Unit 2: The generation gap' },
+                { word: 'individualism', meaning: 'chủ nghĩa cá nhân đề cao bản sắc riêng', phonetic: '/ˌɪndɪˈvɪdʒuəlɪzəm/', level: 'C1', unit: 'Unit 2: The generation gap' },
+                { word: 'limit', meaning: 'giới hạn, hạn chế', phonetic: '/ˈlɪmɪt/', level: 'B1', unit: 'Unit 2: The generation gap' },
+                { word: 'value', meaning: 'giá trị sống; coi trọng', phonetic: '/ˈvæljuː/', level: 'B1', unit: 'Unit 2: The generation gap' },
+
+                // Unit 3: Cities of the future
+                { word: 'infrastructure', meaning: 'cơ sở hạ tầng đô thị', phonetic: '/ˈɪnfrəstrʌktʃər/', level: 'B2', unit: 'Unit 3: Cities of the future' },
+                { word: 'liveable', meaning: 'đáng sống, tiện nghi an toàn', phonetic: '/ˈlɪvəbl/', level: 'B2', unit: 'Unit 3: Cities of the future' },
+                { word: 'skyscraper', meaning: 'tòa nhà chọc trời', phonetic: '/ˈskaɪskreɪpər/', level: 'B2', unit: 'Unit 3: Cities of the future' },
+                { word: 'pedestrian zone', meaning: 'phố đi bộ không xe cơ giới', phonetic: '/pəˈdestriən zəʊn/', level: 'B2', unit: 'Unit 3: Cities of the future' },
+                { word: 'sensor', meaning: 'cảm biến thông minh', phonetic: '/ˈsensər/', level: 'B2', unit: 'Unit 3: Cities of the future' },
+                { word: 'privacy', meaning: 'quyền riêng tư cá nhân', phonetic: '/ˈprɪvəsi/', level: 'B2', unit: 'Unit 3: Cities of the future' },
+                { word: 'traffic jam', meaning: 'nạn ùn tắc giao thông', phonetic: '/ˈtræfɪk dʒæm/', level: 'B1', unit: 'Unit 3: Cities of the future' },
+                { word: 'interact', meaning: 'tương tác qua lại (+ with)', phonetic: '/ˌɪntərˈækt/', level: 'B2', unit: 'Unit 3: Cities of the future' },
+                { word: 'efficiency', meaning: 'hiệu suất cao ít lãng phí', phonetic: '/ɪˈfɪʃnsi/', level: 'B2', unit: 'Unit 3: Cities of the future' },
+                { word: 'urban centre', meaning: 'khu trung tâm đô thị', phonetic: '/ˈɜːbən ˈsentər/', level: 'B2', unit: 'Unit 3: Cities of the future' },
+
+                // Unit 4: ASEAN and Viet Nam
+                { word: 'contribution', meaning: 'sự đóng góp (+ to)', phonetic: '/ˌkɒntrɪˈbjuːʃn/', level: 'B2', unit: 'Unit 4: ASEAN and Viet Nam' },
+                { word: 'cultural exchange', meaning: 'giao lưu trao đổi văn hóa', phonetic: '/ˈkʌltʃərəl ɪksˈtʃeɪndʒ/', level: 'B2', unit: 'Unit 4: ASEAN and Viet Nam' },
+                { word: 'eye-opening', meaning: 'mở mang tầm mắt', phonetic: '/ˈaɪ əʊpnɪŋ/', level: 'B2', unit: 'Unit 4: ASEAN and Viet Nam' },
+                { word: 'leadership skill', meaning: 'kỹ năng lãnh đạo điều phối', phonetic: '/ˈliːdəʃɪp skɪl/', level: 'B2', unit: 'Unit 4: ASEAN and Viet Nam' },
+                { word: 'qualify', meaning: 'đủ điều kiện, đạt chuẩn (+ for)', phonetic: '/ˈkwɒlɪfaɪ/', level: 'B2', unit: 'Unit 4: ASEAN and Viet Nam' },
+                { word: 'represent', meaning: 'đại diện thay mặt cho', phonetic: '/ˌreprɪˈzent/', level: 'B2', unit: 'Unit 4: ASEAN and Viet Nam' },
+                { word: 'volunteer', meaning: 'tình nguyện tham gia', phonetic: '/ˌvɒlənˈtɪər/', level: 'B1', unit: 'Unit 4: ASEAN and Viet Nam' },
+                { word: 'prosperity', meaning: 'sự phồn vinh thịnh vượng', phonetic: '/prɒˈsperəti/', level: 'C1', unit: 'Unit 4: ASEAN and Viet Nam' },
+                { word: 'solidarity', meaning: 'tinh thần đoàn kết gắn bó', phonetic: '/ˌsɒlɪˈdærəti/', level: 'C1', unit: 'Unit 4: ASEAN and Viet Nam' },
+                { word: 'scholarship', meaning: 'học bổng du học/nghiên cứu', phonetic: '/ˈskɒləʃɪp/', level: 'B1', unit: 'Unit 4: ASEAN and Viet Nam' },
+
+                // Unit 5: Global warming
+                { word: 'carbon neutral', meaning: 'trung hòa lượng khí thải các-bon', phonetic: '/ˌkɑːbən ˈnjuːtrəl/', level: 'B2', unit: 'Unit 5: Global warming' },
+                { word: 'deforestation', meaning: 'nạn phá rừng làm suy thoái đất', phonetic: '/ˌdiːˌfɒrɪˈsteɪʃn/', level: 'B2', unit: 'Unit 5: Global warming' },
+                { word: 'fossil fuel', meaning: 'nhiên liệu hóa thạch (than/dầu)', phonetic: '/ˈfɒsl ˈfjuːəl/', level: 'B2', unit: 'Unit 5: Global warming' },
+                { word: 'greenhouse gas', meaning: 'khí gây hiệu ứng nhà kính', phonetic: '/ˌɡriːnhaʊs ˈɡæs/', level: 'B2', unit: 'Unit 5: Global warming' },
+                { word: 'heat-trapping', meaning: 'giữ nhiệt lại trong khí quyển', phonetic: '/hiːt ˈtræpɪŋ/', level: 'B2', unit: 'Unit 5: Global warming' },
+                { word: 'methane', meaning: 'khí mê-tan gây nóng toàn cầu', phonetic: '/ˈmiːθeɪn/', level: 'B2', unit: 'Unit 5: Global warming' },
+                { word: 'pollutant', meaning: 'chất gây ô nhiễm môi trường', phonetic: '/pəˈluːtənt/', level: 'B2', unit: 'Unit 5: Global warming' },
+                { word: 'renewable energy', meaning: 'năng lượng tái tạo sạch', phonetic: '/rɪˈnjuːəbl ˈenədʒi/', level: 'B2', unit: 'Unit 5: Global warming' },
+                { word: 'consequence', meaning: 'hậu quả, hệ lụy kéo theo', phonetic: '/ˈkɒnsɪkwəns/', level: 'B2', unit: 'Unit 5: Global warming' },
+                { word: 'release', meaning: 'thải ra, giải phóng vào không khí', phonetic: '/rɪˈliːs/', level: 'B2', unit: 'Unit 5: Global warming' },
+
+                // Unit 6: Preserving our heritage
+                { word: 'intangible', meaning: 'phi vật thể (di sản văn hóa)', phonetic: '/ɪnˈtændʒəbl/', level: 'C1', unit: 'Unit 6: Preserving our heritage' },
+                { word: 'heritage', meaning: 'di sản lịch sử văn hóa', phonetic: '/ˈherɪtɪdʒ/', level: 'B2', unit: 'Unit 6: Preserving our heritage' },
+                { word: 'monument', meaning: 'tượng đài, di tích lịch sử', phonetic: '/ˈmɒnjumənt/', level: 'B2', unit: 'Unit 6: Preserving our heritage' },
+                { word: 'restore', meaning: 'trùng tu, phục hồi nguyên trạng', phonetic: '/rɪˈstɔːr/', level: 'B2', unit: 'Unit 6: Preserving our heritage' },
+                { word: 'preserve', meaning: 'bảo tồn, giữ gìn cẩn thận', phonetic: '/prɪˈzɜːv/', level: 'B2', unit: 'Unit 6: Preserving our heritage' },
+                { word: 'imperial', meaning: 'thuộc về hoàng gia, cố đô', phonetic: '/ɪmˈpɪəriəl/', level: 'C1', unit: 'Unit 6: Preserving our heritage' },
+                { word: 'folk singing', meaning: 'lối hát dân ca truyền thống', phonetic: '/fəʊk ˈsɪŋɪŋ/', level: 'B1', unit: 'Unit 6: Preserving our heritage' },
+                { word: 'appreciate', meaning: 'trân trọng, đánh giá cao giá trị', phonetic: '/əˈpriːʃieɪt/', level: 'B2', unit: 'Unit 6: Preserving our heritage' },
+                { word: 'trending', meaning: 'đang thành xu hướng mạng xã hội', phonetic: '/ˈtrendɪŋ/', level: 'B2', unit: 'Unit 6: Preserving our heritage' },
+                { word: 'citadel', meaning: 'hoàng thành, thành lũy cổ', phonetic: '/ˈsɪtədəl/', level: 'B2', unit: 'Unit 6: Preserving our heritage' },
+
+                // Unit 7: Education options for school-leavers
+                { word: 'vocational school', meaning: 'trường dạy nghề thực hành', phonetic: '/vəʊˈkeɪʃənl skuːl/', level: 'B2', unit: 'Unit 7: Education options for school-leavers' },
+                { word: 'apprenticeship', meaning: 'chương trình học việc có hướng dẫn', phonetic: '/əˈprentɪsʃɪp/', level: 'C1', unit: 'Unit 7: Education options for school-leavers' },
+                { word: 'bachelor', meaning: 'bằng cử nhân đại học', phonetic: '/ˈbætʃələr/', level: 'B2', unit: 'Unit 7: Education options for school-leavers' },
+                { word: 'academic', meaning: 'mang tính học thuật hàn lâm', phonetic: '/ˌækəˈdemɪk/', level: 'B2', unit: 'Unit 7: Education options for school-leavers' },
+                { word: 'entrance exam', meaning: 'kỳ thi tuyển sinh đầu vào', phonetic: '/ˈentrəns ɪɡˈzæm/', level: 'B1', unit: 'Unit 7: Education options for school-leavers' },
+                { word: 'graduation', meaning: 'lễ / sự tốt nghiệp ra trường', phonetic: '/ˌɡrædʒuˈeɪʃn/', level: 'B1', unit: 'Unit 7: Education options for school-leavers' },
+                { word: 'hands-on', meaning: 'trực tiếp thực hành sát thực tế', phonetic: '/ˌhændz ˈɒn/', level: 'B2', unit: 'Unit 7: Education options for school-leavers' },
+                { word: 'institution', meaning: 'cơ sở giáo dục, học viện', phonetic: '/ˌɪnstɪˈtjuːʃn/', level: 'B2', unit: 'Unit 7: Education options for school-leavers' },
+                { word: 'mechanic', meaning: 'thợ cơ khí sửa chữa máy móc', phonetic: '/məˈkænɪk/', level: 'B1', unit: 'Unit 7: Education options for school-leavers' },
+                { word: 'qualification', meaning: 'chứng chỉ, bằng cấp chuyên môn', phonetic: '/ˌkwɒlɪfɪˈkeɪʃn/', level: 'B2', unit: 'Unit 7: Education options for school-leavers' },
+
+                // Unit 8: Becoming independent
+                { word: 'independent', meaning: 'tự lập, tự chủ không dựa dẫm', phonetic: '/ˌɪndɪˈpendənt/', level: 'B2', unit: 'Unit 8: Becoming independent' },
+                { word: 'self-motivated', meaning: 'có ý thức tự thúc đẩy bản thân', phonetic: '/ˌself ˈməʊtɪveɪtɪd/', level: 'B2', unit: 'Unit 8: Becoming independent' },
+                { word: 'time-management', meaning: 'kỹ năng quản lý thời gian', phonetic: '/taɪm ˈmænɪdʒmənt/', level: 'B2', unit: 'Unit 8: Becoming independent' },
+                { word: 'decision-making', meaning: 'kỹ năng ra quyết định sáng suốt', phonetic: '/dɪˈsɪʒn ˌmeɪkɪŋ/', level: 'B2', unit: 'Unit 8: Becoming independent' },
+                { word: 'get around', meaning: 'đi lại vòng quanh bằng phương tiện', phonetic: '/ɡet əˈraʊnd/', level: 'B1', unit: 'Unit 8: Becoming independent' },
+                { word: 'carry out', meaning: 'tiến hành thực hiện kế hoạch', phonetic: '/ˈkæri aʊt/', level: 'B2', unit: 'Unit 8: Becoming independent' },
+                { word: 'make use of', meaning: 'tận dụng tối đa nguồn lực', phonetic: '/meɪk juːs əv/', level: 'B2', unit: 'Unit 8: Becoming independent' },
+                { word: 'self-study', meaning: 'khả năng tự học chủ động', phonetic: '/ˌself ˈstʌdi/', level: 'B1', unit: 'Unit 8: Becoming independent' },
+                { word: 'trust', meaning: 'sự tin tưởng; tín nhiệm', phonetic: '/trʌst/', level: 'B1', unit: 'Unit 8: Becoming independent' },
+                { word: 'achieve', meaning: 'đạt được mục tiêu đặt ra', phonetic: '/əˈtʃiːv/', level: 'B1', unit: 'Unit 8: Becoming independent' },
+
+                // Unit 9: Social issues
+                { word: 'peer pressure', meaning: 'áp lực từ bạn bè đồng trang lứa', phonetic: '/pɪər ˈpreʃər/', level: 'B2', unit: 'Unit 9: Social issues' },
+                { word: 'cyberbullying', meaning: 'hành vi bắt nạt qua mạng', phonetic: '/ˈsaɪbəbʊliɪŋ/', level: 'B2', unit: 'Unit 9: Social issues' },
+                { word: 'body shaming', meaning: 'chế giễu ngoại hình người khác', phonetic: '/ˈbɒdi ˌʃeɪmɪŋ/', level: 'B2', unit: 'Unit 9: Social issues' },
+                { word: 'depression', meaning: 'chứng trầm cảm tâm lý', phonetic: '/dɪˈpreʃn/', level: 'B2', unit: 'Unit 9: Social issues' },
+                { word: 'sympathy', meaning: 'sự cảm thông thấu hiểu', phonetic: '/ˈsɪmpəθi/', level: 'B2', unit: 'Unit 9: Social issues' },
+                { word: 'campaign', meaning: 'chiến dịch tuyên truyền cộng đồng', phonetic: '/kæmˈpeɪn/', level: 'B2', unit: 'Unit 9: Social issues' },
+                { word: 'offensive', meaning: 'gây xúc phạm, khó chịu', phonetic: '/əˈfensɪv/', level: 'B2', unit: 'Unit 9: Social issues' },
+                { word: 'victim', meaning: 'nạn nhân chịu tổn thương', phonetic: '/ˈvɪktɪm/', level: 'B2', unit: 'Unit 9: Social issues' },
+                { word: 'poverty', meaning: 'cảnh nghèo đói xã hội', phonetic: '/ˈpɒvəti/', level: 'B2', unit: 'Unit 9: Social issues' },
+                { word: 'struggle', meaning: 'chật vật, vật lộn với khó khăn', phonetic: '/ˈstrʌɡl/', level: 'B2', unit: 'Unit 9: Social issues' },
+
+                // Unit 10: The ecosystem
+                { word: 'food chain', meaning: 'chuỗi thức ăn trong tự nhiên', phonetic: '/fuːd tʃeɪn/', level: 'B2', unit: 'Unit 10: The ecosystem' },
+                { word: 'flora and fauna', meaning: 'hệ động thực vật bản địa', phonetic: '/ˌflɔːrə ænd ˈfɔːnə/', level: 'C1', unit: 'Unit 10: The ecosystem' },
+                { word: 'native', meaning: 'loài bản địa tự nhiên', phonetic: '/ˈneɪtɪv/', level: 'B2', unit: 'Unit 10: The ecosystem' },
+                { word: 'tropical forest', meaning: 'rừng mưa nhiệt đới', phonetic: '/ˈtrɒpɪkl ˈfɒrɪst/', level: 'B1', unit: 'Unit 10: The ecosystem' },
+                { word: 'conservation', meaning: 'công tác bảo tồn thiên nhiên', phonetic: '/ˌkɒnsəˈveɪʃn/', level: 'B2', unit: 'Unit 10: The ecosystem' },
+                { word: 'mammal', meaning: 'động vật có vú', phonetic: '/ˈmæml/', level: 'B2', unit: 'Unit 10: The ecosystem' },
+                { word: 'national park', meaning: 'vườn quốc gia bảo hộ sinh vật', phonetic: '/ˌnæʃnəl ˈpɑːk/', level: 'B1', unit: 'Unit 10: The ecosystem' },
+                { word: 'natural resource', meaning: 'tài nguyên thiên nhiên', phonetic: '/ˌnætʃrəl rɪˈzɔːs/', level: 'B2', unit: 'Unit 10: The ecosystem' },
+                { word: 'overuse', meaning: 'lạm dụng quá mức cho phép', phonetic: '/ˌəʊvəˈjuːz/', level: 'B2', unit: 'Unit 10: The ecosystem' },
+                { word: 'wetland', meaning: 'vùng đất ngập nước sinh thái', phonetic: '/ˈwetlənd/', level: 'B2', unit: 'Unit 10: The ecosystem' }
             ]
         },
 
         // =====================================================================
-        // TIẾNG ANH 12 (GLOBAL SUCCESS / BỘ GD&ĐT)
+        // TIẾNG ANH 12 (GLOBAL SUCCESS / BỘ GD&ĐT - ĐỦ 10 UNITS ÔN THI THPT)
         // =====================================================================
         'sgk_lop_12_global_success': {
             id: 'sgk_lop_12_global_success',
@@ -686,20 +932,142 @@
             shortTitle: 'Tiếng Anh 12 (Global Success)',
             grade: 12,
             series: 'Global Success',
-            level: 'B2',
-            badge: 'Lớp 12 (Thi Tốt Nghiệp THPT & ĐH)',
+            level: 'B2–C1',
+            badge: 'Lớp 12 (Thi Tốt Nghiệp THPT - 10 Units)',
+            description: 'Trọn bộ 10 Units Tiếng Anh 12 Global Success sát nhất đề thi THPT 2025–2026 (Danh nhân, Đa văn hóa, Sống xanh, Đô thị hóa, Thế giới việc làm, AI, Truyền thông đại chúng, Bảo tồn hoang dã, Nghề nghiệp & Học tập suốt đời).',
             aliases: ['tieng anh 12', 'sgk tieng anh 12', 'lop 12', 'grade 12'],
-            units: ['Unit 1: Life stories', 'Unit 2: A multicultural world', 'Unit 3: Green living', 'Unit 4: Urbanisation', 'Unit 5: The world of work'],
+            units: [
+                'Unit 1: Life stories we admire',
+                'Unit 2: A multicultural world',
+                'Unit 3: Green living',
+                'Unit 4: Urbanisation',
+                'Unit 5: The world of work',
+                'Unit 6: Artificial intelligence',
+                'Unit 7: The world of mass media',
+                'Unit 8: Wildlife conservation',
+                'Unit 9: Career paths',
+                'Unit 10: Lifelong learning'
+            ],
             words: [
-                { word: 'perseverance', meaning: 'sự kiên trì bền bỉ vượt khó', phonetic: '/ˌpɜːsɪˈvɪərəns/', level: 'B2' },
-                { word: 'influential', meaning: 'có sức ảnh hưởng sâu rộng', phonetic: '/ˌɪnfluˈenʃl/', level: 'B2' },
-                { word: 'multiculturalism', meaning: 'chủ nghĩa đa văn hóa', phonetic: '/ˌmʌltiˈkʌltʃərəlɪzəm/', level: 'C1' },
-                { word: 'assimilation', meaning: 'sự đồng hóa văn hóa', phonetic: '/əˌsɪməˈleɪʃn/', level: 'C1' },
-                { word: 'biodegradable', meaning: 'tự phân hủy sinh học', phonetic: '/ˌbaɪəʊdɪˈɡreɪdəbl/', level: 'B2' },
-                { word: 'urbanisation', meaning: 'quá trình đô thị hóa', phonetic: '/ˌɜːbənaɪˈzeɪʃn/', level: 'B2' },
-                { word: 'qualification', meaning: 'văn bằng chứng chỉ chuyên môn', phonetic: '/ˌkwɒlɪfɪˈkeɪʃn/', level: 'B2' },
-                { word: 'artificial intelligence', meaning: 'trí tuệ nhân tạo (AI)', phonetic: '/ˌɑːtɪfɪʃl ɪnˈtelɪdʒəns/', level: 'B2' },
-                { word: 'automation', meaning: 'sự tự động hóa dây chuyền', phonetic: '/ˌɔːtəˈmeɪʃn/', level: 'B2' }
+                // Unit 1: Life stories we admire
+                { word: 'perseverance', meaning: 'sự kiên trì bền bỉ vượt khó', phonetic: '/ˌpɜːsɪˈvɪərəns/', level: 'C1', unit: 'Unit 1: Life stories we admire' },
+                { word: 'influential', meaning: 'có tầm ảnh hưởng sâu rộng', phonetic: '/ˌɪnfluˈenʃl/', level: 'B2', unit: 'Unit 1: Life stories we admire' },
+                { word: 'admire', meaning: 'khâm phục, ngưỡng mộ (+ for)', phonetic: '/ədˈmaɪər/', level: 'B1', unit: 'Unit 1: Life stories we admire' },
+                { word: 'achievement', meaning: 'thành tựu đáng tự hào', phonetic: '/əˈtʃiːvmənt/', level: 'B1', unit: 'Unit 1: Life stories we admire' },
+                { word: 'devote', meaning: 'cống hiến trọn đời (+ to)', phonetic: '/dɪˈvəʊt/', level: 'B2', unit: 'Unit 1: Life stories we admire' },
+                { word: 'visionary', meaning: 'có tầm nhìn xa trông rộng', phonetic: '/ˈvɪʒənri/', level: 'C1', unit: 'Unit 1: Life stories we admire' },
+                { word: 'biological', meaning: 'thuộc về huyết thống, sinh học', phonetic: '/ˌbaɪəˈlɒdʒɪkl/', level: 'B2', unit: 'Unit 1: Life stories we admire' },
+                { word: 'cutting-edge', meaning: 'tiên tiến hiện đại nhất', phonetic: '/ˌkʌtɪŋ ˈedʒ/', level: 'C1', unit: 'Unit 1: Life stories we admire' },
+                { word: 'diagnose', meaning: 'chẩn đoán bệnh (+ with)', phonetic: '/ˌdaɪəɡˈnəʊz/', level: 'C1', unit: 'Unit 1: Life stories we admire' },
+                { word: 'resistance', meaning: 'cuộc kháng chiến; sức đề kháng', phonetic: '/rɪˈzɪstəns/', level: 'B2', unit: 'Unit 1: Life stories we admire' },
+
+                // Unit 2: A multicultural world
+                { word: 'multiculturalism', meaning: 'chủ nghĩa đa văn hóa', phonetic: '/ˌmʌltiˈkʌltʃərəlɪzəm/', level: 'C1', unit: 'Unit 2: A multicultural world' },
+                { word: 'assimilation', meaning: 'sự đồng hóa văn hóa', phonetic: '/əˌsɪməˈleɪʃn/', level: 'C1', unit: 'Unit 2: A multicultural world' },
+                { word: 'diversity', meaning: 'tính đa dạng sắc tộc văn hóa', phonetic: '/daɪˈvɜːsəti/', level: 'B2', unit: 'Unit 2: A multicultural world' },
+                { word: 'cuisine', meaning: 'nền ẩm thực đặc trưng', phonetic: '/kwɪˈziːn/', level: 'B2', unit: 'Unit 2: A multicultural world' },
+                { word: 'identity', meaning: 'bản sắc văn hóa riêng', phonetic: '/aɪˈdentəti/', level: 'B2', unit: 'Unit 2: A multicultural world' },
+                { word: 'origin', meaning: 'nguồn gốc xuất xứ', phonetic: '/ˈɒrɪdʒɪn/', level: 'B2', unit: 'Unit 2: A multicultural world' },
+                { word: 'cross-cultural', meaning: 'giao thoa liên văn hóa', phonetic: '/ˌkrɒs ˈkʌltʃərəl/', level: 'C1', unit: 'Unit 2: A multicultural world' },
+                { word: 'globalisation', meaning: 'quá trình toàn cầu hóa', phonetic: '/ˌɡləʊbəlaɪˈzeɪʃn/', level: 'B2', unit: 'Unit 2: A multicultural world' },
+                { word: 'custom', meaning: 'phong tục tập quán địa phương', phonetic: '/ˈkʌstəm/', level: 'B1', unit: 'Unit 2: A multicultural world' },
+                { word: 'festivity', meaning: 'hoạt động lễ hội rộn ràng', phonetic: '/feˈstɪvəti/', level: 'C1', unit: 'Unit 2: A multicultural world' },
+
+                // Unit 3: Green living
+                { word: 'biodegradable', meaning: 'có khả năng phân hủy sinh học', phonetic: '/ˌbaɪəʊdɪˈɡreɪdəbl/', level: 'B2', unit: 'Unit 3: Green living' },
+                { word: 'compost', meaning: 'phân hữu cơ ủ từ rác thải', phonetic: '/ˈkɒmpɒst/', level: 'B2', unit: 'Unit 3: Green living' },
+                { word: 'decompose', meaning: 'phân hủy tự nhiên', phonetic: '/ˌdiːkəmˈpəʊz/', level: 'C1', unit: 'Unit 3: Green living' },
+                { word: 'landfill', meaning: 'bãi chôn lấp rác thải', phonetic: '/ˈlændfɪl/', level: 'B2', unit: 'Unit 3: Green living' },
+                { word: 'packaging', meaning: 'bao bì đóng gói sản phẩm', phonetic: '/ˈpækɪdʒɪŋ/', level: 'B2', unit: 'Unit 3: Green living' },
+                { word: 'reusable', meaning: 'có thể tái sử dụng nhiều lần', phonetic: '/ˌriːˈjuːzəbl/', level: 'B2', unit: 'Unit 3: Green living' },
+                { word: 'single-use', meaning: 'đồ nhựa dùng một lần', phonetic: '/ˌsɪŋɡl ˈjuːs/', level: 'B2', unit: 'Unit 3: Green living' },
+                { word: 'leftover', meaning: 'thức ăn dư thừa sau bữa', phonetic: '/ˈleftəʊvər/', level: 'B1', unit: 'Unit 3: Green living' },
+                { word: 'contaminated', meaning: 'bị nhiễm độc, ô nhiễm hóa chất', phonetic: '/kənˈtæmɪneɪtɪd/', level: 'C1', unit: 'Unit 3: Green living' },
+                { word: 'greenwashing', meaning: 'chiêu trò đánh bóng giả xanh', phonetic: '/ˈɡriːnwɒʃɪŋ/', level: 'C1', unit: 'Unit 3: Green living' },
+
+                // Unit 4: Urbanisation
+                { word: 'urbanisation', meaning: 'quá trình đô thị hóa', phonetic: '/ˌɜːbənaɪˈzeɪʃn/', level: 'B2', unit: 'Unit 4: Urbanisation' },
+                { word: 'afford', meaning: 'đủ khả năng tài chính chi trả', phonetic: '/əˈfɔːd/', level: 'B2', unit: 'Unit 4: Urbanisation' },
+                { word: 'colonial', meaning: 'mang kiến trúc thời thuộc địa', phonetic: '/kəˈləʊniəl/', level: 'C1', unit: 'Unit 4: Urbanisation' },
+                { word: 'crowded', meaning: 'đông đúc chật chội', phonetic: '/ˈkraʊdɪd/', level: 'B1', unit: 'Unit 4: Urbanisation' },
+                { word: 'expand', meaning: 'mở rộng quy mô (+ into)', phonetic: '/ɪkˈspænd/', level: 'B2', unit: 'Unit 4: Urbanisation' },
+                { word: 'housing', meaning: 'nhà ở dân sinh đô thị', phonetic: '/ˈhaʊzɪŋ/', level: 'B2', unit: 'Unit 4: Urbanisation' },
+                { word: 'modernise', meaning: 'hiện đại hóa hạ tầng', phonetic: '/ˈmɒdənaɪz/', level: 'B2', unit: 'Unit 4: Urbanisation' },
+                { word: 'reliable', meaning: 'đáng tin cậy, vận hành ổn định', phonetic: '/rɪˈlaɪəbl/', level: 'B2', unit: 'Unit 4: Urbanisation' },
+                { word: 'unemployment', meaning: 'tình trạng thất nghiệp', phonetic: '/ˌʌnɪmˈplɔɪmənt/', level: 'B2', unit: 'Unit 4: Urbanisation' },
+                { word: 'sprawl', meaning: 'sự mở rộng đô thị thiếu kiểm soát', phonetic: '/sprɔːl/', level: 'C1', unit: 'Unit 4: Urbanisation' },
+
+                // Unit 5: The world of work
+                { word: 'qualification', meaning: 'văn bằng chứng chỉ chuyên môn', phonetic: '/ˌkwɒlɪfɪˈkeɪʃn/', level: 'B2', unit: 'Unit 5: The world of work' },
+                { word: 'challenging', meaning: 'đầy thử thách, đòi hỏi năng lực', phonetic: '/ˈtʃælɪndʒɪŋ/', level: 'B1', unit: 'Unit 5: The world of work' },
+                { word: 'rewarding', meaning: 'xứng đáng, mang lại nhiều giá trị', phonetic: '/rɪˈwɔːdɪŋ/', level: 'B2', unit: 'Unit 5: The world of work' },
+                { word: 'demanding', meaning: 'đòi hỏi khắt khe về sức/trình độ', phonetic: '/dɪˈmɑːndɪŋ/', level: 'B2', unit: 'Unit 5: The world of work' },
+                { word: 'bonus', meaning: 'tiền thưởng thêm thành tích', phonetic: '/ˈbəʊnəs/', level: 'B1', unit: 'Unit 5: The world of work' },
+                { word: 'employ', meaning: 'tuyển dụng, thuê nhân viên', phonetic: '/ɪmˈplɔɪ/', level: 'B1', unit: 'Unit 5: The world of work' },
+                { word: 'flexible', meaning: 'linh hoạt về giờ giấc/cách làm', phonetic: '/ˈfleksəbl/', level: 'B2', unit: 'Unit 5: The world of work' },
+                { word: 'supervise', meaning: 'giám sát điều hành công việc', phonetic: '/ˈsuːpəvaɪz/', level: 'B2', unit: 'Unit 5: The world of work' },
+                { word: 'vacancy', meaning: 'vị trí việc làm đang tuyển trống', phonetic: '/ˈveɪkənsi/', level: 'B2', unit: 'Unit 5: The world of work' },
+                { word: 'overtime', meaning: 'làm thêm ngoài giờ hành chính', phonetic: '/ˈəʊvətaɪm/', level: 'B1', unit: 'Unit 5: The world of work' },
+
+                // Unit 6: Artificial intelligence
+                { word: 'automation', meaning: 'sự tự động hóa quy trình', phonetic: '/ˌɔːtəˈmeɪʃn/', level: 'B2', unit: 'Unit 6: Artificial intelligence' },
+                { word: 'algorithm', meaning: 'thuật toán xử lý dữ liệu', phonetic: '/ˈælɡərɪðəm/', level: 'C1', unit: 'Unit 6: Artificial intelligence' },
+                { word: 'chatbot', meaning: 'trợ lý hội thoại tự động', phonetic: '/ˈtʃætbɒt/', level: 'B2', unit: 'Unit 6: Artificial intelligence' },
+                { word: 'facial recognition', meaning: 'công nghệ nhận dạng khuôn mặt', phonetic: '/ˈfeɪʃl ˌrekəɡˈnɪʃn/', level: 'B2', unit: 'Unit 6: Artificial intelligence' },
+                { word: 'hands-on', meaning: 'mang tính tương tác thực hành', phonetic: '/ˌhændz ˈɒn/', level: 'B2', unit: 'Unit 6: Artificial intelligence' },
+                { word: 'human-like', meaning: 'giống con người (robot/AI)', phonetic: '/ˈhjuːmən laɪk/', level: 'B2', unit: 'Unit 6: Artificial intelligence' },
+                { word: 'personalised', meaning: 'được cá nhân hóa theo người dùng', phonetic: '/ˈpɜːsənəlaɪzd/', level: 'B2', unit: 'Unit 6: Artificial intelligence' },
+                { word: 'virtual reality', meaning: 'công nghệ thực tế ảo (VR)', phonetic: '/ˌvɜːtʃuəl riˈæləti/', level: 'B2', unit: 'Unit 6: Artificial intelligence' },
+                { word: 'milestone', meaning: 'cột mốc tiến bộ công nghệ', phonetic: '/ˈmaɪlstəʊn/', level: 'B2', unit: 'Unit 6: Artificial intelligence' },
+                { word: 'imitate', meaning: 'bắt chước, mô phỏng hành vi', phonetic: '/ˈɪmɪteɪt/', level: 'B2', unit: 'Unit 6: Artificial intelligence' },
+
+                // Unit 7: The world of mass media
+                { word: 'bias', meaning: 'thiên kiến một chiều (báo chí)', phonetic: '/ˈbaɪəs/', level: 'C1', unit: 'Unit 7: The world of mass media' },
+                { word: 'credible', meaning: 'đáng tin cậy, có kiểm chứng', phonetic: '/ˈkredəbl/', level: 'C1', unit: 'Unit 7: The world of mass media' },
+                { word: 'fake news', meaning: 'tin giả lan truyền trên mạng', phonetic: '/ˌfeɪk ˈnjuːz/', level: 'B2', unit: 'Unit 7: The world of mass media' },
+                { word: 'fact-check', meaning: 'kiểm chứng tính xác thực thông tin', phonetic: '/ˈfækt tʃek/', level: 'C1', unit: 'Unit 7: The world of mass media' },
+                { word: 'interactive', meaning: 'có tính tương tác đa chiều', phonetic: '/ˌɪntərˈæktɪv/', level: 'B2', unit: 'Unit 7: The world of mass media' },
+                { word: 'mass media', meaning: 'truyền thông đại chúng', phonetic: '/ˌmæs ˈmiːdiə/', level: 'B2', unit: 'Unit 7: The world of mass media' },
+                { word: 'broadcast', meaning: 'phát sóng chương trình rộng rãi', phonetic: '/ˈbrɔːdkɑːst/', level: 'B2', unit: 'Unit 7: The world of mass media' },
+                { word: 'publicity', meaning: 'sự chú ý của dư luận đại chúng', phonetic: '/pʌbˈlɪsəti/', level: 'B2', unit: 'Unit 7: The world of mass media' },
+                { word: 'anonymous', meaning: 'ẩn danh không lộ danh tính', phonetic: '/əˈnɒnɪməs/', level: 'C1', unit: 'Unit 7: The world of mass media' },
+                { word: 'misleading', meaning: 'gây hiểu nhầm lệch lạc', phonetic: '/ˌmɪsˈliːdɪŋ/', level: 'C1', unit: 'Unit 7: The world of mass media' },
+
+                // Unit 8: Wildlife conservation
+                { word: 'extinct', meaning: 'tuyệt chủng hoàn toàn', phonetic: '/ɪkˈstɪŋkt/', level: 'B2', unit: 'Unit 8: Wildlife conservation' },
+                { word: 'critically endangered', meaning: 'cực kỳ nguy cấp (sắp tuyệt chủng)', phonetic: '/ˌkrɪtɪkli ɪnˈdeɪndʒəd/', level: 'C1', unit: 'Unit 8: Wildlife conservation' },
+                { word: 'captivity', meaning: 'tình trạng bị nuôi nhốt', phonetic: '/kæpˈtɪvəti/', level: 'C1', unit: 'Unit 8: Wildlife conservation' },
+                { word: 'poach', meaning: 'săn trộm động vật hoang dã', phonetic: '/pəʊtʃ/', level: 'C1', unit: 'Unit 8: Wildlife conservation' },
+                { word: 'habitat loss', meaning: 'sự mất môi trường sống tự nhiên', phonetic: '/ˈhæbɪtæt lɒs/', level: 'B2', unit: 'Unit 8: Wildlife conservation' },
+                { word: 'reintroduce', meaning: 'tái thả về môi trường tự nhiên', phonetic: '/ˌriːɪntrəˈdjuːs/', level: 'C1', unit: 'Unit 8: Wildlife conservation' },
+                { word: 'vulnerable', meaning: 'dễ bị tổn thương/suy giảm số lượng', phonetic: '/ˈvʌlnərəbl/', level: 'C1', unit: 'Unit 8: Wildlife conservation' },
+                { word: 'coral reef', meaning: 'rạn san hô đại dương', phonetic: '/ˈkɒrəl riːf/', level: 'B2', unit: 'Unit 8: Wildlife conservation' },
+                { word: 'spawning ground', meaning: 'bãi đẻ sinh sản tự nhiên', phonetic: '/ˈspɔːnɪŋ ɡraʊnd/', level: 'C1', unit: 'Unit 8: Wildlife conservation' },
+                { word: 'marine', meaning: 'thuộc về biển và đại dương', phonetic: '/məˈriːn/', level: 'B2', unit: 'Unit 8: Wildlife conservation' },
+
+                // Unit 9: Career paths
+                { word: 'adaptable', meaning: 'dễ thích nghi với thay đổi', phonetic: '/əˈdæptəbl/', level: 'B2', unit: 'Unit 9: Career paths' },
+                { word: 'automate', meaning: 'tự động hóa công việc', phonetic: '/ˈɔːtəmeɪt/', level: 'B2', unit: 'Unit 9: Career paths' },
+                { word: 'barista', meaning: 'nhân viên pha chế đồ uống chuyên nghiệp', phonetic: '/bəˈriːstə/', level: 'B2', unit: 'Unit 9: Career paths' },
+                { word: 'curriculum vitae', meaning: 'hồ sơ lý lịch ứng tuyển (CV)', phonetic: '/kəˌrɪkjələm ˈviːtaɪ/', level: 'B2', unit: 'Unit 9: Career paths' },
+                { word: 'obsolete', meaning: 'lỗi thời, không còn được sử dụng', phonetic: '/ˌɒbsəˈliːt/', level: 'C1', unit: 'Unit 9: Career paths' },
+                { word: 'passionate', meaning: 'say mê nhiệt huyết (+ about)', phonetic: '/ˈpæʃənət/', level: 'B2', unit: 'Unit 9: Career paths' },
+                { word: 'pursue', meaning: 'theo đuổi con đường sự nghiệp', phonetic: '/pəˈsjuː/', level: 'B2', unit: 'Unit 9: Career paths' },
+                { word: 'speciality', meaning: 'chuyên môn sở trường riêng', phonetic: '/ˌspeʃiˈæləti/', level: 'C1', unit: 'Unit 9: Career paths' },
+                { word: 'keep up with', meaning: 'bắt kịp xu thế mới', phonetic: '/kiːp ʌp wɪð/', level: 'B2', unit: 'Unit 9: Career paths' },
+                { word: 'in demand', meaning: 'đang được thị trường săn đón cao', phonetic: '/ɪn dɪˈmɑːnd/', level: 'B2', unit: 'Unit 9: Career paths' },
+
+                // Unit 10: Lifelong learning
+                { word: 'lifelong learning', meaning: 'việc học tập suốt đời', phonetic: '/ˌlaɪflɒŋ ˈlɜːnɪŋ/', level: 'B2', unit: 'Unit 10: Lifelong learning' },
+                { word: 'brush up on', meaning: 'ôn lại, trau dồi lại kiến thức cũ', phonetic: '/brʌʃ ʌp ɒn/', level: 'C1', unit: 'Unit 10: Lifelong learning' },
+                { word: 'boost', meaning: 'tăng cường, thúc đẩy mạnh', phonetic: '/buːst/', level: 'B2', unit: 'Unit 10: Lifelong learning' },
+                { word: 'well-rounded', meaning: 'phát triển toàn diện nhiều mặt', phonetic: '/ˌwel ˈraʊndɪd/', level: 'C1', unit: 'Unit 10: Lifelong learning' },
+                { word: 'imprisoned', meaning: 'bị giam cầm (trí óc/thân thể)', phonetic: '/ɪmˈprɪznd/', level: 'C1', unit: 'Unit 10: Lifelong learning' },
+                { word: 'widen', meaning: 'mở rộng tầm hiểu biết/tầm nhìn', phonetic: '/ˈwaɪdn/', level: 'B2', unit: 'Unit 10: Lifelong learning' },
+                { word: 'night school', meaning: 'lớp bổ túc ban đêm cho người đi làm', phonetic: '/ˈnaɪt skuːl/', level: 'B2', unit: 'Unit 10: Lifelong learning' },
+                { word: 'self-directed', meaning: 'tự định hướng lộ trình học', phonetic: '/ˌself dɪˈrektɪd/', level: 'C1', unit: 'Unit 10: Lifelong learning' },
+                { word: 'relevant', meaning: 'liên quan sát thực tế công việc', phonetic: '/ˈreləvənt/', level: 'B2', unit: 'Unit 10: Lifelong learning' },
+                { word: 'hardship', meaning: 'trở ngại khó khăn cần vượt qua', phonetic: '/ˈhɑːdʃɪp/', level: 'B2', unit: 'Unit 10: Lifelong learning' }
             ]
         }
     };

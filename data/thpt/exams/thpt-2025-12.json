@@ -1,0 +1,1325 @@
+{
+  "examId": "thpt-2025-12",
+  "title": "Đề Chuẩn Cấu Trúc GDPT 2018 — Bộ Mẫu Số 01",
+  "year": 2025,
+  "sourceType": "de_chuan_2025",
+  "difficultyBand": "easy",
+  "durationMinutes": 50,
+  "totalQuestions": 40,
+  "fingerprint": "852f78c1848a",
+  "sections": [
+    {
+      "sectionId": "s1-announcement_cloze",
+      "questionType": "announcement_cloze",
+      "questionRange": [
+        1,
+        6
+      ],
+      "instruction": "Read the following advertisement and mark the letter A, B, C, or D on your answer sheet to indicate the option that best fits each of the numbered blanks from 1 to 6.",
+      "passageText": "FEELING STRESSED?\nHave you ever felt tired and even stressed? Diao Chan therapy and retreat\nhelps you with (1) ___. What you need is just 30 minutes (2) ___ a day. You get (3) ___\nif you need 15 minutes of foot massage. Our service is (4) ___ is convenient for\nbusinessmen. Free hot drinks are also (5) ___. From now on you must remember this\naddress: 123 Lu Bu Street, downtown area. You can (6) ___ a call at 0983850619 in\nadvance.",
+      "questions": [
+        {
+          "num": 1,
+          "stem": "",
+          "options": [
+            "relaxation",
+            "relax",
+            "relaxed",
+            "relaxing"
+          ],
+          "answerIndex": 0,
+          "subSkill": "word_formation",
+          "evidenceQuote": "Diao Chan therapy and retreat helps you with (1) ___.",
+          "explanationVi": "Chọn A (relaxation). Kiểm tra vị trí cấu trúc (sau mạo từ/tính từ cần danh từ, trước danh từ cần tính từ, bổ nghĩa động từ cần trạng từ) để chia đúng từ loại. Ngữ cảnh tại chỗ trống (1): \"Diao Chan therapy and retreat helps you with (1) ___.\". Đối chiếu từ vựng: Nhiễu D (relaxing): mang tính thư giãn.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Bẫy word_formation",
+              "noteVi": "B (relax) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy word_formation",
+              "noteVi": "C (relaxed) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "D (relaxing): mang tính thư giãn"
+            }
+          ]
+        },
+        {
+          "num": 2,
+          "stem": "",
+          "options": [
+            "massage total body",
+            "total massage body",
+            "total body massage",
+            "body massage total"
+          ],
+          "answerIndex": 2,
+          "subSkill": "word_order_or_collocation",
+          "evidenceQuote": "What you need is just 30 minutes (2) ___ a day.",
+          "explanationVi": "Chọn C (total body massage). Áp dụng trật tự cụm danh từ / tính từ tự nhiên (OSASCOMP) và ngữ pháp câu. Ngữ cảnh tại chỗ trống (2): \"What you need is just 30 minutes (2) ___ a day.\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy word_order_or_collocation",
+              "noteVi": "A (massage total body) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy word_order_or_collocation",
+              "noteVi": "B (total massage body) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_order_or_collocation",
+              "noteVi": "D (body massage total) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 3,
+          "stem": "",
+          "options": [
+            "freedom",
+            "duty-free",
+            "free of charge",
+            "feeling free"
+          ],
+          "answerIndex": 2,
+          "subSkill": "word_order_or_collocation",
+          "evidenceQuote": "You get (3) ___ if you need 15 minutes of foot massage.",
+          "explanationVi": "Chọn C (free of charge). Áp dụng trật tự cụm danh từ / tính từ tự nhiên (OSASCOMP) và ngữ pháp câu. Ngữ cảnh tại chỗ trống (3): \"You get (3) ___ if you need 15 minutes of foot massage.\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy word_order_or_collocation",
+              "noteVi": "A (freedom) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy word_order_or_collocation",
+              "noteVi": "B (duty-free) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_order_or_collocation",
+              "noteVi": "D (feeling free) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 4,
+          "stem": "",
+          "options": [
+            "available 24/7 which",
+            "available 24/7, which",
+            "available 24/7",
+            "available 24/7 that"
+          ],
+          "answerIndex": 1,
+          "subSkill": "word_order_or_collocation",
+          "evidenceQuote": "Our service is (4) ___ is convenient for businessmen.",
+          "explanationVi": "Chọn B (available 24/7, which). Áp dụng trật tự cụm danh từ / tính từ tự nhiên (OSASCOMP) và ngữ pháp câu. Ngữ cảnh tại chỗ trống (4): \"Our service is (4) ___ is convenient for businessmen.\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy word_order_or_collocation",
+              "noteVi": "A (available 24/7 which) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy word_order_or_collocation",
+              "noteVi": "C (available 24/7) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_order_or_collocation",
+              "noteVi": "D (available 24/7 that) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 5,
+          "stem": "",
+          "options": [
+            "composing",
+            "including",
+            "composed",
+            "included"
+          ],
+          "answerIndex": 3,
+          "subSkill": "verb_tense_or_reduced",
+          "evidenceQuote": "Free hot drinks are also (5) ___.",
+          "explanationVi": "Chọn D (included). Xét thì động từ hoặc rút gọn mệnh đề quan hệ (V-ing chủ động / V-ed bị động / to-V mục đích). Ngữ cảnh tại chỗ trống (5): \"Free hot drinks are also (5) ___.\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy verb_tense_or_reduced",
+              "noteVi": "A (composing) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy verb_tense_or_reduced",
+              "noteVi": "B (including) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy verb_tense_or_reduced",
+              "noteVi": "C (composed) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 6,
+          "stem": "",
+          "options": [
+            "do",
+            "change",
+            "make",
+            "dial"
+          ],
+          "answerIndex": 2,
+          "subSkill": "word_choice",
+          "evidenceQuote": "You can (6) ___ a call at 0983850619 in advance.",
+          "explanationVi": "Chọn C (make). Đối chiếu sắc thái nghĩa của 4 từ cùng từ loại để chọn từ khớp nhất với chủ đề đoạn. Ngữ cảnh tại chỗ trống (6): \"You can (6) ___ a call at 0983850619 in advance.\". Đối chiếu từ vựng: Nhiễu B (change): tiền thối lại, thay đổi | Nhiễu D (dial): bấm số gọi.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy word_choice",
+              "noteVi": "A (do) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "B (change): tiền thối lại, thay đổi"
+            },
+            {
+              "idx": 3,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "D (dial): bấm số gọi"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sectionId": "s2-leaflet_cloze",
+      "questionType": "leaflet_cloze",
+      "questionRange": [
+        7,
+        12
+      ],
+      "instruction": "Read the following leaflet and mark the letter A, B, C, or D on your answer sheet to indicate the option that best fits each of the numbered blanks from 7 to 12.",
+      "passageText": "Our natural resources will be (7) ___ unless we save the energy (8) ___.\nFollow these tips to avoid wasting energy:\n● Use a timer on your air-conditioning system. Just set air conditioning to come only (9) ___.\n● Close your curtains to stop heat escaping (10) ___ the windows.\n● Don’t leave the apps on your phones or laptops (11) ___ unnecessarily.\n● If you have a hot water tank, set the cylinder thermostat to 60ºC (140ºF).\n● Don’t use your (12) ___ every day. Hang out washing outside during nice weather.",
+      "questions": [
+        {
+          "num": 7,
+          "stem": "",
+          "options": [
+            "used for",
+            "used in",
+            "used up",
+            "used all"
+          ],
+          "answerIndex": 2,
+          "subSkill": "phrasal_or_collocation",
+          "evidenceQuote": "Our natural resources will be (7) ___ unless we save the energy (8) ___.",
+          "explanationVi": "Chọn C (used up). Kiểm tra cụm động từ (phrasal verb) hoặc collocation cố định hợp ngữ cảnh. Ngữ cảnh tại chỗ trống (7): \"Our natural resources will be (7) ___ unless we save the energy (8) ___.\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy phrasal_or_collocation",
+              "noteVi": "A (used for) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy phrasal_or_collocation",
+              "noteVi": "B (used in) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy phrasal_or_collocation",
+              "noteVi": "D (used all) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 8,
+          "stem": "",
+          "options": [
+            "which is consuming",
+            "we are consumed",
+            "which are consumed",
+            "we are consuming"
+          ],
+          "answerIndex": 3,
+          "subSkill": "word_order_or_collocation",
+          "evidenceQuote": "Our natural resources will be (7) ___ unless we save the energy (8) ___.",
+          "explanationVi": "Chọn D (we are consuming). Áp dụng trật tự cụm danh từ / tính từ tự nhiên (OSASCOMP) và ngữ pháp câu. Ngữ cảnh tại chỗ trống (8): \"Our natural resources will be (7) ___ unless we save the energy (8) ___.\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy word_order_or_collocation",
+              "noteVi": "A (which is consuming) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy word_order_or_collocation",
+              "noteVi": "B (we are consumed) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy word_order_or_collocation",
+              "noteVi": "C (which are consumed) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 9,
+          "stem": "",
+          "options": [
+            "when is required",
+            "when required",
+            "when is requiring",
+            "when requiring"
+          ],
+          "answerIndex": 1,
+          "subSkill": "word_order_or_collocation",
+          "evidenceQuote": "Just set air conditioning to come only (9) ___.",
+          "explanationVi": "Chọn B (when required). Áp dụng trật tự cụm danh từ / tính từ tự nhiên (OSASCOMP) và ngữ pháp câu. Ngữ cảnh tại chỗ trống (9): \"Just set air conditioning to come only (9) ___.\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy word_order_or_collocation",
+              "noteVi": "A (when is required) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy word_order_or_collocation",
+              "noteVi": "C (when is requiring) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_order_or_collocation",
+              "noteVi": "D (when requiring) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 10,
+          "stem": "",
+          "options": [
+            "from",
+            "out",
+            "through",
+            "though"
+          ],
+          "answerIndex": 2,
+          "subSkill": "word_choice",
+          "evidenceQuote": "● Close your curtains to stop heat escaping (10) ___ the windows.",
+          "explanationVi": "Chọn C (through). Đối chiếu sắc thái nghĩa của 4 từ cùng từ loại để chọn từ khớp nhất với chủ đề đoạn. Ngữ cảnh tại chỗ trống (10): \"● Close your curtains to stop heat escaping (10) ___ the windows.\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy word_choice",
+              "noteVi": "A (from) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy word_choice",
+              "noteVi": "B (out) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_choice",
+              "noteVi": "D (though) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 11,
+          "stem": "",
+          "options": [
+            "on standby",
+            "at standby",
+            "for standby",
+            "with standby"
+          ],
+          "answerIndex": 0,
+          "subSkill": "word_choice",
+          "evidenceQuote": "● Don’t leave the apps on your phones or laptops (11) ___ unnecessarily.",
+          "explanationVi": "Chọn A (on standby). Đối chiếu sắc thái nghĩa của 4 từ cùng từ loại để chọn từ khớp nhất với chủ đề đoạn. Ngữ cảnh tại chỗ trống (11): \"● Don’t leave the apps on your phones or laptops (11) ___ unnecessarily.\".",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Bẫy word_choice",
+              "noteVi": "B (at standby) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy word_choice",
+              "noteVi": "C (for standby) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_choice",
+              "noteVi": "D (with standby) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 12,
+          "stem": "",
+          "options": [
+            "washing machine",
+            "drying machine",
+            "cutting machine",
+            "fixing machine"
+          ],
+          "answerIndex": 1,
+          "subSkill": "word_choice",
+          "evidenceQuote": "● Don’t use your (12) ___ every day.",
+          "explanationVi": "Chọn B (drying machine). Đối chiếu sắc thái nghĩa của 4 từ cùng từ loại để chọn từ khớp nhất với chủ đề đoạn. Ngữ cảnh tại chỗ trống (12): \"● Don’t use your (12) ___ every day.\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy word_choice",
+              "noteVi": "A (washing machine) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy word_choice",
+              "noteVi": "C (cutting machine) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_choice",
+              "noteVi": "D (fixing machine) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sectionId": "s3-arrangement",
+      "questionType": "arrangement",
+      "questionRange": [
+        13,
+        17
+      ],
+      "instruction": "Mark the letter A, B, C, or D on your answer sheet to indicate the best arrangement of utterances or sentences to make a meaningful exchange or text in each of the following questions from 13 to 17",
+      "passageText": "",
+      "questions": [
+        {
+          "num": 13,
+          "stem": "a. Tom: Good morning, Alice! Did you sleep well?\nb. Alice: Yes, thank you. How about you?\nc. Alice: Good morning, Tom!",
+          "options": [
+            "a – b – c",
+            "c – b – a",
+            "b – c – a",
+            "c – a – b"
+          ],
+          "answerIndex": 3,
+          "subSkill": "dialogue_order",
+          "evidenceQuote": "",
+          "explanationVi": "Đáp án đúng là D (c – a – b). Câu 'c' đứng đầu vì có câu giới thiệu chủ đề / bối cảnh mở đầu; nối tiếp theo a. (lời chào / câu hỏi mở đầu tự nhiên) → b. (lời chào / câu hỏi mở đầu tự nhiên). Loại các phương án mở bằng (a, b) vì không phù hợp làm câu dẫn đầu đoạn.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "A đặt 'a.' lên đầu trong khi câu này mang lời chào / câu hỏi mở đầu tự nhiên."
+            },
+            {
+              "idx": 1,
+              "tag": "Đứt mạch liên kết",
+              "noteVi": "B đảo sai trật tự chuyển ý sau câu 'c'."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "C đặt 'b.' lên đầu trong khi câu này mang lời chào / câu hỏi mở đầu tự nhiên."
+            }
+          ]
+        },
+        {
+          "num": 14,
+          "stem": "a. Jack: Morning, Emily! It was good, thanks. I went hiking with some friends. How about you?\nb. Emily: Good morning, Jack! How was your weekend?\nc. Emily: Sounds fun! I had a relaxing weekend at home. Hey, have you seen the agenda?\nd. Emily: Alright, thanks. Oh, and don’t forget, we have that client presentation at 2 PM.\ne. Jack: Not yet. Let me check my email.",
+          "options": [
+            "a – b – c – d – e",
+            "c – b – a – e – d",
+            "b – a – c – e – d",
+            "c – a – b – d – e"
+          ],
+          "answerIndex": 2,
+          "subSkill": "dialogue_order",
+          "evidenceQuote": "",
+          "explanationVi": "Đáp án đúng là C (b – a – c – e – d). Câu 'b' đứng đầu vì có lời chào / câu hỏi mở đầu tự nhiên; nối tiếp theo a. (lời chào / câu hỏi mở đầu tự nhiên) → c. (lời chào / câu hỏi mở đầu tự nhiên). Loại các phương án mở bằng (a, c) vì không phù hợp làm câu dẫn đầu đoạn.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "A đặt 'a.' lên đầu trong khi câu này mang lời chào / câu hỏi mở đầu tự nhiên."
+            },
+            {
+              "idx": 1,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "B đặt 'c.' lên đầu trong khi câu này mang lời chào / câu hỏi mở đầu tự nhiên."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "D đặt 'c.' lên đầu trong khi câu này mang lời chào / câu hỏi mở đầu tự nhiên."
+            }
+          ]
+        },
+        {
+          "num": 15,
+          "stem": "Dear Giang,\na. Distance may keep us apart, but my love for you only grows stronger.\nb. I miss you more with each passing day.\nc. I cherish the moments we shared, and I hold onto the hope of being together soon.\nd. Our love knows no bounds, transcending the miles that separate us.\ne. Every day brings us closer to our reunion, and I eagerly wait for that day.\nf. You are my guiding star, my source of strength, and my reason to smile.\nWith all my love,\nHo",
+          "options": [
+            "a – b – c – d – e – f",
+            "f – e – d – c – b – a",
+            "b – a – d – c – f – e",
+            "e – f – c – d – a – b"
+          ],
+          "answerIndex": 2,
+          "subSkill": "paragraph_order",
+          "evidenceQuote": "",
+          "explanationVi": "Đáp án đúng là C (b – a – d – c – f – e). Câu 'b' đứng đầu vì có câu giới thiệu chủ đề / bối cảnh mở đầu; nối tiếp theo a. (câu triển khai chi tiết mạch ý liền trước) → d. (câu triển khai chi tiết mạch ý liền trước). Loại các phương án mở bằng (a, f, e) vì không phù hợp làm câu dẫn đầu đoạn.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "A đặt 'a.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            },
+            {
+              "idx": 1,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "B đặt 'f.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "D đặt 'e.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            }
+          ]
+        },
+        {
+          "num": 16,
+          "stem": "a. Furthermore, highly educated women have opportunities to become leaders at work.\nb. Secondly, educated women can both take care of their children and fulfil their job requirements.\nc. In conclusion, there should be no sex discrimination in our society nowadays.\nd. Their incomes are higher and higher. Why has the situation changed lately?\ne. Firstly, girls who stay at school longer can build their good backgrounds.\nf. The number of women who become highly educated labourers is increasing.",
+          "options": [
+            "f – d – e – b – a – c",
+            "d – a – c – f – e – b",
+            "b – a – e – c – d – f",
+            "d – c – e – a – b – f"
+          ],
+          "answerIndex": 0,
+          "subSkill": "paragraph_order",
+          "evidenceQuote": "",
+          "explanationVi": "Đáp án đúng là A (f – d – e – b – a – c). Câu 'f' đứng đầu vì có câu giới thiệu chủ đề / bối cảnh mở đầu; nối tiếp theo d. (lời chào / câu hỏi mở đầu tự nhiên) → e. (câu triển khai chi tiết mạch ý liền trước). Loại các phương án mở bằng (d, b) vì không phù hợp làm câu dẫn đầu đoạn.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "B đặt 'd.' lên đầu trong khi câu này mang lời chào / câu hỏi mở đầu tự nhiên."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "C đặt 'b.' lên đầu trong khi câu này mang từ nối bổ sung luận điểm tiếp theo."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "D đặt 'd.' lên đầu trong khi câu này mang lời chào / câu hỏi mở đầu tự nhiên."
+            }
+          ]
+        },
+        {
+          "num": 17,
+          "stem": "a. All in all, sharing child-rearing and housework helps make a full house.\nb. That is why more and more fathers are loved by both their wives and their children.\nc. Additionally, housework helps men sympathise with their wives.\nd. Firstly, they have a chance to bond with their children and improve their relationships.\ne. In my opinion, men sometimes should stay home, take care of their children and do housework.\nf. Secondly, children instructed by their fathers should become stronger and stronger.",
+          "options": [
+            "f – a – c – d – b – e",
+            "e – d – f – c – a – b",
+            "e – f – b – d – c – a",
+            "b – d – e – c – f – a"
+          ],
+          "answerIndex": 1,
+          "subSkill": "paragraph_order",
+          "evidenceQuote": "",
+          "explanationVi": "Đáp án đúng là B (e – d – f – c – a – b). Câu 'e' đứng đầu vì có câu giới thiệu chủ đề / bối cảnh mở đầu; nối tiếp theo d. (câu triển khai chi tiết mạch ý liền trước) → f. (từ nối bổ sung luận điểm tiếp theo). Loại các phương án mở bằng (f, b) vì không phù hợp làm câu dẫn đầu đoạn.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "A đặt 'f.' lên đầu trong khi câu này mang từ nối bổ sung luận điểm tiếp theo."
+            },
+            {
+              "idx": 2,
+              "tag": "Đứt mạch liên kết",
+              "noteVi": "C đảo sai trật tự chuyển ý sau câu 'e'."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "D đặt 'b.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sectionId": "s4-information_filling",
+      "questionType": "information_filling",
+      "questionRange": [
+        18,
+        22
+      ],
+      "instruction": "Read the following passage about gender equality and mark the letter A, B, C or D on your answer sheet to indicate the option that best fits each of the numbered blanks from 18 to 22",
+      "passageText": "Gender equality is not only a fundamental human right, but a necessary foundation for a peaceful, prosperous\nand sustainable world. It is estimated that (18) __________. Unfortunately, at the current time, 1 in 5 women and girls\nbetween the ages of 15-49 have reported experiencing physical or sexual violence by an intimate partner within a 12 -\nmonth period and 49 countries currently have no laws (19) ________. This type of violence doesn’t just harm individual\nwomen and girls, it also undermines (20) _________and hinders their active involvement in society. Progress is\noccurring regarding harmful practices such as child marriage and FGM (Female Genital Mutilation), (21) ________, but\nthere is still much work to be done to complete eliminate such practices.\nProviding women and girls with equal access to education, health care, decent work, and (22) ______ will fuel\nsustainable economies and benefit societies and humanity at large. Implementing new legal frameworks regarding female\nequality in the workplace and the eradication of harmful practices targeted at women is crucial to ending the gender -\nbased discrimination prevalent in many countries around the world.",
+      "questions": [
+        {
+          "num": 18,
+          "stem": "",
+          "options": [
+            "While women and girls represent half of the world’s population.",
+            "Because women and girls represent half of the world’s population",
+            "Women and girls represent half of the world’s population",
+            "Which women and girls represent half of the world’s population"
+          ],
+          "answerIndex": 2,
+          "subSkill": "adverbial_or_connector_clause",
+          "evidenceQuote": "It is estimated that (18) __________.",
+          "explanationVi": "Chọn C (Women and girls represent half of the world’s population). Xác định mệnh đề trạng ngữ chỉ điều kiện/nhượng bộ/thời gian nối mạch ý với câu liền kề. Ngữ cảnh tại chỗ trống (18): \"It is estimated that (18) __________.\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy adverbial_or_connector_clause",
+              "noteVi": "A (While women and girls represent half of the world’s population.) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy adverbial_or_connector_clause",
+              "noteVi": "B (Because women and girls represent half of the world’s population) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy adverbial_or_connector_clause",
+              "noteVi": "D (Which women and girls represent half of the world’s population) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 19,
+          "stem": "",
+          "options": [
+            "protecting women from domestic violence",
+            "that protecting women from domestic violence",
+            "which protecting women from domestic violence",
+            "having protected women from domestic violence"
+          ],
+          "answerIndex": 0,
+          "subSkill": "clause_coherence",
+          "evidenceQuote": "Unfortunately, at the current time, 1 in 5 women and girls between the ages of 15-49 have reported experiencing physical or sexual violence by an intimate partner within a 12 - month period and 49 countries currently have no laws (19) _____",
+          "explanationVi": "Chọn A (protecting women from domestic violence). Chọn mệnh đề giữ nguyên chủ ngữ logic và nối mạch nguyên nhân – hệ quả trực tiếp với câu trước/sau chỗ trống. Ngữ cảnh tại chỗ trống (19): \"Unfortunately, at the current time, 1 in 5 women and girls between the ages of 15-49 have reported experiencing physical or sexual violence by an intimate partner within a 12 - month period and 49 countries currently have no laws (19) _____\".",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "B (that protecting women from domestic violence) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "C (which protecting women from domestic violence) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "D (having protected women from domestic violence) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 20,
+          "stem": "",
+          "options": [
+            "they overall quality of life",
+            "our overall quality of life",
+            "its overall quality of life",
+            "their overall quality of life"
+          ],
+          "answerIndex": 3,
+          "subSkill": "clause_coherence",
+          "evidenceQuote": "This type of violence doesn’t just harm individual women and girls, it also undermines (20) _________and hinders their active involvement in society.",
+          "explanationVi": "Chọn D (their overall quality of life). Chọn mệnh đề giữ nguyên chủ ngữ logic và nối mạch nguyên nhân – hệ quả trực tiếp với câu trước/sau chỗ trống. Ngữ cảnh tại chỗ trống (20): \"This type of violence doesn’t just harm individual women and girls, it also undermines (20) _________and hinders their active involvement in society.\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "A (they overall quality of life) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "B (our overall quality of life) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "C (its overall quality of life) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 21,
+          "stem": "",
+          "options": [
+            "has declined by 30% in the past decade",
+            "that has declined by 30% in the past decade",
+            "which has declined by 30% in the past decade",
+            "what has declined by 30% in the past decade"
+          ],
+          "answerIndex": 2,
+          "subSkill": "clause_coherence",
+          "evidenceQuote": "Progress is occurring regarding harmful practices such as child marriage and FGM (Female Genital Mutilation), (21) ________, but there is still much work to be done to complete eliminate such practices.",
+          "explanationVi": "Chọn C (which has declined by 30% in the past decade). Chọn mệnh đề giữ nguyên chủ ngữ logic và nối mạch nguyên nhân – hệ quả trực tiếp với câu trước/sau chỗ trống. Ngữ cảnh tại chỗ trống (21): \"Progress is occurring regarding harmful practices such as child marriage and FGM (Female Genital Mutilation), (21) ________, but there is still much work to be done to complete eliminate such practices.\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "A (has declined by 30% in the past decade) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "B (that has declined by 30% in the past decade) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "D (what has declined by 30% in the past decade) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 22,
+          "stem": "",
+          "options": [
+            "to represent in political and economic decision-making processes",
+            "representation in political and economic decision-making processes",
+            "that represent in political and economic decision-making processes",
+            "who represent in political and economic decision-making processes"
+          ],
+          "answerIndex": 1,
+          "subSkill": "clause_coherence",
+          "evidenceQuote": "Providing women and girls with equal access to education, health care, decent work, and (22) ______ will fuel sustainable economies and benefit societies and humanity at large.",
+          "explanationVi": "Chọn B (representation in political and economic decision-making processes). Chọn mệnh đề giữ nguyên chủ ngữ logic và nối mạch nguyên nhân – hệ quả trực tiếp với câu trước/sau chỗ trống. Ngữ cảnh tại chỗ trống (22): \"Providing women and girls with equal access to education, health care, decent work, and (22) ______ will fuel sustainable economies and benefit societies and humanity at large.\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "A (to represent in political and economic decision-making processes) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "C (that represent in political and economic decision-making processes) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "D (who represent in political and economic decision-making processes) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sectionId": "s5-reading_8",
+      "questionType": "reading_8",
+      "questionRange": [
+        23,
+        30
+      ],
+      "instruction": "Read the following passage about human life expectancy and mark the letter A, B, C or D on your answer sheet to indicate the best answer to each of the following questions from 23 to 30.",
+      "passageText": "How long will a baby born today live? 100 years? 120 years? Scientists are studying genes that could mean long\nlife for us all.\nThere are already many, many people who have passed the landmark age of 100. In fact, there are now so many\nhealthy, elderly people that there’s a name for them: the wellderly. These are people over the age of eighty who have no\nmajor illnesses, such as high blood pressure, heart disease or diabetes.\nThere are many scientific studies of communities where healthy old age is typical. These include places like\nCalabria in southern Italy and the island of Okinawa in Japan. In Calabria, the small village of Molochio has about 2,000\ninhabitants. And of these, there are at least eight people over a hundred years old. When researchers ask people like this\nthe secret of their long life, the answer is almost always about food and is almost always the same: ‘I eat a lot of fruit an d\nvegetables.’ ‘I eat a little bit of everything.’ ‘I neither smoke nor drink.’\nIn the past, scientists looked at things such as diet and lifestyle for an explanation of long life, but these\ndays they are also looking at genetics. Researcher Eric Topol says that there must be genes that explain why people are\nprotected from the effects of aging process. The new research into long life did scrutinize groups of people who have a\ngenetic connection. One interesting group lives in Ecuador. In one area of the country there are a number of people with\nthe same genetic condition. It’s called Laron syndrome. These people don’t grow very tall – just over one metre. But\nLaron syndrome also give them protection against cancer and diabetes. As a result, they live longer than other people in\ntheir families. Meanwhile, on the Hawaiian island of Oahu, there’s another group of long-lived men, Japanese-\nAmericans. They have a similar gene to the Laron syndrome group.\n\nBack in Calabria, researchers constructed the family trees of the 100 -year-old people. They looked at family\ninformation from the 19th century to today. It is concluded that there are genetic factors that give health benefits to the\nmen. This is a surprising result because generally in Europe, women live longer than men. So what really makes people\nlive longer? It seems likely that it is an interaction of genes, the environment and probably a third factor – luck.",
+      "questions": [
+        {
+          "num": 23,
+          "stem": "Which of the following is NOT true about the Laron syndrome?",
+          "options": [
+            "This syndrome is a health problem for groups of people in Ecuador and Hawaii.",
+            "It is the result of a genetic condition.",
+            "People diagnosed with this syndrome are prone to diabetes.",
+            "Ecuadorians having Laron syndrome are approximately one metre tall."
+          ],
+          "answerIndex": 2,
+          "subSkill": "negative_fact",
+          "evidenceQuote": "But Laron syndrome also give them protection against cancer and diabetes.",
+          "explanationVi": "Đáp án đúng là C (People diagnosed with this syndrome are prone to diabetes.). Dẫn chứng: \"But Laron syndrome also give them protection against cancer and diabetes.\". Phân tích bẫy loại trừ: A: Có nhắc trong bài (bị loại vì đề hỏi NOT/EXCEPT) · B: Có nhắc trong bài (bị loại vì đề hỏi NOT/EXCEPT) · D: Có nhắc trong bài (bị loại vì đề hỏi NOT/EXCEPT).",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Có nhắc trong bài (bị loại vì đề hỏi NOT/EXCEPT)",
+              "noteVi": "A chứa thông tin đã đề cập (syndrome, health, groups) nên loại."
+            },
+            {
+              "idx": 1,
+              "tag": "Có nhắc trong bài (bị loại vì đề hỏi NOT/EXCEPT)",
+              "noteVi": "B chứa thông tin đã đề cập (result, genetic, condition) nên loại."
+            },
+            {
+              "idx": 3,
+              "tag": "Có nhắc trong bài (bị loại vì đề hỏi NOT/EXCEPT)",
+              "noteVi": "D chứa thông tin đã đề cập (laron, syndrome, metre) nên loại."
+            }
+          ]
+        },
+        {
+          "num": 24,
+          "stem": "The word “elderly” in paragraph 2 is OPPOSITE in meaning to ______.",
+          "options": [
+            "short-list",
+            "short-sighted",
+            "short-lived",
+            "short-tempered"
+          ],
+          "answerIndex": 2,
+          "subSkill": "opposite_meaning",
+          "evidenceQuote": "In fact, there are now so many healthy, elderly people that there’s a name for them: the wellderly.",
+          "explanationVi": "Đáp án đúng là C (short-lived). Từ gốc \"elderly\". Câu gốc: \"In fact, there are now so many healthy, elderly people that there’s a name for them: the wellderly.\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Đồng nghĩa / Lệch nghĩa (bẫy ngược đề)",
+              "noteVi": "A (short-list) không trái nghĩa với \"elderly\" trong ngữ cảnh."
+            },
+            {
+              "idx": 1,
+              "tag": "Đồng nghĩa / Lệch nghĩa (bẫy ngược đề)",
+              "noteVi": "B (short-sighted) không trái nghĩa với \"elderly\" trong ngữ cảnh."
+            },
+            {
+              "idx": 3,
+              "tag": "Đồng nghĩa / Lệch nghĩa (bẫy ngược đề)",
+              "noteVi": "D (short-tempered) không trái nghĩa với \"elderly\" trong ngữ cảnh."
+            }
+          ]
+        },
+        {
+          "num": 25,
+          "stem": "The word “they” in paragraph 4 refers to_______.",
+          "options": [
+            "scientists",
+            "explanations",
+            "things",
+            "diet and lifestyle"
+          ],
+          "answerIndex": 0,
+          "subSkill": "reference",
+          "evidenceQuote": "When researchers ask people like this the secret of their long life, the answer is almost always about food and is almost always the same: ‘I eat a lot of fruit an d vegetables.’ ‘I eat a little bit of everything.’ ‘I neither smoke nor drin",
+          "explanationVi": "Đáp án đúng là A (scientists). Dẫn chứng: \"When researchers ask people like this the secret of their long life, the answer is almost always about food and is almost always the same: ‘I eat a lot of fruit an d vegetables.’ ‘I eat a little bit of everything.’ ‘I neither smoke nor drin\". Phân tích bẫy loại trừ: B: Suy diễn ngoài phạm vi bài · C: Suy diễn ngoài phạm vi bài · D: Suy diễn ngoài phạm vi bài.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "B đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 2,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "C đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 3,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "D đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            }
+          ]
+        },
+        {
+          "num": 26,
+          "stem": "The word “scrutinize” in paragraph 4 is closest in meaning to _______.",
+          "options": [
+            "weigh",
+            "peruse",
+            "inspect",
+            "discover"
+          ],
+          "answerIndex": 2,
+          "subSkill": "closest_meaning",
+          "evidenceQuote": "The new research into long life did scrutinize groups of people who have a genetic connection.",
+          "explanationVi": "Đáp án đúng là C (inspect). Từ gốc \"scrutinize\" (xem xét kỹ lưỡng, soi xét từng chi tiết) đồng nghĩa với C (inspect: Kiểm tra, thanh tra, thị sát kỹ lưỡng (chất lượng, an toàn, công trình)). Câu gốc: \"The new research into long life did scrutinize groups of people who have a genetic connection.\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Trái nghĩa / Lệch sắc thái",
+              "noteVi": "A (weigh) không đồng nghĩa với \"scrutinize\" trong ngữ cảnh."
+            },
+            {
+              "idx": 1,
+              "tag": "Trái nghĩa / Lệch sắc thái",
+              "noteVi": "B (peruse) không đồng nghĩa với \"scrutinize\" trong ngữ cảnh."
+            },
+            {
+              "idx": 3,
+              "tag": "Trái nghĩa / Lệch sắc thái",
+              "noteVi": "D (discover): phát hiện, tìm ra"
+            }
+          ]
+        },
+        {
+          "num": 27,
+          "stem": "Which of the following best paraphrases the underlined sentence in paragraph 4?",
+          "options": [
+            "Researcher Eric Topol says that some genes can give us the reason for our aging process.",
+            "Researcher Eric Topol says that some genes can cause effects on our aging process.",
+            "Researcher Eric Topol says that some genes can make our aging process shorter.",
+            "Researcher Eric Topol says that some genes can slow down our aging process."
+          ],
+          "answerIndex": 3,
+          "subSkill": "paraphrase_sentence",
+          "evidenceQuote": "When researchers ask people like this the secret of their long life, the answer is almost always about food and is almost always the same: ‘I eat a lot of fruit an d vegetables.’ ‘I eat a little bit of everything.’ ‘I neither smoke nor drin",
+          "explanationVi": "Đáp án đúng là D (Researcher Eric Topol says that some genes can slow down our aging process.). Dẫn chứng: \"When researchers ask people like this the secret of their long life, the answer is almost always about food and is almost always the same: ‘I eat a lot of fruit an d vegetables.’ ‘I eat a little bit of everything.’ ‘I neither smoke nor drin\". Phân tích bẫy loại trừ: A: Sai lệch / Đảo cực chi tiết · B: Sai lệch / Đảo cực chi tiết · C: Sai lệch / Đảo cực chi tiết.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "A lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 1,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "B lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "C lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 28,
+          "stem": "Who is TRUE about the wellderly?",
+          "options": [
+            "They are old people with health problems.",
+            "They are young people with health problems.",
+            "They are young people without health problems.",
+            "They are old people without health problems."
+          ],
+          "answerIndex": 3,
+          "subSkill": "detail_comprehension",
+          "evidenceQuote": "In fact, there are now so many healthy, elderly people that there’s a name for them: the wellderly.",
+          "explanationVi": "Đáp án đúng là D (They are old people without health problems.). Dẫn chứng: \"In fact, there are now so many healthy, elderly people that there’s a name for them: the wellderly.\". Phân tích bẫy loại trừ: A: Sai lệch / Đảo cực chi tiết · B: Sai lệch / Đảo cực chi tiết · C: Sai lệch / Đảo cực chi tiết.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "A lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 1,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "B lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "C lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 29,
+          "stem": "In which paragraph does the writer mention that most people talk about what to eat as the secret of their long life?",
+          "options": [
+            "Paragraph 2",
+            "Paragraph 3",
+            "Paragraph 4",
+            "Paragraph 5"
+          ],
+          "answerIndex": 1,
+          "subSkill": "detail_comprehension",
+          "evidenceQuote": "When researchers ask people like this the secret of their long life, the answer is almost always about food and is almost always the same: ‘I eat a lot of fruit an d vegetables.’ ‘I eat a little bit of everything.’ ‘I neither smoke nor drin",
+          "explanationVi": "Đáp án đúng là B (Paragraph 3). Dẫn chứng: \"When researchers ask people like this the secret of their long life, the answer is almost always about food and is almost always the same: ‘I eat a lot of fruit an d vegetables.’ ‘I eat a little bit of everything.’ ‘I neither smoke nor drin\". Phân tích bẫy loại trừ: A: Suy diễn ngoài phạm vi bài · C: Suy diễn ngoài phạm vi bài · D: Suy diễn ngoài phạm vi bài.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "A đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 2,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "C đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 3,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "D đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            }
+          ]
+        },
+        {
+          "num": 30,
+          "stem": "In which paragraph does the writer mention that fortune may be also a factor of their long life?",
+          "options": [
+            "Paragraph 2",
+            "Paragraph 3",
+            "Paragraph 4",
+            "Paragraph 5"
+          ],
+          "answerIndex": 3,
+          "subSkill": "detail_comprehension",
+          "evidenceQuote": "When researchers ask people like this the secret of their long life, the answer is almost always about food and is almost always the same: ‘I eat a lot of fruit an d vegetables.’ ‘I eat a little bit of everything.’ ‘I neither smoke nor drin",
+          "explanationVi": "Đáp án đúng là D (Paragraph 5). Dẫn chứng: \"When researchers ask people like this the secret of their long life, the answer is almost always about food and is almost always the same: ‘I eat a lot of fruit an d vegetables.’ ‘I eat a little bit of everything.’ ‘I neither smoke nor drin\". Phân tích bẫy loại trừ: A: Suy diễn ngoài phạm vi bài · B: Suy diễn ngoài phạm vi bài · C: Suy diễn ngoài phạm vi bài.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "A đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 1,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "B đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 2,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "C đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sectionId": "s6-reading_10",
+      "questionType": "reading_10",
+      "questionRange": [
+        31,
+        40
+      ],
+      "instruction": "Read the following passage about education in Nepal and mark the letter A, B, C or D on your answer sheet to indicate the best answer to each of the following questions from 31 to 40.",
+      "passageText": "An education pioneer born into rural poverty in Nepal has opened 30 schools in a bid to boost prospects for his\ncountry's children.\nThe World Bank ranks Nepal as the globe's 31st poorest country, with almost 10 million people living on daily\nincomes between £1.48 and £2.50. Many rural villages remain unreached by government schooling and adult literacy\nstood at just 60 per cent in 2011.\nSurya Karki and his charity United World Schools Nepal (UWS) are tackling high illiteracy and poverty rates by\nfunding and improving education.\nThe first school opened in 2015 – since then 92 per cent of children have completed primary education, which\nfinishes at age eight, and continued into secondary education with UWS schools. In comparison to 39 per cent of\nstudents continuing education who attended government schools.\nMr Karki was born into poverty in rural Nepal. Speaking to the Telegraph he said: “School is the only solution to\nthe poverty cycle that we live in. I was raised by a single mother in a male -dominated society.\n“The school that I went to was approximately two hours walk away. My house was on top of a hill and my\nmother had to drag me across rivers. We used to walk 10 miles a day. The schooling was really bad.”\nOf the students who would go to school, he said: “They would end up in the same place, as cheap migrant\nworkers in Qatar, Saudi, or Dubai. There was no value in education – no success stories.”\n[A] Karki’s mother was a firm believer in education, and at age eight Karki secured a scholarship to study in the\ncapital, Kathmandu. [B] From there he won scholarships and completed Masters degrees in China and the United States.\n[C] Karki said. “Inequalities in a country can only be decreased if there is access to knowledge. ” [D]\nThe devastating earthquake in 2015 damaged 9,300 schools, displacing hundreds of thousands of families and\npushing 700,000 people into poverty. As of January 2018, only 2,891 schools had been rebuilt. Karki said: “We came at\na crucial time, where we could redo or undo what had been done badly. Education was really bad in terms of\ninfrastructure, quality of teachers, training. It was an opportunity for us to really make things better.”\nUWS Nepal has so far built 30 schools and has seven more in construction. The schools run between 10 am and\n3:30 pm, and have an 86 per cent average attendance rate, which Karki says is almost double the attendance rates for\ngovernment schools in the vicinity. Sexual health classes are taught to the children in the later years.",
+      "questions": [
+        {
+          "num": 31,
+          "stem": "What is the main idea of the passage?",
+          "options": [
+            "A man born into poverty in Nepal inspired thousands of children to finish school.",
+            "It was not easy to be born by a single mother in a male-dominated society.",
+            "The disastrous earthquake in 2015 deteriorated schooling system in Nepal.",
+            "Nepal successfully got rid of illiteracy thanks to the financial aid from World Bank."
+          ],
+          "answerIndex": 0,
+          "subSkill": "main_idea_summary",
+          "evidenceQuote": "An education pioneer born into rural poverty in Nepal has opened 30 schools in a bid to boost prospects for his country's children.",
+          "explanationVi": "Đáp án đúng là A (A man born into poverty in Nepal inspired thousands of children to finish school.). Dẫn chứng: \"An education pioneer born into rural poverty in Nepal has opened 30 schools in a bid to boost prospects for his country's children.\". Phân tích bẫy loại trừ: B: Sai lệch / Đảo cực chi tiết · C: Sai lệch / Đảo cực chi tiết · D: Sai lệch / Đảo cực chi tiết.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "B lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "C lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 32,
+          "stem": "The word “tackling” in the passage is closest in meaning to _______.",
+          "options": [
+            "addressing",
+            "planning",
+            "discussing",
+            "suffering"
+          ],
+          "answerIndex": 0,
+          "subSkill": "closest_meaning",
+          "evidenceQuote": "Surya Karki and his charity United World Schools Nepal (UWS) are tackling high illiteracy and poverty rates by funding and improving education.",
+          "explanationVi": "Đáp án đúng là A (addressing). Từ gốc \"tackling\". Câu gốc: \"Surya Karki and his charity United World Schools Nepal (UWS) are tackling high illiteracy and poverty rates by funding and improving education.\".",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Trái nghĩa / Lệch sắc thái",
+              "noteVi": "B (planning) không đồng nghĩa với \"tackling\" trong ngữ cảnh."
+            },
+            {
+              "idx": 2,
+              "tag": "Trái nghĩa / Lệch sắc thái",
+              "noteVi": "C (discussing) không đồng nghĩa với \"tackling\" trong ngữ cảnh."
+            },
+            {
+              "idx": 3,
+              "tag": "Trái nghĩa / Lệch sắc thái",
+              "noteVi": "D (suffering) không đồng nghĩa với \"tackling\" trong ngữ cảnh."
+            }
+          ]
+        },
+        {
+          "num": 33,
+          "stem": "The word “displacing” in the passage mostly means _______.",
+          "options": [
+            "making people homeless",
+            "bringing people safety",
+            "making people lose directions",
+            "causing people to panic"
+          ],
+          "answerIndex": 0,
+          "subSkill": "detail_comprehension",
+          "evidenceQuote": "” [D] The devastating earthquake in 2015 damaged 9,300 schools, displacing hundreds of thousands of families and pushing 700,000 people into poverty.",
+          "explanationVi": "Đáp án đúng là A (making people homeless). Dẫn chứng: \"” [D] The devastating earthquake in 2015 damaged 9,300 schools, displacing hundreds of thousands of families and pushing 700,000 people into poverty.\". Phân tích bẫy loại trừ: B: Sai lệch / Đảo cực chi tiết · C: Sai lệch / Đảo cực chi tiết · D: Sai lệch / Đảo cực chi tiết.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "B lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "C lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 34,
+          "stem": "The word “undo” in the passage mostly means ______.",
+          "options": [
+            "remove the bad effects of something",
+            "highlight the advantages of something",
+            "restore the old conditions of something",
+            "suffer the consequences of something"
+          ],
+          "answerIndex": 0,
+          "subSkill": "detail_comprehension",
+          "evidenceQuote": "Karki said: “We came at a crucial time, where we could redo or undo what had been done badly.",
+          "explanationVi": "Đáp án đúng là A (remove the bad effects of something). Dẫn chứng: \"Karki said: “We came at a crucial time, where we could redo or undo what had been done badly.\". Phân tích bẫy loại trừ: B: Suy diễn ngoài phạm vi bài · C: Suy diễn ngoài phạm vi bài · D: Suy diễn ngoài phạm vi bài.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "B đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 2,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "C đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 3,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "D đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            }
+          ]
+        },
+        {
+          "num": 35,
+          "stem": "Where does the following sentence best fit?\nHe returned to Nepal in 2015 and decided to stay and develop the education system.",
+          "options": [
+            "[A]",
+            "[B]",
+            "[C]",
+            "[D]"
+          ],
+          "answerIndex": 2,
+          "subSkill": "sentence_insertion",
+          "evidenceQuote": "An education pioneer born into rural poverty in Nepal has opened 30 schools in a bid to boost prospects for his country's children.",
+          "explanationVi": "Đáp án đúng là C ([C]). Dẫn chứng: \"An education pioneer born into rural poverty in Nepal has opened 30 schools in a bid to boost prospects for his country's children.\". Phân tích bẫy loại trừ: A: Suy diễn ngoài phạm vi bài · B: Suy diễn ngoài phạm vi bài · D: Suy diễn ngoài phạm vi bài.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "A đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 1,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "B đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 3,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "D đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            }
+          ]
+        },
+        {
+          "num": 36,
+          "stem": "Which of the following expresses the essential information in the underlined sentence in paragraph 8?",
+          "options": [
+            "If people in a nation can gain access to knowledge, equalities among people will be improved.",
+            "Even if there were access to intellectual data, there would still remain inequalities among the people.",
+            "The more inequalities in a country are decreased, the more knowledge there is for people to access.",
+            "It is impossible to gain access to knowledge as there are such a lot of difficulties in a country."
+          ],
+          "answerIndex": 0,
+          "subSkill": "paraphrase_sentence",
+          "evidenceQuote": "“Inequalities in a country can only be decreased if there is access to knowledge.",
+          "explanationVi": "Đáp án đúng là A (If people in a nation can gain access to knowledge, equalities among people will be improved.). Dẫn chứng: \"“Inequalities in a country can only be decreased if there is access to knowledge.\". Phân tích bẫy loại trừ: B: Sai lệch / Đảo cực chi tiết · C: Sai lệch / Đảo cực chi tiết · D: Sai lệch / Đảo cực chi tiết.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "B lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "C lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 37,
+          "stem": "Which of the following is true about Nepal?",
+          "options": [
+            "It used to have higher literacy rates than 31 other countries in the world.",
+            "It currently has the population of just under 10 million people.",
+            "In 2011, just more than 50% of its population were able to read and write.",
+            "Governmental schooling could reach even the most remote rural villages."
+          ],
+          "answerIndex": 2,
+          "subSkill": "detail_comprehension",
+          "evidenceQuote": "It was an opportunity for us to really make things better.” UWS Nepal has so far built 30 schools and has seven more in construction.",
+          "explanationVi": "Đáp án đúng là C (In 2011, just more than 50% of its population were able to read and write.). Dẫn chứng: \"It was an opportunity for us to really make things better.” UWS Nepal has so far built 30 schools and has seven more in construction.\". Phân tích bẫy loại trừ: A: Sai lệch / Đảo cực chi tiết · B: Sai lệch / Đảo cực chi tiết · D: Sai lệch / Đảo cực chi tiết.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "A lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 1,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "B lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 38,
+          "stem": "All of the following is true about Surya Karki EXCEPT ______.",
+          "options": [
+            "He was one of a few Nepalese who could work closely with the World Bank.",
+            "He used to travel a long way in order to get to school.",
+            "He was academically stronger most other students in his class.",
+            "He was not raised by his father, which was a disadvantage in a male -dominated like that."
+          ],
+          "answerIndex": 0,
+          "subSkill": "negative_fact",
+          "evidenceQuote": "The World Bank ranks Nepal as the globe's 31st poorest country, with almost 10 million people living on daily incomes between £1.48 and £2.50.",
+          "explanationVi": "Đáp án đúng là A (He was one of a few Nepalese who could work closely with the World Bank.). Dẫn chứng: \"The World Bank ranks Nepal as the globe's 31st poorest country, with almost 10 million people living on daily incomes between £1.48 and £2.50.\". Phân tích bẫy loại trừ: B: Thông tin xuất hiện trong đoạn văn · C: Có nhắc trong bài (bị loại vì đề hỏi NOT/EXCEPT) · D: Có nhắc trong bài (bị loại vì đề hỏi NOT/EXCEPT).",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Thông tin xuất hiện trong đoạn văn",
+              "noteVi": "B thuộc nhóm chi tiết có căn cứ trong bài đọc."
+            },
+            {
+              "idx": 2,
+              "tag": "Có nhắc trong bài (bị loại vì đề hỏi NOT/EXCEPT)",
+              "noteVi": "C chứa thông tin đã đề cập (other, students, class) nên loại."
+            },
+            {
+              "idx": 3,
+              "tag": "Có nhắc trong bài (bị loại vì đề hỏi NOT/EXCEPT)",
+              "noteVi": "D chứa thông tin đã đề cập (raised, which, dominated) nên loại."
+            }
+          ]
+        },
+        {
+          "num": 39,
+          "stem": "According to Karki, the education system in Nepal ______.",
+          "options": [
+            "had been much better before many schools were destroyed in the storm",
+            "was undesirable in terms of teachers, facilities and teaching quality",
+            "was effective in reducing illiteracy among adult learners",
+            "was lacking in proper sex education classes"
+          ],
+          "answerIndex": 1,
+          "subSkill": "detail_comprehension",
+          "evidenceQuote": "Education was really bad in terms of infrastructure, quality of teachers, training.",
+          "explanationVi": "Đáp án đúng là B (was undesirable in terms of teachers, facilities and teaching quality). Dẫn chứng: \"Education was really bad in terms of infrastructure, quality of teachers, training.\". Phân tích bẫy loại trừ: A: Sai lệch / Đảo cực chi tiết · C: Sai lệch / Đảo cực chi tiết · D: Sai lệch / Đảo cực chi tiết.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "A lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "C lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 40,
+          "stem": "Which of the following can be inferred from the passage?",
+          "options": [
+            "Karki and his organisation have generally outperformed Nepal governmental schools in inspiring children to continue their schooling.",
+            "The obstacles faced by schools in Nepal were made more serious due to the harsh weather and the disastrous earthquake in 2015.",
+            "The schooling offered to Karki had been of higher quality to that offered to current students in Nepal.",
+            "School children in Nepal are bored with attending governmental schools and opting for attending UWS schools for higher levels."
+          ],
+          "answerIndex": 0,
+          "subSkill": "inference",
+          "evidenceQuote": "The first school opened in 2015 – since then 92 per cent of children have completed primary education, which finishes at age eight, and continued into secondary education with UWS schools.",
+          "explanationVi": "Đáp án đúng là A (Karki and his organisation have generally outperformed Nepal governmental schools in inspiring children to continue their schooling.). Dẫn chứng: \"The first school opened in 2015 – since then 92 per cent of children have completed primary education, which finishes at age eight, and continued into secondary education with UWS schools.\". Phân tích bẫy loại trừ: B: Sai lệch / Đảo cực chi tiết · C: Sai lệch / Đảo cực chi tiết · D: Sai lệch / Đảo cực chi tiết.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "B lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "C lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "pool": "drill"
+}

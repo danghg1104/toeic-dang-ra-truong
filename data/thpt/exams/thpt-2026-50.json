@@ -1,0 +1,1325 @@
+{
+  "examId": "thpt-2026-50",
+  "title": "Đề Khảo Sát & Thi Thử THPT 2026 — Sở GD&ĐT An Giang",
+  "year": 2026,
+  "sourceType": "so_gd",
+  "pool": "mock",
+  "difficultyBand": "hard",
+  "durationMinutes": 50,
+  "totalQuestions": 40,
+  "fingerprint": "e3ceafc1c76d",
+  "sections": [
+    {
+      "sectionId": "s1-arrangement",
+      "questionType": "arrangement",
+      "questionRange": [
+        1,
+        5
+      ],
+      "instruction": "Read the following questions and mark the letter A, B, C or D on your answer sheet to indicate the best arrangement of utterances or sentences to make a cohesive and coherent exchange or text in each of the following questions from 1 to 5.",
+      "passageText": "",
+      "questions": [
+        {
+          "num": 1,
+          "stem": "a. One major benefit is the massive reduction in greenhouse gas emissions compared to gas-powered cars.\nb. The shift towards electric vehicles (EVs) is accelerating globally at an unprecedented rate.\nc. Many consumers still worry that finding a charging station on long road trips will be extremely difficult.\nd. Addressing this infrastructure gap is therefore crucial for the widespread adoption of green transport.\ne. This green transition, however, faces significant hurdles regarding the public charging infrastructure.",
+          "options": [
+            "a – b – c – e – d",
+            "b – e – a – c – d",
+            "e – c – b – a – d",
+            "b – a – e – c – d"
+          ],
+          "answerIndex": 3,
+          "subSkill": "paragraph_order",
+          "evidenceQuote": "",
+          "explanationVi": "Câu b mở đầu hợp lí vì giới thiệu chủ đề chung: sự chuyển dịch sang xe điện. Sau đó câu a nêu lợi ích của xe điện. Câu e dùng “however” để chuyển sang mặt hạn chế, cụ thể là hạ tầng sạc. Câu c giải thích rõ vấn đề hạ tầng: người tiêu dùng lo khó tìm trạm sạc khi đi xa. Câu d kết luận bằng “therefore”, cho thấy cần giải quyết khoảng trống hạ tầng này. Các phương án khác sai vì sắp xếp ý không mạch lạc. A mở đầu bằng lợi ích trước khi giới thiệu chủ đề. B đưa trở ngại trước lợi ích nên liên kết “however” chưa tự nhiên. C mở đầu bằng “This green transition” trong khi chưa có thông tin nào trước đó để “this” quy chiếu.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "A đặt 'a.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            },
+            {
+              "idx": 1,
+              "tag": "Đứt mạch liên kết",
+              "noteVi": "B đảo sai trật tự chuyển ý sau câu 'b'."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "C đặt 'e.' lên đầu trong khi câu này mang cụm/đại từ hồi chỉ quy chiếu về danh từ vừa nêu."
+            }
+          ]
+        },
+        {
+          "num": 2,
+          "stem": "Dear Sir/Madam,\na. Additionally, my recent internship at XYZ Corp equipped me with practical teamwork skills.\nb. I am writing to apply for the Marketing Assistant position advertised on your website.\nc. I look forward to the opportunity to discuss how my skills align with your company’s needs.\nd. As a recent graduate with a degree in Communications, I have a strong foundation in digital marketing.\ne. Please find my resume attached to this email for your detailed review.\nYours faithfully,\nJohn Doe",
+          "options": [
+            "a – b – d – e – c",
+            "b – e – a – d – c",
+            "e – b – a – d – c",
+            "b – d – a – e – c"
+          ],
+          "answerIndex": 3,
+          "subSkill": "paragraph_order",
+          "evidenceQuote": "",
+          "explanationVi": "Đây là email xin việc. Câu b phải đứng đầu vì nêu mục đích viết thư. Câu d giới thiệu nền tảng học vấn. Câu a bổ sung kinh nghiệm thực tập, có từ nối “Additionally”. Câu e nhắc đến CV đính kèm. Câu c là câu kết thư lịch sự, bày tỏ mong muốn được trao đổi thêm. A sai vì mở đầu bằng kinh nghiệm trước khi nêu mục đích viết thư. B sai vì đưa CV quá sớm trước khi trình bày năng lực. C sai vì mở đầu bằng việc đính kèm CV, không phù hợp cấu trúc thư xin việc.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "A đặt 'a.' lên đầu trong khi câu này mang từ nối bổ sung luận điểm tiếp theo."
+            },
+            {
+              "idx": 1,
+              "tag": "Đứt mạch liên kết",
+              "noteVi": "B đảo sai trật tự chuyển ý sau câu 'b'."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "C đặt 'e.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            }
+          ]
+        },
+        {
+          "num": 3,
+          "stem": "a. Mike: That’s a valid point, which is why copyright laws need urgent updating.\nb. Mike: Do you think AI-generated artwork should be considered real art?\nc. Sarah: Not really. It just copies styles from human artists without permission.\nd. Mike: Exactly. Fair compensation will solve most of these modern ethical issues.\ne. Sarah: I agree. Human artists should definitely be compensated if their work is used.",
+          "options": [
+            "b – c – a – e – d",
+            "c – a – b – e – d",
+            "d – e – a – b – c",
+            "b – a – c – d – e"
+          ],
+          "answerIndex": 0,
+          "subSkill": "dialogue_order",
+          "evidenceQuote": "",
+          "explanationVi": "Câu b là câu hỏi mở đầu cuộc hội thoại. Câu c là câu trả lời trực tiếp của Sarah. Câu a phản hồi lại ý kiến của Sarah bằng “That’s a valid point”. Câu e tiếp tục đồng tình và phát triển ý về việc nghệ sĩ cần được bồi thường. Câu d kết lại bằng “Exactly”, xác nhận ý kiến trước đó. B sai vì mở đầu bằng câu trả lời của Sarah khi chưa có câu hỏi. C sai vì bắt đầu bằng kết luận “Exactly”, không hợp ngữ cảnh. D sai vì Mike nói “That’s a valid point” trước khi Sarah đưa ra quan điểm.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "B đặt 'c.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "C đặt 'd.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            },
+            {
+              "idx": 3,
+              "tag": "Đứt mạch liên kết",
+              "noteVi": "D đảo sai trật tự chuyển ý sau câu 'b'."
+            }
+          ]
+        },
+        {
+          "num": 4,
+          "stem": "a. Recent surveys show that customers now prioritize fast delivery and easy returns over brand loyalty.\nb. The e-commerce industry has fundamentally altered consumer purchasing habits over the last decade.\nc. Many traditional retailers initially ignored this digital shift, leading to massive store closures.\nd. An omnichannel approach has consequently become essential for retail survival in this modern era.\ne. This demand for extreme convenience is largely driven by the busy lifestyles of modern urbanites.\nf. Furthermore, mobile shopping apps allow users to browse and buy goods anytime, anywhere.",
+          "options": [
+            "b – a – c – e – d – f",
+            "b – c – e – d – f – a",
+            "c – b – a – f – d – e",
+            "b – c – a – e – f – d"
+          ],
+          "answerIndex": 3,
+          "subSkill": "paragraph_order",
+          "evidenceQuote": "",
+          "explanationVi": "Câu b giới thiệu chủ đề chính: thương mại điện tử đã thay đổi thói quen mua sắm. Câu c nói hậu quả với các nhà bán lẻ truyền thống vì bỏ qua sự chuyển dịch kỹ thuật số này. Câu a đưa dẫn chứng khảo sát về hành vi khách hàng. Câu e giải thích nguyên nhân của nhu cầu tiện lợi. Câu f bổ sung thêm yếu tố ứng dụng mua sắm di động bằng “Furthermore”. Câu d kết luận bằng “consequently”: vì vậy, bán hàng đa kênh trở nên thiết yếu. A sai vì đưa khảo sát quá sớm rồi mới nói nhà bán lẻ truyền thống. B sai vì “this demand” ở câu e chưa có cơ sở rõ ràng trước đó. C sai vì mở đầu bằng nhà bán lẻ truyền thống trước khi giới thiệu ngành thương mại điện tử.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Đứt mạch liên kết",
+              "noteVi": "A đảo sai trật tự chuyển ý sau câu 'b'."
+            },
+            {
+              "idx": 1,
+              "tag": "Đứt mạch liên kết",
+              "noteVi": "B đảo sai trật tự chuyển ý sau câu 'b'."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "C đặt 'c.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            }
+          ]
+        },
+        {
+          "num": 5,
+          "stem": "a. John: Thanks! I put a lot of effort into researching the data.\nb. John: How do you like my new presentation on climate change?\nc. Alice: It’s absolutely brilliant! The visual charts are stunning.",
+          "options": [
+            "a – b – c",
+            "b – c – a",
+            "b – a – c",
+            "c – b – a"
+          ],
+          "answerIndex": 1,
+          "subSkill": "dialogue_order",
+          "evidenceQuote": "",
+          "explanationVi": "John phải hỏi trước về bài thuyết trình của mình. Alice trả lời bằng lời khen. Sau đó John cảm ơn và nói thêm rằng mình đã bỏ nhiều công sức nghiên cứu dữ liệu. A sai vì John cảm ơn trước khi Alice khen. C sai vì John hỏi rồi tự nói về nỗ lực trước khi nhận được phản hồi. D sai vì Alice khen trước khi John hỏi.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "A đặt 'a.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            },
+            {
+              "idx": 2,
+              "tag": "Đứt mạch liên kết",
+              "noteVi": "C đảo sai trật tự chuyển ý sau câu 'b'."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "D đặt 'c.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sectionId": "s2-announcement_cloze",
+      "questionType": "announcement_cloze",
+      "questionRange": [
+        6,
+        11
+      ],
+      "instruction": "Read the following announcement and mark the letter A, B, C or D on your answer sheet to indicate the option that best fits each of the numbered blanks from 6 to 11.",
+      "passageText": "Master the Art of Floral Design – Weekend Workshop\nJoin us on October 12th at the City Community Center for an inspiring Floral Design Masterclass! (6) _____ you are\na complete beginner or a seasoned decorator, this course will spark your creativity. Participants will explore various styles,\nwitnessing classic arrangements, modern minimalist displays, and sustainable floristry.\nThe event will also feature live demonstrations (7) _____ by award-winning florists, offering a deeper understanding\nof floral harmony. This workshop is a golden opportunity for art lovers and event planners to discover hidden talents and (8)\n_____ new artistic hobbies. By the end of the session, every participant (9) _____ their very own masterpiece to take home.\nDon’t miss this incredible chance to show your (10) _____ to floral art, making a lasting (11) _____ on your home\ndecor!\n(For more information, visit https://floralmasterclass.org)",
+      "questions": [
+        {
+          "num": 6,
+          "stem": "",
+          "options": [
+            "Whether",
+            "Because",
+            "Although",
+            "Unless"
+          ],
+          "answerIndex": 0,
+          "subSkill": "word_choice",
+          "evidenceQuote": "(6) _____ you are a complete beginner or a seasoned decorator, this course will spark your creativity.",
+          "explanationVi": "Câu hoàn chỉnh: Whether you are a complete beginner or a seasoned decorator, this course will spark your creativity. Giải thích: Cấu trúc đúng là Whether A or B : dù là A hay B. Ở đây câu có “or a seasoned decorator”, nên phải dùng Whether . Liên từ",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "B (Because): bởi vì (chỉ nguyên nhân)"
+            },
+            {
+              "idx": 2,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "C (Although): mặc dù (nhượng bộ)"
+            },
+            {
+              "idx": 3,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "D (Unless): trừ khi (= if ... not)"
+            }
+          ]
+        },
+        {
+          "num": 7,
+          "stem": "",
+          "options": [
+            "Led",
+            "Leading",
+            "Lead",
+            "Are led"
+          ],
+          "answerIndex": 0,
+          "subSkill": "verb_tense_or_reduced",
+          "evidenceQuote": "The event will also feature live demonstrations (7) _____ by award-winning florists, offering a deeper understanding of floral harmony.",
+          "explanationVi": "Câu hoàn chỉnh: The event will also feature live demonstrations led by award-winning florists, offering a deeper understanding of floral harmony. Giải thích: “Demonstrations” là các buổi trình diễn được dẫn dắt bởi những nghệ nhân cắm hoa đoạt giải. Vì mang nghĩa bị động nên dùng quá khứ phân từ led . Đây là dạng rút gọn mệnh đề quan hệ: “demonstrations which are led by&#8230;” Rút gọn mệnh đề quan hệ",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Bẫy verb_tense_or_reduced",
+              "noteVi": "B (Leading) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy verb_tense_or_reduced",
+              "noteVi": "C (Lead) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy verb_tense_or_reduced",
+              "noteVi": "D (Are led) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 8,
+          "stem": "",
+          "options": [
+            "Get on",
+            "Put through",
+            "Take up",
+            "Look for"
+          ],
+          "answerIndex": 2,
+          "subSkill": "phrasal_or_collocation",
+          "evidenceQuote": "This workshop is a golden opportunity for art lovers and event planners to discover hidden talents and (8) _____ new artistic hobbies.",
+          "explanationVi": "Câu hoàn chỉnh: This workshop is a golden opportunity for art lovers and event planners to discover hidden talents and take up new artistic hobbies. Giải thích: Cụm take up a hobby nghĩa là bắt đầu một sở thích mới. Câu nói hội thảo là cơ hội để khám phá tài năng ẩn giấu và bắt đầu những sở thích nghệ thuật mới. Phrasal verbs",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy phrasal_or_collocation",
+              "noteVi": "A (Get on) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy phrasal_or_collocation",
+              "noteVi": "B (Put through) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy phrasal_or_collocation",
+              "noteVi": "D (Look for) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 9,
+          "stem": "",
+          "options": [
+            "Created",
+            "Will have created",
+            "Creates",
+            "Will be created"
+          ],
+          "answerIndex": 1,
+          "subSkill": "word_order_or_collocation",
+          "evidenceQuote": "By the end of the session, every participant (9) _____ their very own masterpiece to take home.",
+          "explanationVi": "Câu hoàn chỉnh: By the end of the session, every participant will have created their very own masterpiece to take home. Giải thích: Dấu hiệu By the end of the session chỉ một hành động sẽ hoàn tất trước một thời điểm trong tương lai. Vì vậy dùng thì tương lai hoàn thành: will have + V3/V-ed . Tương lai hoàn thành",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy word_order_or_collocation",
+              "noteVi": "A (Created) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy word_order_or_collocation",
+              "noteVi": "C (Creates) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_order_or_collocation",
+              "noteVi": "D (Will be created) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 10,
+          "stem": "",
+          "options": [
+            "Commit",
+            "Committed",
+            "Commitment",
+            "Committee"
+          ],
+          "answerIndex": 2,
+          "subSkill": "word_formation",
+          "evidenceQuote": "Don’t miss this incredible chance to show your (10) _____ to floral art, making a lasting (11) _____ on your home decor!",
+          "explanationVi": "Câu hoàn chỉnh: Don’t miss this incredible chance to show your commitment to floral art, making a lasting impact on your home decor! Giải thích: Sau tính từ sở hữu your cần một danh từ. Cụm đúng là show your commitment to something : thể hiện sự cam kết / niềm gắn bó với điều gì. Từ loại",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy word_formation",
+              "noteVi": "A (Commit) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy word_formation",
+              "noteVi": "B (Committed) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "D (Committee): ban chấp hành hội đồng thẩm định"
+            }
+          ]
+        },
+        {
+          "num": 11,
+          "stem": "",
+          "options": [
+            "Difference",
+            "Impact",
+            "Consequence",
+            "Mark"
+          ],
+          "answerIndex": 1,
+          "subSkill": "word_choice",
+          "evidenceQuote": "Don’t miss this incredible chance to show your (10) _____ to floral art, making a lasting (11) _____ on your home decor!",
+          "explanationVi": "Câu hoàn chỉnh: Don’t miss this incredible chance to show your commitment to floral art, making a lasting impact on your home decor! Giải thích: Cụm tự nhiên là make a lasting impact on something : tạo ra ảnh hưởng lâu dài đến điều gì. Collocation",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy word_choice",
+              "noteVi": "A (Difference) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "C (Consequence): hậu quả"
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_choice",
+              "noteVi": "D (Mark) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sectionId": "s3-information_filling",
+      "questionType": "information_filling",
+      "questionRange": [
+        12,
+        16
+      ],
+      "instruction": "Read the following passage and mark the letter A, B, C or D on your answer sheet to indicate the option that best fits each of the numbered blanks from 12 to 16.",
+      "passageText": "STEM Education: Preparing Students for the Future\nSTEM education - encompassing Science, Technology, Engineering, and Mathematics - is increasingly regarded as a\ncornerstone of modern schooling rather than a niche academic track. Across the globe, forward-thinking institutions are\nrestructuring their curricula, (12) _____.\nDespite its growing momentum, critics argue that a rigid STEM focus can marginalize students with strengths in the\narts and humanities. Many educators caution that an exclusively technical approach (13) _____. They contend that creativity\nand emotional intelligence are equally indispensable, since innovation rarely occurs in isolation from human context.\nProponents, however, counter that modern STEM pedagogy has evolved well beyond rote calculation and\nmemorization. (14) _____. Moreover, embedding real-world problem-solving into science and mathematics lessons cultivates\nanalytical habits that benefit students across all disciplines. (15) _____. It is therefore not merely a curriculum trend but a\nstrategic investment in equipping young people with the adaptive skills demanded by a rapidly changing economy. (16) _____.",
+      "questions": [
+        {
+          "num": 12,
+          "stem": "",
+          "options": [
+            "which integrate to hands-on project work and coding skills alongside conventional subjects",
+            "to be integrated at hands-on project work and coding skills alongside conventional subjects",
+            "integrated to hands-on project work and coding skills alongside conventional subjects",
+            "integrating hands-on project work and coding skills alongside conventional subjects"
+          ],
+          "answerIndex": 3,
+          "subSkill": "clause_coherence",
+          "evidenceQuote": "Across the globe, forward-thinking institutions are restructuring their curricula, (12) _____.",
+          "explanationVi": "Câu hoàn chỉnh: Across the globe, forward-thinking institutions are restructuring their curricula, integrating hands-on project work and coding skills alongside conventional subjects . Giải thích: Sau dấu phẩy, dùng cụm hiện tại phân từ integrating&#8230; để bổ sung ý: các trường đang tái cấu trúc chương trình học bằng cách tích hợp dự án thực hành và kỹ năng lập trình. Dịch: Trên khắp thế giới, các cơ sở giáo dục có tư duy tiến bộ đang tái cấu trúc chương trình học của mình, tích hợp các dự án thực hành và kỹ năng lập trình cùng với những môn học truyền thống. Rút gọn mệnh đề",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "A (which integrate to hands-on project work and coding skills alongside conventional subjects) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "B (to be integrated at hands-on project work and coding skills alongside conventional subjects) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "C (integrated to hands-on project work and coding skills alongside conventional subjects) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 13,
+          "stem": "",
+          "options": [
+            "may deprive students of the broad cultural literacy needed for well-rounded development",
+            "depriving students of the broad cultural literacy needed for well-rounded development",
+            "to be deprived of the broad cultural literacy needed for well-rounded development",
+            "are deprived students of the broad cultural literacy needed for well-rounded development"
+          ],
+          "answerIndex": 0,
+          "subSkill": "clause_coherence",
+          "evidenceQuote": "Many educators caution that an exclusively technical approach (13) _____.",
+          "explanationVi": "Câu hoàn chỉnh: Many educators caution that an exclusively technical approach may deprive students of the broad cultural literacy needed for well-rounded development . Giải thích: Sau “caution that” cần một mệnh đề đầy đủ. Chủ ngữ là “an exclusively technical approach”, vị ngữ là “may deprive”. Cấu trúc: deprive somebody of something : tước đi của ai điều gì. Dịch: Nhiều nhà giáo dục cảnh báo rằng một cách tiếp cận hoàn toàn mang tính kỹ thuật có thể tước đi của học sinh vốn hiểu biết văn hóa rộng cần thiết cho sự phát triển toàn diện.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "B (depriving students of the broad cultural literacy needed for well-rounded development) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "C (to be deprived of the broad cultural literacy needed for well-rounded development) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "D (are deprived students of the broad cultural literacy needed for well-rounded development) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 14,
+          "stem": "",
+          "options": [
+            "For example, it forces technical guidance to replace all creative thinking",
+            "Otherwise, forcing students to collaborate without proper creative guidance",
+            "Therefore, they completely prevent students from developing critical or collaborative skills",
+            "Instead, contemporary STEM programmes actively foster collaboration, critical thinking, and creative design"
+          ],
+          "answerIndex": 3,
+          "subSkill": "adverbial_or_connector_clause",
+          "evidenceQuote": "Across the globe, forward-thinking institutions are restructuring their curricula, (12) _____.",
+          "explanationVi": "Câu hoàn chỉnh: Proponents, however, counter that modern STEM pedagogy has evolved well beyond rote calculation and memorization. Instead, contemporary STEM programmes actively foster collaboration, critical thinking, and creative design . Giải thích: Trước chỗ trống nói rằng giáo dục STEM hiện đại đã vượt xa việc học thuộc và tính toán máy móc. Vì vậy câu tiếp theo phải nêu điểm tích cực của STEM hiện đại. Instead thể hiện sự đối lập với quan điểm cho rằng STEM chỉ khô khan, máy móc. Dịch: Thay vào đó, các chương trình STEM hiện đại chủ động thúc đẩy sự hợp tác, tư duy phản biện và thiết kế sáng tạo.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy adverbial_or_connector_clause",
+              "noteVi": "A (For example, it forces technical guidance to replace all creative thinking) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy adverbial_or_connector_clause",
+              "noteVi": "B (Otherwise, forcing students to collaborate without proper creative guidance) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy adverbial_or_connector_clause",
+              "noteVi": "C (Therefore, they completely prevent students from developing critical or collaborative skills) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 15,
+          "stem": "",
+          "options": [
+            "So demanding comprehensive STEM education seems that it is undeniably transformative",
+            "However demanding may it seem to some traditionalists, comprehensive STEM education is undeniably transformative",
+            "Though critics seem controversially traditional, comprehensive STEM education is undeniably transformative",
+            "Demanding as it may appear to some traditionalists, comprehensive STEM education is undeniably transformative"
+          ],
+          "answerIndex": 3,
+          "subSkill": "adverbial_or_connector_clause",
+          "evidenceQuote": "STEM Education: Preparing Students for the Future STEM education - encompassing Science, Technology, Engineering, and Mathematics - is increasingly regarded as a cornerstone of modern schooling rather than a niche academic track.",
+          "explanationVi": "Câu hoàn chỉnh: Demanding as it may appear to some traditionalists, comprehensive STEM education is undeniably transformative. Giải thích: Cấu trúc nhượng bộ: Adj + as + S + V , nghĩa là “dù có vẻ như thế nào”. “Demanding as it may appear” = dù nó có vẻ đòi hỏi cao. Dịch: Dù có vẻ đòi hỏi cao đối với một số người theo quan điểm truyền thống, giáo dục STEM toàn diện rõ ràng có khả năng tạo ra sự thay đổi lớn. Mệnh đề nhượng bộ",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy adverbial_or_connector_clause",
+              "noteVi": "A (So demanding comprehensive STEM education seems that it is undeniably transformative) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy adverbial_or_connector_clause",
+              "noteVi": "B (However demanding may it seem to some traditionalists, comprehensive STEM education is undeniably transformative) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy adverbial_or_connector_clause",
+              "noteVi": "C (Though critics seem controversially traditional, comprehensive STEM education is undeniably transformative) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 16,
+          "stem": "",
+          "options": [
+            "Implemented thoughtfully, STEM programmes can significantly raise both academic achievement and workforce readiness",
+            "Having implemented thoughtfully, STEM programmes significantly raise both academic achievement and workforce readiness",
+            "To implement thoughtfully, can STEM programmes significantly raise both academic achievement and workforce readiness",
+            "Implementing thoughtfully, STEM programmes can significantly raise both academic achievement and workforce readiness"
+          ],
+          "answerIndex": 0,
+          "subSkill": "clause_coherence",
+          "evidenceQuote": "STEM Education: Preparing Students for the Future STEM education - encompassing Science, Technology, Engineering, and Mathematics - is increasingly regarded as a cornerstone of modern schooling rather than a niche academic track.",
+          "explanationVi": "Câu hoàn chỉnh: Implemented thoughtfully, STEM programmes can significantly raise both academic achievement and workforce readiness. Giải thích: “Implemented thoughtfully” là cụm quá khứ phân từ rút gọn, mang nghĩa bị động: If STEM programmes are implemented thoughtfully . Chủ ngữ “STEM programmes” là thứ được triển khai, nên dùng V-ed/V3. Dịch: Nếu được triển khai một cách thận trọng, các chương trình STEM có thể nâng cao đáng kể cả thành tích học tập lẫn mức độ sẵn sàng cho lực lượng lao động. Mệnh đề quan hệ",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "B (Having implemented thoughtfully, STEM programmes significantly raise both academic achievement and workforce readiness) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "C (To implement thoughtfully, can STEM programmes significantly raise both academic achievement and workforce readiness) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "D (Implementing thoughtfully, STEM programmes can significantly raise both academic achievement and workforce readiness) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sectionId": "s4-reading_8",
+      "questionType": "reading_8",
+      "questionRange": [
+        17,
+        24
+      ],
+      "instruction": "Read the passage and mark the letter A, B, C or D on your answer sheet to indicate the best answer to each of the following questions from 17 to 24.",
+      "passageText": "The battle against environmental damage has found an unexpected ally: autonomous robotics. Far from the traditional\nfactory lines they once dominated, modern eco-robots are now navigating complex natural habitats to improve conservation\nefforts. Progressive environmental agencies increasingly utilize AI-powered drones and underwater rovers to expedite a\nculture of proactive ecosystem management, relying on real-time data concerning ocean temperatures, soil toxicity, and\nwildlife movements.\nThe practical application of these machines fundamentally changes daily conservation operations. Robots equipped\nwith advanced computer vision are highly skilled at identifying and extracting plastic waste with extreme accuracy rather than\ndestructive, large-scale digging. By deploying these tireless workers into heavily polluted zones, scientists can significantly\nalleviate the toxic burden that affects vulnerable coastal habitats. Consequently, this leads to improved water quality and much\nlower death rates among endangered species.\nFurthermore, robotic intervention reshapes how experts tackle massive land-based projects. Automated drones do not\njust monitor the aftermath of wildfires; they actively assess the nutrient levels of the damaged soil. When human access is\nrestricted, a group of seed-firing drones will step in to drop native seeds exactly where they have the highest chance of\ngrowing, rather than waiting for traditional manual labor. In dangerous and hard-to-reach environments, this autonomous\napproach makes large-scale forest recovery highly possible.\n\nInterestingly, the integration of environmental robotics frequently brings direct benefits to human populations. Local\nauthorities report that the advanced monitoring techniques utilized by these robots help them predict natural disasters and\nbuild stronger farming communities. Ultimately, investing in eco-robotics proves to be a comprehensive strategy, transforming\nnot just how nature heals, but how humanity uses technology to protect its fragile home.",
+      "questions": [
+        {
+          "num": 17,
+          "stem": "Which of the following is NOT mentioned in paragraph 1 as a type of real-time data relied upon by\nenvironmental agencies?",
+          "options": [
+            "soil toxicity",
+            "ocean temperatures",
+            "atmospheric pressure",
+            "wildlife movements"
+          ],
+          "answerIndex": 2,
+          "subSkill": "negative_fact",
+          "evidenceQuote": "Progressive environmental agencies increasingly utilize AI-powered drones and underwater rovers to expedite a culture of proactive ecosystem management, relying on real-time data concerning ocean temperatures, soil toxicity, and wildlife mo",
+          "explanationVi": "Dẫn chứng: “&#8230;relying on real-time data concerning ocean temperatures, soil toxicity, and wildlife movements .” Dịch dẫn chứng: “&#8230;dựa vào dữ liệu thời gian thực liên quan đến nhiệt độ đại dương, độ độc hại của đất và sự di chuyển của động vật hoang dã .” Giải thích: Đề hỏi thông tin không được nhắc đến ở đoạn 1. Đoạn văn nhắc đến “soil toxicity”, “ocean temperatures”, “wildlife movements”, nhưng không nhắc đến “atmospheric pressure” — áp suất khí quyển.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Thông tin xuất hiện trong đoạn văn",
+              "noteVi": "A thuộc nhóm chi tiết có căn cứ trong bài đọc."
+            },
+            {
+              "idx": 1,
+              "tag": "Có nhắc trong bài (bị loại vì đề hỏi NOT/EXCEPT)",
+              "noteVi": "B chứa thông tin đã đề cập (ocean, temperatures) nên loại."
+            },
+            {
+              "idx": 3,
+              "tag": "Có nhắc trong bài (bị loại vì đề hỏi NOT/EXCEPT)",
+              "noteVi": "D chứa thông tin đã đề cập (wildlife, movements) nên loại."
+            }
+          ]
+        },
+        {
+          "num": 18,
+          "stem": "The word expedite in paragraph 1 can be best replaced by _____.",
+          "options": [
+            "hinder",
+            "promote",
+            "pause",
+            "delay"
+          ],
+          "answerIndex": 1,
+          "subSkill": "closest_meaning",
+          "evidenceQuote": "Progressive environmental agencies increasingly utilize AI-powered drones and underwater rovers to expedite a culture of proactive ecosystem management, relying on real-time data concerning ocean temperatures, soil toxicity, and wildlife mo",
+          "explanationVi": "Dẫn chứng: “&#8230;utilize AI-powered drones and underwater rovers to expedite a culture of proactive ecosystem management&#8230;” Dịch dẫn chứng: “&#8230;sử dụng máy bay không người lái chạy bằng AI và thiết bị tự hành dưới nước để thúc đẩy / đẩy nhanh văn hóa quản lý hệ sinh thái chủ động&#8230;” Giải thích: Expedite nghĩa là làm cho điều gì diễn ra nhanh hơn, thúc đẩy. Trong các đáp án, promote gần nghĩa nhất. Từ đồng nghĩa",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Trái nghĩa / Lệch sắc thái",
+              "noteVi": "A (hinder): gây trở ngại"
+            },
+            {
+              "idx": 2,
+              "tag": "Trái nghĩa / Lệch sắc thái",
+              "noteVi": "C (pause) không đồng nghĩa với \"expedite\" trong ngữ cảnh."
+            },
+            {
+              "idx": 3,
+              "tag": "Trái nghĩa / Lệch sắc thái",
+              "noteVi": "D (delay): hoãn hoãn chuyến bay"
+            }
+          ]
+        },
+        {
+          "num": 19,
+          "stem": "The word alleviate in paragraph 2 is OPPOSITE in meaning to _____.",
+          "options": [
+            "lessen",
+            "worsen",
+            "monitor",
+            "restrict"
+          ],
+          "answerIndex": 1,
+          "subSkill": "opposite_meaning",
+          "evidenceQuote": "By deploying these tireless workers into heavily polluted zones, scientists can significantly alleviate the toxic burden that affects vulnerable coastal habitats.",
+          "explanationVi": "Dẫn chứng: “&#8230;scientists can significantly alleviate the toxic burden that affects vulnerable coastal habitats.” Dịch dẫn chứng: “&#8230;các nhà khoa học có thể làm giảm bớt đáng kể gánh nặng độc hại ảnh hưởng đến các môi trường sống ven biển dễ bị tổn thương.” Giải thích: Alleviate nghĩa là làm giảm bớt. Đề hỏi từ trái nghĩa , nên chọn worsen : làm tệ hơn. Từ trái nghĩa",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Đồng nghĩa / Lệch nghĩa (bẫy ngược đề)",
+              "noteVi": "A (lessen) không trái nghĩa với \"alleviate\" trong ngữ cảnh."
+            },
+            {
+              "idx": 2,
+              "tag": "Đồng nghĩa / Lệch nghĩa (bẫy ngược đề)",
+              "noteVi": "C (monitor): màn hình máy tính"
+            },
+            {
+              "idx": 3,
+              "tag": "Đồng nghĩa / Lệch nghĩa (bẫy ngược đề)",
+              "noteVi": "D (restrict) không trái nghĩa với \"alleviate\" trong ngữ cảnh."
+            }
+          ]
+        },
+        {
+          "num": 20,
+          "stem": "The word they in paragraph 3 refers to _____.",
+          "options": [
+            "drones",
+            "nutrient levels",
+            "native seeds",
+            "wildfires"
+          ],
+          "answerIndex": 2,
+          "subSkill": "reference",
+          "evidenceQuote": "Automated drones do not just monitor the aftermath of wildfires; they actively assess the nutrient levels of the damaged soil.",
+          "explanationVi": "Dẫn chứng: “&#8230;a group of seed-firing drones will step in to drop native seeds exactly where they have the highest chance of growing&#8230;” Dịch dẫn chứng: “&#8230;một nhóm máy bay không người lái bắn hạt giống sẽ tham gia để thả các hạt giống bản địa chính xác ở nơi chúng có khả năng phát triển cao nhất&#8230;” Giải thích: Đại từ they thay thế cho danh từ số nhiều gần nhất và hợp nghĩa nhất là native seeds . Chính các hạt giống mới là thứ “có khả năng phát triển”.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "A lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 1,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "B lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 21,
+          "stem": "Which of the following best paraphrases the underlined sentence in paragraph 3?",
+          "options": [
+            "In places with a lack of manual labor, exploiting natural resources is highly feasible and economically sound.",
+            "Dangerous and inaccessible regions find extensive forest recovery practical thanks to these independent machines.",
+            "Hazardous environments are the least likely to enjoy the collaborative benefits of modern reforestation.",
+            "Large-scale terrestrial projects are impossible in disaster zones due to the high costs of autonomous drones."
+          ],
+          "answerIndex": 1,
+          "subSkill": "paraphrase_sentence",
+          "evidenceQuote": "In dangerous and hard-to-reach environments, this autonomous approach makes large-scale forest recovery highly possible.",
+          "explanationVi": "Câu gốc: “In dangerous and hard-to-reach environments, this autonomous approach makes large-scale forest recovery highly possible.” Dịch câu gốc: “Trong những môi trường nguy hiểm và khó tiếp cận, cách tiếp cận tự động này khiến việc phục hồi rừng trên quy mô lớn trở nên rất khả thi.” Giải thích: Câu B diễn đạt lại đúng ý: những khu vực nguy hiểm, khó tiếp cận có thể phục hồi rừng trên diện rộng nhờ các máy móc tự hành.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "A lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "C lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy tuyệt đối hóa (Extreme)",
+              "noteVi": "D dùng từ khẳng định tuyệt đối (only/always/never/all...) vượt mức đoạn văn."
+            }
+          ]
+        },
+        {
+          "num": 22,
+          "stem": "Which of the following is TRUE according to paragraph 4?",
+          "options": [
+            "Advanced monitoring techniques by robots assist authorities in predicting natural disasters.",
+            "Local authorities use robots to intentionally restrict agricultural resilience.",
+            "Eco-robots completely replace human populations in local farming communities",
+            "Investing in eco-robotics exclusively benefits nature without affecting humanity."
+          ],
+          "answerIndex": 0,
+          "subSkill": "detail_comprehension",
+          "evidenceQuote": "Local authorities report that the advanced monitoring techniques utilized by these robots help them predict natural disasters and build stronger farming communities.",
+          "explanationVi": "Dẫn chứng: “Local authorities report that the advanced monitoring techniques utilized by these robots help them predict natural disasters and build stronger farming communities.” Dịch dẫn chứng: “Chính quyền địa phương cho biết các kỹ thuật giám sát tiên tiến được những robot này sử dụng giúp họ dự đoán thiên tai và xây dựng các cộng đồng nông nghiệp vững mạnh hơn.” Giải thích: Đáp án A đúng vì trùng với thông tin trong đoạn 4.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "B lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy tuyệt đối hóa (Extreme)",
+              "noteVi": "C dùng từ khẳng định tuyệt đối (only/always/never/all...) vượt mức đoạn văn."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 23,
+          "stem": "Which paragraph mentions identifying and extracting plastic waste?",
+          "options": [
+            "Paragraph 1",
+            "Paragraph 4",
+            "Paragraph 3",
+            "Paragraph 2"
+          ],
+          "answerIndex": 3,
+          "subSkill": "detail_comprehension",
+          "evidenceQuote": "Robots equipped with advanced computer vision are highly skilled at identifying and extracting plastic waste with extreme accuracy rather than destructive, large-scale digging.",
+          "explanationVi": "Dẫn chứng: “Robots equipped with advanced computer vision are highly skilled at identifying and extracting plastic waste &#8230;” Dịch dẫn chứng: “Các robot được trang bị thị giác máy tính tiên tiến rất giỏi trong việc nhận diện và loại bỏ rác thải nhựa &#8230;” Giải thích: Thông tin “identifying and extracting plastic waste” xuất hiện ở đoạn 2 .",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "A đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 1,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "B đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 2,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "C đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            }
+          ]
+        },
+        {
+          "num": 24,
+          "stem": "Which paragraph mentions assessing the nutrient levels of the damaged soil?",
+          "options": [
+            "Paragraph 1",
+            "Paragraph 2",
+            "Paragraph 3",
+            "Paragraph 4"
+          ],
+          "answerIndex": 2,
+          "subSkill": "detail_comprehension",
+          "evidenceQuote": "Automated drones do not just monitor the aftermath of wildfires; they actively assess the nutrient levels of the damaged soil.",
+          "explanationVi": "Dẫn chứng: “Automated drones do not just monitor the aftermath of wildfires; they actively assess the nutrient levels of the damaged soil .” Dịch dẫn chứng: “Máy bay không người lái tự động không chỉ giám sát hậu quả của cháy rừng; chúng còn chủ động đánh giá mức dinh dưỡng của đất bị hư hại .” Giải thích: Thông tin đánh giá mức dinh dưỡng của đất bị hư hại xuất hiện ở đoạn 3 .",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "A đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 1,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "B đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 3,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "D đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sectionId": "s5-reading_10",
+      "questionType": "reading_10",
+      "questionRange": [
+        25,
+        34
+      ],
+      "instruction": "Read the passage and mark the letter A, B, C or D on your answer sheet to indicate the best answer to each of the following questions from 25 to 34.",
+      "passageText": "Walk into any high school today, and the atmosphere often feels heavy with an unspoken burden. Teenage anxiety has\nevolved from occasional pre-exam jitters into a pervasive, chronic psychological crisis, affecting millions of adolescents\nworldwide. Recent epidemiological studies reveal that the prevalence of severe anxiety among youth has skyrocketed, turning\nwhat was once considered a rare clinical anomaly into a defining, yet troubling, characteristic of this modern generation.\nThis alarming trend is driven by a convergence of intense modern pressures. Academically, students are navigating a\nhyper-competitive environment where the pursuit of perfection is relentlessly demanded by institutions and society alike.\nFurthermore, this educational burden is exacerbated by the pervasive influence of the digital landscape. Social media\nplatforms subject teenagers to round-the-clock peer evaluation, algorithmic beauty standards, and the intense fear of missing\nout. Consequently, adolescents are trapped in a relentless loop of comparison that leaves their developing brains in a\nconstant state of hyperarousal.\nThe ramifications of this prolonged distress are profound and multifaceted. Left unaddressed, chronic anxiety severely\nimpairs cognitive function, leading to academic burnout and a complete loss of motivation. Physically, it manifests as severe\ninsomnia and chronic fatigue, further weakening the adolescent’s ability to cope. Faced with such overwhelming sensations,\nmany teenagers resort to complete social withdrawal. It serves as a temporary shield against judgment, but ultimately deprives\nthem of the vital interpersonal connections needed for healthy emotional growth.\nReversing this crisis requires a comprehensive, proactive approach rather than merely reacting to symptoms. [I]\nSchools must critically evaluate their high-stakes testing cultures and integrate emotional regulation training into the standard\ncurriculum. [II] Parents, meanwhile, need to foster environments of unconditional support, prioritizing their children’s mental\nwell-being over academic accolades. [III] Acknowledging a teenager’s struggle is crucial, but completely shielding them from\n\nevery minor setback can inadvertently hinder their emotional maturity. [IV] Ultimately, equipping youth with robust coping\nmechanisms is the most effective way to foster genuine psychological resilience.",
+      "questions": [
+        {
+          "num": 25,
+          "stem": "According to paragraph 1, teenage anxiety is currently recognized as _____.",
+          "options": [
+            "a rare clinical anomaly that requires immediate epidemiological studies",
+            "an unspoken burden limited only to the high school environment",
+            "occasional pre-exam jitters that affect millions of adolescents",
+            "a pervasive and chronic psychological crisis of the modern generation"
+          ],
+          "answerIndex": 3,
+          "subSkill": "detail_comprehension",
+          "evidenceQuote": "Teenage anxiety has evolved from occasional pre-exam jitters into a pervasive, chronic psychological crisis, affecting millions of adolescents worldwide.",
+          "explanationVi": "Dẫn chứng: “Teenage anxiety has evolved from occasional pre-exam jitters into a pervasive, chronic psychological crisis &#8230;” Dịch dẫn chứng: “Sự lo âu ở thanh thiếu niên đã phát triển từ những cảm giác hồi hộp thỉnh thoảng trước kỳ thi thành một cuộc khủng hoảng tâm lý lan rộng và mãn tính &#8230;” Giải thích: Đoạn 1 khẳng định lo âu tuổi teen hiện nay là một khủng hoảng tâm lý phổ biến, kéo dài và đặc trưng đáng lo ngại của thế hệ hiện đại.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "A lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy tuyệt đối hóa (Extreme)",
+              "noteVi": "B dùng từ khẳng định tuyệt đối (only/always/never/all...) vượt mức đoạn văn."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "C lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 26,
+          "stem": "The word exacerbated in paragraph 2 mostly means _____.",
+          "options": [
+            "significantly worsened",
+            "purposely justified",
+            "rapidly eased",
+            "legally regulated"
+          ],
+          "answerIndex": 0,
+          "subSkill": "detail_comprehension",
+          "evidenceQuote": "Furthermore, this educational burden is exacerbated by the pervasive influence of the digital landscape.",
+          "explanationVi": "Dẫn chứng: “Furthermore, this educational burden is exacerbated by the pervasive influence of the digital landscape.” Dịch dẫn chứng: “Hơn nữa, gánh nặng giáo dục này bị làm trầm trọng thêm bởi ảnh hưởng lan rộng của môi trường kỹ thuật số.” Giải thích: Exacerbate nghĩa là làm cho vấn đề trở nên tệ hơn hoặc nghiêm trọng hơn. Vì vậy significantly worsened là phù hợp nhất.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "B đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 2,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "C đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 3,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "D đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            }
+          ]
+        },
+        {
+          "num": 27,
+          "stem": "Which of the following best summarises paragraph 2?",
+          "options": [
+            "The digital landscape provides algorithmic beauty standards that help teenagers navigate educational burdens.",
+            "The combination of intense academic demands and digital pressures drives the current youth anxiety epidemic.",
+            "Social media platforms are the sole reason why teenagers feel trapped in a relentless cycle of comparison.",
+            "Academic institutions are entirely responsible for the hyper-competitive environment that teenagers face today."
+          ],
+          "answerIndex": 1,
+          "subSkill": "main_idea_summary",
+          "evidenceQuote": "This alarming trend is driven by a convergence of intense modern pressures.",
+          "explanationVi": "Dẫn chứng: “Academically, students are navigating a hyper-competitive environment&#8230;” “Furthermore, this educational burden is exacerbated by the pervasive influence of the digital landscape.” Dịch dẫn chứng: “Về mặt học tập, học sinh đang phải xoay xở trong một môi trường cạnh tranh cực cao&#8230;” “Hơn nữa, gánh nặng giáo dục này bị làm trầm trọng thêm bởi ảnh hưởng lan rộng của môi trường kỹ thuật số.” Giải thích: Đoạn 2 nói nguyên nhân gây lo âu là sự kết hợp giữa áp lực học tập và áp lực kỹ thuật số / mạng xã hội. Vì vậy B tóm tắt đúng nhất.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "A lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "C lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 28,
+          "stem": "According to paragraph 3, what is a physical consequence of chronic anxiety?",
+          "options": [
+            "impairment of cognitive function",
+            "severe insomnia and chronic fatigue",
+            "complete social withdrawal",
+            "a complete loss of motivation"
+          ],
+          "answerIndex": 1,
+          "subSkill": "detail_comprehension",
+          "evidenceQuote": "Furthermore, this educational burden is exacerbated by the pervasive influence of the digital landscape.",
+          "explanationVi": "Dẫn chứng: “Physically, it manifests as severe insomnia and chronic fatigue &#8230;” Dịch dẫn chứng: “Về mặt thể chất, nó biểu hiện thành chứng mất ngủ nghiêm trọng và sự mệt mỏi mãn tính &#8230;” Giải thích: Câu hỏi hỏi hậu quả thể chất của lo âu mãn tính. Dẫn chứng nêu rõ đó là mất ngủ nghiêm trọng và mệt mỏi kéo dài.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "A lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "C lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 29,
+          "stem": "Which of the following is NOT mentioned in paragraph 4 as a proactive approach to reversing the anxiety\ncrisis?",
+          "options": [
+            "Eliminating all academic expectations to reduce teenage stress.",
+            "Integrating emotional regulation training into the school curriculum.",
+            "Fostering environments of unconditional support at home.",
+            "Critically evaluating the culture of high-stakes testing in schools."
+          ],
+          "answerIndex": 0,
+          "subSkill": "negative_fact",
+          "evidenceQuote": "Left unaddressed, chronic anxiety severely impairs cognitive function, leading to academic burnout and a complete loss of motivation.",
+          "explanationVi": "Dẫn chứng: “Schools must critically evaluate their high-stakes testing cultures and integrate emotional regulation training&#8230;” “Parents&#8230; need to foster environments of unconditional support&#8230;” Dịch dẫn chứng: “Các trường học phải đánh giá nghiêm túc văn hóa thi cử áp lực cao và tích hợp việc rèn luyện điều tiết cảm xúc&#8230;” “Trong khi đó, cha mẹ cần tạo ra môi trường hỗ trợ vô điều kiện&#8230;” Giải thích: Đề hỏi điều không được nhắc đến như một cách tiếp cận chủ động. Đoạn 4 có nói về đánh giá lại văn hóa thi cử, dạy điều tiết cảm xúc, và hỗ trợ vô điều kiện ở nhà. Nhưng đoạn văn không nói phải xóa bỏ toàn bộ kỳ vọng học tập.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Có nhắc trong bài (bị loại vì đề hỏi NOT/EXCEPT)",
+              "noteVi": "B chứa thông tin đã đề cập (emotional, regulation, training) nên loại."
+            },
+            {
+              "idx": 2,
+              "tag": "Có nhắc trong bài (bị loại vì đề hỏi NOT/EXCEPT)",
+              "noteVi": "C chứa thông tin đã đề cập (environments, unconditional, support) nên loại."
+            },
+            {
+              "idx": 3,
+              "tag": "Có nhắc trong bài (bị loại vì đề hỏi NOT/EXCEPT)",
+              "noteVi": "D chứa thông tin đã đề cập (critically, culture, stakes) nên loại."
+            }
+          ]
+        },
+        {
+          "num": 30,
+          "stem": "The word It in paragraph 3 refers to _____.",
+          "options": [
+            "the adolescent’s ability to cope",
+            "complete social withdrawal",
+            "temporary shield",
+            "chronic fatigue"
+          ],
+          "answerIndex": 1,
+          "subSkill": "reference",
+          "evidenceQuote": "Furthermore, this educational burden is exacerbated by the pervasive influence of the digital landscape.",
+          "explanationVi": "Dẫn chứng: “Faced with such overwhelming sensations, many teenagers resort to complete social withdrawal . It serves as a temporary shield against judgment&#8230;” Dịch dẫn chứng: “Khi đối mặt với những cảm giác quá sức như vậy, nhiều thanh thiếu niên tìm đến việc rút lui hoàn toàn khỏi xã hội . Điều này đóng vai trò như một tấm khiên tạm thời chống lại sự phán xét&#8230;” Giải thích: “It” thay thế cho cụm ngay trước đó: complete social withdrawal . Chính việc rút lui khỏi xã hội đóng vai trò như tấm khiên tạm thời.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "A lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "C lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 31,
+          "stem": "Which of the following best paraphrases the underlined sentence in paragraph 2?",
+          "options": [
+            "Because of this, the only way to develop an adolescent’s brain is to constantly expose them to a cycle of peer evaluation.",
+            "As a result, teenagers are caught in an endless cycle of evaluating themselves against others, keeping their minds continually overstimulated.",
+            "Consequently, teenagers intentionally trap themselves in social comparisons to stimulate their developing brains.",
+            "Therefore, the constant state of hyperarousal in developing brains forces adolescents to compare themselves with their peers relentlessly."
+          ],
+          "answerIndex": 1,
+          "subSkill": "paraphrase_sentence",
+          "evidenceQuote": "This alarming trend is driven by a convergence of intense modern pressures.",
+          "explanationVi": "Câu gốc: “Consequently, adolescents are trapped in a relentless loop of comparison that leaves their developing brains in a constant state of hyperarousal.” Dịch câu gốc: “Do đó, thanh thiếu niên bị mắc kẹt trong một vòng lặp so sánh không ngừng, khiến bộ não đang phát triển của họ luôn ở trong trạng thái bị kích thích quá mức.” Giải thích: Đáp án B diễn đạt lại đúng ý: các em liên tục so sánh bản thân với người khác, khiến tâm trí / não bộ luôn bị kích thích quá mức.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy tuyệt đối hóa (Extreme)",
+              "noteVi": "A dùng từ khẳng định tuyệt đối (only/always/never/all...) vượt mức đoạn văn."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "C lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 32,
+          "stem": "Which of the following can be inferred from the passage?",
+          "options": [
+            "Protecting teenagers from every minor setback is considered a proactive measure to foster genuine psychological resilience.",
+            "Parents must eliminate all academic expectations in order to provide their children with an environment of unconditional support.",
+            "The existing approaches to the youth anxiety crisis have largely been reactive, addressing the issue only after psychological distress has surfaced.",
+            "Schools that successfully integrate emotional training into their curriculum will completely eradicate the need for high- stakes testing."
+          ],
+          "answerIndex": 2,
+          "subSkill": "inference",
+          "evidenceQuote": "Teenage anxiety has evolved from occasional pre-exam jitters into a pervasive, chronic psychological crisis, affecting millions of adolescents worldwide.",
+          "explanationVi": "Dẫn chứng: “Reversing this crisis requires a comprehensive, proactive approach rather than merely reacting to symptoms.” Dịch dẫn chứng: “Việc đảo ngược cuộc khủng hoảng này đòi hỏi một cách tiếp cận toàn diện, chủ động thay vì chỉ phản ứng với các triệu chứng.” Giải thích: Từ câu này có thể suy ra rằng cách xử lý chỉ phản ứng sau khi triệu chứng xuất hiện là chưa đủ, và các cách tiếp cận trước đó có xu hướng mang tính phản ứng. Vì vậy C là suy luận hợp lí.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy tuyệt đối hóa (Extreme)",
+              "noteVi": "A dùng từ khẳng định tuyệt đối (only/always/never/all...) vượt mức đoạn văn."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy tuyệt đối hóa (Extreme)",
+              "noteVi": "B dùng từ khẳng định tuyệt đối (only/always/never/all...) vượt mức đoạn văn."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy tuyệt đối hóa (Extreme)",
+              "noteVi": "D dùng từ khẳng định tuyệt đối (only/always/never/all...) vượt mức đoạn văn."
+            }
+          ]
+        },
+        {
+          "num": 33,
+          "stem": "Where in the passage does the following sentence best fit?\n“Equally important is the implementation of healthy digital boundaries at home, allowing their overstimulated minds\na chance to recover”",
+          "options": [
+            "[I]",
+            "[IV]",
+            "[II]",
+            "[III]"
+          ],
+          "answerIndex": 3,
+          "subSkill": "sentence_insertion",
+          "evidenceQuote": "[III] Acknowledging a teenager’s struggle is crucial, but completely shielding them from every minor setback can inadvertently hinder their emotional maturity.",
+          "explanationVi": "Câu cần chèn: “Equally important is the implementation of healthy digital boundaries at home, allowing their overstimulated minds a chance to recover.” Dịch câu cần chèn: “Điều quan trọng không kém là việc thiết lập những ranh giới kỹ thuật số lành mạnh tại nhà, cho phép tâm trí bị kích thích quá mức của các em có cơ hội phục hồi.” Giải thích: Câu này nói về at home , nên phải đặt sau câu nói về vai trò của parents : “Parents, meanwhile, need to foster environments of unconditional support&#8230;” Vị trí [III] là hợp lí nhất vì câu được chèn tiếp tục phát triển ý về gia đình và cha mẹ, trước khi chuyển sang ý cảnh báo rằng không nên che chắn trẻ khỏi mọi thất bại nhỏ.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "A đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 1,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "B đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 2,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "C đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            }
+          ]
+        },
+        {
+          "num": 34,
+          "stem": ". Which of the following best summarises the passage?",
+          "options": [
+            "Modern teenagers are increasingly using social media to escape the hyper-competitive educational environment, leading to chronic physical illnesses like insomnia.",
+            "Teenage anxiety is a severe crisis fueled by academic and digital pressures, causing profound negative impacts, but it can be mitigated through comprehensive support and resilience-building.",
+            "The only way to cure the modern psychological crisis is to completely ban social media platforms and eliminate all high- stakes testing in academic institutions.",
+            "Schools and parents are solely to blame for the teenage anxiety epidemic, as they continuously force adolescents into social withdrawal and cognitive impairment."
+          ],
+          "answerIndex": 1,
+          "subSkill": "main_idea_summary",
+          "evidenceQuote": "Teenage anxiety has evolved from occasional pre-exam jitters into a pervasive, chronic psychological crisis, affecting millions of adolescents worldwide.",
+          "explanationVi": "Dẫn chứng tổng quát: Đoạn 1 nêu khủng hoảng lo âu tuổi teen. Đoạn 2 nêu nguyên nhân: áp lực học tập và kỹ thuật số. Đoạn 3 nêu hậu quả: suy giảm nhận thức, mất ngủ, mệt mỏi, rút lui xã hội. Đoạn 4 nêu giải pháp: hỗ trợ toàn diện và xây dựng khả năng phục hồi tâm lý. Dịch đáp án B: Sự lo âu ở thanh thiếu niên là một cuộc khủng hoảng nghiêm trọng do áp lực học tập và áp lực kỹ thuật số gây ra, tạo nên những tác động tiêu cực sâu sắc, nhưng có thể được giảm nhẹ thông qua sự hỗ trợ toàn diện và việc xây dựng khả năng phục hồi tâm lý. Giải thích: B tóm tắt đầy đủ cả vấn đề, nguyên nhân, hậu quả và giải pháp.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "A lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy tuyệt đối hóa (Extreme)",
+              "noteVi": "C dùng từ khẳng định tuyệt đối (only/always/never/all...) vượt mức đoạn văn."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy tuyệt đối hóa (Extreme)",
+              "noteVi": "D dùng từ khẳng định tuyệt đối (only/always/never/all...) vượt mức đoạn văn."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sectionId": "s6-leaflet_cloze",
+      "questionType": "leaflet_cloze",
+      "questionRange": [
+        35,
+        40
+      ],
+      "instruction": "Read the following leaflet and mark the letter A, B, C or D on your answer sheet to indicate the option that best fits each of the numbered blanks from 35 to 40.",
+      "passageText": "How to Improve Your Sleep Quality?\n• If you have been suffering from insomnia for a long time, you might want to (35) _____ these practical tips to improve\nyour nightly rest.\n• Track your sleep patterns using a smartwatch (36) _____ a simple bedside journal.\n• Take every chance to use (37) _____ instead of synthetic materials that trap heat.\n• Share your bedtime routine with (38) _____ members of your household so they can keep the house quiet.\n• Try to regulate your sleep (39) _____ by going to bed at the exact same time for at least one month.\n• Remember that prioritizing rest reaps significant (40) _____ in ensuring your long-term mental well-being.",
+      "questions": [
+        {
+          "num": 35,
+          "stem": "",
+          "options": [
+            "adapt",
+            "adopt",
+            "admit",
+            "adjust"
+          ],
+          "answerIndex": 1,
+          "subSkill": "word_choice",
+          "evidenceQuote": "• If you have been suffering from insomnia for a long time, you might want to (35) _____ these practical tips to improve your nightly rest.",
+          "explanationVi": "Câu hoàn chỉnh: If you have been suffering from insomnia for a long time, you might want to adopt these practical tips to improve your nightly rest. Giải thích: Adopt tips nghĩa là áp dụng / làm theo các mẹo. Đây là collocation phù hợp. Collocation",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy word_choice",
+              "noteVi": "A (adapt) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy word_choice",
+              "noteVi": "C (admit) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_choice",
+              "noteVi": "D (adjust) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 36,
+          "stem": "",
+          "options": [
+            "nor",
+            "but making",
+            "or",
+            "so"
+          ],
+          "answerIndex": 2,
+          "subSkill": "word_choice",
+          "evidenceQuote": "• Track your sleep patterns using a smartwatch (36) _____ a simple bedside journal.",
+          "explanationVi": "Câu hoàn chỉnh: Track your sleep patterns using a smartwatch or a simple bedside journal. Giải thích: Câu đưa ra hai lựa chọn: dùng đồng hồ thông minh hoặc nhật ký đặt cạnh giường. Vì vậy dùng or . Dịch: Hãy theo dõi thói quen giấc ngủ của bạn bằng đồng hồ thông minh hoặc một cuốn nhật ký đơn giản đặt cạnh giường. Liên từ",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy word_choice",
+              "noteVi": "A (nor) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy word_choice",
+              "noteVi": "B (but making) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_choice",
+              "noteVi": "D (so) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 37,
+          "stem": "",
+          "options": [
+            "new comfortable cotton sheets",
+            "comfortable new cotton sheets",
+            "comfortable cotton new sheets",
+            "cotton comfortable new sheets"
+          ],
+          "answerIndex": 1,
+          "subSkill": "word_order_or_collocation",
+          "evidenceQuote": "• Take every chance to use (37) _____ instead of synthetic materials that trap heat.",
+          "explanationVi": "Câu hoàn chỉnh: Take every chance to use comfortable new cotton sheets instead of synthetic materials that trap heat. Giải thích: Trật tự tính từ trong tiếng Anh thường là: ý kiến / chất lượng → tuổi tác → chất liệu → danh từ. Vì vậy: comfortable = chất lượng, new = tuổi / độ mới, cotton = chất liệu, sheets = danh từ. Dịch: Hãy tận dụng mọi cơ hội để sử dụng những bộ ga trải giường cotton mới, thoải mái thay vì các chất liệu tổng hợp giữ nhiệt.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy word_order_or_collocation",
+              "noteVi": "A (new comfortable cotton sheets) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy word_order_or_collocation",
+              "noteVi": "C (comfortable cotton new sheets) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_order_or_collocation",
+              "noteVi": "D (cotton comfortable new sheets) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 38,
+          "stem": "",
+          "options": [
+            "each",
+            "another",
+            "every",
+            "all"
+          ],
+          "answerIndex": 3,
+          "subSkill": "articles_determiners",
+          "evidenceQuote": "• Share your bedtime routine with (38) _____ members of your household so they can keep the house quiet.",
+          "explanationVi": "Câu hoàn chỉnh: Share your bedtime routine with all members of your household so they can keep the house quiet. Giải thích: Sau chỗ trống là danh từ số nhiều members , nên all members là đúng: tất cả các thành viên. Dịch: Hãy chia sẻ thói quen trước khi đi ngủ của bạn với tất cả các thành viên trong gia đình để họ có thể giữ cho ngôi nhà yên tĩnh. Lượng từ",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy articles_determiners",
+              "noteVi": "A (each) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy articles_determiners",
+              "noteVi": "B (another) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy articles_determiners",
+              "noteVi": "C (every) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 39,
+          "stem": "",
+          "options": [
+            "round",
+            "circle",
+            "cycle",
+            "period"
+          ],
+          "answerIndex": 2,
+          "subSkill": "word_choice",
+          "evidenceQuote": "• Try to regulate your sleep (39) _____ by going to bed at the exact same time for at least one month.",
+          "explanationVi": "Câu hoàn chỉnh: Try to regulate your sleep cycle by going to bed at the exact same time for at least one month. Giải thích: Cụm đúng là sleep cycle : chu kỳ giấc ngủ. Câu nói về việc điều chỉnh chu kỳ ngủ bằng cách đi ngủ cùng một thời điểm mỗi ngày. Dịch: Hãy cố gắng điều chỉnh chu kỳ giấc ngủ của bạn bằng cách đi ngủ đúng cùng một thời điểm trong ít nhất một tháng. Collocation",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy word_choice",
+              "noteVi": "A (round) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy word_choice",
+              "noteVi": "B (circle) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_choice",
+              "noteVi": "D (period) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 40,
+          "stem": "",
+          "options": [
+            "earnings",
+            "revenues",
+            "profits",
+            "rewards"
+          ],
+          "answerIndex": 3,
+          "subSkill": "word_choice",
+          "evidenceQuote": "• Remember that prioritizing rest reaps significant (40) _____ in ensuring your long-term mental well-being.",
+          "explanationVi": "Câu hoàn chỉnh: Remember that prioritizing rest reaps significant rewards in ensuring your long-term mental well-being. Giải thích: Cụm reap rewards nghĩa là gặt hái lợi ích / phần thưởng. Ở đây nói việc ưu tiên nghỉ ngơi sẽ đem lại lợi ích lớn cho sức khỏe tinh thần lâu dài. Dịch: Hãy nhớ rằng việc ưu tiên nghỉ ngơi sẽ mang lại những lợi ích đáng kể trong việc đảm bảo sức khỏe tinh thần lâu dài của bạn. Collocation",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy word_choice",
+              "noteVi": "A (earnings) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "B (revenues): Doanh thu, tổng thu nhập của công ty hoặc chính phủ"
+            },
+            {
+              "idx": 2,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "C (profits): lợi nhuận thu về"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

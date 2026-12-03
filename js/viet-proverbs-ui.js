@@ -120,16 +120,9 @@
         if (meaningWrap) meaningWrap.classList.add('hidden');
     }
 
-    async function initDailyProverb() {
+    function initDailyProverb() {
         const idx = getTodaySeed() % IDIOM_CURATED.length;
         renderProverb(IDIOM_CURATED[idx]);
-        try {
-            const list = await loadProverbs();
-            const vaultBtnLabel = document.getElementById('dailyProverbVaultCountLabel');
-            if (vaultBtnLabel) vaultBtnLabel.textContent = `Kho ${IDIOM_CURATED.length} Idiom · ${list.length.toLocaleString('vi-VN')} câu`;
-        } catch (err) {
-            console.warn('[VietProverbs] Vault preload note:', err && err.message);
-        }
     }
 
     window.nextDailyProverb = async function () {

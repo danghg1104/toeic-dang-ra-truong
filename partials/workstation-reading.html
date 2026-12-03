@@ -1,0 +1,240 @@
+    <div id="toeicReadingWorkstation" class="fixed inset-0 z-[10000] workstation-fullscreen-modal bg-[#f8fafc] dark:bg-slate-950 hidden flex-col select-none overflow-hidden animate-fadeIn">
+        <!-- 1. Top Bar (Header) -->
+        <header class="bg-[#0e2238] text-white px-3 sm:px-6 py-2.5 flex items-center justify-between border-b border-slate-800 shrink-0 z-20 shadow-md">
+            <!-- Left: Back, Title, Subtitle, Test Selector Dropdown -->
+            <div class="flex items-center gap-2 sm:gap-3">
+                <button type="button" onclick="ToeicReadingWorkstation.close()" class="w-8 h-8 rounded-lg hover:bg-slate-800 flex items-center justify-center text-slate-300 hover:text-white transition cursor-pointer" title="Quay lại danh sách (Esc)">
+                    <i class="fa-solid fa-arrow-left text-sm"></i>
+                </button>
+                <div class="h-5 w-px bg-slate-700 hidden sm:block"></div>
+                <div class="space-y-0.5">
+                    <h1 id="trwTitle" class="text-xs sm:text-sm font-extrabold text-white tracking-wide truncate max-w-[200px] sm:max-w-md">
+                        Part 5 - Incomplete Sentences (Điền từ)
+                    </h1>
+                    <p id="trwSubtitle" class="text-xs sm:text-xs text-slate-400 font-medium">
+                        Ngân hàng độc lập · Bài luyện Reading theo chuyên đề
+                    </p>
+                </div>
+            </div>
+
+            <!-- Center: Test / Subtopic Selector Pill with Dropdown Menu -->
+            <div class="relative hidden md:block">
+                <button type="button" id="trwTestSelectorBtn" onclick="ToeicReadingWorkstation.toggleTestDropdown()" class="px-3.5 py-1.5 rounded-full bg-slate-800/90 hover:bg-slate-700/90 border border-slate-700 text-white text-xs font-bold flex items-center gap-2 shadow-xs transition cursor-pointer">
+                    <i class="fa-solid fa-book-bookmark text-blue-400 text-xs"></i>
+                    <span id="trwTestSelectorLabel">Chọn chuyên đề Reading</span>
+                    <i class="fa-solid fa-chevron-down text-xs text-slate-400"></i>
+                </button>
+
+                <!-- Dropdown Popover -->
+                <div id="trwTestDropdown" class="absolute top-full left-1/2 -translate-x-1/2 mt-2 w-72 max-h-96 overflow-y-auto bg-slate-900 border border-slate-700 rounded-2xl shadow-2xl p-2 z-50 hidden space-y-1">
+                    <div class="px-3 py-2 text-xs text-amber-200 bg-amber-950/40 border border-amber-800/60 rounded-lg">Nguồn đề tham chiếu chưa có hồ sơ quyền sử dụng.</div>
+
+
+
+                    <div class="px-3 py-1.5 text-xs font-black uppercase tracking-wider text-slate-400 pt-2 border-t border-slate-800">Chuyên đề Part 5</div>
+                    <button type="button" onclick="ToeicReadingWorkstation.selectTestOrTopic('subtopic', 'word_form')" class="w-full text-left px-3 py-1.5 rounded-xl hover:bg-slate-800 text-xs font-semibold text-slate-300">
+                        • Câu hỏi Từ loại (N, V, Adj, Adv)
+                    </button>
+                    <button type="button" onclick="ToeicReadingWorkstation.selectTestOrTopic('subtopic', 'tenses_voice')" class="w-full text-left px-3 py-1.5 rounded-xl hover:bg-slate-800 text-xs font-semibold text-slate-300">
+                        • Chia thì & Bị động (Tenses & Voice)
+                    </button>
+                    <button type="button" onclick="ToeicReadingWorkstation.selectTestOrTopic('subtopic', 'prep_conj')" class="w-full text-left px-3 py-1.5 rounded-xl hover:bg-slate-800 text-xs font-semibold text-slate-300">
+                        • Giới từ & Liên từ (Prep & Conj)
+                    </button>
+                    <button type="button" onclick="ToeicReadingWorkstation.selectTestOrTopic('subtopic', 'collocations')" class="w-full text-left px-3 py-1.5 rounded-xl hover:bg-slate-800 text-xs font-semibold text-slate-300">
+                        • Từ vựng ngữ cảnh (Collocations)
+                    </button>
+
+                    <div class="px-3 py-1.5 text-xs font-black uppercase tracking-wider text-slate-400 pt-2 border-t border-slate-800">Chuyên đề Part 6 & 7</div>
+                    <button type="button" onclick="ToeicReadingWorkstation.selectTestOrTopic('subtopic', 'email_letter')" class="w-full text-left px-3 py-1.5 rounded-xl hover:bg-slate-800 text-xs font-semibold text-slate-300">
+                        • Part 6: Email & Thư tín
+                    </button>
+                    <button type="button" onclick="ToeicReadingWorkstation.selectTestOrTopic('subtopic', 'notice_memo')" class="w-full text-left px-3 py-1.5 rounded-xl hover:bg-slate-800 text-xs font-semibold text-slate-300">
+                        • Part 6: Thông báo & Memo
+                    </button>
+                    <button type="button" onclick="ToeicReadingWorkstation.selectTestOrTopic('subtopic', 'single_passage')" class="w-full text-left px-3 py-1.5 rounded-xl hover:bg-slate-800 text-xs font-semibold text-slate-300">
+                        • Part 7: Đọc hiểu Đoạn đơn
+                    </button>
+                    <button type="button" onclick="ToeicReadingWorkstation.selectTestOrTopic('subtopic', 'double_passage')" class="w-full text-left px-3 py-1.5 rounded-xl hover:bg-slate-800 text-xs font-semibold text-slate-300">
+                        • Part 7: Đọc hiểu Đoạn kép
+                    </button>
+                    <button type="button" onclick="ToeicReadingWorkstation.selectTestOrTopic('subtopic', 'triple_passage')" class="w-full text-left px-3 py-1.5 rounded-xl hover:bg-slate-800 text-xs font-semibold text-slate-300">
+                        • Part 7: Đọc hiểu Đoạn ba
+                    </button>
+                </div>
+            </div>
+
+            <!-- Right: Action Tools (Song ngữ, Dẫn chứng, Giải thích, Từ vựng, Ghi chú) -->
+            <div class="flex items-center gap-1.5 flex-wrap">
+                <button type="button" id="trwBtnBilingual" onclick="ToeicReadingWorkstation.toggleBilingual()" class="px-2.5 py-1.5 rounded-lg border border-slate-700/80 hover:bg-slate-800 text-slate-300 hover:text-white text-xs font-medium flex items-center gap-1.5 transition cursor-pointer" title="Bật/Tắt Dịch song ngữ">
+                    <i class="fa-solid fa-language text-xs"></i>
+                    <span class="hidden sm:inline">Song ngữ</span>
+                </button>
+                <button type="button" id="trwBtnEvidence" onclick="ToeicReadingWorkstation.toggleEvidence()" class="px-2.5 py-1.5 rounded-lg border border-slate-700/80 hover:bg-slate-800 text-slate-300 hover:text-white text-xs font-medium flex items-center gap-1.5 transition cursor-pointer" title="Highlight câu dẫn chứng">
+                    <i class="fa-regular fa-lightbulb text-xs text-amber-400"></i>
+                    <span class="hidden sm:inline">Dẫn chứng</span>
+                </button>
+                <button type="button" onclick="StudyFocusEngine.toggle('Phòng Luyện Đọc: ' + (document.getElementById('trwTitle')?.textContent || 'Reading'))" class="px-2.5 py-1.5 rounded-lg border border-slate-700/80 hover:bg-slate-800 text-slate-300 hover:text-white text-xs font-medium flex items-center gap-1.5 transition cursor-pointer" title="Bật/Tắt Chế độ tập trung học sâu (Alt+Z)">
+                    <i class="fa-solid fa-eye text-xs text-cyan-400"></i>
+                    <span class="hidden sm:inline">Tập trung</span>
+                </button>
+                <span id="trwTimerBadge" class="hidden px-2.5 py-1 rounded-lg border border-slate-700 bg-slate-800/90 text-xs font-mono font-semibold text-emerald-300 items-center gap-1.5">
+                    <i class="fa-regular fa-clock text-[11px]"></i>
+                    <span id="trwTimerText">--:--</span>
+                </span>
+                <button type="button" id="trwBtnExplanation" onclick="ToeicReadingWorkstation.toggleExplanation()" class="px-2.5 py-1.5 rounded-lg border border-slate-700/80 bg-slate-800/70 hover:bg-slate-800 text-amber-300 text-xs font-medium flex items-center gap-1.5 transition cursor-pointer" title="Bật/Tắt Khung giải thích chi tiết & Mẹo thi">
+                    <i class="fa-solid fa-lightbulb text-xs text-amber-400"></i>
+                    <span>Giải thích</span>
+                </button>
+                <button type="button" onclick="ToeicReadingWorkstation.toggleVocab()" class="hidden sm:flex px-2.5 py-1.5 rounded-lg border border-slate-700/80 hover:bg-slate-800 text-slate-300 hover:text-white text-xs font-medium items-center gap-1.5 transition cursor-pointer" title="Từ vựng trọng tâm trong bài">
+                    <i class="fa-solid fa-book-open text-xs"></i>
+                    <span>Từ vựng</span>
+                </button>
+                <button type="button" onclick="ToeicReadingWorkstation.openTakeNote()" class="hidden sm:flex px-2.5 py-1.5 rounded-lg border border-slate-700/80 hover:bg-slate-800 text-slate-300 hover:text-white text-xs font-medium items-center gap-1.5 transition cursor-pointer" title="Mở Sổ Take Note">
+                    <i class="fa-regular fa-note-sticky text-xs"></i>
+                    <span>Ghi chú</span>
+                </button>
+            </div>
+        </header>
+
+        <!-- Mobile Dual-Tab Thumb Switcher -->
+        <div id="trwMobileTabSwitcher" class="lg:hidden flex items-center justify-between p-1.5 bg-slate-100 dark:bg-slate-800/90 border-b border-slate-200 dark:border-slate-700 shrink-0 gap-1.5">
+            <button type="button" id="trwMobileTabPassage" onclick="ToeicReadingWorkstation.switchMobileTab('passage')" class="flex-1 py-2 rounded-lg text-xs font-semibold bg-white dark:bg-slate-900 text-slate-900 dark:text-white shadow-2xs flex items-center justify-center gap-1.5 transition cursor-pointer">
+                <i class="fa-solid fa-file-lines text-xs"></i>
+                <span>1. Bài đọc</span>
+            </button>
+            <button type="button" id="trwMobileTabQuestions" onclick="ToeicReadingWorkstation.switchMobileTab('questions')" class="flex-1 py-2 rounded-lg text-xs font-semibold text-slate-500 dark:text-slate-400 flex items-center justify-center gap-1.5 transition cursor-pointer">
+                <i class="fa-solid fa-list-check text-xs"></i>
+                <span>2. Câu hỏi</span>
+            </button>
+        </div>
+
+        <!-- 2. Main 2-Column Split Workspace -->
+        <main class="flex-1 flex flex-col lg:flex-row overflow-hidden bg-slate-50/70 dark:bg-slate-950">
+            <!-- Left Column: Reading Passage -->
+            <section id="trwLeftCol" class="w-full lg:w-1/2 p-4 sm:p-5 lg:p-6 overflow-y-auto border-b lg:border-b-0 lg:border-r border-slate-200/80 dark:border-slate-800 flex flex-col space-y-3.5">
+                <h3 id="trwInstruction" class="text-slate-500 dark:text-slate-400 font-semibold text-xs uppercase tracking-wider">
+                    Select the best answer to complete the sentence.
+                </h3>
+
+                <div id="trwPassageContainer" class="space-y-4">
+                    <!-- Populated dynamically by ToeicReadingWorkstation -->
+                </div>
+            </section>
+
+            <!-- Right Column: Question & Options -->
+            <section id="trwRightCol" class="w-full lg:w-1/2 p-4 sm:p-5 lg:p-6 overflow-y-auto flex flex-col space-y-3.5">
+                <h3 class="text-slate-700 dark:text-slate-300 font-bold text-xs uppercase tracking-wider flex items-center justify-between">
+                    <span>Câu hỏi &amp; Lựa chọn</span>
+                </h3>
+
+                <div id="trwQuestionsContainer" class="space-y-4">
+                    <!-- Populated dynamically by ToeicReadingWorkstation -->
+                </div>
+            </section>
+        </main>
+
+        <!-- 3. Bottom Control Bar -->
+        <footer class="bg-white dark:bg-slate-900 px-3 sm:px-6 py-2.5 border-t border-slate-200 dark:border-slate-800 flex items-center justify-between shrink-0 shadow-xs z-10">
+            <!-- Left: Report Issue & Feedback -->
+            <div class="flex items-center gap-2">
+                <button type="button" onclick="ToeicReadingWorkstation.reportIssue()" class="px-2.5 sm:px-3 py-1.5 rounded-xl border border-slate-200 dark:border-slate-700 hover:bg-slate-100 dark:hover:bg-slate-800 text-slate-600 dark:text-slate-300 text-xs font-semibold flex items-center gap-1.5 transition cursor-pointer">
+                    <i class="fa-solid fa-triangle-exclamation text-rose-500 text-xs"></i>
+                    <span>Báo lỗi</span>
+                </button>
+                <button type="button" onclick="ToeicReadingWorkstation.giveFeedback()" class="px-2.5 sm:px-3 py-1.5 rounded-xl border border-slate-200 dark:border-slate-700 hover:bg-slate-100 dark:hover:bg-slate-800 text-slate-600 dark:text-slate-300 text-xs font-semibold flex items-center gap-1.5 transition cursor-pointer">
+                    <i class="fa-regular fa-comment-dots text-indigo-500 text-xs"></i>
+                    <span>Góp ý</span>
+                </button>
+            </div>
+
+            <!-- Right: Navigation (< Range >) -->
+            <div class="flex items-center gap-2">
+                <button type="button" id="trwPrevBtn" onclick="ToeicReadingWorkstation.prev()" class="w-9 h-9 rounded-xl border border-slate-200 dark:border-slate-700 hover:bg-slate-100 dark:hover:bg-slate-800 flex items-center justify-center text-slate-700 dark:text-slate-200 transition cursor-pointer" title="Câu trước (←)">
+                    <i class="fa-solid fa-chevron-left text-xs"></i>
+                </button>
+                
+                <button type="button" onclick="ToeicReadingWorkstation.openQuestionPalette()" class="px-3.5 py-2 rounded-xl bg-[#1a73e8] hover:bg-blue-600 text-white font-bold text-xs flex items-center gap-1.5 shadow-sm transition cursor-pointer" title="Mở bảng câu hỏi">
+                    <i class="fa-solid fa-table-cells text-xs"></i>
+                    <span id="trwNavRangeLabel">1/30</span>
+                </button>
+
+                <button type="button" id="trwNextBtn" onclick="ToeicReadingWorkstation.next()" class="px-3.5 py-2 rounded-xl bg-[#1a73e8] hover:bg-blue-600 text-white font-bold text-xs flex items-center justify-center shadow-sm transition cursor-pointer" title="Câu tiếp theo (→)">
+                    <i class="fa-solid fa-chevron-right text-xs"></i>
+                </button>
+            </div>
+        </footer>
+
+        <!-- 4. Question Palette Popover Drawer -->
+        <div id="trwPaletteDrawer" class="fixed inset-0 bg-slate-900/60 backdrop-blur-xs z-50 hidden items-center justify-center p-3">
+            <div class="bg-white dark:bg-slate-900 rounded-3xl max-w-lg w-full p-5 shadow-2xl border border-slate-200 dark:border-slate-800 space-y-4 animate-scaleUp">
+                <div class="flex items-center justify-between pb-3 border-b border-slate-100 dark:border-slate-800">
+                    <div class="font-extrabold text-sm text-slate-900 dark:text-white flex items-center gap-2">
+                        <i class="fa-solid fa-table-cells text-[#1a73e8]"></i>
+                        <span>Bảng danh sách câu hỏi ôn tập</span>
+                    </div>
+                    <button type="button" onclick="ToeicReadingWorkstation.closeQuestionPalette()" class="w-7 h-7 rounded-full bg-slate-100 dark:bg-slate-800 text-slate-500 hover:text-slate-800 flex items-center justify-center cursor-pointer" aria-label="Đóng danh sách câu hỏi Reading">
+                        <i class="fa-solid fa-xmark text-xs"></i>
+                    </button>
+                </div>
+
+                <div class="flex items-center gap-3 text-xs font-semibold text-slate-500 pb-2">
+                    <span class="flex items-center gap-1"><span class="w-3 h-3 rounded bg-blue-600 inline-block"></span> Đã làm</span>
+                    <span class="flex items-center gap-1"><span class="w-3 h-3 rounded border border-slate-300 dark:border-slate-600 inline-block"></span> Chưa làm</span>
+                </div>
+
+                <div id="trwPaletteGrid" class="grid grid-cols-6 sm:grid-cols-8 gap-2 max-h-72 overflow-y-auto p-1">
+                    <!-- Populated by JS -->
+                </div>
+            </div>
+        </div>
+
+        <!-- 5. Key Vocabulary Popover Modal -->
+        <div id="trwVocabModal" class="fixed inset-0 bg-slate-900/60 backdrop-blur-xs z-50 hidden items-center justify-center p-3">
+            <div class="bg-white dark:bg-slate-900 rounded-3xl max-w-lg w-full p-5 shadow-2xl border border-slate-200 dark:border-slate-800 space-y-4 animate-scaleUp">
+                <div class="flex items-center justify-between pb-3 border-b border-slate-100 dark:border-slate-800">
+                    <div class="font-extrabold text-sm text-slate-900 dark:text-white flex items-center gap-2">
+                        <i class="fa-solid fa-book-open text-indigo-600"></i>
+                        <span>Từ vựng trọng tâm trong bài</span>
+                    </div>
+                    <button type="button" onclick="ToeicReadingWorkstation.closeVocab()" class="w-7 h-7 rounded-full bg-slate-100 dark:bg-slate-800 text-slate-500 hover:text-slate-800 flex items-center justify-center cursor-pointer" aria-label="Đóng từ vựng Reading">
+                        <i class="fa-solid fa-xmark text-xs"></i>
+                    </button>
+                </div>
+                <div id="trwVocabList" class="space-y-2.5 max-h-80 overflow-y-auto p-1">
+                    <!-- Populated by JS -->
+                </div>
+            </div>
+        </div>
+
+        <!-- 6. Take Note Modal -->
+        <div id="trwNoteModal" class="fixed inset-0 bg-slate-900/60 backdrop-blur-xs z-[9990] hidden items-center justify-center p-3">
+            <div class="bg-white dark:bg-slate-900 rounded-3xl max-w-md w-full p-5 shadow-2xl border border-slate-200 dark:border-slate-800 space-y-4 animate-scaleUp">
+                <div class="flex items-center justify-between pb-3 border-b border-slate-100 dark:border-slate-800">
+                    <div class="font-extrabold text-sm text-slate-900 dark:text-white flex items-center gap-2">
+                        <i class="fa-regular fa-note-sticky text-amber-500"></i>
+                        <span>Ghi chú câu hỏi này</span>
+                    </div>
+                    <button type="button" onclick="ToeicReadingWorkstation.closeTakeNote()" class="w-7 h-7 rounded-full bg-slate-100 dark:bg-slate-800 text-slate-500 hover:text-slate-800 flex items-center justify-center cursor-pointer" aria-label="Đóng ghi chú Reading">
+                        <i class="fa-solid fa-xmark text-xs"></i>
+                    </button>
+                </div>
+                <div>
+                    <textarea id="trwNoteText" rows="4" placeholder="Nhập ghi chú hoặc mẹo nhớ cho câu hỏi này..." class="w-full p-3 rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 text-slate-900 dark:text-white text-xs leading-relaxed focus:outline-none focus:ring-2 focus:ring-amber-500"></textarea>
+                </div>
+                <div class="flex items-center justify-between gap-2 pt-1">
+                    <button type="button" onclick="ToeicReadingWorkstation.openFloatingTakeNote()" class="px-3 py-2 rounded-xl bg-amber-100 hover:bg-amber-200 dark:bg-amber-950/70 dark:hover:bg-amber-900 text-amber-900 dark:text-amber-200 text-xs font-bold transition flex items-center gap-1.5 cursor-pointer" title="Mở Sổ Take Note Nổi để xem toàn bộ hoặc viết tự do">
+                        <i class="fa-solid fa-book-bookmark text-amber-600"></i>
+                        <span>Mở Sổ Take Note</span>
+                    </button>
+                    <div class="flex items-center gap-2">
+                        <button type="button" onclick="ToeicReadingWorkstation.closeTakeNote()" class="px-3.5 py-2 rounded-xl text-slate-600 dark:text-slate-300 text-xs font-bold hover:bg-slate-100 dark:hover:bg-slate-800 transition cursor-pointer" aria-label="Đóng ghi chú Reading">Đóng</button>
+                        <button type="button" onclick="ToeicReadingWorkstation.saveTakeNote()" class="px-4 py-2 rounded-xl bg-gradient-to-r from-amber-500 to-orange-500 hover:from-amber-600 hover:to-orange-600 text-slate-950 text-xs font-black shadow-md transition cursor-pointer flex items-center gap-1.5">
+                            <i class="fa-solid fa-check"></i>
+                            <span>Lưu ghi chú</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>

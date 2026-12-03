@@ -1,0 +1,1325 @@
+{
+  "examId": "thpt-2025-20",
+  "title": "Đề Chuẩn Cấu Trúc GDPT 2018 — Bộ Mẫu Số 11",
+  "year": 2025,
+  "sourceType": "de_chuan_2025",
+  "difficultyBand": "medium",
+  "durationMinutes": 50,
+  "totalQuestions": 40,
+  "fingerprint": "71d87f18164f",
+  "sections": [
+    {
+      "sectionId": "s1-announcement_cloze",
+      "questionType": "announcement_cloze",
+      "questionRange": [
+        1,
+        6
+      ],
+      "instruction": "Read the following advertisement and mark the letter A, B, C or D on your answer sheet to indicate the option that best fits each of the numbered blanks from 1 to 6.",
+      "passageText": "CELEBRATING MULTICULTURALISM\nAre you interested in learning about different cultures? Our community is a vibrant example of (1)\n_____ diversity. We believe that embracing multiculturalism enriches our lives (2) _____ a stronger\ncommunity. Every year, we host a festival where people from various backgrounds come together (3) _____\ntheir traditions, food, and stories. This event is an opportunity to experience diverse music, dance, and art\nfrom all over the world. (4) _____, it's also a chance to make new friends, (5) _____ understanding among\ndifferent cultures. Join us this weekend to celebrate our (6) _____ heritage and learn how we can all\ncontribute to a more inclusive society!\n(Adapted from Cultural Awareness)",
+      "questions": [
+        {
+          "num": 1,
+          "stem": "",
+          "options": [
+            "culture",
+            "cultural",
+            "culturally",
+            "cultured"
+          ],
+          "answerIndex": 1,
+          "subSkill": "word_formation",
+          "evidenceQuote": "Our community is a vibrant example of (1) _____ diversity.",
+          "explanationVi": "Chọn B (cultural). Kiểm tra vị trí cấu trúc (sau mạo từ/tính từ cần danh từ, trước danh từ cần tính từ, bổ nghĩa động từ cần trạng từ) để chia đúng từ loại. Ngữ cảnh tại chỗ trống (1): \"Our community is a vibrant example of (1) _____ diversity.\". Đối chiếu từ vựng: Đúng B (cultural): thuộc về bản sắc văn hóa.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy word_formation",
+              "noteVi": "A (culture) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy word_formation",
+              "noteVi": "C (culturally) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_formation",
+              "noteVi": "D (cultured) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 2,
+          "stem": "",
+          "options": [
+            "which creates",
+            "and creates",
+            "that creates",
+            "which created"
+          ],
+          "answerIndex": 1,
+          "subSkill": "word_choice",
+          "evidenceQuote": "We believe that embracing multiculturalism enriches our lives (2) _____ a stronger community.",
+          "explanationVi": "Chọn B (and creates). Đối chiếu sắc thái nghĩa của 4 từ cùng từ loại để chọn từ khớp nhất với chủ đề đoạn. Ngữ cảnh tại chỗ trống (2): \"We believe that embracing multiculturalism enriches our lives (2) _____ a stronger community.\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy word_choice",
+              "noteVi": "A (which creates) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy word_choice",
+              "noteVi": "C (that creates) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_choice",
+              "noteVi": "D (which created) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 3,
+          "stem": "",
+          "options": [
+            "to share",
+            "to change",
+            "to divide",
+            "to separate"
+          ],
+          "answerIndex": 0,
+          "subSkill": "verb_tense_or_reduced",
+          "evidenceQuote": "Every year, we host a festival where people from various backgrounds come together (3) _____ their traditions, food, and stories.",
+          "explanationVi": "Chọn A (to share). Xét thì động từ hoặc rút gọn mệnh đề quan hệ (V-ing chủ động / V-ed bị động / to-V mục đích). Ngữ cảnh tại chỗ trống (3): \"Every year, we host a festival where people from various backgrounds come together (3) _____ their traditions, food, and stories.\".",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Bẫy verb_tense_or_reduced",
+              "noteVi": "B (to change) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy verb_tense_or_reduced",
+              "noteVi": "C (to divide) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy verb_tense_or_reduced",
+              "noteVi": "D (to separate) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 4,
+          "stem": "",
+          "options": [
+            "Regardless",
+            "Nevertheless",
+            "Otherwise",
+            "Moreover"
+          ],
+          "answerIndex": 3,
+          "subSkill": "word_choice",
+          "evidenceQuote": "(4) _____, it's also a chance to make new friends, (5) _____ understanding among different cultures.",
+          "explanationVi": "Chọn D (Moreover). Đối chiếu sắc thái nghĩa của 4 từ cùng từ loại để chọn từ khớp nhất với chủ đề đoạn. Ngữ cảnh tại chỗ trống (4): \"(4) _____, it's also a chance to make new friends, (5) _____ understanding among different cultures.\". Đối chiếu từ vựng: Đúng D (Moreover): hơn nữa, thêm vào đó | Nhiễu B (Nevertheless): tuy nhiên, dẫu vậy | Nhiễu C (Otherwise): nếu không thì.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy word_choice",
+              "noteVi": "A (Regardless) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "B (Nevertheless): tuy nhiên, dẫu vậy"
+            },
+            {
+              "idx": 2,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "C (Otherwise): nếu không thì"
+            }
+          ]
+        },
+        {
+          "num": 5,
+          "stem": "",
+          "options": [
+            "which promotes",
+            "that promotes",
+            "which promote",
+            "that promote"
+          ],
+          "answerIndex": 0,
+          "subSkill": "word_choice",
+          "evidenceQuote": "(4) _____, it's also a chance to make new friends, (5) _____ understanding among different cultures.",
+          "explanationVi": "Chọn A (which promotes). Đối chiếu sắc thái nghĩa của 4 từ cùng từ loại để chọn từ khớp nhất với chủ đề đoạn. Ngữ cảnh tại chỗ trống (5): \"(4) _____, it's also a chance to make new friends, (5) _____ understanding among different cultures.\".",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Bẫy word_choice",
+              "noteVi": "B (that promotes) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy word_choice",
+              "noteVi": "C (which promote) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_choice",
+              "noteVi": "D (that promote) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 6,
+          "stem": "",
+          "options": [
+            "shared",
+            "sharing",
+            "share",
+            "shares"
+          ],
+          "answerIndex": 0,
+          "subSkill": "word_formation",
+          "evidenceQuote": "Join us this weekend to celebrate our (6) _____ heritage and learn how we can all contribute to a more inclusive society!",
+          "explanationVi": "Chọn A (shared). Kiểm tra vị trí cấu trúc (sau mạo từ/tính từ cần danh từ, trước danh từ cần tính từ, bổ nghĩa động từ cần trạng từ) để chia đúng từ loại. Ngữ cảnh tại chỗ trống (6): \"Join us this weekend to celebrate our (6) _____ heritage and learn how we can all contribute to a more inclusive society!\". Đối chiếu từ vựng: Nhiễu C (share): chia sẻ tâm sự | Nhiễu D (shares): chia sẻ tâm sự.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Bẫy word_formation",
+              "noteVi": "B (sharing) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "C (share): chia sẻ tâm sự"
+            },
+            {
+              "idx": 3,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "D (shares): chia sẻ tâm sự"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sectionId": "s2-leaflet_cloze",
+      "questionType": "leaflet_cloze",
+      "questionRange": [
+        7,
+        12
+      ],
+      "instruction": "Read the following leaflet and mark the letter A, B, C or D on your answer sheet to indicate the option that best fits each of the numbered blanks from 7 to 12.",
+      "passageText": "Mastering Public Speaking\nWant to improve your public speaking skills and speak with confidence? Here are some expert tips to help\nyou succeed.\n\nCommon Challenges: Public speaking is a fear (7) _____ many people struggle, with 70% of adults\nfeeling anxious when speaking in front of others. However, with practice, anyone can improve their\ncommunication skills.\nSteps to Overcome Public Speaking Anxiety:\n● Prepare ahead! The more you prepare, the more (8) _____ you will present.\n● Practice often! (9) _____ a speech in front of a mirror or friends helps to build confidence.\n● Focus on your audience! Instead of worrying about yourself, (10) _____ on delivering value to your\nlisteners.\n● Take deep breaths! Relaxing before your speech can (11) _____ anxiety and help you stay calm.\n● Keep improving! (12) _____ boosts your skills and makes public speaking easier over time.",
+      "questions": [
+        {
+          "num": 7,
+          "stem": "",
+          "options": [
+            "against which",
+            "against that",
+            "with which",
+            "with that"
+          ],
+          "answerIndex": 0,
+          "subSkill": "word_choice",
+          "evidenceQuote": "Common Challenges: Public speaking is a fear (7) _____ many people struggle, with 70% of adults feeling anxious when speaking in front of others.",
+          "explanationVi": "Chọn A (against which). Đối chiếu sắc thái nghĩa của 4 từ cùng từ loại để chọn từ khớp nhất với chủ đề đoạn. Ngữ cảnh tại chỗ trống (7): \"Common Challenges: Public speaking is a fear (7) _____ many people struggle, with 70% of adults feeling anxious when speaking in front of others.\".",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Bẫy word_choice",
+              "noteVi": "B (against that) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy word_choice",
+              "noteVi": "C (with which) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_choice",
+              "noteVi": "D (with that) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 8,
+          "stem": "",
+          "options": [
+            "comfortable",
+            "comfortably",
+            "uncomfortably",
+            "uncomfortable"
+          ],
+          "answerIndex": 2,
+          "subSkill": "word_formation",
+          "evidenceQuote": "The more you prepare, the more (8) _____ you will present.",
+          "explanationVi": "Chọn C (uncomfortably). Kiểm tra vị trí cấu trúc (sau mạo từ/tính từ cần danh từ, trước danh từ cần tính từ, bổ nghĩa động từ cần trạng từ) để chia đúng từ loại. Ngữ cảnh tại chỗ trống (8): \"The more you prepare, the more (8) _____ you will present.\". Đối chiếu từ vựng: Nhiễu A (comfortable): thoải mái, dễ chịu.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "A (comfortable): thoải mái, dễ chịu"
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy word_formation",
+              "noteVi": "B (comfortably) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_formation",
+              "noteVi": "D (uncomfortable) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 9,
+          "stem": "",
+          "options": [
+            "Writing",
+            "Phoning",
+            "Practicing",
+            "Reading"
+          ],
+          "answerIndex": 1,
+          "subSkill": "verb_tense_or_reduced",
+          "evidenceQuote": "(9) _____ a speech in front of a mirror or friends helps to build confidence.",
+          "explanationVi": "Chọn B (Phoning). Xét thì động từ hoặc rút gọn mệnh đề quan hệ (V-ing chủ động / V-ed bị động / to-V mục đích). Ngữ cảnh tại chỗ trống (9): \"(9) _____ a speech in front of a mirror or friends helps to build confidence.\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy verb_tense_or_reduced",
+              "noteVi": "A (Writing) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy verb_tense_or_reduced",
+              "noteVi": "C (Practicing) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy verb_tense_or_reduced",
+              "noteVi": "D (Reading) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 10,
+          "stem": "",
+          "options": [
+            "just concentrate",
+            "just insist",
+            "just depend",
+            "just try"
+          ],
+          "answerIndex": 0,
+          "subSkill": "word_choice",
+          "evidenceQuote": "Instead of worrying about yourself, (10) _____ on delivering value to your listeners.",
+          "explanationVi": "Chọn A (just concentrate). Đối chiếu sắc thái nghĩa của 4 từ cùng từ loại để chọn từ khớp nhất với chủ đề đoạn. Ngữ cảnh tại chỗ trống (10): \"Instead of worrying about yourself, (10) _____ on delivering value to your listeners.\".",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Bẫy word_choice",
+              "noteVi": "B (just insist) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy word_choice",
+              "noteVi": "C (just depend) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_choice",
+              "noteVi": "D (just try) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 11,
+          "stem": "",
+          "options": [
+            "increase",
+            "raise",
+            "reduce",
+            "exist"
+          ],
+          "answerIndex": 2,
+          "subSkill": "word_choice",
+          "evidenceQuote": "Relaxing before your speech can (11) _____ anxiety and help you stay calm.",
+          "explanationVi": "Chọn C (reduce). Đối chiếu sắc thái nghĩa của 4 từ cùng từ loại để chọn từ khớp nhất với chủ đề đoạn. Ngữ cảnh tại chỗ trống (11): \"Relaxing before your speech can (11) _____ anxiety and help you stay calm.\". Đối chiếu từ vựng: Đúng C (reduce): cắt giảm bớt | Nhiễu B (raise): sự tăng lương.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy word_choice",
+              "noteVi": "A (increase) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "B (raise): sự tăng lương"
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_choice",
+              "noteVi": "D (exist) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 12,
+          "stem": "",
+          "options": [
+            "regular practice",
+            "practice regularly",
+            "practicing regular",
+            "regularly practicing"
+          ],
+          "answerIndex": 0,
+          "subSkill": "word_choice",
+          "evidenceQuote": "(12) _____ boosts your skills and makes public speaking easier over time.",
+          "explanationVi": "Chọn A (regular practice). Đối chiếu sắc thái nghĩa của 4 từ cùng từ loại để chọn từ khớp nhất với chủ đề đoạn. Ngữ cảnh tại chỗ trống (12): \"(12) _____ boosts your skills and makes public speaking easier over time.\".",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Bẫy word_choice",
+              "noteVi": "B (practice regularly) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy word_choice",
+              "noteVi": "C (practicing regular) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_choice",
+              "noteVi": "D (regularly practicing) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sectionId": "s3-arrangement",
+      "questionType": "arrangement",
+      "questionRange": [
+        13,
+        17
+      ],
+      "instruction": "Mark the letter A, B, C or D on your answer sheet to indicate the best arrangement of utterances or sentences to make a meaningful exchange or text in each of the following questions from 13 to 17.",
+      "passageText": "",
+      "questions": [
+        {
+          "num": 13,
+          "stem": "a. Olivia: Hey, Max! Did you catch that new movie everyone’s talking about?\nb. Max: Hi, Olivia! Yes, I saw it last night. It was fantastic!\nc. Olivia: I’ve heard great reviews. What did you like most about it?",
+          "options": [
+            "a-b-c",
+            "b-a-c",
+            "a-c-b",
+            "c-b-a"
+          ],
+          "answerIndex": 0,
+          "subSkill": "dialogue_order",
+          "evidenceQuote": "",
+          "explanationVi": "Đáp án đúng là A (a-b-c). Câu 'a' đứng đầu vì có lời chào / câu hỏi mở đầu tự nhiên; nối tiếp theo b. (câu triển khai chi tiết mạch ý liền trước) → c. (lời chào / câu hỏi mở đầu tự nhiên). Loại các phương án mở bằng (b, c) vì không phù hợp làm câu dẫn đầu đoạn.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "B đặt 'b.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            },
+            {
+              "idx": 2,
+              "tag": "Đứt mạch liên kết",
+              "noteVi": "C đảo sai trật tự chuyển ý sau câu 'a'."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "D đặt 'c.' lên đầu trong khi câu này mang lời chào / câu hỏi mở đầu tự nhiên."
+            }
+          ]
+        },
+        {
+          "num": 14,
+          "stem": "a. Claire: I’m considering adopting a puppy from the shelter.\nb. Claire: Not really, I just want to find a friendly dog.\nc. Jake: Make sure to visit the shelter and meet them first!\nd. Jake: That’s a wonderful idea! Do you have a specific breed in mind?\ne. Claire: Absolutely, I want to choose the right one for me.",
+          "options": [
+            "a-b-c-d-e",
+            "a-d-b-c-e",
+            "a-b-d-e-c",
+            "a-b-c-e-d"
+          ],
+          "answerIndex": 1,
+          "subSkill": "dialogue_order",
+          "evidenceQuote": "",
+          "explanationVi": "Đáp án đúng là B (a-d-b-c-e). Câu 'a' đứng đầu vì có câu giới thiệu chủ đề / bối cảnh mở đầu; nối tiếp theo d. (lời chào / câu hỏi mở đầu tự nhiên) → b. (câu triển khai chi tiết mạch ý liền trước). Các phương án còn lại làm đứt quy chiếu giữa câu trước và câu sau.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Đứt mạch liên kết",
+              "noteVi": "A đảo sai trật tự chuyển ý sau câu 'a'."
+            },
+            {
+              "idx": 2,
+              "tag": "Đứt mạch liên kết",
+              "noteVi": "C đảo sai trật tự chuyển ý sau câu 'a'."
+            },
+            {
+              "idx": 3,
+              "tag": "Đứt mạch liên kết",
+              "noteVi": "D đảo sai trật tự chuyển ý sau câu 'a'."
+            }
+          ]
+        },
+        {
+          "num": 15,
+          "stem": "Hi Tom,\na. I couldn’t have done it without your support.\nb. Let’s celebrate our results together this weekend!\nc. I wanted to thank you for helping me study for the exam last week.\nd. Your tips really made a difference, and I feel much more prepared.\ne. I appreciate all your efforts.\nBest,\nSara",
+          "options": [
+            "a-b-c-d-e",
+            "a-c-b-d-e",
+            "c-d-a-b-e",
+            "a-d-b-c-e"
+          ],
+          "answerIndex": 2,
+          "subSkill": "paragraph_order",
+          "evidenceQuote": "",
+          "explanationVi": "Đáp án đúng là C (c-d-a-b-e). Câu 'c' đứng đầu vì có câu giới thiệu chủ đề / bối cảnh mở đầu; nối tiếp theo d. (câu triển khai chi tiết mạch ý liền trước) → a. (câu triển khai chi tiết mạch ý liền trước). Loại các phương án mở bằng (a) vì không phù hợp làm câu dẫn đầu đoạn.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "A đặt 'a.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            },
+            {
+              "idx": 1,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "B đặt 'a.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "D đặt 'a.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            }
+          ]
+        },
+        {
+          "num": 16,
+          "stem": "a. Don’t forget to allocate time for relaxation to avoid burnout.\nb. By managing your time effectively, you’ll feel more accomplished.\nc. Time management is crucial for achieving your goals.\nd. Start by prioritizing tasks based on deadlines and importance.\ne. Using a planner can help you stay organized and on track.",
+          "options": [
+            "a-b-c-d-e",
+            "b-a-c-d-e",
+            "a-d-b-c-e",
+            "c-d-e-a-b"
+          ],
+          "answerIndex": 3,
+          "subSkill": "paragraph_order",
+          "evidenceQuote": "",
+          "explanationVi": "Đáp án đúng là D (c-d-e-a-b). Câu 'c' đứng đầu vì có câu giới thiệu chủ đề / bối cảnh mở đầu; nối tiếp theo d. (câu triển khai chi tiết mạch ý liền trước) → e. (câu triển khai chi tiết mạch ý liền trước). Loại các phương án mở bằng (a, b) vì không phù hợp làm câu dẫn đầu đoạn.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "A đặt 'a.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            },
+            {
+              "idx": 1,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "B đặt 'b.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "C đặt 'a.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            }
+          ]
+        },
+        {
+          "num": 17,
+          "stem": "a. These workshops aim to teach residents how to prepare nutritious meals.\nb. Participants will learn about meal planning and ingredient selection.\nc. The community center is offering free workshops on healthy cooking.\nd. The first session starts next Thursday, and everyone is welcome.\ne. It’s a fantastic opportunity to improve your cooking skills and health.",
+          "options": [
+            "c-a-b-d-e",
+            "a-d-b-c-e",
+            "a-b-d-c-e",
+            "a-c-b-d-e"
+          ],
+          "answerIndex": 0,
+          "subSkill": "paragraph_order",
+          "evidenceQuote": "",
+          "explanationVi": "Đáp án đúng là A (c-a-b-d-e). Câu 'c' đứng đầu vì có câu giới thiệu chủ đề / bối cảnh mở đầu; nối tiếp theo a. (cụm/đại từ hồi chỉ quy chiếu về danh từ vừa nêu) → b. (câu triển khai chi tiết mạch ý liền trước). Loại các phương án mở bằng (a) vì không phù hợp làm câu dẫn đầu đoạn.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "B đặt 'a.' lên đầu trong khi câu này mang cụm/đại từ hồi chỉ quy chiếu về danh từ vừa nêu."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "C đặt 'a.' lên đầu trong khi câu này mang cụm/đại từ hồi chỉ quy chiếu về danh từ vừa nêu."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "D đặt 'a.' lên đầu trong khi câu này mang cụm/đại từ hồi chỉ quy chiếu về danh từ vừa nêu."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sectionId": "s4-information_filling",
+      "questionType": "information_filling",
+      "questionRange": [
+        18,
+        22
+      ],
+      "instruction": "Read the following passage about inspiring life stories and mark the letter A, B, C, or D on your answer sheet to indicate the option that best fits each of the numbered blanks from 18 to 22.",
+      "passageText": "Inspiring life stories can serve as a beacon of hope and motivation for many people. (18) _________. These\nstories highlight the resilience and perseverance of individuals who have overcome significant challenges.\nOne of the most compelling aspects of these stories is their ability to connect with people on a personal level.\n\n(19) _________. Whether it’s a story of someone who achieved success despite facing adversity, or someone\nwho dedicated their life to helping others, these narratives resonate deeply.\nAnother important element of these stories is the lessons they impart. (20) _________. They teach us that\ndetermination, hard work, and a positive mindset can lead to remarkable achievements. These stories also\nemphasize the importance of kindness, empathy, and compassion. As we read about the journeys of others,\nwe are reminded of our own potential to make a difference.\nTo fully appreciate and learn from these stories, it’s essential to engage with them thoughtfully. (21)\n_________. Reflecting on the experiences and insights shared can provide valuable guidance in our own\nlives. It’s through these reflections that we find inspiration and the courage to pursue our own dreams.\nSharing these stories with others can also have a profound impact. (22) _________. By spreading positive\nand inspiring narratives, we contribute to a culture of hope and encouragement. We remind ourselves and\nothers that no matter the obstacles we face, there is always a path forward.",
+      "questions": [
+        {
+          "num": 18,
+          "stem": "",
+          "options": [
+            "Stories about struggles are not interesting.",
+            "People are often inspired by stories of triumph.",
+            "Adversity is a common theme in literature.",
+            "Life stories are seldom impactful."
+          ],
+          "answerIndex": 1,
+          "subSkill": "clause_coherence",
+          "evidenceQuote": "Inspiring life stories can serve as a beacon of hope and motivation for many people.",
+          "explanationVi": "Chọn B (People are often inspired by stories of triumph.). Chọn mệnh đề giữ nguyên chủ ngữ logic và nối mạch nguyên nhân – hệ quả trực tiếp với câu trước/sau chỗ trống. Ngữ cảnh tại chỗ trống (18): \"Inspiring life stories can serve as a beacon of hope and motivation for many people.\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "A (Stories about struggles are not interesting.) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "C (Adversity is a common theme in literature.) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "D (Life stories are seldom impactful.) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 19,
+          "stem": "",
+          "options": [
+            "Overcoming challenges is a universal experience.",
+            "Personal narratives are often fictional.",
+            "Success stories are easy to relate to.",
+            "Adversity is an inevitable part of life."
+          ],
+          "answerIndex": 0,
+          "subSkill": "clause_coherence",
+          "evidenceQuote": "These stories highlight the resilience and perseverance of individuals who have overcome significant challenges.",
+          "explanationVi": "Chọn A (Overcoming challenges is a universal experience.). Chọn mệnh đề giữ nguyên chủ ngữ logic và nối mạch nguyên nhân – hệ quả trực tiếp với câu trước/sau chỗ trống. Ngữ cảnh tại chỗ trống (19): \"These stories highlight the resilience and perseverance of individuals who have overcome significant challenges.\".",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "B (Personal narratives are often fictional.) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "C (Success stories are easy to relate to.) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "D (Adversity is an inevitable part of life.) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 20,
+          "stem": "",
+          "options": [
+            "Stories of triumph have no moral lessons.",
+            "Personal success is the only valuable lesson.",
+            "Life stories can be educational and inspirational.",
+            "Struggles are not important in life stories."
+          ],
+          "answerIndex": 2,
+          "subSkill": "clause_coherence",
+          "evidenceQuote": "Inspiring life stories can serve as a beacon of hope and motivation for many people.",
+          "explanationVi": "Chọn C (Life stories can be educational and inspirational.). Chọn mệnh đề giữ nguyên chủ ngữ logic và nối mạch nguyên nhân – hệ quả trực tiếp với câu trước/sau chỗ trống. Ngữ cảnh tại chỗ trống (20): \"Inspiring life stories can serve as a beacon of hope and motivation for many people.\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "A (Stories of triumph have no moral lessons.) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "B (Personal success is the only valuable lesson.) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "D (Struggles are not important in life stories.) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 21,
+          "stem": "",
+          "options": [
+            "Reading quickly through life stories is effective.",
+            "Reflecting on life stories helps us learn.",
+            "Analysing every detail of a story is unnecessary.",
+            "Engaging with stories"
+          ],
+          "answerIndex": 1,
+          "subSkill": "clause_coherence",
+          "evidenceQuote": "Inspiring life stories can serve as a beacon of hope and motivation for many people.",
+          "explanationVi": "Chọn B (Reflecting on life stories helps us learn.). Chọn mệnh đề giữ nguyên chủ ngữ logic và nối mạch nguyên nhân – hệ quả trực tiếp với câu trước/sau chỗ trống. Ngữ cảnh tại chỗ trống (21): \"Inspiring life stories can serve as a beacon of hope and motivation for many people.\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "A (Reading quickly through life stories is effective.) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "C (Analysing every detail of a story is unnecessary.) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "D (Engaging with stories) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 22,
+          "stem": "",
+          "options": [
+            "Sharing negative stories creates a supportive environment.",
+            "Keeping stories to oneself is beneficial.",
+            "Stories should be shared to inspire others.",
+            "Stories of failure are more impactful."
+          ],
+          "answerIndex": 2,
+          "subSkill": "clause_coherence",
+          "evidenceQuote": "Sharing these stories with others can also have a profound impact.",
+          "explanationVi": "Chọn C (Stories should be shared to inspire others.). Chọn mệnh đề giữ nguyên chủ ngữ logic và nối mạch nguyên nhân – hệ quả trực tiếp với câu trước/sau chỗ trống. Ngữ cảnh tại chỗ trống (22): \"Sharing these stories with others can also have a profound impact.\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "A (Sharing negative stories creates a supportive environment.) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "B (Keeping stories to oneself is beneficial.) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "D (Stories of failure are more impactful.) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sectionId": "s5-reading_8",
+      "questionType": "reading_8",
+      "questionRange": [
+        23,
+        30
+      ],
+      "instruction": "Read the following passage about Diên Khánh Citadel and mark the letter A, B, C, or D on your answer sheet to indicate the best answer to each of the following questions from 23 to 30.",
+      "passageText": "Diên Khánh Citadel is a historical fortress located in Khánh Hòa province, Vietnam. Built in 1793 during\nthe Tay Son Dynasty, it served as a military stronghold and administrative center. The citadel was constructed\nin the Vauban style, which was characterized by star-shaped fortresses with multiple layers of defense. This\ndesign made the citadel highly resistant to attacks and allowed for efficient use of artillery.\nThe citadel's walls are made of stone and earth, standing approximately 3.5 meters high and spanning a\ncircumference of about 2.5 kilometres. There are six main gates, each facing a different direction,\nsymbolizing the openness and strategic importance of the fortress. Inside the citadel, various buildings\nand structures once housed military officials, soldiers, and administrative personnel.\nDiên Khánh Citadel played a significant role in the military history of Vietnam. It was a site of numerous\nbattles and witnessed the rise and fall of several dynasties. Today, the citadel is a popular tourist attraction,\ndrawing visitors interested in exploring Vietnam's rich history and architectural heritage. The well-preserved\nwalls and gates, along with the lush greenery surrounding the site, offer a glimpse into the past and a tranquil\nescape from the bustling modern world.\nEfforts to preserve and restore Diên Khánh Citadel have been ongoing. Local authorities and historians\nwork together to maintain the integrity of the site while promoting its historical and cultural significance.\nEducational programs and guided tours help raise awareness about the importance of preserving such\nhistorical landmarks for future generations.",
+      "questions": [
+        {
+          "num": 23,
+          "stem": "Which dynasty built Diên Khánh Citadel?",
+          "options": [
+            "Nguyen Dynasty",
+            "Le Dynasty",
+            "Tay Son Dynasty",
+            "Tran Dynasty"
+          ],
+          "answerIndex": 2,
+          "subSkill": "detail_comprehension",
+          "evidenceQuote": "Built in 1793 during the Tay Son Dynasty, it served as a military stronghold and administrative center.",
+          "explanationVi": "Đáp án đúng là C (Tay Son Dynasty). Dẫn chứng: \"Built in 1793 during the Tay Son Dynasty, it served as a military stronghold and administrative center.\". Phân tích bẫy loại trừ: A: Sai lệch / Đảo cực chi tiết · B: Sai lệch / Đảo cực chi tiết · D: Sai lệch / Đảo cực chi tiết.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "A lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 1,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "B lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 24,
+          "stem": "The word \"fortress\" in paragraph 1 is closest in meaning to:",
+          "options": [
+            "palace",
+            "stronghold",
+            "village",
+            "monument"
+          ],
+          "answerIndex": 1,
+          "subSkill": "closest_meaning",
+          "evidenceQuote": "Diên Khánh Citadel is a historical fortress located in Khánh Hòa province, Vietnam.",
+          "explanationVi": "Đáp án đúng là B (stronghold). Từ gốc \"fortress\". Câu gốc: \"Diên Khánh Citadel is a historical fortress located in Khánh Hòa province, Vietnam.\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Trái nghĩa / Lệch sắc thái",
+              "noteVi": "A (palace): cung điện"
+            },
+            {
+              "idx": 2,
+              "tag": "Trái nghĩa / Lệch sắc thái",
+              "noteVi": "C (village): ngôi làng quê mộc mạc thanh bình"
+            },
+            {
+              "idx": 3,
+              "tag": "Trái nghĩa / Lệch sắc thái",
+              "noteVi": "D (monument): đài tưởng niệm di tích"
+            }
+          ]
+        },
+        {
+          "num": 25,
+          "stem": "The word \"it\" in paragraph 1 refers to:",
+          "options": [
+            "Tay Son Dynasty",
+            "administrative center",
+            "Vauban style",
+            "Diên Khánh Citadel"
+          ],
+          "answerIndex": 3,
+          "subSkill": "reference",
+          "evidenceQuote": "Diên Khánh Citadel is a historical fortress located in Khánh Hòa province, Vietnam.",
+          "explanationVi": "Đáp án đúng là D (Diên Khánh Citadel). Dẫn chứng: \"Diên Khánh Citadel is a historical fortress located in Khánh Hòa province, Vietnam.\". Phân tích bẫy loại trừ: A: Suy diễn ngoài phạm vi bài · B: Sai lệch / Đảo cực chi tiết · C: Sai lệch / Đảo cực chi tiết.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "A đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 1,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "B lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "C lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 26,
+          "stem": "The word \"efficient\" in paragraph 1 could be best replaced by:",
+          "options": [
+            "wasteful",
+            "productive",
+            "slow",
+            "ineffective"
+          ],
+          "answerIndex": 1,
+          "subSkill": "closest_meaning",
+          "evidenceQuote": "This design made the citadel highly resistant to attacks and allowed for efficient use of artillery.",
+          "explanationVi": "Đáp án đúng là B (productive). Từ gốc \"efficient\" (hiệu quả, không lãng phí) đồng nghĩa với B (productive: năng suất làm việc cao). Câu gốc: \"This design made the citadel highly resistant to attacks and allowed for efficient use of artillery.\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Trái nghĩa / Lệch sắc thái",
+              "noteVi": "A (wasteful) không đồng nghĩa với \"efficient\" trong ngữ cảnh."
+            },
+            {
+              "idx": 2,
+              "tag": "Trái nghĩa / Lệch sắc thái",
+              "noteVi": "C (slow) không đồng nghĩa với \"efficient\" trong ngữ cảnh."
+            },
+            {
+              "idx": 3,
+              "tag": "Trái nghĩa / Lệch sắc thái",
+              "noteVi": "D (ineffective) không đồng nghĩa với \"efficient\" trong ngữ cảnh."
+            }
+          ]
+        },
+        {
+          "num": 27,
+          "stem": "Which of the following best paraphrases the underlined sentence in paragraph 2?",
+          "options": [
+            "The citadel had only one gate.",
+            "The citadel had gates in different directions for strategic purposes.",
+            "The citadel's gates were closed all the time.",
+            "The citadel had gates that faced the same direction."
+          ],
+          "answerIndex": 1,
+          "subSkill": "paraphrase_sentence",
+          "evidenceQuote": "There are six main gates, each facing a different direction, symbolizing the openness and strategic importance of the fortress.",
+          "explanationVi": "Đáp án đúng là B (The citadel had gates in different directions for strategic purposes.). Dẫn chứng: \"There are six main gates, each facing a different direction, symbolizing the openness and strategic importance of the fortress.\". Phân tích bẫy loại trừ: A: Bẫy tuyệt đối hóa (Extreme) · C: Bẫy tuyệt đối hóa (Extreme) · D: Sai lệch / Đảo cực chi tiết.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy tuyệt đối hóa (Extreme)",
+              "noteVi": "A dùng từ khẳng định tuyệt đối (only/always/never/all...) vượt mức đoạn văn."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy tuyệt đối hóa (Extreme)",
+              "noteVi": "C dùng từ khẳng định tuyệt đối (only/always/never/all...) vượt mức đoạn văn."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 28,
+          "stem": "Which of the following is TRUE according to the passage?",
+          "options": [
+            "Diên Khánh Citadel was built in the 20th century.",
+            "The citadel's walls are made of wood.",
+            "Diên Khánh Citadel is located in Khánh Hòa province.",
+            "The citadel never played a role in military history."
+          ],
+          "answerIndex": 2,
+          "subSkill": "detail_comprehension",
+          "evidenceQuote": "Diên Khánh Citadel is a historical fortress located in Khánh Hòa province, Vietnam.",
+          "explanationVi": "Đáp án đúng là C (Diên Khánh Citadel is located in Khánh Hòa province.). Dẫn chứng: \"Diên Khánh Citadel is a historical fortress located in Khánh Hòa province, Vietnam.\". Phân tích bẫy loại trừ: A: Sai lệch / Đảo cực chi tiết · B: Sai lệch / Đảo cực chi tiết · D: Bẫy tuyệt đối hóa (Extreme).",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "A lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 1,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "B lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy tuyệt đối hóa (Extreme)",
+              "noteVi": "D dùng từ khẳng định tuyệt đối (only/always/never/all...) vượt mức đoạn văn."
+            }
+          ]
+        },
+        {
+          "num": 29,
+          "stem": "In which paragraph does the writer mention the role of local authorities and historians in\npreserving the citadel?",
+          "options": [
+            "Paragraph 1",
+            "Paragraph 2",
+            "Paragraph 3",
+            "Paragraph 4"
+          ],
+          "answerIndex": 3,
+          "subSkill": "detail_comprehension",
+          "evidenceQuote": "Local authorities and historians work together to maintain the integrity of the site while promoting its historical and cultural significance.",
+          "explanationVi": "Đáp án đúng là D (Paragraph 4). Dẫn chứng: \"Local authorities and historians work together to maintain the integrity of the site while promoting its historical and cultural significance.\". Phân tích bẫy loại trừ: A: Suy diễn ngoài phạm vi bài · B: Suy diễn ngoài phạm vi bài · C: Suy diễn ngoài phạm vi bài.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "A đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 1,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "B đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 2,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "C đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            }
+          ]
+        },
+        {
+          "num": 30,
+          "stem": "In which paragraph does the writer discuss the architectural design of the citadel?",
+          "options": [
+            "Paragraph 1",
+            "Paragraph 2",
+            "Paragraph 3",
+            "Paragraph 4"
+          ],
+          "answerIndex": 0,
+          "subSkill": "detail_comprehension",
+          "evidenceQuote": "Today, the citadel is a popular tourist attraction, drawing visitors interested in exploring Vietnam's rich history and architectural heritage.",
+          "explanationVi": "Đáp án đúng là A (Paragraph 1). Dẫn chứng: \"Today, the citadel is a popular tourist attraction, drawing visitors interested in exploring Vietnam's rich history and architectural heritage.\". Phân tích bẫy loại trừ: B: Suy diễn ngoài phạm vi bài · C: Suy diễn ngoài phạm vi bài · D: Suy diễn ngoài phạm vi bài.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "B đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 2,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "C đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 3,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "D đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sectionId": "s6-reading_10",
+      "questionType": "reading_10",
+      "questionRange": [
+        31,
+        40
+      ],
+      "instruction": "Read the following passage about lifelong learning and mark the letter A, B, C, or D on your answer sheet to indicate the best answer to each of the following questions from 31 to 40.",
+      "passageText": "[I] Lifelong learning is the ongoing, voluntary, and self-motivated pursuit of knowledge for personal or\nprofessional development (Knowles, 2020). [II] This concept emphasizes that learning does not stop after\nformal education, but rather continues throughout an individual's life, adapting to changing circumstances and\nneeds. [III] In today’s fast-paced world, where technology and job markets evolve rapidly, lifelong learning\nhas become increasingly essential. [IV]\nOne of the primary benefits of lifelong learning is its ability to enhance employability. Individuals who\nengage in continuous education are more likely to keep their skills relevant and competitive in the job market.\nAccording to a report by the World Economic Forum (2021), over 50% of employees will need reskilling due\nto technological advancements in the coming years. Lifelong learners are better equipped to adapt to these\nchanges, making them more attractive candidates for employers.\nMoreover, lifelong learning contributes to personal fulfillment and mental well-being. Engaging in new\nlearning experiences can stimulate the brain, foster creativity, and improve cognitive function. Research\nindicates that individuals who pursue learning opportunities throughout their lives tend to report higher levels\nof happiness and life satisfaction (Smith & Johnson, 2019). Whether it is taking a course, learning a new\nlanguage, or picking up a new hobby, the process of acquiring knowledge can be enriching and enjoyable.\nIn addition, lifelong learning promotes social engagement and community involvement. Participating in\neducational programs or community workshops can foster connections with others who share similar\ninterests. This social aspect of learning can enhance one's sense of belonging and support networks, which are\ncrucial for mental health (Jones, 2022).\nOverall, lifelong learning is not just an individual responsibility; it requires support from educational\ninstitutions, employers, and communities to create an environment conducive to continuous education. By\nfostering a culture of learning, society can better prepare individuals for the challenges of the future and\nensure that everyone has the opportunity to thrive.\n(Adapted from The Importance of Lifelong Learning by Knowles, Smith, Johnson, and others)",
+      "questions": [
+        {
+          "num": 31,
+          "stem": "Where in paragraph I does the following sentence best fit?\nLifelong learning encourages individuals to embrace new skills and knowledge throughout their lives.",
+          "options": [
+            "[I]",
+            "[II]",
+            "[III]",
+            "[IV]"
+          ],
+          "answerIndex": 1,
+          "subSkill": "sentence_insertion",
+          "evidenceQuote": "[II] This concept emphasizes that learning does not stop after formal education, but rather continues throughout an individual's life, adapting to changing circumstances and needs.",
+          "explanationVi": "Đáp án đúng là B ([II]). Dẫn chứng: \"[II] This concept emphasizes that learning does not stop after formal education, but rather continues throughout an individual's life, adapting to changing circumstances and needs.\". Phân tích bẫy loại trừ: A: Suy diễn ngoài phạm vi bài · C: Suy diễn ngoài phạm vi bài · D: Suy diễn ngoài phạm vi bài.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "A đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 2,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "C đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 3,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "D đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            }
+          ]
+        },
+        {
+          "num": 32,
+          "stem": "The phrase \"self-motivated pursuit\" in paragraph 1 could be best replaced by ____.",
+          "options": [
+            "external pressure to learn",
+            "voluntary quest for knowledge",
+            "obligatory education",
+            "structured learning environment"
+          ],
+          "answerIndex": 1,
+          "subSkill": "closest_meaning",
+          "evidenceQuote": "[I] Lifelong learning is the ongoing, voluntary, and self-motivated pursuit of knowledge for personal or professional development (Knowles, 2020).",
+          "explanationVi": "Đáp án đúng là B (voluntary quest for knowledge). Từ gốc \"self-motivated pursuit\". Câu gốc: \"[I] Lifelong learning is the ongoing, voluntary, and self-motivated pursuit of knowledge for personal or professional development (Knowles, 2020).\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Trái nghĩa / Lệch sắc thái",
+              "noteVi": "A (external pressure to learn) không đồng nghĩa với \"self-motivated pursuit\" trong ngữ cảnh."
+            },
+            {
+              "idx": 2,
+              "tag": "Trái nghĩa / Lệch sắc thái",
+              "noteVi": "C (obligatory education) không đồng nghĩa với \"self-motivated pursuit\" trong ngữ cảnh."
+            },
+            {
+              "idx": 3,
+              "tag": "Trái nghĩa / Lệch sắc thái",
+              "noteVi": "D (structured learning environment) không đồng nghĩa với \"self-motivated pursuit\" trong ngữ cảnh."
+            }
+          ]
+        },
+        {
+          "num": 33,
+          "stem": "The word \"it\" in paragraph 5 refers to ____.",
+          "options": [
+            "lifelong learning",
+            "employability",
+            "personal development",
+            "individual responsibility"
+          ],
+          "answerIndex": 0,
+          "subSkill": "reference",
+          "evidenceQuote": "In addition, lifelong learning promotes social engagement and community involvement.",
+          "explanationVi": "Đáp án đúng là A (lifelong learning). Dẫn chứng: \"In addition, lifelong learning promotes social engagement and community involvement.\". Phân tích bẫy loại trừ: B: Suy diễn ngoài phạm vi bài · C: Sai lệch / Đảo cực chi tiết · D: Sai lệch / Đảo cực chi tiết.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "B đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "C lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 34,
+          "stem": "According to paragraph 2, which of the following is NOT a benefit of lifelong learning?",
+          "options": [
+            "Keeping skills relevant",
+            "Enhancing employability",
+            "Guaranteeing job security",
+            "Adapting to technological changes"
+          ],
+          "answerIndex": 2,
+          "subSkill": "detail_comprehension",
+          "evidenceQuote": "One of the primary benefits of lifelong learning is its ability to enhance employability.",
+          "explanationVi": "Đáp án đúng là C (Guaranteeing job security). Dẫn chứng: \"One of the primary benefits of lifelong learning is its ability to enhance employability.\". Phân tích bẫy loại trừ: A: Sai lệch / Đảo cực chi tiết · B: Sai lệch / Đảo cực chi tiết · D: Sai lệch / Đảo cực chi tiết.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "A lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 1,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "B lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 35,
+          "stem": "Which of the following best summarizes paragraph 3?",
+          "options": [
+            "Lifelong learning has no impact on mental well-being.",
+            "Engaging in learning activities leads to higher happiness and creativity.",
+            "Learning should only occur in formal educational settings.",
+            "Personal fulfilment is unrelated to lifelong learning."
+          ],
+          "answerIndex": 1,
+          "subSkill": "main_idea_summary",
+          "evidenceQuote": "According to a report by the World Economic Forum (2021), over 50% of employees will need reskilling due to technological advancements in the coming years.",
+          "explanationVi": "Đáp án đúng là B (Engaging in learning activities leads to higher happiness and creativity.). Dẫn chứng: \"According to a report by the World Economic Forum (2021), over 50% of employees will need reskilling due to technological advancements in the coming years.\". Phân tích bẫy loại trừ: A: Sai lệch / Đảo cực chi tiết · C: Bẫy tuyệt đối hóa (Extreme) · D: Sai lệch / Đảo cực chi tiết.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "A lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy tuyệt đối hóa (Extreme)",
+              "noteVi": "C dùng từ khẳng định tuyệt đối (only/always/never/all...) vượt mức đoạn văn."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 36,
+          "stem": "The word \"enriching\" in paragraph 3 is CLOSEST in meaning to ____.",
+          "options": [
+            "dull",
+            "rewarding",
+            "tiring",
+            "irrelevant"
+          ],
+          "answerIndex": 1,
+          "subSkill": "closest_meaning",
+          "evidenceQuote": "Whether it is taking a course, learning a new language, or picking up a new hobby, the process of acquiring knowledge can be enriching and enjoyable.",
+          "explanationVi": "Đáp án đúng là B (rewarding). Từ gốc \"enriching\". Câu gốc: \"Whether it is taking a course, learning a new language, or picking up a new hobby, the process of acquiring knowledge can be enriching and enjoyable.\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Trái nghĩa / Lệch sắc thái",
+              "noteVi": "A (dull) không đồng nghĩa với \"enriching\" trong ngữ cảnh."
+            },
+            {
+              "idx": 2,
+              "tag": "Trái nghĩa / Lệch sắc thái",
+              "noteVi": "C (tiring) không đồng nghĩa với \"enriching\" trong ngữ cảnh."
+            },
+            {
+              "idx": 3,
+              "tag": "Trái nghĩa / Lệch sắc thái",
+              "noteVi": "D (irrelevant) không đồng nghĩa với \"enriching\" trong ngữ cảnh."
+            }
+          ]
+        },
+        {
+          "num": 37,
+          "stem": "Which of the following is TRUE according to the passage?",
+          "options": [
+            "Lifelong learning primarily benefits young individuals.",
+            "Social engagement is not related to educational programs.",
+            "Continuous education can improve one's mental health and sense of belonging.",
+            "Educational institutions have no role in promoting lifelong learning."
+          ],
+          "answerIndex": 2,
+          "subSkill": "detail_comprehension",
+          "evidenceQuote": "This social aspect of learning can enhance one's sense of belonging and support networks, which are crucial for mental health (Jones, 2022).",
+          "explanationVi": "Đáp án đúng là C (Continuous education can improve one's mental health and sense of belonging.). Dẫn chứng: \"This social aspect of learning can enhance one's sense of belonging and support networks, which are crucial for mental health (Jones, 2022).\". Phân tích bẫy loại trừ: A: Sai lệch / Đảo cực chi tiết · B: Sai lệch / Đảo cực chi tiết · D: Sai lệch / Đảo cực chi tiết.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "A lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 1,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "B lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 38,
+          "stem": "Which of the following best paraphrases the underlined sentence in paragraph 4?",
+          "options": [
+            "Individuals should pursue lifelong learning independently without any external help.",
+            "Communities and institutions play a crucial role in supporting lifelong learning initiatives.",
+            "Lifelong learning is not important for personal or professional growth.",
+            "Individuals alone are responsible for their educational journeys throughout life."
+          ],
+          "answerIndex": 1,
+          "subSkill": "paraphrase_sentence",
+          "evidenceQuote": "Moreover, lifelong learning contributes to personal fulfillment and mental well-being.",
+          "explanationVi": "Đáp án đúng là B (Communities and institutions play a crucial role in supporting lifelong learning initiatives.). Dẫn chứng: \"Moreover, lifelong learning contributes to personal fulfillment and mental well-being.\". Phân tích bẫy loại trừ: A: Bẫy tuyệt đối hóa (Extreme) · C: Sai lệch / Đảo cực chi tiết · D: Sai lệch / Đảo cực chi tiết.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy tuyệt đối hóa (Extreme)",
+              "noteVi": "A dùng từ khẳng định tuyệt đối (only/always/never/all...) vượt mức đoạn văn."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "C lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 39,
+          "stem": "Which of the following can be inferred from the passage?",
+          "options": [
+            "Lifelong learning is an unnecessary practice in today’s job market.",
+            "Continuous education can lead to increased job opportunities and career advancements.",
+            "People who do not engage in lifelong learning are likely to be happier.",
+            "Technology has no influence on the necessity for lifelong learning."
+          ],
+          "answerIndex": 1,
+          "subSkill": "inference",
+          "evidenceQuote": "Overall, lifelong learning is not just an individual responsibility; it requires support from educational institutions, employers, and communities to create an environment conducive to continuous education.",
+          "explanationVi": "Đáp án đúng là B (Continuous education can lead to increased job opportunities and career advancements.). Dẫn chứng: \"Overall, lifelong learning is not just an individual responsibility; it requires support from educational institutions, employers, and communities to create an environment conducive to continuous education.\". Phân tích bẫy loại trừ: A: Sai lệch / Đảo cực chi tiết · C: Sai lệch / Đảo cực chi tiết · D: Sai lệch / Đảo cực chi tiết.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "A lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "C lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 40,
+          "stem": "Which of the following best summarizes the passage?",
+          "options": [
+            "Lifelong learning enhances personal and professional development, requiring collaboration from individuals and institutions to foster a culture of continuous education.",
+            "Learning is only necessary during formal education and has little relevance afterward.",
+            "The pursuit of knowledge is a one-time event that ends with graduation.",
+            "Lifelong learning is solely about job training and skill enhancement."
+          ],
+          "answerIndex": 0,
+          "subSkill": "main_idea_summary",
+          "evidenceQuote": "Overall, lifelong learning is not just an individual responsibility; it requires support from educational institutions, employers, and communities to create an environment conducive to continuous education.",
+          "explanationVi": "Đáp án đúng là A (Lifelong learning enhances personal and professional development, requiring collaboration from individuals and institutions to foster a culture of continuous education.). Dẫn chứng: \"Overall, lifelong learning is not just an individual responsibility; it requires support from educational institutions, employers, and communities to create an environment conducive to continuous education.\". Phân tích bẫy loại trừ: B: Bẫy tuyệt đối hóa (Extreme) · C: Sai lệch / Đảo cực chi tiết · D: Bẫy tuyệt đối hóa (Extreme).",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Bẫy tuyệt đối hóa (Extreme)",
+              "noteVi": "B dùng từ khẳng định tuyệt đối (only/always/never/all...) vượt mức đoạn văn."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "C lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy tuyệt đối hóa (Extreme)",
+              "noteVi": "D dùng từ khẳng định tuyệt đối (only/always/never/all...) vượt mức đoạn văn."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "pool": "drill"
+}

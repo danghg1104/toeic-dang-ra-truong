@@ -28,7 +28,13 @@
                 const rm = window.PersonalizedRoadmapEngine;
                 if (rm && typeof rm.getActiveTrack === 'function') {
                     const track = rm.getActiveTrack();
-                    if (track === 'cefr' && Array.isArray(rm.cefrStages)) {
+                    if (track === 'thpt' && Array.isArray(rm.thptStages)) {
+                        const states = typeof rm.getThptStepStates === 'function' ? rm.getThptStepStates() : {};
+                        for (const st of rm.thptStages) {
+                            const cur = st.steps.find(s => states[s.id]?.status === 'current' && Array.isArray(s.decks) && s.decks.length);
+                            if (cur && db[cur.decks[0]]) return cur.decks[0];
+                        }
+                    } else if (track === 'cefr' && Array.isArray(rm.cefrStages)) {
                         const states = typeof rm.getCefrStepStates === 'function' ? rm.getCefrStepStates() : {};
                         for (const st of rm.cefrStages) {
                             const cur = st.steps.find(s => states[s.id]?.status === 'current' && Array.isArray(s.decks) && s.decks.length);
@@ -265,9 +271,5 @@
         }
     };
 
-    if (document.readyState === 'loading') {
-        document.addEventListener('DOMContentLoaded', () => setTimeout(() => window.VocabInstantStudio.init(), 80));
-    } else {
-        setTimeout(() => window.VocabInstantStudio.init(), 80);
-    }
+    // Initialized lazily by runTabInitializers('tu-vung') once the vocabulary partial mounts.
 })();

@@ -259,10 +259,14 @@
     function openTopic(mode) {
         const h = HOOKS[idx];
         if (!h || !window.GrammarEngine) return;
+        const resolved = (typeof window.getGrammarTopic === 'function' && !window.getGrammarTopic(h.slug))
+            ? (HOOKS[0] && HOOKS[0].slug)
+            : h.slug;
+        if (!resolved) return;
         if (mode === 'practice' && typeof window.GrammarEngine.navigateToPractice === 'function') {
-            window.GrammarEngine.navigateToPractice(h.slug);
+            window.GrammarEngine.navigateToPractice(resolved);
         } else if (typeof window.GrammarEngine.navigateToTheory === 'function') {
-            window.GrammarEngine.navigateToTheory(h.slug);
+            window.GrammarEngine.navigateToTheory(resolved);
         }
     }
 
@@ -358,7 +362,8 @@
         init: render,
         pick: pickOption,
         next: nextHook,
-        open: openTopic
+        open: openTopic,
+        getHooks: () => HOOKS.slice()
     };
 
     if (document.readyState === 'loading') {

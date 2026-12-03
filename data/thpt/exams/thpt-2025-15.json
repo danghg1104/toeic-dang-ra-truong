@@ -1,0 +1,1325 @@
+{
+  "examId": "thpt-2025-15",
+  "title": "Đề Chuẩn Cấu Trúc GDPT 2018 — Bộ Mẫu Số 06",
+  "year": 2025,
+  "sourceType": "de_chuan_2025",
+  "difficultyBand": "easy",
+  "durationMinutes": 50,
+  "totalQuestions": 40,
+  "fingerprint": "6c22aae6b83d",
+  "sections": [
+    {
+      "sectionId": "s1-announcement_cloze",
+      "questionType": "announcement_cloze",
+      "questionRange": [
+        1,
+        6
+      ],
+      "instruction": "Read the following advertisement and mark the letter A, B, C or D on your answer sheet to indicate the option that best fits each of the numbered blanks from 1 to 6.",
+      "passageText": "MAKE MEMORIES WITH CUSTOM PHOTO BOOKS\nAre you tired of digital photos sitting on your phone or computer? Turn them into beautiful custom photo books with\nour easy-to-use platform. Our service (1) _____ you to upload, organize, and design your own photo book, creating a\nunique keepsake to treasure forever. You can (2) _____ between different layouts, themes, and covers to make your book\ntruly special. With our high-quality printing, your memories will (3) _____ vibrant and long-lasting. Plus, our photo\nbooks make great gifts for family and friends. Don't (4) _____ your memories – capture them in a book you'll love to (5)\n_____ for years to come. Start designing today and (6) _____ 20% off your first order!",
+      "questions": [
+        {
+          "num": 1,
+          "stem": "",
+          "options": [
+            "offers",
+            "allows",
+            "tells",
+            "provides"
+          ],
+          "answerIndex": 1,
+          "subSkill": "word_choice",
+          "evidenceQuote": "Our service (1) _____ you to upload, organize, and design your own photo book, creating a unique keepsake to treasure forever.",
+          "explanationVi": "Chọn B (allows). Đối chiếu sắc thái nghĩa của 4 từ cùng từ loại để chọn từ khớp nhất với chủ đề đoạn. Ngữ cảnh tại chỗ trống (1): \"Our service (1) _____ you to upload, organize, and design your own photo book, creating a unique keepsake to treasure forever.\". Đối chiếu từ vựng: Nhiễu A (offers): lời mời làm việc chính thức | Nhiễu C (tells): trình bày thông tin.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "A (offers): lời mời làm việc chính thức"
+            },
+            {
+              "idx": 2,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "C (tells): trình bày thông tin"
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_choice",
+              "noteVi": "D (provides) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 2,
+          "stem": "",
+          "options": [
+            "pick",
+            "show",
+            "decide",
+            "select"
+          ],
+          "answerIndex": 3,
+          "subSkill": "word_choice",
+          "evidenceQuote": "You can (2) _____ between different layouts, themes, and covers to make your book truly special.",
+          "explanationVi": "Chọn D (select). Đối chiếu sắc thái nghĩa của 4 từ cùng từ loại để chọn từ khớp nhất với chủ đề đoạn. Ngữ cảnh tại chỗ trống (2): \"You can (2) _____ between different layouts, themes, and covers to make your book truly special.\". Đối chiếu từ vựng: Nhiễu B (show): thể hiện năng lực | Nhiễu C (decide): Quyết định, định đoạt.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy word_choice",
+              "noteVi": "A (pick) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "B (show): thể hiện năng lực"
+            },
+            {
+              "idx": 2,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "C (decide): Quyết định, định đoạt"
+            }
+          ]
+        },
+        {
+          "num": 3,
+          "stem": "",
+          "options": [
+            "look",
+            "say",
+            "ignore",
+            "negotiate"
+          ],
+          "answerIndex": 0,
+          "subSkill": "word_choice",
+          "evidenceQuote": "With our high-quality printing, your memories will (3) _____ vibrant and long-lasting.",
+          "explanationVi": "Chọn A (look). Đối chiếu sắc thái nghĩa của 4 từ cùng từ loại để chọn từ khớp nhất với chủ đề đoạn. Ngữ cảnh tại chỗ trống (3): \"With our high-quality printing, your memories will (3) _____ vibrant and long-lasting.\". Đối chiếu từ vựng: Đúng A (look): nhìn ngắm | Nhiễu D (negotiate): Đàm phán, thương lượng.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Bẫy word_choice",
+              "noteVi": "B (say) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy word_choice",
+              "noteVi": "C (ignore) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "D (negotiate): Đàm phán, thương lượng"
+            }
+          ]
+        },
+        {
+          "num": 4,
+          "stem": "",
+          "options": [
+            "regret",
+            "keep",
+            "miss",
+            "erase"
+          ],
+          "answerIndex": 2,
+          "subSkill": "word_choice",
+          "evidenceQuote": "Don't (4) _____ your memories – capture them in a book you'll love to (5) _____ for years to come.",
+          "explanationVi": "Chọn C (miss). Đối chiếu sắc thái nghĩa của 4 từ cùng từ loại để chọn từ khớp nhất với chủ đề đoạn. Ngữ cảnh tại chỗ trống (4): \"Don't (4) _____ your memories – capture them in a book you'll love to (5) _____ for years to come.\". Đối chiếu từ vựng: Nhiễu A (regret): lấy làm tiếc (từ chối lịch sự trong thư).",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "A (regret): lấy làm tiếc (từ chối lịch sự trong thư)"
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy word_choice",
+              "noteVi": "B (keep) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_choice",
+              "noteVi": "D (erase) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 5,
+          "stem": "",
+          "options": [
+            "check",
+            "browse",
+            "flip",
+            "keep"
+          ],
+          "answerIndex": 2,
+          "subSkill": "word_choice",
+          "evidenceQuote": "Don't (4) _____ your memories – capture them in a book you'll love to (5) _____ for years to come.",
+          "explanationVi": "Chọn C (flip). Đối chiếu sắc thái nghĩa của 4 từ cùng từ loại để chọn từ khớp nhất với chủ đề đoạn. Ngữ cảnh tại chỗ trống (5): \"Don't (4) _____ your memories – capture them in a book you'll love to (5) _____ for years to come.\". Đối chiếu từ vựng: Nhiễu A (check): kiểm tra, xem lại.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "A (check): kiểm tra, xem lại"
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy word_choice",
+              "noteVi": "B (browse) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_choice",
+              "noteVi": "D (keep) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 6,
+          "stem": "",
+          "options": [
+            "receive",
+            "offer",
+            "buy",
+            "convince"
+          ],
+          "answerIndex": 0,
+          "subSkill": "word_choice",
+          "evidenceQuote": "Start designing today and (6) _____ 20% off your first order!",
+          "explanationVi": "Chọn A (receive). Đối chiếu sắc thái nghĩa của 4 từ cùng từ loại để chọn từ khớp nhất với chủ đề đoạn. Ngữ cảnh tại chỗ trống (6): \"Start designing today and (6) _____ 20% off your first order!\". Đối chiếu từ vựng: Đúng A (receive): Nhận, tiếp nhận (thư từ, thanh toán, giải thưởng, cuộc gọi) | Nhiễu B (offer): lời mời làm việc chính thức | Nhiễu C (buy): mua sắm hàng hóa | Nhiễu D (convince): thuyết phục đối tác mua hàng.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "B (offer): lời mời làm việc chính thức"
+            },
+            {
+              "idx": 2,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "C (buy): mua sắm hàng hóa"
+            },
+            {
+              "idx": 3,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "D (convince): thuyết phục đối tác mua hàng"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sectionId": "s2-leaflet_cloze",
+      "questionType": "leaflet_cloze",
+      "questionRange": [
+        7,
+        12
+      ],
+      "instruction": "Read the following leaflet and mark the letter A, B, C or D on your answer sheet to indicate the option that best fits each of the numbered blanks from 7 to 12.",
+      "passageText": "Boosting Your Confidence\nLooking to improve your self-esteem and feel more confident in your daily life? Here’s how you can make positive\nchanges!\nConfidence Facts: Studies show that only 35% of people report feeling confident in their abilities, while others (7)\n_____ with self-doubt. Building confidence can help improve your performance at work and in social situations.\nTips to Boost Your Confidence:\n\n● Set realistic goals! Start small and (8) _____ yourself when you reach milestones.\n● Surround yourself with positivity! Seek (9) ____ supportive friends and colleagues to boost your self -esteem.\n● Focus on your strengths! (10) _____ dwelling on mistakes, concentrate on what you do well.\n● Practice self-care! Taking time for yourself can (11) _____ your mood and confidence levels.\n● Keep learning! Gaining new skills helps (12) _____ a sense of accomplishment.",
+      "questions": [
+        {
+          "num": 7,
+          "stem": "",
+          "options": [
+            "struggle",
+            "succeed",
+            "excel",
+            "fight"
+          ],
+          "answerIndex": 0,
+          "subSkill": "word_choice",
+          "evidenceQuote": "Confidence Facts: Studies show that only 35% of people report feeling confident in their abilities, while others (7) _____ with self-doubt.",
+          "explanationVi": "Chọn A (struggle). Đối chiếu sắc thái nghĩa của 4 từ cùng từ loại để chọn từ khớp nhất với chủ đề đoạn. Ngữ cảnh tại chỗ trống (7): \"Confidence Facts: Studies show that only 35% of people report feeling confident in their abilities, while others (7) _____ with self-doubt.\". Đối chiếu từ vựng: Nhiễu B (succeed): Thành công; kế nghiệp, kế vị.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "B (succeed): Thành công; kế nghiệp, kế vị"
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy word_choice",
+              "noteVi": "C (excel) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_choice",
+              "noteVi": "D (fight) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 8,
+          "stem": "",
+          "options": [
+            "encourage",
+            "reward",
+            "push",
+            "remind"
+          ],
+          "answerIndex": 1,
+          "subSkill": "word_choice",
+          "evidenceQuote": "Start small and (8) _____ yourself when you reach milestones.",
+          "explanationVi": "Chọn B (reward). Đối chiếu sắc thái nghĩa của 4 từ cùng từ loại để chọn từ khớp nhất với chủ đề đoạn. Ngữ cảnh tại chỗ trống (8): \"Start small and (8) _____ yourself when you reach milestones.\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy word_choice",
+              "noteVi": "A (encourage) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy word_choice",
+              "noteVi": "C (push) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_choice",
+              "noteVi": "D (remind) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 9,
+          "stem": "",
+          "options": [
+            "up",
+            "out",
+            "in",
+            "about"
+          ],
+          "answerIndex": 1,
+          "subSkill": "word_choice",
+          "evidenceQuote": "Seek (9) ____ supportive friends and colleagues to boost your self -esteem.",
+          "explanationVi": "Chọn B (out). Đối chiếu sắc thái nghĩa của 4 từ cùng từ loại để chọn từ khớp nhất với chủ đề đoạn. Ngữ cảnh tại chỗ trống (9): \"Seek (9) ____ supportive friends and colleagues to boost your self -esteem.\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy word_choice",
+              "noteVi": "A (up) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy word_choice",
+              "noteVi": "C (in) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_choice",
+              "noteVi": "D (about) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 10,
+          "stem": "",
+          "options": [
+            "In case of",
+            "On account of",
+            "Instead of",
+            "Because of"
+          ],
+          "answerIndex": 2,
+          "subSkill": "word_order_or_collocation",
+          "evidenceQuote": "(10) _____ dwelling on mistakes, concentrate on what you do well.",
+          "explanationVi": "Chọn C (Instead of). Áp dụng trật tự cụm danh từ / tính từ tự nhiên (OSASCOMP) và ngữ pháp câu. Ngữ cảnh tại chỗ trống (10): \"(10) _____ dwelling on mistakes, concentrate on what you do well.\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy word_order_or_collocation",
+              "noteVi": "A (In case of) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy word_order_or_collocation",
+              "noteVi": "B (On account of) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_order_or_collocation",
+              "noteVi": "D (Because of) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 11,
+          "stem": "",
+          "options": [
+            "reduce",
+            "lift",
+            "harm",
+            "break"
+          ],
+          "answerIndex": 1,
+          "subSkill": "word_choice",
+          "evidenceQuote": "Taking time for yourself can (11) _____ your mood and confidence levels.",
+          "explanationVi": "Chọn B (lift). Đối chiếu sắc thái nghĩa của 4 từ cùng từ loại để chọn từ khớp nhất với chủ đề đoạn. Ngữ cảnh tại chỗ trống (11): \"Taking time for yourself can (11) _____ your mood and confidence levels.\". Đối chiếu từ vựng: Nhiễu A (reduce): cắt giảm bớt | Nhiễu C (harm): gây hại, tổn hại | Nhiễu D (break): giờ giải lao giữa giờ.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "A (reduce): cắt giảm bớt"
+            },
+            {
+              "idx": 2,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "C (harm): gây hại, tổn hại"
+            },
+            {
+              "idx": 3,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "D (break): giờ giải lao giữa giờ"
+            }
+          ]
+        },
+        {
+          "num": 12,
+          "stem": "",
+          "options": [
+            "offer",
+            "achieve",
+            "increase",
+            "create"
+          ],
+          "answerIndex": 3,
+          "subSkill": "word_choice",
+          "evidenceQuote": "Gaining new skills helps (12) _____ a sense of accomplishment.",
+          "explanationVi": "Chọn D (create). Đối chiếu sắc thái nghĩa của 4 từ cùng từ loại để chọn từ khớp nhất với chủ đề đoạn. Ngữ cảnh tại chỗ trống (12): \"Gaining new skills helps (12) _____ a sense of accomplishment.\". Đối chiếu từ vựng: Nhiễu A (offer): lời mời làm việc chính thức.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "A (offer): lời mời làm việc chính thức"
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy word_choice",
+              "noteVi": "B (achieve) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy word_choice",
+              "noteVi": "C (increase) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sectionId": "s3-arrangement",
+      "questionType": "arrangement",
+      "questionRange": [
+        13,
+        17
+      ],
+      "instruction": "Mark the letter A, B, C or D on your answer sheet to indicate the best arrangement of utterances or sentences to make a meaningful exchange or text in each of the following questions from 13 to 17 .",
+      "passageText": "",
+      "questions": [
+        {
+          "num": 13,
+          "stem": "a. Tom: Hi, Anna! Yeah, I’ve been going to the gym regularly.\nb. Anna: Hi, Tom! Have you been working out? You look great!\nc. Anna: It shows! Keep it up, you’re doing awesome!",
+          "options": [
+            "a-b-c",
+            "b-a-c",
+            "a-c-b",
+            "c-b-a"
+          ],
+          "answerIndex": 1,
+          "subSkill": "dialogue_order",
+          "evidenceQuote": "",
+          "explanationVi": "Đáp án đúng là B (b-a-c). Câu 'b' đứng đầu vì có câu giới thiệu chủ đề / bối cảnh mở đầu; nối tiếp theo a. (câu triển khai chi tiết mạch ý liền trước) → c. (câu triển khai chi tiết mạch ý liền trước). Loại các phương án mở bằng (a, c) vì không phù hợp làm câu dẫn đầu đoạn.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "A đặt 'a.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "C đặt 'a.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "D đặt 'c.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            }
+          ]
+        },
+        {
+          "num": 14,
+          "stem": "a. Lucy: Great! Graphic design is such a creative field.\nb. Mark: I’m thinking about switching my career to graphic design.\nc. Lucy: That’s an interesting choice! Have you taken any courses?\nd. Mark: Yes, I’ve started some online classes to build my skills.\ne. Mark: I know, and I’m excited to learn more about it.",
+          "options": [
+            "b-a-d-c-e",
+            "a-c-b-d-e",
+            "b-c-d-a-e",
+            "a-d-c-b-e"
+          ],
+          "answerIndex": 2,
+          "subSkill": "dialogue_order",
+          "evidenceQuote": "",
+          "explanationVi": "Đáp án đúng là C (b-c-d-a-e). Câu 'b' đứng đầu vì có câu giới thiệu chủ đề / bối cảnh mở đầu; nối tiếp theo c. (lời chào / câu hỏi mở đầu tự nhiên) → d. (câu triển khai chi tiết mạch ý liền trước). Loại các phương án mở bằng (a) vì không phù hợp làm câu dẫn đầu đoạn.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Đứt mạch liên kết",
+              "noteVi": "A đảo sai trật tự chuyển ý sau câu 'b'."
+            },
+            {
+              "idx": 1,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "B đặt 'a.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "D đặt 'a.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            }
+          ]
+        },
+        {
+          "num": 15,
+          "stem": "Hi Ben,\na. I feel much stronger and more energized.\nb. I’ve been following the workout routine you recommended, and it’s been amazing!\nc. The exercises are challenging but effective.\nd. Thanks again for helping me get started on this journey!\ne. I appreciate your advice on staying consistent.\nBest,\nMichael",
+          "options": [
+            "b-a-d-e-c",
+            "a-d-c-b-e",
+            "a-b-d-c-e",
+            "b-a-c-e-d."
+          ],
+          "answerIndex": 3,
+          "subSkill": "paragraph_order",
+          "evidenceQuote": "",
+          "explanationVi": "Đáp án đúng là D (b-a-c-e-d.). Câu 'b' đứng đầu vì có câu giới thiệu chủ đề / bối cảnh mở đầu; nối tiếp theo a. (câu triển khai chi tiết mạch ý liền trước) → c. (câu triển khai chi tiết mạch ý liền trước). Loại các phương án mở bằng (a) vì không phù hợp làm câu dẫn đầu đoạn.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Đứt mạch liên kết",
+              "noteVi": "A đảo sai trật tự chuyển ý sau câu 'b'."
+            },
+            {
+              "idx": 1,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "B đặt 'a.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "C đặt 'a.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            }
+          ]
+        },
+        {
+          "num": 16,
+          "stem": "a. This helps you focus on what matters most.\nb. Make sure to allocate time for breaks to avoid burnout.\nc. By the end of the day, you’ll feel more accomplished and less stressed.\nd. Organizing your day can greatly improve productivity.\ne. Start by listing the most urgent tasks in the morning.",
+          "options": [
+            "d-e-b-c-a",
+            "a-c-b-d-e",
+            "d-e-a-b-c.",
+            "b-a-c-d-e"
+          ],
+          "answerIndex": 2,
+          "subSkill": "paragraph_order",
+          "evidenceQuote": "",
+          "explanationVi": "Đáp án đúng là C (d-e-a-b-c.). Câu 'd' đứng đầu vì có câu giới thiệu chủ đề / bối cảnh mở đầu; nối tiếp theo e. (câu triển khai chi tiết mạch ý liền trước) → a. (cụm/đại từ hồi chỉ quy chiếu về danh từ vừa nêu). Loại các phương án mở bằng (a, b) vì không phù hợp làm câu dẫn đầu đoạn.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Đứt mạch liên kết",
+              "noteVi": "A đảo sai trật tự chuyển ý sau câu 'd'."
+            },
+            {
+              "idx": 1,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "B đặt 'a.' lên đầu trong khi câu này mang cụm/đại từ hồi chỉ quy chiếu về danh từ vừa nêu."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "D đặt 'b.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            }
+          ]
+        },
+        {
+          "num": 17,
+          "stem": "a. Many people, especially students, have started using these resources.\nb. The local library just opened a new section dedicated to environmental education.\nc. This section includes books, documentaries, and interactive exhibits about climate change and\nconservation.\nd. The goal is to raise awareness and encourage sustainable practices in the community.\ne. It’s a great initiative that will benefit both current and future generations.",
+          "options": [
+            "b-c-a-d-e.",
+            "a-c-b-d-e",
+            "a-d-c-b-e",
+            "b-e-c-a-d"
+          ],
+          "answerIndex": 0,
+          "subSkill": "paragraph_order",
+          "evidenceQuote": "",
+          "explanationVi": "Đáp án đúng là A (b-c-a-d-e.). Câu 'b' đứng đầu vì có câu giới thiệu chủ đề / bối cảnh mở đầu; nối tiếp theo c. (cụm/đại từ hồi chỉ quy chiếu về danh từ vừa nêu) → a. (câu triển khai chi tiết mạch ý liền trước). Loại các phương án mở bằng (a) vì không phù hợp làm câu dẫn đầu đoạn.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "B đặt 'a.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "C đặt 'a.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            },
+            {
+              "idx": 3,
+              "tag": "Đứt mạch liên kết",
+              "noteVi": "D đảo sai trật tự chuyển ý sau câu 'b'."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sectionId": "s4-information_filling",
+      "questionType": "information_filling",
+      "questionRange": [
+        18,
+        22
+      ],
+      "instruction": "Read the following passage about lifelong learning and mark the letter A, B, C or D on your answer sheet to indicate the option that best fits each of the numbered blanks from 18 to 22 .",
+      "passageText": "In today’s rapidly changing world, lifelong learning has become more important than ever. (18) _________. To stay\nrelevant and competitive in the job market, individuals must continuously acquire new skills and knowledge.\nOne of the key benefits of lifelong learning is personal growth. (19) _________. By exploring new subjects and\nhobbies, individuals can expand their horizons and discover new passions.\nLifelong learning can also lead to professional advancement. (20) _________. By staying up -to-date with the latest\ntrends and technologies, individuals can increase their value to employers and advance their careers.\nHowever, lifelong learning can be challenging. (21) _________. Balancing work, family, and personal commitments\ncan make it difficult to find time for learning.\nTo make the most of lifelong learning, it is essential to set clear goals and create a personalized learning plan. (22)\n_________.",
+      "questions": [
+        {
+          "num": 18,
+          "stem": "",
+          "options": [
+            "However, lifelong learning can be challenging.",
+            "It is important to balance work and personal life.",
+            "Technology has made it easier to access educational resources.",
+            "Lifelong learning is essential for personal and professional growth."
+          ],
+          "answerIndex": 3,
+          "subSkill": "adverbial_or_connector_clause",
+          "evidenceQuote": "To make the most of lifelong learning, it is essential to set clear goals and create a personalized learning plan.",
+          "explanationVi": "Chọn D (Lifelong learning is essential for personal and professional growth.). Xác định mệnh đề trạng ngữ chỉ điều kiện/nhượng bộ/thời gian nối mạch ý với câu liền kề. Ngữ cảnh tại chỗ trống (18): \"To make the most of lifelong learning, it is essential to set clear goals and create a personalized learning plan.\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy adverbial_or_connector_clause",
+              "noteVi": "A (However, lifelong learning can be challenging.) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy adverbial_or_connector_clause",
+              "noteVi": "B (It is important to balance work and personal life.) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy adverbial_or_connector_clause",
+              "noteVi": "C (Technology has made it easier to access educational resources.) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 19,
+          "stem": "",
+          "options": [
+            "Lifelong learning can lead to increased stress and anxiety.",
+            "It is important to focus on one's career goals.",
+            "By learning new things, individuals can boost their self -esteem and confidence.",
+            "Lifelong learning can be expensive and time-consuming."
+          ],
+          "answerIndex": 2,
+          "subSkill": "clause_coherence",
+          "evidenceQuote": "By exploring new subjects and hobbies, individuals can expand their horizons and discover new passions.",
+          "explanationVi": "Chọn C (By learning new things, individuals can boost their self -esteem and confidence.). Chọn mệnh đề giữ nguyên chủ ngữ logic và nối mạch nguyên nhân – hệ quả trực tiếp với câu trước/sau chỗ trống. Ngữ cảnh tại chỗ trống (19): \"By exploring new subjects and hobbies, individuals can expand their horizons and discover new passions.\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "A (Lifelong learning can lead to increased stress and anxiety.) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "B (It is important to focus on one's career goals.) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "D (Lifelong learning can be expensive and time-consuming.) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 20,
+          "stem": "",
+          "options": [
+            "Lifelong learning can lead to job loss.",
+            "By acquiring new skills, individuals can increase their employability.",
+            "Lifelong learning is only for those who are unemployed.",
+            "It is important to focus on traditional education."
+          ],
+          "answerIndex": 1,
+          "subSkill": "clause_coherence",
+          "evidenceQuote": "By staying up -to-date with the latest trends and technologies, individuals can increase their value to employers and advance their careers.",
+          "explanationVi": "Chọn B (By acquiring new skills, individuals can increase their employability.). Chọn mệnh đề giữ nguyên chủ ngữ logic và nối mạch nguyên nhân – hệ quả trực tiếp với câu trước/sau chỗ trống. Ngữ cảnh tại chỗ trống (20): \"By staying up -to-date with the latest trends and technologies, individuals can increase their value to employers and advance their careers.\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "A (Lifelong learning can lead to job loss.) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "C (Lifelong learning is only for those who are unemployed.) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "D (It is important to focus on traditional education.) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 21,
+          "stem": "",
+          "options": [
+            "It is important to set realistic goals.",
+            "Lifelong learning can be expensive and time-consuming.",
+            "Technology has made it easier to access educational resources.",
+            "Lifelong learning is essential for personal and professional growth."
+          ],
+          "answerIndex": 1,
+          "subSkill": "clause_coherence",
+          "evidenceQuote": "In today’s rapidly changing world, lifelong learning has become more important than ever.",
+          "explanationVi": "Chọn B (Lifelong learning can be expensive and time-consuming.). Chọn mệnh đề giữ nguyên chủ ngữ logic và nối mạch nguyên nhân – hệ quả trực tiếp với câu trước/sau chỗ trống. Ngữ cảnh tại chỗ trống (21): \"In today’s rapidly changing world, lifelong learning has become more important than ever.\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "A (It is important to set realistic goals.) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "C (Technology has made it easier to access educational resources.) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "D (Lifelong learning is essential for personal and professional growth.) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 22,
+          "stem": "",
+          "options": [
+            "It is important to find a balance between work and learning.",
+            "By breaking down larger goals into smaller, achievable steps, individuals can stay motivated and make progress.",
+            "Lifelong learning can lead to increased stress and anxiety.",
+            "It is important to focus on one's career goals."
+          ],
+          "answerIndex": 1,
+          "subSkill": "clause_coherence",
+          "evidenceQuote": "To stay relevant and competitive in the job market, individuals must continuously acquire new skills and knowledge.",
+          "explanationVi": "Chọn B (By breaking down larger goals into smaller, achievable steps, individuals can stay motivated and make progress.). Chọn mệnh đề giữ nguyên chủ ngữ logic và nối mạch nguyên nhân – hệ quả trực tiếp với câu trước/sau chỗ trống. Ngữ cảnh tại chỗ trống (22): \"To stay relevant and competitive in the job market, individuals must continuously acquire new skills and knowledge.\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "A (It is important to find a balance between work and learning.) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "C (Lifelong learning can lead to increased stress and anxiety.) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "D (It is important to focus on one's career goals.) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sectionId": "s5-reading_8",
+      "questionType": "reading_8",
+      "questionRange": [
+        23,
+        30
+      ],
+      "instruction": "Read the following passage about cultural diversity and mark the letter A, B, C, or D on your answer sheet to indicate the best answer to each of the following questions from 23 to 30.",
+      "passageText": "Cultural diversity refers to the presence of multiple cultural groups and their practices within a society. It\nencompasses various aspects such as language, traditions, beliefs, and values. Embracing cultural diversity can lead to a\nmore inclusive and harmonious society, where individuals appreciate and respect differences. This diversity enriches\ncommunities by introducing new perspectives, fostering creativity, and promoting mutual understanding.\nOne significant benefit of cultural diversity is the exchange of ideas and knowledge. When people from different\ncultural backgrounds interact, they share their unique experiences and insights. This exchange can lead to innovative\nsolutions and improvements in various fields such as science, art, and business. Moreover, cultural diversity can enhance\nsocial cohesion by encouraging people to work together and learn from one another.\nEducation plays a crucial role in promoting cultural diversity. Schools and universities can create inclusive\nenvironments by incorporating diverse perspectives into their curricula and encouraging students to engage with different\ncultures. By doing so, educational institutions help students develop a global mindset and prepare them for a\nmulticultural world. Additionally, exposure to diverse cultures at a young age can reduce prejudices and promote\ntolerance.\n\nIn the workplace, cultural diversity can boost productivity and creativity. Diverse teams bring together individuals\nwith different skills, viewpoints, and problem-solving approaches. This variety can enhance decision-making processes\nand lead to more effective and innovative solutions. Companies that prioritize cultural diversity also tend to have a more\npositive work environment and higher employee satisfaction.\nDespite its benefits, cultural diversity also presents challenges. Misunderstandings and conflicts can arise when\npeople from different cultural backgrounds interact. To address these challenges, it is essential to promote open\ncommunication and cultural competence. By fostering an inclusive culture, societies and organizations can maximize the\nbenefits of cultural diversity while minimizing potential conflicts.",
+      "questions": [
+        {
+          "num": 23,
+          "stem": "Which of the following is NOT mentioned as an aspect of cultural diversity?",
+          "options": [
+            "Language",
+            "Traditions",
+            "Technology",
+            "Values"
+          ],
+          "answerIndex": 2,
+          "subSkill": "negative_fact",
+          "evidenceQuote": "Cultural diversity refers to the presence of multiple cultural groups and their practices within a society.",
+          "explanationVi": "Đáp án đúng là C (Technology). Dẫn chứng: \"Cultural diversity refers to the presence of multiple cultural groups and their practices within a society.\". Phân tích bẫy loại trừ: A: Thông tin xuất hiện trong đoạn văn · B: Thông tin xuất hiện trong đoạn văn · D: Thông tin xuất hiện trong đoạn văn.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Thông tin xuất hiện trong đoạn văn",
+              "noteVi": "A thuộc nhóm chi tiết có căn cứ trong bài đọc."
+            },
+            {
+              "idx": 1,
+              "tag": "Thông tin xuất hiện trong đoạn văn",
+              "noteVi": "B thuộc nhóm chi tiết có căn cứ trong bài đọc."
+            },
+            {
+              "idx": 3,
+              "tag": "Thông tin xuất hiện trong đoạn văn",
+              "noteVi": "D thuộc nhóm chi tiết có căn cứ trong bài đọc."
+            }
+          ]
+        },
+        {
+          "num": 24,
+          "stem": "The word \"encompasses\" in paragraph 1 is closest in meaning to:",
+          "options": [
+            "excludes",
+            "includes",
+            "diminishes",
+            "separates"
+          ],
+          "answerIndex": 1,
+          "subSkill": "closest_meaning",
+          "evidenceQuote": "It encompasses various aspects such as language, traditions, beliefs, and values.",
+          "explanationVi": "Đáp án đúng là B (includes). Từ gốc \"encompasses\". Câu gốc: \"It encompasses various aspects such as language, traditions, beliefs, and values.\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Trái nghĩa / Lệch sắc thái",
+              "noteVi": "A (excludes) không đồng nghĩa với \"encompasses\" trong ngữ cảnh."
+            },
+            {
+              "idx": 2,
+              "tag": "Trái nghĩa / Lệch sắc thái",
+              "noteVi": "C (diminishes) không đồng nghĩa với \"encompasses\" trong ngữ cảnh."
+            },
+            {
+              "idx": 3,
+              "tag": "Trái nghĩa / Lệch sắc thái",
+              "noteVi": "D (separates) không đồng nghĩa với \"encompasses\" trong ngữ cảnh."
+            }
+          ]
+        },
+        {
+          "num": 25,
+          "stem": "The word \"its\" in paragraph 5 refers to:",
+          "options": [
+            "cultural diversity",
+            "interaction",
+            "exchange of ideas and knowledge",
+            "unique experiences"
+          ],
+          "answerIndex": 0,
+          "subSkill": "reference",
+          "evidenceQuote": "Despite its benefits, cultural diversity also presents challenges.",
+          "explanationVi": "Đáp án đúng là A (cultural diversity). Dẫn chứng: \"Despite its benefits, cultural diversity also presents challenges.\". Phân tích bẫy loại trừ: B: Suy diễn ngoài phạm vi bài · C: Sai lệch / Đảo cực chi tiết · D: Sai lệch / Đảo cực chi tiết.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "B đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "C lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 26,
+          "stem": "The word \"enhance\" in paragraph 2 could be best replaced by:",
+          "options": [
+            "worsen",
+            "enrich",
+            "ignore",
+            "simplify"
+          ],
+          "answerIndex": 1,
+          "subSkill": "closest_meaning",
+          "evidenceQuote": "Moreover, cultural diversity can enhance social cohesion by encouraging people to work together and learn from one another.",
+          "explanationVi": "Đáp án đúng là B (enrich). Từ gốc \"enhance\". Câu gốc: \"Moreover, cultural diversity can enhance social cohesion by encouraging people to work together and learn from one another.\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Trái nghĩa / Lệch sắc thái",
+              "noteVi": "A (worsen) không đồng nghĩa với \"enhance\" trong ngữ cảnh."
+            },
+            {
+              "idx": 2,
+              "tag": "Trái nghĩa / Lệch sắc thái",
+              "noteVi": "C (ignore) không đồng nghĩa với \"enhance\" trong ngữ cảnh."
+            },
+            {
+              "idx": 3,
+              "tag": "Trái nghĩa / Lệch sắc thái",
+              "noteVi": "D (simplify) không đồng nghĩa với \"enhance\" trong ngữ cảnh."
+            }
+          ]
+        },
+        {
+          "num": 27,
+          "stem": "Which of the following best paraphrases the underlined sentence in paragraph 3?",
+          "options": [
+            "Education should avoid addressing cultural diversity.",
+            "Education plays no role in promoting cultural diversity.",
+            "Schools and universities should incorporate diverse perspectives.",
+            "Educational institutions should focus solely on local cultures."
+          ],
+          "answerIndex": 2,
+          "subSkill": "paraphrase_sentence",
+          "evidenceQuote": "Schools and universities can create inclusive environments by incorporating diverse perspectives into their curricula and encouraging students to engage with different cultures.",
+          "explanationVi": "Đáp án đúng là C (Schools and universities should incorporate diverse perspectives.). Dẫn chứng: \"Schools and universities can create inclusive environments by incorporating diverse perspectives into their curricula and encouraging students to engage with different cultures.\". Phân tích bẫy loại trừ: A: Sai lệch / Đảo cực chi tiết · B: Sai lệch / Đảo cực chi tiết · D: Bẫy tuyệt đối hóa (Extreme).",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "A lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 1,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "B lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy tuyệt đối hóa (Extreme)",
+              "noteVi": "D dùng từ khẳng định tuyệt đối (only/always/never/all...) vượt mức đoạn văn."
+            }
+          ]
+        },
+        {
+          "num": 28,
+          "stem": "Which of the following is TRUE according to the passage?",
+          "options": [
+            "Cultural diversity always leads to misunderstandings.",
+            "Cultural diversity has no impact on creativity.",
+            "Cultural diversity can reduce prejudices and promote tolerance.",
+            "Cultural diversity is irrelevant in the workplace."
+          ],
+          "answerIndex": 2,
+          "subSkill": "detail_comprehension",
+          "evidenceQuote": "Additionally, exposure to diverse cultures at a young age can reduce prejudices and promote tolerance.",
+          "explanationVi": "Đáp án đúng là C (Cultural diversity can reduce prejudices and promote tolerance.). Dẫn chứng: \"Additionally, exposure to diverse cultures at a young age can reduce prejudices and promote tolerance.\". Phân tích bẫy loại trừ: A: Bẫy tuyệt đối hóa (Extreme) · B: Sai lệch / Đảo cực chi tiết · D: Sai lệch / Đảo cực chi tiết.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy tuyệt đối hóa (Extreme)",
+              "noteVi": "A dùng từ khẳng định tuyệt đối (only/always/never/all...) vượt mức đoạn văn."
+            },
+            {
+              "idx": 1,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "B lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 29,
+          "stem": "In which paragraph does the writer mention the role of cultural diversity in the workplace?",
+          "options": [
+            "Paragraph 1",
+            "Paragraph 2",
+            "Paragraph 3",
+            "Paragraph 4"
+          ],
+          "answerIndex": 3,
+          "subSkill": "detail_comprehension",
+          "evidenceQuote": "In the workplace, cultural diversity can boost productivity and creativity.",
+          "explanationVi": "Đáp án đúng là D (Paragraph 4). Dẫn chứng: \"In the workplace, cultural diversity can boost productivity and creativity.\". Phân tích bẫy loại trừ: A: Suy diễn ngoài phạm vi bài · B: Suy diễn ngoài phạm vi bài · C: Suy diễn ngoài phạm vi bài.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "A đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 1,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "B đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 2,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "C đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            }
+          ]
+        },
+        {
+          "num": 30,
+          "stem": "In which paragraph does the writer discuss the challenges of cultural diversity?",
+          "options": [
+            "Paragraph 1",
+            "Paragraph 2",
+            "Paragraph 3",
+            "Paragraph 5"
+          ],
+          "answerIndex": 3,
+          "subSkill": "detail_comprehension",
+          "evidenceQuote": "Despite its benefits, cultural diversity also presents challenges.",
+          "explanationVi": "Đáp án đúng là D (Paragraph 5). Dẫn chứng: \"Despite its benefits, cultural diversity also presents challenges.\". Phân tích bẫy loại trừ: A: Suy diễn ngoài phạm vi bài · B: Suy diễn ngoài phạm vi bài · C: Suy diễn ngoài phạm vi bài.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "A đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 1,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "B đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 2,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "C đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sectionId": "s6-reading_10",
+      "questionType": "reading_10",
+      "questionRange": [
+        31,
+        40
+      ],
+      "instruction": "Read the following passage about a multicultural world and mark the letter A, B, C, or D on your answer sheet to indicate the best answer to each of the following questions from 31 to 40.",
+      "passageText": "[I] In today’s interconnected world, multiculturalism has become increasingly prevalent as people from diverse\ncultural backgrounds live and work together in the same communities. [II] Multiculturalism fosters cultural diversity,\npromoting understanding and tolerance among individuals with different perspectives and traditions (Banks, 2015). [III]\nHowever, while multiculturalism brings many benefits, it also poses certain challenges that need to be addressed to\nachieve a harmonious society (Parekh, 2000). [IV]\nOne of the key benefits of multiculturalism is the enrichment of society through diverse perspectives. Different\ncultural backgrounds contribute unique ideas, art forms, and traditions, which can lead to a more vibrant and innovative\ncommunity. For instance, diverse viewpoints in the workplace often drive creativity and lead to better problem -solving\nsolutions. Additionally, exposure to various cultures can increase people's awareness and acceptance of others, thus\nreducing discrimination and promoting social cohesion.\nHowever, a multicultural society is not without its challenges. Language barriers, for example, can hinder\ncommunication and understanding among individuals. Miscommunication due to language differences can lead to\nmisunderstandings or even conflicts. Furthermore, people may feel divided by their cultural identities, which can create a\nsense of \"us versus them.\" Some argue that without efforts to bridge cultural differences, multiculturalism might\nunintentionally lead to social fragmentation (Modood, 2007).\nTo foster a successful multicultural society, it is essential to promote inclusive policies and encourage intercultural\ndialogue. Schools and workplaces can play a significant role by celebrating diversity and teaching cultural\nunderstanding. When people actively engage with different cultures, they are more likely to find common ground and\ndevelop mutual respect, which helps create a stronger, more unified community (Berry, 2011).\n(Adapted from Multiculturalism in Society by Banks, Parekh, and others)",
+      "questions": [
+        {
+          "num": 31,
+          "stem": "Where in paragraph I does the following sentence best fit?\nPeople today can access a wider range of cultural experiences than ever before.",
+          "options": [
+            "[I]",
+            "[II]",
+            "[III]",
+            "[IV]"
+          ],
+          "answerIndex": 1,
+          "subSkill": "sentence_insertion",
+          "evidenceQuote": "[II] Multiculturalism fosters cultural diversity, promoting understanding and tolerance among individuals with different perspectives and traditions (Banks, 2015).",
+          "explanationVi": "Đáp án đúng là B ([II]). Dẫn chứng: \"[II] Multiculturalism fosters cultural diversity, promoting understanding and tolerance among individuals with different perspectives and traditions (Banks, 2015).\". Phân tích bẫy loại trừ: A: Suy diễn ngoài phạm vi bài · C: Suy diễn ngoài phạm vi bài · D: Suy diễn ngoài phạm vi bài.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "A đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 2,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "C đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 3,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "D đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            }
+          ]
+        },
+        {
+          "num": 32,
+          "stem": "The phrase \"social cohesion\" in paragraph 2 could be best replaced by ____.",
+          "options": [
+            "social conflict",
+            "social unity",
+            "cultural diversity",
+            "cultural competition"
+          ],
+          "answerIndex": 1,
+          "subSkill": "closest_meaning",
+          "evidenceQuote": "Additionally, exposure to various cultures can increase people's awareness and acceptance of others, thus reducing discrimination and promoting social cohesion.",
+          "explanationVi": "Đáp án đúng là B (social unity). Từ gốc \"social cohesion\". Câu gốc: \"Additionally, exposure to various cultures can increase people's awareness and acceptance of others, thus reducing discrimination and promoting social cohesion.\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Trái nghĩa / Lệch sắc thái",
+              "noteVi": "A (social conflict) không đồng nghĩa với \"social cohesion\" trong ngữ cảnh."
+            },
+            {
+              "idx": 2,
+              "tag": "Trái nghĩa / Lệch sắc thái",
+              "noteVi": "C (cultural diversity) không đồng nghĩa với \"social cohesion\" trong ngữ cảnh."
+            },
+            {
+              "idx": 3,
+              "tag": "Trái nghĩa / Lệch sắc thái",
+              "noteVi": "D (cultural competition) không đồng nghĩa với \"social cohesion\" trong ngữ cảnh."
+            }
+          ]
+        },
+        {
+          "num": 33,
+          "stem": "The word \"they\" in paragraph 4 refers to ____.",
+          "options": [
+            "schools",
+            "workplaces",
+            "people",
+            "policies"
+          ],
+          "answerIndex": 2,
+          "subSkill": "reference",
+          "evidenceQuote": "When people actively engage with different cultures, they are more likely to find common ground and develop mutual respect, which helps create a stronger, more unified community (Berry, 2011).",
+          "explanationVi": "Đáp án đúng là C (people). Dẫn chứng: \"When people actively engage with different cultures, they are more likely to find common ground and develop mutual respect, which helps create a stronger, more unified community (Berry, 2011).\". Phân tích bẫy loại trừ: A: Suy diễn ngoài phạm vi bài · B: Suy diễn ngoài phạm vi bài · D: Suy diễn ngoài phạm vi bài.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "A đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 1,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "B đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 3,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "D đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            }
+          ]
+        },
+        {
+          "num": 34,
+          "stem": "According to paragraph 2, which of the following is NOT an advantage of multiculturalism?",
+          "options": [
+            "Enhanced creativity",
+            "Increased awareness of other cultures",
+            "Encouragement of discrimination",
+            "Better problem-solving skills"
+          ],
+          "answerIndex": 2,
+          "subSkill": "detail_comprehension",
+          "evidenceQuote": "However, while multiculturalism brings many benefits, it also poses certain challenges that need to be addressed to achieve a harmonious society (Parekh, 2000).",
+          "explanationVi": "Đáp án đúng là C (Encouragement of discrimination). Dẫn chứng: \"However, while multiculturalism brings many benefits, it also poses certain challenges that need to be addressed to achieve a harmonious society (Parekh, 2000).\". Phân tích bẫy loại trừ: A: Suy diễn ngoài phạm vi bài · B: Sai lệch / Đảo cực chi tiết · D: Sai lệch / Đảo cực chi tiết.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "A đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 1,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "B lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 35,
+          "stem": "Which of the following best summarizes paragraph 3?",
+          "options": [
+            "Multiculturalism strengthens communication and understanding without any challenges.",
+            "Multiculturalism creates a divide in society, making communication difficult.",
+            "Multiculturalism faces language and identity barriers that may lead to social fragmentation.",
+            "Multiculturalism allows seamless interaction across cultural and language differences."
+          ],
+          "answerIndex": 2,
+          "subSkill": "main_idea_summary",
+          "evidenceQuote": "One of the key benefits of multiculturalism is the enrichment of society through diverse perspectives.",
+          "explanationVi": "Đáp án đúng là C (Multiculturalism faces language and identity barriers that may lead to social fragmentation.). Dẫn chứng: \"One of the key benefits of multiculturalism is the enrichment of society through diverse perspectives.\". Phân tích bẫy loại trừ: A: Bẫy tuyệt đối hóa (Extreme) · B: Sai lệch / Đảo cực chi tiết · D: Sai lệch / Đảo cực chi tiết.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy tuyệt đối hóa (Extreme)",
+              "noteVi": "A dùng từ khẳng định tuyệt đối (only/always/never/all...) vượt mức đoạn văn."
+            },
+            {
+              "idx": 1,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "B lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 36,
+          "stem": "The word \"fragmentation\" in paragraph 3 is CLOSEST in meaning to ____.",
+          "options": [
+            "unity",
+            "division",
+            "cooperation",
+            "similarity"
+          ],
+          "answerIndex": 1,
+          "subSkill": "closest_meaning",
+          "evidenceQuote": "Furthermore, people may feel divided by their cultural identities, which can create a sense of \"us versus them.\" Some argue that without efforts to bridge cultural differences, multiculturalism might unintentionally lead to social fragmenta",
+          "explanationVi": "Đáp án đúng là B (division). Từ gốc \"fragmentation\" đồng nghĩa với B (division: phân ban chi nhánh quản lý). Câu gốc: \"Furthermore, people may feel divided by their cultural identities, which can create a sense of \"us versus them.\" Some argue that without efforts to bridge cultural differences, multiculturalism might unintentionally lead to social fragmenta\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Trái nghĩa / Lệch sắc thái",
+              "noteVi": "A (unity) không đồng nghĩa với \"fragmentation\" trong ngữ cảnh."
+            },
+            {
+              "idx": 2,
+              "tag": "Trái nghĩa / Lệch sắc thái",
+              "noteVi": "C (cooperation) không đồng nghĩa với \"fragmentation\" trong ngữ cảnh."
+            },
+            {
+              "idx": 3,
+              "tag": "Trái nghĩa / Lệch sắc thái",
+              "noteVi": "D (similarity) không đồng nghĩa với \"fragmentation\" trong ngữ cảnh."
+            }
+          ]
+        },
+        {
+          "num": 37,
+          "stem": "Which of the following is TRUE according to the passage?",
+          "options": [
+            "A multicultural society guarantees equal understanding among all cultural groups.",
+            "Language differences in multicultural societies can sometimes cause misunderstandings.",
+            "Schools should avoid addressing cultural differences to maintain harmony.",
+            "Multiculturalism leads to isolation rather than promoting social connections."
+          ],
+          "answerIndex": 1,
+          "subSkill": "detail_comprehension",
+          "evidenceQuote": "Miscommunication due to language differences can lead to misunderstandings or even conflicts.",
+          "explanationVi": "Đáp án đúng là B (Language differences in multicultural societies can sometimes cause misunderstandings.). Dẫn chứng: \"Miscommunication due to language differences can lead to misunderstandings or even conflicts.\". Phân tích bẫy loại trừ: A: Bẫy tuyệt đối hóa (Extreme) · C: Sai lệch / Đảo cực chi tiết · D: Sai lệch / Đảo cực chi tiết.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy tuyệt đối hóa (Extreme)",
+              "noteVi": "A dùng từ khẳng định tuyệt đối (only/always/never/all...) vượt mức đoạn văn."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "C lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 38,
+          "stem": "Which of the following best paraphrases the underlined sentence in paragraph 4?",
+          "options": [
+            "People engaging with different cultures can lessen cultural respect.",
+            "Schools and workplaces should limit exposure to diverse cultures.",
+            "Experiencing various cultures increases understanding and strengthens communities.",
+            "Multicultural societies struggle with finding mutual understanding among people."
+          ],
+          "answerIndex": 2,
+          "subSkill": "paraphrase_sentence",
+          "evidenceQuote": "Language barriers, for example, can hinder communication and understanding among individuals.",
+          "explanationVi": "Đáp án đúng là C (Experiencing various cultures increases understanding and strengthens communities.). Dẫn chứng: \"Language barriers, for example, can hinder communication and understanding among individuals.\". Phân tích bẫy loại trừ: A: Sai lệch / Đảo cực chi tiết · B: Sai lệch / Đảo cực chi tiết · D: Sai lệch / Đảo cực chi tiết.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "A lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 1,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "B lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 39,
+          "stem": "Which of the following can be inferred from the passage?",
+          "options": [
+            "Multiculturalism eliminates all societal conflicts by promoting tolerance.",
+            "Without inclusive efforts, multicultural societies may experience social divides.",
+            "Multicultural societies lack creativity and diversity in problem-solving.",
+            "Multiculturalism hinders personal identity formation in most communities."
+          ],
+          "answerIndex": 1,
+          "subSkill": "inference",
+          "evidenceQuote": "Furthermore, people may feel divided by their cultural identities, which can create a sense of \"us versus them.\" Some argue that without efforts to bridge cultural differences, multiculturalism might unintentionally lead to social fragmenta",
+          "explanationVi": "Đáp án đúng là B (Without inclusive efforts, multicultural societies may experience social divides.). Dẫn chứng: \"Furthermore, people may feel divided by their cultural identities, which can create a sense of \"us versus them.\" Some argue that without efforts to bridge cultural differences, multiculturalism might unintentionally lead to social fragmenta\". Phân tích bẫy loại trừ: A: Bẫy tuyệt đối hóa (Extreme) · C: Sai lệch / Đảo cực chi tiết · D: Sai lệch / Đảo cực chi tiết.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy tuyệt đối hóa (Extreme)",
+              "noteVi": "A dùng từ khẳng định tuyệt đối (only/always/never/all...) vượt mức đoạn văn."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "C lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 40,
+          "stem": "Which of the following best summarizes the passage?",
+          "options": [
+            "Multiculturalism enhances society by bringing diversity and creativity, though it requires proactive measures to address language and identity challenges.",
+            "Multiculturalism complicates communication and brings little benefit to modern society.",
+            "Multiculturalism limits individuals' understanding of other cultures and increases social tension.",
+            "A multicultural society promotes complete unity and eliminates social barriers."
+          ],
+          "answerIndex": 0,
+          "subSkill": "main_idea_summary",
+          "evidenceQuote": "[III] However, while multiculturalism brings many benefits, it also poses certain challenges that need to be addressed to achieve a harmonious society (Parekh, 2000).",
+          "explanationVi": "Đáp án đúng là A (Multiculturalism enhances society by bringing diversity and creativity, though it requires proactive measures to address language and identity challenges.). Dẫn chứng: \"[III] However, while multiculturalism brings many benefits, it also poses certain challenges that need to be addressed to achieve a harmonious society (Parekh, 2000).\". Phân tích bẫy loại trừ: B: Sai lệch / Đảo cực chi tiết · C: Sai lệch / Đảo cực chi tiết · D: Sai lệch / Đảo cực chi tiết.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "B lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "C lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "pool": "drill"
+}

@@ -1,0 +1,1325 @@
+{
+  "examId": "thpt-2025-21",
+  "title": "Đề Chuẩn Cấu Trúc GDPT 2018 — Bộ Mẫu Số 12",
+  "year": 2025,
+  "sourceType": "de_chuan_2025",
+  "difficultyBand": "medium",
+  "durationMinutes": 50,
+  "totalQuestions": 40,
+  "fingerprint": "a882482f2358",
+  "sections": [
+    {
+      "sectionId": "s1-announcement_cloze",
+      "questionType": "announcement_cloze",
+      "questionRange": [
+        1,
+        6
+      ],
+      "instruction": "Read the following advertisement and mark the letter A, B, C or D on your answer sheet to indicate the option that best fits each of the numbered blanks from 1 to 6.",
+      "passageText": "LEARN A NEW LANGUAGE WITH EASE\nAre you ready to become fluent in another language? Our innovative language program makes it easy\nand fun! Choose at least 50 languages and start learning (1) _____ interactive lessons that are designed to be\nengaging and effective. Whether you're a beginner or advanced learner, our courses are tailored to meet your\nneeds. You’ll (2) _____ vocabulary, grammar, and conversation skills through practical exercises and real-life\nscenarios. In no time, you'll be able to (3) _____ confidently with native speakers. Start your language journey\nnow (4) _____ a world of opportunities. Sign up today, (5) _____ you to take your free trial. Learning a new\nlanguage has never been (6) _____!",
+      "questions": [
+        {
+          "num": 1,
+          "stem": "",
+          "options": [
+            "to",
+            "through",
+            "on",
+            "by"
+          ],
+          "answerIndex": 1,
+          "subSkill": "preposition",
+          "evidenceQuote": "Choose at least 50 languages and start learning (1) _____ interactive lessons that are designed to be engaging and effective.",
+          "explanationVi": "Chọn B (through). Cụm giới từ cố định đi kèm danh từ hoặc tính/động từ ngay trước hoặc sau chỗ trống. Ngữ cảnh tại chỗ trống (1): \"Choose at least 50 languages and start learning (1) _____ interactive lessons that are designed to be engaging and effective.\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy preposition",
+              "noteVi": "A (to) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy preposition",
+              "noteVi": "C (on) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy preposition",
+              "noteVi": "D (by) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 2,
+          "stem": "",
+          "options": [
+            "memorize",
+            "commemorate",
+            "memory",
+            "memorialize"
+          ],
+          "answerIndex": 0,
+          "subSkill": "word_choice",
+          "evidenceQuote": "You’ll (2) _____ vocabulary, grammar, and conversation skills through practical exercises and real-life scenarios.",
+          "explanationVi": "Chọn A (memorize). Đối chiếu sắc thái nghĩa của 4 từ cùng từ loại để chọn từ khớp nhất với chủ đề đoạn. Ngữ cảnh tại chỗ trống (2): \"You’ll (2) _____ vocabulary, grammar, and conversation skills through practical exercises and real-life scenarios.\". Đối chiếu từ vựng: Nhiễu C (memory): bộ nhớ lưu trữ.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Bẫy word_choice",
+              "noteVi": "B (commemorate) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "C (memory): bộ nhớ lưu trữ"
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_choice",
+              "noteVi": "D (memorialize) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 3,
+          "stem": "",
+          "options": [
+            "manage",
+            "communicate",
+            "hear",
+            "listen"
+          ],
+          "answerIndex": 1,
+          "subSkill": "word_choice",
+          "evidenceQuote": "In no time, you'll be able to (3) _____ confidently with native speakers.",
+          "explanationVi": "Chọn B (communicate). Đối chiếu sắc thái nghĩa của 4 từ cùng từ loại để chọn từ khớp nhất với chủ đề đoạn. Ngữ cảnh tại chỗ trống (3): \"In no time, you'll be able to (3) _____ confidently with native speakers.\". Đối chiếu từ vựng: Nhiễu A (manage): Quản lý, điều hành; xoay sở thành công | Nhiễu D (listen): lắng nghe thấu hiểu.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "A (manage): Quản lý, điều hành; xoay sở thành công"
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy word_choice",
+              "noteVi": "C (hear) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "D (listen): lắng nghe thấu hiểu"
+            }
+          ]
+        },
+        {
+          "num": 4,
+          "stem": "",
+          "options": [
+            "to unlocking",
+            "or unlock",
+            "and you’ll unlock",
+            "and to unlock"
+          ],
+          "answerIndex": 2,
+          "subSkill": "phrasal_or_collocation",
+          "evidenceQuote": "Start your language journey now (4) _____ a world of opportunities.",
+          "explanationVi": "Chọn C (and you’ll unlock). Kiểm tra cụm động từ (phrasal verb) hoặc collocation cố định hợp ngữ cảnh. Ngữ cảnh tại chỗ trống (4): \"Start your language journey now (4) _____ a world of opportunities.\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy phrasal_or_collocation",
+              "noteVi": "A (to unlocking) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy phrasal_or_collocation",
+              "noteVi": "B (or unlock) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy phrasal_or_collocation",
+              "noteVi": "D (and to unlock) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 5,
+          "stem": "",
+          "options": [
+            "enabling",
+            "enable",
+            "which enables",
+            "that enables"
+          ],
+          "answerIndex": 2,
+          "subSkill": "word_choice",
+          "evidenceQuote": "Sign up today, (5) _____ you to take your free trial.",
+          "explanationVi": "Chọn C (which enables). Đối chiếu sắc thái nghĩa của 4 từ cùng từ loại để chọn từ khớp nhất với chủ đề đoạn. Ngữ cảnh tại chỗ trống (5): \"Sign up today, (5) _____ you to take your free trial.\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy word_choice",
+              "noteVi": "A (enabling) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy word_choice",
+              "noteVi": "B (enable) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_choice",
+              "noteVi": "D (that enables) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 6,
+          "stem": "",
+          "options": [
+            "easier",
+            "easiest",
+            "as easy",
+            "easy"
+          ],
+          "answerIndex": 0,
+          "subSkill": "word_choice",
+          "evidenceQuote": "Learning a new language has never been (6) _____!",
+          "explanationVi": "Chọn A (easier). Đối chiếu sắc thái nghĩa của 4 từ cùng từ loại để chọn từ khớp nhất với chủ đề đoạn. Ngữ cảnh tại chỗ trống (6): \"Learning a new language has never been (6) _____!\".",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Bẫy word_choice",
+              "noteVi": "B (easiest) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy word_choice",
+              "noteVi": "C (as easy) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_choice",
+              "noteVi": "D (easy) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sectionId": "s2-leaflet_cloze",
+      "questionType": "leaflet_cloze",
+      "questionRange": [
+        7,
+        12
+      ],
+      "instruction": "Read the following leaflet and mark the letter A, B, C or D on your answer sheet to indicate the option that best fits each of the numbered blanks from 7 to 12.",
+      "passageText": "Healthy Eating for a Better You\nDo you want to improve your eating habits and feel more energized throughout the day? Follow these\npractical tips for a healthier lifestyle.\nNutritional Insights: Many people are unaware that skipping meals can slow down your metabolism and\n(7) _____ your ability to burn calories. It’s also important to consume a balanced diet with the right nutrients,\nas over 50% of adults fail to meet the (8) _____ of vegetables.\nHealthy Habits to Start Today!\n● Eat breakfast! A nutritious meal in the morning can help (9) _____ steady energy through the day.\n● Choose whole grains! Swap refined carbs with whole grains like oats or brown rice, (10) _____ a more\nbalanced diet.\n● Stay hydrated! Drink water regularly to avoid dehydration and overheating (11) _____ your energy and\nfocus.\n● Avoid sugary snacks! Too much sugar can lead to a quick spike in energy, (12) _____ by a crash that leaves\nyou feeling tired and sluggish.",
+      "questions": [
+        {
+          "num": 7,
+          "stem": "",
+          "options": [
+            "decrease",
+            "reduce",
+            "lessen",
+            "keep"
+          ],
+          "answerIndex": 1,
+          "subSkill": "word_choice",
+          "evidenceQuote": "Nutritional Insights: Many people are unaware that skipping meals can slow down your metabolism and (7) _____ your ability to burn calories.",
+          "explanationVi": "Chọn B (reduce). Đối chiếu sắc thái nghĩa của 4 từ cùng từ loại để chọn từ khớp nhất với chủ đề đoạn. Ngữ cảnh tại chỗ trống (7): \"Nutritional Insights: Many people are unaware that skipping meals can slow down your metabolism and (7) _____ your ability to burn calories.\". Đối chiếu từ vựng: Đúng B (reduce): cắt giảm bớt.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy word_choice",
+              "noteVi": "A (decrease) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy word_choice",
+              "noteVi": "C (lessen) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_choice",
+              "noteVi": "D (keep) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 8,
+          "stem": "",
+          "options": [
+            "daily recommending number",
+            "recommending daily number",
+            "daily recommended number",
+            "recommended daily number"
+          ],
+          "answerIndex": 2,
+          "subSkill": "word_order_or_collocation",
+          "evidenceQuote": "It’s also important to consume a balanced diet with the right nutrients, as over 50% of adults fail to meet the (8) _____ of vegetables.",
+          "explanationVi": "Chọn C (daily recommended number). Áp dụng trật tự cụm danh từ / tính từ tự nhiên (OSASCOMP) và ngữ pháp câu. Ngữ cảnh tại chỗ trống (8): \"It’s also important to consume a balanced diet with the right nutrients, as over 50% of adults fail to meet the (8) _____ of vegetables.\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy word_order_or_collocation",
+              "noteVi": "A (daily recommending number) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy word_order_or_collocation",
+              "noteVi": "B (recommending daily number) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_order_or_collocation",
+              "noteVi": "D (recommended daily number) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 9,
+          "stem": "",
+          "options": [
+            "remain",
+            "delay",
+            "replay",
+            "maintain"
+          ],
+          "answerIndex": 3,
+          "subSkill": "word_choice",
+          "evidenceQuote": "A nutritious meal in the morning can help (9) _____ steady energy through the day.",
+          "explanationVi": "Chọn D (maintain). Đối chiếu sắc thái nghĩa của 4 từ cùng từ loại để chọn từ khớp nhất với chủ đề đoạn. Ngữ cảnh tại chỗ trống (9): \"A nutritious meal in the morning can help (9) _____ steady energy through the day.\". Đối chiếu từ vựng: Nhiễu B (delay): hoãn hoãn chuyến bay.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy word_choice",
+              "noteVi": "A (remain) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "B (delay): hoãn hoãn chuyến bay"
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy word_choice",
+              "noteVi": "C (replay) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 10,
+          "stem": "",
+          "options": [
+            "which ensures",
+            "and make sure",
+            "that ensures",
+            "which make sure"
+          ],
+          "answerIndex": 0,
+          "subSkill": "word_order_or_collocation",
+          "evidenceQuote": "Swap refined carbs with whole grains like oats or brown rice, (10) _____ a more balanced diet.",
+          "explanationVi": "Chọn A (which ensures). Áp dụng trật tự cụm danh từ / tính từ tự nhiên (OSASCOMP) và ngữ pháp câu. Ngữ cảnh tại chỗ trống (10): \"Swap refined carbs with whole grains like oats or brown rice, (10) _____ a more balanced diet.\".",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Bẫy word_order_or_collocation",
+              "noteVi": "B (and make sure) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy word_order_or_collocation",
+              "noteVi": "C (that ensures) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_order_or_collocation",
+              "noteVi": "D (which make sure) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 11,
+          "stem": "",
+          "options": [
+            "and lower",
+            "that lower",
+            "or lower",
+            "to lower"
+          ],
+          "answerIndex": 1,
+          "subSkill": "word_choice",
+          "evidenceQuote": "Drink water regularly to avoid dehydration and overheating (11) _____ your energy and focus.",
+          "explanationVi": "Chọn B (that lower). Đối chiếu sắc thái nghĩa của 4 từ cùng từ loại để chọn từ khớp nhất với chủ đề đoạn. Ngữ cảnh tại chỗ trống (11): \"Drink water regularly to avoid dehydration and overheating (11) _____ your energy and focus.\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy word_choice",
+              "noteVi": "A (and lower) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy word_choice",
+              "noteVi": "C (or lower) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_choice",
+              "noteVi": "D (to lower) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 12,
+          "stem": "",
+          "options": [
+            "which follows",
+            "which followed",
+            "follows",
+            "followed"
+          ],
+          "answerIndex": 3,
+          "subSkill": "word_choice",
+          "evidenceQuote": "Too much sugar can lead to a quick spike in energy, (12) _____ by a crash that leaves you feeling tired and sluggish.",
+          "explanationVi": "Chọn D (followed). Đối chiếu sắc thái nghĩa của 4 từ cùng từ loại để chọn từ khớp nhất với chủ đề đoạn. Ngữ cảnh tại chỗ trống (12): \"Too much sugar can lead to a quick spike in energy, (12) _____ by a crash that leaves you feeling tired and sluggish.\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy word_choice",
+              "noteVi": "A (which follows) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy word_choice",
+              "noteVi": "B (which followed) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy word_choice",
+              "noteVi": "C (follows) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sectionId": "s3-arrangement",
+      "questionType": "arrangement",
+      "questionRange": [
+        13,
+        17
+      ],
+      "instruction": "Mark the letter A, B, C or D on your answer sheet to indicate the best arrangement of utterances or sentences to make a meaningful exchange or text in each of the following questions from 13 to 17.",
+      "passageText": "",
+      "questions": [
+        {
+          "num": 13,
+          "stem": "a. Tom: Hi, Linda! Long time no see. What have you been up to?\nb. Tom: Wow, that’s awesome! Any big projects coming up?\nc. Linda: Hi, Tom! I’ve been working on a new app with my team at work.",
+          "options": [
+            "b-a-c",
+            "a-c-b",
+            "c-a-b",
+            "a-b-c"
+          ],
+          "answerIndex": 1,
+          "subSkill": "dialogue_order",
+          "evidenceQuote": "",
+          "explanationVi": "Đáp án đúng là B (a-c-b). Câu 'a' đứng đầu vì có lời chào / câu hỏi mở đầu tự nhiên; nối tiếp theo c. (câu triển khai chi tiết mạch ý liền trước) → b. (lời chào / câu hỏi mở đầu tự nhiên). Loại các phương án mở bằng (b, c) vì không phù hợp làm câu dẫn đầu đoạn.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "A đặt 'b.' lên đầu trong khi câu này mang lời chào / câu hỏi mở đầu tự nhiên."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "C đặt 'c.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            },
+            {
+              "idx": 3,
+              "tag": "Đứt mạch liên kết",
+              "noteVi": "D đảo sai trật tự chuyển ý sau câu 'a'."
+            }
+          ]
+        },
+        {
+          "num": 14,
+          "stem": "a. Mia: I'm really excited for the trip next month!\nb. Lisa: The food there is amazing! You’ll love it.\nc. Lisa: Absolutely! What are you most looking forward to?\nd. Mia: I can't wait to see the beaches and try the local food.\ne. Mia: I’m sure I will. How about you?",
+          "options": [
+            "a-b-c-e-d",
+            "a-c-d-b-e",
+            "a-c-d-b-e",
+            "a-d-b-c-e"
+          ],
+          "answerIndex": 2,
+          "subSkill": "dialogue_order",
+          "evidenceQuote": "",
+          "explanationVi": "Đáp án đúng là C (a-c-d-b-e). Câu 'a' đứng đầu vì có câu giới thiệu chủ đề / bối cảnh mở đầu; nối tiếp theo c. (lời chào / câu hỏi mở đầu tự nhiên) → d. (câu triển khai chi tiết mạch ý liền trước). Các phương án còn lại làm đứt quy chiếu giữa câu trước và câu sau.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Đứt mạch liên kết",
+              "noteVi": "A đảo sai trật tự chuyển ý sau câu 'a'."
+            },
+            {
+              "idx": 1,
+              "tag": "Đứt mạch liên kết",
+              "noteVi": "B đảo sai trật tự chuyển ý sau câu 'a'."
+            },
+            {
+              "idx": 3,
+              "tag": "Đứt mạch liên kết",
+              "noteVi": "D đảo sai trật tự chuyển ý sau câu 'a'."
+            }
+          ]
+        },
+        {
+          "num": 15,
+          "stem": "Hi Daniel,\na. You really helped me focus on improving my writing skills.\nb. Thanks a lot for the tips you gave me during our last study session.\nc. It was challenging, but I feel much more confident now.\nd. I still need some practice, though, especially with grammar.\ne. Hope we can meet up again soon for another session!\nBest,\nLaura",
+          "options": [
+            "b-a-d-c-e",
+            "b-c-a-d-e",
+            "b-a-c-d-e",
+            "a-b-c-e-d"
+          ],
+          "answerIndex": 2,
+          "subSkill": "paragraph_order",
+          "evidenceQuote": "",
+          "explanationVi": "Đáp án đúng là C (b-a-c-d-e). Câu 'b' đứng đầu vì có câu giới thiệu chủ đề / bối cảnh mở đầu; nối tiếp theo a. (câu triển khai chi tiết mạch ý liền trước) → c. (cụm/đại từ hồi chỉ quy chiếu về danh từ vừa nêu). Loại các phương án mở bằng (a) vì không phù hợp làm câu dẫn đầu đoạn.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Đứt mạch liên kết",
+              "noteVi": "A đảo sai trật tự chuyển ý sau câu 'b'."
+            },
+            {
+              "idx": 1,
+              "tag": "Đứt mạch liên kết",
+              "noteVi": "B đảo sai trật tự chuyển ý sau câu 'b'."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "D đặt 'a.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            }
+          ]
+        },
+        {
+          "num": 16,
+          "stem": "a. I also enjoy the flexibility of working from anywhere.\nb. Over the past year, I’ve discovered that remote work suits me perfectly.\nc. It allows me to balance my personal life while staying productive at work.\nd. In addition, it’s great for reducing my commuting time and expenses.\ne. Overall, I’ve found it to be a highly rewarding experience.",
+          "options": [
+            "b-a-d-c-e",
+            "a-b-c-d-e",
+            "b-c-a-d-e",
+            "b-a-c-e-d"
+          ],
+          "answerIndex": 0,
+          "subSkill": "paragraph_order",
+          "evidenceQuote": "",
+          "explanationVi": "Đáp án đúng là A (b-a-d-c-e). Câu 'b' đứng đầu vì có câu giới thiệu chủ đề / bối cảnh mở đầu; nối tiếp theo a. (câu triển khai chi tiết mạch ý liền trước) → d. (từ nối bổ sung luận điểm tiếp theo). Loại các phương án mở bằng (a) vì không phù hợp làm câu dẫn đầu đoạn.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "B đặt 'a.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            },
+            {
+              "idx": 2,
+              "tag": "Đứt mạch liên kết",
+              "noteVi": "C đảo sai trật tự chuyển ý sau câu 'b'."
+            },
+            {
+              "idx": 3,
+              "tag": "Đứt mạch liên kết",
+              "noteVi": "D đảo sai trật tự chuyển ý sau câu 'b'."
+            }
+          ]
+        },
+        {
+          "num": 17,
+          "stem": "a. Although the population has increased, public transportation hasn’t improved much.\nb. The city has grown rapidly in the last decade.\nc. New shopping centers, apartments, and parks have been built.\nd. Actually, traffic congestion has also become a serious problem.\ne. This is due to the lack of infrastructure to handle the growing number of residents.",
+          "options": [
+            "b-c-d-a-e",
+            "b-c-e-a-d",
+            "b-d-c-e-a",
+            "b-c-a-d-e"
+          ],
+          "answerIndex": 3,
+          "subSkill": "paragraph_order",
+          "evidenceQuote": "",
+          "explanationVi": "Đáp án đúng là D (b-c-a-d-e). Câu 'b' đứng đầu vì có câu giới thiệu chủ đề / bối cảnh mở đầu; nối tiếp theo c. (câu triển khai chi tiết mạch ý liền trước) → a. (từ nối chuyển ý tương phản (However/Yet...)). Các phương án còn lại làm đứt quy chiếu giữa câu trước và câu sau.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Đứt mạch liên kết",
+              "noteVi": "A đảo sai trật tự chuyển ý sau câu 'b'."
+            },
+            {
+              "idx": 1,
+              "tag": "Đứt mạch liên kết",
+              "noteVi": "B đảo sai trật tự chuyển ý sau câu 'b'."
+            },
+            {
+              "idx": 2,
+              "tag": "Đứt mạch liên kết",
+              "noteVi": "C đảo sai trật tự chuyển ý sau câu 'b'."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sectionId": "s4-information_filling",
+      "questionType": "information_filling",
+      "questionRange": [
+        18,
+        22
+      ],
+      "instruction": "Read the following passage about artificial intelligence and mark the letter A, B, C or D on your answer sheet to indicate the option that best fits each of the numbered blanks from 18 to 22.",
+      "passageText": "Many young people strive to be independent. (18) _______, and you don't have to rely on\nanyone else. However, to live independently, you need a number of life skills in order not to (19) _______ and\nolder brothers or sisters. One of the most important skills is time management (20) _______ and self -\nesteem. With good time management skills, you can perform your daily tasks, including your responsibilities at\nschool and at home with pleasing results. Moreover, you will not feel stressed when exam dates are\napproaching. These skills can also help you act more independently and responsibly, get better grades at school\nand (21) _______.\nDeveloping time-management skills is not as challenging as you may think. Firstly, make a plan for\nthings you need to do, including appointments and deadlines. Using a diary or apps on mobile devices will\nremind you of what you need to accomplish and when you need to accomplish it. Secondly, prioritize your\nactivities. You need to decide which tasks are the most urgent and important. Thirdly, develop routines\nbecause routines, when established, take less time for you to do your tasks.\nTime management skills are not hard to develop; once you master them, you will find out that they are\ngreat keys to success and (22) _______.",
+      "questions": [
+        {
+          "num": 18,
+          "stem": "",
+          "options": [
+            "Meaning you are able to take care of yourself.",
+            "What means you are able to take care of yourself.",
+            "That means you are able to take care of yourself.",
+            "Meant that you are able to take care of yourself."
+          ],
+          "answerIndex": 2,
+          "subSkill": "clause_coherence",
+          "evidenceQuote": "(18) _______, and you don't have to rely on anyone else.",
+          "explanationVi": "Chọn C (That means you are able to take care of yourself.). Chọn mệnh đề giữ nguyên chủ ngữ logic và nối mạch nguyên nhân – hệ quả trực tiếp với câu trước/sau chỗ trống. Ngữ cảnh tại chỗ trống (18): \"(18) _______, and you don't have to rely on anyone else.\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "A (Meaning you are able to take care of yourself.) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "B (What means you are able to take care of yourself.) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "D (Meant that you are able to take care of yourself.) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 19,
+          "stem": "",
+          "options": [
+            "depend on your parents",
+            "depended on your parents",
+            "to depend on your parents",
+            "depending on your parents"
+          ],
+          "answerIndex": 0,
+          "subSkill": "clause_coherence",
+          "evidenceQuote": "However, to live independently, you need a number of life skills in order not to (19) _______ and older brothers or sisters.",
+          "explanationVi": "Chọn A (depend on your parents). Chọn mệnh đề giữ nguyên chủ ngữ logic và nối mạch nguyên nhân – hệ quả trực tiếp với câu trước/sau chỗ trống. Ngữ cảnh tại chỗ trống (19): \"However, to live independently, you need a number of life skills in order not to (19) _______ and older brothers or sisters.\".",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "B (depended on your parents) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "C (to depend on your parents) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "D (depending on your parents) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 20,
+          "stem": "",
+          "options": [
+            "can help you build your confidence",
+            "which can help you build your confidence",
+            "where can help you build your confidence",
+            "can be helped to build your confidence"
+          ],
+          "answerIndex": 1,
+          "subSkill": "clause_coherence",
+          "evidenceQuote": "One of the most important skills is time management (20) _______ and self - esteem.",
+          "explanationVi": "Chọn B (which can help you build your confidence). Chọn mệnh đề giữ nguyên chủ ngữ logic và nối mạch nguyên nhân – hệ quả trực tiếp với câu trước/sau chỗ trống. Ngữ cảnh tại chỗ trống (20): \"One of the most important skills is time management (20) _______ and self - esteem.\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "A (can help you build your confidence) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "C (where can help you build your confidence) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "D (can be helped to build your confidence) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 21,
+          "stem": "",
+          "options": [
+            "have more for family and friends time",
+            "family and friends have more time for",
+            "have more time for your family and friends",
+            "family and friends have for more time"
+          ],
+          "answerIndex": 2,
+          "subSkill": "clause_coherence",
+          "evidenceQuote": "These skills can also help you act more independently and responsibly, get better grades at school and (21) _______.",
+          "explanationVi": "Chọn C (have more time for your family and friends). Chọn mệnh đề giữ nguyên chủ ngữ logic và nối mạch nguyên nhân – hệ quả trực tiếp với câu trước/sau chỗ trống. Ngữ cảnh tại chỗ trống (21): \"These skills can also help you act more independently and responsibly, get better grades at school and (21) _______.\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "A (have more for family and friends time) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "B (family and friends have more time for) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "D (family and friends have for more time) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 22,
+          "stem": "",
+          "options": [
+            "you can become independent.",
+            "her can become independent.",
+            "this they can become independent.",
+            "that they can become independent"
+          ],
+          "answerIndex": 0,
+          "subSkill": "clause_coherence",
+          "evidenceQuote": "Time management skills are not hard to develop; once you master them, you will find out that they are great keys to success and (22) _______.",
+          "explanationVi": "Chọn A (you can become independent.). Chọn mệnh đề giữ nguyên chủ ngữ logic và nối mạch nguyên nhân – hệ quả trực tiếp với câu trước/sau chỗ trống. Ngữ cảnh tại chỗ trống (22): \"Time management skills are not hard to develop; once you master them, you will find out that they are great keys to success and (22) _______.\".",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "B (her can become independent.) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "C (this they can become independent.) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "D (that they can become independent) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sectionId": "s5-reading_8",
+      "questionType": "reading_8",
+      "questionRange": [
+        23,
+        30
+      ],
+      "instruction": "Read the following passage about wildlife conservation and mark the letter A, B, C, or D on your answer sheet to indicate the best answer to each of the following questions from 23 to 30.",
+      "passageText": "Wildlife conservation is a crucial endeavour that aims to protect animal species and their habitats. This\neffort is essential for maintaining biodiversity and ensuring the health of our ecosystems. Human activities\nsuch as deforestation, pollution, and climate change are some of the primary threats to wildlife. Conservation\ninitiatives strive to mitigate these impacts through various strategies.\nOne significant aspect of wildlife conservation is the establishment of protected areas. National parks,\nwildlife reserves, and marine protected areas are created to provide safe havens for endangered species. These\nareas not only protect wildlife but also offer opportunities for scientific research and eco-tourism, which can\nbenefit local economies.\n\nAnother important approach is the reintroduction of species into their natural habitats. This method has been\nsuccessful in bringing several species back from the brink of extinction. Conservationists carefully monitor and\nsupport these reintroduced populations to ensure their survival.\nEducation and awareness campaigns play a pivotal role in wildlife conservation as well. By educating the\npublic about the importance of biodiversity and the threats facing wildlife, these campaigns foster a sense of\nresponsibility and encourage community involvement in conservation efforts.\nTechnological advancements are also aiding conservation efforts. Innovations such as satellite tracking,\nDNA analysis, and drone surveillance help researchers gather critical data and monitor wildlife populations\nmore effectively. These tools enable more informed decision-making and efficient conservation strategies.",
+      "questions": [
+        {
+          "num": 23,
+          "stem": "Which of the following is NOT mentioned as a threat to wildlife?",
+          "options": [
+            "Deforestation",
+            "Pollution",
+            "Climate change",
+            "Urbanization"
+          ],
+          "answerIndex": 3,
+          "subSkill": "negative_fact",
+          "evidenceQuote": "Human activities such as deforestation, pollution, and climate change are some of the primary threats to wildlife.",
+          "explanationVi": "Đáp án đúng là D (Urbanization). Dẫn chứng: \"Human activities such as deforestation, pollution, and climate change are some of the primary threats to wildlife.\". Phân tích bẫy loại trừ: A: Thông tin xuất hiện trong đoạn văn · B: Thông tin xuất hiện trong đoạn văn · C: Có nhắc trong bài (bị loại vì đề hỏi NOT/EXCEPT).",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Thông tin xuất hiện trong đoạn văn",
+              "noteVi": "A thuộc nhóm chi tiết có căn cứ trong bài đọc."
+            },
+            {
+              "idx": 1,
+              "tag": "Thông tin xuất hiện trong đoạn văn",
+              "noteVi": "B thuộc nhóm chi tiết có căn cứ trong bài đọc."
+            },
+            {
+              "idx": 2,
+              "tag": "Có nhắc trong bài (bị loại vì đề hỏi NOT/EXCEPT)",
+              "noteVi": "C chứa thông tin đã đề cập (climate, change) nên loại."
+            }
+          ]
+        },
+        {
+          "num": 24,
+          "stem": "The word \"establishment\" in paragraph 2 is closest in meaning to:",
+          "options": [
+            "creation",
+            "destruction",
+            "preservation",
+            "alteration"
+          ],
+          "answerIndex": 0,
+          "subSkill": "closest_meaning",
+          "evidenceQuote": "One significant aspect of wildlife conservation is the establishment of protected areas.",
+          "explanationVi": "Đáp án đúng là A (creation). Từ gốc \"establishment\". Câu gốc: \"One significant aspect of wildlife conservation is the establishment of protected areas.\".",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Trái nghĩa / Lệch sắc thái",
+              "noteVi": "B (destruction) không đồng nghĩa với \"establishment\" trong ngữ cảnh."
+            },
+            {
+              "idx": 2,
+              "tag": "Trái nghĩa / Lệch sắc thái",
+              "noteVi": "C (preservation): việc bảo tồn di sản"
+            },
+            {
+              "idx": 3,
+              "tag": "Trái nghĩa / Lệch sắc thái",
+              "noteVi": "D (alteration) không đồng nghĩa với \"establishment\" trong ngữ cảnh."
+            }
+          ]
+        },
+        {
+          "num": 25,
+          "stem": "The word \"their\" in paragraph 3 refers to:",
+          "options": [
+            "natural habitats",
+            "conservationists",
+            "reintroduced populations",
+            "species"
+          ],
+          "answerIndex": 3,
+          "subSkill": "reference",
+          "evidenceQuote": "Another important approach is the reintroduction of species into their natural habitats.",
+          "explanationVi": "Đáp án đúng là D (species). Dẫn chứng: \"Another important approach is the reintroduction of species into their natural habitats.\". Phân tích bẫy loại trừ: A: Sai lệch / Đảo cực chi tiết · B: Suy diễn ngoài phạm vi bài · C: Sai lệch / Đảo cực chi tiết.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "A lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 1,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "B đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "C lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 26,
+          "stem": "The word \"pivotal\" in paragraph 4 could be best replaced by:",
+          "options": [
+            "trivial",
+            "crucial",
+            "secondary",
+            "irrelevant"
+          ],
+          "answerIndex": 1,
+          "subSkill": "closest_meaning",
+          "evidenceQuote": "Education and awareness campaigns play a pivotal role in wildlife conservation as well.",
+          "explanationVi": "Đáp án đúng là B (crucial). Từ gốc \"pivotal\" (then chốt, mang tính bước ngoặt) đồng nghĩa với B (crucial: cực kỳ quan trọng, cốt yếu). Câu gốc: \"Education and awareness campaigns play a pivotal role in wildlife conservation as well.\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Trái nghĩa / Lệch sắc thái",
+              "noteVi": "A (trivial) không đồng nghĩa với \"pivotal\" trong ngữ cảnh."
+            },
+            {
+              "idx": 2,
+              "tag": "Trái nghĩa / Lệch sắc thái",
+              "noteVi": "C (secondary) không đồng nghĩa với \"pivotal\" trong ngữ cảnh."
+            },
+            {
+              "idx": 3,
+              "tag": "Trái nghĩa / Lệch sắc thái",
+              "noteVi": "D (irrelevant) không đồng nghĩa với \"pivotal\" trong ngữ cảnh."
+            }
+          ]
+        },
+        {
+          "num": 27,
+          "stem": "Which of the following best paraphrases the underlined sentence in paragraph 5?",
+          "options": [
+            "Technological advancements hinder conservation efforts.",
+            "There is no alternative to technology in saving wildlife.",
+            "Technology could be another way to aid conservation efforts.",
+            "Technology should be the only focus in wildlife conservation."
+          ],
+          "answerIndex": 2,
+          "subSkill": "paraphrase_sentence",
+          "evidenceQuote": "Technological advancements are also aiding conservation efforts.",
+          "explanationVi": "Đáp án đúng là C (Technology could be another way to aid conservation efforts.). Dẫn chứng: \"Technological advancements are also aiding conservation efforts.\". Phân tích bẫy loại trừ: A: Sai lệch / Đảo cực chi tiết · B: Suy diễn ngoài phạm vi bài · D: Bẫy tuyệt đối hóa (Extreme).",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "A lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 1,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "B đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy tuyệt đối hóa (Extreme)",
+              "noteVi": "D dùng từ khẳng định tuyệt đối (only/always/never/all...) vượt mức đoạn văn."
+            }
+          ]
+        },
+        {
+          "num": 28,
+          "stem": "Which of the following is TRUE according to the passage?",
+          "options": [
+            "Only national parks can protect endangered species.",
+            "Reintroduction of species has never been successful.",
+            "Education campaigns foster community involvement.",
+            "Technological advancements are irrelevant to conservation."
+          ],
+          "answerIndex": 2,
+          "subSkill": "detail_comprehension",
+          "evidenceQuote": "By educating the public about the importance of biodiversity and the threats facing wildlife, these campaigns foster a sense of responsibility and encourage community involvement in conservation efforts.",
+          "explanationVi": "Đáp án đúng là C (Education campaigns foster community involvement.). Dẫn chứng: \"By educating the public about the importance of biodiversity and the threats facing wildlife, these campaigns foster a sense of responsibility and encourage community involvement in conservation efforts.\". Phân tích bẫy loại trừ: A: Bẫy tuyệt đối hóa (Extreme) · B: Bẫy tuyệt đối hóa (Extreme) · D: Sai lệch / Đảo cực chi tiết.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy tuyệt đối hóa (Extreme)",
+              "noteVi": "A dùng từ khẳng định tuyệt đối (only/always/never/all...) vượt mức đoạn văn."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy tuyệt đối hóa (Extreme)",
+              "noteVi": "B dùng từ khẳng định tuyệt đối (only/always/never/all...) vượt mức đoạn văn."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 29,
+          "stem": "In which paragraph does the writer mention a present causal relationship?",
+          "options": [
+            "Paragraph 1",
+            "Paragraph 2",
+            "Paragraph 3",
+            "Paragraph 4"
+          ],
+          "answerIndex": 1,
+          "subSkill": "detail_comprehension",
+          "evidenceQuote": "Wildlife conservation is a crucial endeavour that aims to protect animal species and their habitats.",
+          "explanationVi": "Đáp án đúng là B (Paragraph 2). Dẫn chứng: \"Wildlife conservation is a crucial endeavour that aims to protect animal species and their habitats.\". Phân tích bẫy loại trừ: A: Suy diễn ngoài phạm vi bài · C: Suy diễn ngoài phạm vi bài · D: Suy diễn ngoài phạm vi bài.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "A đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 2,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "C đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 3,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "D đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            }
+          ]
+        },
+        {
+          "num": 30,
+          "stem": "In which paragraph does the writer explore modern methods for maintaining endangered\nspecies?",
+          "options": [
+            "Paragraph 1",
+            "Paragraph 2",
+            "Paragraph 3",
+            "Paragraph 5"
+          ],
+          "answerIndex": 3,
+          "subSkill": "detail_comprehension",
+          "evidenceQuote": "National parks, wildlife reserves, and marine protected areas are created to provide safe havens for endangered species.",
+          "explanationVi": "Đáp án đúng là D (Paragraph 5). Dẫn chứng: \"National parks, wildlife reserves, and marine protected areas are created to provide safe havens for endangered species.\". Phân tích bẫy loại trừ: A: Suy diễn ngoài phạm vi bài · B: Suy diễn ngoài phạm vi bài · C: Suy diễn ngoài phạm vi bài.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "A đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 1,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "B đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 2,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "C đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sectionId": "s6-reading_10",
+      "questionType": "reading_10",
+      "questionRange": [
+        31,
+        40
+      ],
+      "instruction": "Read the following passage about climate change and mark the letter A, B, C, or D on your answer sheet to indicate the best answer to each of the following questions from 31 to 40.",
+      "passageText": "[I] Climate change is one of the most pressing challenges of our time, affecting ecosystems, biodiversity,\nand human communities across the globe. [II] Scientists warn that unless greenhouse gas emissions are\nsignificantly reduced, the Earth's climate may experience irreversible damage. [III] The consequences of\n\nclimate change are widespread, impacting weather patterns, agricultural productivity, and health conditions\nworldwide. [IV]\nOne of the primary causes of climate change is the burning of fossil fuels, such as coal, oil, and gas, which\nreleases large amounts of carbon dioxide (CO₂) into the atmosphere. This gas traps heat, leading to a rise in\nglobal temperatures, a phenomenon known as global warming. Another major contributor is deforestation, as\ntrees play a critical role in absorbing CO₂. When forests are destroyed, that CO₂ is released, adding to the\natmosphere's greenhouse effect.\nThe impacts of climate change are already evident in various forms. Rising sea levels are causing coastal\nerosion and increasing the frequency of flooding, which endangers millions living in low-lying areas.\nAdditionally, extreme weather events like hurricanes, droughts, and heatwaves are becoming more common\nand severe. These events not only damage infrastructure but also pose serious risks to human health and food\nsecurity.\nAddressing climate change requires a collaborative, global response. Many governments have joined\ninternational agreements, like the Paris Agreement, aiming to limit global temperature rise and reduce\nemissions. However, it is crucial for individuals and businesses to also play a part by reducing their carbon\nfootprint through actions such as conserving energy, reducing waste, and supporting renewable energy sources.\n(Adapted from “Climate and Human Impact”)",
+      "questions": [
+        {
+          "num": 31,
+          "stem": "Where in paragraph I does the following sentence best fit?\nRapid industrial development and population growth have accelerated the accumulation of greenhouse\ngases.",
+          "options": [
+            "[I]",
+            "[II]",
+            "[III]",
+            "[IV]"
+          ],
+          "answerIndex": 1,
+          "subSkill": "sentence_insertion",
+          "evidenceQuote": "[II] Scientists warn that unless greenhouse gas emissions are significantly reduced, the Earth's climate may experience irreversible damage.",
+          "explanationVi": "Đáp án đúng là B ([II]). Dẫn chứng: \"[II] Scientists warn that unless greenhouse gas emissions are significantly reduced, the Earth's climate may experience irreversible damage.\". Phân tích bẫy loại trừ: A: Suy diễn ngoài phạm vi bài · C: Suy diễn ngoài phạm vi bài · D: Suy diễn ngoài phạm vi bài.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "A đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 2,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "C đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 3,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "D đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            }
+          ]
+        },
+        {
+          "num": 32,
+          "stem": "The phrase \"traps heat\" in paragraph 2 could be best replaced by ____.",
+          "options": [
+            "absorbs energy",
+            "lets out warmth",
+            "reduces temperature",
+            "blocks sunlight"
+          ],
+          "answerIndex": 0,
+          "subSkill": "closest_meaning",
+          "evidenceQuote": "This gas traps heat, leading to a rise in global temperatures, a phenomenon known as global warming.",
+          "explanationVi": "Đáp án đúng là A (absorbs energy). Từ gốc \"traps heat\". Câu gốc: \"This gas traps heat, leading to a rise in global temperatures, a phenomenon known as global warming.\".",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Trái nghĩa / Lệch sắc thái",
+              "noteVi": "B (lets out warmth) không đồng nghĩa với \"traps heat\" trong ngữ cảnh."
+            },
+            {
+              "idx": 2,
+              "tag": "Trái nghĩa / Lệch sắc thái",
+              "noteVi": "C (reduces temperature) không đồng nghĩa với \"traps heat\" trong ngữ cảnh."
+            },
+            {
+              "idx": 3,
+              "tag": "Trái nghĩa / Lệch sắc thái",
+              "noteVi": "D (blocks sunlight) không đồng nghĩa với \"traps heat\" trong ngữ cảnh."
+            }
+          ]
+        },
+        {
+          "num": 33,
+          "stem": "The word “their” in paragraph 4 refers to ____.",
+          "options": [
+            "deforestation",
+            "individuals and businesses",
+            "fossil fuel combustion",
+            "greenhouse gases"
+          ],
+          "answerIndex": 1,
+          "subSkill": "reference",
+          "evidenceQuote": "However, it is crucial for individuals and businesses to also play a part by reducing their carbon footprint through actions such as conserving energy, reducing waste, and supporting renewable energy sources.",
+          "explanationVi": "Đáp án đúng là B (individuals and businesses). Dẫn chứng: \"However, it is crucial for individuals and businesses to also play a part by reducing their carbon footprint through actions such as conserving energy, reducing waste, and supporting renewable energy sources.\". Phân tích bẫy loại trừ: A: Suy diễn ngoài phạm vi bài · C: Suy diễn ngoài phạm vi bài · D: Suy diễn ngoài phạm vi bài.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "A đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 2,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "C đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 3,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "D đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            }
+          ]
+        },
+        {
+          "num": 34,
+          "stem": "According to paragraph 2, which of the following is NOT a cause of climate change?",
+          "options": [
+            "burning fossil fuels",
+            "rising sea levels",
+            "deforestation",
+            "increased CO₂ levels"
+          ],
+          "answerIndex": 1,
+          "subSkill": "detail_comprehension",
+          "evidenceQuote": "climate change are widespread, impacting weather patterns, agricultural productivity, and health conditions worldwide.",
+          "explanationVi": "Đáp án đúng là B (rising sea levels). Dẫn chứng: \"climate change are widespread, impacting weather patterns, agricultural productivity, and health conditions worldwide.\". Phân tích bẫy loại trừ: A: Sai lệch / Đảo cực chi tiết · C: Suy diễn ngoài phạm vi bài · D: Suy diễn ngoài phạm vi bài.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "A lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 2,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "C đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 3,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "D đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            }
+          ]
+        },
+        {
+          "num": 35,
+          "stem": "Which of the following best summarizes paragraph 3?",
+          "options": [
+            "The rising sea levels threaten coastlines and biodiversity.",
+            "Climate change is creating both environmental and human health challenges.",
+            "Increased CO₂ levels lead to more frequent weather disasters.",
+            "Global warming affects agriculture, health, and living conditions."
+          ],
+          "answerIndex": 1,
+          "subSkill": "main_idea_summary",
+          "evidenceQuote": "One of the primary causes of climate change is the burning of fossil fuels, such as coal, oil, and gas, which releases large amounts of carbon dioxide (CO₂) into the atmosphere.",
+          "explanationVi": "Đáp án đúng là B (Climate change is creating both environmental and human health challenges.). Dẫn chứng: \"One of the primary causes of climate change is the burning of fossil fuels, such as coal, oil, and gas, which releases large amounts of carbon dioxide (CO₂) into the atmosphere.\". Phân tích bẫy loại trừ: A: Sai lệch / Đảo cực chi tiết · C: Sai lệch / Đảo cực chi tiết · D: Sai lệch / Đảo cực chi tiết.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "A lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "C lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 36,
+          "stem": "The word \"evident\" in paragraph 3 is CLOSEST in meaning to ____.",
+          "options": [
+            "essential",
+            "unforgettable",
+            "noticeable",
+            "severe"
+          ],
+          "answerIndex": 2,
+          "subSkill": "closest_meaning",
+          "evidenceQuote": "The impacts of climate change are already evident in various forms.",
+          "explanationVi": "Đáp án đúng là C (noticeable). Từ gốc \"evident\". Câu gốc: \"The impacts of climate change are already evident in various forms.\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Trái nghĩa / Lệch sắc thái",
+              "noteVi": "A (essential) không đồng nghĩa với \"evident\" trong ngữ cảnh."
+            },
+            {
+              "idx": 1,
+              "tag": "Trái nghĩa / Lệch sắc thái",
+              "noteVi": "B (unforgettable): không thể nào quên"
+            },
+            {
+              "idx": 3,
+              "tag": "Trái nghĩa / Lệch sắc thái",
+              "noteVi": "D (severe) không đồng nghĩa với \"evident\" trong ngữ cảnh."
+            }
+          ]
+        },
+        {
+          "num": 37,
+          "stem": "Which of the following is TRUE according to the passage?",
+          "options": [
+            "Industrialization has decreased the rate of greenhouse gas emissions.",
+            "Only governments can effectively reduce climate change effects.",
+            "Extreme weather events are becoming more frequent due to climate change.",
+            "Climate change impacts are limited to environmental issues."
+          ],
+          "answerIndex": 2,
+          "subSkill": "detail_comprehension",
+          "evidenceQuote": "Additionally, extreme weather events like hurricanes, droughts, and heatwaves are becoming more common and severe.",
+          "explanationVi": "Đáp án đúng là C (Extreme weather events are becoming more frequent due to climate change.). Dẫn chứng: \"Additionally, extreme weather events like hurricanes, droughts, and heatwaves are becoming more common and severe.\". Phân tích bẫy loại trừ: A: Sai lệch / Đảo cực chi tiết · B: Bẫy tuyệt đối hóa (Extreme) · D: Sai lệch / Đảo cực chi tiết.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "A lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy tuyệt đối hóa (Extreme)",
+              "noteVi": "B dùng từ khẳng định tuyệt đối (only/always/never/all...) vượt mức đoạn văn."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 38,
+          "stem": "Which of the following best paraphrases the underlined sentence in paragraph 4?",
+          "options": [
+            "An effective solution to climate change must involve collective efforts.",
+            "Limiting global warming will require individuals to take immediate action.",
+            "All people should participate in international climate agreements.",
+            "Each country must independently work on climate change solutions."
+          ],
+          "answerIndex": 0,
+          "subSkill": "paraphrase_sentence",
+          "evidenceQuote": "The impacts of climate change are already evident in various forms.",
+          "explanationVi": "Đáp án đúng là A (An effective solution to climate change must involve collective efforts.). Dẫn chứng: \"The impacts of climate change are already evident in various forms.\". Phân tích bẫy loại trừ: B: Sai lệch / Đảo cực chi tiết · C: Bẫy tuyệt đối hóa (Extreme) · D: Sai lệch / Đảo cực chi tiết.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "B lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy tuyệt đối hóa (Extreme)",
+              "noteVi": "C dùng từ khẳng định tuyệt đối (only/always/never/all...) vượt mức đoạn văn."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 39,
+          "stem": "Which of the following can be inferred from the passage?",
+          "options": [
+            "Deforestation may be more impactful than fossil fuels in causing climate change.",
+            "Without significant reductions in emissions, climate change consequences could become irreversible.",
+            "Coastal erosion primarily affects rural areas rather than urban areas.",
+            "Fossil fuel use is the sole reason for the current global warming trend."
+          ],
+          "answerIndex": 1,
+          "subSkill": "inference",
+          "evidenceQuote": "[II] Scientists warn that unless greenhouse gas emissions are significantly reduced, the Earth's climate may experience irreversible damage.",
+          "explanationVi": "Đáp án đúng là B (Without significant reductions in emissions, climate change consequences could become irreversible.). Dẫn chứng: \"[II] Scientists warn that unless greenhouse gas emissions are significantly reduced, the Earth's climate may experience irreversible damage.\". Phân tích bẫy loại trừ: A: Sai lệch / Đảo cực chi tiết · C: Sai lệch / Đảo cực chi tiết · D: Sai lệch / Đảo cực chi tiết.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "A lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "C lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 40,
+          "stem": "Which of the following best summarizes the passage?",
+          "options": [
+            "The increase in greenhouse gases, driven by industrial growth, is causing significant environmental challenges, calling for a cooperative global response.",
+            "Fossil fuels and deforestation are key causes of climate change, which governments can only address through international agreements.",
+            "The Paris Agreement aims to limit global warming by encouraging businesses to switch to renewable energy sources.",
+            "Climate change impacts are mostly related to the natural environment, with minimal effects on human communities and health."
+          ],
+          "answerIndex": 0,
+          "subSkill": "main_idea_summary",
+          "evidenceQuote": "[II] Scientists warn that unless greenhouse gas emissions are significantly reduced, the Earth's climate may experience irreversible damage.",
+          "explanationVi": "Đáp án đúng là A (The increase in greenhouse gases, driven by industrial growth, is causing significant environmental challenges, calling for a cooperative global response.). Dẫn chứng: \"[II] Scientists warn that unless greenhouse gas emissions are significantly reduced, the Earth's climate may experience irreversible damage.\". Phân tích bẫy loại trừ: B: Bẫy tuyệt đối hóa (Extreme) · C: Sai lệch / Đảo cực chi tiết · D: Sai lệch / Đảo cực chi tiết.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Bẫy tuyệt đối hóa (Extreme)",
+              "noteVi": "B dùng từ khẳng định tuyệt đối (only/always/never/all...) vượt mức đoạn văn."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "C lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "pool": "drill"
+}

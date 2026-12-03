@@ -1714,7 +1714,10 @@
         saveVocabToNotebook() {
             if (!this.activeSong || !this.activeSong.vocabFocus) return;
             try {
-                const cur = JSON.parse(localStorage.getItem('cung_dang_vocab_state') || '{}');
+                const vStateKey = (window.ScopedStorage && typeof window.ScopedStorage.getKey === 'function')
+                    ? window.ScopedStorage.getKey('cung_dang_vocab_state')
+                    : 'cung_dang_vocab_state';
+                const cur = JSON.parse(localStorage.getItem(vStateKey) || '{}');
                 cur.bookmarkedWordsMap = cur.bookmarkedWordsMap || {};
                 this.activeSong.vocabFocus.forEach(v => {
                     cur.bookmarkedWordsMap[v.word] = {
@@ -1725,7 +1728,7 @@
                         timestamp: Date.now()
                     };
                 });
-                localStorage.setItem('cung_dang_vocab_state', JSON.stringify(cur));
+                localStorage.setItem(vStateKey, JSON.stringify(cur));
                 if (typeof window.showToast === 'function') {
                     window.showToast(`📖 Đã lưu ${this.activeSong.vocabFocus.length} từ vào Sổ tay của bạn!`);
                 }

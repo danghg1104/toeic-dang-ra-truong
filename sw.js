@@ -1,5 +1,5 @@
-﻿// Service Worker cho ứng dụng TOEIC Việt Nam (Study Studio 2026) - Offline Audio & Dynamic Caching
-const CACHE_NAME = 'study-studio-cache-v72-roman-ink-final';
+﻿// Service Worker cho ứng dụng TOEIC & THPT Việt Nam (Study Studio 2026) - Offline Audio & Dynamic Caching
+const CACHE_NAME = 'study-studio-cache-v143-thpt-g33';
 const AUDIO_CACHE_NAME = 'study-studio-audio-offline-v1';
 
 const ASSETS_TO_CACHE = [
@@ -9,6 +9,7 @@ const ASSETS_TO_CACHE = [
   '/icon-512.png',
   '/favicon.ico',
   '/app.ico',
+  '/assets/vn/logo-vietnam-sm.webp?v=vn4',
   '/assets/mascot/may_avatar.png',
   '/assets/mascot/may_reading.png',
   '/assets/theme/aqua_vinyl_turntable.png',
@@ -18,17 +19,20 @@ const ASSETS_TO_CACHE = [
   '/assets/theme/moodboard_scrapbook_paper.jpg',
   '/assets/theme/moodboard_denim_sashiko.jpg',
   '/assets/theme/vintage_ocean_waves_bg.jpg',
-  '/css/app.bundle.css',
-  '/css/vn-portfolio-3d.css?v=20261129_vn3d_v1',
-  '/js/vn-portfolio-3d.js?v=20261129_vn3d_v1',
-  '/js/vendor/canvas-confetti.min.js',
-  '/js/editorial-theme-manager.js',
-  '/js/web-audio-micro-engine.js',
-  '/js/app-tour-guide.js',
-  '/js/local-writing-speaking-grader.js?v=20261129_local_v1',
-  '/js/speaking-writing-workstation.js?v=20261129_local_v1',
-  '/js/reading-practice-independent.js?v=20261112_independent3',
-  '/js/internal-dictation-workstation.js?v=20261112_internal1'
+  '/css/app.bundle.css?v=20261201_phase4_v2',
+  '/css/app.bundle.min.css?v=20261202_g32',
+  '/css/vn-portfolio-3d.css?v=20261203_g33',
+  '/css/fonts-icons.local.css?v=20261202_g26',
+  '/css/index-inline-theme.min.css?v=20261202_g30',
+  '/js/vn-portfolio-3d.js?v=20261202_mlh_g21',
+  '/js/dist/grammar.bundle.js?v=67b408cab4',
+  '/js/dist/vocab-dict.bundle.js?v=11289f3857',
+  '/js/dist/listening-roadmap.bundle.js?v=9ac3ff9e66',
+  '/js/dist/core-ui.bundle.js?v=814fa3fdd7',
+  '/js/dist/app-shell.bundle.js?v=5615e94921',
+  '/js/local-writing-speaking-grader.js?v=20261201_ielts_s7b',
+  '/js/speaking-writing-workstation.js?v=20261201_ielts_s7b',
+  '/js/reading-practice-independent.js?v=20261112_independent3'
 ];
 
 self.addEventListener('install', (event) => {
@@ -57,6 +61,7 @@ self.addEventListener('fetch', (event) => {
   if (event.request.method !== 'GET') return;
   const url = new URL(event.request.url);
   if (url.origin !== self.location.origin) return;
+  if (url.pathname.endsWith('.wasm')) return;
 
   // 1. XỬ LÝ AUDIO NGOẠI TUYẾN (Offline Audio Cache)
   const isAudio = url.pathname.endsWith('.mp3') || url.pathname.endsWith('.wav') || url.pathname.endsWith('.ogg');
@@ -89,6 +94,7 @@ self.addEventListener('fetch', (event) => {
     url.pathname === '/' ||
     url.pathname.endsWith('.html') ||
     url.pathname.endsWith('.js') ||
+    url.pathname.endsWith('.mjs') ||
     url.pathname.endsWith('.css') ||
     url.pathname.includes('manifest.json') ||
     url.pathname.includes('icon') ||

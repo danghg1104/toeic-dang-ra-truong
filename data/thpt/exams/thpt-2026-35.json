@@ -1,0 +1,1325 @@
+{
+  "examId": "thpt-2026-35",
+  "title": "Đề Khảo Sát & Thi Thử THPT 2026 — Đề luyện THPT Tiếng Anh — So GDDT Hung Yen",
+  "year": 2026,
+  "sourceType": "so_gd",
+  "difficultyBand": "hard",
+  "durationMinutes": 50,
+  "totalQuestions": 40,
+  "fingerprint": "c06d7fc611e7",
+  "sections": [
+    {
+      "sectionId": "s1-announcement_cloze",
+      "questionType": "announcement_cloze",
+      "questionRange": [
+        1,
+        6
+      ],
+      "instruction": "Read the following announcement and mark the letter A, B, C or D on your answer sheet to indicate the option that best fits each of the numbered blanks from 1 to 6.",
+      "passageText": "Global Icons 2025 – People Who Inspire the World\nThe Global Icons 2025 Ceremony, taking place in Singapore this November, aims to honor individuals (1)\n____________ contributions have changed millions of lives. This year’s theme, “Leading with Heart”, focuses\non people who use their fame for social good.\nAmong the winners is Vietnamese singer Le Mai, well-known for her charity concerts (2) ____________ to\nraise funds for underprivileged children. Her performances combine talent and compassion, showing that art can\ntruly make a difference.\nOrganizers hope the event will (3) ____________ young people to follow their passions and help others.\nEvery story shared on stage is carefully (4) ____________ to remind audiences that success means more than\nwealth or power. The ceremony will also include workshops on leadership and creativity, offering (5)\n____________ activities to engage future changemakers. These inspiring individuals prove that even small acts\nof kindness can (6) ____________ a big impact on the world.\n(Adapted from Success Magazine)",
+      "questions": [
+        {
+          "num": 1,
+          "stem": "",
+          "options": [
+            "whose",
+            "whom",
+            "that",
+            "who"
+          ],
+          "answerIndex": 0,
+          "subSkill": "relative_pronoun",
+          "evidenceQuote": "Global Icons 2025 – People Who Inspire the World The Global Icons 2025 Ceremony, taking place in Singapore this November, aims to honor individuals (1) ____________ contributions have changed millions of lives.",
+          "explanationVi": "Chọn A (whose). Xét danh từ tiền ngữ đứng trước (chỉ người, vật, sở hữu hay trạng ngữ nơi chốn/thời gian) để chọn đại từ quan hệ. Ngữ cảnh tại chỗ trống (1): \"Global Icons 2025 – People Who Inspire the World The Global Icons 2025 Ceremony, taking place in Singapore this November, aims to honor individuals (1) ____________ contributions have changed millions of lives.\". Đối chiếu từ vựng: Nhiễu C (that): kia, người kia | Nhiễu D (who): ai, là người nào.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Bẫy relative_pronoun",
+              "noteVi": "B (whom) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "C (that): kia, người kia"
+            },
+            {
+              "idx": 3,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "D (who): ai, là người nào"
+            }
+          ]
+        },
+        {
+          "num": 2,
+          "stem": "",
+          "options": [
+            "organized",
+            "to organize",
+            "are organizing",
+            "organizing"
+          ],
+          "answerIndex": 0,
+          "subSkill": "verb_tense_or_reduced",
+          "evidenceQuote": "Among the winners is Vietnamese singer Le Mai, well-known for her charity concerts (2) ____________ to raise funds for underprivileged children.",
+          "explanationVi": "Chọn A (organized). Xét thì động từ hoặc rút gọn mệnh đề quan hệ (V-ing chủ động / V-ed bị động / to-V mục đích). Ngữ cảnh tại chỗ trống (2): \"Among the winners is Vietnamese singer Le Mai, well-known for her charity concerts (2) ____________ to raise funds for underprivileged children.\".",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Bẫy verb_tense_or_reduced",
+              "noteVi": "B (to organize) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy verb_tense_or_reduced",
+              "noteVi": "C (are organizing) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy verb_tense_or_reduced",
+              "noteVi": "D (organizing) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 3,
+          "stem": "",
+          "options": [
+            "motivated",
+            "motivating",
+            "motivate",
+            "motivation"
+          ],
+          "answerIndex": 2,
+          "subSkill": "word_formation",
+          "evidenceQuote": "Organizers hope the event will (3) ____________ young people to follow their passions and help others.",
+          "explanationVi": "Chọn C (motivate). Kiểm tra vị trí cấu trúc (sau mạo từ/tính từ cần danh từ, trước danh từ cần tính từ, bổ nghĩa động từ cần trạng từ) để chia đúng từ loại. Ngữ cảnh tại chỗ trống (3): \"Organizers hope the event will (3) ____________ young people to follow their passions and help others.\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy word_formation",
+              "noteVi": "A (motivated) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy word_formation",
+              "noteVi": "B (motivating) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_formation",
+              "noteVi": "D (motivation) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 4,
+          "stem": "",
+          "options": [
+            "to select",
+            "selecting",
+            "selection",
+            "selected"
+          ],
+          "answerIndex": 3,
+          "subSkill": "verb_tense_or_reduced",
+          "evidenceQuote": "Every story shared on stage is carefully (4) ____________ to remind audiences that success means more than wealth or power.",
+          "explanationVi": "Chọn D (selected). Xét thì động từ hoặc rút gọn mệnh đề quan hệ (V-ing chủ động / V-ed bị động / to-V mục đích). Ngữ cảnh tại chỗ trống (4): \"Every story shared on stage is carefully (4) ____________ to remind audiences that success means more than wealth or power.\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy verb_tense_or_reduced",
+              "noteVi": "A (to select) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy verb_tense_or_reduced",
+              "noteVi": "B (selecting) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy verb_tense_or_reduced",
+              "noteVi": "C (selection) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 5,
+          "stem": "",
+          "options": [
+            "much",
+            "little",
+            "every",
+            "many"
+          ],
+          "answerIndex": 3,
+          "subSkill": "articles_determiners",
+          "evidenceQuote": "The ceremony will also include workshops on leadership and creativity, offering (5) ____________ activities to engage future changemakers.",
+          "explanationVi": "Chọn D (many). Xét danh từ đếm được số ít/nhiều/xác định phía sau chỗ trống để chọn đúng mạo từ hoặc lượng từ. Ngữ cảnh tại chỗ trống (5): \"The ceremony will also include workshops on leadership and creativity, offering (5) ____________ activities to engage future changemakers.\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy articles_determiners",
+              "noteVi": "A (much) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy articles_determiners",
+              "noteVi": "B (little) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy articles_determiners",
+              "noteVi": "C (every) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 6,
+          "stem": "",
+          "options": [
+            "make",
+            "have",
+            "bring",
+            "take"
+          ],
+          "answerIndex": 0,
+          "subSkill": "word_choice",
+          "evidenceQuote": "These inspiring individuals prove that even small acts of kindness can (6) ____________ a big impact on the world.",
+          "explanationVi": "Chọn A (make). Đối chiếu sắc thái nghĩa của 4 từ cùng từ loại để chọn từ khớp nhất với chủ đề đoạn. Ngữ cảnh tại chỗ trống (6): \"These inspiring individuals prove that even small acts of kindness can (6) ____________ a big impact on the world.\".",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Bẫy word_choice",
+              "noteVi": "B (have) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy word_choice",
+              "noteVi": "C (bring) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_choice",
+              "noteVi": "D (take) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sectionId": "s2-leaflet_cloze",
+      "questionType": "leaflet_cloze",
+      "questionRange": [
+        7,
+        12
+      ],
+      "instruction": "Read the following leaflet and mark the letter A, B, C or D on your answer sheet to indicate the option that best fits each of the numbered blanks from 7 to 12.",
+      "passageText": "Healthy Morning Habits for Students\nIf you want to start your day with more energy, here are some simple tips to help you build a routine for the\nmorning.\n• Drink a glass of water as soon as you wake up (7) ____________ it helps your body rehydrate after a long\nnight. This small habit is useful (8) ____________ the long run because it prepares your body for an active\nmorning.\n• Prepare your school bag the night before and avoid carrying (9) ____________ that may slow you down. Give\nyourself time to have a balanced breakfast and avoid rushing from one task to the next. If you finish early, use\nthe extra minutes to check your schedule or prepare (10) ____________ activities for the day.\n• Choose foods that provide long-lasting energy, supporting your body to stay active and (11) ____________\nthroughout the morning.\n• Try to begin your day early enough so you are not against (12) ____________ every morning.",
+      "questions": [
+        {
+          "num": 7,
+          "stem": "",
+          "options": [
+            "although",
+            "because",
+            "but",
+            "or"
+          ],
+          "answerIndex": 1,
+          "subSkill": "conjunction_connector",
+          "evidenceQuote": "• Drink a glass of water as soon as you wake up (7) ____________ it helps your body rehydrate after a long night.",
+          "explanationVi": "Chọn B (because). Xét quan hệ logic giữa hai vế (đồng hướng / nhượng bộ tương phản / nguyên nhân – kết quả) để chọn liên từ chuẩn. Ngữ cảnh tại chỗ trống (7): \"• Drink a glass of water as soon as you wake up (7) ____________ it helps your body rehydrate after a long night.\". Đối chiếu từ vựng: Đúng B (because): bởi vì (chỉ nguyên nhân) | Nhiễu A (although): mặc dù (nhượng bộ).",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "A (although): mặc dù (nhượng bộ)"
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy conjunction_connector",
+              "noteVi": "C (but) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy conjunction_connector",
+              "noteVi": "D (or) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 8,
+          "stem": "",
+          "options": [
+            "in",
+            "at",
+            "by",
+            "on"
+          ],
+          "answerIndex": 0,
+          "subSkill": "preposition",
+          "evidenceQuote": "This small habit is useful (8) ____________ the long run because it prepares your body for an active morning.",
+          "explanationVi": "Chọn A (in). Cụm giới từ cố định đi kèm danh từ hoặc tính/động từ ngay trước hoặc sau chỗ trống. Ngữ cảnh tại chỗ trống (8): \"This small habit is useful (8) ____________ the long run because it prepares your body for an active morning.\".",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Bẫy preposition",
+              "noteVi": "B (at) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy preposition",
+              "noteVi": "C (by) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy preposition",
+              "noteVi": "D (on) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 9,
+          "stem": "",
+          "options": [
+            "unnecessary items heavy",
+            "items heavy unnecessary",
+            "unnecessary heavy items",
+            "heavy unnecessary items"
+          ],
+          "answerIndex": 2,
+          "subSkill": "word_order_or_collocation",
+          "evidenceQuote": "• Prepare your school bag the night before and avoid carrying (9) ____________ that may slow you down.",
+          "explanationVi": "Chọn C (unnecessary heavy items). Áp dụng trật tự cụm danh từ / tính từ tự nhiên (OSASCOMP) và ngữ pháp câu. Ngữ cảnh tại chỗ trống (9): \"• Prepare your school bag the night before and avoid carrying (9) ____________ that may slow you down.\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy word_order_or_collocation",
+              "noteVi": "A (unnecessary items heavy) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy word_order_or_collocation",
+              "noteVi": "B (items heavy unnecessary) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_order_or_collocation",
+              "noteVi": "D (heavy unnecessary items) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 10,
+          "stem": "",
+          "options": [
+            "other",
+            "others",
+            "the other",
+            "another"
+          ],
+          "answerIndex": 0,
+          "subSkill": "articles_determiners",
+          "evidenceQuote": "If you finish early, use the extra minutes to check your schedule or prepare (10) ____________ activities for the day.",
+          "explanationVi": "Chọn A (other). Xét danh từ đếm được số ít/nhiều/xác định phía sau chỗ trống để chọn đúng mạo từ hoặc lượng từ. Ngữ cảnh tại chỗ trống (10): \"If you finish early, use the extra minutes to check your schedule or prepare (10) ____________ activities for the day.\".",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Bẫy articles_determiners",
+              "noteVi": "B (others) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy articles_determiners",
+              "noteVi": "C (the other) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy articles_determiners",
+              "noteVi": "D (another) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 11,
+          "stem": "",
+          "options": [
+            "unclear",
+            "focused",
+            "bored",
+            "silent"
+          ],
+          "answerIndex": 1,
+          "subSkill": "word_choice",
+          "evidenceQuote": "• Choose foods that provide long-lasting energy, supporting your body to stay active and (11) ____________ throughout the morning.",
+          "explanationVi": "Chọn B (focused). Đối chiếu sắc thái nghĩa của 4 từ cùng từ loại để chọn từ khớp nhất với chủ đề đoạn. Ngữ cảnh tại chỗ trống (11): \"• Choose foods that provide long-lasting energy, supporting your body to stay active and (11) ____________ throughout the morning.\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy word_choice",
+              "noteVi": "A (unclear) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy word_choice",
+              "noteVi": "C (bored) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_choice",
+              "noteVi": "D (silent) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 12,
+          "stem": "",
+          "options": [
+            "the clock",
+            "the bed",
+            "the sleep",
+            "the door"
+          ],
+          "answerIndex": 0,
+          "subSkill": "word_choice",
+          "evidenceQuote": "• Try to begin your day early enough so you are not against (12) ____________ every morning.",
+          "explanationVi": "Chọn A (the clock). Đối chiếu sắc thái nghĩa của 4 từ cùng từ loại để chọn từ khớp nhất với chủ đề đoạn. Ngữ cảnh tại chỗ trống (12): \"• Try to begin your day early enough so you are not against (12) ____________ every morning.\".",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Bẫy word_choice",
+              "noteVi": "B (the bed) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy word_choice",
+              "noteVi": "C (the sleep) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_choice",
+              "noteVi": "D (the door) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sectionId": "s3-arrangement",
+      "questionType": "arrangement",
+      "questionRange": [
+        13,
+        17
+      ],
+      "instruction": "Mark the letter A, B, C or D on your answer sheet to indicate the best arrangement of utterances or sentences to make a meaningful exchange or text in each of the following questions from 13 to 17.",
+      "passageText": "",
+      "questions": [
+        {
+          "num": 13,
+          "stem": "a. Anna: I rarely watch TV now; I mostly stream shows online.\nb. Mark: So do I. It’s flexible, though TV still works well for live events.\nc. Mark: Do you still watch television regularly?\nd. Anna: Exactly. Each option offers something different depending on our needs.\ne. Mark: That’s true. Traditional TV can still bring people together.",
+          "options": [
+            "c – b – a – e – d",
+            "c – a – b – e – d",
+            "a – c – b – d – e",
+            "a – b – c – d – e"
+          ],
+          "answerIndex": 1,
+          "subSkill": "dialogue_order",
+          "evidenceQuote": "",
+          "explanationVi": "Đáp án đúng là B (c – a – b – e – d). Câu 'c' đứng đầu vì có lời chào / câu hỏi mở đầu tự nhiên; nối tiếp theo a. (câu triển khai chi tiết mạch ý liền trước) → b. (câu triển khai chi tiết mạch ý liền trước). Loại các phương án mở bằng (a) vì không phù hợp làm câu dẫn đầu đoạn.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Đứt mạch liên kết",
+              "noteVi": "A đảo sai trật tự chuyển ý sau câu 'c'."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "C đặt 'a.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "D đặt 'a.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            }
+          ]
+        },
+        {
+          "num": 14,
+          "stem": "a. These changes reflect a broader shift in Riverdale from a quiet rural town to a more economically active urban\ncenter.\nb. This transformation was further highlighted by the conversion of farmland into industrial zones, including\nseveral warehouses and manufacturing units.\nc. Housing patterns changed considerably, as older cottages were demolished to make way for modern apartment\nblocks.\nd. At the same time, commercial facilities expanded, most notably with the development of a shopping complex\nand an adjacent parking area.\ne. Between 1995 and 2010, the northern edge of Riverdale experienced substantial redevelopment, signaling\nincreased urban growth.",
+          "options": [
+            "e – d – b – a – c",
+            "e – c – d – b – a",
+            "e – c – b – a – d",
+            "e – b – a – c – d"
+          ],
+          "answerIndex": 1,
+          "subSkill": "paragraph_order",
+          "evidenceQuote": "",
+          "explanationVi": "Đáp án đúng là B (e – c – d – b – a). Câu 'e' đứng đầu vì có câu giới thiệu chủ đề / bối cảnh mở đầu; nối tiếp theo c. (câu triển khai chi tiết mạch ý liền trước) → d. (câu triển khai chi tiết mạch ý liền trước). Các phương án còn lại làm đứt quy chiếu giữa câu trước và câu sau.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Đứt mạch liên kết",
+              "noteVi": "A đảo sai trật tự chuyển ý sau câu 'e'."
+            },
+            {
+              "idx": 2,
+              "tag": "Đứt mạch liên kết",
+              "noteVi": "C đảo sai trật tự chuyển ý sau câu 'e'."
+            },
+            {
+              "idx": 3,
+              "tag": "Đứt mạch liên kết",
+              "noteVi": "D đảo sai trật tự chuyển ý sau câu 'e'."
+            }
+          ]
+        },
+        {
+          "num": 15,
+          "stem": "a. I spent hours practicing my presentation, hoping to impress both my teachers and classmates.\nb. However, things did not go as planned when I became nervous and forgot several key points.\nc. This experience taught me an important lesson and helped me grow more confident over time.\nd. Taking part in the school debate competition was both challenging and inspiring for me.\ne. Rather than feeling discouraged, I reviewed my mistakes and prepared more carefully for the next round.",
+          "options": [
+            "d – a – b – e – c",
+            "c – b – e – a – d",
+            "d – b – a – e – c",
+            "a – d – b – e – c"
+          ],
+          "answerIndex": 0,
+          "subSkill": "paragraph_order",
+          "evidenceQuote": "",
+          "explanationVi": "Đáp án đúng là A (d – a – b – e – c). Câu 'd' đứng đầu vì có câu giới thiệu chủ đề / bối cảnh mở đầu; nối tiếp theo a. (câu triển khai chi tiết mạch ý liền trước) → b. (từ nối chuyển ý tương phản (However/Yet...)). Loại các phương án mở bằng (c, a) vì không phù hợp làm câu dẫn đầu đoạn.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "B đặt 'c.' lên đầu trong khi câu này mang cụm/đại từ hồi chỉ quy chiếu về danh từ vừa nêu."
+            },
+            {
+              "idx": 2,
+              "tag": "Đứt mạch liên kết",
+              "noteVi": "C đảo sai trật tự chuyển ý sau câu 'd'."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "D đặt 'a.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            }
+          ]
+        },
+        {
+          "num": 16,
+          "stem": "a. Sarah: Hi, Ben! It’s been ages since we last caught up. You look great!\nb. Sarah: Yes, I have! I started running every morning and switched to a healthier diet.\nc. Ben: Hi, Sarah! Thank you. You’re looking fantastic, too. Have you been working out?",
+          "options": [
+            "b – c – a",
+            "a – b – c",
+            "a – c – b",
+            "c – a – b"
+          ],
+          "answerIndex": 2,
+          "subSkill": "dialogue_order",
+          "evidenceQuote": "",
+          "explanationVi": "Đáp án đúng là C (a – c – b). Câu 'a' đứng đầu vì có câu giới thiệu chủ đề / bối cảnh mở đầu; nối tiếp theo c. (lời chào / câu hỏi mở đầu tự nhiên) → b. (câu triển khai chi tiết mạch ý liền trước). Loại các phương án mở bằng (b, c) vì không phù hợp làm câu dẫn đầu đoạn.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "A đặt 'b.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            },
+            {
+              "idx": 1,
+              "tag": "Đứt mạch liên kết",
+              "noteVi": "B đảo sai trật tự chuyển ý sau câu 'a'."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "D đặt 'c.' lên đầu trong khi câu này mang lời chào / câu hỏi mở đầu tự nhiên."
+            }
+          ]
+        },
+        {
+          "num": 17,
+          "stem": "Dear Mr Johnson,\na. Please ensure that all required documents are submitted before the deadline stated above.\nb. We are pleased to inform you that your application for the training programme has been successful.\nc. The course will commence on April 15th and will run for a period of six weeks.\nd. Further details regarding the schedule and materials will be sent to you via email shortly.\ne. Failure to complete the registration process on time may result in the offer being withdrawn. Yours faithfully,\nTraining Department",
+          "options": [
+            "b – a – c – d – e",
+            "b – c – d – a – e",
+            "c – b – a – d – e",
+            "b – a – c – e – d"
+          ],
+          "answerIndex": 1,
+          "subSkill": "paragraph_order",
+          "evidenceQuote": "",
+          "explanationVi": "Đáp án đúng là B (b – c – d – a – e). Câu 'b' đứng đầu vì có câu giới thiệu chủ đề / bối cảnh mở đầu; nối tiếp theo c. (câu triển khai chi tiết mạch ý liền trước) → d. (câu triển khai chi tiết mạch ý liền trước). Loại các phương án mở bằng (c) vì không phù hợp làm câu dẫn đầu đoạn.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Đứt mạch liên kết",
+              "noteVi": "A đảo sai trật tự chuyển ý sau câu 'b'."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "C đặt 'c.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            },
+            {
+              "idx": 3,
+              "tag": "Đứt mạch liên kết",
+              "noteVi": "D đảo sai trật tự chuyển ý sau câu 'b'."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sectionId": "s4-information_filling",
+      "questionType": "information_filling",
+      "questionRange": [
+        18,
+        22
+      ],
+      "instruction": "Read the following passage and mark the letter A, B, C or D on your answer sheet to indicate the option that best fits each of the numbered blanks from 18 to 22.",
+      "passageText": "Taking selfies, a cultural phenomenon, (18) ____________. A selfie is a self-portrait taken with a\nsmartphone or camera. This trend has gained immense popularity, especially among younger generations, (19)\n____________. The ease of taking and sharing selfies has made them a staple in modern communication.\nSelfies serve various purposes beyond just capturing images. (20) ____________. Additionally, selfies can\nbe a form of self-expression, as individuals often choose specific angles, filters, and settings to convey their\nmood or personality. This ability to curate one’s image has led to the rise of social media influencers who rely on\nselfies to connect with their audiences and promote brands.\nHowever, the selfie trend is not without its criticisms. Constantly judged by others on social media, (21)\n____________. Some argue that the obsession with selfies can lead to unrealistic beauty standards and a\ndistorted self-image. (22) ____________.\n(Adapted from Frontiers in Psychology)",
+      "questions": [
+        {
+          "num": 18,
+          "stem": "",
+          "options": [
+            "in which the way people capture and share moments has changed",
+            "transforms the way people capture and share moments",
+            "which transforms the way people capture and share moments",
+            "transforming the way people capture and share moments"
+          ],
+          "answerIndex": 1,
+          "subSkill": "clause_coherence",
+          "evidenceQuote": "Taking selfies, a cultural phenomenon, (18) ____________.",
+          "explanationVi": "Chọn B (transforms the way people capture and share moments). Chọn mệnh đề giữ nguyên chủ ngữ logic và nối mạch nguyên nhân – hệ quả trực tiếp với câu trước/sau chỗ trống. Ngữ cảnh tại chỗ trống (18): \"Taking selfies, a cultural phenomenon, (18) ____________.\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "A (in which the way people capture and share moments has changed) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "C (which transforms the way people capture and share moments) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "D (transforming the way people capture and share moments) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 19,
+          "stem": "",
+          "options": [
+            "who use selfies to express their identity and showcase their experiences",
+            "use selfies to express their identity and showcase their experiences",
+            "express their identity and showcase their experiences through selfies",
+            "from whom the use of selfies for self-expression and showcasing experiences"
+          ],
+          "answerIndex": 0,
+          "subSkill": "clause_coherence",
+          "evidenceQuote": "This trend has gained immense popularity, especially among younger generations, (19) ____________.",
+          "explanationVi": "Chọn A (who use selfies to express their identity and showcase their experiences). Chọn mệnh đề giữ nguyên chủ ngữ logic và nối mạch nguyên nhân – hệ quả trực tiếp với câu trước/sau chỗ trống. Ngữ cảnh tại chỗ trống (19): \"This trend has gained immense popularity, especially among younger generations, (19) ____________.\".",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "B (use selfies to express their identity and showcase their experiences) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "C (express their identity and showcase their experiences through selfies) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "D (from whom the use of selfies for self-expression and showcasing experiences) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 20,
+          "stem": "",
+          "options": [
+            "A visual diary of significant life events is a typical example of many people’s vacations and celebrations",
+            "Using them to create a visual diary, vacations and celebrations are significant life events for many people",
+            "Vacations and celebrations lead to the creation of a visual diary of many people’s significant life events",
+            "Many people use them to create a visual diary of significant life events such as vacations and celebrations"
+          ],
+          "answerIndex": 3,
+          "subSkill": "clause_coherence",
+          "evidenceQuote": "The ease of taking and sharing selfies has made them a staple in modern communication.",
+          "explanationVi": "Chọn D (Many people use them to create a visual diary of significant life events such as vacations and celebrations). Chọn mệnh đề giữ nguyên chủ ngữ logic và nối mạch nguyên nhân – hệ quả trực tiếp với câu trước/sau chỗ trống. Ngữ cảnh tại chỗ trống (20): \"The ease of taking and sharing selfies has made them a staple in modern communication.\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "A (A visual diary of significant life events is a typical example of many people’s vacations and celebrations) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "B (Using them to create a visual diary, vacations and celebrations are significant life events for many people) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "C (Vacations and celebrations lead to the creation of a visual diary of many people’s significant life events) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 21,
+          "stem": "",
+          "options": [
+            "inadequacy and low self-esteem may be developed by individuals",
+            "individuals may develop feelings of inadequacy and low self-esteem",
+            "development of inadequacy and low self-esteem is a direct result",
+            "feelings of inadequacy and low self-esteem can be experienced"
+          ],
+          "answerIndex": 1,
+          "subSkill": "clause_coherence",
+          "evidenceQuote": "Constantly judged by others on social media, (21) ____________.",
+          "explanationVi": "Chọn B (individuals may develop feelings of inadequacy and low self-esteem). Chọn mệnh đề giữ nguyên chủ ngữ logic và nối mạch nguyên nhân – hệ quả trực tiếp với câu trước/sau chỗ trống. Ngữ cảnh tại chỗ trống (21): \"Constantly judged by others on social media, (21) ____________.\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "A (inadequacy and low self-esteem may be developed by individuals) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "C (development of inadequacy and low self-esteem is a direct result) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "D (feelings of inadequacy and low self-esteem can be experienced) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 22,
+          "stem": "",
+          "options": [
+            "Moreover, upon focusing on the perfect selfie, real-life experiences may be detracted, causing genuine moments to be overlooked",
+            "In short, genuine moments are overlooked so that excessive focus on the perfect selfie can’t be detracted from real-life experiences",
+            "Finally, focusing too much on the perfect selfie, genuine moments may be overlooked and detracted from real-life experiences",
+            "Lastly, excessive focus on the perfect selfie may detract from real-life experiences, causing genuine moments to be overlooked"
+          ],
+          "answerIndex": 3,
+          "subSkill": "adverbial_or_connector_clause",
+          "evidenceQuote": "Some argue that the obsession with selfies can lead to unrealistic beauty standards and a distorted self-image.",
+          "explanationVi": "Chọn D (Lastly, excessive focus on the perfect selfie may detract from real-life experiences, causing genuine moments to be overlooked). Xác định mệnh đề trạng ngữ chỉ điều kiện/nhượng bộ/thời gian nối mạch ý với câu liền kề. Ngữ cảnh tại chỗ trống (22): \"Some argue that the obsession with selfies can lead to unrealistic beauty standards and a distorted self-image.\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy adverbial_or_connector_clause",
+              "noteVi": "A (Moreover, upon focusing on the perfect selfie, real-life experiences may be detracted, causing genuine moments to be overlooked) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy adverbial_or_connector_clause",
+              "noteVi": "B (In short, genuine moments are overlooked so that excessive focus on the perfect selfie can’t be detracted from real-life experiences) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy adverbial_or_connector_clause",
+              "noteVi": "C (Finally, focusing too much on the perfect selfie, genuine moments may be overlooked and detracted from real-life experiences) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sectionId": "s5-reading_8",
+      "questionType": "reading_8",
+      "questionRange": [
+        23,
+        30
+      ],
+      "instruction": "Read the passage and mark the letter A, B, C or D on your answer sheet to indicate the best answer to each of the following questions from 23 to 30.",
+      "passageText": "Bicultural individuals live within two or more cultures and develop the ability to adapt their attitudes,\nbeliefs, and behaviors to different settings. They often merge cultural values and combine them in daily life.\nResearch shows that biculturals have many advantages, such as wider social networks, stronger awareness of\ncultural differences, and the ability to act as links between communities. More recently, studies also suggest that\nbicultural people display greater creativity and achieve higher levels of professional success.\nCarmit Tadmor, Adam Galinsky, and William Maddux conducted several studies to test how biculturalism\nrelates to creativity and innovation. In one study, MBA students in Europe who had lived abroad were asked to\nthink of creative uses for a brick. The bicultural students offered more ideas, showed more flexibility, and\nsuggested more original solutions. A second study in the United States investigated how many businesses or new\nproducts students had created. Once again, biculturals produced more innovative results than others.\nA third study examined Israeli professionals working in the United States, particularly in Silicon Valley.\nThese individuals had lived there for an average of eight years. The results showed that biculturals were\npromoted more quickly and enjoyed stronger reputations among colleagues. Their adaptability and ability to use\ndifferent perspectives helped them succeed at work more effectively than non-biculturals.\nResearchers explained these advantages through a process called integrative complexity. This is the capacity\nto consider competing perspectives and then combine them into new, coherent ideas. Biculturals often show this\nskill naturally, which allows them to manage uncertainty, search for solutions, and create fresh connections.\nHowever, the studies also suggest that non-biculturals can develop this ability, for example through debate,\nwhere one must argue for different sides of an issue.\n(Adapted from Harvard Business Review)",
+      "questions": [
+        {
+          "num": 23,
+          "stem": "Which of the following best paraphrases the underlined sentence in paragraph 1?\nThey often merge cultural values and combine them in daily life.",
+          "options": [
+            "Different cultural values are often fused by them and reflected in their daily practices.",
+            "The trend of combining cultures and applying them to daily life is encouraged by them.",
+            "Integrating different cultures into their daily lives enables them to adapt more easily.",
+            "They often combine cultural traditions and live by them according to circumstances."
+          ],
+          "answerIndex": 0,
+          "subSkill": "paraphrase_sentence",
+          "evidenceQuote": "They often merge cultural values and combine them in daily life.",
+          "explanationVi": "Đáp án đúng là A (Different cultural values are often fused by them and reflected in their daily practices.). Dẫn chứng: \"They often merge cultural values and combine them in daily life.\". Phân tích bẫy loại trừ: B: Sai lệch / Đảo cực chi tiết · C: Sai lệch / Đảo cực chi tiết · D: Sai lệch / Đảo cực chi tiết.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "B lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "C lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 24,
+          "stem": "Which of the following is NOT mentioned as a benefit of biculturals?",
+          "options": [
+            "Act as bridges between communities",
+            "Build broader social networks",
+            "Develop a heightened sensitivity to cultural differences",
+            "Experience improved psychological well-being"
+          ],
+          "answerIndex": 3,
+          "subSkill": "negative_fact",
+          "evidenceQuote": "Research shows that biculturals have many advantages, such as wider social networks, stronger awareness of cultural differences, and the ability to act as links between communities.",
+          "explanationVi": "Đáp án đúng là D (Experience improved psychological well-being). Dẫn chứng: \"Research shows that biculturals have many advantages, such as wider social networks, stronger awareness of cultural differences, and the ability to act as links between communities.\". Phân tích bẫy loại trừ: A: Có nhắc trong bài (bị loại vì đề hỏi NOT/EXCEPT) · B: Có nhắc trong bài (bị loại vì đề hỏi NOT/EXCEPT) · C: Có nhắc trong bài (bị loại vì đề hỏi NOT/EXCEPT).",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Có nhắc trong bài (bị loại vì đề hỏi NOT/EXCEPT)",
+              "noteVi": "A chứa thông tin đã đề cập (between, communities) nên loại."
+            },
+            {
+              "idx": 1,
+              "tag": "Có nhắc trong bài (bị loại vì đề hỏi NOT/EXCEPT)",
+              "noteVi": "B chứa thông tin đã đề cập (social, networks) nên loại."
+            },
+            {
+              "idx": 2,
+              "tag": "Có nhắc trong bài (bị loại vì đề hỏi NOT/EXCEPT)",
+              "noteVi": "C chứa thông tin đã đề cập (develop, cultural, differences) nên loại."
+            }
+          ]
+        },
+        {
+          "num": 25,
+          "stem": "The word “others” in paragraph 2 refers to ____________.",
+          "options": [
+            "original solutions",
+            "businesses or new products",
+            "monocultural individuals",
+            "creative uses"
+          ],
+          "answerIndex": 2,
+          "subSkill": "reference",
+          "evidenceQuote": "Once again, biculturals produced more innovative results than others.",
+          "explanationVi": "Đáp án đúng là C (monocultural individuals). Dẫn chứng: \"Once again, biculturals produced more innovative results than others.\". Phân tích bẫy loại trừ: A: Sai lệch / Đảo cực chi tiết · B: Sai lệch / Đảo cực chi tiết · D: Suy diễn ngoài phạm vi bài.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "A lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 1,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "B lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "D đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            }
+          ]
+        },
+        {
+          "num": 26,
+          "stem": "The word “reputations” in paragraph 3 could be best replaced by ____________.",
+          "options": [
+            "positions",
+            "awards",
+            "achievements",
+            "status"
+          ],
+          "answerIndex": 3,
+          "subSkill": "closest_meaning",
+          "evidenceQuote": "The results showed that biculturals were promoted more quickly and enjoyed stronger reputations among colleagues.",
+          "explanationVi": "Đáp án đúng là D (status). Từ gốc \"reputations\" (uy tín thương hiệu trên thương trường). Câu gốc: \"The results showed that biculturals were promoted more quickly and enjoyed stronger reputations among colleagues.\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Trái nghĩa / Lệch sắc thái",
+              "noteVi": "A (positions): vị trí công tác"
+            },
+            {
+              "idx": 1,
+              "tag": "Trái nghĩa / Lệch sắc thái",
+              "noteVi": "B (awards) không đồng nghĩa với \"reputations\" trong ngữ cảnh."
+            },
+            {
+              "idx": 2,
+              "tag": "Trái nghĩa / Lệch sắc thái",
+              "noteVi": "C (achievements): thành tích xuất sắc đạt được"
+            }
+          ]
+        },
+        {
+          "num": 27,
+          "stem": "The word “coherent” in paragraph 4 is OPPOSITE in meaning to ____________.",
+          "options": [
+            "bothering",
+            "confusing",
+            "outdating",
+            "ineffective"
+          ],
+          "answerIndex": 1,
+          "subSkill": "opposite_meaning",
+          "evidenceQuote": "This is the capacity to consider competing perspectives and then combine them into new, coherent ideas.",
+          "explanationVi": "Đáp án đúng là B (confusing). Từ gốc \"coherent\" (mạch lạc, chặt chẽ). Câu gốc: \"This is the capacity to consider competing perspectives and then combine them into new, coherent ideas.\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Đồng nghĩa / Lệch nghĩa (bẫy ngược đề)",
+              "noteVi": "A (bothering) không trái nghĩa với \"coherent\" trong ngữ cảnh."
+            },
+            {
+              "idx": 2,
+              "tag": "Đồng nghĩa / Lệch nghĩa (bẫy ngược đề)",
+              "noteVi": "C (outdating) không trái nghĩa với \"coherent\" trong ngữ cảnh."
+            },
+            {
+              "idx": 3,
+              "tag": "Đồng nghĩa / Lệch nghĩa (bẫy ngược đề)",
+              "noteVi": "D (ineffective) không trái nghĩa với \"coherent\" trong ngữ cảnh."
+            }
+          ]
+        },
+        {
+          "num": 28,
+          "stem": "Which of the following is TRUE according to the passage?",
+          "options": [
+            "Though cognitive skills aid multicultural individuals in navigating cultures, they still need to manage uncertainty better.",
+            "The relationship between biculturalism and creativity is not limited to a single demographic or geographic area.",
+            "Though bicultural individuals show adaptability and flexible thinking, they remain restricted to a single perspective.",
+            "The longer individuals live in a multicultural environment, the more creative and professionally successful they become."
+          ],
+          "answerIndex": 1,
+          "subSkill": "detail_comprehension",
+          "evidenceQuote": "Carmit Tadmor, Adam Galinsky, and William Maddux conducted several studies to test how biculturalism relates to creativity and innovation.",
+          "explanationVi": "Đáp án đúng là B (The relationship between biculturalism and creativity is not limited to a single demographic or geographic area.). Dẫn chứng: \"Carmit Tadmor, Adam Galinsky, and William Maddux conducted several studies to test how biculturalism relates to creativity and innovation.\". Phân tích bẫy loại trừ: A: Sai lệch / Đảo cực chi tiết · C: Sai lệch / Đảo cực chi tiết · D: Sai lệch / Đảo cực chi tiết.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "A lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "C lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 29,
+          "stem": "In which paragraph does the author mention an important natural skill for multicultural\nindividuals?",
+          "options": [
+            "Paragraph 1",
+            "Paragraph 4",
+            "Paragraph 2",
+            "Paragraph 3"
+          ],
+          "answerIndex": 1,
+          "subSkill": "detail_comprehension",
+          "evidenceQuote": "Biculturals often show this skill naturally, which allows them to manage uncertainty, search for solutions, and create fresh connections.",
+          "explanationVi": "Đáp án đúng là B (Paragraph 4). Dẫn chứng: \"Biculturals often show this skill naturally, which allows them to manage uncertainty, search for solutions, and create fresh connections.\". Phân tích bẫy loại trừ: A: Suy diễn ngoài phạm vi bài · C: Suy diễn ngoài phạm vi bài · D: Suy diễn ngoài phạm vi bài.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "A đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 2,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "C đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 3,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "D đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            }
+          ]
+        },
+        {
+          "num": 30,
+          "stem": "In which paragraph does the author mention the success of multicultural individuals at work?",
+          "options": [
+            "Paragraph 3",
+            "Paragraph 4",
+            "Paragraph 1",
+            "Paragraph 2"
+          ],
+          "answerIndex": 0,
+          "subSkill": "detail_comprehension",
+          "evidenceQuote": "Bicultural individuals live within two or more cultures and develop the ability to adapt their attitudes, beliefs, and behaviors to different settings.",
+          "explanationVi": "Đáp án đúng là A (Paragraph 3). Dẫn chứng: \"Bicultural individuals live within two or more cultures and develop the ability to adapt their attitudes, beliefs, and behaviors to different settings.\". Phân tích bẫy loại trừ: B: Suy diễn ngoài phạm vi bài · C: Suy diễn ngoài phạm vi bài · D: Suy diễn ngoài phạm vi bài.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "B đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 2,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "C đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 3,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "D đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sectionId": "s6-reading_10",
+      "questionType": "reading_10",
+      "questionRange": [
+        31,
+        40
+      ],
+      "instruction": "Read the following passage about the urban shift and mark the letter A, B, C or D on your answer sheet to indicate the best answer to each of the following questions from 31 to 40.",
+      "passageText": "[I] Violent online content is now “unavoidable” for children in the UK. [II] Research from the media watchdog\nhas found that many kids first exposed to it when they are still in primary school. [III] They included videos of\nlocal school and street fights shared in group chats, as well as extreme graphic violence with gang- related\ncontent. [IV]\nChildren were aware that even more extreme material was available in the deeper recesses of the web, but had\nnot sought it out themselves, the report concluded. The findings prompted the NSPCC to accuse tech platforms\nof sitting back and “ignoring their duty of care to young users.” Rani Govender, a senior policy officer for child\nsafety online, said: “It is deeply concerning that children are telling us that being unintentionally exposed to\nviolent content has become a normal part of their online lives. It is unacceptable that algorithms are continuing to\npush out harmful content that we know can have pernicious mental and emotional consequences for young\npeople.”\nThe research, conducted by the Family, Kids and Youth agency, was part of Ofcom’s preparation for its new\nresponsibilities under the Online Safety Act, passed last year, which handed the regulator the power to crack\ndown on social networks that are failing to protect their users, particularly children.\nGill Whitehead, Ofcom’s online safety group director, said: “Children should not feel that seriously harmful\ncontent is an unavoidable part of their lives online. Today's research sends a powerful message to tech firms\nthat now is the time to act so they are ready to meet their child protection duties under new online safety laws.\nLater this spring, we will consult on how we expect the industry to make sure that children can enjoy an age-\nappropriate, safer online experience.”\nAlmost every leading tech firm was among those named by the children and young people interviewed by\nOfcom, but Snapchat and Meta’s apps Instagram and WhatsApp came up most frequently.",
+      "questions": [
+        {
+          "num": 31,
+          "stem": "Which of the following can be inferred from the passage?",
+          "options": [
+            "Children have chosen to ignore the existence of violent content online.",
+            "There’s a growing concern about the impact of online violence on children’s mental and emotional well- being.",
+            "Tech platforms are fully compliant with the Online Safety Act and effectively protect children.",
+            "The prevalence of violent online content is largely due to children actively seeking it out."
+          ],
+          "answerIndex": 1,
+          "subSkill": "inference",
+          "evidenceQuote": "The findings prompted the NSPCC to accuse tech platforms of sitting back and “ignoring their duty of care to young users.” Rani Govender, a senior policy officer for child safety online, said: “It is deeply concerning that children are tell",
+          "explanationVi": "Đáp án đúng là B (There’s a growing concern about the impact of online violence on children’s mental and emotional well- being.). Dẫn chứng: \"The findings prompted the NSPCC to accuse tech platforms of sitting back and “ignoring their duty of care to young users.” Rani Govender, a senior policy officer for child safety online, said: “It is deeply concerning that children are tell\". Phân tích bẫy loại trừ: A: Sai lệch / Đảo cực chi tiết · C: Sai lệch / Đảo cực chi tiết · D: Sai lệch / Đảo cực chi tiết.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "A lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "C lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 32,
+          "stem": "The word “pernicious” in paragraph 2 is OPPOSITE in meaning to ____________.",
+          "options": [
+            "beneficial",
+            "fascinating",
+            "supportive",
+            "extensive"
+          ],
+          "answerIndex": 0,
+          "subSkill": "opposite_meaning",
+          "evidenceQuote": "It is unacceptable that algorithms are continuing to push out harmful content that we know can have pernicious mental and emotional consequences for young people.”",
+          "explanationVi": "Đáp án đúng là A (beneficial). Từ gốc \"pernicious\" (gây hại âm thầm dai dẳng khó nhận ra ngay nhưng hủy hoại dần) trái nghĩa với A (beneficial: có lợi, mang lại ích lợi). Câu gốc: \"It is unacceptable that algorithms are continuing to push out harmful content that we know can have pernicious mental and emotional consequences for young people.”\".",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Đồng nghĩa / Lệch nghĩa (bẫy ngược đề)",
+              "noteVi": "B (fascinating) không trái nghĩa với \"pernicious\" trong ngữ cảnh."
+            },
+            {
+              "idx": 2,
+              "tag": "Đồng nghĩa / Lệch nghĩa (bẫy ngược đề)",
+              "noteVi": "C (supportive): ủng hộ, nâng đỡ đồng đội"
+            },
+            {
+              "idx": 3,
+              "tag": "Đồng nghĩa / Lệch nghĩa (bẫy ngược đề)",
+              "noteVi": "D (extensive) không trái nghĩa với \"pernicious\" trong ngữ cảnh."
+            }
+          ]
+        },
+        {
+          "num": 33,
+          "stem": "Which of the following is TRUE according to the passage?",
+          "options": [
+            "All children in the UK actively seek out violent content online for entertainment.",
+            "Tech platforms have successfully eliminated harmful content from children’s online experiences.",
+            "Every British child interviewed for the Ofcom study reported having watched violent materials online.",
+            "The NSPCC believes that children are unaffected by violent content on the internet."
+          ],
+          "answerIndex": 2,
+          "subSkill": "detail_comprehension",
+          "evidenceQuote": "Later this spring, we will consult on how we expect the industry to make sure that children can enjoy an age- appropriate, safer online experience.” Almost every leading tech firm was among those named by the children and young people inter",
+          "explanationVi": "Đáp án đúng là C (Every British child interviewed for the Ofcom study reported having watched violent materials online.). Dẫn chứng: \"Later this spring, we will consult on how we expect the industry to make sure that children can enjoy an age- appropriate, safer online experience.” Almost every leading tech firm was among those named by the children and young people inter\". Phân tích bẫy loại trừ: A: Sai lệch / Đảo cực chi tiết · B: Sai lệch / Đảo cực chi tiết · D: Sai lệch / Đảo cực chi tiết.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "A lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 1,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "B lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 34,
+          "stem": "Which of the following best paraphrases the underlined sentence in paragraph 4?",
+          "options": [
+            "It is essential for children to believe that harmful online content is a natural aspect of their digital experience.",
+            "Children should embrace the idea that harmful content is a regular part of their online interactions.",
+            "Children must not consider exposure to seriously harmful content as something they cannot escape online.",
+            "It is important for children to accept that encountering harmful content online is inevitable."
+          ],
+          "answerIndex": 2,
+          "subSkill": "paraphrase_sentence",
+          "evidenceQuote": "Gill Whitehead, Ofcom’s online safety group director, said: “Children should not feel that seriously harmful content is an unavoidable part of their lives online.",
+          "explanationVi": "Đáp án đúng là C (Children must not consider exposure to seriously harmful content as something they cannot escape online.). Dẫn chứng: \"Gill Whitehead, Ofcom’s online safety group director, said: “Children should not feel that seriously harmful content is an unavoidable part of their lives online.\". Phân tích bẫy loại trừ: A: Sai lệch / Đảo cực chi tiết · B: Sai lệch / Đảo cực chi tiết · D: Sai lệch / Đảo cực chi tiết.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "A lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 1,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "B lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 35,
+          "stem": "Where in paragraph 1 does the following sentence best fit?\nEvery British child interviewed for the Ofcom study had watched violent materials on the internet.",
+          "options": [
+            "[I]",
+            "[II]",
+            "[III]",
+            "[IV]"
+          ],
+          "answerIndex": 2,
+          "subSkill": "sentence_insertion",
+          "evidenceQuote": "[III] They included videos of local school and street fights shared in group chats, as well as extreme graphic violence with gang- related content.",
+          "explanationVi": "Đáp án đúng là C ([III]). Dẫn chứng: \"[III] They included videos of local school and street fights shared in group chats, as well as extreme graphic violence with gang- related content.\". Phân tích bẫy loại trừ: A: Suy diễn ngoài phạm vi bài · B: Suy diễn ngoài phạm vi bài · D: Suy diễn ngoài phạm vi bài.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "A đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 1,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "B đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 3,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "D đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            }
+          ]
+        },
+        {
+          "num": 36,
+          "stem": "Which of the following best summarises paragraph 2?",
+          "options": [
+            "The NSPCC believes that children are too sheltered from online dangers and should explore more.",
+            "Tech platforms are failing to protect children from harmful online content, leading to unintentional exposure to violence.",
+            "Rani Govender supports the idea that algorithms are beneficial for children’s online experiences.",
+            "Children actively seek out extreme content online and are not affected by intentional exposure to violence."
+          ],
+          "answerIndex": 1,
+          "subSkill": "main_idea_summary",
+          "evidenceQuote": "The findings prompted the NSPCC to accuse tech platforms of sitting back and “ignoring their duty of care to young users.” Rani Govender, a senior policy officer for child safety online, said: “It is deeply concerning that children are tell",
+          "explanationVi": "Đáp án đúng là B (Tech platforms are failing to protect children from harmful online content, leading to unintentional exposure to violence.). Dẫn chứng: \"The findings prompted the NSPCC to accuse tech platforms of sitting back and “ignoring their duty of care to young users.” Rani Govender, a senior policy officer for child safety online, said: “It is deeply concerning that children are tell\". Phân tích bẫy loại trừ: A: Sai lệch / Đảo cực chi tiết · C: Sai lệch / Đảo cực chi tiết · D: Sai lệch / Đảo cực chi tiết.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "A lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "C lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 37,
+          "stem": "Which of the following best summarises the passage?",
+          "options": [
+            "The NSPCC believes that children are overreacting to online violence and that tech platforms are doing enough to protect them.",
+            "The Online Safety Act has had no impact on the availability of harmful content for children in the UK.",
+            "Research shows that exposure to violent online content is prevalent among UK children, prompting calls for tech companies to enhance their duty of care under new safety regulations.",
+            "Children in the UK are actively seeking out violent content online and find it entertaining."
+          ],
+          "answerIndex": 2,
+          "subSkill": "main_idea_summary",
+          "evidenceQuote": "The findings prompted the NSPCC to accuse tech platforms of sitting back and “ignoring their duty of care to young users.” Rani Govender, a senior policy officer for child safety online, said: “It is deeply concerning that children are tell",
+          "explanationVi": "Đáp án đúng là C (Research shows that exposure to violent online content is prevalent among UK children, prompting calls for tech companies to enhance their duty of care under new safety regulations.). Dẫn chứng: \"The findings prompted the NSPCC to accuse tech platforms of sitting back and “ignoring their duty of care to young users.” Rani Govender, a senior policy officer for child safety online, said: “It is deeply concerning that children are tell\". Phân tích bẫy loại trừ: A: Sai lệch / Đảo cực chi tiết · B: Sai lệch / Đảo cực chi tiết · D: Sai lệch / Đảo cực chi tiết.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "A lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 1,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "B lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 38,
+          "stem": "The word “it” in paragraph 1 refers to ____________.",
+          "options": [
+            "the media",
+            "primary school",
+            "research",
+            "violent online content"
+          ],
+          "answerIndex": 3,
+          "subSkill": "reference",
+          "evidenceQuote": "[II] Research from the media watchdog has found that many kids first exposed to it when they are still in primary school.",
+          "explanationVi": "Đáp án đúng là D (violent online content). Dẫn chứng: \"[II] Research from the media watchdog has found that many kids first exposed to it when they are still in primary school.\". Phân tích bẫy loại trừ: A: Sai lệch / Đảo cực chi tiết · B: Sai lệch / Đảo cực chi tiết · C: Sai lệch / Đảo cực chi tiết.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "A lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 1,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "B lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "C lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 39,
+          "stem": "The word “available” in paragraph 2 could be best replaced by ____________.",
+          "options": [
+            "existing",
+            "durable",
+            "exciting",
+            "curable"
+          ],
+          "answerIndex": 0,
+          "subSkill": "closest_meaning",
+          "evidenceQuote": "Children were aware that even more extreme material was available in the deeper recesses of the web, but had not sought it out themselves, the report concluded.",
+          "explanationVi": "Đáp án đúng là A (existing). Từ gốc \"available\" (có sẵn, rảnh rang). Câu gốc: \"Children were aware that even more extreme material was available in the deeper recesses of the web, but had not sought it out themselves, the report concluded.\".",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Trái nghĩa / Lệch sắc thái",
+              "noteVi": "B (durable) không đồng nghĩa với \"available\" trong ngữ cảnh."
+            },
+            {
+              "idx": 2,
+              "tag": "Trái nghĩa / Lệch sắc thái",
+              "noteVi": "C (exciting) không đồng nghĩa với \"available\" trong ngữ cảnh."
+            },
+            {
+              "idx": 3,
+              "tag": "Trái nghĩa / Lệch sắc thái",
+              "noteVi": "D (curable) không đồng nghĩa với \"available\" trong ngữ cảnh."
+            }
+          ]
+        },
+        {
+          "num": 40,
+          "stem": "According to paragraph 2, which of the following is NOT a reason for children’s exposure to\nviolence?",
+          "options": [
+            "Tech platforms neglecting their safety.",
+            "Algorithms pushing harmful content.",
+            "Active seeking of extreme material.",
+            "Unintentional exposure to violent content. THE END LỜI GIẢI"
+          ],
+          "answerIndex": 2,
+          "subSkill": "detail_comprehension",
+          "evidenceQuote": "Children were aware that even more extreme material was available in the deeper recesses of the web, but had not sought it out themselves, the report concluded.",
+          "explanationVi": "Đáp án đúng là C (Active seeking of extreme material.). Dẫn chứng: \"Children were aware that even more extreme material was available in the deeper recesses of the web, but had not sought it out themselves, the report concluded.\". Phân tích bẫy loại trừ: A: Sai lệch / Đảo cực chi tiết · B: Sai lệch / Đảo cực chi tiết · D: Sai lệch / Đảo cực chi tiết.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "A lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 1,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "B lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "pool": "mock"
+}

@@ -1,0 +1,1325 @@
+{
+  "examId": "thpt-2026-83",
+  "title": "Mục Tiêu 9+ 2026 — Đề VIP Số 01",
+  "year": 2026,
+  "sourceType": "bo_minh_hoa",
+  "pool": "mock",
+  "difficultyBand": "hard",
+  "durationMinutes": 50,
+  "totalQuestions": 40,
+  "fingerprint": "d7406ee7812b",
+  "sections": [
+    {
+      "sectionId": "s1-announcement_cloze",
+      "questionType": "announcement_cloze",
+      "questionRange": [
+        1,
+        6
+      ],
+      "instruction": "Read the following advertisement and mark the letter A, B, C or D on your answer sheet to indicate the option that best fits each of the numbered blanks from 1 to 6.",
+      "passageText": "MINDCARE FOR YOUTH— Your Mental Wellness Companion\n>» AQ) of young people nowadays tend to (2) ______ substances\nas a way to escape from stress, anxiety, and the challenges that come with\ndepression. In 2025. mental well-being has become more significant, demanding,\nand vital than ever before for teenagers facing complex emotional difficulties.\n> MundCare for Youth helps you (3) ______ . professional support, moving\nbeyond the stigma and harmful norms that often discourage young people from\nseeking mental health resources. Our platform connects you with counselors (4) ______ understand\nthe specific struggles that LGBTQIA+ youth, boys, and marginalized communities face every day.\n> Our youth-centered approach, (5) ______ real voices from the Youth Advocacy Coalition, ensures\nthat solutions are built specifically for you. We uphold the highest standards of data protection and\n(6) ______ practice, establishing a safe haven where your privacy is always protected.",
+      "questions": [
+        {
+          "num": 1,
+          "stem": "",
+          "options": [
+            "number",
+            "much",
+            "any",
+            "each"
+          ],
+          "answerIndex": 0,
+          "subSkill": "word_choice",
+          "evidenceQuote": "MINDCARE FOR YOUTH— Your Mental Wellness Companion >» AQ) of young people nowadays tend to (2) ______ substances as a way to escape from stress, anxiety, and the challenges that come with depression.",
+          "explanationVi": "number — ĐÚNG - Ở đầu câu đã có sẵn mạo từ “A”, vì vậy ghép với “number” sẽ tạo thành cụm hoàn chỉnh “A number of young people”, theo sau là danh từ đếm được số nhiều “young people” và động từ chia số nhiều “tend”, hoàn toàn đúng ngữ pháp. Cấu trúc “a number of + N số nhiều” mang nghĩa “một số lượng đáng kế”, rất phù hợp với ngữ cảnh mô tả một bộ phận lớn thanh thiếu niên đang có xu hướng lạm dung chất đề trốn tránh stress, lo âu và tram cảm. Trong văn bản quảng bá về sức khỏe tâm than mang sắc thái cảnh báo, cụm “A number of young people nowadays tend to...” vừa tự nhiên, vừa trang trọng, lại thể hiện được đây là vấn đề khá phô biến chứ không chỉ là hiện tượng lẻ tẻ.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Bẫy word_choice",
+              "noteVi": "B (much) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy word_choice",
+              "noteVi": "C (any) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_choice",
+              "noteVi": "D (each) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 2,
+          "stem": "",
+          "options": [
+            "mishandle",
+            "misapply",
+            "misemploy",
+            "misuse"
+          ],
+          "answerIndex": 3,
+          "subSkill": "word_choice",
+          "evidenceQuote": "MINDCARE FOR YOUTH— Your Mental Wellness Companion >» AQ) of young people nowadays tend to (2) ______ substances as a way to escape from stress, anxiety, and the challenges that come with depression.",
+          "explanationVi": "misuse - ĐÚNG- misuse là động từ mang nghĩa lạm dụng, sử dụng sai mục đích, rất phù hợp khi đi kèm substances dé chỉ hành vi dùng chất không đúng cách, đặc biệt trong bối cảnh thanh thiếu niên tim đến các chất gây nghiện như một lối thoát khỏi stress. Đây là collocation phô biến trong các tài liệu tâm lý học và y tế, giúp câu trở nên chính xác, tự nhiên và sát nghĩa nhất với nội dung cảnh báo về sức khỏe tinh thần. Tạm dịch: A number of young people nowadays tend to misuse substances as a way to escape from stress, anxiety, and the challenges that come with depression. (“Một số lượng đáng ké người trẻ ngày nay có xu hướng lạm dung các chất như một cách đề trốn tránh căng thăng, lo âu và những thách thức đi kèm với tram cảm.”)",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy word_choice",
+              "noteVi": "A (mishandle) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy word_choice",
+              "noteVi": "B (misapply) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy word_choice",
+              "noteVi": "C (misemploy) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 3,
+          "stem": "",
+          "options": [
+            "look out for",
+            "hunt about for",
+            "reach out for",
+            "search around for"
+          ],
+          "answerIndex": 2,
+          "subSkill": "phrasal_or_collocation",
+          "evidenceQuote": "> MundCare for Youth helps you (3) ______ .",
+          "explanationVi": "reach out for - ĐÚNG- reach out for mang nghĩa tìm đến, chủ động tiếp cận một nguồn lực, đặc biệt thường dùng trong bối cảnh hỗ trợ tính thân, trị liệu hoặc tư vần. Đây là cụm động từ mang sắc thái nhân văn, khuyến khích người trẻ vượt qua rào cản để liên hệ với chuyên gia. Do đó, đây là lựa chọn phù hợp nhất cả về ngữ nghĩa lẫn phong cách ngôn ngữ trong lĩnh vực sức khỏe tâm lý học đường.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy phrasal_or_collocation",
+              "noteVi": "A (look out for) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy phrasal_or_collocation",
+              "noteVi": "B (hunt about for) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy phrasal_or_collocation",
+              "noteVi": "D (search around for) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 4,
+          "stem": "",
+          "options": [
+            "which",
+            "who",
+            "whom",
+            "whose"
+          ],
+          "answerIndex": 1,
+          "subSkill": "relative_pronoun",
+          "evidenceQuote": "Our platform connects you with counselors (4) ______ understand the specific struggles that LGBTQIA+ youth, boys, and marginalized communities face every day.",
+          "explanationVi": "who - ĐÚNG- who là đại từ quan hệ dùng đề thay thé cho người làm chủ ngữ trong mệnh đề quan hệ. Ở đây, counselors là chủ thé thực hiện hành động understand, nên mệnh đề này đủ phải là “counselors who understand...”. Day là cấu trúc chuẩn, tự nhiên và phù hợp trong văn bản liên quan đến dịch vụ hỗ trợ sức khỏe tâm lý, khi nhấn mạnh năng lực của đội ngũ chuyên gia. Cách dùng who giúp câu trở nên rõ ràng, mạch lạc và đúng chuẩn ngữ pháp.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy relative_pronoun",
+              "noteVi": "A (which) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy relative_pronoun",
+              "noteVi": "C (whom) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy relative_pronoun",
+              "noteVi": "D (whose) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 5,
+          "stem": "",
+          "options": [
+            "incorporating",
+            "was incorporated",
+            "had incorporated",
+            "which incorporat"
+          ],
+          "answerIndex": 0,
+          "subSkill": "word_choice",
+          "evidenceQuote": "> Our youth-centered approach, (5) ______ real voices from the Youth Advocacy Coalition, ensures that solutions are built specifically for you.",
+          "explanationVi": "incorporating ~ DUNG- incorporating là hiện tại phân từ được dùng dé rút gọn mệnh đề quan hệ chủ động. Mệnh dé đây đủ sẽ là “which incorporates real voices from the Youth Advocacy Coalition”. Khi rút gon, ta bo which và động từ chia thi, giữ lại phân từ hiện tai. Cách dùng nay tao cấu trúc mach lac, tự nhiên và phù hợp với văn phong giới thiệu dịch vu, nhấn mạnh tính chủ động của phương pháp tiếp cận dành cho thanh thiểu niên. Đây là dạng rút gọn mệnh đề quan hệ rất phô biến trong văn bản mô tả tính năng hoặc đặc điểm của một hệ thông hoặc chương trình.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Bẫy word_choice",
+              "noteVi": "B (was incorporated) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy word_choice",
+              "noteVi": "C (had incorporated) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_choice",
+              "noteVi": "D (which incorporat) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 6,
+          "stem": "",
+          "options": [
+            "ethically",
+            "ethics",
+            "ethicize",
+            "ethical"
+          ],
+          "answerIndex": 3,
+          "subSkill": "word_formation",
+          "evidenceQuote": "We uphold the highest standards of data protection and (6) ______ practice, establishing a safe haven where your privacy is always protected.",
+          "explanationVi": "ethical — ĐÚNG- ethical là tính từ mang nghĩa thuộc đạo đức, hoàn toàn phù hợp để mô tả noun practice trong cụm “ethical practice”. Khi kết hợp với data protection, câu tạo thành cấu trúc song song mạch lạc: data protection and ethical practice. Cách dùng này phổ biến trong các tài liệu hướng dẫn chăm sóc sức khỏe tâm thần, nhấn mạnh quy chuẩn đạo đức và sự an toàn dành cho người dùng. Tạm dịch: We uphold the highest standards of data protection and ethical practice, establishing a safe haven where your privacy is always protected. (“Chung tôi duy trì những tiêu chuẩn cao nhất về bảo vệ liệu và thực hành đạo đức, tạo nên một nơi an toàn nơi riêng tư của bạn luôn được bảo vệ.”) Read of the following leaflet and mark the letter A,",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy word_formation",
+              "noteVi": "A (ethically) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy word_formation",
+              "noteVi": "B (ethics) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy word_formation",
+              "noteVi": "C (ethicize) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sectionId": "s2-leaflet_cloze",
+      "questionType": "leaflet_cloze",
+      "questionRange": [
+        7,
+        12
+      ],
+      "instruction": "Read of the following leaflet and mark the letter A, B, C or D on your answer sheet to indicate the option that best fits each of the numbered blanks from 7 to 12.",
+      "passageText": "BREAK FREE FROM \"GRIND CULTURE\"—Your Path to Balance &\nBREAK FREE FROM .\nGRIND CULTURE Wellness\nBALANCE & WELLNESS ;\n> Today's teens are under enormous stress, facing constant achievement\nRY\nee expectations; (7) ______ ; it's never too late to take control of your mental\nhealth. Don't get caught (8) ______ the rat race—most teens struggle with\nconstant comparisons and performance pressures that drain their mental energy\n— and self-worth.\n> Sleep quality, outdoor exercise, and (9) ______ are strongly linked to\nreduced burnout and improved mental health. Some teens find relief through\nsocial media connections, while (10) ______ discover their strength in nature and face-to-face\nfriendships.\n> To(il) off burnout effectively, prioritize (12) ______ time where you do nothing\nproductive. Adults must take steps to validate hobbies that aren't connected to achievement or college\nsuccess.\n@ Start your wellness journey TODAY.",
+      "questions": [
+        {
+          "num": 7,
+          "stem": "",
+          "options": [
+            "nevertheless",
+            "however",
+            "therefore",
+            "moreover"
+          ],
+          "answerIndex": 1,
+          "subSkill": "conjunction_connector",
+          "evidenceQuote": "GRIND CULTURE Wellness BALANCE & WELLNESS ; > Today's teens are under enormous stress, facing constant achievement RY ee expectations; (7) ______ ; it's never too late to take control of your mental health.",
+          "explanationVi": "however - ĐÚNG- however là liên từ diễn đạt sự tương phản ở mức vừa phải, phù hợp khi câu trước nêu thực trạng tiêu cực còn câu sau đưa ra thông điệp khích lệ. Trong văn bản hướng dẫn sức khỏe tâm thần, however được dùng rất tự nhiên để chuyên từ mô tả áp lực sang động viên lại có cơ hội thay đổi. Cách dùng này vừa đảm bảo ngữ pháp, vừa duy trì tính thuyết phục và cân bằng về sắc thái.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "A (nevertheless): tuy nhiên, dẫu vậy"
+            },
+            {
+              "idx": 2,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "C (therefore): do đó, vì vậy"
+            },
+            {
+              "idx": 3,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "D (moreover): hơn nữa, thêm vào đó"
+            }
+          ]
+        },
+        {
+          "num": 8,
+          "stem": "",
+          "options": [
+            "in",
+            "about",
+            "to",
+            "at"
+          ],
+          "answerIndex": 0,
+          "subSkill": "preposition",
+          "evidenceQuote": "Don't get caught (8) ______ the rat race—most teens struggle with constant comparisons and performance pressures that drain their mental energy — and self-worth.",
+          "explanationVi": "in — ĐÚNG- in là giới từ đi kèm với cụm cố định get caught in, mang nghĩa mắc kẹt trong một tình huống, một vòng xoáy hoặc một hệ thống gây khó khăn. Trong nội dung mô tả “the rat race”, cụm get caught in the rat race là biểu đạt rất phổ biến trong tiếng Anh, ám chỉ bị cuốn vào guồng quay hơn thua, đua và áp lực liên tục. Đây là collocation chuẩn và mang sắc thái phù hợp với chủ đề căng thăng tinh thần của giới trẻ.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Bẫy preposition",
+              "noteVi": "B (about) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy preposition",
+              "noteVi": "C (to) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy preposition",
+              "noteVi": "D (at) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 9,
+          "stem": "",
+          "options": [
+            "self-care practices creative",
+            "creative practices self-care",
+            "creative self-care practices",
+            "practices self-care creative"
+          ],
+          "answerIndex": 2,
+          "subSkill": "word_order_or_collocation",
+          "evidenceQuote": "> Sleep quality, outdoor exercise, and (9) ______ are strongly linked to reduced burnout and improved mental health.",
+          "explanationVi": "creative self-care practices — ĐÚNG- đây là trật tự chuẩn trong tiếng Anh: tính từ creative đứng trước danh từ ghép self-care practices. Cụm này mang nghĩa các hoạt động chăm sóc bản thân mang tính sáng tạo, hoàn toàn phù hợp với văn cảnh mô tả những yếu tố giúp giảm kiệt sức và cải thiện sức khỏe tâm thần. Day là dạng kết hợp tự nhiên, đúng chuẩn và phù hợp với cả ngữ pháp lẫn ngữ nghĩa.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy word_order_or_collocation",
+              "noteVi": "A (self-care practices creative) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy word_order_or_collocation",
+              "noteVi": "B (creative practices self-care) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_order_or_collocation",
+              "noteVi": "D (practices self-care creative) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 10,
+          "stem": "",
+          "options": [
+            "others",
+            "the others",
+            "another",
+            "other"
+          ],
+          "answerIndex": 0,
+          "subSkill": "articles_determiners",
+          "evidenceQuote": "Some teens find relief through social media connections, while (10) ______ discover their strength in nature and face-to-face friendships.",
+          "explanationVi": "others — ĐÚNG- others được dùng đề chỉ những người/những nhóm khác nói chung, không xác định số lượng. Trong câu, tác giả đang so sánh hai nhóm thanh thiếu niên: một nhóm tìm thấy sự hỗ trợ từ mạng xã hội, trong khi nhóm khác tìm sức mạnh từ thiên nhiên và tình bạn trực tiếp. Vì danh từ teens đã xuất hiện trước đó, ở phân thứ hai ta dùng others để thay thế cho toàn bộ danh từ số nhiều mà không cần lặp lại. Day là cách sử dụng phù hợp, tự nhiên và đúng ngữ pháp.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Bẫy articles_determiners",
+              "noteVi": "B (the others) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy articles_determiners",
+              "noteVi": "C (another) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy articles_determiners",
+              "noteVi": "D (other) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 11,
+          "stem": "",
+          "options": [
+            "fend",
+            "stave",
+            "hold",
+            "ward"
+          ],
+          "answerIndex": 3,
+          "subSkill": "word_choice",
+          "evidenceQuote": "BREAK FREE FROM \"GRIND CULTURE\"—Your Path to Balance & BREAK FREE FROM .",
+          "explanationVi": "ward — ĐÚNG- ward off burnout là một collocation tự nhiên và phổ biến trong nghiên cứu tâm lý học, nghĩa là ngăn chặn hoặc phòng tránh tình trạng kiệt sức tinh thần. Từ ward mang sắc thái bảo vệ chủ động, rất phù hợp với thông điệp khuyến khích người trẻ áp dụng các biện pháp chăm sóc bản thân để tránh tình trạng burnout. Đây là lựa chọn chính xác, tự nhiên và phù hợp nhất về mặt từ vựng lẫn ngữ cảnh trong văn cảnh. Tạm dịch: To ward off burnout effectively, prioritize unscheduled time where you do nothing productive. (“Để ngăn chặn kiệt sức tinh thần một cách hiệu quả, hãy ưu tiên khoảng thời gian không được sắp xếp trước, khi bạn không làm bất kỳ việc gì mang tính năng suất.”)",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy word_choice",
+              "noteVi": "A (fend) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy word_choice",
+              "noteVi": "B (stave) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy word_choice",
+              "noteVi": "C (hold) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 12,
+          "stem": "",
+          "options": [
+            "unplanned",
+            "unscheduled",
+            "spontaneous",
+            "impromptu"
+          ],
+          "answerIndex": 1,
+          "subSkill": "word_choice",
+          "evidenceQuote": "> To(il) off burnout effectively, prioritize (12) ______ time where you do nothing productive.",
+          "explanationVi": "unscheduled - ĐÚNG- unscheduled mang nghĩa không có trong lịch trình, không có kế hoạch cố định. Đây là sắc thái hoàn toàn phù hợp với nội dung khuyến khích người trẻ dành ra những khoảng thời gian rảnh rỗi một cách có thức nhưng không bị gò bó bởi việc lập kế hoạch. unscheduled time là một cụm rất tự nhiên trong lĩnh vực wellness và tâm lý học, nhấn mạnh những khoảng nghỉ không năng suất nhưng cần thiết cho sự cân bằng tinh thần.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy word_choice",
+              "noteVi": "A (unplanned) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "C (spontaneous): tự nhiên ngẫu hứng không gượng gạo"
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_choice",
+              "noteVi": "D (impromptu) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sectionId": "s3-arrangement",
+      "questionType": "arrangement",
+      "questionRange": [
+        13,
+        17
+      ],
+      "instruction": "Mark the letter A, B, C or D on your answer sheet to indicate the best arrangement of utterances or sentences to make a meaningful exchange or text in each of the following questions from 13 to 17.",
+      "passageText": "",
+      "questions": [
+        {
+          "num": 13,
+          "stem": "a. Maya: From Blue Zones! People there eat good food, and they live to 100 years old. I want to be like\nthem!\nb. Maya: Hi John! I eat vegetables every day. I want to live long and healthy.\nc. John: Wow! Really? Where did you learn this?",
+          "options": [
+            "b-c-a",
+            "a-b-c",
+            "b-a-c",
+            "c-b-a"
+          ],
+          "answerIndex": 0,
+          "subSkill": "dialogue_order",
+          "evidenceQuote": "",
+          "explanationVi": "Giải thích: Kiến thức về sắp xếp câu thành đoạn hội thoại b. Maya mở đâu tự nhiên bằng lời chào và chia sẻ thói quen sống lành mạnh: “Hi John! I eat vegetables every day. I want to live long and healthy.” Đây là câu giới thiệu chủ đề và bối cảnh của cuộc trò chuyện, giúp người nghe hiểu Maya muốn nói về lỗi sông khỏe mạnh. c. John phản hôi bang sự ngạc nhiên và tò mò: “Wow! Really? Where did you learn this?” Day là phan ứng hợp lý sau khi nghe Maya chia sẻ, đúng tiến trình của hội thoại: người nghe bay tỏ sự quan tam và dat câu hỏi. a. Maya trả lời câu hỏi bằng cách nêu nguôn thông tin: “From Blue Zones! People there eat good food, and they live to 100 years old. I want to be like them!” Câu này Giải thích trực tiếp thắc mắc của John, đồng",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "B đặt 'a.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            },
+            {
+              "idx": 2,
+              "tag": "Đứt mạch liên kết",
+              "noteVi": "C đảo sai trật tự chuyển ý sau câu 'b'."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "D đặt 'c.' lên đầu trong khi câu này mang lời chào / câu hỏi mở đầu tự nhiên."
+            }
+          ]
+        },
+        {
+          "num": 14,
+          "stem": "a. Sophie: If we buy better products now, we can help the planet because our children will live here\ntomorrow.\nb. Sophie: That is wonderful, and I believe that when more people think like you, we can all shop with our\nhearts and help the world together.\nc. Sophie (Gen Z): I buy things because they are good for the Earth, and I check the brand before I spend\nmoney.\nd. Tom: You are right, and I understand your values better now because your generation teaches me to\nthink about the future.\ne. Tom (Gen X): When I was young, I only bought things because they were cheap, and I did not think\nabout the environment.",
+          "options": [
+            "c-a-d-b-e",
+            "e-d-c-b-a",
+            "c-e-a-d-b",
+            "a-b-d-e-c"
+          ],
+          "answerIndex": 2,
+          "subSkill": "dialogue_order",
+          "evidenceQuote": "",
+          "explanationVi": "Giải thích: Kiến thức về sắp xếp câu tạo thành đoạn hội thoại c. Sophie (Gen Z) mở đâu bang việc chia sẻ quan điểm tiêu dùng có ý thức: “I buy things because they are good for the Earth...” Đây là câu mở giúp người nghe hiểu thái độ của cô về việc mua sắm bên vững. e. Tom (Gen X) tiếp nói bang cách kế về thói quen mua hàng của thé hệ mình trước đây: “When I was young, I only bought things because they were cheap...” Câu này tao sự đối lập giữa hai thé hệ, rat phù hop sau câu của Sophie. a. Sophie Giải thích thêm lý do của thé hệ trẻ: “If we buy better products now, we can help the planet...” Đây là bước phát triển luận điểm, làm rõ hơn suy nghĩ của cô. d. Tom tiếp nhận quan điểm và thể hiện sự thấu hiểu: “You are right, and I understand you",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Đứt mạch liên kết",
+              "noteVi": "A đảo sai trật tự chuyển ý sau câu 'c'."
+            },
+            {
+              "idx": 1,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "B đặt 'e.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "D đặt 'a.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            }
+          ]
+        },
+        {
+          "num": 15,
+          "stem": "Dear Maria,\na. Although I was worried before, I believe this new way works because families help each other.\nb. When I think about our city, I feel happy because people work together now.\nc. If we own buildings together, we can make our neighborhood better because everyone has a voice.\nd. I hope that you will visit soon because I want to show you how our community has changed.\ne. When more people join our group, we become stronger because we share ideas and money together.\nYour friend,\nLK",
+          "options": [
+            "d-e-a-b-c",
+            "b-c-a-e-d",
+            "e-b-c-a-d",
+            "a-e-b-c-d"
+          ],
+          "answerIndex": 1,
+          "subSkill": "paragraph_order",
+          "evidenceQuote": "",
+          "explanationVi": "Giải thích: Kiến thức về sap xếp câu tạo thành bức thư b. LK mở dau thư bang cảm xúc về thành phố: “When I think about our city, I feel happy because people work together now.” Day là câu phù hợp để mở thư vì giới thiệu chủ đề chính: sự thay đôi tích cực của công đồng. c. Tiếp tục bằng ý Giải thích: “If we own buildings together, we can make our neighborhood better...” Câu này phát trién trực tiếp từ cảm xúc ban dau, đưa ra hành động tập thé. a. LK chia sẻ nỗi lo trước đây và niềm tin hiện tại: “Although I was worried before, I believe this new way works...” Day là sự tiếp nối tự nhiên, củng cố lập luận. e. Cau tiếp theo mở rộng bang cách nêu lợi ích khi nhiều người tham gia: “When more people join our group. we become stronger...” Là một b",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "A đặt 'd.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "C đặt 'e.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "D đặt 'a.' lên đầu trong khi câu này mang từ nối chuyển ý tương phản (However/Yet...)."
+            }
+          ]
+        },
+        {
+          "num": 16,
+          "stem": "a. Ifold people have a job, they feel important, and they love their life more each day.\nb. When we work with purpose, our body becomes stronger, and our mind feels better, so retirement age\nshould not stop us from doing good things.\nc. Although some people think work is hard, older workers feel young and strong because they help others\nand they feel useful.\nd. When people work after retirement, they stay healthy and happy because their minds are active.\ne. Because purposeful work gives meaning, people live longer, and they have fewer health problems than\nthose who do nothing.",
+          "options": [
+            "e-a-c-d-b",
+            "a-c-d-e-b",
+            "c-d-e-a-b",
+            "d-a-e-c-b"
+          ],
+          "answerIndex": 3,
+          "subSkill": "paragraph_order",
+          "evidenceQuote": "",
+          "explanationVi": "Giải thích: Kiến thức về sắp xếp câu tao thành đoạn văn d. Mở đoạn bằng ý khái quát: “When people work after retirement, they stay healthy and happy...” Câu này nêu chủ đề chung của đoạn: làm việc sau nghỉ hưu giúp sống tốt hơn. a. Tiếp theo là lý do cụ thé: “If old people have a job, they feel important...” Bé sung trực tiếp cho ¥ mở đầu bằng cảm xúc tích cực. e. Sau đó là lập luận mang tính tổng quát: “Because purposeful work gives meaning...” Câu này mở rộng bang cách đưa ra lý do sâu xa hơn. c. Tiếp theo là một quan điểm phản biện: “Although some people think work is hard...” Day là câu làm rõ răng công việc không phải lúc nào cũng tiêu cực, đối chiều hai ¥ tưởng. b. Cuối cùng là câu kết luận: “When we work with purpose, our body become",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "A đặt 'e.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            },
+            {
+              "idx": 1,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "B đặt 'a.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "C đặt 'c.' lên đầu trong khi câu này mang từ nối chuyển ý tương phản (However/Yet...)."
+            }
+          ]
+        },
+        {
+          "num": 17,
+          "stem": "a. When architects think about poor families, they design small houses that cost less money and use less\nland.\nb. Because good design saves space, families can live in smaller homes, but they still feel comfortable and\nhappy together.\nc. If we build homes with simple materials, more people can buy houses, and they do not need to pay too\nmuch money.\nd. When cities use these new ideas, everyone can have a home, and no one needs to live on the street, so\narchitects can solve the housing problem.\ne. Although big houses look nice, small and smart homes help more people because they are cheap and\neasy to build.",
+          "options": [
+            "a-c-b-e-d",
+            "a-b-d-c-e",
+            "a-e-b-c-d",
+            "a-d-e-b-c"
+          ],
+          "answerIndex": 0,
+          "subSkill": "paragraph_order",
+          "evidenceQuote": "",
+          "explanationVi": "Giải thích: Kiến thức về sắp xếp câu tạo thành đoạn văn a. Mở dau bảng ý tổng quan: “When architects think about poor families...” giúp giới thiệu hướng thiết kế nhà giá rẻ. c. Tiếp theo là giải pháp cụ thé: “If we build homes with simple materials...” Bé sung cho câu a bang cách đề xuất hành động thực tế. b. Câu tiếp theo Giải thích về hiệu quả không gian: “Because good design saves space...” phát triển từ Ý của câu c. e. Sau đó là nhận định so sánh: “Although big houses look nice...” khẳng định giá trị của nhà nho, tiếp tục giữ mạch luận điểm. d. Kết thúc bang câu tổng quát: “When cities use these new ideas...” Tóm tắt toàn bộ nội dung và đưa ra kết luận xã hội: tích cực.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Đứt mạch liên kết",
+              "noteVi": "B đảo sai trật tự chuyển ý sau câu 'a'."
+            },
+            {
+              "idx": 2,
+              "tag": "Đứt mạch liên kết",
+              "noteVi": "C đảo sai trật tự chuyển ý sau câu 'a'."
+            },
+            {
+              "idx": 3,
+              "tag": "Đứt mạch liên kết",
+              "noteVi": "D đảo sai trật tự chuyển ý sau câu 'a'."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sectionId": "s4-information_filling",
+      "questionType": "information_filling",
+      "questionRange": [
+        18,
+        22
+      ],
+      "instruction": "Read the following passage about Social Media's Impact on Teen Mental Health in the United States and mark the letter A, B, C or D on your answer sheet to indicate the option that best fits each of the",
+      "passageText": "numbered blanks from 18 to 22.\nSOCIAL MEDIA Social media's effect on teenagers’ mental health continues to spark\n& TEENS widespread concern throughout the United States. (18) ______ :\nharmful consequences could be reduced significantly. Research data\nyy a demonstrates that while 48% of adolescents believe social media\nnegatively affects their age group. only 14% think it damages their\n& Cc personal well-being. revealing a noteworthy contradiction. Many young\n\nindividuals spend excessive time on platforms, yet most still appreciate the genuine connections that they\ndevelop through these digital communities. The finding that 74% of teens report feeling emotionally\nconnected to friends through social media, (19) ______ . Girls experience both stronger positive and\nstronger negative effects than boys, reporting greater satisfaction alongside deeper struggles with self-esteem\nand comparison. Additionally, 34% of teenagers access mental health information from these platforms,\n(20) ______ . Black teens particularly benefit from supportive communities online. However, the\ncommunication gap persists: while 80% of parents feel comfortable discussing mental health. only 52% of\nteens reciprocate this comfort level. Sleep disruption represents another concern; (21) ______ . The article\nreveals that despite its damaging aspects, including bullying and social pressure, social media remains\npsychologically important; (22) ______ . Understanding this complicated relationship is crucial for\nsupporting adolescents today.",
+      "questions": [
+        {
+          "num": 18,
+          "stem": "",
+          "options": [
+            "Parents and teens whose communicate more openly regarding this situation",
+            "If parents and teens were to communicate more openly about this issue",
+            "Having opened discussion parents and teens more openly about this issue",
+            "When parents and teenagers which are communicating openly about this issue"
+          ],
+          "answerIndex": 1,
+          "subSkill": "adverbial_or_connector_clause",
+          "evidenceQuote": "(18) ______ : harmful consequences could be reduced significantly.",
+          "explanationVi": "If parents and teens were to communicate more openly about this issue - ĐÚNG- Lựa chọn này đáp ứng hoàn hảo yêu cầu về cấu trúc câu, bởi đây là câu điều kiện giả định dùng cấu trúc “If + S + were to + VƑ, thường xuất hiện trong văn phong học thuật để nhấn mạnh một tình huống phi thực hoặc một khả năng cải thiện nếu hành động được thay đổi. Trong bối cảnh đoạn văn mô tả tác động tiêu cực của mạng xã hội và nhấn mạnh nhu cầu kết nối giữa cha mẹ và thanh thiếu niên, mệnh đề điều kiện này phù hợp logic vì nó nêu ra giải pháp mang tính giả định: nếu hai hệ thống mở lòng trao đổi hơn, những hậu quả xấu có thể giảm đáng kể. Mệnh đề này kết nối rất mượt mà với mệnh đề chính phía sau (“harmful consequences could be reduced significantly”), tạo ra",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy adverbial_or_connector_clause",
+              "noteVi": "A (Parents and teens whose communicate more openly regarding this situation) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy adverbial_or_connector_clause",
+              "noteVi": "C (Having opened discussion parents and teens more openly about this issue) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy adverbial_or_connector_clause",
+              "noteVi": "D (When parents and teenagers which are communicating openly about this issue) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 19,
+          "stem": "",
+          "options": [
+            "what persistently crucial towards users, demonstrates its relevance throughout modern teenage populations",
+            "that increasingly vital to them, shows its prominence in current generation communities",
+            "something increasingly valuable to them, highlights its significance in modern youth culture",
+            "whether increasingly essential for them, reveals its centrality within contemporary social circles"
+          ],
+          "answerIndex": 2,
+          "subSkill": "clause_coherence",
+          "evidenceQuote": "The finding that 74% of teens report feeling emotionally connected to friends through social media, (19) ______ .",
+          "explanationVi": "something increasingly valuable to them, highlights its significance — ĐÚNG- Day là lựa chọn phù hợp nhất về cả ngữ pháp, cấu trúc và ngữ nghĩa. Đầu tiên, về mặt cú pháp, “something increasingly valuable to them” hoạt động như một cụm danh từ hoàn chỉnh, đóng vai trò chủ ngữ cho động từ “highlights”. Điều này tạo ra một mệnh đề độc lập đây đủ, liên kết trực tiếp với mệnh đề phía trước: “The finding that 74% of teens report feeling emotionally connected to friends through social media, something increasingly valuable to them, highlights its significance in modern youth culture.” Đay là dạng cấu trúc appositive (thay thế – Giải thích lại), giúp mở rộng ý về phát hiện vừa nêu. Về mặt ngữ nghĩa, cụm “something increasing",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "A (what persistently crucial towards users, demonstrates its relevance throughout modern teenage populations) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "B (that increasingly vital to them, shows its prominence in current generation communities) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "D (whether increasingly essential for them, reveals its centrality within contemporary social circles) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 20,
+          "stem": "",
+          "options": [
+            "whom communities relies upon several outlets regarding interaction plus social maturation",
+            "teenagers will be using various channels for interactions throughout adolescent maturation",
+            "users had maintained significant platforms throughout communication alongside psychological expression",
+            "which they consider an important resource for guidance and personal development"
+          ],
+          "answerIndex": 3,
+          "subSkill": "clause_coherence",
+          "evidenceQuote": "Additionally, 34% of teenagers access mental health information from these platforms, (20) ______ .",
+          "explanationVi": "which they consider an important resource for guidance and personal development - ĐÚNG- Day là lựa chọn chính xác nhất theo đúng yêu cầu mệnh đề quan hệ không xác định. Đại từ quan hệ which dùng để thay thế cho “mental health information from these platforms”, một danh từ chỉ vật, hoàn toàn phù hợp. Về cấu trúc, which + S + V tạo thành một mệnh đề phụ đây đủ, đứng sau dấu phẩy đề bổ sung thông tin mà không làm thay đổi bản chất của mệnh đề chính. Về ngữ nghĩa, câu này Giải thích rõ lý do tại sao 34% thanh thiếu niên truy cập thông tin sức khỏe tâm thần trên các nền tảng trực tuyến: họ xem đó là nguồn tài nguyên quan trọng cho việc định hướng và phát triển cá nhân. Điều này hai hòa với mạch văn phân tích trong toàn đoạn, vốn mô tả những giá",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "A (whom communities relies upon several outlets regarding interaction plus social maturation) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "B (teenagers will be using various channels for interactions throughout adolescent maturation) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "C (users had maintained significant platforms throughout communication alongside psychological expression) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 21,
+          "stem": "",
+          "options": [
+            "digital devices preventing sufficient nightly recovery among young people increasingly becoming serious",
+            "teenagers experiencing fatigue likely stems from internet platform engagement hours",
+            "around 45% of adolescents report reduced sleep due to social media usage",
+            "internet consumption teenagers frequently disrupts their nightly rest patterns significantly now"
+          ],
+          "answerIndex": 2,
+          "subSkill": "clause_coherence",
+          "evidenceQuote": "Sleep disruption represents another concern; (21) ______ .",
+          "explanationVi": "around 45% of adolescents report reduced sleep due to social media usage - ĐÚNG- Day là lựa chọn hoàn chỉnh và chính xác nhất về cả cú pháp lẫn ngữ nghĩa. Về mặt cấu trúc, đây là một mệnh đề độc lập hoàn chỉnh với chủ ngữ around 45% of adolescents và động từ report. Điều này phù hợp tuyệt đối với vị trí sau dấu chấm phẩy, nơi cần một mệnh đề độc lập đóng vai trò bổ sung, Giải thích cho câu trước. Về mặt nội dung, đáp án này cung cấp số liệu rõ ràng, trực tiếp liên quan tới “Sleep disruption represents another concern”, giúp mở rộng lập luận bằng chứng cụ thể T— đúng định dạng của đoạn văn dựa trên báo cáo khảo sát. Cách diễn đạt reduced sleep due to social media usage cũng chính xác, phù hợp với văn phong khoa học xã hội: ngắn gọn, súc",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "A (digital devices preventing sufficient nightly recovery among young people increasingly becoming serious) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "B (teenagers experiencing fatigue likely stems from internet platform engagement hours) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "D (internet consumption teenagers frequently disrupts their nightly rest patterns significantly now) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 22,
+          "stem": "",
+          "options": [
+            "therefore, young people continue depending on these platforms for connection and self-expression",
+            "consequently, teenagers maintains relying to social media but expressing personal identity growth",
+            "hence, users remain attached toward virtual communities which they finding meaningful interactions together",
+            "thus, adolescents keeping using digital networks since bonding needs plus identity development required"
+          ],
+          "answerIndex": 0,
+          "subSkill": "adverbial_or_connector_clause",
+          "evidenceQuote": "The article reveals that despite its damaging aspects, including bullying and social pressure, social media remains psychologically important; (22) ______ .",
+          "explanationVi": "therefore, young people continue depending on these platforms for connection and self-expression — ĐÚNG- Lựa chọn này phù hợp tuyệt đối về ngữ pháp, ngữ nghĩa và chức năng của mệnh đề độc lập đứng sau dấu chấm phẩy. Về mặt cấu trúc, “therefore” đứng đầu mệnh đề độc lập để thể hiện quan hệ kết quả trực tiếp, điêu rất phù hợp với mạch văn: câu trước nói rằng mạng xã hội vẫn giữ vai trò tâm lý quan trọng dù có nhiều tác hại, và mệnh đề sau phải Giải thích hệ quả của ý này. Cụm “young people continue depending on these platforms for connection and self-expression” mô tả chính xác lý do khiến mạng xã hội vẫn có tâm lý quan trọng tâm lý: nó đáp ứng nhu cầu kết nối và thể hiện bản thân của thanh thiếu niên. Về mặt nội dung, cụm này bê sung hợp lý cho",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Bẫy adverbial_or_connector_clause",
+              "noteVi": "B (consequently, teenagers maintains relying to social media but expressing personal identity growth) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy adverbial_or_connector_clause",
+              "noteVi": "C (hence, users remain attached toward virtual communities which they finding meaningful interactions together) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy adverbial_or_connector_clause",
+              "noteVi": "D (thus, adolescents keeping using digital networks since bonding needs plus identity development required) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sectionId": "s5-reading_8",
+      "questionType": "reading_8",
+      "questionRange": [
+        23,
+        30
+      ],
+      "instruction": "Read the following passage about Understanding Teen Mental Health and Social Media and mark the letter A, B, C or D on your answer sheet to indicate the best answer to each of the following questions",
+      "passageText": "Social media has become a popular target for blaming rising mental\nsare tate DIA health problems among teenagers. However, experts like Professor\nMENTAL HEALTH Andrew Przybylski argue that this discussion oversimplifies the issue.\n\nRecent studies from Oxford and Cambridge reveal important\n\nww differences in how young people use these platforms. Rather than\nassuming technology causes poor mental health, we should examine\nactual behavior patterns. Teenagers with diagnosed mental conditions\nexperience social media differently from their peers, which presents\ncrucial information that public debates frequently ignore.\n\nThe research distinguishes between two important groups of\n\nadolescents. First, teenagers with internalizing conditions such as\n\nUNDERSTAND, NOT BLAME anxiety and depression report experiencing more social comparison\n\nwhen browsing online platforms. They tend to spend considerable time\n\non social media and feel dissatisfied with their digital friendships. Second, teenagers with externalizing\nconditions, including ADHD, demonstrate different behavior. These young people spend more time online\nbut do not exhibit the same tendency toward comparing themselves to others.\n\nPrzybylski emphasizes that online behavior should be understood as a symptom rather than necessarily\na cause of mental health difficulties. This perspective guides researchers toward better questions and\nprovides a deeper understanding of adolescent experiences. He advocates for examining how teenagers\nactually utilize technology instead of pursuing simple solutions like banning platforms entirely. Such an\napproach recognizes that technology itself is not inherently harmful.\n\nFuture research must include young people with clinical diagnoses and focus on their lived experiences.\nData-driven studies centered on adolescent perspectives can produce more effective policies and\nappropriate platform regulations. By understanding where teenagers truly exist rather than making\nassumptions, society can develop genuinely helpful solutions. This nuanced approach transforms our\nconversation about teen mental health from blame to understanding.",
+      "questions": [
+        {
+          "num": 23,
+          "stem": "Which of the following is NOT MENTIONED in the passage?",
+          "options": [
+            "Teenagers with anxiety and depression experience more social comparison on social media.",
+            "Professor Przybylski argues that online behavior is a symptom rather than a cause of mental health problems.",
+            "Research from Oxford and Cambridge examines how different groups of adolescents use technology differently.",
+            "Specific screen time limits that parents and platforms should enforce for teenagers."
+          ],
+          "answerIndex": 3,
+          "subSkill": "negative_fact",
+          "evidenceQuote": "First, teenagers with internalizing conditions such as UNDERSTAND, NOT BLAME anxiety and depression report experiencing more social comparison when browsing online platforms.",
+          "explanationVi": "Specific screen time limits that parents and platforms should enforce for teenagers.— ĐÚNG — Trong toàn bộ bài đọc, không có chỗ nào nhắc đến “specific screen time limits” (giới hạn thời gian man hình cụ thể), cũng không nói đến việc cha mẹ hay các nên tảng “should enforce” những giới hạn đó. Bài viết tập trung vào việc phân biệt các nhóm thanh thiếu niên (intemalizing vs externalizing), cách họ trải nghiệm mạng xã hội khác nhau, và quan điểm của Przybylski rằng nên xem hành vi trực tuyến như triệu chứng, can nghiên cứu hành vi thực tế thay vi 46 lỗi công nghệ. Không hè có phân nào bàn về con số thời gian sử dụng, quy tắc giới hạn giờ, hay khuyến nghị quản lý thời lượng màn hình. Vì vậy, D là phương án duy nhất KHÔNG DUGC DE CAP trong bài, đ",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Có nhắc trong bài (bị loại vì đề hỏi NOT/EXCEPT)",
+              "noteVi": "A chứa thông tin đã đề cập (teenagers, anxiety, depression) nên loại."
+            },
+            {
+              "idx": 1,
+              "tag": "Có nhắc trong bài (bị loại vì đề hỏi NOT/EXCEPT)",
+              "noteVi": "B chứa thông tin đã đề cập (professor, przybylski, online) nên loại."
+            },
+            {
+              "idx": 2,
+              "tag": "Có nhắc trong bài (bị loại vì đề hỏi NOT/EXCEPT)",
+              "noteVi": "C chứa thông tin đã đề cập (research, oxford, cambridge) nên loại."
+            }
+          ]
+        },
+        {
+          "num": 24,
+          "stem": "The word “their” in paragraph 1 refers to .",
+          "options": [
+            "social media platforms",
+            "teenagers with diagnosed mental conditions",
+            "public debates",
+            "all adolescents in general"
+          ],
+          "answerIndex": 1,
+          "subSkill": "reference",
+          "evidenceQuote": "Teenagers with diagnosed mental conditions experience social media differently from their peers, which presents crucial information that public debates frequently ignore.",
+          "explanationVi": "teenagers with diagnosed mental conditions ~ ĐÚNG- Đây là lựa chọn chính xác, vì trong cấu trúc “their peers”, đại từ sở hữu “their” dùng để chỉ nhóm người đang được nói đến ngay trước đó: “teenagers with diagnosed mental conditions”. Nghĩa câu: “Thanh thiếu niên có vấn đề về sức khỏe tâm thần được chẩn đoán trải nghiệm mang xã hội khác với bạn bè của họ.” Điều này hoàn toàn logic và phù hợp với nội dung của đoạn: đoạn 1 đang so sánh hai nhóm thanh thiếu niên — nhóm có vấn đề về tâm thần và nhóm không có — nên “peers” chính là nhóm còn lại trong phép so sánh này. Đại từ “their” vì thế phải chỉ về nhóm thanh thiếu niên đặc biệt đang được nhắc đến, không thể chỉ về bất cứ danh từ nào khác trong câu.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "A lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "C lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy tuyệt đối hóa (Extreme)",
+              "noteVi": "D dùng từ khẳng định tuyệt đối (only/always/never/all...) vượt mức đoạn văn."
+            }
+          ]
+        },
+        {
+          "num": 25,
+          "stem": "The word “externalizing in paragraph 2 is OPPOSITE in meaning to .",
+          "options": [
+            "amplifying",
+            "expressive",
+            "internalizing",
+            "demonstrating"
+          ],
+          "answerIndex": 2,
+          "subSkill": "opposite_meaning",
+          "evidenceQuote": "MENTAL HEALTH Andrew Przybylski argue that this discussion oversimplifies the issue.",
+          "explanationVi": "internalizing - ĐÚNG- Day là từ trái nghĩa trực tiếp và duy nhất chính xác trong ngữ cảnh tâm lý học. Internalizing liên quan đến các biểu hiện hướng vào nội tâm: lo âu, trầm cảm, tự ti, suy nghĩ tiêu cực về bản thân. Externalizing ngược lại mô tả các phản ứng bộc phát ra bên ngoài như ADHD, tăng động, bốc đồng, khó kiểm soát hành vi. Đoạn văn cũng phân chia rõ hai nhóm: internalizing conditions vs. externalizing conditions. Vì vậy, đây là cặp khái niệm đối lập đúng chuẩn chuyên ngành. Đây là đáp án duy nhất phù hợp với nội dung, ngữ cảnh và cấu trúc phân loại của đoạn văn.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Đồng nghĩa / Lệch nghĩa (bẫy ngược đề)",
+              "noteVi": "A (amplifying) không trái nghĩa với \"từ khóa\" trong ngữ cảnh."
+            },
+            {
+              "idx": 1,
+              "tag": "Đồng nghĩa / Lệch nghĩa (bẫy ngược đề)",
+              "noteVi": "B (expressive): giàu biểu cảm truyền đạt ý"
+            },
+            {
+              "idx": 3,
+              "tag": "Đồng nghĩa / Lệch nghĩa (bẫy ngược đề)",
+              "noteVi": "D (demonstrating) không trái nghĩa với \"từ khóa\" trong ngữ cảnh."
+            }
+          ]
+        },
+        {
+          "num": 26,
+          "stem": "The word “inherently” in paragraph 3 could be best replaced by :",
+          "options": [
+            "fundamentally",
+            "occasionally",
+            "deliberately",
+            "incidentally"
+          ],
+          "answerIndex": 0,
+          "subSkill": "closest_meaning",
+          "evidenceQuote": "Such an approach recognizes that technology itself is not inherently harmful.",
+          "explanationVi": "fundamentally - ĐÚNG- “Fundamentally” có nghĩa là “về bản chất, ở mức độ cốt lõi”, trùng khớp cao với nghĩa của “inherently”. Khi thay vào, câu trở thành: “technology itself is not fundamentally harmful.” Ý vẫn giữ nguyên: công nghệ không phải bản chất là có hại, mà tùy vào cách sử dụng. Trong ngữ cảnh nghiên cứu và lập luận học thuật, “inherently” và “fundamentally” đều mang sắc thái trang trọng, chính xác, diễn tả tinh chất nội tại của một đối tượng. Đây là phép thay thế đồng nghĩa hoàn hảo, đảm bảo coherence của câu và không làm thay đổi ý nghĩa lập luận.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Trái nghĩa / Lệch sắc thái",
+              "noteVi": "B (occasionally) không đồng nghĩa với \"inherently\" trong ngữ cảnh."
+            },
+            {
+              "idx": 2,
+              "tag": "Trái nghĩa / Lệch sắc thái",
+              "noteVi": "C (deliberately) không đồng nghĩa với \"inherently\" trong ngữ cảnh."
+            },
+            {
+              "idx": 3,
+              "tag": "Trái nghĩa / Lệch sắc thái",
+              "noteVi": "D (incidentally) không đồng nghĩa với \"inherently\" trong ngữ cảnh."
+            }
+          ]
+        },
+        {
+          "num": 27,
+          "stem": "Which of the following is TRUE according to the passage?",
+          "options": [
+            "Teenagers with ADHD experience more social comparison than those with anxiety and depression.",
+            "Professor Przybylski recommends completely banning all social media platforms to improve teen mental health.",
+            "Research has proven that technology is the primary cause of mental health problems in all teenagers.",
+            "Teenagers with internalizing conditions report dissatisfaction with digital friendships and spend considerable time on social media."
+          ],
+          "answerIndex": 3,
+          "subSkill": "detail_comprehension",
+          "evidenceQuote": "They tend to spend considerable time on social media and feel dissatisfied with their digital friendships.",
+          "explanationVi": "Teenagers with internalizing conditions report dissatisfaction with digital friendships and spend considerable time on social media. - ĐÚNG- Đoạn 2 đưa ra điều này một cách nguyên văn: nhóm internalizing “tend to spend considerable time on social media and feel dissatisfied with their digital friendships.” Day là câu phù hợp 100% với văn bản, cả về nội dung, đối tượng (internalizing conditions), hành vi (spend considerable time), và cảm xúc (dissatisfied). Không có phương án nào khác khớp hoàn chỉnh như vậy.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "A lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy tuyệt đối hóa (Extreme)",
+              "noteVi": "B dùng từ khẳng định tuyệt đối (only/always/never/all...) vượt mức đoạn văn."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy tuyệt đối hóa (Extreme)",
+              "noteVi": "C dùng từ khẳng định tuyệt đối (only/always/never/all...) vượt mức đoạn văn."
+            }
+          ]
+        },
+        {
+          "num": 28,
+          "stem": "Which of the following best paraphrases the underlined sentence in paragraph 4?",
+          "options": [
+            "Research should create stricter rules to prevent teenagers from accessing social media platforms.",
+            "Research based on teenagers’ viewpoints can produce better policies and more suitable platform regulations.",
+            "Studies examining adolescent data should establish policies that respect young people's digital experiences.",
+            "Research focusing on teenagers’ actual circumstances can develop practical solutions for managing social media."
+          ],
+          "answerIndex": 1,
+          "subSkill": "paraphrase_sentence",
+          "evidenceQuote": "ww differences in how young people use these platforms.",
+          "explanationVi": "Research based on teenagers' viewpoints can produce better policies and more suitable platform regulations. - ĐÚNG- Đáp án này diễn giải chính xác nhất Ý của câu gạch chân. Cụm “research based on teenagers’ viewpoints” tương đương với việc nghiên cứu dựa trên “lived experiences” và “adolescent perspectives” như đoạn văn mô tả. Phân còn lại “can produce better policies and more suitable platform regulations” khớp hoàn toàn với “more effective policies and appropriate platform regulations” trong câu gốc. Không có yếu tố nào bị thêm vào hoặc bị bỏ bớt. Ngữ nghĩa, mức độ trang trọng và mạch luận đều trùng khớp. Đây là paraphrase trung thực, logic và duy nhất phù hợp.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "A lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "C lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 29,
+          "stem": "In which paragraph does the writer mention why Przybylski believes that understanding online\nbehavior as a symptom is important?",
+          "options": [
+            "Paragraph 1",
+            "Paragraph 2",
+            "Paragraph 3",
+            "Paragraph 4"
+          ],
+          "answerIndex": 2,
+          "subSkill": "detail_comprehension",
+          "evidenceQuote": "Przybylski emphasizes that online behavior should be understood as a symptom rather than necessarily a cause of mental health difficulties.",
+          "explanationVi": "Paragraph 3 - ĐÚNG- Đây là đoạn chứa đủ lý do. Câu đầu đoạn 3 khẳng định quan điểm của Przybylski: “online behavior should be understood as a symptom rather than necessarily a cause”. Câu ngay sau đó Giải thích lý do vì sao điều này quan trọng: “This perspective guides researchers toward better questions and provides a deeper understanding of adolescent experiences.” Tức là góc nhìn này giúp các nhà nghiên cứu đặt câu hỏi đúng hơn và hiểu sâu hơn trải nghiệm thực tế của thanh thiếu niên. Đây chính là nội dung câu hỏi yêu cầu xác định, nên C là vị trí chính xác nhất theo mạch văn.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "A đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 1,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "B đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 3,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "D đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            }
+          ]
+        },
+        {
+          "num": 30,
+          "stem": "In which paragraph does the writer mention the main difference in how teenagers with\ninternalizing and externalizing conditions use social media?",
+          "options": [
+            "Paragraph 2",
+            "Paragraph 4",
+            "Paragraph 1",
+            "Paragraph 3"
+          ],
+          "answerIndex": 0,
+          "subSkill": "detail_comprehension",
+          "evidenceQuote": "First, teenagers with internalizing conditions such as UNDERSTAND, NOT BLAME anxiety and depression report experiencing more social comparison when browsing online platforms.",
+          "explanationVi": "Paragraph 2 - ĐÚNG- Đoạn 2 trình bày đây đủ và rõ ràng sự khác biệt giữa hai nhóm thanh thiếu niên. Đầu đoạn nói về nhóm internalizing (lo âu, trầm cảm), mô tả việc họ trải nghiệm nhiều sự so sánh xã hội, đành nhiều thời gian trên mạng, nhưng không hài lòng với các mối quan hệ kỹ thuật số. Ngay sau đó, đoạn đối chiều với nhóm externalizing (ví dụ ADHD), mô tả rằng nhóm nay “spend more time online but do not exhibit the same tendency toward comparing themselves to others”. Day là nơi duy nhất trong bài đặt hai nhóm cạnh nhau và mô tả chi tiết sự khác biệt trong hành vi trực tuyến của họ. Vì vậy đây là vị trí chính xác nhất theo yêu câu câu hỏi. Tạm dịch Bài Đọc: Mạng xã hội đã trở thành mục tiêu phổ biến khi nhiều người đổ lỗi cho sự gia tăng",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "B đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 2,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "C đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 3,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "D đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sectionId": "s6-reading_10",
+      "questionType": "reading_10",
+      "questionRange": [
+        31,
+        40
+      ],
+      "instruction": "Read the following passage about the UNDERSTANDING WHAT TRULY MATTERS and mark the letter A, B, C or D on your answer sheet to indicate the best answer to each of the following questions",
+      "passageText": "SET THE RECORD STRAIGHT ON me 15-year-old —— across oe countries report\n\nADOLESCENT HAPPINESS satisfactory lives, with an average satisfaction score of 7.3 out of\n\n10. However, this positive statistic requires deeper examination.\nYet considerable variation exists between different countries and\nN regions, with some adolescents experiencing severe unhappiness.\n\\ [I] Research demonstrates that school-related anxiety remains\n: i widespread among teenagers, and roughly 12% of pupils struggle\nsignificantly with life dissatisfaction. We must \"set the record straight\" about what genuinely influences\nadolescent happiness. Many people assume that longer study hours guarantee contentment, yet scientific\nevidence reveals something completely contrary to this popular misconception. Understanding genuine\nfactors affecting well-being helps both educators and families support teenagers effectively.\n\nThe PISA 2015 investigation identifies several essential elements affecting student well-being. Positive\nrelationships with parents and teachers substantially enhance their life satisfaction noticeably. School\nclimate, including teacher encouragement and equitable discipline policies, plays an exceptionally vital role\nin pupil happiness. [II] These interpersonal bonds matter considerably more than academics exclusively.\nStudents who feel supported and appreciated demonstrate markedly higher satisfaction levels. Furthermore.\nfair treatment at school creates secure environments where adolescents flourish.\n\nInterestingly, the research completely debunks popular myths regarding academic pressure\nconvincingly. Contrary to widespread belief, the quantity of time spent studying displays no meaningful\ncorrelation with life satisfaction whatsoever. Likewise, frequent testing does not necessarily intensify\nschoolwork anxiety substantially. [IIT] This remarkable discovery challenges conventional educational\nassumptions profoundly. Some high-performing countries maintain relatively disappointing student\nsatisfaction rates, while nations like Finland, the Netherlands, and Switzerland successfully balance\nacademic excellence with genuine student happiness simultaneously. Their model demonstrates that\nachievement and well-being coexist harmoniously.\n\nUnderstanding these important findings helps contemporary society prioritize authentic well-being\nbeyond superficial metrics unnecessarily. Schools should deliberately foster supportive environments\nrather than continuously intensifying academic competition relentlessly. By recognizing what\nmatters—solid relationships, fairness, and emotional safety genuinely—educators can create spaces where\nteenagers truly flourish and develop healthily. [IV] This holistic approach benefits everyone involved.",
+      "questions": [
+        {
+          "num": 31,
+          "stem": "The phrase “set the record straight” in paragraph 1 has the closest meaning to .",
+          "options": [
+            "put off",
+            "make out",
+            "clear up",
+            "straighten out"
+          ],
+          "answerIndex": 3,
+          "subSkill": "closest_meaning",
+          "evidenceQuote": "SET THE RECORD STRAIGHT ON me 15-year-old —— across oe countries report",
+          "explanationVi": "straighten out— ĐÚNG- “Straighten out” có nghĩa là giải quyết, sắp xếp lại cho đúng, hoặc làm rõ một hiểu lầm — nghĩa này tương thích rất sát với “set the record straight”. Trong ngữ cảnh đoạn văn, tác giả nói rằng có nhiều quan niệm sai lầm về việc điều gi ảnh hưởng đến hạnh phúc của học sinh, và chúng ta có “set the record straight”—tức có “straighten out” những sai lệch đó. Cả hai cụm đều mang sắc thái sửa sai, điều chỉnh lại sự thật bị hiểu lầm, chứ không chỉ đơn thuần “làm rõ”. Về sắc thái học thuật, “straighten out” phù hợp và giữ nguyên tinh thần của câu gốc. Đây là đáp án duy nhất diễn đạt đúng mức độ và ý nghĩa của thành ngữ.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Trái nghĩa / Lệch sắc thái",
+              "noteVi": "A (put off) không đồng nghĩa với \"set the record straight\" trong ngữ cảnh."
+            },
+            {
+              "idx": 1,
+              "tag": "Trái nghĩa / Lệch sắc thái",
+              "noteVi": "B (make out) không đồng nghĩa với \"set the record straight\" trong ngữ cảnh."
+            },
+            {
+              "idx": 2,
+              "tag": "Trái nghĩa / Lệch sắc thái",
+              "noteVi": "C (clear up) không đồng nghĩa với \"set the record straight\" trong ngữ cảnh."
+            }
+          ]
+        },
+        {
+          "num": 32,
+          "stem": "According to the passage. which element is NOT specifically mentioned regarding student\nwell-being?",
+          "options": [
+            "Bullying experiences and peer relationships at school",
+            "Teacher support and equitable discipline policies",
+            "Students’ socioeconomic background and family income level",
+            "Emotional safety and secure school environments"
+          ],
+          "answerIndex": 2,
+          "subSkill": "detail_comprehension",
+          "evidenceQuote": "The PISA 2015 investigation identifies several essential elements affecting student well-being.",
+          "explanationVi": "Students' socioeconomic background and family income level—~ ĐÚNG- Đây là yếu tố duy nhất không xuất hiện trong toàn bộ bài đọc. Không có câu nào nói về thu nhập gia đình, nên tảng kinh tế — xã hội, hay điều kiện sống của học sinh. Toàn bộ đoạn văn tập trung vào yếu tố tinh thần: quan hệ, khí trường học, sự khích lệ, công bằng, sự hỗ trợ. Các yếu tố xã hội học như “family income level” hoàn toàn không xuất hiện. Đây là đáp án phù hợp với yêu cầu “NOT SPECIFICALLY MENTIONED”.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "A lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 1,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "B lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 33,
+          "stem": "Where in the paragraph does the following sentence best fit?\nAdditionally, bullying experiences severely damage adolescent mental health.",
+          "options": [
+            "[I]",
+            "[II]",
+            "[II]",
+            "[IV]"
+          ],
+          "answerIndex": 1,
+          "subSkill": "sentence_insertion",
+          "evidenceQuote": "[II] These interpersonal bonds matter considerably more than academics exclusively.",
+          "explanationVi": "[II] - ĐÚNG- Đây là vị trí hợp lý nhất. Đoạn 2 đang nói về: * quan hệ tích cực với cha mẹ và giáo viên + khí trường học + chính sách kỷ luật công bằng “tâm quan trọng của môi trường an toàn và được hỗ trợ Ngay sau câu “These interpersonal bonds matter considerably more than academics exclusively” chính là chỗ trống [II]. Day là vị trí hoàn hảo để bổ sung thông tin tiêu cực đối lập với “positive relationships”. Nhắc đến “bullying experiences” làm nổi bật rủi ro khi môi trường trường học không an toàn, học sinh sẽ bị tên hại nghiêm trọng về tinh thần. Nó phù hợp với chủ đề “school climate” và “secure environments where adolescents flourish”. Vì vậy, vị trí [II] đảm bảo liên kết logic tốt nhất và tăng cường lập luận của đoạn.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "A đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 2,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "C đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 3,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "D đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            }
+          ]
+        },
+        {
+          "num": 34,
+          "stem": "The word “their” in paragraph 2 refers to .",
+          "options": [
+            "students",
+            "parents and teachers",
+            "schools",
+            "PISA researchers"
+          ],
+          "answerIndex": 0,
+          "subSkill": "reference",
+          "evidenceQuote": "Positive relationships with parents and teachers substantially enhance their life satisfaction noticeably.",
+          "explanationVi": "students - ĐÚNG- Day là đối tượng được nói đến xuyên suốt đoạn 2. Ngay mở đầu đoạn, tác giả viết: “The PISA 2015 investigation identifies several essential elements affecting student well-being.” Sau đó, câu chứa đại từ “their” mô tả răng các mối quan hệ tích cực với cha mẹ và giáo viên “substantially enhance their life satisfaction”. Theo logic ngữ pháp, “relationships with parents and teachers” là yếu tố tác động đến ai? Chính là students. Không thể hiểu rằng quan hệ với cha mẹ và giáo viên lại làm tăng sự hài lòng của chính cha mẹ và giáo viên — mà là làm tăng sự hài lòng của học sinh. Vì vậy, “their” tất yếu chỉ đến “students”. Đây là mạch văn hoàn chỉnh, đảm bảo coherence và clarity.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "B lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 2,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "C đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 3,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "D đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            }
+          ]
+        },
+        {
+          "num": 35,
+          "stem": "Which of the following best summarises paragraph 3?",
+          "options": [
+            "Excessive academic pressure directly causes severe mental health problems among adolescents in high-performing countries worldwide.",
+            "Increasing study hours and frequent testing significantly reduce student anxiety and improve satisfaction levels substantially.",
+            "High-performing countries consistently demonstrate lower student satisfaction rates because they prioritize academic excellence above all else.",
+            "Research reveals that academic intensity does not determine student well-being, and successful nations prove that achievement and happiness can coexist harmoniously."
+          ],
+          "answerIndex": 3,
+          "subSkill": "main_idea_summary",
+          "evidenceQuote": "However, this positive statistic requires deeper examination.",
+          "explanationVi": "Research reveals that academic intensity does not determine student well-being, and successful nations prove that achievement and happiness can coexist harmoniously. - ĐÚNG- Day là đáp án duy nhất bao quát đây đủ 2 luận điểm chính của đoạn 3: + học nhiều hay kiểm tra nhiều KHÔNG quyết định hạnh phúc (“does not determine well-being”) + các quốc gia như Finland, Netherlands, Switzerland chứng minh rằng thành tích và hạnh phúc có thể song hành (“achievement and happiness can coexist”). Câu này truyền đạt đúng tinh thần đoạn văn: phá bỏ quan niệm sai, nhấn mạnh sự cân bằng có thể đạt được. Không thêm, không bớt, không bóp méo.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "A lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 1,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "B lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy tuyệt đối hóa (Extreme)",
+              "noteVi": "C dùng từ khẳng định tuyệt đối (only/always/never/all...) vượt mức đoạn văn."
+            }
+          ]
+        },
+        {
+          "num": 36,
+          "stem": "The word “debunks” in paragraph 3 is OPPOSITE in meaning to .",
+          "options": [
+            "undermines",
+            "disputes",
+            "confirms",
+            "challenges"
+          ],
+          "answerIndex": 2,
+          "subSkill": "opposite_meaning",
+          "evidenceQuote": "Interestingly, the research completely debunks popular myths regarding academic pressure convincingly.",
+          "explanationVi": "confirms - ĐÚNG- “Confirms” là từ đối lập trực tiếp và rõ ràng nhất với “debunks”. Nếu “debunk” nghĩa là bác bỏ một quan niệm sai bằng chứng, thì “confirm” nghĩa là xác định đúng đó bằng bằng chứng. Hai từ mang nghĩa đối nghịch trong cấu trúc logic: debunk = prove false; confirm = prove true. Trong ngữ cảnh đoạn văn, nghiên cứu “debunks myths”, tức là chứng minh các quan niệm sai lầm về học tập là không đúng. Từ trái nghĩa với hành động này phải là “confirms”, vì nó mang nghĩa củng cố hoặc chứng thực một niêm tin thay vì bác bỏ nó.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Đồng nghĩa / Lệch nghĩa (bẫy ngược đề)",
+              "noteVi": "A (undermines) không trái nghĩa với \"debunks\" trong ngữ cảnh."
+            },
+            {
+              "idx": 1,
+              "tag": "Đồng nghĩa / Lệch nghĩa (bẫy ngược đề)",
+              "noteVi": "B (disputes) không trái nghĩa với \"debunks\" trong ngữ cảnh."
+            },
+            {
+              "idx": 3,
+              "tag": "Đồng nghĩa / Lệch nghĩa (bẫy ngược đề)",
+              "noteVi": "D (challenges) không trái nghĩa với \"debunks\" trong ngữ cảnh."
+            }
+          ]
+        },
+        {
+          "num": 37,
+          "stem": "Which of the following best paraphrases the underlined sentence in paragraph 4?",
+          "options": [
+            "Schools must intentionally develop caring environments instead of perpetually escalating academic pressure and competitive intensity.",
+            "Schools should encourage supportive environments while also maintaining increasing levels of academic competition for better student achievement.",
+            "Schools need to create caring environments that complement the continuous escalation of academic competition and challenging standards.",
+            "Schools must ensure that supportive environments exist alongside relentlessly intensified academic competition for comprehensive student development."
+          ],
+          "answerIndex": 0,
+          "subSkill": "paraphrase_sentence",
+          "evidenceQuote": "Yet considerable variation exists between different countries and",
+          "explanationVi": "Schools must intentionally develop caring environments instead of perpetually escalating academic pressure and competitive intensity. -DUNG-— Day là phương án duy nhất diễn giải đây đủ nghĩa, đúng sắc thái, và không thêm/bớt ý. Từ “intentionally develop caring environments” tương đương với “deliberately foster supportive environments’. Cum “instead of perpetually escalating academic pressure and competitive intensity” cũng tương đương với “rather than continuously intensifying academic competition relentlessly”. Cả hai về đều được giữ nguyên tinh thần: làm rõ sự đối lập giữa xây dựng môi trường hỗ trợ và không tăng áp lực học tập. Đây là paraphrase trọn vẹn, mạch lạc, và trung thực với câu gốc.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "B lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "C lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 38,
+          "stem": "Which of the following is TRUE according to the passage?",
+          "options": [
+            "High-performing countries consistently achieve the strongest student satisfaction rates globally.",
+            "Research shows no meaningful correlation between study time and student life satisfaction.",
+            "Frequent testing substantially intensifies schoolwork anxiety among most adolescent students.",
+            "Student well-being is determined primarily by academic workload and competitive pressure."
+          ],
+          "answerIndex": 1,
+          "subSkill": "detail_comprehension",
+          "evidenceQuote": "Contrary to widespread belief, the quantity of time spent studying displays no meaningful correlation with life satisfaction whatsoever.",
+          "explanationVi": "Research shows no meaningful correlation between study time and student life satisfaction. - ĐÚNG- Day là thông tin được nêu nguyên văn trong đoạn 3 “the quantity of time spent studying displays no meaningful correlation with life satisfaction whatsoever.” Câu này trùng khớp hoàn toàn với đáp án B về từ vựng (“no meaningful correlation”) và về nội dung. Nó là một trong những phát hiện quan trọng của nghiên cứu, dùng để bác bỏ các hiểu lầm phổ biến về áp lực học tập. Do đó, đây là phương án duy nhất chính xác theo yêu cầu của câu hỏi.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "A lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "C lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 39,
+          "stem": "Which of the following can be inferred from the passage?",
+          "options": [
+            "Schools that eliminate testing completely will inevitably produce the most satisfied students compared to traditional educational institutions.",
+            "Parents bear the primary responsibility for ensuring their teenagers achieve high satisfaction levels independent of school environments.",
+            "Academic excellence and student happiness cannot simultaneously exist within any country's educational system or structure.",
+            "Schools prioritizing supportive relationships and equitable treatment may achieve stronger student well-being than those emphasizing study intensity and academic competition."
+          ],
+          "answerIndex": 3,
+          "subSkill": "inference",
+          "evidenceQuote": "Schools should deliberately foster supportive environments rather than continuously intensifying academic competition relentlessly.",
+          "explanationVi": "Schools prioritizing supportive relationships and equitable treatment may achieve stronger student well-being than those emphasizing study intensity and academic competition. -DUNG-— Day là suy luận hợp ly và phù hợp hoàn toàn với nội dung đoạn 2 và đoạn 4. Đoạn 2 nói rõ: * quan hệ tích cực với cha me và giáo viên + sự khích lệ + ky luật công bằng * môi trường an toàn — đều góp phân nâng cao sự hài lòng. Đoạn 4 nhấn mạnh rang trường học nên xây dựng môi trường hỗ trợ thay vì “intensifying academic competition relentlessly”. Sự đối lập hai hướng tiếp cân này chính là nên tảng để suy luận rằng mô hình ưu tiên quan hệ và sự công bằng sẽ mang lại phúc lợi cao hơn so với mô hình chỉ nhấn mạnh vào cường độ học tập. Đáp án D là kết luận tự nhiên r",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy tuyệt đối hóa (Extreme)",
+              "noteVi": "A dùng từ khẳng định tuyệt đối (only/always/never/all...) vượt mức đoạn văn."
+            },
+            {
+              "idx": 1,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "B lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "C lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 40,
+          "stem": "Which of the following best summarises the passage?",
+          "options": [
+            "Schools must increase study hours and testing because research shows these directly improve student satisfaction and well-being outcomes consistently.",
+            "Student happiness relies exclusively on family support; schools cannot meaningfully influence adolescent well-being regardless of their policies or environment.",
+            "Supportive relationships and fair treatment matter more for student well-being than academic intensity or lengthy study hours do substantially.",
+            "High-performing nations like Finland achieve excellence only by eliminating academic pressure entirely and focusing exclusively on emotional development instead."
+          ],
+          "answerIndex": 2,
+          "subSkill": "main_idea_summary",
+          "evidenceQuote": "[II] These interpersonal bonds matter considerably more than academics exclusively.",
+          "explanationVi": "Supportive relationships and fair treatment matter more for student well-being than academic intensity or lengthy study hours do substantially. - ĐÚNG- Day là đáp án tóm tắt chính xác và toàn diện nhất. Nó phán ánh đúng: * nội dung đoạn 2: mối quan hệ, sự công bằng, khí trường học quan trọng hơn học thuật + nội dung đoạn 3: thời gian học và kiểm tra không quyết định hạnh phúc + nội dung đoạn 4: trường học cân ưu tiên môi trường hỗ trợ Đáp án này không thêm ý mới, không bóp méo điều kiện, và bao quát toàn bộ bản chất bài: phúc lợi học sinh phụ thuộc nhiều hơn vào quan hệ và môi trường hỗ trợ, chứ không phải cường độ học tập.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "A lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 1,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "B lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy tuyệt đối hóa (Extreme)",
+              "noteVi": "D dùng từ khẳng định tuyệt đối (only/always/never/all...) vượt mức đoạn văn."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

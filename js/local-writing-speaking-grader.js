@@ -22,10 +22,11 @@
     'use strict';
 
     const CONNECTORS = [
-        'however', 'therefore', 'moreover', 'furthermore', 'consequently', 'nevertheless',
-        'nonetheless', 'although', 'whereas', 'because', 'despite', 'thereby',
-        'instead', 'conversely', 'albeit', 'notwithstanding', 'first', 'finally', 'thus',
-        'meanwhile', 'otherwise', 'similarly', 'specifically', 'ultimately'
+        'however', 'therefore', 'moreover', 'furthermore', 'additionally', 'consequently', 'nevertheless',
+        'nonetheless', 'although', 'whereas', 'because', 'despite', 'thereby', 'instead', 'conversely',
+        'albeit', 'notwithstanding', 'meanwhile', 'otherwise', 'similarly', 'specifically', 'ultimately',
+        'accordingly', 'in contrast', 'by contrast', 'in addition', 'in parallel', 'in summary', 'in conclusion',
+        'overall', 'first', 'finally', 'thus'
     ];
 
     const ENGLISH_ANCHOR_WORDS = new Set([
@@ -104,6 +105,165 @@
         nineteen: 'ninety', ninety: 'nineteen'
     };
     const SPEECH_FILLERS = new Set(['um', 'uh', 'er', 'erm', 'hmm', 'mm']);
+
+    const IRREGULAR_PAST_MAP = {
+        go: 'went', come: 'came', buy: 'bought', see: 'saw', meet: 'met',
+        send: 'sent', write: 'wrote', visit: 'visited', arrive: 'arrived',
+        leave: 'left', take: 'took', make: 'made', eat: 'ate', drink: 'drank',
+        do: 'did', have: 'had', get: 'got', give: 'gave', rise: 'rose',
+        fall: 'fell', drop: 'dropped', grow: 'grew', stand: 'stood', reach: 'reached',
+        climb: 'climbed', study: 'studied', work: 'worked', live: 'lived', play: 'played'
+    };
+
+    const WORD_NUMBER_MAP = (() => {
+        const m = new Map();
+        NUMBER_ONES.forEach((w, idx) => m.set(w, idx));
+        NUMBER_TENS.forEach((w, idx) => { if (w) m.set(w, idx * 10); });
+        m.set('hundred', 100);
+        m.set('thousand', 1000);
+        return m;
+    })();
+
+    const FRACTION_WORD_RULES = [
+        { pattern: /\b(?:nearly|almost|around|about|roughly)?\s*(?:one[- ]half|half(?:\s+of)?)\b/gi, value: 50, tolerance: 3.5 },
+        { pattern: /\b(?:three[- ]quarters|three[- ]fourths)\b/gi, value: 75, tolerance: 3.5 },
+        { pattern: /\b(?:a|one)[- ]quarter\b/gi, value: 25, tolerance: 3.5 },
+        { pattern: /\b(?:a|one)[- ]third\b/gi, value: 33.3, tolerance: 3.5 },
+        { pattern: /\btwo[- ]thirds\b/gi, value: 66.7, tolerance: 3.5 }
+    ];
+
+    const ACADEMIC_VOCAB_LIST = new Set([
+        'abandon', 'abstract', 'academy', 'access', 'accommodate', 'accompany', 'accumulate', 'accurate',
+        'achieve', 'acknowledge', 'acquire', 'adapt', 'adequate', 'adjacent', 'adjust', 'administer',
+        'advocate', 'affect', 'aggregate', 'aid', 'albeit', 'allocate', 'alter', 'alternative',
+        'ambiguous', 'amend', 'analogy', 'analyze', 'analyse', 'annual', 'anticipate', 'apparent',
+        'append', 'appreciate', 'approach', 'appropriate', 'approximate', 'arbitrary', 'aspect',
+        'assemble', 'assess', 'assign', 'assist', 'assume', 'assure', 'attain', 'attitude',
+        'attribute', 'author', 'authority', 'automate', 'available', 'aware', 'behalf', 'benefit',
+        'bias', 'bond', 'brief', 'bulk', 'capable', 'capacity', 'category', 'cease', 'challenge',
+        'channel', 'chapter', 'chart', 'chemical', 'circumstance', 'cite', 'civil', 'clarify',
+        'classic', 'clause', 'code', 'coherent', 'coincide', 'collapse', 'colleague', 'commence',
+        'comment', 'commission', 'commit', 'commodity', 'communicate', 'community', 'compatible',
+        'compensate', 'compile', 'complement', 'complex', 'component', 'compound', 'comprehensive',
+        'comprise', 'compute', 'conceive', 'concentrate', 'concept', 'conclude', 'concurrent',
+        'conduct', 'confer', 'confine', 'confirm', 'conflict', 'conform', 'consent', 'consequent',
+        'consequently', 'considerable', 'consist', 'constant', 'constitute', 'constrain', 'construct',
+        'consult', 'consume', 'contact', 'contemporary', 'context', 'contract', 'contradict',
+        'contrary', 'contrast', 'contribute', 'controversy', 'controversial', 'convene', 'converse',
+        'conversely', 'convert', 'convince', 'cooperate', 'coordinate', 'core', 'corporate',
+        'correspond', 'couple', 'create', 'credit', 'criteria', 'criterion', 'crucial', 'culture',
+        'currency', 'cycle', 'data', 'debate', 'decade', 'decline', 'deduce', 'define', 'definite',
+        'demonstrate', 'denote', 'deny', 'depress', 'derive', 'design', 'despite', 'detect',
+        'detrimental', 'deviate', 'device', 'devote', 'differentiate', 'dimension', 'diminish',
+        'discrete', 'discriminate', 'disparity', 'displace', 'display', 'dispose', 'distinct',
+        'distort', 'distribute', 'diverse', 'diversity', 'document', 'domain', 'domestic',
+        'dominate', 'draft', 'drama', 'dramatic', 'duration', 'dynamic', 'economy', 'economic',
+        'edit', 'efficient', 'efficiency', 'element', 'eliminate', 'emerge', 'emphasis', 'emphasize',
+        'empirical', 'enable', 'encounter', 'energy', 'enforce', 'enhance', 'enormous', 'ensure',
+        'entity', 'environment', 'environmental', 'equate', 'equip', 'equivalent', 'erode', 'error',
+        'establish', 'estate', 'estimate', 'ethic', 'ethical', 'ethnic', 'evaluate', 'eventual',
+        'eventually', 'evident', 'evidence', 'evolve', 'exacerbate', 'exceed', 'exclude', 'exhibit',
+        'expand', 'expert', 'explicit', 'exploit', 'export', 'expose', 'external', 'extract',
+        'facilitate', 'factor', 'feature', 'federal', 'fee', 'file', 'final', 'finance', 'financial',
+        'finite', 'flexible', 'fluctuate', 'focus', 'format', 'formula', 'forthcoming', 'foster',
+        'foundation', 'founded', 'framework', 'function', 'fund', 'fundamental', 'furthermore',
+        'gender', 'generate', 'generation', 'globe', 'global', 'goal', 'grade', 'grant', 'guarantee',
+        'guideline', 'hamper', 'hence', 'hierarchy', 'highlight', 'hypothesis', 'identical',
+        'identify', 'ideology', 'ignorance', 'illustrate', 'image', 'immigrate', 'impact',
+        'implement', 'implicate', 'implicit', 'imply', 'impose', 'incentive', 'incidence',
+        'incline', 'income', 'incorporate', 'index', 'indicate', 'individual', 'induce',
+        'inevitable', 'inevitably', 'infer', 'infrastructure', 'inherent', 'inhibit', 'initial',
+        'initiate', 'injure', 'innovate', 'innovation', 'input', 'insert', 'insight', 'inspect',
+        'instance', 'institute', 'instruct', 'integral', 'integrate', 'integrity', 'intelligence',
+        'intense', 'interact', 'intermediate', 'internal', 'interpret', 'interval', 'intervene',
+        'intrinsic', 'invest', 'investigate', 'invoke', 'involve', 'isolate', 'issue', 'item',
+        'job', 'journal', 'justify', 'label', 'labor', 'labour', 'layer', 'lecture', 'legal',
+        'legislate', 'legislation', 'levy', 'liberal', 'license', 'likewise', 'link', 'locate',
+        'logic', 'maintain', 'major', 'manipulate', 'manual', 'margin', 'mature', 'maximize',
+        'mechanism', 'media', 'mediate', 'medical', 'medium', 'mental', 'method', 'migrate',
+        'military', 'minimal', 'minimize', 'minimum', 'ministry', 'minor', 'mitigate', 'mode',
+        'modify', 'monitor', 'moreover', 'motive', 'mutual', 'negate', 'network', 'neutral',
+        'nevertheless', 'nonetheless', 'norm', 'normal', 'notion', 'notwithstanding', 'nuclear',
+        'objective', 'obtain', 'obvious', 'occupy', 'occur', 'odd', 'offset', 'ongoing',
+        'option', 'orient', 'outcome', 'output', 'overall', 'overlap', 'overseas', 'panel',
+        'paradigm', 'paragraph', 'parallel', 'parameter', 'paramount', 'participate', 'partner',
+        'passive', 'perceive', 'percent', 'percentage', 'period', 'persist', 'perspective',
+        'phase', 'phenomenon', 'philosophy', 'physical', 'pivotal', 'plus', 'policy', 'portion',
+        'pose', 'positive', 'potential', 'practitioner', 'precede', 'precise', 'predict',
+        'predominant', 'preliminary', 'presume', 'previous', 'primary', 'prime', 'principal',
+        'principle', 'prior', 'priority', 'prioritize', 'proceed', 'process', 'professional',
+        'prohibit', 'project', 'proliferate', 'promote', 'proportion', 'prospect', 'protocol',
+        'psychology', 'publication', 'publish', 'purchase', 'pursue', 'qualitative', 'quantify',
+        'quote', 'radical', 'random', 'range', 'ratio', 'rational', 'react', 'recover', 'refine',
+        'regime', 'region', 'register', 'regulate', 'reinforce', 'reject', 'relax', 'release',
+        'relevant', 'reluctance', 'rely', 'remove', 'require', 'research', 'reside', 'resilient',
+        'resolve', 'resource', 'respond', 'restore', 'restrain', 'restrict', 'retain', 'reveal',
+        'revenue', 'reverse', 'revise', 'revolution', 'rigid', 'role', 'route', 'scenario',
+        'schedule', 'scheme', 'scope', 'section', 'sector', 'secure', 'seek', 'select', 'sequence',
+        'series', 'shift', 'significant', 'significantly', 'similar', 'simulate', 'site',
+        'so-called', 'sole', 'somewhat', 'source', 'specific', 'specify', 'sphere', 'stable',
+        'statistic', 'status', 'straightforward', 'strategy', 'stress', 'structure', 'style',
+        'submit', 'subordinate', 'subsequent', 'subsidy', 'substantial', 'substantially',
+        'substitute', 'successor', 'sufficient', 'sum', 'summary', 'supplement', 'survey',
+        'survive', 'suspend', 'sustain', 'sustainable', 'symbol', 'tape', 'target', 'task',
+        'team', 'technical', 'technique', 'technology', 'temporary', 'tense', 'terminate',
+        'text', 'theme', 'theory', 'thereby', 'thesis', 'topic', 'trace', 'tradition',
+        'transfer', 'transform', 'transit', 'transition', 'transmit', 'transport', 'trend',
+        'trigger', 'ubiquitous', 'ultimate', 'ultimately', 'undergo', 'underlie', 'undertake',
+        'uniform', 'unify', 'unique', 'utilize', 'valid', 'vary', 'vehicle', 'version',
+        'via', 'violate', 'virtual', 'visible', 'vision', 'visual', 'volume', 'voluntary',
+        'welfare', 'whereas', 'whereby', 'widespread',
+        'account', 'climb', 'compare', 'contrast', 'decline', 'demographic', 'dramatic', 'dramatically',
+        'enrollment', 'expenditure', 'fluctuate', 'gradual', 'gradually', 'illustrate', 'moderate',
+        'moderately', 'overtake', 'overtook', 'proportion', 'respectively', 'steady', 'steadily',
+        'surge', 'surpass', 'timeframe', 'trajectory'
+    ]);
+
+    const INFORMAL_UPGRADES = [
+        { pattern: /\bvery important\b/gi, phrase: 'very important', upgrade: 'crucial / paramount / pivotal', reason: 'Tránh "very + adj" đơn điệu ở Task 2' },
+        { pattern: /\bvery big\b/gi, phrase: 'very big', upgrade: 'substantial / considerable / immense', reason: 'Nâng cấp tính từ mô tả quy mô' },
+        { pattern: /\bvery good\b/gi, phrase: 'very good', upgrade: 'beneficial / advantageous / exemplary', reason: 'Thay từ sơ cấp bằng tính từ học thuật' },
+        { pattern: /\bvery bad\b/gi, phrase: 'very bad', upgrade: 'detrimental / severe / counterproductive', reason: 'Diễn đạt tác hại chuẩn Academic' },
+        { pattern: /\b(?:a lot of|lots of)\b/gi, phrase: 'a lot of / lots of', upgrade: 'numerous / a substantial number of / considerable', reason: 'Hạn chế cụm khẩu ngữ trong văn viết IELTS' },
+        { pattern: /\bkids\b/gi, phrase: 'kids', upgrade: 'children / adolescents / young people', reason: 'Tránh từ thân mật không chuẩn văn phong học thuật' },
+        { pattern: /\bstuff\b/gi, phrase: 'stuff', upgrade: 'items / materials / aspects', reason: '"stuff" quá mơ hồ và mang tính khẩu ngữ' },
+        { pattern: /\bthings\b/gi, phrase: 'things', upgrade: 'factors / aspects / issues / elements', reason: 'Thay "things" bằng danh từ chính xác hơn theo ngữ cảnh' },
+        { pattern: /\bnowadays\b/gi, phrase: 'nowadays', upgrade: 'currently / in contemporary society', reason: 'Giảm lạm dụng từ sáo "nowadays" ở câu mở bài' },
+        { pattern: /\bbig problem\b/gi, phrase: 'big problem', upgrade: 'pressing issue / critical challenge', reason: 'Cụm collocation tự nhiên hơn cho Band 7.0+' },
+        { pattern: /\bget better\b/gi, phrase: 'get better', upgrade: 'improve significantly / ameliorate', reason: 'Dùng động từ học thuật thay cho "get + adj"' },
+        { pattern: /\bgive\s+(?:a|an)?\s*example\b/gi, phrase: 'give example', upgrade: 'illustrate / exemplify', reason: 'Động từ dẫn chứng súc tích hơn' },
+        { pattern: /\b(?:gonna|wanna|gotta|kinda|sorta)\b/gi, phrase: 'gonna/wanna/kinda', upgrade: 'going to / want to / somewhat', reason: 'Tuyệt đối tránh tiếng lóng trong bài viết chuẩn' }
+    ];
+
+    const CONTRACTION_EXPANSIONS = {
+        "don't": 'do not',
+        "doesn't": 'does not',
+        "didn't": 'did not',
+        "can't": 'cannot',
+        "won't": 'will not',
+        "wouldn't": 'would not',
+        "shouldn't": 'should not',
+        "couldn't": 'could not',
+        "isn't": 'is not',
+        "aren't": 'are not',
+        "wasn't": 'was not',
+        "weren't": 'were not',
+        "haven't": 'have not',
+        "hasn't": 'has not',
+        "hadn't": 'had not',
+        "i'm": 'I am',
+        "it's": 'it is',
+        "that's": 'that is',
+        "they're": 'they are',
+        "we're": 'we are',
+        "you're": 'you are'
+    };
+
+    const SUBORDINATOR_HEAD_RE = /^(?:although|though|even though|because|since|while|whereas|if|unless|until|once|when|whenever|after|before|as soon as|as long as|despite|in spite of|given that|provided that|whether|even if)\b/i;
+    const CLAUSE_COORD_OR_REL_RE = /^(?:and|but|or|so|yet|for|nor|which|who|whom|whose|where|whereby|while|whereas|because|since|although|though|unless|if|when|especially|including|such as)\b/i;
+    const CLAUSE_SUBJECT_START_RE = /^(?:i|you|he|she|it|we|they|there|this|that|these|those|many|most|some|several|few|people|students|governments?|companies|researchers?|experts?|society|technology|education|however|therefore|moreover|furthermore|consequently|nevertheless|instead|meanwhile|thus|(?:the|a|an|my|our|their|this|that|these|those)\s+[a-z]{2,})\b/i;
+    const MECHANICAL_OPENER_RE = /^(?:first|firstly|second|secondly|third|thirdly|moreover|furthermore|in addition|additionally|besides|on the other hand|in conclusion|to conclude|lastly|finally)\b/i;
+    const REFERENCE_MARKERS_RE = /\b(?:this trend|this issue|this shift|this problem|this challenge|this pattern|this approach|this development|this arrangement|these two|these factors|these developments|such measures|such policies|such a\s+[a-z]+|the former|the latter|respectively|thereby|consequently|for these reasons|for this reason|over the same period|at the same time)\b/gi;
 
     function editDistance(a, b) {
         if (a === b) return 0;
@@ -390,7 +550,850 @@
         return { isValid: true, reason: '', nonAsciiRatio, gibberish };
     }
 
-    function gradeWriting(text, prompt = {}) {
+    function getNlpEngine(opts = {}) {
+        if (opts && typeof opts.nlp === 'function') return opts.nlp;
+        if (typeof root !== 'undefined' && typeof root.nlp === 'function') return root.nlp;
+        if (typeof globalThis !== 'undefined' && typeof globalThis.nlp === 'function') return globalThis.nlp;
+        if (typeof require === 'function') {
+            try {
+                const mod = require('compromise');
+                if (typeof mod === 'function') return mod;
+            } catch (e) {}
+        }
+        return null;
+    }
+
+    function roundHalfBand(val) {
+        const clamped = Math.max(3.5, Math.min(9.0, Number(val || 0)));
+        return Math.round(clamped * 2) / 2;
+    }
+
+    function hasVerbInText(text, nlpFn) {
+        const clean = String(text || '').trim();
+        if (!clean) return false;
+        if (nlpFn) {
+            try {
+                if (nlpFn(clean).verbs().length > 0) return true;
+            } catch (e) {}
+        }
+        return /\b(?:am|is|are|was|were|be|been|being|have|has|had|do|does|did|can|could|will|would|should|shall|may|might|must|make|makes|made|take|takes|took|go|goes|went|help|helps|helped|work|works|worked|need|needs|needed|want|wants|wanted|think|thinks|believe|believes|show|shows|showed|describe|describes|described|illustrate|illustrates|illustrated|compare|compares|compared|provide|provides|provided|create|creates|created|cause|causes|caused|increase|increases|increased|decrease|decreases|decreased|rise|rises|rose|fall|falls|fell|drop|drops|dropped|decline|declines|declined|climb|climbs|climbed|surge|surges|surged|expand|expands|expanded|reach|reaches|reached|stand|stands|stood|complete|completes|completed|face|faces|faced|experience|experiences|experienced|address|addresses|addressed|affect|affects|affected|harm|harms|harmed|benefit|benefits|benefited|control|controls|controlled|cost|costs|cover|covers|covered|drive|drives|drove|earn|earns|earned|foster|fosters|fostered|fund|funds|funded|generate|generates|generated|guarantee|guarantees|guaranteed|highlight|highlights|highlighted|hold|holds|held|host|hosts|hosted|keep|keeps|kept|lack|lacks|lacked|limit|limits|limited|lower|lowers|lowered|manage|manages|managed|offer|offers|offered|overtake|overtakes|overtook|prefer|prefers|preferred|present|presents|presented|prevent|prevents|prevented|promote|promotes|promoted|protect|protects|protected|prove|proves|proved|reflect|reflects|reflected|represent|represents|represented|shift|shifts|shifted|solve|solves|solved|spark|sparks|sparked|spend|spends|spent|strengthen|strengthens|strengthened|struggle|struggles|struggled|suffer|suffers|suffered|surpass|surpasses|surpassed|threaten|threatens|threatened|train|trains|trained|transform|transforms|transformed|value|values|valued|warrant|warrants|warranted|weaken|weakens|weakened|widen|widens|widened|worsen|worsens|worsened|use|uses|used|learn|learns|learned|study|studies|studied|live|lives|lived|feel|feels|become|becomes|became|remain|remains|suggest|suggests|argue|argues|improve|improves|improved|lead|leads|led|play|plays|played|depend|depends|support|supports|reduce|reduces|reduced|allow|allows|require|requires|occur|occurs|exist|exists)\b/i.test(clean);
+    }
+
+    function splitSentencesWithNlp(raw, nlpFn) {
+        if (nlpFn) {
+            try {
+                const arr = nlpFn(raw).sentences().out('array').map(s => s.trim()).filter(s => s.length >= 4);
+                if (arr.length > 0) return arr;
+            } catch (e) {}
+        }
+        return String(raw || '').split(/[.!?]+/).map(s => s.trim()).filter(s => s.length >= 4);
+    }
+
+    function analyzeGrammarAndClauses(raw, nlpFn) {
+        const paragraphs = String(raw || '').split(/\r?\n+/).map(p => p.trim()).filter(Boolean);
+        const sentences = splitSentencesWithNlp(raw, nlpFn);
+
+        let simple = 0;
+        let compound = 0;
+        let complex = 0;
+        let compoundComplex = 0;
+        let passiveCount = 0;
+        let relativeCount = 0;
+        let conditionalCount = 0;
+        let inversionCount = 0;
+        let participleCount = 0;
+        let mechanicalOpeners = 0;
+
+        const commaSplices = [];
+        const fragments = [];
+
+        sentences.forEach(sent => {
+            const wordsInSent = sent.split(/\s+/).filter(Boolean);
+            const alphaWords = wordsInSent.filter(w => /[a-zA-Z]{2,}/.test(w));
+            const lowerSent = sent.toLowerCase();
+
+            if (MECHANICAL_OPENER_RE.test(sent)) {
+                mechanicalOpeners++;
+            }
+
+            // Fragment detection on finished multi-word sentences (>= 5 alphabetic words)
+            const hasVerb = hasVerbInText(sent, nlpFn);
+            if (alphaWords.length >= 5 && !hasVerb) {
+                fragments.push(sent.slice(0, 80));
+            }
+
+            // Clause / structure signals
+            const hasSubordinator = /\b(?:although|though|even though|whereas|while|because|since|unless|until|once|whenever|whereby|albeit|notwithstanding|if|provided that|rather than|when)\b/i.test(sent);
+            const hasRelative = /\b(?:which|who|whom|whose|whereby)\b/i.test(sent) ||
+                /,\s*where\b/i.test(sent) ||
+                /\bthat\s+(?:is|are|was|were|can|could|may|might|will|would|should|has|have|had|provides?|shows?|creates?|leads?|helps?|makes?|affects?|reduces?|increases?|requires?|offers?|cannot|deserve|aligns?|often|genuinely)\b/i.test(sent) ||
+                /\b(?:argue|believe|think|warn|note|point out|emphasize|suggest|ensure|demonstrate|indicate|claim|mean|meanwhile|confirm|clear|evidence)\s+that\b/i.test(sent);
+            const hasCoordinator = /,\s*(?:and|but|or|so|yet|for|nor)\s+/i.test(sent) || /;\s*[a-zA-Z]/.test(sent);
+
+            let isPassive = false;
+            if (nlpFn) {
+                try {
+                    const sDoc = nlpFn(sent);
+                    if (sDoc.match('(am|is|are|was|were|be|been|being) #Adverb? (#Participle|#PastTense)').length > 0) {
+                        isPassive = true;
+                    }
+                } catch (e) {}
+            }
+            if (!isPassive && /\b(?:am|is|are|was|were|be|been|being)\s+(?:[a-z]+ly\s+)?(?:[a-z]{3,}(?:ed|en)|built|written|sent|given|taken|made|broken|spoken|chosen|known|shown|grown|drawn|done|seen|found|paid|held|kept|brought|taught|thought|sold|told|spent|felt|left|put|set)\b/i.test(sent)) {
+                isPassive = true;
+            }
+            if (isPassive) passiveCount++;
+            if (hasRelative) relativeCount++;
+
+            const isConditional = /\b(?:if|unless|provided that)\b.+\b(?:would|could|might|will|can)\b/i.test(sent) ||
+                /^(?:had|were|should)\s+(?:I|we|they|you|he|she|it|the\s+[a-z]+)\b.+,\s*/i.test(sent);
+            if (isConditional) conditionalCount++;
+
+            const isInversion = /^(?:not only|never|rarely|seldom|little|only by|only when|only after|no sooner|hardly)\b.+\b(?:do|does|did|have|has|had|can|could|will|would|is|are|was|were)\b/i.test(sent);
+            if (isInversion) inversionCount++;
+
+            const isParticiple = /^(?:having\s+[a-z]+(?:ed|en)|to\s+[a-z]{3,}\b|[A-Z][a-z]+ing\s+(?:on|in|to|by|for|with|from|the|a|an|[a-z]{3,})\b).+,/.test(sent) ||
+                /,\s*(?:leading|causing|resulting|creating|making|allowing|forcing|leaving|reducing|increasing|reaching|becoming|helping|generating|freeing|encouraging|meaning|surpassing|sparking|preserving|lowering|expanding|followed\s+by|compared\s+with)\s+/i.test(sent);
+            if (isParticiple) participleCount++;
+
+            // Clause classification
+            const isComplex = hasSubordinator || hasRelative || isConditional || isParticiple || isInversion;
+            if (isComplex && hasCoordinator) compoundComplex++;
+            else if (isComplex) complex++;
+            else if (hasCoordinator) compound++;
+            else simple++;
+
+            // Strict comma splice check (only when sentence has no semicolon/colon)
+            if (!/[;:]/.test(sent) && sent.includes(',')) {
+                const commaParts = sent.split(',').map(p => p.trim()).filter(Boolean);
+                for (let i = 0; i < commaParts.length - 1; i++) {
+                    const left = commaParts[i];
+                    const rightRaw = commaParts[i + 1];
+                    // Handle conjunctive adverb pattern: "Clause A, however, Clause B"
+                    let rightClause = rightRaw;
+                    if (/^(?:however|therefore|moreover|furthermore|consequently|nevertheless|nonetheless|instead|meanwhile|thus)$/i.test(rightRaw) && i + 2 < commaParts.length) {
+                        rightClause = commaParts[i + 2];
+                    }
+                    if (SUBORDINATOR_HEAD_RE.test(left) ||
+                        /^(?:having\s+[a-z]+(?:ed|en)|to\s+[a-z]+\b|[A-Z][a-z]+ing\b|[a-z]+ed\b|by\s+|with\s+|without\s+|through\s+|from\s+|across\s+|among\s+|between\s+|during\s+|over\s+|after\s+|before\s+|unlike\s+|regardless\s+of\b|in\s+(?:addition|contrast|parallel|particular|conclusion|summary|recent|general|\d{4}))/i.test(left)) {
+                        continue;
+                    }
+                    if (CLAUSE_COORD_OR_REL_RE.test(rightClause)) continue;
+                    const leftWordLen = left.split(/\s+/).filter(Boolean).length;
+                    const rightWordLen = rightClause.split(/\s+/).filter(Boolean).length;
+                    if (leftWordLen >= 3 && rightWordLen >= 3 &&
+                        CLAUSE_SUBJECT_START_RE.test(rightClause) &&
+                        hasVerbInText(left, nlpFn) &&
+                        hasVerbInText(rightClause, nlpFn)) {
+                        commaSplices.push(`${left}, ${rightRaw}`.slice(0, 90));
+                        break;
+                    }
+                }
+            }
+        });
+
+        const totalSentences = Math.max(1, sentences.length);
+        const complexCount = complex + compoundComplex;
+        const complexRatio = Math.round((complexCount / totalSentences) * 100);
+        const refMatches = String(raw || '').match(REFERENCE_MARKERS_RE) || [];
+
+        return {
+            paragraphs,
+            paragraphCount: paragraphs.length,
+            sentences,
+            sentenceCount: sentences.length,
+            sentenceTypes: { simple, compound, complex, compoundComplex },
+            complexRatio,
+            passiveCount,
+            relativeCount,
+            conditionalCount,
+            inversionCount,
+            participleCount,
+            mechanicalOpeners,
+            mechanicalRatio: sentences.length ? mechanicalOpeners / sentences.length : 0,
+            referenceCount: refMatches.length,
+            commaSplices,
+            fragments
+        };
+    }
+
+    function analyzeLexicalResource(raw, nlpFn, topicKeywords = []) {
+        const lower = String(raw || '').toLowerCase();
+        const topicSet = new Set((topicKeywords || []).map(k => String(k || '').toLowerCase()));
+        let tokens = [];
+        let roots = [];
+
+        if (nlpFn) {
+            try {
+                const doc = nlpFn(raw);
+                const rootTerms = doc.compute('root').terms().json();
+                rootTerms.forEach(item => {
+                    const t = item.terms && item.terms[0];
+                    if (!t) return;
+                    const normal = String(t.normal || '').replace(/[^a-z']/g, '');
+                    const rootW = String(t.root || normal).replace(/[^a-z']/g, '');
+                    if (normal.length >= 2) tokens.push(normal);
+                    if (rootW.length >= 2) roots.push(rootW);
+                });
+            } catch (e) {}
+        }
+        if (!tokens.length) {
+            tokens = lower.split(/\s+/).map(w => w.replace(/[^a-z']/g, '')).filter(w => w.length >= 2);
+            roots = tokens.map(w => w.replace(/(?:ing|ed|es|s|ly)$/i, ''));
+        }
+
+        const contentTokens = tokens.filter(t => t.length >= 4 && !ENGLISH_ANCHOR_WORDS.has(t));
+        const uniqueContent = new Set(contentTokens);
+        const uniqueRoots = new Set(roots.filter(r => r.length >= 3 && !ENGLISH_ANCHOR_WORDS.has(r)));
+
+        const academicHits = new Set();
+        tokens.forEach((tok, idx) => {
+            const rt = roots[idx] || tok;
+            if (ACADEMIC_VOCAB_LIST.has(tok) || ACADEMIC_VOCAB_LIST.has(rt)) {
+                academicHits.add(ACADEMIC_VOCAB_LIST.has(tok) ? tok : rt);
+            }
+        });
+
+        const upgradeSuggestions = [];
+        const seenUpgrades = new Set();
+        INFORMAL_UPGRADES.forEach(rule => {
+            if (rule.pattern.test(raw) && !seenUpgrades.has(rule.phrase)) {
+                seenUpgrades.add(rule.phrase);
+                upgradeSuggestions.push({
+                    found: rule.phrase,
+                    upgrade: rule.upgrade,
+                    reason: rule.reason
+                });
+            }
+            rule.pattern.lastIndex = 0;
+        });
+
+        // Contractions check (important for IELTS Academic tone)
+        const contractions = raw.match(/\b(?:don't|doesn't|didn't|can't|won't|wouldn't|shouldn't|couldn't|isn't|aren't|wasn't|weren't|haven't|hasn't|hadn't|i'm|it's|that's|they're|we're|you're)\b/gi) || [];
+
+        // Adjacent-sentence content word repetition (ignoring anchors & prompt keywords)
+        const sentences = String(raw || '').split(/[.!?]+/).map(s => s.trim()).filter(s => s.length >= 4);
+        const adjacentRepeats = [];
+        const repSeen = new Set();
+        for (let i = 0; i < sentences.length - 1; i++) {
+            const w1 = new Set((sentences[i].toLowerCase().match(/\b[a-z]{5,}\b/g) || []).filter(w => !ENGLISH_ANCHOR_WORDS.has(w) && !topicSet.has(w)));
+            const w2 = (sentences[i + 1].toLowerCase().match(/\b[a-z]{5,}\b/g) || []).filter(w => !ENGLISH_ANCHOR_WORDS.has(w) && !topicSet.has(w));
+            for (const w of w2) {
+                if (w1.has(w) && !repSeen.has(w)) {
+                    repSeen.add(w);
+                    adjacentRepeats.push(w);
+                }
+            }
+        }
+
+        const rootUniqueRatio = contentTokens.length ? Math.round((uniqueRoots.size / contentTokens.length) * 100) : 0;
+        const academicRatio = uniqueContent.size ? Math.round((academicHits.size / uniqueContent.size) * 100) : 0;
+
+        return {
+            academicWords: Array.from(academicHits),
+            academicWordCount: academicHits.size,
+            academicRatio,
+            rootUniqueRatio,
+            contractions: Array.from(new Set(contractions.map(c => c.toLowerCase()))),
+            informalCount: upgradeSuggestions.length + (contractions.length ? 1 : 0),
+            upgradeSuggestions,
+            adjacentRepeats: adjacentRepeats.slice(0, 6)
+        };
+    }
+
+    function analyzeIeltsWriting(rawText, prompt = {}, opts = {}) {
+        const raw = String(rawText || '').trim();
+        const nlpFn = getNlpEngine(opts);
+        const words = raw ? raw.split(/\s+/).filter(Boolean) : [];
+        const wordCount = words.length;
+        const keywords = Array.isArray(prompt.keywords) ? prompt.keywords : [];
+        const minWords = Number(prompt.minWords) || 25;
+
+        const grammar = analyzeGrammarAndClauses(raw, nlpFn);
+        const lexical = analyzeLexicalResource(raw, nlpFn, keywords);
+        const lower = raw.toLowerCase();
+        const usedConnectors = CONNECTORS.filter(c => new RegExp(`\\b${c}\\b`, 'i').test(lower));
+        const matchedKeywords = keywords.filter(kw => matchesKeywordStem(lower, kw));
+        const baseDiags = diagnoseWriting(raw);
+        const valid = analyzeEnglishValidity(words);
+
+        if (!valid.isValid || wordCount < 12) {
+            return {
+                usedNlp: Boolean(nlpFn),
+                overallBand: 3.5,
+                criteria: { taskResponse: 3.5, coherenceCohesion: 3.5, lexicalResource: 3.5, grammaticalRange: 3.5 },
+                grammar,
+                lexical,
+                stats: {
+                    sentenceTypes: grammar.sentenceTypes,
+                    complexRatio: grammar.complexRatio,
+                    academicWordCount: lexical.academicWordCount,
+                    academicRatio: lexical.academicRatio,
+                    passiveCount: grammar.passiveCount,
+                    relativeClauseCount: grammar.relativeCount,
+                    conditionalCount: grammar.conditionalCount,
+                    participleCount: grammar.participleCount,
+                    inversionCount: grammar.inversionCount,
+                    paragraphCount: grammar.paragraphCount,
+                    informalCount: lexical.informalCount,
+                    commaSplices: grammar.commaSplices.length,
+                    fragments: grammar.fragments.length,
+                    mechanicalRatio: Math.round(grammar.mechanicalRatio * 100)
+                },
+                upgradeSuggestions: lexical.upgradeSuggestions
+            };
+        }
+
+        // 1. Task Achievement / Response (3.5 -> 9.0) + Off-Topic & Short-Length Guards
+        const kwGoal = Math.max(2, Math.ceil(keywords.length * 0.5));
+        const kwCov = keywords.length ? Math.min(1, matchedKeywords.length / kwGoal) : 0.75;
+        const taDenom = prompt.level === 'IELTS' ? Math.max(60, minWords) : Math.max(60, minWords);
+        const lenCov = Math.min(1.15, wordCount / taDenom);
+        let taRaw = 4.5 + kwCov * 2.0 + Math.min(1.0, lenCov) * 1.8;
+        if (wordCount >= 120 && grammar.paragraphCount < 2) taRaw = Math.min(taRaw, 5.5);
+        const semanticPassed = opts && opts.semanticAudit && Number(opts.semanticAudit.overallScore || 0) >= 0.42;
+        const isZeroKeywordOffTopic = keywords.length >= 4 && wordCount >= 60 && matchedKeywords.length === 0 && !semanticPassed;
+
+        // 2. Coherence & Cohesion (3.5 -> 9.0)
+        let ccRaw = 4.5 + Math.min(1.8, usedConnectors.length * 0.42) + Math.min(1.2, grammar.referenceCount * 0.4);
+        if (wordCount >= 120) {
+            ccRaw += grammar.paragraphCount >= 4 ? 1.4 : grammar.paragraphCount === 3 ? 1.0 : grammar.paragraphCount === 2 ? 0.4 : -0.8;
+        } else {
+            ccRaw += grammar.sentenceCount >= 3 ? 0.8 : 0.2;
+        }
+        if (grammar.sentenceCount >= 4 && grammar.mechanicalRatio > 0.55) {
+            ccRaw = Math.min(ccRaw, 6.0);
+        }
+
+        // 3. Lexical Resource (3.5 -> 9.0)
+        let lrRaw = 4.5 + Math.min(2.6, lexical.academicWordCount * 0.26) + (lexical.rootUniqueRatio >= 62 ? 1.4 : lexical.rootUniqueRatio >= 48 ? 0.8 : 0.1);
+        lrRaw -= Math.min(1.5, lexical.informalCount * 0.4 + lexical.adjacentRepeats.length * 0.25);
+        if (lexical.academicWordCount === 0) {
+            lrRaw = Math.min(lrRaw, wordCount < 35 ? 4.5 : 5.5);
+        }
+
+        // 4. Grammatical Range & Accuracy (3.5 -> 9.0)
+        const advancedVariety =
+            (grammar.passiveCount > 0 ? 0.45 : 0) +
+            (grammar.relativeCount > 0 ? 0.5 : 0) +
+            (grammar.conditionalCount > 0 ? 0.45 : 0) +
+            (grammar.participleCount > 0 ? 0.45 : 0) +
+            (grammar.inversionCount > 0 ? 0.65 : 0);
+        let graRaw = 4.5 + (grammar.complexRatio / 100) * 2.8 + Math.min(1.8, advancedVariety);
+        const errorLoad = baseDiags.filter(d => d.severity === 'high').length + grammar.commaSplices.length * 1.2 + grammar.fragments.length * 1.2;
+        graRaw -= Math.min(2.5, errorLoad * 0.45);
+        if (grammar.complexRatio === 0 && grammar.sentenceCount >= 3) graRaw = Math.min(graRaw, 5.5);
+
+        // Severely under-length draft (< 25 words) cannot earn Band 5.0+ TA/CC/LR regardless of prompt minWords (e.g., A1)
+        if (wordCount < 25) {
+            taRaw = Math.min(taRaw, 4.0);
+            ccRaw = Math.min(ccRaw, 4.0);
+            lrRaw = Math.min(lrRaw, lexical.academicWordCount > 0 ? 4.5 : 4.0);
+            graRaw = Math.min(graRaw, 4.0);
+        } else if (wordCount < 45 && prompt.level !== 'IELTS') {
+            taRaw = Math.min(taRaw, 5.0);
+        }
+
+        let adjTA = taRaw;
+        let adjCC = ccRaw;
+        let adjLR = lrRaw;
+        let taskAudit = null;
+
+        if (prompt && (prompt.taskType === 'task1' || prompt.taskType === 'task2')) {
+            taskAudit = analyzeIeltsTaskSpecific(raw, prompt, grammar);
+            if (prompt.taskType === 'task1') {
+                if (!taskAudit.hasOverview) adjTA = Math.min(adjTA, 5.5);
+                if (wordCount >= 80 && taskAudit.verifiedNumbers.length === 0) adjTA = Math.min(adjTA, 5.5);
+                if (taskAudit.verifiedNumbers.length >= 3 && taskAudit.unverifiedNumbers.length === 0 && taskAudit.hasOverview) {
+                    adjTA = Math.max(adjTA, 7.0);
+                }
+                if (taskAudit.unverifiedNumbers.length >= 2) {
+                    adjTA -= Math.min(1.2, taskAudit.unverifiedNumbers.length * 0.4);
+                }
+                if (taskAudit.prepTrendErrors.length > 0) {
+                    graRaw -= Math.min(0.8, taskAudit.prepTrendErrors.length * 0.35);
+                }
+            } else {
+                if (wordCount >= 180 && grammar.paragraphCount < 4) {
+                    adjCC = Math.min(adjCC, grammar.paragraphCount < 3 ? 5.5 : 6.0);
+                }
+                if (!taskAudit.hasThesis) adjTA = Math.min(adjTA, 6.0);
+                if ((wordCount >= 90 || (wordCount >= 55 && taskAudit.paragraphCount >= 3)) && taskAudit.allPartsCovered === false) adjTA = Math.min(adjTA, 5.0);
+                if (wordCount >= 180 && taskAudit.peelWeak) adjTA = Math.min(adjTA, 6.0);
+                if (taskAudit.bodyBalanceChecked && !taskAudit.bodyBalanced) adjTA -= 0.5;
+                if (grammar.sentenceCount >= 5 && grammar.mechanicalRatio > 0.45) adjCC = Math.min(adjCC, 6.0);
+            }
+        }
+
+        if (isZeroKeywordOffTopic) {
+            adjTA = Math.min(adjTA, 4.0);
+            adjCC = Math.min(adjCC, 5.5);
+            adjLR = Math.min(adjLR, 5.5);
+            graRaw = Math.min(graRaw, 5.5);
+            if (taskAudit && Array.isArray(taskAudit.issues)) {
+                taskAudit.offTopic = true;
+                taskAudit.issues.push({
+                    code: 'off_topic_keywords',
+                    msg: 'Dấu hiệu lạc đề: bài viết chưa đề cập bất kỳ khái niệm/từ khóa trọng tâm nào của đề bài (trần TA ≤ 4.0)',
+                    fix: 'Kiểm tra lại câu hỏi đề bài và triển khai trực tiếp đúng chủ đề được hỏi',
+                    excerpt: '',
+                    severity: 'high'
+                });
+            }
+        }
+
+        const finalTaskResponse = roundHalfBand(adjTA);
+        const finalCoherenceCohesion = roundHalfBand(adjCC);
+        const finalLexicalResource = roundHalfBand(adjLR);
+        const grammaticalRange = roundHalfBand(graRaw);
+
+        const rawOverall = roundHalfBand((finalTaskResponse + finalCoherenceCohesion + finalLexicalResource + grammaticalRange) / 4);
+        const overallBand = isZeroKeywordOffTopic ? Math.min(rawOverall, 5.0) : rawOverall;
+        const sentenceUpgrades = generateSentenceUpgrades(raw, grammar, lexical, nlpFn);
+
+        return {
+            usedNlp: Boolean(nlpFn),
+            overallBand,
+            criteria: {
+                taskResponse: finalTaskResponse,
+                coherenceCohesion: finalCoherenceCohesion,
+                lexicalResource: finalLexicalResource,
+                grammaticalRange
+            },
+            grammar,
+            lexical,
+            taskAudit,
+            sentenceUpgrades,
+            stats: {
+                sentenceTypes: grammar.sentenceTypes,
+                complexRatio: grammar.complexRatio,
+                academicWordCount: lexical.academicWordCount,
+                academicRatio: lexical.academicRatio,
+                passiveCount: grammar.passiveCount,
+                relativeClauseCount: grammar.relativeCount,
+                conditionalCount: grammar.conditionalCount,
+                participleCount: grammar.participleCount,
+                inversionCount: grammar.inversionCount,
+                paragraphCount: grammar.paragraphCount,
+                informalCount: lexical.informalCount,
+                commaSplices: grammar.commaSplices.length,
+                fragments: grammar.fragments.length,
+                mechanicalRatio: Math.round(grammar.mechanicalRatio * 100)
+            },
+            upgradeSuggestions: lexical.upgradeSuggestions
+        };
+    }
+
+    function extractWordNumbersFromText(raw) {
+        const text = String(raw || '');
+        const found = [];
+
+        const wordGroupRx = /\b(?:(?:one|two|three|four|five|six|seven|eight|nine)\s+hundred(?:\s+and)?(?:\s+(?:twenty|thirty|forty|fifty|sixty|seventy|eighty|ninety)(?:[-\s]+(?:one|two|three|four|five|six|seven|eight|nine))?|\s+(?:ten|eleven|twelve|thirteen|fourteen|fifteen|sixteen|seventeen|eighteen|nineteen|one|two|three|four|five|six|seven|eight|nine))?|(?:twenty|thirty|forty|fifty|sixty|seventy|eighty|ninety)(?:[-\s]+(?:one|two|three|four|five|six|seven|eight|nine))?|(?:ten|eleven|twelve|thirteen|fourteen|fifteen|sixteen|seventeen|eighteen|nineteen|zero|one|two|three|four|five|six|seven|eight|nine))(?:\s+(?:thousand|billion|percent|percentage\s+points))?\b/gi;
+        let m;
+        while ((m = wordGroupRx.exec(text)) !== null) {
+            const rawHit = m[0];
+            const cleanTokens = rawHit.toLowerCase().replace(/-/g, ' ').split(/\s+/).filter(Boolean);
+            const afterSlice = text.slice(m.index + rawHit.length, m.index + rawHit.length + 28).trim().toLowerCase();
+            const hasUnitInHit = /\b(?:thousand|billion|percent|percentage)\b/i.test(rawHit);
+
+            // Skip prose counters like "three cities", "four countries", "two views", "two years"
+            if (!hasUnitInHit && /^(?:years?|months?|categories|groups?|cities|countries|sources?|demographics?|destinations?|markets?|views?|routes?|sides?|parts?|types?|reasons?|people|workers?|students?|times?)\b/.test(afterSlice)) {
+                continue;
+            }
+
+            let current = 0;
+            let total = 0;
+            for (const tok of cleanTokens) {
+                if (tok === 'and' || tok === 'percent' || tok === 'percentage' || tok === 'points' || tok === 'thousand' || tok === 'billion') continue;
+                const val = WORD_NUMBER_MAP.get(tok);
+                if (val === undefined) continue;
+                if (val === 100) {
+                    current = Math.max(1, current) * 100;
+                } else {
+                    current += val;
+                }
+            }
+            total += current;
+            if (total <= 0 && cleanTokens[0] !== 'zero') continue;
+            if (!hasUnitInHit && total < 10) continue;
+            found.push({ rawHit, value: total, tolerance: 0.6, hasExplicitUnit: hasUnitInHit });
+        }
+
+        FRACTION_WORD_RULES.forEach(rule => {
+            const rx = new RegExp(rule.pattern.source, 'gi');
+            let fm;
+            while ((fm = rx.exec(text)) !== null) {
+                const afterSlice = text.slice(fm.index + fm[0].length, fm.index + fm[0].length + 20).trim().toLowerCase();
+                if (/^(?:a\s+year|an\s+hour|day|time)\b/.test(afterSlice)) continue;
+                found.push({ rawHit: fm[0].trim(), value: rule.value, tolerance: rule.tolerance, hasExplicitUnit: true });
+            }
+        });
+
+        return found;
+    }
+
+    function generateSentenceUpgrades(rawText, grammar, lexical, nlpFn) {
+        const sentences = splitSentencesWithNlp(rawText, nlpFn);
+        if (!sentences.length) return [];
+        const upgrades = [];
+        const usedOrig = new Set();
+
+        const pushUpgrade = (original, upgraded, technique) => {
+            const cleanOrig = String(original || '').trim();
+            const cleanUp = String(upgraded || '').trim();
+            if (!cleanOrig || !cleanUp || cleanOrig === cleanUp || usedOrig.has(cleanOrig)) return;
+            usedOrig.add(cleanOrig);
+            upgrades.push({ original: cleanOrig, upgraded: cleanUp, technique });
+        };
+
+        // 1. Upgrade sentences containing informal Band <= 5.5 phrases (preserving exact user context)
+        for (const sent of sentences) {
+            if (upgrades.length >= 2) break;
+            for (const rule of INFORMAL_UPGRADES) {
+                const rx = new RegExp(rule.pattern.source, 'i');
+                const m = rx.exec(sent);
+                if (m) {
+                    const topRep = String(rule.upgrade || '').split('/')[0].trim();
+                    const casedRep = preserveInitialCase(m[0], topRep);
+                    const upgraded = sent.slice(0, m.index) + casedRep + sent.slice(m.index + m[0].length);
+                    pushUpgrade(sent, upgraded, `Nâng từ vựng học thuật ("${m[0]}" → "${casedRep}")`);
+                    break;
+                }
+            }
+        }
+
+        // 2. Fix double-conjunction EN-VN interference directly in full sentence
+        for (const sent of sentences) {
+            if (upgrades.length >= 3) break;
+            const mAlt = sent.match(/^((?:although|even though|though)\b[^,]+),\s*but\s+(.+)$/i);
+            if (mAlt) {
+                pushUpgrade(sent, `${mAlt[1]}, ${mAlt[2]}`, 'Bỏ "but" dư thừa sau "Although/Though"');
+                continue;
+            }
+            const mBec = sent.match(/^((?:because|since)\b[^,]+),\s*so\s+(.+)$/i);
+            if (mBec) {
+                pushUpgrade(sent, `${mBec[1]}, ${mBec[2]}`, 'Bỏ "so" dư thừa sau "Because/Since"');
+            }
+        }
+
+        // 3. Merge two consecutive short simple sentences into a complex/cohesive academic sentence
+        if (upgrades.length < 3 && sentences.length >= 2) {
+            const isShortSimple = s => {
+                const wc = s.split(/\s+/).filter(Boolean).length;
+                return wc >= 4 && wc <= 13 &&
+                    !/\b(?:although|because|whereas|while|since|which|who|however|therefore|moreover|furthermore|consequently|unless|if)\b/i.test(s) &&
+                    !/[,;]/.test(s);
+            };
+            for (let i = 0; i < sentences.length - 1; i++) {
+                if (upgrades.length >= 3) break;
+                if (isShortSimple(sentences[i]) && isShortSimple(sentences[i + 1])) {
+                    const s1 = sentences[i].replace(/[.!?]+$/, '').trim();
+                    const s2raw = sentences[i + 1].trim();
+                    const s2 = /^[A-Z][a-z]/.test(s2raw) && !/^I\b/.test(s2raw)
+                        ? s2raw.charAt(0).toLowerCase() + s2raw.slice(1)
+                        : s2raw;
+                    const pairOrig = `${sentences[i]} ${sentences[i + 1]}`;
+                    const upgraded = `${s1}; consequently, ${s2}`;
+                    pushUpgrade(pairOrig, upgraded, 'Ghép 2 câu đơn thành câu phức/ghép mạch lạc (tăng GRA & CC)');
+                    i++;
+                }
+            }
+        }
+
+        return upgrades.slice(0, 3);
+    }
+
+    function analyzeIeltsTaskSpecific(raw, prompt, grammar) {
+        const lower = String(raw || '').toLowerCase();
+        const words = String(raw || '').trim() ? String(raw || '').trim().split(/\s+/).filter(Boolean) : [];
+        const wordCount = words.length;
+        const paras = (grammar && Array.isArray(grammar.paragraphs)) ? grammar.paragraphs : [];
+        const issues = [];
+
+        if (prompt.taskType === 'task1') {
+            const hasOverview = /\b(?:overall|in general|broadly speaking|it is clear that|it can be seen that|as an overview|noticeably|generally speaking)\b/i.test(raw);
+            if (!hasOverview) {
+                issues.push({
+                    code: 'missing_overview',
+                    msg: 'Task 1 thiếu đoạn Overview tóm tắt xu hướng chính (trần TA ≤ 5.5)',
+                    fix: 'Thêm đoạn bắt đầu bằng "Overall, ..." nêu xu hướng tăng/giảm & nhóm cao nhất/thấp nhất',
+                    excerpt: '',
+                    severity: 'high'
+                });
+            }
+
+            const chart = prompt.chart || {};
+            const expectedValues = new Set();
+            const expectedDiffs = new Set();
+            const labelNumbers = new Set();
+
+            [
+                chart.title || '',
+                ...(chart.xLabels || []),
+                ...(chart.pieLabels || []),
+                ...((chart.series || []).map(s => s.name || ''))
+            ].forEach(lbl => {
+                const ms = String(lbl).match(/\d+(?:\.\d+)?/g) || [];
+                ms.forEach(n => labelNumbers.add(Number(n)));
+            });
+            const seriesList = chart.series || [];
+            seriesList.forEach(s => {
+                const vals = (s.values || []).map(Number).filter(Number.isFinite);
+                vals.forEach(v => expectedValues.add(v));
+                for (let i = 0; i < vals.length; i++) {
+                    for (let j = i + 1; j < vals.length; j++) {
+                        expectedDiffs.add(Math.abs(vals[j] - vals[i]));
+                    }
+                }
+            });
+            for (let a = 0; a < seriesList.length; a++) {
+                for (let b = a + 1; b < seriesList.length; b++) {
+                    const va = seriesList[a].values || [];
+                    const vb = seriesList[b].values || [];
+                    const len = Math.min(va.length, vb.length);
+                    for (let k = 0; k < len; k++) {
+                        const d = Math.abs(Number(vb[k]) - Number(va[k]));
+                        if (Number.isFinite(d)) expectedDiffs.add(d);
+                    }
+                }
+            }
+
+            const verifiedNumbers = [];
+            const unverifiedNumbers = [];
+            const numRx = /\b(\d+(?:\.\d+)?)\b(\s*%|\s*percent\b|\s*thousand\b|\s*billion\b)?/gi;
+            let nm;
+            while ((nm = numRx.exec(raw)) !== null) {
+                const numStr = nm[1];
+                const num = Number(numStr);
+                const fullHit = nm[0];
+                const afterWord = raw.slice(nm.index + fullHit.length, nm.index + fullHit.length + 24).trim().toLowerCase();
+                const beforeCtx = raw.slice(Math.max(0, nm.index - 28), nm.index).toLowerCase();
+                const hasDataUnit = Boolean(nm[2]) || /\b(?:at|to|from|by|of|reached|hit|stood at|represented|remained|was|were)\s*$/.test(beforeCtx);
+
+                // Skip duration/ordinal prose like "15-year", "25-year span", "3 sources", "4 countries", "50-plus"
+                if (/^[-\s]*(?:years?|months?|decades?|categories|groups?|cities|countries|sources?|demographics?|destinations?|markets?|times?|fold|plus)\b/.test(afterWord)) continue;
+                if (!hasDataUnit && num <= 10 && !expectedValues.has(num)) continue;
+                if (labelNumbers.has(num)) {
+                    verifiedNumbers.push(fullHit);
+                    continue;
+                }
+
+                const byContext = /\b(?:by|gap of|difference of|margin of|nearly|almost|about|around)\s*$/.test(beforeCtx) || /^percentage\s+points?\b/.test(afterWord);
+                const nearExpected = Array.from(expectedValues).some(v => Math.abs(v - num) <= 0.6);
+                const nearDiff = byContext && Array.from(expectedDiffs).some(d => Math.abs(d - num) <= 0.6);
+
+                if (expectedValues.has(num) || nearExpected || nearDiff) {
+                    verifiedNumbers.push(fullHit);
+                } else if (hasDataUnit || num >= 10) {
+                    unverifiedNumbers.push(fullHit);
+                }
+            }
+
+            // Also verify written-out English numbers & fractions (e.g., "forty-two percent", "nearly half")
+            extractWordNumbersFromText(raw).forEach(wn => {
+                if (labelNumbers.has(wn.value)) {
+                    verifiedNumbers.push(wn.rawHit);
+                    return;
+                }
+                const nearExp = Array.from(expectedValues).some(v => Math.abs(v - wn.value) <= wn.tolerance);
+                const nearDif = Array.from(expectedDiffs).some(d => Math.abs(d - wn.value) <= wn.tolerance);
+                if (nearExp || nearDif) {
+                    verifiedNumbers.push(wn.rawHit);
+                } else if (wn.hasExplicitUnit) {
+                    unverifiedNumbers.push(wn.rawHit);
+                }
+            });
+
+            const uniqueVerified = Array.from(new Set(verifiedNumbers));
+            const uniqueUnverified = Array.from(new Set(unverifiedNumbers));
+
+            if (wordCount >= 80 && uniqueVerified.length === 0) {
+                issues.push({
+                    code: 'missing_chart_data',
+                    msg: 'Task 1 chưa dẫn chứng số liệu cụ thể từ biểu đồ',
+                    fix: 'Trích các mốc số/% chính xác từ biểu đồ để chứng minh nhận định trong thân bài',
+                    excerpt: '',
+                    severity: 'high'
+                });
+            }
+            uniqueUnverified.slice(0, 3).forEach(numTok => {
+                issues.push({
+                    code: 'unverified_chart_number',
+                    msg: `Con số "${numTok}" không khớp dữ liệu gốc trên biểu đồ`,
+                    fix: 'Đối chiếu lại đúng số liệu trên trục/bảng biểu đồ trước khi đưa vào bài',
+                    excerpt: numTok,
+                    severity: 'high'
+                });
+            });
+
+            // Detect increased/rose/fell + "of" instead of "by"/"to", or "increased to <diff>"
+            const prepTrendErrors = [];
+            const badOfRx = /\b(increased?|rose|grew|climbed|surged|dropped|fell|declined|decreased?)\s+of\s+(\d+(?:\.\d+)?(?:\s*%|\s*percent\b)?)(?=\s|[.,!?]|$)/gi;
+            let bm;
+            while ((bm = badOfRx.exec(raw)) !== null) {
+                const item = {
+                    code: 'prep_trend_verb',
+                    msg: `Sai giới từ sau động từ "${bm[1]} of" (chỉ danh từ mới đi với "of")`,
+                    fix: `${bm[1]} by ${bm[2]}`,
+                    excerpt: bm[0],
+                    severity: 'high'
+                };
+                prepTrendErrors.push(item);
+                issues.push(item);
+            }
+            const toDiffRx = /\b(increased?|rose|grew|climbed|dropped|fell|declined|decreased?)\s+to\s+(\d+(?:\.\d+)?)(?=\s*%|\s+percentage\s+points|\b)/gi;
+            let tm;
+            while ((tm = toDiffRx.exec(raw)) !== null) {
+                const v = Number(tm[2]);
+                if (!expectedValues.has(v) && expectedDiffs.has(v)) {
+                    const item = {
+                        code: 'prep_trend_to_vs_by',
+                        msg: `Nhầm "to ${tm[2]}" với mức chênh lệch ("${tm[2]}" là hiệu số tăng/giảm, không phải mốc giá trị)`,
+                        fix: `${tm[1]} by ${tm[2]}`,
+                        excerpt: tm[0],
+                        severity: 'medium'
+                    };
+                    prepTrendErrors.push(item);
+                    issues.push(item);
+                }
+            }
+
+            return {
+                taskType: 'task1',
+                hasOverview,
+                verifiedNumbers: uniqueVerified,
+                unverifiedNumbers: uniqueUnverified,
+                prepTrendErrors,
+                issues
+            };
+        }
+
+        // Task 2 checks: 4 paragraphs, thesis in intro, body paragraph balance, mechanical openers
+        const introSlice = paras.length >= 2 ? paras[0] : raw.slice(0, Math.min(raw.length, 320));
+        const hasThesis = /\b(?:i\s+(?:strongly\s+|firmly\s+)?(?:agree|disagree|believe|argue)|in my (?:opinion|view)|from my perspective|this essay\s+(?:will|argues|explores|examines|discusses|aims)|while\s+(?:some|many|proponents|critics)|although\s+.+,\s*i\s+|outweigh|advantages\s+.+\s+disadvantages|causes\s+.+\s+solutions?|both views|believe\s+that)\b/i.test(introSlice);
+        if (wordCount >= 100 && !hasThesis) {
+            issues.push({
+                code: 'missing_thesis',
+                msg: 'Mở bài Task 2 chưa thể hiện rõ câu luận điểm / lập trường (Thesis statement)',
+                fix: 'Nêu rõ quan điểm hoặc định hướng bài ở cuối mở bài ("In my opinion, ..." / "This essay will examine ...")',
+                excerpt: '',
+                severity: 'high'
+            });
+        }
+
+        let bodyBalanced = true;
+        let bodyBalanceChecked = false;
+        let bodyWords = [0, 0];
+        if (paras.length >= 3) {
+            const w1 = paras[1].split(/\s+/).filter(Boolean).length;
+            const w2 = paras[2].split(/\s+/).filter(Boolean).length;
+            bodyWords = [w1, w2];
+            if (w1 + w2 >= 50) {
+                bodyBalanceChecked = true;
+                const ratio = Math.max(w1, w2) / Math.max(1, Math.min(w1, w2));
+                if (ratio > 2.2 || (wordCount >= 180 && Math.min(w1, w2) < 35) || Math.min(w1, w2) < 18) {
+                    bodyBalanced = false;
+                    issues.push({
+                        code: 'unbalanced_body',
+                        msg: `Hai đoạn thân bài mất cân đối (${w1} từ vs ${w2} từ)`,
+                        fix: 'Phát triển độ dài và dẫn chứng tương đương ở cả Thân bài 1 và Thân bài 2',
+                        excerpt: '',
+                        severity: 'medium'
+                    });
+                }
+            }
+        }
+
+        const hasFourParagraphs = paras.length >= 4;
+        if (wordCount >= 180 && !hasFourParagraphs) {
+            issues.push({
+                code: 'paragraph_structure',
+                msg: `Task 2 mới có ${paras.length} đoạn (chuẩn IELTS nên tách 4 đoạn: Mở – Thân 1 – Thân 2 – Kết)`,
+                fix: 'Nhấn Enter tách rõ thành 4 đoạn hoàn chỉnh',
+                excerpt: '',
+                severity: 'medium'
+            });
+        }
+
+        const mechanicalOveruse = grammar && grammar.sentenceCount >= 5 && grammar.mechanicalRatio > 0.45;
+        if (mechanicalOveruse) {
+            issues.push({
+                code: 'mechanical_openers',
+                msg: `Lạm dụng từ nối cơ học đầu câu (${Math.round(grammar.mechanicalRatio * 100)}% câu mở bằng First/Second/Moreover...)`,
+                fix: 'Thay bớt bằng từ quy chiếu (this trend, such measures) hoặc đặt liên từ ở giữa câu',
+                excerpt: '',
+                severity: 'medium'
+            });
+        }
+
+        // Check mandatory question parts (e.g., Two-Part / Discussion both views / Problem & Solution)
+        const reqParts = Array.isArray(prompt.requiredParts) ? prompt.requiredParts : [];
+        const missingParts = [];
+        reqParts.forEach(part => {
+            const terms = Array.isArray(part.terms) ? part.terms : [];
+            const covered = terms.some(t => matchesKeywordStem(lower, t));
+            if (!covered && part.label) {
+                missingParts.push(part.label);
+            }
+        });
+        const allPartsCovered = missingParts.length === 0;
+        if ((wordCount >= 90 || (wordCount >= 55 && paras.length >= 3)) && !allPartsCovered) {
+            issues.push({
+                code: 'missing_task_part',
+                msg: `Trả lời thiếu vế câu hỏi bắt buộc: ${missingParts.join(', ')} (trần TA ≤ 5.5)`,
+                fix: `Bổ sung ít nhất 1 đoạn/ý phân tích trực tiếp phần "${missingParts.join('" & "')}" của đề bài`,
+                excerpt: '',
+                severity: 'high'
+            });
+        }
+
+        // Check PEEL body argument depth (Point + Explanation/Causality + Example/Evidence)
+        const bodyParas = paras.length >= 4
+            ? paras.slice(1, -1)
+            : paras.length === 3
+                ? [paras[1], paras[2]]
+                : [];
+        const meaningfulBodies = bodyParas.filter(p => p.split(/\s+/).filter(Boolean).length >= 20);
+        let peelCompleteCount = 0;
+        meaningfulBodies.forEach(bp => {
+            const hasExplain = /\b(?:because|since|as a result|so that|therefore|consequently|thereby|lead(?:s|ing)? to|result(?:s|ing)? in|mean(?:s|ing)? that|allow(?:s|ing)?|encourage(?:s|ing)?|prevent(?:s|ing)?|reduce(?:s|ing)?|increase(?:s|ing)?|create(?:s|ing)?|generate(?:s|ing)?|due to|owing to|when|if|so\s+[a-z]+\s+can)\b/i.test(bp);
+            const hasExample = /\b(?:for example|for instance|such as|including|ranging from|empirical|studies|research|evidence|experience|data|percent)\b|%/i.test(bp);
+            if (hasExplain && (hasExample || bp.split(/\s+/).filter(Boolean).length >= 45)) {
+                peelCompleteCount++;
+            }
+        });
+        const peelBodyCount = meaningfulBodies.length;
+        const peelWeak = wordCount >= 180 && peelBodyCount >= 2 && peelCompleteCount === 0;
+        if (peelWeak) {
+            issues.push({
+                code: 'weak_peel_support',
+                msg: 'Các đoạn thân bài còn thiếu giải thích nhân–quả và ví dụ minh họa (chưa đủ khung PEEL)',
+                fix: 'Thêm "because / thereby / leading to ..." để giải thích và "For example / such as ..." để đưa dẫn chứng cụ thể',
+                excerpt: '',
+                severity: 'medium'
+            });
+        }
+
+        return {
+            taskType: 'task2',
+            questionType: prompt.questionType || 'opinion',
+            hasFourParagraphs,
+            paragraphCount: paras.length,
+            hasThesis,
+            bodyBalanceChecked,
+            bodyBalanced,
+            bodyWords,
+            mechanicalOveruse,
+            allPartsCovered,
+            missingParts,
+            peelBodyCount,
+            peelCompleteCount,
+            peelWeak,
+            issues
+        };
+    }
+
+    function gradeWriting(text, prompt = {}, opts = {}) {
         const raw = String(text || '').trim();
         const words = raw ? raw.split(/\s+/).filter(Boolean) : [];
         const wordCount = words.length;
@@ -461,6 +1464,39 @@
 
         // 4. Grammar & mechanics (max 15 minus severity-weighted penalties)
         const diagnostics = diagnoseWriting(raw);
+        const ielts = analyzeIeltsWriting(raw, prompt, opts);
+        const isStrictAcademic = !['A1', 'A2'].includes(level);
+        if (ielts.grammar && Array.isArray(ielts.grammar.commaSplices)) {
+            ielts.grammar.commaSplices.slice(0, 2).forEach(excerpt => {
+                diagnostics.push({
+                    code: 'comma_splice',
+                    msg: 'Lỗi Comma Splice: nối hai mệnh đề độc lập chỉ bằng dấu phẩy',
+                    fix: 'Tách thành 2 câu bằng dấu chấm (.), dùng dấu chấm phẩy (;), hoặc thêm liên từ (and/but/so/although/whereas)',
+                    excerpt,
+                    severity: 'high'
+                });
+            });
+        }
+        if (ielts.grammar && Array.isArray(ielts.grammar.fragments)) {
+            ielts.grammar.fragments.slice(0, 2).forEach(excerpt => {
+                diagnostics.push({
+                    code: 'sentence_fragment',
+                    msg: 'Câu cụt (Fragment): thiếu động từ chia thì chính trong câu',
+                    fix: 'Bổ sung động từ chính hoặc ghép vào mệnh đề chính đứng cạnh',
+                    excerpt,
+                    severity: 'high'
+                });
+            });
+        }
+        if (isStrictAcademic && ielts.lexical && ielts.lexical.contractions.length) {
+            diagnostics.push({
+                code: 'informal_contraction',
+                msg: `Văn phong học thuật (${level}) hạn chế viết tắt (${ielts.lexical.contractions.slice(0, 3).join(', ')})`,
+                fix: 'Viết đầy đủ (do not, cannot, will not, it is)',
+                excerpt: ielts.lexical.contractions[0],
+                severity: 'medium'
+            });
+        }
         if (duplicateSentences > 0) {
             diagnostics.push({
                 code: 'duplicate_sentence',
@@ -468,6 +1504,11 @@
                 fix: 'Viết ý mới hoặc diễn đạt lại (paraphrase) thay vì chép lặp câu cũ',
                 excerpt: '',
                 severity: 'medium'
+            });
+        }
+        if (ielts.taskAudit && Array.isArray(ielts.taskAudit.issues)) {
+            ielts.taskAudit.issues.forEach(issue => {
+                diagnostics.push(issue);
             });
         }
         const startsCap = /^[A-Z]/.test(raw);
@@ -501,10 +1542,30 @@
             if (matchedKeywords.length >= 3) strengths.push(`Dùng đúng ${matchedKeywords.length}/${keywords.length} từ khóa trọng tâm (${matchedKeywords.slice(0, 4).join(', ')}).`);
             if (usedConnectors.length >= 2) strengths.push(`Liên kết mạch lạc với từ nối: ${usedConnectors.slice(0, 4).join(', ')}.`);
             if (uniqueRatio >= 62 && wordCount >= 25) strengths.push(`Độ đa dạng từ vựng tốt (${uniqueRatio}%).`);
+            if (ielts.stats.complexRatio >= 35 && ielts.grammar.sentenceCount >= 3) {
+                strengths.push(`Đa dạng cấu trúc câu phức/ghép (${ielts.stats.complexRatio}% câu phức, ${ielts.stats.passiveCount} bị động, ${ielts.stats.relativeClauseCount} mệnh đề quan hệ).`);
+            }
+            if (ielts.stats.academicWordCount >= 4) {
+                strengths.push(`Sử dụng ${ielts.stats.academicWordCount} từ vựng học thuật (AWL/C1–C2): ${ielts.lexical.academicWords.slice(0, 4).join(', ')}.`);
+            }
+            if (ielts.taskAudit) {
+                if (ielts.taskAudit.taskType === 'task1' && ielts.taskAudit.hasOverview && ielts.taskAudit.verifiedNumbers.length >= 3 && ielts.taskAudit.unverifiedNumbers.length === 0) {
+                    strengths.push(`Có đoạn Overview rõ ràng và đối chiếu đúng ${ielts.taskAudit.verifiedNumbers.length} mốc số liệu từ biểu đồ.`);
+                }
+                if (ielts.taskAudit.taskType === 'task2' && ielts.taskAudit.hasFourParagraphs && ielts.taskAudit.hasThesis && ielts.taskAudit.bodyBalanced) {
+                    strengths.push('Đảm bảo bố cục 4 đoạn chuẩn IELTS Task 2, có Thesis statement và 2 đoạn thân bài cân đối.');
+                }
+            }
             if (diagnostics.length === 0 && startsCap && endsPunct) strengths.push('Không phát hiện lỗi ngữ pháp/chính tả cơ bản trong câu.');
 
             if (effectiveWordCount < minWords) {
                 improvements.push(`Triển khai thêm chi tiết để đạt tối thiểu ${minWords} từ (hiện có ${effectiveWordCount} từ hữu ích).`);
+            }
+            if (wordCount >= 120 && ielts.stats.paragraphCount < 2) {
+                improvements.push('Bài viết dài ≥ 120 từ nên chia rõ thành các đoạn (Mở – Thân – Kết) bằng phím Enter thay vì viết thành 1 khối chữ.');
+            }
+            if (ielts.stats.complexRatio === 0 && ielts.grammar.sentenceCount >= 3 && isStrictAcademic) {
+                improvements.push('Toàn bài đang dùng câu đơn — kết hợp thêm câu phức (although, whereas, because, which) để mở khóa Band GRA ≥ 6.5.');
             }
             if (missingKeywords.length) {
                 improvements.push(`Bổ sung thêm từ vựng đúng chủ đề: ${missingKeywords.slice(0, 3).join(', ')}.`);
@@ -514,6 +1575,9 @@
             }
             if (!startsCap || !endsPunct) {
                 improvements.push('Kiểm tra viết hoa chữ cái đầu đoạn và kết thúc bằng dấu chấm/chấm hỏi chuẩn.');
+            }
+            if (ielts.lexical && ielts.lexical.adjacentRepeats.length) {
+                improvements.push(`Hạn chế lặp lại từ "${ielts.lexical.adjacentRepeats.slice(0, 3).join(', ')}" ở 2 câu kề nhau — dùng đồng nghĩa hoặc phép quy chiếu (this/such).`);
             }
             if (diagnostics.length) {
                 improvements.push(...diagnostics.slice(0, 4).map(d => `${d.msg} → Sửa: ${d.fix}`));
@@ -525,13 +1589,20 @@
             : total >= 88 ? level : total >= 72 ? `${level} (Đạt chuẩn)` : total >= 55 ? 'Cần củng cố' : 'Dưới ngưỡng';
 
         const feedbackLines = [
-            `Đánh giá tự động (Offline · ${level}): Đạt ${total}/100 điểm (${cefrEstimate}) · ${wordCount} từ · ${rawSentences.length} câu · Đa dạng từ vựng ${uniqueRatio}%.`,
+            `Đánh giá tự động (Offline · ${level}): Đạt ${total}/100 điểm (${cefrEstimate}) · Ước lượng IELTS ${ielts.overallBand.toFixed(1)} (TA ${ielts.criteria.taskResponse.toFixed(1)} · CC ${ielts.criteria.coherenceCohesion.toFixed(1)} · LR ${ielts.criteria.lexicalResource.toFixed(1)} · GRA ${ielts.criteria.grammaticalRange.toFixed(1)}).`,
             strengths.length ? `• Điểm mạnh:\n  - ${strengths.join('\n  - ')}` : '',
             improvements.length ? `• Cần chỉnh sửa / nâng band:\n  - ${improvements.join('\n  - ')}` : ''
         ].filter(Boolean);
 
+        const annotations = buildWritingAnnotations(raw, {
+            harperLints: Array.isArray(opts.harperLints) ? opts.harperLints : [],
+            diagnostics,
+            ielts,
+            level
+        });
+
         return {
-            engine: 'Local Grammar & Rubric Engine (0% API)',
+            engine: ielts.usedNlp ? 'Local NLP + IELTS 4-Criteria Grader (0% API)' : 'Local Grammar & Rubric Engine (0% API)',
             total,
             passed,
             cefrEstimate,
@@ -553,8 +1624,336 @@
             usedConnectors,
             strengths,
             improvements,
+            ielts,
+            annotations,
+            harperUsed: Array.isArray(opts.harperLints) && Boolean(opts.harperLoaded),
+            rawText: raw,
             feedback: feedbackLines.join('\n')
         };
+    }
+
+    const AUTO_FIX_DIAG_CODES = new Set([
+        'pronoun_i', 'repeat_word', 'cap_sentence', 'comma_space', 'double_punct',
+        'uncountable_s', 'much_plural', 'plural_noun_s', 'redundant_back', 'repeat_again',
+        'prep_depend', 'prep_interested', 'listen_to', 'go_home',
+        'sva_i_is', 'sva_plural', 'sva_singular_be', 'sva_singular_were',
+        'redundant_be', 'redundant_be_sg', 'missing_3rd_s', 'missing_tobe_adj',
+        'article_a_an', 'article_an_cons', 'prep_trend_verb', 'prep_trend_to_vs_by'
+    ]);
+
+    function preserveInitialCase(sourceSlice, candidate) {
+        if (!sourceSlice || !candidate) return candidate;
+        if (/^[A-Z]/.test(sourceSlice) && /^[a-z]/.test(candidate)) {
+            return candidate.charAt(0).toUpperCase() + candidate.slice(1);
+        }
+        return candidate;
+    }
+
+    function locateDiagnosticRange(raw, diag) {
+        const excerpt = String((diag && diag.excerpt) || '').trim();
+        if (!excerpt || excerpt.length > 90) return null;
+        const idx = raw.indexOf(excerpt);
+        if (idx >= 0) {
+            return { start: idx, end: idx + excerpt.length };
+        }
+        const escaped = excerpt.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+        const wb = /^[a-zA-Z]/.test(excerpt) && /[a-zA-Z]$/.test(excerpt) ? `\\b${escaped}\\b` : escaped;
+        const m = new RegExp(wb, 'i').exec(raw);
+        if (m) return { start: m.index, end: m.index + m[0].length };
+        return null;
+    }
+
+    function resolveDiagnosticFixOptions(slice, diag) {
+        if (!diag || !diag.code) return [];
+        if (diag.code === 'pronoun_i') return [{ replacement: 'I', label: 'I' }];
+        if (diag.code === 'comma_space') return [{ replacement: slice.replace(',', ', '), label: slice.replace(',', ', ') }];
+        if (diag.code === 'double_punct') {
+            const single = slice.slice(0, 1);
+            return [{ replacement: single, label: single }];
+        }
+        if (diag.code.startsWith('spelling_') || AUTO_FIX_DIAG_CODES.has(diag.code)) {
+            const cleanFix = String(diag.fix || '').trim();
+            if (cleanFix && !cleanFix.includes('+') && cleanFix.length <= 40) {
+                const rep = preserveInitialCase(slice, cleanFix);
+                return [{ replacement: rep, label: rep }];
+            }
+        }
+        return [];
+    }
+
+    function buildWritingAnnotations(rawText, ctx = {}) {
+        const raw = String(rawText || '');
+        if (!raw.trim()) return [];
+        const candidates = [];
+        const level = String(ctx.level || 'A1').toUpperCase();
+        const isStrictAcademic = !['A1', 'A2'].includes(level);
+        const harperLints = Array.isArray(ctx.harperLints) ? ctx.harperLints : [];
+
+        // 1. Harper WASM lints (highest span precision)
+        harperLints.forEach(h => {
+            const start = Number(h && h.start);
+            const end = Number(h && h.end);
+            if (!Number.isFinite(start) || !Number.isFinite(end) || end <= start || end > raw.length) return;
+            const slice = raw.slice(start, end);
+            if (h.problemText && slice !== h.problemText) return;
+            candidates.push({
+                source: 'harper',
+                tier: h.tier === 'warn' ? 'warn' : 'error',
+                kind: h.kind || 'Grammar',
+                labelVi: h.labelVi || h.kindPretty || 'Lỗi Harper WASM',
+                start,
+                end,
+                problemText: slice,
+                message: h.message || '',
+                messageVi: h.messageVi || h.message || '',
+                fixOptions: Array.isArray(h.fixOptions) ? h.fixOptions.slice(0, 4) : []
+            });
+        });
+
+        // 2. Local bilingual / clause diagnostics (comma_splice, fragment, EN-VN rules)
+        const diags = Array.isArray(ctx.diagnostics) ? ctx.diagnostics : diagnoseWriting(raw);
+        diags.forEach(d => {
+            if (!d || d.code === 'informal_contraction') return;
+            const range = locateDiagnosticRange(raw, d);
+            if (!range) return;
+            const slice = raw.slice(range.start, range.end);
+            candidates.push({
+                source: 'local',
+                tier: d.severity === 'low' ? 'warn' : 'error',
+                kind: d.code || 'Grammar',
+                labelVi: d.code === 'comma_splice'
+                    ? 'Lỗi Comma Splice'
+                    : d.code === 'sentence_fragment'
+                        ? 'Câu cụt (Fragment)'
+                        : d.code === 'prep_trend_verb' || d.code === 'prep_trend_to_vs_by'
+                            ? 'Giới từ tăng/giảm Task 1'
+                            : d.code === 'unverified_chart_number'
+                                ? 'Sai/Lệch số liệu biểu đồ'
+                                : 'Lỗi Ngữ pháp / Chính tả',
+                start: range.start,
+                end: range.end,
+                problemText: slice,
+                message: d.fix ? `Gợi ý: ${d.fix}` : '',
+                messageVi: d.msg || '',
+                fixOptions: resolveDiagnosticFixOptions(slice, d)
+            });
+        });
+
+        // 3. Informal lexical upgrades (tier: 'warn') with 1-click academic options
+        INFORMAL_UPGRADES.forEach(rule => {
+            const rx = new RegExp(rule.pattern.source, rule.pattern.flags.includes('g') ? rule.pattern.flags : rule.pattern.flags + 'g');
+            let m;
+            while ((m = rx.exec(raw)) !== null) {
+                const slice = m[0];
+                const fixOptions = String(rule.upgrade || '')
+                    .split('/')
+                    .map(s => s.trim())
+                    .filter(Boolean)
+                    .slice(0, 3)
+                    .map(cand => {
+                        const rep = preserveInitialCase(slice, cand);
+                        return { replacement: rep, label: rep };
+                    });
+                candidates.push({
+                    source: 'lexical',
+                    tier: 'warn',
+                    kind: 'WordChoice',
+                    labelVi: 'Nâng cấp từ vựng học thuật',
+                    start: m.index,
+                    end: m.index + slice.length,
+                    problemText: slice,
+                    message: `Nên thay bằng: ${rule.upgrade}`,
+                    messageVi: `${rule.reason} ("${slice}")`,
+                    fixOptions
+                });
+            }
+        });
+
+        // 4. Contractions warning for B1+ / IELTS Academic with 1-click expansion
+        if (isStrictAcademic) {
+            const cRx = /\b(don't|doesn't|didn't|can't|won't|wouldn't|shouldn't|couldn't|isn't|aren't|wasn't|weren't|haven't|hasn't|hadn't|i'm|it's|that's|they're|we're|you're)\b/gi;
+            let cm;
+            while ((cm = cRx.exec(raw)) !== null) {
+                const slice = cm[0];
+                const baseExp = CONTRACTION_EXPANSIONS[slice.toLowerCase()];
+                if (!baseExp) continue;
+                const expanded = preserveInitialCase(slice, baseExp);
+                candidates.push({
+                    source: 'lexical',
+                    tier: 'warn',
+                    kind: 'Style',
+                    labelVi: `Viết tắt (${level} nên viết đầy đủ)`,
+                    start: cm.index,
+                    end: cm.index + slice.length,
+                    problemText: slice,
+                    message: `Văn phong học thuật ưu tiên dạng đầy đủ "${expanded}".`,
+                    messageVi: `Nên viết đầy đủ "${expanded}" thay cho "${slice}".`,
+                    fixOptions: [{ replacement: expanded, label: expanded }]
+                });
+            }
+        }
+
+        // 5. Adjacent-sentence repeated words highlight (2nd occurrence -> warn)
+        const repeats = (ctx.ielts && ctx.ielts.lexical && Array.isArray(ctx.ielts.lexical.adjacentRepeats))
+            ? ctx.ielts.lexical.adjacentRepeats
+            : [];
+        repeats.slice(0, 3).forEach(word => {
+            const wRx = new RegExp(`\\b${String(word).replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}\\b`, 'gi');
+            let count = 0;
+            let wm;
+            while ((wm = wRx.exec(raw)) !== null) {
+                count++;
+                if (count === 2) {
+                    candidates.push({
+                        source: 'lexical',
+                        tier: 'warn',
+                        kind: 'Repetition',
+                        labelVi: 'Lặp từ ở 2 câu kề nhau',
+                        start: wm.index,
+                        end: wm.index + wm[0].length,
+                        problemText: wm[0],
+                        message: 'Dùng từ đồng nghĩa hoặc từ quy chiếu (this / such) để tăng điểm Coherence & Lexical.',
+                        messageVi: `Từ "${wm[0]}" lặp lại ngay câu kế tiếp — nên thay bằng từ đồng nghĩa hoặc đại từ quy chiếu.`,
+                        fixOptions: []
+                    });
+                    break;
+                }
+            }
+        });
+
+        // Priority sort: error > warn, harper > local > lexical, shorter/tight span tie-breaker
+        const srcRank = { harper: 3, local: 2, lexical: 1 };
+        candidates.sort((a, b) => {
+            const tDiff = (b.tier === 'error' ? 1 : 0) - (a.tier === 'error' ? 1 : 0);
+            if (tDiff !== 0) return tDiff;
+            const sDiff = (srcRank[b.source] || 0) - (srcRank[a.source] || 0);
+            if (sDiff !== 0) return sDiff;
+            if (a.start !== b.start) return a.start - b.start;
+            return (a.end - a.start) - (b.end - b.start);
+        });
+
+        const kept = [];
+        for (const item of candidates) {
+            const overlaps = kept.some(k => item.start < k.end && k.start < item.end);
+            if (!overlaps) kept.push(item);
+        }
+        kept.sort((a, b) => a.start - b.start);
+        return kept;
+    }
+
+    function reconcileHarperTenseConflicts(raw, harperLints) {
+        const PAST_MARKER_RE = /\b(?:yesterday|last\s+(?:night|week|month|year|monday|friday|weekend)|(?:\d+|two|three|four|five|several|few)\s+(?:days?|weeks?|months?|years?)\s+ago|in\s+(?:19\d\d|20[0-1]\d|202[0-4]))\b/i;
+        return (Array.isArray(harperLints) ? harperLints : []).map(h => {
+            if (!h || h.kind !== 'Agreement' || !Number.isFinite(h.start) || !Number.isFinite(h.end)) return h;
+            const beforeDot = raw.lastIndexOf('.', h.start);
+            const afterDot = raw.indexOf('.', h.end);
+            const sentSlice = raw.slice(beforeDot >= 0 ? beforeDot + 1 : 0, afterDot >= 0 ? afterDot : raw.length);
+            if (!PAST_MARKER_RE.test(sentSlice)) return h;
+
+            const baseVerb = String(h.problemText || raw.slice(h.start, h.end) || '').trim().toLowerCase();
+            const pastVerb = IRREGULAR_PAST_MAP[baseVerb];
+            if (!pastVerb) return h;
+
+            const casedPast = preserveInitialCase(h.problemText || raw.slice(h.start, h.end), pastVerb);
+            const filteredFixes = (Array.isArray(h.fixOptions) ? h.fixOptions : []).filter(o => {
+                const rep = String(o && o.replacement || '').toLowerCase();
+                return rep !== `${baseVerb}s` && rep !== `${baseVerb}es` && rep !== casedPast.toLowerCase();
+            });
+            return Object.assign({}, h, {
+                labelVi: 'Thì Quá khứ (Mốc thời gian)',
+                messageVi: `Câu có mốc quá khứ — ưu tiên chia V2/ed "${casedPast}" thay cho hiện tại đơn.`,
+                fixOptions: [{ replacement: casedPast, label: casedPast }, ...filteredFixes].slice(0, 3)
+            });
+        });
+    }
+
+    function mergeHarperResults(evalResult, rawText, harperLints, prompt = {}) {
+        if (!evalResult) return evalResult;
+        const raw = String(rawText || '');
+        const lints = reconcileHarperTenseConflicts(raw, harperLints);
+        const level = String(prompt.level || 'A1').toUpperCase();
+
+        // Annotate unified highlights (Harper errors + non-overlapping local + lexical warns)
+        const annotations = buildWritingAnnotations(raw, {
+            harperLints: lints,
+            diagnostics: evalResult.diagnostics || [],
+            ielts: evalResult.ielts,
+            level
+        });
+
+        // Count extra Harper error-tier lints that don't overlap existing local diagnostics
+        const existingDiags = Array.isArray(evalResult.diagnostics) ? evalResult.diagnostics.slice() : [];
+        const localRanges = existingDiags
+            .map(d => locateDiagnosticRange(raw, d))
+            .filter(Boolean);
+
+        let extraErrorCount = 0;
+        lints.forEach(h => {
+            if (h.tier !== 'error') return;
+            const overlapsLocal = localRanges.some(r => h.start < r.end && r.start < h.end);
+            if (!overlapsLocal) {
+                extraErrorCount++;
+                const rep = h.fixOptions && h.fixOptions[0] ? h.fixOptions[0].label : 'Xem gợi ý ở khung soi lỗi bên trên';
+                existingDiags.push({
+                    code: `harper_${String(h.kind || 'grammar').toLowerCase()}`,
+                    msg: `[Harper] ${h.messageVi || h.message}`,
+                    fix: rep,
+                    excerpt: h.problemText || '',
+                    severity: (h.kind === 'Capitalization' || h.kind === 'Punctuation') ? 'medium' : 'high'
+                });
+            }
+        });
+
+        const startsCap = /^[A-Z]/.test(raw.trim());
+        const endsPunct = /[.!?]$/.test(raw.trim());
+        const hasLowerWord = /[a-z]{2,}/.test(raw);
+        const rawMechanics = (startsCap ? 5 : 0) + (endsPunct ? 5 : 0) + (hasLowerWord ? 5 : 0);
+        const diagPenalty = existingDiags.reduce((sum, d) => sum + (d.severity === 'high' ? 4 : d.severity === 'medium' ? 2 : 1), 0);
+        const mechanicsScore = Math.max(0, rawMechanics - Math.min(15, diagPenalty));
+
+        let total = Math.min(100, evalResult.lengthScore + evalResult.keywordScore + evalResult.cohesionScore + mechanicsScore);
+        const highErrors = existingDiags.filter(d => d.severity === 'high').length;
+        if (!evalResult.isValidEnglish || evalResult.isCopied) {
+            total = Math.min(total, evalResult.isCopied ? 20 : 18);
+        } else if (highErrors >= 4) {
+            total = Math.min(total, 60);
+        } else if (highErrors >= 2 && total >= 78) {
+            total = 74;
+        }
+        const minWords = Number(prompt.minWords) || 25;
+        const passed = evalResult.isValidEnglish && !evalResult.isCopied && total >= 65 && evalResult.effectiveWordCount >= Math.min(20, Math.floor(minWords * 0.65));
+
+        const nextIelts = evalResult.ielts ? Object.assign({}, evalResult.ielts, {
+            criteria: Object.assign({}, evalResult.ielts.criteria)
+        }) : null;
+        if (nextIelts && evalResult.isValidEnglish && extraErrorCount > 0) {
+            nextIelts.criteria.grammaticalRange = roundHalfBand(nextIelts.criteria.grammaticalRange - Math.min(1.5, extraErrorCount * 0.4));
+            nextIelts.overallBand = roundHalfBand(
+                (nextIelts.criteria.taskResponse +
+                 nextIelts.criteria.coherenceCohesion +
+                 nextIelts.criteria.lexicalResource +
+                 nextIelts.criteria.grammaticalRange) / 4
+            );
+        }
+
+        const cefrEstimate = (!evalResult.isValidEnglish || evalResult.isCopied)
+            ? 'Chưa hợp lệ'
+            : total >= 88 ? level : total >= 72 ? `${level} (Đạt chuẩn)` : total >= 55 ? 'Cần củng cố' : 'Dưới ngưỡng';
+
+        return Object.assign({}, evalResult, {
+            engine: nextIelts?.usedNlp
+                ? 'Local NLP + Harper WASM + IELTS 4-Criteria (0% API)'
+                : 'Harper WASM + Local Rubric Engine (0% API)',
+            total,
+            passed,
+            cefrEstimate,
+            mechanicsScore,
+            diagnostics: existingDiags,
+            annotations,
+            ielts: nextIelts,
+            harperUsed: true,
+            harperLintCount: lints.length
+        });
     }
 
     // =========================================================================
@@ -712,8 +2111,169 @@
         return aligned;
     }
 
+    function _computeSpeechTelemetry(spokenNorm, opts = {}) {
+        const elapsedSec = Number(opts.elapsedSec || 0);
+        const sec = Math.max(3, elapsedSec > 0 ? elapsedSec : Math.ceil(spokenNorm.length / 2.2));
+        const wpm = spokenNorm.length ? Math.round((spokenNorm.length / sec) * 60) : 0;
+        const acoustic = opts.acousticStats && opts.acousticStats.samples >= 3 ? opts.acousticStats : null;
+        const acousticSummary = acoustic ? {
+            peakRms: Number((acoustic.peakRms || 0).toFixed(3)),
+            maxPauseSec: Number((acoustic.maxPauseSec || 0).toFixed(1)),
+            speechActivePct: Math.round(((acoustic.activeSamples || 0) / acoustic.samples) * 100)
+        } : null;
+        return { wpm, acoustic, acousticSummary };
+    }
+
+    function _gradeImpromptuSpeaking(spoken, prompt, opts = {}) {
+        const spokenNorm = canonicalizeSpeechTokens(spoken, true);
+        const spokenLower = spoken.toLowerCase();
+        const { wpm, acoustic, acousticSummary } = _computeSpeechTelemetry(spokenNorm, opts);
+
+        const targets = Array.isArray(prompt.targetKeywords) ? prompt.targetKeywords : [];
+        const wordTokens = targets.map(kw => {
+            const hit = matchesKeywordStem(spokenLower, kw);
+            return {
+                orig: kw,
+                norm: String(kw).toLowerCase(),
+                status: hit ? 'hit' : 'miss',
+                kind: hit ? 'hit' : 'miss',
+                spoken: hit ? kw : ''
+            };
+        });
+        const hits = wordTokens.filter(t => t.status === 'hit').length;
+        const totalTarget = Math.max(1, targets.length);
+        const kwGoal = Math.max(2, Math.ceil(targets.length * 0.5));
+        const accuracyScore = spokenNorm.length ? Math.round(Math.min(1, hits / kwGoal) * 40) : 0;
+
+        const minWords = Number(prompt.minWords) || 25;
+        const uniqueRatio = spokenNorm.length ? (new Set(spokenNorm).size / spokenNorm.length) : 0;
+        const lenRatio = Math.min(1, spokenNorm.length / minWords);
+        let completenessScore = spokenNorm.length ? Math.round(lenRatio * 40) : 0;
+        if (spokenNorm.length >= 15 && uniqueRatio < 0.35) {
+            completenessScore = Math.min(completenessScore, 12);
+        }
+
+        let fluencyScore = 0;
+        if (spokenNorm.length > 0) {
+            const wpmDiff = wpm >= 85 && wpm <= 165 ? 0 : Math.min(80, Math.min(Math.abs(wpm - 85), Math.abs(wpm - 165)));
+            const baseFluency = Math.max(6, Math.round(20 * (1 - wpmDiff / 100)));
+            const coverageScale = Math.min(1, lenRatio / 0.65);
+            const pausePenalty = acoustic && acoustic.maxPauseSec >= 2.0 ? Math.min(4, Math.floor(acoustic.maxPauseSec)) : 0;
+            fluencyScore = Math.max(0, Math.round(baseFluency * coverageScale) - pausePenalty);
+        }
+
+        const total = Math.min(100, accuracyScore + completenessScore + fluencyScore);
+        const passed = total >= 65;
+        const missedWords = wordTokens.filter(t => t.status === 'miss').map(t => t.orig).slice(0, 6);
+
+        const tips = [];
+        if (spokenNorm.length < minWords) {
+            tips.push(`Mới nói ${spokenNorm.length}/${minWords} từ mục tiêu — triển khai thêm ý chi tiết theo 3 gợi ý.`);
+        }
+        if (missedWords.length && hits < kwGoal) {
+            tips.push(`Cài thêm các từ khóa trọng tâm vào câu nói: ${missedWords.join(', ')}.`);
+        }
+        if (spokenNorm.length >= 15 && uniqueRatio < 0.35) {
+            tips.push('Từ vựng lặp lại nhiều — hãy diễn đạt đa dạng ý thay vì lặp một cụm từ.');
+        }
+        if (acousticSummary && acousticSummary.peakRms < 0.015) {
+            tips.push('Tín hiệu micro thu được rất nhỏ — thử nói gần mic hơn.');
+        }
+        if (acousticSummary && acousticSummary.maxPauseSec >= 2.0) {
+            tips.push(`Có quãng ngắt dài (~${acousticSummary.maxPauseSec}s) — giữ mạch phản xạ liên tục hơn.`);
+        }
+        if (spokenNorm.length && wpm < 80) {
+            tips.push(`Tốc độ ${wpm} WPM hơi chậm — nói liền mạch từng ý theo khung thời gian.`);
+        } else if (wpm > 170) {
+            tips.push(`Tốc độ ${wpm} WPM hơi nhanh — chậm lại một nhịp để phát âm rõ ý.`);
+        }
+
+        return {
+            engine: 'Local Impromptu Speech Grader (0% API · 0% AI Voice)',
+            mode: 'impromptu',
+            total,
+            passed,
+            spoken,
+            wpm,
+            accuracyScore,
+            completenessScore,
+            fluencyScore,
+            hits,
+            nears: 0,
+            totalTarget,
+            wordTokens,
+            missedEndings: [],
+            numberSwaps: [],
+            missedWords,
+            acousticSummary,
+            feedback: tips.length ? tips.join('\n') : 'Ý mạch lạc, dùng đúng từ khóa trọng tâm và giữ nhịp nói tự nhiên.'
+        };
+    }
+
+    function _pickRoleplayBranch(spokenLower, turn = {}) {
+        const branches = Array.isArray(turn.branches) ? turn.branches : [];
+        let bestBranch = null;
+        let bestHits = [];
+        for (let i = 0; i < branches.length; i++) {
+            const b = branches[i] || {};
+            const triggers = Array.isArray(b.matchAny) ? b.matchAny : [];
+            const hits = triggers.filter(kw => {
+                const norm = String(kw || '').trim().toLowerCase();
+                if (!norm) return false;
+                return norm.includes(' ') ? spokenLower.includes(norm) : matchesKeywordStem(spokenLower, norm);
+            });
+            if (hits.length > bestHits.length) {
+                bestHits = hits;
+                bestBranch = b;
+            }
+        }
+        if (bestBranch) {
+            return {
+                branchId: bestBranch.id || 'branch_0',
+                branchLabel: bestBranch.label || 'Nhánh hội thoại theo ngữ cảnh',
+                branchMatched: true,
+                matchedTriggers: bestHits,
+                partnerReply: String(bestBranch.partnerReply || '').trim(),
+                followUpHint: String(bestBranch.followUpHint || '').trim()
+            };
+        }
+        const def = (turn.defaultBranch && typeof turn.defaultBranch === 'object') ? turn.defaultBranch : {};
+        return {
+            branchId: 'default',
+            branchLabel: def.label || 'Nhánh chuẩn tiếp nối',
+            branchMatched: false,
+            matchedTriggers: [],
+            partnerReply: String(def.partnerReply || 'Thank you for sharing that. Let us move to the next point.').trim(),
+            followUpHint: String(def.followUpHint || '').trim()
+        };
+    }
+
+    function gradeRoleplayTurn(rawSpoken, turn = {}, opts = {}) {
+        const spoken = String(rawSpoken || '').trim();
+        const base = _gradeImpromptuSpeaking(spoken, {
+            targetKeywords: Array.isArray(turn.targetKeywords) ? turn.targetKeywords : [],
+            minWords: Number(turn.minWords) || 12
+        }, opts);
+        const branch = _pickRoleplayBranch(spoken.toLowerCase(), turn);
+        return {
+            ...base,
+            engine: 'Local Branching Roleplay Grader (0% API · 0% AI Voice)',
+            mode: 'roleplay',
+            passed: base.total >= 60,
+            ...branch
+        };
+    }
+
     function gradeSpeaking(rawSpoken, prompt = {}, opts = {}) {
         const spoken = String(rawSpoken || '').trim();
+        if (prompt && prompt.mode === 'impromptu') {
+            return _gradeImpromptuSpeaking(spoken, prompt, opts);
+        }
+        if (prompt && prompt.mode === 'roleplay') {
+            const turn = prompt.activeTurn || (Array.isArray(prompt.turns) ? prompt.turns[0] : prompt) || {};
+            return gradeRoleplayTurn(spoken, turn, opts);
+        }
+
         const targetItems = tokenizeDisplayTarget(prompt.lines || []);
         const spokenNorm = canonicalizeSpeechTokens(spoken, true);
         const wordTokens = alignSpeechTokens(targetItems, spokenNorm);
@@ -724,16 +2284,12 @@
         const accuracyRatio = (hits + nears * 0.55) / totalTarget;
         const completenessRatio = (hits + nears * 0.85) / totalTarget;
 
-        const elapsedSec = Number(opts.elapsedSec || 0);
-        const sec = Math.max(3, elapsedSec > 0 ? elapsedSec : Math.ceil(spokenNorm.length / 2.2));
-        const wpm = spokenNorm.length ? Math.round((spokenNorm.length / sec) * 60) : 0;
+        const { wpm, acoustic, acousticSummary } = _computeSpeechTelemetry(spokenNorm, opts);
 
         let total = 0;
         let accuracyScore = 0;
         let completenessScore = 0;
         let fluencyScore = 0;
-        const acoustic = opts.acousticStats && opts.acousticStats.samples >= 3 ? opts.acousticStats : null;
-        let acousticSummary = null;
         if (spokenNorm.length > 0 && targetItems.length > 0) {
             accuracyScore = Math.round(accuracyRatio * 50);
             completenessScore = Math.round(completenessRatio * 30);
@@ -743,13 +2299,6 @@
             const pausePenalty = acoustic && acoustic.maxPauseSec >= 2.0 ? Math.min(4, Math.floor(acoustic.maxPauseSec)) : 0;
             fluencyScore = Math.max(0, Math.round(baseFluency * coverageScale) - pausePenalty);
             total = Math.min(100, accuracyScore + completenessScore + fluencyScore);
-        }
-        if (acoustic) {
-            acousticSummary = {
-                peakRms: Number((acoustic.peakRms || 0).toFixed(3)),
-                maxPauseSec: Number((acoustic.maxPauseSec || 0).toFixed(1)),
-                speechActivePct: Math.round(((acoustic.activeSamples || 0) / acoustic.samples) * 100)
-            };
         }
 
         const missedEndings = wordTokens
@@ -796,12 +2345,69 @@
         };
     }
 
+    function analyzeTopicAlignmentFallback(prompt = {}, rawText = '') {
+        const promptStr = [prompt.title || '', prompt.instruction || '', ...(Array.isArray(prompt.keywords) ? prompt.keywords : [])].join(' ');
+        const cleanEssay = String(rawText || '').trim();
+        const paragraphs = cleanEssay.split(/\r?\n+/).map(p => p.trim()).filter(p => p.length >= 20).slice(0, 6);
+
+        const tokenize = (str) => String(str || '')
+            .toLowerCase()
+            .replace(/[^a-z\s]/g, ' ')
+            .split(/\s+/)
+            .filter(w => w.length >= 4 && !ENGLISH_ANCHOR_WORDS.has(w) && !/^(?:write|least|words|essay|about|below|shows|some|people|others|believe|opinion|extent|agree|disagree|summarise|information|relevant)$/.test(w))
+            .map(w => w.replace(/(?:ings|ing|ments|ment|tions|tion|ities|ity|ies|ied|ed|es|s)$/, ''));
+
+        const pVec = new Map();
+        tokenize(promptStr).forEach(t => { if (t.length >= 3) pVec.set(t, (pVec.get(t) || 0) + 1); });
+
+        const scoreAgainstPrompt = (txt) => {
+            const toks = tokenize(txt);
+            if (!toks.length || !pVec.size) return 0;
+            const eVec = new Map();
+            toks.forEach(t => { if (t.length >= 3) eVec.set(t, (eVec.get(t) || 0) + 1); });
+            let dot = 0;
+            let normA = 0;
+            let normB = 0;
+            pVec.forEach((v, k) => {
+                normA += v * v;
+                if (eVec.has(k)) dot += v * eVec.get(k);
+            });
+            eVec.forEach(v => { normB += v * v; });
+            if (!normA || !normB) return 0;
+            return Number(Math.min(1, dot / (Math.sqrt(normA) * Math.sqrt(normB))).toFixed(3));
+        };
+
+        const overallScore = scoreAgainstPrompt(cleanEssay);
+        const paragraphScores = paragraphs.map((p, idx) => {
+            const sc = scoreAgainstPrompt(p);
+            return {
+                index: idx + 1,
+                preview: p.slice(0, 68) + (p.length > 68 ? '...' : ''),
+                score: sc,
+                status: sc >= 0.25 ? 'aligned' : sc >= 0.12 ? 'partial' : 'off_topic'
+            };
+        });
+
+        return {
+            engine: 'Local Lexical-Semantic Stem Cosine (Offline Fallback)',
+            usedOnnx: false,
+            overallScore,
+            paragraphScores
+        };
+    }
+
     return {
         CONNECTORS,
+        ACADEMIC_VOCAB_COUNT: ACADEMIC_VOCAB_LIST.size,
         diagnoseWriting,
+        analyzeIeltsWriting,
+        analyzeTopicAlignmentFallback,
+        buildWritingAnnotations,
+        mergeHarperResults,
         gradeWriting,
         canonicalizeSpeechTokens,
         gradeSpeaking,
+        gradeRoleplayTurn,
         editDistance
     };
 }));

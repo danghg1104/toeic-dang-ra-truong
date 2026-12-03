@@ -1,0 +1,1325 @@
+{
+  "examId": "thpt-2026-49",
+  "title": "Đề Khảo Sát & Thi Thử THPT 2026 — Sở GD&ĐT Lâm Đồng",
+  "year": 2026,
+  "sourceType": "so_gd",
+  "pool": "mock",
+  "difficultyBand": "hard",
+  "durationMinutes": 50,
+  "totalQuestions": 40,
+  "fingerprint": "86928c60f055",
+  "sections": [
+    {
+      "sectionId": "s1-announcement_cloze",
+      "questionType": "announcement_cloze",
+      "questionRange": [
+        1,
+        6
+      ],
+      "instruction": "Read the following piece of news and mark the letter A, B, C and D on your answer sheet to indicate the option that best fits each of the numbered blanks from 1 to 6.",
+      "passageText": "A Ritual of Remembrance\nEvery spring, people on Ly Son Island gather to perform a meaningful ceremony to honor\nsoldiers who lost their lives at sea while protecting Vietnam’s sovereignty. The event attracts a\nlarge (1) ______ of local residents and visitors. It is considered one of the most (2) ______\nceremonies in the region.\nThe ritual (3) ______ at Am Linh Temple by local communities includes offerings, music, and\nsymbolic activities. Effigies made from clay and straw (4) ______ the soldiers who never\nreturned. It is among the important cultural events that show respect for national history.\nThis long-standing cultural event, (5) ______ takes place every year, reminds people of the\nsacrifices made by earlier generations. Over time, it has helped the islanders (6) ______ the\nreputation for their cultural traditions and national identity.\n(Adapted from https://heritagevietnamairlines.com)",
+      "questions": [
+        {
+          "num": 1,
+          "stem": "",
+          "options": [
+            "number",
+            "amount",
+            "volume",
+            "level"
+          ],
+          "answerIndex": 0,
+          "subSkill": "word_choice",
+          "evidenceQuote": "The event attracts a large (1) ______ of local residents and visitors.",
+          "explanationVi": "attracts a large (1) ______ of local residents and visitors . residents, visitors – là danh từ đếm được → dùng a number of Lượng từ",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Bẫy word_choice",
+              "noteVi": "B (amount) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy word_choice",
+              "noteVi": "C (volume) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "D (level): cấp độ, trình độ"
+            }
+          ]
+        },
+        {
+          "num": 2,
+          "stem": "",
+          "options": [
+            "emotion",
+            "emotional",
+            "emotionally",
+            "emotionless"
+          ],
+          "answerIndex": 1,
+          "subSkill": "word_formation",
+          "evidenceQuote": "It is considered one of the most (2) ______ ceremonies in the region.",
+          "explanationVi": "one of the most (2) ______ ceremonies Chỗ trống đứng sau &#8220;most&#8221; và trước danh từ &#8220;ceremonies&#8221; → cần một tính từ để miêu tả những buổi lễ. emotional (adj): đầy cảm xúc, xúc động – phù hợp với ngữ cảnh lễ tưởng niệm.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy word_formation",
+              "noteVi": "A (emotion) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy word_formation",
+              "noteVi": "C (emotionally) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_formation",
+              "noteVi": "D (emotionless) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 3,
+          "stem": "",
+          "options": [
+            "holding",
+            "held",
+            "has held",
+            "is holding"
+          ],
+          "answerIndex": 1,
+          "subSkill": "verb_tense_or_reduced",
+          "evidenceQuote": "The ritual (3) ______ at Am Linh Temple by local communities includes offerings, music, and symbolic activities.",
+          "explanationVi": "The ritual (3) ______ at Am Linh Temple by local communities includes offerings… Vì nghi lễ không thể tự tổ chức mà phải được người dân tổ chức → dạng bị động. Khi rút gọn mệnh đề quan hệ dạng bị động, ta bỏ &#8220;which is&#8221; và giữ lại quá khứ phân từ (V-ed) → held. Mệnh đề quan hệ",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy verb_tense_or_reduced",
+              "noteVi": "A (holding) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy verb_tense_or_reduced",
+              "noteVi": "C (has held) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy verb_tense_or_reduced",
+              "noteVi": "D (is holding) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 4,
+          "stem": "",
+          "options": [
+            "advertise",
+            "organise",
+            "represent",
+            "decorate"
+          ],
+          "answerIndex": 2,
+          "subSkill": "word_choice",
+          "evidenceQuote": "Effigies made from clay and straw (4) ______ the soldiers who never returned.",
+          "explanationVi": "Effigies made from clay and straw (4) ______ the soldiers who never returned. Người dân làm những hình nộm (effigies) bằng đất sét và rơm. Những hình nộm này dùng để làm gì? Chúng thay mặt, tượng trưng cho các chiến sĩ đã hy sinh ngoài biển và không bao giờ trở về. Đây là một nghi lễ tưởng niệm, nên hình nộm mang tính biểu tượng. Advertise (quảng cáo): Giới thiệu sản phẩm/dịch vụ để bán. Organise (tổ chức): Sắp xếp, chuẩn bị một sự kiện. Represent (tượng trưng, đại diện): Thay mặt, mang ý nghĩa cho một người/vật nào đó. Decorate (trang trí): Làm đẹp bằng cách thêm họa tiết, màu sắc",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy word_choice",
+              "noteVi": "A (advertise) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy word_choice",
+              "noteVi": "B (organise) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "D (decorate): trang trí"
+            }
+          ]
+        },
+        {
+          "num": 5,
+          "stem": "",
+          "options": [
+            "who",
+            "which",
+            "that",
+            "where"
+          ],
+          "answerIndex": 1,
+          "subSkill": "relative_pronoun",
+          "evidenceQuote": "This long-standing cultural event, (5) ______ takes place every year, reminds people of the sacrifices made by earlier generations.",
+          "explanationVi": "This long-standing cultural event, (5) ______ takes place every year, reminds people… Chủ ngữ chính của câu: &#8220;This long-standing cultural event&#8221; (sự kiện văn hóa lâu đời này) Which là đại từ quan hệ chỉ vật (ở đây là &#8220;cultural event&#8221;). Mệnh đề quan hệ",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "A (who): ai, là người nào"
+            },
+            {
+              "idx": 2,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "C (that): kia, người kia"
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy relative_pronoun",
+              "noteVi": "D (where) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 6,
+          "stem": "",
+          "options": [
+            "bring up",
+            "build up",
+            "take up",
+            "turn up"
+          ],
+          "answerIndex": 1,
+          "subSkill": "phrasal_or_collocation",
+          "evidenceQuote": "Over time, it has helped the islanders (6) ______ the reputation for their cultural traditions and national identity.",
+          "explanationVi": "helped the islanders (6) ______ the reputation Nghi lễ truyền thống lâu đời này đã giúp người dân trên đảo xây dựng / vun đắp danh tiếng về văn hóa và bản sắc dân tộc của họ. bring up: nuôi dạy (con cái) take up: bắt đầu một sở thích turn up: xuất hiện (bất ngờ) build up: xây dựng, vun đắp Phrasal Verb",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy phrasal_or_collocation",
+              "noteVi": "A (bring up) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy phrasal_or_collocation",
+              "noteVi": "C (take up) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy phrasal_or_collocation",
+              "noteVi": "D (turn up) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sectionId": "s2-leaflet_cloze",
+      "questionType": "leaflet_cloze",
+      "questionRange": [
+        7,
+        12
+      ],
+      "instruction": "Read the following leaflet and mark the letter A, B, C or D on your answer sheet to indicate the option that best fits each of the numbered blanks from 7 to 12.",
+      "passageText": "SỞ GIÁO DỤC VÀ ĐÀO TẠO\nLÂM ĐỒNG\nĐỀ THI CHÍNH THỨC\nĐề thi có 06 trang\nKỲ THI THỬ TỐT NGHIỆP TRUNG HỌC PHỔ THÔNG\nNĂM 2026\nMôn thi: TIẾNG ANH\nThời gian làm bài: 50 phút, không kể thời gian phát đề\nMÃ ĐỀ: 1101\n\nPROTECTING FORESTS IN CENTRAL ANNAMITES\nTogether for Nature and Local Communities\nForests in Central Annamites, Viet Nam are vital for both people and wildlife. (7) ______, illegal\nlogging and land use are damaging many forest areas. This leads (8) ______ environmental\nproblems such as biodiversity loss and climate change.\nHow Can We Help?\n● Encourage (9) ______ individual to use resources wisely.\n● Support sustainable farming practices.\n● Protect natural forest areas.\n● Preserve wildlife habitats.\nUsing (10) ______ can reduce pressure on forests. Education programmes also help raise\nawareness about conservation. Avoiding excessive (11) ______ of forest resources is necessary\nfor long-term protection. Developing (12) ______ solutions will benefit both nature and local\ncommunities.\nProtect Forests Today for a Greener Tomorrow!\n(Adapted from https://www.worldwildlife.org)",
+      "questions": [
+        {
+          "num": 7,
+          "stem": "",
+          "options": [
+            "However",
+            "Otherwise",
+            "Though",
+            "Therefore"
+          ],
+          "answerIndex": 0,
+          "subSkill": "word_choice",
+          "evidenceQuote": "(7) ______, illegal logging and land use are damaging many forest areas.",
+          "explanationVi": "Forests in Central Annamites, Viet Nam are vital for both people and wildlife. (7) ______, illegal logging and land use are damaging many forest areas. Câu trước: Rừng rất quan trọng. Câu sau: Khai thác gỗ trái phép đang gây hại. → Hai ý đối lập nhau. However (tuy nhiên) thể hiện sự đối lập, phù hợp nhất. Though cũng có nghĩa đối lập nhưng thường đứng đầu mệnh đề (Though it is vital, illegal logging&#8230;) hoặc cuối câu. Dùng &#8220;However&#8221; đầu câu, sau dấu phẩy Liên từ",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "B (Otherwise): nếu không thì"
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy word_choice",
+              "noteVi": "C (Though) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "D (Therefore): do đó, vì vậy"
+            }
+          ]
+        },
+        {
+          "num": 8,
+          "stem": "",
+          "options": [
+            "on",
+            "at",
+            "in",
+            "to"
+          ],
+          "answerIndex": 3,
+          "subSkill": "preposition",
+          "evidenceQuote": "This leads (8) ______ environmental problems such as biodiversity loss and climate change.",
+          "explanationVi": "This leads (8) ______ environmental problems such as biodiversity loss and climate change Cấu trúc: lead to = dẫn đến.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy preposition",
+              "noteVi": "A (on) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy preposition",
+              "noteVi": "B (at) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy preposition",
+              "noteVi": "C (in) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 9,
+          "stem": "",
+          "options": [
+            "few",
+            "each",
+            "much",
+            "many"
+          ],
+          "answerIndex": 1,
+          "subSkill": "articles_determiners",
+          "evidenceQuote": "● Encourage (9) ______ individual to use resources wisely.",
+          "explanationVi": "Encourage (9) ______ individual to use resources wisely Each + danh từ số ít (each individual)",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy articles_determiners",
+              "noteVi": "A (few) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy articles_determiners",
+              "noteVi": "C (much) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy articles_determiners",
+              "noteVi": "D (many) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 10,
+          "stem": "",
+          "options": [
+            "products sustainable wood",
+            "wood sustainable products",
+            "wood products sustainable",
+            "sustainable wood products"
+          ],
+          "answerIndex": 3,
+          "subSkill": "word_order_or_collocation",
+          "evidenceQuote": "Using (10) ______ can reduce pressure on forests.",
+          "explanationVi": "Using (10) ______ can reduce pressure on forests. sustainable (bền vững) – là tính từ chỉ đặc tính / ý kiến. wood (gỗ) – là danh từ dùng để bổ nghĩa cho danh từ chính, chỉ chất liệu. products (sản phẩm) – là danh từ chính.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy word_order_or_collocation",
+              "noteVi": "A (products sustainable wood) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy word_order_or_collocation",
+              "noteVi": "B (wood sustainable products) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy word_order_or_collocation",
+              "noteVi": "C (wood products sustainable) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 11,
+          "stem": "",
+          "options": [
+            "declaration",
+            "exploitation",
+            "restoration",
+            "development"
+          ],
+          "answerIndex": 1,
+          "subSkill": "word_choice",
+          "evidenceQuote": "Avoiding excessive (11) ______ of forest resources is necessary for long-term protection.",
+          "explanationVi": "Avoiding excessive (11) ______ of forest resources is necessary for long-term protection Câu này muốn nói: Tránh khai thác quá mức tài nguyên rừng là cần thiết để bảo vệ lâu dài. Declaration: sự tuyên bố, công bố Exploitation: sự khai thác (tận dụng tài nguyên) Restoration: sự phục hồi, tái tạo Development: sự phát triển",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy word_choice",
+              "noteVi": "A (declaration) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy word_choice",
+              "noteVi": "C (restoration) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_choice",
+              "noteVi": "D (development) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 12,
+          "stem": "",
+          "options": [
+            "impulsive",
+            "aggressive",
+            "feasible",
+            "mutual"
+          ],
+          "answerIndex": 2,
+          "subSkill": "word_choice",
+          "evidenceQuote": "Developing (12) ______ solutions will benefit both nature and local communities.",
+          "explanationVi": "Developing (12) ______ solutions will benefit both nature and local communities Câu này muốn nói: Phát triển các giải pháp khả thi sẽ mang lại lợi ích cho cả thiên nhiên và cộng đồng địa phương. Impulsive: bốc đồng, hấp tấp Aggressive: hung hăng, quyết liệt Feasible: khả thi, thực hiện được Mutual: lẫn nhau, qua lại",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy word_choice",
+              "noteVi": "A (impulsive) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy word_choice",
+              "noteVi": "B (aggressive) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_choice",
+              "noteVi": "D (mutual) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sectionId": "s3-arrangement",
+      "questionType": "arrangement",
+      "questionRange": [
+        13,
+        17
+      ],
+      "instruction": "Mark the letter A, B, C or D on your answer sheet to indicate the best arrangement of",
+      "passageText": "utterances or sentences to make a cohesive and coherent exchange or text in each of the\nfollowing questions from 13 to 17.",
+      "questions": [
+        {
+          "num": 13,
+          "stem": "a. Lisa: Okay, let me know if you need any help.\nb. Lisa: Are you ready for the Math test tomorrow?\nc. Jack: Not really, I still need to review a few chapters tonight.",
+          "options": [
+            "a-b-c",
+            "b-c-a",
+            "b-a-c",
+            "a-c-b"
+          ],
+          "answerIndex": 1,
+          "subSkill": "dialogue_order",
+          "evidenceQuote": "utterances or sentences to make a cohesive and coherent exchange or text in each of the following questions from 13 to 17.",
+          "explanationVi": "b. Lisa: Are you ready for the Math test tomorrow? (Lisa: Bạn đã sẵn sàng cho bài kiểm tra Toán ngày mai chưa?) c. Jack: Not really, I still need to review a few chapters tonight. (Jack: Chưa hẳn, tôi vẫn cần ôn lại một vài chương tối nay.) a. Lisa: Okay, let me know if you need any help. (Lisa: Được rồi, hãy cho tôi biết nếu bạn cần giúp nhé.)",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "A đặt 'a.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            },
+            {
+              "idx": 2,
+              "tag": "Đứt mạch liên kết",
+              "noteVi": "C đảo sai trật tự chuyển ý sau câu 'b'."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "D đặt 'a.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            }
+          ]
+        },
+        {
+          "num": 14,
+          "stem": "a. Tom: I used to study from books, but now I learn a lot through online platforms and mobile\napps.\nb. Anna: Same here! It’s more flexible, but I think traditional classroom learning still has its own\nbenefits.\nc. Anna: Do you use any new ways to learn English these days?\nd. Anna: I believe each method has its own strengths that we can take full advantage of.\ne. Tom: You’re right. Face-to-face interaction gives us real communication that’s hard to replace.",
+          "options": [
+            "d-a-c-e-b",
+            "c-a-b-e-d",
+            "d-e-b-a-c",
+            "c-a-d-e-b"
+          ],
+          "answerIndex": 1,
+          "subSkill": "dialogue_order",
+          "evidenceQuote": "utterances or sentences to make a cohesive and coherent exchange or text in each of the following questions from 13 to 17.",
+          "explanationVi": "c. Anna: Do you use any new ways to learn English these days? (Anna: Bạn có sử dụng cách học tiếng Anh mới nào những ngày này không?) a. Tom: I used to study from books, but now I learn a lot through online platforms and mobile apps. (Tom: Tôi đã từng học từ sách, nhưng bây giờ tôi học nhiều qua nền tảng trực tuyến và ứng dụng di động.) b. Anna: Same here! It’s more flexible, but I think traditional classroom learning still has its own benefits. (Anna: Tôi cũng vậy! Nó linh hoạt hơn, nhưng tôi nghĩ học truyền thống trên lớp vẫn có lợi ích riêng.) e. Tom: You’re right. Face-to-face interaction gives us real communication that’s hard to replace. (Tom: Bạn nói đúng. Tương tác trực tiếp mang lại cho chúng ta giao t",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "A đặt 'd.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "C đặt 'd.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            },
+            {
+              "idx": 3,
+              "tag": "Đứt mạch liên kết",
+              "noteVi": "D đảo sai trật tự chuyển ý sau câu 'c'."
+            }
+          ]
+        },
+        {
+          "num": 15,
+          "stem": "a. Moreover, educating residents about responsible waste disposal practices helps cultivate\nenvironmental awareness and encourages active civic participation in the city’s sustainability\ninitiatives.\nb. Effective waste sorting plays a pivotal role in sustainable urban management in Ho Chi Minh\nCity, as it directly contributes to improved recycling efficiency and a significant reduction in\nlandfill dependency.\nc. For example, materials such as plastic, paper, and glass should be separated from food waste,\nas they can be recycled and reintegrated into production cycles when properly collected.\nd. In conclusion, by promoting systematic waste sorting across Ho Chi Minh City, local\nauthorities and communities can work together to create a cleaner urban environment while\nmaximizing resource reuse and minimizing ecological strain.\ne. A crucial component of this process involves raising public awareness of waste classification,\nincluding recyclable materials, organic waste, and residual household refuse, each of which\nrequires distinct handling methods.",
+          "options": [
+            "b-e-c-a-d",
+            "c-d-b-a-e",
+            "b-c-e-a-d",
+            "e-a-d-b-c"
+          ],
+          "answerIndex": 0,
+          "subSkill": "paragraph_order",
+          "evidenceQuote": "utterances or sentences to make a cohesive and coherent exchange or text in each of the following questions from 13 to 17.",
+          "explanationVi": "b. Effective waste sorting plays a pivotal role in sustainable urban management in Ho Chi Minh City, as it directly contributes to improved recycling efficiency and a significant reduction in landfill dependency. (Phân loại rác hiệu quả đóng vai trò then chốt trong quản lý đô thị bền vững tại Thành phố Hồ Chí Minh, vì nó trực tiếp góp phần nâng cao hiệu suất tái chế và giảm đáng kể sự phụ thuộc vào bãi chôn lấp.) e. A crucial component of this process involves raising public awareness of waste classification, including recyclable materials, organic waste, and residual household refuse, each of which requires distinct handling methods. (Một thành phần quan trọng của quá trình này là nâng cao nhận thức cộng đồng ",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "B đặt 'c.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            },
+            {
+              "idx": 2,
+              "tag": "Đứt mạch liên kết",
+              "noteVi": "C đảo sai trật tự chuyển ý sau câu 'b'."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "D đặt 'e.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            }
+          ]
+        },
+        {
+          "num": 16,
+          "stem": "Hi Gemma,\na. I would greatly appreciate it if you could provide further details regarding the programme\nstructure and assessment criteria.\nb. I am writing to express my interest in enrolling in your advanced AI-integrated language\ncourse.\nc. In particular, I am keen to understand how the course accommodates learners seeking both\nflexibility and academic rigour.\nd. I look forward to your response and hope to proceed with the application in due course.\ne. Having reviewed the information available on your website, I am particularly impressed by the\nemphasis on personalised learning pathways.\nWrite back soon,\nBilly",
+          "options": [
+            "e-b-d-c-a",
+            "b-a-d-c-e",
+            "a-e-c-b-d",
+            "b-e-c-a-d"
+          ],
+          "answerIndex": 3,
+          "subSkill": "paragraph_order",
+          "evidenceQuote": "utterances or sentences to make a cohesive and coherent exchange or text in each of the following questions from 13 to 17.",
+          "explanationVi": "b. I am writing to express my interest in enrolling in your advanced AI-integrated language course. (Tôi viết thư này để bày tỏ sự quan tâm của tôi đối với việc đăng ký khóa học ngôn ngữ tích hợp AI nâng cao của bạn.) e. Having reviewed the information available on your website, I am particularly impressed by the emphasis on personalised learning pathways. (Sau khi xem xét thông tin có sẵn trên trang web của bạn, tôi đặc biệt ấn tượng bởi sự nhấn mạnh vào lộ trình học tập cá nhân hóa.) c. In particular, I am keen to understand how the course accommodates learners seeking both flexibility and academic rigour. (Đặc biệt, tôi rất muốn hiểu cách khóa học đáp ứng nhu cầu của người học cần cả sự linh hoạt lẫn tính họ",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "A đặt 'e.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            },
+            {
+              "idx": 1,
+              "tag": "Đứt mạch liên kết",
+              "noteVi": "B đảo sai trật tự chuyển ý sau câu 'b'."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "C đặt 'a.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            }
+          ]
+        },
+        {
+          "num": 17,
+          "stem": "a. This transformation also included the development of new industrial areas, as farmland nearby\nwas converted into factories and small production sites.\nb. Overall, these changes highlight the modernisation of Lakeview, turning it from a peaceful\nresidential district into a more dynamic and commercially active area.\nc. Between 2010 and 2022, the outer areas of Lakeview city experienced significant changes,\nreflecting a shift towards urban growth and economic development.\nd. Housing areas were greatly affected, with many old houses being replaced by modern\nbuildings, and a local park being relocated.\ne. At the same time, commercial facilities expanded rapidly, especially with the construction of a\nlarge mall and a parking lot on former residential land.",
+          "options": [
+            "c-d-e-a-b",
+            "c-e-d-a-b",
+            "c-a-d-e-b",
+            "c-d-a-b-e"
+          ],
+          "answerIndex": 0,
+          "subSkill": "paragraph_order",
+          "evidenceQuote": "utterances or sentences to make a cohesive and coherent exchange or text in each of the following questions from 13 to 17.",
+          "explanationVi": "c. Between 2010 and 2022, the outer areas of Lakeview city experienced significant changes, reflecting a shift towards urban growth and economic development. (Từ năm 2010 đến 2022, các khu vực ngoại ô của thành phố Lakeview đã trải qua những thay đổi đáng kể, phản ánh sự chuyển dịch hướng tới phát triển đô thị và kinh tế.) d. Housing areas were greatly affected, with many old houses being replaced by modern buildings, and a local park being relocated. (Các khu dân cư bị ảnh hưởng nhiều, với nhiều ngôi nhà cũ được thay thế bằng các tòa nhà hiện đại, và một công viên địa phương bị di dời.) e. At the same time, commercial facilities expanded rapidly, especially with the construction of a large mall and a parking l",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Đứt mạch liên kết",
+              "noteVi": "B đảo sai trật tự chuyển ý sau câu 'c'."
+            },
+            {
+              "idx": 2,
+              "tag": "Đứt mạch liên kết",
+              "noteVi": "C đảo sai trật tự chuyển ý sau câu 'c'."
+            },
+            {
+              "idx": 3,
+              "tag": "Đứt mạch liên kết",
+              "noteVi": "D đảo sai trật tự chuyển ý sau câu 'c'."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sectionId": "s4-information_filling",
+      "questionType": "information_filling",
+      "questionRange": [
+        18,
+        22
+      ],
+      "instruction": "Read the following passage and mark the letter A, B, C or D on your answer sheet to indicate the option that best fits each of the numbered blanks from 18 to 22.",
+      "passageText": "Academic pressure from well-meaning parents has become a growing concern affecting students’\nemotional and development. Many parents strongly incentivise their children to pursue rigorous\nacademic schedules encompassing an extensive range of subjects. This pressure (18) ______.\n\nThey might feel overwhelmed by the number of assignments and exams they have to prepare for\neach week. Parents also want their children to succeed, which can result in more stress and\nanxiety. Moreover, (19) ______.\nSome students (20) ______ find it difficult to balance their studies with other activities. Such\nchildren frequently find themselves deprived of opportunities for leisure pursuits or meaningful\nsocial interaction, a sustained imbalance that can undermine mental well-being and precipitate\nacademic burnout. Parents may not realize the impact of their expectations on their children’s\nwell-being. (21) ______.\nTo help reduce this pressure, students should be given time to relax and explore their interests.\nGiven the chance to take breaks, (22) ______. Constructive parental communication and\nwell-balanced daily routines contribute significantly to healthier learning habits, stronger\nresilience, and sustained long-term success. Maintaining a healthy balance between academic\nresponsibilities and personal well-being enables students to develop positively and thrive\nsuccessfully in the long term.\n(Adapted from OECD, Students’ Well-Being and Academic Pressure)",
+      "questions": [
+        {
+          "num": 18,
+          "stem": "",
+          "options": [
+            "having frequently been experienced by students who struggle to keep pace with escalating academic demands",
+            "is frequently experienced by students who find it increasingly difficult to meet academic expectations",
+            "that is frequently experienced by students who encounter persistent difficulty in managing academic workloads",
+            "of which it is frequently experienced by students who face mounting pressure to keep up academically"
+          ],
+          "answerIndex": 1,
+          "subSkill": "clause_coherence",
+          "evidenceQuote": "This pressure (18) ______.",
+          "explanationVi": "This pressure (18) ______. They might feel overwhelmed by the number of assignments and exams they have to prepare for each week. Chủ ngữ là &#8220;This pressure&#8221; (Áp lực này). Một câu hoàn chỉnh cần có động từ chính → Đáp án B có động từ chính is",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "A (having frequently been experienced by students who struggle to keep pace with escalating academic demands) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "C (that is frequently experienced by students who encounter persistent difficulty in managing academic workloads) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "D (of which it is frequently experienced by students who face mounting pressure to keep up academically) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 19,
+          "stem": "",
+          "options": [
+            "because academic rigor is not inherently paramount, making it imperative that children affording sufficient opportunities for leisure and enjoyment",
+            "while learning should remain intrinsically rewarding, an excessive preoccupation with grades can enhance students’ genuine engagement with education",
+            "students frequently achieve higher levels of performance when intrinsically motivated, and measured pressure may enhance confidence and creative capacity",
+            "when learning becomes excessively grade-focused, students’ genuine engagement with education is gradually eroded"
+          ],
+          "answerIndex": 3,
+          "subSkill": "adverbial_or_connector_clause",
+          "evidenceQuote": "Moreover, (19) ______.",
+          "explanationVi": "Moreover, (19) ______.&#8221; – &#8220;Hơn nữa, &#8230;&#8221; (tiếp tục nói về tác hại của áp lực điểm số) Đoạn văn đang nói về tác hại của áp lực học tập. Câu trước đó: Parents also want their children to succeed, which can result in more stress and anxiety (Cha mẹ muốn con thành công, điều này dẫn đến căng thẳng và lo âu). Sau đó là &#8220;Moreover&#8221; (hơn nữa) → cần một ý tiêu cực khác. D. When learning becomes excessively grade-focused, students&#8217; genuine engagement with education is gradually eroded (Khi việc học quá tập trung vào điểm số, sự gắn kết thực sự của học sinh với giáo dục dần bị xói mòn.) → Ý nghĩa tiêu cực, đúng ngữ pháp, phù hợp với mạch bài.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy adverbial_or_connector_clause",
+              "noteVi": "A (because academic rigor is not inherently paramount, making it imperative that children affording sufficient opportunities for leisure and enjoyment) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy adverbial_or_connector_clause",
+              "noteVi": "B (while learning should remain intrinsically rewarding, an excessive preoccupation with grades can enhance students’ genuine engagement with education) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy adverbial_or_connector_clause",
+              "noteVi": "C (students frequently achieve higher levels of performance when intrinsically motivated, and measured pressure may enhance confidence and creative capacity) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 20,
+          "stem": "",
+          "options": [
+            "those have come to organise virtually every aspect of their lives around academic obligations",
+            "maintain a well-balanced lifestyle supported by family encouragement and guidance",
+            "that daily routines have overwhelmingly dictated by institutional academic expectations",
+            "whose lives are predominantly oriented around scholastic responsibilities"
+          ],
+          "answerIndex": 3,
+          "subSkill": "clause_coherence",
+          "evidenceQuote": "Some students (20) ______ find it difficult to balance their studies with other activities.",
+          "explanationVi": "Some students (20) ______ find it difficult to balance their studies with other activities Câu này muốn nói: Một số học sinh (mà cuộc sống của các em chủ yếu xoay quanh việc học) thì cảm thấy khó cân bằng việc học với các hoạt động khác. Chỗ trống cần một mệnh đề quan hệ để bổ nghĩa cho &#8220;Some students&#8221;. Mệnh đề này phải có chủ ngữ và động từ riêng.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "A (those have come to organise virtually every aspect of their lives around academic obligations) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "B (maintain a well-balanced lifestyle supported by family encouragement and guidance) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "C (that daily routines have overwhelmingly dictated by institutional academic expectations) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 21,
+          "stem": "",
+          "options": [
+            "Instead of encouraging a love for learning, they might unintentionally create a fear of failure",
+            "Students believe that studying hard will always guarantee success in all subjects without any stress",
+            "Some children enjoy school so much that they find studying easy and rarely need to seek help",
+            "Many students struggle to manage their time, leading to poor grades and missed deadlines in school"
+          ],
+          "answerIndex": 0,
+          "subSkill": "clause_coherence",
+          "evidenceQuote": "They might feel overwhelmed by the number of assignments and exams they have to prepare for each week.",
+          "explanationVi": "Parents may not realize the impact of their expectations on their children’s well-being. (21) ______ Câu trước nói: Cha mẹ có thể không nhận ra tác động của kỳ vọng của họ lên sức khỏe tinh thần của con cái. Chỗ trống cần một câu tiếp tục nói về hậu quả từ phía cha mẹ (không phải từ phía học sinh). Parents may not realize the impact of their expectations on their children’s well-being. Instead of encouraging a love for learning, they might unintentionally create a fear of failure. → (Cha mẹ có thể không nhận ra tác động của kỳ vọng của họ lên sức khỏe tinh thần của con cái. Thay vì khuyến khích tình yêu học tập, họ có thể vô tình tạo ra nỗi sợ thất bại. )",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "B (Students believe that studying hard will always guarantee success in all subjects without any stress) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "C (Some children enjoy school so much that they find studying easy and rarely need to seek help) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "D (Many students struggle to manage their time, leading to poor grades and missed deadlines in school) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 22,
+          "stem": "",
+          "options": [
+            "their efforts will yield measurable improvements in academic performance",
+            "demonstrable improvements are observed in their academic performance",
+            "students tend to exhibit significantly higher levels of academic attainment",
+            "substantial improvements can be achieved across academic domains"
+          ],
+          "answerIndex": 2,
+          "subSkill": "clause_coherence",
+          "evidenceQuote": "Given the chance to take breaks, (22) ______.",
+          "explanationVi": "Given the chance to take breaks, (22) ______. Câu này muốn nói: Nếu được nghỉ ngơi, học sinh có xu hướng đạt kết quả học tập cao hơn rõ rệt. Vế đầu &#8220;Given the chance to take breaks&#8221; – chủ ngữ ngầm ở đây là students (học sinh được nghỉ). Vì vậy, vế sau nên có chủ ngữ rõ ràng là students để câu tự nhiên, tránh mơ hồ.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "A (their efforts will yield measurable improvements in academic performance) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "B (demonstrable improvements are observed in their academic performance) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "D (substantial improvements can be achieved across academic domains) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sectionId": "s5-reading_8",
+      "questionType": "reading_8",
+      "questionRange": [
+        23,
+        30
+      ],
+      "instruction": "Read the following passage and mark the letter A, B, C or D on your answer sheet to indicate the best answer to each of the following questions from 23 to 30.",
+      "passageText": "There are countless technological innovations shaping the modern world today. However, the\nmajority of global users rely on a relatively small number of dominant digital platforms,\nincluding search engines, social media networks, cloud-based services, and mobile applications.\nAccording to recent reports by the World Economic Forum, this concentration of technological\npower has accelerated innovation while simultaneously raising concerns about digital inequality,\ndata privacy, and market monopolisation.\n\nWhen technology evolves rapidly, it inevitably transforms how societies function. Digital tools\ninfluence communication patterns, reshape labour markets, and redefine access to information.\nFor example, artificial intelligence systems are increasingly used in healthcare, finance, and\neducation. Their efficiency stems from the ability to process vast quantities of data, enabling\nfaster decision-making than traditional human-led systems. As a result, productivity has\nimproved across multiple sectors.\nIn response to these developments, governments and institutions are attempting to regulate\ntechnological growth responsibly. Several countries have introduced digital literacy programmes\nto help citizens navigate online environments safely. Others have implemented data-protection\nlaws to ensure that personal information is not exploited. These measures illustrate how policy\nintervention can mitigate technological risks while preserving innovation.\nTechnology also offers new solutions for addressing large-scale challenges. Open-source\nplatforms, online learning systems, and remote collaboration tools have expanded access to\nknowledge worldwide. Because such technologies are widely accessible via the Internet,\nindividuals from diverse backgrounds can acquire skills, participate in global discourse, and\ncontribute to digital economies. Nevertheless, experts emphasise that technological progress\nmust be guided by ethical frameworks to ensure long-term social benefit rather than unchecked\nautomation.\n(Adapted from World Economic Forum & OECD reports on digital transformation)",
+      "questions": [
+        {
+          "num": 23,
+          "stem": "Which of the following is NOT mentioned in paragraph 1 as a dominant digital\nplatform?",
+          "options": [
+            "search engines",
+            "social media networks",
+            "cloud-based services",
+            "offline applications"
+          ],
+          "answerIndex": 3,
+          "subSkill": "negative_fact",
+          "evidenceQuote": "However, the majority of global users rely on a relatively small number of dominant digital platforms, including search engines, social media networks, cloud-based services, and mobile applications.",
+          "explanationVi": "the majority of global users rely on a relatively small number of dominant digital platforms , including search engines , social media networks , cloud-based services, and mobile applications.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Có nhắc trong bài (bị loại vì đề hỏi NOT/EXCEPT)",
+              "noteVi": "A chứa thông tin đã đề cập (search, engines) nên loại."
+            },
+            {
+              "idx": 1,
+              "tag": "Có nhắc trong bài (bị loại vì đề hỏi NOT/EXCEPT)",
+              "noteVi": "B chứa thông tin đã đề cập (social, media, networks) nên loại."
+            },
+            {
+              "idx": 2,
+              "tag": "Có nhắc trong bài (bị loại vì đề hỏi NOT/EXCEPT)",
+              "noteVi": "C chứa thông tin đã đề cập (cloud, based, services) nên loại."
+            }
+          ]
+        },
+        {
+          "num": 24,
+          "stem": "The word accelerated in paragraph 1 could be best replaced by ______.",
+          "options": [
+            "expedited",
+            "inhibited",
+            "facilitated",
+            "transferred"
+          ],
+          "answerIndex": 0,
+          "subSkill": "closest_meaning",
+          "evidenceQuote": "According to recent reports by the World Economic Forum, this concentration of technological power has accelerated innovation while simultaneously raising concerns about digital inequality, data privacy, and market monopolisation.",
+          "explanationVi": "Accelerated = làm cho nhanh hơn, thúc đẩy tốc độ = Expedited (đẩy nhanh, làm gấp)",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Trái nghĩa / Lệch sắc thái",
+              "noteVi": "B (inhibited) không đồng nghĩa với \"accelerated\" trong ngữ cảnh."
+            },
+            {
+              "idx": 2,
+              "tag": "Trái nghĩa / Lệch sắc thái",
+              "noteVi": "C (facilitated) không đồng nghĩa với \"accelerated\" trong ngữ cảnh."
+            },
+            {
+              "idx": 3,
+              "tag": "Trái nghĩa / Lệch sắc thái",
+              "noteVi": "D (transferred) không đồng nghĩa với \"accelerated\" trong ngữ cảnh."
+            }
+          ]
+        },
+        {
+          "num": 25,
+          "stem": "Which of the following best paraphrases the underlined sentence in paragraph 2?",
+          "options": [
+            "Their effectiveness comes from their capacity to handle small amounts of data, allowing quicker decisions than systems controlled by humans.",
+            "Because they can analyse enormous volumes of information, these systems make decisions more gradually than traditional human-operated methods.",
+            "Their high level of efficiency is due to the ability to process massive data sets and support faster decision-making than multiple sectors.",
+            "By processing huge quantities of data, these systems can reach decisions more quickly than conventional systems managed by humans."
+          ],
+          "answerIndex": 3,
+          "subSkill": "paraphrase_sentence",
+          "evidenceQuote": "According to recent reports by the World Economic Forum, this concentration of technological power has accelerated innovation while simultaneously raising concerns about digital inequality, data privacy, and market monopolisation.",
+          "explanationVi": "Their efficiency stems from the ability to process vast quantities of data, enabling faster decision-making than traditional human-led systems. huge quantities ≈ vast quantities reach decisions more quickly ≈ faster decision-making conventional systems managed by humans ≈ traditional human-led systems",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "A lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 1,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "B lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "C lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 26,
+          "stem": "The word Others in paragraph 3 refers to ______.",
+          "options": [
+            "These developments",
+            "Some countries",
+            "Digital literacy programmes",
+            "Online environments"
+          ],
+          "answerIndex": 1,
+          "subSkill": "reference",
+          "evidenceQuote": "Others have implemented data-protection laws to ensure that personal information is not exploited.",
+          "explanationVi": "Several countries have introduced digital literacy programmes&#8230; Others have implemented data-protection laws… → Others = các nước khác (ngoài những nước đã được đề cập).",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "A lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "C lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 27,
+          "stem": "The word mitigate in paragraph 3 is OPPOSITE in meaning to ______.",
+          "options": [
+            "distribute",
+            "accumulate",
+            "diminish",
+            "alleviate"
+          ],
+          "answerIndex": 1,
+          "subSkill": "opposite_meaning",
+          "evidenceQuote": "These measures illustrate how policy intervention can mitigate technological risks while preserving innovation.",
+          "explanationVi": "Mitigate = làm giảm nhẹ, làm dịu (bớt nghiêm trọng) >< accumulate (tích lũy, làm tăng lên)",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Đồng nghĩa / Lệch nghĩa (bẫy ngược đề)",
+              "noteVi": "A (distribute) không trái nghĩa với \"mitigate\" trong ngữ cảnh."
+            },
+            {
+              "idx": 2,
+              "tag": "Đồng nghĩa / Lệch nghĩa (bẫy ngược đề)",
+              "noteVi": "C (diminish) không trái nghĩa với \"mitigate\" trong ngữ cảnh."
+            },
+            {
+              "idx": 3,
+              "tag": "Đồng nghĩa / Lệch nghĩa (bẫy ngược đề)",
+              "noteVi": "D (alleviate): xoa dịu, làm giảm bớt (khó khăn, đau đớn)"
+            }
+          ]
+        },
+        {
+          "num": 28,
+          "stem": "Which of the following is TRUE according to the passage?",
+          "options": [
+            "Technological dominance boosts innovation but increases concerns about inequality, misinformation, and economic monopolies.",
+            "Governments focus primarily on promoting innovation rather than addressing risks related to technology.",
+            "Ethical considerations are regarded as essential in guiding technological development for long-term societal benefits.",
+            "Governments and organisations are trying to carefully find out technological development in a responsible and sustainable manner."
+          ],
+          "answerIndex": 2,
+          "subSkill": "detail_comprehension",
+          "evidenceQuote": "Nevertheless, experts emphasise that technological progress must be guided by ethical frameworks to ensure long-term social benefit rather than unchecked automation.",
+          "explanationVi": "&#8230; experts emphasise that technological progress must be guided by ethical frameworks to ensure long-term social benefit rather than unchecked automation. → Các chuyên gia nhấn mạnh rằng tiến bộ công nghệ phải được dẫn dắt bởi các khuôn khổ đạo đức để đảm bảo lợi ích xã hội lâu dài.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "A lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 1,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "B lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 29,
+          "stem": "In which paragraph does the writer mention a present causal relationship?",
+          "options": [
+            "Paragraph 1",
+            "Paragraph 2",
+            "Paragraph 3",
+            "Paragraph 4"
+          ],
+          "answerIndex": 2,
+          "subSkill": "detail_comprehension",
+          "evidenceQuote": "There are countless technological innovations shaping the modern world today.",
+          "explanationVi": "Đoạn 3: &#8230; experts emphasise that technological progress must be guided by ethical frameworks to ensure long-term social benefit rather than unchecked automation. → Các chuyên gia nhấn mạnh rằng tiến bộ công nghệ phải được dẫn dắt bởi các khuôn khổ đạo đức để đảm bảo lợi ích xã hội lâu dài. C. Đúng – đạo đức được coi là thiết yếu để hướng dẫn phát triển công nghệ vì lợi ích xã hội lâu dài.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "A đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 1,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "B đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 3,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "D đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            }
+          ]
+        },
+        {
+          "num": 30,
+          "stem": "In which paragraph does the writer discuss the technology’s contribution to the\nglobal dissemination of knowledge?",
+          "options": [
+            "Paragraph 1",
+            "Paragraph 2",
+            "Paragraph 3",
+            "Paragraph 4"
+          ],
+          "answerIndex": 3,
+          "subSkill": "detail_comprehension",
+          "evidenceQuote": "When technology evolves rapidly, it inevitably transforms how societies function.",
+          "explanationVi": "Đoạn 4: Technology also offers new solutions for addressing large-scale challenges. Open-source platforms, online learning systems, and remote collaboration tools have expanded access to knowledge worldwide.&#8221; (Công nghệ cũng cung cấp giải pháp mới cho các thách thức quy mô lớn. Các nền tảng mã nguồn mở, hệ thống học tập trực tuyến và công cụ cộng tác từ xa đã mở rộng khả năng tiếp cận tri thức trên toàn cầu.) → Rõ ràng đây là nội dung về đóng góp của công nghệ vào việc phổ biến tri thức toàn cầu.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "A đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 1,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "B đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 2,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "C đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sectionId": "s6-reading_10",
+      "questionType": "reading_10",
+      "questionRange": [
+        31,
+        40
+      ],
+      "instruction": "Read the following passage and mark the letter A, B, C or D on your answer sheet to indicate the best answer to each of the following questions from 31 to 40.",
+      "passageText": "In the era of globalization, mass media has emerged as both a conduit of cultural exchange and a\ncatalyst of cultural homogenization. Through film, television, and music, dominant cultures\ncirculate their narratives across borders, shaping consumer tastes and social norms worldwide.\nYet the same process jeopardizes local traditions, which struggle to remain visible. The ubiquity\n\nof Western pop culture, obliterating many regions once saturated with indigenous practices,\nillustrates the asymmetry of influence. [I]\nScholars debate whether globalization enriches cultural hybridity or erodes distinctiveness. On\none hand, exposure to foreign traditions can foster cosmopolitanism; on the other, unchecked\ndissemination often mirrors cultural imperialism. Media theorist John Tomlinson has argued that\nglobal flows of content tend to privilege dominant powers, marginalizing local voices. This\ntension becomes especially evident in emerging economies, where imported media frequently\neclipses domestic production. [II]\nImportantly, the media does not simply transmit culture passively; it reframes it. Content is\nadapted, or resisted, producing hybrid identities. “To consume global media is never to abandon\none’s identity entirely; rather, it is to negotiate between worlds”, notes cultural critic Ines Tasya\nJadidah. Nonetheless, corporations seeking profit standardize cultural products to reach wider\naudiences, thereby reducing diversity. [III]\nStrategies to safeguard pluralism include promoting local content, supporting minority creators,\nand investing in media literacy. Nations such as France and Canada impose quotas requiring\nbroadcasters to feature domestic productions. Meanwhile, grassroots initiatives empower\nmarginalized communities to produce their own narratives, counteracting dominant scripts. Still,\ncritics warn that without structural reforms in global media markets, such efforts may remain\ninsufficient. [IV] The challenge, therefore, is not merely technical but ethical: how to balance\ncultural exchange with cultural survival. Policymakers must craft environments where diversity\nthrives, while corporations must embrace responsibility beyond profit. In this light, global media\ncan function as both a bridge and a barrier.\n(Adapted from Journal of East-West Thought)",
+      "questions": [
+        {
+          "num": 31,
+          "stem": "According to paragraph 1, local traditions are increasingly threatened because they\n______.",
+          "options": [
+            "are overshadowed by the widespread influence of dominant global cultures",
+            "receive substantial support from international entertainment industries",
+            "struggle to compete with globally circulated cultural products that shape public preferences",
+            "are gradually transformed to align with internationally accepted cultural standards"
+          ],
+          "answerIndex": 0,
+          "subSkill": "detail_comprehension",
+          "evidenceQuote": "Through film, television, and music, dominant cultures circulate their narratives across borders, shaping consumer tastes and social norms worldwide.",
+          "explanationVi": "Through film, television, and music, dominant cultures circulate their narratives across borders, shaping consumer tastes and social norms worldwide . Yet the same process jeopardizes local traditions, which struggle to remain visible . The ubiquity of Western pop culture, obliterating many regions once saturated with indigenous practices , illustrates the asymmetry of influence . → Các truyền thống địa phương bị đe dọa vì chúng bị lu mờ bởi sự ảnh hưởng rộng khắp của các nền văn hóa thống trị toàn cầu (đặc biệt là văn hóa phương Tây). A. are overshadowed by the widespread influence of dominant global cultures (bị lu mờ bởi ảnh hưởng lan rộng của các nền văn hóa thống trị toàn cầu)",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "B đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "C lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "D đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            }
+          ]
+        },
+        {
+          "num": 32,
+          "stem": "The word circulate in paragraph 1 mostly means ______.",
+          "options": [
+            "contaminate",
+            "disseminate",
+            "accommodate",
+            "exaggerate"
+          ],
+          "answerIndex": 1,
+          "subSkill": "detail_comprehension",
+          "evidenceQuote": "Through film, television, and music, dominant cultures circulate their narratives across borders, shaping consumer tastes and social norms worldwide.",
+          "explanationVi": "Through film, television, and music, dominant cultures circulate their narratives across borders… Circulate trong ngữ cảnh này có nghĩa là truyền bá, phổ biến rộng rãi (to spread or distribute widely). B. disseminate (phổ biến, truyền bá) – đồng nghĩa với circulate.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "A đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 2,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "C đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 3,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "D đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            }
+          ]
+        },
+        {
+          "num": 33,
+          "stem": "Which of the following best paraphrases the underlined sentence in paragraph 2?",
+          "options": [
+            "While contact with foreign customs can promote cosmopolitan values, the uncontrolled spread of external cultures frequently reflects cultural imperialism.",
+            "Because interaction with foreign customs can cultivate a cosmopolitan outlook, unregulated cultural dissemination often resembles a form of cultural imperialism.",
+            "Engagement with overseas traditions can promote global-mindedness; therefore, excessive cultural diffusion may reduce cultural imperialism.",
+            "Whereas foreign cultural exposure has the potential to nurture cosmopolitanism, restricted dissemination commonly perpetuates cultural imperialism."
+          ],
+          "answerIndex": 0,
+          "subSkill": "paraphrase_sentence",
+          "evidenceQuote": "Yet the same process jeopardizes local traditions, which struggle to remain visible.",
+          "explanationVi": "On one hand, exposure to foreign traditions can foster cosmopolitanism; on the other, unchecked dissemination often mirrors cultural imperialism. Dịch: Một mặt, tiếp xúc với truyền thống nước ngoài có thể nuôi dưỡng chủ nghĩa thế giới; mặt khác, sự phổ biến không được kiểm soát thường phản ánh chủ nghĩa đế quốc văn hóa. A. While contact with foreign customs can promote cosmopolitan values, the uncontrolled spread of external cultures frequently reflects cultural imperialism. (Trong khi tiếp xúc với phong tục nước ngoài có thể thúc đẩy các giá trị thế giới, thì sự lan truyền không kiểm soát của các nền văn hóa bên ngoài thường phản ánh chủ nghĩa đế quốc văn hóa.) → Giữ nguyên cấu trúc tương phản (&#8220;while&#8",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "B lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "C lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 34,
+          "stem": "The word This in paragraph 2 refers to ______.",
+          "options": [
+            "The privileging of dominant powers in media flows",
+            "The enrichment of cultural hybridity through globalization",
+            "The rejection of imported media by emerging economies",
+            "The equal coexistence of cosmopolitan traditions"
+          ],
+          "answerIndex": 0,
+          "subSkill": "reference",
+          "evidenceQuote": "This tension becomes especially evident in emerging economies, where imported media frequently eclipses domestic production.",
+          "explanationVi": "Scholars debate whether globalization enriches cultural hybridity or erodes distinctiveness. On one hand, exposure to foreign traditions can foster cosmopolitanism; on the other, unchecked dissemination often mirrors cultural imperialism. Media theorist John Tomlinson has argued that global flows of content tend to privilege dominant powers, marginalizing local voices. This tension becomes especially evident in emerging economies, where imported media frequently eclipses domestic production. &#8220;This tension&#8221; (sự căng thẳng này) đề cập đến mâu thuẫn / xung đột vừa được nhắc đến ở câu trước. Câu trước đó nói: &#8220;global flows of content tend to privilege dominant powers, marginalizing local voices&#8",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "B lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "C lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 35,
+          "stem": "Which of the following best summarises paragraph 3?",
+          "options": [
+            "Through processes of resistance, adaptation, and negotiation, media redefines culture and produces hybrid identities, even as corporations standardize cultural products and foster diversity.",
+            "Rather than merely transmitting culture passively, the media continuously reshapes cultural values through adaptation and resistance, producing hybrid identities globally.",
+            "Media reshapes culture through negotiation, adaptation and resistance, forming hybrid identities while corporations standardize content, reducing diversity.",
+            "Media influences cultural evolution through adaptation and resistance, weakening hybrid identities while corporate standardization contributes to the decline of cultural diversity."
+          ],
+          "answerIndex": 2,
+          "subSkill": "main_idea_summary",
+          "evidenceQuote": "of Western pop culture, obliterating many regions once saturated with indigenous practices, illustrates the asymmetry of influence.",
+          "explanationVi": "Importantly, the media does not simply transmit culture passively; it reframes it. Content is adapted, or resisted, producing hybrid identities. &#8230; Nonetheless, corporations seeking profit standardize cultural products to reach wider audiences, thereby reducing diversity. Truyền thông tái định hình văn hóa (reframes) thông qua thích nghi, kháng cự → tạo ra bản sắc lai ghép (hybrid identities). Tuy nhiên, các tập đoàn tìm kiếm lợi nhuận sẽ chuẩn hóa sản phẩm văn hóa → làm giảm đa dạng.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "A lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 1,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "B lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 36,
+          "stem": "According to paragraph 3, why do corporations standardize cultural products?",
+          "options": [
+            "to preserve cultural uniqueness across regions",
+            "to make products suitable for broader commercial goals",
+            "to encourage resistance to dominant cultural forms",
+            "to strengthen local cultural identities"
+          ],
+          "answerIndex": 1,
+          "subSkill": "detail_comprehension",
+          "evidenceQuote": "of Western pop culture, obliterating many regions once saturated with indigenous practices, illustrates the asymmetry of influence.",
+          "explanationVi": "Nonetheless, corporations seeking profit standardize cultural products to reach wider audiences, thereby reducing diversity. → Các tập đoàn tìm kiếm lợi nhuận chuẩn hóa sản phẩm văn hóa để tiếp cận nhiều khán giả hơn, do đó làm giảm sự đa dạng. B. to make products suitable for broader commercial goals (để làm cho sản phẩm phù hợp với các mục tiêu thương mại rộng lớn hơn) – Đúng, vì &#8220;reach wider audiences&#8221; chính là mục tiêu thương mại.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "A lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "C lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 37,
+          "stem": "What is the primary purpose of grassroots initiatives mentioned in the passage?",
+          "options": [
+            "to increase commercial competitiveness in global media industries",
+            "to reinforce national control over international broadcasting flows",
+            "to enable local communities to produce and share their own narratives",
+            "to replace existing cultural policies with market-driven strategies"
+          ],
+          "answerIndex": 2,
+          "subSkill": "detail_comprehension",
+          "evidenceQuote": "Meanwhile, grassroots initiatives empower marginalized communities to produce their own narratives, counteracting dominant scripts.",
+          "explanationVi": "Meanwhile, grassroots initiatives empower marginalized communities to produce their own narratives, counteracting dominant scripts. → Các sáng kiến cơ sở trao quyền cho cộng đồng bị gạt ra ngoài lề để tạo ra những câu chuyện của riêng họ, chống lại những kịch bản thống trị. C. để cho phép cộng đồng địa phương sản xuất và chia sẻ câu chuyện của riêng họ – Đúng.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "A lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 1,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "B đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 38,
+          "stem": "Where in the passage does the following sentence best fit?\nWithout comprehensive regulation, market forces will likely continue to privilege dominant\nmedia powers at the expense of diversity.",
+          "options": [
+            "[I]",
+            "[II]",
+            "[III]",
+            "[IV]"
+          ],
+          "answerIndex": 3,
+          "subSkill": "sentence_insertion",
+          "evidenceQuote": "[IV] The challenge, therefore, is not merely technical but ethical: how to balance cultural exchange with cultural survival.",
+          "explanationVi": "Câu cần chèn: &#8220;Without comprehensive regulation, market forces will likely continue to privilege dominant media powers at the expense of diversity.&#8221; (Nếu không có quy định toàn diện, các lực lượng thị trường sẽ có khả năng tiếp tục ưu tiên các cường quốc truyền thông thống trị, gây tổn hại đến sự đa dạng.) Vị trí [IV] nằm sau câu: &#8220;Still, critics warn that without structural reforms in global media markets, such efforts may remain insufficient.&#8221; (Tuy nhiên, các nhà phê bình cảnh báo rằng nếu không có cải cách cấu trúc trong thị trường truyền thông toàn cầu, những nỗ lực như vậy có thể vẫn chưa đủ.) Lý do: Cả hai câu đều nói về hậu quả của việc thiếu can thiệp/quy định (without structural",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "A đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 1,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "B đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 2,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "C đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            }
+          ]
+        },
+        {
+          "num": 39,
+          "stem": "Which of the following can be inferred from the passage?",
+          "options": [
+            "The expansion of global media networks primarily depends on technological innovation rather than cultural considerations.",
+            "Ethical concerns arise because decisions about media dissemination inevitably influence which cultures are preserved or marginalized.",
+            "The ethical dimension of globalization can only be addressed through stricter censorship of foreign media content.",
+            "Advances in communication technology have effectively eliminated conflicts between cultural exchange and cultural preservation."
+          ],
+          "answerIndex": 1,
+          "subSkill": "inference",
+          "evidenceQuote": "Through film, television, and music, dominant cultures circulate their narratives across borders, shaping consumer tastes and social norms worldwide.",
+          "explanationVi": "Đoạn văn kết luận: &#8220;The challenge, therefore, is not merely technical but ethical: how to balance cultural exchange with cultural survival.&#8221; → Thách thức không chỉ là kỹ thuật mà còn là đạo đức: làm thế nào để cân bằng trao đổi văn hóa với sự tồn tại của văn hóa. Suy luận: Các quyết định về phân phối truyền thông (ai được lên tiếng, nội dung nào được phổ biến) sẽ ảnh hưởng trực tiếp đến việc nền văn hóa nào được bảo tồn, nền văn hóa nào bị bên lề. Chính vì vậy, vấn đề trở thành đạo đức – không chỉ là kỹ thuật.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "A lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy tuyệt đối hóa (Extreme)",
+              "noteVi": "C dùng từ khẳng định tuyệt đối (only/always/never/all...) vượt mức đoạn văn."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 40,
+          "stem": "Which of the following best summarises the entire passage?",
+          "options": [
+            "The passage argues that globalization, by diffusing dominant cultural forms through mass media, invariably secures pluralism and guarantees that indigenous practices will prosper alongside imported traditions.",
+            "The text explores how global media simultaneously promotes cultural exchange and threatens diversity, underscores the risks of homogenization, and considers policy and grassroots strategies to sustain pluralism in the face of corporate power.",
+            "The article maintains that grassroots media activism has effectively neutralized the dangers of cultural imperialism, leaving only minor technical challenges for policymakers to address in the global marketplace.",
+            "The author concludes that cultural homogenization is an inevitable outcome of globalization, contending that no political or community interventions are capable of mitigating its destructive effects on local traditions."
+          ],
+          "answerIndex": 1,
+          "subSkill": "main_idea_summary",
+          "evidenceQuote": "In the era of globalization, mass media has emerged as both a conduit of cultural exchange and a catalyst of cultural homogenization.",
+          "explanationVi": "Toàn bộ đoạn văn bàn về vai trò của truyền thông đại chúng trong bối cảnh toàn cầu hóa, vừa là cầu nối trao đổi văn hóa vừa là chất xúc tác cho sự đồng nhất hóa văn hóa. Tác giả chỉ ra: Nguy cơ truyền thống địa phương bị lu mờ (đoạn 1). Sự căng thẳng giữa việc làm giàu văn hóa lai ghép và chủ nghĩa đế quốc văn hóa (đoạn 2). Hành vi chuẩn hóa của các tập đoàn làm giảm đa dạng (đoạn 3). Các chiến lược bảo vệ đa dạng: hạn ngạch, sáng kiến cơ sở, cải cách cấu trúc (đoạn 4).",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "A lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy tuyệt đối hóa (Extreme)",
+              "noteVi": "C dùng từ khẳng định tuyệt đối (only/always/never/all...) vượt mức đoạn văn."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

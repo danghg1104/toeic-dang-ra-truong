@@ -5,7 +5,11 @@
   "main": "server.js",
   "scripts": {
     "start": "node server.js",
-    "copy-assets": "node -e \"const fs=require('fs'); fs.mkdirSync('www', {recursive:true}); ['index.html','manifest.json','sw.js','icon-192.png','icon-512.png','favicon.ico','app.ico'].forEach(f => fs.existsSync(f) && fs.copyFileSync(f, 'www/' + f)); if(fs.existsSync('js')) fs.cpSync('js', 'www/js', {recursive:true}); if(fs.existsSync('css')) fs.cpSync('css', 'www/css', {recursive:true}); if(fs.existsSync('assets')) fs.cpSync('assets', 'www/assets', {recursive:true}); if(fs.existsSync('audio')) fs.cpSync('audio', 'www/audio', {recursive:true}); if(fs.existsSync('data')) fs.cpSync('data', 'www/data', {recursive:true, filter:(src)=>!src.includes('ets2026_raw')&&!src.endsWith('.pdf')&&!src.includes('listening_neural_archive')}); console.log('Assets copied to www!');\"",
+    "build:css": "node scripts/build-css.js",
+    "build:js": "node scripts/build-js.js",
+    "test": "node scripts/run-tests.js",
+    "copy-assets": "node scripts/copy-assets.js",
+    "copy-assets:full": "node scripts/copy-assets.js --with-wasm",
     "sync": "npm run copy-assets && npx cap sync",
     "open:android": "npm run sync && npx cap open android"
   },
@@ -18,13 +22,18 @@
     "@capacitor/cli": "^8.5.3",
     "@capacitor/core": "^8.5.3",
     "@google/genai": "^2.32.0",
+    "@huggingface/transformers": "^4.3.2",
     "canvas-confetti": "^1.9.4",
+    "compromise": "^14.21.0",
+    "harper.js": "^3.2.0",
     "lottie-web": "^5.13.0",
     "motion": "^14.7.1",
     "ws": "^8.18.0"
   },
   "devDependencies": {
+    "esbuild": "^0.28.2",
     "pdf-parse": "^2.4.5",
-    "puppeteer-core": "^25.15.0"
+    "puppeteer-core": "^25.15.0",
+    "tailwindcss": "^3.4.17"
   }
 }

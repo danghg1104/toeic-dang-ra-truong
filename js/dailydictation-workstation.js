@@ -93,10 +93,7 @@ if (typeof module !== 'undefined' && module.exports) module.exports.normalizeDic
 
             // Completed challenges tracking for strict idempotency
             this.completedKeys = new Set();
-            try {
-                const savedCompleted = localStorage.getItem('dailydictation_completed_keys');
-                if (savedCompleted) this.completedKeys = new Set(JSON.parse(savedCompleted));
-            } catch (e) {}
+            this._reloadCompletedKeys();
             this._autoNextTimeout = null;
 
             // Catalog filters
@@ -131,6 +128,24 @@ if (typeof module !== 'undefined' && module.exports) module.exports.normalizeDic
             this.initAudioEvents();
             this.initSpeechRecognition();
             this.initKeyboardShortcuts();
+        }
+
+        _ddKey(baseKey) {
+            return (window.ScopedStorage && typeof window.ScopedStorage.getKey === 'function')
+                ? window.ScopedStorage.getKey(baseKey)
+                : baseKey;
+        }
+
+        _reloadCompletedKeys() {
+            this.completedKeys = new Set();
+            try {
+                const savedCompleted = localStorage.getItem(this._ddKey('dailydictation_completed_keys'));
+                if (savedCompleted) this.completedKeys = new Set(JSON.parse(savedCompleted));
+            } catch (e) {}
+        }
+
+        reloadForActiveUser() {
+            this._reloadCompletedKeys();
         }
 
         // =========================================================================
@@ -1343,13 +1358,14 @@ if (typeof module !== 'undefined' && module.exports) module.exports.normalizeDic
             if (isFirstCorrect) {
                 this.completedKeys.add(challengeKey);
                 try {
-                    localStorage.setItem('dailydictation_completed_keys', JSON.stringify([...this.completedKeys]));
+                    localStorage.setItem(this._ddKey('dailydictation_completed_keys'), JSON.stringify([...this.completedKeys]));
                     const lv = String(this.activeLesson?.vocabLevel || this.selectedLevel || 'A2').toUpperCase();
-                    const byLv = JSON.parse(localStorage.getItem('dictation_done_by_level_v1') || '{}') || {};
+                    const byLvKey = this._ddKey('dictation_done_by_level_v1');
+                    const byLv = JSON.parse(localStorage.getItem(byLvKey) || '{}') || {};
                     const arr = new Set(Array.isArray(byLv[lv]) ? byLv[lv] : []);
                     arr.add(challengeKey);
                     byLv[lv] = Array.from(arr);
-                    localStorage.setItem('dictation_done_by_level_v1', JSON.stringify(byLv));
+                    localStorage.setItem(byLvKey, JSON.stringify(byLv));
                     if (window.PersonalizedRoadmapEngine && typeof window.PersonalizedRoadmapEngine.syncCefrCredits === 'function') {
                         window.PersonalizedRoadmapEngine.syncCefrCredits();
                     }

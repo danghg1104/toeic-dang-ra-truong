@@ -1,0 +1,1325 @@
+{
+  "examId": "thpt-2025-17",
+  "title": "Đề Chuẩn Cấu Trúc GDPT 2018 — Bộ Mẫu Số 08",
+  "year": 2025,
+  "sourceType": "de_chuan_2025",
+  "difficultyBand": "easy",
+  "durationMinutes": 50,
+  "totalQuestions": 40,
+  "fingerprint": "61519e915c48",
+  "sections": [
+    {
+      "sectionId": "s1-announcement_cloze",
+      "questionType": "announcement_cloze",
+      "questionRange": [
+        1,
+        6
+      ],
+      "instruction": "Read the following advertisement and mark the letter A, B, C or D on your answer sheet to indicate the option that best fits each of the numbered blanks from 1 to 6:",
+      "passageText": "JOIN THE FITNESS REVOLUTION\nAre you looking to get (1)_____ shape but don’t know where to start? Our online fitness platform gives you\naccess to the best workouts to fit your schedule. Whether you prefer yoga, cardio, or strength training, we’ve\ngot something for everyone. You can (2)_____ our workouts anytime, anywhere, without needing any special\nequipment. Plus, our expert trainers are always available to help (3)_____ your form and provide tips for\nimprovement. Don't wait to (4)_____ your fitness goals – sign up today and enjoy a free month of workouts!\nNo matter your fitness level, you'll (5)_____ results and feel better than ever. Remember, your journey\n(6)_____ with the first step.",
+      "questions": [
+        {
+          "num": 1,
+          "stem": "",
+          "options": [
+            "off",
+            "in",
+            "up",
+            "on"
+          ],
+          "answerIndex": 1,
+          "subSkill": "word_choice",
+          "evidenceQuote": "JOIN THE FITNESS REVOLUTION Are you looking to get (1)_____ shape but don’t know where to start?",
+          "explanationVi": "Chọn B (in). Đối chiếu sắc thái nghĩa của 4 từ cùng từ loại để chọn từ khớp nhất với chủ đề đoạn. Ngữ cảnh tại chỗ trống (1): \"JOIN THE FITNESS REVOLUTION Are you looking to get (1)_____ shape but don’t know where to start?\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy word_choice",
+              "noteVi": "A (off) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy word_choice",
+              "noteVi": "C (up) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_choice",
+              "noteVi": "D (on) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 2,
+          "stem": "",
+          "options": [
+            "skip",
+            "access",
+            "complete",
+            "ignore"
+          ],
+          "answerIndex": 1,
+          "subSkill": "word_choice",
+          "evidenceQuote": "You can (2)_____ our workouts anytime, anywhere, without needing any special equipment.",
+          "explanationVi": "Chọn B (access). Đối chiếu sắc thái nghĩa của 4 từ cùng từ loại để chọn từ khớp nhất với chủ đề đoạn. Ngữ cảnh tại chỗ trống (2): \"You can (2)_____ our workouts anytime, anywhere, without needing any special equipment.\". Đối chiếu từ vựng: Đúng B (access): quyền truy cập hệ thống.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy word_choice",
+              "noteVi": "A (skip) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy word_choice",
+              "noteVi": "C (complete) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_choice",
+              "noteVi": "D (ignore) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 3,
+          "stem": "",
+          "options": [
+            "take",
+            "advise",
+            "correct",
+            "adapt"
+          ],
+          "answerIndex": 2,
+          "subSkill": "word_choice",
+          "evidenceQuote": "Plus, our expert trainers are always available to help (3)_____ your form and provide tips for improvement.",
+          "explanationVi": "Chọn C (correct). Đối chiếu sắc thái nghĩa của 4 từ cùng từ loại để chọn từ khớp nhất với chủ đề đoạn. Ngữ cảnh tại chỗ trống (3): \"Plus, our expert trainers are always available to help (3)_____ your form and provide tips for improvement.\". Đối chiếu từ vựng: Đúng C (correct): chính xác, sửa đúng.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy word_choice",
+              "noteVi": "A (take) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy word_choice",
+              "noteVi": "B (advise) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_choice",
+              "noteVi": "D (adapt) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 4,
+          "stem": "",
+          "options": [
+            "reach",
+            "find",
+            "look",
+            "search"
+          ],
+          "answerIndex": 0,
+          "subSkill": "word_choice",
+          "evidenceQuote": "Don't wait to (4)_____ your fitness goals – sign up today and enjoy a free month of workouts!",
+          "explanationVi": "Chọn A (reach). Đối chiếu sắc thái nghĩa của 4 từ cùng từ loại để chọn từ khớp nhất với chủ đề đoạn. Ngữ cảnh tại chỗ trống (4): \"Don't wait to (4)_____ your fitness goals – sign up today and enjoy a free month of workouts!\". Đối chiếu từ vựng: Nhiễu C (look): nhìn ngắm | Nhiễu D (search): tìm kiếm thông tin.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Bẫy word_choice",
+              "noteVi": "B (find) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "C (look): nhìn ngắm"
+            },
+            {
+              "idx": 3,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "D (search): tìm kiếm thông tin"
+            }
+          ]
+        },
+        {
+          "num": 5,
+          "stem": "",
+          "options": [
+            "watch",
+            "see",
+            "buy",
+            "skip"
+          ],
+          "answerIndex": 1,
+          "subSkill": "word_choice",
+          "evidenceQuote": "No matter your fitness level, you'll (5)_____ results and feel better than ever.",
+          "explanationVi": "Chọn B (see). Đối chiếu sắc thái nghĩa của 4 từ cùng từ loại để chọn từ khớp nhất với chủ đề đoạn. Ngữ cảnh tại chỗ trống (5): \"No matter your fitness level, you'll (5)_____ results and feel better than ever.\". Đối chiếu từ vựng: Đúng B (see): nhìn thấy ngắm nhìn | Nhiễu C (buy): mua sắm hàng hóa.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy word_choice",
+              "noteVi": "A (watch) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "C (buy): mua sắm hàng hóa"
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_choice",
+              "noteVi": "D (skip) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 6,
+          "stem": "",
+          "options": [
+            "begins",
+            "completes",
+            "agrees",
+            "ends"
+          ],
+          "answerIndex": 0,
+          "subSkill": "word_choice",
+          "evidenceQuote": "Remember, your journey (6)_____ with the first step.",
+          "explanationVi": "Chọn A (begins). Đối chiếu sắc thái nghĩa của 4 từ cùng từ loại để chọn từ khớp nhất với chủ đề đoạn. Ngữ cảnh tại chỗ trống (6): \"Remember, your journey (6)_____ with the first step.\".",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Bẫy word_choice",
+              "noteVi": "B (completes) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy word_choice",
+              "noteVi": "C (agrees) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_choice",
+              "noteVi": "D (ends) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sectionId": "s2-leaflet_cloze",
+      "questionType": "leaflet_cloze",
+      "questionRange": [
+        7,
+        12
+      ],
+      "instruction": "Read the following leaflet and mark the letter A, B, C or D on your answer sheet to indicate the option that bestfits each of the numbered blanks from 7 to 12.",
+      "passageText": "Tips for Better Time Management\nWant to get more done in less time? Follow these strategies for improving your productivity and focus!\nCommon Struggles:\nMany people (7)_____ effective time management, leading to stress and unfinished tasks. Research\nshows that nearly 70% of workers feel overwhelmed by their workload.\nActionable Solutions!\n● Prioritize your tasks! Start by making a to-do list and (8)_____ the most important tasks first.\n● Break down big projects! Tackling a large project can be daunting, but breaking it into smaller, manageable\nparts helps (9)_____ progress without feeling overwhelmed.\n● Avoid distractions! (10)_____ multitasking, focus on one task at a time to (11)_____ your efficiency.\n● Take breaks! Give yourself regular breaks to rest and recharge, which can help maintain a higher (12)_____\nof productivity.",
+      "questions": [
+        {
+          "num": 7,
+          "stem": "",
+          "options": [
+            "lack",
+            "excel",
+            "organize",
+            "have"
+          ],
+          "answerIndex": 0,
+          "subSkill": "word_choice",
+          "evidenceQuote": "Common Struggles: Many people (7)_____ effective time management, leading to stress and unfinished tasks.",
+          "explanationVi": "Chọn A (lack). Đối chiếu sắc thái nghĩa của 4 từ cùng từ loại để chọn từ khớp nhất với chủ đề đoạn. Ngữ cảnh tại chỗ trống (7): \"Common Struggles: Many people (7)_____ effective time management, leading to stress and unfinished tasks.\". Đối chiếu từ vựng: Nhiễu C (organize): sắp xếp phân loại hồ sơ.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Bẫy word_choice",
+              "noteVi": "B (excel) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "C (organize): sắp xếp phân loại hồ sơ"
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_choice",
+              "noteVi": "D (have) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 8,
+          "stem": "",
+          "options": [
+            "skip",
+            "compete",
+            "avoid",
+            "tackle"
+          ],
+          "answerIndex": 3,
+          "subSkill": "word_choice",
+          "evidenceQuote": "Start by making a to-do list and (8)_____ the most important tasks first.",
+          "explanationVi": "Chọn D (tackle). Đối chiếu sắc thái nghĩa của 4 từ cùng từ loại để chọn từ khớp nhất với chủ đề đoạn. Ngữ cảnh tại chỗ trống (8): \"Start by making a to-do list and (8)_____ the most important tasks first.\". Đối chiếu từ vựng: Nhiễu B (compete): Cạnh tranh, đua tài, ganh đua.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy word_choice",
+              "noteVi": "A (skip) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "B (compete): Cạnh tranh, đua tài, ganh đua"
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy word_choice",
+              "noteVi": "C (avoid) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 9,
+          "stem": "",
+          "options": [
+            "install",
+            "pause",
+            "ensure",
+            "discourage"
+          ],
+          "answerIndex": 2,
+          "subSkill": "word_choice",
+          "evidenceQuote": "Tackling a large project can be daunting, but breaking it into smaller, manageable parts helps (9)_____ progress without feeling overwhelmed.",
+          "explanationVi": "Chọn C (ensure). Đối chiếu sắc thái nghĩa của 4 từ cùng từ loại để chọn từ khớp nhất với chủ đề đoạn. Ngữ cảnh tại chỗ trống (9): \"Tackling a large project can be daunting, but breaking it into smaller, manageable parts helps (9)_____ progress without feeling overwhelmed.\". Đối chiếu từ vựng: Nhiễu A (install): cài đặt chương trình.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "A (install): cài đặt chương trình"
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy word_choice",
+              "noteVi": "B (pause) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_choice",
+              "noteVi": "D (discourage) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 10,
+          "stem": "",
+          "options": [
+            "Instead of",
+            "Due to",
+            "While",
+            "In case of"
+          ],
+          "answerIndex": 0,
+          "subSkill": "phrasal_or_collocation",
+          "evidenceQuote": "(10)_____ multitasking, focus on one task at a time to (11)_____ your efficiency.",
+          "explanationVi": "Chọn A (Instead of). Kiểm tra cụm động từ (phrasal verb) hoặc collocation cố định hợp ngữ cảnh. Ngữ cảnh tại chỗ trống (10): \"(10)_____ multitasking, focus on one task at a time to (11)_____ your efficiency.\". Đối chiếu từ vựng: Nhiễu C (While): trong khi, trong lúc.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Bẫy phrasal_or_collocation",
+              "noteVi": "B (Due to) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "C (While): trong khi, trong lúc"
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy phrasal_or_collocation",
+              "noteVi": "D (In case of) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 11,
+          "stem": "",
+          "options": [
+            "slow",
+            "boost",
+            "limit",
+            "stop"
+          ],
+          "answerIndex": 1,
+          "subSkill": "word_choice",
+          "evidenceQuote": "(10)_____ multitasking, focus on one task at a time to (11)_____ your efficiency.",
+          "explanationVi": "Chọn B (boost). Đối chiếu sắc thái nghĩa của 4 từ cùng từ loại để chọn từ khớp nhất với chủ đề đoạn. Ngữ cảnh tại chỗ trống (11): \"(10)_____ multitasking, focus on one task at a time to (11)_____ your efficiency.\". Đối chiếu từ vựng: Nhiễu D (stop): điểm dừng đỗ xe.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy word_choice",
+              "noteVi": "A (slow) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy word_choice",
+              "noteVi": "C (limit) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "D (stop): điểm dừng đỗ xe"
+            }
+          ]
+        },
+        {
+          "num": 12,
+          "stem": "",
+          "options": [
+            "level",
+            "drop",
+            "decrease",
+            "soar"
+          ],
+          "answerIndex": 0,
+          "subSkill": "word_choice",
+          "evidenceQuote": "Give yourself regular breaks to rest and recharge, which can help maintain a higher (12)_____ of productivity.",
+          "explanationVi": "Chọn A (level). Đối chiếu sắc thái nghĩa của 4 từ cùng từ loại để chọn từ khớp nhất với chủ đề đoạn. Ngữ cảnh tại chỗ trống (12): \"Give yourself regular breaks to rest and recharge, which can help maintain a higher (12)_____ of productivity.\". Đối chiếu từ vựng: Đúng A (level): cấp độ, trình độ | Nhiễu D (soar): bay vút lên, tăng vọt.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Bẫy word_choice",
+              "noteVi": "B (drop) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy word_choice",
+              "noteVi": "C (decrease) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "D (soar): bay vút lên, tăng vọt"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sectionId": "s3-arrangement",
+      "questionType": "arrangement",
+      "questionRange": [
+        13,
+        17
+      ],
+      "instruction": "Mark the letter A, B, C or D on your answer sheet to indicate the best arrangement of utterances or sentences to make a meaningful exchange or text in each of thefollowing questions from 13 to 17.",
+      "passageText": "",
+      "questions": [
+        {
+          "num": 13,
+          "stem": "a. David: Hey, Sarah! You’ve been traveling a lot lately, right?\nb. David: That's amazing! How was the experience?\nc. Sarah: Hi, David! Yes, I just got back from Europe.",
+          "options": [
+            "a-b-c",
+            "c-a-b",
+            "a-c-b",
+            "b-a-c"
+          ],
+          "answerIndex": 2,
+          "subSkill": "dialogue_order",
+          "evidenceQuote": "",
+          "explanationVi": "Đáp án đúng là C (a-c-b). Câu 'a' đứng đầu vì có lời chào / câu hỏi mở đầu tự nhiên; nối tiếp theo c. (câu triển khai chi tiết mạch ý liền trước) → b. (lời chào / câu hỏi mở đầu tự nhiên). Loại các phương án mở bằng (c, b) vì không phù hợp làm câu dẫn đầu đoạn.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Đứt mạch liên kết",
+              "noteVi": "A đảo sai trật tự chuyển ý sau câu 'a'."
+            },
+            {
+              "idx": 1,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "B đặt 'c.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "D đặt 'b.' lên đầu trong khi câu này mang lời chào / câu hỏi mở đầu tự nhiên."
+            }
+          ]
+        },
+        {
+          "num": 14,
+          "stem": "a. Kate: I’m starting with landscapes, but I want to try portraits eventually.\nb. Kate: I’ve decided to take up painting as a hobby.\nc. Anna: That sounds like a lot of fun!\nd. Kate: Yeah, it helps me relax after work.\ne. Anna: What kind of painting are you doing?",
+          "options": [
+            "a-c-e-b-d",
+            "b-c-d-e-a",
+            "a-d-c-e-b",
+            "a-b-d-c-e"
+          ],
+          "answerIndex": 1,
+          "subSkill": "dialogue_order",
+          "evidenceQuote": "",
+          "explanationVi": "Đáp án đúng là B (b-c-d-e-a). Câu 'b' đứng đầu vì có câu giới thiệu chủ đề / bối cảnh mở đầu; nối tiếp theo c. (câu triển khai chi tiết mạch ý liền trước) → d. (câu triển khai chi tiết mạch ý liền trước). Loại các phương án mở bằng (a) vì không phù hợp làm câu dẫn đầu đoạn.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "A đặt 'a.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "C đặt 'a.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "D đặt 'a.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            }
+          ]
+        },
+        {
+          "num": 15,
+          "stem": "Hi Josh,\na. I managed to fix the issue with my laptop, thanks to your advice.\nb. It was just a small technical glitch, but I wouldn't have figured it out on my own.\nc. Now it’s running smoothly, and I can get back to work.\nd. By the way, let’s grab coffee sometime next week!\ne. I’d love to hear about your latest project.\nBest,\nEmma",
+          "options": [
+            "a-b-c-d-e",
+            "b-a-d-c-e",
+            "a-c-b-e-d",
+            "a-b-e-c-d"
+          ],
+          "answerIndex": 0,
+          "subSkill": "paragraph_order",
+          "evidenceQuote": "",
+          "explanationVi": "Đáp án đúng là A (a-b-c-d-e). Câu 'a' đứng đầu vì có câu giới thiệu chủ đề / bối cảnh mở đầu; nối tiếp theo b. (cụm/đại từ hồi chỉ quy chiếu về danh từ vừa nêu) → c. (câu triển khai chi tiết mạch ý liền trước). Loại các phương án mở bằng (b) vì không phù hợp làm câu dẫn đầu đoạn.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "B đặt 'b.' lên đầu trong khi câu này mang cụm/đại từ hồi chỉ quy chiếu về danh từ vừa nêu."
+            },
+            {
+              "idx": 2,
+              "tag": "Đứt mạch liên kết",
+              "noteVi": "C đảo sai trật tự chuyển ý sau câu 'a'."
+            },
+            {
+              "idx": 3,
+              "tag": "Đứt mạch liên kết",
+              "noteVi": "D đảo sai trật tự chuyển ý sau câu 'a'."
+            }
+          ]
+        },
+        {
+          "num": 16,
+          "stem": "a. Having a daily routine really keeps me organized.\nb. I start my day with a short meditation session followed by a healthy breakfast.\nc. Then, I plan out my tasks and set aside time for each.\nd. This helps me stay productive throughout the day without feeling overwhelmed.\ne. In the end, I feel much more accomplished and balanced.",
+          "options": [
+            "a-c-b-d-e",
+            "a-b-c-d-e",
+            "b-c-a-e-d",
+            "a-d-c-b-e"
+          ],
+          "answerIndex": 1,
+          "subSkill": "paragraph_order",
+          "evidenceQuote": "",
+          "explanationVi": "Đáp án đúng là B (a-b-c-d-e). Câu 'a' đứng đầu vì có câu giới thiệu chủ đề / bối cảnh mở đầu; nối tiếp theo b. (câu triển khai chi tiết mạch ý liền trước) → c. (câu triển khai chi tiết mạch ý liền trước). Loại các phương án mở bằng (b) vì không phù hợp làm câu dẫn đầu đoạn.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Đứt mạch liên kết",
+              "noteVi": "A đảo sai trật tự chuyển ý sau câu 'a'."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "C đặt 'b.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            },
+            {
+              "idx": 3,
+              "tag": "Đứt mạch liên kết",
+              "noteVi": "D đảo sai trật tự chuyển ý sau câu 'a'."
+            }
+          ]
+        },
+        {
+          "num": 17,
+          "stem": "a. The local park has been renovated and now features a brand -new playground.\nb. However, the increase in visitors has led to some littering issues.\nc. Many families and children enjoy spending time there on weekends.\nd. To address this, the city plans to install more trash bins and hire extra staff for maintenance.\ne. Overall, it’s a great improvement, but keeping the park clean will require community effort.",
+          "options": [
+            "a-c-b-d-e",
+            "a-b-e-c-d",
+            "a-c-d-b-e",
+            "a-d-b-c-e"
+          ],
+          "answerIndex": 0,
+          "subSkill": "paragraph_order",
+          "evidenceQuote": "",
+          "explanationVi": "Đáp án đúng là A (a-c-b-d-e). Câu 'a' đứng đầu vì có câu giới thiệu chủ đề / bối cảnh mở đầu; nối tiếp theo c. (câu triển khai chi tiết mạch ý liền trước) → b. (từ nối chuyển ý tương phản (However/Yet...)). Các phương án còn lại làm đứt quy chiếu giữa câu trước và câu sau.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Đứt mạch liên kết",
+              "noteVi": "B đảo sai trật tự chuyển ý sau câu 'a'."
+            },
+            {
+              "idx": 2,
+              "tag": "Đứt mạch liên kết",
+              "noteVi": "C đảo sai trật tự chuyển ý sau câu 'a'."
+            },
+            {
+              "idx": 3,
+              "tag": "Đứt mạch liên kết",
+              "noteVi": "D đảo sai trật tự chuyển ý sau câu 'a'."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sectionId": "s4-information_filling",
+      "questionType": "information_filling",
+      "questionRange": [
+        18,
+        22
+      ],
+      "instruction": "Read the following passage about effective English language learning and mark the letter A, B, C or D on your answer sheet to indicate the option that best fits each of the numbered blanks from from 18 to 22.",
+      "passageText": "Learning a new language, especially English, can be both challenging and rewarding. To maximize your\nlanguage learning potential, it's essential to adopt effective strategies. (18) _________. By understanding your\nlearning style and setting clear goals, you can create a personalized learning plan.\nOne of the most effective ways to improve your English is through consistent practice. (19) _________.\nThis could involve reading books, articles, or news, watching movies or TV shows, or listening to English\nsongs or podcasts.\nTo enhance your speaking skills, it's crucial to engage in regular conversation practice. (20) _________.\nJoining language exchange groups or finding a language partner can provide opportunities to practice speaking\nand receive feedback.\nWhile practice is essential, it's equally important to learn correct grammar and vocabulary. (21) _________.\nUsing grammar books, online resources, or language apps can help you master the rules of English grammar.\nIn conclusion, effective English language learning requires a combination of consistent practice, strategic\nlearning, and a positive mindset. (22) _________. By embracing these strategies, you can achieve your English\nlanguage goals and open up new opportunities.",
+      "questions": [
+        {
+          "num": 18,
+          "stem": "",
+          "options": [
+            "However, learning a new language can be time-consuming.",
+            "It is important to identify your strengths and weaknesses.",
+            "Many language learning apps are available to help you practice.",
+            "English is the most widely spoken language in the world."
+          ],
+          "answerIndex": 1,
+          "subSkill": "adverbial_or_connector_clause",
+          "evidenceQuote": "While practice is essential, it's equally important to learn correct grammar and vocabulary.",
+          "explanationVi": "Chọn B (It is important to identify your strengths and weaknesses.). Xác định mệnh đề trạng ngữ chỉ điều kiện/nhượng bộ/thời gian nối mạch ý với câu liền kề. Ngữ cảnh tại chỗ trống (18): \"While practice is essential, it's equally important to learn correct grammar and vocabulary.\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy adverbial_or_connector_clause",
+              "noteVi": "A (However, learning a new language can be time-consuming.) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy adverbial_or_connector_clause",
+              "noteVi": "C (Many language learning apps are available to help you practice.) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy adverbial_or_connector_clause",
+              "noteVi": "D (English is the most widely spoken language in the world.) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 19,
+          "stem": "",
+          "options": [
+            "Immerse yourself in the language as much as possible.",
+            "It's important to set realistic goals for your language learning journey.",
+            "Learning grammar rules can be tedious, but it's necessary.",
+            "Speaking English fluently requires a lot of practice."
+          ],
+          "answerIndex": 0,
+          "subSkill": "clause_coherence",
+          "evidenceQuote": "Learning a new language, especially English, can be both challenging and rewarding.",
+          "explanationVi": "Chọn A (Immerse yourself in the language as much as possible.). Chọn mệnh đề giữ nguyên chủ ngữ logic và nối mạch nguyên nhân – hệ quả trực tiếp với câu trước/sau chỗ trống. Ngữ cảnh tại chỗ trống (19): \"Learning a new language, especially English, can be both challenging and rewarding.\".",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "B (It's important to set realistic goals for your language learning journey.) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "C (Learning grammar rules can be tedious, but it's necessary.) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "D (Speaking English fluently requires a lot of practice.) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 20,
+          "stem": "",
+          "options": [
+            "Speaking English fluently requires a lot of practice.",
+            "It's important to find a language learning method that suits your style.",
+            "Reading English books and articles can improve your vocabulary.",
+            "Listening to English songs and podcasts can help you improve your pronunciation."
+          ],
+          "answerIndex": 0,
+          "subSkill": "clause_coherence",
+          "evidenceQuote": "In conclusion, effective English language learning requires a combination of consistent practice, strategic learning, and a positive mindset.",
+          "explanationVi": "Chọn A (Speaking English fluently requires a lot of practice.). Chọn mệnh đề giữ nguyên chủ ngữ logic và nối mạch nguyên nhân – hệ quả trực tiếp với câu trước/sau chỗ trống. Ngữ cảnh tại chỗ trống (20): \"In conclusion, effective English language learning requires a combination of consistent practice, strategic learning, and a positive mindset.\".",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "B (It's important to find a language learning method that suits your style.) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "C (Reading English books and articles can improve your vocabulary.) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "D (Listening to English songs and podcasts can help you improve your pronunciation.) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 21,
+          "stem": "",
+          "options": [
+            "It's important to find a language learning method that suits your style.",
+            "Reading English books and articles can improve your vocabulary.",
+            "Listening to English songs and podcasts can help you improve your pronunciation.",
+            "Grammar is the foundation of any language."
+          ],
+          "answerIndex": 3,
+          "subSkill": "clause_coherence",
+          "evidenceQuote": "Using grammar books, online resources, or language apps can help you master the rules of English grammar.",
+          "explanationVi": "Chọn D (Grammar is the foundation of any language.). Chọn mệnh đề giữ nguyên chủ ngữ logic và nối mạch nguyên nhân – hệ quả trực tiếp với câu trước/sau chỗ trống. Ngữ cảnh tại chỗ trống (21): \"Using grammar books, online resources, or language apps can help you master the rules of English grammar.\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "A (It's important to find a language learning method that suits your style.) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "B (Reading English books and articles can improve your vocabulary.) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "C (Listening to English songs and podcasts can help you improve your pronunciation.) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 22,
+          "stem": "",
+          "options": [
+            "In conclusion, learning a new language can be a challenging but rewarding experience.",
+            "Therefore, it's important to stay motivated and persistent.",
+            "However, don't be afraid to make mistakes.",
+            "By setting clear goals and working hard, you can achieve your language learning goals."
+          ],
+          "answerIndex": 3,
+          "subSkill": "adverbial_or_connector_clause",
+          "evidenceQuote": "By understanding your learning style and setting clear goals, you can create a personalized learning plan.",
+          "explanationVi": "Chọn D (By setting clear goals and working hard, you can achieve your language learning goals.). Xác định mệnh đề trạng ngữ chỉ điều kiện/nhượng bộ/thời gian nối mạch ý với câu liền kề. Ngữ cảnh tại chỗ trống (22): \"By understanding your learning style and setting clear goals, you can create a personalized learning plan.\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy adverbial_or_connector_clause",
+              "noteVi": "A (In conclusion, learning a new language can be a challenging but rewarding experience.) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy adverbial_or_connector_clause",
+              "noteVi": "B (Therefore, it's important to stay motivated and persistent.) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy adverbial_or_connector_clause",
+              "noteVi": "C (However, don't be afraid to make mistakes.) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sectionId": "s5-reading_8",
+      "questionType": "reading_8",
+      "questionRange": [
+        23,
+        30
+      ],
+      "instruction": "Read the following passage about career paths and mark the letter A, B, C, or D on your answer sheet to indicate the best answer to each of the following questions from 23 to 30.",
+      "passageText": "Choosing a career path is a significant decision that can impact an individual's life in various ways. Many\nfactors influence this decision, including personal interests, skills, and market demand. It's essential to find a\ncareer that aligns with one's passions and strengths to ensure long-term satisfaction and success.\nOne popular career path is in the field of technology. With the rapid advancement of technology, there is a\ngrowing demand for professionals with expertise in areas such as software development, cybersecurity, and\ndata analysis. These careers not only offer high salaries but also opportunities for continuous learning and\ngrowth.\nAnother promising field is healthcare. Careers in healthcare, such as nursing, medical research, and\nhealthcare administration, provide a chance to make a meaningful impact on people's lives. The healthcare\nindustry is also known for its job stability and growth potential.\nEducation is another vital sector that offers rewarding career paths. Teachers, school administrators, and\neducation consultants play a crucial role in shaping the future by educating the next generation. Despite the\nchallenges, careers in education are fulfilling and offer opportunities for professional development.\nEntrepreneurship is an alternative career path that attracts many individuals. Starting a business involves\nrisks but also offers the potential for significant rewards. Entrepreneurs have the freedom to innovate and\ncreate solutions that can benefit society.",
+      "questions": [
+        {
+          "num": 23,
+          "stem": "Which of the following is NOT mentioned as a factor influencing career choice?",
+          "options": [
+            "Personal interests",
+            "Market demand",
+            "Job location",
+            "Skills"
+          ],
+          "answerIndex": 2,
+          "subSkill": "negative_fact",
+          "evidenceQuote": "Choosing a career path is a significant decision that can impact an individual's life in various ways.",
+          "explanationVi": "Đáp án đúng là C (Job location). Dẫn chứng: \"Choosing a career path is a significant decision that can impact an individual's life in various ways.\". Phân tích bẫy loại trừ: A: Có nhắc trong bài (bị loại vì đề hỏi NOT/EXCEPT) · B: Có nhắc trong bài (bị loại vì đề hỏi NOT/EXCEPT) · D: Thông tin xuất hiện trong đoạn văn.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Có nhắc trong bài (bị loại vì đề hỏi NOT/EXCEPT)",
+              "noteVi": "A chứa thông tin đã đề cập (personal, interests) nên loại."
+            },
+            {
+              "idx": 1,
+              "tag": "Có nhắc trong bài (bị loại vì đề hỏi NOT/EXCEPT)",
+              "noteVi": "B chứa thông tin đã đề cập (market, demand) nên loại."
+            },
+            {
+              "idx": 3,
+              "tag": "Thông tin xuất hiện trong đoạn văn",
+              "noteVi": "D thuộc nhóm chi tiết có căn cứ trong bài đọc."
+            }
+          ]
+        },
+        {
+          "num": 24,
+          "stem": "The word \"rapid\" in paragraph 2 is closest in meaning to:",
+          "options": [
+            "slow",
+            "fast",
+            "steady",
+            "brief"
+          ],
+          "answerIndex": 1,
+          "subSkill": "closest_meaning",
+          "evidenceQuote": "With the rapid advancement of technology, there is a growing demand for professionals with expertise in areas such as software development, cybersecurity, and data analysis.",
+          "explanationVi": "Đáp án đúng là B (fast). Từ gốc \"rapid\". Câu gốc: \"With the rapid advancement of technology, there is a growing demand for professionals with expertise in areas such as software development, cybersecurity, and data analysis.\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Trái nghĩa / Lệch sắc thái",
+              "noteVi": "A (slow) không đồng nghĩa với \"rapid\" trong ngữ cảnh."
+            },
+            {
+              "idx": 2,
+              "tag": "Trái nghĩa / Lệch sắc thái",
+              "noteVi": "C (steady) không đồng nghĩa với \"rapid\" trong ngữ cảnh."
+            },
+            {
+              "idx": 3,
+              "tag": "Trái nghĩa / Lệch sắc thái",
+              "noteVi": "D (brief) không đồng nghĩa với \"rapid\" trong ngữ cảnh."
+            }
+          ]
+        },
+        {
+          "num": 25,
+          "stem": "The word \"its\" in paragraph 3 refers to:",
+          "options": [
+            "career paths",
+            "healthcare industry",
+            "meaningful impacts",
+            "opportunities"
+          ],
+          "answerIndex": 1,
+          "subSkill": "reference",
+          "evidenceQuote": "The healthcare industry is also known for its job stability and growth potential.",
+          "explanationVi": "Đáp án đúng là B (healthcare industry). Dẫn chứng: \"The healthcare industry is also known for its job stability and growth potential.\". Phân tích bẫy loại trừ: A: Sai lệch / Đảo cực chi tiết · C: Suy diễn ngoài phạm vi bài · D: Suy diễn ngoài phạm vi bài.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "A lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 2,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "C đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 3,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "D đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            }
+          ]
+        },
+        {
+          "num": 26,
+          "stem": "The word \"vital\" in paragraph 4 could be best replaced by:",
+          "options": [
+            "insignificant",
+            "minor",
+            "essential",
+            "optional"
+          ],
+          "answerIndex": 2,
+          "subSkill": "closest_meaning",
+          "evidenceQuote": "Education is another vital sector that offers rewarding career paths.",
+          "explanationVi": "Đáp án đúng là C (essential). Từ gốc \"vital\" (thiết yếu, sống còn). Câu gốc: \"Education is another vital sector that offers rewarding career paths.\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Trái nghĩa / Lệch sắc thái",
+              "noteVi": "A (insignificant) không đồng nghĩa với \"vital\" trong ngữ cảnh."
+            },
+            {
+              "idx": 1,
+              "tag": "Trái nghĩa / Lệch sắc thái",
+              "noteVi": "B (minor) không đồng nghĩa với \"vital\" trong ngữ cảnh."
+            },
+            {
+              "idx": 3,
+              "tag": "Trái nghĩa / Lệch sắc thái",
+              "noteVi": "D (optional) không đồng nghĩa với \"vital\" trong ngữ cảnh."
+            }
+          ]
+        },
+        {
+          "num": 27,
+          "stem": "Which of the following best paraphrases the underlined sentence in paragraph 5?",
+          "options": [
+            "Entrepreneurship is the only viable career path.",
+            "Starting a business is risk-free and always successful.",
+            "Entrepreneurship offers the potential for significant rewards despite the risks.",
+            "Entrepreneurs cannot create solutions that benefit society."
+          ],
+          "answerIndex": 2,
+          "subSkill": "paraphrase_sentence",
+          "evidenceQuote": "Starting a business involves risks but also offers the potential for significant rewards.",
+          "explanationVi": "Đáp án đúng là C (Entrepreneurship offers the potential for significant rewards despite the risks.). Dẫn chứng: \"Starting a business involves risks but also offers the potential for significant rewards.\". Phân tích bẫy loại trừ: A: Bẫy tuyệt đối hóa (Extreme) · B: Bẫy tuyệt đối hóa (Extreme) · D: Sai lệch / Đảo cực chi tiết.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy tuyệt đối hóa (Extreme)",
+              "noteVi": "A dùng từ khẳng định tuyệt đối (only/always/never/all...) vượt mức đoạn văn."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy tuyệt đối hóa (Extreme)",
+              "noteVi": "B dùng từ khẳng định tuyệt đối (only/always/never/all...) vượt mức đoạn văn."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 28,
+          "stem": "Which of the following is TRUE according to the passage?",
+          "options": [
+            "Technology careers offer limited opportunities for growth.",
+            "Healthcare careers lack job stability.",
+            "Careers in education are fulfilling and offer professional development.",
+            "Entrepreneurship is a risk-free career path."
+          ],
+          "answerIndex": 2,
+          "subSkill": "detail_comprehension",
+          "evidenceQuote": "Despite the challenges, careers in education are fulfilling and offer opportunities for professional development.",
+          "explanationVi": "Đáp án đúng là C (Careers in education are fulfilling and offer professional development.). Dẫn chứng: \"Despite the challenges, careers in education are fulfilling and offer opportunities for professional development.\". Phân tích bẫy loại trừ: A: Sai lệch / Đảo cực chi tiết · B: Sai lệch / Đảo cực chi tiết · D: Sai lệch / Đảo cực chi tiết.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "A lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 1,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "B lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 29,
+          "stem": "In which paragraph does the writer mention the importance of continuous learning?",
+          "options": [
+            "Paragraph 1",
+            "Paragraph 2",
+            "Paragraph 3",
+            "Paragraph 4"
+          ],
+          "answerIndex": 1,
+          "subSkill": "detail_comprehension",
+          "evidenceQuote": "These careers not only offer high salaries but also opportunities for continuous learning and growth.",
+          "explanationVi": "Đáp án đúng là B (Paragraph 2). Dẫn chứng: \"These careers not only offer high salaries but also opportunities for continuous learning and growth.\". Phân tích bẫy loại trừ: A: Suy diễn ngoài phạm vi bài · C: Suy diễn ngoài phạm vi bài · D: Suy diễn ngoài phạm vi bài.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "A đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 2,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "C đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 3,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "D đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            }
+          ]
+        },
+        {
+          "num": 30,
+          "stem": "In which paragraph does the writer explore the role of educators?",
+          "options": [
+            "Paragraph 1",
+            "Paragraph 2",
+            "Paragraph 3",
+            "Paragraph 4"
+          ],
+          "answerIndex": 3,
+          "subSkill": "detail_comprehension",
+          "evidenceQuote": "Teachers, school administrators, and education consultants play a crucial role in shaping the future by educating the next generation.",
+          "explanationVi": "Đáp án đúng là D (Paragraph 4). Dẫn chứng: \"Teachers, school administrators, and education consultants play a crucial role in shaping the future by educating the next generation.\". Phân tích bẫy loại trừ: A: Suy diễn ngoài phạm vi bài · B: Suy diễn ngoài phạm vi bài · C: Suy diễn ngoài phạm vi bài.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "A đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 1,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "B đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 2,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "C đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sectionId": "s6-reading_10",
+      "questionType": "reading_10",
+      "questionRange": [
+        31,
+        40
+      ],
+      "instruction": "Read the following passage about the impact of social media on mental health and mark the letter A, B, C, or D on your answer sheet to indicate the best answer to each of the following questions from 31 to 40.",
+      "passageText": "[I] In recent years, social media platforms have become a central part of daily life, offering users countless\nways to connect, share, and communicate. [II] While these platforms offer many advantages, experts have\nnoted rising concerns about their effects on mental health, particularly among young people (Smith &\nAnderson, 2018). [III] Studies reveal that excessive social media use can contribute to feelings of anxiety,\ndepression, and loneliness, despite its intention to promote connection and social interaction (Twenge &\nCampbell, 2019). [IV]\nA primary reason for these mental health concerns is the tendency for social media users to compare\nthemselves to others. Platforms like Instagram and Facebook often highlight idealized lifestyles, leading users\nto feel inadequate about their own lives. Additionally, the constant notifications and messages contribute to a\n\"fear of missing out,\" or FOMO, which keeps individuals in a cycle of checking their phones, often reducing\nthe quality of sleep and overall well-being.\nThere is also a growing body of research suggesting a link between social media use and decreased attention\nspans. When users frequently switch between apps and notifications, their ability to focus for extended periods\nmay diminish (Rosen, 2019). This shift in attention can interfere with productivity, especially in academic and\nprofessional settings, where sustained focus is essential.\nAddressing these challenges requires a multi-faceted approach. Some mental health professionals suggest\nlimiting screen time and setting boundaries, such as \"device-free\" hours before bedtime. Others recommend\nengaging in offline activities, like reading or exercising, to reduce dependence on social media and build\nhealthier habits. According to psychologists, such strategies can enhance mental resilience and allow for more\nmeaningful, balanced relationships (Robinson & Smith, 2020).\n(Adapted from Social Media and Mental Health Research by Twenge, Rosen, and colleagues)",
+      "questions": [
+        {
+          "num": 31,
+          "stem": "Where in paragraph I does the following sentence best fit?\nYoung people are particularly affected due to their high engagement with these platforms.",
+          "options": [
+            "[I]",
+            "[II]",
+            "[III]",
+            "[IV]"
+          ],
+          "answerIndex": 1,
+          "subSkill": "sentence_insertion",
+          "evidenceQuote": "[II] While these platforms offer many advantages, experts have noted rising concerns about their effects on mental health, particularly among young people (Smith & Anderson, 2018).",
+          "explanationVi": "Đáp án đúng là B ([II]). Dẫn chứng: \"[II] While these platforms offer many advantages, experts have noted rising concerns about their effects on mental health, particularly among young people (Smith & Anderson, 2018).\". Phân tích bẫy loại trừ: A: Suy diễn ngoài phạm vi bài · C: Suy diễn ngoài phạm vi bài · D: Suy diễn ngoài phạm vi bài.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "A đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 2,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "C đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 3,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "D đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            }
+          ]
+        },
+        {
+          "num": 32,
+          "stem": "The phrase \"fear of missing out\" in paragraph 2 could be best replaced by ____.",
+          "options": [
+            "longing to interact",
+            "desire to know",
+            "worry of exclusion",
+            "aim of satisfaction"
+          ],
+          "answerIndex": 2,
+          "subSkill": "closest_meaning",
+          "evidenceQuote": "Additionally, the constant notifications and messages contribute to a \"fear of missing out,\" or FOMO, which keeps individuals in a cycle of checking their phones, often reducing the quality of sleep and overall well-being.",
+          "explanationVi": "Đáp án đúng là C (worry of exclusion). Từ gốc \"fear of missing out\". Câu gốc: \"Additionally, the constant notifications and messages contribute to a \"fear of missing out,\" or FOMO, which keeps individuals in a cycle of checking their phones, often reducing the quality of sleep and overall well-being.\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Trái nghĩa / Lệch sắc thái",
+              "noteVi": "A (longing to interact) không đồng nghĩa với \"fear of missing out\" trong ngữ cảnh."
+            },
+            {
+              "idx": 1,
+              "tag": "Trái nghĩa / Lệch sắc thái",
+              "noteVi": "B (desire to know) không đồng nghĩa với \"fear of missing out\" trong ngữ cảnh."
+            },
+            {
+              "idx": 3,
+              "tag": "Trái nghĩa / Lệch sắc thái",
+              "noteVi": "D (aim of satisfaction) không đồng nghĩa với \"fear of missing out\" trong ngữ cảnh."
+            }
+          ]
+        },
+        {
+          "num": 33,
+          "stem": "The word \"their\" in paragraph 3 refers to ____.",
+          "options": [
+            "users",
+            "researchers",
+            "notifications",
+            "professionals"
+          ],
+          "answerIndex": 0,
+          "subSkill": "reference",
+          "evidenceQuote": "Platforms like Instagram and Facebook often highlight idealized lifestyles, leading users to feel inadequate about their own lives.",
+          "explanationVi": "Đáp án đúng là A (users). Dẫn chứng: \"Platforms like Instagram and Facebook often highlight idealized lifestyles, leading users to feel inadequate about their own lives.\". Phân tích bẫy loại trừ: B: Suy diễn ngoài phạm vi bài · C: Suy diễn ngoài phạm vi bài · D: Suy diễn ngoài phạm vi bài.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "B đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 2,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "C đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 3,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "D đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            }
+          ]
+        },
+        {
+          "num": 34,
+          "stem": "According to paragraph 2, which of the following is NOT an effect of social media on mental\nhealth?",
+          "options": [
+            "improved self-esteem",
+            "increased anxiety",
+            "fear of missing out",
+            "sleep disruption"
+          ],
+          "answerIndex": 0,
+          "subSkill": "detail_comprehension",
+          "evidenceQuote": "[III] Studies reveal that excessive social media use can contribute to feelings of anxiety, depression, and loneliness, despite its intention to promote connection and social interaction (Twenge &",
+          "explanationVi": "Đáp án đúng là A (improved self-esteem). Dẫn chứng: \"[III] Studies reveal that excessive social media use can contribute to feelings of anxiety, depression, and loneliness, despite its intention to promote connection and social interaction (Twenge &\". Phân tích bẫy loại trừ: B: Sai lệch / Đảo cực chi tiết · C: Suy diễn ngoài phạm vi bài · D: Suy diễn ngoài phạm vi bài.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "B lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 2,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "C đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 3,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "D đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            }
+          ]
+        },
+        {
+          "num": 35,
+          "stem": "Which of the following best summarizes paragraph 3?",
+          "options": [
+            "Social media contributes to concentration issues that affect users’ academic achievements.",
+            "Notifications and app-switching harm the focus needed in professional environments.",
+            "Frequent notifications on social media can decrease users' attention spans and productivity.",
+            "Distractions from social media only affect students’ performance negatively."
+          ],
+          "answerIndex": 2,
+          "subSkill": "main_idea_summary",
+          "evidenceQuote": "A primary reason for these mental health concerns is the tendency for social media users to compare themselves to others.",
+          "explanationVi": "Đáp án đúng là C (Frequent notifications on social media can decrease users' attention spans and productivity.). Dẫn chứng: \"A primary reason for these mental health concerns is the tendency for social media users to compare themselves to others.\". Phân tích bẫy loại trừ: A: Sai lệch / Đảo cực chi tiết · B: Sai lệch / Đảo cực chi tiết · D: Bẫy tuyệt đối hóa (Extreme).",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "A lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 1,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "B lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy tuyệt đối hóa (Extreme)",
+              "noteVi": "D dùng từ khẳng định tuyệt đối (only/always/never/all...) vượt mức đoạn văn."
+            }
+          ]
+        },
+        {
+          "num": 36,
+          "stem": "The word \"enhance\" in paragraph 4 is OPPOSITE in meaning to ____.",
+          "options": [
+            "diminish",
+            "reinforce",
+            "intensify",
+            "appreciate"
+          ],
+          "answerIndex": 0,
+          "subSkill": "opposite_meaning",
+          "evidenceQuote": "According to psychologists, such strategies can enhance mental resilience and allow for more meaningful, balanced relationships (Robinson & Smith, 2020).",
+          "explanationVi": "Đáp án đúng là A (diminish). Từ gốc \"enhance\". Câu gốc: \"According to psychologists, such strategies can enhance mental resilience and allow for more meaningful, balanced relationships (Robinson & Smith, 2020).\".",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Đồng nghĩa / Lệch nghĩa (bẫy ngược đề)",
+              "noteVi": "B (reinforce): củng cố thêm, tăng cường"
+            },
+            {
+              "idx": 2,
+              "tag": "Đồng nghĩa / Lệch nghĩa (bẫy ngược đề)",
+              "noteVi": "C (intensify) không trái nghĩa với \"enhance\" trong ngữ cảnh."
+            },
+            {
+              "idx": 3,
+              "tag": "Đồng nghĩa / Lệch nghĩa (bẫy ngược đề)",
+              "noteVi": "D (appreciate): trân trọng, cảm thụ sâu sắc"
+            }
+          ]
+        },
+        {
+          "num": 37,
+          "stem": "Which of the following is TRUE according to the passage?",
+          "options": [
+            "Notifications have a minor impact on users’ attention spans.",
+            "Offline activities can help improve mental health by limiting social media use.",
+            "Social media’s primary effect is fostering productivity and interaction.",
+            "Screen time restrictions are not necessary for mental health."
+          ],
+          "answerIndex": 1,
+          "subSkill": "detail_comprehension",
+          "evidenceQuote": "Others recommend engaging in offline activities, like reading or exercising, to reduce dependence on social media and build healthier habits.",
+          "explanationVi": "Đáp án đúng là B (Offline activities can help improve mental health by limiting social media use.). Dẫn chứng: \"Others recommend engaging in offline activities, like reading or exercising, to reduce dependence on social media and build healthier habits.\". Phân tích bẫy loại trừ: A: Sai lệch / Đảo cực chi tiết · C: Sai lệch / Đảo cực chi tiết · D: Sai lệch / Đảo cực chi tiết.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "A lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "C lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 38,
+          "stem": "Which of the following best paraphrases the underlined sentence in paragraph 4?",
+          "options": [
+            "A balanced approach is required to mitigate the harmful impacts of social media.",
+            "Mental health professionals are solely responsible for regulating social media use.",
+            "With consistent screen time, individuals can build healthier online habits.",
+            "Dependence on social media requires a combination of therapeutic techniques."
+          ],
+          "answerIndex": 0,
+          "subSkill": "paraphrase_sentence",
+          "evidenceQuote": "There is also a growing body of research suggesting a link between social media use and decreased attention spans.",
+          "explanationVi": "Đáp án đúng là A (A balanced approach is required to mitigate the harmful impacts of social media.). Dẫn chứng: \"There is also a growing body of research suggesting a link between social media use and decreased attention spans.\". Phân tích bẫy loại trừ: B: Bẫy tuyệt đối hóa (Extreme) · C: Sai lệch / Đảo cực chi tiết · D: Sai lệch / Đảo cực chi tiết.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Bẫy tuyệt đối hóa (Extreme)",
+              "noteVi": "B dùng từ khẳng định tuyệt đối (only/always/never/all...) vượt mức đoạn văn."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "C lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 39,
+          "stem": "Which of the following can be inferred from the passage?",
+          "options": [
+            "Social media platforms generally have a positive influence on young users.",
+            "Social media-related anxiety is often temporary and not very impactful.",
+            "Balanced social media usage, along with offline activities, can reduce stress.",
+            "FOMO and lack of attention are uncommon issues among young users."
+          ],
+          "answerIndex": 2,
+          "subSkill": "inference",
+          "evidenceQuote": "Others recommend engaging in offline activities, like reading or exercising, to reduce dependence on social media and build healthier habits.",
+          "explanationVi": "Đáp án đúng là C (Balanced social media usage, along with offline activities, can reduce stress.). Dẫn chứng: \"Others recommend engaging in offline activities, like reading or exercising, to reduce dependence on social media and build healthier habits.\". Phân tích bẫy loại trừ: A: Sai lệch / Đảo cực chi tiết · B: Sai lệch / Đảo cực chi tiết · D: Sai lệch / Đảo cực chi tiết.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "A lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 1,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "B lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 40,
+          "stem": "Which of the following best summarizes the passage?",
+          "options": [
+            "Social media, despite its benefits, presents mental health risks like anxiety and distraction, particularly among young users, and managing screen time can mitigate these effects.",
+            "The use of social media helps improve relationships and communication but reduces the attention spans of its users.",
+            "Social media is harmful to all users, causing loneliness and detachment, and must be restricted in all settings.",
+            "Platforms like Instagram and Facebook serve as effective tools for social bonding, minimizing the effects of anxiety and low self-esteem."
+          ],
+          "answerIndex": 0,
+          "subSkill": "main_idea_summary",
+          "evidenceQuote": "[II] While these platforms offer many advantages, experts have noted rising concerns about their effects on mental health, particularly among young people (Smith & Anderson, 2018).",
+          "explanationVi": "Đáp án đúng là A (Social media, despite its benefits, presents mental health risks like anxiety and distraction, particularly among young users, and managing screen time can mitigate these effects.). Dẫn chứng: \"[II] While these platforms offer many advantages, experts have noted rising concerns about their effects on mental health, particularly among young people (Smith & Anderson, 2018).\". Phân tích bẫy loại trừ: B: Sai lệch / Đảo cực chi tiết · C: Bẫy tuyệt đối hóa (Extreme) · D: Sai lệch / Đảo cực chi tiết.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "B lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy tuyệt đối hóa (Extreme)",
+              "noteVi": "C dùng từ khẳng định tuyệt đối (only/always/never/all...) vượt mức đoạn văn."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "pool": "drill"
+}

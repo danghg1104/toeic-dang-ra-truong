@@ -1,0 +1,2915 @@
+{
+  "stageNum": 6,
+  "difficultyTarget": "medium",
+  "primaryFormats": [
+    "leaflet_cloze",
+    "information_filling"
+  ],
+  "spiralMix": "70% dạng chính + 30% ôn xoắn ốc",
+  "unitCount": 12,
+  "units": [
+    {
+      "unitId": "thpt-2025-18_s2-leaflet_cloze",
+      "sourceExamId": "thpt-2025-18",
+      "sourceTitle": "Đề Chuẩn Cấu Trúc GDPT 2018 — Bộ Mẫu Số 09",
+      "difficultyBand": "medium",
+      "questionType": "leaflet_cloze",
+      "instruction": "Read the following leaflet and mark the letter A, B, C, or D on your answer sheet to indicate the option that best fits each of the numbered blanks from 7 to 12.",
+      "passageText": "WEAR UNIFORMS AND YOU’LL BE DIFFERENT!\nWearing the same uniform is important in many places. It makes everyone feel like part of a team or group. In\nschools, when students wear the same clothes, (7)____ everyone feel equal. It's not about what you wear, but about\nlearning and (8) ____. At work, uniforms make everybody look (9) _____, which is good for teamwork. It shows that\neveryone has a similar goal. (10) ____ also makes mornings easier. You don't have to spend a lot of time (11) ____. It's\nabout being part of a team and working together, so everyone feels (12) ____.",
+      "questions": [
+        {
+          "num": 7,
+          "stem": "",
+          "options": [
+            "which helps",
+            "that helps",
+            "it helps",
+            "what helps"
+          ],
+          "answerIndex": 2,
+          "subSkill": "word_choice",
+          "evidenceQuote": "In schools, when students wear the same clothes, (7)____ everyone feel equal.",
+          "explanationVi": "Chọn C (it helps). Đối chiếu sắc thái nghĩa của 4 từ cùng từ loại để chọn từ khớp nhất với chủ đề đoạn. Ngữ cảnh tại chỗ trống (7): \"In schools, when students wear the same clothes, (7)____ everyone feel equal.\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy word_choice",
+              "noteVi": "A (which helps) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy word_choice",
+              "noteVi": "B (that helps) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_choice",
+              "noteVi": "D (what helps) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 8,
+          "stem": "",
+          "options": [
+            "to work together",
+            "working together",
+            "work together",
+            "to working together"
+          ],
+          "answerIndex": 1,
+          "subSkill": "word_order_or_collocation",
+          "evidenceQuote": "It's not about what you wear, but about learning and (8) ____.",
+          "explanationVi": "Chọn B (working together). Áp dụng trật tự cụm danh từ / tính từ tự nhiên (OSASCOMP) và ngữ pháp câu. Ngữ cảnh tại chỗ trống (8): \"It's not about what you wear, but about learning and (8) ____.\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy word_order_or_collocation",
+              "noteVi": "A (to work together) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy word_order_or_collocation",
+              "noteVi": "C (work together) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_order_or_collocation",
+              "noteVi": "D (to working together) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 9,
+          "stem": "",
+          "options": [
+            "similar",
+            "the similar",
+            "same",
+            "the same"
+          ],
+          "answerIndex": 3,
+          "subSkill": "word_choice",
+          "evidenceQuote": "At work, uniforms make everybody look (9) _____, which is good for teamwork.",
+          "explanationVi": "Chọn D (the same). Đối chiếu sắc thái nghĩa của 4 từ cùng từ loại để chọn từ khớp nhất với chủ đề đoạn. Ngữ cảnh tại chỗ trống (9): \"At work, uniforms make everybody look (9) _____, which is good for teamwork.\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy word_choice",
+              "noteVi": "A (similar) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy word_choice",
+              "noteVi": "B (the similar) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy word_choice",
+              "noteVi": "C (same) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 10,
+          "stem": "",
+          "options": [
+            "Wearing uniforms",
+            "Uniforms to wear",
+            "To wearing uniforms",
+            "When wearing uniforms"
+          ],
+          "answerIndex": 0,
+          "subSkill": "phrasal_or_collocation",
+          "evidenceQuote": "(10) ____ also makes mornings easier.",
+          "explanationVi": "Chọn A (Wearing uniforms). Kiểm tra cụm động từ (phrasal verb) hoặc collocation cố định hợp ngữ cảnh. Ngữ cảnh tại chỗ trống (10): \"(10) ____ also makes mornings easier.\".",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Bẫy phrasal_or_collocation",
+              "noteVi": "B (Uniforms to wear) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy phrasal_or_collocation",
+              "noteVi": "C (To wearing uniforms) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy phrasal_or_collocation",
+              "noteVi": "D (When wearing uniforms) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 11,
+          "stem": "",
+          "options": [
+            "pick out clothes",
+            "to pick out clothes.",
+            "to picking out clothes",
+            "picking out clothes"
+          ],
+          "answerIndex": 3,
+          "subSkill": "phrasal_or_collocation",
+          "evidenceQuote": "You don't have to spend a lot of time (11) ____.",
+          "explanationVi": "Chọn D (picking out clothes). Kiểm tra cụm động từ (phrasal verb) hoặc collocation cố định hợp ngữ cảnh. Ngữ cảnh tại chỗ trống (11): \"You don't have to spend a lot of time (11) ____.\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy phrasal_or_collocation",
+              "noteVi": "A (pick out clothes) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy phrasal_or_collocation",
+              "noteVi": "B (to pick out clothes.) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy phrasal_or_collocation",
+              "noteVi": "C (to picking out clothes) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 12,
+          "stem": "",
+          "options": [
+            "connected but equal",
+            "connected or equal",
+            "connected and equal",
+            "connected to equal"
+          ],
+          "answerIndex": 2,
+          "subSkill": "phrasal_or_collocation",
+          "evidenceQuote": "It's about being part of a team and working together, so everyone feels (12) ____.",
+          "explanationVi": "Chọn C (connected and equal). Kiểm tra cụm động từ (phrasal verb) hoặc collocation cố định hợp ngữ cảnh. Ngữ cảnh tại chỗ trống (12): \"It's about being part of a team and working together, so everyone feels (12) ____.\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy phrasal_or_collocation",
+              "noteVi": "A (connected but equal) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy phrasal_or_collocation",
+              "noteVi": "B (connected or equal) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy phrasal_or_collocation",
+              "noteVi": "D (connected to equal) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        }
+      ],
+      "spiralRole": "primary_70"
+    },
+    {
+      "unitId": "thpt-2025-18_s4-information_filling",
+      "sourceExamId": "thpt-2025-18",
+      "sourceTitle": "Đề Chuẩn Cấu Trúc GDPT 2018 — Bộ Mẫu Số 09",
+      "difficultyBand": "medium",
+      "questionType": "information_filling",
+      "instruction": "Read the following passage about gender equality and mark the letter A, B, C or D on your answer sheet to indicate the option that best fits each of the numbered blanks from 18 to 22",
+      "passageText": "The Internet has truly transformed (18) _____. While homework today still means spending time in the library, it’s\nfor a different reason. Rather than using books for research, students today can get (19) _____ to download enormous\namounts of data available online. In the past, students were limited to their school’s selection of books. In many cases,\nthey got to the school library and found (20) _____ they needed. Nowadays, such inconvenience can be avoided since\nthe Internet never runs out of information. Students, (21) _____ the information they find online is true. Teachers have\nalso benefited from the homework which is done on the Internet. They do not need to carry students’ papers around with\nthem anymore. This is because online materials allow (22) _____. Of course, this also means that students can no longer\nuse the excuse that the dog ate their homework!",
+      "questions": [
+        {
+          "num": 18,
+          "stem": "",
+          "options": [
+            "when students do their homework",
+            "why students do their homework",
+            "how students do their homework",
+            "what students do their homework"
+          ],
+          "answerIndex": 2,
+          "subSkill": "adverbial_or_connector_clause",
+          "evidenceQuote": "The Internet has truly transformed (18) _____.",
+          "explanationVi": "Chọn C (how students do their homework). Xác định mệnh đề trạng ngữ chỉ điều kiện/nhượng bộ/thời gian nối mạch ý với câu liền kề. Ngữ cảnh tại chỗ trống (18): \"The Internet has truly transformed (18) _____.\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy adverbial_or_connector_clause",
+              "noteVi": "A (when students do their homework) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy adverbial_or_connector_clause",
+              "noteVi": "B (why students do their homework) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy adverbial_or_connector_clause",
+              "noteVi": "D (what students do their homework) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 19,
+          "stem": "",
+          "options": [
+            "full access to the Internet",
+            "to the Internet of full access",
+            "access to full of the Internet",
+            "to full of the Internet access"
+          ],
+          "answerIndex": 0,
+          "subSkill": "clause_coherence",
+          "evidenceQuote": "Rather than using books for research, students today can get (19) _____ to download enormous amounts of data available online.",
+          "explanationVi": "Chọn A (full access to the Internet). Chọn mệnh đề giữ nguyên chủ ngữ logic và nối mạch nguyên nhân – hệ quả trực tiếp với câu trước/sau chỗ trống. Ngữ cảnh tại chỗ trống (19): \"Rather than using books for research, students today can get (19) _____ to download enormous amounts of data available online.\".",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "B (to the Internet of full access) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "C (access to full of the Internet) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "D (to full of the Internet access) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 20,
+          "stem": "",
+          "options": [
+            "out that someone has already taken the books",
+            "out that the books has already been taken",
+            "out that someone had already taken the books",
+            "out that the books had already been taken"
+          ],
+          "answerIndex": 2,
+          "subSkill": "clause_coherence",
+          "evidenceQuote": "In many cases, they got to the school library and found (20) _____ they needed.",
+          "explanationVi": "Chọn C (out that someone had already taken the books). Chọn mệnh đề giữ nguyên chủ ngữ logic và nối mạch nguyên nhân – hệ quả trực tiếp với câu trước/sau chỗ trống. Ngữ cảnh tại chỗ trống (20): \"In many cases, they got to the school library and found (20) _____ they needed.\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "A (out that someone has already taken the books) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "B (out that the books has already been taken) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "D (out that the books had already been taken) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 21,
+          "stem": "",
+          "options": [
+            "although do have to make sure that",
+            "however do have to make sure that",
+            "although, do have to make sure that",
+            "however, do have to make sure that"
+          ],
+          "answerIndex": 3,
+          "subSkill": "adverbial_or_connector_clause",
+          "evidenceQuote": "Students, (21) _____ the information they find online is true.",
+          "explanationVi": "Chọn D (however, do have to make sure that). Xác định mệnh đề trạng ngữ chỉ điều kiện/nhượng bộ/thời gian nối mạch ý với câu liền kề. Ngữ cảnh tại chỗ trống (21): \"Students, (21) _____ the information they find online is true.\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy adverbial_or_connector_clause",
+              "noteVi": "A (although do have to make sure that) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy adverbial_or_connector_clause",
+              "noteVi": "B (however do have to make sure that) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy adverbial_or_connector_clause",
+              "noteVi": "C (although, do have to make sure that) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 22,
+          "stem": "",
+          "options": [
+            "to upload students’ homework for teachers to read and mark",
+            "students to upload homework for teachers to read and mark",
+            "uploading students’ homework for teachers to read and mark",
+            "students how to upload homework for teachers to read and mark"
+          ],
+          "answerIndex": 2,
+          "subSkill": "clause_coherence",
+          "evidenceQuote": "This is because online materials allow (22) _____.",
+          "explanationVi": "Chọn C (uploading students’ homework for teachers to read and mark). Chọn mệnh đề giữ nguyên chủ ngữ logic và nối mạch nguyên nhân – hệ quả trực tiếp với câu trước/sau chỗ trống. Ngữ cảnh tại chỗ trống (22): \"This is because online materials allow (22) _____.\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "A (to upload students’ homework for teachers to read and mark) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "B (students to upload homework for teachers to read and mark) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "D (students how to upload homework for teachers to read and mark) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        }
+      ],
+      "spiralRole": "primary_70"
+    },
+    {
+      "unitId": "thpt-2025-19_s2-leaflet_cloze",
+      "sourceExamId": "thpt-2025-19",
+      "sourceTitle": "Đề Chuẩn Cấu Trúc GDPT 2018 — Bộ Mẫu Số 10",
+      "difficultyBand": "medium",
+      "questionType": "leaflet_cloze",
+      "instruction": "Read the following leaflet and mark the letter A, B, C or D on your answer sheet to indicate the option that best fits each of the numbered blanks from 7 to 12.",
+      "passageText": "Staying Active in a Busy World\n\nFeeling overwhelmed by a busy schedule? Here’s how you can find time for physical activity.\nFitness Facts: More than 50% of adults admit (7) _____ enough exercise due to their busy lives. However,\nbeing active is essential to maintaining both physical and mental health.\nEasy Ways to Stay Active:\n● Make (8) _____ your routine! Incorporate short workouts into your daily schedule to ensure a healthy\nbalance.\n● Take the stairs! Simple activities, like taking the stairs or going for a walk, can (9) _____ your overall\nfitness.\n● Set goals, (10) _____ keep you motivated and committed.\n● Find a workout buddy! Exercising with a friend can (11) _____ you accountable and make it more\nenjoyable.\n● Keep moving! Even short bursts of (12) _____ spread throughout the day can make a big difference.",
+      "questions": [
+        {
+          "num": 7,
+          "stem": "",
+          "options": [
+            "to lack",
+            "to lacking",
+            "if lacking",
+            "if they lacked"
+          ],
+          "answerIndex": 1,
+          "subSkill": "word_order_or_collocation",
+          "evidenceQuote": "Fitness Facts: More than 50% of adults admit (7) _____ enough exercise due to their busy lives.",
+          "explanationVi": "Chọn B (to lacking). Áp dụng trật tự cụm danh từ / tính từ tự nhiên (OSASCOMP) và ngữ pháp câu. Ngữ cảnh tại chỗ trống (7): \"Fitness Facts: More than 50% of adults admit (7) _____ enough exercise due to their busy lives.\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy word_order_or_collocation",
+              "noteVi": "A (to lack) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy word_order_or_collocation",
+              "noteVi": "C (if lacking) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_order_or_collocation",
+              "noteVi": "D (if they lacked) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 8,
+          "stem": "",
+          "options": [
+            "the part of",
+            "a part of",
+            "it part of",
+            "any part of"
+          ],
+          "answerIndex": 2,
+          "subSkill": "word_order_or_collocation",
+          "evidenceQuote": "Easy Ways to Stay Active: ● Make (8) _____ your routine!",
+          "explanationVi": "Chọn C (it part of). Áp dụng trật tự cụm danh từ / tính từ tự nhiên (OSASCOMP) và ngữ pháp câu. Ngữ cảnh tại chỗ trống (8): \"Easy Ways to Stay Active: ● Make (8) _____ your routine!\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy word_order_or_collocation",
+              "noteVi": "A (the part of) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy word_order_or_collocation",
+              "noteVi": "B (a part of) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_order_or_collocation",
+              "noteVi": "D (any part of) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 9,
+          "stem": "",
+          "options": [
+            "improve",
+            "encourage",
+            "motivate",
+            "exchange"
+          ],
+          "answerIndex": 0,
+          "subSkill": "word_choice",
+          "evidenceQuote": "Simple activities, like taking the stairs or going for a walk, can (9) _____ your overall fitness.",
+          "explanationVi": "Chọn A (improve). Đối chiếu sắc thái nghĩa của 4 từ cùng từ loại để chọn từ khớp nhất với chủ đề đoạn. Ngữ cảnh tại chỗ trống (9): \"Simple activities, like taking the stairs or going for a walk, can (9) _____ your overall fitness.\". Đối chiếu từ vựng: Đúng A (improve): cải thiện, tiến bộ lên | Nhiễu D (exchange): quầy đổi ngoại tệ.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Bẫy word_choice",
+              "noteVi": "B (encourage) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy word_choice",
+              "noteVi": "C (motivate) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "D (exchange): quầy đổi ngoại tệ"
+            }
+          ]
+        },
+        {
+          "num": 10,
+          "stem": "",
+          "options": [
+            "and helps",
+            "that helps",
+            "what helps",
+            "which helps"
+          ],
+          "answerIndex": 3,
+          "subSkill": "word_choice",
+          "evidenceQuote": "● Set goals, (10) _____ keep you motivated and committed.",
+          "explanationVi": "Chọn D (which helps). Đối chiếu sắc thái nghĩa của 4 từ cùng từ loại để chọn từ khớp nhất với chủ đề đoạn. Ngữ cảnh tại chỗ trống (10): \"● Set goals, (10) _____ keep you motivated and committed.\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy word_choice",
+              "noteVi": "A (and helps) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy word_choice",
+              "noteVi": "B (that helps) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy word_choice",
+              "noteVi": "C (what helps) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 11,
+          "stem": "",
+          "options": [
+            "force",
+            "pay",
+            "keep",
+            "push"
+          ],
+          "answerIndex": 2,
+          "subSkill": "word_choice",
+          "evidenceQuote": "Exercising with a friend can (11) _____ you accountable and make it more enjoyable.",
+          "explanationVi": "Chọn C (keep). Đối chiếu sắc thái nghĩa của 4 từ cùng từ loại để chọn từ khớp nhất với chủ đề đoạn. Ngữ cảnh tại chỗ trống (11): \"Exercising with a friend can (11) _____ you accountable and make it more enjoyable.\". Đối chiếu từ vựng: Nhiễu B (pay): mức thù lao trả.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy word_choice",
+              "noteVi": "A (force) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "B (pay): mức thù lao trả"
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_choice",
+              "noteVi": "D (push) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 12,
+          "stem": "",
+          "options": [
+            "activity",
+            "action",
+            "activation",
+            "activist"
+          ],
+          "answerIndex": 0,
+          "subSkill": "word_formation",
+          "evidenceQuote": "Even short bursts of (12) _____ spread throughout the day can make a big difference.",
+          "explanationVi": "Chọn A (activity). Kiểm tra vị trí cấu trúc (sau mạo từ/tính từ cần danh từ, trước danh từ cần tính từ, bổ nghĩa động từ cần trạng từ) để chia đúng từ loại. Ngữ cảnh tại chỗ trống (12): \"Even short bursts of (12) _____ spread throughout the day can make a big difference.\". Đối chiếu từ vựng: Đúng A (activity): hoạt động vui chơi.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Bẫy word_formation",
+              "noteVi": "B (action) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy word_formation",
+              "noteVi": "C (activation) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_formation",
+              "noteVi": "D (activist) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        }
+      ],
+      "spiralRole": "primary_70"
+    },
+    {
+      "unitId": "thpt-2025-19_s4-information_filling",
+      "sourceExamId": "thpt-2025-19",
+      "sourceTitle": "Đề Chuẩn Cấu Trúc GDPT 2018 — Bộ Mẫu Số 10",
+      "difficultyBand": "medium",
+      "questionType": "information_filling",
+      "instruction": "Read the following passage about green living and mark the letter A, B, C or D on your answer sheet to indicate the option that best fits each of the numbered blanks from 18 to 22.",
+      "passageText": "Green living is a lifestyle choice that focuses on minimizing one's environmental impact. (18) _________.\nBy making conscious choices in everyday life, individuals can contribute to a more sustainable future.\nOne of the most effective ways to practice green living is to reduce energy consumption. (19) _________.\nBy turning off lights, unplugging electronics, and using energy-efficient appliances, individuals can\nsignificantly reduce their carbon footprint.\nAnother essential aspect of green living is water conservation. (20) _________. By fixing leaks, taking\nshorter showers, and watering plants efficiently, individuals can help conserve water resources.\nAdditionally, reducing waste is a crucial component of green living. (21) _________. By reducing, reusing,\nand recycling, individuals can minimize their contribution to landfills.\nFinally, green living involves making conscious choices about transportation. (22) _________. By opting\nfor public transportation, biking, or walking, individuals can reduce their reliance on cars and decrease air\npollution.",
+      "questions": [
+        {
+          "num": 18,
+          "stem": "",
+          "options": [
+            "However, green living can be expensive.",
+            "Green living is a complex and challenging concept.",
+            "By adopting sustainable practices, individuals can help protect the environment.",
+            "Green living is a trend that is becoming increasingly popular."
+          ],
+          "answerIndex": 2,
+          "subSkill": "adverbial_or_connector_clause",
+          "evidenceQuote": "By making conscious choices in everyday life, individuals can contribute to a more sustainable future.",
+          "explanationVi": "Chọn C (By adopting sustainable practices, individuals can help protect the environment.). Xác định mệnh đề trạng ngữ chỉ điều kiện/nhượng bộ/thời gian nối mạch ý với câu liền kề. Ngữ cảnh tại chỗ trống (18): \"By making conscious choices in everyday life, individuals can contribute to a more sustainable future.\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy adverbial_or_connector_clause",
+              "noteVi": "A (However, green living can be expensive.) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy adverbial_or_connector_clause",
+              "noteVi": "B (Green living is a complex and challenging concept.) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy adverbial_or_connector_clause",
+              "noteVi": "D (Green living is a trend that is becoming increasingly popular.) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 19,
+          "stem": "",
+          "options": [
+            "It is not important to use renewable energy sources.",
+            "By conserving energy, individuals spend a lot of money.",
+            "Energy efficiency is a key aspect of green living.",
+            "Green living leads to energy efficiency."
+          ],
+          "answerIndex": 2,
+          "subSkill": "clause_coherence",
+          "evidenceQuote": "One of the most effective ways to practice green living is to reduce energy consumption.",
+          "explanationVi": "Chọn C (Energy efficiency is a key aspect of green living.). Chọn mệnh đề giữ nguyên chủ ngữ logic và nối mạch nguyên nhân – hệ quả trực tiếp với câu trước/sau chỗ trống. Ngữ cảnh tại chỗ trống (19): \"One of the most effective ways to practice green living is to reduce energy consumption.\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "A (It is not important to use renewable energy sources.) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "B (By conserving energy, individuals spend a lot of money.) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "D (Green living leads to energy efficiency.) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 20,
+          "stem": "",
+          "options": [
+            "Water conservation is essential for sustainable living.",
+            "It is important to increase water usage in the home.",
+            "Water pollution is not a major environmental problem.",
+            "Conserving water sources is not important as our globe is full of water."
+          ],
+          "answerIndex": 0,
+          "subSkill": "clause_coherence",
+          "evidenceQuote": "Another essential aspect of green living is water conservation.",
+          "explanationVi": "Chọn A (Water conservation is essential for sustainable living.). Chọn mệnh đề giữ nguyên chủ ngữ logic và nối mạch nguyên nhân – hệ quả trực tiếp với câu trước/sau chỗ trống. Ngữ cảnh tại chỗ trống (20): \"Another essential aspect of green living is water conservation.\".",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "B (It is important to increase water usage in the home.) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "C (Water pollution is not a major environmental problem.) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "D (Conserving water sources is not important as our globe is full of water.) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 21,
+          "stem": "",
+          "options": [
+            "Recycling is the most important aspect of green living.",
+            "Reducing waste can help to protect the environment.",
+            "It is important to avoid using plastic products.",
+            "Reducing waste can’t help protecting the environment."
+          ],
+          "answerIndex": 1,
+          "subSkill": "clause_coherence",
+          "evidenceQuote": "Additionally, reducing waste is a crucial component of green living.",
+          "explanationVi": "Chọn B (Reducing waste can help to protect the environment.). Chọn mệnh đề giữ nguyên chủ ngữ logic và nối mạch nguyên nhân – hệ quả trực tiếp với câu trước/sau chỗ trống. Ngữ cảnh tại chỗ trống (21): \"Additionally, reducing waste is a crucial component of green living.\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "A (Recycling is the most important aspect of green living.) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "C (It is important to avoid using plastic products.) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "D (Reducing waste can’t help protecting the environment.) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 22,
+          "stem": "",
+          "options": [
+            "By driving less, individuals can reduce their carbon footprint.",
+            "Public transportation can increase air pollution.",
+            "Walking and biking are bad forms of exercise.",
+            "Transportation choices can greatly impact environmental sustainability."
+          ],
+          "answerIndex": 0,
+          "subSkill": "clause_coherence",
+          "evidenceQuote": "By turning off lights, unplugging electronics, and using energy-efficient appliances, individuals can significantly reduce their carbon footprint.",
+          "explanationVi": "Chọn A (By driving less, individuals can reduce their carbon footprint.). Chọn mệnh đề giữ nguyên chủ ngữ logic và nối mạch nguyên nhân – hệ quả trực tiếp với câu trước/sau chỗ trống. Ngữ cảnh tại chỗ trống (22): \"By turning off lights, unplugging electronics, and using energy-efficient appliances, individuals can significantly reduce their carbon footprint.\".",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "B (Public transportation can increase air pollution.) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "C (Walking and biking are bad forms of exercise.) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "D (Transportation choices can greatly impact environmental sustainability.) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        }
+      ],
+      "spiralRole": "primary_70"
+    },
+    {
+      "unitId": "thpt-2025-20_s2-leaflet_cloze",
+      "sourceExamId": "thpt-2025-20",
+      "sourceTitle": "Đề Chuẩn Cấu Trúc GDPT 2018 — Bộ Mẫu Số 11",
+      "difficultyBand": "medium",
+      "questionType": "leaflet_cloze",
+      "instruction": "Read the following leaflet and mark the letter A, B, C or D on your answer sheet to indicate the option that best fits each of the numbered blanks from 7 to 12.",
+      "passageText": "Mastering Public Speaking\nWant to improve your public speaking skills and speak with confidence? Here are some expert tips to help\nyou succeed.\n\nCommon Challenges: Public speaking is a fear (7) _____ many people struggle, with 70% of adults\nfeeling anxious when speaking in front of others. However, with practice, anyone can improve their\ncommunication skills.\nSteps to Overcome Public Speaking Anxiety:\n● Prepare ahead! The more you prepare, the more (8) _____ you will present.\n● Practice often! (9) _____ a speech in front of a mirror or friends helps to build confidence.\n● Focus on your audience! Instead of worrying about yourself, (10) _____ on delivering value to your\nlisteners.\n● Take deep breaths! Relaxing before your speech can (11) _____ anxiety and help you stay calm.\n● Keep improving! (12) _____ boosts your skills and makes public speaking easier over time.",
+      "questions": [
+        {
+          "num": 7,
+          "stem": "",
+          "options": [
+            "against which",
+            "against that",
+            "with which",
+            "with that"
+          ],
+          "answerIndex": 0,
+          "subSkill": "word_choice",
+          "evidenceQuote": "Common Challenges: Public speaking is a fear (7) _____ many people struggle, with 70% of adults feeling anxious when speaking in front of others.",
+          "explanationVi": "Chọn A (against which). Đối chiếu sắc thái nghĩa của 4 từ cùng từ loại để chọn từ khớp nhất với chủ đề đoạn. Ngữ cảnh tại chỗ trống (7): \"Common Challenges: Public speaking is a fear (7) _____ many people struggle, with 70% of adults feeling anxious when speaking in front of others.\".",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Bẫy word_choice",
+              "noteVi": "B (against that) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy word_choice",
+              "noteVi": "C (with which) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_choice",
+              "noteVi": "D (with that) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 8,
+          "stem": "",
+          "options": [
+            "comfortable",
+            "comfortably",
+            "uncomfortably",
+            "uncomfortable"
+          ],
+          "answerIndex": 2,
+          "subSkill": "word_formation",
+          "evidenceQuote": "The more you prepare, the more (8) _____ you will present.",
+          "explanationVi": "Chọn C (uncomfortably). Kiểm tra vị trí cấu trúc (sau mạo từ/tính từ cần danh từ, trước danh từ cần tính từ, bổ nghĩa động từ cần trạng từ) để chia đúng từ loại. Ngữ cảnh tại chỗ trống (8): \"The more you prepare, the more (8) _____ you will present.\". Đối chiếu từ vựng: Nhiễu A (comfortable): thoải mái, dễ chịu.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "A (comfortable): thoải mái, dễ chịu"
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy word_formation",
+              "noteVi": "B (comfortably) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_formation",
+              "noteVi": "D (uncomfortable) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 9,
+          "stem": "",
+          "options": [
+            "Writing",
+            "Phoning",
+            "Practicing",
+            "Reading"
+          ],
+          "answerIndex": 1,
+          "subSkill": "verb_tense_or_reduced",
+          "evidenceQuote": "(9) _____ a speech in front of a mirror or friends helps to build confidence.",
+          "explanationVi": "Chọn B (Phoning). Xét thì động từ hoặc rút gọn mệnh đề quan hệ (V-ing chủ động / V-ed bị động / to-V mục đích). Ngữ cảnh tại chỗ trống (9): \"(9) _____ a speech in front of a mirror or friends helps to build confidence.\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy verb_tense_or_reduced",
+              "noteVi": "A (Writing) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy verb_tense_or_reduced",
+              "noteVi": "C (Practicing) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy verb_tense_or_reduced",
+              "noteVi": "D (Reading) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 10,
+          "stem": "",
+          "options": [
+            "just concentrate",
+            "just insist",
+            "just depend",
+            "just try"
+          ],
+          "answerIndex": 0,
+          "subSkill": "word_choice",
+          "evidenceQuote": "Instead of worrying about yourself, (10) _____ on delivering value to your listeners.",
+          "explanationVi": "Chọn A (just concentrate). Đối chiếu sắc thái nghĩa của 4 từ cùng từ loại để chọn từ khớp nhất với chủ đề đoạn. Ngữ cảnh tại chỗ trống (10): \"Instead of worrying about yourself, (10) _____ on delivering value to your listeners.\".",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Bẫy word_choice",
+              "noteVi": "B (just insist) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy word_choice",
+              "noteVi": "C (just depend) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_choice",
+              "noteVi": "D (just try) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 11,
+          "stem": "",
+          "options": [
+            "increase",
+            "raise",
+            "reduce",
+            "exist"
+          ],
+          "answerIndex": 2,
+          "subSkill": "word_choice",
+          "evidenceQuote": "Relaxing before your speech can (11) _____ anxiety and help you stay calm.",
+          "explanationVi": "Chọn C (reduce). Đối chiếu sắc thái nghĩa của 4 từ cùng từ loại để chọn từ khớp nhất với chủ đề đoạn. Ngữ cảnh tại chỗ trống (11): \"Relaxing before your speech can (11) _____ anxiety and help you stay calm.\". Đối chiếu từ vựng: Đúng C (reduce): cắt giảm bớt | Nhiễu B (raise): sự tăng lương.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy word_choice",
+              "noteVi": "A (increase) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "B (raise): sự tăng lương"
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_choice",
+              "noteVi": "D (exist) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 12,
+          "stem": "",
+          "options": [
+            "regular practice",
+            "practice regularly",
+            "practicing regular",
+            "regularly practicing"
+          ],
+          "answerIndex": 0,
+          "subSkill": "word_choice",
+          "evidenceQuote": "(12) _____ boosts your skills and makes public speaking easier over time.",
+          "explanationVi": "Chọn A (regular practice). Đối chiếu sắc thái nghĩa của 4 từ cùng từ loại để chọn từ khớp nhất với chủ đề đoạn. Ngữ cảnh tại chỗ trống (12): \"(12) _____ boosts your skills and makes public speaking easier over time.\".",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Bẫy word_choice",
+              "noteVi": "B (practice regularly) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy word_choice",
+              "noteVi": "C (practicing regular) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_choice",
+              "noteVi": "D (regularly practicing) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        }
+      ],
+      "spiralRole": "primary_70"
+    },
+    {
+      "unitId": "thpt-2025-16_s1-announcement_cloze",
+      "sourceExamId": "thpt-2025-16",
+      "sourceTitle": "Đề Chuẩn Cấu Trúc GDPT 2018 — Bộ Mẫu Số 07",
+      "difficultyBand": "easy",
+      "questionType": "announcement_cloze",
+      "instruction": "Read the following advertisement and mark the letter A, B, C or D on your answer sheet to indicate the option that best fits each of the numbered blanks from 1 to 6:",
+      "passageText": "DISCOVER HEALTHY EATING\nWant to eat better but don’t know where to start? Our healthy eating app (1)_____ you with recipes, meal\nplans, and shopping lists that are easy to follow. Whether you’re (2)_____ to lose weight, gain muscle, or just\nimprove your overall well-being, we’ve got you covered. You can customize your meals based on your dietary\npreferences, and all our recipes (3)_____ natural, whole foods. Start today and see how (4)_____ a few small\nchanges can make a big difference. Sign (5)_____ for free, and gain access to hundreds of healthy recipes.\nEating well has never been (6)_____!",
+      "questions": [
+        {
+          "num": 1,
+          "stem": "",
+          "options": [
+            "guides",
+            "guided",
+            "had guided",
+            "has guided"
+          ],
+          "answerIndex": 0,
+          "subSkill": "word_choice",
+          "evidenceQuote": "Our healthy eating app (1)_____ you with recipes, meal plans, and shopping lists that are easy to follow.",
+          "explanationVi": "Chọn A (guides). Đối chiếu sắc thái nghĩa của 4 từ cùng từ loại để chọn từ khớp nhất với chủ đề đoạn. Ngữ cảnh tại chỗ trống (1): \"Our healthy eating app (1)_____ you with recipes, meal plans, and shopping lists that are easy to follow.\". Đối chiếu từ vựng: Đúng A (guides): hướng dẫn chỉ dẫn thao tác.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Bẫy word_choice",
+              "noteVi": "B (guided) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy word_choice",
+              "noteVi": "C (had guided) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_choice",
+              "noteVi": "D (has guided) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 2,
+          "stem": "",
+          "options": [
+            "teaching",
+            "being",
+            "kissing",
+            "hoping"
+          ],
+          "answerIndex": 3,
+          "subSkill": "verb_tense_or_reduced",
+          "evidenceQuote": "Whether you’re (2)_____ to lose weight, gain muscle, or just improve your overall well-being, we’ve got you covered.",
+          "explanationVi": "Chọn D (hoping). Xét thì động từ hoặc rút gọn mệnh đề quan hệ (V-ing chủ động / V-ed bị động / to-V mục đích). Ngữ cảnh tại chỗ trống (2): \"Whether you’re (2)_____ to lose weight, gain muscle, or just improve your overall well-being, we’ve got you covered.\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy verb_tense_or_reduced",
+              "noteVi": "A (teaching) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy verb_tense_or_reduced",
+              "noteVi": "B (being) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy verb_tense_or_reduced",
+              "noteVi": "C (kissing) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 3,
+          "stem": "",
+          "options": [
+            "uses",
+            "using",
+            "use",
+            "used"
+          ],
+          "answerIndex": 2,
+          "subSkill": "word_choice",
+          "evidenceQuote": "You can customize your meals based on your dietary preferences, and all our recipes (3)_____ natural, whole foods.",
+          "explanationVi": "Chọn C (use). Đối chiếu sắc thái nghĩa của 4 từ cùng từ loại để chọn từ khớp nhất với chủ đề đoạn. Ngữ cảnh tại chỗ trống (3): \"You can customize your meals based on your dietary preferences, and all our recipes (3)_____ natural, whole foods.\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy word_choice",
+              "noteVi": "A (uses) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy word_choice",
+              "noteVi": "B (using) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_choice",
+              "noteVi": "D (used) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 4,
+          "stem": "",
+          "options": [
+            "exciting",
+            "confusing",
+            "easy",
+            "difficult"
+          ],
+          "answerIndex": 2,
+          "subSkill": "word_choice",
+          "evidenceQuote": "Start today and see how (4)_____ a few small changes can make a big difference.",
+          "explanationVi": "Chọn C (easy). Đối chiếu sắc thái nghĩa của 4 từ cùng từ loại để chọn từ khớp nhất với chủ đề đoạn. Ngữ cảnh tại chỗ trống (4): \"Start today and see how (4)_____ a few small changes can make a big difference.\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy word_choice",
+              "noteVi": "A (exciting) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy word_choice",
+              "noteVi": "B (confusing) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_choice",
+              "noteVi": "D (difficult) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 5,
+          "stem": "",
+          "options": [
+            "off",
+            "with",
+            "up",
+            "on"
+          ],
+          "answerIndex": 2,
+          "subSkill": "word_choice",
+          "evidenceQuote": "Sign (5)_____ for free, and gain access to hundreds of healthy recipes.",
+          "explanationVi": "Chọn C (up). Đối chiếu sắc thái nghĩa của 4 từ cùng từ loại để chọn từ khớp nhất với chủ đề đoạn. Ngữ cảnh tại chỗ trống (5): \"Sign (5)_____ for free, and gain access to hundreds of healthy recipes.\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy word_choice",
+              "noteVi": "A (off) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy word_choice",
+              "noteVi": "B (with) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_choice",
+              "noteVi": "D (on) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 6,
+          "stem": "",
+          "options": [
+            "simple",
+            "simplest",
+            "simpler",
+            "more simple"
+          ],
+          "answerIndex": 2,
+          "subSkill": "word_choice",
+          "evidenceQuote": "Eating well has never been (6)_____!",
+          "explanationVi": "Chọn C (simpler). Đối chiếu sắc thái nghĩa của 4 từ cùng từ loại để chọn từ khớp nhất với chủ đề đoạn. Ngữ cảnh tại chỗ trống (6): \"Eating well has never been (6)_____!\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy word_choice",
+              "noteVi": "A (simple) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy word_choice",
+              "noteVi": "B (simplest) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_choice",
+              "noteVi": "D (more simple) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        }
+      ],
+      "spiralRole": "spiral_review_30"
+    },
+    {
+      "unitId": "thpt-2025-16_s3-arrangement",
+      "sourceExamId": "thpt-2025-16",
+      "sourceTitle": "Đề Chuẩn Cấu Trúc GDPT 2018 — Bộ Mẫu Số 07",
+      "difficultyBand": "easy",
+      "questionType": "arrangement",
+      "instruction": "Mark the letter A, B, C or D on your answer sheet to indicate the best arrangement of utterances or sentences to make a meaningful exchange or text in each of thefollowing questions from 13 to 17.",
+      "passageText": "",
+      "questions": [
+        {
+          "num": 13,
+          "stem": "a. James: Hi, Lily! I’ve been doing great, just got a new job recently.\nb. Lily: Hi, James! How have you been?\nc. Lily: Really? That’s awesome! What are you doing now?",
+          "options": [
+            "a-b-c",
+            "b-a-c",
+            "a-c-b",
+            "c-b-a"
+          ],
+          "answerIndex": 1,
+          "subSkill": "dialogue_order",
+          "evidenceQuote": "",
+          "explanationVi": "Đáp án đúng là B (b-a-c). Câu 'b' đứng đầu vì có lời chào / câu hỏi mở đầu tự nhiên; nối tiếp theo a. (câu triển khai chi tiết mạch ý liền trước) → c. (lời chào / câu hỏi mở đầu tự nhiên). Loại các phương án mở bằng (a, c) vì không phù hợp làm câu dẫn đầu đoạn.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "A đặt 'a.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "C đặt 'a.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "D đặt 'c.' lên đầu trong khi câu này mang lời chào / câu hỏi mở đầu tự nhiên."
+            }
+          ]
+        },
+        {
+          "num": 14,
+          "stem": "a. Tom: That’s a wonderful idea! Have you thought about what kind of pet you want?\nb. Jane: I’m thinking about adopting a pet.\nc. Tom: Dogs are great companions!\nd. Jane: Yes, I think they’ll fit perfectly with my lifestyle.\ne. Jane: I’m leaning towards adopting a dog.",
+          "options": [
+            "a-b-c-d-e",
+            "b-a-e-c-d.",
+            "a-d-c-b-e",
+            "a-b-d-c-e"
+          ],
+          "answerIndex": 1,
+          "subSkill": "dialogue_order",
+          "evidenceQuote": "",
+          "explanationVi": "Đáp án đúng là B (b-a-e-c-d.). Câu 'b' đứng đầu vì có câu giới thiệu chủ đề / bối cảnh mở đầu; nối tiếp theo a. (lời chào / câu hỏi mở đầu tự nhiên) → e. (câu triển khai chi tiết mạch ý liền trước). Loại các phương án mở bằng (a) vì không phù hợp làm câu dẫn đầu đoạn.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "A đặt 'a.' lên đầu trong khi câu này mang lời chào / câu hỏi mở đầu tự nhiên."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "C đặt 'a.' lên đầu trong khi câu này mang lời chào / câu hỏi mở đầu tự nhiên."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "D đặt 'a.' lên đầu trong khi câu này mang lời chào / câu hỏi mở đầu tự nhiên."
+            }
+          ]
+        },
+        {
+          "num": 15,
+          "stem": "Hi Alex,\na. I feel much more confident about presenting it now.\nb. I hope we can work together again in the future!\nc. Let me know if you’re available for another collaboration soon.\nd. Thanks so much for your help with the project last week.\ne. Your suggestions really improved the final outcome.\nBest,\nCatherine",
+          "options": [
+            "a-b-c-d-e",
+            "a-c-b-d-e",
+            "d-e-a-b-c.",
+            "a-d-b-c-e"
+          ],
+          "answerIndex": 2,
+          "subSkill": "paragraph_order",
+          "evidenceQuote": "",
+          "explanationVi": "Đáp án đúng là C (d-e-a-b-c.). Câu 'd' đứng đầu vì có câu giới thiệu chủ đề / bối cảnh mở đầu; nối tiếp theo e. (câu triển khai chi tiết mạch ý liền trước) → a. (câu triển khai chi tiết mạch ý liền trước). Loại các phương án mở bằng (a) vì không phù hợp làm câu dẫn đầu đoạn.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "A đặt 'a.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            },
+            {
+              "idx": 1,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "B đặt 'a.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "D đặt 'a.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            }
+          ]
+        },
+        {
+          "num": 16,
+          "stem": "a. I usually start by writing down the most important tasks in the morning.\nb. This helps me prioritize and avoid procrastination.\nc. Planning ahead is key to staying organized throughout the day.\nd. By doing so, I can ensure that I meet deadlines without feeling overwhelmed.\ne. It’s a habit that has made me more efficient at work and in life.",
+          "options": [
+            "a-b-c-d-e",
+            "a-d-b-c-e",
+            "c-a-b-d-e.",
+            "b-a-c-d-e"
+          ],
+          "answerIndex": 2,
+          "subSkill": "paragraph_order",
+          "evidenceQuote": "",
+          "explanationVi": "Đáp án đúng là C (c-a-b-d-e.). Câu 'c' đứng đầu vì có câu giới thiệu chủ đề / bối cảnh mở đầu; nối tiếp theo a. (câu triển khai chi tiết mạch ý liền trước) → b. (cụm/đại từ hồi chỉ quy chiếu về danh từ vừa nêu). Loại các phương án mở bằng (a, b) vì không phù hợp làm câu dẫn đầu đoạn.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "A đặt 'a.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            },
+            {
+              "idx": 1,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "B đặt 'a.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "D đặt 'b.' lên đầu trong khi câu này mang cụm/đại từ hồi chỉ quy chiếu về danh từ vừa nêu."
+            }
+          ]
+        },
+        {
+          "num": 17,
+          "stem": "a. The town recently installed new solar-powered streetlights.\nb. Residents have also expressed positive feedback about the brighter streets at night.\nc. Overall, it’s a great step towards sustainability.\nd. These lights are more energy-efficient and reduce the town’s electricity bill.\ne. The local government hopes this initiative will encourage other cities to follow suit.",
+          "options": [
+            "a-b-d-e-c",
+            "a-b-c-d-e",
+            "a-d-c-b-e",
+            "a-d-b-e-c."
+          ],
+          "answerIndex": 3,
+          "subSkill": "paragraph_order",
+          "evidenceQuote": "",
+          "explanationVi": "Đáp án đúng là D (a-d-b-e-c.). Câu 'a' đứng đầu vì có câu giới thiệu chủ đề / bối cảnh mở đầu; nối tiếp theo d. (cụm/đại từ hồi chỉ quy chiếu về danh từ vừa nêu) → b. (câu triển khai chi tiết mạch ý liền trước). Các phương án còn lại làm đứt quy chiếu giữa câu trước và câu sau.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Đứt mạch liên kết",
+              "noteVi": "A đảo sai trật tự chuyển ý sau câu 'a'."
+            },
+            {
+              "idx": 1,
+              "tag": "Đứt mạch liên kết",
+              "noteVi": "B đảo sai trật tự chuyển ý sau câu 'a'."
+            },
+            {
+              "idx": 2,
+              "tag": "Đứt mạch liên kết",
+              "noteVi": "C đảo sai trật tự chuyển ý sau câu 'a'."
+            }
+          ]
+        }
+      ],
+      "spiralRole": "spiral_review_30"
+    },
+    {
+      "unitId": "phongtoa_u02_leaflet_cloze",
+      "sourceExamId": "phongtoa_reading_2025",
+      "sourceTitle": "Phong Tỏa Đọc Hiểu & Đọc Điền — Bài 2",
+      "difficultyBand": "medium",
+      "questionType": "leaflet_cloze",
+      "instruction": "Read the following passage and mark the letter A, B, C, or D to indicate the best answer to each question.",
+      "passageText": "April 1 is April Fools’ Day. Many people like to play jokes or tricks on this day. The\njokes are (1) ________ only. They are not harmful or mean. (2) ________ example, children may\n(3) ________ their parents by putting salt in the sugar jar.\nSometimes you can (4) ________ April Fools’ Day jokes on the radio or television.\nNewspapers often have silly stories on April 1, too. (5) ________ you believe the jokes on the\nradio, TV, or in the newspaper, you are an “April Fool”.\nNobody knows where or when April Fools’ Day started. Some people believe it started\nin France (6) ________. Some people think it started long ago in Italy. Other people believe it\nstarted in India. Some people think April Fools’ Day started (7) ________ the spring weather.\nIn the spring, the weather changes every day. The spring weather tricks people. But people in\nMexico (8) ________ Fools’ Day in winter, on December 28. It doesn’t (9) ________ where and\nwhen April Fools’ Day began. People like it because they can play jokes (10) ________ friends\nand relatives.",
+      "questions": [
+        {
+          "num": 1,
+          "stem": "",
+          "options": [
+            "of interest",
+            "for fun",
+            "by fun",
+            "in interest"
+          ],
+          "answerIndex": 1,
+          "subSkill": "word_choice",
+          "evidenceQuote": "April 1 is April Fools’ Day. Many people like to play jokes or tricks on this day. The jokes are for fun only. They are not harmful or mean.",
+          "explanationVi": "Giải thích: Ta có thành ngữ For fun (idiom): trò đùa, cho vui Thông tin ở đoạn: April 1 is April Fools’ Day. Many people like to play jokes or tricks on this day. The jokes are for fun only. They are not harmful or mean. Dịch nghĩa: Ngày mùng 1 tháng 4 là ngày Cá tháng Tư. Nhiều người thích chơi đùa hay trêu khăm vào ngày này. Những câu chuyện đùa chỉ là để cho vui. Chúng vô hại và không có ý xấu.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy word_choice",
+              "noteVi": "A (of interest) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy word_choice",
+              "noteVi": "C (by fun) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_choice",
+              "noteVi": "D (in interest) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 2,
+          "stem": "",
+          "options": [
+            "To",
+            "With",
+            "By",
+            "For"
+          ],
+          "answerIndex": 3,
+          "subSkill": "preposition",
+          "evidenceQuote": "They are not harmful or mean. For example, children may (3) ________ their parents by putting salt in the sugar jar.",
+          "explanationVi": "Giải thích: Ta có cụm từ cố định For example: ví dụ Thông tin ở đoạn: They are not harmful or mean. For example, children may (3) ________ their parents by putting salt in the sugar jar. Dịch nghĩa: Chúng vô hại và không có ý xấu. Ví dụ, trẻ em có thể ______ bố mẹ chúng bằng cách cho muối vào trong hũ đường.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy preposition",
+              "noteVi": "A (To) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy preposition",
+              "noteVi": "B (With) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy preposition",
+              "noteVi": "C (By) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 3,
+          "stem": "",
+          "options": [
+            "trick",
+            "play",
+            "respect",
+            "observe"
+          ],
+          "answerIndex": 0,
+          "subSkill": "word_choice",
+          "evidenceQuote": "They are not harmful or mean. For example, children may trick their parents by putting salt in the sugar jar.",
+          "explanationVi": "Giải thích: Xét các đáp án A. trick (v): lừa, chơi khăm B. play (v): chơi C. respect (v): kính trọng D. observe (v): quan sát Thông tin ở đoạn: They are not harmful or mean. For example, children may trick their parents by putting salt in the sugar jar. Dịch nghĩa: Chúng vô hại và không có ý xấu. Ví dụ, trẻ em có thể lừa bố mẹ chúng bằng cách cho muối vào trong hũ đường.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "B (play): vui chơi giải trí"
+            },
+            {
+              "idx": 2,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "C (respect): tôn trọng, kính trọng"
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_choice",
+              "noteVi": "D (observe) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 4,
+          "stem": "",
+          "options": [
+            "watch",
+            "listen",
+            "read",
+            "hear"
+          ],
+          "answerIndex": 3,
+          "subSkill": "word_choice",
+          "evidenceQuote": "Sometimes you can hear April Fools’ Day jokes on the radio or television.",
+          "explanationVi": "Giải thích: Xét các đáp án A. watch (v): xem, quan sát B. listen (to) (v): lắng nghe C. read (v): đọc D. hear (v): nghe (không có chủ ý) Loại đáp án A do có “radio” Loại đáp án B do không có giới từ “to” Thông tin ở đoạn: Sometimes you can hear April Fools’ Day jokes on the radio or television. Dịch nghĩa: Đôi khi bạn có thể nghe các câu đùa về ngày Cá tháng Tư trên đài hoặc trên vô tuyến.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy word_choice",
+              "noteVi": "A (watch) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "B (listen): lắng nghe thấu hiểu"
+            },
+            {
+              "idx": 2,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "C (read): đọc văn bản chỉ đạo"
+            }
+          ]
+        },
+        {
+          "num": 5,
+          "stem": "",
+          "options": [
+            "Because",
+            "Although",
+            "If",
+            "Since"
+          ],
+          "answerIndex": 2,
+          "subSkill": "conjunction_connector",
+          "evidenceQuote": "If you believe the jokes on the radio, TV, or in the newspaper, you are an “April Fool”.",
+          "explanationVi": "Giải thích: Câu điều kiện loại 0 diễn tả sự thật If + S + V(s/es), S + V(s/es) Thông tin ở đoạn: If you believe the jokes on the radio, TV, or in the newspaper, you are an “April Fool”. Dịch nghĩa: Nếu bạn tin vào những câu chuyện đùa trên đài, TV, hoặc trên báo, bạn là một con “Cá tháng Tư”.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "A (Because): bởi vì (chỉ nguyên nhân)"
+            },
+            {
+              "idx": 1,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "B (Although): mặc dù (nhượng bộ)"
+            },
+            {
+              "idx": 3,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "D (Since): từ khi, bởi vì"
+            }
+          ]
+        },
+        {
+          "num": 6,
+          "stem": "",
+          "options": [
+            "in 1500s",
+            "in some 1500s",
+            "in the 1500",
+            "in the 1500s"
+          ],
+          "answerIndex": 3,
+          "subSkill": "word_order_or_collocation",
+          "evidenceQuote": "Nobody knows where or when April Fools’ Day started. Some people believe it started in France in the 1500s.",
+          "explanationVi": "Giải thích: - Loại đáp án A do không có cách diễn tả “in 1500s”, ta thường dùng “in 1500” cho mốc thời gian - Loại đáp án B “in some 1500s” do không dùng “some” trước năm Ta có cấu trúc: “in + the + decade + s” để chỉ những năm của thập kỉ nào đó => In the 1500s: những năm 1500 Thông tin ở đoạn: Nobody knows where or when April Fools’ Day started. Some people believe it started in France in the 1500s. Dịch nghĩa: Không ai biết ngày Cá tháng Tư bắt nguồn từ nơi nào hay khi nào. Một số người tin rằng nó bắt nguồn từ Pháp vào những năm 1500.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy word_order_or_collocation",
+              "noteVi": "A (in 1500s) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy word_order_or_collocation",
+              "noteVi": "B (in some 1500s) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy word_order_or_collocation",
+              "noteVi": "C (in the 1500) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 7,
+          "stem": "",
+          "options": [
+            "in spite of",
+            "because",
+            "because of",
+            "since"
+          ],
+          "answerIndex": 2,
+          "subSkill": "word_order_or_collocation",
+          "evidenceQuote": "Some people think it started long ago in Italy. Other people believe it started in India. Some people think April Fools’ Day started because of the spring weather.",
+          "explanationVi": "Giải thích: - Loại B và D do “since” và “because” đều mang nghĩa là “bởi vì”, theo sau phải là một mệnh đề - In spite of + N/V-ing: mặc dù => Loại do không phù hợp về nghĩa - Because of + N/V-ing: bởi vì Thông tin ở đoạn: Some people think it started long ago in Italy. Other people believe it started in India. Some people think April Fools’ Day started because of the spring weather. Dịch nghĩa: Một vài người nghĩ rằng nó bắt đầu từ rất lâu rồi ở Ý. Những người khác lại tin rằng nó bắt nguồn từ Ấn Độ. Một số người lại cho rằng ngày Cá tháng Tư bắt buồn bởi vì thời tiết mùa xuân.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy word_order_or_collocation",
+              "noteVi": "A (in spite of) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "B (because): bởi vì (chỉ nguyên nhân)"
+            },
+            {
+              "idx": 3,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "D (since): từ khi, bởi vì"
+            }
+          ]
+        },
+        {
+          "num": 8,
+          "stem": "",
+          "options": [
+            "enjoy",
+            "celebrate",
+            "organize",
+            "renew"
+          ],
+          "answerIndex": 1,
+          "subSkill": "word_choice",
+          "evidenceQuote": "In the spring, the weather changes every day. The spring weather tricks people. But people in Mexico celebrate Fools’ Day in winter, on December 28.",
+          "explanationVi": "Giải thích: Xét các đáp án A. enjoy (v): thích thú B. celebrate (v): kỷ niệm, ăn mừng C. organize (v): tổ chức, thiết lập D. renew (v): đổi mới Thông tin ở đoạn: In the spring, the weather changes every day. The spring weather tricks people. But people in Mexico celebrate Fools’ Day in winter, on December 28. Dịch nghĩa: Vào mùa xuân, thời tiết thay đổi hàng ngày. Thời tiết mùa xuân “chơi khăm” mọi người. Nhưng người Mexico kỷ niệm ngày Cá tháng Tư vào mùa đông, ngày 28 tháng 12.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "A (enjoy): tận hưởng cuộc sống"
+            },
+            {
+              "idx": 2,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "C (organize): sắp xếp phân loại hồ sơ"
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_choice",
+              "noteVi": "D (renew) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 9,
+          "stem": "",
+          "options": [
+            "matter",
+            "problem",
+            "concern",
+            "worry"
+          ],
+          "answerIndex": 0,
+          "subSkill": "word_choice",
+          "evidenceQuote": "It doesn’t matter where and when April Fools’ Day began.",
+          "explanationVi": "Giải thích: Ta có cấu trúc cố định - It doesn’t matter + where/who/what: bất kỳ ở đâu/ ai/ cái gì - No problem = That’s all right! = You’re welcome! = My pleasure: rất hân hạnh - Give oneself no concern about: không biết gì đến, không quan tâm gì đến - Not to worry: không quan trọng, không thành vấn đề Thông tin ở đoạn: It doesn’t matter where and when April Fools’ Day began. Dịch nghĩa: Không quan trọng là nơi nào hay khi nào ngày Cá tháng Tư bắt đầu.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "B (problem): vấn đề, trục trặc"
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy word_choice",
+              "noteVi": "C (concern) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_choice",
+              "noteVi": "D (worry) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 10,
+          "stem": "",
+          "options": [
+            "about",
+            "with",
+            "on",
+            "for"
+          ],
+          "answerIndex": 2,
+          "subSkill": "preposition",
+          "evidenceQuote": "It doesn’t matter where and when April Fools’ Day began. People like it because they can play jokes on friends and relatives.",
+          "explanationVi": "Giải thích: Ta có cụm từ cố định Play jokes on somebody: trêu chọc ai Thông tin ở đoạn: It doesn’t matter where and when April Fools’ Day began. People like it because they can play jokes on friends and relatives. Dịch nghĩa: Không quan trọng là nơi nào hay khi nào ngày Cá tháng Tư bắt đầu. Mọi người thích nó bởi vì họ có thể trêu đùa bạn bè và họ hàng.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy preposition",
+              "noteVi": "A (about) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy preposition",
+              "noteVi": "B (with) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy preposition",
+              "noteVi": "D (for) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        }
+      ],
+      "spiralRole": "primary_70"
+    },
+    {
+      "unitId": "phongtoa_u12_leaflet_cloze",
+      "sourceExamId": "phongtoa_reading_2025",
+      "sourceTitle": "Phong Tỏa Đọc Hiểu & Đọc Điền — Bài 12",
+      "difficultyBand": "medium",
+      "questionType": "leaflet_cloze",
+      "instruction": "Read the following passage and mark the letter A, B, C, or D to indicate the best answer to each question.",
+      "passageText": "The joys and tribulations of being a pet owner! During our lifetime most of us have\nsome experience of either owning a pet or being in (1) ________ contact with someone who\ndoes. Is there such a thing as the ideal pet? If so what characterizes the ideal pet? Various (2)\n________ influence one’s choice of pet, from your reasons for getting a pet to your lifestyle.\nFor example, although quite a few pets are relatively cheap to buy, the cost of (3) ________ can\nbe considerable. Everything must be (4) ________ into account,\nfrom food and bedding, to vaccinations and veterinary bills.\nYou must be prepared to (5) ________ time on your pet,\nwhich involves shopping for it, cleaning and feeding it. Pets can be demanding and a big\nresponsibility. Are you prepared to exercise and (6) ________ an animal or do you prefer a\nmore independent pet? How much spare room do you have? Is it right to lock an energetic\nanimal into a (7) ________ space? Do you live near a busy road which may threaten the life of\nyour pet? Pets (8) ________ as turtles and goldfish can be cheap and convenient, but if you\nprefer affectionate pets, a friendly cat or dog would be more (9) ________. People get pets for\na number of reasons, for company, security or to teach responsibility to children. Pets can be\naffectionate and loyal and an excellent source of company as long as you know what pet (10)\n________ you and your lifestyle",
+      "questions": [
+        {
+          "num": 1,
+          "stem": "",
+          "options": [
+            "near",
+            "close",
+            "narrow",
+            "tight"
+          ],
+          "answerIndex": 1,
+          "subSkill": "word_choice",
+          "evidenceQuote": "The joys and tribulations of being a pet owner! During our lifetime most of us have some experience of either owning a pet or being in close contact with someone who does.",
+          "explanationVi": "Giải thích: Ta có cụm từ cố định in close contact with sb/st: có mối liên hệ thân quen với ai Các đáp án khác: A. near (a): gần C. narrow (a): hẹp D. tight (a): chặt Thông tin ở đoạn: The joys and tribulations of being a pet owner! During our lifetime most of us have some experience of either owning a pet or being in close contact with someone who does. Dịch nghĩa: Những niềm vui và rắc rối của người chủ vật nuôi!. Trong suốt cuộc đời, hầu hết chúng ta đều từng có vài trải nghiệm với việc nuôi thú cưng hoặc từng thân thiết với người nuôi thú cưng.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "A (near): ở gần sát bên"
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy word_choice",
+              "noteVi": "C (narrow) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "D (tight): chật, chặt chẽ"
+            }
+          ]
+        },
+        {
+          "num": 2,
+          "stem": "",
+          "options": [
+            "facets",
+            "elements",
+            "factors",
+            "points"
+          ],
+          "answerIndex": 2,
+          "subSkill": "word_choice",
+          "evidenceQuote": "Various factors influence one’s choice of pet, from your reasons for getting a pet to your lifestyle.",
+          "explanationVi": "Giải thích: Xét các đáp án A. facets (n): các mặt (của 1 vật) B. elements (n): các nhân tố, yếu tố (cấu thành nên 1 vật) C. factors (n): các nhân tố ảnh hưởng đến sự vật/ sự việc D. points (n): các điểm Thông tin ở đoạn: Various factors influence one’s choice of pet, from your reasons for getting a pet to your lifestyle. Dịch nghĩa: Rất nhiều nhân tố ảnh hưởng đến quyết định lựa chọn vật nuôi của một người, từ lý do bạn chọn vật nuôi tới lối sống của bạn.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy word_choice",
+              "noteVi": "A (facets) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy word_choice",
+              "noteVi": "B (elements) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_choice",
+              "noteVi": "D (points) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 3,
+          "stem": "",
+          "options": [
+            "upkeep",
+            "maintenance",
+            "upbringing",
+            "raising"
+          ],
+          "answerIndex": 0,
+          "subSkill": "word_choice",
+          "evidenceQuote": "For example, although quite a few pets are relatively cheap to buy, the cost of upkeep can be considerable.",
+          "explanationVi": "Giải thích: Xét các đáp án A. upkeep of sb/st: chi phí/ sự nuôi nấng một đứa trẻ/ một con vật B. maintenance: sự duy trì, bảo dưỡng (máy móc/ xe cộ) C. upbringing: sự nuôi dạy(con cái) D. raising: sự tăng lên (có tác động từ bên ngoài) Thông tin ở đoạn: For example, although quite a few pets are relatively cheap to buy, the cost of upkeep can be considerable. Dịch nghĩa: Ví dụ, mặc dù có một vài con vật nuôi có giá mua khá rẻ, nhưng chi phí nuôi nấng nó lại là một khoản tương đối đáng kể.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "B (maintenance): việc bảo trì sửa chữa định kỳ"
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy word_choice",
+              "noteVi": "C (upbringing) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_choice",
+              "noteVi": "D (raising) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 4,
+          "stem": "",
+          "options": [
+            "considering",
+            "held",
+            "taken",
+            "kept"
+          ],
+          "answerIndex": 2,
+          "subSkill": "word_choice",
+          "evidenceQuote": "Everything must be taken into account, from food and bedding, to vaccinations and veterinary bills.",
+          "explanationVi": "Giải thích: Ta có cụm từ cố định take st into account: xem xét điều gì Thông tin ở đoạn: Everything must be taken into account, from food and bedding, to vaccinations and veterinary bills. Dịch nghĩa: Mọi thứ cần phải được cân nhắc kĩ lưỡng, từ thức ăn đến chỗ ở, tới vắc-xin và các hóa đơn chăm sóc sức khỏe.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy word_choice",
+              "noteVi": "A (considering) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy word_choice",
+              "noteVi": "B (held) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_choice",
+              "noteVi": "D (kept) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 5,
+          "stem": "",
+          "options": [
+            "take",
+            "waste",
+            "occupy",
+            "spend"
+          ],
+          "answerIndex": 3,
+          "subSkill": "word_choice",
+          "evidenceQuote": "You must be prepared to spend time on your pet, which involves shopping for it, cleaning and feeding it.",
+          "explanationVi": "Giải thích: Ta có cấu trúc cố định to spend (time) on sb/st: dành thời gian cho ai/ cái gì to waste (time) on sb/st: lãng phí thời gian vào ai/ cái gì Thông tin ở đoạn: You must be prepared to spend time on your pet, which involves shopping for it, cleaning and feeding it. Dịch nghĩa: Bạn cần phải chuẩn bị để dành thời gian cho vật nuôi, bao gồm các việc như mua sắm cho nó, vệ sinh và cho nó ăn.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy word_choice",
+              "noteVi": "A (take) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "B (waste): rác thải, lãng phí"
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy word_choice",
+              "noteVi": "C (occupy) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 6,
+          "stem": "",
+          "options": [
+            "household",
+            "housetrain",
+            "housekeep",
+            "housework"
+          ],
+          "answerIndex": 1,
+          "subSkill": "word_formation",
+          "evidenceQuote": "Are you prepared to exercise and housetrain an animal or do you prefer a more independent pet?",
+          "explanationVi": "Giải thích: Xét các đáp án A. household (n): hộ gia đình B. housetrain (v): huấn luyện vật nuôi C. housekeep (v): giữ nhà D. housework (n): việc nhà Thông tin ở đoạn: Are you prepared to exercise and housetrain an animal or do you prefer a more independent pet? Dịch nghĩa: Bạn đã chuẩn bị sẵn sàng để tập thể dục và huấn luyện một con vật hay bạn sẽ lựa chọn một con vật nuôi có tính tự lập cao?",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy word_formation",
+              "noteVi": "A (household) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy word_formation",
+              "noteVi": "C (housekeep) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_formation",
+              "noteVi": "D (housework) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 7,
+          "stem": "",
+          "options": [
+            "confined",
+            "detained",
+            "reduced",
+            "closed"
+          ],
+          "answerIndex": 0,
+          "subSkill": "verb_tense_or_reduced",
+          "evidenceQuote": "Is it right to lock an energetic animal into a confined space.",
+          "explanationVi": "Giải thích: Xét các đáp án A. confined (passive): bị giam hãm, kìm hãm, hạn hẹp B. retained: bị giữ lại C. reduced: giảm D. closed: bị đóng Thông tin ở đoạn: Is it right to lock an energetic animal into a confined space. Dịch nghĩa: Có đúng không khi nhốt một con vật nhanh nhẹn vào trong một không gian tù túng, hạn hẹp?",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Bẫy verb_tense_or_reduced",
+              "noteVi": "B (detained) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy verb_tense_or_reduced",
+              "noteVi": "C (reduced) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy verb_tense_or_reduced",
+              "noteVi": "D (closed) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 8,
+          "stem": "",
+          "options": [
+            "so",
+            "for",
+            "much",
+            "such"
+          ],
+          "answerIndex": 0,
+          "subSkill": "word_choice",
+          "evidenceQuote": "Pets such as turtles and goldfish can be cheap and convenient, but if you prefer affectionate pets, ...",
+          "explanationVi": "Giải thích: Ta có cụm từ cố định such as: như là, ví dụ là (có tính liệt kê) Thông tin ở đoạn: Pets such as turtles and goldfish can be cheap and convenient, but if you prefer affectionate pets, ... Dịch nghĩa: Những vật nuôi như rùa, cá vàng có thể khá rẻ và thuận tiện, nhưng nếu bạn thích một con vật trìu mến,...",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Bẫy word_choice",
+              "noteVi": "B (for) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy word_choice",
+              "noteVi": "C (much) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_choice",
+              "noteVi": "D (such) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 9,
+          "stem": "",
+          "options": [
+            "suited",
+            "appropriate",
+            "likely",
+            "good"
+          ],
+          "answerIndex": 1,
+          "subSkill": "word_choice",
+          "evidenceQuote": "Pets such as turtles and goldfish can be cheap and convenient, but if you prefer affectionate pets, a friendly cat or dog would be more appropriate.",
+          "explanationVi": "Giải thích: Xét các đáp án A. suited: phù hợp (+ to/ for sb/st) B. appropriate: phù hợp C. likely (+ to V: có khả năng cao sẽ làm gì) D. good: tốt đẹp (không dùng với “more”) Thông tin ở đoạn: Pets such as turtles and goldfish can be cheap and convenient, but if you prefer affectionate pets, a friendly cat or dog would be more appropriate. Dịch nghĩa: Những vật nuôi như rùa, cá vàng có thể khá rẻ và thuận tiện, nhưng nếu bạn thích một con vật trìu mến, một chú mèo hoặc chó thân thiện có lẽ sẽ phù hợp hơn.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy word_choice",
+              "noteVi": "A (suited) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy word_choice",
+              "noteVi": "C (likely) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "D (good): Tốt, xuất sắc, đạt tiêu chuẩn (Tính từ); Hàng hóa, lợi ích (Danh từ: goods / good)"
+            }
+          ]
+        },
+        {
+          "num": 10,
+          "stem": "",
+          "options": [
+            "fits",
+            "matches",
+            "suits",
+            "goes with"
+          ],
+          "answerIndex": 2,
+          "subSkill": "phrasal_or_collocation",
+          "evidenceQuote": "Pets can be affectionate and loyal and an excellent source of company as long as you know what pet suits you and your lifestyle.",
+          "explanationVi": "Giải thích: Xét các đáp án A. to fit sb/st: vừa (về kích cỡ) B. to match (with sb/st): hợp với (về kiểu dáng, màu sắc kết hợp hài hòa với nhau) C. to suit sb/st: phù hợp với ai/ cái gì D. to go with sb/st: nghĩa giống với “to match with sb/st” Thông tin ở đoạn: Pets can be affectionate and loyal and an excellent source of company as long as you know what pet suits you and your lifestyle. Dịch nghĩa: Vật nuôi sẽ là người bạn đồng hành luôn yêu thương và trung thành với bạn, miễn là bạn biết loài vật nào phù hợp nhất với bạn và thói quen sinh hoạt của bạn.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy phrasal_or_collocation",
+              "noteVi": "A (fits) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "B (matches): trận đấu gay cấn"
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy phrasal_or_collocation",
+              "noteVi": "D (goes with) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        }
+      ],
+      "spiralRole": "primary_70"
+    },
+    {
+      "unitId": "phongtoa_u22_leaflet_cloze",
+      "sourceExamId": "phongtoa_reading_2025",
+      "sourceTitle": "Phong Tỏa Đọc Hiểu & Đọc Điền — Bài 22",
+      "difficultyBand": "medium",
+      "questionType": "leaflet_cloze",
+      "instruction": "Read the following passage and mark the letter A, B, C, or D to indicate the best answer to each question.",
+      "passageText": "I was with overseas volunteers (OV) for a year after leaving university, and I was sent\nto an isolated village in Chad, about 500kilometres from the capital N’Djamena. Coming from\na (1) _______ country, I got quite a shock, as conditions were much harder than I had (2)\n_______. But after a few days I soon got used to (3) _______ there. The people were always\nvery friendly and helpful, and I soon began to appreciate how beautiful the countryside was.\nOne of my jobs was to supply the village with water. The well was a long walk away, and the\nwomen used to (4) _______ a long time every day (5) _______ heavy pots backwards and\nforwards. So I contacted the organization and arranged to have some pipes delivered. We built\na simple pipeline and a pump, and it worked first time. It wasn’t perfect-there were a few\nleaks, but it made a great difference to the villagers, (6) _______ had never had running water\nbefore. And not (7) _______ did we have running water, but in the evenings it was hot, because\nthe pipe had been lying in the sun all day. All in all, I think my time with OV was a good\nexperience. Although it was not well-paid, it was well (8) _______ doing, and I would\nrecommend it to anyone who was (9) _______ working for a charity. Finally, there’s one more\nreason why I’ll never (10) _______ working for OV. A few months before I left, I met and fell\nin love with another volunteer, and we got married when we returned to England.",
+      "questions": [
+        {
+          "num": 1,
+          "stem": "",
+          "options": [
+            "comfortable",
+            "rich",
+            "luxurious",
+            "poor"
+          ],
+          "answerIndex": 1,
+          "subSkill": "word_choice",
+          "evidenceQuote": "Coming from a rich country, I got quite a shock, as conditions were much harder...",
+          "explanationVi": "Giải thích: Xét các đáp án A. comfortable: thoải mái B. rich: giàu có C. luxurious: xa xỉ (đồ vật) D. poor: nghèo Ta có: a rich country: một quốc gia giàu có Thông tin ở đoạn: Coming from a rich country, I got quite a shock, as conditions were much harder... Dịch nghĩa: Đến từ một quốc gia giàu có, tôi đã khá shock, bởi vì điều kiện sống ở đây khắc nghiệt hơn nhiều...",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "A (comfortable): thoải mái, dễ chịu"
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy word_choice",
+              "noteVi": "C (luxurious) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "D (poor): nghèo khó thiếu thốn"
+            }
+          ]
+        },
+        {
+          "num": 2,
+          "stem": "",
+          "options": [
+            "excepted",
+            "expected",
+            "saw",
+            "wished"
+          ],
+          "answerIndex": 1,
+          "subSkill": "verb_tense_or_reduced",
+          "evidenceQuote": "Coming from a rich country, I got quite a shock, as conditions were much harder than I had expected.",
+          "explanationVi": "Giải thích: Xét các đáp án A. excepted: ngoại trừ B. expected: mong đợi C. saw: nhìn thấy D. wished: ước Thông tin ở đoạn: Coming from a rich country, I got quite a shock, as conditions were much harder than I had expected. Dịch nghĩa: Đến từ một quốc gia giàu có, tôi đã khá shock, bởi vì điều kiện sống ở đây khắc nghiệt hơn nhiều so với tôi đã mong đợi.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy verb_tense_or_reduced",
+              "noteVi": "A (excepted) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "C (saw): nhìn thấy ngắm nhìn"
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy verb_tense_or_reduced",
+              "noteVi": "D (wished) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 3,
+          "stem": "",
+          "options": [
+            "lives",
+            "lived",
+            "living",
+            "live"
+          ],
+          "answerIndex": 2,
+          "subSkill": "word_formation",
+          "evidenceQuote": "But after a few days I soon got used to living there.",
+          "explanationVi": "Giải thích: Cấu trúc cố định S + be/get used to V-ing: quen với việc gì đó Thông tin ở đoạn: But after a few days I soon got used to living there. Dịch nghĩa: Nhưng chỉ sau một vài ngày, tôi đã dần quen với việc sống ở đây.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "A (lives): sinh sống an lành"
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy word_formation",
+              "noteVi": "B (lived) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "D (live): sinh sống an lành"
+            }
+          ]
+        },
+        {
+          "num": 4,
+          "stem": "",
+          "options": [
+            "spending",
+            "spent",
+            "spends",
+            "spend"
+          ],
+          "answerIndex": 3,
+          "subSkill": "word_formation",
+          "evidenceQuote": "The well was a long walk away, and the women used to spend a long time every day...",
+          "explanationVi": "Giải thích: Cấu trúc cố định S + used to V: (thói quen) từng làm gì trong quá khứ Thông tin ở đoạn: The well was a long walk away, and the women used to spend a long time every day... Dịch nghĩa: Cái giếng ở khá xa, và những người phụ nữ đã phải dành nhiều thời gian mỗi ngày...",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy word_formation",
+              "noteVi": "A (spending) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "B (spent): tiêu xài chi tiêu"
+            },
+            {
+              "idx": 2,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "C (spends): tiêu xài chi tiêu"
+            }
+          ]
+        },
+        {
+          "num": 5,
+          "stem": "",
+          "options": [
+            "carrying",
+            "wearing",
+            "making",
+            "holding"
+          ],
+          "answerIndex": 0,
+          "subSkill": "verb_tense_or_reduced",
+          "evidenceQuote": "The well was a long walk away, and the women used to spend a long time every day carrying heavy pots backwards and forwards.",
+          "explanationVi": "Giải thích: Xét các đáp án A. carrying: mang, vác B. wearing: mặc (quần áo) C. making: làm D. holding: cầm nắm Thông tin ở đoạn: The well was a long walk away, and the women used to spend a long time every day carrying heavy pots backwards and forwards. Dịch nghĩa: Cái giếng ở khá xa, và những người phụ nữ đã phải dành nhiều thời gian mỗi ngày mang chiếc chậu nặng đi đi lại lại.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Bẫy verb_tense_or_reduced",
+              "noteVi": "B (wearing) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy verb_tense_or_reduced",
+              "noteVi": "C (making) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy verb_tense_or_reduced",
+              "noteVi": "D (holding) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 6,
+          "stem": "",
+          "options": [
+            "who",
+            "that",
+            "they",
+            "which"
+          ],
+          "answerIndex": 0,
+          "subSkill": "word_choice",
+          "evidenceQuote": "It wasn’t perfect-there were a few leaks, but it made a great difference to the villagers, who had never had running water before.",
+          "explanationVi": "Giải thích: Sử dụng đại từ quan hệ “who” để thay cho danh từ “villagers” (những người dân làng) ở trước. - Đại từ quan hệ “that” không đứng sau dấu phẩy Thông tin ở đoạn: It wasn’t perfect-there were a few leaks, but it made a great difference to the villagers, who had never had running water before. Dịch nghĩa: Nó không được hoàn hảo, có một vài chỗ rò rỉ, nhưng nó đã tạo ra sự khác biệt lớn cho dân làng, những người chưa bao giờ được lấy nước từ nơi đó.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "B (that): kia, người kia"
+            },
+            {
+              "idx": 2,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "C (they): họ, các bạn ấy"
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_choice",
+              "noteVi": "D (which) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 7,
+          "stem": "",
+          "options": [
+            "little",
+            "scarcely",
+            "only",
+            "seldom"
+          ],
+          "answerIndex": 2,
+          "subSkill": "word_choice",
+          "evidenceQuote": "And not only did we have running water, but in the evenings it was hot, because the pipe had been lying in the sun all day.",
+          "explanationVi": "Giải thích: Cấu trúc đảo ngữ Not only + đảo ngữ + but (also) ... Các đáp án còn lại không thỏa mãn cấu trúc đảo ngữ (did we have) Thông tin ở đoạn: And not only did we have running water, but in the evenings it was hot, because the pipe had been lying in the sun all day. Dịch nghĩa: Và không chỉ chúng ta đã có nước chảy, mà vào buổi tối nó còn rất nóng, bởi đường ống đã nằm dưới ánh mặt trời cả ngày.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy word_choice",
+              "noteVi": "A (little) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy word_choice",
+              "noteVi": "B (scarcely) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_choice",
+              "noteVi": "D (seldom) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 8,
+          "stem": "",
+          "options": [
+            "value",
+            "worth",
+            "cost",
+            "price"
+          ],
+          "answerIndex": 1,
+          "subSkill": "word_choice",
+          "evidenceQuote": "Although it was not well-paid, it was well worth doing, ...",
+          "explanationVi": "Giải thích: Cấu trúc cố định Worth + V-ing: xứng đáng làm cái gì Thông tin ở đoạn: Although it was not well-paid, it was well worth doing, ... Dịch nghĩa: Mặc dù không được trả lương cao, nhưng nó cũng rất đáng làm, ...",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy word_choice",
+              "noteVi": "A (value) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "C (cost): chi phí phải trả"
+            },
+            {
+              "idx": 3,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "D (price): giá cả món hàng"
+            }
+          ]
+        },
+        {
+          "num": 9,
+          "stem": "",
+          "options": [
+            "considering",
+            "thinking",
+            "going",
+            "planning"
+          ],
+          "answerIndex": 0,
+          "subSkill": "verb_tense_or_reduced",
+          "evidenceQuote": "...and I would recommend it to anyone who was considering working for a charity.",
+          "explanationVi": "Giải thích: Xét các đáp án A. consider + V-ing: cân nhắc làm điều gì B. think of/ about + V-ing: nghĩ về việc làm gì C. go + to V: đi làm gì D. plan + to V: dự định làm việc gì Thông tin ở đoạn: ...and I would recommend it to anyone who was considering working for a charity. Dịch nghĩa: ... và tôi sẽ giới thiệu nó cho bất cứ ai đang cân nhắc làm việc cho một tổ chức từ thiện.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Bẫy verb_tense_or_reduced",
+              "noteVi": "B (thinking) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "C (going): Đi, di chuyển, rời khỏi; diễn ra, tiếp diễn (Động từ)"
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy verb_tense_or_reduced",
+              "noteVi": "D (planning) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 10,
+          "stem": "",
+          "options": [
+            "remember",
+            "forget",
+            "remind",
+            "regret"
+          ],
+          "answerIndex": 3,
+          "subSkill": "word_choice",
+          "evidenceQuote": "Finally, there’s one more reason why I’ll never regret working for OV.",
+          "explanationVi": "Giải thích: Xét các đáp án A. remember + V-ing: nhớ đã làm gì B. forget + V-ing: quên đã làm gì C. remind + to V: nhắc nhở làm gì D. regret + V-ing: nuối tiếc đã làm gì Thông tin ở đoạn: Finally, there’s one more reason why I’ll never regret working for OV. Dịch nghĩa: Cuối cùng thì, có một lý do nữa tại sao tôi sẽ không bao giờ hối hận vì đã làm việc cho OV.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "A (remember): ghi nhớ, nhớ lại"
+            },
+            {
+              "idx": 1,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "B (forget): quên mất"
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy word_choice",
+              "noteVi": "C (remind) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        }
+      ],
+      "spiralRole": "primary_70"
+    },
+    {
+      "unitId": "phongtoa_u32_leaflet_cloze",
+      "sourceExamId": "phongtoa_reading_2025",
+      "sourceTitle": "Phong Tỏa Đọc Hiểu & Đọc Điền — Bài 32",
+      "difficultyBand": "medium",
+      "questionType": "leaflet_cloze",
+      "instruction": "Read the following passage and mark the letter A, B, C, or D to indicate the best answer to each question.",
+      "passageText": "The volume of traffic in many cities in the world today continues to expand. This causes\nmany problems, including serious air pollution, lengthy delays, and the greater risk of\naccidents. Clearly, something must be done, but it is often difficult to (1) ________ people to\nchange their habits and leave their cars at home.\nOne possible (2) ________ is to make it more expensive for people to use their cars by\n(3) ________ charges for parking and bringing in tougher fines for\nanyone who (4) ________ the law. In addition, drivers could be\nrequired to pay for using particular routes at different\ntimes of the day. This system, (5) ________ as ‘road pricing’, is already being introduced in a\nnumber of cities, using a special electronic card (6) ________ to the windscreen of the car.\nAnother way of dealing with the problem is to provide cheap parking on the (7)\n________ of the city, and strictly control the number of vehicles allowed into the centre. Drivers\nand their passengers then use a special bus service for the (8) ________ stage of their journey.\nOf course, the most important thing is to provide good public transport. However, to\nget people to (9) ________ the comfort of their cars, public transport must be felt to be reliable,\nconvenient and comfortable, with fares (10) ________ at an acceptable level.",
+      "questions": [
+        {
+          "num": 1,
+          "stem": "",
+          "options": [
+            "let",
+            "make",
+            "force",
+            "persuade"
+          ],
+          "answerIndex": 3,
+          "subSkill": "word_choice",
+          "evidenceQuote": "The volume of traffic in many cities in the world today continues to expand. This causes many problems, including serious air pollution, lengthy delays, and the greater risk of accidents. Clearly, something must be done, but it is often difficult to persuade people to change their habits and leave their cars at home.",
+          "explanationVi": "Giải thích: Ta có cụm từ cố định Persuade sb to do st: thuyết phục ai làm gì Đáp án A và B: make/ let sb do st: cho phép, bắt ai đó làm gì Đáp án C: force sb to do st: ép buộc ai đó làm gì Thông tin: The volume of traffic in many cities in the world today continues to expand. This causes many problems, including serious air pollution, lengthy delays, and the greater risk of accidents. Clearly, something must be done, but it is often difficult to persuade people to change their habits and leave their cars at home. Dịch nghĩa: Mật độ giao thông trong nhiều thành phố trên thế giới ngày nay vẫn tiếp tục tăng. Điều này gây ra nhiều vấn đề, bao gồm ô nhiễm không khí nghiêm trọng, chậm trễ kéo dài và nhiều nguy cơ tai",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy word_choice",
+              "noteVi": "A (let) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy word_choice",
+              "noteVi": "B (make) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy word_choice",
+              "noteVi": "C (force) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 2,
+          "stem": "",
+          "options": [
+            "approach",
+            "manner",
+            "custom",
+            "style"
+          ],
+          "answerIndex": 0,
+          "subSkill": "word_choice",
+          "evidenceQuote": "One possible approach is to make it more expensive for people to use their cars…",
+          "explanationVi": "Giải thích: Xét các đáp án A. approach (n): phương pháp, cách tiếp cận B. manner (n): cách, lối (cư xử) C. custom (n): phong tục D. style (n): phong cách (ăn mặc) Thông tin: One possible approach is to make it more expensive for people to use their cars… Dịch nghĩa: Một cách có thể làm đó là khiến cho mọi người đi ô tô riêng tốn nhiều tiền hơn...",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Bẫy word_choice",
+              "noteVi": "B (manner) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy word_choice",
+              "noteVi": "C (custom) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "D (style): phong cách, kiểu dáng"
+            }
+          ]
+        },
+        {
+          "num": 3,
+          "stem": "",
+          "options": [
+            "expending",
+            "increasing",
+            "bringing",
+            "declining"
+          ],
+          "answerIndex": 1,
+          "subSkill": "verb_tense_or_reduced",
+          "evidenceQuote": "One possible approach is to make it more expensive for people to use their cars by increasing charges for parking and bringing in touger fines…",
+          "explanationVi": "Giải thích: Xét các đáp án A. expending: dùng hết B. increasing: tăng C. bringing: mang lại D. declining: xuống dốc, giảm Thông tin: One possible approach is to make it more expensive for people to use their cars by increasing charges for parking and bringing in touger fines… Dịch nghĩa: Một cách có thể làm đó là khiến cho mọi người đi ô tô riêng tốn nhiều tiền hơn bằng cách tăng tiền gửi xe và đưa ra những hình phạt nặng hơn...",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy verb_tense_or_reduced",
+              "noteVi": "A (expending) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy verb_tense_or_reduced",
+              "noteVi": "C (bringing) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy verb_tense_or_reduced",
+              "noteVi": "D (declining) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 4,
+          "stem": "",
+          "options": [
+            "passes",
+            "overcomes",
+            "breaks",
+            "rashes"
+          ],
+          "answerIndex": 2,
+          "subSkill": "word_choice",
+          "evidenceQuote": "One possible approach is to make it more expensive for people to use their cars by increasing charges for parking and bringing in touger fines for anyone who breaks the law.",
+          "explanationVi": "Giải thích: Ta có cụm từ cố định Break the law: vi phạm luật Xét các đáp án khác: A. passes: ban hành, thông qua B. overcomes: vượt qua D. rashes: lao vào Thông tin: One possible approach is to make it more expensive for people to use their cars by increasing charges for parking and bringing in touger fines for anyone who breaks the law. Dịch nghĩa: Một cách có thể làm đó là khiến cho mọi người đi ô tô riêng tốn nhiều tiền hơn bằng cách tăng tiền gửi xe và đưa ra những hình phạt nặng hơn với những người vi phạm luật.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy word_choice",
+              "noteVi": "A (passes) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy word_choice",
+              "noteVi": "B (overcomes) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_choice",
+              "noteVi": "D (rashes) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 5,
+          "stem": "",
+          "options": [
+            "noticed",
+            "seen",
+            "banned",
+            "regarded"
+          ],
+          "answerIndex": 3,
+          "subSkill": "verb_tense_or_reduced",
+          "evidenceQuote": "This system, regarded as “road pricing”, is already being introduced in a number of cities…",
+          "explanationVi": "Giải thích: Ta có cụm từ cố định (be) regarded as: được coi như Xét các đáp án khác: A. noticed: được để ý B. seen: được nhìn thấy C. banned: bị cấm Thông tin: This system, regarded as “road pricing”, is already being introduced in a number of cities… Dịch nghĩa: Hệ thống này, được coi như lộ phí, đang được áp dụng ở nhiều thành phố...",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy verb_tense_or_reduced",
+              "noteVi": "A (noticed) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "B (seen): nhìn thấy ngắm nhìn"
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy verb_tense_or_reduced",
+              "noteVi": "C (banned) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 6,
+          "stem": "",
+          "options": [
+            "fixed",
+            "joined",
+            "built",
+            "placed"
+          ],
+          "answerIndex": 3,
+          "subSkill": "verb_tense_or_reduced",
+          "evidenceQuote": "This system, regarded as “road pricing”, is already being introduced in a number of cities, using a special electronic card placed to the windscreen of the car.",
+          "explanationVi": "Giải thích: Xét các đáp án A. fixed: sửa chữa B. joined: tham gia C. built: xây dựng D. placed: đặt tại Thông tin: This system, regarded as “road pricing”, is already being introduced in a number of cities, using a special electronic card placed to the windscreen of the car. Dịch nghĩa: Hệ thống này, được coi như lộ phí, đang được áp dụng ở nhiều thành phố, sử dụng một thẻ điện tử đặc biệt được đặt ở kính chắn gió xe ô tô.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy verb_tense_or_reduced",
+              "noteVi": "A (fixed) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy verb_tense_or_reduced",
+              "noteVi": "B (joined) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy verb_tense_or_reduced",
+              "noteVi": "C (built) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 7,
+          "stem": "",
+          "options": [
+            "edge",
+            "border",
+            "outside",
+            "line"
+          ],
+          "answerIndex": 2,
+          "subSkill": "word_choice",
+          "evidenceQuote": "Another way of dealing with the problem is to provide cheap parking on the outside of the city, and strictly control the number of vehicles allowed into the centre.",
+          "explanationVi": "Giải thích: Xét các đáp án A. edge (n): bờ, rìaa B. border (n): biên giới, viền C. outside: bên ngoài (thành phố) D. line (n): dòng, ranh giới Thông tin: Another way of dealing with the problem is to provide cheap parking on the outside of the city, and strictly control the number of vehicles allowed into the centre. Dịch nghĩa: Cách khác nữa để giải quyết vấn đề là hãy cung cấp chỗ đậu xe rẻ bên ngoài thành phố và kiểm soát gắt gao số lượng xe cộ lưu thông vào trung tâm.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy word_choice",
+              "noteVi": "A (edge) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "B (border): biên giới quốc gia"
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_choice",
+              "noteVi": "D (line) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 8,
+          "stem": "",
+          "options": [
+            "begin",
+            "end",
+            "finish",
+            "final"
+          ],
+          "answerIndex": 1,
+          "subSkill": "word_choice",
+          "evidenceQuote": "Drivers and their passengers then use a special bus service for the end stage of their journey.",
+          "explanationVi": "Giải thích: Ta có cụm từ cố định the end stage: điểm đến cuối cùng Các đáp án còn lại không phù hợp về nghĩa: A. begin: bắt đầu B. finish: hoàn thành C. final: cuối cùng Thông tin: Drivers and their passengers then use a special bus service for the end stage of their journey. Dịch nghĩa: Lái xe và hành khách sau đó sử dụng một dịch vụ xe buýt đặc biệt cho chặng cuối.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy word_choice",
+              "noteVi": "A (begin) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy word_choice",
+              "noteVi": "C (finish) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_choice",
+              "noteVi": "D (final) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 9,
+          "stem": "",
+          "options": [
+            "pass on",
+            "pass away",
+            "make up",
+            "turn out"
+          ],
+          "answerIndex": 0,
+          "subSkill": "phrasal_or_collocation",
+          "evidenceQuote": "However, to get people to pass on the comfort of their cars, public transport must be felt to be reliable, convenient and comfortable…",
+          "explanationVi": "Giải thích: Xét các đáp án A. pass on: truyền lại B. pass away: qua đời C. make up: bịa, trang điểm D. turn out: hóa ra Thông tin: However, to get people to pass on the comfort of their cars, public transport must be felt to be reliable, convenient and comfortable… Dịch nghĩa: Tuy nhiên, để mọi người bỏ qua sự thoải mái của việc đi xe riêng của mình, phương tiện công cộng phải đáng tin, thuận tiện và thoải mái...",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Bẫy phrasal_or_collocation",
+              "noteVi": "B (pass away) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy phrasal_or_collocation",
+              "noteVi": "C (make up) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy phrasal_or_collocation",
+              "noteVi": "D (turn out) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 10,
+          "stem": "",
+          "options": [
+            "stopped",
+            "kept",
+            "looked",
+            "stepped"
+          ],
+          "answerIndex": 1,
+          "subSkill": "verb_tense_or_reduced",
+          "evidenceQuote": "Of course, the most important thing is to provide good public transport. However, to get people to pass on the comfort of their cars, public transport must be felt to be reliable, convenient and comfortable, with fares kept at an acceptable level.",
+          "explanationVi": "Giải thích: Xét các đáp án A. stopped: dừng lại B. kept: được giữ C. looked: nhìn thấy D. stepped: bước đi Chỉ có đáp án B là ngoại động từ có thể được sử dụng ở dạng bị động Thông tin: Of course, the most important thing is to provide good public transport. However, to get people to pass on the comfort of their cars, public transport must be felt to be reliable, convenient and comfortable, with fares kept at an acceptable level. Dịch nghĩa: Tất nhiên, điều quan trọng nhất là phải cung cấp dịch vụ phương tiện công cộng tốt. Tuy nhiên, để mọi người bỏ qua sự thoải mái của việc đi xe riêng của mình, phương tiện công cộng phải đáng tin, thuận tiện và thoải mái, với mức giá được giữ ở mức vừa phải.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy verb_tense_or_reduced",
+              "noteVi": "A (stopped) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy verb_tense_or_reduced",
+              "noteVi": "C (looked) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy verb_tense_or_reduced",
+              "noteVi": "D (stepped) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        }
+      ],
+      "spiralRole": "primary_70"
+    },
+    {
+      "unitId": "phongtoa_u42_leaflet_cloze",
+      "sourceExamId": "phongtoa_reading_2025",
+      "sourceTitle": "Phong Tỏa Đọc Hiểu & Đọc Điền — Bài 42",
+      "difficultyBand": "medium",
+      "questionType": "leaflet_cloze",
+      "instruction": "Read the following passage and mark the letter A, B, C, or D to indicate the best answer to each question.",
+      "passageText": "Ever since humans have inhabited the earth, they have made (1) _________ of various\nforms of communication. Generally, this expression of thoughts and feelings has been in the\nform of oral (2) _________. When there is a language (3) _________, communication is\naccomplished through sign language in which motions (4) _________ for letters, words, and\nideas. Tourists, the deaf, and the mute have had to (5) _________ to this form of expression.\nMany of these symbols of whole words are very picturesque and exact and can be used\ninternationally, spelling, however, cannot.\n\nBody language (6) _________ ideas or thoughts by certain actions, either intentionally\nor unintentionally. A wink can be a way of flirting or indicating that the party is only joking.\nA nod (7) _________ approval, while shaking the head (8) _________ a negative reaction.\nOther forms of nonlinguistic language can be (9) _________ in Braille (a system of raised\ndots read with the fingertips), signal flags, Morse code, and\nsmoke signals. Road maps and picture signs also guide,\nwarm, and instruct people.\n(10) _________ verbalization is most common form of language, other systems and\ntechniques also express human thoughts and feelings.",
+      "questions": [
+        {
+          "num": 1,
+          "stem": "",
+          "options": [
+            "usage",
+            "use",
+            "employment",
+            "utility"
+          ],
+          "answerIndex": 1,
+          "subSkill": "word_choice",
+          "evidenceQuote": "Ever since humans have inhabited the Earth, they have made use of various forms of communication.",
+          "explanationVi": "Giải thích: Ta có cụm từ cố định To make use of: tận dụng Xét các đáp án khác: A. usage (n): cách sử dụng C. employment (n): việc làm D. utility (n): sự có ích, vật có ích Thông tin: Ever since humans have inhabited the Earth, they have made use of various forms of communication. Dịch nghĩa: Kể từ khi con người sinh sống trên trái đất, họ đã tân dụng nhiều phương thức giao tiếp khác nhau.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy word_choice",
+              "noteVi": "A (usage) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "C (employment): tình trạng có việc làm ổn định"
+            },
+            {
+              "idx": 3,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "D (utility): phần mềm tiện ích mở rộng"
+            }
+          ]
+        },
+        {
+          "num": 2,
+          "stem": "",
+          "options": [
+            "address",
+            "speech",
+            "utterance",
+            "claims"
+          ],
+          "answerIndex": 1,
+          "subSkill": "word_choice",
+          "evidenceQuote": "Generally, this expression of thoughts and feelings has been in the form of oral speech.",
+          "explanationVi": "Giải thích: Xét các đáp án A. address (n): tác phong lúc nói chuyện B. speech (n): bài nói, ngôn ngữ C. utterance (n): lời phát biểu D. claims (n, plural): sự đòi hỏi, yêu sách Thông tin: Generally, this expression of thoughts and feelings has been in the form of oral speech. Dịch nghĩa: Nhìn chung, cách diễn đạt này của ý nghĩ và cảm xúc là dạng của ngôn ngữ truyền miệng.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "A (address): địa chỉ nhà ở"
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy word_choice",
+              "noteVi": "C (utterance) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "D (claims): yêu cầu đòi bồi thường bảo hiểm"
+            }
+          ]
+        },
+        {
+          "num": 3,
+          "stem": "",
+          "options": [
+            "barrier",
+            "obstacles",
+            "divisions",
+            "separation"
+          ],
+          "answerIndex": 0,
+          "subSkill": "word_choice",
+          "evidenceQuote": "When there is a language barrier, communication is accomplished through sign language",
+          "explanationVi": "Giải thích: Xét các đáp án A. barrier (n): rào cản, rào chắn B. obstacles (n, plural): sự cản trở, vật chướng ngại C. divisions (n, plural): sự phân chia D. separation (n): sự chia cắt Mạo từ trước chỗ trống cần điền là “a” => Loại B và C Ta có cụm từ: language barrier: rào cản ngôn ngữ Thông tin: When there is a language barrier, communication is accomplished through sign language Dịch nghĩa: Khi có rào cản ngôn ngữ giao tiếp được thực hiện thông qua ngôn ngữ ký hiệu...",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Bẫy word_choice",
+              "noteVi": "B (obstacles) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "C (divisions): phân ban chi nhánh quản lý"
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_choice",
+              "noteVi": "D (separation) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 4,
+          "stem": "",
+          "options": [
+            "point",
+            "signify",
+            "imply",
+            "stand"
+          ],
+          "answerIndex": 3,
+          "subSkill": "word_choice",
+          "evidenceQuote": "When there is a language barrier, communication is accomplished through sign language in which motions stand for letters, words, and ideas.",
+          "explanationVi": "Giải thích: Ta có cụm động từ To stand for: có nghĩa là, thay thế cho Xét các đáp án khác: A. point (v): chỉ, trỏ B. signify (v): báo hiệu C. imply (v): ám chỉ Thông tin: When there is a language barrier, communication is accomplished through sign language in which motions stand for letters, words, and ideas. Dịch nghĩa: Khi có rào cản ngôn ngữ giao tiếp được thực hiện thông qua ngôn ngữ ký hiệu trong đó có cử chỉ thay thế cho chữ cái, từ và ý kiến.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy word_choice",
+              "noteVi": "A (point) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy word_choice",
+              "noteVi": "B (signify) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "C (imply): ngụ ý"
+            }
+          ]
+        },
+        {
+          "num": 5,
+          "stem": "",
+          "options": [
+            "refer",
+            "rotate",
+            "resort",
+            "resolve"
+          ],
+          "answerIndex": 2,
+          "subSkill": "word_choice",
+          "evidenceQuote": "Tourists, the deaf, and the mute have had to resort to this form of expression.",
+          "explanationVi": "Giải thích: Ta có cụm từ cố định resort to st: phải dùng đến cái gì Xét các đáp án khác: A. refer to: ám chỉ, nói đến B. rotate (v): luân phiên nhau D. resolve (v): quay tròn, xoay quanh Thông tin: Tourists, the deaf, and the mute have had to resort to this form of expression. Dịch nghĩa: Các khách du lịch, người điếc và người câm phải dùng đến dạng diễn đạt này.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy word_choice",
+              "noteVi": "A (refer) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy word_choice",
+              "noteVi": "B (rotate) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "D (resolve): giải quyết tranh chấp thương mại"
+            }
+          ]
+        },
+        {
+          "num": 6,
+          "stem": "",
+          "options": [
+            "progresses",
+            "transmits",
+            "remits",
+            "emits"
+          ],
+          "answerIndex": 1,
+          "subSkill": "word_choice",
+          "evidenceQuote": "Body language transmit ideas or thoughts by certain actions, either intentionally or unintentionally.",
+          "explanationVi": "Giải thích: Xét các đáp án A. progress (v): tiến hành B. transmit (v): truyền đạt, truyền tải C. remit (v): gửi, chuyển hàng hóa qua bưu điện D. emit (v): bốc ra, tỏa ra Thông tin: Body language transmit ideas or thoughts by certain actions, either intentionally or unintentionally. Dịch nghĩa: Ngôn ngữ cơ thể truyền đạt ý tưởng và suy nghĩ bằng các hành động nhất định, hoặc cố ý hoặc vô ý.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy word_choice",
+              "noteVi": "A (progresses) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "C (remits): chuyển tiền thanh toán qua ngân hàng"
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_choice",
+              "noteVi": "D (emits) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 7,
+          "stem": "",
+          "options": [
+            "signifies",
+            "signs",
+            "registers",
+            "presents"
+          ],
+          "answerIndex": 0,
+          "subSkill": "word_formation",
+          "evidenceQuote": "A nod signifies approval, while shaking the head...",
+          "explanationVi": "Giải thích: Xét các đáp án A. signify (v): báo hiệu B. sign (v): ký tên C. register (v): đăng ký D. present (v): đưa ra Thông tin: A nod signifies approval, while shaking the head... Dịch nghĩa: Cái gật đầu báo hiệu sự đồng ý, trong khi việc lắc đầu... 8 B Kiến thức: Từ vựng A. predicate (v): xác nhận, khẳng định B. indicate (v): biểu lộ, biểu thị C. abdicate (v): từ bỏ D. implicate (v): ngụ ý, bao hàm Thông tin: A nod signifies approval, while shaking the head indicates a negative reaction. Dịch nghĩa: Cái gật đầu báo hiệu sự đồng ý, trong khi việc lắc đầu biểu thị một phản ứng tiêu cực.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Bẫy word_formation",
+              "noteVi": "B (signs) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "C (registers): đăng ký tham gia"
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_formation",
+              "noteVi": "D (presents) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 8,
+          "stem": "",
+          "options": [
+            "predicates",
+            "indicates",
+            "abdicates",
+            "implicates"
+          ],
+          "answerIndex": 1,
+          "subSkill": "word_choice",
+          "evidenceQuote": "A nod (7) _________ approval, while shaking the head (8) _________ a negative reaction.",
+          "explanationVi": "Chọn B (indicates). Đối chiếu sắc thái nghĩa của 4 từ cùng từ loại để chọn từ khớp nhất với chủ đề đoạn. Ngữ cảnh tại chỗ trống (8): \"A nod (7) _________ approval, while shaking the head (8) _________ a negative reaction.\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy word_choice",
+              "noteVi": "A (predicates) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy word_choice",
+              "noteVi": "C (abdicates) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_choice",
+              "noteVi": "D (implicates) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 9,
+          "stem": "",
+          "options": [
+            "traced",
+            "trailed",
+            "found",
+            "explored"
+          ],
+          "answerIndex": 2,
+          "subSkill": "verb_tense_or_reduced",
+          "evidenceQuote": "Other forms of nonlinguistic language can be found in Braille (a system of raised dots read with the fingertips), signal flags, Morse code, and smoke signals.",
+          "explanationVi": "Giải thích: Xét các đáp án A. trace (v): tìm thấy dấu vết B. trail (v): kéo lê C. find (found – found): tìm thấy D. explore (v): thám hiểm Thông tin: Other forms of nonlinguistic language can be found in Braille (a system of raised dots read with the fingertips), signal flags, Morse code, and smoke signals. Dịch nghĩa: Các hình thức khác của ngôn ngữ không thuộc ngôn ngữ học có thể được tìm thấy ở Braille (một hệ thống chấm đọc nêu lên với các đầu ngón tay), cờ hiệu, mã Morse, và tín hiệu khói).",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy verb_tense_or_reduced",
+              "noteVi": "A (traced) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy verb_tense_or_reduced",
+              "noteVi": "B (trailed) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy verb_tense_or_reduced",
+              "noteVi": "D (explored) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 10,
+          "stem": "",
+          "options": [
+            "While",
+            "As",
+            "Because",
+            "Until"
+          ],
+          "answerIndex": 0,
+          "subSkill": "conjunction_connector",
+          "evidenceQuote": "While verbalization is the most common form of language, other systems and techniques also express human thoughts and feelings.",
+          "explanationVi": "Giải thích: Xét các đáp án While + mệnh đề: trong khi As/ Because + mệnh đề: bởi vì Until + mệnh đề: cho đến khi Thông tin: While verbalization is the most common form of language, other systems and techniques also express human thoughts and feelings. Dịch nghĩa: Trong khi phát biểu bằng lời nói là hình thức ngôn ngữ phổ biến nhất, các hệ thống và các kỹ xảo khác cũng diễn đạt ý nghĩ và cảm xúc nhất của con người.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Bẫy conjunction_connector",
+              "noteVi": "B (As) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "C (Because): bởi vì (chỉ nguyên nhân)"
+            },
+            {
+              "idx": 3,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "D (Until): cho đến khi"
+            }
+          ]
+        }
+      ],
+      "spiralRole": "primary_70"
+    }
+  ]
+}

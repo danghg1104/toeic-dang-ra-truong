@@ -1,0 +1,1325 @@
+{
+  "examId": "thpt-2025-19",
+  "title": "Đề Chuẩn Cấu Trúc GDPT 2018 — Bộ Mẫu Số 10",
+  "year": 2025,
+  "sourceType": "de_chuan_2025",
+  "difficultyBand": "medium",
+  "durationMinutes": 50,
+  "totalQuestions": 40,
+  "fingerprint": "e1cf50e95e37",
+  "sections": [
+    {
+      "sectionId": "s1-announcement_cloze",
+      "questionType": "announcement_cloze",
+      "questionRange": [
+        1,
+        6
+      ],
+      "instruction": "Read the following advertisement and mark the letter A, B, C or D on your answer sheet to indicate the option that best fits each of the numbered blanks from 1 to 6:",
+      "passageText": "BECOME A MASTER CHEF FROM YOUR HOME\nDo you want to impress your friends and family with delicious home-cooked meals? Our online cooking\nclasses (1) _____ you how to prepare gourmet dishes from the comfort of your kitchen. With step-by-step\nvideo tutorials and expert tips, you’ll the skills (2) _____ you need to become a confident cook. From beginner\nto advanced recipes, we’ve got something for everyone. You can learn at your own pace and (3) _____ new\ntechniques that will take your cooking to the next level. Don’t miss the chance to (4) _____ your culinary skills\n– sign up now and get (5) _____ our exclusive recipe collection. Cooking has never been (6) _____!",
+      "questions": [
+        {
+          "num": 1,
+          "stem": "",
+          "options": [
+            "learn",
+            "supply",
+            "teach",
+            "encourage"
+          ],
+          "answerIndex": 2,
+          "subSkill": "word_choice",
+          "evidenceQuote": "Our online cooking classes (1) _____ you how to prepare gourmet dishes from the comfort of your kitchen.",
+          "explanationVi": "Chọn C (teach). Đối chiếu sắc thái nghĩa của 4 từ cùng từ loại để chọn từ khớp nhất với chủ đề đoạn. Ngữ cảnh tại chỗ trống (1): \"Our online cooking classes (1) _____ you how to prepare gourmet dishes from the comfort of your kitchen.\". Đối chiếu từ vựng: Nhiễu A (learn): học hỏi nghiệp vụ | Nhiễu B (supply): nguồn cung ứng hàng.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "A (learn): học hỏi nghiệp vụ"
+            },
+            {
+              "idx": 1,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "B (supply): nguồn cung ứng hàng"
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_choice",
+              "noteVi": "D (encourage) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 2,
+          "stem": "",
+          "options": [
+            "that",
+            "what",
+            "this",
+            "why"
+          ],
+          "answerIndex": 0,
+          "subSkill": "word_choice",
+          "evidenceQuote": "With step-by-step video tutorials and expert tips, you’ll the skills (2) _____ you need to become a confident cook.",
+          "explanationVi": "Chọn A (that). Đối chiếu sắc thái nghĩa của 4 từ cùng từ loại để chọn từ khớp nhất với chủ đề đoạn. Ngữ cảnh tại chỗ trống (2): \"With step-by-step video tutorials and expert tips, you’ll the skills (2) _____ you need to become a confident cook.\". Đối chiếu từ vựng: Đúng A (that): kia, người kia | Nhiễu B (what): cái gì, là gì | Nhiễu C (this): đây, người này.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "B (what): cái gì, là gì"
+            },
+            {
+              "idx": 2,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "C (this): đây, người này"
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_choice",
+              "noteVi": "D (why) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 3,
+          "stem": "",
+          "options": [
+            "mastering",
+            "master",
+            "mastery",
+            "mastered"
+          ],
+          "answerIndex": 1,
+          "subSkill": "word_formation",
+          "evidenceQuote": "You can learn at your own pace and (3) _____ new techniques that will take your cooking to the next level.",
+          "explanationVi": "Chọn B (master). Kiểm tra vị trí cấu trúc (sau mạo từ/tính từ cần danh từ, trước danh từ cần tính từ, bổ nghĩa động từ cần trạng từ) để chia đúng từ loại. Ngữ cảnh tại chỗ trống (3): \"You can learn at your own pace and (3) _____ new techniques that will take your cooking to the next level.\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy word_formation",
+              "noteVi": "A (mastering) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy word_formation",
+              "noteVi": "C (mastery) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_formation",
+              "noteVi": "D (mastered) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 4,
+          "stem": "",
+          "options": [
+            "increase",
+            "improving",
+            "better",
+            "exchanging"
+          ],
+          "answerIndex": 2,
+          "subSkill": "word_choice",
+          "evidenceQuote": "Don’t miss the chance to (4) _____ your culinary skills – sign up now and get (5) _____ our exclusive recipe collection.",
+          "explanationVi": "Chọn C (better). Đối chiếu sắc thái nghĩa của 4 từ cùng từ loại để chọn từ khớp nhất với chủ đề đoạn. Ngữ cảnh tại chỗ trống (4): \"Don’t miss the chance to (4) _____ your culinary skills – sign up now and get (5) _____ our exclusive recipe collection.\". Đối chiếu từ vựng: Đúng C (better): Tốt, xuất sắc, đạt tiêu chuẩn (Tính từ); Hàng hóa, lợi ích (Danh từ: goods / good).",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy word_choice",
+              "noteVi": "A (increase) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy word_choice",
+              "noteVi": "B (improving) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_choice",
+              "noteVi": "D (exchanging) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 5,
+          "stem": "",
+          "options": [
+            "away to",
+            "access to",
+            "away from",
+            "access from"
+          ],
+          "answerIndex": 1,
+          "subSkill": "phrasal_or_collocation",
+          "evidenceQuote": "Don’t miss the chance to (4) _____ your culinary skills – sign up now and get (5) _____ our exclusive recipe collection.",
+          "explanationVi": "Chọn B (access to). Kiểm tra cụm động từ (phrasal verb) hoặc collocation cố định hợp ngữ cảnh. Ngữ cảnh tại chỗ trống (5): \"Don’t miss the chance to (4) _____ your culinary skills – sign up now and get (5) _____ our exclusive recipe collection.\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy phrasal_or_collocation",
+              "noteVi": "A (away to) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy phrasal_or_collocation",
+              "noteVi": "C (away from) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy phrasal_or_collocation",
+              "noteVi": "D (access from) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 6,
+          "stem": "",
+          "options": [
+            "simpler",
+            "simple",
+            "simplest",
+            "most simple"
+          ],
+          "answerIndex": 0,
+          "subSkill": "word_choice",
+          "evidenceQuote": "Cooking has never been (6) _____!",
+          "explanationVi": "Chọn A (simpler). Đối chiếu sắc thái nghĩa của 4 từ cùng từ loại để chọn từ khớp nhất với chủ đề đoạn. Ngữ cảnh tại chỗ trống (6): \"Cooking has never been (6) _____!\".",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Bẫy word_choice",
+              "noteVi": "B (simple) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy word_choice",
+              "noteVi": "C (simplest) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_choice",
+              "noteVi": "D (most simple) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sectionId": "s2-leaflet_cloze",
+      "questionType": "leaflet_cloze",
+      "questionRange": [
+        7,
+        12
+      ],
+      "instruction": "Read the following leaflet and mark the letter A, B, C or D on your answer sheet to indicate the option that best fits each of the numbered blanks from 7 to 12.",
+      "passageText": "Staying Active in a Busy World\n\nFeeling overwhelmed by a busy schedule? Here’s how you can find time for physical activity.\nFitness Facts: More than 50% of adults admit (7) _____ enough exercise due to their busy lives. However,\nbeing active is essential to maintaining both physical and mental health.\nEasy Ways to Stay Active:\n● Make (8) _____ your routine! Incorporate short workouts into your daily schedule to ensure a healthy\nbalance.\n● Take the stairs! Simple activities, like taking the stairs or going for a walk, can (9) _____ your overall\nfitness.\n● Set goals, (10) _____ keep you motivated and committed.\n● Find a workout buddy! Exercising with a friend can (11) _____ you accountable and make it more\nenjoyable.\n● Keep moving! Even short bursts of (12) _____ spread throughout the day can make a big difference.",
+      "questions": [
+        {
+          "num": 7,
+          "stem": "",
+          "options": [
+            "to lack",
+            "to lacking",
+            "if lacking",
+            "if they lacked"
+          ],
+          "answerIndex": 1,
+          "subSkill": "word_order_or_collocation",
+          "evidenceQuote": "Fitness Facts: More than 50% of adults admit (7) _____ enough exercise due to their busy lives.",
+          "explanationVi": "Chọn B (to lacking). Áp dụng trật tự cụm danh từ / tính từ tự nhiên (OSASCOMP) và ngữ pháp câu. Ngữ cảnh tại chỗ trống (7): \"Fitness Facts: More than 50% of adults admit (7) _____ enough exercise due to their busy lives.\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy word_order_or_collocation",
+              "noteVi": "A (to lack) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy word_order_or_collocation",
+              "noteVi": "C (if lacking) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_order_or_collocation",
+              "noteVi": "D (if they lacked) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 8,
+          "stem": "",
+          "options": [
+            "the part of",
+            "a part of",
+            "it part of",
+            "any part of"
+          ],
+          "answerIndex": 2,
+          "subSkill": "word_order_or_collocation",
+          "evidenceQuote": "Easy Ways to Stay Active: ● Make (8) _____ your routine!",
+          "explanationVi": "Chọn C (it part of). Áp dụng trật tự cụm danh từ / tính từ tự nhiên (OSASCOMP) và ngữ pháp câu. Ngữ cảnh tại chỗ trống (8): \"Easy Ways to Stay Active: ● Make (8) _____ your routine!\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy word_order_or_collocation",
+              "noteVi": "A (the part of) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy word_order_or_collocation",
+              "noteVi": "B (a part of) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_order_or_collocation",
+              "noteVi": "D (any part of) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 9,
+          "stem": "",
+          "options": [
+            "improve",
+            "encourage",
+            "motivate",
+            "exchange"
+          ],
+          "answerIndex": 0,
+          "subSkill": "word_choice",
+          "evidenceQuote": "Simple activities, like taking the stairs or going for a walk, can (9) _____ your overall fitness.",
+          "explanationVi": "Chọn A (improve). Đối chiếu sắc thái nghĩa của 4 từ cùng từ loại để chọn từ khớp nhất với chủ đề đoạn. Ngữ cảnh tại chỗ trống (9): \"Simple activities, like taking the stairs or going for a walk, can (9) _____ your overall fitness.\". Đối chiếu từ vựng: Đúng A (improve): cải thiện, tiến bộ lên | Nhiễu D (exchange): quầy đổi ngoại tệ.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Bẫy word_choice",
+              "noteVi": "B (encourage) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy word_choice",
+              "noteVi": "C (motivate) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "D (exchange): quầy đổi ngoại tệ"
+            }
+          ]
+        },
+        {
+          "num": 10,
+          "stem": "",
+          "options": [
+            "and helps",
+            "that helps",
+            "what helps",
+            "which helps"
+          ],
+          "answerIndex": 3,
+          "subSkill": "word_choice",
+          "evidenceQuote": "● Set goals, (10) _____ keep you motivated and committed.",
+          "explanationVi": "Chọn D (which helps). Đối chiếu sắc thái nghĩa của 4 từ cùng từ loại để chọn từ khớp nhất với chủ đề đoạn. Ngữ cảnh tại chỗ trống (10): \"● Set goals, (10) _____ keep you motivated and committed.\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy word_choice",
+              "noteVi": "A (and helps) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy word_choice",
+              "noteVi": "B (that helps) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy word_choice",
+              "noteVi": "C (what helps) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 11,
+          "stem": "",
+          "options": [
+            "force",
+            "pay",
+            "keep",
+            "push"
+          ],
+          "answerIndex": 2,
+          "subSkill": "word_choice",
+          "evidenceQuote": "Exercising with a friend can (11) _____ you accountable and make it more enjoyable.",
+          "explanationVi": "Chọn C (keep). Đối chiếu sắc thái nghĩa của 4 từ cùng từ loại để chọn từ khớp nhất với chủ đề đoạn. Ngữ cảnh tại chỗ trống (11): \"Exercising with a friend can (11) _____ you accountable and make it more enjoyable.\". Đối chiếu từ vựng: Nhiễu B (pay): mức thù lao trả.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy word_choice",
+              "noteVi": "A (force) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "B (pay): mức thù lao trả"
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_choice",
+              "noteVi": "D (push) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 12,
+          "stem": "",
+          "options": [
+            "activity",
+            "action",
+            "activation",
+            "activist"
+          ],
+          "answerIndex": 0,
+          "subSkill": "word_formation",
+          "evidenceQuote": "Even short bursts of (12) _____ spread throughout the day can make a big difference.",
+          "explanationVi": "Chọn A (activity). Kiểm tra vị trí cấu trúc (sau mạo từ/tính từ cần danh từ, trước danh từ cần tính từ, bổ nghĩa động từ cần trạng từ) để chia đúng từ loại. Ngữ cảnh tại chỗ trống (12): \"Even short bursts of (12) _____ spread throughout the day can make a big difference.\". Đối chiếu từ vựng: Đúng A (activity): hoạt động vui chơi.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Bẫy word_formation",
+              "noteVi": "B (action) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy word_formation",
+              "noteVi": "C (activation) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_formation",
+              "noteVi": "D (activist) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sectionId": "s3-arrangement",
+      "questionType": "arrangement",
+      "questionRange": [
+        13,
+        17
+      ],
+      "instruction": "Mark the letter A, B, C or D on your answer sheet to indicate the best arrangement of utterances or sentences to make a meaningful exchange or text in each of the following questions from 13 to 17.",
+      "passageText": "",
+      "questions": [
+        {
+          "num": 13,
+          "stem": "a. Kevin: That sounds fantastic! Did you do any hiking?\nb. Kevin: Hi, Lucy! How was your weekend trip to the mountains?\nc. Lucy: Hey, Kevin! It was amazing! The scenery was breathtaking.",
+          "options": [
+            "b-c-a.",
+            "c-a-b",
+            "a-c-b",
+            "b-a-c"
+          ],
+          "answerIndex": 0,
+          "subSkill": "dialogue_order",
+          "evidenceQuote": "",
+          "explanationVi": "Đáp án đúng là A (b-c-a.). Câu 'b' đứng đầu vì có lời chào / câu hỏi mở đầu tự nhiên; nối tiếp theo c. (câu triển khai chi tiết mạch ý liền trước) → a. (lời chào / câu hỏi mở đầu tự nhiên). Loại các phương án mở bằng (c, a) vì không phù hợp làm câu dẫn đầu đoạn.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "B đặt 'c.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "C đặt 'a.' lên đầu trong khi câu này mang lời chào / câu hỏi mở đầu tự nhiên."
+            },
+            {
+              "idx": 3,
+              "tag": "Đứt mạch liên kết",
+              "noteVi": "D đảo sai trật tự chuyển ý sau câu 'b'."
+            }
+          ]
+        },
+        {
+          "num": 14,
+          "stem": "a. Mia: I’ll be working as a marketing assistant at a tech company.\nb. Mia: I’m excited to start my new job next week!\nc. Tom: That’s great news! What will you be doing?\nd. Tom: Sounds like a wonderful opportunity!\ne. Mia: I hope to learn a lot and grow in my career.",
+          "options": [
+            "a-d-e-c-b",
+            "b-a-c-d-e",
+            "a-c-b-d-e",
+            "b-c-a-d-e."
+          ],
+          "answerIndex": 3,
+          "subSkill": "dialogue_order",
+          "evidenceQuote": "",
+          "explanationVi": "Đáp án đúng là D (b-c-a-d-e.). Câu 'b' đứng đầu vì có câu giới thiệu chủ đề / bối cảnh mở đầu; nối tiếp theo c. (lời chào / câu hỏi mở đầu tự nhiên) → a. (câu triển khai chi tiết mạch ý liền trước). Loại các phương án mở bằng (a) vì không phù hợp làm câu dẫn đầu đoạn.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "A đặt 'a.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            },
+            {
+              "idx": 1,
+              "tag": "Đứt mạch liên kết",
+              "noteVi": "B đảo sai trật tự chuyển ý sau câu 'b'."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "C đặt 'a.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            }
+          ]
+        },
+        {
+          "num": 15,
+          "stem": "Hi Mark,\na. You’ve always been a great mentor.\nb. Your feedback helped me improve my delivery significantly.\nc. I really appreciated your encouragement, too!\nd. I wanted to thank you for your support during my presentation last week.\ne. Let’s meet up soon; I’d love to hear your thoughts on my next project.\nBest,\nAnna",
+          "options": [
+            "d-a-b-c-e.",
+            "a-c-b-d-e",
+            "a-b-d-c-e",
+            "d-b-a-e-c"
+          ],
+          "answerIndex": 0,
+          "subSkill": "paragraph_order",
+          "evidenceQuote": "",
+          "explanationVi": "Đáp án đúng là A (d-a-b-c-e.). Câu 'd' đứng đầu vì có câu giới thiệu chủ đề / bối cảnh mở đầu; nối tiếp theo a. (câu triển khai chi tiết mạch ý liền trước) → b. (câu triển khai chi tiết mạch ý liền trước). Loại các phương án mở bằng (a) vì không phù hợp làm câu dẫn đầu đoạn.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "B đặt 'a.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "C đặt 'a.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            },
+            {
+              "idx": 3,
+              "tag": "Đứt mạch liên kết",
+              "noteVi": "D đảo sai trật tự chuyển ý sau câu 'd'."
+            }
+          ]
+        },
+        {
+          "num": 16,
+          "stem": "a. The journey may be challenging, but every step forward is rewarding.\nb. And remember, consistency is key- keep pushing yourself, and you'll see remarkable\nprogress.\nc. By practicing regularly and immersing yourself in the language, you’ll gain confidence and\nfluency over time.\nd. It allows you to connect with people from different cultures, enhance your travel\nexperiences, and even boost your career prospects.\ne. Learning a new language can open up a world of opportunities.",
+          "options": [
+            "e-d-a-c-b",
+            "b-a-d-c-e",
+            "e-a-d-b-c",
+            "a-b-d-e-c"
+          ],
+          "answerIndex": 0,
+          "subSkill": "paragraph_order",
+          "evidenceQuote": "",
+          "explanationVi": "Đáp án đúng là A (e-d-a-c-b). Câu 'e' đứng đầu vì có câu giới thiệu chủ đề / bối cảnh mở đầu; nối tiếp theo d. (cụm/đại từ hồi chỉ quy chiếu về danh từ vừa nêu) → a. (câu triển khai chi tiết mạch ý liền trước). Loại các phương án mở bằng (b, a) vì không phù hợp làm câu dẫn đầu đoạn.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "B đặt 'b.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            },
+            {
+              "idx": 2,
+              "tag": "Đứt mạch liên kết",
+              "noteVi": "C đảo sai trật tự chuyển ý sau câu 'e'."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "D đặt 'a.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            }
+          ]
+        },
+        {
+          "num": 17,
+          "stem": "a. It features modern equipment and a safe environment for children.\nb. Many families have already visited and shared their positive feedback.\nc. The local community worked hard to raise funds for this project.\nd. The new playground in our neighborhood has finally opened.\ne. It’s a wonderful addition that encourages outdoor play and social interaction.",
+          "options": [
+            "c-d-e-a-b",
+            "d-b-c-e-a",
+            "a-b-d-c-e",
+            "d-a-b-c-e."
+          ],
+          "answerIndex": 3,
+          "subSkill": "paragraph_order",
+          "evidenceQuote": "",
+          "explanationVi": "Đáp án đúng là D (d-a-b-c-e.). Câu 'd' đứng đầu vì có câu giới thiệu chủ đề / bối cảnh mở đầu; nối tiếp theo a. (cụm/đại từ hồi chỉ quy chiếu về danh từ vừa nêu) → b. (câu triển khai chi tiết mạch ý liền trước). Loại các phương án mở bằng (c, a) vì không phù hợp làm câu dẫn đầu đoạn.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "A đặt 'c.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            },
+            {
+              "idx": 1,
+              "tag": "Đứt mạch liên kết",
+              "noteVi": "B đảo sai trật tự chuyển ý sau câu 'd'."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "C đặt 'a.' lên đầu trong khi câu này mang cụm/đại từ hồi chỉ quy chiếu về danh từ vừa nêu."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sectionId": "s4-information_filling",
+      "questionType": "information_filling",
+      "questionRange": [
+        18,
+        22
+      ],
+      "instruction": "Read the following passage about green living and mark the letter A, B, C or D on your answer sheet to indicate the option that best fits each of the numbered blanks from 18 to 22.",
+      "passageText": "Green living is a lifestyle choice that focuses on minimizing one's environmental impact. (18) _________.\nBy making conscious choices in everyday life, individuals can contribute to a more sustainable future.\nOne of the most effective ways to practice green living is to reduce energy consumption. (19) _________.\nBy turning off lights, unplugging electronics, and using energy-efficient appliances, individuals can\nsignificantly reduce their carbon footprint.\nAnother essential aspect of green living is water conservation. (20) _________. By fixing leaks, taking\nshorter showers, and watering plants efficiently, individuals can help conserve water resources.\nAdditionally, reducing waste is a crucial component of green living. (21) _________. By reducing, reusing,\nand recycling, individuals can minimize their contribution to landfills.\nFinally, green living involves making conscious choices about transportation. (22) _________. By opting\nfor public transportation, biking, or walking, individuals can reduce their reliance on cars and decrease air\npollution.",
+      "questions": [
+        {
+          "num": 18,
+          "stem": "",
+          "options": [
+            "However, green living can be expensive.",
+            "Green living is a complex and challenging concept.",
+            "By adopting sustainable practices, individuals can help protect the environment.",
+            "Green living is a trend that is becoming increasingly popular."
+          ],
+          "answerIndex": 2,
+          "subSkill": "adverbial_or_connector_clause",
+          "evidenceQuote": "By making conscious choices in everyday life, individuals can contribute to a more sustainable future.",
+          "explanationVi": "Chọn C (By adopting sustainable practices, individuals can help protect the environment.). Xác định mệnh đề trạng ngữ chỉ điều kiện/nhượng bộ/thời gian nối mạch ý với câu liền kề. Ngữ cảnh tại chỗ trống (18): \"By making conscious choices in everyday life, individuals can contribute to a more sustainable future.\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy adverbial_or_connector_clause",
+              "noteVi": "A (However, green living can be expensive.) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy adverbial_or_connector_clause",
+              "noteVi": "B (Green living is a complex and challenging concept.) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy adverbial_or_connector_clause",
+              "noteVi": "D (Green living is a trend that is becoming increasingly popular.) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 19,
+          "stem": "",
+          "options": [
+            "It is not important to use renewable energy sources.",
+            "By conserving energy, individuals spend a lot of money.",
+            "Energy efficiency is a key aspect of green living.",
+            "Green living leads to energy efficiency."
+          ],
+          "answerIndex": 2,
+          "subSkill": "clause_coherence",
+          "evidenceQuote": "One of the most effective ways to practice green living is to reduce energy consumption.",
+          "explanationVi": "Chọn C (Energy efficiency is a key aspect of green living.). Chọn mệnh đề giữ nguyên chủ ngữ logic và nối mạch nguyên nhân – hệ quả trực tiếp với câu trước/sau chỗ trống. Ngữ cảnh tại chỗ trống (19): \"One of the most effective ways to practice green living is to reduce energy consumption.\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "A (It is not important to use renewable energy sources.) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "B (By conserving energy, individuals spend a lot of money.) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "D (Green living leads to energy efficiency.) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 20,
+          "stem": "",
+          "options": [
+            "Water conservation is essential for sustainable living.",
+            "It is important to increase water usage in the home.",
+            "Water pollution is not a major environmental problem.",
+            "Conserving water sources is not important as our globe is full of water."
+          ],
+          "answerIndex": 0,
+          "subSkill": "clause_coherence",
+          "evidenceQuote": "Another essential aspect of green living is water conservation.",
+          "explanationVi": "Chọn A (Water conservation is essential for sustainable living.). Chọn mệnh đề giữ nguyên chủ ngữ logic và nối mạch nguyên nhân – hệ quả trực tiếp với câu trước/sau chỗ trống. Ngữ cảnh tại chỗ trống (20): \"Another essential aspect of green living is water conservation.\".",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "B (It is important to increase water usage in the home.) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "C (Water pollution is not a major environmental problem.) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "D (Conserving water sources is not important as our globe is full of water.) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 21,
+          "stem": "",
+          "options": [
+            "Recycling is the most important aspect of green living.",
+            "Reducing waste can help to protect the environment.",
+            "It is important to avoid using plastic products.",
+            "Reducing waste can’t help protecting the environment."
+          ],
+          "answerIndex": 1,
+          "subSkill": "clause_coherence",
+          "evidenceQuote": "Additionally, reducing waste is a crucial component of green living.",
+          "explanationVi": "Chọn B (Reducing waste can help to protect the environment.). Chọn mệnh đề giữ nguyên chủ ngữ logic và nối mạch nguyên nhân – hệ quả trực tiếp với câu trước/sau chỗ trống. Ngữ cảnh tại chỗ trống (21): \"Additionally, reducing waste is a crucial component of green living.\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "A (Recycling is the most important aspect of green living.) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "C (It is important to avoid using plastic products.) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "D (Reducing waste can’t help protecting the environment.) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 22,
+          "stem": "",
+          "options": [
+            "By driving less, individuals can reduce their carbon footprint.",
+            "Public transportation can increase air pollution.",
+            "Walking and biking are bad forms of exercise.",
+            "Transportation choices can greatly impact environmental sustainability."
+          ],
+          "answerIndex": 0,
+          "subSkill": "clause_coherence",
+          "evidenceQuote": "By turning off lights, unplugging electronics, and using energy-efficient appliances, individuals can significantly reduce their carbon footprint.",
+          "explanationVi": "Chọn A (By driving less, individuals can reduce their carbon footprint.). Chọn mệnh đề giữ nguyên chủ ngữ logic và nối mạch nguyên nhân – hệ quả trực tiếp với câu trước/sau chỗ trống. Ngữ cảnh tại chỗ trống (22): \"By turning off lights, unplugging electronics, and using energy-efficient appliances, individuals can significantly reduce their carbon footprint.\".",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "B (Public transportation can increase air pollution.) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "C (Walking and biking are bad forms of exercise.) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "D (Transportation choices can greatly impact environmental sustainability.) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sectionId": "s5-reading_8",
+      "questionType": "reading_8",
+      "questionRange": [
+        23,
+        30
+      ],
+      "instruction": "Read the following passage about graduation and choosing a career and mark the letter A, B, C, or D on your answer sheet to indicate the best answer to each of the following questions from 23 to 30.",
+      "passageText": "Graduation is a significant milestone that marks the end of an educational journey and the beginning of a\nnew chapter in life. As graduates step into the real world, they are faced with the daunting task of choosing a\ncareer path. This decision is influenced by various factors, including personal interests, skills, job market\ntrends, and financial considerations. It is crucial for graduates to carefully evaluate their options and make\ninformed decisions to ensure long-term success and satisfaction.\nOne important factor to consider when choosing a career is personal interests. Graduates should identify\nfields that align with their passions and hobbies, as this can lead to a more fulfilling and enjoyable career.\nAdditionally, skills and strengths play a vital role in career choice. Understanding one's abilities and how they\ncan be applied in different professions can help graduates narrow down their options and choose a career that\nsuits them best.\n\nAnother key consideration is the job market. Researching current job market trends and future projections\ncan provide valuable insights into which industries are growing and which ones may decline. This information\ncan help graduates make strategic decisions and choose careers with good job prospects and stability. Financial\nconsiderations, such as salary potential and job benefits, are also important factors to take into account.\nNetworking and gaining practical experience through internships or part-time jobs can significantly impact\ncareer choice. Building a professional network and gaining hands-on experience can provide graduates\nwith valuable connections and insights into different industries. This can help them make more informed\ndecisions and increase their chances of success in their chosen career.\nWhile the process of choosing a career can be challenging, it is important for graduates to remain flexible\nand open to new opportunities. The job market is constantly evolving, and being adaptable can help them\nnavigate changes and seize new prospects. With careful planning and a proactive approach, graduates can find\na career that aligns with their goals and aspirations.",
+      "questions": [
+        {
+          "num": 23,
+          "stem": "Which of the following is NOT mentioned as a factor influencing career choice?",
+          "options": [
+            "Personal interests",
+            "Job location",
+            "Skills",
+            "Financial considerations"
+          ],
+          "answerIndex": 1,
+          "subSkill": "negative_fact",
+          "evidenceQuote": "One important factor to consider when choosing a career is personal interests.",
+          "explanationVi": "Đáp án đúng là B (Job location). Dẫn chứng: \"One important factor to consider when choosing a career is personal interests.\". Phân tích bẫy loại trừ: A: Có nhắc trong bài (bị loại vì đề hỏi NOT/EXCEPT) · C: Thông tin xuất hiện trong đoạn văn · D: Có nhắc trong bài (bị loại vì đề hỏi NOT/EXCEPT).",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Có nhắc trong bài (bị loại vì đề hỏi NOT/EXCEPT)",
+              "noteVi": "A chứa thông tin đã đề cập (personal, interests) nên loại."
+            },
+            {
+              "idx": 2,
+              "tag": "Thông tin xuất hiện trong đoạn văn",
+              "noteVi": "C thuộc nhóm chi tiết có căn cứ trong bài đọc."
+            },
+            {
+              "idx": 3,
+              "tag": "Có nhắc trong bài (bị loại vì đề hỏi NOT/EXCEPT)",
+              "noteVi": "D chứa thông tin đã đề cập (financial, considerations) nên loại."
+            }
+          ]
+        },
+        {
+          "num": 24,
+          "stem": "The word \"daunting\" in paragraph 1 is closest in meaning to:",
+          "options": [
+            "easy",
+            "intimidating",
+            "familiar",
+            "encouraging"
+          ],
+          "answerIndex": 1,
+          "subSkill": "closest_meaning",
+          "evidenceQuote": "As graduates step into the real world, they are faced with the daunting task of choosing a career path.",
+          "explanationVi": "Đáp án đúng là B (intimidating). Từ gốc \"daunting\" (làm nản lòng, đầy thử thách đáng ngại). Câu gốc: \"As graduates step into the real world, they are faced with the daunting task of choosing a career path.\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Trái nghĩa / Lệch sắc thái",
+              "noteVi": "A (easy) không đồng nghĩa với \"daunting\" trong ngữ cảnh."
+            },
+            {
+              "idx": 2,
+              "tag": "Trái nghĩa / Lệch sắc thái",
+              "noteVi": "C (familiar) không đồng nghĩa với \"daunting\" trong ngữ cảnh."
+            },
+            {
+              "idx": 3,
+              "tag": "Trái nghĩa / Lệch sắc thái",
+              "noteVi": "D (encouraging) không đồng nghĩa với \"daunting\" trong ngữ cảnh."
+            }
+          ]
+        },
+        {
+          "num": 25,
+          "stem": "The word \" their \" in paragraph 4 refers to:",
+          "options": [
+            "personal interests",
+            "graduates",
+            "job market trends",
+            "future projections"
+          ],
+          "answerIndex": 1,
+          "subSkill": "reference",
+          "evidenceQuote": "It is crucial for graduates to carefully evaluate their options and make informed decisions to ensure long-term success and satisfaction.",
+          "explanationVi": "Đáp án đúng là B (graduates). Dẫn chứng: \"It is crucial for graduates to carefully evaluate their options and make informed decisions to ensure long-term success and satisfaction.\". Phân tích bẫy loại trừ: A: Sai lệch / Đảo cực chi tiết · C: Sai lệch / Đảo cực chi tiết · D: Sai lệch / Đảo cực chi tiết.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "A lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "C lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 26,
+          "stem": "The word \"narrow down\" in paragraph 2 could be best replaced by:",
+          "options": [
+            "expand",
+            "limit",
+            "ignore",
+            "overlook"
+          ],
+          "answerIndex": 1,
+          "subSkill": "closest_meaning",
+          "evidenceQuote": "Understanding one's abilities and how they can be applied in different professions can help graduates narrow down their options and choose a career that suits them best.",
+          "explanationVi": "Đáp án đúng là B (limit). Từ gốc \"narrow down\". Câu gốc: \"Understanding one's abilities and how they can be applied in different professions can help graduates narrow down their options and choose a career that suits them best.\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Trái nghĩa / Lệch sắc thái",
+              "noteVi": "A (expand) không đồng nghĩa với \"narrow down\" trong ngữ cảnh."
+            },
+            {
+              "idx": 2,
+              "tag": "Trái nghĩa / Lệch sắc thái",
+              "noteVi": "C (ignore) không đồng nghĩa với \"narrow down\" trong ngữ cảnh."
+            },
+            {
+              "idx": 3,
+              "tag": "Trái nghĩa / Lệch sắc thái",
+              "noteVi": "D (overlook): bỏ sót, lơ đi không để ý"
+            }
+          ]
+        },
+        {
+          "num": 27,
+          "stem": "Which of the following best paraphrases the underlined sentence in paragraph 4?",
+          "options": [
+            "Graduates should avoid gaining practical experience.",
+            "Networking and internships are not valuable for career choice.",
+            "Practical experience and networking can significantly influence career decisions.",
+            "Graduates should focus solely on academic achievements."
+          ],
+          "answerIndex": 2,
+          "subSkill": "paraphrase_sentence",
+          "evidenceQuote": "This information can help graduates make strategic decisions and choose careers with good job prospects and stability.",
+          "explanationVi": "Đáp án đúng là C (Practical experience and networking can significantly influence career decisions.). Dẫn chứng: \"This information can help graduates make strategic decisions and choose careers with good job prospects and stability.\". Phân tích bẫy loại trừ: A: Sai lệch / Đảo cực chi tiết · B: Sai lệch / Đảo cực chi tiết · D: Bẫy tuyệt đối hóa (Extreme).",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "A lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 1,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "B lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy tuyệt đối hóa (Extreme)",
+              "noteVi": "D dùng từ khẳng định tuyệt đối (only/always/never/all...) vượt mức đoạn văn."
+            }
+          ]
+        },
+        {
+          "num": 28,
+          "stem": "Which of the following is TRUE according to the passage?",
+          "options": [
+            "Personal interests should not influence career choice.",
+            "The job market is irrelevant to career decisions.",
+            "Financial considerations are important in choosing a career.",
+            "Networking has no impact on career choice."
+          ],
+          "answerIndex": 2,
+          "subSkill": "detail_comprehension",
+          "evidenceQuote": "Financial considerations, such as salary potential and job benefits, are also important factors to take into account.",
+          "explanationVi": "Đáp án đúng là C (Financial considerations are important in choosing a career.). Dẫn chứng: \"Financial considerations, such as salary potential and job benefits, are also important factors to take into account.\". Phân tích bẫy loại trừ: A: Sai lệch / Đảo cực chi tiết · B: Sai lệch / Đảo cực chi tiết · D: Sai lệch / Đảo cực chi tiết.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "A lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 1,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "B lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 29,
+          "stem": "In which paragraph does the writer mention the importance of adaptability in choosing a career?",
+          "options": [
+            "Paragraph 1",
+            "Paragraph 2",
+            "Paragraph 3",
+            "Paragraph 5"
+          ],
+          "answerIndex": 3,
+          "subSkill": "detail_comprehension",
+          "evidenceQuote": "As graduates step into the real world, they are faced with the daunting task of choosing a career path.",
+          "explanationVi": "Đáp án đúng là D (Paragraph 5). Dẫn chứng: \"As graduates step into the real world, they are faced with the daunting task of choosing a career path.\". Phân tích bẫy loại trừ: A: Suy diễn ngoài phạm vi bài · B: Suy diễn ngoài phạm vi bài · C: Suy diễn ngoài phạm vi bài.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "A đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 1,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "B đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 2,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "C đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            }
+          ]
+        },
+        {
+          "num": 30,
+          "stem": "In which paragraph does the writer discuss the role of skills in career choice?",
+          "options": [
+            "Paragraph 1",
+            "Paragraph 2",
+            "Paragraph 4",
+            "Paragraph 5"
+          ],
+          "answerIndex": 1,
+          "subSkill": "detail_comprehension",
+          "evidenceQuote": "Additionally, skills and strengths play a vital role in career choice.",
+          "explanationVi": "Đáp án đúng là B (Paragraph 2). Dẫn chứng: \"Additionally, skills and strengths play a vital role in career choice.\". Phân tích bẫy loại trừ: A: Suy diễn ngoài phạm vi bài · C: Suy diễn ngoài phạm vi bài · D: Suy diễn ngoài phạm vi bài.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "A đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 2,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "C đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 3,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "D đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sectionId": "s6-reading_10",
+      "questionType": "reading_10",
+      "questionRange": [
+        31,
+        40
+      ],
+      "instruction": "Read the following passage about urbanization and mark the letter A, B, C, or D on your answer sheet to indicate the best answer to each of the following questions from 31 to 40.",
+      "passageText": "[I] Urbanization refers to the increasing population shift from rural to urban areas, resulting in the growth of\ncities and metropolitan regions (Hall, 2014). [II] This phenomenon is driven by various factors, including\neconomic opportunities, improved living standards, and social amenities available in urban centers. [III] As a\nresult, urbanization significantly impacts both individuals and communities, leading to a range of benefits and\nchallenges (Davis, 2016). [IV]\nOne of the primary advantages of urbanization is the economic growth it fosters. Cities often provide a\nplethora of job opportunities, attracting individuals seeking better employment and higher incomes. In urban\nareas, businesses flourish due to increased demand for goods and services, leading to enhanced economic\nproductivity. Moreover, urbanization encourages innovation and technological advancements, as a dense\nconcentration of people often fosters creativity and collaboration (Florida, 2017).\nHowever, urbanization also presents significant challenges. Rapid population growth in cities can lead to\novercrowding, straining public services such as transportation, healthcare, and education. Many urban areas\nstruggle to provide adequate housing, resulting in the proliferation of informal settlements and slums.\nAccording to the United Nations (2018), nearly one billion people live in slums, lacking access to basic\nservices. They also face adverse living conditions. This situation exacerbates social inequality and can lead to\nincreased crime rates and health issues.\nTo address the challenges of urbanization, sustainable urban planning is essential. Governments and\nurban planners must prioritize creating inclusive, well-connected cities that provide access to essential\nservices for all residents. Strategies such as developing affordable housing, enhancing public transport\nsystems, and promoting green spaces can help improve the quality of life in urban areas while mitigating the\nnegative impacts of urbanization (World Bank, 2019).\n(Adapted from Urbanization and Its Impact by Hall, Davis, and others)",
+      "questions": [
+        {
+          "num": 31,
+          "stem": "Where in paragraph I does the following sentence best fit?\nUrban areas offer a wide array of social services that are often unavailable in rural areas.",
+          "options": [
+            "[I]",
+            "[II]",
+            "[III]",
+            "[IV]"
+          ],
+          "answerIndex": 1,
+          "subSkill": "sentence_insertion",
+          "evidenceQuote": "[II] This phenomenon is driven by various factors, including economic opportunities, improved living standards, and social amenities available in urban centers.",
+          "explanationVi": "Đáp án đúng là B ([II]). Dẫn chứng: \"[II] This phenomenon is driven by various factors, including economic opportunities, improved living standards, and social amenities available in urban centers.\". Phân tích bẫy loại trừ: A: Suy diễn ngoài phạm vi bài · C: Suy diễn ngoài phạm vi bài · D: Suy diễn ngoài phạm vi bài.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "A đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 2,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "C đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 3,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "D đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            }
+          ]
+        },
+        {
+          "num": 32,
+          "stem": "The phrase \"plethora of job opportunities\" in paragraph 2 could be best replaced by ____.",
+          "options": [
+            "limited job options",
+            "abundant job opportunities",
+            "scarcity of jobs",
+            "specific job roles"
+          ],
+          "answerIndex": 1,
+          "subSkill": "closest_meaning",
+          "evidenceQuote": "Cities often provide a plethora of job opportunities, attracting individuals seeking better employment and higher incomes.",
+          "explanationVi": "Đáp án đúng là B (abundant job opportunities). Từ gốc \"plethora of job opportunities\". Câu gốc: \"Cities often provide a plethora of job opportunities, attracting individuals seeking better employment and higher incomes.\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Trái nghĩa / Lệch sắc thái",
+              "noteVi": "A (limited job options) không đồng nghĩa với \"plethora of job opportunities\" trong ngữ cảnh."
+            },
+            {
+              "idx": 2,
+              "tag": "Trái nghĩa / Lệch sắc thái",
+              "noteVi": "C (scarcity of jobs) không đồng nghĩa với \"plethora of job opportunities\" trong ngữ cảnh."
+            },
+            {
+              "idx": 3,
+              "tag": "Trái nghĩa / Lệch sắc thái",
+              "noteVi": "D (specific job roles) không đồng nghĩa với \"plethora of job opportunities\" trong ngữ cảnh."
+            }
+          ]
+        },
+        {
+          "num": 33,
+          "stem": "The word \"they\" in paragraph 3 refers to ____.",
+          "options": [
+            "urban areas",
+            "public services",
+            "people",
+            "basic services"
+          ],
+          "answerIndex": 2,
+          "subSkill": "reference",
+          "evidenceQuote": "They also face adverse living conditions.",
+          "explanationVi": "Đáp án đúng là C (people). Dẫn chứng: \"They also face adverse living conditions.\". Phân tích bẫy loại trừ: A: Sai lệch / Đảo cực chi tiết · B: Sai lệch / Đảo cực chi tiết · D: Sai lệch / Đảo cực chi tiết.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "A lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 1,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "B lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 34,
+          "stem": "According to paragraph 2, which of the following is NOT a benefit of urbanization?",
+          "options": [
+            "Economic growth",
+            "Job opportunities",
+            "Increased social inequality",
+            "Technological advancements"
+          ],
+          "answerIndex": 2,
+          "subSkill": "detail_comprehension",
+          "evidenceQuote": "One of the primary advantages of urbanization is the economic growth it fosters.",
+          "explanationVi": "Đáp án đúng là C (Increased social inequality). Dẫn chứng: \"One of the primary advantages of urbanization is the economic growth it fosters.\". Phân tích bẫy loại trừ: A: Sai lệch / Đảo cực chi tiết · B: Suy diễn ngoài phạm vi bài · D: Sai lệch / Đảo cực chi tiết.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "A lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 1,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "B đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 35,
+          "stem": "Which of the following best summarizes paragraph 3?",
+          "options": [
+            "Urbanization creates a range of challenges, including overcrowding and insufficient public services.",
+            "Urban areas have ample housing options for all residents.",
+            "Rapid urbanization has no impact on crime rates or health issues.",
+            "The growth of cities automatically improves living conditions for all."
+          ],
+          "answerIndex": 0,
+          "subSkill": "main_idea_summary",
+          "evidenceQuote": "Rapid population growth in cities can lead to overcrowding, straining public services such as transportation, healthcare, and education.",
+          "explanationVi": "Đáp án đúng là A (Urbanization creates a range of challenges, including overcrowding and insufficient public services.). Dẫn chứng: \"Rapid population growth in cities can lead to overcrowding, straining public services such as transportation, healthcare, and education.\". Phân tích bẫy loại trừ: B: Bẫy tuyệt đối hóa (Extreme) · C: Sai lệch / Đảo cực chi tiết · D: Bẫy tuyệt đối hóa (Extreme).",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Bẫy tuyệt đối hóa (Extreme)",
+              "noteVi": "B dùng từ khẳng định tuyệt đối (only/always/never/all...) vượt mức đoạn văn."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "C lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy tuyệt đối hóa (Extreme)",
+              "noteVi": "D dùng từ khẳng định tuyệt đối (only/always/never/all...) vượt mức đoạn văn."
+            }
+          ]
+        },
+        {
+          "num": 36,
+          "stem": "The word \"proliferation\" in paragraph 3 is CLOSEST in meaning to ____.",
+          "options": [
+            "reduction",
+            "increase",
+            "stabilization",
+            "disappearance"
+          ],
+          "answerIndex": 1,
+          "subSkill": "closest_meaning",
+          "evidenceQuote": "Many urban areas struggle to provide adequate housing, resulting in the proliferation of informal settlements and slums.",
+          "explanationVi": "Đáp án đúng là B (increase). Từ gốc \"proliferation\" (sự gia tăng nhanh, lan rộng). Câu gốc: \"Many urban areas struggle to provide adequate housing, resulting in the proliferation of informal settlements and slums.\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Trái nghĩa / Lệch sắc thái",
+              "noteVi": "A (reduction) không đồng nghĩa với \"proliferation\" trong ngữ cảnh."
+            },
+            {
+              "idx": 2,
+              "tag": "Trái nghĩa / Lệch sắc thái",
+              "noteVi": "C (stabilization) không đồng nghĩa với \"proliferation\" trong ngữ cảnh."
+            },
+            {
+              "idx": 3,
+              "tag": "Trái nghĩa / Lệch sắc thái",
+              "noteVi": "D (disappearance) không đồng nghĩa với \"proliferation\" trong ngữ cảnh."
+            }
+          ]
+        },
+        {
+          "num": 37,
+          "stem": "Which of the following is TRUE according to the passage?",
+          "options": [
+            "Urbanization exclusively benefits individuals with higher incomes.",
+            "All urban areas can easily provide adequate housing for their residents.",
+            "Sustainable urban planning is crucial to addressing the issues arising from urbanization.",
+            "Rapid urbanization has no effect on public services or living conditions."
+          ],
+          "answerIndex": 2,
+          "subSkill": "detail_comprehension",
+          "evidenceQuote": "To address the challenges of urbanization, sustainable urban planning is essential.",
+          "explanationVi": "Đáp án đúng là C (Sustainable urban planning is crucial to addressing the issues arising from urbanization.). Dẫn chứng: \"To address the challenges of urbanization, sustainable urban planning is essential.\". Phân tích bẫy loại trừ: A: Sai lệch / Đảo cực chi tiết · B: Bẫy tuyệt đối hóa (Extreme) · D: Sai lệch / Đảo cực chi tiết.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "A lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy tuyệt đối hóa (Extreme)",
+              "noteVi": "B dùng từ khẳng định tuyệt đối (only/always/never/all...) vượt mức đoạn văn."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 38,
+          "stem": "Which of the following best paraphrases the underlined sentence in paragraph 4?",
+          "options": [
+            "Creating well-designed urban areas requires collaboration between governments and city planners.",
+            "It is essential for governments to implement urban planning strategies to enhance city life.",
+            "The planning of urban areas must not focus on environmental sustainability.",
+            "Urban planning should prioritize attracting businesses rather than improving living standards."
+          ],
+          "answerIndex": 1,
+          "subSkill": "paraphrase_sentence",
+          "evidenceQuote": "According to the United Nations (2018), nearly one billion people live in slums, lacking access to basic services.",
+          "explanationVi": "Đáp án đúng là B (It is essential for governments to implement urban planning strategies to enhance city life.). Dẫn chứng: \"According to the United Nations (2018), nearly one billion people live in slums, lacking access to basic services.\". Phân tích bẫy loại trừ: A: Sai lệch / Đảo cực chi tiết · C: Sai lệch / Đảo cực chi tiết · D: Sai lệch / Đảo cực chi tiết.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "A lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "C lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 39,
+          "stem": "Which of the following can be inferred from the passage?",
+          "options": [
+            "Urbanization is a recent phenomenon that has minimal global impact.",
+            "Slums are a direct result of effective urban planning.",
+            "Sustainable urban planning can help mitigate some of the negative effects of urbanization.",
+            "Economic opportunities in urban areas lead to an equal distribution of wealth."
+          ],
+          "answerIndex": 2,
+          "subSkill": "inference",
+          "evidenceQuote": "To address the challenges of urbanization, sustainable urban planning is essential.",
+          "explanationVi": "Đáp án đúng là C (Sustainable urban planning can help mitigate some of the negative effects of urbanization.). Dẫn chứng: \"To address the challenges of urbanization, sustainable urban planning is essential.\". Phân tích bẫy loại trừ: A: Sai lệch / Đảo cực chi tiết · B: Sai lệch / Đảo cực chi tiết · D: Sai lệch / Đảo cực chi tiết.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "A lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 1,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "B lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 40,
+          "stem": "Which of the following best summarizes the passage?",
+          "options": [
+            "Urbanization leads to job creation and economic growth, but also results in challenges such as overcrowding and social inequality that require sustainable urban planning to address.",
+            "The shift from rural to urban living has little effect on economic productivity or community growth.",
+            "Urban areas are perfect solutions for all rural problems, including housing and public services.",
+            "Cities provide the best quality of life without the need for any planning or development."
+          ],
+          "answerIndex": 0,
+          "subSkill": "main_idea_summary",
+          "evidenceQuote": "To address the challenges of urbanization, sustainable urban planning is essential.",
+          "explanationVi": "Đáp án đúng là A (Urbanization leads to job creation and economic growth, but also results in challenges such as overcrowding and social inequality that require sustainable urban planning to address.). Dẫn chứng: \"To address the challenges of urbanization, sustainable urban planning is essential.\". Phân tích bẫy loại trừ: B: Sai lệch / Đảo cực chi tiết · C: Bẫy tuyệt đối hóa (Extreme) · D: Sai lệch / Đảo cực chi tiết.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "B lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy tuyệt đối hóa (Extreme)",
+              "noteVi": "C dùng từ khẳng định tuyệt đối (only/always/never/all...) vượt mức đoạn văn."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "pool": "drill"
+}

@@ -1,0 +1,1330 @@
+{
+  "examId": "thpt-2026-81",
+  "title": "Bộ Đề Thi Nâng Cao B2–C2 THPT 2026 — Đề Thi Thử Số 29",
+  "year": 2026,
+  "sourceType": "bo_minh_hoa",
+  "pool": "mock",
+  "difficultyBand": "hard",
+  "durationMinutes": 50,
+  "totalQuestions": 40,
+  "fingerprint": "67f679caedad",
+  "sections": [
+    {
+      "sectionId": "s1-announcement_cloze",
+      "questionType": "announcement_cloze",
+      "questionRange": [
+        1,
+        6
+      ],
+      "instruction": "Read the following article and mark the letter A, B, C or D, or D to indicate the correct option that best fits each of the numbered blanks from 1 to 6. :",
+      "passageText": "In the wake of sudden urban flooding, two Vietnamese | ; —. |\nengineers launched a real-time rescue map that lets residents 5 Sy ig\nflag urgent needs and locate help. Within hours, (1) | tae ra\npeople in inundated neighborhoods posted pleas for boats, | Pa me i\nmedicine, and evacuation. To keep pace with unfolding events, itt \\ 4 1\nthe back-end is tuned to ingest social-media comments and -\ncamera feeds so the system can respond (2) ______ . 7\nparsing messages, geolocating addresses, and de-duplicating -\nentries before pinning them to an interactive dashboard. The idea was born in gridlocked traffic\nduring a torrential downpour: the programmer opened his laptop and began (3) ______ a\nprototype that would later evolve from a traffic tool into a rescue platform.\n\nThe current build merges citizen reports with public sensors to highlight blocked roads and\nrising waterlines on an (4) ______ map. Dedicated views let users switch across localities and\nprioritize vulnerable sites such as hospitals and high-rises. As rain bands spread across the\nnorthern region, coverage expanded to additional provinces, initially focusing on the areas (5) ______ suffered the heaviest rainfall. With volunteer moderators and incoming collaboration\noffers, the team plans to harden the infrastructure, reduce false positives, and (6) ______ the\nplatform so it can assist more communities during future emergencies.\n(Adapted from VnExpress Intemational, “IT engineers develop real-time\nrescue map for flood-hit regions in 4 hours”)",
+      "passageVi": "Sau đợt ngập lụt đô thị bất ngờ, hai kỹ sư người Việt Nam đã ra mắt một bản đồ cứu hộ thời gian thực, cho phép cư dân Chỉ trong vài giờ, hàng chục người ở các khu phố bị ngập đã đăng tải lời kêu cứu về Để theo kịp diễn biến, phần xử lý phía sau được tinh chỉnh để thu nhận bình luận trên mạng xã hội và luồng hình ảnh, giúp hệ thống có thể phản hồi nhanh chóng, phân tích tin nhắn, định vị địa chỉ và loại Ý tưởng ra đời khi anh lập trình viên bị kẹt xe giữa con mưa lớn: anh mở máy tính xách tay và bắt đầu viết mã cho một nguyên mẫu, thứ sau này phát triển từ Phiên bản hiện tại kết hợp báo cáo từ người dân với dữ liệu cảm biến công cộng Các chế độ xem chuyên biệt cho phép người dùng chuyển đổi giữa các khu vực Khi các dải mưa lan rộng khắp miền Bắc, phạm vi bao phủ được mở rộng sang các tỉnh khác, ban đầu tập trung vào những Với các tình nguyện viên điều phối và lời đề nghị hợp tác mới, nhóm phát triển dự định củng cố hạ tầng, giảm cảnh báo sai và mở rộng quy mô nền tảng để có thể hỗ",
+      "questions": [
+        {
+          "num": 1,
+          "stem": "",
+          "options": [
+            "a slew of",
+            "scores of",
+            "much of",
+            "little of"
+          ],
+          "answerIndex": 1,
+          "subSkill": "word_order_or_collocation",
+          "evidenceQuote": "Within hours, (1) | tae ra people in inundated neighborhoods posted pleas for boats, | Pa me i medicine, and evacuation.",
+          "explanationVi": "“scores of” là cum định lượng cô định mang nghĩa “hang chục, rất nhiều” dùng cho danh từ đếm được số nhiều như “people”. Ngữ cảnh báo chí — “Within hours, scores of people posted pleas ...” — ưu tiên sắc thái trang trọng, gọn, và giàu tính tường thuật; “scores of” vì thé tự nhiên và găn với văn phong tin thời sự. A. “a slew of” về nghĩa cũng là “rất nhiều”, nhưng sắc thái khâu ngữ/không trang trọng hơn, thường dùng trong văn phong thân mật; trong ngữ cảnh trích dẫn báo quốc tế, lựa chọn này kém phù hợp về register. C. “much of” đi với danh từ không đếm được (much water, much time). “people” là danh từ đếm được sô nhiêu nên không thé dùng “much of”. D. “little of? diễn tả lượng rất it và đi với danh từ không đêm được hoặc danh từ đơn vị ở số",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy word_order_or_collocation",
+              "noteVi": "A (a slew of) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy word_order_or_collocation",
+              "noteVi": "C (much of) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_order_or_collocation",
+              "noteVi": "D (little of) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 2,
+          "stem": "",
+          "options": [
+            "swift",
+            "swiftly",
+            "swiftness",
+            "swifter"
+          ],
+          "answerIndex": 1,
+          "subSkill": "word_formation",
+          "evidenceQuote": "To keep pace with unfolding events, itt \\ 4 1 the back-end is tuned to ingest social-media comments and - camera feeds so the system can respond (2) ______ .",
+          "explanationVi": "“swiftly” là trạng từ, bô nghĩa trực tiếp cho động từ “respond”: “the system can respond swiftly”. Cấu trúc: modal “can” + V nguyên mau “respond” + trạng từ chỉ cách thức. Về nghĩa, “swiftly” khớp hoàn toàn với yêu câu thời gian thực của nên tảng cứu trợ. A. “swift” là tinh từ, không thé đứng sau “respond” đề bé nghĩa cho động từ. C. “swiftness” là danh từ, không phù hợp vi trí can trạng từ chi cách thức. D. “swifter” là so sánh hơn của tinh ti/trang từ “swift”, nhưng nếu dùng trạng từ so sánh hơn phải có dạng “more swiftly”, không phải “swifter” trong vị trí này; hơn nữa câu không đặt quan hệ so sánh.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy word_formation",
+              "noteVi": "A (swift) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy word_formation",
+              "noteVi": "C (swiftness) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_formation",
+              "noteVi": "D (swifter) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 3,
+          "stem": "",
+          "options": [
+            "coding",
+            "to code",
+            "code",
+            "to be coded"
+          ],
+          "answerIndex": 0,
+          "subSkill": "word_order_or_collocation",
+          "evidenceQuote": "The idea was born in gridlocked traffic during a torrential downpour: the programmer opened his laptop and began (3) ______ a prototype that would later evolve from a traffic tool into a rescue platform.",
+          "explanationVi": "Sau “began”, cả V-ing và “to V” đều có thể dùng, nhưng “began coding a prototype” là cụm rất tự nhiên trong văn công nghệ, nhắn vào tiến trình hành động đang diễn ra giữa cơn mưa: anh lập trình viên mở laptop và bắt đầu gõ mã ngay. Cấu trúc “begin + V-ing” diễn tả sự khởi phát một hoạt động. B. “to code” về ngữ pháp không sai, nhưng trong văn miêu tả thao tác tức thi/dang tiến hành, V-ing thường giàu tính “trực tiếp” hơn; đề chọn phương án tối ưu về collocation và register. C. “code” (bare infinitive) không theo sau “began”. Động từ “begin” không dùng bare infinitive. D. “to be coded” (bị động) làm lệch nghĩa: người lập trình “bắt đầu viết mã” (chủ động), không phải “bắt đầu đề nguyên mẫu được viết mã”.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Bẫy word_order_or_collocation",
+              "noteVi": "B (to code) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy word_order_or_collocation",
+              "noteVi": "C (code) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_order_or_collocation",
+              "noteVi": "D (to be coded) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 4,
+          "stem": "",
+          "options": [
+            "interactive",
+            "interacting",
+            "interactional",
+            "interacted"
+          ],
+          "answerIndex": 0,
+          "subSkill": "word_formation",
+          "evidenceQuote": "The current build merges citizen reports with public sensors to highlight blocked roads and rising waterlines on an (4) ______ map.",
+          "explanationVi": "“interactive map” là kết hop tinh ti-danh từ rất thông dung trong ngữ cảnh bản đô số, nghĩa là bản đồ cho phép tương tác (phóng to/thu nhỏ, nhấp đề xem lớp dé liệu, v.v.). Câu mô tả đúng chức năng: “highlight ... on an interactive map”. B. “interacting” là phân từ hiện tai, cần danh từ đi sau đề hoàn chỉnh (an interacting system) hoặc làm mệnh đề rút gọn; không đúng vị trí định ngữ tĩnh mô tả tính chất sẵn có của “map”. C. “interactional” thiên về ngôn ngữ học/xã hội hoc (interactional sociolinguistics), it dùng đề mô tả sản phẩm số: collocation “interactional map” không tự nhiên. D. “interacted” là quá khứ phân từ, không đóng vai trò tính từ mô tả đặc tính “có thê tương tác”: “an interacted map” là sai kết hợp.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Bẫy word_formation",
+              "noteVi": "B (interacting) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy word_formation",
+              "noteVi": "C (interactional) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_formation",
+              "noteVi": "D (interacted) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 5,
+          "stem": "",
+          "options": [
+            "that",
+            "where",
+            "when",
+            "whose"
+          ],
+          "answerIndex": 0,
+          "subSkill": "relative_pronoun",
+          "evidenceQuote": "As rain bands spread across the northern region, coverage expanded to additional provinces, initially focusing on the areas (5) ______ suffered the heaviest rainfall.",
+          "explanationVi": "“areas that suffered the heaviest rainfall” dùng “that” làm đại từ quan hệ thay thé cho “areas”, tao ménh đề quan hệ hạn định (defining relative clause) mô tả chính xác những khu vực hứng mưa lớn nhất. Cấu trúc: danh từ tiên tô + (that) + mệnh đề có động từ “sufered”. B. “where” là trang từ quan hệ chi nơi chôn: néu dùng, cầu trúc phải là “areas where the rainfall was heaviest” (sau “where” cân một mệnh đề với chủ-vị khác). Dạng “areas where suffered ...” thiểu chủ ngữ cho “suffered” — sai ngữ pháp. C. “when” chỉ thời gian, không thê thay thé “areas” (địa điểm). D. “whose” là sở hữu cách, phải đi kèm danh từ phía sau (e.g., “areas whose rainfall .... Ở đây theo sau “whose” là động từ “suffered”, nên sai cấu trúc.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Bẫy relative_pronoun",
+              "noteVi": "B (where) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy relative_pronoun",
+              "noteVi": "C (when) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy relative_pronoun",
+              "noteVi": "D (whose) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 6,
+          "stem": "",
+          "options": [
+            "scale up",
+            "put by",
+            "come across",
+            "set back"
+          ],
+          "answerIndex": 0,
+          "subSkill": "phrasal_or_collocation",
+          "evidenceQuote": "With volunteer moderators and incoming collaboration offers, the team plans to harden the infrastructure, reduce false positives, and (6) ______ the platform so it can assist more communities during future emergencies.",
+          "explanationVi": "“scale up the platform” là cụm động từ-tân ngữ đúng nghĩa “mở rộng quy mô” (về người dùng, ha tang, phạm vi địa lý). Nó khớp với mạch kế hoạch: “harden the infrastructure, reduce false positives, and scale up the platform ...”. B. “put by” nghĩa là “đề dành, tích cóp (tién)”, không liên quan mở rộng nên tảng. C. “come across” là “tình cờ găp/bắt gặp”, sai nghĩa trong chuỗi hành động chiến lược. D. “set back” là “làm chậm tré/gay trở ngại”, trái với mục tiêu tăng nang lực hỗ trợ công đông.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Bẫy phrasal_or_collocation",
+              "noteVi": "B (put by) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy phrasal_or_collocation",
+              "noteVi": "C (come across) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy phrasal_or_collocation",
+              "noteVi": "D (set back) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sectionId": "s2-leaflet_cloze",
+      "questionType": "leaflet_cloze",
+      "questionRange": [
+        7,
+        12
+      ],
+      "instruction": "Read the following article and mark the letter A, B, C or D, or D to indicate the correct option that best fits each of the numbered blanks from 7 to 12.",
+      "passageText": "Indonesia has unveiled a sweeping economic stimulus plan aimed at reviving consumption\nand employment amid slowing growth. (7) ______ , the initiative underscores the government's\ndetermination to sustain recovery momentum and shield vulnerable households from inflationary\npressures.\n\nThe program allocates 30 trillion rupiah in cash transfers to 35 million families and expands\na paid internship scheme for university graduates. The cash distribution will start next week and\ncontinue until year’s end, with disbursement supervised (8) ______ the Finance Ministry.\n\nThe previous stimulus in September provided food aid and short-term construction work,\nbut the new plan broadens both its fiscal and social scope. Assistance will reach (9) ______ Participating province, reflecting Jakarta’s intent to balance regional disparities and promote\ninclusive growth.\n\nOfficials confirmed that additional funds were earmarked for 80,000 new interns under a\n(10) ______ employment initiative. By combining education and job training, the government\nhopes to strengthen long-term competitiveness.\nObservers described the approach as both pragmatic and (11) ______ , given that it\ntargets immediate relief while nurturing future productivity. Overall, the package reaffirms\nIndonesia’s commitment to economic (12) ______ through strategic intervention and fiscal\nprudence.\n\n(Adapted from VnExpress International, “Indonesia announces cash\nhandout, internship program to stimulate economy’)",
+      "passageVi": "Indonesia đã công bố một kế hoạch kích thích kinh tế toàn diện nhằm thúc đẩy tiêu dùng và việc làm trong bối cảnh tăng trưởng chậm lại. Hơn nữa, sáng kiến này nhấn mạnh quyết tâm của chính phủ trong việc duy trì đà phục hồi và bảo vệ Chương trình phân bổ 30 nghìn tỷ rupiah dưới dạng trợ cấp tiền mặt cho 35 triệu hộ gia đình và mở rộng chương trình thực tập có trả lương dành cho sinh viên tốt nghiệp đại học. Việc phát tiền mặt sẽ bắt đầu vào tuần tới và kéo dài đến cuối năm, Gói kích thích trước đó vào tháng 9 đã cung cấp viện trợ lương thực và việc làm xây dựng ngắn hạn, nhưng kế hoạch mới mở rộng cả phạm vi tài khóa và xã hội. Hỗ trợ sẽ đến từng tỉnh tham gia, thể hiện mong muốn của Jakarta trong việc cân Các quan chức xác nhận rang các khoản bổ sung đã được dành cho 80.000 thực tập sinh mới trong khuôn khổ một sáng kiến việc làm quy mô lớn mang tính sáng tạo trên toàn quốc. Bằng cách kết hợp Các nhà quan sát mô tả cách tiếp cận này vừa mang tính thực dụng vừa có tầm nhìn xa, vì nó vừa hướng tới cứu trợ trước mắt Tổng thể, gói kích thích này tái khẳng định cam kết của Indonesia đối với khả năng",
+      "questions": [
+        {
+          "num": 7,
+          "stem": "",
+          "options": [
+            "Consequently",
+            "Nonetheless",
+            "Moreover",
+            "Conversely"
+          ],
+          "answerIndex": 2,
+          "subSkill": "word_choice",
+          "evidenceQuote": "(7) ______ , the initiative underscores the government's determination to sustain recovery momentum and shield vulnerable households from inflationary pressures.",
+          "explanationVi": "Về dau nêu sự kiện “Indonesia has unveiled a sweeping economic stimulus plan...”. Về sau không phải kết qua hay đôi lập, ma là một diem bô sung/nhấn mạnh: “the initiative underscores the government’s determination...”. Liên từ bổ sung phù hợp nhất là “Moreover”, điện đạt “hơn nữa, ngoài ra”, nôi tự nhiên giữa thông tin về việc công bô gói kích thích và ý nghĩa chính sách mà nó khang định. - - A. “Consequently” điện đạt hệ quả trực tiép (“do đó, vì vậy”). Ở đây về sau không phải kết quả phát sinh từ một nguyên nhân riêng rẽ, mà chỉ là sự diễn giải thêm về ý nghĩa của chính gói vừa công bô, nên dùng “Consequently” sẽ gượng. B. “Nonetheless” mang sắc thái nhượng bộ/đồi lập (“tuy nhiên”). Ngữ cảnh không có sự tương phản với ý trước, nên sai liê",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "A (Consequently): do đó, hậu quả là"
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy word_choice",
+              "noteVi": "B (Nonetheless) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "D (Conversely): ngược lại, trái lại"
+            }
+          ]
+        },
+        {
+          "num": 8,
+          "stem": "",
+          "options": [
+            "on",
+            "by",
+            "at",
+            "under"
+          ],
+          "answerIndex": 1,
+          "subSkill": "preposition",
+          "evidenceQuote": "The cash distribution will start next week and continue until year’s end, with disbursement supervised (8) ______ the Finance Ministry.",
+          "explanationVi": "Cấu trúc bị động “with disbursement supervised ____ the Finance Ministry” can giới từ chỉ tác nhân “by” đề chỉ rõ “do Bộ Tài chính giám sát”. Day là mau điền hình của tác nhân trong câu bị động. A. “on” không dùng để chỉ tác nhân trong bị đông: “supervised on the Finance Mimistry” sai kết hợp từ. C. “at” thường chỉ địa điểm: “supervised at the Ministry” sẽ đôi nghĩa thành “giám sát tại Bộ”, không phải “do Bộ giám sát”. D. “under” có thé đi với “the supervision of” (“under the supervision of the Finance Ministry”), nhưng ở đây cấu trúc đã là “supervised — ”, nên cân “by”, không phải “under”.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy preposition",
+              "noteVi": "A (on) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy preposition",
+              "noteVi": "C (at) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "D (under): ở phía dưới"
+            }
+          ]
+        },
+        {
+          "num": 9,
+          "stem": "",
+          "options": [
+            "many",
+            "several",
+            "each",
+            "every"
+          ],
+          "answerIndex": 2,
+          "subSkill": "articles_determiners",
+          "evidenceQuote": "Assistance will reach (9) ______ Participating province, reflecting Jakarta’s intent to balance regional disparities and promote inclusive growth.",
+          "explanationVi": "Danh từ don “province” buộc di với lượng từ tương thích đơn lẻ; “each” + danh từ số it nhấn mạnh từng đơn vị riêng rẽ: “Assistance will reach each participating province” = “Hỗ trợ sẽ đến từng tỉnh tham gia”, hoàn toàn khớp ý bao phủ toàn bộ theo đơn vị tỉnh. A. “many” yêu câu đanh từ số nhiều (“many provinces”); không phù hợp với danh từ số it “province”. B. “several” cũng đòi hỏi danh từ số nhiều và lại mang nghĩa “vài”, trái với ý bao phủ toàn điện. D. “every” + danh từ số ít về mặt ngữ pháp có thé đúng, nhưng “every participating province” gợi nghĩa “mọi tinh tham gia” theo khối tông thé: trong văn phong báo chí chính sách, “each” thường được ưa dùng đề nhấn vào tính phân bé đến từng đơn vị (distributive nuance), sát hơn với ngữ cảnh “b",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy articles_determiners",
+              "noteVi": "A (many) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy articles_determiners",
+              "noteVi": "B (several) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy articles_determiners",
+              "noteVi": "D (every) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 10,
+          "stem": "",
+          "options": [
+            "large-scale innovative national",
+            "innovative national large-scale",
+            "national innovative large-scale",
+            "innovative large-scale national"
+          ],
+          "answerIndex": 3,
+          "subSkill": "word_order_or_collocation",
+          "evidenceQuote": "Officials confirmed that additional funds were earmarked for 80,000 new interns under a (10) ______ employment initiative.",
+          "explanationVi": "Trật tự tính từ tự nhiên: ý kiến/đánh giá (opinion) —> kích cỡ/phạm vi (size/extent) > nguôn gốc/phạm vi lãnh thô (origin/seope) — danh từ chính. “innovative” (ý kiến/đánh giá) đứng trước “large-scale” (quy mô), rồi đến “national” (phạm vi quốc gia): “an innovative large-scale national employment initiative” là trật tự tự nhiên và trôi chảy. A. “large-scale innovative national”: dat “large-scale” trước “innovative” làm lệch trật tự thường dùng (opinion nên đứng trước size/extent), đọc kém tự nhiên. B. “innovative national large-scale”: đưa “national” chen giữa làm đứt mạch ý kiến — quy mô — phạm vi; cuối câu “large-scale” sau “national” rất lạ tai. C. “national innovative large-scale”: bắt đầu băng “national” (phạm vi) trước “innovative” (o",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy word_order_or_collocation",
+              "noteVi": "A (large-scale innovative national) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy word_order_or_collocation",
+              "noteVi": "B (innovative national large-scale) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy word_order_or_collocation",
+              "noteVi": "C (national innovative large-scale) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 11,
+          "stem": "",
+          "options": [
+            "foresighted",
+            "precarious",
+            "extravagant",
+            "indifferent"
+          ],
+          "answerIndex": 0,
+          "subSkill": "word_choice",
+          "evidenceQuote": "Observers described the approach as both pragmatic and (11) ______ , given that it targets immediate relief while nurturing future productivity.",
+          "explanationVi": "Câu Giải thích: “given that it targets immediate relief while nurturing future productivity.” Nghia là cách tiếp cận vừa xử lý ngăn hạn vừa bôi đắp đài han, nên cặp tính từ phải là “pragmatic and foresighted” (“thực dụng” và “có tầm nhìn xa”). “foresighted” khớp hoàn hảo với mệnh đê nêu đưỡng nuôi năng suất tương lai. B. “precarious” = “bap bênh, bap bênh rủi ro”, trái nghĩa với cách tiếp cận được khen ngoi. C. “extravagant” = “phung phí”, không phù hợp vì đoạn nhấn mạnh “fiscal prudence” và sự cân băng giữa cứu trợ và năng suất tương lai. D. “indifferent” = “thờ ơ”, mâu thuần với việc chủ trương can thiệp chiến lược và chăm lo năng suất.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Bẫy word_choice",
+              "noteVi": "B (precarious) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy word_choice",
+              "noteVi": "C (extravagant) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_choice",
+              "noteVi": "D (indifferent) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 12,
+          "stem": "",
+          "options": [
+            "resilience",
+            "equilibrium",
+            "transparency",
+            "Prosperity"
+          ],
+          "answerIndex": 0,
+          "subSkill": "word_choice",
+          "evidenceQuote": "Overall, the package reaffirms Indonesia’s commitment to economic (12) ______ through strategic intervention and fiscal prudence.",
+          "explanationVi": "Cụm kết thúc: “commitment to economic ___ through strategic intervention and fiscal prudence.” Mục tiêu hợp lý là “economic resilience” (khả năng chồng chiu/phuc hôi của nên kinh tế) — đúng với bối cảnh kích thích tiêu dùng, bảo vệ hộ dé tôn thương, và than trọng tài khóa. B. “equilibrium” (cân băng) là thuật ngữ kinh tế học trừu tượng: nói “cam kết với trạng thái cân băng” it tự nhiên, và không gắn chặt bang “intervention & prudence” như “resilience”. C. “transparency” (minh bạch) là giá trị quan trong nhưng không phải đích đến được nêu qua các biện pháp kích câu và thận trọng tài khóa trong đoạn này. D. “Prosperity” viết hoa sai chuẩn chính tả trong mạch văn; hơn nữa “thịnh vượng” là kết quả réng, nhưng cụm collocation “commitment to econ",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "B (equilibrium): trạng thái cân bằng"
+            },
+            {
+              "idx": 2,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "C (transparency): tính minh bạch"
+            },
+            {
+              "idx": 3,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "D (Prosperity): sự thịnh vượng, phồn vinh"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sectionId": "s3-arrangement",
+      "questionType": "arrangement",
+      "questionRange": [
+        13,
+        17
+      ],
+      "instruction": "Mark the letter A, B, C or D, or D to indicate the best arrangement of utterances or sentences to make a meaningful exchange or text in each of the following questions from 13 to 17.",
+      "passageText": "",
+      "questions": [
+        {
+          "num": 13,
+          "stem": "a. Accordingly, we propose diversifying inputs and negotiating long-lead contracts,\nwhile ring-fencing capacity for defense and semiconductor clients most exposed to\nlicensing shocks.\nb. While Beijing frames the move as routine compliance, the expanded control list\nnow covers additional elements and processing know-how, tightening scrutiny on\ndownstream chip users.\nc. In light of China’s newly tightened rare-earth export controls, our procurement\nteam submits this memo to outline immediate risk mitigations for Q4-Q1.\nd. Early signals from suppliers show elongating approval timelines and narrower\ncarve-outs; stockpiling alone will not offset volatility in magnet and catalyst supply.\ne. We recommend activating the contingency playbook for non-Chinese refining and\naccelerating qualification for alternative alloys to keep programme milestones intact.\n(Adapted from Reuters, “China expands rare earths restrictions, targets defense and chips users’)",
+          "options": [
+            "c-b-d-a-e",
+            "c-d-b-e-a",
+            "c-—b-d-e-a",
+            "b-c-d-a-e"
+          ],
+          "answerIndex": 2,
+          "subSkill": "paragraph_order",
+          "evidenceQuote": "",
+          "explanationVi": "Thứ tự c — b— đ—e-— a tạo thành một bản ghi nhớ liền mạch theo logic “bồi cảnh — diễn biến — hệ quả — khuyến nghị chiến lược — biện pháp tác nghiệp”. C mở đề đúng kiêu memo: nêu lý do viết (“In light of... our procurement team submits this memo...”) và khung thời gian (Q4-Q1). B ngay sau đó bô sung bối cảnh pháp lý cụ thé: “expanded control list... tightening scrutiny...”, Giải thích vì sao phải hành động. D chuyên sang tín hiệu thị trường (“Early signals from suppliers...”) và kết luận tạm (“stockpiling alone will not offset...”), làm cầu nối tự nhiên sang E với gợi ý kế hoạch ứng phó cấp cao (“activate contingency... accelerating qualification...”). A đặt từ “Accordingly,” nên về mặt quy chiêu phải đứng sau một khuyến nghị tong thé; vì th",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Đứt mạch liên kết",
+              "noteVi": "A đảo sai trật tự chuyển ý sau câu 'c'."
+            },
+            {
+              "idx": 1,
+              "tag": "Đứt mạch liên kết",
+              "noteVi": "B đảo sai trật tự chuyển ý sau câu 'c'."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "D đặt 'b.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            }
+          ]
+        },
+        {
+          "num": 14,
+          "stem": "a. Analyst: If the rules extend to products made with Chinese equipment, compliance\nmapping must follow the machinery trail, not just the ore provenance.\nb. Analyst: Then our vendors need attestations embedded in purchase orders and a\ndashboard that flags any part crossing the new control perimeter.\nc. Trade Official: And licenses for advanced-node chip uses will be case-by-case —\nfirms must evidence non-military end use with auditable paperwork.\n(Adapted from Reuters, “China expands rare earths restrictions, targets defense and chips users”)",
+          "options": [
+            "a-—b-c",
+            "a-—c-—b",
+            "b-a-c",
+            "c-—b-a"
+          ],
+          "answerIndex": 1,
+          "subSkill": "dialogue_order",
+          "evidenceQuote": "",
+          "explanationVi": "Thứ tự a — c — b đáp ứng đúng cấu trúc hội thoại hai người với mau “người thứ nhất > người thứ hai — người thứ nhất” và đảm bảo mạch lập luận. A (Analyst) nêu giả định nghiệp vụ: nếu quy định mở rộng đến “products made with Chinese equipment” thì lập bản đô tuân thủ phải theo “machinery trail”. C (Trade Official) phản hôi ở tâm chính sách: cấp phép “case-by-case” và yêu cau bang chứng “non-military end use”, cung cấp tiêu chí đề triên khai lời cảnh báo của A. B (Analyst) quay lại với giải pháp cụ thé bám đúng tiêu chi mới: đòi hỏi “attestations embedded in POs” và “dashboard” đề cờ đỏ các phân vượt rào kiểm soát—một bước diễn dịch tự nhiên từ C. Phương án A (a — b — c) vi phạm logic đối dap: Analyst phát biéu hai lân liên tiếp trước khi qua",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Đứt mạch liên kết",
+              "noteVi": "A đảo sai trật tự chuyển ý sau câu 'a'."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "C đặt 'b.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "D đặt 'c.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            }
+          ]
+        },
+        {
+          "num": 15,
+          "stem": "a. Conservator: To avoid “pretty but false,” we'll annotate gaps — textures we\ninterpolate, carvings we only probabilistically reconstruct — so viewers can tell record\nfrom conjecture.\nb. Technologist: Right, and the digital twin should log versions, since scans taken\nthis year may differ from those captured during post-fire stabilization.\nc. Conservator: The replica isn’t just spectacle; it's a maintenance ledger that ties\neach stone’s condition to time-stamped imagery.\nd. Technologist: We can also expose an API so scholars audit pipeline steps —\nphotogrammetry, meshing, and denoising — before models go public.\ne. Conservator: Start with transept trials; once governance lands, we scale to\nchapels while preserving reversible workflows.\n(Adapted from Reuters, “Microsoft to help France showcase Paris’\nNotre-Dame Cathedral in digital replica”)",
+          "options": [
+            "c-b-a-d-e",
+            "a-d-c-—b-e",
+            "e-b-c-d-a",
+            "b-c-d-a-e"
+          ],
+          "answerIndex": 2,
+          "subSkill": "dialogue_order",
+          "evidenceQuote": "",
+          "explanationVi": "Thứ tự e — b— e— đ— a phản ánh đúng tiến trình dự án: bắt đầu thử nghiệm phạm vi hẹp rồi mở rộng có điều kiện, sau đó xác lập cơ chế ghi nhận, minh bạch quy trình và cùng là tiêu chuẩn diễn giải đề tránh “đẹp mà sai”. E (Conservator) mở băng kế hoạch thí điểm (“Start with transept trials... scale to chapels... reversible workflows”), đặt khung “governance trước khi scale”. B (Technologist) hưởng ứng bằng yêu cầu “log versions” cho twin—việc rất cần trongpha thí điểm để bảo toàn lịch sử dữ liệu. C (Conservator) nâng tâm ý nghĩa bản sao số như “maintenance ledger”, bắc control sang như câu kiểm toán quy trình. D (Technologist) đưa ra API để học giả “audit pipeline” trước khi công bố—bước củng cố minh bạch. A (Conservator) kết lại bằng chuẩn",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "A đặt 'c.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            },
+            {
+              "idx": 1,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "B đặt 'a.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "D đặt 'b.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            }
+          ]
+        },
+        {
+          "num": 16,
+          "stem": "a. Our pilot will privilege reversibility: every enhancement remains removable, and\neach change to topology or shader is logged with provenance notes.\nb. We seek approval to publish a governance brief detailing how access controls,\naudit trails, and open metadata will balance public engagement with site integrity.\nc. Given heightened public interest in the cathedral’s digital twin, we propose a\nphased release that distinguishes archival record from experiential render.\nd. To guard against “over-restoration,” interpretive layers will be visually signposted,\nwhile baseline scans are preserved as the canonical reference.\ne. Success metrics will track scholarly citations, maintenance interventions informed\nby the model, and the proportion of discernible, labeled conjecture.\n(Adapted from Reuters, “Microsoft to help France showcase Paris’ Notre-Dame\nCathedral in digital replica”)",
+          "options": [
+            "c-a-d-b-e",
+            "c-d-a-e-b",
+            "a-d-c-—b-e",
+            "c-—b-a-d-e"
+          ],
+          "answerIndex": 3,
+          "subSkill": "dialogue_order",
+          "evidenceQuote": "",
+          "explanationVi": "Trình tự e— b— a— đ— e là mách standard cho một đề xuất phát hành theo pha: tuyên bố mục đích công khai, xin phê duyệt khung quản trị, nêu nguyên tắc kỹ thuật của bản pilot, chốt cách nhận diện lớp diễn giải đề tránh “over-restoration”, rôi đặt chỉ số thành công. C mở vấn đề và nêu chiến lược phân tách “archival record” vs “experiential render”. B theo ngay sau để “seek approval” cho governance brief—dùng về thủ tục trước khi triển khai kỹ thuật. A trình bày nguyên tắc pilot “reversibility” và truy vết thay đổi điểm cốt lõi kỹ thuật đảm bảo tính bảo tồn. D tiếp nối bằng cách “signposted” các lớp diễn giải và xác lập “baseline scans” làm chuẩn, hoàn thiện khung xuất bản có trách nhiệm. E tổng kết bằng các “success metrics” phù hợp với mục tiêu",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Đứt mạch liên kết",
+              "noteVi": "A đảo sai trật tự chuyển ý sau câu 'c'."
+            },
+            {
+              "idx": 1,
+              "tag": "Đứt mạch liên kết",
+              "noteVi": "B đảo sai trật tự chuyển ý sau câu 'c'."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "C đặt 'a.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            }
+          ]
+        },
+        {
+          "num": 17,
+          "stem": "a. Critics argue that “consent” rituals — labyrinthine settings, nudges, and bundled\npermissions — manufacture assent while preserving asymmetries of power and\ninformation.\nb. Recent pushback against hyper-targeted tracking suggests the old bargain —\nlimitless extraction for “free” services — is fraying under legal, technical, and cultural\nstrain.\nc. A workable ethic would curb cross-context profiling, require data minimization by\ndefault, and restore contestable choice over how inferences are made and used.\nd. Proponents counter that optimization benefits users; yet outcomes often skew\ntoward those least able to refuse, as opaque ranking and pricing lock in\ndisadvantage.\ne. Rather than abolishing data-driven systems, reformers call for verifiable purpose\nlimits and public oversight over the pipelines that translate traces into decisions.\n(Adapted from WIRED, “The Slow Death of Surveillance Capitalism Has Begun’)",
+          "options": [
+            "b-a-d-e-c",
+            "b-d-a-e-c",
+            "a-b-d-c-e",
+            "d-a-b-e-c"
+          ],
+          "answerIndex": 1,
+          "subSkill": "paragraph_order",
+          "evidenceQuote": "",
+          "explanationVi": "Thứ tự b —- d —- a — e — c dựng nên lập luận chính sách hoàn chỉnh: b nêu bối cảnh “pushback” cho thấy bản khế ước cũ đang rạn nứt. D phản biện tiếng nói ủng hộ “optimization” băng thực chứng về thiên lệch kết quả với nhóm yếu thế— đưa mâu thuẫn cốt lõi lên bàn. A nói tiếp, mô xẻ cơ chế “consent” mang tính trình diễn, chi ra nguồn gốc bất cân xứng quyên lựcthông tin. E chuyên từ chân đoán sang phương hướng: không xóa bỏ hệ thông dé liệu mà áp dung “purpose limits” và “public oversight”. C kết lại bang bộ nguyên tắc khả thi ở mức thao tác (“curb cross-context profiling... data minimization... contestable choice”), cụ thê hóa E. Phương án A (b—a— dđ— e— c) đảo vị trí d và a khiến lập luận kém thuyết phục: phê phán nghi thức “consent” (a) nên",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Đứt mạch liên kết",
+              "noteVi": "A đảo sai trật tự chuyển ý sau câu 'b'."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "C đặt 'a.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "D đặt 'd.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sectionId": "s4-information_filling",
+      "questionType": "information_filling",
+      "questionRange": [
+        18,
+        22
+      ],
+      "instruction": "Read the following passage and mark the letter A, B, C or D, or D to indicate the correct option that best fits each of the numbered blanks from 18 to 22.",
+      "passageText": "In trauma studies, bibliotherapy reframes reading not as escapism but as paced\nco-regulation: readers borrow a narrative’s rhythm to steady breathing, name sensations, and\nrehearse safer choices. Group facilitators emphasize consent and choice — no one is pressed to\ndisclose — while stories model survivorship without prescribing it. When programs expand, they\nrarely start anew; instead, they layer on prior practices, (18) ______ . This layering risks inertia,\nyet it also protects fragile routines that help participants regain agency after shock.\n\n(19) ______ , the most careful facilitators avoid forcing autobiographical disclosure.\nInstead, they scaffold “narrative distance”: characters carry the weight while readers decide how\nnear to stand. Trauma-informed pedagogy, (20) ______ , treats literature as a site where safety\nand challenge are jointly negotiated rather than opposites. Across shelters, clinics, and\nclassrooms, participants report that carefully chosen texts offer both recognition and room to\nbreathe.\n\nIn teaching, the shift is palpable: a repertoire of texts — from illness memoirs to speculative\nfiction — (21) ______ . Yet institutions change unevenly. Seldom do established canons admit such\ncritiques without contestation; (22) ______ , and even then the change unfolds irregularly across\ndepartments. Still, precisely because literature can steady attention while unsettling habits,\ntrauma-aware curricula refuse the false choice between consolation and critique: they read form\nand feeling together, showing how stories can hold pain without letting it hold everything.\n\n(Adapted from Maine Public, “Ideas from the CBC: Bibliotherapy’)",
+      "passageVi": "Trong nghiên cứu về sang chấn tâm lý, liệu pháp đọc sách (bibliotherapy) tái định nghĩa việc đọc không phải là trốn tránh hiện thực mà là một quá trình điều hòa nhịp nhàng: người đọc mượn nhịp điệu của câu chuyện để điều Người hướng dẫn nhóm nhấn mạnh sự tự nguyện và quyền lựa chọn - không ai bị ép buộc phải chia sẻ — trong khi các câu chuyện Khi các chương trình mở rộng, chúng hiếm khi bắt đầu lại từ đầu; thay vào đó, chúng chồng lớp lên các thực hành trước đó, dan xen những mục tiêu trị liệu lâm sàng với các nghỉ thức do Cách chồng lớp này tiềm ẩn nguy cơ trì trệ, nhưng đồng thời cũng bảo vệ những thói quen Các triệu chứng ban đầu nghiêm trọng đến mức việc ép buộc chia sẻ có thể khiến người Thay vào đó, họ tao nên “khoảng cách tường thuật”: các nhân vật gánh vác cảm xúc nặng nề, Phương pháp su phạm dựa trên hiểu biết về sang chấn, vốn khi được thực hành một cách có đạo đức sẽ cân bằng giữa sự an toàn và việc mở rộng nhẹ nhàng “khung chịu đựng tâm lý”, coi văn học là nơi an toàn và thử thách Tại các nơi trú ẩn, phòng khám và lớp học, những người tham gia cho biết rằng các văn bản được chọn lựa cẩn thận mang lại cả sự Trong giảng dạy, sự thay đổi này có thể cảm nhận rõ rệt: một tuyển tập các văn bản - từ hồi ký bệnh tật đến truyện giả tưởng - đã được tuyển chọn nhằm khuyến khích việc chia sẻ có Tuy nhiên, các cơ sở giáo dục thay đổi không đồng đều. Hiếm khi các hệ thống kinh điển sẵn có chấp nhận những phê bình như vậy mà không tranh cãi; chỉ sau khi các liên minh đảm bảo các quy trình xin phép và giới hạn thời gian cho việc chia sẻ, và ngay cả khi đó, sự thay Tuy vậy, chính vì văn học có thể vừa giúp ổn định sự chú ý vừa thách thức thói quen, các chương trình giảng dạy nhận thức về sang chấn bác bỏ sự lựa chọn sai lầm giữa an ủi và phê phán: chúng đọc đồng thời cả hình thức và cảm xúc, cho thấy câu chuyện có thể chứa đựng nỗi",
+      "questions": [
+        {
+          "num": 18,
+          "stem": "",
+          "options": [
+            "that has woven clinical aims and reader rituals, restoring agencies during crises",
+            "which weave clinical objective with reader-led ritual that restores agencies after crises",
+            "weaving clinical objectives with reader-led rituals that restore agency after crisis",
+            "having weaved clinical goals to reader rituals so agency were immediately restored"
+          ],
+          "answerIndex": 2,
+          "subSkill": "clause_coherence",
+          "evidenceQuote": "When programs expand, they rarely start anew; instead, they layer on prior practices, (18) ______ .",
+          "explanationVi": "Cấu trúc trước dấu phay “they layer on prior practices, ...” cân một cụm phân từ hiện tại bo nghĩa cho cả mệnh dé, diện tả hành động song hành với “layer on”. Phương án C “weaving clinical objectives with reader-led rituals that restore agency after crisis” dùng phân từ hiện tai “weaving”, song song ý nghĩa với “layer on”, lại có cụm quan hệ “that restore agency” hòa hợp số nhiều với “rituals”. Từ vựng chuẩn mực của ngành: “clinical objectives”, “reader-led rituals”, “restore agency”. A sai vi dùng mệnh đề quan hệ “that has woven...”. “prior practices” là số nhiều nên phải là “have woven”, hơn nữa thì hiện tại hoàn thành (“has woven”) không khớp logic mô tả hành động đang đông thời xảy ra cùng “layer on”. Ngoài ra “restoring agencies” dùng",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "A (that has woven clinical aims and reader rituals, restoring agencies during crises) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "B (which weave clinical objective with reader-led ritual that restores agencies after crises) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "D (having weaved clinical goals to reader rituals so agency were immediately restored) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 19,
+          "stem": "",
+          "options": [
+            "Unless symptoms are acuter, facilitators should compel testimonies to accelerate catharsis",
+            "So acutely the early symptoms are, facilitators must not impose disclosures",
+            "Because symptoms were acute, must facilitators avoid imposing any disclosures",
+            "So acute are early symptoms that coercive sharing would re-traumatize participants"
+          ],
+          "answerIndex": 3,
+          "subSkill": "adverbial_or_connector_clause",
+          "evidenceQuote": "(19) ______ , the most careful facilitators avoid forcing autobiographical disclosure.",
+          "explanationVi": "Câu can một mệnh đề nguyên nhân-kết qua Giải thích vì sao “the most careful facilitators avoid forcing autobiographical disclosure”. Cầu trúc đảo “So + adjective + be + noun + that ...” ở D (“So acute are early symptoms that ...”) là chuẩn xác, học thuật và mach lạc: “triệu chứng ban đâu quá cấp tinh đến mức ép buộc chia sẻ sẽ tái chan thương”. A sai về nghĩa và lập luận: “Unless symptoms are acuter, facilitators should compel testimonies...” trái han nguyên tắc trauma-informed; “acuter” kém tự nhiên (thường dùng “more acute”). B sai cú pháp dao: phải là “So acute are the early symptoms”, không phải “So acutely the early symptoms are”. Ngoài ra “must not” trong về chính can mệnh đề hoàn chỉnh, nhưng toàn câu vẫn gượng gạo. C sai trật tự trợ",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy adverbial_or_connector_clause",
+              "noteVi": "A (Unless symptoms are acuter, facilitators should compel testimonies to accelerate catharsis) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy adverbial_or_connector_clause",
+              "noteVi": "B (So acutely the early symptoms are, facilitators must not impose disclosures) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy adverbial_or_connector_clause",
+              "noteVi": "C (Because symptoms were acute, must facilitators avoid imposing any disclosures) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 20,
+          "stem": "",
+          "options": [
+            "which when ethically held balanced safety with gentle expanded windows for tolerance",
+            "that when ethically holds, balance safeties with gently expanding window of tolerances",
+            "which, when ethically held, balances safety with gently expanded windows of tolerance",
+            "which, ethically held, are balancing safety and gently expands windows of tolerance"
+          ],
+          "answerIndex": 2,
+          "subSkill": "participle_relative_clause",
+          "evidenceQuote": "Trauma-informed pedagogy, (20) ______ , treats literature as a site where safety and challenge are jointly negotiated rather than opposites.",
+          "explanationVi": "Cấu trúc mong đợi là một mệnh đề quan hệ không hạn định bổ nghĩa cho “Trauma-informed pedagogy”, chèn cụm trạng ngữ điều kiện/tiên dé đạo đức. Phương án C “which, when ethically held, balances safety with gently expanded windows of tolerance” chuẩn cú pháp: có dấu phẩy bao mệnh đê không hạn định động từ “balances” hòa hợp với danh từ số ít “pedagogy”, cụm thuật ngữ “windows of tolerance” đúng chuẩn lĩnh vực. A sai vì thiếu dau phay tách mệnh đề không hạn định (“which when ethically held...”), dùng thì quá khứ “balanced” lệch so với mô tả nguyên tắc chung, và cụm danh từ “gentle expanded windows for tolerance” kém tự nhiên (“gently expanded windows of tolerance” mới đúng). B sai hòa hợp và hình thái: “that when ethically holds” dùng “that” n",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy participle_relative_clause",
+              "noteVi": "A (which when ethically held balanced safety with gentle expanded windows for tolerance) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy participle_relative_clause",
+              "noteVi": "B (that when ethically holds, balance safeties with gently expanding window of tolerances) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy participle_relative_clause",
+              "noteVi": "D (which, ethically held, are balancing safety and gently expands windows of tolerance) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 21,
+          "stem": "",
+          "options": [
+            "is curated inviting pace disclosures and distances narrative inappropriately for classes",
+            "have been curated to invites paced disclosures and narratives distance for students",
+            "has been curated to invite paced disclosure and narrative distance",
+            "was being curated to have invited pacing disclosures and distant narrations"
+          ],
+          "answerIndex": 2,
+          "subSkill": "verb_predicate_clause",
+          "evidenceQuote": "In teaching, the shift is palpable: a repertoire of texts — from illness memoirs to speculative fiction — (21) ______ .",
+          "explanationVi": "Chủ ngữ thật là “a repertoire of texts — from illness memoirs to speculative fiction —”, là cụm danh từ số ít, diễn tả thay đôi đã hình thành và còn hiệu lực tới hiện tại trong môi trường giảng day: vì vậy thì hiện tại hoàn thành bị động là tự nhiên nhất: “has been curated to invite paced disclosure and narrative distance”. Từ vựng khớp mạch bài: “paced disclosure”, “narrative distance”. A sai vé nghia và cau tric: “is curated inviting pace disclosures and distances narrative...” dùng “pace” như danh từ không đúng chỗ, “distances narrative” sai quan hệ bd nghia, cum ti vun vat. B sai hòa hợp và hình thái: “have been curated” trái với chủ ngữ số it “repertoire”: “to invites” sai dang động từ; “narratives distance for students” là cầu trúc kh",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy verb_predicate_clause",
+              "noteVi": "A (is curated inviting pace disclosures and distances narrative inappropriately for classes) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy verb_predicate_clause",
+              "noteVi": "B (have been curated to invites paced disclosures and narratives distance for students) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy verb_predicate_clause",
+              "noteVi": "D (was being curated to have invited pacing disclosures and distant narrations) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 22,
+          "stem": "",
+          "options": [
+            "unless coalitions securing consent protocols and time limits for testimony",
+            "only after coalition secures consent protocol and time limit for testimonies",
+            "only if coalitions secured consent protocols, time limits were being enforced",
+            "only after coalitions secure consent protocols and time limits for testimony"
+          ],
+          "answerIndex": 3,
+          "subSkill": "adverbial_or_connector_clause",
+          "evidenceQuote": "Seldom do established canons admit such critiques without contestation; (22) ______ , and even then the change unfolds irregularly across departments.",
+          "explanationVi": "Sau đấu chấm phây cần một mệnh đề trạng ngữ điều kiện/thời gian rút gọn, nêu điêu kiện để “canons admit such critiques”. Phương án D “only after coalitions secure consent protocols and time limits for testimony” là cầu trúc đảo điêu kiện rút gọn, tự nhiên và chuẩn mực: “chỉ sau khi các liên minh bảo đảm các quy trình xin đồng thuận và giới hạn thời gian cho lời khai...”. Danh từ “testimony” dùng không đếm được, phù hợp ngữ cảnh học thuật/chăm sóc sang chan. A là mảnh câu thiếu động từ hữu hạn: “unless coalitions securing ...” không tạo thành cấu trúc song song với mệnh dé trước; “unless” cũng sai logic (phủ định) so với ý “chỉ sau khi”. B gan đúng về nghĩa nhưng kém tự nhiên và sai hòa hợp số: dùng số it “coalition” trong khi ngữ cảnh thườn",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy adverbial_or_connector_clause",
+              "noteVi": "A (unless coalitions securing consent protocols and time limits for testimony) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy adverbial_or_connector_clause",
+              "noteVi": "B (only after coalition secures consent protocol and time limit for testimonies) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy adverbial_or_connector_clause",
+              "noteVi": "C (only if coalitions secured consent protocols, time limits were being enforced) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sectionId": "s5-reading_8",
+      "questionType": "reading_8",
+      "questionRange": [
+        23,
+        30
+      ],
+      "instruction": "Read the following passage and mark the letter A, B, C or D, or D to indicate the correct answer to each of the questions from 23 to 30.",
+      "passageText": "Desolation, in the classical spiritual vocabulary, is not a cosmic verdict but a weather\npattern of the mind: a spell of inner chill in which meanings congeal and efforts feel sterile. The\npractical counsel is counterintuitive — do not bolt for warmth, but stay with the cold long enough to\nlearn its grammar. Think of it as a training ground rather than a diagnosis; to confuse transient\nbleakness with permanent failure is to mistake climate for weather.\n\nTeachers of discipline insist that oscillations between consolation and desolation are baked\ninto ordinary life. What matters is not suppressing the troughs but practicing steadiness within\nthem — showing up for routines, probing distorted self-talk, and declining rash vows. Treat\ndesolation as a signal to double down on humble. repeatable acts of fidelity. not as a\nsummons to rewrite your commitments in the language of despair. To do otherwise is to leta\nmood masquerade as a mandate.\n\nIn late-modern life, the undertow deepens: comparison engines amplify our sense of lack;\nhyper-curated feeds smuggle in the fiction that everyone else is flourishing; and secular\nworkplaces quietly reproduce the structure of spiritual dryness — long stretches of effort without\nimmediate consolation. The result is a paradoxical loneliness amid incessant connection, where\nthe self becomes both the audience and the performance.\n\nThe exit is rarely dramatic. It looks like ordinary courage: keeping small promises, accepting\nhelp, serving others to puncture self-preoccupation, and staging attention away from catastrophic\nforecasting toward proximate, doable goods. This posture — patient, curious, service-oriented —\ndoes not deny pain; it metabolizes it into skill. Over time, agency returns, not because the world\nsoftens, but because you have learned to live unbluffed by your own weather.\n\n(Adapted from Arthur C. Brooks, “Feeling Desolate? There Is a Cure for That.”)",
+      "passageVi": "Trong ngôn ngữ tinh thần cổ điển, “sự hoang vắng” không phải là một phán quyết vũ trụ, mà là một kiểu thời tiết của tâm trí: một cơn lạnh giá nội tâm khiến ý nghĩa đặc lại và nỗ lực trở nên vô ích. Lời khuyên thực tiễn lại trái với bản nang — đừng vội chạy trốn tìm hơi ấm, mà hãy ở lại với cái lạnh đủ lâu để học được “ngữ pháp” của nó. Hãy coi đó là một bãi tập rèn luyện chứ không phải là một chẩn đoán; nhầm lẫn giữa nỗi u ám nhất thời và thất bại Các bậc thầy về rèn luyện tỉnh thần khẳng định rằng sự dao động giữa an ủi và trống rong vốn là một phần tự nhiên của đời sống. Điều quan trọng không phải là kìm nén những giai đoạn trũng xuống, mà là luyện tập sự vững vàng trong đó - tiếp tục thực hiện thói quen, soi xét những lời tự thoại méo mó, và tránh những lời thề vội vã. Hãy xem sự hoang vắng như tín hiệu để kiên trì với những hành động khiêm tốn, lặp lại và trung tín — chứ không phải là lời kêu gọi viết lại cam kết bằng Trong đời sống hậu hiện đại, dòng chảy ngầm ấy càng sâu hơn: các công cụ so sánh khuếch đại cam giác thiếu thốn của ta; các bang tin được tuyển chọn kỹ càng lén đưa vào ảo tưởng rằng ai khác cũng đang thịnh vượng; và môi trường làm việc thế tục âm thầm tái tạo cấu trúc của “khô can tinh than” — những chuỗi nỗ lực dài không có sự an ủi tức thi. Kết quả là một nỗi cô đơn nghịch lý giữa vô vàn kết nối, nơi bản thân vừa là khán giả vừa là Lối thoát hiếm khi mang tính kịch tính. Nó trông giống như lòng can đảm bình thường: giữ những lời hứa nhỏ, chấp nhận sự giúp đỡ, phục vụ người khác để phá vỡ sự tự cuốn vào bản thân, và hướng sự chú ý khỏi những dự báo thảm họa để tập trung vào những điều thiện gần gũi, có thé làm được. Tư thế này — kiên nhẫn, tò mò, hướng đến phục vụ — không phủ nhận nỗi đau; nó chuyển hóa đau đớn thành kỹ năng. Theo thời gian, cảm giác chủ dễ chịu hon, ma vì bạn đã học cách sống",
+      "questions": [
+        {
+          "num": 23,
+          "stem": "The word probing in paragraph 2 is closest in meaning to .",
+          "options": [
+            "examining carefully",
+            "avoiding tactfully",
+            "simplifying greatly",
+            "repeating automatically"
+          ],
+          "answerIndex": 0,
+          "subSkill": "closest_meaning",
+          "evidenceQuote": "What matters is not suppressing the troughs but practicing steadiness within them — showing up for routines, probing distorted self-talk, and declining rash vows.",
+          "explanationVi": "“Probing” trong ngữ cảnh “showing up for routines, probing distorted self-talk” mang nghĩa “khảo sát/khoan sâu xem xét kỹ” những lời tự thoại méo mo đề nhìn nhận lại. Vì vậy, nghĩa gân nhất là “examining carefully”. Phương án A đúng vì “examining carefully” trùng với nghĩa cốt lõi của “probe”: đặt câu hỏi, thăm đò, soi chiều kỹ lưỡng đề phát hiện sai lệch trong tư duy. Phương án B sai vì “avoiding tactfully” là “né tránh khéo léo”, trái ngược hoàn toàn với hành vi chủ động di sâu phân tích. Phương án C sai vì “simplifying greatly” là “đơn giản hóa mạnh”, không phản ánh hành động đào sâu, thăm đò từng lớp nghĩa. Phương án D sai vì “repeating automatically” là “lặp lại một cách tự động”, không liên quan đến ý xem xét phản tư.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Trái nghĩa / Lệch sắc thái",
+              "noteVi": "B (avoiding tactfully) không đồng nghĩa với \"probing\" trong ngữ cảnh."
+            },
+            {
+              "idx": 2,
+              "tag": "Trái nghĩa / Lệch sắc thái",
+              "noteVi": "C (simplifying greatly) không đồng nghĩa với \"probing\" trong ngữ cảnh."
+            },
+            {
+              "idx": 3,
+              "tag": "Trái nghĩa / Lệch sắc thái",
+              "noteVi": "D (repeating automatically) không đồng nghĩa với \"probing\" trong ngữ cảnh."
+            }
+          ]
+        },
+        {
+          "num": 24,
+          "stem": "Which of the following is NOT mentioned as a contributor to modern feelings of\ndesolation in paragraph 3?",
+          "options": [
+            "Algorithmic comparison that heightens perceived inadequacy",
+            "Curated social feeds that fabricate universal flourishing",
+            "Labor policies mandating unpaid overtime for salaried staff",
+            "Work environments mirroring spiritual “dry spells”"
+          ],
+          "answerIndex": 2,
+          "subSkill": "negative_fact",
+          "evidenceQuote": "In late-modern life, the undertow deepens: comparison engines amplify our sense of lack; hyper-curated feeds smuggle in the fiction that everyone else is flourishing; and secular workplaces quietly reproduce the structure of spiritual dryne",
+          "explanationVi": "Câu hỏi yêu câu yếu tô KHONG được nhắc đến trong đoạn 3. Phương án C đúng vi “Labor policies mandating unpaid overtime for salaried staff” không hề xuất hiện. Đoạn 3 nói về “comparison engines”, “hyper-curated feeds”, và “secular workplaces” tái tao cấu trúc “spiritual dryness”, nhưng không đề cập chính sách lao động buộc làm thêm giờ không lương. Phương án A sai vì đoạn 3 nêu “comparison engines amplify our sense of lack” chính là các cơ chế so sánh thuật toán làm tăng cảm giác thiêu hụt. Phương án B sai vì “hyper-curated feeds smuggle in the fiction that everyone else is flourishing” nói thăng đến việc các feed được tuyên chon kỹ tạo ảo tưởng ai cũng thịnh Vượng. Phương án D sai vi “secular workplaces quietly reproduce the structure of sp",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Thông tin xuất hiện trong đoạn văn",
+              "noteVi": "A thuộc nhóm chi tiết có căn cứ trong bài đọc."
+            },
+            {
+              "idx": 1,
+              "tag": "Có nhắc trong bài (bị loại vì đề hỏi NOT/EXCEPT)",
+              "noteVi": "B chứa thông tin đã đề cập (curated, feeds, flourishing) nên loại."
+            },
+            {
+              "idx": 3,
+              "tag": "Thông tin xuất hiện trong đoạn văn",
+              "noteVi": "D thuộc nhóm chi tiết có căn cứ trong bài đọc."
+            }
+          ]
+        },
+        {
+          "num": 25,
+          "stem": "Which option best paraphrases the underlined sentence in paragraph 2?",
+          "options": [
+            "Read episodes of desolation as cues to persist in modest, routine faithfulness rather than invitations to abandon or radically alter your commitments under the sway of gloom.",
+            "Because desolation exposes the emptiness of prior goals, one should decisively rescind existing obligations and devise new aims that feel more emotionally vivid.",
+            "Since desolation proves current habits are defective, a prudent response is to suspend all routines until a more inspiring framework presents itself.",
+            "When desolation arises, it is strategically useful to escalate ambition and renegotiate promises so that they better fit the intensity of the mood."
+          ],
+          "answerIndex": 0,
+          "subSkill": "paraphrase_sentence",
+          "evidenceQuote": "not as a summons to rewrite your commitments in the language of despair.",
+          "explanationVi": "Câu được gạch chân khuyên coi “desolation” như tín hiệu đề tăng cường những hành động khiêm tốn, lặp lại, trung tín; không phải lời mời gọi viết lại cam kết ngôn ngữ tuyệt vọng. Phương án A đúng vì diễn giải chính xác: xem những giai đoạn buôn bán như tín hiệu kiên trì với các thói quen trung tín, chứ không phải lời mời từ bỏ hay thay đổi triệt để cam kết do tâm trạng u ám chi phối. Phương án B sai vì nói “decisively rescind existing obligations” và “devise new aims” dựa trên cảm xúc trông rèng, trái ngược lời khuyên “đừng viết lai cam kết ngôn ngữ tuyệt vọng”. Phương án C sai vì khuyên “suspend all routines” chờ cảm hứng mới, ngược lại với “double down on humble, repeatable acts of fidelity”. Phương án D sai vì khuyến khích “escalate”",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "B lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy tuyệt đối hóa (Extreme)",
+              "noteVi": "C dùng từ khẳng định tuyệt đối (only/always/never/all...) vượt mức đoạn văn."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 26,
+          "stem": "The word transient in paragraph 1 is OPPOSITE in meaning to .",
+          "options": [
+            "evanescent",
+            "provisional",
+            "abiding",
+            "fugitive"
+          ],
+          "answerIndex": 2,
+          "subSkill": "opposite_meaning",
+          "evidenceQuote": "Think of it as a training ground rather than a diagnosis; to confuse transient bleakness with permanent failure is to mistake climate for weather.",
+          "explanationVi": "“Transient” trong đoạn 1 mô tả tinh trạng thoáng qua, nhất thời (không phải thất bại vĩnh viễn). Từ trái nghĩa là “abiding” (lâu bên, trường tôn). Phương án C đúng vì “abiding” đối nghĩa trực tiếp với “transient”. Phương án A sai vì “evanescent” đồng nghĩa với “transient” (phù du, chóng tàn), không phải đối nghĩa. Phương án B sai vi “provisional” là tạm thời, mang sắc thái tương tự “transient”. Phương án D sai vì “fugitive” ở nghĩa tính từ cũng là ngắn ngủi, thoáng qua, gân nghĩa “transient”.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Đồng nghĩa / Lệch nghĩa (bẫy ngược đề)",
+              "noteVi": "A (evanescent) không trái nghĩa với \"transient\" trong ngữ cảnh."
+            },
+            {
+              "idx": 1,
+              "tag": "Đồng nghĩa / Lệch nghĩa (bẫy ngược đề)",
+              "noteVi": "B (provisional) không trái nghĩa với \"transient\" trong ngữ cảnh."
+            },
+            {
+              "idx": 3,
+              "tag": "Đồng nghĩa / Lệch nghĩa (bẫy ngược đề)",
+              "noteVi": "D (fugitive) không trái nghĩa với \"transient\" trong ngữ cảnh."
+            }
+          ]
+        },
+        {
+          "num": 27,
+          "stem": "The word This in paragraph 4 refers to .",
+          "options": [
+            "the return of agency",
+            "ordinary courage expressed through small, steady practices",
+            "the paradoxical loneliness produced by connection",
+            "the weather pattern of the mind"
+          ],
+          "answerIndex": 1,
+          "subSkill": "reference",
+          "evidenceQuote": "This posture — patient, curious, service-oriented — does not deny pain; it metabolizes it into skill.",
+          "explanationVi": "Trong đoạn 4, câu trước nói “The exit is rarely dramatic. It looks like ordinary courage: keeping small promises, accepting help, serving others..., and staging attention away from catastrophic forecasting toward proximate, doable goods. This posture — patient, curious, service-oriented — does not deny pain; it metabolizes it into skill.” Từ “This” quy chiếu về “posture” vừa mô tả, tức “ordinary courage” được cụ thé hóa bang các thực hành nhỏ, ôn định. Phương án B đúng vì nói đến “ordinary courage expressed through small, steady practices”, chính là “posture” được liệt kê. Phương án A sai vì “the return of agency” là kết quả về sau (“Over time, agency returns”), không phải đối tượng quy chiêu trực tiếp của “This”. Phương án C sai vì “parado",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "A lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "C lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 28,
+          "stem": "Which of the following is TRUE according to paragraph 4?",
+          "options": [
+            "Relief from desolation primarily arrives through sudden epiphanies that erase pain at once.",
+            "The recommended stance seeks to ignore suffering so that productivity can resume unhindered.",
+            "Reorienting attention toward manageable goods and acts of service gradually rebuilds one’s sense of agency even if external conditions remain hard.",
+            "Agency only returns when social networks validate your efforts with visible affirmation."
+          ],
+          "answerIndex": 2,
+          "subSkill": "detail_comprehension",
+          "evidenceQuote": "It looks like ordinary courage: keeping small promises, accepting help, serving others to puncture self-preoccupation, and staging attention away from catastrophic forecasting toward proximate, doable goods.",
+          "explanationVi": "Đoạn 4 nhấn mạnh lối thoát không kịch tính, là “ordinary courage”: giữ lời hứa nhỏ, nhận giúp đỡ, phục vụ người khác, chuyên sự chú ý khỏi đự báo thảm họa sang các điêu thiện gan và làm được. Tư thé này “không phủ nhận dau đớn; nó chuyền hóa thành kỹ năng”. “Over time, agency returns... not because the world softens. but because you have learned to live unbluffed by your own weather.” Phương án C đúng vi khớp hoàn toàn: tái định hướng chú ý về các điêu tốt gân, hành động phục vụ dân khôi phục cảm giác chủ động ngay cả khi hoàn cảnh ngoài không đôi. Phương án A sai vì đoạn 4 phủ nhận ý “sudden epiphanies” xóa đau ngay; nó nói “rarely dramatic” và quá trình “over time”. Phương án B sai vi tu thé nay “does not deny pain; it metabolizes it into",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "A đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 1,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "B đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy tuyệt đối hóa (Extreme)",
+              "noteVi": "D dùng từ khẳng định tuyệt đối (only/always/never/all...) vượt mức đoạn văn."
+            }
+          ]
+        },
+        {
+          "num": 29,
+          "stem": "Which paragraph mentions the role of social-media curation in intensifying\nemptiness?",
+          "options": [
+            "Paragraph 1",
+            "Paragraph 2",
+            "Paragraph 3",
+            "Paragraph 4"
+          ],
+          "answerIndex": 2,
+          "subSkill": "detail_comprehension",
+          "evidenceQuote": "In late-modern life, the undertow deepens: comparison engines amplify our sense of lack; hyper-curated feeds smuggle in the fiction that everyone else is flourishing; and secular workplaces quietly reproduce the structure of spiritual dryne",
+          "explanationVi": "Doan noi vé “hyper-curated feeds smuggle in the fiction that everyone else is flourishing” năm ở đoạn 3, găn với vai trò tuyên chon của mang xã hội trong việc gia tăng cảm giác trồng rồng. Phương án C đúng vì đoạn 3 đề cập trực tiếp đến “social-media curation”. Phương án A sai vì đoạn 1 nêu ẩn dụ thời tiết tinh than và sự nhằm lẫn “climate vs weather”, không nói về curation mạng xã hội. Phương án B sai vì đoạn 2 bàn về kỷ luật, trung tín, và cách xử lý “troughs”, không nói về feed. Phương án D sai vì đoạn 4 mô tả lối thoát và “posture”, không nhắc đến curation.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "A đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 1,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "B đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 3,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "D đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            }
+          ]
+        },
+        {
+          "num": 30,
+          "stem": "Which paragraph mentions guidance about remaining steady rather than making\ndrastic changes during low periods?",
+          "options": [
+            "Paragraph 1",
+            "Paragraph 2",
+            "Paragraph 3",
+            "Paragraph 4"
+          ],
+          "answerIndex": 1,
+          "subSkill": "detail_comprehension",
+          "evidenceQuote": "Think of it as a training ground rather than a diagnosis; to confuse transient bleakness with permanent failure is to mistake climate for weather.",
+          "explanationVi": "Lời khuyên “giữ vững thay vì thay đổi đột ngột” năm ở đoạn 2: “What matters is not suppressing the troughs but practicing steadiness within them... Treat desolation as a signal to double down on humble, repeatable acts of fidelity, not as a summons to rewrite your commitments...” Phương án B đúng vì đoạn 2 chứa hướng dan rõ ràng về “steadiness” và tránh “rewrite your commitments”. Phương án A sai vì đoạn 1 thiên về định nghĩa “desolation” và phân biệt “climate vs weather”, không nhấn mạnh chi dan thực hành. Phương án C sai vì đoạn 3 nói về bối cảnh hiện đại khiến cảm giác trồng rỗng tăng, không phải lời khuyên giữ vững. Phương án D sai vì đoạn 4 tập trung vào “ordinary courage” và các bước đi nhỏ đề thoát dân, không phải cảnh báo tránh thay",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "A đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 2,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "C đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 3,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "D đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sectionId": "s6-reading_10",
+      "questionType": "reading_10",
+      "questionRange": [
+        31,
+        40
+      ],
+      "instruction": "Read the following passage and mark the letter A, B, C or D, or D to indicate the correct answer to each of the questions from 31 to 40.",
+      "passageText": "Gig platforms promise frictionless flexibility, yet the economics that underwrite that promise\nare often opaque to those who supply the labor. [I] When pay is calculated by task rather than by\nhour, idle time disappears into the margins; when “independence” is defined by a terms-of-service\nclick, accountability shifts off corporate ledgers onto individual workers. The result is an\narrangement that advertises autonomy while externalising risk: vehicle depreciation, injury,\nalgorithmic deactivation and earnings volatility are borne privately even as the platform\nstandardises the workflow.\n\nThe regulatory picture is equally contested. [II] In the U.S., the Labor Department’s 2024\nrule reoriented classification toward a multi-factor analysis, replacing a narrower, two-factor\napproach and signalling that economic dependence — not branding — should carry weight.\nPlatforms responded with ritual assurances that nothing essential would change, while business\ngroups warned of uncertainty and litigation. Advocates countered that misclassification had long\nfacilitated wage theft and race-to-the-bottom pricing, and that enforcement should target the most\nvulnerable workers rather than headline-grabbing corporations.\n\nMeanwhile, states experiment at cross-purposes. [III] Some jurisdictions have entrenched a\ncontractor model with bespoke benefit floors; others are testing collective bargaining rights without\nreclassifying drivers as employees. For workers, the policy mosaic translates into uneven\nprotections and portable benefits that stop short of full social insurance. What looks like choice at\nthe app interface frequently encodes constrained options — accept the algorithm’s cadence\nand pay structure. or face deactivation that is procedurally opaque and substantively\nunappealable. In such markets, “flexibility” can double as a sorting device, moving risk down the\nchain while preserving investor narratives of disruption.\n\nWhat would a less extractive equilibrium require? [IV] First, transparency that renders\npiece-rate pay legible in hourly terms; second, due-process standards for deactivation and dispute\nresolution; third, a benefits architecture — portable, prorated, and contribution-matched — that\ntravels across platforms. None of these, alone, resolves the classification fight. But taken together,\nthey would narrow the gap between marketed autonomy and lived precarity, ensuring that the\nconvenience purchased by consumers does not depend on the invisibility of the costs borne by\nworkers.\n\n(Adapted from AP News, David Hamilton & Alexandra Olson, “New rule tightens worker\n\nclassification standards; Uber, Lyft say their drivers won't be affected.”)",
+      "passageVi": "Các nền tang việc làm tự do (gig platforms) hứa hẹn mang lai sự linh hoạt trơn tru, nhưng cơ chế kinh tế làm nền cho lời hứa đó thường mờ mịt đối với những người trực tiếp cung cấp lao động. Khi tiền công được tính theo nhiệm vụ thay vì theo giờ, thời gian chờ đợi bị xóa khỏi sổ tính toán; khi “sự độc lập” chỉ được xác định bằng một cú nhấp đồng ý điều khoản dịch vu, trách nhiệm được chuyển khỏi sổ sách doanh nghiệp sang vai người lao động. Kết quả là một mô hình vừa quảng bá sự tự chủ, vừa đẩy rủi ro ra ngoài: khấu hao xe cộ, thương tích, vô hiệu hóa tài khoản theo thuật toán và biến động thu nhập đều do cá nhân tự gánh, trong khi nền Bức tranh quản lý pháp lý cũng đầy tranh cãi. Bầu không khí vừa trấn an vừa cảnh báo khiến người lao động không chắc chắn về hậu quả trong ngắn hạn, dù các cơ quan chức năng ám chỉ rằng việc thực thi sẽ ưu tiên bảo vệ những người dễ bị lạm dụng nhất. Tại Hoa Kỳ, quy định nằm 2024 của Bộ Lao động đã định hướng lại cách phân loại, chuyển sang mô hình phân tích đa yếu tố thay vì cách tiếp cận hẹp hai yếu tố trước đây, nhấn mạnh rằng “mức độ phụ thuộc kinh tế” - chứ không phải thương hiệu — mới là yếu tố quan trọng. Các nền tang phản hồi bằng những lời trấn an mang tính nghi thức rằng không có gì cốt lỗi thay đổi, trong khi các hiệp hội doanh nghiệp cảnh báo về bất ổn và kiện tụng. Ngược lại, các nhà vận động cho rằng việc phân loại sai từ lâu đã tạo điều kiện cho hành vi “ăn cắp tiền lương” và cuộc dua xuống đáy về giá, đồng thời nhấn mạnh rằng việc thực thi cần tập trung vào nhóm lao động dễ bị tổn thương thay vì các tập đoàn nổi tiếng. Trong khi đó, các bang lại thử nghiệm theo những hướng trái ngược. Một số khu vực pháp lý củng cố mô hình nhà thầu độc lập kèm mức phúc lợi tối thiểu tùy chỉnh; số khác lại thử nghiệm quyền thương lượng tập thể mà không tái phân loại tài xế thành nhân viên. Với người lao động, bức tranh chính sách chắp vá này dẫn đến sự bảo vệ không đồng đều và phúc lợi di động nhưng vẫn chưa đạt tới mức bảo hiểm xã hội đầy đủ. Những gì trông như lựa chọn trên giao diện ứng dụng thực chất là lựa chọn bị ràng buộc — hoặc chấp nhận nhịp độ và cấu trúc trả lương do thuật toán định sẵn, hoặc đối mặt với việc bị vô hiệu hóa tài khoản theo quy trình mơ hồ, không thé kháng nghị. Trong các thị trường như vậy, “sự linh hoạt” có thể trở thành công cụ sang lọc, đẩy rủi ro xuống cấp thấp hơn trong chuỗi, đồng thời duy trì câu Một trạng thái cân bằng ít bóc lột hơn sẽ cần gì? Trước hết là sự minh bạch giúp quy đổi mức trả theo nhiệm vụ sang giá trị tương ứng theo giờ; thứ hai là các tiêu chuẩn thủ tục công bằng trong việc vô hiệu hóa tài khoản và giải quyết tranh chấp; thứ ba là một hệ thống phúc lợi — có thể di chuyển, tính theo tỷ lệ và có sự đối ứng đóng góp - có thể đi theo người lao động giữa các nền tang. Dù riêng lẻ, không biện pháp nào giải quyết dứt điểm cuộc tranh luận về phân loại, nhưng tổng thể, chúng có thể thu hẹp khoảng cách giữa “tự chủ được quảng bá” và “bấp bênh trong thực tế”, đảm bảo rằng sự tiện lợi mà người tiêu dùng mua được không dựa trên việc che giấu những chi phí mà người",
+      "questions": [
+        {
+          "num": 31,
+          "stem": "According to paragraph 1, the text suggests that task-based compensation and\nclick-through “independence” primarily function to .",
+          "options": [
+            "realign managerial control toward worker cooperatives while expanding shared-equity schemes across platforms",
+            "create the appearance of autonomy while transferring downtime, operating costs, and liability from firms to individual workers outside formal payrolls",
+            "guarantee minimum-hour thresholds that convert gig payments into overtime wages under existing labor statutes",
+            "encourage workers to unionize across apps by pooling deactivation risks into collectively insured funds"
+          ],
+          "answerIndex": 1,
+          "subSkill": "detail_comprehension",
+          "evidenceQuote": "[I] When pay is calculated by task rather than by hour, idle time disappears into the margins; when “independence” is defined by a terms-of-service click, accountability shifts off corporate ledgers onto individual workers.",
+          "explanationVi": "Đoạn 1 chi ra hai cơ chế: trả công theo từng nhiệm vu (piece-rate) làm “thời gian rỗi biến mất ở ria” và “độc lập” chỉ là một cú nhấp đồng ý điều khoản dich vụ, nhờ đó doanh nghiệp chuyên trách nhiém/chi phi sang người lao động. Vì vậy, lựa chọn B chuẩn nhất: tạo ảo giác tự chủ trong khi đây thời gian chờ, khấu hao phương tiện, chan thương, rủi ro vô hiệu hóa tài khoản và biến động thu nhập ra ngoài bảng lương của công ty, dé cá nhân tự gánh. A sai vì bài không hé nói đến “hợp tác xã người lao động” hay “chia sẻ cô phân”: trái lại, nhấn mạnh sự lệch sang phía cá nhân, không phải mô hình sở hữu chung. C sai vì văn bản không dé cập đến “ngưỡng giờ tôi thiêu”, “lương ngoài giờ” hay tự động chuyên đôi chỉ trả gig thành overtime theo luật hiện h",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "A lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "C lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 32,
+          "stem": "The phrase externalising risk in paragraph 1 mostly means .",
+          "options": [
+            "shifting financial and safety burdens from companies onto workers who must absorb them personally",
+            "exporting compliance functions to international contractors who specialise in cost accounting",
+            "distributing risk evenly across stakeholders through mandatory arbitration frameworks",
+            "reducing exposure by consolidating all liabilities within a single corporate subsidiary"
+          ],
+          "answerIndex": 0,
+          "subSkill": "detail_comprehension",
+          "evidenceQuote": "The result is an arrangement that advertises autonomy while externalising risk: vehicle depreciation, injury, algorithmic deactivation and earnings volatility are borne privately even as the platform standardises the workflow.",
+          "explanationVi": "“Externalising risk” trong ngữ cảnh đoạn 1 có nghĩa là chuyên gánh nặng tài chính và an toàn từ doanh nghiệp sang người lao động (tự chịu khẩu hao, chân thương, rủi ro thuật toán). A diễn giải đúng mạch nghĩa này. B sai vì “xuất khâu chức năng tuân thủ ra nhà thâu quốc tế” không liên quan; đoạn văn nói về chuyên rủi ro cho cá nhân, không phải thuê ngoài compliance. C sai vì không có chuyện “phân bổ rủi ro đồng đều” qua trọng tài bắt buộc; văn bản nhấn mạnh sự bằng cân xứng. D sai vì “gom mọi trách nhiệm vào một công ty con” là nội bộ doanh nghiệp, trái ngược ý “đưa ra ngoài” cho người lao động.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "B đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 2,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "C đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy tuyệt đối hóa (Extreme)",
+              "noteVi": "D dùng từ khẳng định tuyệt đối (only/always/never/all...) vượt mức đoạn văn."
+            }
+          ]
+        },
+        {
+          "num": 33,
+          "stem": "Which of the following best summarises paragraph 2?",
+          "options": [
+            "Regulators have reframed worker classification using a broader multi-factor test, while companies downplay effects and critics argue that only targeted, vulnerability-focused enforcement can curb misclassification that has historically enabled wage suppression and intensified legal uncertainty.",
+            "The federal government abandoned all prior standards, compelling every gig firm to convert contractors into employees immediately, thereby eliminating litigation risk but collapsing investor confidence in the sector.",
+            "Business associations successfully convinced regulators that branding determines status, so the multi-factor analysis now privileges app design over economic reality, insulating platforms from liability in most jurisdictions.",
+            "Because the new rule is self-executing, enforcement is unnecessary; the mere announcement automatically reclassifies workers and resolves long-standing disputes about overtime and benefits across industries."
+          ],
+          "answerIndex": 0,
+          "subSkill": "main_idea_summary",
+          "evidenceQuote": "[II] In the U.S., the Labor Department’s 2024 rule reoriented classification toward a multi-factor analysis, replacing a narrower, two-factor approach and signalling that economic dependence — not branding — should carry weight.",
+          "explanationVi": "Đoạn 2 tom lược: quy tác 2024 của Bộ Lao động Mỹ chuyền sang phân tích đa yếu tố, nhan “phụ thuộc kinh tế? hơn là nhãn hiệu; nên tảng tran an; nhóm doanh nghiệp cảnh báo kiện tụng: các nhà vận động nói phân loại sai lâu nay cho phép “ăn cắp tiên lương”, can thực thi nhắm vào nhóm để tôn thương. A bao quát day đủ các ý này. B sai vì thôi phông: không có chuyện “buộc mọi nên tảng lập tức chuyên thành nhân viên” hay “xóa rủi ro kiện tụng”. C sai vì khẳng định cơ quan quản lý “ưu tiên thiết kế ứng dụng hơn thực tế kinh tế”; văn ban nói điều ngược lại (trong số cho phụ thuộc kinh tế). D sai vì luật mới không “tự thi hành” đề khỏi cần thực thi; bài còn ban về ưu tiên thực thi.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Bẫy tuyệt đối hóa (Extreme)",
+              "noteVi": "B dùng từ khẳng định tuyệt đối (only/always/never/all...) vượt mức đoạn văn."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "C lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 34,
+          "stem": "In paragraph 3, the expression policy mosaic most nearly refers to .",
+          "options": [
+            "a harmonised national framework that standardises benefits and wages across all platforms",
+            "a patchwork of conflicting state policies that produce uneven rights, partial benefits, and variable protections for workers as they move between jurisdictions",
+            "a secret agreement among platforms to fix prices and allocate territories while evading antitrust oversight",
+            "an educational program teaching drivers to navigate app interfaces with greater financial literacy"
+          ],
+          "answerIndex": 1,
+          "subSkill": "reference",
+          "evidenceQuote": "Advocates countered that misclassification had long facilitated wage theft and race-to-the-bottom pricing, and that enforcement should target the most vulnerable workers rather than headline-grabbing corporations.",
+          "explanationVi": "“Policy mosaic” trong đoạn 3 mô ta cảnh mỗi bang làm một kiểu: nơi thi củng cô mô hình nhà thâu kèm “san” phúc lợi tối thiêu, nơi lại thử quyền thương lượng tập thé mà không tái phân loại. Hệ quả là bảo vệ/ quyên lợi chap vá, di động nhưng không thành bảo hiểm xã hội đây đủ. B (bức tranh vá chăng vá đụp, quyên lợi không đông đêu) khớp nhất. A sai vì không hé có “khung quốc gia hài hòa”. C sai vì gợi ý “thông đông ấn định giá, né chống độc quyền” — bài không nói. D sai vì “chương trình giáo dục tài chính” không phải nghĩa của “policy mosaic”.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy tuyệt đối hóa (Extreme)",
+              "noteVi": "A dùng từ khẳng định tuyệt đối (only/always/never/all...) vượt mức đoạn văn."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "C lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "D đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            }
+          ]
+        },
+        {
+          "num": 35,
+          "stem": "According to the passage, which pairing captures the tension between platform\nnarratives and worker realities?",
+          "options": [
+            "Platforms claim flexibility improves mental health; workers report reduced screen time and stable overtime eligibility.",
+            "Platforms advertise entrepreneurship; workers shoulder costs of tools, idle time, and opaque deactivation without guaranteed floors or due process.",
+            "Platforms emphasise safety features; workers receive enterprise-grade insurance and guaranteed vehicle replacement after accidents.",
+            "Platforms promote community; workers obtain stock options and board representation proportional to ride volume."
+          ],
+          "answerIndex": 1,
+          "subSkill": "detail_comprehension",
+          "evidenceQuote": "[IV] First, transparency that renders piece-rate pay legible in hourly terms; second, due-process standards for deactivation and dispute resolution; third, a benefits architecture — portable, prorated, and contribution-matched — that travel",
+          "explanationVi": "Độ vênh điển hình theo bài: nên tảng quảng bá “tự chủ/khởi nghiệp”, còn người lao động tự gánh chi phí công cụ, thời gian chờ, vô hiệu hóa mù mờ, không có sàn thu nhập hay chuẩn thủ tục. B nêu đúng cặp đối lập này. A sai vì bài không nói “cải thiện sức khỏe tinh thần, giảm thời gian màn hình, ôn định overtime”. C sai vì ngược nghĩa: không có “bảo hiểm hạng doanh nghiệp” hay “đảm bao thay xe”. D sai vì không có cô phân, ghế hội đông theo số chuyến: bài phê phán “tường thuật của nhà dau tư”, không phải quyên sở hữu của tài xế.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "A lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "C lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 36,
+          "stem": "In paragraph 2, the word Advocates most likely refers to .",
+          "options": [
+            "institutional investors defending quarterly earnings targets for listed platforms",
+            "labor and worker-rights groups arguing that misclassification enables wage theft and requires robust enforcement",
+            "marketing consultants advising on brand repositioning in highly regulated markets",
+            "arbitrators appointed to resolve contract disputes between franchisees and franchisors"
+          ],
+          "answerIndex": 1,
+          "subSkill": "reference",
+          "evidenceQuote": "[II] In the U.S., the Labor Department’s 2024 rule reoriented classification toward a multi-factor analysis, replacing a narrower, two-factor approach and signalling that economic dependence — not branding — should carry weight.",
+          "explanationVi": "“Advocates” trong đoạn 2 ám chi các nhóm vận động lao động/quyên người lao động lập luận rang phân loại sai dẫn tới “wage theft” và cân thực thi mạnh, ưu tiên nhóm dé bị tôn thương. B đúng nhất. A sai vì “nhà dau tư tô chức” không phải chủ thé dang “counter” lập luận. C sai vi “tư van marketing” không liên quan. D sai vì “trọng tài” là thiết chế giải quyết tranh chấp, không phải lực lượng vận động chính sách như mô tả.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "A lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "C lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 37,
+          "stem": "Which option best paraphrases the underlined sentence in paragraph 3 without\nchanging its meaning?",
+          "options": [
+            "The interface may present freedom of choice, but workers often confront a narrow menu: accept opaque rates and algorithm-set tempos, or risk removal from the platform through processes that are neither transparent nor meaningfully contestable.",
+            "Although workers enjoy unlimited discretion over pricing and scheduling, any failure to optimise acceptance rates simply results in temporary suspensions that include full appeal rights and retroactive pay adjustments.",
+            "App design centers worker empowerment, ensuring that any deactivation is preceded by exhaustive warnings, published criteria, and independent review, which together guarantee substantive avenues of appeal and reinstatement.",
+            "Because algorithmic systems are infallible, drivers who reject offered terms are automatically flagged for promotion, making deactivation a rare, fully explained outcome accompanied by severance and portable benefits."
+          ],
+          "answerIndex": 0,
+          "subSkill": "paraphrase_sentence",
+          "evidenceQuote": "Platforms responded with ritual assurances that nothing essential would change, while business groups warned of uncertainty and litigation.",
+          "explanationVi": "Câu gạch chân nói giao diện trông như có lựa chọn, nhưng thực chất là lựa chọn bị rang buộc: chấp nhận nhịp điệu/ co cau trả lương do thuật toán định hoặc đối mat vô hiệu hóa “mơ hô về thủ tục” và “không thé kháng nghị thực chat”. A paraphrase sát nghĩa, giữ đủ ý “giả lựa chọn”, “nhịp thuật toán”, “thiếu minh bạch/kháng nghị”. B sai vi đảo ngược: mô tả “toàn quyên định giá/lịch”, “đình chi tạm thời có quyền kháng cáo đây đủ” — trái nội dung gốc. C sai vì tô hông: khang định có cảnh báo, tiêu chí công khai, rà soát độc lập bảo đảm kháng nghị — văn bản nêu điều ngược lại. D sai vì phi lý: “thuật toán vô ngộ”, “bị gỡ thì được thăng hạng, trợ cấp thôi việc, phúc lợi đi động” — hoàn toàn trái mạch.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "B lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "C lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 38,
+          "stem": "Which inference is most strongly supported by the passage regarding “portable,\nprorated, and contribution-matched” benefits?",
+          "options": [
+            "Such a scheme would effectively resolve the classification dispute by transforming all contractors into statutory employees while eliminating litigation risk for firms.",
+            "While not a panacea, a portable-benefits model could mitigate volatility by attaching social protections to the worker rather than the job, partially counteracting risk offloading without dictating a single legal status.",
+            "Portability would mostly benefit platforms by lowering payroll taxes and allowing them to claw back subsidies from low-income workers who prefer cash wages.",
+            "Because portability requires nationalisation of gig firms, it would be infeasible outside countries with state-run platforms and centralised wage bargaining."
+          ],
+          "answerIndex": 1,
+          "subSkill": "detail_comprehension",
+          "evidenceQuote": "[IV] First, transparency that renders piece-rate pay legible in hourly terms; second, due-process standards for deactivation and dispute resolution; third, a benefits architecture — portable, prorated, and contribution-matched — that travel",
+          "explanationVi": "Đoạn 4 đê xuất “kiến trúc phúc lợi di động, tính theo tỷ lệ, có đối ứng đóng góp” đi kèm minh bạch và chuẩn thủ tục. Tác giả nói rõ: từng biện pháp riêng lẻ không giải quyết đứt điểm tranh cãi phân loại, nhưng cộng lại sẽ thu hẹp khoảng cách giữa “tự chủ được quảng bá” và “bap bênh thực tế”. B phản ánh đúng: không phải “thuốc tiên”, nhưng gắn bảo vệ xã hội với người lao động (chứ không với một công việc đơn lẻ) dé giảm bớt việc đây rủi ro. A sai vì thôi phông: không “chuyên tất cả thành nhân viên” hay “xóa rủi ro kiện tụng”. C sai vi cho rang chủ yếu lợi cho nên tảng bang cách hạ thuế và “thu hôi trợ cấp” — không có trong bài. D sai vì nói cân “quốc hữu hóa nên tảng” — bài không nêu.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy tuyệt đối hóa (Extreme)",
+              "noteVi": "A dùng từ khẳng định tuyệt đối (only/always/never/all...) vượt mức đoạn văn."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "C lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 39,
+          "stem": "Where would the following sentence best fit?\nThis climate of duelling reassurances and warnings leaves workers uncertain about\nnear-term consequences, even as agencies hint that enforcement will prioritise those most\nexposed to abuse.",
+          "options": [
+            "[I]",
+            "[II]",
+            "[III]",
+            "[IV]"
+          ],
+          "answerIndex": 1,
+          "subSkill": "sentence_insertion",
+          "evidenceQuote": "[II] In the U.S., the Labor Department’s 2024 rule reoriented classification toward a multi-factor analysis, replacing a narrower, two-factor approach and signalling that economic dependence — not branding — should carry weight.",
+          "explanationVi": "Câu chèn nói: “Khí hậu” đối lập giữa trấn an và cảnh báo khiến người lao động bất định, trong khi co quan gợi ý sẽ ưu tiên thực thi với nhóm dé bị lạm dung. Về logic, câu này nối rất mượt vào đâu đoạn 2 — ngay sau khi giới thiệu quy tắc mới và trước/giữa phan nói “nên tảng tran an” và “hiệp hội doanh nghiệp cảnh báo”, rồi dan sang “các nhà vận động phản bác”. Dat tai [II] giúp tạo nhịp chuyên từ thay đổi quy tắc sang phản ứng trái chiêu và hệ quả tâm ly/chinh sách đối với người lao động. [I] không hợp vì đoạn 1 bàn về cơ chế kinh tế rủi ro đây xuống, chưa vào chuyện phản ứng chính sách. [II] không hợp vì đoạn 3 nói thí điểm ở cấp bang, không phải “khí hậu trần an—cảnh báo” ở cấp liên bang. [IV] không hợp vì đoạn 4 chuyền sang giải pháp, khô",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "A đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 2,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "C đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 3,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "D đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            }
+          ]
+        },
+        {
+          "num": 40,
+          "stem": "Which option best summarises the entire passage?",
+          "options": [
+            "The essay argues that task pricing inevitably guarantees prosperity for contractors; regulatory intervention is therefore unnecessary and would only burden thriving micro-entrepreneurs across states.",
+            "The author concludes that platforms and unions have reached a stable compromise that fully insures drivers, standardises wages nationally, and ends disputes over algorithmic discipline, thereby rendering further policy debate superfluous.",
+            "The passage contends that gig platforms’ flexibility narrative masks systematic risk transfer to workers; federal and state responses remain fragmented; and meaningful reform would combine transparency, due process, and portable benefits to narrow the gap between marketed autonomy and lived precarity without pretending to settle classific",
+            "The text maintains that investor narratives of disruption are irrelevant to worker outcomes because earnings volatility is primarily a function of consumer demand cycles rather than platform governance or legal classification."
+          ],
+          "answerIndex": 2,
+          "subSkill": "main_idea_summary",
+          "evidenceQuote": "But taken together, they would narrow the gap between marketed autonomy and lived precarity, ensuring that the convenience purchased by consumers does not depend on the invisibility of the costs borne by workers.",
+          "explanationVi": "Toàn bài triển khai ba lớp: (i) “tự do linh hoạt” che giấu chuyền giao rủi ro xuống người lao đông: (ii) phản ứng liên bang—tiéu bang còn phân mảnh/đối nghịch; (iii) bộ giải pháp thực dụng (minh bach đơn giá theo giờ, chuẩn thủ tục vô hiệu hóa/kháng nghị, phúc lợi di động theo tỷ lệ và có đối ứng) đề thu hẹp khoảng cách ay mà không tuyên bồ “giải quyết đứt điểm” tranh cãi phân loại. C tóm đúng ba lớp đó. A sai vì kết luận “giá nhiệm vụ đảm bảo thịnh vượng, không cân can thiệp” — trái lập luận phê phán. B sai vì nói đã có “thỏa thuận ôn định, bảo hiểm day đủ, lương tiêu chuẩn quốc gia” — văn bản nhấn mạnh sự chap vá và bat cập. D sai vì loại trừ vai trò quản trị nên tảng/khung pháp lý, trong khi bài chứng minh chúng tác động mạnh tới rủi ro",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy tuyệt đối hóa (Extreme)",
+              "noteVi": "A dùng từ khẳng định tuyệt đối (only/always/never/all...) vượt mức đoạn văn."
+            },
+            {
+              "idx": 1,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "B lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

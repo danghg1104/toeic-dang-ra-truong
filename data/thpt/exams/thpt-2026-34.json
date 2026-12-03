@@ -1,0 +1,1325 @@
+{
+  "examId": "thpt-2026-34",
+  "title": "Đề Khảo Sát & Thi Thử THPT 2026 — Đề luyện THPT Tiếng Anh — So GDDT Quang Ninh",
+  "year": 2026,
+  "sourceType": "so_gd",
+  "difficultyBand": "hard",
+  "durationMinutes": 50,
+  "totalQuestions": 40,
+  "fingerprint": "217586f758f2",
+  "sections": [
+    {
+      "sectionId": "s1-announcement_cloze",
+      "questionType": "announcement_cloze",
+      "questionRange": [
+        1,
+        6
+      ],
+      "instruction": "Read the following piece of news and mark the letter A, B, C or D on your answer sheet to indicate the option that best fits each of the numbered blanks from 1 to 6.",
+      "passageText": "Vietnam Jewelry Queen 2026 pageant\nThe Vietnam Jewelry Queen 2026 pageant, (1) ________ is organized by the Vietnam Gemstone\nJewelry Art Craft Association (VGJA), the Vietnam Association of Artisans and Brands and the Hue\nMonuments Conservation Center, will take place in Hue city, with the participation of professionals, artisans\nand media representatives.\nThe pageant aims to honour the beauty of Vietnamese women and highlight the (2) ________ and\ncraftsmanship of jewellery artisans. The competition (3) ________ every two years since 2003 has gone\nthrough 11 editions and has established its position among beauty contests in Vietnam, while contributing to\nthe promotion of the country’s goldsmithing and gemstone craft sector.\nThe event is expected to help promote the image of Vietnamese culture and people, contribute to\ntourism, services and the local economy, and introduce jewellery craftsmanship to international partners. The\ncontest officially (4) ________ on March 16th, and the final round will take place from October 13th to 18th.\n(5) ________ participants are Vietnamese women aged between 18 and 33, living, studying or working in\nVietnam or abroad. The pageant is expected to add to a wide (6) ________ of activities of Hue Festival 2026\nand help promote Vietnamese culture internationally.\n(Adapted from https://english.vov.vn)",
+      "questions": [
+        {
+          "num": 1,
+          "stem": "",
+          "options": [
+            "who",
+            "which",
+            "whom",
+            "that"
+          ],
+          "answerIndex": 1,
+          "subSkill": "relative_pronoun",
+          "evidenceQuote": "Vietnam Jewelry Queen 2026 pageant The Vietnam Jewelry Queen 2026 pageant, (1) ________ is organized by the Vietnam Gemstone Jewelry Art Craft Association (VGJA), the Vietnam Association of Artisans and Brands and the Hue Monuments Conserva",
+          "explanationVi": "Chọn B (which). Xét danh từ tiền ngữ đứng trước (chỉ người, vật, sở hữu hay trạng ngữ nơi chốn/thời gian) để chọn đại từ quan hệ. Ngữ cảnh tại chỗ trống (1): \"Vietnam Jewelry Queen 2026 pageant The Vietnam Jewelry Queen 2026 pageant, (1) ________ is organized by the Vietnam Gemstone Jewelry Art Craft Association (VGJA), the Vietnam Association of Artisans and Brands and the Hue Monuments Conserva\". Đối chiếu từ vựng: Nhiễu A (who): ai, là người nào | Nhiễu D (that): kia, người kia.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "A (who): ai, là người nào"
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy relative_pronoun",
+              "noteVi": "C (whom) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "D (that): kia, người kia"
+            }
+          ]
+        },
+        {
+          "num": 2,
+          "stem": "",
+          "options": [
+            "creative",
+            "creation",
+            "creativity",
+            "creatively"
+          ],
+          "answerIndex": 2,
+          "subSkill": "word_formation",
+          "evidenceQuote": "The pageant aims to honour the beauty of Vietnamese women and highlight the (2) ________ and craftsmanship of jewellery artisans.",
+          "explanationVi": "Chọn C (creativity). Kiểm tra vị trí cấu trúc (sau mạo từ/tính từ cần danh từ, trước danh từ cần tính từ, bổ nghĩa động từ cần trạng từ) để chia đúng từ loại. Ngữ cảnh tại chỗ trống (2): \"The pageant aims to honour the beauty of Vietnamese women and highlight the (2) ________ and craftsmanship of jewellery artisans.\". Đối chiếu từ vựng: Nhiễu A (creative): sáng tạo độc đáo.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "A (creative): sáng tạo độc đáo"
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy word_formation",
+              "noteVi": "B (creation) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_formation",
+              "noteVi": "D (creatively) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 3,
+          "stem": "",
+          "options": [
+            "held",
+            "hold",
+            "to hold",
+            "holding"
+          ],
+          "answerIndex": 0,
+          "subSkill": "word_choice",
+          "evidenceQuote": "The competition (3) ________ every two years since 2003 has gone through 11 editions and has established its position among beauty contests in Vietnam, while contributing to the promotion of the country’s goldsmithing and gemstone craft sec",
+          "explanationVi": "Chọn A (held). Đối chiếu sắc thái nghĩa của 4 từ cùng từ loại để chọn từ khớp nhất với chủ đề đoạn. Ngữ cảnh tại chỗ trống (3): \"The competition (3) ________ every two years since 2003 has gone through 11 editions and has established its position among beauty contests in Vietnam, while contributing to the promotion of the country’s goldsmithing and gemstone craft sec\".",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Bẫy word_choice",
+              "noteVi": "B (hold) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy word_choice",
+              "noteVi": "C (to hold) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_choice",
+              "noteVi": "D (holding) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 4,
+          "stem": "",
+          "options": [
+            "set off",
+            "got off",
+            "made off",
+            "kicked off"
+          ],
+          "answerIndex": 3,
+          "subSkill": "phrasal_or_collocation",
+          "evidenceQuote": "The contest officially (4) ________ on March 16th, and the final round will take place from October 13th to 18th.",
+          "explanationVi": "Chọn D (kicked off). Kiểm tra cụm động từ (phrasal verb) hoặc collocation cố định hợp ngữ cảnh. Ngữ cảnh tại chỗ trống (4): \"The contest officially (4) ________ on March 16th, and the final round will take place from October 13th to 18th.\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy phrasal_or_collocation",
+              "noteVi": "A (set off) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy phrasal_or_collocation",
+              "noteVi": "B (got off) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy phrasal_or_collocation",
+              "noteVi": "C (made off) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 5,
+          "stem": "",
+          "options": [
+            "Negligible",
+            "Illegible",
+            "Eligible",
+            "Editable"
+          ],
+          "answerIndex": 2,
+          "subSkill": "word_choice",
+          "evidenceQuote": "(5) ________ participants are Vietnamese women aged between 18 and 33, living, studying or working in Vietnam or abroad.",
+          "explanationVi": "Chọn C (Eligible). Đối chiếu sắc thái nghĩa của 4 từ cùng từ loại để chọn từ khớp nhất với chủ đề đoạn. Ngữ cảnh tại chỗ trống (5): \"(5) ________ participants are Vietnamese women aged between 18 and 33, living, studying or working in Vietnam or abroad.\". Đối chiếu từ vựng: Đúng C (Eligible): Đủ tư cách, đủ điều kiện, thích hợp (để nhận phúc lợi, ứng tuyển, thăng tiến).",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy word_choice",
+              "noteVi": "A (Negligible) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy word_choice",
+              "noteVi": "B (Illegible) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_choice",
+              "noteVi": "D (Editable) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 6,
+          "stem": "",
+          "options": [
+            "range",
+            "amount",
+            "deal",
+            "number"
+          ],
+          "answerIndex": 0,
+          "subSkill": "word_choice",
+          "evidenceQuote": "The pageant is expected to add to a wide (6) ________ of activities of Hue Festival 2026 and help promote Vietnamese culture internationally.",
+          "explanationVi": "Chọn A (range). Đối chiếu sắc thái nghĩa của 4 từ cùng từ loại để chọn từ khớp nhất với chủ đề đoạn. Ngữ cảnh tại chỗ trống (6): \"The pageant is expected to add to a wide (6) ________ of activities of Hue Festival 2026 and help promote Vietnamese culture internationally.\". Đối chiếu từ vựng: Nhiễu C (deal): thương vụ mua bán | Nhiễu D (number): số điện thoại, con số.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Bẫy word_choice",
+              "noteVi": "B (amount) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "C (deal): thương vụ mua bán"
+            },
+            {
+              "idx": 3,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "D (number): số điện thoại, con số"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sectionId": "s2-reading_8",
+      "questionType": "reading_8",
+      "questionRange": [
+        7,
+        14
+      ],
+      "instruction": "Read the passage and mark the letter A, B, C or D on your answer sheet to indicate the best answer to each of the following questions from 7 to 14.",
+      "passageText": "The global trade in plastic waste has become a significant environmental and ethical concern. UK\nplastic waste exports have soared this year, rising by 84% in the first half of 2025 compared with 2024,\naccording to UN Comtrade analysis compiled by The Last Beach Cleanup. The surge has been concentrated\nin Malaysia and Indonesia, with shipments jumping to 28,667 tonnes and 24,006 tonnes respectively. While\naggregate volumes remained above 317,000 tonnes, the portion routed directly to non-OECD destinations\nclimbed from 11% to 20%.\nHistorically, developed nations have exported vast quantities of plastic scrap to developing countries,\noften under the guise of recycling. However, this practice frequently leads to environmental degradation and\nsocial injustice in the recipient nations, which may lack the infrastructure or regulatory capacity to manage\nthe influx. This pattern has been labeled \"waste imperialism,\" as it effectively externalizes the costs and\nburdens of waste management on nations with weaker environmental enforcement.\nIn response to these growing concerns, some major economic blocs, such as the European Union,\nhave implemented stringent regulations, including prohibiting the export of plastic waste to non-OECD\ncountries.\nThe rationale behind such bans is to encourage domestic recycling and ensure that the responsibility for\nwaste management remains with the originating countries. However, other nations continue to export\nsubstantial volumes, often resulting in a complex and mercurial global trade network. When one destination\ntightens import rules, waste is frequently re-routed to others, creating a \"shadow geography\" of disposal.\n\nThese shifting trade flows highlight a critical issue: the economic incentive often makes exporting\nplastic waste cheaper than processing it domestically. This financial disparity can obscure accountability\nalong the transboundary chain, making it difficult to track and manage the environmental impact effectively.\nCritics argue that nations producing plastic packaging should internalize the true costs of its disposal\nand invest more heavily in domestic recycling infrastructure. Ultimately, addressing this global challenge\nrequires international cooperation, stricter regulations, and a fundamental shift towards a circular economy\nwhere waste is minimized and resources are reused.\n(Adapted from https://www.wired.com)",
+      "questions": [
+        {
+          "num": 7,
+          "stem": "The word \"soared\" in paragraph 1 can be best replaced by ________.",
+          "options": [
+            "dwindled",
+            "rocketed",
+            "stabilized",
+            "decreased"
+          ],
+          "answerIndex": 1,
+          "subSkill": "closest_meaning",
+          "evidenceQuote": "UK plastic waste exports have soared this year, rising by 84% in the first half of 2025 compared with 2024, according to UN Comtrade analysis compiled by The Last Beach Cleanup.",
+          "explanationVi": "Đáp án đúng là B (rocketed). Từ gốc \"soared\". Câu gốc: \"UK plastic waste exports have soared this year, rising by 84% in the first half of 2025 compared with 2024, according to UN Comtrade analysis compiled by The Last Beach Cleanup.\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Trái nghĩa / Lệch sắc thái",
+              "noteVi": "A (dwindled) không đồng nghĩa với \"soared\" trong ngữ cảnh."
+            },
+            {
+              "idx": 2,
+              "tag": "Trái nghĩa / Lệch sắc thái",
+              "noteVi": "C (stabilized) không đồng nghĩa với \"soared\" trong ngữ cảnh."
+            },
+            {
+              "idx": 3,
+              "tag": "Trái nghĩa / Lệch sắc thái",
+              "noteVi": "D (decreased) không đồng nghĩa với \"soared\" trong ngữ cảnh."
+            }
+          ]
+        },
+        {
+          "num": 8,
+          "stem": "Which of the following is NOT mentioned in paragraph 2 as a reality of exporting plastic scrap\nto developing countries?",
+          "options": [
+            "It frequently harms the environment of the recipient countries.",
+            "It rapidly promotes the domestic recycling infrastructure.",
+            "It brings about social inequality in the recipient nations.",
+            "It pushes the burden of waste management on nations with weak laws."
+          ],
+          "answerIndex": 1,
+          "subSkill": "negative_fact",
+          "evidenceQuote": "Historically, developed nations have exported vast quantities of plastic scrap to developing countries, often under the guise of recycling.",
+          "explanationVi": "Đáp án đúng là B (It rapidly promotes the domestic recycling infrastructure.). Dẫn chứng: \"Historically, developed nations have exported vast quantities of plastic scrap to developing countries, often under the guise of recycling.\". Phân tích bẫy loại trừ: A: Có nhắc trong bài (bị loại vì đề hỏi NOT/EXCEPT) · C: Có nhắc trong bài (bị loại vì đề hỏi NOT/EXCEPT) · D: Có nhắc trong bài (bị loại vì đề hỏi NOT/EXCEPT).",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Có nhắc trong bài (bị loại vì đề hỏi NOT/EXCEPT)",
+              "noteVi": "A chứa thông tin đã đề cập (frequently, environment, recipient) nên loại."
+            },
+            {
+              "idx": 2,
+              "tag": "Có nhắc trong bài (bị loại vì đề hỏi NOT/EXCEPT)",
+              "noteVi": "C chứa thông tin đã đề cập (social, recipient, nations) nên loại."
+            },
+            {
+              "idx": 3,
+              "tag": "Có nhắc trong bài (bị loại vì đề hỏi NOT/EXCEPT)",
+              "noteVi": "D chứa thông tin đã đề cập (burden, waste, management) nên loại."
+            }
+          ]
+        },
+        {
+          "num": 9,
+          "stem": "The word \"stringent\" in paragraph 4 is OPPOSITE in meaning to ________.",
+          "options": [
+            "lenient",
+            "strict",
+            "rigorous",
+            "demanding"
+          ],
+          "answerIndex": 0,
+          "subSkill": "opposite_meaning",
+          "evidenceQuote": "In response to these growing concerns, some major economic blocs, such as the European Union, have implemented stringent regulations, including prohibiting the export of plastic waste to non-OECD countries.",
+          "explanationVi": "Đáp án đúng là A (lenient). Từ gốc \"stringent\" (nghiêm ngặt, khắt khe) trái nghĩa với A (lenient: khoan dung, nhẹ tay (trái với strict)). Câu gốc: \"In response to these growing concerns, some major economic blocs, such as the European Union, have implemented stringent regulations, including prohibiting the export of plastic waste to non-OECD countries.\".",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Đồng nghĩa / Lệch nghĩa (bẫy ngược đề)",
+              "noteVi": "B (strict) không trái nghĩa với \"stringent\" trong ngữ cảnh."
+            },
+            {
+              "idx": 2,
+              "tag": "Đồng nghĩa / Lệch nghĩa (bẫy ngược đề)",
+              "noteVi": "C (rigorous): khắt khe, nghiêm ngặt"
+            },
+            {
+              "idx": 3,
+              "tag": "Đồng nghĩa / Lệch nghĩa (bẫy ngược đề)",
+              "noteVi": "D (demanding) không trái nghĩa với \"stringent\" trong ngữ cảnh."
+            }
+          ]
+        },
+        {
+          "num": 10,
+          "stem": "The word \"it\" in paragraph 4 refers to ________.",
+          "options": [
+            "transboundary chain",
+            "economic incentive",
+            "plastic waste",
+            "environmental impact"
+          ],
+          "answerIndex": 2,
+          "subSkill": "reference",
+          "evidenceQuote": "The rationale behind such bans is to encourage domestic recycling and ensure that the responsibility for waste management remains with the originating countries.",
+          "explanationVi": "Đáp án đúng là C (plastic waste). Dẫn chứng: \"The rationale behind such bans is to encourage domestic recycling and ensure that the responsibility for waste management remains with the originating countries.\". Phân tích bẫy loại trừ: A: Sai lệch / Đảo cực chi tiết · B: Sai lệch / Đảo cực chi tiết · D: Sai lệch / Đảo cực chi tiết.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "A lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 1,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "B lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 11,
+          "stem": "Which of the following best paraphrases the underlined sentence in paragraph 4?",
+          "options": [
+            "Opponents suggest that countries manufacturing plastic packaging must bear the actual expenses of treating it and fund their own recycling systems.",
+            "Critics believe that nations creating plastic packaging should lower the disposal costs by heavily relying on international recycling infrastructure.",
+            "It is argued that countries importing plastic packaging ought to pay the true costs of throwing it away and improve domestic recycling.",
+            "People claim that countries producing plastic packaging should internalize the disposal costs so that they can export more waste to other nations."
+          ],
+          "answerIndex": 0,
+          "subSkill": "paraphrase_sentence",
+          "evidenceQuote": "The rationale behind such bans is to encourage domestic recycling and ensure that the responsibility for waste management remains with the originating countries.",
+          "explanationVi": "Đáp án đúng là A (Opponents suggest that countries manufacturing plastic packaging must bear the actual expenses of treating it and fund their own recycling systems.). Dẫn chứng: \"The rationale behind such bans is to encourage domestic recycling and ensure that the responsibility for waste management remains with the originating countries.\". Phân tích bẫy loại trừ: B: Sai lệch / Đảo cực chi tiết · C: Sai lệch / Đảo cực chi tiết · D: Sai lệch / Đảo cực chi tiết.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "B lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "C lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 12,
+          "stem": "Which of the following is TRUE according to the passage?",
+          "options": [
+            "The global trade in plastic waste has decreased significantly in recent years.",
+            "The economic incentive primarily encourages domestic processing of plastic waste.",
+            "The European Union has forbidden the export of plastic waste to non-OECD countries.",
+            "Developed nations always have sufficient infrastructure to manage imported plastic waste."
+          ],
+          "answerIndex": 2,
+          "subSkill": "detail_comprehension",
+          "evidenceQuote": "In response to these growing concerns, some major economic blocs, such as the European Union, have implemented stringent regulations, including prohibiting the export of plastic waste to non-OECD countries.",
+          "explanationVi": "Đáp án đúng là C (The European Union has forbidden the export of plastic waste to non-OECD countries.). Dẫn chứng: \"In response to these growing concerns, some major economic blocs, such as the European Union, have implemented stringent regulations, including prohibiting the export of plastic waste to non-OECD countries.\". Phân tích bẫy loại trừ: A: Sai lệch / Đảo cực chi tiết · B: Sai lệch / Đảo cực chi tiết · D: Bẫy tuyệt đối hóa (Extreme).",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "A lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 1,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "B lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy tuyệt đối hóa (Extreme)",
+              "noteVi": "D dùng từ khẳng định tuyệt đối (only/always/never/all...) vượt mức đoạn văn."
+            }
+          ]
+        },
+        {
+          "num": 13,
+          "stem": "Which paragraph mentions the practice of disguising waste exports as recycling?",
+          "options": [
+            "Paragraph 1",
+            "Paragraph 2",
+            "Paragraph 3",
+            "Paragraph 4"
+          ],
+          "answerIndex": 1,
+          "subSkill": "detail_comprehension",
+          "evidenceQuote": "UK plastic waste exports have soared this year, rising by 84% in the first half of 2025 compared with 2024, according to UN Comtrade analysis compiled by The Last Beach Cleanup.",
+          "explanationVi": "Đáp án đúng là B (Paragraph 2). Dẫn chứng: \"UK plastic waste exports have soared this year, rising by 84% in the first half of 2025 compared with 2024, according to UN Comtrade analysis compiled by The Last Beach Cleanup.\". Phân tích bẫy loại trừ: A: Suy diễn ngoài phạm vi bài · C: Suy diễn ngoài phạm vi bài · D: Suy diễn ngoài phạm vi bài.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "A đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 2,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "C đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 3,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "D đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            }
+          ]
+        },
+        {
+          "num": 14,
+          "stem": "Which paragraph provides information about three key elements to address the global\nchallenge of plastic waste trade?",
+          "options": [
+            "Paragraph 1",
+            "Paragraph 2",
+            "Paragraph 3",
+            "Paragraph 4"
+          ],
+          "answerIndex": 3,
+          "subSkill": "detail_comprehension",
+          "evidenceQuote": "Ultimately, addressing this global challenge requires international cooperation, stricter regulations, and a fundamental shift towards a circular economy where waste is minimized and resources are reused.",
+          "explanationVi": "Đáp án đúng là D (Paragraph 4). Dẫn chứng: \"Ultimately, addressing this global challenge requires international cooperation, stricter regulations, and a fundamental shift towards a circular economy where waste is minimized and resources are reused.\". Phân tích bẫy loại trừ: A: Suy diễn ngoài phạm vi bài · B: Suy diễn ngoài phạm vi bài · C: Suy diễn ngoài phạm vi bài.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "A đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 1,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "B đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 2,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "C đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sectionId": "s3-arrangement",
+      "questionType": "arrangement",
+      "questionRange": [
+        15,
+        19
+      ],
+      "instruction": "Mark the letter A, B, C or D on your answer sheet to indicate the best arrangement of utterances or sentences to make a cohesive and coherent exchange or text in each of the following questions from 15 to",
+      "passageText": "19.",
+      "questions": [
+        {
+          "num": 15,
+          "stem": "a. This enclosed environment creates stable conditions that help plants grow consistently, even in regions\nfacing harsh climates or poor soil quality.\nb. Container farming is an innovative method of growing crops inside repurposed shipping containers,\nallowing farmers to control light, temperature, and nutrients with remarkable precision.\nc. The compact design also enables year-round cultivation, giving small businesses a reliable supply of\nproduce regardless of seasonal changes.\nd. As a result, many urban growers view it as a practical way to produce fresh vegetables closer to\nconsumers, reducing transportation costs and environmental impact.\ne. With these advantages, container farming is steadily becoming a promising solution for communities\nseeking sustainable and efficient food production.",
+          "options": [
+            "b - a - e - c - d",
+            "b - a - c - d - e",
+            "b - c - d - e - a",
+            "b - a - d - c - e"
+          ],
+          "answerIndex": 1,
+          "subSkill": "paragraph_order",
+          "evidenceQuote": "",
+          "explanationVi": "Đáp án đúng là B (b - a - c - d - e). Câu 'b' đứng đầu vì có câu giới thiệu chủ đề / bối cảnh mở đầu; nối tiếp theo a. (cụm/đại từ hồi chỉ quy chiếu về danh từ vừa nêu) → c. (câu triển khai chi tiết mạch ý liền trước). Các phương án còn lại làm đứt quy chiếu giữa câu trước và câu sau.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Đứt mạch liên kết",
+              "noteVi": "A đảo sai trật tự chuyển ý sau câu 'b'."
+            },
+            {
+              "idx": 2,
+              "tag": "Đứt mạch liên kết",
+              "noteVi": "C đảo sai trật tự chuyển ý sau câu 'b'."
+            },
+            {
+              "idx": 3,
+              "tag": "Đứt mạch liên kết",
+              "noteVi": "D đảo sai trật tự chuyển ý sau câu 'b'."
+            }
+          ]
+        },
+        {
+          "num": 16,
+          "stem": "a. Mia: That'd be awesome. We could get some professional advice and figure out our strengths.\nb. Mia: Yeah, I've been considering a few options, especially marketing. It's a lot more competitive than I\nthought!\nc. Mark: Perfect! Let's meet outside the counseling office after our afternoon classes.\nd. Mark: Hey, have you made up your mind about which university major to apply for?\ne. Mark: Tell me about it! I'm in two minds about economics and IT. Want to see the career counselor\ntogether this Friday?",
+          "options": [
+            "d - b - e - a - c",
+            "b - e - a - d - c",
+            "d - a - e - b - c",
+            "e - b - a - d - c"
+          ],
+          "answerIndex": 3,
+          "subSkill": "dialogue_order",
+          "evidenceQuote": "",
+          "explanationVi": "Đáp án đúng là D (e - b - a - d - c). Câu 'e' đứng đầu vì có câu giới thiệu chủ đề / bối cảnh mở đầu; nối tiếp theo b. (câu triển khai chi tiết mạch ý liền trước) → a. (câu triển khai chi tiết mạch ý liền trước). Loại các phương án mở bằng (d, b) vì không phù hợp làm câu dẫn đầu đoạn.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "A đặt 'd.' lên đầu trong khi câu này mang lời chào / câu hỏi mở đầu tự nhiên."
+            },
+            {
+              "idx": 1,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "B đặt 'b.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "C đặt 'd.' lên đầu trong khi câu này mang lời chào / câu hỏi mở đầu tự nhiên."
+            }
+          ]
+        },
+        {
+          "num": 17,
+          "stem": "a. Tom: Yeah, small changes like that can make a real difference.\nb. Tom: I started recycling old items from my room, and it feels good to give things a new purpose.\nc. Sarah: Nice! I've been turning old jars into mini plant pots, and it's actually fun.",
+          "options": [
+            "a - c - b",
+            "a - b - c",
+            "b - a - c",
+            "b - c - a"
+          ],
+          "answerIndex": 1,
+          "subSkill": "dialogue_order",
+          "evidenceQuote": "",
+          "explanationVi": "Đáp án đúng là B (a - b - c). Câu 'a' đứng đầu vì có câu giới thiệu chủ đề / bối cảnh mở đầu; nối tiếp theo b. (câu triển khai chi tiết mạch ý liền trước) → c. (câu triển khai chi tiết mạch ý liền trước). Loại các phương án mở bằng (b) vì không phù hợp làm câu dẫn đầu đoạn.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Đứt mạch liên kết",
+              "noteVi": "A đảo sai trật tự chuyển ý sau câu 'a'."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "C đặt 'b.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "D đặt 'b.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            }
+          ]
+        },
+        {
+          "num": 18,
+          "stem": "Dear Sir or Madam,\na. I am writing to apply for the position of part-time shop assistant advertised on your company's website.\nb. I am confident that my strong communication skills and ability to work under pressure make me a suitable\ncandidate for this role.\nc. As a school leaver seeking to enter the workforce, I am highly adaptable and eager to gain practical work\nexperience.\nd. I would welcome the opportunity to attend an interview if I am shortlisted for this position.\ne. I have attached my CV outlining my relevant qualifications, and I look forward to hearing from you soon.\nYours faithfully,",
+          "options": [
+            "a - b - c - e - d",
+            "c - a - b - d - e",
+            "a - c - b - d - e",
+            "a - c - b - e - d"
+          ],
+          "answerIndex": 0,
+          "subSkill": "paragraph_order",
+          "evidenceQuote": "",
+          "explanationVi": "Đáp án đúng là A (a - b - c - e - d). Câu 'a' đứng đầu vì có câu giới thiệu chủ đề / bối cảnh mở đầu; nối tiếp theo b. (câu triển khai chi tiết mạch ý liền trước) → c. (câu triển khai chi tiết mạch ý liền trước). Loại các phương án mở bằng (c) vì không phù hợp làm câu dẫn đầu đoạn.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "B đặt 'c.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            },
+            {
+              "idx": 2,
+              "tag": "Đứt mạch liên kết",
+              "noteVi": "C đảo sai trật tự chuyển ý sau câu 'a'."
+            },
+            {
+              "idx": 3,
+              "tag": "Đứt mạch liên kết",
+              "noteVi": "D đảo sai trật tự chuyển ý sau câu 'a'."
+            }
+          ]
+        },
+        {
+          "num": 19,
+          "stem": "a. Following this, the percentage of urban residents climbed steadily to 45% in 2020, and it is expected to\nsurpass the rural figure, reaching 60% by the end of the period.\nb. The line graph illustrates the demographic shift between urban and rural populations in a developing\ncountry over a period of 50 years, starting from 2000.\nc. On the other hand, the urban population started at exactly 30% in 2000, representing a minority of the\ncountry's total population at that time.\nd. Overall, there is a clear upward trend in the proportion of city dwellers, whereas the percentage of people\nliving in the countryside shows a steady decline.\ne. In 2000, the rural population was dominant, standing at 70%, but this figure gradually fell to 55% in 2020\nand is projected to drop further to 40% by 2050.",
+          "options": [
+            "b - a - d - c - e",
+            "b - e - d - a - c",
+            "b - d - e - c - a",
+            "b - c - d - a - e"
+          ],
+          "answerIndex": 1,
+          "subSkill": "paragraph_order",
+          "evidenceQuote": "",
+          "explanationVi": "Đáp án đúng là B (b - e - d - a - c). Câu 'b' đứng đầu vì có câu giới thiệu chủ đề / bối cảnh mở đầu; nối tiếp theo e. (câu triển khai chi tiết mạch ý liền trước) → d. (tín hiệu kết đoạn / lời chào kết). Các phương án còn lại làm đứt quy chiếu giữa câu trước và câu sau.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Đứt mạch liên kết",
+              "noteVi": "A đảo sai trật tự chuyển ý sau câu 'b'."
+            },
+            {
+              "idx": 2,
+              "tag": "Đứt mạch liên kết",
+              "noteVi": "C đảo sai trật tự chuyển ý sau câu 'b'."
+            },
+            {
+              "idx": 3,
+              "tag": "Đứt mạch liên kết",
+              "noteVi": "D đảo sai trật tự chuyển ý sau câu 'b'."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sectionId": "s4-reading_10",
+      "questionType": "reading_10",
+      "questionRange": [
+        20,
+        29
+      ],
+      "instruction": "Read the passage and mark the letter A, B, C or D on your answer sheet to indicate the best answer to each of the following questions from 20 to 29.",
+      "passageText": "Digital media have dramatically changed how we consume information, largely due to the effects of\nsocial media. These digital sites provide users with highly personalized news feeds, carefully curated to align\nwith their past interactions such as what they have liked, followed, commented on, etc. This algorithmic\ntailoring often leads to the formation of \"echo chambers\", situations where individuals are mainly exposed to\ninformation that reinforces their existing beliefs. Such selective exposure not only limits intellectual growth\nbut also cultivates a fragmented understanding of complex issues, where diverse perspectives are\nsystematically sidelined. Because of this lack of variety, a shared reality can become elusive, replaced by\nseparate, one-sided versions.\n\n[I] The root cause of these echo chambers lies in confirmation bias, a human cognitive tendency. It\ndrives individuals to seek out, interpret, and favor information that supports their pre-existing beliefs, while\nsimultaneously downplaying or rejecting information that contradicts those views. Every social media\nplatform, in pursuit of maximizing user engagement and, consequently, advertising revenue, unintentionally\namplifies this natural tendency. By prioritizing content that resonates with a user's current belief system, its\nalgorithms create a feedback loop, making it less likely for individuals to encounter challenging or differing\nviewpoints. This continuous validation, while psychologically comforting, significantly impedes the\ndevelopment of critical thinking skills and open-mindedness. [II]\nThe impact of echo chambers on society is also concerning. Social media sites that restrict users'\naccess to opposing viewpoints and reinforce their existing viewpoints could potentially exacerbate societal\ndivision. For instance, on the issue of climate change, one user might only see posts downplaying\nenvironmental risks, while another is exposed exclusively to catastrophic warnings. Since each group relies\non completely disparate bodies of fact, there is little basis for them to share any kind of mutual\nunderstanding. [III]\nBreaking free from these echo chambers requires a conscious effort. Doing so involves cultivating\ndigital literacy, actively seeking out diverse and credible sources of information, and critically evaluating\ncontent rather than passively consuming what algorithms present to us. Only through such proactive\nmeasures can individuals cultivate a more comprehensive understanding of the world, thereby fostering a\nmore inclusive exchange of ideas across the increasingly fractured digital landscape. [IV]\n(Adapted from https://www.wired.com)",
+      "questions": [
+        {
+          "num": 20,
+          "stem": "According to paragraph 1, what is a primary characteristic of news feeds on social media\nplatforms?",
+          "options": [
+            "They are carefully tailored to individuals based on their previous online behavior.",
+            "They are carefully curated to systematically sideline the user's past interactions.",
+            "They aim to create a shared reality by reinforcing existing beliefs through diverse perspectives.",
+            "They are designed to challenge users' existing beliefs and broaden their perspectives."
+          ],
+          "answerIndex": 0,
+          "subSkill": "detail_comprehension",
+          "evidenceQuote": "These digital sites provide users with highly personalized news feeds, carefully curated to align with their past interactions such as what they have liked, followed, commented on, etc.",
+          "explanationVi": "Đáp án đúng là A (They are carefully tailored to individuals based on their previous online behavior.). Dẫn chứng: \"These digital sites provide users with highly personalized news feeds, carefully curated to align with their past interactions such as what they have liked, followed, commented on, etc.\". Phân tích bẫy loại trừ: B: Sai lệch / Đảo cực chi tiết · C: Sai lệch / Đảo cực chi tiết · D: Sai lệch / Đảo cực chi tiết.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "B lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "C lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 21,
+          "stem": "Which of the following best summarises paragraph 2?",
+          "options": [
+            "Social media algorithms are designed to challenge users' existing beliefs and foster intellectual growth.",
+            "Social media platforms try to reduce confirmation bias in order to maximize their advertising revenue.",
+            "Social media algorithms exploit confirmation bias, creating feedback loops that hinder intellectual growth.",
+            "The feedback loop created by algorithms provides psychological comfort, which helps users improve their critical thinking."
+          ],
+          "answerIndex": 2,
+          "subSkill": "main_idea_summary",
+          "evidenceQuote": "By prioritizing content that resonates with a user's current belief system, its algorithms create a feedback loop, making it less likely for individuals to encounter challenging or differing viewpoints.",
+          "explanationVi": "Đáp án đúng là C (Social media algorithms exploit confirmation bias, creating feedback loops that hinder intellectual growth.). Dẫn chứng: \"By prioritizing content that resonates with a user's current belief system, its algorithms create a feedback loop, making it less likely for individuals to encounter challenging or differing viewpoints.\". Phân tích bẫy loại trừ: A: Sai lệch / Đảo cực chi tiết · B: Sai lệch / Đảo cực chi tiết · D: Sai lệch / Đảo cực chi tiết.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "A lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 1,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "B lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 22,
+          "stem": "Which of the following is NOT mentioned as an impact of echo chambers?",
+          "options": [
+            "They exacerbate societal division among different groups.",
+            "They encourage the development of critical thinking skills.",
+            "They contribute to a fragmented understanding of complex issues.",
+            "They make a shared reality become elusive."
+          ],
+          "answerIndex": 1,
+          "subSkill": "negative_fact",
+          "evidenceQuote": "This continuous validation, while psychologically comforting, significantly impedes the development of critical thinking skills and open-mindedness.",
+          "explanationVi": "Đáp án đúng là B (They encourage the development of critical thinking skills.). Dẫn chứng: \"This continuous validation, while psychologically comforting, significantly impedes the development of critical thinking skills and open-mindedness.\". Phân tích bẫy loại trừ: A: Có nhắc trong bài (bị loại vì đề hỏi NOT/EXCEPT) · C: Có nhắc trong bài (bị loại vì đề hỏi NOT/EXCEPT) · D: Có nhắc trong bài (bị loại vì đề hỏi NOT/EXCEPT).",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Có nhắc trong bài (bị loại vì đề hỏi NOT/EXCEPT)",
+              "noteVi": "A chứa thông tin đã đề cập (exacerbate, societal, division) nên loại."
+            },
+            {
+              "idx": 2,
+              "tag": "Có nhắc trong bài (bị loại vì đề hỏi NOT/EXCEPT)",
+              "noteVi": "C chứa thông tin đã đề cập (fragmented, understanding, complex) nên loại."
+            },
+            {
+              "idx": 3,
+              "tag": "Có nhắc trong bài (bị loại vì đề hỏi NOT/EXCEPT)",
+              "noteVi": "D chứa thông tin đã đề cập (shared, reality, become) nên loại."
+            }
+          ]
+        },
+        {
+          "num": 23,
+          "stem": "The word \"elusive\" in paragraph 1 mostly means ________.",
+          "options": [
+            "simple to reach",
+            "clear to everyone",
+            "commonly known",
+            "difficult to achieve"
+          ],
+          "answerIndex": 3,
+          "subSkill": "detail_comprehension",
+          "evidenceQuote": "Because of this lack of variety, a shared reality can become elusive, replaced by separate, one-sided versions.",
+          "explanationVi": "Đáp án đúng là D (difficult to achieve). Dẫn chứng: \"Because of this lack of variety, a shared reality can become elusive, replaced by separate, one-sided versions.\". Phân tích bẫy loại trừ: A: Suy diễn ngoài phạm vi bài · B: Suy diễn ngoài phạm vi bài · C: Suy diễn ngoài phạm vi bài.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "A đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 1,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "B đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 2,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "C đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            }
+          ]
+        },
+        {
+          "num": 24,
+          "stem": "The word \"its\" in paragraph 2 refers to ________.",
+          "options": [
+            "current belief system's",
+            "this natural tendency's",
+            "social media platform's",
+            "confirmation bias's"
+          ],
+          "answerIndex": 2,
+          "subSkill": "reference",
+          "evidenceQuote": "By prioritizing content that resonates with a user's current belief system, its algorithms create a feedback loop, making it less likely for individuals to encounter challenging or differing viewpoints.",
+          "explanationVi": "Đáp án đúng là C (social media platform's). Dẫn chứng: \"By prioritizing content that resonates with a user's current belief system, its algorithms create a feedback loop, making it less likely for individuals to encounter challenging or differing viewpoints.\". Phân tích bẫy loại trừ: A: Sai lệch / Đảo cực chi tiết · B: Sai lệch / Đảo cực chi tiết · D: Suy diễn ngoài phạm vi bài.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "A lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 1,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "B lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "D đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            }
+          ]
+        },
+        {
+          "num": 25,
+          "stem": "Which of the following best paraphrases the underlined sentence in paragraph 2?",
+          "options": [
+            "Psychological comfort derived from constant validation is proportional to the development of critical thinking and open-mindedness.",
+            "Although constant validation provides a sense of psychological ease, it substantially hampers the growth of critical thinking and open-mindedness.",
+            "The development of critical thinking and open-mindedness is only possible when psychological comfort is continuously challenged.",
+            "While continuous validation is psychologically beneficial, it unintentionally supports the development of critical thinking and open-mindedness."
+          ],
+          "answerIndex": 1,
+          "subSkill": "paraphrase_sentence",
+          "evidenceQuote": "This continuous validation, while psychologically comforting, significantly impedes the development of critical thinking skills and open-mindedness.",
+          "explanationVi": "Đáp án đúng là B (Although constant validation provides a sense of psychological ease, it substantially hampers the growth of critical thinking and open-mindedness.). Dẫn chứng: \"This continuous validation, while psychologically comforting, significantly impedes the development of critical thinking skills and open-mindedness.\". Phân tích bẫy loại trừ: A: Sai lệch / Đảo cực chi tiết · C: Bẫy tuyệt đối hóa (Extreme) · D: Sai lệch / Đảo cực chi tiết.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "A lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy tuyệt đối hóa (Extreme)",
+              "noteVi": "C dùng từ khẳng định tuyệt đối (only/always/never/all...) vượt mức đoạn văn."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 26,
+          "stem": "The example of climate change in paragraph 3 serves primarily to ________.",
+          "options": [
+            "highlight the universal agreement needed for cooperation on global problems.",
+            "illustrate how shared reality can become elusive due to differing factual bases.",
+            "emphasize the global consensus on environmental risks and catastrophic warnings.",
+            "demonstrate the effectiveness of algorithms in presenting balanced information."
+          ],
+          "answerIndex": 1,
+          "subSkill": "main_idea_summary",
+          "evidenceQuote": "For instance, on the issue of climate change, one user might only see posts downplaying environmental risks, while another is exposed exclusively to catastrophic warnings.",
+          "explanationVi": "Đáp án đúng là B (illustrate how shared reality can become elusive due to differing factual bases.). Dẫn chứng: \"For instance, on the issue of climate change, one user might only see posts downplaying environmental risks, while another is exposed exclusively to catastrophic warnings.\". Phân tích bẫy loại trừ: A: Suy diễn ngoài phạm vi bài · C: Sai lệch / Đảo cực chi tiết · D: Sai lệch / Đảo cực chi tiết.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "A đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "C lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 27,
+          "stem": "What can be inferred about the algorithms used by social media platforms from the passage?",
+          "options": [
+            "They prioritize content that maintains user comfort and engagement, even at the expense of intellectual diversity.",
+            "They are mainly designed to offer users a wide variety of challenging and different viewpoints from many sources.",
+            "Their ability to personalize content becomes much less effective as people learn more about how to use technology.",
+            "They are designed to intentionally create societal division by keeping people inside their own small and narrow groups."
+          ],
+          "answerIndex": 0,
+          "subSkill": "inference",
+          "evidenceQuote": "Every social media platform, in pursuit of maximizing user engagement and, consequently, advertising revenue, unintentionally amplifies this natural tendency.",
+          "explanationVi": "Đáp án đúng là A (They prioritize content that maintains user comfort and engagement, even at the expense of intellectual diversity.). Dẫn chứng: \"Every social media platform, in pursuit of maximizing user engagement and, consequently, advertising revenue, unintentionally amplifies this natural tendency.\". Phân tích bẫy loại trừ: B: Sai lệch / Đảo cực chi tiết · C: Sai lệch / Đảo cực chi tiết · D: Sai lệch / Đảo cực chi tiết.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "B lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "C lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 28,
+          "stem": "Where in the passage does the following sentence best fit?\nUltimately, this lack of shared understanding can contribute to impeding cooperation needed to resolve\nshared global problems.",
+          "options": [
+            "[I]",
+            "[II]",
+            "[III]",
+            "[IV]"
+          ],
+          "answerIndex": 2,
+          "subSkill": "sentence_insertion",
+          "evidenceQuote": "[III] Breaking free from these echo chambers requires a conscious effort.",
+          "explanationVi": "Đáp án đúng là C ([III]). Dẫn chứng: \"[III] Breaking free from these echo chambers requires a conscious effort.\". Phân tích bẫy loại trừ: A: Suy diễn ngoài phạm vi bài · B: Suy diễn ngoài phạm vi bài · D: Suy diễn ngoài phạm vi bài.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "A đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 1,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "B đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 3,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "D đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            }
+          ]
+        },
+        {
+          "num": 29,
+          "stem": "Which of the following best summarises the passage?",
+          "options": [
+            "While echo chambers pose some challenges to individual intellectual growth, their overall impact on global problem-solving remains negligible.",
+            "The digital age has highlighted the inherent human tendency of confirmation bias, an issue that social media platforms are actively working to mitigate.",
+            "Personalized digital feeds create echo chambers, reinforcing existing beliefs and causing societal division, but individuals can overcome this through active digital literacy.",
+            "Social media algorithms primarily aim to foster intellectual growth among users by exposing them to a wide range of digital content."
+          ],
+          "answerIndex": 2,
+          "subSkill": "main_idea_summary",
+          "evidenceQuote": "This algorithmic tailoring often leads to the formation of \"echo chambers\", situations where individuals are mainly exposed to information that reinforces their existing beliefs.",
+          "explanationVi": "Đáp án đúng là C (Personalized digital feeds create echo chambers, reinforcing existing beliefs and causing societal division, but individuals can overcome this through active digital literacy.). Dẫn chứng: \"This algorithmic tailoring often leads to the formation of \"echo chambers\", situations where individuals are mainly exposed to information that reinforces their existing beliefs.\". Phân tích bẫy loại trừ: A: Sai lệch / Đảo cực chi tiết · B: Sai lệch / Đảo cực chi tiết · D: Sai lệch / Đảo cực chi tiết.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "A lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 1,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "B lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sectionId": "s5-information_filling",
+      "questionType": "information_filling",
+      "questionRange": [
+        30,
+        34
+      ],
+      "instruction": "Read the following passage and mark the letter A, B, C or D on your answer sheet to indicate the option that best fits each of the numbered blanks from 30 to 34.",
+      "passageText": "The Cambridge Dictionary has recently named \"parasocial\" as its word of the year, defining it as a\none-sided connection that people feel with individuals they do not know, or even with artificial intelligence.\nThis phenomenon, (30) ________, involves a sense of intimacy that is not reciprocated by the other party. A\ncommon example is the emotional attachment fans develop towards celebrities like Taylor Swift, despite\nnever having met them.\nGenerally, most parasocial relationships are healthy, serving as a normal way to explore thoughts and\nemotions about others. They allow individuals (31) ________, and to find inspiration from accomplishments,\neven from long-dead writers. (32) ________, these connections are a fundamentally healthy expression of\nemotional and social desires, provided they do not interfere with mutual relationships in the physical world.\nHowever, these relationships become problematic if they dominate a person's thoughts or impede\nindependent decision-making. This concern is particularly relevant with AI chatbots (33) ________. Such\nhighly customized interactions, often designed to flatter or agree, pose a real risk. (34) ________. This\ndependency can hinder the development of crucial social and empathetic skills necessary for genuine human\nconnection.\n(Adapted from: https://www.bbc.com)",
+      "questions": [
+        {
+          "num": 30,
+          "stem": "",
+          "options": [
+            "a one-sided bond typically formed subconsciously",
+            "defining as a one-sided bond formed subconsciously",
+            "which a one-sided bond is typically formed subconsciously",
+            "is a one-sided bond typically formed subconsciously"
+          ],
+          "answerIndex": 0,
+          "subSkill": "clause_coherence",
+          "evidenceQuote": "This phenomenon, (30) ________, involves a sense of intimacy that is not reciprocated by the other party.",
+          "explanationVi": "Chọn A (a one-sided bond typically formed subconsciously). Chọn mệnh đề giữ nguyên chủ ngữ logic và nối mạch nguyên nhân – hệ quả trực tiếp với câu trước/sau chỗ trống. Ngữ cảnh tại chỗ trống (30): \"This phenomenon, (30) ________, involves a sense of intimacy that is not reciprocated by the other party.\".",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "B (defining as a one-sided bond formed subconsciously) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "C (which a one-sided bond is typically formed subconsciously) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "D (is a one-sided bond typically formed subconsciously) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 31,
+          "stem": "",
+          "options": [
+            "to evaluate their interpersonal skills in competitive environments",
+            "to align their personal values with expectations of their social circle",
+            "to bypass the need for any real-world social interaction",
+            "to understand their own place within the broader social landscape"
+          ],
+          "answerIndex": 3,
+          "subSkill": "clause_coherence",
+          "evidenceQuote": "They allow individuals (31) ________, and to find inspiration from accomplishments, even from long-dead writers.",
+          "explanationVi": "Chọn D (to understand their own place within the broader social landscape). Chọn mệnh đề giữ nguyên chủ ngữ logic và nối mạch nguyên nhân – hệ quả trực tiếp với câu trước/sau chỗ trống. Ngữ cảnh tại chỗ trống (31): \"They allow individuals (31) ________, and to find inspiration from accomplishments, even from long-dead writers.\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "A (to evaluate their interpersonal skills in competitive environments) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "B (to align their personal values with expectations of their social circle) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "C (to bypass the need for any real-world social interaction) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 32,
+          "stem": "",
+          "options": [
+            "Despite the potential for social withdrawal in extremely isolated individuals",
+            "Given these beneficial psychological and emotional outlets they provide",
+            "Rather than the replacement of the necessary social bonds in our daily lives",
+            "Regardless of the involvement of either living or deceased figures"
+          ],
+          "answerIndex": 1,
+          "subSkill": "adverbial_or_connector_clause",
+          "evidenceQuote": "(32) ________, these connections are a fundamentally healthy expression of emotional and social desires, provided they do not interfere with mutual relationships in the physical world.",
+          "explanationVi": "Chọn B (Given these beneficial psychological and emotional outlets they provide). Xác định mệnh đề trạng ngữ chỉ điều kiện/nhượng bộ/thời gian nối mạch ý với câu liền kề. Ngữ cảnh tại chỗ trống (32): \"(32) ________, these connections are a fundamentally healthy expression of emotional and social desires, provided they do not interfere with mutual relationships in the physical world.\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy adverbial_or_connector_clause",
+              "noteVi": "A (Despite the potential for social withdrawal in extremely isolated individuals) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy adverbial_or_connector_clause",
+              "noteVi": "C (Rather than the replacement of the necessary social bonds in our daily lives) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy adverbial_or_connector_clause",
+              "noteVi": "D (Regardless of the involvement of either living or deceased figures) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 33,
+          "stem": "",
+          "options": [
+            "whose algorithms meticulously tailor every response to align with a user's specific personality and moods",
+            "the primary function of which is to optimize digital engagement through advanced natural language processing",
+            "as they are perceived as being capable of mirroring a user's unique emotional state and preferences",
+            "which excel at mimicking subtle aspects of human empathy while remaining entirely devoid of any genuine emotional depth"
+          ],
+          "answerIndex": 3,
+          "subSkill": "adverbial_or_connector_clause",
+          "evidenceQuote": "This concern is particularly relevant with AI chatbots (33) ________.",
+          "explanationVi": "Chọn D (which excel at mimicking subtle aspects of human empathy while remaining entirely devoid of any genuine emotional depth). Xác định mệnh đề trạng ngữ chỉ điều kiện/nhượng bộ/thời gian nối mạch ý với câu liền kề. Ngữ cảnh tại chỗ trống (33): \"This concern is particularly relevant with AI chatbots (33) ________.\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy adverbial_or_connector_clause",
+              "noteVi": "A (whose algorithms meticulously tailor every response to align with a user's specific personality and moods) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy adverbial_or_connector_clause",
+              "noteVi": "B (the primary function of which is to optimize digital engagement through advanced natural language processing) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy adverbial_or_connector_clause",
+              "noteVi": "C (as they are perceived as being capable of mirroring a user's unique emotional state and preferences) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 34,
+          "stem": "",
+          "options": [
+            "This signifies a fundamental shift in how individuals seek and maintain emotional support",
+            "The potential for misuse of personal data in such advanced AI systems is also significant",
+            "People might use chatbots for emotional soothing instead of developing necessary social skills",
+            "It is important to acknowledge that these digital interactions can be misleading"
+          ],
+          "answerIndex": 2,
+          "subSkill": "clause_coherence",
+          "evidenceQuote": "This dependency can hinder the development of crucial social and empathetic skills necessary for genuine human connection.",
+          "explanationVi": "Chọn C (People might use chatbots for emotional soothing instead of developing necessary social skills). Chọn mệnh đề giữ nguyên chủ ngữ logic và nối mạch nguyên nhân – hệ quả trực tiếp với câu trước/sau chỗ trống. Ngữ cảnh tại chỗ trống (34): \"This dependency can hinder the development of crucial social and empathetic skills necessary for genuine human connection.\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "A (This signifies a fundamental shift in how individuals seek and maintain emotional support) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "B (The potential for misuse of personal data in such advanced AI systems is also significant) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "D (It is important to acknowledge that these digital interactions can be misleading) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sectionId": "s6-leaflet_cloze",
+      "questionType": "leaflet_cloze",
+      "questionRange": [
+        35,
+        40
+      ],
+      "instruction": "Read the following leaflet and mark the letter A, B, C or D on your answer sheet to indicate the option that best fits each of the numbered blanks from 35 to 40.",
+      "passageText": "FUTURE-PROOF YOUR CAREER PATH IN THE AI ERA\nWhen choosing your future career, you may find the rapid growth of AI to be a major concern.\nHowever, by cultivating unique human-centric skills, you can turn this challenge into a great opportunity. To\nstay competitive, you should:\nCommit yourself (35) ________ honing your creative thinking and emotional intelligence.\nChoose a major that requires human depth, (36) ________ these fields are the least likely to be fully\nautomated by machines.\nDuring your university years, strive to gain (37) ________ through internships or exchange programs.\nDon't study in isolation; try to collaborate with (38) ________ ambitious peers to learn how to use\ntechnology effectively.\nInstead of viewing AI as a threat, try (39) ________ its potential to assist your research and learning\nprocess.\nUltimately, your early dedication to self-improvement and adaptability will (40) ________\nthroughout your professional life.",
+      "questions": [
+        {
+          "num": 35,
+          "stem": "",
+          "options": [
+            "in",
+            "to",
+            "with",
+            "for"
+          ],
+          "answerIndex": 1,
+          "subSkill": "preposition",
+          "evidenceQuote": "To stay competitive, you should: Commit yourself (35) ________ honing your creative thinking and emotional intelligence.",
+          "explanationVi": "Chọn B (to). Cụm giới từ cố định đi kèm danh từ hoặc tính/động từ ngay trước hoặc sau chỗ trống. Ngữ cảnh tại chỗ trống (35): \"To stay competitive, you should: Commit yourself (35) ________ honing your creative thinking and emotional intelligence.\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy preposition",
+              "noteVi": "A (in) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy preposition",
+              "noteVi": "C (with) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy preposition",
+              "noteVi": "D (for) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 36,
+          "stem": "",
+          "options": [
+            "and",
+            "but",
+            "for",
+            "so"
+          ],
+          "answerIndex": 2,
+          "subSkill": "conjunction_connector",
+          "evidenceQuote": "Choose a major that requires human depth, (36) ________ these fields are the least likely to be fully automated by machines.",
+          "explanationVi": "Chọn C (for). Xét quan hệ logic giữa hai vế (đồng hướng / nhượng bộ tương phản / nguyên nhân – kết quả) để chọn liên từ chuẩn. Ngữ cảnh tại chỗ trống (36): \"Choose a major that requires human depth, (36) ________ these fields are the least likely to be fully automated by machines.\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy conjunction_connector",
+              "noteVi": "A (and) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy conjunction_connector",
+              "noteVi": "B (but) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy conjunction_connector",
+              "noteVi": "D (so) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 37,
+          "stem": "",
+          "options": [
+            "industry practical insights",
+            "insights practical industry",
+            "practical insights industry",
+            "practical industry insights"
+          ],
+          "answerIndex": 3,
+          "subSkill": "word_order_or_collocation",
+          "evidenceQuote": "During your university years, strive to gain (37) ________ through internships or exchange programs.",
+          "explanationVi": "Chọn D (practical industry insights). Áp dụng trật tự cụm danh từ / tính từ tự nhiên (OSASCOMP) và ngữ pháp câu. Ngữ cảnh tại chỗ trống (37): \"During your university years, strive to gain (37) ________ through internships or exchange programs.\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy word_order_or_collocation",
+              "noteVi": "A (industry practical insights) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy word_order_or_collocation",
+              "noteVi": "B (insights practical industry) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy word_order_or_collocation",
+              "noteVi": "C (practical insights industry) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 38,
+          "stem": "",
+          "options": [
+            "other",
+            "the other",
+            "others",
+            "the others"
+          ],
+          "answerIndex": 0,
+          "subSkill": "articles_determiners",
+          "evidenceQuote": "Don't study in isolation; try to collaborate with (38) ________ ambitious peers to learn how to use technology effectively.",
+          "explanationVi": "Chọn A (other). Xét danh từ đếm được số ít/nhiều/xác định phía sau chỗ trống để chọn đúng mạo từ hoặc lượng từ. Ngữ cảnh tại chỗ trống (38): \"Don't study in isolation; try to collaborate with (38) ________ ambitious peers to learn how to use technology effectively.\".",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Bẫy articles_determiners",
+              "noteVi": "B (the other) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy articles_determiners",
+              "noteVi": "C (others) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy articles_determiners",
+              "noteVi": "D (the others) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 39,
+          "stem": "",
+          "options": [
+            "ignoring",
+            "embracing",
+            "imitating",
+            "measuring"
+          ],
+          "answerIndex": 1,
+          "subSkill": "verb_tense_or_reduced",
+          "evidenceQuote": "Instead of viewing AI as a threat, try (39) ________ its potential to assist your research and learning process.",
+          "explanationVi": "Chọn B (embracing). Xét thì động từ hoặc rút gọn mệnh đề quan hệ (V-ing chủ động / V-ed bị động / to-V mục đích). Ngữ cảnh tại chỗ trống (39): \"Instead of viewing AI as a threat, try (39) ________ its potential to assist your research and learning process.\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy verb_tense_or_reduced",
+              "noteVi": "A (ignoring) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy verb_tense_or_reduced",
+              "noteVi": "C (imitating) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy verb_tense_or_reduced",
+              "noteVi": "D (measuring) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 40,
+          "stem": "",
+          "options": [
+            "mark time",
+            "pay dividends",
+            "take root",
+            "gain ground"
+          ],
+          "answerIndex": 1,
+          "subSkill": "word_choice",
+          "evidenceQuote": "Ultimately, your early dedication to self-improvement and adaptability will (40) ________ throughout your professional life.",
+          "explanationVi": "Chọn B (pay dividends). Đối chiếu sắc thái nghĩa của 4 từ cùng từ loại để chọn từ khớp nhất với chủ đề đoạn. Ngữ cảnh tại chỗ trống (40): \"Ultimately, your early dedication to self-improvement and adaptability will (40) ________ throughout your professional life.\".",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy word_choice",
+              "noteVi": "A (mark time) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy word_choice",
+              "noteVi": "C (take root) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_choice",
+              "noteVi": "D (gain ground) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "pool": "mock"
+}

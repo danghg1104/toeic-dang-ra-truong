@@ -1,0 +1,1330 @@
+{
+  "examId": "thpt-2026-61",
+  "title": "Bộ Đề Thi Nâng Cao B2–C2 THPT 2026 — Đề Thi Thử Số 02",
+  "year": 2026,
+  "sourceType": "bo_minh_hoa",
+  "pool": "mock",
+  "difficultyBand": "hard",
+  "durationMinutes": 50,
+  "totalQuestions": 40,
+  "fingerprint": "5efd7b08ffdf",
+  "sections": [
+    {
+      "sectionId": "s1-announcement_cloze",
+      "questionType": "announcement_cloze",
+      "questionRange": [
+        1,
+        6
+      ],
+      "instruction": "Read the following article and mark the letter A, B, C or D, or D to indicate the correct option that best fits each of the numbered blanks from 1 to 6.",
+      "passageText": "The Revolutionary Potential of Quantum Computing\n\nQuantum computing represents a (1) ______ paradigmatic breakthrough in\ncomputational science, fundamentally challenging conventional information processing\nmethodologies. Leading physicists worldwide recognize quantum mechanics' extraordinary\npotential for solving previously intractable computational problems, (2) ______ revolutionizing\nfields from cryptography to pharmaceutical research through unprecedented processing\ncapabilities.\n\nThe underlying quantum mechanical principles operate through superposition and\nentanglement phenomena. Quantum bits, or qubits, can exist in multiple states simultaneously,\nenabling exponential computational advantages. This quantum behavior enables scientists to (3) ______ complex molecular simulations and optimization problems that would require classical\ncomputers millennia to solve. Quantum researchers emphasize that breakthrough applications are\nimminent across numerous scientific disciplines.\n\nImplementation requires extraordinary technological precision. Engineers recommend that\nresearch institutions should (4) ______ immediate investments in cryogenic infrastructure and\nspecialized quantum hardware development. Moreover, they propose developing sophisticated\nalgorithms (5) ______ quantum decoherence while maximizing computational efficiency.\nUltimately, establishing quantum-ready educational (6) ______ rather than traditional\nprogramming frameworks will accelerate widespread technological adoption.",
+      "passageVi": "Máy tính lượng tử đại diện cho một bước đột phá mang tính mô hình sâu sắc trong khoa học tính toán, thách thức căn bản các phương pháp xử lý thông tin truyền thống. Các nhà vật lý trên thế giới công nhận tiềm năng phi thường của cơ học lượng tử trong việc giải quyết những vấn đề tính toán trước đây gần như không thể, do đó cách mạng hóa các lĩnh vực từ mật mã học cho đến nghiên cứu phẩm thông qua năng lực Các nguyên lý cơ học lượng tử nên hoạt động thông qua hiện tượng chồng chập và vướng duy lượng tử. Các bit lượng tử, hay qubit, có thể tồn tại trong nhiều trạng thái cùng lúc, mang lại lợi thế tính toán theo cấp số nhân. Hành vi lượng tử này cho phép các nhà khoa học giải quyết các mô phỏng phân tử phức tạp và những bài toán tối ưu mà máy tính cổ điển sẽ mất thiên niên kỷ mới xử lý được. Các nhà nghiên cứu lượng tử nhắn mạnh rằng những ứng dụng đột phá sắp xuất hiện trong nhiều ngành khoa học khác Việc triển khai đòi hỏi độ chính xác công nghệ phi thường. Các kỹ sư khuyến nghị rằng các viện nghiên cứu nên thực hiện các khoản đầu tư ngay lập tức vào cơ sở hạ tầng làm lạnh và phát triển phân cứng lượng tử chuyên dụng. Hơn nữa, đề xuất phát triển các thuật toán tinh vi để giảm thiểu sự mất kết hợp lượng tử đồng thời tối đa hóa hiệu suất tính toán. Cuối cùng, việc xây dựng chương trình giảng dạy sẵn sàng cho công nghệ lượng tử thay vì các khuôn khổ lập trình truyền thống sẽ thúc đẩy nhanh quá trình áp dụng công nghệ trên diện rộng.",
+      "questions": [
+        {
+          "num": 1,
+          "stem": "",
+          "options": [
+            "profoundity",
+            "profound",
+            "profoundly",
+            "profounding"
+          ],
+          "answerIndex": 1,
+          "subSkill": "word_formation",
+          "evidenceQuote": "The Revolutionary Potential of Quantum Computing Quantum computing represents a (1) ______ paradigmatic breakthrough in computational science, fundamentally challenging conventional information processing methodologies.",
+          "explanationVi": "Từ cần điền là một tính từ để bổ nghĩa cho danh từ “paradigmatic breakthrough”. “Profound” là tính từ nghĩa là “sâu sắc, lớn lao”, phù hợp với ngữ cảnh nói về một bước đột phá quan trọng trong khoa học máy tính. Các phương án khác không đúng về mặt ngữ pháp: “Profoundity” (danh từ) không phù hợp vì chỉ tính từ; “Profundly” (trang từ) và “Profounding” (không tồn tại như một tính từ chuẩn) đều sai. Vi vậy, đáp án chính xác là “profound”.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy word_formation",
+              "noteVi": "A (profoundity) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "C (profoundly): một cách sâu sắc toàn diện"
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_formation",
+              "noteVi": "D (profounding) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 2,
+          "stem": "",
+          "options": [
+            "in addition to",
+            "consequently",
+            "nonetheless",
+            "moreover"
+          ],
+          "answerIndex": 1,
+          "subSkill": "word_order_or_collocation",
+          "evidenceQuote": "Leading physicists worldwide recognize quantum mechanics' extraordinary potential for solving previously intractable computational problems, (2) ______ revolutionizing fields from cryptography to pharmaceutical research through unprecedente",
+          "explanationVi": "Ở đây cần một liên từ chỉ kết quả, nối hai mệnh đề: tiềm năng của cơ học lượng tử có thể giải các vấn đề tính toán khó, dẫn đến cách mạng hóa nhiều lĩnh vực. “Consequently” có nghĩa là “do đó, kết quả là” nên phù hợp nhất. “In addition to” (thêm vào đó) chỉ dùng để nối danh từ hoặc cụm danh từ; “Nonetheless” (tuy nhiên) và “Moreover” (hơn nữa) không diễn tả mối quan hệ nguyên nhân-kết quả rõ ràng như ở đây.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy word_order_or_collocation",
+              "noteVi": "A (in addition to) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy word_order_or_collocation",
+              "noteVi": "C (nonetheless) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "D (moreover): hơn nữa, thêm vào đó"
+            }
+          ]
+        },
+        {
+          "num": 3,
+          "stem": "",
+          "options": [
+            "surge",
+            "complicate",
+            "solve",
+            "compound"
+          ],
+          "answerIndex": 2,
+          "subSkill": "word_choice",
+          "evidenceQuote": "This quantum behavior enables scientists to (3) ______ complex molecular simulations and optimization problems that would require classical computers millennia to solve.",
+          "explanationVi": "Động từ cần điền phải diễn tả khả năng “giải quyết\" các mô phỏng phân tử phức tạp và các bài toán tối ưu. “Solve” là lựa chọn chính xác, phù hợp với nghĩa “giải quyết vấn dé”. “Surge” nghĩa là “tăng mạnh” không phù hợp ngữ cảnh; “Complicate” (làm phức tap) trái nghĩa với ý muốn nói; “Compound” (làm trầm trọng thêm, pha trộn) cũng không đúng về nghĩa.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "A (surge): tăng vọt đột biến; làn sóng dâng cao"
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy word_choice",
+              "noteVi": "B (complicate) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_choice",
+              "noteVi": "D (compound) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 4,
+          "stem": "",
+          "options": [
+            "conduct",
+            "perform",
+            "execute",
+            "undertake"
+          ],
+          "answerIndex": 3,
+          "subSkill": "word_choice",
+          "evidenceQuote": "Engineers recommend that research institutions should (4) ______ immediate investments in cryogenic infrastructure and specialized quantum hardware development.",
+          "explanationVi": "Trong ngữ cảnh khuyến nghị của kỹ sư, động từ “undertake” (tiến hành, đảm nhận) phù hợp nhất đê diễn tả việc thực hiện các khoản dau tư cần thiết. “Conduct” thường dùng cho nghiên cứu hoặc khảo sát; “Perform” thiên về thực hiện nhiệm vụ cụ thé; “Execute” thường dùng cho việc thực hiện mệnh lệnh hoặc kế hoạch nhưng mang sắc thái kỹ thuật, không tự nhiên bằng “undertake” khi nói về đầu tư.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "A (conduct): tiến hành (cuộc phỏng vấn"
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy word_choice",
+              "noteVi": "B (perform) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "C (execute): thực thi câu lệnh phần mềm"
+            }
+          ]
+        },
+        {
+          "num": 5,
+          "stem": "",
+          "options": [
+            "minimize",
+            "minimizing",
+            "to minimize",
+            "minimized"
+          ],
+          "answerIndex": 2,
+          "subSkill": "verb_tense_or_reduced",
+          "evidenceQuote": "Moreover, they propose developing sophisticated algorithms (5) ______ quantum decoherence while maximizing computational efficiency.",
+          "explanationVi": "Sau động từ “propose” khi đề cập đến hành động cần thực hiện, cấu trúc đúng là “propose + to V” hoặc “propose + V-ing” tùy nghĩa, nhưng trong văn cảnh này “to minimize” (để giảm tiêu) thể hiện rõ mục đích. “Minimize” (dạng nguyên mẫu không “to”) không đúng sau “propose developing”; “Minimizing” sẽ thay đổi nghĩa thành “việc giảm tiêu” (danh động từ) và không khớp cấu trúc ở đây; “Minimized” là quá khứ phân từ, không phù hợp.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy verb_tense_or_reduced",
+              "noteVi": "A (minimize) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy verb_tense_or_reduced",
+              "noteVi": "B (minimizing) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy verb_tense_or_reduced",
+              "noteVi": "D (minimized) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 6,
+          "stem": "",
+          "options": [
+            "approaches",
+            "methodologies",
+            "curricula",
+            "techniques"
+          ],
+          "answerIndex": 2,
+          "subSkill": "word_choice",
+          "evidenceQuote": "Ultimately, establishing quantum-ready educational (6) ______ rather than traditional programming frameworks will accelerate widespread technological adoption.",
+          "explanationVi": "Từ cần điền phải chỉ các nội dung giáo dục liên quan đến lĩnh vực lượng tử, đối lập với “traditional programming frameworks”. “Curricula” (số nhiều của “curriculum”) nghĩa là “chương trình giảng day” phù hợp với ngữ cảnh. “Approaches” (cách tiếp cận) và “methodologies” (phương pháp luận) không phù hợp bằng, vì câu nhấn mạnh đến nội dung dao tao cụ thé; “Techniques” (kỹ thuật) thì qua hẹp so với phạm vi giáo duc tong thê.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy word_choice",
+              "noteVi": "A (approaches) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "B (methodologies): phương pháp luận quản lý bài bản"
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_choice",
+              "noteVi": "D (techniques) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sectionId": "s2-leaflet_cloze",
+      "questionType": "leaflet_cloze",
+      "questionRange": [
+        7,
+        12
+      ],
+      "instruction": "Read the following article and mark the letter A, B, C or D, or D to indicate the correct option that best fits each of the numbered blanks from 7 to 12.",
+      "passageText": "Deep Space Exploration\n\nIn our technologically advancing era, space agencies are beginning to (7) ______ the\nextraordinary potential of interplanetary missions for scientific discovery and human expansion.\nThis astronomical renaissance represents a fundamental departure from Earth-centered research\nparadigms toward comprehensive cosmic exploration initiatives. Mission commanders report\nexperiencing unprecedented international collaboration for ambitious deep space endeavors.\n\nContemporary space missions require an enormous (8) ______ of financial investment\nto develop sophisticated propulsion systems that have been perfected through decades of\naerospace engineering. When astronauts are (9) ______ these revolutionary spacecraft\ntechnologies, they frequently encounter remarkable opportunities for conducting groundbreaking\nscientific experiments in zero-gravity environments. This endeavor demands exceptional\npsychological resilience and technical expertise.\n\nDifferent space programs specialize in (10) ______ missions and exploration\nobjectives. For example, one agency might focus on Mars colonization while another prioritizes\nasteroid mining operations. Meanwhile, researchers can (11) ______ crucial scientific data\ninstantaneously when monitoring deep space communications. The discovery process varies\ndramatically across different cosmic exploration initiatives.\n\nInternational stakeholders increasingly recognize the significance that space exploration\nrepresents for humanity's future. (12) ______ nations still prioritize terrestrial concerns\nexclusively, but most governments now emphasize cosmic research, technological innovation, and\nthe unprecedented opportunities embedded within interplanetary exploration programs.",
+      "passageVi": "Trong kỷ nguyên công nghệ ngày càng phát triển của chúng ta, các cơ quan vũ trụ đang bắt đầu nhận thức và trân trọng tiềm năng phi thường của các sứ mệnh liên hành tinh nhắm khám phá khoa học và mở rộng sự hiện diện của con người. Thời kỳ phục hưng thiên văn này đánh dấu một sự chuyển dịch căn bản khỏi các mô hình nghiên cứu tập trung vào Trái Đất, hướng tới những sáng kiến khám phá vũ trụ toàn diện. Các chỉ huy sứ mệnh cho biết Các sứ mệnh vũ trụ hiện đại đòi hỏi một khoản tiền đầu tư không lồ dé phát triển các hệ thống day tinh vi đã được hoàn thiện qua hàng thập kỷ kỹ thuật hang không vũ trụ. Khi các phi hành gia vận hành những công nghệ tàu vũ trụ mang tính cach mạng này, họ thường bắt gặp những cơ hội đáng kinh ngạc trong môi trường không trọng lực. Nỗ lực này đòi hỏi sức chịu đựng tâm lý vượt trội và chuyên môn kỹ thuật xuất sắc. Các chương trình vũ trụ khác nhau chuyên về những sứ mệnh và mục tiêu khám phá đầy tham vọng, chuyên biệt và tiên tiến. Ví dụ, một cơ quan có thể tập trung vào việc định cư trên sao Hỏa trong khi cơ quan khác lại ưu tiên khai thác các tiêu hành tỉnh. Trong khi đó, các nhà nghiên cứu có thé thu thập dữ liệu khoa học quan trong một cách tức thời khi theo dõi các liên lạc từ không gian sâu. Quá trình khám phá khác nhau rất nhiều giữa các sáng kiến Các bên liên quan quôc tê ngày càng nhận ra tam quan trọng mà việc khám phá vũ trụ mang lại cho tương lai của nhân loại. Một số quốc gia vẫn ưu tiên hoàn toàn các van dé trên Trái Đất, nhưng phần lớn các chính phủ hiện nay tập trung vào nghiên cứu vũ trụ, đổi mới công nghệ và những cơ hội chưa từng có nằm trong các chương trình thám hiểm liên hành tinh.",
+      "questions": [
+        {
+          "num": 7,
+          "stem": "",
+          "options": [
+            "appreciate",
+            "estimate",
+            "evaluate",
+            "assess"
+          ],
+          "answerIndex": 0,
+          "subSkill": "word_choice",
+          "evidenceQuote": "Deep Space Exploration In our technologically advancing era, space agencies are beginning to (7) ______ the extraordinary potential of interplanetary missions for scientific discovery and human expansion.",
+          "explanationVi": "Trong ngữ cảnh “beginning to (7) ____ the extraordinary potential of interplanetary missions...”, từ cần chon phải diễn tả ý “bắt đầu nhận ra, trân trọng” tiềm năng của các sứ mệnh liên hành tinh. “Appreciate” mang nghĩa “nhận thức đầy đủ và trân trọng giá trị của điều gì đó” rất phù hợp. “Estimate” nghĩa là “ước lượng” về số lượng hoặc giá trị, không phù hợp khi nói về tiềm năng. “Evaluate” và “assess” đều mang nghĩa “đánh giá” nhưng thường dùng cho quá trình phân tích cụ thể, không truyền tải được sắc thái “trân trọng” hay “công nhận giá trị” trong bối cảnh này.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Bẫy word_choice",
+              "noteVi": "B (estimate) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "C (evaluate): đánh giá kết quả kinh doanh"
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_choice",
+              "noteVi": "D (assess) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 8,
+          "stem": "",
+          "options": [
+            "sum",
+            "total",
+            "measure",
+            "scale"
+          ],
+          "answerIndex": 0,
+          "subSkill": "word_choice",
+          "evidenceQuote": "Contemporary space missions require an enormous (8) ______ of financial investment to develop sophisticated propulsion systems that have been perfected through decades of aerospace engineering.",
+          "explanationVi": "Câu này mô tả “enormous (8) — of financial investment”, ý nói cần một lượng tiền không lồ để phát triển hệ thống này. “Sum” (một khoản tiền, số tiền) là từ chính xác nhất vì phù hợp với danh từ “financial investment”. “Total” cũng có nghĩa “tổng” nhưng không được dùng tự nhiên khi mô tả số tiền cân đoái. “Measure” (thước đo) và “scale” (quy mô) không diễn đạt rõ nghĩa “số tiền” như “sum” ở đây.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Nhiễu nghĩa/từ loại",
+              "noteVi": "B (total): tổng cộng"
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy word_choice",
+              "noteVi": "C (measure) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy word_choice",
+              "noteVi": "D (scale) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 9,
+          "stem": "",
+          "options": [
+            "to operate",
+            "operating",
+            "operated",
+            "operate"
+          ],
+          "answerIndex": 1,
+          "subSkill": "verb_tense_or_reduced",
+          "evidenceQuote": "When astronauts are (9) ______ these revolutionary spacecraft technologies, they frequently encounter remarkable opportunities for conducting groundbreaking scientific experiments in zero-gravity environments.",
+          "explanationVi": "Cấu trúc “When astronauts are (9) these revolutionary spacecraft technologies” có dang V-ing sau “When” để diễn đạt hành động đang thực hiện song song hoặc điều kiện chung. “Operating” (vận hành) là lựa chọn đúng. “To operate” không phù hợp vì không dùng trong cấu trúc “are + to V” để chỉ hành động đang thực hiện ở đây. “Operated” (bị vận hành) sai về nghĩa, và “operate” (nguyên mẫu) không phù hợp ngữ pháp sau “are”.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy verb_tense_or_reduced",
+              "noteVi": "A (to operate) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy verb_tense_or_reduced",
+              "noteVi": "C (operated) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy verb_tense_or_reduced",
+              "noteVi": "D (operate) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 10,
+          "stem": "",
+          "options": [
+            "cutting-edge specialized ambitious",
+            "specialized ambitious cutting-edge",
+            "ambitious cutting-edge specialized",
+            "ambitious specialized cutting-edge"
+          ],
+          "answerIndex": 3,
+          "subSkill": "word_order_or_collocation",
+          "evidenceQuote": "Different space programs specialize in (10) ______ missions and exploration objectives.",
+          "explanationVi": "Câu này cần một cụm tính từ xếp theo trật tự tự nhiên của tiếng Anh: opinion > size/age/shape — color — origin — material —> purpose/other adjectives. O đây “ambitious” (mang tính tham vọng — opinion), “specialized” (chuyên biệt — miêu tả đặc tính) và “cutting-edge” (tiên tiến - công nghệ). Trật tự hợp lý và tự nhiên nhất là “ambitious specialized cutting-edge missions”, vì bắt đầu với nhận xét chủ quan, sau đó là đặc điểm chuyên môn, rồi đến mức độ tiên tiến.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy word_order_or_collocation",
+              "noteVi": "A (cutting-edge specialized ambitious) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy word_order_or_collocation",
+              "noteVi": "B (specialized ambitious cutting-edge) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy word_order_or_collocation",
+              "noteVi": "C (ambitious cutting-edge specialized) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 11,
+          "stem": "",
+          "options": [
+            "gather up",
+            "set aside",
+            "bring forward",
+            "carry out"
+          ],
+          "answerIndex": 0,
+          "subSkill": "phrasal_or_collocation",
+          "evidenceQuote": "Meanwhile, researchers can (11) ______ crucial scientific data instantaneously when monitoring deep space communications.",
+          "explanationVi": "Câu “researchers can (11) ___ crucial scientific data instantaneously” cần động từ mang nghĩa “thu thập” dữ liệu. “Gather up” nghĩa là “thu thập, gom lại” và dùng được trong ngữ cảnh này. “Set aside” nghĩa là “dé dành, gạt sang một bên”, không phù hop. “Bring forward” nghĩa là “đưa ra trước” hoặc “dé xuất sớm hơn dự kiến” cũng không đúng nghĩa. “Carry out” (thực hiện) dùng cho nhiệm vụ, kê hoạch chứ không dùng với “data” trong ý “thu thập dữ liệu”.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Bẫy phrasal_or_collocation",
+              "noteVi": "B (set aside) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy phrasal_or_collocation",
+              "noteVi": "C (bring forward) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy phrasal_or_collocation",
+              "noteVi": "D (carry out) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 12,
+          "stem": "",
+          "options": [
+            "Little",
+            "Much",
+            "Many",
+            "Some"
+          ],
+          "answerIndex": 3,
+          "subSkill": "articles_determiners",
+          "evidenceQuote": "(12) ______ nations still prioritize terrestrial concerns exclusively, but most governments now emphasize cosmic research, technological innovation, and the unprecedented opportunities embedded within interplanetary exploration programs.",
+          "explanationVi": "Câu này có cấu trúc đối lập rõ ràng: “(12) ___ nations still prioritize terrestrial concerns exclusively, but most governments now emphasize cosmic research...”. Ở đây, ý của tác giả là vẫn còn một số quốc gia quan tâm đến vấn đề trên Trái Đất, trong khi phần lớn các chính phủ khác đã tập trung vào nghiên cứu vũ trụ. “Some” mang nghĩa “một số” là lựa chọn phù hợp nhất. Nếu dùng “Little” thì nghĩa sẽ chuyển sang “rất ít quốc gia”, làm giảm độ trung thực và hơi lệch ý — vì câu này không nhắn mạnh sự hiếm hoi, mà chỉ nói rằng vẫn tồn tại một nhóm nhất định các quốc gia như vậy. “Much” không dùng với danh từ đếm được số nhiều (“nations”), còn “Many” sẽ tạo nghĩa “nhiều quốc gia” — mâu thuẫn với phần sau nhắn mạnh “most governments” đã thay",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy articles_determiners",
+              "noteVi": "A (Little) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 1,
+              "tag": "Bẫy articles_determiners",
+              "noteVi": "B (Much) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy articles_determiners",
+              "noteVi": "C (Many) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sectionId": "s3-arrangement",
+      "questionType": "arrangement",
+      "questionRange": [
+        13,
+        17
+      ],
+      "instruction": "Mark the letter A, B, C or D to indicate the best arrangement of utterances or sentences to make a meaningful exchange or text in each of the following questions from 13 to 17.",
+      "passageText": "",
+      "questions": [
+        {
+          "num": 13,
+          "stem": "Dear Dr. Nakamura,\na. I have’ been investigating quantum entanglement applications in\ntelecommunications for my doctoral research.\nb. Thank you for recommending those groundbreaking quantum physics journals\nduring our consultation yesterday.\nc. Your insights regarding superposition theory have fundamentally transformed my\nresearch approach and methodology.\nd. I was especially perplexed about wave function collapse mechanisms before our\ndetailed academic discussion.\ne. Would it be convenient to schedule an additional meeting next month to examine\nmy experimental data?\nWith appreciation, Dr. Rodriguez",
+          "options": [
+            "b-d-a-c-e",
+            "a-d-c-—b-e",
+            "b-a-d-c-e",
+            "c-a-e-d-b"
+          ],
+          "answerIndex": 0,
+          "subSkill": "paragraph_order",
+          "evidenceQuote": "",
+          "explanationVi": "Trinh tự hợp lý nhất dé bức thư có mach lac là bắt đầu bằng lời cảm ơn (b) nhằm tạo sự lich sự và bối cảnh trao đổi trước đó. Tiếp theo là việc dé cập đến sự bối rồi trước đây về cơ chế sụp dé hàm sóng (d) dé dẫn vào chủ đề chuyên môn. Sau đó trình bày lĩnh vực nghiên cứu tiến sĩ hiện tai (a) dé người nhận thư hiểu bối cảnh. Tiếp theo là lời ghi nhận rang những nhận định của người nhận thư đã thay đôi cách tiếp cận nghiên cứu (c). Cuối cùng là đề nghị một budi gặp bỗ sung vào tháng sau dé trao đổi dữ liệu thí nghiệm (e). Thứ tự b-d-a-c-e đảm bảo câu chuyện mạch lạc, logic và chuyên nghiệp.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "B đặt 'a.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            },
+            {
+              "idx": 2,
+              "tag": "Đứt mạch liên kết",
+              "noteVi": "C đảo sai trật tự chuyển ý sau câu 'b'."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "D đặt 'c.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            }
+          ]
+        },
+        {
+          "num": 14,
+          "stem": "a. Therefore, aerospace engineers must integrate cutting-edge propulsion\ntechnologies while maintaining astronaut safety protocols throughout extended\nmissions.\nb. Contemporary space exploration initiatives encounter extraordinary challenges\nbalancing ambitious scientific objectives with stringent budgetary limitations and\nsafety requirements.\nc. Additionally, life support systems must sustain human crews during multi-year\ninterplanetary journeys without compromising mission success rates.\nd. As space agencies expand beyond Earth's orbit, resource scarcity and\ntechnological complexity become exponentially more challenging.\ne. Nevertheless, breakthrough innovations such as nuclear propulsion and closed-\nloop ecosystems provide encouraging possibilities for successful deep space\ncolonization.",
+          "options": [
+            "b-d-c-a-e",
+            "a-b-d-e-c",
+            "b-a-d-c-e",
+            "d-—b-a-e-c"
+          ],
+          "answerIndex": 0,
+          "subSkill": "paragraph_order",
+          "evidenceQuote": "",
+          "explanationVi": "Bắt dau bằng câu nêu vấn đề tông quát về thách thức của các sáng kiến thám hiểm không gian hiện đại (b), roi mở rộng băng việc Giải thích các yêu tô làm khó khăn hơn như sự khan hiém tài nguyên và phức tạp công nghệ khi vượt ra ngoài quỹ đạo Trai Dat (d). Tiệp đó, nói về yêu câu của hệ thông hỗ trợ sự sông trong các hành trình liên hành tính kéo dài nhiêu năm (c). Sau đó, dùng “Therefore” để kết nỗi sang yêu câu tích hợp công nghệ đây tiên tiên và duy trì an toàn cho phi hành gia (a). Cuôi cùng, ket thúc băng “Nevertheless” giới thiệu các đôi mới đột phá như động cơ hạt nhân và hệ sinh thái vòng kín mang lại triển vọng (e). Thứ tự b-d-c-a-e giúp câu văn có sự chuyển tiếp tự nhiên và hợp lý.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "B đặt 'a.' lên đầu trong khi câu này mang quan hệ nguyên nhân – hệ quả từ ý đứng trước."
+            },
+            {
+              "idx": 2,
+              "tag": "Đứt mạch liên kết",
+              "noteVi": "C đảo sai trật tự chuyển ý sau câu 'b'."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "D đặt 'd.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            }
+          ]
+        },
+        {
+          "num": 15,
+          "stem": "a. Dr. Thompson: That discovery sounds revolutionary! Have you considered the\nphilosophical implications of consciousness transfer technology?\nb. Professor Lee: I'm developing neural interface protocols for human-machine\nconsciousness integration in my laboratory.\nc. Professor Lee: Absolutely. Questions about personal identity and digital\nimmortality require extensive interdisciplinary analysis.",
+          "options": [
+            "b-a-c",
+            "a-b-c",
+            "c-a-—b",
+            "b-c-a"
+          ],
+          "answerIndex": 0,
+          "subSkill": "dialogue_order",
+          "evidenceQuote": "",
+          "explanationVi": "Câu hội thoại nên bắt đầu bằng VIỆC giáo sư Lee giới thiệu về công trình mình đang thực hiện (b) đê mở ra bôi cảnh. Tiệp đó, tiên sĩ Thompson phản hôi với sự ngạc nhiên và đặt câu hỏi về hàm ý triết học (a). Cuối cùng, giáo sư Lee trả lời khang định và Giải thích rằng các van đề như danh tinh cá nhân và sự bat tử kỹ thuật số cần phân tích liên ngành (c). Thứ tự b-a-c đảm bảo mạch hội thoại trôi chảy và hợp lý.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "B đặt 'a.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "C đặt 'c.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            },
+            {
+              "idx": 3,
+              "tag": "Đứt mạch liên kết",
+              "noteVi": "D đảo sai trật tự chuyển ý sau câu 'b'."
+            }
+          ]
+        },
+        {
+          "num": 16,
+          "stem": "a. Pioneering bioengineering corporations are creating synthetic organisms\nspecifically designed for extreme environment terraforming applications.\nb. These biological innovations promise to revolutionize planetary colonization by\nenabling self-sustaining ecosystems adapted to hostile extraterrestrial conditions.\nc. Traditional terraforming approaches typically rely on mechanical atmospheric\nprocessors that often prove inadequate for complex planetary transformation.\nd. Regrettably, international space law has not sufficiently evolved to regulate these\nunprecedented biotechnological terraforming applications.\ne. If successfully deployed, synthetic ecosystems could dramatically accelerate Mars\ncolonization while reducing infrastructure costs significantly.",
+          "options": [
+            "a-b-c-d-e",
+            "c-a-—b-e-d",
+            "a-c-b-e-d",
+            "c-—b-a-d-e"
+          ],
+          "answerIndex": 1,
+          "subSkill": "paragraph_order",
+          "evidenceQuote": "",
+          "explanationVi": "Mở đầu bằng câu nói về phương pháp truyền thông trong địa hình hóa (terraforming) dựa vào may xử lý khí quyên và hạn chê của chúng (c), roi chuyên sang giới thiệu các công ty tiên phong trong công nghệ sinh học tạo ra sinh vật tông hợp phục vụ địa hình hóa môi trường khắc nghiệt (a). Tiệp theo, Giải thích răng những đôi mới này hứa hẹn tao ra hệ sinh thái tự duy trì trong điều kiện ngoài Trái Dat (b). Sau đó, nhấn mạnh lợi ích tiềm năng nếu thành công, như tăng tốc định cư trên sao Hỏa và giảm chỉ phí hạ tầng (e). Cuối cùng, đề cập tới hạn chế về luật pháp quốc tế trong việc điều chỉnh công nghệ mới này (d). Thứ tự c-a-b-e-d đảm bảo tinh mach lạc và đầy đủ thông tin.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "A đặt 'a.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "C đặt 'a.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            },
+            {
+              "idx": 3,
+              "tag": "Đứt mạch liên kết",
+              "noteVi": "D đảo sai trật tự chuyển ý sau câu 'c'."
+            }
+          ]
+        },
+        {
+          "num": 17,
+          "stem": "a. Quantum Physicist: Quantum computing capabilities are expanding exponentially,\nenabling previously impossible scientific calculations and simulations.\nb. Computer Engineer: Precisely. Quantum supremacy achievements demonstrate\ncomputational advantages that classical systems cannot replicate effectively.\nc. Quantum Physicist: Exactly. Collaborative interdisciplinary research is crucial for\nmaximizing quantum technology's transformative potential across industries.\nd. Computer Engineer: Which specific quantum applications do you believe will\ngenerate the most significant societal impact initially?\ne. Quantum Physicist: Cryptographic security, pharmaceutical modeling, and\nfinancial optimization represent the most promising immediate applications.",
+          "options": [
+            "a-b-c-d-e",
+            "a-d-e-b-c",
+            "d-a-b-e-c",
+            "a-—b-d-c-e"
+          ],
+          "answerIndex": 1,
+          "subSkill": "dialogue_order",
+          "evidenceQuote": "",
+          "explanationVi": "Bắt đầu với nhà vật lý lượng tử nêu nhận định về sự phát triển nhanh chóng của khả năng tính toán lượng tử và những mô phỏng khoa học từng không thé thực hiện (a). Sau đó, kỹ sư máy tính đặt câu hỏi trực tiếp về các ứng dụng lượng tử có thể mang lại tác động xã hội lớn nhất ban đầu (d). Nhà vật lý trả lời với các ví dụ cụ thé như bảo mật mật mã, mô hình hóa dược phẩm và tối ưu hóa tài chính (e). Tiếp theo, kỹ sư máy tinh khang định và bổ sung rằng các thành tựu về “ưu thế lượng tử” cho thấy những lợi thế vượt ngoài khả năng của hệ thống cô điền (b). Cuối cùng, nhà vật lý kết luận rằng nghiên cứu liên ngành là yêu tô then chôt đê tôi đa hóa tiêm năng biên đôi của công nghệ lượng tử (c). Thứ tự a-d-e-b~c vừa giữ được sự trao đổi luân phiên, v",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Đứt mạch liên kết",
+              "noteVi": "A đảo sai trật tự chuyển ý sau câu 'a'."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai câu mở đầu",
+              "noteVi": "C đặt 'd.' lên đầu trong khi câu này mang câu triển khai chi tiết mạch ý liền trước."
+            },
+            {
+              "idx": 3,
+              "tag": "Đứt mạch liên kết",
+              "noteVi": "D đảo sai trật tự chuyển ý sau câu 'a'."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sectionId": "s4-information_filling",
+      "questionType": "information_filling",
+      "questionRange": [
+        18,
+        22
+      ],
+      "instruction": "Read the following passage about neural interface technology and mark the letter A, B, C or D, or D to indicate the correct option that best fits each of the numbered blanks from 18 to 22.",
+      "passageText": "Neural interface technology represents a groundbreaking advancement in human-computer\ninteraction, fundamentally altering how humans process and exchange information with digital\nsystems. (18) ______ . Neuroscientists debate whether brain-computer interfaces will\neventually enhance human cognitive capabilities or create unprecedented dependencies on\ntechnological augmentation.\n\nImplantable neural chips, the most sophisticated interface components, demonstrate\nextraordinary potential for treating neurological disorders and cognitive impairments. (19) ______ . However, surgical complications and long-term biocompatibility concerns continue\ndiscouraging widespread clinical adoption among conservative medical practitioners and\nregulatory authorities.\n\n(20) ______ , international medical organizations are establishing comprehensive\nneural interface guidelines to address ethical and safety considerations. These protocols aim to\nprevent exploitation while encouraging therapeutic innovation. Some medical institutions embrace\nneural augmentation enthusiastically, while others maintain traditional treatment preferences.\n\nPhilosophical questions surrounding neural interface implementation have generated\nintense academic discourse because (21) ______ . Identity preservation theories are being\nexamined to address these consciousness-related implications.\n\nDespite philosophical challenges, neural interface development continues progressing\nrapidly. Major medical centers now conduct experimental procedures, and technology corporations\nare investing substantially in brain-computer interface research. (22) ______ .\n\n(Adapted from Lexiverse: Advanced Materials for National High School Exam)",
+      "passageVi": "Công nghệ giao diện thần kinh đại diện cho một bước tiến đột phá trong tương tác giữa con người và máy tính, thay đổi căn bản cách con người xử lý và trao đổi thông tin với các hệ thống số. (18) Được phát triển thông qua nghiên cứu thần kinh tiên tiến, các giao diện này cho phép giao tiếp trực tiếp giữa não bộ và máy tính. Các nhà thần kinh học tranh luận liệu giao diện não — máy tính cuối cùng sẽ nâng cao khả năng nhận thức của con người. (19) Chip thần kinh cây ghép — những thành phần giao diện tinh vi nhất — cho thể tiềm năng phi thường trong điều trị rối loạn thần kinh và suy giảm nhận thức. (20) Những bệnh nhân tham gia thử nghiệm và nhận cấy ghép thần kinh đã trải qua sự cải thiện đáng kể về nhận thức cũng như khôi phục chức năng vận động. Tuy nhiên, các biến chứng phẫu thuật và lo ngại về khả năng tương thích sinh học lâu dài tiếp tục ngăn cản việc áp dụng với những lo ngại nghiêm trọng này về độ an toàn của giao diện thần kinh, các tổ chức y tế quốc tế đang xây dựng những hướng dẫn toàn diện nhằm giải quyết các vấn đề đạo đức và an toàn. Các quy trình này nhằm ngăn chặn việc lạm dụng đồng thời khuyến khích điều mới trong điều trị. Một số cơ sở y tế đón nhận việc tăng cường thần kinh Các câu hỏi triết học xoay quanh việc triển khai giao diện thần kinh đã tạo ra các cuộc tranh luận học thuật gay gắt vi (21) sw thay đổi của ý thức con người và bản sắc cá nhân xảy ra trong quá trình tích hợp giao diện. Các lý thuyết về bảo tồn bản sắc đang được xem xét để giải quyết Bat chap những thách thức về mặt triết học, việc phát triển giao diện thần kinh vẫn đang tiến triển nhanh chóng. Các trung tâm y tế lớn hiện tiến hành các thủ thuật thử nghiệm, và các tập đoàn công nghệ đang đầu tư mạnh mẽ vào nghiên cứu giao diện não - máy tính. (22) Tương lai của nhận thức con người rất có thể",
+      "questions": [
+        {
+          "num": 18,
+          "stem": "",
+          "options": [
+            "Developed through sophisticated neuroscience research, these interfaces enable direct communication between brain and computer",
+            "These interfaces, which are developed through sophisticated neuroscience research, enables direct communication between brain and computer",
+            "The development of these interfaces through sophisticated neuroscience research have been enabled direct communication between brain and computer",
+            "Having been developed through sophisticated neuroscience research, these interfaces enables direct communication between brain and computer"
+          ],
+          "answerIndex": 0,
+          "subSkill": "clause_coherence",
+          "evidenceQuote": "Neuroscientists debate whether brain-computer interfaces will eventually enhance human cognitive capabilities or create unprecedented dependencies on technological augmentation.",
+          "explanationVi": "Câu này cần một mệnh đề độc lập để giới thiệu ngay sau câu mở đầu, và cũng phải đúng ngữ pháp về sự hòa hợp chủ-động từ. “Developed through sophisticated neuroscience research, these interfaces enable direct communication between brain and computer” (A) dùng cấu trúc phân từ quá khứ “Developed...” để nghĩa cho “these interfaces” và động từ “enable” chia đúng với chủ ngữ số nhiều “interfaces”. Phương án B sai vì “enables” không hòa hợp với “interfaces”; C sai ngữ pháp vì “have been enabled” không phù hợp nghĩa; D sai vì “enables” lại không hòa hợp chủ-động từ. 7",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "B (These interfaces, which are developed through sophisticated neuroscience research, enables direct communication between brain and computer) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "C (The development of these interfaces through sophisticated neuroscience research have been enabled direct communication between brain and computer) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "D (Having been developed through sophisticated neuroscience research, these interfaces enables direct communication between brain and computer) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 19,
+          "stem": "",
+          "options": [
+            "Experimental patients who receive neural implants have experienced remarkable cognitive enhancement and motor function restoration",
+            "Neural implants having provided remarkable cognitive enhancement and motor function restoration for experimental patients who received them",
+            "Remarkable cognitive enhancement and motor function restoration have experienced experimental patients who receiving neural implants",
+            "The experimental patient receiving neural implants experiencing remarkable cognitive enhancement and motor function restoration"
+          ],
+          "answerIndex": 0,
+          "subSkill": "clause_coherence",
+          "evidenceQuote": "Implantable neural chips, the most sophisticated interface components, demonstrate extraordinary potential for treating neurological disorders and cognitive impairments.",
+          "explanationVi": "Câu này cần một mệnh đề nhượng bộ ở đầu câu, nối với ý ở câu trước về ưu thế tính toán. “Their computational superiority notwithstanding” (mặc dù có ưu thế tính toán) là đảo câu trúc trang trọng, phù hợp văn phong học thuật và đúng ngữ pháp. A “Despite their computational superiority” cũng đúng nghĩa nhưng không trang trọng bằng và không tối ưu cho văn cảnh, B “Notwithstanding computational superiority” thiếu từ nối và không tự nhiên, D sai về ngữ pháp và ý nghĩa.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "B (Neural implants having provided remarkable cognitive enhancement and motor function restoration for experimental patients who received them) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "C (Remarkable cognitive enhancement and motor function restoration have experienced experimental patients who receiving neural implants) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "D (The experimental patient receiving neural implants experiencing remarkable cognitive enhancement and motor function restoration) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 20,
+          "stem": "",
+          "options": [
+            "In response to these critical concerns about neural interface safety",
+            "Acknowledged these critical concerns about neural interface safety",
+            "These critical concerns about neural interface safety having been acknowledged",
+            "Having acknowledged these critical concerns about neural interface safety"
+          ],
+          "answerIndex": 0,
+          "subSkill": "clause_coherence",
+          "evidenceQuote": "(20) ______ , international medical organizations are establishing comprehensive neural interface guidelines to address ethical and safety considerations.",
+          "explanationVi": "Dé nối mach, cần một trạng ngữ chỉ nguyên nhân/động cơ cho hành động tiếp theo, và dùng dấu phây để dẫn vào mệnh đề chính: “In response to these critical concerns about neural interface safety” (A) là cụm giới từ chuẩn dé Giải thích lý do tổ chức y tế quốc tế thiết lập hướng dẫn. B (“Acknowledged...”) sai vì động từ quá khứ không có chủ ngữ; C và D dùng phân từ nhưng không tạo thành mệnh đề hoàn chỉnh phù hợp với ngữ cảnh.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "B (Acknowledged these critical concerns about neural interface safety) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "C (These critical concerns about neural interface safety having been acknowledged) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "D (Having acknowledged these critical concerns about neural interface safety) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 21,
+          "stem": "",
+          "options": [
+            "the alteration of fundamental human consciousness and personal identity during interface integration",
+            "the alteration of fundamental human consciousness and personal identity happens during interface integration",
+            "it will alter fundamental human consciousness and personal identity during interface integration",
+            "it was altered fundamental human consciousness and personal identity during interface integration"
+          ],
+          "answerIndex": 1,
+          "subSkill": "clause_coherence",
+          "evidenceQuote": "Philosophical questions surrounding neural interface implementation have generated intense academic discourse because (21) ______ .",
+          "explanationVi": "Sau “because” dùng mệnh đề đầy đủ để diễn đạt nguyên nhân. “the alteration of fundamental human consciousness and personal identity happens during interface integration” (B) là một mệnh đề hoàn chỉnh, có chủ ngữ “the alteration...” và động từ “happens”, diễn đạt rõ ràng rằng sự thay đổi ý thức và bản sắc cá nhân xảy ra trong quá trình tích hợp giao diện thần kinh. So với đáp án A (cụm danh từ), phương án B trực tiếp khang định hành động “xảy ra” như một thực tế, tạo cảm giác rõ ràng hơn về quá trình này. Các phương án C và D hoặc thay đôi nghĩa, hoặc sai thì so với ý của đoạn văn.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "A (the alteration of fundamental human consciousness and personal identity during interface integration) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "C (it will alter fundamental human consciousness and personal identity during interface integration) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "D (it was altered fundamental human consciousness and personal identity during interface integration) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        },
+        {
+          "num": 22,
+          "stem": "",
+          "options": [
+            "The future of human cognition will likely be transformed by continued neural interface evolution and mainstream medical integration",
+            "Continued neural interface evolution and mainstream medical integration will scarcely transform the future of human cognition",
+            "It is likely that the future of human cognition will transform continued neural interface evolution and mainstream medical integration",
+            "Transforming the future of human cognition, continued neural interface evolution and mainstream medical integration are scarcely"
+          ],
+          "answerIndex": 0,
+          "subSkill": "clause_coherence",
+          "evidenceQuote": "(20) ______ , international medical organizations are establishing comprehensive neural interface guidelines to address ethical and safety considerations.",
+          "explanationVi": "Câu cuối đóng vai trò kết luận, dự đoán tác động tương lai của công nghệ. “The future of human cognition will likely be transformed by continued neural interface evolution and mainstream medical integration” (A) có cầu trúc bị động hợp lý, mang sắc thái dự báo. B và D trái nghĩa với nội dung tích cực ở đoạn văn, C thì sap xêp từ không tự nhiên và nghĩa sai lệch.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "B (Continued neural interface evolution and mainstream medical integration will scarcely transform the future of human cognition) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "C (It is likely that the future of human cognition will transform continued neural interface evolution and mainstream medical integration) không khớp cấu trúc hoặc sắc thái câu."
+            },
+            {
+              "idx": 3,
+              "tag": "Bẫy clause_coherence",
+              "noteVi": "D (Transforming the future of human cognition, continued neural interface evolution and mainstream medical integration are scarcely) không khớp cấu trúc hoặc sắc thái câu."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sectionId": "s5-reading_8",
+      "questionType": "reading_8",
+      "questionRange": [
+        23,
+        30
+      ],
+      "instruction": "Read the following passage about vertical farming and mark the letter A, B, C or D, or D to indicate the correct answer to each of the questions from 23 to 30.",
+      "passageText": "The agricultural revolution has entered a new phase with the emergence of vertical farming\nsystems, transforming traditional crop cultivation methods across urban environments globally.\nWhat_ originally developed _as_ experimental greenhouse projects has evolved _ into\ncomprehensive indoor agriculture solutions, with farming enterprises discovering\nremarkable opportunities for sustainable food production in metropolitan areas.\n\nVertical farming provides substantial benefits for both agricultural producers and urban\ncommunities. Farmers achieve year-round crop production, eliminated weather dependency, and\nsignificantly increased yield per square meter. Cities benefit from reduced food transportation\ncosts, access to fresh produce regardless of climate, and often decreased environmental impact\nfrom agricultural activities. However, these agricultural innovations present considerable obstacles\nrequiring advanced technological infrastructure and substantial energy investments.\n\nEnergy consumption represents the most significant challenge in vertical farming\noperations. LED lighting systems enable controlled photosynthesis, precise nutrient delivery, and\noptimized growing conditions that soil-based agriculture cannot achieve consistently. Additionally,\nmaintaining sterile growing environments becomes increasingly complex when scaling production\nto commercial levels. Many vertical farms report struggling with profitability while competing\nagainst traditional outdoor agriculture without adequate economic incentives.\n\nAutomation plays a fundamental role in vertical farming viability. Robotic harvesting\nsystems, Al-controlled environmental monitoring, and automated nutrient distribution networks are\ntransforming how indoor agricultural operations function efficiently. Facilities investing in\ncomprehensive automation infrastructure often achieve superior crop quality and operational\nsustainability. Nevertheless, not all crops are economically viable for vertical cultivation, particularly\nthose requiring extensive growing space or producing relatively low market values.\n\n(Adapted from Lexiverse: Advanced Materials for National High School Exam)",
+      "passageVi": "Cuộc cách mạng nông nghiệp đã bước sang một giai đoạn mới với sự xuất hiện của các hệ thống canh tác theo chiều dọc, làm thay đổi phương pháp trồng trọt truyền thống trong các môi trường đô thị trên toàn cầu. Những gì ban đầu được phát triển như các dự án nhà kính thử nghiệm nay đã phát triển thành các giải pháp nông nghiệp trong nhà toàn diện, giúp các doanh nghiệp nông nghiệp khám phá ra Canh tác theo chiêu dọc mang lại lợi ích dang kể cho cả người sản xuất nông nghiệp và cộng đồng đô thị. Nông dân có thé trong trọt quanh năm, loại bỏ sự phụ thuộc vào thời tiết và tăng đáng kể năng suất trên mỗi mét vuông. Các thành pho hưởng lợi từ việc giảm chi phí vận chuyên thực phâm, có nguôn cung cap nông sản tươi bất kể điều kiện khí hậu, và thường giảm tác động môi trường từ các hoạt động nông nghiệp. Tuy nhiên, những đổi mới nông nghiệp này cũng đặt ra những trở ngại đáng kê, đòi hỏi cơ sở hạ tâng công nghệ tiên tiên và nguồn năng lượng lớn. Tiêu thụ năng lượng là thách thức lớn nhat trong hoạt động canh tác theo chiều dọc. Hệ kiêm soát, cung cap dưỡng chat chính xác và tối ưu hóa điều kiện sinh trưởng mà nông nghiệp dựa trên đất không thé dat được một cách ôn định. Ngoài ra, việc duy trì môi trường trồng trọt vô trùng trở nên phức tạp hơn khi mở rộng sản xuất lên quy mô thương mại. Nhiều trang trại thằng đứng cho biết họ gặp khó khăn về lợi nhuận khi phải cạnh tranh với nông nghiệp ngoài trời truyền thống ma không có đủ các ưu đãi kinh tế. Tự động hóa đóng vai trò then chốt trong khả năng tồn tại của canh tác theo chiều dọc. Các hệ thống thu hoạch bằng robot, giám sát môi trường được điều khiển bằng AI và mạng lưới phân phối dưỡng chat tự động đang thay đổi cách thức hoạt động hiệu qua của các cơ sở nông nghiệp trong nhà. Những cơ sở dau tư chat lượng cây trông vượt trội và tính bên vững trong vận hành. Tuy nhiên, không phải tất cả các loại cây trồng đều kha thi về mặt kinh tế cho hình thức canh tác theo chiều dọc, đặc biệt là những loại cần nhiều không gian",
+      "questions": [
+        {
+          "num": 23,
+          "stem": "Which of the following best paraphrases the underlined sentence in paragraph 1?",
+          "options": [
+            "Experimental projects during agricultural development have temporarily changed how crops are grown indoors.",
+            "What started as limited greenhouse trials has become extensive indoor agricultural production systems.",
+            "Agricultural production methods changed permanently because of experimental projects implemented initially.",
+            "The initial experimental greenhouse response has evolved into permanent comprehensive agriculture solutions."
+          ],
+          "answerIndex": 1,
+          "subSkill": "paraphrase_sentence",
+          "evidenceQuote": "The agricultural revolution has entered a new phase with the emergence of vertical farming systems, transforming traditional crop cultivation methods across urban environments globally.",
+          "explanationVi": "Cau gach chan “What originally developed as experimental greenhouse projects has evolved into comprehensive indoor agriculture solutions” nghĩa là “những thử nghiệm nha kính ban dau đã phát triển thành các giải pháp nông nghiệp trong nhà mang tính toàn diện”. Phương án B diễn đạt lại chính xác: “Những gi bat dau như các thử nghiệm nhà kính han chế đã trở thành các hệ thống sản xuất nông nghiệp trong nhà mở rộng”. Các phương án A và C sai nghĩa/nhấn mạnh không đúng (tạm thời; thay đồi vĩnh viễn vì dự án thử nghiệm), còn D dùng “response” không phù hợp nội dung.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "A lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "C lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 24,
+          "stem": "Which of the following is NOT mentioned as a benefit of vertical farming for cities?",
+          "options": [
+            "lower food transport expenses",
+            "consistent fresh produce availability",
+            "reduced environmental impact",
+            "increased employment opportunities"
+          ],
+          "answerIndex": 3,
+          "subSkill": "negative_fact",
+          "evidenceQuote": "Vertical farming provides substantial benefits for both agricultural producers and urban communities.",
+          "explanationVi": "Lợi ích cho thành pho được nêu gom: giảm chi phí vận chuyền thực phẩm, có nguồn nông sản tươi quanh năm bât châp khí hậu, và thường giảm tác động môi trường. Không đoạn nào đề cập “tăng cơ hội việc làm”, nên D là phương án không được nhac tới. Các đáp án A, B, C đêu có trong đoạn 2.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Thông tin xuất hiện trong đoạn văn",
+              "noteVi": "A thuộc nhóm chi tiết có căn cứ trong bài đọc."
+            },
+            {
+              "idx": 1,
+              "tag": "Có nhắc trong bài (bị loại vì đề hỏi NOT/EXCEPT)",
+              "noteVi": "B chứa thông tin đã đề cập (consistent, fresh, produce) nên loại."
+            },
+            {
+              "idx": 2,
+              "tag": "Có nhắc trong bài (bị loại vì đề hỏi NOT/EXCEPT)",
+              "noteVi": "C chứa thông tin đã đề cập (reduced, environmental, impact) nên loại."
+            }
+          ]
+        },
+        {
+          "num": 25,
+          "stem": "The word enable in paragraph 3 can be best replaced by .",
+          "options": [
+            "allow",
+            "prevent",
+            "hinder",
+            "restrict"
+          ],
+          "answerIndex": 0,
+          "subSkill": "closest_meaning",
+          "evidenceQuote": "LED lighting systems enable controlled photosynthesis, precise nutrient delivery, and optimized growing conditions that soil-based agriculture cannot achieve consistently.",
+          "explanationVi": "Trong ngữ cảnh “LED lighting systems enable controlled photosynthesis. ..”, “enable” đồng nghĩa “allow” (cho phép), nói rằng hệ thống đèn LED cho phép quang hợp có kiểm soát, cung câp dưỡng chât chính xác, tôi ưu điêu kiện trông. Các lựa chọn B, C, D đêu mang nghĩa ngăn cản/hạn chế, trái ngược hoàn toàn.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Trái nghĩa / Lệch sắc thái",
+              "noteVi": "B (prevent) không đồng nghĩa với \"enable\" trong ngữ cảnh."
+            },
+            {
+              "idx": 2,
+              "tag": "Trái nghĩa / Lệch sắc thái",
+              "noteVi": "C (hinder): gây trở ngại"
+            },
+            {
+              "idx": 3,
+              "tag": "Trái nghĩa / Lệch sắc thái",
+              "noteVi": "D (restrict) không đồng nghĩa với \"enable\" trong ngữ cảnh."
+            }
+          ]
+        },
+        {
+          "num": 26,
+          "stem": "The word struggling in paragraph 3 is opposite in meaning to :",
+          "options": [
+            "competing",
+            "thriving",
+            "attempting",
+            "operating"
+          ],
+          "answerIndex": 1,
+          "subSkill": "opposite_meaning",
+          "evidenceQuote": "Many vertical farms report struggling with profitability while competing against traditional outdoor agriculture without adequate economic incentives.",
+          "explanationVi": "“Many vertical farms report struggling with profitability...” nghĩa là “nhiều trại thăng đứng gặp khó khăn về lợi nhuận”. Từ trái nghĩa với “struggling” là “thriving” (phát triển mạnh, ăn nên làm ra). “Competing”, “attempting”, “operating” không phải là phản nghĩa về trạng thái thành công/thất bại trong kinh doanh.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Đồng nghĩa / Lệch nghĩa (bẫy ngược đề)",
+              "noteVi": "A (competing): Cạnh tranh, đua tài, ganh đua"
+            },
+            {
+              "idx": 2,
+              "tag": "Đồng nghĩa / Lệch nghĩa (bẫy ngược đề)",
+              "noteVi": "C (attempting) không trái nghĩa với \"struggling\" trong ngữ cảnh."
+            },
+            {
+              "idx": 3,
+              "tag": "Đồng nghĩa / Lệch nghĩa (bẫy ngược đề)",
+              "noteVi": "D (operating) không trái nghĩa với \"struggling\" trong ngữ cảnh."
+            }
+          ]
+        },
+        {
+          "num": 27,
+          "stem": "The word those in paragraph 4 refers to :",
+          "options": [
+            "facilities",
+            "crops",
+            "networks",
+            "operations"
+          ],
+          "answerIndex": 1,
+          "subSkill": "reference",
+          "evidenceQuote": "Nevertheless, not all crops are economically viable for vertical cultivation, particularly those requiring extensive growing space or producing relatively low market values.",
+          "explanationVi": "Câu “not all crops are economically viable..., particularly those requiring extensive growing space or producing relatively low market values” dùng “those” dé thay cho danh từ số nhiều trước đó là “crops”. Vì vay, “those” ám chỉ “các loại cây trồng” cần nhiều không gian hoặc có giá trị thị trường thấp.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "A đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 2,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "C đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 3,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "D đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            }
+          ]
+        },
+        {
+          "num": 28,
+          "stem": "Which of the following is TRUE according to the passage?",
+          "options": [
+            "All agricultural crops can be profitably cultivated using vertical farming technologies.",
+            "Vertical farms universally achieve superior profitability compared to traditional outdoor agriculture.",
+            "Automation systems completely eliminate the need for human oversight in vertical farming operations.",
+            "Energy consumption challenges pose significant difficulties for vertical farming profitability."
+          ],
+          "answerIndex": 3,
+          "subSkill": "detail_comprehension",
+          "evidenceQuote": "Energy consumption represents the most significant challenge in vertical farming operations.",
+          "explanationVi": "Bài viết nhan mạnh năng lượng là thách thức lớn nhất (“Energy consumption represents the most significant challenge...”) và nhiéu trang trai gặp khó về loi nhuận. Do đó, nhận định “Thách thức tiêu thụ năng lượng gây khó đáng kể cho lợi nhuận” là đúng. A sai vì không phải mọi cây trồng đều hiệu quả; B sai vì nhiều nơi vẫn “struggling”; C sai vì tự động hóa không được nói là loại bỏ hoàn toàn giám sát của con người.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Bẫy tuyệt đối hóa (Extreme)",
+              "noteVi": "A dùng từ khẳng định tuyệt đối (only/always/never/all...) vượt mức đoạn văn."
+            },
+            {
+              "idx": 1,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "B lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 2,
+              "tag": "Bẫy tuyệt đối hóa (Extreme)",
+              "noteVi": "C dùng từ khẳng định tuyệt đối (only/always/never/all...) vượt mức đoạn văn."
+            }
+          ]
+        },
+        {
+          "num": 29,
+          "stem": "In which paragraph does the writer discuss automation solutions for vertical farming?",
+          "options": [
+            "Paragraph 1",
+            "Paragraph 2",
+            "Paragraph 3",
+            "Paragraph 4"
+          ],
+          "answerIndex": 3,
+          "subSkill": "detail_comprehension",
+          "evidenceQuote": "Automation plays a fundamental role in vertical farming viability.",
+          "explanationVi": "Giải pháp tự động hóa được bàn trong đoạn 4: thu hoạch bằng robot, giám sát môi trường bằng AI, mạng phân phối dưỡng chất tự động, và tác động của đầu tư hạ tầng tự động hóa đối với chất lượng và bền vững vận hành.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "A đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 1,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "B đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 2,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "C đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            }
+          ]
+        },
+        {
+          "num": 30,
+          "stem": "In which paragraph does the writer mention the evolution from experimental projects?",
+          "options": [
+            "Paragraph 1",
+            "Paragraph 2",
+            "Paragraph 3",
+            "Paragraph 4"
+          ],
+          "answerIndex": 0,
+          "subSkill": "detail_comprehension",
+          "evidenceQuote": "What_ originally developed _as_ experimental greenhouse projects has evolved _ into comprehensive indoor agriculture solutions, with farming enterprises discovering remarkable opportunities for sustainable food production in metropolitan ar",
+          "explanationVi": "Sự “tiến hóa từ các du án thử nghiệm” được nêu ngay ở đoạn l: từ các dự an nhà kính thử nghiệm đã “evolved into comprehensive indoor agriculture solutions”. Vì vậy nội dung này thuộc đoạn đầu tiên.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "B đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 2,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "C đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 3,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "D đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sectionId": "s6-reading_10",
+      "questionType": "reading_10",
+      "questionRange": [
+        31,
+        40
+      ],
+      "instruction": "Read the following passage about cognitive enhancement technology and mark the letter A, B, C or D, or D to indicate the correct answer to each of the questions from 31 to 40.",
+      "passageText": "[I] Cognitive enhancement technology has emerged as a transformative field addressing\nthe fundamental limitations of human intellectual capacity and memory retention. [II] As\nneuroscientific understanding advances and brain-computer interfaces become increasingly\nsophisticated, researchers are developing unprecedented methods for augmenting human\ncognitive performance. [III] The implications of cognitive enhancement extend far beyond individual\nimprovement. [IV]\n\nPharmaceutical cognitive enhancers require extensive clinical validation while navigating\ncomplex ethical considerations regarding human enhancement versus therapeutic intervention.\nThese biochemical interventions face scrutiny from bioethicists, regulatory agencies, and\nphilosophical communities concerned about fairness, authenticity, and long-term neurological\nconsequences. However, distinguishing between legitimate medical treatment and elective\nenhancement proves extraordinarily challenging when examining cognitive disorders, age-related\ndecline, and performance optimization across diverse neurological conditions.\n\nNeuroplasticity manipulation represents one of the most promising yet controversial\napproaches in cognitive enhancement research. Transcranial stimulation techniques,\npharmaceutical nootropics, and neural feedback systems can potentially alter brain structure and\nfunction permanently. For instance, memory consolidation drugs have demonstrated remarkable\nefficacy in laboratory settings, while attention enhancement protocols show significant\nimprovements in cognitive processing speed. These interventions raise profound questions about\npersonal identity when fundamental thinking patterns undergo artificial modification.\n\nSocial inequality concerns amplify these ethical complexities through differential access to\ncognitive enhancement technologies. Modern enhancement methods require substantial financial\ninvestment, creating potential cognitive disparities between socioeconomic classes. Wealthy\nindividuals may access cutting-edge cognitive augmentation while disadvantaged\nand professional inequalities. Critics contend that cognitive enhancement threatens meritocratic\nprinciples and social justice, while proponents argue that enhancement technologies could\ndemocratize intellectual capabilities and eliminate cognitive disabilities entirely.\n\n(Adapted from Lexiverse: Advanced Materials for National High School Exam)",
+      "passageVi": "Công nghệ tăng cường nhận thức đã xuất hiện như một lĩnh vực mang tính cách mạng, giải quyết những giới hạn cơ bản của khả năng trí tuệ và khả năng ghi nhớ của con người. Khi giao diện não - máy tính trở nên ngày càng tinh vi, các nhà nghiên cứu đang phát triển những phương pháp chưa từng có để nâng cao hiệu suất nhận thức của con người. Tác động của việc tăng cường nhận thức vượt xa sự cải thiện ở cấp độ cá nhân. Những lựa chọn mà chúng ta đưa ra liên quan đến việc tăng cường nhận thức sẽ định hình lại một cách căn bản quan điểm trí tuệ của nền văn minh nhân loại. Các loại thuốc tăng cường nhận thức dược phẩm có thể được kiêm chứng lâm sàng kỹ lưỡng, đồng thời phải đối mặt với những cân nhắc đạo đức phức tạp liên quan đến việc tăng cường năng lực con người so với can thiệp trị liệu. Những phương pháp can thiệp sinh học này chịu sự giám sát từ các nhà đạo đức sinh học, các cơ quan quản lý và các cộng đồng triết học, những nhóm quan tâm đến tính công bằng, tính xác thực và các hệ quả thần kinh lâu dài. Tuy nhiên, việc phân biệt giữa điều trị y tế hợp pháp và tăng cường tự chọn tỏ ra đặc biệt khó khăn khi xem xét các rối loạn nhận thức, sự suy giảm do tuổi tác và việc tối ưu hóa hiệu suất trong nhiều tình trạng thần kinh khác nhau. Việc tác động đến tính mềm dẻo thần kinh là một trong những hướng tiếp cận đầy hứa hẹn nhưng cũng gây tranh cãi nhất trong nghiên cứu tăng cường nhận thức. Các kỹ thuật kích thích xuyên sọ, thuốc nootropic dạng dược phẩm và hệ thống phản hồi thần kinh có khả năng thay đổi vĩnh viễn cấu trúc và chức năng của não bộ. Ví dụ, các loại thuốc củng cố trí nhớ đã cho thay hiệu quả đáng kể trong môi trường phòng thí nghiệm, trong khi các phương pháp tăng cường khả năng tập trung hiện thực sự cải thiện rõ rệt về tốc độ xử lý nhận thức. Những can thiệp này đặt ra các câu hỏi sâu sắc về bản sắc cá nhân khi các mô hình tư duy cơ bản bị thay đổi nhân tạo. Những lo ngại về bình đẳng xã hội làm gia tăng tính phức tạp của các vấn đề đạo đức nay thông qua sự khác biệt trong khả năng tiếp cận công nghệ tăng cường nhận thức. Các phương pháp tăng cường hiện đại đòi hỏi khoản đầu tư tài chính lớn, tạo ra khả năng chênh lệch nhận thức giữa các tầng lớp kinh tế - xã hội. Những người giàu có thể tiếp cận công nghệ tăng cường nhận thức tiên tiến, trong khi những nhóm yếu thế không được nâng cao về mặt nhận thức, điều này có thể lam trầm trọng thêm sự bất bình đẳng giáo dục và nghề nghiệp vốn có. Những người phản đối cho rằng việc tăng cường nhận thức đe dọa nguyên tắc nhân tài và công bằng xã hội, trong khi những người ủng hộ lập luận rằng công nghệ này có toàn các khuyết tật nhận thức.",
+      "questions": [
+        {
+          "num": 31,
+          "stem": "Where in paragraph 1 does the following sentence best fit?\nThe choices we make regarding cognitive enhancement will fundamentally reshape human\ncivilization's intellectual perspective.",
+          "options": [
+            "[I]",
+            "[II]",
+            "[III]",
+            "[IV]"
+          ],
+          "answerIndex": 3,
+          "subSkill": "sentence_insertion",
+          "evidenceQuote": "[IV] Pharmaceutical cognitive enhancers require extensive clinical validation while navigating complex ethical considerations regarding human enhancement versus therapeutic intervention.",
+          "explanationVi": "Cau “The choices we make regarding cognitive enhancement will fundamentally reshape human civilization's intellectual perspective” nói vê tác động sâu rộng, lâu dài của các quyêt định liên quan đên công nghệ tăng cường nhận thức doi với cách nhìn trí tuệ của nên văn minh nhân loại. Trong đoạn 1, vị trí [IV] là hợp lý nhât đê đặt câu này vì ba câu trước ([I], [I], [HH]) lan lượt giới thiệu lĩnh vực, mô tả tiên bộ và mở rộng phạm vi tac động (“beyond individual improvement”). Câu chèn ở [IV] sẽ đóng vai trò ket luận mạnh mẽ cho đoạn mở đâu, nhấn mạnh hậu quả chiên lược của những lựa chọn con người đưa ra, đông thời tạo câu nôi tự nhiên sang nội dung ban về khía cạnh đạo đức ở đoạn tiệp theo. Các vị trí [I], [II], [II] nêu đặt câu này sẽ làm g",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "A đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 1,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "B đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 2,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "C đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            }
+          ]
+        },
+        {
+          "num": 32,
+          "stem": "According to paragraph 2, which of the following is NOT mentioned as a group\nscrutinizing cognitive enhancement interventions?",
+          "options": [
+            "bioethicists",
+            "regulatory agencies",
+            "technology big players",
+            "philosophical communities"
+          ],
+          "answerIndex": 2,
+          "subSkill": "negative_fact",
+          "evidenceQuote": "Pharmaceutical cognitive enhancers require extensive clinical validation while navigating complex ethical considerations regarding human enhancement versus therapeutic intervention.",
+          "explanationVi": "Đoạn 2 liệt kê các nhóm giám sát công nghệ tăng cường nhận thức: “bioethicists, regulatory agencies, and philosophical communities”. Không có đề cập đến “technology big players” (các tập đoàn công nghệ lớn) là nhóm tham gia giám sat, vì vậy đáp án đúng là C.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Thông tin xuất hiện trong đoạn văn",
+              "noteVi": "A thuộc nhóm chi tiết có căn cứ trong bài đọc."
+            },
+            {
+              "idx": 1,
+              "tag": "Có nhắc trong bài (bị loại vì đề hỏi NOT/EXCEPT)",
+              "noteVi": "B chứa thông tin đã đề cập (regulatory, agencies) nên loại."
+            },
+            {
+              "idx": 3,
+              "tag": "Có nhắc trong bài (bị loại vì đề hỏi NOT/EXCEPT)",
+              "noteVi": "D chứa thông tin đã đề cập (philosophical, communities) nên loại."
+            }
+          ]
+        },
+        {
+          "num": 33,
+          "stem": "Which of the following best summarises paragraph 3?",
+          "options": [
+            "Memory consolidation drugs and attention enhancement protocols demonstrate significant cognitive improvements, though long-term effects on brain structure remain uncertain and require further research.",
+            "Neuroplasticity manipulation through various techniques shows promising results in laboratory settings, but these interventions may permanently alter brain function and raise questions about personal identity.",
+            "Transcranial stimulation and neural feedback systems can modify brain function effectively, particularly in memory and attention enhancement, but regulatory approval processes remain incomplete.",
+            "The most promising cognitive enhancement approach involves neuroplasticity manipulation, which primarily affects memory consolidation but rarely impacts other cognitive functions significantly."
+          ],
+          "answerIndex": 1,
+          "subSkill": "main_idea_summary",
+          "evidenceQuote": "These biochemical interventions face scrutiny from bioethicists, regulatory agencies, and philosophical communities concerned about fairness, authenticity, and long-term neurological consequences.",
+          "explanationVi": "Đoạn 3 nói về “Neuroplasticity manipulation” là phương pháp triển vọng nhưng gây tranh cãi, gôm các kỹ thuật như kích thích xuyên sọ, thuốc nootropic, hệ thông phản hôi than kinh, có thể thay đổi cấu trúc và chức năng não vĩnh viễn. Câu “B” tóm tắt được cả mặt tích cực (kết quả đầy hứa hẹn) và mặt tiêu cực (tác động lâu dài, câu hỏi về bản sắc cá nhân). Các đáp án khác hoặc thu hẹp phạm vi quá mức (A, D) hoặc thêm thông tin không có trong đoạn (C nói về quy trình phê duyệt).",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "A lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "C lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 34,
+          "stem": "The word these in paragraph 2 refers to .",
+          "options": [
+            "enhancers",
+            "interventions",
+            "agencies",
+            "considerations"
+          ],
+          "answerIndex": 1,
+          "subSkill": "reference",
+          "evidenceQuote": "These biochemical interventions face scrutiny from bioethicists, regulatory agencies, and philosophical communities concerned about fairness, authenticity, and long-term neurological consequences.",
+          "explanationVi": "Từ “these” trong câu “These biochemical interventions face scrutiny...” chỉ về “Pharmaceutical cognitive enhancers” được đề cập ngay trước đó. Tuy nhiên, trong ngữ cảnh này “these” gan với “biochemical interventions” — tức là những can thiệp bang phương pháp hóa sinh (thuốc tăng cường nhận thức). Vì vậy đáp án chính xác là B “interventions”.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "A đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "C lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "D đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            }
+          ]
+        },
+        {
+          "num": 35,
+          "stem": "The word amplify in paragraph 4 is opposite in meaning to .",
+          "options": [
+            "diminish",
+            "increase",
+            "complicate",
+            "expand"
+          ],
+          "answerIndex": 0,
+          "subSkill": "opposite_meaning",
+          "evidenceQuote": "Social inequality concerns amplify these ethical complexities through differential access to cognitive enhancement technologies.",
+          "explanationVi": "Trong ngit canh “Social inequality concerns amplify these ethical complexities...”, “amplify” nghĩa là “làm tăng, làm tram trọng thêm”. Từ trái nghĩa phù hợp nhất là “diminish” (làm giảm). Các từ còn lại B, C, D đều mang nghĩa tăng lên hoặc mở rộng.",
+          "distractorHints": [
+            {
+              "idx": 1,
+              "tag": "Đồng nghĩa / Lệch nghĩa (bẫy ngược đề)",
+              "noteVi": "B (increase) không trái nghĩa với \"amplify\" trong ngữ cảnh."
+            },
+            {
+              "idx": 2,
+              "tag": "Đồng nghĩa / Lệch nghĩa (bẫy ngược đề)",
+              "noteVi": "C (complicate) không trái nghĩa với \"amplify\" trong ngữ cảnh."
+            },
+            {
+              "idx": 3,
+              "tag": "Đồng nghĩa / Lệch nghĩa (bẫy ngược đề)",
+              "noteVi": "D (expand) không trái nghĩa với \"amplify\" trong ngữ cảnh."
+            }
+          ]
+        },
+        {
+          "num": 36,
+          "stem": "Which of the following best paraphrases the underlined sentence in paragraph 4?",
+          "options": [
+            "Expensive enhancement technologies may create intellectual advantages for wealthy people while leaving poor populations without cognitive improvements.",
+            "Rich individuals can afford advanced cognitive enhancement while economically disadvantaged groups cannot access these technologies, potentially widening intellectual gaps.",
+            "Wealthy populations may benefit from cognitive augmentation while poor communities remain intellectually disadvantaged, though these effects are typically temporary.",
+            "Financial barriers prevent equal access to cognitive enhancement, but these disparities rarely translate into meaningful intellectual differences between social classes."
+          ],
+          "answerIndex": 1,
+          "subSkill": "paraphrase_sentence",
+          "evidenceQuote": "For instance, memory consolidation drugs have demonstrated remarkable efficacy in laboratory settings, while attention enhancement protocols show significant improvements in cognitive processing speed.",
+          "explanationVi": "Câu gạch chân nói rằng “Modern enhancement methods require substantial financial investment, creating potential cognitive disparities between socioeconomic classes.” Câu “B” diễn đạt lại rõ nhất: “Những người giàu có thể tiếp cận tăng cường nhận thức tiên tiến trong khi các nhóm thu nhập thấp không thể, điều này có thể làm gia tăng khoảng cách trí tuệ”. Phương án A tương tự nhưng không nhấn mạnh sự không tiếp cận được; C và D lại thêm thông tin không có hoặc sai lệch (tạm thời, hiếm khi tạo khác biệt đáng kể).",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "A lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "C lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 37,
+          "stem": "The word contend in paragraph 4 mostly means .",
+          "options": [
+            "compete",
+            "struggle",
+            "argue",
+            "disagree"
+          ],
+          "answerIndex": 2,
+          "subSkill": "detail_comprehension",
+          "evidenceQuote": "Critics contend that cognitive enhancement threatens meritocratic principles and social justice, while proponents argue that enhancement technologies could democratize intellectual capabilities and eliminate cognitive disabilities entirely.",
+          "explanationVi": "Trong cụm “Critics contend that...”, “contend” có nghĩa là “lập luận, cho rằng” trong ngữ cảnh tranh luận quan điểm. Do đó từ đồng nghĩa chính xác là “argue”. “Compete” (cạnh tranh), “struggle” (vật lộn), “disagree” (không đồng ý) không phù hợp ngữ nghĩa này.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "A đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 1,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "B đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            },
+            {
+              "idx": 3,
+              "tag": "Suy diễn ngoài phạm vi bài",
+              "noteVi": "D đưa nội dung không có căn cứ trực tiếp trong đoạn trích."
+            }
+          ]
+        },
+        {
+          "num": 38,
+          "stem": "Which of the following is TRUE according to the passage?",
+          "options": [
+            "Cognitive enhancement interventions have been conclusively proven safe through extensive long-term clinical studies.",
+            "Pharmaceutical companies universally prioritize therapeutic applications over elective cognitive enhancement development.",
+            "Memory consolidation drugs and attention enhancement protocols have demonstrated significant efficacy in controlled research environments.",
+            "Social inequality concerns about cognitive enhancement are primarily theoretical rather than practical considerations."
+          ],
+          "answerIndex": 2,
+          "subSkill": "detail_comprehension",
+          "evidenceQuote": "For instance, memory consolidation drugs have demonstrated remarkable efficacy in laboratory settings, while attention enhancement protocols show significant improvements in cognitive processing speed.",
+          "explanationVi": "Đoạn 3 nêu rõ “memory consolidation drugs... have demonstrated remarkable efficacy... attention enhancement protocols show significant improvements”, nghĩa là các phương pháp này đã cho thay hiệu qua đáng kề trong môi trường nghiên cứu kiểm soát. Đáp án C là đúng. Các đáp án A, B, D không phù hợp với nội dung: A không được chứng minh; B không có thông tin; D không chỉ là lý thuyêt mà còn thực tê.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "A lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 1,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "B lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 39,
+          "stem": "Which of the following can be inferred from the passage?",
+          "options": [
+            "Socioeconomic disparities in cognitive enhancement access will likely resolve naturally through market competition and technological advancement.",
+            "Neuroplasticity manipulation techniques consistently produce superior cognitive enhancement results compared to pharmaceutical interventions.",
+            "Bioethical principles are fundamentally incompatible with cognitive enhancement research and development initiatives.",
+            "Cognitive enhancement technology requires careful consideration of ethical implications, social equity, and long-term consequences for human society and individual identity."
+          ],
+          "answerIndex": 3,
+          "subSkill": "inference",
+          "evidenceQuote": "[IV] Pharmaceutical cognitive enhancers require extensive clinical validation while navigating complex ethical considerations regarding human enhancement versus therapeutic intervention.",
+          "explanationVi": "Từ toàn bài có thê suy ra rang công nghệ tăng cường nhận thức đòi hỏi phải cân nhac ky về các khía cạnh đạo đức, công băng xã hội và tác động lâu dài đên cá nhân và xã hội. Đây chính là ý của D. Các phương án A, B, C đều hoặc sai với nội dung bài (A cho rằng chênh lệch sẽ tự biến mát; B khẳng định kỹ thuật nào hơn; C cho rằng nguyên tắc đạo đức không tương thích hoàn toàn).",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "A lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 1,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "B lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 2,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "C lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        },
+        {
+          "num": 40,
+          "stem": "Which of the following best summarises the passage?",
+          "options": [
+            "Pharmaceutical cognitive enhancers require clinical validation while neuroplasticity manipulation shows laboratory promise, but social inequality concerns about differential access threaten meritocratic principles despite potential benefits.",
+            "Neuroscientific advances enable cognitive performance augmentation through various techniques, particularly memory and attention enhancement, while bioethicists and regulators examine safety and authenticity concerns about permanent brain modification.",
+            "Cognitive enhancement technology addresses human intellectual limitations through pharmaceutical and neuroplasticity interventions, but faces ethical scrutiny regarding fairness, identity, and social inequality concerns while researchers navigate complex distinctions between therapy and enhancement.",
+            "Cognitive enhancement research focuses on memory consolidation and attention improvement through transcranial stimulation and pharmaceutical nootropics, with wealthy individuals gaining cognitive advantages over disadvantaged populations without enhancement access. o"
+          ],
+          "answerIndex": 2,
+          "subSkill": "main_idea_summary",
+          "evidenceQuote": "Social inequality concerns amplify these ethical complexities through differential access to cognitive enhancement technologies.",
+          "explanationVi": "Câu “C” bao quát toàn bộ: công nghệ tăng cường nhận thức giải quyết giới hạn trí tuệ con người qua hai hướng chính (thuốc và can thiệp thần kinh), nhưng vấp phải các vấn đề đạo đức về công bằng, bản sắc cá nhân và chênh lệch xã hội, đồng thời các nhà nghiên cứu phải xử lý ranh giới giữa trị liệu và tăng cường. Các đáp án khác hoặc thiên về một khía cạnh, hoặc bỏ sót nội dung quan trọng.",
+          "distractorHints": [
+            {
+              "idx": 0,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "A lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 1,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "B lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            },
+            {
+              "idx": 3,
+              "tag": "Sai lệch / Đảo cực chi tiết",
+              "noteVi": "D lặp từ khóa bài đọc nhưng biến đổi quan hệ hoặc phủ định sai ý gốc."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
