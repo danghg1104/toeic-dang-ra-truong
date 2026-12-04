@@ -5244,6 +5244,6007 @@
 };
     const SCORE_TABLE = [5,5,5,5,5,5,10,15,20,25,30,35,40,45,50,55,60,65,70,75,80,85,90,95,100,110,115,120,125,130,135,140,145,150,160,165,170,175,180,185,190,195,200,210,215,220,230,240,245,250,255,260,270,275,280,290,295,300,310,315,320,325,330,340,345,350,360,365,370,380,385,390,395,400,405,410,420,425,430,440,445,450,460,465,470,475,480,485,490,495,495,495,495,495,495,495,495,495,495,495,495];
 
+    // Stage 3: Open-licensed TOEIC Listening expansion (kdeppaei/toeic-question-ocean, MIT License)
+    const OCEAN_LISTENING_PACK = {
+  "part1": [
+    {
+      "id": "ocean_p1_01",
+      "part": 1,
+      "topic": "Mô tả tranh (Open TOEIC)",
+      "difficulty": "400+",
+      "accent": "US",
+      "image": "assets/listening/part1/ocean/meeting-ai-v2.jpg",
+      "alt_text": "Part 1 question photograph.",
+      "audioMode": "speech",
+      "audio_url": "",
+      "audioScript": "(A) A woman is writing on a whiteboard.  (B) Several people are gathered around a conference table.  (C) Some office chairs are being stacked.  (D) A man is repairing a computer.",
+      "transcript": "(A) A woman is writing on a whiteboard.  (B) Several people are gathered around a conference table.  (C) Some office chairs are being stacked.  (D) A man is repairing a computer.",
+      "q": "Look at the picture and choose the statement that best describes what you see:",
+      "options": [
+        "A. A woman is writing on a whiteboard.",
+        "B. Several people are gathered around a conference table.",
+        "C. Some office chairs are being stacked.",
+        "D. A man is repairing a computer."
+      ],
+      "ans": 1,
+      "ansLetter": "B",
+      "explanation_vi": "Đáp án đúng: (B) \"Several people are gathered around a conference table.\" — Mô tả chính xác hành động/trạng thái quan sát được trong ảnh."
+    },
+    {
+      "id": "ocean_p1_02",
+      "part": 1,
+      "topic": "Mô tả tranh (Open TOEIC)",
+      "difficulty": "400+",
+      "accent": "US",
+      "image": "assets/listening/part1/ocean/warehouse.jpg",
+      "alt_text": "Part 1 question photograph.",
+      "audioMode": "speech",
+      "audio_url": "",
+      "audioScript": "(A) Workers are standing between shelves of boxes.  (B) Boxes are being loaded onto a delivery truck.  (C) The warehouse shelves are completely empty.  (D) A worker is climbing a ladder.",
+      "transcript": "(A) Workers are standing between shelves of boxes.  (B) Boxes are being loaded onto a delivery truck.  (C) The warehouse shelves are completely empty.  (D) A worker is climbing a ladder.",
+      "q": "Look at the picture and choose the statement that best describes what you see:",
+      "options": [
+        "A. Workers are standing between shelves of boxes.",
+        "B. Boxes are being loaded onto a delivery truck.",
+        "C. The warehouse shelves are completely empty.",
+        "D. A worker is climbing a ladder."
+      ],
+      "ans": 0,
+      "ansLetter": "A",
+      "explanation_vi": "Đáp án đúng: (A) \"Workers are standing between shelves of boxes.\" — Mô tả chính xác hành động/trạng thái quan sát được trong ảnh."
+    },
+    {
+      "id": "ocean_p1_03",
+      "part": 1,
+      "topic": "Mô tả tranh (Open TOEIC)",
+      "difficulty": "400+",
+      "accent": "US",
+      "image": "assets/listening/part1/ocean/airport.jpg",
+      "alt_text": "Part 1 question photograph.",
+      "audioMode": "speech",
+      "audio_url": "",
+      "audioScript": "(A) Passengers are boarding a bus outdoors.  (B) The terminal seats have all been removed.  (C) Travelers are waiting in an airport terminal with luggage.  (D) A pilot is checking an aircraft engine.",
+      "transcript": "(A) Passengers are boarding a bus outdoors.  (B) The terminal seats have all been removed.  (C) Travelers are waiting in an airport terminal with luggage.  (D) A pilot is checking an aircraft engine.",
+      "q": "Look at the picture and choose the statement that best describes what you see:",
+      "options": [
+        "A. Passengers are boarding a bus outdoors.",
+        "B. The terminal seats have all been removed.",
+        "C. Travelers are waiting in an airport terminal with luggage.",
+        "D. A pilot is checking an aircraft engine."
+      ],
+      "ans": 2,
+      "ansLetter": "C",
+      "explanation_vi": "Đáp án đúng: (C) \"Travelers are waiting in an airport terminal with luggage.\" — Mô tả chính xác hành động/trạng thái quan sát được trong ảnh."
+    },
+    {
+      "id": "ocean_p1_04",
+      "part": 1,
+      "topic": "Mô tả tranh (Open TOEIC)",
+      "difficulty": "550+",
+      "accent": "US",
+      "image": "assets/listening/part1/ocean/construction.jpg",
+      "alt_text": "Part 1 question photograph.",
+      "audioMode": "speech",
+      "audio_url": "",
+      "audioScript": "(A) Customers are entering a supermarket.  (B) The workers are painting the side of a building.  (C) Several bicycles are parked beside the road.  (D) Construction workers are standing behind a roadside barrier.",
+      "transcript": "(A) Customers are entering a supermarket.  (B) The workers are painting the side of a building.  (C) Several bicycles are parked beside the road.  (D) Construction workers are standing behind a roadside barrier.",
+      "q": "Look at the picture and choose the statement that best describes what you see:",
+      "options": [
+        "A. Customers are entering a supermarket.",
+        "B. The workers are painting the side of a building.",
+        "C. Several bicycles are parked beside the road.",
+        "D. Construction workers are standing behind a roadside barrier."
+      ],
+      "ans": 3,
+      "ansLetter": "D",
+      "explanation_vi": "Đáp án đúng: (D) \"Construction workers are standing behind a roadside barrier.\" — Mô tả chính xác hành động/trạng thái quan sát được trong ảnh."
+    },
+    {
+      "id": "ocean_p1_05",
+      "part": 1,
+      "topic": "Mô tả tranh (Open TOEIC)",
+      "difficulty": "400+",
+      "accent": "US",
+      "image": "assets/listening/part1/ocean/restaurant-ai-v2.jpg",
+      "alt_text": "Part 1 question photograph.",
+      "audioMode": "speech",
+      "audio_url": "",
+      "audioScript": "(A) The dining room is being swept.  (B) A server is carrying a tray of food.  (C) Customers are reading menus at an empty table.  (D) A chef is washing dishes in a kitchen.",
+      "transcript": "(A) The dining room is being swept.  (B) A server is carrying a tray of food.  (C) Customers are reading menus at an empty table.  (D) A chef is washing dishes in a kitchen.",
+      "q": "Look at the picture and choose the statement that best describes what you see:",
+      "options": [
+        "A. The dining room is being swept.",
+        "B. A server is carrying a tray of food.",
+        "C. Customers are reading menus at an empty table.",
+        "D. A chef is washing dishes in a kitchen."
+      ],
+      "ans": 1,
+      "ansLetter": "B",
+      "explanation_vi": "Đáp án đúng: (B) \"A server is carrying a tray of food.\" — Mô tả chính xác hành động/trạng thái quan sát được trong ảnh."
+    },
+    {
+      "id": "ocean_p1_06",
+      "part": 1,
+      "topic": "Mô tả tranh (Open TOEIC)",
+      "difficulty": "400+",
+      "accent": "US",
+      "image": "assets/listening/part1/ocean/printer-ai-v2.jpg",
+      "alt_text": "Part 1 question photograph.",
+      "audioMode": "speech",
+      "audio_url": "",
+      "audioScript": "(A) A man is operating an office printer.  (B) A man is carrying a stack of folders.  (C) The printer is being moved through a doorway.  (D) Some documents are being posted on a wall.",
+      "transcript": "(A) A man is operating an office printer.  (B) A man is carrying a stack of folders.  (C) The printer is being moved through a doorway.  (D) Some documents are being posted on a wall.",
+      "q": "Look at the picture and choose the statement that best describes what you see:",
+      "options": [
+        "A. A man is operating an office printer.",
+        "B. A man is carrying a stack of folders.",
+        "C. The printer is being moved through a doorway.",
+        "D. Some documents are being posted on a wall."
+      ],
+      "ans": 0,
+      "ansLetter": "A",
+      "explanation_vi": "Đáp án đúng: (A) \"A man is operating an office printer.\" — Mô tả chính xác hành động/trạng thái quan sát được trong ảnh."
+    },
+    {
+      "id": "ocean_p1_07",
+      "part": 1,
+      "topic": "Mô tả tranh (Open TOEIC)",
+      "difficulty": "400+",
+      "accent": "US",
+      "image": "assets/listening/part1/ocean/delivery.jpg",
+      "alt_text": "Part 1 question photograph.",
+      "audioMode": "speech",
+      "audio_url": "",
+      "audioScript": "(A) A vehicle is being washed.  (B) The boxes have been placed beside the road.  (C) A worker is placing a box inside a van.  (D) A customer is signing for a package.",
+      "transcript": "(A) A vehicle is being washed.  (B) The boxes have been placed beside the road.  (C) A worker is placing a box inside a van.  (D) A customer is signing for a package.",
+      "q": "Look at the picture and choose the statement that best describes what you see:",
+      "options": [
+        "A. A vehicle is being washed.",
+        "B. The boxes have been placed beside the road.",
+        "C. A worker is placing a box inside a van.",
+        "D. A customer is signing for a package."
+      ],
+      "ans": 2,
+      "ansLetter": "C",
+      "explanation_vi": "Đáp án đúng: (C) \"A worker is placing a box inside a van.\" — Mô tả chính xác hành động/trạng thái quan sát được trong ảnh."
+    },
+    {
+      "id": "ocean_p1_08",
+      "part": 1,
+      "topic": "Mô tả tranh (Open TOEIC)",
+      "difficulty": "400+",
+      "accent": "US",
+      "image": "assets/listening/part1/ocean/station.jpg",
+      "alt_text": "Part 1 question photograph.",
+      "audioMode": "speech",
+      "audio_url": "",
+      "audioScript": "(A) The railway tracks are being repaired.  (B) A train is crossing a bridge.  (C) Every platform is completely empty.  (D) Passengers are waiting on a train platform.",
+      "transcript": "(A) The railway tracks are being repaired.  (B) A train is crossing a bridge.  (C) Every platform is completely empty.  (D) Passengers are waiting on a train platform.",
+      "q": "Look at the picture and choose the statement that best describes what you see:",
+      "options": [
+        "A. The railway tracks are being repaired.",
+        "B. A train is crossing a bridge.",
+        "C. Every platform is completely empty.",
+        "D. Passengers are waiting on a train platform."
+      ],
+      "ans": 3,
+      "ansLetter": "D",
+      "explanation_vi": "Đáp án đúng: (D) \"Passengers are waiting on a train platform.\" — Mô tả chính xác hành động/trạng thái quan sát được trong ảnh."
+    },
+    {
+      "id": "ocean_p1_09",
+      "part": 1,
+      "topic": "Mô tả tranh (Open TOEIC)",
+      "difficulty": "400+",
+      "accent": "US",
+      "image": "assets/listening/part1/ocean/reception-ai-v3.jpg",
+      "alt_text": "Part 1 question photograph.",
+      "audioMode": "speech",
+      "audio_url": "",
+      "audioScript": "(A) A visitor is signing a form.  (B) A woman is speaking on the phone at a reception desk.  (C) Some chairs are being carried through the lobby.  (D) A computer is being packed into a box.",
+      "transcript": "(A) A visitor is signing a form.  (B) A woman is speaking on the phone at a reception desk.  (C) Some chairs are being carried through the lobby.  (D) A computer is being packed into a box.",
+      "q": "Look at the picture and choose the statement that best describes what you see:",
+      "options": [
+        "A. A visitor is signing a form.",
+        "B. A woman is speaking on the phone at a reception desk.",
+        "C. Some chairs are being carried through the lobby.",
+        "D. A computer is being packed into a box."
+      ],
+      "ans": 1,
+      "ansLetter": "B",
+      "explanation_vi": "Đáp án đúng: (B) \"A woman is speaking on the phone at a reception desk.\" — Mô tả chính xác hành động/trạng thái quan sát được trong ảnh."
+    },
+    {
+      "id": "ocean_p1_10",
+      "part": 1,
+      "topic": "Mô tả tranh (Open TOEIC)",
+      "difficulty": "550+",
+      "accent": "US",
+      "image": "assets/listening/part1/ocean/solar-ai-v3.jpg",
+      "alt_text": "Part 1 question photograph.",
+      "audioMode": "speech",
+      "audio_url": "",
+      "audioScript": "(A) A technician is inspecting a row of solar panels.  (B) The panels are covered with snow.  (C) A worker is painting the roof.  (D) Some equipment is being loaded into a truck.",
+      "transcript": "(A) A technician is inspecting a row of solar panels.  (B) The panels are covered with snow.  (C) A worker is painting the roof.  (D) Some equipment is being loaded into a truck.",
+      "q": "Look at the picture and choose the statement that best describes what you see:",
+      "options": [
+        "A. A technician is inspecting a row of solar panels.",
+        "B. The panels are covered with snow.",
+        "C. A worker is painting the roof.",
+        "D. Some equipment is being loaded into a truck."
+      ],
+      "ans": 0,
+      "ansLetter": "A",
+      "explanation_vi": "Đáp án đúng: (A) \"A technician is inspecting a row of solar panels.\" — Mô tả chính xác hành động/trạng thái quan sát được trong ảnh."
+    },
+    {
+      "id": "ocean_p1_11",
+      "part": 1,
+      "topic": "Mô tả tranh (Open TOEIC)",
+      "difficulty": "400+",
+      "accent": "US",
+      "image": "assets/listening/part1/ocean/barcode-ai-v3.jpg",
+      "alt_text": "Part 1 question photograph.",
+      "audioMode": "speech",
+      "audio_url": "",
+      "audioScript": "(A) A worker is stacking some empty pallets.  (B) A package is being wrapped with a ribbon.  (C) A worker is scanning a label on a package.  (D) Some boxes are displayed in a refrigerator.",
+      "transcript": "(A) A worker is stacking some empty pallets.  (B) A package is being wrapped with a ribbon.  (C) A worker is scanning a label on a package.  (D) Some boxes are displayed in a refrigerator.",
+      "q": "Look at the picture and choose the statement that best describes what you see:",
+      "options": [
+        "A. A worker is stacking some empty pallets.",
+        "B. A package is being wrapped with a ribbon.",
+        "C. A worker is scanning a label on a package.",
+        "D. Some boxes are displayed in a refrigerator."
+      ],
+      "ans": 2,
+      "ansLetter": "C",
+      "explanation_vi": "Đáp án đúng: (C) \"A worker is scanning a label on a package.\" — Mô tả chính xác hành động/trạng thái quan sát được trong ảnh."
+    },
+    {
+      "id": "ocean_p1_12",
+      "part": 1,
+      "topic": "Mô tả tranh (Open TOEIC)",
+      "difficulty": "400+",
+      "accent": "US",
+      "image": "assets/listening/part1/ocean/plants-ai-v3.jpg",
+      "alt_text": "Part 1 question photograph.",
+      "audioMode": "speech",
+      "audio_url": "",
+      "audioScript": "(A) Some furniture is being polished.  (B) A tree is being planted outdoors.  (C) Several people are waiting for an elevator.  (D) A woman is watering potted plants in a lobby.",
+      "transcript": "(A) Some furniture is being polished.  (B) A tree is being planted outdoors.  (C) Several people are waiting for an elevator.  (D) A woman is watering potted plants in a lobby.",
+      "q": "Look at the picture and choose the statement that best describes what you see:",
+      "options": [
+        "A. Some furniture is being polished.",
+        "B. A tree is being planted outdoors.",
+        "C. Several people are waiting for an elevator.",
+        "D. A woman is watering potted plants in a lobby."
+      ],
+      "ans": 3,
+      "ansLetter": "D",
+      "explanation_vi": "Đáp án đúng: (D) \"A woman is watering potted plants in a lobby.\" — Mô tả chính xác hành động/trạng thái quan sát được trong ảnh."
+    },
+    {
+      "id": "ocean_p1_13",
+      "part": 1,
+      "topic": "Mô tả tranh (Open TOEIC)",
+      "difficulty": "550+",
+      "accent": "US",
+      "image": "assets/listening/part1/ocean/ev-charging-ai-v4.jpg",
+      "alt_text": "Part 1 question photograph.",
+      "audioMode": "speech",
+      "audio_url": "",
+      "audioScript": "(A) A charging cable is being connected to a vehicle.  (B) The windshield is being washed.  (C) A mechanic is replacing a tire.  (D) Some boxes are being unloaded from the trunk.",
+      "transcript": "(A) A charging cable is being connected to a vehicle.  (B) The windshield is being washed.  (C) A mechanic is replacing a tire.  (D) Some boxes are being unloaded from the trunk.",
+      "q": "Look at the picture and choose the statement that best describes what you see:",
+      "options": [
+        "A. A charging cable is being connected to a vehicle.",
+        "B. The windshield is being washed.",
+        "C. A mechanic is replacing a tire.",
+        "D. Some boxes are being unloaded from the trunk."
+      ],
+      "ans": 0,
+      "ansLetter": "A",
+      "explanation_vi": "Đáp án đúng: (A) \"A charging cable is being connected to a vehicle.\" — Mô tả chính xác hành động/trạng thái quan sát được trong ảnh."
+    },
+    {
+      "id": "ocean_p1_14",
+      "part": 1,
+      "topic": "Mô tả tranh (Open TOEIC)",
+      "difficulty": "400+",
+      "accent": "US",
+      "image": "assets/listening/part1/ocean/housekeeping-ai-v4.jpg",
+      "alt_text": "Part 1 question photograph.",
+      "audioMode": "speech",
+      "audio_url": "",
+      "audioScript": "(A) A bed is being moved through the hallway.  (B) A housekeeper is folding towels beside a cart.  (C) The cart has been loaded with cardboard boxes.  (D) Someone is vacuuming the carpet.",
+      "transcript": "(A) A bed is being moved through the hallway.  (B) A housekeeper is folding towels beside a cart.  (C) The cart has been loaded with cardboard boxes.  (D) Someone is vacuuming the carpet.",
+      "q": "Look at the picture and choose the statement that best describes what you see:",
+      "options": [
+        "A. A bed is being moved through the hallway.",
+        "B. A housekeeper is folding towels beside a cart.",
+        "C. The cart has been loaded with cardboard boxes.",
+        "D. Someone is vacuuming the carpet."
+      ],
+      "ans": 1,
+      "ansLetter": "B",
+      "explanation_vi": "Đáp án đúng: (B) \"A housekeeper is folding towels beside a cart.\" — Mô tả chính xác hành động/trạng thái quan sát được trong ảnh."
+    },
+    {
+      "id": "ocean_p1_15",
+      "part": 1,
+      "topic": "Mô tả tranh (Open TOEIC)",
+      "difficulty": "550+",
+      "accent": "US",
+      "image": "assets/listening/part1/ocean/high-shelf-ai-v4.jpg",
+      "alt_text": "Part 1 question photograph.",
+      "audioMode": "speech",
+      "audio_url": "",
+      "audioScript": "(A) The storage shelves are completely empty.  (B) A ladder has been folded against a wall.  (C) A worker is placing a box on a high shelf.  (D) Some boxes are being carried outdoors.",
+      "transcript": "(A) The storage shelves are completely empty.  (B) A ladder has been folded against a wall.  (C) A worker is placing a box on a high shelf.  (D) Some boxes are being carried outdoors.",
+      "q": "Look at the picture and choose the statement that best describes what you see:",
+      "options": [
+        "A. The storage shelves are completely empty.",
+        "B. A ladder has been folded against a wall.",
+        "C. A worker is placing a box on a high shelf.",
+        "D. Some boxes are being carried outdoors."
+      ],
+      "ans": 2,
+      "ansLetter": "C",
+      "explanation_vi": "Đáp án đúng: (C) \"A worker is placing a box on a high shelf.\" — Mô tả chính xác hành động/trạng thái quan sát được trong ảnh."
+    },
+    {
+      "id": "ocean_p1_16",
+      "part": 1,
+      "topic": "Mô tả tranh (Open TOEIC)",
+      "difficulty": "550+",
+      "accent": "US",
+      "image": "assets/listening/part1/ocean/transit-map-ai-v4.jpg",
+      "alt_text": "Part 1 question photograph.",
+      "audioMode": "speech",
+      "audio_url": "",
+      "audioScript": "(A) Passengers are boarding a train.  (B) A traveler is buying a ticket from a machine.  (C) The transit shelter is completely empty.  (D) Two commuters are comparing transit maps.",
+      "transcript": "(A) Passengers are boarding a train.  (B) A traveler is buying a ticket from a machine.  (C) The transit shelter is completely empty.  (D) Two commuters are comparing transit maps.",
+      "q": "Look at the picture and choose the statement that best describes what you see:",
+      "options": [
+        "A. Passengers are boarding a train.",
+        "B. A traveler is buying a ticket from a machine.",
+        "C. The transit shelter is completely empty.",
+        "D. Two commuters are comparing transit maps."
+      ],
+      "ans": 3,
+      "ansLetter": "D",
+      "explanation_vi": "Đáp án đúng: (D) \"Two commuters are comparing transit maps.\" — Mô tả chính xác hành động/trạng thái quan sát được trong ảnh."
+    },
+    {
+      "id": "ocean_p1_17",
+      "part": 1,
+      "topic": "Mô tả tranh (Open TOEIC)",
+      "difficulty": "700+",
+      "accent": "US",
+      "image": "assets/listening/part1/ocean/window-measure-ai-v4.jpg",
+      "alt_text": "Part 1 question photograph.",
+      "audioMode": "speech",
+      "audio_url": "",
+      "audioScript": "(A) A worker is measuring the width of a window frame.  (B) Some curtains are being hung.  (C) The glass is being cleaned.  (D) The window frame is being painted.",
+      "transcript": "(A) A worker is measuring the width of a window frame.  (B) Some curtains are being hung.  (C) The glass is being cleaned.  (D) The window frame is being painted.",
+      "q": "Look at the picture and choose the statement that best describes what you see:",
+      "options": [
+        "A. A worker is measuring the width of a window frame.",
+        "B. Some curtains are being hung.",
+        "C. The glass is being cleaned.",
+        "D. The window frame is being painted."
+      ],
+      "ans": 0,
+      "ansLetter": "A",
+      "explanation_vi": "Đáp án đúng: (A) \"A worker is measuring the width of a window frame.\" — Mô tả chính xác hành động/trạng thái quan sát được trong ảnh."
+    },
+    {
+      "id": "ocean_p1_18",
+      "part": 1,
+      "topic": "Mô tả tranh (Open TOEIC)",
+      "difficulty": "700+",
+      "accent": "US",
+      "image": "assets/listening/part1/ocean/cafe-chairs-ai-v4.jpg",
+      "alt_text": "Part 1 question photograph.",
+      "audioMode": "speech",
+      "audio_url": "",
+      "audioScript": "(A) Customers are being served at the tables.  (B) The tables have been covered with tablecloths.  (C) Several chairs have been stacked beside cafe tables.  (D) The awning has been folded above the entrance.",
+      "transcript": "(A) Customers are being served at the tables.  (B) The tables have been covered with tablecloths.  (C) Several chairs have been stacked beside cafe tables.  (D) The awning has been folded above the entrance.",
+      "q": "Look at the picture and choose the statement that best describes what you see:",
+      "options": [
+        "A. Customers are being served at the tables.",
+        "B. The tables have been covered with tablecloths.",
+        "C. Several chairs have been stacked beside cafe tables.",
+        "D. The awning has been folded above the entrance."
+      ],
+      "ans": 2,
+      "ansLetter": "C",
+      "explanation_vi": "Đáp án đúng: (C) \"Several chairs have been stacked beside cafe tables.\" — Mô tả chính xác hành động/trạng thái quan sát được trong ảnh."
+    },
+    {
+      "id": "ocean_p1_19",
+      "part": 1,
+      "topic": "Mô tả tranh (Open TOEIC)",
+      "difficulty": "550+",
+      "accent": "US",
+      "image": "assets/listening/part1/ocean/access-badge-ai-v5.jpg",
+      "alt_text": "Part 1 question photograph.",
+      "audioMode": "speech",
+      "audio_url": "",
+      "audioScript": "(A) A receptionist is arranging flowers on a counter.  (B) A woman is tapping an access card on a turnstile reader.  (C) The glass doors are being cleaned.  (D) Some luggage is being carried through the lobby.",
+      "transcript": "(A) A receptionist is arranging flowers on a counter.  (B) A woman is tapping an access card on a turnstile reader.  (C) The glass doors are being cleaned.  (D) Some luggage is being carried through the lobby.",
+      "q": "Look at the picture and choose the statement that best describes what you see:",
+      "options": [
+        "A. A receptionist is arranging flowers on a counter.",
+        "B. A woman is tapping an access card on a turnstile reader.",
+        "C. The glass doors are being cleaned.",
+        "D. Some luggage is being carried through the lobby."
+      ],
+      "ans": 1,
+      "ansLetter": "B",
+      "explanation_vi": "Đáp án đúng: (B) \"A woman is tapping an access card on a turnstile reader.\" — Mô tả chính xác hành động/trạng thái quan sát được trong ảnh."
+    },
+    {
+      "id": "ocean_p1_20",
+      "part": 1,
+      "topic": "Mô tả tranh (Open TOEIC)",
+      "difficulty": "400+",
+      "accent": "US",
+      "image": "assets/listening/part1/ocean/package-tape-ai-v5.jpg",
+      "alt_text": "Part 1 question photograph.",
+      "audioMode": "speech",
+      "audio_url": "",
+      "audioScript": "(A) The worker is scanning a shipping label.  (B) Several boxes are being placed on a shelf.  (C) A worker is sealing a package with tape.  (D) Packing material is being removed from a box.",
+      "transcript": "(A) The worker is scanning a shipping label.  (B) Several boxes are being placed on a shelf.  (C) A worker is sealing a package with tape.  (D) Packing material is being removed from a box.",
+      "q": "Look at the picture and choose the statement that best describes what you see:",
+      "options": [
+        "A. The worker is scanning a shipping label.",
+        "B. Several boxes are being placed on a shelf.",
+        "C. A worker is sealing a package with tape.",
+        "D. Packing material is being removed from a box."
+      ],
+      "ans": 2,
+      "ansLetter": "C",
+      "explanation_vi": "Đáp án đúng: (C) \"A worker is sealing a package with tape.\" — Mô tả chính xác hành động/trạng thái quan sát được trong ảnh."
+    },
+    {
+      "id": "ocean_p1_21",
+      "part": 1,
+      "topic": "Mô tả tranh (Open TOEIC)",
+      "difficulty": "550+",
+      "accent": "US",
+      "image": "assets/listening/part1/ocean/thermostat-ai-v5.jpg",
+      "alt_text": "Part 1 question photograph.",
+      "audioMode": "speech",
+      "audio_url": "",
+      "audioScript": "(A) A worker is adjusting a wall-mounted thermostat.  (B) A picture is being hung in a hallway.  (C) The wall is being painted.  (D) Some wiring is being removed from the ceiling.",
+      "transcript": "(A) A worker is adjusting a wall-mounted thermostat.  (B) A picture is being hung in a hallway.  (C) The wall is being painted.  (D) Some wiring is being removed from the ceiling.",
+      "q": "Look at the picture and choose the statement that best describes what you see:",
+      "options": [
+        "A. A worker is adjusting a wall-mounted thermostat.",
+        "B. A picture is being hung in a hallway.",
+        "C. The wall is being painted.",
+        "D. Some wiring is being removed from the ceiling."
+      ],
+      "ans": 0,
+      "ansLetter": "A",
+      "explanation_vi": "Đáp án đúng: (A) \"A worker is adjusting a wall-mounted thermostat.\" — Mô tả chính xác hành động/trạng thái quan sát được trong ảnh."
+    },
+    {
+      "id": "ocean_p1_22",
+      "part": 1,
+      "topic": "Mô tả tranh (Open TOEIC)",
+      "difficulty": "700+",
+      "accent": "US",
+      "image": "assets/listening/part1/ocean/training-room-ai-v5.jpg",
+      "alt_text": "Part 1 question photograph.",
+      "audioMode": "speech",
+      "audio_url": "",
+      "audioScript": "(A) The chairs have been stacked beside the wall.  (B) Several people are watching a presentation.  (C) Tables are arranged around the edge of the room.  (D) Rows of chairs are facing a presentation screen.",
+      "transcript": "(A) The chairs have been stacked beside the wall.  (B) Several people are watching a presentation.  (C) Tables are arranged around the edge of the room.  (D) Rows of chairs are facing a presentation screen.",
+      "q": "Look at the picture and choose the statement that best describes what you see:",
+      "options": [
+        "A. The chairs have been stacked beside the wall.",
+        "B. Several people are watching a presentation.",
+        "C. Tables are arranged around the edge of the room.",
+        "D. Rows of chairs are facing a presentation screen."
+      ],
+      "ans": 3,
+      "ansLetter": "D",
+      "explanation_vi": "Đáp án đúng: (D) \"Rows of chairs are facing a presentation screen.\" — Mô tả chính xác hành động/trạng thái quan sát được trong ảnh."
+    },
+    {
+      "id": "ocean_p1_23",
+      "part": 1,
+      "topic": "Mô tả tranh (Open TOEIC)",
+      "difficulty": "550+",
+      "accent": "US",
+      "image": "assets/listening/part1/ocean/bicycle-lock-ai-v5.jpg",
+      "alt_text": "Part 1 question photograph.",
+      "audioMode": "speech",
+      "audio_url": "",
+      "audioScript": "(A) A bicycle is being loaded onto a vehicle.  (B) A commuter is fastening a bicycle to a rack.  (C) The bicycle's rear tire is being replaced.  (D) Several cyclists are riding past an office.",
+      "transcript": "(A) A bicycle is being loaded onto a vehicle.  (B) A commuter is fastening a bicycle to a rack.  (C) The bicycle's rear tire is being replaced.  (D) Several cyclists are riding past an office.",
+      "q": "Look at the picture and choose the statement that best describes what you see:",
+      "options": [
+        "A. A bicycle is being loaded onto a vehicle.",
+        "B. A commuter is fastening a bicycle to a rack.",
+        "C. The bicycle's rear tire is being replaced.",
+        "D. Several cyclists are riding past an office."
+      ],
+      "ans": 1,
+      "ansLetter": "B",
+      "explanation_vi": "Đáp án đúng: (B) \"A commuter is fastening a bicycle to a rack.\" — Mô tả chính xác hành động/trạng thái quan sát được trong ảnh."
+    },
+    {
+      "id": "ocean_p1_24",
+      "part": 1,
+      "topic": "Mô tả tranh (Open TOEIC)",
+      "difficulty": "400+",
+      "accent": "US",
+      "image": "assets/listening/part1/ocean/library-cart-ai-v5.jpg",
+      "alt_text": "Part 1 question photograph.",
+      "audioMode": "speech",
+      "audio_url": "",
+      "audioScript": "(A) A librarian is placing a book on a rolling cart.  (B) Books are being packed into cardboard boxes.  (C) A customer is reading at a table.  (D) The shelves are being moved across the room.",
+      "transcript": "(A) A librarian is placing a book on a rolling cart.  (B) Books are being packed into cardboard boxes.  (C) A customer is reading at a table.  (D) The shelves are being moved across the room.",
+      "q": "Look at the picture and choose the statement that best describes what you see:",
+      "options": [
+        "A. A librarian is placing a book on a rolling cart.",
+        "B. Books are being packed into cardboard boxes.",
+        "C. A customer is reading at a table.",
+        "D. The shelves are being moved across the room."
+      ],
+      "ans": 0,
+      "ansLetter": "A",
+      "explanation_vi": "Đáp án đúng: (A) \"A librarian is placing a book on a rolling cart.\" — Mô tả chính xác hành động/trạng thái quan sát được trong ảnh."
+    },
+    {
+      "id": "ocean_p1_25",
+      "part": 1,
+      "topic": "Mô tả tranh (Open TOEIC)",
+      "difficulty": "700+",
+      "accent": "US",
+      "image": "assets/listening/part1/ocean/cable-coil-ai-v5.jpg",
+      "alt_text": "Part 1 question photograph.",
+      "audioMode": "speech",
+      "audio_url": "",
+      "audioScript": "(A) A technician is carrying a speaker onto a stage.  (B) The floor is being cleaned with a machine.  (C) A cable is being connected to a wall outlet.  (D) A technician is coiling an electrical cable.",
+      "transcript": "(A) A technician is carrying a speaker onto a stage.  (B) The floor is being cleaned with a machine.  (C) A cable is being connected to a wall outlet.  (D) A technician is coiling an electrical cable.",
+      "q": "Look at the picture and choose the statement that best describes what you see:",
+      "options": [
+        "A. A technician is carrying a speaker onto a stage.",
+        "B. The floor is being cleaned with a machine.",
+        "C. A cable is being connected to a wall outlet.",
+        "D. A technician is coiling an electrical cable."
+      ],
+      "ans": 3,
+      "ansLetter": "D",
+      "explanation_vi": "Đáp án đúng: (D) \"A technician is coiling an electrical cable.\" — Mô tả chính xác hành động/trạng thái quan sát được trong ảnh."
+    }
+  ],
+  "part2": [
+    {
+      "id": "ocean_p2_001",
+      "part": 2,
+      "topic": "Hỏi & Đáp (Open TOEIC)",
+      "difficulty": "400+",
+      "accent": "US",
+      "audioMode": "speech",
+      "audio_url": "",
+      "q": "Who will lead the presentation?",
+      "audioScript": "Who will lead the presentation? A. Ms. Park from the sales department. B. It starts at ten. C. In the main auditorium.",
+      "transcript": "Who will lead the presentation?\n(A) Ms. Park from the sales department.\n(B) It starts at ten.\n(C) In the main auditorium.",
+      "options": [
+        "A. Ms. Park from the sales department.",
+        "B. It starts at ten.",
+        "C. In the main auditorium."
+      ],
+      "ans": 0,
+      "ansLetter": "A",
+      "explanation_vi": "Đáp án đúng: (A) \"Ms. Park from the sales department.\" — [Câu hỏi Who (hỏi người)]. Chọn phương án phản hồi khớp ngữ cảnh và loại trừ bẫy lặp từ."
+    },
+    {
+      "id": "ocean_p2_002",
+      "part": 2,
+      "topic": "Hỏi & Đáp (Open TOEIC)",
+      "difficulty": "400+",
+      "accent": "US",
+      "audioMode": "speech",
+      "audio_url": "",
+      "q": "Where did you put the signed contracts?",
+      "audioScript": "Where did you put the signed contracts? A. On the top shelf beside the printer. B. Yes, I signed them. C. About twenty pages.",
+      "transcript": "Where did you put the signed contracts?\n(A) On the top shelf beside the printer.\n(B) Yes, I signed them.\n(C) About twenty pages.",
+      "options": [
+        "A. On the top shelf beside the printer.",
+        "B. Yes, I signed them.",
+        "C. About twenty pages."
+      ],
+      "ans": 0,
+      "ansLetter": "A",
+      "explanation_vi": "Đáp án đúng: (A) \"On the top shelf beside the printer.\" — [Câu hỏi Where (hỏi địa điểm)]. Chọn phương án phản hồi khớp ngữ cảnh và loại trừ bẫy lặp từ."
+    },
+    {
+      "id": "ocean_p2_003",
+      "part": 2,
+      "topic": "Hỏi & Đáp (Open TOEIC)",
+      "difficulty": "400+",
+      "accent": "US",
+      "audioMode": "speech",
+      "audio_url": "",
+      "q": "When is the maintenance crew expected to arrive?",
+      "audioScript": "When is the maintenance crew expected to arrive? A. Sometime before noon. B. They repaired the elevator. C. At the loading dock.",
+      "transcript": "When is the maintenance crew expected to arrive?\n(A) Sometime before noon.\n(B) They repaired the elevator.\n(C) At the loading dock.",
+      "options": [
+        "A. Sometime before noon.",
+        "B. They repaired the elevator.",
+        "C. At the loading dock."
+      ],
+      "ans": 0,
+      "ansLetter": "A",
+      "explanation_vi": "Đáp án đúng: (A) \"Sometime before noon.\" — [Câu hỏi When (hỏi thời gian)]. Chọn phương án phản hồi khớp ngữ cảnh và loại trừ bẫy lặp từ."
+    },
+    {
+      "id": "ocean_p2_004",
+      "part": 2,
+      "topic": "Hỏi & Đáp (Open TOEIC)",
+      "difficulty": "400+",
+      "accent": "US",
+      "audioMode": "speech",
+      "audio_url": "",
+      "q": "Why was the meeting postponed?",
+      "audioScript": "Why was the meeting postponed? A. The director's flight was delayed. B. In Conference Room B. C. For about an hour.",
+      "transcript": "Why was the meeting postponed?\n(A) The director's flight was delayed.\n(B) In Conference Room B.\n(C) For about an hour.",
+      "options": [
+        "A. The director's flight was delayed.",
+        "B. In Conference Room B.",
+        "C. For about an hour."
+      ],
+      "ans": 0,
+      "ansLetter": "A",
+      "explanation_vi": "Đáp án đúng: (A) \"The director's flight was delayed.\" — [Câu hỏi Why (hỏi lý do)]. Chọn phương án phản hồi khớp ngữ cảnh và loại trừ bẫy lặp từ."
+    },
+    {
+      "id": "ocean_p2_005",
+      "part": 2,
+      "topic": "Hỏi & Đáp (Open TOEIC)",
+      "difficulty": "400+",
+      "accent": "US",
+      "audioMode": "speech",
+      "audio_url": "",
+      "q": "How often is the equipment inspected?",
+      "audioScript": "How often is the equipment inspected? A. Once every three months. B. By a certified technician. C. The inspection was thorough.",
+      "transcript": "How often is the equipment inspected?\n(A) Once every three months.\n(B) By a certified technician.\n(C) The inspection was thorough.",
+      "options": [
+        "A. Once every three months.",
+        "B. By a certified technician.",
+        "C. The inspection was thorough."
+      ],
+      "ans": 0,
+      "ansLetter": "A",
+      "explanation_vi": "Đáp án đúng: (A) \"Once every three months.\" — [Câu hỏi How (hỏi cách thức/số lượng/thời lượng)]. Chọn phương án phản hồi khớp ngữ cảnh và loại trừ bẫy lặp từ."
+    },
+    {
+      "id": "ocean_p2_006",
+      "part": 2,
+      "topic": "Hỏi & Đáp (Open TOEIC)",
+      "difficulty": "550+",
+      "accent": "US",
+      "audioMode": "speech",
+      "audio_url": "",
+      "q": "Would you mind sending me the revised schedule?",
+      "audioScript": "Would you mind sending me the revised schedule? A. Not at all. I'll send it right away. B. Yes, the schedule changed. C. It was revised yesterday.",
+      "transcript": "Would you mind sending me the revised schedule?\n(A) Not at all. I'll send it right away.\n(B) Yes, the schedule changed.\n(C) It was revised yesterday.",
+      "options": [
+        "A. Not at all. I'll send it right away.",
+        "B. Yes, the schedule changed.",
+        "C. It was revised yesterday."
+      ],
+      "ans": 0,
+      "ansLetter": "A",
+      "explanation_vi": "Đáp án đúng: (A) \"Not at all. I'll send it right away.\" — [Câu hỏi Yes/No hoặc đề nghị]. Chọn phương án phản hồi khớp ngữ cảnh và loại trừ bẫy lặp từ."
+    },
+    {
+      "id": "ocean_p2_007",
+      "part": 2,
+      "topic": "Hỏi & Đáp (Open TOEIC)",
+      "difficulty": "550+",
+      "accent": "US",
+      "audioMode": "speech",
+      "audio_url": "",
+      "q": "Haven't the invoices been mailed yet?",
+      "audioScript": "Haven't the invoices been mailed yet? A. No, the printer stopped working. B. They were very expensive. C. At the post office.",
+      "transcript": "Haven't the invoices been mailed yet?\n(A) No, the printer stopped working.\n(B) They were very expensive.\n(C) At the post office.",
+      "options": [
+        "A. No, the printer stopped working.",
+        "B. They were very expensive.",
+        "C. At the post office."
+      ],
+      "ans": 0,
+      "ansLetter": "A",
+      "explanation_vi": "Đáp án đúng: (A) \"No, the printer stopped working.\" — [Câu trần thuật / hỏi gián tiếp trong hội thoại ngắn]. Chọn phương án phản hồi khớp ngữ cảnh và loại trừ bẫy lặp từ."
+    },
+    {
+      "id": "ocean_p2_008",
+      "part": 2,
+      "topic": "Hỏi & Đáp (Open TOEIC)",
+      "difficulty": "400+",
+      "accent": "US",
+      "audioMode": "speech",
+      "audio_url": "",
+      "q": "Could you reserve a table for six tonight?",
+      "audioScript": "Could you reserve a table for six tonight? A. Certainly. What time would you prefer? B. The table is made of wood. C. Six people attended yesterday.",
+      "transcript": "Could you reserve a table for six tonight?\n(A) Certainly. What time would you prefer?\n(B) The table is made of wood.\n(C) Six people attended yesterday.",
+      "options": [
+        "A. Certainly. What time would you prefer?",
+        "B. The table is made of wood.",
+        "C. Six people attended yesterday."
+      ],
+      "ans": 0,
+      "ansLetter": "A",
+      "explanation_vi": "Đáp án đúng: (A) \"Certainly. What time would you prefer?\" — [Câu hỏi Yes/No hoặc đề nghị]. Chọn phương án phản hồi khớp ngữ cảnh và loại trừ bẫy lặp từ."
+    },
+    {
+      "id": "ocean_p2_009",
+      "part": 2,
+      "topic": "Hỏi & Đáp (Open TOEIC)",
+      "difficulty": "550+",
+      "accent": "US",
+      "audioMode": "speech",
+      "audio_url": "",
+      "q": "Which route should we take to the airport?",
+      "audioScript": "Which route should we take to the airport? A. The expressway is usually faster. B. Our flight leaves at seven. C. I took a taxi yesterday.",
+      "transcript": "Which route should we take to the airport?\n(A) The expressway is usually faster.\n(B) Our flight leaves at seven.\n(C) I took a taxi yesterday.",
+      "options": [
+        "A. The expressway is usually faster.",
+        "B. Our flight leaves at seven.",
+        "C. I took a taxi yesterday."
+      ],
+      "ans": 0,
+      "ansLetter": "A",
+      "explanation_vi": "Đáp án đúng: (A) \"The expressway is usually faster.\" — [Câu hỏi Wh- (xác định đối tượng/sự việc)]. Chọn phương án phản hồi khớp ngữ cảnh và loại trừ bẫy lặp từ."
+    },
+    {
+      "id": "ocean_p2_010",
+      "part": 2,
+      "topic": "Hỏi & Đáp (Open TOEIC)",
+      "difficulty": "400+",
+      "accent": "US",
+      "audioMode": "speech",
+      "audio_url": "",
+      "q": "Do you know whether the cafeteria is still open?",
+      "audioScript": "Do you know whether the cafeteria is still open? A. It closes at eight, so we still have time. B. The sandwiches are on the counter. C. I opened the window.",
+      "transcript": "Do you know whether the cafeteria is still open?\n(A) It closes at eight, so we still have time.\n(B) The sandwiches are on the counter.\n(C) I opened the window.",
+      "options": [
+        "A. It closes at eight, so we still have time.",
+        "B. The sandwiches are on the counter.",
+        "C. I opened the window."
+      ],
+      "ans": 0,
+      "ansLetter": "A",
+      "explanation_vi": "Đáp án đúng: (A) \"It closes at eight, so we still have time.\" — [Câu hỏi Yes/No hoặc đề nghị]. Chọn phương án phản hồi khớp ngữ cảnh và loại trừ bẫy lặp từ."
+    },
+    {
+      "id": "ocean_p2_011",
+      "part": 2,
+      "topic": "Hỏi & Đáp (Open TOEIC)",
+      "difficulty": "550+",
+      "accent": "US",
+      "audioMode": "speech",
+      "audio_url": "",
+      "q": "Why don't we review the proposal after lunch?",
+      "audioScript": "Why don't we review the proposal after lunch? A. That sounds like a good idea. B. The proposal was approved. C. Lunch is included.",
+      "transcript": "Why don't we review the proposal after lunch?\n(A) That sounds like a good idea.\n(B) The proposal was approved.\n(C) Lunch is included.",
+      "options": [
+        "A. That sounds like a good idea.",
+        "B. The proposal was approved.",
+        "C. Lunch is included."
+      ],
+      "ans": 0,
+      "ansLetter": "A",
+      "explanation_vi": "Đáp án đúng: (A) \"That sounds like a good idea.\" — [Câu hỏi Why (hỏi lý do)]. Chọn phương án phản hồi khớp ngữ cảnh và loại trừ bẫy lặp từ."
+    },
+    {
+      "id": "ocean_p2_012",
+      "part": 2,
+      "topic": "Hỏi & Đáp (Open TOEIC)",
+      "difficulty": "400+",
+      "accent": "US",
+      "audioMode": "speech",
+      "audio_url": "",
+      "q": "How many copies of the report do we need?",
+      "audioScript": "How many copies of the report do we need? A. Twenty should be enough. B. The copier is downstairs. C. I copied it this morning.",
+      "transcript": "How many copies of the report do we need?\n(A) Twenty should be enough.\n(B) The copier is downstairs.\n(C) I copied it this morning.",
+      "options": [
+        "A. Twenty should be enough.",
+        "B. The copier is downstairs.",
+        "C. I copied it this morning."
+      ],
+      "ans": 0,
+      "ansLetter": "A",
+      "explanation_vi": "Đáp án đúng: (A) \"Twenty should be enough.\" — [Câu hỏi How (hỏi cách thức/số lượng/thời lượng)]. Chọn phương án phản hồi khớp ngữ cảnh và loại trừ bẫy lặp từ."
+    },
+    {
+      "id": "ocean_p2_013",
+      "part": 2,
+      "topic": "Hỏi & Đáp (Open TOEIC)",
+      "difficulty": "550+",
+      "accent": "US",
+      "audioMode": "speech",
+      "audio_url": "",
+      "q": "Isn't Mr. Gomez attending the trade show?",
+      "audioScript": "Isn't Mr. Gomez attending the trade show? A. No, he has another appointment. B. The trade show was successful. C. He works in marketing.",
+      "transcript": "Isn't Mr. Gomez attending the trade show?\n(A) No, he has another appointment.\n(B) The trade show was successful.\n(C) He works in marketing.",
+      "options": [
+        "A. No, he has another appointment.",
+        "B. The trade show was successful.",
+        "C. He works in marketing."
+      ],
+      "ans": 0,
+      "ansLetter": "A",
+      "explanation_vi": "Đáp án đúng: (A) \"No, he has another appointment.\" — [Câu trần thuật / hỏi gián tiếp trong hội thoại ngắn]. Chọn phương án phản hồi khớp ngữ cảnh và loại trừ bẫy lặp từ."
+    },
+    {
+      "id": "ocean_p2_014",
+      "part": 2,
+      "topic": "Hỏi & Đáp (Open TOEIC)",
+      "difficulty": "400+",
+      "accent": "US",
+      "audioMode": "speech",
+      "audio_url": "",
+      "q": "Whose umbrella is this by the door?",
+      "audioScript": "Whose umbrella is this by the door? A. I think it belongs to Ms. Lee. B. It's raining heavily. C. The door is locked.",
+      "transcript": "Whose umbrella is this by the door?\n(A) I think it belongs to Ms. Lee.\n(B) It's raining heavily.\n(C) The door is locked.",
+      "options": [
+        "A. I think it belongs to Ms. Lee.",
+        "B. It's raining heavily.",
+        "C. The door is locked."
+      ],
+      "ans": 0,
+      "ansLetter": "A",
+      "explanation_vi": "Đáp án đúng: (A) \"I think it belongs to Ms. Lee.\" — [Câu trần thuật / hỏi gián tiếp trong hội thoại ngắn]. Chọn phương án phản hồi khớp ngữ cảnh và loại trừ bẫy lặp từ."
+    },
+    {
+      "id": "ocean_p2_015",
+      "part": 2,
+      "topic": "Hỏi & Đáp (Open TOEIC)",
+      "difficulty": "550+",
+      "accent": "US",
+      "audioMode": "speech",
+      "audio_url": "",
+      "q": "Could I get an aisle seat, please?",
+      "audioScript": "Could I get an aisle seat, please? A. I'll check what is available. B. The flight was canceled. C. The aisle is narrow.",
+      "transcript": "Could I get an aisle seat, please?\n(A) I'll check what is available.\n(B) The flight was canceled.\n(C) The aisle is narrow.",
+      "options": [
+        "A. I'll check what is available.",
+        "B. The flight was canceled.",
+        "C. The aisle is narrow."
+      ],
+      "ans": 0,
+      "ansLetter": "A",
+      "explanation_vi": "Đáp án đúng: (A) \"I'll check what is available.\" — [Câu hỏi Yes/No hoặc đề nghị]. Chọn phương án phản hồi khớp ngữ cảnh và loại trừ bẫy lặp từ."
+    },
+    {
+      "id": "ocean_p2_016",
+      "part": 2,
+      "topic": "Hỏi & Đáp (Open TOEIC)",
+      "difficulty": "550+",
+      "accent": "US",
+      "audioMode": "speech",
+      "audio_url": "",
+      "q": "What do you think of the new office layout?",
+      "audioScript": "What do you think of the new office layout? A. It's much easier to move around now. B. The office moved last month. C. On the third floor.",
+      "transcript": "What do you think of the new office layout?\n(A) It's much easier to move around now.\n(B) The office moved last month.\n(C) On the third floor.",
+      "options": [
+        "A. It's much easier to move around now.",
+        "B. The office moved last month.",
+        "C. On the third floor."
+      ],
+      "ans": 0,
+      "ansLetter": "A",
+      "explanation_vi": "Đáp án đúng: (A) \"It's much easier to move around now.\" — [Câu hỏi Wh- (xác định đối tượng/sự việc)]. Chọn phương án phản hồi khớp ngữ cảnh và loại trừ bẫy lặp từ."
+    },
+    {
+      "id": "ocean_p2_017",
+      "part": 2,
+      "topic": "Hỏi & Đáp (Open TOEIC)",
+      "difficulty": "400+",
+      "accent": "US",
+      "audioMode": "speech",
+      "audio_url": "",
+      "q": "Where can I find the warranty information?",
+      "audioScript": "Where can I find the warranty information? A. It's printed on the last page. B. The warranty lasts two years. C. I bought it online.",
+      "transcript": "Where can I find the warranty information?\n(A) It's printed on the last page.\n(B) The warranty lasts two years.\n(C) I bought it online.",
+      "options": [
+        "A. It's printed on the last page.",
+        "B. The warranty lasts two years.",
+        "C. I bought it online."
+      ],
+      "ans": 0,
+      "ansLetter": "A",
+      "explanation_vi": "Đáp án đúng: (A) \"It's printed on the last page.\" — [Câu hỏi Where (hỏi địa điểm)]. Chọn phương án phản hồi khớp ngữ cảnh và loại trừ bẫy lặp từ."
+    },
+    {
+      "id": "ocean_p2_018",
+      "part": 2,
+      "topic": "Hỏi & Đáp (Open TOEIC)",
+      "difficulty": "550+",
+      "accent": "US",
+      "audioMode": "speech",
+      "audio_url": "",
+      "q": "Should I call the supplier now or wait until tomorrow?",
+      "audioScript": "Should I call the supplier now or wait until tomorrow? A. Call now, in case the office closes early. B. The supplier called yesterday. C. Tomorrow is a holiday.",
+      "transcript": "Should I call the supplier now or wait until tomorrow?\n(A) Call now, in case the office closes early.\n(B) The supplier called yesterday.\n(C) Tomorrow is a holiday.",
+      "options": [
+        "A. Call now, in case the office closes early.",
+        "B. The supplier called yesterday.",
+        "C. Tomorrow is a holiday."
+      ],
+      "ans": 0,
+      "ansLetter": "A",
+      "explanation_vi": "Đáp án đúng: (A) \"Call now, in case the office closes early.\" — [Câu hỏi lựa chọn (A or B)]. Chọn phương án phản hồi khớp ngữ cảnh và loại trừ bẫy lặp từ."
+    },
+    {
+      "id": "ocean_p2_019",
+      "part": 2,
+      "topic": "Hỏi & Đáp (Open TOEIC)",
+      "difficulty": "400+",
+      "accent": "US",
+      "audioMode": "speech",
+      "audio_url": "",
+      "q": "How was your interview this morning?",
+      "audioScript": "How was your interview this morning? A. It went better than I expected. B. At the corporate office. C. The interviewer arrived early.",
+      "transcript": "How was your interview this morning?\n(A) It went better than I expected.\n(B) At the corporate office.\n(C) The interviewer arrived early.",
+      "options": [
+        "A. It went better than I expected.",
+        "B. At the corporate office.",
+        "C. The interviewer arrived early."
+      ],
+      "ans": 0,
+      "ansLetter": "A",
+      "explanation_vi": "Đáp án đúng: (A) \"It went better than I expected.\" — [Câu hỏi How (hỏi cách thức/số lượng/thời lượng)]. Chọn phương án phản hồi khớp ngữ cảnh và loại trừ bẫy lặp từ."
+    },
+    {
+      "id": "ocean_p2_020",
+      "part": 2,
+      "topic": "Hỏi & Đáp (Open TOEIC)",
+      "difficulty": "550+",
+      "accent": "US",
+      "audioMode": "speech",
+      "audio_url": "",
+      "q": "Has the finance department approved the budget?",
+      "audioScript": "Has the finance department approved the budget? A. Not yet, but they expect to finish today. B. The budget meeting is upstairs. C. Yes, it was very costly.",
+      "transcript": "Has the finance department approved the budget?\n(A) Not yet, but they expect to finish today.\n(B) The budget meeting is upstairs.\n(C) Yes, it was very costly.",
+      "options": [
+        "A. Not yet, but they expect to finish today.",
+        "B. The budget meeting is upstairs.",
+        "C. Yes, it was very costly."
+      ],
+      "ans": 0,
+      "ansLetter": "A",
+      "explanation_vi": "Đáp án đúng: (A) \"Not yet, but they expect to finish today.\" — [Câu hỏi Yes/No hoặc đề nghị]. Chọn phương án phản hồi khớp ngữ cảnh và loại trừ bẫy lặp từ."
+    },
+    {
+      "id": "ocean_p2_021",
+      "part": 2,
+      "topic": "Hỏi & Đáp (Open TOEIC)",
+      "difficulty": "400+",
+      "accent": "US",
+      "audioMode": "speech",
+      "audio_url": "",
+      "q": "When will the new catalog be available?",
+      "audioScript": "When will the new catalog be available? A. Early next month. B. At the front desk. C. It has a blue cover.",
+      "transcript": "When will the new catalog be available?\n(A) Early next month.\n(B) At the front desk.\n(C) It has a blue cover.",
+      "options": [
+        "A. Early next month.",
+        "B. At the front desk.",
+        "C. It has a blue cover."
+      ],
+      "ans": 0,
+      "ansLetter": "A",
+      "explanation_vi": "Đáp án đúng: (A) \"Early next month.\" — [Câu hỏi When (hỏi thời gian)]. Chọn phương án phản hồi khớp ngữ cảnh và loại trừ bẫy lặp từ."
+    },
+    {
+      "id": "ocean_p2_022",
+      "part": 2,
+      "topic": "Hỏi & Đáp (Open TOEIC)",
+      "difficulty": "550+",
+      "accent": "US",
+      "audioMode": "speech",
+      "audio_url": "",
+      "q": "Would you like me to make a copy of the receipt?",
+      "audioScript": "Would you like me to make a copy of the receipt? A. Yes, that would be helpful. B. The copier was repaired. C. I paid by credit card.",
+      "transcript": "Would you like me to make a copy of the receipt?\n(A) Yes, that would be helpful.\n(B) The copier was repaired.\n(C) I paid by credit card.",
+      "options": [
+        "A. Yes, that would be helpful.",
+        "B. The copier was repaired.",
+        "C. I paid by credit card."
+      ],
+      "ans": 0,
+      "ansLetter": "A",
+      "explanation_vi": "Đáp án đúng: (A) \"Yes, that would be helpful.\" — [Câu hỏi Yes/No hoặc đề nghị]. Chọn phương án phản hồi khớp ngữ cảnh và loại trừ bẫy lặp từ."
+    },
+    {
+      "id": "ocean_p2_023",
+      "part": 2,
+      "topic": "Hỏi & Đáp (Open TOEIC)",
+      "difficulty": "550+",
+      "accent": "US",
+      "audioMode": "speech",
+      "audio_url": "",
+      "q": "Didn't the technician replace this part yesterday?",
+      "audioScript": "Didn't the technician replace this part yesterday? A. No, the replacement hasn't arrived yet. B. The part costs thirty dollars. C. Yesterday was very busy.",
+      "transcript": "Didn't the technician replace this part yesterday?\n(A) No, the replacement hasn't arrived yet.\n(B) The part costs thirty dollars.\n(C) Yesterday was very busy.",
+      "options": [
+        "A. No, the replacement hasn't arrived yet.",
+        "B. The part costs thirty dollars.",
+        "C. Yesterday was very busy."
+      ],
+      "ans": 0,
+      "ansLetter": "A",
+      "explanation_vi": "Đáp án đúng: (A) \"No, the replacement hasn't arrived yet.\" — [Câu trần thuật / hỏi gián tiếp trong hội thoại ngắn]. Chọn phương án phản hồi khớp ngữ cảnh và loại trừ bẫy lặp từ."
+    },
+    {
+      "id": "ocean_p2_024",
+      "part": 2,
+      "topic": "Hỏi & Đáp (Open TOEIC)",
+      "difficulty": "400+",
+      "accent": "US",
+      "audioMode": "speech",
+      "audio_url": "",
+      "q": "Who should I contact about my travel reimbursement?",
+      "audioScript": "Who should I contact about my travel reimbursement? A. Someone in the accounting department. B. For a three-day trip. C. The ticket was refundable.",
+      "transcript": "Who should I contact about my travel reimbursement?\n(A) Someone in the accounting department.\n(B) For a three-day trip.\n(C) The ticket was refundable.",
+      "options": [
+        "A. Someone in the accounting department.",
+        "B. For a three-day trip.",
+        "C. The ticket was refundable."
+      ],
+      "ans": 0,
+      "ansLetter": "A",
+      "explanation_vi": "Đáp án đúng: (A) \"Someone in the accounting department.\" — [Câu hỏi Who (hỏi người)]. Chọn phương án phản hồi khớp ngữ cảnh và loại trừ bẫy lặp từ."
+    },
+    {
+      "id": "ocean_p2_025",
+      "part": 2,
+      "topic": "Hỏi & Đáp (Open TOEIC)",
+      "difficulty": "550+",
+      "accent": "US",
+      "audioMode": "speech",
+      "audio_url": "",
+      "q": "Why don't we move the display closer to the entrance?",
+      "audioScript": "Why don't we move the display closer to the entrance? A. That might attract more customers. B. The entrance closes at nine. C. The display was expensive.",
+      "transcript": "Why don't we move the display closer to the entrance?\n(A) That might attract more customers.\n(B) The entrance closes at nine.\n(C) The display was expensive.",
+      "options": [
+        "A. That might attract more customers.",
+        "B. The entrance closes at nine.",
+        "C. The display was expensive."
+      ],
+      "ans": 0,
+      "ansLetter": "A",
+      "explanation_vi": "Đáp án đúng: (A) \"That might attract more customers.\" — [Câu hỏi Why (hỏi lý do)]. Chọn phương án phản hồi khớp ngữ cảnh và loại trừ bẫy lặp từ."
+    },
+    {
+      "id": "ocean_p2_026",
+      "part": 2,
+      "topic": "Hỏi & Đáp (Open TOEIC)",
+      "difficulty": "400+",
+      "accent": "US",
+      "audioMode": "speech",
+      "audio_url": "",
+      "q": "How long will the software installation take?",
+      "audioScript": "How long will the software installation take? A. About forty-five minutes. B. On every office computer. C. The installer is experienced.",
+      "transcript": "How long will the software installation take?\n(A) About forty-five minutes.\n(B) On every office computer.\n(C) The installer is experienced.",
+      "options": [
+        "A. About forty-five minutes.",
+        "B. On every office computer.",
+        "C. The installer is experienced."
+      ],
+      "ans": 0,
+      "ansLetter": "A",
+      "explanation_vi": "Đáp án đúng: (A) \"About forty-five minutes.\" — [Câu hỏi How (hỏi cách thức/số lượng/thời lượng)]. Chọn phương án phản hồi khớp ngữ cảnh và loại trừ bẫy lặp từ."
+    },
+    {
+      "id": "ocean_p2_027",
+      "part": 2,
+      "topic": "Hỏi & Đáp (Open TOEIC)",
+      "difficulty": "550+",
+      "accent": "US",
+      "audioMode": "speech",
+      "audio_url": "",
+      "q": "Could you tell me where the orientation is being held?",
+      "audioScript": "Could you tell me where the orientation is being held? A. In the auditorium on the first floor. B. It begins after lunch. C. The new employees attended.",
+      "transcript": "Could you tell me where the orientation is being held?\n(A) In the auditorium on the first floor.\n(B) It begins after lunch.\n(C) The new employees attended.",
+      "options": [
+        "A. In the auditorium on the first floor.",
+        "B. It begins after lunch.",
+        "C. The new employees attended."
+      ],
+      "ans": 0,
+      "ansLetter": "A",
+      "explanation_vi": "Đáp án đúng: (A) \"In the auditorium on the first floor.\" — [Câu hỏi Yes/No hoặc đề nghị]. Chọn phương án phản hồi khớp ngữ cảnh và loại trừ bẫy lặp từ."
+    },
+    {
+      "id": "ocean_p2_028",
+      "part": 2,
+      "topic": "Hỏi & Đáp (Open TOEIC)",
+      "difficulty": "550+",
+      "accent": "US",
+      "audioMode": "speech",
+      "audio_url": "",
+      "q": "Shouldn't we order more printer paper before the holiday?",
+      "audioScript": "Shouldn't we order more printer paper before the holiday? A. Yes, I'll add it to the supply order. B. The holiday lasts three days. C. The printer is near my desk.",
+      "transcript": "Shouldn't we order more printer paper before the holiday?\n(A) Yes, I'll add it to the supply order.\n(B) The holiday lasts three days.\n(C) The printer is near my desk.",
+      "options": [
+        "A. Yes, I'll add it to the supply order.",
+        "B. The holiday lasts three days.",
+        "C. The printer is near my desk."
+      ],
+      "ans": 0,
+      "ansLetter": "A",
+      "explanation_vi": "Đáp án đúng: (A) \"Yes, I'll add it to the supply order.\" — [Câu trần thuật / hỏi gián tiếp trong hội thoại ngắn]. Chọn phương án phản hồi khớp ngữ cảnh và loại trừ bẫy lặp từ."
+    },
+    {
+      "id": "ocean_p2_029",
+      "part": 2,
+      "topic": "Hỏi & Đáp (Open TOEIC)",
+      "difficulty": "400+",
+      "accent": "US",
+      "audioMode": "speech",
+      "audio_url": "",
+      "q": "Which candidate has the most management experience?",
+      "audioScript": "Which candidate has the most management experience? A. The one who worked in Toronto. B. At the interview tomorrow. C. About six years ago.",
+      "transcript": "Which candidate has the most management experience?\n(A) The one who worked in Toronto.\n(B) At the interview tomorrow.\n(C) About six years ago.",
+      "options": [
+        "A. The one who worked in Toronto.",
+        "B. At the interview tomorrow.",
+        "C. About six years ago."
+      ],
+      "ans": 0,
+      "ansLetter": "A",
+      "explanation_vi": "Đáp án đúng: (A) \"The one who worked in Toronto.\" — [Câu hỏi Wh- (xác định đối tượng/sự việc)]. Chọn phương án phản hồi khớp ngữ cảnh và loại trừ bẫy lặp từ."
+    },
+    {
+      "id": "ocean_p2_030",
+      "part": 2,
+      "topic": "Hỏi & Đáp (Open TOEIC)",
+      "difficulty": "550+",
+      "accent": "US",
+      "audioMode": "speech",
+      "audio_url": "",
+      "q": "Has the customer confirmed the delivery address?",
+      "audioScript": "Has the customer confirmed the delivery address? A. Not yet, so I sent another e-mail. B. The delivery truck is outside. C. Yes, the package is heavy.",
+      "transcript": "Has the customer confirmed the delivery address?\n(A) Not yet, so I sent another e-mail.\n(B) The delivery truck is outside.\n(C) Yes, the package is heavy.",
+      "options": [
+        "A. Not yet, so I sent another e-mail.",
+        "B. The delivery truck is outside.",
+        "C. Yes, the package is heavy."
+      ],
+      "ans": 0,
+      "ansLetter": "A",
+      "explanation_vi": "Đáp án đúng: (A) \"Not yet, so I sent another e-mail.\" — [Câu hỏi Yes/No hoặc đề nghị]. Chọn phương án phản hồi khớp ngữ cảnh và loại trừ bẫy lặp từ."
+    },
+    {
+      "id": "ocean_p2_031",
+      "part": 2,
+      "topic": "Hỏi & Đáp (Open TOEIC)",
+      "difficulty": "400+",
+      "accent": "US",
+      "audioMode": "speech",
+      "audio_url": "",
+      "q": "Where should I leave the completed forms?",
+      "audioScript": "Where should I leave the completed forms? A. In the tray beside my desk. B. They were completed yesterday. C. About five pages.",
+      "transcript": "Where should I leave the completed forms?\n(A) In the tray beside my desk.\n(B) They were completed yesterday.\n(C) About five pages.",
+      "options": [
+        "A. In the tray beside my desk.",
+        "B. They were completed yesterday.",
+        "C. About five pages."
+      ],
+      "ans": 0,
+      "ansLetter": "A",
+      "explanation_vi": "Đáp án đúng: (A) \"In the tray beside my desk.\" — [Câu hỏi Where (hỏi địa điểm)]. Chọn phương án phản hồi khớp ngữ cảnh và loại trừ bẫy lặp từ."
+    },
+    {
+      "id": "ocean_p2_032",
+      "part": 2,
+      "topic": "Hỏi & Đáp (Open TOEIC)",
+      "difficulty": "550+",
+      "accent": "US",
+      "audioMode": "speech",
+      "audio_url": "",
+      "q": "Would it be possible to extend the deadline?",
+      "audioScript": "Would it be possible to extend the deadline? A. I can ask the project manager. B. The deadline was printed clearly. C. We submitted three copies.",
+      "transcript": "Would it be possible to extend the deadline?\n(A) I can ask the project manager.\n(B) The deadline was printed clearly.\n(C) We submitted three copies.",
+      "options": [
+        "A. I can ask the project manager.",
+        "B. The deadline was printed clearly.",
+        "C. We submitted three copies."
+      ],
+      "ans": 0,
+      "ansLetter": "A",
+      "explanation_vi": "Đáp án đúng: (A) \"I can ask the project manager.\" — [Câu hỏi Yes/No hoặc đề nghị]. Chọn phương án phản hồi khớp ngữ cảnh và loại trừ bẫy lặp từ."
+    },
+    {
+      "id": "ocean_p2_033",
+      "part": 2,
+      "topic": "Hỏi & Đáp (Open TOEIC)",
+      "difficulty": "400+",
+      "accent": "US",
+      "audioMode": "speech",
+      "audio_url": "",
+      "q": "Who approved the revised advertising budget?",
+      "audioScript": "Who approved the revised advertising budget? A. The finance director did. B. It was revised twice. C. For the online campaign.",
+      "transcript": "Who approved the revised advertising budget?\n(A) The finance director did.\n(B) It was revised twice.\n(C) For the online campaign.",
+      "options": [
+        "A. The finance director did.",
+        "B. It was revised twice.",
+        "C. For the online campaign."
+      ],
+      "ans": 0,
+      "ansLetter": "A",
+      "explanation_vi": "Đáp án đúng: (A) \"The finance director did.\" — [Câu hỏi Who (hỏi người)]. Chọn phương án phản hồi khớp ngữ cảnh và loại trừ bẫy lặp từ."
+    },
+    {
+      "id": "ocean_p2_034",
+      "part": 2,
+      "topic": "Hỏi & Đáp (Open TOEIC)",
+      "difficulty": "550+",
+      "accent": "US",
+      "audioMode": "speech",
+      "audio_url": "",
+      "q": "Why hasn't the replacement part arrived?",
+      "audioScript": "Why hasn't the replacement part arrived? A. The supplier shipped it to the wrong address. B. It fits this machine. C. We ordered two parts.",
+      "transcript": "Why hasn't the replacement part arrived?\n(A) The supplier shipped it to the wrong address.\n(B) It fits this machine.\n(C) We ordered two parts.",
+      "options": [
+        "A. The supplier shipped it to the wrong address.",
+        "B. It fits this machine.",
+        "C. We ordered two parts."
+      ],
+      "ans": 0,
+      "ansLetter": "A",
+      "explanation_vi": "Đáp án đúng: (A) \"The supplier shipped it to the wrong address.\" — [Câu hỏi Why (hỏi lý do)]. Chọn phương án phản hồi khớp ngữ cảnh và loại trừ bẫy lặp từ."
+    },
+    {
+      "id": "ocean_p2_035",
+      "part": 2,
+      "topic": "Hỏi & Đáp (Open TOEIC)",
+      "difficulty": "400+",
+      "accent": "US",
+      "audioMode": "speech",
+      "audio_url": "",
+      "q": "How much does the express delivery service cost?",
+      "audioScript": "How much does the express delivery service cost? A. An additional twelve dollars. B. It arrives tomorrow morning. C. At the service counter.",
+      "transcript": "How much does the express delivery service cost?\n(A) An additional twelve dollars.\n(B) It arrives tomorrow morning.\n(C) At the service counter.",
+      "options": [
+        "A. An additional twelve dollars.",
+        "B. It arrives tomorrow morning.",
+        "C. At the service counter."
+      ],
+      "ans": 0,
+      "ansLetter": "A",
+      "explanation_vi": "Đáp án đúng: (A) \"An additional twelve dollars.\" — [Câu hỏi How (hỏi cách thức/số lượng/thời lượng)]. Chọn phương án phản hồi khớp ngữ cảnh và loại trừ bẫy lặp từ."
+    },
+    {
+      "id": "ocean_p2_036",
+      "part": 2,
+      "topic": "Hỏi & Đáp (Open TOEIC)",
+      "difficulty": "550+",
+      "accent": "US",
+      "audioMode": "speech",
+      "audio_url": "",
+      "q": "Is there enough time to review the contract today?",
+      "audioScript": "Is there enough time to review the contract today? A. Yes, if we start before lunch. B. The contract has ten pages. C. I reviewed the schedule.",
+      "transcript": "Is there enough time to review the contract today?\n(A) Yes, if we start before lunch.\n(B) The contract has ten pages.\n(C) I reviewed the schedule.",
+      "options": [
+        "A. Yes, if we start before lunch.",
+        "B. The contract has ten pages.",
+        "C. I reviewed the schedule."
+      ],
+      "ans": 0,
+      "ansLetter": "A",
+      "explanation_vi": "Đáp án đúng: (A) \"Yes, if we start before lunch.\" — [Câu hỏi Yes/No hoặc đề nghị]. Chọn phương án phản hồi khớp ngữ cảnh và loại trừ bẫy lặp từ."
+    },
+    {
+      "id": "ocean_p2_037",
+      "part": 2,
+      "topic": "Hỏi & Đáp (Open TOEIC)",
+      "difficulty": "550+",
+      "accent": "US",
+      "audioMode": "speech",
+      "audio_url": "",
+      "q": "Didn't you reserve the conference room?",
+      "audioScript": "Didn't you reserve the conference room? A. I tried, but it was already booked. B. The conference lasted two hours. C. The room is on the fifth floor.",
+      "transcript": "Didn't you reserve the conference room?\n(A) I tried, but it was already booked.\n(B) The conference lasted two hours.\n(C) The room is on the fifth floor.",
+      "options": [
+        "A. I tried, but it was already booked.",
+        "B. The conference lasted two hours.",
+        "C. The room is on the fifth floor."
+      ],
+      "ans": 0,
+      "ansLetter": "A",
+      "explanation_vi": "Đáp án đúng: (A) \"I tried, but it was already booked.\" — [Câu trần thuật / hỏi gián tiếp trong hội thoại ngắn]. Chọn phương án phản hồi khớp ngữ cảnh và loại trừ bẫy lặp từ."
+    },
+    {
+      "id": "ocean_p2_038",
+      "part": 2,
+      "topic": "Hỏi & Đáp (Open TOEIC)",
+      "difficulty": "400+",
+      "accent": "US",
+      "audioMode": "speech",
+      "audio_url": "",
+      "q": "When are the new interns starting?",
+      "audioScript": "When are the new interns starting? A. On the first Monday in June. B. In the human resources office. C. There are four interns.",
+      "transcript": "When are the new interns starting?\n(A) On the first Monday in June.\n(B) In the human resources office.\n(C) There are four interns.",
+      "options": [
+        "A. On the first Monday in June.",
+        "B. In the human resources office.",
+        "C. There are four interns."
+      ],
+      "ans": 0,
+      "ansLetter": "A",
+      "explanation_vi": "Đáp án đúng: (A) \"On the first Monday in June.\" — [Câu hỏi When (hỏi thời gian)]. Chọn phương án phản hồi khớp ngữ cảnh và loại trừ bẫy lặp từ."
+    },
+    {
+      "id": "ocean_p2_039",
+      "part": 2,
+      "topic": "Hỏi & Đáp (Open TOEIC)",
+      "difficulty": "550+",
+      "accent": "US",
+      "audioMode": "speech",
+      "audio_url": "",
+      "q": "Why don't I send you the updated price list?",
+      "audioScript": "Why don't I send you the updated price list? A. Thanks, that would be useful. B. Prices rose last month. C. The list is alphabetical.",
+      "transcript": "Why don't I send you the updated price list?\n(A) Thanks, that would be useful.\n(B) Prices rose last month.\n(C) The list is alphabetical.",
+      "options": [
+        "A. Thanks, that would be useful.",
+        "B. Prices rose last month.",
+        "C. The list is alphabetical."
+      ],
+      "ans": 0,
+      "ansLetter": "A",
+      "explanation_vi": "Đáp án đúng: (A) \"Thanks, that would be useful.\" — [Câu hỏi Why (hỏi lý do)]. Chọn phương án phản hồi khớp ngữ cảnh và loại trừ bẫy lặp từ."
+    },
+    {
+      "id": "ocean_p2_040",
+      "part": 2,
+      "topic": "Hỏi & Đáp (Open TOEIC)",
+      "difficulty": "400+",
+      "accent": "US",
+      "audioMode": "speech",
+      "audio_url": "",
+      "q": "Which elevator goes to the rooftop restaurant?",
+      "audioScript": "Which elevator goes to the rooftop restaurant? A. The one on the far left. B. At seven o'clock. C. The restaurant is crowded.",
+      "transcript": "Which elevator goes to the rooftop restaurant?\n(A) The one on the far left.\n(B) At seven o'clock.\n(C) The restaurant is crowded.",
+      "options": [
+        "A. The one on the far left.",
+        "B. At seven o'clock.",
+        "C. The restaurant is crowded."
+      ],
+      "ans": 0,
+      "ansLetter": "A",
+      "explanation_vi": "Đáp án đúng: (A) \"The one on the far left.\" — [Câu hỏi Wh- (xác định đối tượng/sự việc)]. Chọn phương án phản hồi khớp ngữ cảnh và loại trừ bẫy lặp từ."
+    },
+    {
+      "id": "ocean_p2_041",
+      "part": 2,
+      "topic": "Hỏi & Đáp (Open TOEIC)",
+      "difficulty": "550+",
+      "accent": "US",
+      "audioMode": "speech",
+      "audio_url": "",
+      "q": "Could you check whether the client received our proposal?",
+      "audioScript": "Could you check whether the client received our proposal? A. Sure, I'll call this afternoon. B. The proposal is well written. C. We received two packages.",
+      "transcript": "Could you check whether the client received our proposal?\n(A) Sure, I'll call this afternoon.\n(B) The proposal is well written.\n(C) We received two packages.",
+      "options": [
+        "A. Sure, I'll call this afternoon.",
+        "B. The proposal is well written.",
+        "C. We received two packages."
+      ],
+      "ans": 0,
+      "ansLetter": "A",
+      "explanation_vi": "Đáp án đúng: (A) \"Sure, I'll call this afternoon.\" — [Câu hỏi Yes/No hoặc đề nghị]. Chọn phương án phản hồi khớp ngữ cảnh và loại trừ bẫy lặp từ."
+    },
+    {
+      "id": "ocean_p2_042",
+      "part": 2,
+      "topic": "Hỏi & Đáp (Open TOEIC)",
+      "difficulty": "400+",
+      "accent": "US",
+      "audioMode": "speech",
+      "audio_url": "",
+      "q": "How did you hear about the job opening?",
+      "audioScript": "How did you hear about the job opening? A. A former colleague told me. B. The interview is on Friday. C. It is a full-time position.",
+      "transcript": "How did you hear about the job opening?\n(A) A former colleague told me.\n(B) The interview is on Friday.\n(C) It is a full-time position.",
+      "options": [
+        "A. A former colleague told me.",
+        "B. The interview is on Friday.",
+        "C. It is a full-time position."
+      ],
+      "ans": 0,
+      "ansLetter": "A",
+      "explanation_vi": "Đáp án đúng: (A) \"A former colleague told me.\" — [Câu hỏi How (hỏi cách thức/số lượng/thời lượng)]. Chọn phương án phản hồi khớp ngữ cảnh và loại trừ bẫy lặp từ."
+    },
+    {
+      "id": "ocean_p2_043",
+      "part": 2,
+      "topic": "Hỏi & Đáp (Open TOEIC)",
+      "difficulty": "550+",
+      "accent": "US",
+      "audioMode": "speech",
+      "audio_url": "",
+      "q": "Should we print the handouts in color?",
+      "audioScript": "Should we print the handouts in color? A. Only the charts need to be in color. B. The printer uses less paper. C. I handed them out yesterday.",
+      "transcript": "Should we print the handouts in color?\n(A) Only the charts need to be in color.\n(B) The printer uses less paper.\n(C) I handed them out yesterday.",
+      "options": [
+        "A. Only the charts need to be in color.",
+        "B. The printer uses less paper.",
+        "C. I handed them out yesterday."
+      ],
+      "ans": 0,
+      "ansLetter": "A",
+      "explanation_vi": "Đáp án đúng: (A) \"Only the charts need to be in color.\" — [Câu hỏi Yes/No hoặc đề nghị]. Chọn phương án phản hồi khớp ngữ cảnh và loại trừ bẫy lặp từ."
+    },
+    {
+      "id": "ocean_p2_044",
+      "part": 2,
+      "topic": "Hỏi & Đáp (Open TOEIC)",
+      "difficulty": "400+",
+      "accent": "US",
+      "audioMode": "speech",
+      "audio_url": "",
+      "q": "Where can guests store their luggage?",
+      "audioScript": "Where can guests store their luggage? A. At the reception desk. B. The suitcase is very heavy. C. They arrived by train.",
+      "transcript": "Where can guests store their luggage?\n(A) At the reception desk.\n(B) The suitcase is very heavy.\n(C) They arrived by train.",
+      "options": [
+        "A. At the reception desk.",
+        "B. The suitcase is very heavy.",
+        "C. They arrived by train."
+      ],
+      "ans": 0,
+      "ansLetter": "A",
+      "explanation_vi": "Đáp án đúng: (A) \"At the reception desk.\" — [Câu hỏi Where (hỏi địa điểm)]. Chọn phương án phản hồi khớp ngữ cảnh và loại trừ bẫy lặp từ."
+    },
+    {
+      "id": "ocean_p2_045",
+      "part": 2,
+      "topic": "Hỏi & Đáp (Open TOEIC)",
+      "difficulty": "550+",
+      "accent": "US",
+      "audioMode": "speech",
+      "audio_url": "",
+      "q": "Hasn't the maintenance inspection finished yet?",
+      "audioScript": "Hasn't the maintenance inspection finished yet? A. No, it will continue for another hour. B. The inspector signed the form. C. Yes, the equipment is new.",
+      "transcript": "Hasn't the maintenance inspection finished yet?\n(A) No, it will continue for another hour.\n(B) The inspector signed the form.\n(C) Yes, the equipment is new.",
+      "options": [
+        "A. No, it will continue for another hour.",
+        "B. The inspector signed the form.",
+        "C. Yes, the equipment is new."
+      ],
+      "ans": 0,
+      "ansLetter": "A",
+      "explanation_vi": "Đáp án đúng: (A) \"No, it will continue for another hour.\" — [Câu trần thuật / hỏi gián tiếp trong hội thoại ngắn]. Chọn phương án phản hồi khớp ngữ cảnh và loại trừ bẫy lặp từ."
+    },
+    {
+      "id": "ocean_p2_046",
+      "part": 2,
+      "topic": "Hỏi & Đáp (Open TOEIC)",
+      "difficulty": "400+",
+      "accent": "US",
+      "audioMode": "speech",
+      "audio_url": "",
+      "q": "How many people registered for the workshop?",
+      "audioScript": "How many people registered for the workshop? A. Nearly sixty. B. For two days. C. In the training center.",
+      "transcript": "How many people registered for the workshop?\n(A) Nearly sixty.\n(B) For two days.\n(C) In the training center.",
+      "options": [
+        "A. Nearly sixty.",
+        "B. For two days.",
+        "C. In the training center."
+      ],
+      "ans": 0,
+      "ansLetter": "A",
+      "explanation_vi": "Đáp án đúng: (A) \"Nearly sixty.\" — [Câu hỏi How (hỏi cách thức/số lượng/thời lượng)]. Chọn phương án phản hồi khớp ngữ cảnh và loại trừ bẫy lặp từ."
+    },
+    {
+      "id": "ocean_p2_047",
+      "part": 2,
+      "topic": "Hỏi & Đáp (Open TOEIC)",
+      "difficulty": "550+",
+      "accent": "US",
+      "audioMode": "speech",
+      "audio_url": "",
+      "q": "Would you prefer a printed receipt or an e-mail copy?",
+      "audioScript": "Would you prefer a printed receipt or an e-mail copy? A. An e-mail copy, please. B. The payment was approved. C. I copied the document.",
+      "transcript": "Would you prefer a printed receipt or an e-mail copy?\n(A) An e-mail copy, please.\n(B) The payment was approved.\n(C) I copied the document.",
+      "options": [
+        "A. An e-mail copy, please.",
+        "B. The payment was approved.",
+        "C. I copied the document."
+      ],
+      "ans": 0,
+      "ansLetter": "A",
+      "explanation_vi": "Đáp án đúng: (A) \"An e-mail copy, please.\" — [Câu hỏi lựa chọn (A or B)]. Chọn phương án phản hồi khớp ngữ cảnh và loại trừ bẫy lặp từ."
+    },
+    {
+      "id": "ocean_p2_048",
+      "part": 2,
+      "topic": "Hỏi & Đáp (Open TOEIC)",
+      "difficulty": "400+",
+      "accent": "US",
+      "audioMode": "speech",
+      "audio_url": "",
+      "q": "Why is the front entrance closed?",
+      "audioScript": "Why is the front entrance closed? A. The floor is being repaired. B. It closes at six. C. Use the front entrance.",
+      "transcript": "Why is the front entrance closed?\n(A) The floor is being repaired.\n(B) It closes at six.\n(C) Use the front entrance.",
+      "options": [
+        "A. The floor is being repaired.",
+        "B. It closes at six.",
+        "C. Use the front entrance."
+      ],
+      "ans": 0,
+      "ansLetter": "A",
+      "explanation_vi": "Đáp án đúng: (A) \"The floor is being repaired.\" — [Câu hỏi Why (hỏi lý do)]. Chọn phương án phản hồi khớp ngữ cảnh và loại trừ bẫy lặp từ."
+    },
+    {
+      "id": "ocean_p2_049",
+      "part": 2,
+      "topic": "Hỏi & Đáp (Open TOEIC)",
+      "difficulty": "550+",
+      "accent": "US",
+      "audioMode": "speech",
+      "audio_url": "",
+      "q": "May I borrow your access card for a moment?",
+      "audioScript": "May I borrow your access card for a moment? A. I'm sorry, cards can't be shared. B. The card reader is downstairs. C. I borrowed a laptop.",
+      "transcript": "May I borrow your access card for a moment?\n(A) I'm sorry, cards can't be shared.\n(B) The card reader is downstairs.\n(C) I borrowed a laptop.",
+      "options": [
+        "A. I'm sorry, cards can't be shared.",
+        "B. The card reader is downstairs.",
+        "C. I borrowed a laptop."
+      ],
+      "ans": 0,
+      "ansLetter": "A",
+      "explanation_vi": "Đáp án đúng: (A) \"I'm sorry, cards can't be shared.\" — [Câu hỏi Yes/No hoặc đề nghị]. Chọn phương án phản hồi khớp ngữ cảnh và loại trừ bẫy lặp từ."
+    },
+    {
+      "id": "ocean_p2_050",
+      "part": 2,
+      "topic": "Hỏi & Đáp (Open TOEIC)",
+      "difficulty": "400+",
+      "accent": "US",
+      "audioMode": "speech",
+      "audio_url": "",
+      "q": "What time does the customer service desk open?",
+      "audioScript": "What time does the customer service desk open? A. At eight thirty. B. Near the main lobby. C. The representative was helpful.",
+      "transcript": "What time does the customer service desk open?\n(A) At eight thirty.\n(B) Near the main lobby.\n(C) The representative was helpful.",
+      "options": [
+        "A. At eight thirty.",
+        "B. Near the main lobby.",
+        "C. The representative was helpful."
+      ],
+      "ans": 0,
+      "ansLetter": "A",
+      "explanation_vi": "Đáp án đúng: (A) \"At eight thirty.\" — [Câu hỏi When (hỏi thời gian)]. Chọn phương án phản hồi khớp ngữ cảnh và loại trừ bẫy lặp từ."
+    },
+    {
+      "id": "ocean_p2_051",
+      "part": 2,
+      "topic": "Hỏi & Đáp (Open TOEIC)",
+      "difficulty": "400+",
+      "accent": "US",
+      "audioMode": "speech",
+      "audio_url": "",
+      "q": "Where is the visitor parking area?",
+      "audioScript": "Where is the visitor parking area? A. Behind the main building. B. The visitor arrived early. C. Parking is free today.",
+      "transcript": "Where is the visitor parking area?\n(A) Behind the main building.\n(B) The visitor arrived early.\n(C) Parking is free today.",
+      "options": [
+        "A. Behind the main building.",
+        "B. The visitor arrived early.",
+        "C. Parking is free today."
+      ],
+      "ans": 0,
+      "ansLetter": "A",
+      "explanation_vi": "Đáp án đúng: (A) \"Behind the main building.\" — [Câu hỏi Where (hỏi địa điểm)]. Chọn phương án phản hồi khớp ngữ cảnh và loại trừ bẫy lặp từ."
+    },
+    {
+      "id": "ocean_p2_052",
+      "part": 2,
+      "topic": "Hỏi & Đáp (Open TOEIC)",
+      "difficulty": "550+",
+      "accent": "US",
+      "audioMode": "speech",
+      "audio_url": "",
+      "q": "Would you be able to review this estimate today?",
+      "audioScript": "Would you be able to review this estimate today? A. I should have time after lunch. B. The estimate was accurate. C. It costs about two hundred dollars.",
+      "transcript": "Would you be able to review this estimate today?\n(A) I should have time after lunch.\n(B) The estimate was accurate.\n(C) It costs about two hundred dollars.",
+      "options": [
+        "A. I should have time after lunch.",
+        "B. The estimate was accurate.",
+        "C. It costs about two hundred dollars."
+      ],
+      "ans": 0,
+      "ansLetter": "A",
+      "explanation_vi": "Đáp án đúng: (A) \"I should have time after lunch.\" — [Câu hỏi Yes/No hoặc đề nghị]. Chọn phương án phản hồi khớp ngữ cảnh và loại trừ bẫy lặp từ."
+    },
+    {
+      "id": "ocean_p2_053",
+      "part": 2,
+      "topic": "Hỏi & Đáp (Open TOEIC)",
+      "difficulty": "400+",
+      "accent": "US",
+      "audioMode": "speech",
+      "audio_url": "",
+      "q": "Who is responsible for updating the website?",
+      "audioScript": "Who is responsible for updating the website? A. The digital marketing team. B. It was updated yesterday. C. On the company server.",
+      "transcript": "Who is responsible for updating the website?\n(A) The digital marketing team.\n(B) It was updated yesterday.\n(C) On the company server.",
+      "options": [
+        "A. The digital marketing team.",
+        "B. It was updated yesterday.",
+        "C. On the company server."
+      ],
+      "ans": 0,
+      "ansLetter": "A",
+      "explanation_vi": "Đáp án đúng: (A) \"The digital marketing team.\" — [Câu hỏi Who (hỏi người)]. Chọn phương án phản hồi khớp ngữ cảnh và loại trừ bẫy lặp từ."
+    },
+    {
+      "id": "ocean_p2_054",
+      "part": 2,
+      "topic": "Hỏi & Đáp (Open TOEIC)",
+      "difficulty": "550+",
+      "accent": "US",
+      "audioMode": "speech",
+      "audio_url": "",
+      "q": "Why was my membership renewal rejected?",
+      "audioScript": "Why was my membership renewal rejected? A. The payment information was incomplete. B. Your membership lasts a year. C. The form is at the front desk.",
+      "transcript": "Why was my membership renewal rejected?\n(A) The payment information was incomplete.\n(B) Your membership lasts a year.\n(C) The form is at the front desk.",
+      "options": [
+        "A. The payment information was incomplete.",
+        "B. Your membership lasts a year.",
+        "C. The form is at the front desk."
+      ],
+      "ans": 0,
+      "ansLetter": "A",
+      "explanation_vi": "Đáp án đúng: (A) \"The payment information was incomplete.\" — [Câu hỏi Why (hỏi lý do)]. Chọn phương án phản hồi khớp ngữ cảnh và loại trừ bẫy lặp từ."
+    },
+    {
+      "id": "ocean_p2_055",
+      "part": 2,
+      "topic": "Hỏi & Đáp (Open TOEIC)",
+      "difficulty": "400+",
+      "accent": "US",
+      "audioMode": "speech",
+      "audio_url": "",
+      "q": "How soon can the repairs be completed?",
+      "audioScript": "How soon can the repairs be completed? A. By the end of the day. B. The repair shop is nearby. C. Two machines were damaged.",
+      "transcript": "How soon can the repairs be completed?\n(A) By the end of the day.\n(B) The repair shop is nearby.\n(C) Two machines were damaged.",
+      "options": [
+        "A. By the end of the day.",
+        "B. The repair shop is nearby.",
+        "C. Two machines were damaged."
+      ],
+      "ans": 0,
+      "ansLetter": "A",
+      "explanation_vi": "Đáp án đúng: (A) \"By the end of the day.\" — [Câu hỏi How (hỏi cách thức/số lượng/thời lượng)]. Chọn phương án phản hồi khớp ngữ cảnh và loại trừ bẫy lặp từ."
+    },
+    {
+      "id": "ocean_p2_056",
+      "part": 2,
+      "topic": "Hỏi & Đáp (Open TOEIC)",
+      "difficulty": "550+",
+      "accent": "US",
+      "audioMode": "speech",
+      "audio_url": "",
+      "q": "Haven't the conference badges been printed?",
+      "audioScript": "Haven't the conference badges been printed? A. No, the final guest list just arrived. B. The badge has a blue border. C. They were on the conference table.",
+      "transcript": "Haven't the conference badges been printed?\n(A) No, the final guest list just arrived.\n(B) The badge has a blue border.\n(C) They were on the conference table.",
+      "options": [
+        "A. No, the final guest list just arrived.",
+        "B. The badge has a blue border.",
+        "C. They were on the conference table."
+      ],
+      "ans": 0,
+      "ansLetter": "A",
+      "explanation_vi": "Đáp án đúng: (A) \"No, the final guest list just arrived.\" — [Câu trần thuật / hỏi gián tiếp trong hội thoại ngắn]. Chọn phương án phản hồi khớp ngữ cảnh và loại trừ bẫy lặp từ."
+    },
+    {
+      "id": "ocean_p2_057",
+      "part": 2,
+      "topic": "Hỏi & Đáp (Open TOEIC)",
+      "difficulty": "400+",
+      "accent": "US",
+      "audioMode": "speech",
+      "audio_url": "",
+      "q": "Which floor is the legal department on?",
+      "audioScript": "Which floor is the legal department on? A. The seventh floor. B. The elevator is on the right. C. There are twelve departments.",
+      "transcript": "Which floor is the legal department on?\n(A) The seventh floor.\n(B) The elevator is on the right.\n(C) There are twelve departments.",
+      "options": [
+        "A. The seventh floor.",
+        "B. The elevator is on the right.",
+        "C. There are twelve departments."
+      ],
+      "ans": 0,
+      "ansLetter": "A",
+      "explanation_vi": "Đáp án đúng: (A) \"The seventh floor.\" — [Câu hỏi Wh- (xác định đối tượng/sự việc)]. Chọn phương án phản hồi khớp ngữ cảnh và loại trừ bẫy lặp từ."
+    },
+    {
+      "id": "ocean_p2_058",
+      "part": 2,
+      "topic": "Hỏi & Đáp (Open TOEIC)",
+      "difficulty": "550+",
+      "accent": "US",
+      "audioMode": "speech",
+      "audio_url": "",
+      "q": "Could I exchange this jacket for a larger size?",
+      "audioScript": "Could I exchange this jacket for a larger size? A. Certainly, if you have the receipt. B. The jacket is on sale. C. The fitting room is occupied.",
+      "transcript": "Could I exchange this jacket for a larger size?\n(A) Certainly, if you have the receipt.\n(B) The jacket is on sale.\n(C) The fitting room is occupied.",
+      "options": [
+        "A. Certainly, if you have the receipt.",
+        "B. The jacket is on sale.",
+        "C. The fitting room is occupied."
+      ],
+      "ans": 0,
+      "ansLetter": "A",
+      "explanation_vi": "Đáp án đúng: (A) \"Certainly, if you have the receipt.\" — [Câu hỏi Yes/No hoặc đề nghị]. Chọn phương án phản hồi khớp ngữ cảnh và loại trừ bẫy lặp từ."
+    },
+    {
+      "id": "ocean_p2_059",
+      "part": 2,
+      "topic": "Hỏi & Đáp (Open TOEIC)",
+      "difficulty": "400+",
+      "accent": "US",
+      "audioMode": "speech",
+      "audio_url": "",
+      "q": "When will the replacement chairs be delivered?",
+      "audioScript": "When will the replacement chairs be delivered? A. On Thursday afternoon. B. Near the loading dock. C. They are more comfortable.",
+      "transcript": "When will the replacement chairs be delivered?\n(A) On Thursday afternoon.\n(B) Near the loading dock.\n(C) They are more comfortable.",
+      "options": [
+        "A. On Thursday afternoon.",
+        "B. Near the loading dock.",
+        "C. They are more comfortable."
+      ],
+      "ans": 0,
+      "ansLetter": "A",
+      "explanation_vi": "Đáp án đúng: (A) \"On Thursday afternoon.\" — [Câu hỏi When (hỏi thời gian)]. Chọn phương án phản hồi khớp ngữ cảnh và loại trừ bẫy lặp từ."
+    },
+    {
+      "id": "ocean_p2_060",
+      "part": 2,
+      "topic": "Hỏi & Đáp (Open TOEIC)",
+      "difficulty": "550+",
+      "accent": "US",
+      "audioMode": "speech",
+      "audio_url": "",
+      "q": "Would you mind checking these figures once more?",
+      "audioScript": "Would you mind checking these figures once more? A. Not at all. I'll review them now. B. The figures increased last year. C. There are twelve figures.",
+      "transcript": "Would you mind checking these figures once more?\n(A) Not at all. I'll review them now.\n(B) The figures increased last year.\n(C) There are twelve figures.",
+      "options": [
+        "A. Not at all. I'll review them now.",
+        "B. The figures increased last year.",
+        "C. There are twelve figures."
+      ],
+      "ans": 0,
+      "ansLetter": "A",
+      "explanation_vi": "Đáp án đúng: (A) \"Not at all. I'll review them now.\" — [Câu hỏi Yes/No hoặc đề nghị]. Chọn phương án phản hồi khớp ngữ cảnh và loại trừ bẫy lặp từ."
+    },
+    {
+      "id": "ocean_p2_061",
+      "part": 2,
+      "topic": "Hỏi & Đáp (Open TOEIC)",
+      "difficulty": "400+",
+      "accent": "US",
+      "audioMode": "speech",
+      "audio_url": "",
+      "q": "Where did Ms. Ito leave the visitor passes?",
+      "audioScript": "Where did Ms. Ito leave the visitor passes? A. At the reception counter. B. She left at five. C. The visitors signed in.",
+      "transcript": "Where did Ms. Ito leave the visitor passes?\n(A) At the reception counter.\n(B) She left at five.\n(C) The visitors signed in.",
+      "options": [
+        "A. At the reception counter.",
+        "B. She left at five.",
+        "C. The visitors signed in."
+      ],
+      "ans": 0,
+      "ansLetter": "A",
+      "explanation_vi": "Đáp án đúng: (A) \"At the reception counter.\" — [Câu hỏi Where (hỏi địa điểm)]. Chọn phương án phản hồi khớp ngữ cảnh và loại trừ bẫy lặp từ."
+    },
+    {
+      "id": "ocean_p2_062",
+      "part": 2,
+      "topic": "Hỏi & Đáp (Open TOEIC)",
+      "difficulty": "550+",
+      "accent": "US",
+      "audioMode": "speech",
+      "audio_url": "",
+      "q": "Why hasn't the advertising copy been approved?",
+      "audioScript": "Why hasn't the advertising copy been approved? A. The legal team requested a revision. B. It was copied in color. C. The advertisement starts tomorrow.",
+      "transcript": "Why hasn't the advertising copy been approved?\n(A) The legal team requested a revision.\n(B) It was copied in color.\n(C) The advertisement starts tomorrow.",
+      "options": [
+        "A. The legal team requested a revision.",
+        "B. It was copied in color.",
+        "C. The advertisement starts tomorrow."
+      ],
+      "ans": 0,
+      "ansLetter": "A",
+      "explanation_vi": "Đáp án đúng: (A) \"The legal team requested a revision.\" — [Câu hỏi Why (hỏi lý do)]. Chọn phương án phản hồi khớp ngữ cảnh và loại trừ bẫy lặp từ."
+    },
+    {
+      "id": "ocean_p2_063",
+      "part": 2,
+      "topic": "Hỏi & Đáp (Open TOEIC)",
+      "difficulty": "400+",
+      "accent": "US",
+      "audioMode": "speech",
+      "audio_url": "",
+      "q": "How often are the fire alarms tested?",
+      "audioScript": "How often are the fire alarms tested? A. Twice a year. B. By the safety officer. C. On every floor.",
+      "transcript": "How often are the fire alarms tested?\n(A) Twice a year.\n(B) By the safety officer.\n(C) On every floor.",
+      "options": [
+        "A. Twice a year.",
+        "B. By the safety officer.",
+        "C. On every floor."
+      ],
+      "ans": 0,
+      "ansLetter": "A",
+      "explanation_vi": "Đáp án đúng: (A) \"Twice a year.\" — [Câu hỏi How (hỏi cách thức/số lượng/thời lượng)]. Chọn phương án phản hồi khớp ngữ cảnh và loại trừ bẫy lặp từ."
+    },
+    {
+      "id": "ocean_p2_064",
+      "part": 2,
+      "topic": "Hỏi & Đáp (Open TOEIC)",
+      "difficulty": "550+",
+      "accent": "US",
+      "audioMode": "speech",
+      "audio_url": "",
+      "q": "Should I reserve the larger meeting room?",
+      "audioScript": "Should I reserve the larger meeting room? A. Yes, we expect about forty guests. B. The room is on the right. C. I attended the meeting.",
+      "transcript": "Should I reserve the larger meeting room?\n(A) Yes, we expect about forty guests.\n(B) The room is on the right.\n(C) I attended the meeting.",
+      "options": [
+        "A. Yes, we expect about forty guests.",
+        "B. The room is on the right.",
+        "C. I attended the meeting."
+      ],
+      "ans": 0,
+      "ansLetter": "A",
+      "explanation_vi": "Đáp án đúng: (A) \"Yes, we expect about forty guests.\" — [Câu hỏi Yes/No hoặc đề nghị]. Chọn phương án phản hồi khớp ngữ cảnh và loại trừ bẫy lặp từ."
+    },
+    {
+      "id": "ocean_p2_065",
+      "part": 2,
+      "topic": "Hỏi & Đáp (Open TOEIC)",
+      "difficulty": "400+",
+      "accent": "US",
+      "audioMode": "speech",
+      "audio_url": "",
+      "q": "Who can authorize an international transfer?",
+      "audioScript": "Who can authorize an international transfer? A. The finance manager. B. It takes three business days. C. At the downtown bank.",
+      "transcript": "Who can authorize an international transfer?\n(A) The finance manager.\n(B) It takes three business days.\n(C) At the downtown bank.",
+      "options": [
+        "A. The finance manager.",
+        "B. It takes three business days.",
+        "C. At the downtown bank."
+      ],
+      "ans": 0,
+      "ansLetter": "A",
+      "explanation_vi": "Đáp án đúng: (A) \"The finance manager.\" — [Câu hỏi Who (hỏi người)]. Chọn phương án phản hồi khớp ngữ cảnh và loại trừ bẫy lặp từ."
+    },
+    {
+      "id": "ocean_p2_066",
+      "part": 2,
+      "topic": "Hỏi & Đáp (Open TOEIC)",
+      "difficulty": "550+",
+      "accent": "US",
+      "audioMode": "speech",
+      "audio_url": "",
+      "q": "Didn't the courier pick up the package this morning?",
+      "audioScript": "Didn't the courier pick up the package this morning? A. No, the pickup was rescheduled. B. The package is lightweight. C. This morning was busy.",
+      "transcript": "Didn't the courier pick up the package this morning?\n(A) No, the pickup was rescheduled.\n(B) The package is lightweight.\n(C) This morning was busy.",
+      "options": [
+        "A. No, the pickup was rescheduled.",
+        "B. The package is lightweight.",
+        "C. This morning was busy."
+      ],
+      "ans": 0,
+      "ansLetter": "A",
+      "explanation_vi": "Đáp án đúng: (A) \"No, the pickup was rescheduled.\" — [Câu trần thuật / hỏi gián tiếp trong hội thoại ngắn]. Chọn phương án phản hồi khớp ngữ cảnh và loại trừ bẫy lặp từ."
+    },
+    {
+      "id": "ocean_p2_067",
+      "part": 2,
+      "topic": "Hỏi & Đáp (Open TOEIC)",
+      "difficulty": "400+",
+      "accent": "US",
+      "audioMode": "speech",
+      "audio_url": "",
+      "q": "Which version of the report should I print?",
+      "audioScript": "Which version of the report should I print? A. The one marked final. B. At the copy center. C. About thirty pages.",
+      "transcript": "Which version of the report should I print?\n(A) The one marked final.\n(B) At the copy center.\n(C) About thirty pages.",
+      "options": [
+        "A. The one marked final.",
+        "B. At the copy center.",
+        "C. About thirty pages."
+      ],
+      "ans": 0,
+      "ansLetter": "A",
+      "explanation_vi": "Đáp án đúng: (A) \"The one marked final.\" — [Câu hỏi Wh- (xác định đối tượng/sự việc)]. Chọn phương án phản hồi khớp ngữ cảnh và loại trừ bẫy lặp từ."
+    },
+    {
+      "id": "ocean_p2_068",
+      "part": 2,
+      "topic": "Hỏi & Đáp (Open TOEIC)",
+      "difficulty": "550+",
+      "accent": "US",
+      "audioMode": "speech",
+      "audio_url": "",
+      "q": "Could we move the appointment to Friday morning?",
+      "audioScript": "Could we move the appointment to Friday morning? A. Let me check the consultant's schedule. B. Friday is the fifth day. C. The appointment lasted an hour.",
+      "transcript": "Could we move the appointment to Friday morning?\n(A) Let me check the consultant's schedule.\n(B) Friday is the fifth day.\n(C) The appointment lasted an hour.",
+      "options": [
+        "A. Let me check the consultant's schedule.",
+        "B. Friday is the fifth day.",
+        "C. The appointment lasted an hour."
+      ],
+      "ans": 0,
+      "ansLetter": "A",
+      "explanation_vi": "Đáp án đúng: (A) \"Let me check the consultant's schedule.\" — [Câu hỏi Yes/No hoặc đề nghị]. Chọn phương án phản hồi khớp ngữ cảnh và loại trừ bẫy lặp từ."
+    },
+    {
+      "id": "ocean_p2_069",
+      "part": 2,
+      "topic": "Hỏi & Đáp (Open TOEIC)",
+      "difficulty": "550+",
+      "accent": "US",
+      "audioMode": "speech",
+      "audio_url": "",
+      "q": "When will the replacement sensor be delivered?",
+      "audioScript": "When will the replacement sensor be delivered? A. The vendor said it would arrive by Friday. B. Yes, the meeting room is upstairs. C. I usually take the express train.",
+      "transcript": "When will the replacement sensor be delivered?\n(A) The vendor said it would arrive by Friday.\n(B) Yes, the meeting room is upstairs.\n(C) I usually take the express train.",
+      "options": [
+        "A. The vendor said it would arrive by Friday.",
+        "B. Yes, the meeting room is upstairs.",
+        "C. I usually take the express train."
+      ],
+      "ans": 0,
+      "ansLetter": "A",
+      "explanation_vi": "Đáp án đúng: (A) \"The vendor said it would arrive by Friday.\" — [Câu hỏi When (hỏi thời gian)]. Chọn phương án phản hồi khớp ngữ cảnh và loại trừ bẫy lặp từ."
+    },
+    {
+      "id": "ocean_p2_070",
+      "part": 2,
+      "topic": "Hỏi & Đáp (Open TOEIC)",
+      "difficulty": "550+",
+      "accent": "US",
+      "audioMode": "speech",
+      "audio_url": "",
+      "q": "Did you still need me to update the compliance report?",
+      "audioScript": "Did you still need me to update the compliance report? A. No, I already sent the revised file. B. It is located near the service elevator. C. About twelve people attended.",
+      "transcript": "Did you still need me to update the compliance report?\n(A) No, I already sent the revised file.\n(B) It is located near the service elevator.\n(C) About twelve people attended.",
+      "options": [
+        "A. No, I already sent the revised file.",
+        "B. It is located near the service elevator.",
+        "C. About twelve people attended."
+      ],
+      "ans": 0,
+      "ansLetter": "A",
+      "explanation_vi": "Đáp án đúng: (A) \"No, I already sent the revised file.\" — [Câu hỏi Yes/No hoặc đề nghị]. Chọn phương án phản hồi khớp ngữ cảnh và loại trừ bẫy lặp từ."
+    },
+    {
+      "id": "ocean_p2_071",
+      "part": 2,
+      "topic": "Hỏi & Đáp (Open TOEIC)",
+      "difficulty": "700+",
+      "accent": "US",
+      "audioMode": "speech",
+      "audio_url": "",
+      "q": "Why was the mobile-login launch delayed?",
+      "audioScript": "Why was the mobile-login launch delayed? A. Because the encryption test took longer than expected. B. The new badge scanner is beside the entrance. C. I can reserve a larger room.",
+      "transcript": "Why was the mobile-login launch delayed?\n(A) Because the encryption test took longer than expected.\n(B) The new badge scanner is beside the entrance.\n(C) I can reserve a larger room.",
+      "options": [
+        "A. Because the encryption test took longer than expected.",
+        "B. The new badge scanner is beside the entrance.",
+        "C. I can reserve a larger room."
+      ],
+      "ans": 0,
+      "ansLetter": "A",
+      "explanation_vi": "Đáp án đúng: (A) \"Because the encryption test took longer than expected.\" — [Câu hỏi Why (hỏi lý do)]. Chọn phương án phản hồi khớp ngữ cảnh và loại trừ bẫy lặp từ."
+    },
+    {
+      "id": "ocean_p2_072",
+      "part": 2,
+      "topic": "Hỏi & Đáp (Open TOEIC)",
+      "difficulty": "550+",
+      "accent": "US",
+      "audioMode": "speech",
+      "audio_url": "",
+      "q": "Who is coordinating the AI ethics workshop?",
+      "audioScript": "Who is coordinating the AI ethics workshop? A. Please ask Mia; she manages the training calendar. B. Yes, the tablet has a protective case. C. The dashboard was updated twice.",
+      "transcript": "Who is coordinating the AI ethics workshop?\n(A) Please ask Mia; she manages the training calendar.\n(B) Yes, the tablet has a protective case.\n(C) The dashboard was updated twice.",
+      "options": [
+        "A. Please ask Mia; she manages the training calendar.",
+        "B. Yes, the tablet has a protective case.",
+        "C. The dashboard was updated twice."
+      ],
+      "ans": 0,
+      "ansLetter": "A",
+      "explanation_vi": "Đáp án đúng: (A) \"Please ask Mia; she manages the training calendar.\" — [Câu hỏi Who (hỏi người)]. Chọn phương án phản hồi khớp ngữ cảnh và loại trừ bẫy lặp từ."
+    },
+    {
+      "id": "ocean_p2_073",
+      "part": 2,
+      "topic": "Hỏi & Đáp (Open TOEIC)",
+      "difficulty": "550+",
+      "accent": "US",
+      "audioMode": "speech",
+      "audio_url": "",
+      "q": "Did anyone restart the tablet at the registration desk?",
+      "audioScript": "Did anyone restart the tablet at the registration desk? A. I reset the tablet this morning. B. The meeting room seats twelve people. C. Yes, the report was printed yesterday.",
+      "transcript": "Did anyone restart the tablet at the registration desk?\n(A) I reset the tablet this morning.\n(B) The meeting room seats twelve people.\n(C) Yes, the report was printed yesterday.",
+      "options": [
+        "A. I reset the tablet this morning.",
+        "B. The meeting room seats twelve people.",
+        "C. Yes, the report was printed yesterday."
+      ],
+      "ans": 0,
+      "ansLetter": "A",
+      "explanation_vi": "Đáp án đúng: (A) \"I reset the tablet this morning.\" — [Câu hỏi Yes/No hoặc đề nghị]. Chọn phương án phản hồi khớp ngữ cảnh và loại trừ bẫy lặp từ."
+    },
+    {
+      "id": "ocean_p2_074",
+      "part": 2,
+      "topic": "Hỏi & Đáp (Open TOEIC)",
+      "difficulty": "550+",
+      "accent": "US",
+      "audioMode": "speech",
+      "audio_url": "",
+      "q": "When should we begin the product-demo rehearsal?",
+      "audioScript": "When should we begin the product-demo rehearsal? A. Not until the consultant arrives. B. It is made of recycled paper. C. The cafeteria is downstairs.",
+      "transcript": "When should we begin the product-demo rehearsal?\n(A) Not until the consultant arrives.\n(B) It is made of recycled paper.\n(C) The cafeteria is downstairs.",
+      "options": [
+        "A. Not until the consultant arrives.",
+        "B. It is made of recycled paper.",
+        "C. The cafeteria is downstairs."
+      ],
+      "ans": 0,
+      "ansLetter": "A",
+      "explanation_vi": "Đáp án đúng: (A) \"Not until the consultant arrives.\" — [Câu hỏi When (hỏi thời gian)]. Chọn phương án phản hồi khớp ngữ cảnh và loại trừ bẫy lặp từ."
+    },
+    {
+      "id": "ocean_p2_075",
+      "part": 2,
+      "topic": "Hỏi & Đáp (Open TOEIC)",
+      "difficulty": "700+",
+      "accent": "US",
+      "audioMode": "speech",
+      "audio_url": "",
+      "q": "Do all drafts have to be reviewed by legal?",
+      "audioScript": "Do all drafts have to be reviewed by legal? A. Only the final version needs approval. B. I prefer the window seat. C. She bought it near the station.",
+      "transcript": "Do all drafts have to be reviewed by legal?\n(A) Only the final version needs approval.\n(B) I prefer the window seat.\n(C) She bought it near the station.",
+      "options": [
+        "A. Only the final version needs approval.",
+        "B. I prefer the window seat.",
+        "C. She bought it near the station."
+      ],
+      "ans": 0,
+      "ansLetter": "A",
+      "explanation_vi": "Đáp án đúng: (A) \"Only the final version needs approval.\" — [Câu hỏi Yes/No hoặc đề nghị]. Chọn phương án phản hồi khớp ngữ cảnh và loại trừ bẫy lặp từ."
+    },
+    {
+      "id": "ocean_p2_076",
+      "part": 2,
+      "topic": "Hỏi & Đáp (Open TOEIC)",
+      "difficulty": "400+",
+      "accent": "US",
+      "audioMode": "speech",
+      "audio_url": "",
+      "q": "Could you send me the updated invoice template?",
+      "audioScript": "Could you send me the updated invoice template? A. Sure, I can send it now. B. The shipment weighs two kilograms. C. No, the elevator is faster.",
+      "transcript": "Could you send me the updated invoice template?\n(A) Sure, I can send it now.\n(B) The shipment weighs two kilograms.\n(C) No, the elevator is faster.",
+      "options": [
+        "A. Sure, I can send it now.",
+        "B. The shipment weighs two kilograms.",
+        "C. No, the elevator is faster."
+      ],
+      "ans": 0,
+      "ansLetter": "A",
+      "explanation_vi": "Đáp án đúng: (A) \"Sure, I can send it now.\" — [Câu hỏi Yes/No hoặc đề nghị]. Chọn phương án phản hồi khớp ngữ cảnh và loại trừ bẫy lặp từ."
+    },
+    {
+      "id": "ocean_p2_077",
+      "part": 2,
+      "topic": "Hỏi & Đáp (Open TOEIC)",
+      "difficulty": "400+",
+      "accent": "US",
+      "audioMode": "speech",
+      "audio_url": "",
+      "q": "Could you forward the updated agenda to the project team?",
+      "audioScript": "Could you forward the updated agenda to the project team? A. Certainly. I will forward it this afternoon. B. The warranty lasts for two years. C. No, the lobby is on the first floor.",
+      "transcript": "Could you forward the updated agenda to the project team?\n(A) Certainly. I will forward it this afternoon.\n(B) The warranty lasts for two years.\n(C) No, the lobby is on the first floor.",
+      "options": [
+        "A. Certainly. I will forward it this afternoon.",
+        "B. The warranty lasts for two years.",
+        "C. No, the lobby is on the first floor."
+      ],
+      "ans": 0,
+      "ansLetter": "A",
+      "explanation_vi": "Đáp án đúng: (A) \"Certainly. I will forward it this afternoon.\" — [Câu hỏi Yes/No hoặc đề nghị]. Chọn phương án phản hồi khớp ngữ cảnh và loại trừ bẫy lặp từ."
+    },
+    {
+      "id": "ocean_p2_078",
+      "part": 2,
+      "topic": "Hỏi & Đáp (Open TOEIC)",
+      "difficulty": "550+",
+      "accent": "US",
+      "audioMode": "speech",
+      "audio_url": "",
+      "q": "When should we reopen the training room?",
+      "audioScript": "When should we reopen the training room? A. After the safety inspection is complete. B. At the north entrance. C. It was printed in color.",
+      "transcript": "When should we reopen the training room?\n(A) After the safety inspection is complete.\n(B) At the north entrance.\n(C) It was printed in color.",
+      "options": [
+        "A. After the safety inspection is complete.",
+        "B. At the north entrance.",
+        "C. It was printed in color."
+      ],
+      "ans": 0,
+      "ansLetter": "A",
+      "explanation_vi": "Đáp án đúng: (A) \"After the safety inspection is complete.\" — [Câu hỏi When (hỏi thời gian)]. Chọn phương án phản hồi khớp ngữ cảnh và loại trừ bẫy lặp từ."
+    },
+    {
+      "id": "ocean_p2_079",
+      "part": 2,
+      "topic": "Hỏi & Đáp (Open TOEIC)",
+      "difficulty": "550+",
+      "accent": "US",
+      "audioMode": "speech",
+      "audio_url": "",
+      "q": "Where are the signed vendor agreements stored?",
+      "audioScript": "Where are the signed vendor agreements stored? A. In the secure archive room. B. Because the contract was revised. C. She will call the supplier.",
+      "transcript": "Where are the signed vendor agreements stored?\n(A) In the secure archive room.\n(B) Because the contract was revised.\n(C) She will call the supplier.",
+      "options": [
+        "A. In the secure archive room.",
+        "B. Because the contract was revised.",
+        "C. She will call the supplier."
+      ],
+      "ans": 0,
+      "ansLetter": "A",
+      "explanation_vi": "Đáp án đúng: (A) \"In the secure archive room.\" — [Câu hỏi Where (hỏi địa điểm)]. Chọn phương án phản hồi khớp ngữ cảnh và loại trừ bẫy lặp từ."
+    },
+    {
+      "id": "ocean_p2_080",
+      "part": 2,
+      "topic": "Hỏi & Đáp (Open TOEIC)",
+      "difficulty": "700+",
+      "accent": "US",
+      "audioMode": "speech",
+      "audio_url": "",
+      "q": "Who has the latest revenue figures for the investor briefing?",
+      "audioScript": "Who has the latest revenue figures for the investor briefing? A. I think Mr. Alvarez has the latest figures. B. Only two boxes were delivered. C. The cafeteria closes at seven.",
+      "transcript": "Who has the latest revenue figures for the investor briefing?\n(A) I think Mr. Alvarez has the latest figures.\n(B) Only two boxes were delivered.\n(C) The cafeteria closes at seven.",
+      "options": [
+        "A. I think Mr. Alvarez has the latest figures.",
+        "B. Only two boxes were delivered.",
+        "C. The cafeteria closes at seven."
+      ],
+      "ans": 0,
+      "ansLetter": "A",
+      "explanation_vi": "Đáp án đúng: (A) \"I think Mr. Alvarez has the latest figures.\" — [Câu hỏi Who (hỏi người)]. Chọn phương án phản hồi khớp ngữ cảnh và loại trừ bẫy lặp từ."
+    },
+    {
+      "id": "ocean_p2_081",
+      "part": 2,
+      "topic": "Hỏi & Đáp (Open TOEIC)",
+      "difficulty": "400+",
+      "accent": "US",
+      "audioMode": "speech",
+      "audio_url": "",
+      "q": "Is the webinar open to overseas employees?",
+      "audioScript": "Is the webinar open to overseas employees? A. Yes, but only for registered attendees. B. The shuttle leaves from Gate 4. C. I downloaded the template yesterday.",
+      "transcript": "Is the webinar open to overseas employees?\n(A) Yes, but only for registered attendees.\n(B) The shuttle leaves from Gate 4.\n(C) I downloaded the template yesterday.",
+      "options": [
+        "A. Yes, but only for registered attendees.",
+        "B. The shuttle leaves from Gate 4.",
+        "C. I downloaded the template yesterday."
+      ],
+      "ans": 0,
+      "ansLetter": "A",
+      "explanation_vi": "Đáp án đúng: (A) \"Yes, but only for registered attendees.\" — [Câu hỏi Yes/No hoặc đề nghị]. Chọn phương án phản hồi khớp ngữ cảnh và loại trừ bẫy lặp từ."
+    },
+    {
+      "id": "ocean_p2_082",
+      "part": 2,
+      "topic": "Hỏi & Đáp (Open TOEIC)",
+      "difficulty": "550+",
+      "accent": "US",
+      "audioMode": "speech",
+      "audio_url": "",
+      "q": "Should we book a larger conference room for the product demo?",
+      "audioScript": "Should we book a larger conference room for the product demo? A. Good idea. I will reserve a larger one. B. It starts at 8:45 tomorrow. C. The receipt is in the envelope.",
+      "transcript": "Should we book a larger conference room for the product demo?\n(A) Good idea. I will reserve a larger one.\n(B) It starts at 8:45 tomorrow.\n(C) The receipt is in the envelope.",
+      "options": [
+        "A. Good idea. I will reserve a larger one.",
+        "B. It starts at 8:45 tomorrow.",
+        "C. The receipt is in the envelope."
+      ],
+      "ans": 0,
+      "ansLetter": "A",
+      "explanation_vi": "Đáp án đúng: (A) \"Good idea. I will reserve a larger one.\" — [Câu hỏi Yes/No hoặc đề nghị]. Chọn phương án phản hồi khớp ngữ cảnh và loại trừ bẫy lặp từ."
+    },
+    {
+      "id": "ocean_p2_083",
+      "part": 2,
+      "topic": "Hỏi & Đáp (Open TOEIC)",
+      "difficulty": "550+",
+      "accent": "US",
+      "audioMode": "speech",
+      "audio_url": "",
+      "q": "Why is the warehouse tracking system offline?",
+      "audioScript": "Why is the warehouse tracking system offline? A. Because several sensors are being replaced. B. At the west loading dock. C. No, the invoice was approved.",
+      "transcript": "Why is the warehouse tracking system offline?\n(A) Because several sensors are being replaced.\n(B) At the west loading dock.\n(C) No, the invoice was approved.",
+      "options": [
+        "A. Because several sensors are being replaced.",
+        "B. At the west loading dock.",
+        "C. No, the invoice was approved."
+      ],
+      "ans": 0,
+      "ansLetter": "A",
+      "explanation_vi": "Đáp án đúng: (A) \"Because several sensors are being replaced.\" — [Câu hỏi Why (hỏi lý do)]. Chọn phương án phản hồi khớp ngữ cảnh và loại trừ bẫy lặp từ."
+    },
+    {
+      "id": "ocean_p2_084",
+      "part": 2,
+      "topic": "Hỏi & Đáp (Open TOEIC)",
+      "difficulty": "700+",
+      "accent": "US",
+      "audioMode": "speech",
+      "audio_url": "",
+      "q": "Have the laboratory test results arrived?",
+      "audioScript": "Have the laboratory test results arrived? A. Not yet, but I expect them before noon. B. The printer is next to the elevator. C. I chose the vegetarian option.",
+      "transcript": "Have the laboratory test results arrived?\n(A) Not yet, but I expect them before noon.\n(B) The printer is next to the elevator.\n(C) I chose the vegetarian option.",
+      "options": [
+        "A. Not yet, but I expect them before noon.",
+        "B. The printer is next to the elevator.",
+        "C. I chose the vegetarian option."
+      ],
+      "ans": 0,
+      "ansLetter": "A",
+      "explanation_vi": "Đáp án đúng: (A) \"Not yet, but I expect them before noon.\" — [Câu hỏi Yes/No hoặc đề nghị]. Chọn phương án phản hồi khớp ngữ cảnh và loại trừ bẫy lặp từ."
+    },
+    {
+      "id": "ocean_p2_085",
+      "part": 2,
+      "topic": "Hỏi & Đáp (Open TOEIC)",
+      "difficulty": "400+",
+      "accent": "US",
+      "audioMode": "speech",
+      "audio_url": "",
+      "q": "Do you prefer the printed manual or the digital version?",
+      "audioScript": "Do you prefer the printed manual or the digital version? A. The digital version is easier to update. B. It was installed last spring. C. I spoke with the technician.",
+      "transcript": "Do you prefer the printed manual or the digital version?\n(A) The digital version is easier to update.\n(B) It was installed last spring.\n(C) I spoke with the technician.",
+      "options": [
+        "A. The digital version is easier to update.",
+        "B. It was installed last spring.",
+        "C. I spoke with the technician."
+      ],
+      "ans": 0,
+      "ansLetter": "A",
+      "explanation_vi": "Đáp án đúng: (A) \"The digital version is easier to update.\" — [Câu hỏi lựa chọn (A or B)]. Chọn phương án phản hồi khớp ngữ cảnh và loại trừ bẫy lặp từ."
+    },
+    {
+      "id": "ocean_p2_086",
+      "part": 2,
+      "topic": "Hỏi & Đáp (Open TOEIC)",
+      "difficulty": "550+",
+      "accent": "US",
+      "audioMode": "speech",
+      "audio_url": "",
+      "q": "Isn't the marketing proposal due tomorrow?",
+      "audioScript": "Isn't the marketing proposal due tomorrow? A. No, the deadline was extended to Friday. B. The client uses a different password. C. Yes, the projector is very bright.",
+      "transcript": "Isn't the marketing proposal due tomorrow?\n(A) No, the deadline was extended to Friday.\n(B) The client uses a different password.\n(C) Yes, the projector is very bright.",
+      "options": [
+        "A. No, the deadline was extended to Friday.",
+        "B. The client uses a different password.",
+        "C. Yes, the projector is very bright."
+      ],
+      "ans": 0,
+      "ansLetter": "A",
+      "explanation_vi": "Đáp án đúng: (A) \"No, the deadline was extended to Friday.\" — [Câu trần thuật / hỏi gián tiếp trong hội thoại ngắn]. Chọn phương án phản hồi khớp ngữ cảnh và loại trừ bẫy lặp từ."
+    },
+    {
+      "id": "ocean_p2_087",
+      "part": 2,
+      "topic": "Hỏi & Đáp (Open TOEIC)",
+      "difficulty": "550+",
+      "accent": "US",
+      "audioMode": "speech",
+      "audio_url": "",
+      "q": "Who approved the revised travel policy?",
+      "audioScript": "Who approved the revised travel policy? A. The trip takes about three hours. B. Ms. Delgado said she would. C. It is available on the intranet.",
+      "transcript": "Who approved the revised travel policy?\n(A) The trip takes about three hours.\n(B) Ms. Delgado said she would.\n(C) It is available on the intranet.",
+      "options": [
+        "A. The trip takes about three hours.",
+        "B. Ms. Delgado said she would.",
+        "C. It is available on the intranet."
+      ],
+      "ans": 1,
+      "ansLetter": "B",
+      "explanation_vi": "Đáp án đúng: (B) \"Ms. Delgado said she would.\" — [Câu hỏi Who (hỏi người)]. Chọn phương án phản hồi khớp ngữ cảnh và loại trừ bẫy lặp từ."
+    },
+    {
+      "id": "ocean_p2_088",
+      "part": 2,
+      "topic": "Hỏi & Đáp (Open TOEIC)",
+      "difficulty": "550+",
+      "accent": "US",
+      "audioMode": "speech",
+      "audio_url": "",
+      "q": "Why hasn't the courier arrived yet?",
+      "audioScript": "Why hasn't the courier arrived yet? A. At the reception desk. B. Two large envelopes. C. The highway is closed for repairs.",
+      "transcript": "Why hasn't the courier arrived yet?\n(A) At the reception desk.\n(B) Two large envelopes.\n(C) The highway is closed for repairs.",
+      "options": [
+        "A. At the reception desk.",
+        "B. Two large envelopes.",
+        "C. The highway is closed for repairs."
+      ],
+      "ans": 2,
+      "ansLetter": "C",
+      "explanation_vi": "Đáp án đúng: (C) \"The highway is closed for repairs.\" — [Câu hỏi Why (hỏi lý do)]. Chọn phương án phản hồi khớp ngữ cảnh và loại trừ bẫy lặp từ."
+    },
+    {
+      "id": "ocean_p2_089",
+      "part": 2,
+      "topic": "Hỏi & Đáp (Open TOEIC)",
+      "difficulty": "400+",
+      "accent": "US",
+      "audioMode": "speech",
+      "audio_url": "",
+      "q": "Where should I store the replacement filters?",
+      "audioScript": "Where should I store the replacement filters? A. On the shelf beside the maintenance office. B. They were replaced yesterday. C. The air conditioner is quieter now.",
+      "transcript": "Where should I store the replacement filters?\n(A) On the shelf beside the maintenance office.\n(B) They were replaced yesterday.\n(C) The air conditioner is quieter now.",
+      "options": [
+        "A. On the shelf beside the maintenance office.",
+        "B. They were replaced yesterday.",
+        "C. The air conditioner is quieter now."
+      ],
+      "ans": 0,
+      "ansLetter": "A",
+      "explanation_vi": "Đáp án đúng: (A) \"On the shelf beside the maintenance office.\" — [Câu hỏi Where (hỏi địa điểm)]. Chọn phương án phản hồi khớp ngữ cảnh và loại trừ bẫy lặp từ."
+    },
+    {
+      "id": "ocean_p2_090",
+      "part": 2,
+      "topic": "Hỏi & Đáp (Open TOEIC)",
+      "difficulty": "400+",
+      "accent": "US",
+      "audioMode": "speech",
+      "audio_url": "",
+      "q": "Could you send me the revised seating chart?",
+      "audioScript": "Could you send me the revised seating chart? A. The auditorium seats two hundred. B. I'll attach it to an email now. C. No, the meeting starts at nine.",
+      "transcript": "Could you send me the revised seating chart?\n(A) The auditorium seats two hundred.\n(B) I'll attach it to an email now.\n(C) No, the meeting starts at nine.",
+      "options": [
+        "A. The auditorium seats two hundred.",
+        "B. I'll attach it to an email now.",
+        "C. No, the meeting starts at nine."
+      ],
+      "ans": 1,
+      "ansLetter": "B",
+      "explanation_vi": "Đáp án đúng: (B) \"I'll attach it to an email now.\" — [Câu hỏi Yes/No hoặc đề nghị]. Chọn phương án phản hồi khớp ngữ cảnh và loại trừ bẫy lặp từ."
+    },
+    {
+      "id": "ocean_p2_091",
+      "part": 2,
+      "topic": "Hỏi & Đáp (Open TOEIC)",
+      "difficulty": "550+",
+      "accent": "US",
+      "audioMode": "speech",
+      "audio_url": "",
+      "q": "Isn't the copier warranty still valid?",
+      "audioScript": "Isn't the copier warranty still valid? A. The copies are on my desk. B. A technician fixed the scanner. C. No, it expired last month.",
+      "transcript": "Isn't the copier warranty still valid?\n(A) The copies are on my desk.\n(B) A technician fixed the scanner.\n(C) No, it expired last month.",
+      "options": [
+        "A. The copies are on my desk.",
+        "B. A technician fixed the scanner.",
+        "C. No, it expired last month."
+      ],
+      "ans": 2,
+      "ansLetter": "C",
+      "explanation_vi": "Đáp án đúng: (C) \"No, it expired last month.\" — [Câu trần thuật / hỏi gián tiếp trong hội thoại ngắn]. Chọn phương án phản hồi khớp ngữ cảnh và loại trừ bẫy lặp từ."
+    },
+    {
+      "id": "ocean_p2_092",
+      "part": 2,
+      "topic": "Hỏi & Đáp (Open TOEIC)",
+      "difficulty": "400+",
+      "accent": "US",
+      "audioMode": "speech",
+      "audio_url": "",
+      "q": "How often are the laboratory scales recalibrated?",
+      "audioScript": "How often are the laboratory scales recalibrated? A. Every six months. B. By a certified technician. C. In the equipment cabinet.",
+      "transcript": "How often are the laboratory scales recalibrated?\n(A) Every six months.\n(B) By a certified technician.\n(C) In the equipment cabinet.",
+      "options": [
+        "A. Every six months.",
+        "B. By a certified technician.",
+        "C. In the equipment cabinet."
+      ],
+      "ans": 0,
+      "ansLetter": "A",
+      "explanation_vi": "Đáp án đúng: (A) \"Every six months.\" — [Câu hỏi How (hỏi cách thức/số lượng/thời lượng)]. Chọn phương án phản hồi khớp ngữ cảnh và loại trừ bẫy lặp từ."
+    },
+    {
+      "id": "ocean_p2_093",
+      "part": 2,
+      "topic": "Hỏi & Đáp (Open TOEIC)",
+      "difficulty": "550+",
+      "accent": "US",
+      "audioMode": "speech",
+      "audio_url": "",
+      "q": "Which loading dock is the produce shipment going to?",
+      "audioScript": "Which loading dock is the produce shipment going to? A. About forty crates. B. The one behind Warehouse B. C. It arrived before sunrise.",
+      "transcript": "Which loading dock is the produce shipment going to?\n(A) About forty crates.\n(B) The one behind Warehouse B.\n(C) It arrived before sunrise.",
+      "options": [
+        "A. About forty crates.",
+        "B. The one behind Warehouse B.",
+        "C. It arrived before sunrise."
+      ],
+      "ans": 1,
+      "ansLetter": "B",
+      "explanation_vi": "Đáp án đúng: (B) \"The one behind Warehouse B.\" — [Câu hỏi Wh- (xác định đối tượng/sự việc)]. Chọn phương án phản hồi khớp ngữ cảnh và loại trừ bẫy lặp từ."
+    },
+    {
+      "id": "ocean_p2_094",
+      "part": 2,
+      "topic": "Hỏi & Đáp (Open TOEIC)",
+      "difficulty": "400+",
+      "accent": "US",
+      "audioMode": "speech",
+      "audio_url": "",
+      "q": "When will the auditors meet with the finance team?",
+      "audioScript": "When will the auditors meet with the finance team? A. In the finance director's office. B. They reviewed the annual report. C. Right after lunch.",
+      "transcript": "When will the auditors meet with the finance team?\n(A) In the finance director's office.\n(B) They reviewed the annual report.\n(C) Right after lunch.",
+      "options": [
+        "A. In the finance director's office.",
+        "B. They reviewed the annual report.",
+        "C. Right after lunch."
+      ],
+      "ans": 2,
+      "ansLetter": "C",
+      "explanation_vi": "Đáp án đúng: (C) \"Right after lunch.\" — [Câu hỏi When (hỏi thời gian)]. Chọn phương án phản hồi khớp ngữ cảnh và loại trừ bẫy lặp từ."
+    },
+    {
+      "id": "ocean_p2_095",
+      "part": 2,
+      "topic": "Hỏi & Đáp (Open TOEIC)",
+      "difficulty": "550+",
+      "accent": "US",
+      "audioMode": "speech",
+      "audio_url": "",
+      "q": "The east entrance will be closed during the renovation.",
+      "audioScript": "The east entrance will be closed during the renovation. A. Then I'll use the parking-garage entrance. B. The contractor submitted an estimate. C. It closes at seven on weekdays.",
+      "transcript": "The east entrance will be closed during the renovation.\n(A) Then I'll use the parking-garage entrance.\n(B) The contractor submitted an estimate.\n(C) It closes at seven on weekdays.",
+      "options": [
+        "A. Then I'll use the parking-garage entrance.",
+        "B. The contractor submitted an estimate.",
+        "C. It closes at seven on weekdays."
+      ],
+      "ans": 0,
+      "ansLetter": "A",
+      "explanation_vi": "Đáp án đúng: (A) \"Then I'll use the parking-garage entrance.\" — [Câu trần thuật / hỏi gián tiếp trong hội thoại ngắn]. Chọn phương án phản hồi khớp ngữ cảnh và loại trừ bẫy lặp từ."
+    },
+    {
+      "id": "ocean_p2_096",
+      "part": 2,
+      "topic": "Hỏi & Đáp (Open TOEIC)",
+      "difficulty": "550+",
+      "accent": "US",
+      "audioMode": "speech",
+      "audio_url": "",
+      "q": "Would you mind checking these sales figures again?",
+      "audioScript": "Would you mind checking these sales figures again? A. Sales increased in the northern region. B. Sure, which quarter should I start with? C. The figures are printed in blue.",
+      "transcript": "Would you mind checking these sales figures again?\n(A) Sales increased in the northern region.\n(B) Sure, which quarter should I start with?\n(C) The figures are printed in blue.",
+      "options": [
+        "A. Sales increased in the northern region.",
+        "B. Sure, which quarter should I start with?",
+        "C. The figures are printed in blue."
+      ],
+      "ans": 1,
+      "ansLetter": "B",
+      "explanation_vi": "Đáp án đúng: (B) \"Sure, which quarter should I start with?\" — [Câu hỏi Yes/No hoặc đề nghị]. Chọn phương án phản hồi khớp ngữ cảnh và loại trừ bẫy lặp từ."
+    },
+    {
+      "id": "ocean_p2_097",
+      "part": 2,
+      "topic": "Hỏi & Đáp (Open TOEIC)",
+      "difficulty": "700+",
+      "accent": "US",
+      "audioMode": "speech",
+      "audio_url": "",
+      "q": "Should we postpone the software demonstration?",
+      "audioScript": "Should we postpone the software demonstration? A. The software license is renewable. B. It was demonstrated in the lobby. C. Let's wait for the client's reply first.",
+      "transcript": "Should we postpone the software demonstration?\n(A) The software license is renewable.\n(B) It was demonstrated in the lobby.\n(C) Let's wait for the client's reply first.",
+      "options": [
+        "A. The software license is renewable.",
+        "B. It was demonstrated in the lobby.",
+        "C. Let's wait for the client's reply first."
+      ],
+      "ans": 2,
+      "ansLetter": "C",
+      "explanation_vi": "Đáp án đúng: (C) \"Let's wait for the client's reply first.\" — [Câu hỏi Yes/No hoặc đề nghị]. Chọn phương án phản hồi khớp ngữ cảnh và loại trừ bẫy lặp từ."
+    },
+    {
+      "id": "ocean_p2_098",
+      "part": 2,
+      "topic": "Hỏi & Đáp (Open TOEIC)",
+      "difficulty": "400+",
+      "accent": "US",
+      "audioMode": "speech",
+      "audio_url": "",
+      "q": "How long is the conference room reserved for?",
+      "audioScript": "How long is the conference room reserved for? A. Until four thirty. B. For the regional managers. C. On the twelfth floor.",
+      "transcript": "How long is the conference room reserved for?\n(A) Until four thirty.\n(B) For the regional managers.\n(C) On the twelfth floor.",
+      "options": [
+        "A. Until four thirty.",
+        "B. For the regional managers.",
+        "C. On the twelfth floor."
+      ],
+      "ans": 0,
+      "ansLetter": "A",
+      "explanation_vi": "Đáp án đúng: (A) \"Until four thirty.\" — [Câu hỏi How (hỏi cách thức/số lượng/thời lượng)]. Chọn phương án phản hồi khớp ngữ cảnh và loại trừ bẫy lặp từ."
+    },
+    {
+      "id": "ocean_p2_099",
+      "part": 2,
+      "topic": "Hỏi & Đáp (Open TOEIC)",
+      "difficulty": "400+",
+      "accent": "US",
+      "audioMode": "speech",
+      "audio_url": "",
+      "q": "What time does the airport shuttle leave?",
+      "audioScript": "What time does the airport shuttle leave? A. From the main hotel entrance. B. It holds twelve passengers. C. At a quarter past six.",
+      "transcript": "What time does the airport shuttle leave?\n(A) From the main hotel entrance.\n(B) It holds twelve passengers.\n(C) At a quarter past six.",
+      "options": [
+        "A. From the main hotel entrance.",
+        "B. It holds twelve passengers.",
+        "C. At a quarter past six."
+      ],
+      "ans": 2,
+      "ansLetter": "C",
+      "explanation_vi": "Đáp án đúng: (C) \"At a quarter past six.\" — [Câu hỏi When (hỏi thời gian)]. Chọn phương án phản hồi khớp ngữ cảnh và loại trừ bẫy lặp từ."
+    },
+    {
+      "id": "ocean_p2_100",
+      "part": 2,
+      "topic": "Hỏi & Đáp (Open TOEIC)",
+      "difficulty": "550+",
+      "accent": "US",
+      "audioMode": "speech",
+      "audio_url": "",
+      "q": "Who's giving the orientation to the new interns?",
+      "audioScript": "Who's giving the orientation to the new interns? A. The session lasts all morning. B. Daniel from human resources is. C. In the training suite.",
+      "transcript": "Who's giving the orientation to the new interns?\n(A) The session lasts all morning.\n(B) Daniel from human resources is.\n(C) In the training suite.",
+      "options": [
+        "A. The session lasts all morning.",
+        "B. Daniel from human resources is.",
+        "C. In the training suite."
+      ],
+      "ans": 1,
+      "ansLetter": "B",
+      "explanation_vi": "Đáp án đúng: (B) \"Daniel from human resources is.\" — [Câu hỏi Who (hỏi người)]. Chọn phương án phản hồi khớp ngữ cảnh và loại trừ bẫy lặp từ."
+    },
+    {
+      "id": "ocean_p2_101",
+      "part": 2,
+      "topic": "Hỏi & Đáp (Open TOEIC)",
+      "difficulty": "550+",
+      "accent": "US",
+      "audioMode": "speech",
+      "audio_url": "",
+      "q": "Why don't we move tomorrow's training session online?",
+      "audioScript": "Why don't we move tomorrow's training session online? A. That would solve the room shortage. B. The training manual is on my desk. C. Because the network was upgraded.",
+      "transcript": "Why don't we move tomorrow's training session online?\n(A) That would solve the room shortage.\n(B) The training manual is on my desk.\n(C) Because the network was upgraded.",
+      "options": [
+        "A. That would solve the room shortage.",
+        "B. The training manual is on my desk.",
+        "C. Because the network was upgraded."
+      ],
+      "ans": 0,
+      "ansLetter": "A",
+      "explanation_vi": "Đáp án đúng: (A) \"That would solve the room shortage.\" — [Câu hỏi Why (hỏi lý do)]. Chọn phương án phản hồi khớp ngữ cảnh và loại trừ bẫy lặp từ."
+    },
+    {
+      "id": "ocean_p2_102",
+      "part": 2,
+      "topic": "Hỏi & Đáp (Open TOEIC)",
+      "difficulty": "700+",
+      "accent": "US",
+      "audioMode": "speech",
+      "audio_url": "",
+      "q": "Haven't the revised invoices been sent to the clients?",
+      "audioScript": "Haven't the revised invoices been sent to the clients? A. The clients requested itemized bills. B. They're still waiting for the director's signature. C. We sent three sales representatives.",
+      "transcript": "Haven't the revised invoices been sent to the clients?\n(A) The clients requested itemized bills.\n(B) They're still waiting for the director's signature.\n(C) We sent three sales representatives.",
+      "options": [
+        "A. The clients requested itemized bills.",
+        "B. They're still waiting for the director's signature.",
+        "C. We sent three sales representatives."
+      ],
+      "ans": 1,
+      "ansLetter": "B",
+      "explanation_vi": "Đáp án đúng: (B) \"They're still waiting for the director's signature.\" — [Câu trần thuật / hỏi gián tiếp trong hội thoại ngắn]. Chọn phương án phản hồi khớp ngữ cảnh và loại trừ bẫy lặp từ."
+    },
+    {
+      "id": "ocean_p2_103",
+      "part": 2,
+      "topic": "Hỏi & Đáp (Open TOEIC)",
+      "difficulty": "400+",
+      "accent": "US",
+      "audioMode": "speech",
+      "audio_url": "",
+      "q": "Where did you put the inspection forms?",
+      "audioScript": "Where did you put the inspection forms? A. The inspection took two hours. B. I filled out all six forms. C. In the top drawer of the filing cabinet.",
+      "transcript": "Where did you put the inspection forms?\n(A) The inspection took two hours.\n(B) I filled out all six forms.\n(C) In the top drawer of the filing cabinet.",
+      "options": [
+        "A. The inspection took two hours.",
+        "B. I filled out all six forms.",
+        "C. In the top drawer of the filing cabinet."
+      ],
+      "ans": 2,
+      "ansLetter": "C",
+      "explanation_vi": "Đáp án đúng: (C) \"In the top drawer of the filing cabinet.\" — [Câu hỏi Where (hỏi địa điểm)]. Chọn phương án phản hồi khớp ngữ cảnh và loại trừ bẫy lặp từ."
+    },
+    {
+      "id": "ocean_p2_104",
+      "part": 2,
+      "topic": "Hỏi & Đáp (Open TOEIC)",
+      "difficulty": "550+",
+      "accent": "US",
+      "audioMode": "speech",
+      "audio_url": "",
+      "q": "Can I borrow the barcode scanner for a few minutes?",
+      "audioScript": "Can I borrow the barcode scanner for a few minutes? A. As soon as I finish this inventory check. B. The barcodes were printed yesterday. C. It takes only a few minutes.",
+      "transcript": "Can I borrow the barcode scanner for a few minutes?\n(A) As soon as I finish this inventory check.\n(B) The barcodes were printed yesterday.\n(C) It takes only a few minutes.",
+      "options": [
+        "A. As soon as I finish this inventory check.",
+        "B. The barcodes were printed yesterday.",
+        "C. It takes only a few minutes."
+      ],
+      "ans": 0,
+      "ansLetter": "A",
+      "explanation_vi": "Đáp án đúng: (A) \"As soon as I finish this inventory check.\" — [Câu hỏi Yes/No hoặc đề nghị]. Chọn phương án phản hồi khớp ngữ cảnh và loại trừ bẫy lặp từ."
+    },
+    {
+      "id": "ocean_p2_105",
+      "part": 2,
+      "topic": "Hỏi & Đáp (Open TOEIC)",
+      "difficulty": "700+",
+      "accent": "US",
+      "audioMode": "speech",
+      "audio_url": "",
+      "q": "The data migration will take two hours longer than expected.",
+      "audioScript": "The data migration will take two hours longer than expected. A. The database contains customer records. B. It was expected by the technical team. C. Then let's notify the evening-shift staff.",
+      "transcript": "The data migration will take two hours longer than expected.\n(A) The database contains customer records.\n(B) It was expected by the technical team.\n(C) Then let's notify the evening-shift staff.",
+      "options": [
+        "A. The database contains customer records.",
+        "B. It was expected by the technical team.",
+        "C. Then let's notify the evening-shift staff."
+      ],
+      "ans": 2,
+      "ansLetter": "C",
+      "explanation_vi": "Đáp án đúng: (C) \"Then let's notify the evening-shift staff.\" — [Câu trần thuật / hỏi gián tiếp trong hội thoại ngắn]. Chọn phương án phản hồi khớp ngữ cảnh và loại trừ bẫy lặp từ."
+    },
+    {
+      "id": "ocean_p2_106",
+      "part": 2,
+      "topic": "Hỏi & Đáp (Open TOEIC)",
+      "difficulty": "550+",
+      "accent": "US",
+      "audioMode": "speech",
+      "audio_url": "",
+      "q": "How many candidates have confirmed their interview times?",
+      "audioScript": "How many candidates have confirmed their interview times? A. The interviews begin on Monday. B. Six have confirmed so far. C. In the human resources office.",
+      "transcript": "How many candidates have confirmed their interview times?\n(A) The interviews begin on Monday.\n(B) Six have confirmed so far.\n(C) In the human resources office.",
+      "options": [
+        "A. The interviews begin on Monday.",
+        "B. Six have confirmed so far.",
+        "C. In the human resources office."
+      ],
+      "ans": 1,
+      "ansLetter": "B",
+      "explanation_vi": "Đáp án đúng: (B) \"Six have confirmed so far.\" — [Câu hỏi How (hỏi cách thức/số lượng/thời lượng)]. Chọn phương án phản hồi khớp ngữ cảnh và loại trừ bẫy lặp từ."
+    },
+    {
+      "id": "ocean_p2_107",
+      "part": 2,
+      "topic": "Hỏi & Đáp (Open TOEIC)",
+      "difficulty": "700+",
+      "accent": "US",
+      "audioMode": "speech",
+      "audio_url": "",
+      "q": "Didn't the supplier agree to cover the rush fee?",
+      "audioScript": "Didn't the supplier agree to cover the rush fee? A. Only if we ordered before noon. B. At the loading dock. C. The invoice was printed yesterday.",
+      "transcript": "Didn't the supplier agree to cover the rush fee?\n(A) Only if we ordered before noon.\n(B) At the loading dock.\n(C) The invoice was printed yesterday.",
+      "options": [
+        "A. Only if we ordered before noon.",
+        "B. At the loading dock.",
+        "C. The invoice was printed yesterday."
+      ],
+      "ans": 0,
+      "ansLetter": "A",
+      "explanation_vi": "Đáp án đúng: (A) \"Only if we ordered before noon.\" — [Câu trần thuật / hỏi gián tiếp trong hội thoại ngắn]. Chọn phương án phản hồi khớp ngữ cảnh và loại trừ bẫy lặp từ."
+    },
+    {
+      "id": "ocean_p2_108",
+      "part": 2,
+      "topic": "Hỏi & Đáp (Open TOEIC)",
+      "difficulty": "700+",
+      "accent": "US",
+      "audioMode": "speech",
+      "audio_url": "",
+      "q": "Who's taking minutes while Lena presents the quarterly forecast?",
+      "audioScript": "Who's taking minutes while Lena presents the quarterly forecast? A. The forecast was revised twice. B. I can, unless Martin has already volunteered. C. In the main conference room.",
+      "transcript": "Who's taking minutes while Lena presents the quarterly forecast?\n(A) The forecast was revised twice.\n(B) I can, unless Martin has already volunteered.\n(C) In the main conference room.",
+      "options": [
+        "A. The forecast was revised twice.",
+        "B. I can, unless Martin has already volunteered.",
+        "C. In the main conference room."
+      ],
+      "ans": 1,
+      "ansLetter": "B",
+      "explanation_vi": "Đáp án đúng: (B) \"I can, unless Martin has already volunteered.\" — [Câu hỏi Who (hỏi người)]. Chọn phương án phản hồi khớp ngữ cảnh và loại trừ bẫy lặp từ."
+    },
+    {
+      "id": "ocean_p2_109",
+      "part": 2,
+      "topic": "Hỏi & Đáp (Open TOEIC)",
+      "difficulty": "700+",
+      "accent": "US",
+      "audioMode": "speech",
+      "audio_url": "",
+      "q": "The backup server still hasn't synchronized with the billing system.",
+      "audioScript": "The backup server still hasn't synchronized with the billing system. A. The invoice includes tax. B. I'll postpone the switchover, then. C. It is stored in the supply cabinet.",
+      "transcript": "The backup server still hasn't synchronized with the billing system.\n(A) The invoice includes tax.\n(B) I'll postpone the switchover, then.\n(C) It is stored in the supply cabinet.",
+      "options": [
+        "A. The invoice includes tax.",
+        "B. I'll postpone the switchover, then.",
+        "C. It is stored in the supply cabinet."
+      ],
+      "ans": 1,
+      "ansLetter": "B",
+      "explanation_vi": "Đáp án đúng: (B) \"I'll postpone the switchover, then.\" — [Câu trần thuật / hỏi gián tiếp trong hội thoại ngắn]. Chọn phương án phản hồi khớp ngữ cảnh và loại trừ bẫy lặp từ."
+    }
+  ],
+  "part3": [
+    {
+      "setId": "ocean_p3_set01",
+      "part": 3,
+      "setNumber": 14,
+      "topic": "Open TOEIC Part 3 · Hội thoại #1",
+      "accent": "US",
+      "secondaryAccent": "UK",
+      "audioMode": "speech",
+      "audio_url": "",
+      "audioScript": "W: Hi, Daniel. The client moved tomorrow's product presentation from 10 A.M. to 2 P.M. M: Thanks for letting me know. I'll update the room reservation and notify the design team. W: Great. Please ask them to bring the revised brochures.",
+      "transcript": "W: Hi, Daniel. The client moved tomorrow's product presentation from 10 A.M. to 2 P.M. M: Thanks for letting me know. I'll update the room reservation and notify the design team. W: Great. Please ask them to bring the revised brochures.",
+      "dialogue": "W: Hi, Daniel. The client moved tomorrow's product presentation from 10 A.M. to 2 P.M. M: Thanks for letting me know. I'll update the room reservation and notify the design team. W: Great. Please ask them to bring the revised brochures.",
+      "questions": [
+        {
+          "id": "ocean_p3_set01_q1",
+          "q": "What are the speakers mainly discussing?",
+          "options": [
+            "A. A change to a presentation",
+            "B. A new product price",
+            "C. A hiring decision",
+            "D. A travel reimbursement"
+          ],
+          "ans": 0,
+          "ansLetter": "A",
+          "explanation_vi": "Đáp án đúng: (A) A change to a presentation — Ý chính / Mục đích cuộc trao đổi hoặc bài nói (nghe kỹ câu mở đầu).",
+          "audio_url": ""
+        },
+        {
+          "id": "ocean_p3_set01_q2",
+          "q": "What will the man do?",
+          "options": [
+            "A. Reserve a room and contact a team",
+            "B. Print employee badges",
+            "C. Meet a supplier at the airport",
+            "D. Cancel a product launch"
+          ],
+          "ans": 0,
+          "ansLetter": "A",
+          "explanation_vi": "Đáp án đúng: (A) Reserve a room and contact a team — Hành động tiếp theo / Yêu cầu ở phần cuối đoạn nghe.",
+          "audio_url": ""
+        },
+        {
+          "id": "ocean_p3_set01_q3",
+          "q": "What does the woman ask the design team to bring?",
+          "options": [
+            "A. Revised brochures",
+            "B. Expense reports",
+            "C. Laptop warranties",
+            "D. Customer surveys"
+          ],
+          "ans": 0,
+          "ansLetter": "A",
+          "explanation_vi": "Đáp án đúng: (A) Revised brochures — Chi tiết cụ thể được nêu trực tiếp trong băng.",
+          "audio_url": ""
+        }
+      ]
+    },
+    {
+      "setId": "ocean_p3_set02",
+      "part": 3,
+      "setNumber": 15,
+      "topic": "Open TOEIC Part 3 · Hội thoại #2",
+      "accent": "US",
+      "secondaryAccent": "UK",
+      "audioMode": "speech",
+      "audio_url": "",
+      "audioScript": "M: Good afternoon. I have a reservation under the name Chen, but my flight arrives after midnight. W: That's fine. I'll mark your reservation for late arrival. Would you also like us to arrange airport transportation? M: Yes, please. That would be very helpful.",
+      "transcript": "M: Good afternoon. I have a reservation under the name Chen, but my flight arrives after midnight. W: That's fine. I'll mark your reservation for late arrival. Would you also like us to arrange airport transportation? M: Yes, please. That would be very helpful.",
+      "dialogue": "M: Good afternoon. I have a reservation under the name Chen, but my flight arrives after midnight. W: That's fine. I'll mark your reservation for late arrival. Would you also like us to arrange airport transportation? M: Yes, please. That would be very helpful.",
+      "questions": [
+        {
+          "id": "ocean_p3_set02_q1",
+          "q": "Where most likely does the woman work?",
+          "options": [
+            "A. At a hotel",
+            "B. At a factory",
+            "C. At a bank",
+            "D. At a museum"
+          ],
+          "ans": 0,
+          "ansLetter": "A",
+          "explanation_vi": "Đáp án đúng: (A) At a hotel — Câu hỏi suy luận / hàm ý dựa trên ngữ cảnh hội thoại.",
+          "audio_url": ""
+        },
+        {
+          "id": "ocean_p3_set02_q2",
+          "q": "What concern does the man mention?",
+          "options": [
+            "A. He will arrive very late",
+            "B. His room is too small",
+            "C. His payment was rejected",
+            "D. His luggage is missing"
+          ],
+          "ans": 0,
+          "ansLetter": "A",
+          "explanation_vi": "Đáp án đúng: (A) He will arrive very late — Vấn đề / Trở ngại phát sinh được người nói nhắc tới.",
+          "audio_url": ""
+        },
+        {
+          "id": "ocean_p3_set02_q3",
+          "q": "What service does the man request?",
+          "options": [
+            "A. Airport transportation",
+            "B. Laundry repair",
+            "C. Conference catering",
+            "D. Package delivery"
+          ],
+          "ans": 0,
+          "ansLetter": "A",
+          "explanation_vi": "Đáp án đúng: (A) Airport transportation — Chi tiết cụ thể được nêu trực tiếp trong băng.",
+          "audio_url": ""
+        }
+      ]
+    },
+    {
+      "setId": "ocean_p3_set03",
+      "part": 3,
+      "setNumber": 16,
+      "topic": "Open TOEIC Part 3 · Hội thoại #3",
+      "accent": "US",
+      "secondaryAccent": "UK",
+      "audioMode": "speech",
+      "audio_url": "",
+      "audioScript": "W: We received a message from our shipping company. The office chairs won't arrive until Friday because of a storm. M: That's a problem. The new employees start on Thursday. W: We can move some chairs from the training room temporarily.",
+      "transcript": "W: We received a message from our shipping company. The office chairs won't arrive until Friday because of a storm. M: That's a problem. The new employees start on Thursday. W: We can move some chairs from the training room temporarily.",
+      "dialogue": "W: We received a message from our shipping company. The office chairs won't arrive until Friday because of a storm. M: That's a problem. The new employees start on Thursday. W: We can move some chairs from the training room temporarily.",
+      "questions": [
+        {
+          "id": "ocean_p3_set03_q1",
+          "q": "Why will the delivery be late?",
+          "options": [
+            "A. Because of severe weather",
+            "B. Because payment is missing",
+            "C. Because the order was canceled",
+            "D. Because the warehouse is full"
+          ],
+          "ans": 0,
+          "ansLetter": "A",
+          "explanation_vi": "Đáp án đúng: (A) Because of severe weather — Chi tiết cụ thể được nêu trực tiếp trong băng.",
+          "audio_url": ""
+        },
+        {
+          "id": "ocean_p3_set03_q2",
+          "q": "What will happen on Thursday?",
+          "options": [
+            "A. New employees will begin work",
+            "B. The chairs will be repaired",
+            "C. A storm will reach the city",
+            "D. The training room will close"
+          ],
+          "ans": 0,
+          "ansLetter": "A",
+          "explanation_vi": "Đáp án đúng: (A) New employees will begin work — Chi tiết cụ thể được nêu trực tiếp trong băng.",
+          "audio_url": ""
+        },
+        {
+          "id": "ocean_p3_set03_q3",
+          "q": "What does the woman suggest?",
+          "options": [
+            "A. Using chairs from another room",
+            "B. Buying desks online",
+            "C. Postponing employee training",
+            "D. Calling every supplier"
+          ],
+          "ans": 0,
+          "ansLetter": "A",
+          "explanation_vi": "Đáp án đúng: (A) Using chairs from another room — Chi tiết cụ thể được nêu trực tiếp trong băng.",
+          "audio_url": ""
+        }
+      ]
+    },
+    {
+      "setId": "ocean_p3_set04",
+      "part": 3,
+      "setNumber": 17,
+      "topic": "Open TOEIC Part 3 · Hội thoại #4",
+      "accent": "US",
+      "secondaryAccent": "UK",
+      "audioMode": "speech",
+      "audio_url": "",
+      "audioScript": "M: Ms. Owens, your résumé shows extensive experience in international sales. Could you tell me about your work in Singapore? W: Certainly. I managed a team of twelve and helped increase regional revenue by eighteen percent. M: Impressive. The next step is a video interview with our vice president.",
+      "transcript": "M: Ms. Owens, your résumé shows extensive experience in international sales. Could you tell me about your work in Singapore? W: Certainly. I managed a team of twelve and helped increase regional revenue by eighteen percent. M: Impressive. The next step is a video interview with our vice president.",
+      "dialogue": "M: Ms. Owens, your résumé shows extensive experience in international sales. Could you tell me about your work in Singapore? W: Certainly. I managed a team of twelve and helped increase regional revenue by eighteen percent. M: Impressive. The next step is a video interview with our vice president.",
+      "questions": [
+        {
+          "id": "ocean_p3_set04_q1",
+          "q": "What is the purpose of the conversation?",
+          "options": [
+            "A. To conduct a job interview",
+            "B. To negotiate a sales contract",
+            "C. To revise a travel itinerary",
+            "D. To inspect a branch office"
+          ],
+          "ans": 0,
+          "ansLetter": "A",
+          "explanation_vi": "Đáp án đúng: (A) To conduct a job interview — Ý chính / Mục đích cuộc trao đổi hoặc bài nói (nghe kỹ câu mở đầu).",
+          "audio_url": ""
+        },
+        {
+          "id": "ocean_p3_set04_q2",
+          "q": "What did the woman accomplish in Singapore?",
+          "options": [
+            "A. She increased regional revenue",
+            "B. She opened twelve stores",
+            "C. She designed a new product",
+            "D. She reduced travel costs"
+          ],
+          "ans": 0,
+          "ansLetter": "A",
+          "explanation_vi": "Đáp án đúng: (A) She increased regional revenue — Chi tiết cụ thể được nêu trực tiếp trong băng.",
+          "audio_url": ""
+        },
+        {
+          "id": "ocean_p3_set04_q3",
+          "q": "What will the woman most likely do next?",
+          "options": [
+            "A. Have another interview",
+            "B. Submit an expense report",
+            "C. Attend a trade show",
+            "D. Train new employees"
+          ],
+          "ans": 0,
+          "ansLetter": "A",
+          "explanation_vi": "Đáp án đúng: (A) Have another interview — Hành động tiếp theo / Yêu cầu ở phần cuối đoạn nghe.",
+          "audio_url": ""
+        }
+      ]
+    },
+    {
+      "setId": "ocean_p3_set05",
+      "part": 3,
+      "setNumber": 18,
+      "topic": "Open TOEIC Part 3 · Hội thoại #5",
+      "accent": "US",
+      "secondaryAccent": "UK",
+      "audioMode": "speech",
+      "audio_url": "",
+      "audioScript": "W: The coffee machine in the employee lounge is leaking again. M: I'll call the repair company, but they may not come until tomorrow. W: In that case, let's put up a sign and move the smaller machine from the second floor.",
+      "transcript": "W: The coffee machine in the employee lounge is leaking again. M: I'll call the repair company, but they may not come until tomorrow. W: In that case, let's put up a sign and move the smaller machine from the second floor.",
+      "dialogue": "W: The coffee machine in the employee lounge is leaking again. M: I'll call the repair company, but they may not come until tomorrow. W: In that case, let's put up a sign and move the smaller machine from the second floor.",
+      "questions": [
+        {
+          "id": "ocean_p3_set05_q1",
+          "q": "What problem is mentioned?",
+          "options": [
+            "A. A machine is leaking",
+            "B. A lounge is overcrowded",
+            "C. A repair bill is missing",
+            "D. A sign was printed incorrectly"
+          ],
+          "ans": 0,
+          "ansLetter": "A",
+          "explanation_vi": "Đáp án đúng: (A) A machine is leaking — Vấn đề / Trở ngại phát sinh được người nói nhắc tới.",
+          "audio_url": ""
+        },
+        {
+          "id": "ocean_p3_set05_q2",
+          "q": "What will the man probably do?",
+          "options": [
+            "A. Contact a repair company",
+            "B. Order more coffee",
+            "C. Clean the second floor",
+            "D. Replace an employee"
+          ],
+          "ans": 0,
+          "ansLetter": "A",
+          "explanation_vi": "Đáp án đúng: (A) Contact a repair company — Hành động tiếp theo / Yêu cầu ở phần cuối đoạn nghe.",
+          "audio_url": ""
+        },
+        {
+          "id": "ocean_p3_set05_q3",
+          "q": "What does the woman propose?",
+          "options": [
+            "A. Moving another machine",
+            "B. Closing the building",
+            "C. Canceling tomorrow's meeting",
+            "D. Buying a refrigerator"
+          ],
+          "ans": 0,
+          "ansLetter": "A",
+          "explanation_vi": "Đáp án đúng: (A) Moving another machine — Chi tiết cụ thể được nêu trực tiếp trong băng.",
+          "audio_url": ""
+        }
+      ]
+    },
+    {
+      "setId": "ocean_p3_set06",
+      "part": 3,
+      "setNumber": 19,
+      "topic": "Open TOEIC Part 3 · Hội thoại #6",
+      "accent": "US",
+      "secondaryAccent": "UK",
+      "audioMode": "speech",
+      "audio_url": "",
+      "audioScript": "M: The online advertisement attracted more visitors than expected, but few of them completed a purchase. W: Perhaps the checkout process is too complicated. We should ask the Web team to review it. M: Agreed. I'll also compare our prices with those of our competitors.",
+      "transcript": "M: The online advertisement attracted more visitors than expected, but few of them completed a purchase. W: Perhaps the checkout process is too complicated. We should ask the Web team to review it. M: Agreed. I'll also compare our prices with those of our competitors.",
+      "dialogue": "M: The online advertisement attracted more visitors than expected, but few of them completed a purchase. W: Perhaps the checkout process is too complicated. We should ask the Web team to review it. M: Agreed. I'll also compare our prices with those of our competitors.",
+      "questions": [
+        {
+          "id": "ocean_p3_set06_q1",
+          "q": "What are the speakers concerned about?",
+          "options": [
+            "A. A low purchase rate",
+            "B. A delayed advertisement",
+            "C. A lack of website visitors",
+            "D. A shortage of products"
+          ],
+          "ans": 0,
+          "ansLetter": "A",
+          "explanation_vi": "Đáp án đúng: (A) A low purchase rate — Chi tiết cụ thể được nêu trực tiếp trong băng.",
+          "audio_url": ""
+        },
+        {
+          "id": "ocean_p3_set06_q2",
+          "q": "What does the woman suggest?",
+          "options": [
+            "A. Reviewing the checkout process",
+            "B. Hiring more salespeople",
+            "C. Closing the online store",
+            "D. Changing the company logo"
+          ],
+          "ans": 0,
+          "ansLetter": "A",
+          "explanation_vi": "Đáp án đúng: (A) Reviewing the checkout process — Chi tiết cụ thể được nêu trực tiếp trong băng.",
+          "audio_url": ""
+        },
+        {
+          "id": "ocean_p3_set06_q3",
+          "q": "What will the man compare?",
+          "options": [
+            "A. Product prices",
+            "B. Employee schedules",
+            "C. Shipping routes",
+            "D. Advertising images"
+          ],
+          "ans": 0,
+          "ansLetter": "A",
+          "explanation_vi": "Đáp án đúng: (A) Product prices — Chi tiết cụ thể được nêu trực tiếp trong băng.",
+          "audio_url": ""
+        }
+      ]
+    },
+    {
+      "setId": "ocean_p3_set07",
+      "part": 3,
+      "setNumber": 20,
+      "topic": "Open TOEIC Part 3 · Hội thoại #7",
+      "accent": "US",
+      "secondaryAccent": "UK",
+      "audioMode": "speech",
+      "audio_url": "",
+      "audioScript": "W: Hello, I'm calling about order 7615. We need thirty notebooks instead of twenty. M: I can update the quantity, but the delivery date may move from Tuesday to Wednesday. W: Wednesday is fine, as long as the boxes arrive before noon.",
+      "transcript": "W: Hello, I'm calling about order 7615. We need thirty notebooks instead of twenty. M: I can update the quantity, but the delivery date may move from Tuesday to Wednesday. W: Wednesday is fine, as long as the boxes arrive before noon.",
+      "dialogue": "W: Hello, I'm calling about order 7615. We need thirty notebooks instead of twenty. M: I can update the quantity, but the delivery date may move from Tuesday to Wednesday. W: Wednesday is fine, as long as the boxes arrive before noon.",
+      "questions": [
+        {
+          "id": "ocean_p3_set07_q1",
+          "q": "Why is the woman calling?",
+          "options": [
+            "A. To change an order quantity",
+            "B. To report damaged notebooks",
+            "C. To request a refund",
+            "D. To apply for a job"
+          ],
+          "ans": 0,
+          "ansLetter": "A",
+          "explanation_vi": "Đáp án đúng: (A) To change an order quantity — Ý chính / Mục đích cuộc trao đổi hoặc bài nói (nghe kỹ câu mở đầu).",
+          "audio_url": ""
+        },
+        {
+          "id": "ocean_p3_set07_q2",
+          "q": "What may change?",
+          "options": [
+            "A. The delivery date",
+            "B. The product color",
+            "C. The payment method",
+            "D. The shipping address"
+          ],
+          "ans": 0,
+          "ansLetter": "A",
+          "explanation_vi": "Đáp án đúng: (A) The delivery date — Chi tiết cụ thể được nêu trực tiếp trong băng.",
+          "audio_url": ""
+        },
+        {
+          "id": "ocean_p3_set07_q3",
+          "q": "What does the woman require?",
+          "options": [
+            "A. Delivery before noon",
+            "B. A lower price",
+            "C. Separate invoices",
+            "D. Tuesday delivery"
+          ],
+          "ans": 0,
+          "ansLetter": "A",
+          "explanation_vi": "Đáp án đúng: (A) Delivery before noon — Chi tiết cụ thể được nêu trực tiếp trong băng.",
+          "audio_url": ""
+        }
+      ]
+    },
+    {
+      "setId": "ocean_p3_set08",
+      "part": 3,
+      "setNumber": 21,
+      "topic": "Open TOEIC Part 3 · Hội thoại #8",
+      "accent": "US",
+      "secondaryAccent": "UK",
+      "audioMode": "speech",
+      "audio_url": "",
+      "audioScript": "M: I tested the projector in Conference Room C, but the image is still too dark. W: The larger projector is available in Room A. We could move the presentation there. M: Good idea. I'll tell the attendees about the room change.",
+      "transcript": "M: I tested the projector in Conference Room C, but the image is still too dark. W: The larger projector is available in Room A. We could move the presentation there. M: Good idea. I'll tell the attendees about the room change.",
+      "dialogue": "M: I tested the projector in Conference Room C, but the image is still too dark. W: The larger projector is available in Room A. We could move the presentation there. M: Good idea. I'll tell the attendees about the room change.",
+      "questions": [
+        {
+          "id": "ocean_p3_set08_q1",
+          "q": "What problem does the man mention?",
+          "options": [
+            "A. A projector image is too dark",
+            "B. A presentation file is missing",
+            "C. A conference room is locked",
+            "D. Several attendees are late"
+          ],
+          "ans": 0,
+          "ansLetter": "A",
+          "explanation_vi": "Đáp án đúng: (A) A projector image is too dark — Vấn đề / Trở ngại phát sinh được người nói nhắc tới.",
+          "audio_url": ""
+        },
+        {
+          "id": "ocean_p3_set08_q2",
+          "q": "What does the woman suggest?",
+          "options": [
+            "A. Using another room",
+            "B. Buying a new computer",
+            "C. Printing the slides",
+            "D. Postponing the meeting"
+          ],
+          "ans": 0,
+          "ansLetter": "A",
+          "explanation_vi": "Đáp án đúng: (A) Using another room — Chi tiết cụ thể được nêu trực tiếp trong băng.",
+          "audio_url": ""
+        },
+        {
+          "id": "ocean_p3_set08_q3",
+          "q": "What will the man do?",
+          "options": [
+            "A. Notify the attendees",
+            "B. Repair the projector",
+            "C. Reserve a restaurant",
+            "D. Cancel the presentation"
+          ],
+          "ans": 0,
+          "ansLetter": "A",
+          "explanation_vi": "Đáp án đúng: (A) Notify the attendees — Hành động tiếp theo / Yêu cầu ở phần cuối đoạn nghe.",
+          "audio_url": ""
+        }
+      ]
+    },
+    {
+      "setId": "ocean_p3_set09",
+      "part": 3,
+      "setNumber": 22,
+      "topic": "Open TOEIC Part 3 · Hội thoại #9",
+      "accent": "US",
+      "secondaryAccent": "UK",
+      "audioMode": "speech",
+      "audio_url": "",
+      "audioScript": "W: The customer service workshop is almost full. Should we add a second session next week? M: Yes. Wednesday afternoon is open in the training room. W: Great. I'll ask Human Resources to send another announcement.",
+      "transcript": "W: The customer service workshop is almost full. Should we add a second session next week? M: Yes. Wednesday afternoon is open in the training room. W: Great. I'll ask Human Resources to send another announcement.",
+      "dialogue": "W: The customer service workshop is almost full. Should we add a second session next week? M: Yes. Wednesday afternoon is open in the training room. W: Great. I'll ask Human Resources to send another announcement.",
+      "questions": [
+        {
+          "id": "ocean_p3_set09_q1",
+          "q": "What are the speakers discussing?",
+          "options": [
+            "A. Adding another training session",
+            "B. Canceling a customer order",
+            "C. Moving to a new office",
+            "D. Hiring a workshop instructor"
+          ],
+          "ans": 0,
+          "ansLetter": "A",
+          "explanation_vi": "Đáp án đúng: (A) Adding another training session — Chi tiết cụ thể được nêu trực tiếp trong băng.",
+          "audio_url": ""
+        },
+        {
+          "id": "ocean_p3_set09_q2",
+          "q": "When is the training room available?",
+          "options": [
+            "A. Wednesday afternoon",
+            "B. Monday morning",
+            "C. Friday evening",
+            "D. Saturday afternoon"
+          ],
+          "ans": 0,
+          "ansLetter": "A",
+          "explanation_vi": "Đáp án đúng: (A) Wednesday afternoon — Chi tiết cụ thể được nêu trực tiếp trong băng.",
+          "audio_url": ""
+        },
+        {
+          "id": "ocean_p3_set09_q3",
+          "q": "What will the woman ask Human Resources to do?",
+          "options": [
+            "A. Send another announcement",
+            "B. Reserve a restaurant",
+            "C. Interview a candidate",
+            "D. Prepare customer invoices"
+          ],
+          "ans": 0,
+          "ansLetter": "A",
+          "explanation_vi": "Đáp án đúng: (A) Send another announcement — Hành động tiếp theo / Yêu cầu ở phần cuối đoạn nghe.",
+          "audio_url": ""
+        }
+      ]
+    },
+    {
+      "setId": "ocean_p3_set10",
+      "part": 3,
+      "setNumber": 23,
+      "topic": "Open TOEIC Part 3 · Hội thoại #10",
+      "accent": "US",
+      "secondaryAccent": "UK",
+      "audioMode": "speech",
+      "audio_url": "",
+      "audioScript": "M: The refrigerator in the restaurant kitchen isn't maintaining the correct temperature. W: I called the service company, but their technician cannot come until Friday. M: Then we should move the dairy products to the smaller refrigerator in the bakery.",
+      "transcript": "M: The refrigerator in the restaurant kitchen isn't maintaining the correct temperature. W: I called the service company, but their technician cannot come until Friday. M: Then we should move the dairy products to the smaller refrigerator in the bakery.",
+      "dialogue": "M: The refrigerator in the restaurant kitchen isn't maintaining the correct temperature. W: I called the service company, but their technician cannot come until Friday. M: Then we should move the dairy products to the smaller refrigerator in the bakery.",
+      "questions": [
+        {
+          "id": "ocean_p3_set10_q1",
+          "q": "What problem is mentioned?",
+          "options": [
+            "A. A refrigerator is not cold enough",
+            "B. A bakery order is late",
+            "C. A kitchen employee is absent",
+            "D. A restaurant is overcrowded"
+          ],
+          "ans": 0,
+          "ansLetter": "A",
+          "explanation_vi": "Đáp án đúng: (A) A refrigerator is not cold enough — Vấn đề / Trở ngại phát sinh được người nói nhắc tới.",
+          "audio_url": ""
+        },
+        {
+          "id": "ocean_p3_set10_q2",
+          "q": "When can the technician come?",
+          "options": [
+            "A. On Friday",
+            "B. This afternoon",
+            "C. On Monday",
+            "D. Tomorrow morning"
+          ],
+          "ans": 0,
+          "ansLetter": "A",
+          "explanation_vi": "Đáp án đúng: (A) On Friday — Chi tiết cụ thể được nêu trực tiếp trong băng.",
+          "audio_url": ""
+        },
+        {
+          "id": "ocean_p3_set10_q3",
+          "q": "What does the man suggest?",
+          "options": [
+            "A. Moving some food",
+            "B. Buying new equipment immediately",
+            "C. Closing the bakery",
+            "D. Canceling a delivery"
+          ],
+          "ans": 0,
+          "ansLetter": "A",
+          "explanation_vi": "Đáp án đúng: (A) Moving some food — Chi tiết cụ thể được nêu trực tiếp trong băng.",
+          "audio_url": ""
+        }
+      ]
+    },
+    {
+      "setId": "ocean_p3_set11",
+      "part": 3,
+      "setNumber": 24,
+      "topic": "Open TOEIC Part 3 · Hội thoại #11",
+      "accent": "US",
+      "secondaryAccent": "UK",
+      "audioMode": "speech",
+      "audio_url": "",
+      "audioScript": "W: I found a morning flight to Osaka, but it leaves at six ten. M: That's early. Is there a later flight that arrives before the conference dinner? W: Yes, one leaves at nine and arrives at noon. It costs thirty dollars more.",
+      "transcript": "W: I found a morning flight to Osaka, but it leaves at six ten. M: That's early. Is there a later flight that arrives before the conference dinner? W: Yes, one leaves at nine and arrives at noon. It costs thirty dollars more.",
+      "dialogue": "W: I found a morning flight to Osaka, but it leaves at six ten. M: That's early. Is there a later flight that arrives before the conference dinner? W: Yes, one leaves at nine and arrives at noon. It costs thirty dollars more.",
+      "questions": [
+        {
+          "id": "ocean_p3_set11_q1",
+          "q": "What are the speakers arranging?",
+          "options": [
+            "A. A flight",
+            "B. A dinner menu",
+            "C. A product delivery",
+            "D. A training schedule"
+          ],
+          "ans": 0,
+          "ansLetter": "A",
+          "explanation_vi": "Đáp án đúng: (A) A flight — Chi tiết cụ thể được nêu trực tiếp trong băng.",
+          "audio_url": ""
+        },
+        {
+          "id": "ocean_p3_set11_q2",
+          "q": "Why does the man prefer a later flight?",
+          "options": [
+            "A. The first flight leaves very early",
+            "B. He needs a cheaper ticket",
+            "C. The conference has been canceled",
+            "D. He wants to arrive after dinner"
+          ],
+          "ans": 0,
+          "ansLetter": "A",
+          "explanation_vi": "Đáp án đúng: (A) The first flight leaves very early — Chi tiết cụ thể được nêu trực tiếp trong băng.",
+          "audio_url": ""
+        },
+        {
+          "id": "ocean_p3_set11_q3",
+          "q": "What is said about the nine o'clock flight?",
+          "options": [
+            "A. It costs more",
+            "B. It arrives in the evening",
+            "C. It has no available seats",
+            "D. It requires two transfers"
+          ],
+          "ans": 0,
+          "ansLetter": "A",
+          "explanation_vi": "Đáp án đúng: (A) It costs more — Chi tiết cụ thể được nêu trực tiếp trong băng.",
+          "audio_url": ""
+        }
+      ]
+    },
+    {
+      "setId": "ocean_p3_set12",
+      "part": 3,
+      "setNumber": 25,
+      "topic": "Open TOEIC Part 3 · Hội thoại #12",
+      "accent": "US",
+      "secondaryAccent": "UK",
+      "audioMode": "speech",
+      "audio_url": "",
+      "audioScript": "M: The product photos on our website look blurry on mobile phones. W: I can resize the image files this afternoon. We should also test the pages on several screen sizes. M: Good. Please finish before the online sale begins tomorrow.",
+      "transcript": "M: The product photos on our website look blurry on mobile phones. W: I can resize the image files this afternoon. We should also test the pages on several screen sizes. M: Good. Please finish before the online sale begins tomorrow.",
+      "dialogue": "M: The product photos on our website look blurry on mobile phones. W: I can resize the image files this afternoon. We should also test the pages on several screen sizes. M: Good. Please finish before the online sale begins tomorrow.",
+      "questions": [
+        {
+          "id": "ocean_p3_set12_q1",
+          "q": "What issue are the speakers discussing?",
+          "options": [
+            "A. Blurry website images",
+            "B. Incorrect product prices",
+            "C. A delayed shipment",
+            "D. A missing customer review"
+          ],
+          "ans": 0,
+          "ansLetter": "A",
+          "explanation_vi": "Đáp án đúng: (A) Blurry website images — Vấn đề / Trở ngại phát sinh được người nói nhắc tới.",
+          "audio_url": ""
+        },
+        {
+          "id": "ocean_p3_set12_q2",
+          "q": "What does the woman propose doing?",
+          "options": [
+            "A. Testing different screen sizes",
+            "B. Replacing all products",
+            "C. Hiring a photographer today",
+            "D. Closing the website"
+          ],
+          "ans": 0,
+          "ansLetter": "A",
+          "explanation_vi": "Đáp án đúng: (A) Testing different screen sizes — Chi tiết cụ thể được nêu trực tiếp trong băng.",
+          "audio_url": ""
+        },
+        {
+          "id": "ocean_p3_set12_q3",
+          "q": "When should the work be completed?",
+          "options": [
+            "A. Before tomorrow's online sale",
+            "B. By the end of next month",
+            "C. After a customer survey",
+            "D. Before today's lunch"
+          ],
+          "ans": 0,
+          "ansLetter": "A",
+          "explanation_vi": "Đáp án đúng: (A) Before tomorrow's online sale — Chi tiết cụ thể được nêu trực tiếp trong băng.",
+          "audio_url": ""
+        }
+      ]
+    },
+    {
+      "setId": "ocean_p3_set13",
+      "part": 3,
+      "setNumber": 26,
+      "topic": "Open TOEIC Part 3 · Hội thoại #13",
+      "accent": "US",
+      "secondaryAccent": "UK",
+      "audioMode": "speech",
+      "audio_url": "",
+      "audioScript": "W: The accounting team is moving to the sixth floor on Monday. M: Then we need to update the directory in the lobby. W: I'll also send a message to our regular delivery companies.",
+      "transcript": "W: The accounting team is moving to the sixth floor on Monday. M: Then we need to update the directory in the lobby. W: I'll also send a message to our regular delivery companies.",
+      "dialogue": "W: The accounting team is moving to the sixth floor on Monday. M: Then we need to update the directory in the lobby. W: I'll also send a message to our regular delivery companies.",
+      "questions": [
+        {
+          "id": "ocean_p3_set13_q1",
+          "q": "What will happen on Monday?",
+          "options": [
+            "A. A team will move to another floor",
+            "B. A directory will be printed for sale",
+            "C. A delivery company will close",
+            "D. The lobby will be renovated"
+          ],
+          "ans": 0,
+          "ansLetter": "A",
+          "explanation_vi": "Đáp án đúng: (A) A team will move to another floor — Chi tiết cụ thể được nêu trực tiếp trong băng.",
+          "audio_url": ""
+        },
+        {
+          "id": "ocean_p3_set13_q2",
+          "q": "What does the man say needs to be updated?",
+          "options": [
+            "A. The lobby directory",
+            "B. The accounting software",
+            "C. The delivery schedule",
+            "D. The company website"
+          ],
+          "ans": 0,
+          "ansLetter": "A",
+          "explanation_vi": "Đáp án đúng: (A) The lobby directory — Chi tiết cụ thể được nêu trực tiếp trong băng.",
+          "audio_url": ""
+        },
+        {
+          "id": "ocean_p3_set13_q3",
+          "q": "Whom will the woman contact?",
+          "options": [
+            "A. Regular delivery companies",
+            "B. New accounting applicants",
+            "C. Building inspectors",
+            "D. Conference attendees"
+          ],
+          "ans": 0,
+          "ansLetter": "A",
+          "explanation_vi": "Đáp án đúng: (A) Regular delivery companies — Chi tiết cụ thể được nêu trực tiếp trong băng.",
+          "audio_url": ""
+        }
+      ]
+    },
+    {
+      "setId": "ocean_p3_set14",
+      "part": 3,
+      "setNumber": 27,
+      "topic": "Open TOEIC Part 3 · Hội thoại #14",
+      "accent": "US",
+      "secondaryAccent": "UK",
+      "audioMode": "speech",
+      "audio_url": "",
+      "audioScript": "M: The photos for the winter catalog are scheduled for Thursday, but the sample coats haven't arrived. W: The supplier says they will be delivered tomorrow morning. M: Good. Please check every item as soon as the boxes arrive.",
+      "transcript": "M: The photos for the winter catalog are scheduled for Thursday, but the sample coats haven't arrived. W: The supplier says they will be delivered tomorrow morning. M: Good. Please check every item as soon as the boxes arrive.",
+      "dialogue": "M: The photos for the winter catalog are scheduled for Thursday, but the sample coats haven't arrived. W: The supplier says they will be delivered tomorrow morning. M: Good. Please check every item as soon as the boxes arrive.",
+      "questions": [
+        {
+          "id": "ocean_p3_set14_q1",
+          "q": "What are the speakers preparing for?",
+          "options": [
+            "A. A catalog photo session",
+            "B. A winter conference",
+            "C. A supplier interview",
+            "D. A clothing sale today"
+          ],
+          "ans": 0,
+          "ansLetter": "A",
+          "explanation_vi": "Đáp án đúng: (A) A catalog photo session — Chi tiết cụ thể được nêu trực tiếp trong băng.",
+          "audio_url": ""
+        },
+        {
+          "id": "ocean_p3_set14_q2",
+          "q": "When should the coats arrive?",
+          "options": [
+            "A. Tomorrow morning",
+            "B. Thursday evening",
+            "C. Next winter",
+            "D. This afternoon"
+          ],
+          "ans": 0,
+          "ansLetter": "A",
+          "explanation_vi": "Đáp án đúng: (A) Tomorrow morning — Chi tiết cụ thể được nêu trực tiếp trong băng.",
+          "audio_url": ""
+        },
+        {
+          "id": "ocean_p3_set14_q3",
+          "q": "What does the man ask the woman to do?",
+          "options": [
+            "A. Inspect the delivered items",
+            "B. Cancel the photo session",
+            "C. Return all the coats",
+            "D. Call a different photographer"
+          ],
+          "ans": 0,
+          "ansLetter": "A",
+          "explanation_vi": "Đáp án đúng: (A) Inspect the delivered items — Hành động tiếp theo / Yêu cầu ở phần cuối đoạn nghe.",
+          "audio_url": ""
+        }
+      ]
+    },
+    {
+      "setId": "ocean_p3_set15",
+      "part": 3,
+      "setNumber": 28,
+      "topic": "Open TOEIC Part 3 · Hội thoại #15",
+      "accent": "US",
+      "secondaryAccent": "UK",
+      "audioMode": "speech",
+      "audio_url": "",
+      "audioScript": "W: The brochures for Monday's event arrived, but the company logo is missing from the back page. M: I'll contact the printer immediately. Do we have time for a corrected delivery? W: Yes, as long as it arrives by Friday afternoon.",
+      "transcript": "W: The brochures for Monday's event arrived, but the company logo is missing from the back page. M: I'll contact the printer immediately. Do we have time for a corrected delivery? W: Yes, as long as it arrives by Friday afternoon.",
+      "dialogue": "W: The brochures for Monday's event arrived, but the company logo is missing from the back page. M: I'll contact the printer immediately. Do we have time for a corrected delivery? W: Yes, as long as it arrives by Friday afternoon.",
+      "questions": [
+        {
+          "id": "ocean_p3_set15_q1",
+          "q": "What problem is mentioned?",
+          "options": [
+            "A. A logo is missing from the brochures",
+            "B. The event date is incorrect",
+            "C. The printer is out of paper",
+            "D. The company address changed"
+          ],
+          "ans": 0,
+          "ansLetter": "A",
+          "explanation_vi": "Đáp án đúng: (A) A logo is missing from the brochures — Vấn đề / Trở ngại phát sinh được người nói nhắc tới.",
+          "audio_url": ""
+        },
+        {
+          "id": "ocean_p3_set15_q2",
+          "q": "Whom will the man contact?",
+          "options": [
+            "A. The printer",
+            "B. The event speaker",
+            "C. A delivery customer",
+            "D. The design applicant"
+          ],
+          "ans": 0,
+          "ansLetter": "A",
+          "explanation_vi": "Đáp án đúng: (A) The printer — Chi tiết cụ thể được nêu trực tiếp trong băng.",
+          "audio_url": ""
+        },
+        {
+          "id": "ocean_p3_set15_q3",
+          "q": "When must the corrected brochures arrive?",
+          "options": [
+            "A. By Friday afternoon",
+            "B. Before Monday morning",
+            "C. This afternoon",
+            "D. After the event"
+          ],
+          "ans": 0,
+          "ansLetter": "A",
+          "explanation_vi": "Đáp án đúng: (A) By Friday afternoon — Chi tiết cụ thể được nêu trực tiếp trong băng.",
+          "audio_url": ""
+        }
+      ]
+    },
+    {
+      "setId": "ocean_p3_set16",
+      "part": 3,
+      "setNumber": 29,
+      "topic": "Open TOEIC Part 3 · Hội thoại #16",
+      "accent": "US",
+      "secondaryAccent": "UK",
+      "audioMode": "speech",
+      "audio_url": "",
+      "audioScript": "M: The client wants us to demonstrate the reporting feature during tomorrow's video call. W: Then we should use the test account rather than real customer data. M: Agreed. I'll prepare a sample report and send you the login information.",
+      "transcript": "M: The client wants us to demonstrate the reporting feature during tomorrow's video call. W: Then we should use the test account rather than real customer data. M: Agreed. I'll prepare a sample report and send you the login information.",
+      "dialogue": "M: The client wants us to demonstrate the reporting feature during tomorrow's video call. W: Then we should use the test account rather than real customer data. M: Agreed. I'll prepare a sample report and send you the login information.",
+      "questions": [
+        {
+          "id": "ocean_p3_set16_q1",
+          "q": "What does the client want to see?",
+          "options": [
+            "A. A reporting feature",
+            "B. A hiring plan",
+            "C. A delivery schedule",
+            "D. A new office location"
+          ],
+          "ans": 0,
+          "ansLetter": "A",
+          "explanation_vi": "Đáp án đúng: (A) A reporting feature — Chi tiết cụ thể được nêu trực tiếp trong băng.",
+          "audio_url": ""
+        },
+        {
+          "id": "ocean_p3_set16_q2",
+          "q": "Why does the woman suggest using a test account?",
+          "options": [
+            "A. To avoid using real customer data",
+            "B. To lower the software price",
+            "C. To shorten the video call",
+            "D. To train a new employee"
+          ],
+          "ans": 0,
+          "ansLetter": "A",
+          "explanation_vi": "Đáp án đúng: (A) To avoid using real customer data — Chi tiết cụ thể được nêu trực tiếp trong băng.",
+          "audio_url": ""
+        },
+        {
+          "id": "ocean_p3_set16_q3",
+          "q": "What will the man send to the woman?",
+          "options": [
+            "A. Login information",
+            "B. A printed contract",
+            "C. Customer invoices",
+            "D. A meeting recording"
+          ],
+          "ans": 0,
+          "ansLetter": "A",
+          "explanation_vi": "Đáp án đúng: (A) Login information — Chi tiết cụ thể được nêu trực tiếp trong băng.",
+          "audio_url": ""
+        }
+      ]
+    },
+    {
+      "setId": "ocean_p3_set17",
+      "part": 3,
+      "setNumber": 30,
+      "topic": "Open TOEIC Part 3 · Hội thoại #17",
+      "accent": "US",
+      "secondaryAccent": "UK",
+      "audioMode": "speech",
+      "audio_url": "",
+      "audioScript": "W: The summer display near the entrance is blocking the view of the new arrivals. M: We could move it beside the escalator. There's more space there. W: Good. I'll ask the evening staff to relocate it after closing.",
+      "transcript": "W: The summer display near the entrance is blocking the view of the new arrivals. M: We could move it beside the escalator. There's more space there. W: Good. I'll ask the evening staff to relocate it after closing.",
+      "dialogue": "W: The summer display near the entrance is blocking the view of the new arrivals. M: We could move it beside the escalator. There's more space there. W: Good. I'll ask the evening staff to relocate it after closing.",
+      "questions": [
+        {
+          "id": "ocean_p3_set17_q1",
+          "q": "What problem does the woman identify?",
+          "options": [
+            "A. A display blocks another area",
+            "B. An escalator is not working",
+            "C. New products arrived late",
+            "D. The store entrance is locked"
+          ],
+          "ans": 0,
+          "ansLetter": "A",
+          "explanation_vi": "Đáp án đúng: (A) A display blocks another area — Vấn đề / Trở ngại phát sinh được người nói nhắc tới.",
+          "audio_url": ""
+        },
+        {
+          "id": "ocean_p3_set17_q2",
+          "q": "Where does the man suggest moving the display?",
+          "options": [
+            "A. Beside the escalator",
+            "B. Into the storage room",
+            "C. Outside the entrance",
+            "D. Near the cash registers"
+          ],
+          "ans": 0,
+          "ansLetter": "A",
+          "explanation_vi": "Đáp án đúng: (A) Beside the escalator — Chi tiết cụ thể được nêu trực tiếp trong băng.",
+          "audio_url": ""
+        },
+        {
+          "id": "ocean_p3_set17_q3",
+          "q": "When will the display be moved?",
+          "options": [
+            "A. After the store closes",
+            "B. Before the evening shift",
+            "C. During lunch",
+            "D. Next summer"
+          ],
+          "ans": 0,
+          "ansLetter": "A",
+          "explanation_vi": "Đáp án đúng: (A) After the store closes — Chi tiết cụ thể được nêu trực tiếp trong băng.",
+          "audio_url": ""
+        }
+      ]
+    },
+    {
+      "setId": "ocean_p3_set18",
+      "part": 3,
+      "setNumber": 31,
+      "topic": "Open TOEIC Part 3 · Hội thoại #18",
+      "accent": "US",
+      "secondaryAccent": "UK",
+      "audioMode": "speech",
+      "audio_url": "",
+      "audioScript": "M: Did the security update finish on the reception tablets?\nW: Not yet. The network team found a compatibility issue with the older models.\nM: We have visitors arriving at nine tomorrow. Can we use the backup login page?\nW: Yes, but I will ask the team to test it again this afternoon.",
+      "transcript": "M: Did the security update finish on the reception tablets?\nW: Not yet. The network team found a compatibility issue with the older models.\nM: We have visitors arriving at nine tomorrow. Can we use the backup login page?\nW: Yes, but I will ask the team to test it again this afternoon.",
+      "dialogue": "M: Did the security update finish on the reception tablets?\nW: Not yet. The network team found a compatibility issue with the older models.\nM: We have visitors arriving at nine tomorrow. Can we use the backup login page?\nW: Yes, but I will ask the team to test it again this afternoon.",
+      "questions": [
+        {
+          "id": "ocean_p3_set18_q1",
+          "q": "What problem are the speakers discussing?",
+          "options": [
+            "A. A delayed security update",
+            "B. A missing visitor badge",
+            "C. A broken delivery cart",
+            "D. A canceled client lunch"
+          ],
+          "ans": 0,
+          "ansLetter": "A",
+          "explanation_vi": "Đáp án đúng: (A) A delayed security update — Vấn đề / Trở ngại phát sinh được người nói nhắc tới.",
+          "audio_url": ""
+        },
+        {
+          "id": "ocean_p3_set18_q2",
+          "q": "When are visitors expected to arrive?",
+          "options": [
+            "A. At nine tomorrow",
+            "B. This afternoon",
+            "C. Next Monday",
+            "D. At noon today"
+          ],
+          "ans": 0,
+          "ansLetter": "A",
+          "explanation_vi": "Đáp án đúng: (A) At nine tomorrow — Chi tiết cụ thể được nêu trực tiếp trong băng.",
+          "audio_url": ""
+        },
+        {
+          "id": "ocean_p3_set18_q3",
+          "q": "What will the woman probably do this afternoon?",
+          "options": [
+            "A. Ask a team to test a backup page",
+            "B. Order new reception desks",
+            "C. Print visitor name tags",
+            "D. Reschedule a client meeting"
+          ],
+          "ans": 0,
+          "ansLetter": "A",
+          "explanation_vi": "Đáp án đúng: (A) Ask a team to test a backup page — Hành động tiếp theo / Yêu cầu ở phần cuối đoạn nghe.",
+          "audio_url": ""
+        }
+      ]
+    },
+    {
+      "setId": "ocean_p3_set19",
+      "part": 3,
+      "setNumber": 32,
+      "topic": "Open TOEIC Part 3 · Hội thoại #19",
+      "accent": "US",
+      "secondaryAccent": "UK",
+      "audioMode": "speech",
+      "audio_url": "",
+      "audioScript": "M: Did the security update finish on the reception tablets?\nW: Not yet. The network team found a compatibility issue with the older models.\nM: We have visitors arriving at nine tomorrow. Can we use the backup login page?\nW: Yes, but I will ask the team to test it again this afternoon.",
+      "transcript": "M: Did the security update finish on the reception tablets?\nW: Not yet. The network team found a compatibility issue with the older models.\nM: We have visitors arriving at nine tomorrow. Can we use the backup login page?\nW: Yes, but I will ask the team to test it again this afternoon.",
+      "dialogue": "M: Did the security update finish on the reception tablets?\nW: Not yet. The network team found a compatibility issue with the older models.\nM: We have visitors arriving at nine tomorrow. Can we use the backup login page?\nW: Yes, but I will ask the team to test it again this afternoon.",
+      "questions": [
+        {
+          "id": "ocean_p3_set19_q1",
+          "q": "What is implied about some reception tablets?",
+          "options": [
+            "A. They are older models",
+            "B. They were recently stolen",
+            "C. They are used only outdoors",
+            "D. They have no internet access"
+          ],
+          "ans": 0,
+          "ansLetter": "A",
+          "explanation_vi": "Đáp án đúng: (A) They are older models — Chi tiết cụ thể được nêu trực tiếp trong băng.",
+          "audio_url": ""
+        },
+        {
+          "id": "ocean_p3_set19_q2",
+          "q": "What temporary solution does the man suggest?",
+          "options": [
+            "A. Printing visitor badges in advance",
+            "B. Replacing all of the tablets",
+            "C. Using a backup login page",
+            "D. Canceling tomorrow's appointments"
+          ],
+          "ans": 2,
+          "ansLetter": "C",
+          "explanation_vi": "Đáp án đúng: (C) Using a backup login page — Chi tiết cụ thể được nêu trực tiếp trong băng.",
+          "audio_url": ""
+        },
+        {
+          "id": "ocean_p3_set19_q3",
+          "q": "Why do the tablets need to be ready by tomorrow morning?",
+          "options": [
+            "A. A network audit will begin",
+            "B. Visitors are expected at nine",
+            "C. A delivery will be checked in",
+            "D. The office will close at noon"
+          ],
+          "ans": 1,
+          "ansLetter": "B",
+          "explanation_vi": "Đáp án đúng: (B) Visitors are expected at nine — Chi tiết cụ thể được nêu trực tiếp trong băng.",
+          "audio_url": ""
+        }
+      ]
+    },
+    {
+      "setId": "ocean_p3_set20",
+      "part": 3,
+      "setNumber": 33,
+      "topic": "Open TOEIC Part 3 · Hội thoại #20",
+      "accent": "US",
+      "secondaryAccent": "UK",
+      "audioMode": "speech",
+      "audio_url": "",
+      "audioScript": "M: The safety training video is ready, but the captions are not matching the audio.\nW: Thanks for checking. The vendor sent a corrected file this morning.\nM: Should I upload it to the learning portal now?\nW: Please do. The warehouse staff need to complete the course by Friday.",
+      "transcript": "M: The safety training video is ready, but the captions are not matching the audio.\nW: Thanks for checking. The vendor sent a corrected file this morning.\nM: Should I upload it to the learning portal now?\nW: Please do. The warehouse staff need to complete the course by Friday.",
+      "dialogue": "M: The safety training video is ready, but the captions are not matching the audio.\nW: Thanks for checking. The vendor sent a corrected file this morning.\nM: Should I upload it to the learning portal now?\nW: Please do. The warehouse staff need to complete the course by Friday.",
+      "questions": [
+        {
+          "id": "ocean_p3_set20_q1",
+          "q": "What are the speakers mainly discussing?",
+          "options": [
+            "A. A problem with a training video",
+            "B. A delay in office furniture delivery",
+            "C. A request for a new printer",
+            "D. A change to lunch service"
+          ],
+          "ans": 0,
+          "ansLetter": "A",
+          "explanation_vi": "Đáp án đúng: (A) A problem with a training video — Ý chính / Mục đích cuộc trao đổi hoặc bài nói (nghe kỹ câu mở đầu).",
+          "audio_url": ""
+        },
+        {
+          "id": "ocean_p3_set20_q2",
+          "q": "What did the vendor send?",
+          "options": [
+            "A. A corrected file",
+            "B. A printed manual",
+            "C. A warehouse schedule",
+            "D. A new microphone"
+          ],
+          "ans": 0,
+          "ansLetter": "A",
+          "explanation_vi": "Đáp án đúng: (A) A corrected file — Chi tiết cụ thể được nêu trực tiếp trong băng.",
+          "audio_url": ""
+        },
+        {
+          "id": "ocean_p3_set20_q3",
+          "q": "What will the man probably do next?",
+          "options": [
+            "A. Upload a file to a learning portal",
+            "B. Call the warehouse supervisor",
+            "C. Record a new video",
+            "D. Cancel the training course"
+          ],
+          "ans": 0,
+          "ansLetter": "A",
+          "explanation_vi": "Đáp án đúng: (A) Upload a file to a learning portal — Hành động tiếp theo / Yêu cầu ở phần cuối đoạn nghe.",
+          "audio_url": ""
+        }
+      ]
+    },
+    {
+      "setId": "ocean_p3_set21",
+      "part": 3,
+      "setNumber": 34,
+      "topic": "Open TOEIC Part 3 · Hội thoại #21",
+      "accent": "US",
+      "secondaryAccent": "UK",
+      "audioMode": "speech",
+      "audio_url": "",
+      "audioScript": "M: The webinar test looks clear, but the captions are appearing about five seconds late.\nW: I noticed that too. The streaming platform has a sync setting we can adjust.\nM: Good. Can you fix it before the Australian office joins the rehearsal?\nW: Yes, I will update it and run another test in ten minutes.",
+      "transcript": "M: The webinar test looks clear, but the captions are appearing about five seconds late.\nW: I noticed that too. The streaming platform has a sync setting we can adjust.\nM: Good. Can you fix it before the Australian office joins the rehearsal?\nW: Yes, I will update it and run another test in ten minutes.",
+      "dialogue": "M: The webinar test looks clear, but the captions are appearing about five seconds late.\nW: I noticed that too. The streaming platform has a sync setting we can adjust.\nM: Good. Can you fix it before the Australian office joins the rehearsal?\nW: Yes, I will update it and run another test in ten minutes.",
+      "questions": [
+        {
+          "id": "ocean_p3_set21_q1",
+          "q": "What problem do the speakers mention?",
+          "options": [
+            "A. The captions are delayed",
+            "B. The presenter is late",
+            "C. The registration link is broken",
+            "D. The venue has changed"
+          ],
+          "ans": 0,
+          "ansLetter": "A",
+          "explanation_vi": "Đáp án đúng: (A) The captions are delayed — Vấn đề / Trở ngại phát sinh được người nói nhắc tới.",
+          "audio_url": ""
+        },
+        {
+          "id": "ocean_p3_set21_q2",
+          "q": "What will the woman adjust?",
+          "options": [
+            "A. A sync setting",
+            "B. A seating chart",
+            "C. A shipping address",
+            "D. A hotel reservation"
+          ],
+          "ans": 0,
+          "ansLetter": "A",
+          "explanation_vi": "Đáp án đúng: (A) A sync setting — Chi tiết cụ thể được nêu trực tiếp trong băng.",
+          "audio_url": ""
+        },
+        {
+          "id": "ocean_p3_set21_q3",
+          "q": "What will happen in ten minutes?",
+          "options": [
+            "A. Another test will be run",
+            "B. The office will close",
+            "C. A presenter will be hired",
+            "D. A report will be printed"
+          ],
+          "ans": 0,
+          "ansLetter": "A",
+          "explanation_vi": "Đáp án đúng: (A) Another test will be run — Chi tiết cụ thể được nêu trực tiếp trong băng.",
+          "audio_url": ""
+        }
+      ]
+    },
+    {
+      "setId": "ocean_p3_set22",
+      "part": 3,
+      "setNumber": 35,
+      "topic": "Open TOEIC Part 3 · Hội thoại #22",
+      "accent": "US",
+      "secondaryAccent": "UK",
+      "audioMode": "speech",
+      "audio_url": "",
+      "audioScript": "W: I just checked the support dashboard, and three tickets are missing customer names.\nM: That usually happens when the mobile form is submitted too quickly.\nW: Can you add a required-field warning before today's update goes live?\nM: Yes. I will add it and test the form within the hour.",
+      "transcript": "W: I just checked the support dashboard, and three tickets are missing customer names.\nM: That usually happens when the mobile form is submitted too quickly.\nW: Can you add a required-field warning before today's update goes live?\nM: Yes. I will add it and test the form within the hour.",
+      "dialogue": "W: I just checked the support dashboard, and three tickets are missing customer names.\nM: That usually happens when the mobile form is submitted too quickly.\nW: Can you add a required-field warning before today's update goes live?\nM: Yes. I will add it and test the form within the hour.",
+      "questions": [
+        {
+          "id": "ocean_p3_set22_q1",
+          "q": "What problem does the woman mention?",
+          "options": [
+            "A. Some tickets are missing customer names",
+            "B. The help desk is closed",
+            "C. A vendor changed its address",
+            "D. The website is loading slowly"
+          ],
+          "ans": 0,
+          "ansLetter": "A",
+          "explanation_vi": "Đáp án đúng: (A) Some tickets are missing customer names — Vấn đề / Trở ngại phát sinh được người nói nhắc tới.",
+          "audio_url": ""
+        },
+        {
+          "id": "ocean_p3_set22_q2",
+          "q": "What does the man say he will do?",
+          "options": [
+            "A. Add a required-field warning",
+            "B. Call three customers",
+            "C. Cancel a software release",
+            "D. Print a dashboard report"
+          ],
+          "ans": 0,
+          "ansLetter": "A",
+          "explanation_vi": "Đáp án đúng: (A) Add a required-field warning — Hành động tiếp theo / Yêu cầu ở phần cuối đoạn nghe.",
+          "audio_url": ""
+        },
+        {
+          "id": "ocean_p3_set22_q3",
+          "q": "When will the man test the form?",
+          "options": [
+            "A. Within the hour",
+            "B. Tomorrow morning",
+            "C. After the help desk closes",
+            "D. During next month's audit"
+          ],
+          "ans": 0,
+          "ansLetter": "A",
+          "explanation_vi": "Đáp án đúng: (A) Within the hour — Chi tiết cụ thể được nêu trực tiếp trong băng.",
+          "audio_url": ""
+        }
+      ]
+    },
+    {
+      "setId": "ocean_p3_set23",
+      "part": 3,
+      "setNumber": 36,
+      "topic": "Open TOEIC Part 3 · Hội thoại #23",
+      "accent": "US",
+      "secondaryAccent": "UK",
+      "audioMode": "speech",
+      "audio_url": "",
+      "audioScript": "M: The analytics team is relocating to the fourth floor on Monday.\nW: I reserved twelve desks, but only eight monitors have arrived.\nM: We can borrow four from the training room until the shipment comes in.\nW: Great. I will label the desks and ask facilities to install the docking stations.",
+      "transcript": "M: The analytics team is relocating to the fourth floor on Monday.\nW: I reserved twelve desks, but only eight monitors have arrived.\nM: We can borrow four from the training room until the shipment comes in.\nW: Great. I will label the desks and ask facilities to install the docking stations.",
+      "dialogue": "M: The analytics team is relocating to the fourth floor on Monday.\nW: I reserved twelve desks, but only eight monitors have arrived.\nM: We can borrow four from the training room until the shipment comes in.\nW: Great. I will label the desks and ask facilities to install the docking stations.",
+      "questions": [
+        {
+          "id": "ocean_p3_set23_q1",
+          "q": "What are the speakers mainly discussing?",
+          "options": [
+            "A. Preparing desks for a relocated team",
+            "B. Hiring temporary reception staff",
+            "C. Ordering new security badges",
+            "D. Rescheduling a training seminar"
+          ],
+          "ans": 0,
+          "ansLetter": "A",
+          "explanation_vi": "Đáp án đúng: (A) Preparing desks for a relocated team — Ý chính / Mục đích cuộc trao đổi hoặc bài nói (nghe kỹ câu mở đầu).",
+          "audio_url": ""
+        },
+        {
+          "id": "ocean_p3_set23_q2",
+          "q": "How many monitors still need to be provided?",
+          "options": [
+            "A. Four",
+            "B. Eight",
+            "C. Twelve",
+            "D. Sixteen"
+          ],
+          "ans": 0,
+          "ansLetter": "A",
+          "explanation_vi": "Đáp án đúng: (A) Four — Chi tiết cụ thể được nêu trực tiếp trong băng.",
+          "audio_url": ""
+        },
+        {
+          "id": "ocean_p3_set23_q3",
+          "q": "What will the woman probably do next?",
+          "options": [
+            "A. Contact the facilities department",
+            "B. Cancel the monitor shipment",
+            "C. Move to the fourth floor",
+            "D. Revise the analytics dashboard"
+          ],
+          "ans": 0,
+          "ansLetter": "A",
+          "explanation_vi": "Đáp án đúng: (A) Contact the facilities department — Hành động tiếp theo / Yêu cầu ở phần cuối đoạn nghe.",
+          "audio_url": ""
+        }
+      ]
+    },
+    {
+      "setId": "ocean_p3_set24",
+      "part": 3,
+      "setNumber": 37,
+      "topic": "Open TOEIC Part 3 · Hội thoại #24",
+      "accent": "US",
+      "secondaryAccent": "UK",
+      "audioMode": "speech",
+      "audio_url": "",
+      "audioScript": "M: Hi, this is Daniel from Northstar Supplies. I cannot open the presentation file you sent.\nW: Sorry about that. It may be too large for your email server.\nM: Could you upload it to the vendor portal instead?\nW: Of course. I will upload it now and send you a temporary password.",
+      "transcript": "M: Hi, this is Daniel from Northstar Supplies. I cannot open the presentation file you sent.\nW: Sorry about that. It may be too large for your email server.\nM: Could you upload it to the vendor portal instead?\nW: Of course. I will upload it now and send you a temporary password.",
+      "dialogue": "M: Hi, this is Daniel from Northstar Supplies. I cannot open the presentation file you sent.\nW: Sorry about that. It may be too large for your email server.\nM: Could you upload it to the vendor portal instead?\nW: Of course. I will upload it now and send you a temporary password.",
+      "questions": [
+        {
+          "id": "ocean_p3_set24_q1",
+          "q": "Why is the man calling the woman?",
+          "options": [
+            "A. To ask about a presentation file",
+            "B. To request a refund",
+            "C. To confirm a dinner reservation",
+            "D. To report a lost laptop"
+          ],
+          "ans": 0,
+          "ansLetter": "A",
+          "explanation_vi": "Đáp án đúng: (A) To ask about a presentation file — Ý chính / Mục đích cuộc trao đổi hoặc bài nói (nghe kỹ câu mở đầu).",
+          "audio_url": ""
+        },
+        {
+          "id": "ocean_p3_set24_q2",
+          "q": "What does the man ask the woman to do?",
+          "options": [
+            "A. Upload the file to a portal",
+            "B. Print several copies",
+            "C. Schedule a factory tour",
+            "D. Reduce the product price"
+          ],
+          "ans": 0,
+          "ansLetter": "A",
+          "explanation_vi": "Đáp án đúng: (A) Upload the file to a portal — Hành động tiếp theo / Yêu cầu ở phần cuối đoạn nghe.",
+          "audio_url": ""
+        },
+        {
+          "id": "ocean_p3_set24_q3",
+          "q": "What will the woman send to the man?",
+          "options": [
+            "A. A temporary password",
+            "B. A dinner invitation",
+            "C. A shipping label",
+            "D. A revised invoice"
+          ],
+          "ans": 0,
+          "ansLetter": "A",
+          "explanation_vi": "Đáp án đúng: (A) A temporary password — Chi tiết cụ thể được nêu trực tiếp trong băng.",
+          "audio_url": ""
+        }
+      ]
+    },
+    {
+      "setId": "ocean_p3_set25",
+      "part": 3,
+      "setNumber": 38,
+      "topic": "Open TOEIC Part 3 · Hội thoại #25",
+      "accent": "US",
+      "secondaryAccent": "UK",
+      "audioMode": "speech",
+      "audio_url": "",
+      "audioScript": "W: Did you enable automatic transcription for tomorrow's client briefing?\nM: Not yet. The legal department says we need each guest's consent before recording.\nW: Then I'll add a consent notice to the invitation and ask the account manager to confirm with the guests.\nM: Good. Once she replies, I can set the assistant to delete the recording after thirty days.",
+      "transcript": "W: Did you enable automatic transcription for tomorrow's client briefing?\nM: Not yet. The legal department says we need each guest's consent before recording.\nW: Then I'll add a consent notice to the invitation and ask the account manager to confirm with the guests.\nM: Good. Once she replies, I can set the assistant to delete the recording after thirty days.",
+      "dialogue": "W: Did you enable automatic transcription for tomorrow's client briefing?\nM: Not yet. The legal department says we need each guest's consent before recording.\nW: Then I'll add a consent notice to the invitation and ask the account manager to confirm with the guests.\nM: Good. Once she replies, I can set the assistant to delete the recording after thirty days.",
+      "questions": [
+        {
+          "id": "ocean_p3_set25_q1",
+          "q": "Why has automatic transcription not been enabled?",
+          "options": [
+            "A. The briefing was postponed",
+            "B. Guest consent is still required",
+            "C. The assistant needs an update",
+            "D. The invitation has already been sent"
+          ],
+          "ans": 1,
+          "ansLetter": "B",
+          "explanation_vi": "Đáp án đúng: (B) Guest consent is still required — Chi tiết cụ thể được nêu trực tiếp trong băng.",
+          "audio_url": ""
+        },
+        {
+          "id": "ocean_p3_set25_q2",
+          "q": "What will the woman do?",
+          "options": [
+            "A. Replace the meeting assistant",
+            "B. Shorten the client briefing",
+            "C. Revise the invitation and contact an account manager",
+            "D. Delete an earlier recording"
+          ],
+          "ans": 2,
+          "ansLetter": "C",
+          "explanation_vi": "Đáp án đúng: (C) Revise the invitation and contact an account manager — Hành động tiếp theo / Yêu cầu ở phần cuối đoạn nghe.",
+          "audio_url": ""
+        },
+        {
+          "id": "ocean_p3_set25_q3",
+          "q": "What will happen after the account manager replies?",
+          "options": [
+            "A. A deletion schedule will be configured",
+            "B. The briefing will move to another room",
+            "C. The legal department will send invoices",
+            "D. Guests will receive new devices"
+          ],
+          "ans": 0,
+          "ansLetter": "A",
+          "explanation_vi": "Đáp án đúng: (A) A deletion schedule will be configured — Chi tiết cụ thể được nêu trực tiếp trong băng.",
+          "audio_url": ""
+        }
+      ]
+    },
+    {
+      "setId": "ocean_p3_set26",
+      "part": 3,
+      "setNumber": 39,
+      "topic": "Open TOEIC Part 3 · Hội thoại #26",
+      "accent": "US",
+      "secondaryAccent": "UK",
+      "audioMode": "speech",
+      "audio_url": "",
+      "audioScript": "M: The facilities dashboard shows that two chargers in the parking garage are offline.\nW: The contractor found water damage in the control cabinet. A replacement part will arrive Thursday morning.\nM: Our finance workshop starts at ten that day, and several visitors said they will drive electric cars.\nW: I'll reserve four spaces at the public charging lot across the street and include a map in the reminder.",
+      "transcript": "M: The facilities dashboard shows that two chargers in the parking garage are offline.\nW: The contractor found water damage in the control cabinet. A replacement part will arrive Thursday morning.\nM: Our finance workshop starts at ten that day, and several visitors said they will drive electric cars.\nW: I'll reserve four spaces at the public charging lot across the street and include a map in the reminder.",
+      "dialogue": "M: The facilities dashboard shows that two chargers in the parking garage are offline.\nW: The contractor found water damage in the control cabinet. A replacement part will arrive Thursday morning.\nM: Our finance workshop starts at ten that day, and several visitors said they will drive electric cars.\nW: I'll reserve four spaces at the public charging lot across the street and include a map in the reminder.",
+      "questions": [
+        {
+          "id": "ocean_p3_set26_q1",
+          "q": "What problem are the speakers discussing?",
+          "options": [
+            "A. Two vehicle chargers are not working",
+            "B. A workshop room is unavailable",
+            "C. A contractor sent the wrong invoice",
+            "D. Visitors cannot find the parking garage"
+          ],
+          "ans": 0,
+          "ansLetter": "A",
+          "explanation_vi": "Đáp án đúng: (A) Two vehicle chargers are not working — Vấn đề / Trở ngại phát sinh được người nói nhắc tới.",
+          "audio_url": ""
+        },
+        {
+          "id": "ocean_p3_set26_q2",
+          "q": "Why is the man concerned about Thursday morning?",
+          "options": [
+            "A. A repair estimate is due",
+            "B. The parking garage will close",
+            "C. Workshop visitors may need charging",
+            "D. The dashboard will be replaced"
+          ],
+          "ans": 2,
+          "ansLetter": "C",
+          "explanation_vi": "Đáp án đúng: (C) Workshop visitors may need charging — Chi tiết cụ thể được nêu trực tiếp trong băng.",
+          "audio_url": ""
+        },
+        {
+          "id": "ocean_p3_set26_q3",
+          "q": "What will the woman probably do next?",
+          "options": [
+            "A. Cancel the finance workshop",
+            "B. Inspect the control cabinet",
+            "C. Order two electric cars",
+            "D. Arrange spaces at another charging lot"
+          ],
+          "ans": 3,
+          "ansLetter": "D",
+          "explanation_vi": "Đáp án đúng: (D) Arrange spaces at another charging lot — Hành động tiếp theo / Yêu cầu ở phần cuối đoạn nghe.",
+          "audio_url": ""
+        }
+      ]
+    },
+    {
+      "setId": "ocean_p3_set27",
+      "part": 3,
+      "setNumber": 40,
+      "topic": "Open TOEIC Part 3 · Hội thoại #27",
+      "accent": "US",
+      "secondaryAccent": "UK",
+      "audioMode": "speech",
+      "audio_url": "",
+      "audioScript": "W: Are the warehouse tablets ready for passkey sign-in?\nM: The pilot worked on the newer devices, but twelve older scanners cannot install the security update.\nW: The leased replacements are scheduled to arrive Tuesday. What should the night shift use until then?\nM: I'll issue temporary security keys and leave a sign-out sheet with the supervisor.",
+      "transcript": "W: Are the warehouse tablets ready for passkey sign-in?\nM: The pilot worked on the newer devices, but twelve older scanners cannot install the security update.\nW: The leased replacements are scheduled to arrive Tuesday. What should the night shift use until then?\nM: I'll issue temporary security keys and leave a sign-out sheet with the supervisor.",
+      "dialogue": "W: Are the warehouse tablets ready for passkey sign-in?\nM: The pilot worked on the newer devices, but twelve older scanners cannot install the security update.\nW: The leased replacements are scheduled to arrive Tuesday. What should the night shift use until then?\nM: I'll issue temporary security keys and leave a sign-out sheet with the supervisor.",
+      "questions": [
+        {
+          "id": "ocean_p3_set27_q1",
+          "q": "What problem does the man mention?",
+          "options": [
+            "A. New tablets were delivered late",
+            "B. Some scanners cannot install an update",
+            "C. The night supervisor lost a form",
+            "D. The pilot program was canceled"
+          ],
+          "ans": 1,
+          "ansLetter": "B",
+          "explanation_vi": "Đáp án đúng: (B) Some scanners cannot install an update — Vấn đề / Trở ngại phát sinh được người nói nhắc tới.",
+          "audio_url": ""
+        },
+        {
+          "id": "ocean_p3_set27_q2",
+          "q": "What is expected to happen on Tuesday?",
+          "options": [
+            "A. A supervisor will start the night shift",
+            "B. A pilot report will be published",
+            "C. Replacement devices will arrive",
+            "D. Employees will return security keys"
+          ],
+          "ans": 2,
+          "ansLetter": "C",
+          "explanation_vi": "Đáp án đúng: (C) Replacement devices will arrive — Chi tiết cụ thể được nêu trực tiếp trong băng.",
+          "audio_url": ""
+        },
+        {
+          "id": "ocean_p3_set27_q3",
+          "q": "What will the man provide?",
+          "options": [
+            "A. Temporary security keys",
+            "B. New warehouse shelves",
+            "C. A software training video",
+            "D. Printed delivery labels"
+          ],
+          "ans": 0,
+          "ansLetter": "A",
+          "explanation_vi": "Đáp án đúng: (A) Temporary security keys — Chi tiết cụ thể được nêu trực tiếp trong băng.",
+          "audio_url": ""
+        }
+      ]
+    },
+    {
+      "setId": "ocean_p3_set28",
+      "part": 3,
+      "setNumber": 41,
+      "topic": "Open TOEIC Part 3 · Hội thoại #28",
+      "accent": "US",
+      "secondaryAccent": "UK",
+      "audioMode": "speech",
+      "audio_url": "",
+      "audioScript": "W: The visitor badges for tomorrow's supplier tour still show the old entrance.\nM: That's because the lobby scanners were moved while the security desk is being renovated. Guests should use the east entrance this week.\nW: I already sent the itinerary. Should I send a corrected version?\nM: Yes, and please add the temporary access code. It expires at noon, just after the tour ends.",
+      "transcript": "W: The visitor badges for tomorrow's supplier tour still show the old entrance.\nM: That's because the lobby scanners were moved while the security desk is being renovated. Guests should use the east entrance this week.\nW: I already sent the itinerary. Should I send a corrected version?\nM: Yes, and please add the temporary access code. It expires at noon, just after the tour ends.",
+      "dialogue": "W: The visitor badges for tomorrow's supplier tour still show the old entrance.\nM: That's because the lobby scanners were moved while the security desk is being renovated. Guests should use the east entrance this week.\nW: I already sent the itinerary. Should I send a corrected version?\nM: Yes, and please add the temporary access code. It expires at noon, just after the tour ends.",
+      "questions": [
+        {
+          "id": "ocean_p3_set28_q1",
+          "q": "Why should the visitors use the east entrance?",
+          "options": [
+            "A. The supplier tour will begin there",
+            "B. The lobby scanners have been relocated",
+            "C. The old entrance is reserved for employees",
+            "D. The itinerary lists the wrong building"
+          ],
+          "ans": 1,
+          "ansLetter": "B",
+          "explanation_vi": "Đáp án đúng: (B) The lobby scanners have been relocated — Ý chính / Mục đích cuộc trao đổi hoặc bài nói (nghe kỹ câu mở đầu).",
+          "audio_url": ""
+        },
+        {
+          "id": "ocean_p3_set28_q2",
+          "q": "What will the woman probably do next?",
+          "options": [
+            "A. Print new employee badges",
+            "B. Move the security scanners",
+            "C. Send an updated itinerary",
+            "D. Extend the supplier tour"
+          ],
+          "ans": 2,
+          "ansLetter": "C",
+          "explanation_vi": "Đáp án đúng: (C) Send an updated itinerary — Hành động tiếp theo / Yêu cầu ở phần cuối đoạn nghe.",
+          "audio_url": ""
+        },
+        {
+          "id": "ocean_p3_set28_q3",
+          "q": "What is indicated about the temporary access code?",
+          "options": [
+            "A. It can be used for one week",
+            "B. It will be printed on each badge",
+            "C. It was created by a supplier",
+            "D. It remains valid until after the tour"
+          ],
+          "ans": 3,
+          "ansLetter": "D",
+          "explanation_vi": "Đáp án đúng: (D) It remains valid until after the tour — Chi tiết cụ thể được nêu trực tiếp trong băng.",
+          "audio_url": ""
+        }
+      ]
+    },
+    {
+      "setId": "ocean_p3_set29",
+      "part": 3,
+      "setNumber": 42,
+      "topic": "Open TOEIC Part 3 · Hội thoại #29",
+      "accent": "US",
+      "secondaryAccent": "UK",
+      "audioMode": "speech",
+      "audio_url": "",
+      "audioScript": "M: Have we confirmed live captions for Friday's product demonstration? Two clients will join from overseas.\nW: The captioning vendor is available, but its quote covers English only. One client requested Japanese translation.\nM: Our Tokyo office has an interpreter on staff. Could she join remotely for the question-and-answer session?\nW: I'll ask her. If she is available, we can keep the vendor for the main presentation and avoid changing the schedule.",
+      "transcript": "M: Have we confirmed live captions for Friday's product demonstration? Two clients will join from overseas.\nW: The captioning vendor is available, but its quote covers English only. One client requested Japanese translation.\nM: Our Tokyo office has an interpreter on staff. Could she join remotely for the question-and-answer session?\nW: I'll ask her. If she is available, we can keep the vendor for the main presentation and avoid changing the schedule.",
+      "dialogue": "M: Have we confirmed live captions for Friday's product demonstration? Two clients will join from overseas.\nW: The captioning vendor is available, but its quote covers English only. One client requested Japanese translation.\nM: Our Tokyo office has an interpreter on staff. Could she join remotely for the question-and-answer session?\nW: I'll ask her. If she is available, we can keep the vendor for the main presentation and avoid changing the schedule.",
+      "questions": [
+        {
+          "id": "ocean_p3_set29_q1",
+          "q": "What problem do the speakers discuss?",
+          "options": [
+            "A. A demonstration has been canceled",
+            "B. A quote does not include a needed language",
+            "C. Two clients cannot join the meeting",
+            "D. The Tokyo office changed its schedule"
+          ],
+          "ans": 1,
+          "ansLetter": "B",
+          "explanation_vi": "Đáp án đúng: (B) A quote does not include a needed language — Vấn đề / Trở ngại phát sinh được người nói nhắc tới.",
+          "audio_url": ""
+        },
+        {
+          "id": "ocean_p3_set29_q2",
+          "q": "Why does the man mention the Tokyo office?",
+          "options": [
+            "A. It employs an interpreter",
+            "B. It designed the new product",
+            "C. It will host the demonstration",
+            "D. It received a lower vendor quote"
+          ],
+          "ans": 0,
+          "ansLetter": "A",
+          "explanation_vi": "Đáp án đúng: (A) It employs an interpreter — Chi tiết cụ thể được nêu trực tiếp trong băng.",
+          "audio_url": ""
+        },
+        {
+          "id": "ocean_p3_set29_q3",
+          "q": "What does the woman imply about the schedule?",
+          "options": [
+            "A. It has already been sent to the vendor",
+            "B. It includes a second demonstration",
+            "C. It can remain unchanged if the interpreter is free",
+            "D. It must be shortened for overseas clients"
+          ],
+          "ans": 2,
+          "ansLetter": "C",
+          "explanation_vi": "Đáp án đúng: (C) It can remain unchanged if the interpreter is free — Câu hỏi suy luận / hàm ý dựa trên ngữ cảnh hội thoại.",
+          "audio_url": ""
+        }
+      ]
+    },
+    {
+      "setId": "ocean_p3_set30",
+      "part": 3,
+      "setNumber": 43,
+      "topic": "Open TOEIC Part 3 · Hội thoại #30",
+      "accent": "US",
+      "secondaryAccent": "UK",
+      "audioMode": "speech",
+      "audio_url": "",
+      "audioScript": "W: The phishing-simulation report says the finance team clicked fewer test links this month, but more employees entered passwords after clicking. M: So the click rate improved, but the risky behavior became more serious. Should we still end the pilot on Friday? W: Not yet. The report covers only two weeks, and several new hires have not taken the security workshop. M: I'll extend the pilot through the workshop next Wednesday and ask the analyst to separate new-hire results.",
+      "transcript": "W: The phishing-simulation report says the finance team clicked fewer test links this month, but more employees entered passwords after clicking. M: So the click rate improved, but the risky behavior became more serious. Should we still end the pilot on Friday? W: Not yet. The report covers only two weeks, and several new hires have not taken the security workshop. M: I'll extend the pilot through the workshop next Wednesday and ask the analyst to separate new-hire results.",
+      "dialogue": "W: The phishing-simulation report says the finance team clicked fewer test links this month, but more employees entered passwords after clicking. M: So the click rate improved, but the risky behavior became more serious. Should we still end the pilot on Friday? W: Not yet. The report covers only two weeks, and several new hires have not taken the security workshop. M: I'll extend the pilot through the workshop next Wednesday and ask the analyst to separate new-hire results.",
+      "questions": [
+        {
+          "id": "ocean_p3_set30_q1",
+          "q": "What concern does the man express about the report?",
+          "options": [
+            "A. It excludes the finance team",
+            "B. A less frequent action now has more serious consequences",
+            "C. The workshop results were published too early",
+            "D. The analyst used last month's click rate"
+          ],
+          "ans": 1,
+          "ansLetter": "B",
+          "explanation_vi": "Đáp án đúng: (B) A less frequent action now has more serious consequences — Vấn đề / Trở ngại phát sinh được người nói nhắc tới.",
+          "audio_url": ""
+        },
+        {
+          "id": "ocean_p3_set30_q2",
+          "q": "Why does the woman recommend continuing the pilot?",
+          "options": [
+            "A. The observation period is limited",
+            "B. The finance team requested another report",
+            "C. The analyst missed Friday's deadline",
+            "D. The workshop has been canceled"
+          ],
+          "ans": 0,
+          "ansLetter": "A",
+          "explanation_vi": "Đáp án đúng: (A) The observation period is limited — Chi tiết cụ thể được nêu trực tiếp trong băng.",
+          "audio_url": ""
+        },
+        {
+          "id": "ocean_p3_set30_q3",
+          "q": "What will the man most likely ask the analyst to do?",
+          "options": [
+            "A. Remove all password data",
+            "B. Compare two finance systems",
+            "C. Report new employees as a separate group",
+            "D. Schedule the security workshop"
+          ],
+          "ans": 2,
+          "ansLetter": "C",
+          "explanation_vi": "Đáp án đúng: (C) Report new employees as a separate group — Hành động tiếp theo / Yêu cầu ở phần cuối đoạn nghe.",
+          "audio_url": ""
+        }
+      ]
+    }
+  ],
+  "part4": [
+    {
+      "setId": "ocean_p4_set01",
+      "part": 4,
+      "setNumber": 11,
+      "topic": "Open TOEIC Part 4 · Bài nói #1",
+      "accent": "US",
+      "audioMode": "speech",
+      "audio_url": "",
+      "audioScript": "Attention passengers. The 8:15 train to Riverside will depart twenty minutes late because maintenance crews are inspecting the tracks. Passengers may use their current tickets on the 8:30 express train at no additional charge.",
+      "transcript": "Attention passengers. The 8:15 train to Riverside will depart twenty minutes late because maintenance crews are inspecting the tracks. Passengers may use their current tickets on the 8:30 express train at no additional charge.",
+      "talk": "Attention passengers. The 8:15 train to Riverside will depart twenty minutes late because maintenance crews are inspecting the tracks. Passengers may use their current tickets on the 8:30 express train at no additional charge.",
+      "questions": [
+        {
+          "id": "ocean_p4_set01_q1",
+          "q": "What is the purpose of the announcement?",
+          "options": [
+            "A. To report a train delay",
+            "B. To advertise a new station",
+            "C. To explain a ticket price increase",
+            "D. To recruit maintenance workers"
+          ],
+          "ans": 0,
+          "ansLetter": "A",
+          "explanation_vi": "Đáp án đúng: (A) To report a train delay — Ý chính / Mục đích cuộc trao đổi hoặc bài nói (nghe kỹ câu mở đầu).",
+          "audio_url": ""
+        },
+        {
+          "id": "ocean_p4_set01_q2",
+          "q": "Why is the train delayed?",
+          "options": [
+            "A. The tracks are being inspected",
+            "B. The driver is absent",
+            "C. A ticket machine is broken",
+            "D. Heavy rain flooded the station"
+          ],
+          "ans": 0,
+          "ansLetter": "A",
+          "explanation_vi": "Đáp án đúng: (A) The tracks are being inspected — Vấn đề / Trở ngại phát sinh được người nói nhắc tới.",
+          "audio_url": ""
+        },
+        {
+          "id": "ocean_p4_set01_q3",
+          "q": "What may passengers do?",
+          "options": [
+            "A. Take an express train without paying extra",
+            "B. Request a hotel room",
+            "C. Exchange tickets next week",
+            "D. Board at a different city"
+          ],
+          "ans": 0,
+          "ansLetter": "A",
+          "explanation_vi": "Đáp án đúng: (A) Take an express train without paying extra — Chi tiết cụ thể được nêu trực tiếp trong băng.",
+          "audio_url": ""
+        }
+      ]
+    },
+    {
+      "setId": "ocean_p4_set02",
+      "part": 4,
+      "setNumber": 12,
+      "topic": "Open TOEIC Part 4 · Bài nói #2",
+      "accent": "US",
+      "audioMode": "speech",
+      "audio_url": "",
+      "audioScript": "Hello, this is Karen from Apex Office Supplies. I'm calling about order 5842. The blue folders are temporarily out of stock, so we can send green ones today or ship the blue folders next Monday. Please call me before 4 P.M. to let me know which option you prefer.",
+      "transcript": "Hello, this is Karen from Apex Office Supplies. I'm calling about order 5842. The blue folders are temporarily out of stock, so we can send green ones today or ship the blue folders next Monday. Please call me before 4 P.M. to let me know which option you prefer.",
+      "talk": "Hello, this is Karen from Apex Office Supplies. I'm calling about order 5842. The blue folders are temporarily out of stock, so we can send green ones today or ship the blue folders next Monday. Please call me before 4 P.M. to let me know which option you prefer.",
+      "questions": [
+        {
+          "id": "ocean_p4_set02_q1",
+          "q": "Why is the speaker calling?",
+          "options": [
+            "A. To discuss an order",
+            "B. To schedule an interview",
+            "C. To announce a store opening",
+            "D. To collect a late payment"
+          ],
+          "ans": 0,
+          "ansLetter": "A",
+          "explanation_vi": "Đáp án đúng: (A) To discuss an order — Ý chính / Mục đích cuộc trao đổi hoặc bài nói (nghe kỹ câu mở đầu).",
+          "audio_url": ""
+        },
+        {
+          "id": "ocean_p4_set02_q2",
+          "q": "What item is unavailable?",
+          "options": [
+            "A. Blue folders",
+            "B. Green chairs",
+            "C. Printer paper",
+            "D. Desk lamps"
+          ],
+          "ans": 0,
+          "ansLetter": "A",
+          "explanation_vi": "Đáp án đúng: (A) Blue folders — Chi tiết cụ thể được nêu trực tiếp trong băng.",
+          "audio_url": ""
+        },
+        {
+          "id": "ocean_p4_set02_q3",
+          "q": "What does the speaker request?",
+          "options": [
+            "A. A decision before 4 P.M.",
+            "B. A new purchase order",
+            "C. A delivery address",
+            "D. A product brochure"
+          ],
+          "ans": 0,
+          "ansLetter": "A",
+          "explanation_vi": "Đáp án đúng: (A) A decision before 4 P.M. — Chi tiết cụ thể được nêu trực tiếp trong băng.",
+          "audio_url": ""
+        }
+      ]
+    },
+    {
+      "setId": "ocean_p4_set03",
+      "part": 4,
+      "setNumber": 13,
+      "topic": "Open TOEIC Part 4 · Bài nói #3",
+      "accent": "US",
+      "audioMode": "speech",
+      "audio_url": "",
+      "audioScript": "Welcome to the City Design Museum. The photography exhibit on the second floor opens at 10:30. Guided tours begin every hour in the main lobby. Please note that food and beverages are not permitted inside the galleries.",
+      "transcript": "Welcome to the City Design Museum. The photography exhibit on the second floor opens at 10:30. Guided tours begin every hour in the main lobby. Please note that food and beverages are not permitted inside the galleries.",
+      "talk": "Welcome to the City Design Museum. The photography exhibit on the second floor opens at 10:30. Guided tours begin every hour in the main lobby. Please note that food and beverages are not permitted inside the galleries.",
+      "questions": [
+        {
+          "id": "ocean_p4_set03_q1",
+          "q": "Where is the announcement being made?",
+          "options": [
+            "A. At a museum",
+            "B. At a restaurant",
+            "C. At a factory",
+            "D. At an airport"
+          ],
+          "ans": 0,
+          "ansLetter": "A",
+          "explanation_vi": "Đáp án đúng: (A) At a museum — Chi tiết cụ thể được nêu trực tiếp trong băng.",
+          "audio_url": ""
+        },
+        {
+          "id": "ocean_p4_set03_q2",
+          "q": "When does the photography exhibit open?",
+          "options": [
+            "A. At 10:30",
+            "B. At 9:00",
+            "C. At noon",
+            "D. At 1:30"
+          ],
+          "ans": 0,
+          "ansLetter": "A",
+          "explanation_vi": "Đáp án đúng: (A) At 10:30 — Chi tiết cụ thể được nêu trực tiếp trong băng.",
+          "audio_url": ""
+        },
+        {
+          "id": "ocean_p4_set03_q3",
+          "q": "What is prohibited in the galleries?",
+          "options": [
+            "A. Food and drinks",
+            "B. Photography",
+            "C. Guided tours",
+            "D. Children"
+          ],
+          "ans": 0,
+          "ansLetter": "A",
+          "explanation_vi": "Đáp án đúng: (A) Food and drinks — Chi tiết cụ thể được nêu trực tiếp trong băng.",
+          "audio_url": ""
+        }
+      ]
+    },
+    {
+      "setId": "ocean_p4_set04",
+      "part": 4,
+      "setNumber": 14,
+      "topic": "Open TOEIC Part 4 · Bài nói #4",
+      "accent": "US",
+      "audioMode": "speech",
+      "audio_url": "",
+      "audioScript": "This is a reminder that the west stairwell will be closed tomorrow from 9 A.M. until 1 P.M. for safety inspections. During that time, employees should use the elevators near the cafeteria or the east stairwell. Deliveries should enter through the loading dock on Pine Street.",
+      "transcript": "This is a reminder that the west stairwell will be closed tomorrow from 9 A.M. until 1 P.M. for safety inspections. During that time, employees should use the elevators near the cafeteria or the east stairwell. Deliveries should enter through the loading dock on Pine Street.",
+      "talk": "This is a reminder that the west stairwell will be closed tomorrow from 9 A.M. until 1 P.M. for safety inspections. During that time, employees should use the elevators near the cafeteria or the east stairwell. Deliveries should enter through the loading dock on Pine Street.",
+      "questions": [
+        {
+          "id": "ocean_p4_set04_q1",
+          "q": "What will be closed?",
+          "options": [
+            "A. A stairwell",
+            "B. A cafeteria",
+            "C. A loading dock",
+            "D. An elevator"
+          ],
+          "ans": 0,
+          "ansLetter": "A",
+          "explanation_vi": "Đáp án đúng: (A) A stairwell — Chi tiết cụ thể được nêu trực tiếp trong băng.",
+          "audio_url": ""
+        },
+        {
+          "id": "ocean_p4_set04_q2",
+          "q": "What should employees use?",
+          "options": [
+            "A. The elevators or east stairwell",
+            "B. The Pine Street entrance only",
+            "C. The west stairwell",
+            "D. The emergency exit"
+          ],
+          "ans": 0,
+          "ansLetter": "A",
+          "explanation_vi": "Đáp án đúng: (A) The elevators or east stairwell — Chi tiết cụ thể được nêu trực tiếp trong băng.",
+          "audio_url": ""
+        },
+        {
+          "id": "ocean_p4_set04_q3",
+          "q": "Where should deliveries enter?",
+          "options": [
+            "A. Through the loading dock",
+            "B. Through the cafeteria",
+            "C. Through the main lobby",
+            "D. Through the west stairwell"
+          ],
+          "ans": 0,
+          "ansLetter": "A",
+          "explanation_vi": "Đáp án đúng: (A) Through the loading dock — Chi tiết cụ thể được nêu trực tiếp trong băng.",
+          "audio_url": ""
+        }
+      ]
+    },
+    {
+      "setId": "ocean_p4_set05",
+      "part": 4,
+      "setNumber": 15,
+      "topic": "Open TOEIC Part 4 · Bài nói #5",
+      "accent": "US",
+      "audioMode": "speech",
+      "audio_url": "",
+      "audioScript": "Good morning, shoppers. Beginning today, the home appliance department has moved from the third floor to the newly renovated second floor. To celebrate, all small kitchen appliances are fifteen percent off through Sunday. Please ask a sales associate for assistance.",
+      "transcript": "Good morning, shoppers. Beginning today, the home appliance department has moved from the third floor to the newly renovated second floor. To celebrate, all small kitchen appliances are fifteen percent off through Sunday. Please ask a sales associate for assistance.",
+      "talk": "Good morning, shoppers. Beginning today, the home appliance department has moved from the third floor to the newly renovated second floor. To celebrate, all small kitchen appliances are fifteen percent off through Sunday. Please ask a sales associate for assistance.",
+      "questions": [
+        {
+          "id": "ocean_p4_set05_q1",
+          "q": "What has changed?",
+          "options": [
+            "A. A department has moved",
+            "B. The store has closed",
+            "C. Parking fees have increased",
+            "D. A product has been recalled"
+          ],
+          "ans": 0,
+          "ansLetter": "A",
+          "explanation_vi": "Đáp án đúng: (A) A department has moved — Chi tiết cụ thể được nêu trực tiếp trong băng.",
+          "audio_url": ""
+        },
+        {
+          "id": "ocean_p4_set05_q2",
+          "q": "What is discounted?",
+          "options": [
+            "A. Small kitchen appliances",
+            "B. All furniture",
+            "C. Delivery services",
+            "D. Restaurant meals"
+          ],
+          "ans": 0,
+          "ansLetter": "A",
+          "explanation_vi": "Đáp án đúng: (A) Small kitchen appliances — Chi tiết cụ thể được nêu trực tiếp trong băng.",
+          "audio_url": ""
+        },
+        {
+          "id": "ocean_p4_set05_q3",
+          "q": "Until when is the discount offered?",
+          "options": [
+            "A. Through Sunday",
+            "B. Until noon today",
+            "C. For one month",
+            "D. Through Friday"
+          ],
+          "ans": 0,
+          "ansLetter": "A",
+          "explanation_vi": "Đáp án đúng: (A) Through Sunday — Chi tiết cụ thể được nêu trực tiếp trong băng.",
+          "audio_url": ""
+        }
+      ]
+    },
+    {
+      "setId": "ocean_p4_set06",
+      "part": 4,
+      "setNumber": 16,
+      "topic": "Open TOEIC Part 4 · Bài nói #6",
+      "accent": "US",
+      "audioMode": "speech",
+      "audio_url": "",
+      "audioScript": "Before we begin today's safety workshop, please sign the attendance sheet near the entrance and collect a training booklet. The morning session will end at eleven forty-five, followed by lunch in the cafeteria. The afternoon demonstration will take place outdoors, so please bring your identification badge.",
+      "transcript": "Before we begin today's safety workshop, please sign the attendance sheet near the entrance and collect a training booklet. The morning session will end at eleven forty-five, followed by lunch in the cafeteria. The afternoon demonstration will take place outdoors, so please bring your identification badge.",
+      "talk": "Before we begin today's safety workshop, please sign the attendance sheet near the entrance and collect a training booklet. The morning session will end at eleven forty-five, followed by lunch in the cafeteria. The afternoon demonstration will take place outdoors, so please bring your identification badge.",
+      "questions": [
+        {
+          "id": "ocean_p4_set06_q1",
+          "q": "What should listeners do first?",
+          "options": [
+            "A. Sign an attendance sheet",
+            "B. Go to the cafeteria",
+            "C. Put on safety equipment",
+            "D. Watch an outdoor demonstration"
+          ],
+          "ans": 0,
+          "ansLetter": "A",
+          "explanation_vi": "Đáp án đúng: (A) Sign an attendance sheet — Chi tiết cụ thể được nêu trực tiếp trong băng.",
+          "audio_url": ""
+        },
+        {
+          "id": "ocean_p4_set06_q2",
+          "q": "What happens after the morning session?",
+          "options": [
+            "A. Lunch is served",
+            "B. A test is given",
+            "C. The workshop ends",
+            "D. A bus departs"
+          ],
+          "ans": 0,
+          "ansLetter": "A",
+          "explanation_vi": "Đáp án đúng: (A) Lunch is served — Chi tiết cụ thể được nêu trực tiếp trong băng.",
+          "audio_url": ""
+        },
+        {
+          "id": "ocean_p4_set06_q3",
+          "q": "Why should listeners bring an identification badge?",
+          "options": [
+            "A. The afternoon activity is outdoors",
+            "B. They need to borrow a booklet",
+            "C. The cafeteria requires payment",
+            "D. The entrance is being repaired"
+          ],
+          "ans": 0,
+          "ansLetter": "A",
+          "explanation_vi": "Đáp án đúng: (A) The afternoon activity is outdoors — Chi tiết cụ thể được nêu trực tiếp trong băng.",
+          "audio_url": ""
+        }
+      ]
+    },
+    {
+      "setId": "ocean_p4_set07",
+      "part": 4,
+      "setNumber": 17,
+      "topic": "Open TOEIC Part 4 · Bài nói #7",
+      "accent": "US",
+      "audioMode": "speech",
+      "audio_url": "",
+      "audioScript": "Employees on the fourth floor should be aware that the water supply will be turned off tomorrow from ten A.M. until noon while a pipe is replaced. Restrooms on the third and fifth floors will remain available. Please direct any questions to the facilities department.",
+      "transcript": "Employees on the fourth floor should be aware that the water supply will be turned off tomorrow from ten A.M. until noon while a pipe is replaced. Restrooms on the third and fifth floors will remain available. Please direct any questions to the facilities department.",
+      "talk": "Employees on the fourth floor should be aware that the water supply will be turned off tomorrow from ten A.M. until noon while a pipe is replaced. Restrooms on the third and fifth floors will remain available. Please direct any questions to the facilities department.",
+      "questions": [
+        {
+          "id": "ocean_p4_set07_q1",
+          "q": "What will happen tomorrow?",
+          "options": [
+            "A. The water will be turned off temporarily",
+            "B. The fourth floor will close permanently",
+            "C. Employees will move offices",
+            "D. A new restroom will open"
+          ],
+          "ans": 0,
+          "ansLetter": "A",
+          "explanation_vi": "Đáp án đúng: (A) The water will be turned off temporarily — Chi tiết cụ thể được nêu trực tiếp trong băng.",
+          "audio_url": ""
+        },
+        {
+          "id": "ocean_p4_set07_q2",
+          "q": "Which restrooms will remain available?",
+          "options": [
+            "A. Those on the third and fifth floors",
+            "B. Only those on the fourth floor",
+            "C. Those near the cafeteria",
+            "D. Only those in the lobby"
+          ],
+          "ans": 0,
+          "ansLetter": "A",
+          "explanation_vi": "Đáp án đúng: (A) Those on the third and fifth floors — Chi tiết cụ thể được nêu trực tiếp trong băng.",
+          "audio_url": ""
+        },
+        {
+          "id": "ocean_p4_set07_q3",
+          "q": "Whom should employees contact with questions?",
+          "options": [
+            "A. The facilities department",
+            "B. The accounting department",
+            "C. The security office",
+            "D. The cafeteria manager"
+          ],
+          "ans": 0,
+          "ansLetter": "A",
+          "explanation_vi": "Đáp án đúng: (A) The facilities department — Chi tiết cụ thể được nêu trực tiếp trong băng.",
+          "audio_url": ""
+        }
+      ]
+    },
+    {
+      "setId": "ocean_p4_set08",
+      "part": 4,
+      "setNumber": 18,
+      "topic": "Open TOEIC Part 4 · Bài nói #8",
+      "accent": "US",
+      "audioMode": "speech",
+      "audio_url": "",
+      "audioScript": "Thank you for attending the Regional Entrepreneurs Conference. The keynote speech will begin in the Grand Hall at nine thirty. After the speech, participants may choose from three smaller workshops. A schedule and room map are included inside your name badge holder.",
+      "transcript": "Thank you for attending the Regional Entrepreneurs Conference. The keynote speech will begin in the Grand Hall at nine thirty. After the speech, participants may choose from three smaller workshops. A schedule and room map are included inside your name badge holder.",
+      "talk": "Thank you for attending the Regional Entrepreneurs Conference. The keynote speech will begin in the Grand Hall at nine thirty. After the speech, participants may choose from three smaller workshops. A schedule and room map are included inside your name badge holder.",
+      "questions": [
+        {
+          "id": "ocean_p4_set08_q1",
+          "q": "Where will the keynote speech take place?",
+          "options": [
+            "A. In the Grand Hall",
+            "B. In a hotel restaurant",
+            "C. In the registration office",
+            "D. In a small workshop room"
+          ],
+          "ans": 0,
+          "ansLetter": "A",
+          "explanation_vi": "Đáp án đúng: (A) In the Grand Hall — Chi tiết cụ thể được nêu trực tiếp trong băng.",
+          "audio_url": ""
+        },
+        {
+          "id": "ocean_p4_set08_q2",
+          "q": "What may participants do after the speech?",
+          "options": [
+            "A. Attend one of three workshops",
+            "B. Leave for the airport",
+            "C. Collect a refund",
+            "D. Meet the keynote speaker privately"
+          ],
+          "ans": 0,
+          "ansLetter": "A",
+          "explanation_vi": "Đáp án đúng: (A) Attend one of three workshops — Chi tiết cụ thể được nêu trực tiếp trong băng.",
+          "audio_url": ""
+        },
+        {
+          "id": "ocean_p4_set08_q3",
+          "q": "Where can participants find a room map?",
+          "options": [
+            "A. Inside the name badge holder",
+            "B. At the parking entrance",
+            "C. On the conference website only",
+            "D. Under their seats"
+          ],
+          "ans": 0,
+          "ansLetter": "A",
+          "explanation_vi": "Đáp án đúng: (A) Inside the name badge holder — Chi tiết cụ thể được nêu trực tiếp trong băng.",
+          "audio_url": ""
+        }
+      ]
+    },
+    {
+      "setId": "ocean_p4_set09",
+      "part": 4,
+      "setNumber": 19,
+      "topic": "Open TOEIC Part 4 · Bài nói #9",
+      "accent": "US",
+      "audioMode": "speech",
+      "audio_url": "",
+      "audioScript": "Thank you for calling Martin's Furniture. Our showroom is open Monday through Saturday from nine to six. For information about an existing delivery, press one. To schedule a design consultation, press two. To speak with a billing representative, remain on the line.",
+      "transcript": "Thank you for calling Martin's Furniture. Our showroom is open Monday through Saturday from nine to six. For information about an existing delivery, press one. To schedule a design consultation, press two. To speak with a billing representative, remain on the line.",
+      "talk": "Thank you for calling Martin's Furniture. Our showroom is open Monday through Saturday from nine to six. For information about an existing delivery, press one. To schedule a design consultation, press two. To speak with a billing representative, remain on the line.",
+      "questions": [
+        {
+          "id": "ocean_p4_set09_q1",
+          "q": "When is the showroom closed?",
+          "options": [
+            "A. On Sunday",
+            "B. On Saturday",
+            "C. On Monday",
+            "D. Every afternoon"
+          ],
+          "ans": 0,
+          "ansLetter": "A",
+          "explanation_vi": "Đáp án đúng: (A) On Sunday — Chi tiết cụ thể được nêu trực tiếp trong băng.",
+          "audio_url": ""
+        },
+        {
+          "id": "ocean_p4_set09_q2",
+          "q": "What should callers do to arrange a design consultation?",
+          "options": [
+            "A. Press two",
+            "B. Press one",
+            "C. Visit the showroom",
+            "D. Remain on the line"
+          ],
+          "ans": 0,
+          "ansLetter": "A",
+          "explanation_vi": "Đáp án đúng: (A) Press two — Chi tiết cụ thể được nêu trực tiếp trong băng.",
+          "audio_url": ""
+        },
+        {
+          "id": "ocean_p4_set09_q3",
+          "q": "Why should a caller remain on the line?",
+          "options": [
+            "A. To speak with a billing representative",
+            "B. To change a delivery address",
+            "C. To hear store hours again",
+            "D. To order new furniture"
+          ],
+          "ans": 0,
+          "ansLetter": "A",
+          "explanation_vi": "Đáp án đúng: (A) To speak with a billing representative — Ý chính / Mục đích cuộc trao đổi hoặc bài nói (nghe kỹ câu mở đầu).",
+          "audio_url": ""
+        }
+      ]
+    },
+    {
+      "setId": "ocean_p4_set10",
+      "part": 4,
+      "setNumber": 20,
+      "topic": "Open TOEIC Part 4 · Bài nói #10",
+      "accent": "US",
+      "audioMode": "speech",
+      "audio_url": "",
+      "audioScript": "Passengers traveling on Flight 482 to Vancouver should proceed to Gate 16. Boarding will begin at five forty instead of five twenty because the aircraft arrived late. Passengers requiring assistance may speak with an agent at the service desk beside the gate.",
+      "transcript": "Passengers traveling on Flight 482 to Vancouver should proceed to Gate 16. Boarding will begin at five forty instead of five twenty because the aircraft arrived late. Passengers requiring assistance may speak with an agent at the service desk beside the gate.",
+      "talk": "Passengers traveling on Flight 482 to Vancouver should proceed to Gate 16. Boarding will begin at five forty instead of five twenty because the aircraft arrived late. Passengers requiring assistance may speak with an agent at the service desk beside the gate.",
+      "questions": [
+        {
+          "id": "ocean_p4_set10_q1",
+          "q": "Where should passengers go?",
+          "options": [
+            "A. Gate 16",
+            "B. Gate 20",
+            "C. The baggage office",
+            "D. The ticket counter"
+          ],
+          "ans": 0,
+          "ansLetter": "A",
+          "explanation_vi": "Đáp án đúng: (A) Gate 16 — Chi tiết cụ thể được nêu trực tiếp trong băng.",
+          "audio_url": ""
+        },
+        {
+          "id": "ocean_p4_set10_q2",
+          "q": "Why will boarding begin late?",
+          "options": [
+            "A. The aircraft arrived late",
+            "B. The weather is severe",
+            "C. The gate is being repaired",
+            "D. The crew is in a meeting"
+          ],
+          "ans": 0,
+          "ansLetter": "A",
+          "explanation_vi": "Đáp án đúng: (A) The aircraft arrived late — Chi tiết cụ thể được nêu trực tiếp trong băng.",
+          "audio_url": ""
+        },
+        {
+          "id": "ocean_p4_set10_q3",
+          "q": "Where can passengers request assistance?",
+          "options": [
+            "A. At a service desk beside the gate",
+            "B. At the parking office",
+            "C. Inside the aircraft",
+            "D. At the baggage carousel"
+          ],
+          "ans": 0,
+          "ansLetter": "A",
+          "explanation_vi": "Đáp án đúng: (A) At a service desk beside the gate — Chi tiết cụ thể được nêu trực tiếp trong băng.",
+          "audio_url": ""
+        }
+      ]
+    },
+    {
+      "setId": "ocean_p4_set11",
+      "part": 4,
+      "setNumber": 21,
+      "topic": "Open TOEIC Part 4 · Bài nói #11",
+      "accent": "US",
+      "audioMode": "speech",
+      "audio_url": "",
+      "audioScript": "The main lobby information desk will close at four o'clock today for staff training. Visitors arriving after four should check in with the security officer at the south entrance. The information desk will reopen at its normal time tomorrow morning.",
+      "transcript": "The main lobby information desk will close at four o'clock today for staff training. Visitors arriving after four should check in with the security officer at the south entrance. The information desk will reopen at its normal time tomorrow morning.",
+      "talk": "The main lobby information desk will close at four o'clock today for staff training. Visitors arriving after four should check in with the security officer at the south entrance. The information desk will reopen at its normal time tomorrow morning.",
+      "questions": [
+        {
+          "id": "ocean_p4_set11_q1",
+          "q": "Why will the information desk close early?",
+          "options": [
+            "A. Staff members will attend training",
+            "B. The lobby will be painted",
+            "C. Security equipment is being replaced",
+            "D. The building is closing"
+          ],
+          "ans": 0,
+          "ansLetter": "A",
+          "explanation_vi": "Đáp án đúng: (A) Staff members will attend training — Chi tiết cụ thể được nêu trực tiếp trong băng.",
+          "audio_url": ""
+        },
+        {
+          "id": "ocean_p4_set11_q2",
+          "q": "Where should late visitors check in?",
+          "options": [
+            "A. At the south entrance",
+            "B. At the parking office",
+            "C. On the second floor",
+            "D. At the main information desk"
+          ],
+          "ans": 0,
+          "ansLetter": "A",
+          "explanation_vi": "Đáp án đúng: (A) At the south entrance — Chi tiết cụ thể được nêu trực tiếp trong băng.",
+          "audio_url": ""
+        },
+        {
+          "id": "ocean_p4_set11_q3",
+          "q": "When will the desk reopen?",
+          "options": [
+            "A. Tomorrow morning",
+            "B. At four today",
+            "C. Next Monday",
+            "D. After lunch today"
+          ],
+          "ans": 0,
+          "ansLetter": "A",
+          "explanation_vi": "Đáp án đúng: (A) Tomorrow morning — Chi tiết cụ thể được nêu trực tiếp trong băng.",
+          "audio_url": ""
+        }
+      ]
+    },
+    {
+      "setId": "ocean_p4_set12",
+      "part": 4,
+      "setNumber": 22,
+      "topic": "Open TOEIC Part 4 · Bài nói #12",
+      "accent": "US",
+      "audioMode": "speech",
+      "audio_url": "",
+      "audioScript": "Thank you for purchasing the CleanAir 500 purifier. Before first use, remove the protective covering from the filter and place the unit at least thirty centimeters from a wall. The indicator light will turn orange when the filter needs to be replaced. Replacement filters can be ordered through our website.",
+      "transcript": "Thank you for purchasing the CleanAir 500 purifier. Before first use, remove the protective covering from the filter and place the unit at least thirty centimeters from a wall. The indicator light will turn orange when the filter needs to be replaced. Replacement filters can be ordered through our website.",
+      "talk": "Thank you for purchasing the CleanAir 500 purifier. Before first use, remove the protective covering from the filter and place the unit at least thirty centimeters from a wall. The indicator light will turn orange when the filter needs to be replaced. Replacement filters can be ordered through our website.",
+      "questions": [
+        {
+          "id": "ocean_p4_set12_q1",
+          "q": "What should users do before first use?",
+          "options": [
+            "A. Remove a covering from the filter",
+            "B. Order a replacement filter",
+            "C. Place the unit against a wall",
+            "D. Turn the indicator light orange"
+          ],
+          "ans": 0,
+          "ansLetter": "A",
+          "explanation_vi": "Đáp án đúng: (A) Remove a covering from the filter — Chi tiết cụ thể được nêu trực tiếp trong băng.",
+          "audio_url": ""
+        },
+        {
+          "id": "ocean_p4_set12_q2",
+          "q": "How far should the unit be from a wall?",
+          "options": [
+            "A. At least thirty centimeters",
+            "B. Exactly five centimeters",
+            "C. More than three meters",
+            "D. It may touch the wall"
+          ],
+          "ans": 0,
+          "ansLetter": "A",
+          "explanation_vi": "Đáp án đúng: (A) At least thirty centimeters — Chi tiết cụ thể được nêu trực tiếp trong băng.",
+          "audio_url": ""
+        },
+        {
+          "id": "ocean_p4_set12_q3",
+          "q": "What does an orange light indicate?",
+          "options": [
+            "A. The filter needs replacement",
+            "B. The unit is too far from a wall",
+            "C. The website is unavailable",
+            "D. The covering is still attached"
+          ],
+          "ans": 0,
+          "ansLetter": "A",
+          "explanation_vi": "Đáp án đúng: (A) The filter needs replacement — Chi tiết cụ thể được nêu trực tiếp trong băng.",
+          "audio_url": ""
+        }
+      ]
+    },
+    {
+      "setId": "ocean_p4_set13",
+      "part": 4,
+      "setNumber": 23,
+      "topic": "Open TOEIC Part 4 · Bài nói #13",
+      "accent": "US",
+      "audioMode": "speech",
+      "audio_url": "",
+      "audioScript": "The second-floor study area will be unavailable from one to three this afternoon while new lighting is installed. Visitors may use the quiet room on the first floor during that period. Group study rooms are not affected and will remain open.",
+      "transcript": "The second-floor study area will be unavailable from one to three this afternoon while new lighting is installed. Visitors may use the quiet room on the first floor during that period. Group study rooms are not affected and will remain open.",
+      "talk": "The second-floor study area will be unavailable from one to three this afternoon while new lighting is installed. Visitors may use the quiet room on the first floor during that period. Group study rooms are not affected and will remain open.",
+      "questions": [
+        {
+          "id": "ocean_p4_set13_q1",
+          "q": "Why will the study area be unavailable?",
+          "options": [
+            "A. New lighting is being installed",
+            "B. A private event is being held",
+            "C. The library is closing early",
+            "D. Books are being moved"
+          ],
+          "ans": 0,
+          "ansLetter": "A",
+          "explanation_vi": "Đáp án đúng: (A) New lighting is being installed — Chi tiết cụ thể được nêu trực tiếp trong băng.",
+          "audio_url": ""
+        },
+        {
+          "id": "ocean_p4_set13_q2",
+          "q": "What may visitors use instead?",
+          "options": [
+            "A. The first-floor quiet room",
+            "B. The employee cafeteria",
+            "C. The outdoor reading garden only",
+            "D. The second-floor hallway"
+          ],
+          "ans": 0,
+          "ansLetter": "A",
+          "explanation_vi": "Đáp án đúng: (A) The first-floor quiet room — Chi tiết cụ thể được nêu trực tiếp trong băng.",
+          "audio_url": ""
+        },
+        {
+          "id": "ocean_p4_set13_q3",
+          "q": "What will remain open?",
+          "options": [
+            "A. Group study rooms",
+            "B. The entire second floor",
+            "C. The lighting store",
+            "D. The information desk only"
+          ],
+          "ans": 0,
+          "ansLetter": "A",
+          "explanation_vi": "Đáp án đúng: (A) Group study rooms — Chi tiết cụ thể được nêu trực tiếp trong băng.",
+          "audio_url": ""
+        }
+      ]
+    },
+    {
+      "setId": "ocean_p4_set14",
+      "part": 4,
+      "setNumber": 24,
+      "topic": "Open TOEIC Part 4 · Bài nói #14",
+      "accent": "US",
+      "audioMode": "speech",
+      "audio_url": "",
+      "audioScript": "Welcome to the Grand Meridian Hotel. Breakfast is served in the Garden Restaurant from six thirty to ten. Guests who have booked an airport shuttle should meet the driver in the east lobby ten minutes before departure. For late checkout requests, please contact the front desk before eleven A.M.",
+      "transcript": "Welcome to the Grand Meridian Hotel. Breakfast is served in the Garden Restaurant from six thirty to ten. Guests who have booked an airport shuttle should meet the driver in the east lobby ten minutes before departure. For late checkout requests, please contact the front desk before eleven A.M.",
+      "talk": "Welcome to the Grand Meridian Hotel. Breakfast is served in the Garden Restaurant from six thirty to ten. Guests who have booked an airport shuttle should meet the driver in the east lobby ten minutes before departure. For late checkout requests, please contact the front desk before eleven A.M.",
+      "questions": [
+        {
+          "id": "ocean_p4_set14_q1",
+          "q": "Where is breakfast served?",
+          "options": [
+            "A. In the Garden Restaurant",
+            "B. In the east lobby",
+            "C. At the front desk",
+            "D. On the airport shuttle"
+          ],
+          "ans": 0,
+          "ansLetter": "A",
+          "explanation_vi": "Đáp án đúng: (A) In the Garden Restaurant — Chi tiết cụ thể được nêu trực tiếp trong băng.",
+          "audio_url": ""
+        },
+        {
+          "id": "ocean_p4_set14_q2",
+          "q": "When should shuttle passengers meet the driver?",
+          "options": [
+            "A. Ten minutes before departure",
+            "B. At six thirty",
+            "C. After checkout",
+            "D. At eleven A.M."
+          ],
+          "ans": 0,
+          "ansLetter": "A",
+          "explanation_vi": "Đáp án đúng: (A) Ten minutes before departure — Chi tiết cụ thể được nêu trực tiếp trong băng.",
+          "audio_url": ""
+        },
+        {
+          "id": "ocean_p4_set14_q3",
+          "q": "What should guests do to request late checkout?",
+          "options": [
+            "A. Contact the front desk before eleven",
+            "B. Meet the shuttle driver",
+            "C. Visit the restaurant",
+            "D. Call the airport"
+          ],
+          "ans": 0,
+          "ansLetter": "A",
+          "explanation_vi": "Đáp án đúng: (A) Contact the front desk before eleven — Chi tiết cụ thể được nêu trực tiếp trong băng.",
+          "audio_url": ""
+        }
+      ]
+    },
+    {
+      "setId": "ocean_p4_set15",
+      "part": 4,
+      "setNumber": 25,
+      "topic": "Open TOEIC Part 4 · Bài nói #15",
+      "accent": "US",
+      "audioMode": "speech",
+      "audio_url": "",
+      "audioScript": "This Friday's employee volunteer event will begin at eight thirty in the north parking lot. Buses will transport participants to the Riverside Park cleanup site. Gloves and trash bags will be provided, but volunteers should bring drinking water and wear comfortable shoes.",
+      "transcript": "This Friday's employee volunteer event will begin at eight thirty in the north parking lot. Buses will transport participants to the Riverside Park cleanup site. Gloves and trash bags will be provided, but volunteers should bring drinking water and wear comfortable shoes.",
+      "talk": "This Friday's employee volunteer event will begin at eight thirty in the north parking lot. Buses will transport participants to the Riverside Park cleanup site. Gloves and trash bags will be provided, but volunteers should bring drinking water and wear comfortable shoes.",
+      "questions": [
+        {
+          "id": "ocean_p4_set15_q1",
+          "q": "Where should participants meet?",
+          "options": [
+            "A. In the north parking lot",
+            "B. At Riverside Park directly",
+            "C. Inside the cafeteria",
+            "D. At the train station"
+          ],
+          "ans": 0,
+          "ansLetter": "A",
+          "explanation_vi": "Đáp án đúng: (A) In the north parking lot — Chi tiết cụ thể được nêu trực tiếp trong băng.",
+          "audio_url": ""
+        },
+        {
+          "id": "ocean_p4_set15_q2",
+          "q": "What will be provided?",
+          "options": [
+            "A. Gloves and trash bags",
+            "B. Drinking water",
+            "C. Comfortable shoes",
+            "D. Breakfast"
+          ],
+          "ans": 0,
+          "ansLetter": "A",
+          "explanation_vi": "Đáp án đúng: (A) Gloves and trash bags — Chi tiết cụ thể được nêu trực tiếp trong băng.",
+          "audio_url": ""
+        },
+        {
+          "id": "ocean_p4_set15_q3",
+          "q": "What should volunteers bring?",
+          "options": [
+            "A. Drinking water",
+            "B. A bus ticket",
+            "C. Cleaning gloves",
+            "D. A printed map"
+          ],
+          "ans": 0,
+          "ansLetter": "A",
+          "explanation_vi": "Đáp án đúng: (A) Drinking water — Chi tiết cụ thể được nêu trực tiếp trong băng.",
+          "audio_url": ""
+        }
+      ]
+    },
+    {
+      "setId": "ocean_p4_set16",
+      "part": 4,
+      "setNumber": 26,
+      "topic": "Open TOEIC Part 4 · Bài nói #16",
+      "accent": "US",
+      "audioMode": "speech",
+      "audio_url": "",
+      "audioScript": "Good morning. Beginning Monday, employees who visit the client center may use the company mobile app to check in at the lobby kiosk. After opening the app, select Client Center Visit and scan the code displayed on the kiosk screen. A printed badge will still be required, so please pick it up before entering the meeting area. If you have trouble with the app, ask the reception team for assistance.",
+      "transcript": "Good morning. Beginning Monday, employees who visit the client center may use the company mobile app to check in at the lobby kiosk. After opening the app, select Client Center Visit and scan the code displayed on the kiosk screen. A printed badge will still be required, so please pick it up before entering the meeting area. If you have trouble with the app, ask the reception team for assistance.",
+      "talk": "Good morning. Beginning Monday, employees who visit the client center may use the company mobile app to check in at the lobby kiosk. After opening the app, select Client Center Visit and scan the code displayed on the kiosk screen. A printed badge will still be required, so please pick it up before entering the meeting area. If you have trouble with the app, ask the reception team for assistance.",
+      "questions": [
+        {
+          "id": "ocean_p4_set16_q1",
+          "q": "What is the announcement mainly about?",
+          "options": [
+            "A. A new mobile check-in feature",
+            "B. A change in parking fees",
+            "C. A cafeteria renovation",
+            "D. A cancelled software order"
+          ],
+          "ans": 0,
+          "ansLetter": "A",
+          "explanation_vi": "Đáp án đúng: (A) A new mobile check-in feature — Ý chính / Mục đích cuộc trao đổi hoặc bài nói (nghe kỹ câu mở đầu).",
+          "audio_url": ""
+        },
+        {
+          "id": "ocean_p4_set16_q2",
+          "q": "What should employees scan?",
+          "options": [
+            "A. A code on a kiosk screen",
+            "B. A paper parking pass",
+            "C. A cafeteria receipt",
+            "D. A visitor's passport"
+          ],
+          "ans": 0,
+          "ansLetter": "A",
+          "explanation_vi": "Đáp án đúng: (A) A code on a kiosk screen — Chi tiết cụ thể được nêu trực tiếp trong băng.",
+          "audio_url": ""
+        },
+        {
+          "id": "ocean_p4_set16_q3",
+          "q": "What is still required?",
+          "options": [
+            "A. A printed badge",
+            "B. A parking receipt",
+            "C. A signed lunch form",
+            "D. A laptop password"
+          ],
+          "ans": 0,
+          "ansLetter": "A",
+          "explanation_vi": "Đáp án đúng: (A) A printed badge — Chi tiết cụ thể được nêu trực tiếp trong băng.",
+          "audio_url": ""
+        }
+      ]
+    },
+    {
+      "setId": "ocean_p4_set17",
+      "part": 4,
+      "setNumber": 27,
+      "topic": "Open TOEIC Part 4 · Bài nói #17",
+      "accent": "US",
+      "audioMode": "speech",
+      "audio_url": "",
+      "audioScript": "Attention hotel guests. Due to construction near the main entrance, airport shuttle pickup will move to the north entrance beginning this evening. Please follow the blue signs through the lobby and arrive at least five minutes before your scheduled departure. Staff members will be available to assist guests with luggage.",
+      "transcript": "Attention hotel guests. Due to construction near the main entrance, airport shuttle pickup will move to the north entrance beginning this evening. Please follow the blue signs through the lobby and arrive at least five minutes before your scheduled departure. Staff members will be available to assist guests with luggage.",
+      "talk": "Attention hotel guests. Due to construction near the main entrance, airport shuttle pickup will move to the north entrance beginning this evening. Please follow the blue signs through the lobby and arrive at least five minutes before your scheduled departure. Staff members will be available to assist guests with luggage.",
+      "questions": [
+        {
+          "id": "ocean_p4_set17_q1",
+          "q": "What is the announcement mainly about?",
+          "options": [
+            "A. A change to shuttle pickup locations",
+            "B. A discount at a coffee shop",
+            "C. A lost identification card",
+            "D. A new airport security rule"
+          ],
+          "ans": 0,
+          "ansLetter": "A",
+          "explanation_vi": "Đáp án đúng: (A) A change to shuttle pickup locations — Ý chính / Mục đích cuộc trao đổi hoặc bài nói (nghe kỹ câu mở đầu).",
+          "audio_url": ""
+        },
+        {
+          "id": "ocean_p4_set17_q2",
+          "q": "Where should guests go?",
+          "options": [
+            "A. To the north entrance",
+            "B. To the coffee shop",
+            "C. To the parking office",
+            "D. To the business center"
+          ],
+          "ans": 0,
+          "ansLetter": "A",
+          "explanation_vi": "Đáp án đúng: (A) To the north entrance — Chi tiết cụ thể được nêu trực tiếp trong băng.",
+          "audio_url": ""
+        },
+        {
+          "id": "ocean_p4_set17_q3",
+          "q": "What will staff members help with?",
+          "options": [
+            "A. Carrying luggage",
+            "B. Printing boarding passes",
+            "C. Changing room keys",
+            "D. Booking restaurant tables"
+          ],
+          "ans": 0,
+          "ansLetter": "A",
+          "explanation_vi": "Đáp án đúng: (A) Carrying luggage — Chi tiết cụ thể được nêu trực tiếp trong băng.",
+          "audio_url": ""
+        }
+      ]
+    },
+    {
+      "setId": "ocean_p4_set18",
+      "part": 4,
+      "setNumber": 28,
+      "topic": "Open TOEIC Part 4 · Bài nói #18",
+      "accent": "US",
+      "audioMode": "speech",
+      "audio_url": "",
+      "audioScript": "Attention all employees. The lobby check-in kiosk will be offline tomorrow while a software patch is installed. During this time, visitors should check in at the security desk and show a photo ID. Employees expecting guests should send the guest list to reception by 5 P.M. today.",
+      "transcript": "Attention all employees. The lobby check-in kiosk will be offline tomorrow while a software patch is installed. During this time, visitors should check in at the security desk and show a photo ID. Employees expecting guests should send the guest list to reception by 5 P.M. today.",
+      "talk": "Attention all employees. The lobby check-in kiosk will be offline tomorrow while a software patch is installed. During this time, visitors should check in at the security desk and show a photo ID. Employees expecting guests should send the guest list to reception by 5 P.M. today.",
+      "questions": [
+        {
+          "id": "ocean_p4_set18_q1",
+          "q": "What is the announcement mainly about?",
+          "options": [
+            "A. A temporary change to visitor check-in",
+            "B. A new cafeteria menu",
+            "C. A quarterly sales contest",
+            "D. A delay in payroll processing"
+          ],
+          "ans": 0,
+          "ansLetter": "A",
+          "explanation_vi": "Đáp án đúng: (A) A temporary change to visitor check-in — Ý chính / Mục đích cuộc trao đổi hoặc bài nói (nghe kỹ câu mở đầu).",
+          "audio_url": ""
+        },
+        {
+          "id": "ocean_p4_set18_q2",
+          "q": "Where should visitors check in tomorrow?",
+          "options": [
+            "A. At the security desk",
+            "B. At the cafeteria entrance",
+            "C. In the training room",
+            "D. On the fourth floor"
+          ],
+          "ans": 0,
+          "ansLetter": "A",
+          "explanation_vi": "Đáp án đúng: (A) At the security desk — Chi tiết cụ thể được nêu trực tiếp trong băng.",
+          "audio_url": ""
+        },
+        {
+          "id": "ocean_p4_set18_q3",
+          "q": "What are employees asked to do by 5 P.M.?",
+          "options": [
+            "A. Send a guest list to reception",
+            "B. Install a software patch",
+            "C. Move a kiosk to the lobby",
+            "D. Print new identification cards"
+          ],
+          "ans": 0,
+          "ansLetter": "A",
+          "explanation_vi": "Đáp án đúng: (A) Send a guest list to reception — Chi tiết cụ thể được nêu trực tiếp trong băng.",
+          "audio_url": ""
+        }
+      ]
+    },
+    {
+      "setId": "ocean_p4_set19",
+      "part": 4,
+      "setNumber": 29,
+      "topic": "Open TOEIC Part 4 · Bài nói #19",
+      "accent": "US",
+      "audioMode": "speech",
+      "audio_url": "",
+      "audioScript": "Hello, this is Marisa from BrightLine Office Equipment. I am calling to let you know that your color printer has been repaired and is ready for pickup. The technician also replaced the paper tray at no additional charge. Please bring your service receipt when you come to our store.",
+      "transcript": "Hello, this is Marisa from BrightLine Office Equipment. I am calling to let you know that your color printer has been repaired and is ready for pickup. The technician also replaced the paper tray at no additional charge. Please bring your service receipt when you come to our store.",
+      "talk": "Hello, this is Marisa from BrightLine Office Equipment. I am calling to let you know that your color printer has been repaired and is ready for pickup. The technician also replaced the paper tray at no additional charge. Please bring your service receipt when you come to our store.",
+      "questions": [
+        {
+          "id": "ocean_p4_set19_q1",
+          "q": "Why is the speaker calling?",
+          "options": [
+            "A. To confirm a repaired printer is ready",
+            "B. To complain about a late payment",
+            "C. To invite someone to a workshop",
+            "D. To change a hotel reservation"
+          ],
+          "ans": 0,
+          "ansLetter": "A",
+          "explanation_vi": "Đáp án đúng: (A) To confirm a repaired printer is ready — Ý chính / Mục đích cuộc trao đổi hoặc bài nói (nghe kỹ câu mở đầu).",
+          "audio_url": ""
+        },
+        {
+          "id": "ocean_p4_set19_q2",
+          "q": "What did the technician replace?",
+          "options": [
+            "A. The paper tray",
+            "B. The power cable",
+            "C. The printer stand",
+            "D. The ink invoice"
+          ],
+          "ans": 0,
+          "ansLetter": "A",
+          "explanation_vi": "Đáp án đúng: (A) The paper tray — Chi tiết cụ thể được nêu trực tiếp trong băng.",
+          "audio_url": ""
+        },
+        {
+          "id": "ocean_p4_set19_q3",
+          "q": "What should the listener bring?",
+          "options": [
+            "A. A service receipt",
+            "B. A warranty brochure",
+            "C. A shipping label",
+            "D. A guest badge"
+          ],
+          "ans": 0,
+          "ansLetter": "A",
+          "explanation_vi": "Đáp án đúng: (A) A service receipt — Chi tiết cụ thể được nêu trực tiếp trong băng.",
+          "audio_url": ""
+        }
+      ]
+    },
+    {
+      "setId": "ocean_p4_set20",
+      "part": 4,
+      "setNumber": 30,
+      "topic": "Open TOEIC Part 4 · Bài nói #20",
+      "accent": "US",
+      "audioMode": "speech",
+      "audio_url": "",
+      "audioScript": "Registration is now open for the Saturday workshop, Managing Remote Project Teams. The session is designed for new project managers and will include practical exercises on scheduling, feedback, and conflict resolution. Register by Friday to receive a 15 percent discount and a digital workbook.",
+      "transcript": "Registration is now open for the Saturday workshop, Managing Remote Project Teams. The session is designed for new project managers and will include practical exercises on scheduling, feedback, and conflict resolution. Register by Friday to receive a 15 percent discount and a digital workbook.",
+      "talk": "Registration is now open for the Saturday workshop, Managing Remote Project Teams. The session is designed for new project managers and will include practical exercises on scheduling, feedback, and conflict resolution. Register by Friday to receive a 15 percent discount and a digital workbook.",
+      "questions": [
+        {
+          "id": "ocean_p4_set20_q1",
+          "q": "What is being advertised?",
+          "options": [
+            "A. A professional development workshop",
+            "B. A new commuter train route",
+            "C. A restaurant opening",
+            "D. A software refund program"
+          ],
+          "ans": 0,
+          "ansLetter": "A",
+          "explanation_vi": "Đáp án đúng: (A) A professional development workshop — Chi tiết cụ thể được nêu trực tiếp trong băng.",
+          "audio_url": ""
+        },
+        {
+          "id": "ocean_p4_set20_q2",
+          "q": "Who is the workshop designed for?",
+          "options": [
+            "A. New project managers",
+            "B. Experienced accountants",
+            "C. Hotel receptionists",
+            "D. Warehouse technicians"
+          ],
+          "ans": 0,
+          "ansLetter": "A",
+          "explanation_vi": "Đáp án đúng: (A) New project managers — Chi tiết cụ thể được nêu trực tiếp trong băng.",
+          "audio_url": ""
+        },
+        {
+          "id": "ocean_p4_set20_q3",
+          "q": "What is offered to people who register by Friday?",
+          "options": [
+            "A. A discount and a digital workbook",
+            "B. A free hotel room",
+            "C. A printed contract",
+            "D. A private consulting session"
+          ],
+          "ans": 0,
+          "ansLetter": "A",
+          "explanation_vi": "Đáp án đúng: (A) A discount and a digital workbook — Chi tiết cụ thể được nêu trực tiếp trong băng.",
+          "audio_url": ""
+        }
+      ]
+    },
+    {
+      "setId": "ocean_p4_set21",
+      "part": 4,
+      "setNumber": 31,
+      "topic": "Open TOEIC Part 4 · Bài nói #21",
+      "accent": "US",
+      "audioMode": "speech",
+      "audio_url": "",
+      "audioScript": "Speaker: Attention, distribution staff. Starting Monday, small indoor drones will scan shelf labels after the warehouse closes. Please keep the main aisles clear by eight thirty P.M. During the first week, technicians will be on site to monitor each flight. If a drone stops unexpectedly, do not move it. Submit an incident through the operations app. Manual cycle counts will continue in the refrigerated zone until its safety test is complete.",
+      "transcript": "Speaker: Attention, distribution staff. Starting Monday, small indoor drones will scan shelf labels after the warehouse closes. Please keep the main aisles clear by eight thirty P.M. During the first week, technicians will be on site to monitor each flight. If a drone stops unexpectedly, do not move it. Submit an incident through the operations app. Manual cycle counts will continue in the refrigerated zone until its safety test is complete.",
+      "talk": "Speaker: Attention, distribution staff. Starting Monday, small indoor drones will scan shelf labels after the warehouse closes. Please keep the main aisles clear by eight thirty P.M. During the first week, technicians will be on site to monitor each flight. If a drone stops unexpectedly, do not move it. Submit an incident through the operations app. Manual cycle counts will continue in the refrigerated zone until its safety test is complete.",
+      "questions": [
+        {
+          "id": "ocean_p4_set21_q1",
+          "q": "What is the purpose of the announcement?",
+          "options": [
+            "A. To recruit warehouse technicians",
+            "B. To explain a new inventory procedure",
+            "C. To announce an earlier closing time",
+            "D. To report missing shelf labels"
+          ],
+          "ans": 1,
+          "ansLetter": "B",
+          "explanation_vi": "Đáp án đúng: (B) To explain a new inventory procedure — Ý chính / Mục đích cuộc trao đổi hoặc bài nói (nghe kỹ câu mở đầu).",
+          "audio_url": ""
+        },
+        {
+          "id": "ocean_p4_set21_q2",
+          "q": "By what time should the main aisles be clear?",
+          "options": [
+            "A. By 8:30 P.M.",
+            "B. By 9:00 A.M.",
+            "C. Before Monday noon",
+            "D. After the first week"
+          ],
+          "ans": 0,
+          "ansLetter": "A",
+          "explanation_vi": "Đáp án đúng: (A) By 8:30 P.M. — Chi tiết cụ thể được nêu trực tiếp trong băng.",
+          "audio_url": ""
+        },
+        {
+          "id": "ocean_p4_set21_q3",
+          "q": "Where will manual cycle counts continue?",
+          "options": [
+            "A. In the loading area",
+            "B. Along the main aisles",
+            "C. Near the operations office",
+            "D. In the refrigerated zone"
+          ],
+          "ans": 3,
+          "ansLetter": "D",
+          "explanation_vi": "Đáp án đúng: (D) In the refrigerated zone — Chi tiết cụ thể được nêu trực tiếp trong băng.",
+          "audio_url": ""
+        }
+      ]
+    },
+    {
+      "setId": "ocean_p4_set22",
+      "part": 4,
+      "setNumber": 32,
+      "topic": "Open TOEIC Part 4 · Bài nói #22",
+      "accent": "US",
+      "audioMode": "speech",
+      "audio_url": "",
+      "audioScript": "Speaker: This message is for suppliers enrolled in our reusable-packaging program. Beginning August first, eligible deliveries should arrive in the blue tracking totes. Scan the barcode on each tote when it is received, and return the empty container within ten business days. Report damaged containers through the supplier portal rather than sending them back. A packaging discount will appear on the invoice following each completed return.",
+      "transcript": "Speaker: This message is for suppliers enrolled in our reusable-packaging program. Beginning August first, eligible deliveries should arrive in the blue tracking totes. Scan the barcode on each tote when it is received, and return the empty container within ten business days. Report damaged containers through the supplier portal rather than sending them back. A packaging discount will appear on the invoice following each completed return.",
+      "talk": "Speaker: This message is for suppliers enrolled in our reusable-packaging program. Beginning August first, eligible deliveries should arrive in the blue tracking totes. Scan the barcode on each tote when it is received, and return the empty container within ten business days. Report damaged containers through the supplier portal rather than sending them back. A packaging discount will appear on the invoice following each completed return.",
+      "questions": [
+        {
+          "id": "ocean_p4_set22_q1",
+          "q": "Who is the message intended for?",
+          "options": [
+            "A. Customers awaiting refunds",
+            "B. Drivers applying for jobs",
+            "C. Suppliers in a packaging program",
+            "D. Employees ordering office furniture"
+          ],
+          "ans": 2,
+          "ansLetter": "C",
+          "explanation_vi": "Đáp án đúng: (C) Suppliers in a packaging program — Chi tiết cụ thể được nêu trực tiếp trong băng.",
+          "audio_url": ""
+        },
+        {
+          "id": "ocean_p4_set22_q2",
+          "q": "What must be done within ten business days?",
+          "options": [
+            "A. An invoice must be paid",
+            "B. An empty tote must be returned",
+            "C. A barcode must be replaced",
+            "D. A delivery route must be approved"
+          ],
+          "ans": 1,
+          "ansLetter": "B",
+          "explanation_vi": "Đáp án đúng: (B) An empty tote must be returned — Chi tiết cụ thể được nêu trực tiếp trong băng.",
+          "audio_url": ""
+        },
+        {
+          "id": "ocean_p4_set22_q3",
+          "q": "What benefit is mentioned?",
+          "options": [
+            "A. A discount on a following invoice",
+            "B. Free delivery on weekends",
+            "C. A longer return period",
+            "D. Priority access to new products"
+          ],
+          "ans": 0,
+          "ansLetter": "A",
+          "explanation_vi": "Đáp án đúng: (A) A discount on a following invoice — Chi tiết cụ thể được nêu trực tiếp trong băng.",
+          "audio_url": ""
+        }
+      ]
+    },
+    {
+      "setId": "ocean_p4_set23",
+      "part": 4,
+      "setNumber": 33,
+      "topic": "Open TOEIC Part 4 · Bài nói #23",
+      "accent": "US",
+      "audioMode": "speech",
+      "audio_url": "",
+      "audioScript": "Speaker: Please note that the MetroLink mobile ticketing app will be unavailable this Sunday from one to four A.M. while we install a security upgrade. Ticket kiosks at all stations will remain in service. Tickets purchased before the outage and saved on a device can still be displayed to station staff. Monthly-pass users do not need to take any action. When the updated app returns on Monday, it will also provide alerts when a train's departure platform changes.",
+      "transcript": "Speaker: Please note that the MetroLink mobile ticketing app will be unavailable this Sunday from one to four A.M. while we install a security upgrade. Ticket kiosks at all stations will remain in service. Tickets purchased before the outage and saved on a device can still be displayed to station staff. Monthly-pass users do not need to take any action. When the updated app returns on Monday, it will also provide alerts when a train's departure platform changes.",
+      "talk": "Speaker: Please note that the MetroLink mobile ticketing app will be unavailable this Sunday from one to four A.M. while we install a security upgrade. Ticket kiosks at all stations will remain in service. Tickets purchased before the outage and saved on a device can still be displayed to station staff. Monthly-pass users do not need to take any action. When the updated app returns on Monday, it will also provide alerts when a train's departure platform changes.",
+      "questions": [
+        {
+          "id": "ocean_p4_set23_q1",
+          "q": "Why will the mobile app be unavailable?",
+          "options": [
+            "A. Station staff will receive training",
+            "B. Ticket prices are changing",
+            "C. A new rail line is opening",
+            "D. A security upgrade will be installed"
+          ],
+          "ans": 3,
+          "ansLetter": "D",
+          "explanation_vi": "Đáp án đúng: (D) A security upgrade will be installed — Chi tiết cụ thể được nêu trực tiếp trong băng.",
+          "audio_url": ""
+        },
+        {
+          "id": "ocean_p4_set23_q2",
+          "q": "How can passengers buy tickets during the outage?",
+          "options": [
+            "A. From station staff",
+            "B. At station kiosks",
+            "C. On the updated app",
+            "D. By calling customer service"
+          ],
+          "ans": 1,
+          "ansLetter": "B",
+          "explanation_vi": "Đáp án đúng: (B) At station kiosks — Chi tiết cụ thể được nêu trực tiếp trong băng.",
+          "audio_url": ""
+        },
+        {
+          "id": "ocean_p4_set23_q3",
+          "q": "What feature will the updated app provide?",
+          "options": [
+            "A. Automatic monthly-pass renewal",
+            "B. Live station video",
+            "C. Departure-platform change alerts",
+            "D. Discounts for early trains"
+          ],
+          "ans": 2,
+          "ansLetter": "C",
+          "explanation_vi": "Đáp án đúng: (C) Departure-platform change alerts — Chi tiết cụ thể được nêu trực tiếp trong băng.",
+          "audio_url": ""
+        }
+      ]
+    },
+    {
+      "setId": "ocean_p4_set24",
+      "part": 4,
+      "setNumber": 34,
+      "topic": "Open TOEIC Part 4 · Bài nói #24",
+      "accent": "US",
+      "audioMode": "speech",
+      "audio_url": "",
+      "audioScript": "Speaker: Travelers arriving on Flight 482 should collect checked luggage at Carousel Six. Because one scanning station is being repaired, the airline's mobile app may show a baggage update several minutes late. Please rely on the display above the carousel for the most current information. Oversized items, including bicycles and musical instruments, will be delivered to the service counter beside Carousel Eight. Keep your baggage receipt until you have collected all of your items.",
+      "transcript": "Speaker: Travelers arriving on Flight 482 should collect checked luggage at Carousel Six. Because one scanning station is being repaired, the airline's mobile app may show a baggage update several minutes late. Please rely on the display above the carousel for the most current information. Oversized items, including bicycles and musical instruments, will be delivered to the service counter beside Carousel Eight. Keep your baggage receipt until you have collected all of your items.",
+      "talk": "Speaker: Travelers arriving on Flight 482 should collect checked luggage at Carousel Six. Because one scanning station is being repaired, the airline's mobile app may show a baggage update several minutes late. Please rely on the display above the carousel for the most current information. Oversized items, including bicycles and musical instruments, will be delivered to the service counter beside Carousel Eight. Keep your baggage receipt until you have collected all of your items.",
+      "questions": [
+        {
+          "id": "ocean_p4_set24_q1",
+          "q": "What is the purpose of the announcement?",
+          "options": [
+            "A. To explain where passengers should collect baggage",
+            "B. To advertise an airline mobile application",
+            "C. To report a change in a flight's departure time",
+            "D. To request volunteers at a service counter"
+          ],
+          "ans": 0,
+          "ansLetter": "A",
+          "explanation_vi": "Đáp án đúng: (A) To explain where passengers should collect baggage — Ý chính / Mục đích cuộc trao đổi hoặc bài nói (nghe kỹ câu mở đầu).",
+          "audio_url": ""
+        },
+        {
+          "id": "ocean_p4_set24_q2",
+          "q": "Why might information in the mobile app be delayed?",
+          "options": [
+            "A. A flight arrived early",
+            "B. A scanning station is under repair",
+            "C. The carousel display is being replaced",
+            "D. The service counter has moved"
+          ],
+          "ans": 1,
+          "ansLetter": "B",
+          "explanation_vi": "Đáp án đúng: (B) A scanning station is under repair — Vấn đề / Trở ngại phát sinh được người nói nhắc tới.",
+          "audio_url": ""
+        },
+        {
+          "id": "ocean_p4_set24_q3",
+          "q": "Where should a passenger collect a bicycle?",
+          "options": [
+            "A. At Carousel Six",
+            "B. Above the carousel display",
+            "C. At the counter beside Carousel Eight",
+            "D. At the scanning station"
+          ],
+          "ans": 2,
+          "ansLetter": "C",
+          "explanation_vi": "Đáp án đúng: (C) At the counter beside Carousel Eight — Chi tiết cụ thể được nêu trực tiếp trong băng.",
+          "audio_url": ""
+        }
+      ]
+    },
+    {
+      "setId": "ocean_p4_set25",
+      "part": 4,
+      "setNumber": 35,
+      "topic": "Open TOEIC Part 4 · Bài nói #25",
+      "accent": "US",
+      "audioMode": "speech",
+      "audio_url": "",
+      "audioScript": "Speaker: Good morning, store managers. The energy-monitoring portal will be offline tonight from nine until midnight while technicians recalibrate the rooftop solar meters. This work will not interrupt electricity in any store. However, automated energy reports scheduled during that period will be generated tomorrow morning instead. Managers do not need to submit manual readings unless an alert remains visible after the portal returns. A short guide to the updated dashboard will be posted in the operations library on Friday.",
+      "transcript": "Speaker: Good morning, store managers. The energy-monitoring portal will be offline tonight from nine until midnight while technicians recalibrate the rooftop solar meters. This work will not interrupt electricity in any store. However, automated energy reports scheduled during that period will be generated tomorrow morning instead. Managers do not need to submit manual readings unless an alert remains visible after the portal returns. A short guide to the updated dashboard will be posted in the operations library on Friday.",
+      "talk": "Speaker: Good morning, store managers. The energy-monitoring portal will be offline tonight from nine until midnight while technicians recalibrate the rooftop solar meters. This work will not interrupt electricity in any store. However, automated energy reports scheduled during that period will be generated tomorrow morning instead. Managers do not need to submit manual readings unless an alert remains visible after the portal returns. A short guide to the updated dashboard will be posted in the operations library on Friday.",
+      "questions": [
+        {
+          "id": "ocean_p4_set25_q1",
+          "q": "Why will the monitoring portal be unavailable?",
+          "options": [
+            "A. New stores are being added",
+            "B. Solar meters are being recalibrated",
+            "C. Managers are entering manual readings",
+            "D. The operations library is moving"
+          ],
+          "ans": 1,
+          "ansLetter": "B",
+          "explanation_vi": "Đáp án đúng: (B) Solar meters are being recalibrated — Chi tiết cụ thể được nêu trực tiếp trong băng.",
+          "audio_url": ""
+        },
+        {
+          "id": "ocean_p4_set25_q2",
+          "q": "What will happen to reports scheduled during the maintenance period?",
+          "options": [
+            "A. They will be canceled",
+            "B. They will require manager approval",
+            "C. They will be produced the next morning",
+            "D. They will be sent to technicians"
+          ],
+          "ans": 2,
+          "ansLetter": "C",
+          "explanation_vi": "Đáp án đúng: (C) They will be produced the next morning — Chi tiết cụ thể được nêu trực tiếp trong băng.",
+          "audio_url": ""
+        },
+        {
+          "id": "ocean_p4_set25_q3",
+          "q": "Under what condition should managers submit manual readings?",
+          "options": [
+            "A. If a store loses electricity",
+            "B. If a report arrives before midnight",
+            "C. If the updated guide is unavailable",
+            "D. If an alert remains after the portal is restored"
+          ],
+          "ans": 3,
+          "ansLetter": "D",
+          "explanation_vi": "Đáp án đúng: (D) If an alert remains after the portal is restored — Chi tiết cụ thể được nêu trực tiếp trong băng.",
+          "audio_url": ""
+        }
+      ]
+    },
+    {
+      "setId": "ocean_p4_set26",
+      "part": 4,
+      "setNumber": 36,
+      "topic": "Open TOEIC Part 4 · Bài nói #26",
+      "accent": "US",
+      "audioMode": "speech",
+      "audio_url": "",
+      "audioScript": "Speaker: Attention, visitors to the Harbor Design Fair. Because the pedestrian tunnel beneath Central Avenue is closed for an inspection, the west entrance cannot be reached from the Metro station by the usual route. Complimentary shuttle buses will leave the station's north exit every twelve minutes and stop beside Hall C. The digital map in yesterday's confirmation e-mail still shows the tunnel route, so please disregard it. Visitors who already have printed tickets may board the shuttle without checking in at the information desk.",
+      "transcript": "Speaker: Attention, visitors to the Harbor Design Fair. Because the pedestrian tunnel beneath Central Avenue is closed for an inspection, the west entrance cannot be reached from the Metro station by the usual route. Complimentary shuttle buses will leave the station's north exit every twelve minutes and stop beside Hall C. The digital map in yesterday's confirmation e-mail still shows the tunnel route, so please disregard it. Visitors who already have printed tickets may board the shuttle without checking in at the information desk.",
+      "talk": "Speaker: Attention, visitors to the Harbor Design Fair. Because the pedestrian tunnel beneath Central Avenue is closed for an inspection, the west entrance cannot be reached from the Metro station by the usual route. Complimentary shuttle buses will leave the station's north exit every twelve minutes and stop beside Hall C. The digital map in yesterday's confirmation e-mail still shows the tunnel route, so please disregard it. Visitors who already have printed tickets may board the shuttle without checking in at the information desk.",
+      "questions": [
+        {
+          "id": "ocean_p4_set26_q1",
+          "q": "Why has the usual walking route changed?",
+          "options": [
+            "A. A fair has moved to another hall",
+            "B. A tunnel is being inspected",
+            "C. The Metro station is closing early",
+            "D. Central Avenue is hosting a parade"
+          ],
+          "ans": 1,
+          "ansLetter": "B",
+          "explanation_vi": "Đáp án đúng: (B) A tunnel is being inspected — Chi tiết cụ thể được nêu trực tiếp trong băng.",
+          "audio_url": ""
+        },
+        {
+          "id": "ocean_p4_set26_q2",
+          "q": "What are visitors told to disregard?",
+          "options": [
+            "A. A printed ticket",
+            "B. A sign beside Hall C",
+            "C. A map in a confirmation e-mail",
+            "D. A notice at the north exit"
+          ],
+          "ans": 2,
+          "ansLetter": "C",
+          "explanation_vi": "Đáp án đúng: (C) A map in a confirmation e-mail — Chi tiết cụ thể được nêu trực tiếp trong băng.",
+          "audio_url": ""
+        },
+        {
+          "id": "ocean_p4_set26_q3",
+          "q": "What is indicated about visitors with printed tickets?",
+          "options": [
+            "A. They may board the shuttle directly",
+            "B. They must use the west entrance",
+            "C. They receive priority seating in Hall C",
+            "D. They should exchange them at the station"
+          ],
+          "ans": 0,
+          "ansLetter": "A",
+          "explanation_vi": "Đáp án đúng: (A) They may board the shuttle directly — Chi tiết cụ thể được nêu trực tiếp trong băng.",
+          "audio_url": ""
+        }
+      ]
+    }
+  ]
+};
+    RAW_DB.part1.push(...OCEAN_LISTENING_PACK.part1);
+    RAW_DB.part2.push(...OCEAN_LISTENING_PACK.part2);
+    RAW_DB.part3.push(...OCEAN_LISTENING_PACK.part3);
+    RAW_DB.part4.push(...OCEAN_LISTENING_PACK.part4);
+    if (RAW_DB.metadata) {
+        RAW_DB.metadata.total_questions = 436;
+        RAW_DB.metadata.part1_count = 65;
+    }
+
+    const BAND850_LISTENING_PACK = {
+      part2: [
+        { id:'band850_p2_01', part:2, topic:'Bẫy Part 2 Gián tiếp (850+)', difficulty:'850+', accent:'US', audioMode:'speech', audio_url:'', q:"Didn't you review the revised quarterly budget yesterday?", audioScript:"Didn't you review the revised quarterly budget yesterday? A. Yes, I worked late on Tuesday. B. Ms. Cho took it to the print shop before noon. C. About fifteen pages long.", transcript:"Didn't you review the revised quarterly budget yesterday?\n(A) Yes, I worked late on Tuesday.\n(B) Ms. Cho took it to the print shop before noon.\n(C) About fifteen pages long.", options:['A. Yes, I worked late on Tuesday.','B. Ms. Cho took it to the print shop before noon.','C. About fifteen pages long.'], ans:1, ansLetter:'B', explanation_vi:'Đáp án đúng: (B) — [Bẫy câu hỏi phủ định + trả lời gián tiếp nêu lý do chưa xem được vì bà Cho đã mang đi in].' },
+        { id:'band850_p2_02', part:2, topic:'Bẫy Part 2 Gián tiếp (850+)', difficulty:'850+', accent:'US', audioMode:'speech', audio_url:'', q:"The supply cabinet is locked again, isn't it?", audioScript:"The supply cabinet is locked again, isn't it? A. Check the spare key hook inside reception. B. Two boxes of paper clips. C. No, I haven't locked the warehouse.", transcript:"The supply cabinet is locked again, isn't it?\n(A) Check the spare key hook inside reception.\n(B) Two boxes of paper clips.\n(C) No, I haven't locked the warehouse.", options:['A. Check the spare key hook inside reception.','B. Two boxes of paper clips.','C. No, I haven’t locked the warehouse.'], ans:0, ansLetter:'A', explanation_vi:'Đáp án đúng: (A) — [Câu hỏi đuôi + phản hồi giải pháp thực tế: chỉ chỗ lấy chìa khóa dự phòng].' },
+        { id:'band850_p2_03', part:2, topic:'Bẫy Part 2 Gián tiếp (850+)', difficulty:'850+', accent:'US', audioMode:'speech', audio_url:'', q:"I heard our Seattle flight was pushed back an hour.", audioScript:"I heard our Seattle flight was pushed back an hour. A. Good thing we haven't left for the airport yet. B. Seattle exports software globally. C. Push the button near gate four.", transcript:"I heard our Seattle flight was pushed back an hour.\n(A) Good thing we haven't left for the airport yet.\n(B) Seattle exports software globally.\n(C) Push the button near gate four.", options:['A. Good thing we haven’t left for the airport yet.','B. Seattle exports software globally.','C. Push the button near gate four.'], ans:0, ansLetter:'A', explanation_vi:'Đáp án đúng: (A) — [Câu trần thuật báo trễ chuyến bay; bẫy lặp từ Seattle & push ở B, C].' },
+        { id:'band850_p2_04', part:2, topic:'Bẫy Part 2 Gián tiếp (850+)', difficulty:'850+', accent:'US', audioMode:'speech', audio_url:'', q:"Who authorized the overtime hours for Friday's maintenance shift?", audioScript:"Who authorized the overtime hours for Friday's maintenance shift? A. Every Friday afternoon at three. B. That must have gone through Facilities Director Lee. C. Yes, the system maintains backups.", transcript:"Who authorized the overtime hours for Friday's maintenance shift?\n(A) Every Friday afternoon at three.\n(B) That must have gone through Facilities Director Lee.\n(C) Yes, the system maintains backups.", options:['A. Every Friday afternoon at three.','B. That must have gone through Facilities Director Lee.','C. Yes, the system maintains backups.'], ans:1, ansLetter:'B', explanation_vi:'Đáp án đúng: (B) — [Câu hỏi Who nhưng trả lời phỏng đoán gián tiếp "That must have gone through..."].' },
+        { id:'band850_p2_05', part:2, topic:'Bẫy Part 2 Gián tiếp (850+)', difficulty:'850+', accent:'US', audioMode:'speech', audio_url:'', q:"Should we mail the signed contract or scan it as a PDF?", audioScript:"Should we mail the signed contract or scan it as a PDF? A. Why not ask what the legal desk prefers? B. Yes, the printer needs ink. C. At the post office downstairs.", transcript:"Should we mail the signed contract or scan it as a PDF?\n(A) Why not ask what the legal desk prefers?\n(B) Yes, the printer needs ink.\n(C) At the post office downstairs.", options:['A. Why not ask what the legal desk prefers?','B. Yes, the printer needs ink.','C. At the post office downstairs.'], ans:0, ansLetter:'A', explanation_vi:'Đáp án đúng: (A) — [Câu hỏi lựa chọn (or) đáp bằng câu hỏi gợi ý hỏi lại bên Pháp chế].' },
+        { id:'band850_p2_06', part:2, topic:'Bẫy Part 2 Gián tiếp (850+)', difficulty:'850+', accent:'US', audioMode:'speech', audio_url:'', q:"Where are the temporary security badges stored?", audioScript:"Where are the temporary security badges stored? A. Only temporary staff wear uniforms. B. Let me walk you to the guard booth. C. Since Monday morning.", transcript:"Where are the temporary security badges stored?\n(A) Only temporary staff wear uniforms.\n(B) Let me walk you to the guard booth.\n(C) Since Monday morning.", options:['A. Only temporary staff wear uniforms.','B. Let me walk you to the guard booth.','C. Since Monday morning.'], ans:1, ansLetter:'B', explanation_vi:'Đáp án đúng: (B) — [Hỏi Where và người đáp đề nghị dẫn thẳng tới bốt bảo vệ].' },
+        { id:'band850_p2_07', part:2, topic:'Bẫy Part 2 Gián tiếp (850+)', difficulty:'850+', accent:'US', audioMode:'speech', audio_url:'', q:"Could you cover the front desk while I run upstairs for five minutes?", audioScript:"Could you cover the front desk while I run upstairs for five minutes? A. The desk cover is navy blue. B. Sure, just leave the visitor log open. C. Two flights of stairs.", transcript:"Could you cover the front desk while I run upstairs for five minutes?\n(A) The desk cover is navy blue.\n(B) Sure, just leave the visitor log open.\n(C) Two flights of stairs.", options:['A. The desk cover is navy blue.','B. Sure, just leave the visitor log open.','C. Two flights of stairs.'], ans:1, ansLetter:'B', explanation_vi:'Đáp án đúng: (B) — [Nhờ trông quầy giúp; A bẫy từ đồng âm/đa nghĩa "cover", C bẫy "stairs"].' },
+        { id:'band850_p2_08', part:2, topic:'Bẫy Part 2 Gián tiếp (850+)', difficulty:'850+', accent:'US', audioMode:'speech', audio_url:'', q:"Why isn't the rooftop air conditioner running yet?", audioScript:"Why isn't the rooftop air conditioner running yet? A. Wait until the technician finishes testing the relay. B. On the twelfth floor roof. C. Yes, it ran well last summer.", transcript:"Why isn't the rooftop air conditioner running yet?\n(A) Wait until the technician finishes testing the relay.\n(B) On the twelfth floor roof.\n(C) Yes, it ran well last summer.", options:['A. Wait until the technician finishes testing the relay.','B. On the twelfth floor roof.','C. Yes, it ran well last summer.'], ans:0, ansLetter:'A', explanation_vi:'Đáp án đúng: (A) — [Câu hỏi Why phủ định không mở đầu bằng Because mà nêu tình huống kỹ thuật viên đang kiểm tra].' },
+        { id:'band850_p2_09', part:2, topic:'Bẫy Part 2 Gián tiếp (850+)', difficulty:'850+', accent:'US', audioMode:'speech', audio_url:'', q:"How soon will the design agency send the updated logo proofs?", audioScript:"How soon will the design agency send the updated logo proofs? A. Not until their lead illustrator gets back tomorrow. B. Very spacious studio downtown. C. Yes, we designed it twice.", transcript:"How soon will the design agency send the updated logo proofs?\n(A) Not until their lead illustrator gets back tomorrow.\n(B) Very spacious studio downtown.\n(C) Yes, we designed it twice.", options:['A. Not until their lead illustrator gets back tomorrow.','B. Very spacious studio downtown.','C. Yes, we designed it twice.'], ans:0, ansLetter:'A', explanation_vi:'Đáp án đúng: (A) — [How soon hỏi bao lâu nữa, dùng cấu trúc phủ định "Not until..." rất phổ biến ở Part 2 nâng cao].' },
+        { id:'band850_p2_10', part:2, topic:'Bẫy Part 2 Gián tiếp (850+)', difficulty:'850+', accent:'US', audioMode:'speech', audio_url:'', q:"I still haven't received reimbursement for my Berlin hotel.", audioScript:"I still haven't received reimbursement for my Berlin hotel. A. Accounting clears travel claims on the fifteenth. B. The hotel sits near Berlin station. C. You can receive packages at reception.", transcript:"I still haven't received reimbursement for my Berlin hotel.\n(A) Accounting clears travel claims on the fifteenth.\n(B) The hotel sits near Berlin station.\n(C) You can receive packages at reception.", options:['A. Accounting clears travel claims on the fifteenth.','B. The hotel sits near Berlin station.','C. You can receive packages at reception.'], ans:0, ansLetter:'A', explanation_vi:'Đáp án đúng: (A) — [Phàn nàn chưa nhận tiền hoàn công tác, đáp án giải thích lịch chi trả ngày 15 hàng tháng].' },
+        { id:'band850_p2_11', part:2, topic:'Bẫy Part 2 Gián tiếp (850+)', difficulty:'850+', accent:'US', audioMode:'speech', audio_url:'', q:"Which warehouse handles urgent weekend dispatches?", audioScript:"Which warehouse handles urgent weekend dispatches? A. Only the harbor facility runs Saturday shifts. B. No, next weekend works better. C. Roughly three hundred cartons.", transcript:"Which warehouse handles urgent weekend dispatches?\n(A) Only the harbor facility runs Saturday shifts.\n(B) No, next weekend works better.\n(C) Roughly three hundred cartons.", options:['A. Only the harbor facility runs Saturday shifts.','B. No, next weekend works better.','C. Roughly three hundred cartons.'], ans:0, ansLetter:'A', explanation_vi:'Đáp án đúng: (A) — [Paraphrase khéo léo: Which warehouse -> "the harbor facility", weekend -> "Saturday shifts"].' },
+        { id:'band850_p2_12', part:2, topic:'Bẫy Part 2 Gián tiếp (850+)', difficulty:'850+', accent:'US', audioMode:'speech', audio_url:'', q:"Do you happen to know if Conference Room B has a projector?", audioScript:"Do you happen to know if Conference Room B has a projector? A. I am projecting higher sales this quarter. B. I only booked Room A, actually. C. Yes, at two-thirty sharp.", transcript:"Do you happen to know if Conference Room B has a projector?\n(A) I am projecting higher sales this quarter.\n(B) I only booked Room A, actually.\n(C) Yes, at two-thirty sharp.", options:['A. I am projecting higher sales this quarter.','B. I only booked Room A, actually.','C. Yes, at two-thirty sharp.'], ans:1, ansLetter:'B', explanation_vi:'Đáp án đúng: (B) — [Tránh bẫy từ "projecting", (B) là câu trả lời "Tôi không biết vì tôi chỉ đặt Room A"].' },
+        { id:'band850_p2_13', part:2, topic:'Bẫy Part 2 Gián tiếp (850+)', difficulty:'850+', accent:'US', audioMode:'speech', audio_url:'', q:"Wouldn't it save money to lease the delivery vans annually?", audioScript:"Wouldn't it save money to lease the delivery vans annually? A. Only if our mileage exceeds last year's cap. B. Yes, the lease apartment has two bedrooms. C. Every twelve months.", transcript:"Wouldn't it save money to lease the delivery vans annually?\n(A) Only if our mileage exceeds last year's cap.\n(B) Yes, the lease apartment has two bedrooms.\n(C) Every twelve months.", options:['A. Only if our mileage exceeds last year’s cap.','B. Yes, the lease apartment has two bedrooms.','C. Every twelve months.'], ans:0, ansLetter:'A', explanation_vi:'Đáp án đúng: (A) — [Đề xuất tài chính, phản hồi đưa điều kiện "Only if..." rất chuẩn Band 850+].' },
+        { id:'band850_p2_14', part:2, topic:'Bẫy Part 2 Gián tiếp (850+)', difficulty:'850+', accent:'US', audioMode:'speech', audio_url:'', q:"Has anyone called back the caterer about vegetarian lunch trays?", audioScript:"Has anyone called back the caterer about vegetarian lunch trays? A. Didn't Maya promise to handle that at lunch? B. Vegetarian soup costs six dollars. C. Just put the trays over there.", transcript:"Has anyone called back the caterer about vegetarian lunch trays?\n(A) Didn't Maya promise to handle that at lunch?\n(B) Vegetarian soup costs six dollars.\n(C) Just put the trays over there.", options:['A. Didn’t Maya promise to handle that at lunch?','B. Vegetarian soup costs six dollars.','C. Just put the trays over there.'], ans:0, ansLetter:'A', explanation_vi:'Đáp án đúng: (A) — [Dùng câu hỏi ngược lại "Chẳng phải Maya hứa xử lý lúc trưa sao?"].' },
+        { id:'band850_p2_15', part:2, topic:'Bẫy Part 2 Gián tiếp (850+)', difficulty:'850+', accent:'US', audioMode:'speech', audio_url:'', q:"I thought the audit team already cleared our tax filing.", audioScript:"I thought the audit team already cleared our tax filing. A. Yes, the sky cleared up quickly. B. Apparently two receipts lacked supplier stamps. C. Tax offices close at five.", transcript:"I thought the audit team already cleared our tax filing.\n(A) Yes, the sky cleared up quickly.\n(B) Apparently two receipts lacked supplier stamps.\n(C) Tax offices close at five.", options:['A. Yes, the sky cleared up quickly.','B. Apparently two receipts lacked supplier stamps.','C. Tax offices close at five.'], ans:1, ansLetter:'B', explanation_vi:'Đáp án đúng: (B) — [Bác bỏ suy nghĩ nhầm bằng chứng cứ: 2 biên lai thiếu dấu mộc nhà cung cấp].' }
+      ],
+      part3: [
+        {
+          setId:'band850_p3_set01', part:3, setNumber:44, topic:'Band 850+ Part 3 · Hội thoại 3 người (Ngân sách Sự kiện)', accent:'US', secondaryAccent:'UK', audioMode:'speech', audio_url:'',
+          audioScript:"W1: Thanks for squeezing in this quick huddle, Ben and Priya. Catering quoted thirty-two dollars per guest for Tuesday's investor brunch, which pushes us above budget.\nM1: Thirty-two? Wait—did they include coffee service in that quote again? We already rented espresso machines from Harbor Roasters.\nW2: Good catch, Ben! Removing duplicate coffee dispensers saves six dollars per plate. Let me call Catering right after this.\nW1: Perfect. Once the revised quote comes in, send it directly to Accounting for same-day wire approval.",
+          transcript:"W1: Thanks for squeezing in this quick huddle, Ben and Priya. Catering quoted thirty-two dollars per guest for Tuesday's investor brunch, which pushes us above budget.\nM1: Thirty-two? Wait—did they include coffee service in that quote again? We already rented espresso machines from Harbor Roasters.\nW2: Good catch, Ben! Removing duplicate coffee dispensers saves six dollars per plate. Let me call Catering right after this.\nW1: Perfect. Once the revised quote comes in, send it directly to Accounting for same-day wire approval.",
+          dialogue:"W1: Thanks for squeezing in this quick huddle...",
+          questions:[
+            { id:'band850_p3_set01_q1', q:'Why is W1 concerned about the catering estimate?', options:['A. Harbor Roasters canceled its machine rental.','B. The per-guest cost exceeds the event budget.','C. Tuesday brunch attendance doubled unexpectedly.','D. Accounting rejected paper invoices.'], ans:1, ansLetter:'B', explanation_vi:'Đáp án đúng: (B) — W1 nói mức 32$/khách làm vượt ngân sách (pushes us above budget).', audio_url:'' },
+            { id:'band850_p3_set01_q2', q:'What does Ben imply when he asks, "did they include coffee service in that quote again?"', options:['A. The catering company may be billing for an item already arranged elsewhere.','B. Guests prefer tea instead of coffee on Tuesday.','C. Harbor Roasters raised prices by six dollars.','D. Catering forgot to pack espresso cups.'], ans:0, ansLetter:'A', explanation_vi:'Đáp án đúng: (A) — Hàm ý bên catering tính trùng dịch vụ cà phê đã thuê của Harbor Roasters.', audio_url:'' },
+            { id:'band850_p3_set01_q3', q:'What will Priya probably do right after the meeting?', options:['A. Request wire payment immediately at 32 dollars','B. Telephone the catering vendor to strip coffee service','C. Cancel the Harbor Roasters espresso delivery','D. Reschedule Tuesday investor brunch'],ans:1, ansLetter:'B', explanation_vi:'Đáp án đúng: (B) — Priya nói sẽ gọi cho bên Catering ngay để bỏ phần trùng lặp (tiết kiệm 6$/suất).', audio_url:'' }
+          ]
+        },
+        {
+          setId:'band850_p3_set02', part:3, setNumber:45, topic:'Band 850+ Part 3 · Hội thoại 3 người (Kỹ thuật Kho)', accent:'US', secondaryAccent:'UK', audioMode:'speech', audio_url:'',
+          audioScript:"M1: Carlos and Elena, three barcode scanners on Dock 4 lost Wi-Fi signal twice this morning.\nW1: Really? Dock 4 sits right behind the refrigerated steel wall. Could that metal partition be blocking the router downstairs?\nM2: Actually, maintenance moved Dock 4's backup access point yesterday while painting ceiling beams. It is still sitting unplugged in Supervisor Chen's office!\nM1: Mystery solved. Carlos, grab a ladder and mount it back near pillar seven before the afternoon courier vans arrive.",
+          transcript:"M1: Carlos and Elena, three barcode scanners on Dock 4 lost Wi-Fi signal twice this morning.\nW1: Really? Dock 4 sits right behind the refrigerated steel wall. Could that metal partition be blocking the router downstairs?\nM2: Actually, maintenance moved Dock 4's backup access point yesterday while painting ceiling beams. It is still sitting unplugged in Supervisor Chen's office!\nM1: Mystery solved. Carlos, grab a ladder and mount it back near pillar seven before the afternoon courier vans arrive.",
+          dialogue:"M1: Carlos and Elena, three barcode scanners...",
+          questions:[
+            { id:'band850_p3_set02_q1', q:'What caused the Wi-Fi dropouts on Dock 4?', options:['A. Three barcode scanners ran out of battery.','B. A spare access point was unplugged and left inside an office.','C. Refrigerated walls damaged ceiling paint.','D. Courier vans parked too close to pillar seven.'], ans:1, ansLetter:'B', explanation_vi:'Đáp án đúng: (B) — Bộ phát phụ bị đội bảo trì tháo ra khi sơn trần và vẫn để trong phòng Supervisor Chen.', audio_url:'' },
+            { id:'band850_p3_set02_q2', q:'What did Elena initially suspect caused the interference?', options:['A. Painting supplies near the office','B. A steel partition wall blocking signal','C. Broken scanner screens','D. Too many courier drivers'], ans:1, ansLetter:'B', explanation_vi:'Đáp án đúng: (B) — Elena ban đầu đoán vách thép lạnh chặn sóng router tầng dưới.', audio_url:'' },
+            { id:'band850_p3_set02_q3', q:'What is Carlos instructed to do before the afternoon vans arrive?', options:['A. Repaint ceiling beams above Dock 4','B. Reinstall the backup router near pillar seven','C. Purchase three wired barcode guns','D. Relocate Supervisor Chen’s office'], ans:1, ansLetter:'B', explanation_vi:'Đáp án đúng: (B) — M1 bảo Carlos lấy thang gắn lại bộ phát cạnh cột số 7.', audio_url:'' }
+          ]
+        },
+        {
+          setId:'band850_p3_set03', part:3, setNumber:46, topic:'Band 850+ Part 3 · Hội thoại 3 người (Xuất bản Ấn phẩm)', accent:'US', secondaryAccent:'UK', audioMode:'speech', audio_url:'',
+          audioScript:"W1: Team, our autumn travel catalog goes to press at 4:00 P.M., but the photography director says the cover bridge photo looks slightly cropped on print bleed.\nM1: Can't we scale it up two percent inside layout software?\nW2: Scaling a printed cover file lowers pixel sharpness below 300 DPI. Wait—Daniel shot three wider vertical frames on the exact same bridge morning!\nW1: Thank goodness. Linh, upload the raw wide frame within twenty minutes so the print house keeps our press slot tonight.",
+          transcript:"W1: Team, our autumn travel catalog goes to press at 4:00 P.M., but the photography director says the cover bridge photo looks slightly cropped on print bleed.\nM1: Can't we scale it up two percent inside layout software?\nW2: Scaling a printed cover file lowers pixel sharpness below 300 DPI. Wait—Daniel shot three wider vertical frames on the exact same bridge morning!\nW1: Thank goodness. Linh, upload the raw wide frame within twenty minutes so the print house keeps our press slot tonight.",
+          dialogue:"W1: Team, our autumn travel catalog goes to press...",
+          questions:[
+            { id:'band850_p3_set03_q1', q:'Why does W2 reject M1’s suggestion to scale the image up two percent?', options:['A. Print software cannot open raw bridge files.','B. Enlarging the image would reduce print resolution below 300 DPI.','C. The bridge was closed that autumn morning.','D. Print bleed marks cost extra money.'], ans:1, ansLetter:'B', explanation_vi:'Đáp án đúng: (B) — Phóng to ảnh in sẽ làm độ phân giải rơi xuống dưới mức 300 DPI.', audio_url:'' },
+            { id:'band850_p3_set03_q2', q:'How does the team plan to solve the cropped cover issue?', options:['A. Postponing catalog printing until winter','B. Using one of Daniel’s wider original vertical shots','C. Changing the cover to a text-only layout','D. Hiring a new photography director'], ans:1, ansLetter:'B', explanation_vi:'Đáp án đúng: (B) — Daniel đã chụp sẵn 3 khung ảnh dọc góc rộng hơn vào sáng hôm đó.', audio_url:'' },
+            { id:'band850_p3_set03_q3', q:'Why is the 20-minute deadline emphasized at the end?', options:['A. So the print shop retains the company’s press time tonight','B. Because the photography office locks at 4:00 P.M.','C. Because DPI checks take three hours manually','D. So Daniel can reshoot the bridge before sunset'], ans:0, ansLetter:'A', explanation_vi:'Đáp án đúng: (A) — Tải lên trong 20 phút để nhà in giữ suất chạy máy tối nay.', audio_url:'' }
+          ]
+        }
+      ]
+    };
+    RAW_DB.part2.push(...BAND850_LISTENING_PACK.part2);
+    RAW_DB.part3.push(...BAND850_LISTENING_PACK.part3);
+    if (RAW_DB.metadata) {
+        RAW_DB.metadata.total_questions = 460;
+    }
+
     const ListeningDatabaseV2 = {
         metadata: RAW_DB.metadata,
         part1: RAW_DB.part1,
@@ -5270,7 +11271,7 @@
             if (p === 3) {
                 const flat = [];
                 this.part3.forEach((set, setIdx) => {
-                    const audioUrl = set.audio_url || `/audio/listening/part3/p3-set${setIdx + 1}.mp3`;
+                    const audioUrl = set.audioMode === 'speech' ? '' : (set.audio_url || `/audio/listening/part3/p3-set${setIdx + 1}.mp3`);
                     set.questions.forEach((q, qIdx) => {
                         flat.push({
                             ...q,
@@ -5279,7 +11280,7 @@
                             audio_url: audioUrl,
                             audioScript: set.audioScript,
                             transcript: set.transcript,
-                            passage: `<strong>🎧 Transcript Part 3 (Đoạn ${setIdx + 1}/13):</strong><br>` + set.transcript.replace(/\n/g, '<br>'),
+                            passage: `<strong>🎧 Transcript Part 3 (Đoạn ${setIdx + 1}/${this.part3.length}):</strong><br>` + set.transcript.replace(/\n/g, '<br>'),
                             graphic: set.graphic || null,
                             translation_vi: set.translation_vi,
                             accent: set.accent
@@ -5292,7 +11293,7 @@
             if (p === 4) {
                 const flat = [];
                 this.part4.forEach((set, setIdx) => {
-                    const audioUrl = set.audio_url || `/audio/listening/part4/p4-set${setIdx + 1}.mp3`;
+                    const audioUrl = set.audioMode === 'speech' ? '' : (set.audio_url || `/audio/listening/part4/p4-set${setIdx + 1}.mp3`);
                     set.questions.forEach((q, qIdx) => {
                         flat.push({
                             ...q,
@@ -5301,7 +11302,7 @@
                             audio_url: audioUrl,
                             audioScript: set.audioScript,
                             transcript: set.transcript,
-                            passage: `<strong>🎧 Transcript Part 4 (Bài ${setIdx + 1}/10):</strong><br>` + set.transcript.replace(/\n/g, '<br>'),
+                            passage: `<strong>🎧 Transcript Part 4 (Bài ${setIdx + 1}/${this.part4.length}):</strong><br>` + set.transcript.replace(/\n/g, '<br>'),
                             graphic: set.graphic || null,
                             translation_vi: set.translation_vi,
                             accent: set.accent
@@ -5333,7 +11334,7 @@
             const p3Sets = [...this.part3].sort(() => 0.5 - Math.random()).slice(0, 3);
             const p3Flat = [];
             p3Sets.forEach((set, setIdx) => {
-                const audioUrl = set.audio_url || `/audio/listening/part3/p3-set${set.setNumber}.mp3`;
+                const audioUrl = set.audioMode === 'speech' ? '' : (set.audio_url || `/audio/listening/part3/p3-set${set.setNumber}.mp3`);
                 set.questions.forEach(q => {
                     p3Flat.push({
                         ...q,
@@ -5351,7 +11352,7 @@
             const p4Sets = [...this.part4].sort(() => 0.5 - Math.random()).slice(0, 3);
             const p4Flat = [];
             p4Sets.forEach((set, setIdx) => {
-                const audioUrl = set.audio_url || `/audio/listening/part4/p4-set${set.setNumber}.mp3`;
+                const audioUrl = set.audioMode === 'speech' ? '' : (set.audio_url || `/audio/listening/part4/p4-set${set.setNumber}.mp3`);
                 set.questions.forEach(q => {
                     p4Flat.push({
                         ...q,

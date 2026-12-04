@@ -1986,15 +1986,16 @@ window.PersonalizedRoadmapEngine = {
 
     openDictationLevel(level) {
         if (typeof window.switchTab === 'function') window.switchTab('nghe-chinh-ta');
+        if (typeof window.switchDictationSubMode === 'function') window.switchDictationSubMode('youtube');
         const applyLevel = () => {
-            if (window.DailyDictationWorkstation && typeof window.DailyDictationWorkstation.quickFilterLevel === 'function') {
-                window.DailyDictationWorkstation.quickFilterLevel(level || 'All');
+            if (window.YouTubeDictationWorkstation && typeof window.YouTubeDictationWorkstation.filterCatalog === 'function') {
+                window.YouTubeDictationWorkstation.filterCatalog(level && level !== 'All' ? level : 'ALL');
             }
         };
-        if (window.DailyDictationWorkstation) {
-            setTimeout(applyLevel, 150);
-        } else if (window.DocumentToolkit && typeof window.DocumentToolkit.ensureDailyDictation === 'function') {
-            window.DocumentToolkit.ensureDailyDictation().then(() => setTimeout(applyLevel, 80)).catch(() => {});
+        if (window.YouTubeDictationWorkstation) {
+            setTimeout(applyLevel, 100);
+        } else if (window.DocumentToolkit && typeof window.DocumentToolkit.ensureYouTubeDictation === 'function') {
+            window.DocumentToolkit.ensureYouTubeDictation().then(() => setTimeout(applyLevel, 80)).catch(() => {});
         }
     },
 
@@ -2428,11 +2429,17 @@ window.PersonalizedRoadmapEngine = {
             return this._evalGrammarProgress(node.topics);
         }
         if (ct === 'dictation') {
-            let keys = [];
-            try { keys = JSON.parse(localStorage.getItem(this._scopedKey('dailydictation_completed_keys')) || '[]') || []; } catch (e) {}
+            let legacyKeys = [];
+            let ytKeys = [];
+            try { ytKeys = JSON.parse(localStorage.getItem(this._scopedKey('toeic_dictation_completed_keys')) || '[]') || []; } catch (e) {}
+            try { legacyKeys = JSON.parse(localStorage.getItem(this._scopedKey('dailydictation_completed_keys')) || '[]') || []; } catch (e) {}
+            const keys = Array.from(new Set([...(Array.isArray(ytKeys) ? ytKeys : []), ...(Array.isArray(legacyKeys) ? legacyKeys : [])]));
+            const stId = Number(stage?.stageId || node?.stageId || 1);
             const [fromT, toT] = Array.isArray(node.testRange) ? node.testRange : [1, 30];
             const matched = keys.filter(k => {
-                const m = String(k).match(/^(\d+)_/) || String(k).match(/test-(\d+)-/i) || String(k).match(/^t(\d+)_/i);
+                const s = String(k);
+                if (new RegExp(`^s?${stId}_`).test(s)) return true;
+                const m = s.match(/^(\d+)_/) || s.match(/test-(\d+)-/i) || s.match(/^t(\d+)_/i);
                 return m ? (Number(m[1]) >= fromT && Number(m[1]) <= toT) : !Array.isArray(node.testRange);
             }).length;
             const req = Number(node.targetCount) || 20;
@@ -3250,48 +3257,28 @@ window.PersonalizedRoadmapEngine = {
             return;
         }
         if (ct === 'dictation') {
-            if (Array.isArray(node.testRange)) {
-                const launchRangeLesson = () => {
-                    if (!window.DailyDictationDatabase || !window.DailyDictationWorkstation || typeof window.DailyDictationWorkstation.openLesson !== 'function') {
-                        this.openDictationLevel(node.dictationLevel || 'All');
-                        return;
-                    }
-                    const [fromT, toT] = node.testRange;
-                    const summary = typeof window.DailyDictationDatabase.getSummary === 'function' ? window.DailyDictationDatabase.getSummary() : [];
-                    const rangeTests = summary.filter(t => t.testNum >= fromT && t.testNum <= toT && Array.isArray(t.lessons) && t.lessons.length);
-                    let doneKeys = [];
-                    try { doneKeys = JSON.parse(localStorage.getItem(this._scopedKey('dailydictation_completed_keys')) || '[]') || []; } catch (e) {}
-                    let pickTestNum = rangeTests[0]?.testNum;
-                    let pickSlug = rangeTests[0]?.lessons?.[0]?.slug;
-                    outer: for (const t of rangeTests) {
-                        for (const l of t.lessons) {
-                            const lDone = doneKeys.filter(k => String(k).startsWith(`${t.testNum}_${l.lessonId}_`) || String(k).startsWith(`${t.testNum}_${l.slug}_`)).length;
-                            if (lDone < (Number(l.partsCount) || 1)) {
-                                pickTestNum = t.testNum;
-                                pickSlug = l.slug;
-                                break outer;
-                            }
-                        }
-                    }
-                    if (pickTestNum && pickSlug) {
-                        if (typeof window.switchTab === 'function') window.switchTab('nghe-chinh-ta');
-                        setTimeout(() => {
-                            window.DailyDictationWorkstation.openLesson(pickTestNum, pickSlug);
-                        }, 150);
-                        return;
-                    }
-                    this.openDictationLevel(node.dictationLevel || 'All');
-                };
-                if (window.DailyDictationDatabase && window.DailyDictationWorkstation) {
-                    launchRangeLesson();
-                } else if (window.DocumentToolkit && typeof window.DocumentToolkit.ensureDailyDictation === 'function') {
-                    window.DocumentToolkit.ensureDailyDictation().then(launchRangeLesson).catch(() => this.openDictationLevel(node.dictationLevel || 'All'));
-                } else {
-                    this.openDictationLevel(node.dictationLevel || 'All');
+            const launchYoutubeToeic = () => {
+                if (typeof window.switchTab === 'function') window.switchTab('nghe-chinh-ta');
+                if (typeof window.switchDictationSubMode === 'function') window.switchDictationSubMode('youtube');
+                if (window.YouTubeDictationWorkstation && typeof window.YouTubeDictationWorkstation.openToeicRoadmapVideo === 'function') {
+                    window.YouTubeDictationWorkstation.openToeicRoadmapVideo({
+                        stageId: node.stageId,
+                        nodeId: node.id,
+                        testRange: node.testRange,
+                        targetCount: node.targetCount,
+                        title: node.title
+                    });
+                    return;
                 }
-                return;
+                this.openDictationLevel(node.dictationLevel || 'All');
+            };
+            if (window.YouTubeDictationWorkstation && typeof window.YouTubeDictationWorkstation.openToeicRoadmapVideo === 'function') {
+                launchYoutubeToeic();
+            } else if (window.DocumentToolkit && typeof window.DocumentToolkit.ensureYouTubeDictation === 'function') {
+                window.DocumentToolkit.ensureYouTubeDictation().then(launchYoutubeToeic).catch(() => this.openDictationLevel(node.dictationLevel || 'All'));
+            } else {
+                this.openDictationLevel(node.dictationLevel || 'All');
             }
-            this.openDictationLevel(node.dictationLevel || 'All');
             return;
         }
         if (ct === 'trap') {
@@ -3318,8 +3305,12 @@ window.PersonalizedRoadmapEngine = {
                     mode: 'exam',
                     durationMinutes: 120
                 });
-            } else if (typeof window.switchTab === 'function') {
-                window.switchTab('thi-thu');
+            } else {
+                this.startToeicFullMock200(node.testNum || 1, {
+                    roadmapNodeId: node.id,
+                    stageId: node.stageId,
+                    minScore: node.minScore || 0
+                });
             }
             return;
         }
@@ -3332,7 +3323,7 @@ window.PersonalizedRoadmapEngine = {
                     : 1.0;
                 window.ToeicListeningWorkstation.open({
                     type: node.etsTestNum ? (isFullLc ? 'ets2026_full_lc' : `ets2026_t${node.etsTestNum}_p${node.partNum}`) : `listening_part${node.partNum}`,
-                    part: isFullLc ? 1 : node.partNum,
+                    part: isFullLc ? 'full_lc' : node.partNum,
                     mode: examFlag,
                     playbackRate: targetRate,
                     title: `${node.title} · Chặng ${node.stageId}`,
@@ -3367,7 +3358,9 @@ window.PersonalizedRoadmapEngine = {
                     topic: node.topic || '',
                     title: `${node.title} · Chặng ${node.stageId}`,
                     count: node.questionsCount,
-                    testNumber: node.etsTestNum,
+                    testNum: node.etsTestNum || node.stageId,
+                    testNumber: node.etsTestNum || node.stageId,
+                    timeLimitSec: node.durationMinutes ? node.durationMinutes * 60 : 0,
                     roadmapNodeId: node.id,
                     stageId: node.stageId,
                     bandMin: node.stage.bandMin,
@@ -3611,8 +3604,306 @@ window.PersonalizedRoadmapEngine = {
         }
     },
 
+    _saveActiveFullMock(state) {
+        const key = this._scopedKey('toeic_active_full_mock_v1');
+        try {
+            if (!state) localStorage.removeItem(key);
+            else localStorage.setItem(key, JSON.stringify(state));
+        } catch (e) {}
+    },
+
+    _loadActiveFullMock() {
+        try {
+            const raw = localStorage.getItem(this._scopedKey('toeic_active_full_mock_v1'));
+            if (!raw) return null;
+            const parsed = JSON.parse(raw);
+            return parsed && typeof parsed === 'object' ? parsed : null;
+        } catch (e) {
+            return null;
+        }
+    },
+
+    loadToeicTestLibraryIndex() {
+        if (this._toeicTestIndex || this._toeicTestIndexAttempted || typeof fetch !== 'function') {
+            return Promise.resolve(this._toeicTestIndex || null);
+        }
+        this._toeicTestIndexAttempted = true;
+        return fetch('/assets/toeic_tests/index.json')
+            .then(r => (r && r.ok ? r.json() : null))
+            .then(data => {
+                if (data && Array.isArray(data.tests)) {
+                    this._toeicTestIndex = data;
+                    this.renderRoadmapView();
+                }
+                return this._toeicTestIndex || null;
+            })
+            .catch(() => null);
+    },
+
+    async _getLazyTestPack(testId) {
+        if (!testId) return null;
+        this._toeicTestCache = this._toeicTestCache || {};
+        if (this._toeicTestCache[testId]) return this._toeicTestCache[testId];
+        if (typeof fetch !== 'function') return null;
+        try {
+            const res = await fetch(`/assets/toeic_tests/${encodeURIComponent(testId)}.json`);
+            if (!res || !res.ok) return null;
+            const pack = await res.json();
+            if (pack && Array.isArray(pack.listening) && Array.isArray(pack.reading)) {
+                this._toeicTestCache[testId] = pack;
+                return pack;
+            }
+        } catch (e) {}
+        return null;
+    },
+
+    async startToeicLazyTest(testId, opts = {}) {
+        const pack = await this._getLazyTestPack(testId);
+        if (!pack) {
+            if (typeof showToast === 'function') showToast('⚠️ Không tải được gói đề ' + testId + '. Đang mở đề xoay vòng.');
+            return this.startToeicFullMock200(opts.testNum || 1, opts);
+        }
+        this._activeFullMock = {
+            testNum: pack.testNum,
+            lazyTestId: pack.id,
+            roadmapNodeId: opts.roadmapNodeId || null,
+            stageId: pack.stageId || Number(opts.stageId) || 3,
+            minScore: Number(opts.minScore) || 0,
+            lcCorrect: null,
+            lcTotal: 100,
+            lcScaled: 0,
+            startedAt: Date.now()
+        };
+        this._saveActiveFullMock(this._activeFullMock);
+        if (window.ToeicListeningWorkstation && typeof window.ToeicListeningWorkstation.open === 'function') {
+            window.ToeicListeningWorkstation.open({
+                type: 'full_lc',
+                part: 'full_lc',
+                mode: 'exam',
+                customItems: pack.listening,
+                title: `${pack.title} · Phần 1/2: Listening (45p)`,
+                count: 100,
+                testNumber: pack.testNum,
+                stageId: pack.stageId,
+                roadmapNodeId: '__full_mock_lc__'
+            });
+            return true;
+        }
+        return false;
+    },
+
+    renderStageLazyTestsHtml(stageId) {
+        const tests = (this._toeicTestIndex && Array.isArray(this._toeicTestIndex.tests))
+            ? this._toeicTestIndex.tests.filter(t => Number(t.stageId) === Number(stageId))
+            : [];
+        if (tests.length === 0) return '';
+
+        let history = [];
+        try {
+            const uid = this.getActiveUser()?.id || 'guest';
+            history = JSON.parse(localStorage.getItem('toeic_exam_history_' + uid) || localStorage.getItem('toeic_exam_history_guest') || '[]');
+            if (!Array.isArray(history)) history = [];
+        } catch (e) { history = []; }
+
+        return `
+            <details class="rounded-xl border border-indigo-200/80 dark:border-indigo-900/60 bg-indigo-50/40 dark:bg-indigo-950/20 overflow-hidden">
+                <summary style="padding:10px 14px;cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:8px;font-size:12px;font-weight:700;color:var(--ink-primary)">
+                    <span><i class="fa-solid fa-layer-group text-indigo-600 mr-1.5"></i>Kho đề rèn thêm của Chặng ${stageId} (${tests.length} đề chuẩn 200 câu · Tải lười)</span>
+                    <span class="rm-pill">${this._toeicTestIndex.readyCount || tests.length}/${this._toeicTestIndex.totalPlanned || 50} đề sẵn</span>
+                </summary>
+                <div style="padding:8px 12px 12px;display:grid;gap:8px;border-top:1px dashed var(--border-hairline)">
+                    ${tests.map(t => {
+                        const best = history.filter(h => Number(h?.testNum) === Number(t.testNum)).reduce((mx, h) => Math.max(mx, Number(h?.totalScore) || 0), 0);
+                        const lcPct = Math.round((Number(t.uniqueListeningRatio) || 0) * 100);
+                        const freshTag = lcPct >= 100 ? '100% câu mới' : `100% Đọc mới · ${lcPct}% Nghe mới`;
+                        return `
+                            <div style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px;padding:8px 10px;border-radius:10px;background:var(--surface-card,#fff);border:1px solid var(--border-hairline)">
+                                <div style="min-width:0">
+                                    <div style="font-size:12.5px;font-weight:700;color:var(--ink-primary)">${t.title}</div>
+                                    <div style="font-size:11px;color:var(--ink-secondary);margin-top:2px">Aim ${t.band} · 200 câu (120p) · ${freshTag}${best > 0 ? ` · <strong style="color:#059669">Cao nhất: ${best}/990</strong>` : ''}</div>
+                                </div>
+                                <button type="button" onclick="PersonalizedRoadmapEngine.startToeicLazyTest('${t.id}')" class="rm-btn rm-btn--primary" style="height:28px;padding:0 12px;font-size:11.5px">
+                                    Thi 200 câu
+                                </button>
+                            </div>
+                        `;
+                    }).join('')}
+                </div>
+            </details>
+        `;
+    },
+
+    startToeicFullMock200(testNum = 1, opts = {}) {
+        const t = Math.max(1, parseInt(testNum, 10) || 1);
+        const stageId = Number(opts.stageId) || Math.min(10, t + 2);
+        this._activeFullMock = {
+            testNum: t,
+            roadmapNodeId: opts.roadmapNodeId || null,
+            stageId,
+            minScore: Number(opts.minScore) || 0,
+            lcCorrect: null,
+            lcTotal: 100,
+            lcScaled: 0,
+            startedAt: Date.now()
+        };
+        this._saveActiveFullMock(this._activeFullMock);
+        if (window.ToeicListeningWorkstation && typeof window.ToeicListeningWorkstation.open === 'function') {
+            window.ToeicListeningWorkstation.open({
+                type: 'full_lc',
+                part: 'full_lc',
+                mode: 'exam',
+                title: `Full Mock #${t} · Phần 1/2: 100 Câu Listening (45p)`,
+                count: 100,
+                testNumber: t,
+                stageId,
+                roadmapNodeId: '__full_mock_lc__'
+            });
+            return true;
+        }
+        return false;
+    },
+
+    async resumeToeicFullMockRc() {
+        const m = this._loadActiveFullMock();
+        if (!m || m.lcCorrect === null) {
+            return this.startToeicFullMock200(1);
+        }
+        this._activeFullMock = m;
+        const pack = m.lazyTestId ? await this._getLazyTestPack(m.lazyTestId) : null;
+        if (window.ToeicReadingWorkstation && typeof window.ToeicReadingWorkstation.open === 'function') {
+            window.ToeicReadingWorkstation.open({
+                part: 'full_rc',
+                testNum: m.testNum,
+                testNumber: m.testNum,
+                stageId: m.stageId,
+                count: 100,
+                customItems: pack ? pack.reading : null,
+                timeLimitSec: 75 * 60,
+                title: `${pack ? pack.title : 'Full Mock #' + m.testNum} · Phần 2/2: 100 Câu Reading (75p)`,
+                roadmapNodeId: '__full_mock_rc__'
+            });
+            return true;
+        }
+        return false;
+    },
+
+    startSmartWeaknessDrill() {
+        const srsItems = (window.ToeicListeningSRS && typeof window.ToeicListeningSRS.getItems === 'function')
+            ? window.ToeicListeningSRS.getItems()
+            : [];
+        if (Array.isArray(srsItems) && srsItems.length >= 3 && typeof window.ToeicListeningSRS.openReviewModal === 'function') {
+            window.ToeicListeningSRS.openReviewModal();
+            return 'srs';
+        }
+        let weakest = 'Reading';
+        try {
+            const uid = this.getActiveUser()?.id || 'guest';
+            const raw = localStorage.getItem('toeic_exam_history_' + uid)
+                || localStorage.getItem('toeic_exam_history_guest')
+                || '[]';
+            const list = JSON.parse(raw);
+            if (Array.isArray(list) && list.length && list[0]?.weakestSkill) {
+                weakest = list[0].weakestSkill;
+            }
+        } catch (e) {}
+
+        if (weakest === 'Listening' && window.ToeicListeningWorkstation && typeof window.ToeicListeningWorkstation.open === 'function') {
+            window.ToeicListeningWorkstation.open({
+                type: 'listening_part2',
+                part: 2,
+                mode: 'practice',
+                count: 15,
+                title: 'Smart Drill · Vá Điểm Yếu Nghe (Bẫy Part 2 Gián Tiếp)'
+            });
+            return 'listening_drill';
+        }
+        if (window.ToeicReadingWorkstation && typeof window.ToeicReadingWorkstation.open === 'function') {
+            window.ToeicReadingWorkstation.open({
+                part: 7,
+                topic: 'text_message_chain',
+                count: 4,
+                title: 'Smart Drill · Vá Điểm Yếu Đọc (Part 7 Text Message & Suy Luận 850+)'
+            });
+            return 'reading_drill';
+        }
+        return false;
+    },
+
     async handleWorkstationComplete(nodeId, correct, total, meta = {}) {
         if (!nodeId) return false;
+        if (nodeId === '__full_mock_lc__' || nodeId === '__full_mock_rc__') {
+            this._activeFullMock = this._activeFullMock || this._loadActiveFullMock();
+        }
+        if (nodeId === '__full_mock_lc__' && this._activeFullMock) {
+            const m = this._activeFullMock;
+            const lcScaled = (window.ListeningDatabaseV2 && typeof window.ListeningDatabaseV2.calculateScore === 'function')
+                ? Number(window.ListeningDatabaseV2.calculateScore(correct).scaledScore || 5)
+                : Math.min(495, Math.max(5, Math.round((correct / Math.max(1, total || 100)) * 495)));
+            m.lcCorrect = correct;
+            m.lcTotal = total || 100;
+            m.lcScaled = lcScaled;
+            this._saveActiveFullMock(m);
+            if (window.ToeicListeningWorkstation && typeof window.ToeicListeningWorkstation.close === 'function') {
+                window.ToeicListeningWorkstation.close();
+            }
+            if (typeof showToast === 'function') {
+                showToast(`✅ Xong Listening (${correct}/${m.lcTotal} · ~${lcScaled}/495đ). Chuyển sang Phần 2/2: 100 Câu Reading (75p)!`);
+            }
+            const pack = m.lazyTestId ? await this._getLazyTestPack(m.lazyTestId) : null;
+            if (window.ToeicReadingWorkstation && typeof window.ToeicReadingWorkstation.open === 'function') {
+                window.ToeicReadingWorkstation.open({
+                    part: 'full_rc',
+                    testNum: m.testNum,
+                    testNumber: m.testNum,
+                    stageId: m.stageId,
+                    count: 100,
+                    customItems: pack ? pack.reading : null,
+                    timeLimitSec: 75 * 60,
+                    title: `${pack ? pack.title : 'Full Mock #' + m.testNum} · Phần 2/2: 100 Câu Reading (75p)`,
+                    roadmapNodeId: '__full_mock_rc__'
+                });
+            }
+            return true;
+        }
+        if (nodeId === '__full_mock_rc__' && this._activeFullMock) {
+            const m = this._activeFullMock;
+            const rcScaled = (window.ListeningDatabaseV2 && typeof window.ListeningDatabaseV2.calculateScore === 'function')
+                ? Number(window.ListeningDatabaseV2.calculateScore(correct).scaledScore || 5)
+                : Math.min(495, Math.max(5, Math.round((correct / Math.max(1, total || 100)) * 495)));
+            const totalScore = Math.min(990, (m.lcScaled || 5) + rcScaled);
+            const weakestSkill = (m.lcScaled || 0) < rcScaled ? 'Listening' : 'Reading';
+            const uid = this.getActiveUser()?.id || 'guest';
+            const histKey = 'toeic_exam_history_' + uid;
+            try {
+                const list = JSON.parse(localStorage.getItem(histKey) || '[]');
+                const nextList = Array.isArray(list) ? list : [];
+                nextList.unshift({
+                    testNum: m.testNum,
+                    lcCorrect: m.lcCorrect,
+                    lcScore: m.lcScaled,
+                    rcCorrect: correct,
+                    rcScore: rcScaled,
+                    totalScore,
+                    weakestSkill,
+                    date: new Date().toISOString()
+                });
+                localStorage.setItem(histKey, JSON.stringify(nextList.slice(0, 50)));
+            } catch (e) {}
+            if (m.roadmapNodeId) {
+                const pct = Math.min(100, Math.round((totalScore / 990) * 100));
+                this.saveNodeScore(m.roadmapNodeId, pct);
+                if (totalScore >= (m.minScore || 0)) {
+                    await this.markNodeComplete(m.roadmapNodeId, true);
+                }
+            }
+            if (typeof showToast === 'function') {
+                showToast(`🎯 Kết quả Full Mock #${m.testNum}: ${totalScore}/990 (LC ${m.lcScaled}/495 · RC ${rcScaled}/495) — Cần ưu tiên vá: ${weakestSkill}!`);
+            }
+            this._activeFullMock = null;
+            this._saveActiveFullMock(null);
+            this.renderRoadmapView();
+            return true;
+        }
         if (String(nodeId).startsWith('thpt_')) {
             const found = this.findThptStep(nodeId);
             const stageNum = found?.stage?.stageNum || 1;
@@ -4512,6 +4803,7 @@ window.PersonalizedRoadmapEngine = {
             return;
         }
 
+        this.loadToeicTestLibraryIndex();
         const gapStats = this.calculateGapStats();
         const { currentStageId, unlockedMaxStage, baselineStageId, passedChecks, currentActiveNodeId, nodeStates } = this.calculateNodeStates();
 
@@ -4765,6 +5057,7 @@ window.PersonalizedRoadmapEngine = {
                                     <div class="rm-lessons" ${Array.isArray(stage.modules) && stage.modules.length ? 'style="gap:10px"' : ''}>
                                         ${foundationHtml}
                                         ${bodyHtml}
+                                        ${this.renderStageLazyTestsHtml(stage.stageId)}
                                         ${isStageUnlocked && !isStageCompleted && stage.stageId < maxStageId ? `
                                             <div style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px;padding:12px 14px;border-top:1px dashed var(--border-hairline);background:rgba(37,99,235,0.03)">
                                                 <span style="font-size:12px;color:var(--ink-secondary)">Muốn mở khóa nhanh <strong>Chặng ${stage.stageId + 1}</strong>? Hoàn tất ${stageTotal}/${stageTotal} bài hoặc xong ≥ ${minReqNodes}/${stageTotal} bài (${stageDoneNodes}/${stageTotal}) rồi vượt Mini-Check 3 kỹ năng.</span>
@@ -4807,6 +5100,8 @@ window.PersonalizedRoadmapEngine = {
         const { dueCount, totalCount } = this.getSrsStats();
         const activeWrongCount = dueCount > 0 ? dueCount : totalCount;
         const mock = this.getMockExamStats();
+        const pendingFullMock = this._loadActiveFullMock();
+        const hasResumeRc = Boolean(pendingFullMock && pendingFullMock.lcCorrect !== null);
         const stageBandReq = stageId ? (this.roadmapStages.find(s => s.stageId === Number(stageId))?.bandMax || null) : null;
         const mockPassed = stageBandReq !== null && mock.bestScore !== null && mock.bestScore >= stageBandReq;
 
@@ -4823,9 +5118,12 @@ window.PersonalizedRoadmapEngine = {
                                     : 'Chưa có câu sai tồn đọng. Mọi câu sai khi luyện sẽ tự xếp lịch vào đây.')}
                         </p>
                     </div>
-                    <div style="margin-top:8px">
+                    <div style="margin-top:8px;display:flex;flex-wrap:wrap;gap:6px">
                         <button type="button" onclick="window.ToeicListeningSRS && window.ToeicListeningSRS.openReviewModal()" class="rm-btn rm-btn--ghost" style="height:30px;padding:0 12px;font-size:12px">
                             ${activeWrongCount > 0 ? `Ôn ngay ${activeWrongCount} câu sai` : 'Kiểm tra sổ SRS'}
+                        </button>
+                        <button type="button" onclick="PersonalizedRoadmapEngine.startSmartWeaknessDrill()" class="rm-btn rm-btn--ghost" style="height:30px;padding:0 12px;font-size:12px">
+                            Ép Điểm Yếu Ngay
                         </button>
                     </div>
                 </div>
@@ -4838,9 +5136,18 @@ window.PersonalizedRoadmapEngine = {
                                 : 'Chưa làm đề 120 phút (200 câu). Để đạt band 600–900+, cần luyện sức bền thời gian thi thật.'}
                         </p>
                     </div>
-                    <div style="margin-top:8px">
-                        <button type="button" onclick="switchTab('thi-thu')" class="rm-btn rm-btn--primary" style="height:30px;padding:0 12px;font-size:12px">
-                            Vào Thi Thử Full Test ➔
+                    <div style="margin-top:8px;display:flex;flex-wrap:wrap;gap:6px">
+                        ${hasResumeRc ? `
+                            <button type="button" onclick="PersonalizedRoadmapEngine.resumeToeicFullMockRc()" class="rm-btn rm-btn--primary" style="height:30px;padding:0 12px;font-size:12px">
+                                Tiếp tục Phần 2/2: Reading (${pendingFullMock.lcScaled}/495đ) ➔
+                            </button>
+                        ` : `
+                            <button type="button" onclick="PersonalizedRoadmapEngine.startToeicFullMock200(1)" class="rm-btn rm-btn--primary" style="height:30px;padding:0 12px;font-size:12px">
+                                Thi Thử 200 Câu (120p) ➔
+                            </button>
+                        `}
+                        <button type="button" onclick="window.SpeakingWritingWorkstation && window.SpeakingWritingWorkstation.open({ mode: 'writing', level: 'TOEIC' })" class="rm-btn rm-btn--ghost" style="height:30px;padding:0 12px;font-size:12px">
+                            Luyện TOEIC S&amp;W
                         </button>
                     </div>
                 </div>

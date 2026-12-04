@@ -29,6 +29,9 @@
             this.loopA = null;
             this.loopB = null;
             this.examPlaysCount = 0;
+            this.currentItem = null;
+            this._usingSpeech = false;
+            this._speechRunId = 0;
             this.roadmapNodeId = null;
             this.stageId = 1;
             this.strategyTip = '';
@@ -171,7 +174,9 @@
 
             // Xác định Part từ config, type hoặc title
             if (config.part) {
-                this.part = parseInt(config.part, 10);
+                this.part = String(config.part).toLowerCase() === 'full_lc' ? 'full_lc' : parseInt(config.part, 10);
+            } else if (type.includes('full_lc') || type.includes('full') || cleanTitle.includes('full listening')) {
+                this.part = 'full_lc';
             } else if (type.includes('part1') || type.includes('p1') || cleanTitle.includes('part 1')) {
                 this.part = 1;
             } else if (type.includes('part2') || type.includes('p2') || cleanTitle.includes('part 2')) {
@@ -185,7 +190,7 @@
             }
 
             // Xác định testNumber
-            let testNum = config.testNumber;
+            let testNum = config.testNumber || config.testNum;
             if (!testNum) {
                 const match = (type + ' ' + title).match(/(?:test|t)\s*0?(\d+)/i);
                 if (match) testNum = parseInt(match[1], 10);
@@ -193,6 +198,7 @@
                 else testNum = 1;
             }
             this.testNumber = testNum || 1;
+            this.stageId = Number(config.stageId) || 1;
 
             // Đảm bảo dữ liệu đề thi ETS 2026 được nạp
             const isEts = cleanTitle.includes('ets 2026') || type.includes('ets2026') || cleanTitle.includes('ets2026') || config.isEts2026;
@@ -257,6 +263,10 @@
         loadDataset(type, title, count, config = {}) {
             const cleanTitle = title.toLowerCase();
             this.items = [];
+            if (Array.isArray(config.customItems) && config.customItems.length > 0) {
+                this.items = config.customItems;
+                return;
+            }
 
             // Ưu tiên nạp từ bộ đề chính thức ETS 2026 nếu được chọn
             if (cleanTitle.includes('ets 2026') || type.includes('ets2026') || cleanTitle.includes('ets2026') || config.isEts2026) {
@@ -281,6 +291,35 @@
                         return;
                     }
                 }
+            }
+
+            const isFullLc = String(this.part) === 'full_lc'
+                || String(type || '').toLowerCase().includes('full')
+                || String(type || '').toLowerCase().includes('lc');
+            if (isFullLc && window.ListeningDatabaseV2) {
+                const db = window.ListeningDatabaseV2;
+                const p1 = typeof db.getFlattenedQuestions === 'function' ? db.getFlattenedQuestions(1) : (db.part1 || []);
+                const p2 = typeof db.getFlattenedQuestions === 'function' ? db.getFlattenedQuestions(2) : (db.part2 || []);
+                const p3 = db.part3 || (db.database && db.database.part3) || [];
+                const p4 = db.part4 || (db.database && db.database.part4) || [];
+                const seed = Math.max(0, (Number(this.testNumber || config.testNum || config.stageId || this.stageId || 1) || 1) - 1);
+                const pickRotated = (arr, n, stride) => {
+                    if (!Array.isArray(arr) || arr.length === 0) return [];
+                    const out = [];
+                    const start = (seed * stride) % arr.length;
+                    const take = Math.min(n, arr.length);
+                    for (let i = 0; i < take; i++) {
+                        out.push(arr[(start + i) % arr.length]);
+                    }
+                    return out;
+                };
+                this.items = [
+                    ...pickRotated(p1, 6, 6),
+                    ...pickRotated(p2, 25, 25),
+                    ...pickRotated(p3, 13, 13),
+                    ...pickRotated(p4, 10, 10)
+                ];
+                return;
             }
 
             if (this.part === 1) {
@@ -442,7 +481,11 @@
                 questionNumberText = `Ngân hàng độc lập · Câu ${qRange} (Set ${this.currentIndex + 1} / ${this.items.length})`;
             }
 
-            if (subtitleEl) subtitleEl.textContent = `Audio Giọng Người Thật · ${questionNumberText}`;
+            const hasAudioUrl = Boolean(item.audio_url || (item.questions && item.questions[0]?.audio_url));
+            const audioLabel = (item.audioMode === 'speech' || !hasAudioUrl)
+                ? 'Audio Đọc Trình Duyệt (Web Speech)'
+                : 'Audio Giọng Người Thật';
+            if (subtitleEl) subtitleEl.textContent = `${audioLabel} · ${questionNumberText}`;
             if (badgeEl) badgeEl.textContent = `Ngân hàng độc lập · Part ${this.part}`;
         }
 
@@ -999,9 +1042,12 @@
             this.loopA = null;
             this.loopB = null;
             this.examPlaysCount = 0;
+            this._stopSpeech();
+            this.currentItem = item || null;
             this.updateABBarUI();
-            const url = item.audio_url || (item.questions && item.questions[0]?.audio_url);
-            if (url) {
+            const url = item && (item.audio_url || (item.questions && item.questions[0]?.audio_url));
+            if (url && (!item || item.audioMode !== 'speech')) {
+                this._usingSpeech = false;
                 if (this.audio.src !== url && !this.audio.src.endsWith(url)) {
                     this.pause();
                     this.audio.src = url;
@@ -1012,7 +1058,86 @@
                     this.generateWaveformData();
                     this.renderWaveform();
                 }
+            } else {
+                this._usingSpeech = true;
+                this.pause();
+                if (this.audio && typeof this.audio.removeAttribute === 'function') {
+                    this.audio.removeAttribute('src');
+                }
+                this.currentTime = 0;
+                this.duration = 0;
+                this.generateWaveformData();
+                this.renderWaveform();
+                this.updateTimeDisplay();
+                this.updatePlayPauseButton();
             }
+        }
+
+        _stopSpeech() {
+            this._speechRunId = (this._speechRunId || 0) + 1;
+            if (typeof window !== 'undefined' && 'speechSynthesis' in window && window.speechSynthesis && typeof window.speechSynthesis.cancel === 'function') {
+                window.speechSynthesis.cancel();
+            }
+            if (this._usingSpeech && this.isPlaying) {
+                this.isPlaying = false;
+                this.updatePlayPauseButton();
+            }
+        }
+
+        _speakCurrentItem() {
+            const synth = typeof window !== 'undefined' && 'speechSynthesis' in window ? window.speechSynthesis : null;
+            const UtterCtor = (typeof window !== 'undefined' && window.SpeechSynthesisUtterance) || (typeof SpeechSynthesisUtterance !== 'undefined' ? SpeechSynthesisUtterance : null);
+            if (!synth || !UtterCtor || typeof synth.speak !== 'function') {
+                if (typeof showToast === 'function') showToast('⚠️ Trình duyệt không hỗ trợ đọc giọng Web Speech.');
+                return;
+            }
+            const item = this.currentItem || {};
+            const rawScript = String(item.audioScript || item.transcript || item.dialogue || item.talk || item.q || '').trim();
+            if (!rawScript) return;
+
+            synth.cancel();
+            const runId = ++this._speechRunId;
+            this.isPlaying = true;
+            this.updatePlayPauseButton();
+
+            // Split Part 3 speaker turns (M:/W:/M1:/W1:) or Part 1/2 option labels cleanly
+            let rawLines = rawScript.split(/\n+/).map(s => s.trim()).filter(Boolean);
+            if (rawLines.length === 1 && /\b(?:M\d?|W\d?|Man|Woman):\s/.test(rawScript)) {
+                rawLines = rawScript.split(/(?=(?:^|\s)(?:M\d?|W\d?|Man|Woman):\s)/).map(s => s.trim()).filter(Boolean);
+            }
+            const turns = [];
+            for (const line of rawLines) {
+                const match = line.match(/^(M\d?|W\d?|Man|Woman):\s*(.+)$/i);
+                if (match) {
+                    const who = match[1].toLowerCase();
+                    turns.push({ text: match[2].trim(), isWoman: who.startsWith('w') });
+                } else {
+                    const cleanLine = line.replace(/\(([A-D])\)/g, 'Option $1.');
+                    turns.push({ text: cleanLine, isWoman: false });
+                }
+            }
+
+            turns.forEach((turn, idx) => {
+                const utter = new UtterCtor(turn.text);
+                utter.lang = 'en-US';
+                utter.rate = this.playbackRate || 1.0;
+                utter.volume = typeof this.volume === 'number' ? this.volume : 0.9;
+                utter.pitch = turn.isWoman ? 1.08 : 0.95;
+                if (idx === turns.length - 1) {
+                    utter.onend = () => {
+                        if (runId !== this._speechRunId) return;
+                        if (this.mode === 'exam') this.examPlaysCount++;
+                        this.isPlaying = false;
+                        this.updatePlayPauseButton();
+                    };
+                    utter.onerror = () => {
+                        if (runId !== this._speechRunId) return;
+                        this.isPlaying = false;
+                        this.updatePlayPauseButton();
+                    };
+                }
+                synth.speak(utter);
+            });
         }
 
         togglePlay() {
@@ -1024,8 +1149,8 @@
         }
 
         play() {
-            if (!this.audio.src) return;
-            if (this.mode === 'exam' && this.examPlaysCount >= 1 && this.currentTime === 0) {
+            if (!this._usingSpeech && !this.audio.src) return;
+            if (this.mode === 'exam' && this.examPlaysCount >= 1 && (this._usingSpeech || this.currentTime === 0)) {
                 if (typeof showToast === 'function') showToast('🔒 Chế độ Phòng thi thật chỉ cho phép nghe 1 lượt.');
                 return;
             }
@@ -1035,13 +1160,20 @@
             if (typeof window !== 'undefined' && window.AudioManager && typeof window.AudioManager.pauseLofi === 'function') {
                 window.AudioManager.pauseLofi();
             }
+            if (this._usingSpeech) {
+                this._speakCurrentItem();
+                return;
+            }
             this.audio.play().catch(e => {
                 console.warn('Audio play error:', e.message);
             });
         }
 
         pause() {
-            this.audio.pause();
+            this._stopSpeech();
+            if (this.audio && typeof this.audio.pause === 'function') {
+                this.audio.pause();
+            }
         }
 
         seekBy(seconds) {

@@ -30,6 +30,7 @@
         single_passage: 7,
         double_passage: 7,
         triple_passage: 7,
+        text_message_chain: 7,
         inference_vocab: 7,
         cefr_a1: 7,
         cefr_a2: 7,
@@ -158,17 +159,20 @@
                     this.part = 7;
                 }
             } else {
-                this.part = Number(options.part) || SUBTOPIC_PART_MAP[this.currentTopic] || 5;
+                this.isFullRc = /^full_rc$/i.test(String(options.part || '')) || /^full_rc$/i.test(String(options.topic || ''));
+                this.part = this.isFullRc ? 'full_rc' : (Number(options.part) || SUBTOPIC_PART_MAP[this.currentTopic] || 5);
             }
+            if (this.isThpt) this.isFullRc = false;
             this.isEts2026 = !this.isThpt && !!options.isEts2026;
-            this.testNumber = options.testNum ? parseInt(options.testNum, 10) : 1;
+            this.testNumber = parseInt(options.testNum || options.testNumber || 1, 10) || 1;
             this.roadmapNodeId = options.roadmapNodeId || null;
             this.stageId = Number(options.stageId) || this.thptStageNum || 1;
             this.requestedCount = Number(options.count) || 0;
+            this.customItems = Array.isArray(options.customItems) && options.customItems.length > 0 ? options.customItems : null;
             this.miniCheckStageId = Number(options.miniCheckStageId) || 0;
             this.miniCheckConfig = options.miniCheckConfig || null;
             this.strategyTip = options.strategyTip || '';
-            this.timeLimitSec = Number(options.timeLimitSec) || 0;
+            this.timeLimitSec = Number(options.timeLimitSec) || (this.isFullRc ? 75 * 60 : 0);
             this.isTimeUp = false;
             this.sessionStartAt = Date.now();
             this.stopTimer();
@@ -178,6 +182,8 @@
                 this.title = options.title;
             } else if (this.isThpt) {
                 this.title = `THPT Chặng ${this.thptStageNum} · Luyện tập chuyên sâu`;
+            } else if (this.isFullRc) {
+                this.title = 'Full Reading Test · 100 Câu RC (Part 5–6–7)';
             } else {
                 if (this.part === 5) this.title = 'Part 5 - Incomplete Sentences (Điền từ)';
                 else if (this.part === 6) this.title = 'Part 6 - Text Completion (Điền đoạn văn)';
@@ -423,7 +429,7 @@
 
                 if (!script) {
                     script = document.createElement('script');
-                    script.src = '/js/reading-practice-independent.js?v=20261129_stage4_v1';
+                    script.src = '/js/reading-practice-independent.js?v=20261204_stage2_ocean_v1';
                     script.async = true;
                 }
 
@@ -464,6 +470,11 @@
                 await this.loadThptItems();
                 return;
             }
+            if (Array.isArray(this.customItems) && this.customItems.length > 0) {
+                this.items = this.customItems;
+                this.currentIndex = 0;
+                return;
+            }
             // 1. Nếu ReadingPracticeDatabase đã có, lấy ngay không chờ
             if (!window.ReadingPracticeDatabase) {
                 // Load only the independently authored, rights-cleared practice bank.
@@ -480,9 +491,10 @@
                     part: this.part,
                     topic: this.currentTopic,
                     testNum: this.testNumber,
+                    stageId: this.stageId,
                     isEts2026: this.isEts2026
                 }) || [];
-                if (!this.isEts2026 && this.requestedCount > 0 && rawItems.length > 0) {
+                if (!this.isEts2026 && !this.isFullRc && this.requestedCount > 0 && rawItems.length > 0) {
                     const count = Math.min(this.requestedCount, rawItems.length);
                     const start = (((this.stageId || 1) - 1) * count) % rawItems.length;
                     const sliced = [];
@@ -862,13 +874,13 @@
             }
 
             const currentItem = this.items[this.currentIndex];
-            const activePart = currentItem._renderPart || this.part;
+            const activePart = currentItem._renderPart || currentItem.part || this.part;
+            if ((this.isThpt || this.isFullRc) && this.dom.btnEvidence) {
+                if (activePart === 5) this.dom.btnEvidence.classList.add('hidden');
+                else this.dom.btnEvidence.classList.remove('hidden');
+            }
             if (this.isThpt && activePart !== this.part) {
                 this.part = activePart;
-                if (this.dom.btnEvidence) {
-                    if (activePart === 5) this.dom.btnEvidence.classList.add('hidden');
-                    else this.dom.btnEvidence.classList.remove('hidden');
-                }
             }
             this.updateNavRange(currentItem);
 
@@ -1785,11 +1797,22 @@
         // =========================================================================
         updateNavRange(item) {
             if (!this.dom.navRangeLabel) return;
+            const activePart = item._renderPart || item.part || this.part;
 
-            if (this.part === 5) {
+            if (this.isFullRc) {
+                let totalQs = 0;
+                this.items.forEach(s => totalQs += (s.questions ? s.questions.length : 1));
+                const posLabel = activePart === 5
+                    ? `Câu ${item.qNum || (this.currentIndex + 1)}`
+                    : `Câu ${item.qRange || (this.currentIndex + 1)}`;
+                this.dom.navRangeLabel.textContent = `Part ${activePart} · ${posLabel}/${totalQs}`;
+                return;
+            }
+
+            if (activePart === 5) {
                 const total = this.items.length;
                 this.dom.navRangeLabel.textContent = `${this.currentIndex + 1}/${total}`;
-            } else if (this.part === 6 || this.part === 7) {
+            } else if (activePart === 6 || activePart === 7) {
                 const qRange = item.qRange || (item.questions && item.questions.length ? `${item.questions[0].qNum}-${item.questions[item.questions.length-1].qNum}` : `${this.currentIndex + 1}`);
                 let totalQs = 0;
                 this.items.forEach(s => totalQs += (s.questions ? s.questions.length : 1));
@@ -1905,7 +1928,32 @@
             if (!this.dom.paletteDrawer || !this.dom.paletteGrid) return;
 
             let html = '';
-            if (this.part === 5) {
+            if (this.isFullRc) {
+                this.items.forEach((item, idx) => {
+                    const p = item._renderPart || item.part || 5;
+                    const isCurrent = idx === this.currentIndex;
+                    if (p === 5) {
+                        const qId = item.id || `q_${item.qNum || idx}`;
+                        const isAnswered = this.userAnswers[qId] !== undefined;
+                        let btnClass = 'bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 border-slate-200 dark:border-slate-700';
+                        if (isCurrent) btnClass = 'ring-2 ring-blue-500 font-black';
+                        if (isAnswered) btnClass += ' bg-blue-600 text-white border-blue-600';
+                        html += `
+                            <button onclick="ToeicReadingWorkstation.jumpTo(${idx})" 
+                                    class="w-10 h-10 rounded-xl text-xs font-bold border flex items-center justify-center transition cursor-pointer ${btnClass}">
+                                P5·${item.qNum || idx + 1}
+                            </button>
+                        `;
+                    } else {
+                        html += `
+                            <div class="col-span-full p-2 rounded-xl ${isCurrent ? 'bg-blue-50 dark:bg-slate-800 border border-blue-200' : 'bg-slate-50 dark:bg-slate-900'} flex items-center justify-between cursor-pointer" onclick="ToeicReadingWorkstation.jumpTo(${idx})">
+                                <span class="text-xs font-bold text-slate-900 dark:text-white">Part ${p} · Đoạn ${idx + 1} (Câu ${item.qRange || ''})</span>
+                                <span class="text-[11px] text-blue-600 dark:text-sky-400 font-semibold">${isCurrent ? 'Đang làm' : 'Xem →'}</span>
+                            </div>
+                        `;
+                    }
+                });
+            } else if (this.part === 5) {
                 this.items.forEach((item, idx) => {
                     const qId = item.id || `q_${item.qNum || idx}`;
                     const isAnswered = this.userAnswers[qId] !== undefined;
@@ -2035,8 +2083,9 @@
                     let qText = '';
                     const testName = this.testTitle || (this.testNum ? `ETS ${this.testNum}` : 'ETS TOEIC');
 
+                    const activePart = curItem ? (curItem._renderPart || curItem.part || this.part) : this.part;
                     if (curItem) {
-                        if (this.part === 5) {
+                        if (activePart === 5) {
                             qNum = curItem.qNum || (100 + this.currentIndex + 1);
                             qText = curItem.q || '';
                         } else if (curItem.questions && curItem.questions[0]) {
@@ -2050,10 +2099,10 @@
                     }
 
                     let category = 'Part 5 Bẫy';
-                    if (this.part === 6) category = 'Part 6 Đọc';
-                    else if (this.part === 7) category = 'Đọc hiểu';
+                    if (activePart === 6) category = 'Part 6 Đọc';
+                    else if (activePart === 7) category = 'Đọc hiểu';
 
-                    const noteTitle = `📝 Ghi chú Part ${this.part} - Câu ${qNum} (${testName})`;
+                    const noteTitle = `📝 Ghi chú Part ${activePart} - Câu ${qNum} (${testName})`;
 
                     const escapeHtml = (str) => {
                         if (!str) return '';

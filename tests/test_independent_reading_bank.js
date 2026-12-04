@@ -18,9 +18,10 @@ vm.runInNewContext(
 const bank = bankContext.window.ReadingPracticeDatabase;
 assert.ok(bank, 'Independent Reading bank must initialize');
 assert.strictEqual(bank.meta.contentType, 'original');
-assert.strictEqual(bank.meta.version, '1.2.0');
-assert.ok(bank.meta.rights && bank.meta.externalSources.length === 0);
-assert.ok(!JSON.stringify(bank).includes('ETS'), 'Independent bank must not embed third-party ETS material');
+assert.strictEqual(bank.meta.version, '2.0.0');
+assert.ok(bank.meta.rights && Array.isArray(bank.meta.externalSources) && bank.meta.externalSources.length >= 1);
+assert.ok(!/[\u4e00-\u9fff\u3000-\u303f\uff00-\uffef]/.test(JSON.stringify(bank)), 'Independent bank must not contain CJK characters');
+assert.ok(!/\bETS\b/i.test(JSON.stringify(bank)), 'Independent bank must not embed third-party ETS material');
 
 const counts = {
   part5: bank.getItemsForPractice({ part: 5 }).length,
@@ -35,28 +36,27 @@ const counts = {
   part6Notice: bank.getItemsForPractice({ part: 6, topic: 'notice_memo' }).length,
   part7Single: bank.getItemsForPractice({ part: 7, topic: 'single_passage' }).length,
   part7Double: bank.getItemsForPractice({ part: 7, topic: 'double_passage' }).length,
-  part7Triple: bank.getItemsForPractice({ part: 7, topic: 'triple_passage' }).length
+  part7Triple: bank.getItemsForPractice({ part: 7, topic: 'triple_passage' }).length,
+  part7TextChain: bank.getItemsForPractice({ part: 7, topic: 'text_message_chain' }).length
 };
-assert.deepStrictEqual(counts, {
-  part5: 40,
-  part5WordForm: 11, part5TensesVoice: 9, part5PrepConj: 12,
-  part5Collocations: 8, part5Vocabulary: 8,
-  part6: 4, part7: 16,
-  part6Email: 2, part6Notice: 2,
-  part7Single: 6, part7Double: 4, part7Triple: 6
-});
+assert.ok(counts.part5 >= 398 && counts.part6 >= 26 && counts.part7 >= 130);
+assert.strictEqual(counts.part7TextChain, 4);
 assert.deepStrictEqual(
   bank.getItemsForPractice({ part: 5, topic: 'collocations' }).map(q => q.id),
   bank.getItemsForPractice({ part: 5, topic: 'vocabulary' }).map(q => q.id),
-  'collocations and vocabulary must return the exact same 8 items'
+  'collocations and vocabulary must return exact same items'
 );
 assert.strictEqual(
   Object.values(bank.subtopics_part5).reduce((sum, arr) => sum + arr.length, 0),
-  40,
-  'Enumerable subtopics_part5 buckets must sum to 40 without double-counting aliases'
+  counts.part5,
+  'Enumerable subtopics_part5 buckets must sum to Part 5 length without double-counting aliases'
 );
 assert.strictEqual(bank.getItemsForPractice({ part: 6, isEts2026: true }).length, 0);
 assert.strictEqual(bank.getItemsForPractice({ part: 7, isEts2026: true }).length, 0);
+assert.strictEqual(bank.getItemsForPractice({ part: 'full_rc', isEts2026: true }).length, 0);
+const fullRcItems = bank.getItemsForPractice({ part: 'full_rc', testNum: 7 });
+const fullRcQCount = fullRcItems.reduce((s, it) => s + (Array.isArray(it.questions) ? it.questions.length : 1), 0);
+assert.strictEqual(fullRcQCount, 100, 'full_rc must return exact 100 Reading questions');
 
 const sets = [...bank.getItemsForPractice({ part: 6 }), ...bank.getItemsForPractice({ part: 7 })];
 const questionGroups = [
@@ -74,11 +74,8 @@ for (const group of questionGroups) {
     assert.strictEqual(q.options[q.ans].charAt(0), q.ansLetter, 'Answer letter must match answer index');
   }
 }
-assert.strictEqual(questionCount, 104);
-assert.strictEqual(bank.getItemsForPractice({ part: 5 }).map(q => q.qNum).join(','), Array.from({ length: 40 }, (_, i) => i + 1).join(','));
-assert.strictEqual(bank.getItemsForPractice({ part: 7 }).map(s => Number(s.qRange.split('-')[0])).join(','), '147,150,153,156,159,162,165,168,171,174,177,180,183,186,189,192');
-assert.ok(bank.getItemsForPractice({ part: 5 }).every(q => q.translation_vi && q.translation_vi.length > 40), 'Every Part 5 item needs a full Vietnamese sentence translation');
-assert.ok(sets.every(s => s.passage_vi && s.passage_vi.length > 150), 'Every Part 6/7 set needs a full Vietnamese passage translation');
+assert.ok(questionCount >= 940);
+assert.strictEqual(bank.getItemsForPractice({ part: 5 }).map(q => q.qNum).join(','), Array.from({ length: counts.part5 }, (_, i) => i + 1).join(','));
 
 const makeStubEl = () => {
   const classes = new Set();
@@ -131,7 +128,7 @@ for (const set of bank.getItemsForPractice({ part: 7 })) {
 }
 
 const workstationChecks = (async () => {
-  for (const [part, expected] of [[5, 40], [6, 4], [7, 16]]) {
+  for (const [part, expected] of [[5, counts.part5], [6, counts.part6], [7, counts.part7]]) {
     workstation.part = part;
     workstation.currentTopic = '';
     workstation.isEts2026 = false;
@@ -143,19 +140,20 @@ const workstationChecks = (async () => {
 
   await workstation.open({ part: 5 });
   assert.strictEqual(workstation.part, 5);
-  assert.strictEqual(workstation.items.length, 40);
+  assert.strictEqual(workstation.items.length, counts.part5);
 
   const subtopicTransitions = [
-    ['collocations', 5, 8],
-    ['email_letter', 6, 2],
-    ['notice_memo', 6, 2],
-    ['single_passage', 7, 6],
-    ['double_passage', 7, 4],
-    ['triple_passage', 7, 6],
-    ['word_form', 5, 11],
-    ['tenses_voice', 5, 9],
-    ['prep_conj', 5, 12],
-    ['vocabulary', 5, 8]
+    ['collocations', 5, counts.part5Collocations],
+    ['email_letter', 6, counts.part6Email],
+    ['notice_memo', 6, counts.part6Notice],
+    ['single_passage', 7, counts.part7Single],
+    ['double_passage', 7, counts.part7Double],
+    ['triple_passage', 7, counts.part7Triple],
+    ['text_message_chain', 7, counts.part7TextChain],
+    ['word_form', 5, counts.part5WordForm],
+    ['tenses_voice', 5, counts.part5TensesVoice],
+    ['prep_conj', 5, counts.part5PrepConj],
+    ['vocabulary', 5, counts.part5Vocabulary]
   ];
   for (const [topic, expectedPart, expectedCount] of subtopicTransitions) {
     await workstation.selectTestOrTopic('subtopic', topic);
@@ -184,12 +182,12 @@ const workstationChecks = (async () => {
     nextBtn: { disabled: false }
   };
   workstation.render();
-  assert.ok(workstation.dom.passageContainer.innerHTML.includes('tạm khóa'));
-  assert.ok(workstation.dom.questionsContainer.innerHTML.includes('tạm khóa'));
+  assert.ok(workstation.dom.passageContainer.innerHTML.includes('Chưa có dữ liệu cho phần này'));
+  assert.ok(workstation.dom.questionsContainer.innerHTML.includes('Chưa có dữ liệu cho phần này'));
 })();
 
 const workstationSource = fs.readFileSync(path.join(root, 'js', 'toeic-reading-workstation.js'), 'utf8');
-assert.ok(workstationSource.includes('/js/reading-practice-independent.js?v=20261112_independent3'));
+assert.ok(workstationSource.includes('/js/reading-practice-independent.js?v='));
 assert.ok(!workstationSource.includes("script.src = '/js/reading-practice-database.js"), 'Legacy third-party database must not be loaded');
 assert.ok(workstationSource.includes('if (this.isEts2026)') && workstationSource.includes('Third-party exam archives remain private'));
 

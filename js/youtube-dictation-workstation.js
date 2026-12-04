@@ -21,9 +21,36 @@
 (function (window, document) {
     'use strict';
 
+    const TOEIC_YOUTUBE_CATALOG = [
+        { stageId: 1, slot: 1, videoId: 'tCD4IIi6lv4', level: 'A1', partLabel: 'Part 1', title: 'TOEIC Listening Part 1: Photographs Test 1' },
+        { stageId: 1, slot: 2, videoId: '7FkOTzJB1fI', level: 'A1', partLabel: 'Part 2', title: 'TOEIC Listening Part 2: Question-Response Test 1' },
+        { stageId: 2, slot: 1, videoId: 'b9zP-xqHOrk', level: 'A2', partLabel: 'Part 1', title: 'TOEIC Listening Part 1: Photographs Test 2' },
+        { stageId: 2, slot: 2, videoId: 'g-0_eBknCaM', level: 'A2', partLabel: 'Part 2', title: 'TOEIC Listening Part 2: Question-Response Test 2' },
+        { stageId: 3, slot: 1, videoId: 'L6dKBxOb6Tw', level: 'B1', partLabel: 'Part 1', title: 'TOEIC Listening Part 1: Photographs Test 3' },
+        { stageId: 3, slot: 2, videoId: '5hqAE0171j0', level: 'B1', partLabel: 'Part 2', title: 'TOEIC Listening Part 2: Question-Response Test 3' },
+        { stageId: 4, slot: 1, videoId: 'S6i9SZmnRuM', level: 'B1', partLabel: 'Part 1', title: 'TOEIC Listening Part 1: Photographs Test 4' },
+        { stageId: 4, slot: 2, videoId: 'ZzEZo4KqASU', level: 'B1', partLabel: 'Part 2', title: 'TOEIC Listening Part 2: Question-Response Test 4' },
+        { stageId: 5, slot: 1, videoId: 'bv9gX52zB6c', level: 'B2', partLabel: 'Part 3', title: 'TOEIC Listening Part 3: Conversations Practice' },
+        { stageId: 5, slot: 2, videoId: 'WWFpheL_-Cg', level: 'B2', partLabel: 'Part 3', title: 'TOEIC Listening Part 3: Where Are the Speakers?' },
+        { stageId: 6, slot: 1, videoId: 'Z-srrz6cGHI', level: 'B2', partLabel: 'Part 4', title: 'TOEIC Listening Part 4: Short Talks Practice' },
+        { stageId: 6, slot: 2, videoId: 'al9l-NwULpc', level: 'B2', partLabel: 'Part 4', title: 'TOEIC Listening Part 4: Identify the Problem' },
+        { stageId: 7, slot: 1, videoId: 'rt2Jd0VjMWo', level: 'B2', partLabel: 'Full LC', title: 'TOEIC Listening Full Test 2 (2024)' },
+        { stageId: 7, slot: 2, videoId: 'WLt_WZd4RVE', level: 'B2', partLabel: 'Full LC', title: 'TOEIC Listening Full Test 3 (2024)' },
+        { stageId: 8, slot: 1, videoId: 'Rsd1p3_pJVk', level: 'C1', partLabel: 'Full LC', title: 'TOEIC Listening Full Test 6 (2025)' },
+        { stageId: 8, slot: 2, videoId: 'zhq2HZtWJmM', level: 'C1', partLabel: 'Full LC', title: 'TOEIC Listening Practice Test 7 (2025)' },
+        { stageId: 9, slot: 1, videoId: 'M_P2JpriyyI', level: 'C1', partLabel: 'Full LC', title: 'TOEIC Listening Practice Test 9 (2026)' },
+        { stageId: 9, slot: 2, videoId: 'C7BRj8YcM7M', level: 'C1', partLabel: 'Full LC', title: 'TOEIC Listening Practice Test 10 (2026)' },
+        { stageId: 10, slot: 1, videoId: 'KDnaDmJri-o', level: 'C2', partLabel: 'Full LC', title: 'TOEIC Listening Practice Test 13 (2026)' },
+        { stageId: 10, slot: 2, videoId: 'ESECy3T0YaE', level: 'C2', partLabel: 'Full LC', title: 'TOEIC Listening Practice Test 14 (2026)' }
+    ];
+
+    const escapeYtHtml = s => String(s || '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;').replace(/'/g, '&#39;');
+
     class YouTubeDictationWorkstation {
         constructor() {
             this.containerId = 'youtubeDictationContainer';
+            this.toeicCatalog = TOEIC_YOUTUBE_CATALOG;
+            this.activeRoadmapContext = null;
             this.activeView = 'catalog'; // 'catalog' | 'studio' | 'summary'
             this.activeSong = null;
             this.currentLineIndex = 0; // 0..N-1
@@ -1466,6 +1493,9 @@
         handleLineCompleted() {
             this.stats.streak++;
             if (this.stats.streak > this.stats.maxStreak) this.stats.maxStreak = this.stats.streak;
+            if (this.activeRoadmapContext || (this.activeSong && this.activeSong.isToeicRoadmap)) {
+                this.recordToeicDictationCredit(1, this.currentLineIndex);
+            }
 
             if (typeof window.showToast === 'function') {
                 window.showToast(`🔥 Chuỗi ${this.stats.streak} câu liên tiếp!`);
@@ -1813,6 +1843,149 @@
         closeImportModal() {
             const modal = document.getElementById('ytImportModal');
             if (modal) modal.classList.add('hidden');
+        }
+
+        _getToeicCreditStoreKey() {
+            if (window.PersonalizedRoadmapEngine && typeof window.PersonalizedRoadmapEngine._scopedKey === 'function') {
+                return window.PersonalizedRoadmapEngine._scopedKey('toeic_dictation_completed_keys');
+            }
+            if (window.ScopedStorage && typeof window.ScopedStorage.getKey === 'function') {
+                return window.ScopedStorage.getKey('toeic_dictation_completed_keys');
+            }
+            return 'toeic_dictation_completed_keys_guest';
+        }
+
+        recordToeicDictationCredit(count = 1, lineOffset = null) {
+            const ctx = this.activeRoadmapContext || {};
+            const stId = Number(ctx.stageId || 1);
+            const vid = ctx.videoId || (this.activeSong && this.activeSong.youtubeId) || 'toeic';
+            const storeKey = this._getToeicCreditStoreKey();
+            let keys = [];
+            try { keys = JSON.parse(localStorage.getItem(storeKey) || '[]') || []; } catch (e) {}
+            const seen = new Set(Array.isArray(keys) ? keys : []);
+            if (lineOffset !== null && count === 1) {
+                seen.add(`${stId}_${vid}_line_${lineOffset}`);
+            } else {
+                const startIdx = keys.filter(k => String(k).startsWith(`${stId}_`)).length;
+                for (let i = 0; i < count; i++) {
+                    seen.add(`${stId}_${vid}_blk_${startIdx + i}`);
+                }
+            }
+            const updated = Array.from(seen);
+            try { localStorage.setItem(storeKey, JSON.stringify(updated)); } catch (e) {}
+            if (window.PersonalizedRoadmapEngine && typeof window.PersonalizedRoadmapEngine.syncToeicCredits === 'function') {
+                try { window.PersonalizedRoadmapEngine.syncToeicCredits(); } catch (e) {}
+            }
+            return updated.filter(k => String(k).startsWith(`${stId}_`)).length;
+        }
+
+        renderToeicFallbackStudio(picked, ctx = {}) {
+            const el = document.getElementById(this.containerId);
+            if (!el) return;
+            const stId = Number(ctx.stageId || picked.stageId || 1);
+            const req = Number(ctx.targetCount) || 20;
+            const storeKey = this._getToeicCreditStoreKey();
+            let doneCount = 0;
+            try {
+                const arr = JSON.parse(localStorage.getItem(storeKey) || '[]') || [];
+                doneCount = arr.filter(k => String(k).startsWith(`${stId}_`)).length;
+            } catch (e) {}
+            const pct = Math.min(100, Math.round((doneCount / Math.max(1, req)) * 100));
+            const title = ctx.title || picked.title;
+            el.innerHTML = `
+                <div class="max-w-5xl mx-auto p-3 space-y-4">
+                    <div class="rounded-3xl border border-indigo-200 dark:border-indigo-900 bg-white dark:bg-slate-900 p-4 sm:p-5 shadow-sm space-y-4">
+                        <div class="flex flex-wrap items-center justify-between gap-2">
+                            <div>
+                                <div class="text-[11px] font-black uppercase tracking-wider text-red-600 dark:text-red-400">TOEIC YouTube Dictation · Chặng ${stId} · ${escapeYtHtml(picked.partLabel)}</div>
+                                <h2 class="text-lg sm:text-xl font-black text-slate-900 dark:text-white">${escapeYtHtml(title)}</h2>
+                            </div>
+                            <div class="flex items-center gap-2">
+                                <span id="ytToeicStageBadge" class="px-3 py-1.5 rounded-full bg-indigo-50 dark:bg-indigo-950/60 text-indigo-700 dark:text-indigo-300 text-xs font-extrabold">${Math.min(doneCount, req)}/${req} câu chép (${pct}%)</span>
+                                <button type="button" onclick="window.switchTab && window.switchTab('lo-trinh')" class="px-3 py-1.5 rounded-xl bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-200 text-xs font-bold cursor-pointer">← Lộ trình</button>
+                                <button type="button" onclick="YouTubeDictationWorkstation.backToCatalog()" class="px-3 py-1.5 rounded-xl bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-200 text-xs font-bold cursor-pointer">Danh sách Video</button>
+                            </div>
+                        </div>
+                        <div class="aspect-video w-full rounded-2xl overflow-hidden bg-slate-950 border border-slate-200 dark:border-slate-800">
+                            <iframe class="w-full h-full" src="https://www.youtube.com/embed/${encodeURIComponent(picked.videoId)}?rel=0" title="${escapeYtHtml(picked.title)}" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                        </div>
+                        <div class="space-y-2">
+                            <label class="block text-xs font-extrabold text-slate-700 dark:text-slate-300">Bảng chép chính tả &amp; từ khóa bắt âm trong video:</label>
+                            <textarea id="ytToeicDictationPad" rows="4" placeholder="Nghe từng câu trong video, bấm tạm dừng và gõ lại câu hoàn chỉnh tại đây..." class="w-full rounded-2xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 p-3.5 text-sm text-slate-900 dark:text-white outline-none focus:border-indigo-500"></textarea>
+                            <div class="flex flex-wrap items-center justify-between gap-2">
+                                <a href="https://www.youtube.com/watch?v=${encodeURIComponent(picked.videoId)}" target="_blank" rel="noopener noreferrer" class="text-xs font-bold text-indigo-600 dark:text-indigo-400 hover:underline">Mở trực tiếp trên YouTube ↗</a>
+                                <button type="button" onclick="YouTubeDictationWorkstation.completeToeicPadBlock()" class="px-4 py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-black shadow-sm cursor-pointer">✓ Đã chép xong 10 câu · Lưu tiến độ (+10)</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            `;
+        }
+
+        completeToeicPadBlock() {
+            const total = this.recordToeicDictationCredit(10);
+            const ctx = this.activeRoadmapContext || {};
+            const req = Number(ctx.targetCount) || 20;
+            const badge = document.getElementById('ytToeicStageBadge');
+            const pct = Math.min(100, Math.round((total / Math.max(1, req)) * 100));
+            if (badge) badge.textContent = `${Math.min(total, req)}/${req} câu chép (${pct}%)`;
+            if (typeof window.showToast === 'function') {
+                window.showToast(`✓ Đã ghi nhận +10 câu chép Chặng ${ctx.stageId || 1} (${Math.min(total, req)}/${req})`);
+            }
+        }
+
+        async openToeicRoadmapVideo(opts = {}) {
+            const stageId = Number(opts.stageId || 1);
+            const isSlot2 = /_d2\b/i.test(String(opts.nodeId || ''));
+            const picked = (opts.videoId && TOEIC_YOUTUBE_CATALOG.find(v => v.videoId === opts.videoId))
+                || TOEIC_YOUTUBE_CATALOG.find(v => v.stageId === stageId && v.slot === (isSlot2 ? 2 : 1))
+                || TOEIC_YOUTUBE_CATALOG.find(v => v.stageId === stageId)
+                || TOEIC_YOUTUBE_CATALOG[0];
+
+            this.activeRoadmapContext = {
+                stageId,
+                nodeId: opts.nodeId || '',
+                testRange: opts.testRange || null,
+                targetCount: Number(opts.targetCount) || 20,
+                title: opts.title || picked.title,
+                videoId: picked.videoId
+            };
+
+            if (typeof window.switchDictationSubMode === 'function') {
+                window.switchDictationSubMode('youtube');
+            }
+            const viewToeic = document.getElementById('subViewDictationToeic');
+            const viewYt = document.getElementById('subViewDictationYoutube');
+            if (viewToeic) viewToeic.classList.add('hidden');
+            if (viewYt) viewYt.classList.remove('hidden');
+
+            const songs = window.YouTubeDictationData = window.YouTubeDictationData || [];
+            const cached = songs.find(s => s.youtubeId === picked.videoId);
+            if (cached && Array.isArray(cached.lines) && cached.lines.length) {
+                cached.isToeicRoadmap = true;
+                this.startSong(cached.id);
+                return;
+            }
+
+            const el = document.getElementById(this.containerId);
+            if (el) {
+                el.innerHTML = `<div class="max-w-3xl mx-auto p-8 text-center space-y-2"><i class="fa-solid fa-circle-notch fa-spin text-2xl text-indigo-600"></i><div class="text-sm font-bold text-slate-600 dark:text-slate-300">Đang nạp bài nghe chép TOEIC Chặng ${stageId}: ${escapeYtHtml(picked.title)}...</div></div>`;
+            }
+
+            try {
+                const res = await fetch(`/api/youtube-dictation-import?url=${encodeURIComponent('https://www.youtube.com/watch?v=' + picked.videoId)}`);
+                const json = await res.json();
+                if (json && json.success && json.song && Array.isArray(json.song.lines) && json.song.lines.length > 0) {
+                    json.song.isToeicRoadmap = true;
+                    const idx = songs.findIndex(s => s.id === json.song.id);
+                    if (idx !== -1) songs[idx] = json.song;
+                    else songs.unshift(json.song);
+                    this.startSong(json.song.id);
+                    return;
+                }
+            } catch (e) {}
+
+            this.renderToeicFallbackStudio(picked, this.activeRoadmapContext);
         }
 
         async submitImportYouTube() {

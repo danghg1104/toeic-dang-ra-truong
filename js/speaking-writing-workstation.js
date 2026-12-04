@@ -1391,6 +1391,157 @@
         }
     ];
 
+    const TOEIC_WRITING_PROMPTS = [
+        {
+            id: 'toeic_wr_1', level: 'TOEIC', category: 'Q1–5 · Miêu tả ảnh (1 câu)',
+            title: 'Picture Sentence #1: Nhân viên kiểm tra kho hàng (tablet / shelf)',
+            image: 'assets/listening/part1/ocean/warehouse.jpg',
+            instruction: 'Viết 1–2 câu hoàn chỉnh miêu tả cảnh trong ảnh (kỹ thuật viên kiểm tra kệ hàng), bắt buộc dùng cả 2 từ khóa: tablet và shelf.',
+            minWords: 12, targetMaxWords: 45, timeMinutes: 8,
+            keywords: ['tablet', 'shelf', 'checking', 'warehouse', 'inventory', 'standing'],
+            sample: 'A warehouse technician is standing beside a tall metal shelf and checking inventory records on a digital tablet.'
+        },
+        {
+            id: 'toeic_wr_2', level: 'TOEIC', category: 'Q1–5 · Miêu tả ảnh (1 câu)',
+            title: 'Picture Sentence #2: Họp nhóm văn phòng (laptop / present)',
+            image: 'assets/listening/part1/ocean/meeting-ai-v2.jpg',
+            instruction: 'Viết 1–2 câu chuẩn ngữ pháp miêu tả bức ảnh phòng họp (người quản lý trình bày trên laptop cho đồng nghiệp), bắt buộc dùng cả 2 từ: laptop và present.',
+            minWords: 12, targetMaxWords: 45, timeMinutes: 8,
+            keywords: ['laptop', 'present', 'meeting', 'table', 'colleagues', 'report'],
+            sample: 'During the morning briefing, the project manager uses a laptop to present quarterly sales figures while colleagues take notes around the table.'
+        },
+        {
+            id: 'toeic_wr_3', level: 'TOEIC', category: 'Q6–7 · Phản hồi Email (10 phút)',
+            title: 'Email Reply #1: Xác nhận dời lịch giao thiết bị cho khách hàng',
+            instruction: 'Khách hàng gửi email báo kho của họ đang sửa nên chưa nhận kịp lô máy in vào thứ Hai. Hãy viết email hồi đáp (70–130 từ) xác nhận đổi sang thứ Tư, cung cấp số tham chiếu giao vận và hỏi người phụ trách ký nhận.',
+            minWords: 60, targetMaxWords: 150, timeMinutes: 10,
+            keywords: ['delivery', 'wednesday', 'schedule', 'confirm', 'equipment', 'contact', 'however', 'please'],
+            sample: 'Dear Ms. Bennett, Thank you for letting us know about your warehouse maintenance. We are pleased to confirm that your printer shipment has been rescheduled for Wednesday morning between nine and eleven o’clock under tracking reference TR-408. However, our courier requires an authorized signature upon arrival, so please share the phone number of your receiving supervisor by tomorrow afternoon. Please let me know if you need any further adjustments.'
+        },
+        {
+            id: 'toeic_wr_4', level: 'TOEIC', category: 'Q6–7 · Phản hồi Email (10 phút)',
+            title: 'Email Reply #2: Giải quyết khiếu nại hóa đơn đào tạo bị tính trùng',
+            instruction: 'Đối tác báo hóa đơn tháng này tính phí hai lần cho cùng một khóa học an toàn. Hãy viết email xin lỗi chuyên nghiệp (70–140 từ), nêu nguyên nhân lỗi hệ thống, cam kết hoàn tiền trong 5 ngày làm việc và đính kèm biên nhận mới.',
+            minWords: 60, targetMaxWords: 150, timeMinutes: 10,
+            keywords: ['apologize', 'invoice', 'refund', 'duplicate', 'billing', 'attached', 'therefore', 'business'],
+            sample: 'Dear Mr. Sato, Please accept our sincere apologies for the duplicate charge appearing on this month’s training invoice. After reviewing our billing logs, our finance team discovered that a system synchronization error processed your registration twice. Therefore, we have immediately issued a full refund of the extra fee, which will appear in your account within five business days. An updated receipt is attached for your records, and please contact us if any other questions arise.'
+        },
+        {
+            id: 'toeic_wr_5', level: 'TOEIC', category: 'Q8 · Bài luận quan điểm (30 phút)',
+            title: 'Opinion Essay #1: Làm việc kết hợp (Hybrid Work) có tăng hiệu suất doanh nghiệp?',
+            instruction: 'Viết bài luận tối thiểu 200 từ bày tỏ quan điểm đồng ý hay không đồng ý về việc cho phép nhân viên làm việc từ xa 2 ngày/tuần, kèm luận điểm rõ ràng, ví dụ công sở thực tế và từ nối học thuật.',
+            minWords: 200, targetMaxWords: 340, timeMinutes: 30,
+            keywords: ['remote', 'productivity', 'employees', 'collaboration', 'however', 'therefore', 'communication', 'balance'],
+            sample: 'Flexible hybrid work arrangements that combine three days in the office with two remote days have transformed modern workplaces. In my view, this balanced schedule significantly improves both employee productivity and staff retention when teams set clear communication rules.\n\nFirst, working from home eliminates tiring daily commutes and quiet interruptions. Employees can dedicate uninterrupted morning blocks to deep analytical tasks such as financial auditing, software coding, or drafting client proposals. Consequently, firms often observe faster turnaround times and fewer burnout resignations.\n\nHowever, full remote schedules can weaken spontaneous teamwork and mentoring for junior staff. Therefore, designating three shared office days preserves face-to-face collaboration, project brainstorming, and cross-department trust. When managers pair measurable weekly deliverables with core video check-ins, hybrid policies deliver lower overhead costs alongside stronger team morale.'
+        },
+        {
+            id: 'toeic_wr_6', level: 'TOEIC', category: 'Q8 · Bài luận quan điểm (30 phút)',
+            title: 'Opinion Essay #2: Đầu tư đào tạo nội bộ vs Tuyển nhân sự có sẵn kinh nghiệm',
+            instruction: 'Viết bài luận tối thiểu 200 từ thảo luận xem công ty nên ưu tiên đào tạo nhân viên hiện tại lên vị trí quản lý hay tuyển người mới từ bên ngoài, có dẫn chứng chi phí, văn hóa doanh nghiệp và góc nhìn phản biện.',
+            minWords: 200, targetMaxWords: 340, timeMinutes: 30,
+            keywords: ['training', 'employees', 'experience', 'culture', 'company', 'however', 'moreover', 'loyalty'],
+            sample: 'Deciding whether to promote trained internal staff or hire experienced managers from outside is a strategic question for every growing enterprise. Although external specialists bring fresh perspectives, investing in structured internal training generally generates stronger long-term stability and workplace loyalty.\n\nInternal candidates already understand company clients, compliance workflows, and daily operational bottlenecks. Moreover, seeing clear promotion pathways motivates junior associates to stay committed rather than leaving for competitors after two years. Lower recruitment agency fees and faster onboarding also reduce hidden transition costs.\n\nHowever, organizations entering completely new technology markets cannot rely solely on existing skills. Therefore, the most practical approach blends internal leadership academies with selective external hiring for specialized technical gaps, creating a resilient and adaptable management bench.'
+        }
+    ];
+
+    const TOEIC_SPEAKING_PROMPTS = [
+        {
+            id: 'toeic_sp_1', level: 'TOEIC', topic: 'Q1–2 · Read a Text Aloud',
+            title: 'Read Aloud: Thông báo sân bay & Lịch trình hội thảo',
+            mode: 'shadowing',
+            ipaNotes: ['/pɑːrˈtɪs.ə.pənts/', '/ˈskedʒ.uːl/', '/dɪˈpɑːr.tʃər/', '/kənˈviːn.jəns/'],
+            lines: [
+                'Attention all conference participants, please gather in the East Atrium by eight-thirty.',
+                'Your welcome packets and security badges are waiting at the registration counter near the main elevator.',
+                'Shuttle departures to the harbor exhibition hall will operate every fifteen minutes throughout the afternoon.',
+                'Thank you for your cooperation, and we wish you a productive summit.'
+            ],
+            tip: 'Chú ý lên giọng nhẹ ở các cụm liệt kê, ngắt nhịp rõ sau dấu phẩy và nhấn trọng âm ở số giờ, địa điểm.'
+        },
+        {
+            id: 'toeic_sp_2', level: 'TOEIC', topic: 'Q3–4 · Describe a Picture',
+            title: 'Describe Scene: Bối cảnh quán cà phê làm việc & văn phòng mở',
+            image: 'assets/listening/part1/ocean/cafe-chairs-ai-v4.jpg',
+            mode: 'impromptu',
+            prepSec: 45,
+            speakSec: 45,
+            ipaNotes: ['/bæk.ɡraʊnd/', '/ˈfɔːr.ɡraʊnd/', '/ˈkʌn.sən.treɪt/'],
+            situation: 'Quan sát ảnh bối cảnh bàn ghế quán cà phê / không gian mở và miêu tả liên tục trong 45 giây theo trình tự chuẩn phòng thi.',
+            cuePoints: [
+                'Câu 1: Nêu tổng quan địa điểm (a bright modern cafe / outdoor seating area)',
+                'Câu 2–3: Mô tả bố cục bàn ghế, ánh sáng và đồ vật chính ở tiền cảnh',
+                'Câu 4: Mô tả không khí, hậu cảnh và cảm nhận tổng thể'
+            ],
+            tip: 'Nói theo trục Tổng quan -> Tiền cảnh -> Hậu cảnh; dùng Hiện tại tiếp diễn & cấu trúc there is/are chuẩn TOEIC.',
+            sample: 'This photograph shows a bright modern cafe seating area arranged neatly for visitors. In the foreground, stylish chairs are placed around clean tables ready for guests working or relaxing. Behind them, warm interior lighting and architectural glass walls give the venue a welcoming atmosphere.'
+        },
+        {
+            id: 'toeic_sp_3', level: 'TOEIC', topic: 'Q5–7 · Respond to Questions',
+            title: 'Interview Q&A: Thói quen di chuyển & Khóa học trực tuyến',
+            mode: 'impromptu',
+            prepSec: 15,
+            speakSec: 30,
+            ipaNotes: ['/kəˈmjuːt/', '/ˈflek.sə.bəl/', '/ɪˈfɪʃ.ənt/'],
+            situation: 'Giám khảo hỏi: "How do you usually travel to work or school, and why do you prefer this way?"',
+            cuePoints: [
+                'Trả lời trực tiếp bằng 1 câu mở đầu rõ ràng trong 3 giây đầu',
+                'Đưa 1 lý do chính (tiết kiệm thời gian / linh hoạt lịch làm)',
+                'Thêm 1 ví dụ ngắn hằng ngày (nghe podcast / học vào buổi tối)'
+            ],
+            tip: 'Part 3 Speaking TOEIC chỉ có 15–30s: trả lời thẳng vào câu hỏi rồi thêm 1–2 ý hỗ trợ, không dài dòng nhập đề.',
+            sample: 'I usually take the morning commuter train because it saves me nearly forty minutes compared with driving in rush-hour traffic. Moreover, riding the train lets me review daily work notes and listen to short business news briefings before arriving at the office.'
+        },
+        {
+            id: 'toeic_sp_4', level: 'TOEIC', topic: 'Q8–10 · Use Information Provided',
+            title: 'Agenda Q&A: Giải đáp lịch hội thảo & Phí đăng ký đoàn',
+            mode: 'impromptu',
+            prepSec: 15,
+            speakSec: 30,
+            ipaNotes: ['/ˈkɪː.noʊt/', '/ˈwɜːrk.ʃɑːp/', '/rɪˈzɜːrv/'],
+            situation: 'Đồng nghiệp gọi hỏi: "Isn’t the 10:30 AM financial workshop in Room 102, and is there any group discount?"',
+            cuePoints: [
+                'Bài phát biểu khai mạc diễn ra 9:00–10:00 AM tại Main Hall (Mr. Alvarez)',
+                'Workshop tài chính lúc 10:30 AM đã chuyển sang Room 204',
+                'Đăng ký theo nhóm từ 5 người trở lên được giảm 20% vé trưa'
+            ],
+            tip: 'Đọc kỹ dữ kiện trước mắt, chú ý chỉnh sửa thông tin sai nếu người hỏi đưa giả định lệch lịch trình.',
+            sample: 'Actually, the financial forecasting workshop at ten-thirty will not be held in Room 102 anymore; it has been moved to Room 204 on the second floor. However, the keynote speech by Mr. Alvarez still begins at nine A.M. in the Main Hall, and groups of five receive a twenty percent discount.'
+        },
+        {
+            id: 'toeic_sp_5', level: 'TOEIC', topic: 'Q11 · Express an Opinion',
+            title: 'Express Opinion: Doanh nghiệp có nên đầu tư không gian nghỉ trưa?',
+            mode: 'impromptu',
+            prepSec: 45,
+            speakSec: 60,
+            ipaNotes: ['/ˌrɪˈtʃɑːrdʒ/', '/məˈrɑːl/', '/prəˈdʌk.tɪv/'],
+            situation: 'Đề bài: "Do you agree or disagree that companies should create quiet lounge rooms for employees to rest during lunch breaks?"',
+            cuePoints: [
+                'Mở bài 1 câu nêu rõ quan điểm (Strongly agree / beneficial investment)',
+                'Lý do 1: Phục hồi sự tập trung chiều làm việc',
+                'Lý do 2: Thu hút nhân tài & gắn kết liên phòng ban',
+                'Kết 1 câu tóm tắt lợi ích dài hạn'
+            ],
+            tip: 'Giữ nhịp nói ổn định đủ 45–60 giây, dùng First, Second, Overall để ban giám khảo bắt mạch rõ ràng.',
+            sample: 'I strongly believe that modern offices should dedicate a quiet lounge area for midday breaks. First, stepping away from computer screens for twenty minutes helps employees recharge their focus, which directly reduces afternoon errors. Second, comfortable break spaces encourage casual conversations across different departments and build higher team morale. Overall, a modest investment in rest areas easily pays off through healthier, more productive staff.'
+        },
+        {
+            id: 'toeic_sp_6', level: 'TOEIC', topic: 'Business Simulation · Problem Solving',
+            title: 'Propose Solution: Tin nhắn khách phàn nàn giao trễ trước hội chợ',
+            mode: 'impromptu',
+            prepSec: 45,
+            speakSec: 60,
+            ipaNotes: ['/ˈkʊr.i.ər/', '/kəmˈpɛn.seɪt/', '/ɪˈmiː.di.ət.li/'],
+            situation: 'Khách hàng Ms. Rivera nhắn báo lô băng-rôn hội chợ trễ 1 ngày trước giờ khai mạc sáng mai. Hãy gọi lại xử lý và chốt phương án khắc phục.',
+            cuePoints: [
+                'Chào hỏi chuyên nghiệp & cảm ơn thông tin phản hồi',
+                'Xác nhận lỗi vận chuyển & xin lỗi trực tiếp',
+                'Đưa 2 giải pháp cụ thể: gửi hàng thay thế hỏa tốc sáng mai + miễn phí lắp đặt'
+            ],
+            tip: 'Đóng vai quản lý chăm sóc khách hàng: giọng bình tĩnh, đồng cảm và chốt thời hạn xử lý cụ thể.',
+            sample: 'Hello Ms. Rivera, this is Tuan from Apex Display Solutions returning your message regarding the delayed trade-fair banners. First, I sincerely apologize for the stress this caused before tomorrow’s event opening. To resolve this immediately, I have arranged an express courier van to deliver backup banners directly to your booth by seven-thirty tomorrow morning at zero extra charge, and we will waive your setup fee.'
+        }
+    ];
+
     const CONNECTORS = [
         'however', 'therefore', 'moreover', 'furthermore', 'consequently', 'nevertheless',
         'nonetheless', 'although', 'whereas', 'because', 'despite', 'thereby',
@@ -1749,7 +1900,7 @@
 
         _syncExamTimerForPrompt(prompt) {
             this._stopExamTimer();
-            if (prompt && prompt.level === 'IELTS') {
+            if (prompt && (prompt.level === 'IELTS' || (prompt.level === 'TOEIC' && Number(prompt.timeMinutes) > 0))) {
                 this.examRemainingSec = (Number(prompt.timeMinutes) || 20) * 60;
                 this.examTimerPromptId = prompt.id;
             } else {
@@ -1760,7 +1911,7 @@
 
         startExamTimer() {
             const prompt = this.getActiveWritingPrompt();
-            if (!prompt || prompt.level !== 'IELTS') return;
+            if (!prompt || (prompt.level !== 'IELTS' && !(prompt.level === 'TOEIC' && Number(prompt.timeMinutes) > 0))) return;
             if (this.examTimerPromptId !== prompt.id || this.examRemainingSec <= 0) {
                 this.examRemainingSec = (Number(prompt.timeMinutes) || 20) * 60;
                 this.examTimerPromptId = prompt.id;
@@ -1777,7 +1928,7 @@
                 }
                 if (this.examRemainingSec <= 0) {
                     this._stopExamTimer();
-                    this.statusMessage = '⏱ Hết thời gian làm bài IELTS! Hãy bấm Chấm Điểm Rubric để xem kết quả.';
+                    this.statusMessage = `⏱ Hết thời gian làm bài ${prompt.level}! Hãy bấm Chấm Điểm Rubric để xem kết quả.`;
                     this.render();
                 }
             }, 1000);
@@ -1800,7 +1951,7 @@
                 this.mode = opts.mode;
             }
             const reqLvl = opts.level ? String(opts.level).toUpperCase() : '';
-            if (reqLvl && (LEVELS.includes(reqLvl) || (reqLvl === 'IELTS' && this.mode === 'writing'))) {
+            if (reqLvl && (LEVELS.includes(reqLvl) || reqLvl === 'TOEIC' || (reqLvl === 'IELTS' && this.mode === 'writing'))) {
                 this.level = reqLvl;
                 if (reqLvl === 'IELTS') {
                     this._ensureIeltsBankLoaded();
@@ -1809,6 +1960,10 @@
                         this.selectedWritingId = firstIelts.id;
                         this._syncExamTimerForPrompt(firstIelts);
                     }
+                } else if (reqLvl === 'TOEIC') {
+                    this.selectedWritingId = TOEIC_WRITING_PROMPTS[0].id;
+                    this.selectedSpeakingId = TOEIC_SPEAKING_PROMPTS[0].id;
+                    this._syncExamTimerForPrompt(this.mode === 'writing' ? TOEIC_WRITING_PROMPTS[0] : null);
                 } else {
                     const firstW = WRITING_PROMPTS.find(p => p.level === this.level);
                     if (firstW) this.selectedWritingId = firstW.id;
@@ -1896,13 +2051,21 @@
                 const s = SPEAKING_PROMPTS.find(p => p.level === 'B2');
                 if (s) this.selectedSpeakingId = s.id;
             }
+            if (this.level === 'TOEIC') {
+                if (!TOEIC_WRITING_PROMPTS.some(p => p.id === this.selectedWritingId)) {
+                    this.selectedWritingId = TOEIC_WRITING_PROMPTS[0].id;
+                }
+                if (!TOEIC_SPEAKING_PROMPTS.some(p => p.id === this.selectedSpeakingId)) {
+                    this.selectedSpeakingId = TOEIC_SPEAKING_PROMPTS[0].id;
+                }
+            }
             this.statusMessage = '';
             this.render();
         }
 
         setLevel(level) {
-            const validWritingLevel = this.mode === 'writing' && level === 'IELTS';
-            if (!LEVELS.includes(level) && !validWritingLevel) return;
+            const validSpecial = level === 'TOEIC' || (this.mode === 'writing' && level === 'IELTS');
+            if (!LEVELS.includes(level) && !validSpecial) return;
             this.cancelPrepTimer();
             this._stopExamTimer();
             this.stopRecording(true);
@@ -1915,6 +2078,10 @@
                     this.selectedWritingId = pool[0].id;
                     this._syncExamTimerForPrompt(pool[0]);
                 }
+            } else if (level === 'TOEIC') {
+                this.selectedWritingId = TOEIC_WRITING_PROMPTS[0].id;
+                this.selectedSpeakingId = TOEIC_SPEAKING_PROMPTS[0].id;
+                this._syncExamTimerForPrompt(this.mode === 'writing' ? TOEIC_WRITING_PROMPTS[0] : null);
             } else {
                 this._syncExamTimerForPrompt(null);
                 const w = WRITING_PROMPTS.find(p => p.level === level);
@@ -1971,6 +2138,9 @@
                     sample: ''
                 };
             }
+            if (this.level === 'TOEIC') {
+                return TOEIC_WRITING_PROMPTS.find(p => p.id === this.selectedWritingId) || TOEIC_WRITING_PROMPTS[0];
+            }
             return WRITING_PROMPTS.find(p => p.id === this.selectedWritingId) || WRITING_PROMPTS.find(p => p.level === this.level) || WRITING_PROMPTS[0];
         }
 
@@ -1986,6 +2156,9 @@
                     tip: 'Đọc từng câu bằng Micro thật của bạn rồi nghe lại để kiểm tra ngắt nghỉ và trọng âm (0% giọng AI).',
                     audioUrl: this.customTranscriptTrack.audioUrl || ''
                 };
+            }
+            if (this.level === 'TOEIC') {
+                return TOEIC_SPEAKING_PROMPTS.find(p => p.id === this.selectedSpeakingId) || TOEIC_SPEAKING_PROMPTS[0];
             }
             return SPEAKING_PROMPTS.find(p => p.id === this.selectedSpeakingId) || SPEAKING_PROMPTS.find(p => p.level === this.level) || SPEAKING_PROMPTS[0];
         }
@@ -2608,8 +2781,14 @@
             }
 
             const ieltsPool = this._getIeltsWritingPool();
-            const writingList = this.level === 'IELTS' ? ieltsPool : WRITING_PROMPTS.filter(p => p.level === this.level);
-            const speakingList = SPEAKING_PROMPTS.filter(p => p.level === this.level);
+            const writingList = this.level === 'IELTS'
+                ? ieltsPool
+                : this.level === 'TOEIC'
+                    ? TOEIC_WRITING_PROMPTS
+                    : WRITING_PROMPTS.filter(p => p.level === this.level);
+            const speakingList = this.level === 'TOEIC'
+                ? TOEIC_SPEAKING_PROMPTS
+                : SPEAKING_PROMPTS.filter(p => p.level === this.level);
             const activeW = this.getActiveWritingPrompt();
             const activeS = this.getActiveSpeakingPrompt();
             const curDraft = this.drafts[activeW.id] || '';
@@ -2677,6 +2856,7 @@
                                 ${LEVELS.map(lvl => `
                                     <button type="button" aria-pressed="${this.level === lvl}" onclick="SpeakingWritingWorkstation.setLevel('${lvl}')" class="px-3 py-1 rounded-lg text-xs font-bold border transition cursor-pointer ${this.level === lvl ? 'bg-teal-600 text-white border-teal-600' : 'bg-white dark:bg-slate-800 border-slate-200 dark:border-slate-700 text-slate-700 dark:text-slate-300 hover:border-slate-400'}">${lvl}</button>
                                 `).join('')}
+                                <button id="swwLevelToeicBtn" type="button" aria-pressed="${this.level === 'TOEIC'}" onclick="SpeakingWritingWorkstation.setLevel('TOEIC')" class="px-3 py-1 rounded-lg text-xs font-extrabold border transition cursor-pointer ${this.level === 'TOEIC' ? 'bg-sky-600 text-white border-sky-600 shadow-xs' : 'bg-sky-50/80 dark:bg-sky-950/50 border-sky-200 dark:border-sky-800 text-sky-700 dark:text-sky-200 hover:border-sky-400'}">TOEIC S&amp;W</button>
                                 ${this.mode === 'writing' ? `
                                     <button id="swwLevelIeltsBtn" type="button" aria-pressed="${this.level === 'IELTS'}" onclick="SpeakingWritingWorkstation.setLevel('IELTS')" class="px-3 py-1 rounded-lg text-xs font-extrabold border transition cursor-pointer ${this.level === 'IELTS' ? 'bg-indigo-600 text-white border-indigo-600 shadow-xs' : 'bg-indigo-50/80 dark:bg-indigo-950/50 border-indigo-200 dark:border-indigo-800 text-indigo-700 dark:text-indigo-200 hover:border-indigo-400'}">IELTS T1/T2</button>
                                 ` : ''}
@@ -2692,7 +2872,7 @@
                         <!-- Left Prompt Picker -->
                         <aside class="lg:col-span-3 rounded-2xl border border-slate-200/80 dark:border-slate-800 bg-white/95 dark:bg-slate-900/95 p-3.5 space-y-2 lg:max-h-[calc(100dvh-180px)] lg:overflow-y-auto">
                             <h2 class="text-[11px] font-extrabold uppercase tracking-wider text-slate-500 px-1.5">
-                                ${this.mode === 'writing' ? (this.level === 'IELTS' ? 'Kho Đề IELTS Task 1 & Task 2' : `Đề Viết CEFR ${this.level}`) : `Bài Nói CEFR ${this.level}`}
+                                ${this.mode === 'writing' ? (this.level === 'IELTS' ? 'Kho Đề IELTS Task 1 & Task 2' : this.level === 'TOEIC' ? 'Kho Đề TOEIC Writing (Q1–Q8)' : `Đề Viết CEFR ${this.level}`) : (this.level === 'TOEIC' ? 'Kho Đề TOEIC Speaking (Q1–Q11)' : `Bài Nói CEFR ${this.level}`)}
                             </h2>
                             <div class="space-y-1.5">
                                 ${(this.mode === 'writing' ? writingList : speakingList).map(item => {
@@ -2726,7 +2906,8 @@
             const ev = this.lastEvaluation;
             const topMistakes = Object.entries(this.history.mistakeCounts || {}).sort((a, b) => b[1] - a[1]).slice(0, 2);
             const isIelts = prompt && prompt.level === 'IELTS';
-            const timerSec = isIelts
+            const hasTimedWriting = isIelts || (prompt && prompt.level === 'TOEIC' && Number(prompt.timeMinutes) > 0);
+            const timerSec = hasTimedWriting
                 ? (this.examTimerPromptId === prompt.id && this.examRemainingSec > 0 ? this.examRemainingSec : (Number(prompt.timeMinutes) || 20) * 60)
                 : 0;
             const timerMm = String(Math.floor(timerSec / 60)).padStart(2, '0');
@@ -2802,13 +2983,14 @@
                     ${topMistakes.length ? `<p class="text-[11px] text-amber-700 dark:text-amber-300 pt-0.5"><strong>Lỗi hay lặp lại của bạn:</strong> ${topMistakes.map(([m, c]) => `${esc(m)} (${c} lần)`).join(' · ')}</p>` : ''}
                 </div>
 
+                ${prompt.image ? `<figure class="rounded-xl overflow-hidden border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800"><img src="${esc(prompt.image)}" alt="${esc(prompt.title)}" class="w-full max-h-64 object-cover" /></figure>` : ''}
                 ${chartHtml ? `<div id="swwIeltsChartContainer">${chartHtml}</div>` : ''}
 
-                ${isIelts ? `
+                ${hasTimedWriting ? `
                     <div id="swwIeltsTimerBar" class="sww-timer-bar flex flex-wrap items-center justify-between gap-2 px-3.5 py-2.5 rounded-xl border text-xs">
                         <div class="flex items-center gap-2">
                             <span class="font-extrabold text-indigo-700 dark:text-indigo-300 uppercase tracking-wide">
-                                ${prompt.taskType === 'task1' ? 'IELTS Academic Task 1 · 20 phút · ≥150 từ' : 'IELTS Writing Task 2 · 40 phút · ≥250 từ'}
+                                ${isIelts ? (prompt.taskType === 'task1' ? 'IELTS Academic Task 1 · 20 phút · ≥150 từ' : 'IELTS Writing Task 2 · 40 phút · ≥250 từ') : `TOEIC Writing · ${prompt.timeMinutes} phút · ≥${prompt.minWords} từ`}
                             </span>
                         </div>
                         <div class="flex items-center gap-2">
@@ -3250,6 +3432,7 @@
                             ${this.prepRemainingSec > 0 ? `<span id="swwPrepBadge" class="px-2.5 py-1 rounded-full bg-amber-600 text-white text-xs font-extrabold tabular-nums">Chuẩn bị: ${this.prepRemainingSec}s</span>` : ''}
                         </div>
                         <p class="text-xs sm:text-sm font-semibold text-slate-900 dark:text-white leading-relaxed">${esc(prompt.situation || '')}</p>
+                        ${prompt.image ? `<figure class="rounded-xl overflow-hidden border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800"><img src="${esc(prompt.image)}" alt="${esc(prompt.title)}" class="w-full max-h-64 object-cover" /></figure>` : ''}
                         ${Array.isArray(prompt.cuePoints) && prompt.cuePoints.length ? `
                             <ul class="text-xs text-slate-700 dark:text-slate-200 list-disc pl-5 space-y-1">
                                 ${prompt.cuePoints.map(c => `<li>${esc(c)}</li>`).join('')}
