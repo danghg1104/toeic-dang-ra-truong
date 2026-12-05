@@ -7,8 +7,8 @@
                                     <i class="fa-solid fa-bolt text-base"></i>
                                 </div>
                                 <div>
-                                    <h1 class="text-[22px] font-extrabold text-slate-900 dark:text-white">TOEIC Mock Test · ETS 2026</h1>
-                                    <p class="text-[12.5px] text-slate-600 dark:text-slate-300">Thi thử mô phỏng phòng thi thật 120 phút — trọn bộ 10 đề thi 200 câu chuẩn format ETS 2026.</p>
+                                    <h1 class="text-[22px] font-extrabold text-slate-900 dark:text-white">TOEIC Mock Test · 60 Bộ Đề Chuẩn</h1>
+                                    <p class="text-[12.5px] text-slate-600 dark:text-slate-300">Thi thử mô phỏng phòng thi thật 120 phút — gồm 10 đề ETS 2026 &amp; Kho 50 Đề Chuẩn TOEIC (100% Đọc mới · 94% Nghe mới).</p>
                                 </div>
                             </div>
 
@@ -28,7 +28,7 @@
                                 </div>
                                 <div class="bg-slate-50/90 dark:bg-slate-800 rounded-xl px-3.5 py-2 min-w-[98px] border border-slate-200/80 dark:border-slate-700">
                                     <div class="text-xs text-slate-500 flex items-center gap-1"><i class="fa-solid fa-book-open text-slate-500"></i> Ngân hàng</div>
-                                    <div class="text-[15px] font-extrabold text-slate-900 dark:text-white mt-0.5">10 Bộ đề</div>
+                                    <div class="text-[15px] font-extrabold text-slate-900 dark:text-white mt-0.5">60 Bộ đề</div>
                                 </div>
                             </div>
                         </div>
@@ -64,6 +64,31 @@
                         </button>
                     </div>
                 </div>
+
+                <!-- Kho 50 Đề Chuẩn TOEIC (Lazy-loaded · Always Accessible) -->
+                <section id="toeic50ArenaSection" class="space-y-3.5">
+                    <div class="glass-panel rounded-[20px] p-4 flex flex-col gap-3">
+                        <div class="flex flex-wrap items-center justify-between gap-3">
+                            <div class="flex items-center gap-3">
+                                <div class="w-9 h-9 rounded-xl bg-indigo-50 dark:bg-indigo-950/60 text-indigo-700 dark:text-indigo-300 border border-indigo-200 dark:border-indigo-800 flex items-center justify-center shrink-0">
+                                    <i class="fa-solid fa-layer-group text-xs"></i>
+                                </div>
+                                <div>
+                                    <div class="flex flex-wrap items-center gap-2">
+                                        <span class="text-sm font-extrabold text-slate-900 dark:text-white">Kho 50 Đề Chuẩn TOEIC (200 Câu)</span>
+                                        <span id="toeic50StatusBadge" class="px-2 py-0.5 rounded-full bg-indigo-50 dark:bg-indigo-950/60 text-indigo-700 dark:text-indigo-300 border border-indigo-200 dark:border-indigo-800 text-[11px] font-bold">50/50 đề sẵn · 10.000 câu</span>
+                                    </div>
+                                    <p class="text-xs text-slate-500 dark:text-slate-400">Phân bổ từ Chặng 3 → Chặng 10 (350–990 điểm) · Luyện riêng 100c LC / RC hoặc thi đủ 200 câu.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div id="toeic50StageFilters" class="flex flex-wrap items-center gap-2"></div>
+                    </div>
+
+                    <div id="toeic50ArenaGrid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
+                        <div class="glass-panel rounded-[20px] p-5 text-xs text-slate-500 dark:text-slate-400">⏳ Đang tải danh mục 50 bộ đề chuẩn...</div>
+                    </div>
+                </section>
 
                 <!-- Mock Test Cards Grid (10 Official ETS 2026 Tests — Unified TOEIC OS Cards) -->
                 <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4" id="etsArenaCardsContainer">

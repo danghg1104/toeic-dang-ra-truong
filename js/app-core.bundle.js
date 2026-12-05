@@ -839,8 +839,11 @@ if (typeof module !== 'undefined' && module.exports) module.exports.normalizeDic
                         window._pendingTrapSlug = '';
                     }
                 }
-                if (activeTabId === 'thi-thu' && typeof updateMockTestBannerStats === 'function') {
-                    updateMockTestBannerStats();
+                if (activeTabId === 'thi-thu') {
+                    if (typeof updateMockTestBannerStats === 'function') updateMockTestBannerStats();
+                    if (window.PersonalizedRoadmapEngine && typeof window.PersonalizedRoadmapEngine.renderMockArena50Tests === 'function') {
+                        PersonalizedRoadmapEngine.renderMockArena50Tests();
+                    }
                 }
                 if (activeTabId === 'hoc-tu-vung') {
                     if (window.VocabGameWorkstation) {

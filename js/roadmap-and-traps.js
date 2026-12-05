@@ -3634,6 +3634,9 @@ window.PersonalizedRoadmapEngine = {
                 if (data && Array.isArray(data.tests)) {
                     this._toeicTestIndex = data;
                     this.renderRoadmapView();
+                    if (typeof this.renderMockArena50Tests === 'function') {
+                        this.renderMockArena50Tests(this._mock50StageFilter || 'all');
+                    }
                 }
                 return this._toeicTestIndex || null;
             })
@@ -3690,6 +3693,126 @@ window.PersonalizedRoadmapEngine = {
             return true;
         }
         return false;
+    },
+
+    async startToeicLazySkill(testId, skill = 'full_test') {
+        if (skill === 'full_test') {
+            return this.startToeicLazyTest(testId);
+        }
+        const pack = await this._getLazyTestPack(testId);
+        if (!pack) {
+            if (typeof showToast === 'function') showToast('⚠️ Không tải được dữ liệu đề ' + testId + '.');
+            return false;
+        }
+        if (skill === 'full_lc' && window.ToeicListeningWorkstation && typeof window.ToeicListeningWorkstation.open === 'function') {
+            window.ToeicListeningWorkstation.open({
+                type: 'full_lc',
+                part: 'full_lc',
+                mode: 'practice',
+                customItems: pack.listening,
+                title: `${pack.title} · Luyện LC (100 câu)`,
+                count: 100,
+                testNumber: pack.testNum,
+                stageId: pack.stageId
+            });
+            return true;
+        }
+        if (skill === 'full_rc' && window.ToeicReadingWorkstation && typeof window.ToeicReadingWorkstation.open === 'function') {
+            window.ToeicReadingWorkstation.open({
+                part: 'full_rc',
+                customItems: pack.reading,
+                title: `${pack.title} · Luyện RC (100 câu)`,
+                count: 100,
+                testNumber: pack.testNum,
+                stageId: pack.stageId
+            });
+            return true;
+        }
+        return false;
+    },
+
+    renderMockArena50Tests(stageFilter) {
+        const grid = document.getElementById('toeic50ArenaGrid');
+        const filterBar = document.getElementById('toeic50StageFilters');
+        if (!grid) return;
+
+        if (stageFilter !== undefined && stageFilter !== null) {
+            this._mock50StageFilter = stageFilter;
+        }
+        const activeFilter = String(this._mock50StageFilter || 'all');
+
+        if (!this._toeicTestIndex || !Array.isArray(this._toeicTestIndex.tests)) {
+            this._toeicTestIndexAttempted = false;
+            this.loadToeicTestLibraryIndex();
+            return;
+        }
+
+        const allTests = this._toeicTestIndex.tests;
+        const badge = document.getElementById('toeic50StatusBadge');
+        if (badge) {
+            badge.textContent = `${this._toeicTestIndex.readyCount || allTests.length}/${this._toeicTestIndex.totalPlanned || 50} đề sẵn · ${(allTests.length * 200).toLocaleString('vi-VN')} câu`;
+        }
+
+        if (filterBar) {
+            const stageCounts = {};
+            allTests.forEach(t => {
+                const st = String(t.stageId || '');
+                stageCounts[st] = (stageCounts[st] || 0) + 1;
+            });
+            const stages = Object.keys(stageCounts).map(Number).sort((a, b) => a - b);
+            const pillCls = (isActive) => isActive
+                ? 'px-3 py-1 rounded-full text-xs font-extrabold bg-slate-900 text-white dark:bg-indigo-600 cursor-pointer'
+                : 'px-3 py-1 rounded-full text-xs font-bold bg-slate-100 text-slate-700 hover:bg-slate-200 dark:bg-slate-800 dark:text-slate-300 cursor-pointer';
+            filterBar.innerHTML = [
+                `<button type="button" data-toeic50-filter="all" onclick="PersonalizedRoadmapEngine.renderMockArena50Tests('all')" class="${pillCls(activeFilter === 'all')}">Tất cả (${allTests.length})</button>`,
+                ...stages.map(st => `<button type="button" data-toeic50-filter="${st}" onclick="PersonalizedRoadmapEngine.renderMockArena50Tests('${st}')" class="${pillCls(activeFilter === String(st))}">Chặng ${st} (${stageCounts[st]})</button>`)
+            ].join('');
+        }
+
+        let history = [];
+        try {
+            const uid = this.getActiveUser()?.id || 'guest';
+            history = JSON.parse(localStorage.getItem('toeic_exam_history_' + uid) || localStorage.getItem('toeic_exam_history_guest') || '[]');
+            if (!Array.isArray(history)) history = [];
+        } catch (e) { history = []; }
+
+        const visible = activeFilter === 'all'
+            ? allTests
+            : allTests.filter(t => String(t.stageId) === activeFilter);
+
+        grid.innerHTML = visible.map(t => {
+            const best = history.filter(h => Number(h?.testNum) === Number(t.testNum)).reduce((mx, h) => Math.max(mx, Number(h?.totalScore) || 0), 0);
+            const lcPct = Math.round((Number(t.uniqueListeningRatio) || 0) * 100);
+            const freshLabel = lcPct >= 100 ? '100% mới' : `100% Đọc · ${lcPct}% Nghe mới`;
+            const shortCode = `#${String(t.testNum).padStart(2, '0')}`;
+            return `
+                <div class="glass-panel rounded-[20px] p-5 flex flex-col justify-between space-y-4" data-toeic50-card="${t.id}">
+                    <div class="space-y-3">
+                        <div class="flex items-start justify-between gap-3">
+                            <div class="flex items-center gap-3 min-w-0">
+                                <div class="w-10 h-10 rounded-xl bg-indigo-950 dark:bg-indigo-900 text-white flex items-center justify-center shrink-0 font-black text-xs">${shortCode}</div>
+                                <div class="min-w-0">
+                                    <h3 class="text-[14.5px] font-extrabold text-slate-900 dark:text-white truncate">${t.title}</h3>
+                                    <p class="text-xs text-slate-500 dark:text-slate-400">Aim ${t.band} · ${freshLabel}</p>
+                                </div>
+                            </div>
+                            <span class="px-2 py-0.5 rounded-full bg-indigo-50 dark:bg-indigo-950/60 text-indigo-700 dark:text-indigo-300 border border-indigo-200 dark:border-indigo-800 text-[11px] font-bold shrink-0">Chặng ${t.stageId}</span>
+                        </div>
+                        <div class="flex items-center justify-between text-xs text-slate-600 dark:text-slate-300 pt-2 border-t border-slate-100 dark:border-slate-800">
+                            <span><i class="fa-regular fa-clock text-slate-400 mr-1"></i>120 phút</span>
+                            <span>${best > 0 ? `<strong class="text-emerald-600">Cao nhất: ${best}/990</strong>` : '100 LC + 100 RC'}</span>
+                        </div>
+                    </div>
+                    <div class="space-y-2">
+                        <div class="grid grid-cols-2 gap-2">
+                            <button type="button" onclick="PersonalizedRoadmapEngine.startToeicLazySkill('${t.id}', 'full_lc')" class="os-btn-secondary py-2 rounded-xl text-xs font-bold flex items-center justify-center gap-1.5 cursor-pointer"><i class="fa-solid fa-headphones text-[11px] text-teal-600"></i> Luyện LC (100c)</button>
+                            <button type="button" onclick="PersonalizedRoadmapEngine.startToeicLazySkill('${t.id}', 'full_rc')" class="os-btn-secondary py-2 rounded-xl text-xs font-bold flex items-center justify-center gap-1.5 cursor-pointer"><i class="fa-solid fa-book-open text-[11px] text-emerald-600"></i> Luyện RC (100c)</button>
+                        </div>
+                        <button type="button" onclick="PersonalizedRoadmapEngine.startToeicLazySkill('${t.id}', 'full_test')" class="os-btn-primary w-full py-2.5 rounded-xl text-xs font-extrabold flex items-center justify-center gap-2 cursor-pointer"><i class="fa-solid fa-play text-[10px]"></i> Thi Full Test 200 Câu (120p)</button>
+                    </div>
+                </div>
+            `;
+        }).join('');
     },
 
     renderStageLazyTestsHtml(stageId) {
