@@ -1396,6 +1396,7 @@
             id: 'toeic_wr_1', level: 'TOEIC', category: 'Q1–5 · Miêu tả ảnh (1 câu)',
             title: 'Picture Sentence #1: Nhân viên kiểm tra kho hàng (tablet / shelf)',
             image: 'assets/listening/part1/ocean/warehouse.jpg',
+            requiredWords: ['tablet', 'shelf'],
             instruction: 'Viết 1–2 câu hoàn chỉnh miêu tả cảnh trong ảnh (kỹ thuật viên kiểm tra kệ hàng), bắt buộc dùng cả 2 từ khóa: tablet và shelf.',
             minWords: 12, targetMaxWords: 45, timeMinutes: 8,
             keywords: ['tablet', 'shelf', 'checking', 'warehouse', 'inventory', 'standing'],
@@ -1405,10 +1406,51 @@
             id: 'toeic_wr_2', level: 'TOEIC', category: 'Q1–5 · Miêu tả ảnh (1 câu)',
             title: 'Picture Sentence #2: Họp nhóm văn phòng (laptop / present)',
             image: 'assets/listening/part1/ocean/meeting-ai-v2.jpg',
+            requiredWords: ['laptop', 'present'],
             instruction: 'Viết 1–2 câu chuẩn ngữ pháp miêu tả bức ảnh phòng họp (người quản lý trình bày trên laptop cho đồng nghiệp), bắt buộc dùng cả 2 từ: laptop và present.',
             minWords: 12, targetMaxWords: 45, timeMinutes: 8,
             keywords: ['laptop', 'present', 'meeting', 'table', 'colleagues', 'report'],
             sample: 'During the morning briefing, the project manager uses a laptop to present quarterly sales figures while colleagues take notes around the table.'
+        },
+        {
+            id: 'toeic_wr_7', level: 'TOEIC', category: 'Q1–5 · Miêu tả ảnh (1 câu)',
+            title: 'Picture Sentence #3: Sảnh sân bay (luggage / terminal)',
+            image: 'assets/listening/part1/ocean/airport.jpg',
+            requiredWords: ['luggage', 'terminal'],
+            instruction: 'Viết 1–2 câu miêu tả hành khách và khu vực làm thủ tục sân bay, bắt buộc dùng đúng cả 2 từ: luggage và terminal.',
+            minWords: 12, targetMaxWords: 45, timeMinutes: 8,
+            keywords: ['luggage', 'terminal', 'passengers', 'waiting', 'board', 'airport'],
+            sample: 'Travelers carrying rolling luggage are walking through the modern airport terminal toward the departure gates.'
+        },
+        {
+            id: 'toeic_wr_8', level: 'TOEIC', category: 'Q1–5 · Miêu tả ảnh (1 câu)',
+            title: 'Picture Sentence #4: Công trường xây dựng (helmet / worker)',
+            image: 'assets/listening/part1/ocean/construction.jpg',
+            requiredWords: ['helmet', 'worker'],
+            instruction: 'Viết 1–2 câu miêu tả công trường bảo hộ lao động, bắt buộc dùng cả 2 từ: helmet và worker.',
+            minWords: 12, targetMaxWords: 45, timeMinutes: 8,
+            keywords: ['helmet', 'worker', 'safety', 'building', 'vest', 'site'],
+            sample: 'Each construction worker wears a hard safety helmet while inspecting steel beams across the active building site.'
+        },
+        {
+            id: 'toeic_wr_9', level: 'TOEIC', category: 'Q1–5 · Miêu tả ảnh (1 câu)',
+            title: 'Picture Sentence #5: Giao nhận hàng hóa (package / courier)',
+            image: 'assets/listening/part1/ocean/delivery.jpg',
+            requiredWords: ['package', 'courier'],
+            instruction: 'Viết 1–2 câu miêu tả hoạt động giao nhận hàng thương mại, bắt buộc dùng cả 2 từ: package và courier.',
+            minWords: 12, targetMaxWords: 45, timeMinutes: 8,
+            keywords: ['package', 'courier', 'delivering', 'box', 'signature', 'van'],
+            sample: 'A uniformed courier is holding a sealed brown package near the entrance before collecting the customer’s signature.'
+        },
+        {
+            id: 'toeic_wr_10', level: 'TOEIC', category: 'Q1–5 · Miêu tả ảnh (1 câu)',
+            title: 'Picture Sentence #6: Máy in văn phòng (printer / paper)',
+            image: 'assets/listening/part1/ocean/printer-ai-v2.jpg',
+            requiredWords: ['printer', 'paper'],
+            instruction: 'Viết 1–2 câu miêu tả nhân viên xử lý máy in văn phòng, bắt buộc dùng cả 2 từ: printer và paper.',
+            minWords: 12, targetMaxWords: 45, timeMinutes: 8,
+            keywords: ['printer', 'paper', 'tray', 'documents', 'office', 'loading'],
+            sample: 'An administrative assistant opens the bottom tray of the office printer to load fresh sheets of paper.'
         },
         {
             id: 'toeic_wr_3', level: 'TOEIC', category: 'Q6–7 · Phản hồi Email (10 phút)',
@@ -1427,6 +1469,30 @@
             sample: 'Dear Mr. Sato, Please accept our sincere apologies for the duplicate charge appearing on this month’s training invoice. After reviewing our billing logs, our finance team discovered that a system synchronization error processed your registration twice. Therefore, we have immediately issued a full refund of the extra fee, which will appear in your account within five business days. An updated receipt is attached for your records, and please contact us if any other questions arise.'
         },
         {
+            id: 'toeic_wr_11', level: 'TOEIC', category: 'Q6–7 · Phản hồi Email (10 phút)',
+            title: 'Email Reply #3: Mời ứng viên phỏng vấn & Đề xuất 2 khung giờ thay thế',
+            instruction: 'Ứng viên báo kẹt lịch học vào sáng thứ Năm nên xin dời lịch phỏng vấn. Hãy viết email (70–140 từ) xác nhận linh hoạt, đưa ra 2 khung giờ thay thế vào thứ Sáu, nêu địa chỉ phòng họp tầng 4 và nhắc mang hồ sơ.',
+            minWords: 60, targetMaxWords: 150, timeMinutes: 10,
+            keywords: ['interview', 'friday', 'schedule', 'floor', 'confirm', 'bring', 'therefore', 'office'],
+            sample: 'Dear Mr. Tran, Thank you for reaching out promptly regarding Thursday’s interview schedule. We would be glad to move your meeting to Friday morning at 9:30 AM or Friday afternoon at 2:00 PM in Conference Room 4B on the fourth floor. Please reply by tomorrow noon to confirm which slot works best, and remember to bring two printed copies of your resume.'
+        },
+        {
+            id: 'toeic_wr_12', level: 'TOEIC', category: 'Q6–7 · Phản hồi Email (10 phút)',
+            title: 'Email Reply #4: Phản hồi yêu cầu bảo hành màn hình văn phòng',
+            instruction: 'Khách hàng phản ánh 3 màn hình mới mua có điểm chết. Hãy viết email (70–140 từ) đề nghị đổi mới miễn phí trong 48 giờ, hỏi số sê-ri sản phẩm và hướng dẫn đóng gói lại.',
+            minWords: 60, targetMaxWords: 150, timeMinutes: 10,
+            keywords: ['warranty', 'replace', 'monitors', 'serial', 'courier', 'free', 'please', 'hours'],
+            sample: 'Dear Ms. Park, We apologize for the screen defects found on three newly delivered monitors. Under our standard business warranty, we will send replacement units at no extra cost within forty-eight hours. Please reply with the serial numbers listed on the back labels so our courier can arrange pickup of the defective displays.'
+        },
+        {
+            id: 'toeic_wr_13', level: 'TOEIC', category: 'Q6–7 · Phản hồi Email (10 phút)',
+            title: 'Email Reply #5: Đặt phòng hội nghị & Thực đơn tiệc trà công ty',
+            instruction: 'Khách sạn gửi báo giá thuê hội trường cho 60 người. Hãy viết email (70–140 từ) hỏi rõ có miễn phí máy chiếu hay không, yêu cầu thêm lựa chọn đồ uống không đường và xin hạn chót đặt cọc.',
+            minWords: 60, targetMaxWords: 150, timeMinutes: 10,
+            keywords: ['conference', 'projector', 'menu', 'guests', 'deposit', 'confirm', 'however', 'budget'],
+            sample: 'Dear Events Team, Thank you for sending the banquet quotation for our sixty-person summit next month. Before finalizing our booking, could you clarify whether the projector and sound system are included in the room rate? However, several guests prefer sugar-free beverages, so please suggest two lighter refreshment options along with your final deposit deadline.'
+        },
+        {
             id: 'toeic_wr_5', level: 'TOEIC', category: 'Q8 · Bài luận quan điểm (30 phút)',
             title: 'Opinion Essay #1: Làm việc kết hợp (Hybrid Work) có tăng hiệu suất doanh nghiệp?',
             instruction: 'Viết bài luận tối thiểu 200 từ bày tỏ quan điểm đồng ý hay không đồng ý về việc cho phép nhân viên làm việc từ xa 2 ngày/tuần, kèm luận điểm rõ ràng, ví dụ công sở thực tế và từ nối học thuật.',
@@ -1441,13 +1507,37 @@
             minWords: 200, targetMaxWords: 340, timeMinutes: 30,
             keywords: ['training', 'employees', 'experience', 'culture', 'company', 'however', 'moreover', 'loyalty'],
             sample: 'Deciding whether to promote trained internal staff or hire experienced managers from outside is a strategic question for every growing enterprise. Although external specialists bring fresh perspectives, investing in structured internal training generally generates stronger long-term stability and workplace loyalty.\n\nInternal candidates already understand company clients, compliance workflows, and daily operational bottlenecks. Moreover, seeing clear promotion pathways motivates junior associates to stay committed rather than leaving for competitors after two years. Lower recruitment agency fees and faster onboarding also reduce hidden transition costs.\n\nHowever, organizations entering completely new technology markets cannot rely solely on existing skills. Therefore, the most practical approach blends internal leadership academies with selective external hiring for specialized technical gaps, creating a resilient and adaptable management bench.'
+        },
+        {
+            id: 'toeic_wr_14', level: 'TOEIC', category: 'Q8 · Bài luận quan điểm (30 phút)',
+            title: 'Opinion Essay #3: Mở rộng chi nhánh mới vs Nâng cấp chất lượng dịch vụ hiện tại',
+            instruction: 'Viết bài luận tối thiểu 200 từ nêu quan điểm doanh nghiệp bán lẻ nên dùng lợi nhuận để mở thêm cửa hàng hay cải thiện dịch vụ tại hệ thống đang có.',
+            minWords: 200, targetMaxWords: 340, timeMinutes: 30,
+            keywords: ['service', 'expansion', 'customers', 'quality', 'profit', 'however', 'therefore', 'reputation'],
+            sample: 'When retail companies earn surplus profits, leaders frequently debate between opening new locations and upgrading service standards inside existing stores. From my perspective, strengthening current customer service quality creates a healthier foundation before rapid expansion.\n\nFirstly, loyal shoppers return primarily because of attentive staff, fast checkout systems, and reliable product availability. Investing in staff training and modern point-of-sale tools protects brand reputation across core neighborhoods. Conversely, rushing to open poorly staffed branches often dilutes quality and frustrates buyers.\n\nNevertheless, geographic expansion becomes necessary once domestic stores reach capacity. Therefore, executives should prioritize operational excellence at existing branches first, and fund controlled branch expansion only after achieving consistent customer satisfaction benchmarks.'
+        },
+        {
+            id: 'toeic_wr_15', level: 'TOEIC', category: 'Q8 · Bài luận quan điểm (30 phút)',
+            title: 'Opinion Essay #4: Thưởng tài chính theo nhóm vs Thưởng cá nhân',
+            instruction: 'Viết bài luận tối thiểu 200 từ thảo luận nên thưởng cuối năm theo hiệu suất tập thể phòng ban hay đánh giá từng cá nhân riêng lẻ.',
+            minWords: 200, targetMaxWords: 340, timeMinutes: 30,
+            keywords: ['performance', 'teamwork', 'bonus', 'individual', 'motivation', 'however', 'fair', 'therefore'],
+            sample: 'Designing a fair employee bonus program requires balancing individual accountability with collaborative teamwork. While group rewards build unity, combining team targets with individual performance metrics proves far more effective for sustainable motivation.\n\nPurely team-based bonuses sometimes allow passive members to benefit from their colleagues’ overtime efforts, causing quiet resentment among top contributors. Individual evaluations clearly recognize exceptional problem solvers and encourage continuous skill improvement.\n\nHowever, overemphasizing personal competition can discourage employees from sharing leads or mentoring newcomers. Therefore, allocating half of annual bonuses to department milestones and half to verified individual objectives maintains both fairness and shared team spirit.'
+        },
+        {
+            id: 'toeic_wr_16', level: 'TOEIC', category: 'Q8 · Bài luận quan điểm (30 phút)',
+            title: 'Opinion Essay #5: Ưu tiên giao tiếp trực tiếp hay Trao đổi qua tin nhắn nội bộ',
+            instruction: 'Viết bài luận tối thiểu 200 từ đánh giá vai trò của họp mặt trực tiếp so với công cụ nhắn tin tức thời trong dự án doanh nghiệp.',
+            minWords: 200, targetMaxWords: 340, timeMinutes: 30,
+            keywords: ['communication', 'messages', 'meetings', 'efficiency', 'misunderstanding', 'however', 'projects', 'therefore'],
+            sample: 'Instant messaging platforms have made workplace communication faster than ever before, yet face-to-face meetings remain irreplaceable for complex project decisions. In my view, choosing the right channel based on task urgency prevents costly misunderstandings.\n\nShort digital messages excel at quick status updates, file sharing, and scheduling confirmations without pulling teams away from focused work. Moreover, written chat threads create searchable records of project deadlines.\n\nHowever, subtle negotiations, design disagreements, and sensitive feedback frequently suffer from misread tone in plain text. Therefore, productive organizations reserve instant chat for routine coordination while relying on brief in-person or video meetings to align strategy and resolve conflicts swiftly.'
         }
     ];
 
     const TOEIC_SPEAKING_PROMPTS = [
         {
             id: 'toeic_sp_1', level: 'TOEIC', topic: 'Q1–2 · Read a Text Aloud',
-            title: 'Read Aloud: Thông báo sân bay & Lịch trình hội thảo',
+            title: 'Read Aloud #1: Thông báo sân bay & Lịch trình hội thảo',
             mode: 'shadowing',
             ipaNotes: ['/pɑːrˈtɪs.ə.pənts/', '/ˈskedʒ.uːl/', '/dɪˈpɑːr.tʃər/', '/kənˈviːn.jəns/'],
             lines: [
@@ -1459,8 +1549,34 @@
             tip: 'Chú ý lên giọng nhẹ ở các cụm liệt kê, ngắt nhịp rõ sau dấu phẩy và nhấn trọng âm ở số giờ, địa điểm.'
         },
         {
+            id: 'toeic_sp_7', level: 'TOEIC', topic: 'Q1–2 · Read a Text Aloud',
+            title: 'Read Aloud #2: Quảng cáo triển lãm công nghệ & Giảm giá vé',
+            mode: 'shadowing',
+            ipaNotes: ['/ɪɡˈzɪb.ɪt/', '/ˈbaʊn.dri/', '/ɪn.əˈveɪ.ʃən/', '/dɪˈskaʊnt/'],
+            lines: [
+                'Welcome to the Annual Green Technology Expo at the Riverside Convention Center.',
+                'This weekend, visitors can explore over eighty interactive booths featuring solar transport and smart office hardware.',
+                'Early-bird ticket holders receive a twenty percent discount at all exhibition cafes and workshops.',
+                'Visit our information desk near Gate B for free guided tour maps.'
+            ],
+            tip: 'Giữ tốc độ vừa phải (~125–145 WPM), phát âm rõ âm cuối /s/, /t/ và đọc rành mạch các con số phần trăm.'
+        },
+        {
+            id: 'toeic_sp_8', level: 'TOEIC', topic: 'Q1–2 · Read a Text Aloud',
+            title: 'Read Aloud #3: Tin nhắn thoại tổng đài công ty bảo trì',
+            mode: 'shadowing',
+            ipaNotes: ['/ˈmeɪn.tən.əns/', '/ˌek.stɪnˈʃən/', '/əˈsɪs.tənt/', '/ˈɜːr.dʒənt/'],
+            lines: [
+                'Thank you for calling Horizon Facility Maintenance, your trusted partner in commercial repairs.',
+                'Our regular customer service hours are Monday through Friday from eight A.M. to six P.M.',
+                'For routine air-conditioning inspections, please press two to reach our scheduling department.',
+                'If you are experiencing an urgent water or power outage, stay on the line for immediate dispatch.'
+            ],
+            tip: 'Ngắt nhẹ trước chữ "please", đọc rõ dứt khoát cặp giờ A.M. / P.M. để không nuốt phụ âm cuối.'
+        },
+        {
             id: 'toeic_sp_2', level: 'TOEIC', topic: 'Q3–4 · Describe a Picture',
-            title: 'Describe Scene: Bối cảnh quán cà phê làm việc & văn phòng mở',
+            title: 'Describe Scene #1: Quán cà phê làm việc & văn phòng mở',
             image: 'assets/listening/part1/ocean/cafe-chairs-ai-v4.jpg',
             mode: 'impromptu',
             prepSec: 45,
@@ -1468,7 +1584,7 @@
             ipaNotes: ['/bæk.ɡraʊnd/', '/ˈfɔːr.ɡraʊnd/', '/ˈkʌn.sən.treɪt/'],
             situation: 'Quan sát ảnh bối cảnh bàn ghế quán cà phê / không gian mở và miêu tả liên tục trong 45 giây theo trình tự chuẩn phòng thi.',
             cuePoints: [
-                'Câu 1: Nêu tổng quan địa điểm (a bright modern cafe / outdoor seating area)',
+                'Câu 1: Nêu tổng quan địa điểm (a bright modern cafe / seating area)',
                 'Câu 2–3: Mô tả bố cục bàn ghế, ánh sáng và đồ vật chính ở tiền cảnh',
                 'Câu 4: Mô tả không khí, hậu cảnh và cảm nhận tổng thể'
             ],
@@ -1476,8 +1592,59 @@
             sample: 'This photograph shows a bright modern cafe seating area arranged neatly for visitors. In the foreground, stylish chairs are placed around clean tables ready for guests working or relaxing. Behind them, warm interior lighting and architectural glass walls give the venue a welcoming atmosphere.'
         },
         {
+            id: 'toeic_sp_9', level: 'TOEIC', topic: 'Q3–4 · Describe a Picture',
+            title: 'Describe Scene #2: Quầy lễ tân văn phòng hiện đại',
+            image: 'assets/listening/part1/ocean/reception-ai-v3.jpg',
+            mode: 'impromptu',
+            prepSec: 45,
+            speakSec: 45,
+            ipaNotes: ['/rɪˈsep.ʃən/', '/ˈlɑː.bi/', '/ˈweɪt.ɪŋ/'],
+            situation: 'Miêu tả sảnh lễ tân hiện đại trong 45 giây (45s chuẩn bị): tổng quan địa điểm, quầy đón khách, ánh sáng và không gian xung quanh.',
+            cuePoints: [
+                'Tổng quan: This picture was taken inside a modern office reception lobby.',
+                'Tiền cảnh: Desk / monitor / chairs / decorative counter details.',
+                'Hậu cảnh: Lighting / signage / clean glass design.'
+            ],
+            tip: 'Ưu tiên câu ngắn gọn rõ thì (is located / are arranged), tránh ngập ngừng tìm từ quá hiếm.',
+            sample: 'This picture was taken inside a clean corporate reception lobby. In the middle of the room, a spacious front desk is equipped with monitors and neatly organized folders. In the background, soft ceiling lights and glass partitions create a calm, professional workplace entrance.'
+        },
+        {
+            id: 'toeic_sp_10', level: 'TOEIC', topic: 'Q3–4 · Describe a Picture',
+            title: 'Describe Scene #3: Không gian nhà hàng & bàn ăn trang trọng',
+            image: 'assets/listening/part1/ocean/restaurant-ai-v2.jpg',
+            mode: 'impromptu',
+            prepSec: 45,
+            speakSec: 45,
+            ipaNotes: ['/ˈdaɪ.nɪŋ/', '/ˌɑːr.əˈreɪndʒ/', '/ˈnɪːt.li/'],
+            situation: 'Miêu tả bối cảnh nhà hàng trong 45 giây: cách sắp xếp bàn ghế, bộ đồ ăn, đèn và bầu không khí chung.',
+            cuePoints: [
+                'Tổng quan: A cozy restaurant dining room prepared for customers.',
+                'Chi tiết: Tables set with glassware / chairs / warm lamps.',
+                'Kết: Looks quiet and ready for dinner service.'
+            ],
+            tip: 'Dùng tốt bị động trạng thái "have been placed / are set neatly" cực ăn điểm ở mô tả ảnh trống.',
+            sample: 'This photograph captures an indoor restaurant dining room ready for evening guests. Several wooden tables have been neatly set with clean plates and glassware along the aisle. Warm hanging lights brighten the room and create a comfortable dining atmosphere.'
+        },
+        {
+            id: 'toeic_sp_11', level: 'TOEIC', topic: 'Q3–4 · Describe a Picture',
+            title: 'Describe Scene #4: Nhà ga giao thông công cộng',
+            image: 'assets/listening/part1/ocean/station.jpg',
+            mode: 'impromptu',
+            prepSec: 45,
+            speakSec: 45,
+            ipaNotes: ['/ˈplæt.fɔːrm/', '/kəˈmjuː.tər/', '/trænz.ɪt/'],
+            situation: 'Miêu tả sân ga tàu điện / giao thông công cộng trong 45 giây.',
+            cuePoints: [
+                'Tổng quan: An urban transit station platform.',
+                'Chi tiết: Tracks, overhead shelter, digital boards or commuters.',
+                'Không khí tổng thể & màu sắc ánh sáng.'
+            ],
+            tip: 'Nhắc rõ các cụm từ chỉ vị trí: on the left, in the center, under the canopy.',
+            sample: 'This scene shows a busy public transit station platform under a covered roof. Along the tracks, commuters are standing near the safety line while waiting for the next train arrival. Electronic boards and directional signs overhead help passengers locate the right boarding area easily.'
+        },
+        {
             id: 'toeic_sp_3', level: 'TOEIC', topic: 'Q5–7 · Respond to Questions',
-            title: 'Interview Q&A: Thói quen di chuyển & Khóa học trực tuyến',
+            title: 'Interview Q&A #1: Thói quen di chuyển & Khóa học trực tuyến',
             mode: 'impromptu',
             prepSec: 15,
             speakSec: 30,
@@ -1492,8 +1659,39 @@
             sample: 'I usually take the morning commuter train because it saves me nearly forty minutes compared with driving in rush-hour traffic. Moreover, riding the train lets me review daily work notes and listen to short business news briefings before arriving at the office.'
         },
         {
+            id: 'toeic_sp_12', level: 'TOEIC', topic: 'Q5–7 · Respond to Questions',
+            title: 'Interview Q&A #2: Tiêu chí chọn thiết bị làm việc (Laptop/Tablet)',
+            mode: 'impromptu',
+            prepSec: 15,
+            speakSec: 30,
+            ipaNotes: ['/ˈpɔːr.tə.bəl/', '/ˈbæt̬.ɚ.i/', '/ˌspes.ə.fɪˈkeɪ.ʃən/'],
+            situation: 'Giám khảo hỏi: "What feature matters most to you when choosing a new laptop or mobile device for work or study?"',
+            cuePoints: [
+                'Nêu thẳng tiêu chí số 1 (long battery life / lightweight portability)',
+                'Giải thích tác động tới năng suất hằng ngày',
+                'Chốt bằng ví dụ mang đi họp / thư viện'
+            ],
+            tip: 'Với Q5–Q6 (15s), chỉ cần 2–3 câu thật chắc nhịp, không dừng giữa chừng.',
+            sample: 'Long battery life is the most important feature for me when selecting a work laptop. Since I move between meeting rooms and coffee shops throughout the day, having a light device that lasts ten hours lets me focus smoothly without hunting for wall outlets.'
+        },
+        {
+            id: 'toeic_sp_13', level: 'TOEIC', topic: 'Q5–7 · Respond to Questions',
+            title: 'Interview Q&A #3: Lợi ích của khóa kỹ năng mềm trực tuyến',
+            mode: 'impromptu',
+            prepSec: 15,
+            speakSec: 30,
+            ipaNotes: ['/kəˈmjuː.nə.keɪt/', '/ˈkɑːn.fə.dənt/', '/ˈkʌr.ɪ.kjə.ləm/'],
+            situation: 'Giám khảo hỏi: "What kind of online course would help you most in your current job or future career, and why?"',
+            cuePoints: [
+                'Chọn 1 khóa cụ thể (data presentation / business negotiation)',
+                'Nêu 2 lợi ích thiết thực cho công việc tương lai'
+            ],
+            tip: 'Gắn thẳng từ nối "First of all" và "In addition" để giám khảo nghe rõ 2 luận điểm trong 30 giây.',
+            sample: 'An online data presentation course would help my career most right now. First of all, learning how to summarize spreadsheets into clear visual charts makes team updates faster. In addition, practicing concise explanations online helps me speak confidently during client reviews.'
+        },
+        {
             id: 'toeic_sp_4', level: 'TOEIC', topic: 'Q8–10 · Use Information Provided',
-            title: 'Agenda Q&A: Giải đáp lịch hội thảo & Phí đăng ký đoàn',
+            title: 'Agenda Q&A #1: Giải đáp lịch hội thảo & Phí đăng ký đoàn',
             mode: 'impromptu',
             prepSec: 15,
             speakSec: 30,
@@ -1508,8 +1706,40 @@
             sample: 'Actually, the financial forecasting workshop at ten-thirty will not be held in Room 102 anymore; it has been moved to Room 204 on the second floor. However, the keynote speech by Mr. Alvarez still begins at nine A.M. in the Main Hall, and groups of five receive a twenty percent discount.'
         },
         {
+            id: 'toeic_sp_14', level: 'TOEIC', topic: 'Q8–10 · Use Information Provided',
+            title: 'Agenda Q&A #2: Phỏng vấn ứng viên & Thời lượng buổi sáng',
+            mode: 'impromptu',
+            prepSec: 15,
+            speakSec: 30,
+            ipaNotes: ['/ˈkæn.dɪ.deɪt/', '/ˈskedʒ.uːl/', '/kənˈfɜːrm/'],
+            situation: 'Quản lý hỏi: "Can you list all morning interviews scheduled with Ms. Lin before noon, including times and departments?"',
+            cuePoints: [
+                '09:00–09:30 AM: David Park (Marketing Coordinator)',
+                '10:15–10:45 AM: Priya Patel (Logistics Analyst)',
+                '11:30–12:00 PM: Nghỉ trưa với Trưởng phòng Nhân sự (không phỏng vấn)'
+            ],
+            tip: 'Lọc đúng các mục trước 12:00 trưa theo bảng, tránh đọc nhầm khung giờ nghỉ trưa thành phỏng vấn.',
+            sample: 'Yes, Ms. Lin has two candidate interviews scheduled before noon tomorrow. First, she will meet David Park for the Marketing Coordinator role from nine to nine-thirty A.M. Then, at ten-fifteen, she will interview Priya Patel for Logistics Analyst, before breaking at eleven-thirty.'
+        },
+        {
+            id: 'toeic_sp_15', level: 'TOEIC', topic: 'Q8–10 · Use Information Provided',
+            title: 'Agenda Q&A #3: Lịch bảo trì tòa nhà & Đỗ xe cuối tuần',
+            mode: 'impromptu',
+            prepSec: 15,
+            speakSec: 30,
+            ipaNotes: ['/ˈpɑːr.kɪŋ/', '/ˈel.ə.veɪ.t̬ɚ/', '/ˈæd.mɪn/'],
+            situation: 'Nhân viên mới hỏi: "I heard the West Garage closes all Saturday, so where should weekend staff park and enter?"',
+            cuePoints: [
+                'West Garage đóng từ 6:00 AM–1:00 PM thứ Bảy để sơn lại vạch kẻ',
+                'Mở cửa bình thường trở lại từ 1:00 PM thứ Bảy',
+                'Nhân viên làm ca sáng đỗ tại North Visitor Lot (miễn phí thẻ nhân viên) và vào cổng East Lobby'
+            ],
+            tip: 'Nhớ sửa chi tiết "closes all Saturday" -> chỉ đóng đến 1:00 PM, rồi hướng dẫn chỗ đỗ thay thế.',
+            sample: 'Actually, the West Garage will only close on Saturday morning from six A.M. until one P.M., not the entire day. If you arrive earlier for the morning shift, please park free at the North Visitor Lot with your staff badge and enter through the East Lobby.'
+        },
+        {
             id: 'toeic_sp_5', level: 'TOEIC', topic: 'Q11 · Express an Opinion',
-            title: 'Express Opinion: Doanh nghiệp có nên đầu tư không gian nghỉ trưa?',
+            title: 'Express Opinion #1: Doanh nghiệp có nên đầu tư không gian nghỉ trưa?',
             mode: 'impromptu',
             prepSec: 45,
             speakSec: 60,
@@ -1523,6 +1753,23 @@
             ],
             tip: 'Giữ nhịp nói ổn định đủ 45–60 giây, dùng First, Second, Overall để ban giám khảo bắt mạch rõ ràng.',
             sample: 'I strongly believe that modern offices should dedicate a quiet lounge area for midday breaks. First, stepping away from computer screens for twenty minutes helps employees recharge their focus, which directly reduces afternoon errors. Second, comfortable break spaces encourage casual conversations across different departments and build higher team morale. Overall, a modest investment in rest areas easily pays off through healthier, more productive staff.'
+        },
+        {
+            id: 'toeic_sp_16', level: 'TOEIC', topic: 'Q11 · Express an Opinion',
+            title: 'Express Opinion #2: Làm việc ở công ty lớn vs Khởi nghiệp (Startup)',
+            mode: 'impromptu',
+            prepSec: 45,
+            speakSec: 60,
+            ipaNotes: ['/kəˈrɪr/', '/stəˈbɪl.ə.t̬i/', '/ˈmen.tɔːr/'],
+            situation: 'Đề bài: "Some graduates prefer joining large multinational corporations, while others choose small startup firms. Which option do you prefer and why?"',
+            cuePoints: [
+                'Mở bài chọn rõ 1 phương án ngay câu đầu',
+                'Lý do 1: Quy trình đào tạo chuẩn & lộ trình thăng tiến rõ ràng (hoặc học nhanh đa nhiệm ở startup)',
+                'Lý do 2: Mạng lưới đồng nghiệp / dự án quy mô lớn',
+                'Kết lại ngắn gọn'
+            ],
+            tip: 'Dùng "In my opinion", "For one thing", "Furthermore", "For these reasons" để đủ khung 60 giây mượt mà.',
+            sample: 'For a recent graduate starting their career, I prefer joining a well-established large corporation rather than a tiny startup. For one thing, major enterprises provide structured training programs and experienced mentors who teach industry best practices early on. Furthermore, working across international teams builds strong communication skills and steady career growth. For these reasons, starting in a large firm sets a solid professional foundation.'
         },
         {
             id: 'toeic_sp_6', level: 'TOEIC', topic: 'Business Simulation · Problem Solving',
@@ -2183,7 +2430,63 @@
             }
         }
 
+        _toToeic200Scale(score100) {
+            return Math.min(200, Math.max(0, Math.round((Number(score100) || 0) * 2 / 10) * 10));
+        }
+
+        _matchesToeicRequiredWord(text, word) {
+            const w = String(word || '').trim().toLowerCase();
+            if (!w) return false;
+            const escW = w.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+            if (new RegExp(`\\b${escW}(?:s|es|ed|ing)?\\b`, 'i').test(text)) return true;
+            if (w.endsWith('f') && new RegExp(`\\b${w.slice(0, -1)}ves\\b`, 'i').test(text)) return true;
+            if (w.endsWith('fe') && new RegExp(`\\b${w.slice(0, -2)}ves\\b`, 'i').test(text)) return true;
+            if (w.endsWith('y') && !/[aeiou]y$/.test(w) && new RegExp(`\\b${w.slice(0, -1)}ie[sd]\\b`, 'i').test(text)) return true;
+            return false;
+        }
+
+        _decorateToeicWritingResult(result, prompt, rawText) {
+            if (!result || !prompt || prompt.level !== 'TOEIC') return result;
+            const text = String(rawText || result.rawText || '');
+            if (Array.isArray(prompt.requiredWords) && prompt.requiredWords.length) {
+                const required = prompt.requiredWords.slice();
+                const matched = required.filter(w => this._matchesToeicRequiredWord(text, w));
+                const missing = required.filter(w => !matched.includes(w));
+                result.toeicRequiredCheck = { required, matched, missing };
+                if (missing.length > 0) {
+                    result.total = Math.min(Number(result.total) || 0, 55);
+                    result.passed = false;
+                    const note = `⚠️ Thiếu từ khóa bắt buộc (Q1–5): ${missing.join(', ')}. `;
+                    if (!String(result.feedback || '').startsWith('⚠️ Thiếu từ khóa bắt buộc')) {
+                        result.feedback = note + String(result.feedback || '');
+                    }
+                }
+            }
+            result.toeicScaled = this._toToeic200Scale(result.total);
+            return result;
+        }
+
+        _recordToeicSwScore(skill, scaled200) {
+            if (!Number.isFinite(scaled200)) return;
+            try {
+                const eng = typeof window !== 'undefined' ? window.PersonalizedRoadmapEngine : null;
+                const key = eng && typeof eng._scopedKey === 'function' ? eng._scopedKey('toeic_sw_scores_v1') : 'toeic_sw_scores_v1';
+                const prev = JSON.parse(localStorage.getItem(key) || '{}') || {};
+                const field = skill === 'speaking' ? 'speakingBest' : 'writingBest';
+                const prevVal = Number.isFinite(Number(prev[field])) ? Number(prev[field]) : 0;
+                if (scaled200 >= prevVal) {
+                    prev[field] = scaled200;
+                    prev.updatedAt = Date.now();
+                    localStorage.setItem(key, JSON.stringify(prev));
+                    if (eng && typeof eng.renderRoadmapView === 'function') {
+                        eng.renderRoadmapView();
+                    }
+                }
+            } catch (e) {}
+        }
+
         _applyEvaluationResult(result, prompt, { recordHistory = true } = {}) {
+            this._decorateToeicWritingResult(result, prompt, this.drafts[prompt?.id] || '');
             this.lastEvaluation = result;
             if (recordHistory) {
                 this._recordAttempt('writing', prompt.id, result.total, (result.diagnostics || []).map(d => d.msg));
@@ -2199,18 +2502,24 @@
                 feedback: result.feedback || ''
             };
 
+            if (prompt && prompt.level === 'TOEIC' && Number.isFinite(result.toeicScaled)) {
+                this._recordToeicSwScore('writing', result.toeicScaled);
+            }
+
             if (result.passed) {
                 const arr = new Set(Array.isArray(this.writingDone[prompt.level]) ? this.writingDone[prompt.level] : []);
                 arr.add(prompt.id);
                 this.writingDone[prompt.level] = Array.from(arr);
                 this._saveDoneMap('cefr_writing_done_v1', this.writingDone);
                 this._notifySync();
-                this.statusMessage = `Đạt ${result.total}/100 điểm Rubric (${prompt.level}) — Đã ghi nhận tín chỉ Luyện Viết!`;
+                const toeicNote = (prompt.level === 'TOEIC' && Number.isFinite(result.toeicScaled)) ? ` · TOEIC Writing ~${result.toeicScaled}/200` : '';
+                this.statusMessage = `Đạt ${result.total}/100 điểm Rubric (${prompt.level})${toeicNote} — Đã ghi nhận tín chỉ Luyện Viết!`;
                 if (window.PersonalizedRoadmapEngine && typeof window.PersonalizedRoadmapEngine.syncCefrCredits === 'function') {
                     window.PersonalizedRoadmapEngine.syncCefrCredits();
                 }
             } else {
-                this.statusMessage = `Đạt ${result.total}/100 điểm — Bổ sung thêm độ dài (≥ ${prompt.minWords} từ) hoặc sửa lỗi ngữ pháp để qua mức 65 điểm.`;
+                const toeicNote = (prompt.level === 'TOEIC' && Number.isFinite(result.toeicScaled)) ? ` (TOEIC Writing ~${result.toeicScaled}/200)` : '';
+                this.statusMessage = `Đạt ${result.total}/100 điểm${toeicNote} — Bổ sung thêm độ dài (≥ ${prompt.minWords} từ), từ khóa bắt buộc hoặc sửa lỗi ngữ pháp để qua mức 65 điểm.`;
             }
         }
 
@@ -2543,16 +2852,21 @@
                 ? window.LocalWritingSpeakingGrader.gradeSpeaking(spoken, prompt, { elapsedSec: Number(elapsedSec || this.recordElapsedSec || 0), acousticStats: acoustic })
                 : { total: 0, passed: false, spoken, wpm: 0, accuracyScore: 0, completenessScore: 0, fluencyScore: 0, hits: 0, nears: 0, totalTarget: 1, wordTokens: [], missedEndings: [], numberSwaps: [], missedWords: [], feedback: '' };
             this.micStats = null;
+            if (prompt && prompt.level === 'TOEIC' && spoken) {
+                evalRes.toeicScaled = this._toToeic200Scale(evalRes.total);
+                this._recordToeicSwScore('speaking', evalRes.toeicScaled);
+            }
             this.lastSpeakingEval = evalRes;
             if (spoken) this._recordAttempt('speaking', prompt.id, evalRes.total);
+            const toeicSpNote = Number.isFinite(evalRes.toeicScaled) ? ` · TOEIC Speaking ~${evalRes.toeicScaled}/200` : '';
             if (evalRes.passed) {
                 this.markSpeakingDone(true);
                 const unitLabel = evalRes.mode === 'impromptu' ? 'từ khóa mục tiêu' : 'từ khớp';
-                this.statusMessage = `Chuẩn ${evalRes.mode === 'impromptu' ? 'phản xạ' : 'phát âm'} ${evalRes.total}/100 (${evalRes.hits}/${evalRes.totalTarget} ${unitLabel}, ${evalRes.wpm} WPM) — Đã đạt tín chỉ Luyện Nói!`;
+                this.statusMessage = `Chuẩn ${evalRes.mode === 'impromptu' ? 'phản xạ' : 'phát âm'} ${evalRes.total}/100 (${evalRes.hits}/${evalRes.totalTarget} ${unitLabel}, ${evalRes.wpm} WPM)${toeicSpNote} — Đã đạt tín chỉ Luyện Nói!`;
             } else {
                 const unitLabel = evalRes.mode === 'impromptu' ? 'từ khóa' : 'từ khớp';
                 this.statusMessage = spoken
-                    ? `Đạt ${evalRes.total}/100 (${evalRes.hits}/${evalRes.totalTarget} ${unitLabel}, ${evalRes.wpm} WPM) — Bổ sung ý & từ khóa đánh dấu đỏ để vượt 65 điểm.`
+                    ? `Đạt ${evalRes.total}/100 (${evalRes.hits}/${evalRes.totalTarget} ${unitLabel}, ${evalRes.wpm} WPM)${toeicSpNote} — Bổ sung ý & từ khóa đánh dấu đỏ để vượt 65 điểm.`
                     : 'Chưa nhận được giọng nói tiếng Anh rõ ràng — Hãy nói gần Micro hoặc nhập câu bạn đọc vào ô kiểm tra bên dưới.';
             }
             this.render();
@@ -3027,8 +3341,13 @@
                             <span class="text-sm font-extrabold ${ev.passed ? 'text-emerald-800 dark:text-emerald-200' : 'text-amber-800 dark:text-amber-200'}">
                                 ${ev.passed ? '✓ Đạt chuẩn đầu ra' : 'Chưa đạt chuẩn (Cần ≥ 65 điểm)'}
                             </span>
-                            <span class="text-xl font-black tabular-nums text-slate-900 dark:text-white">${ev.total}/100</span>
+                            <span class="text-xl font-black tabular-nums text-slate-900 dark:text-white">${ev.total}/100${Number.isFinite(ev.toeicScaled) ? ` <span class="text-xs font-extrabold text-indigo-600 dark:text-indigo-300">· ~${ev.toeicScaled}/200 TOEIC</span>` : ''}</span>
                         </div>
+                        ${ev.toeicRequiredCheck ? `
+                            <div id="swwToeicReqBadge" class="text-xs px-3 py-1.5 rounded-xl border ${ev.toeicRequiredCheck.missing.length ? 'bg-rose-50 dark:bg-rose-950/40 border-rose-200 dark:border-rose-800 text-rose-800 dark:text-rose-200' : 'bg-emerald-50 dark:bg-emerald-950/40 border-emerald-200 dark:border-emerald-800 text-emerald-800 dark:text-emerald-200'}">
+                                ${ev.toeicRequiredCheck.missing.length ? `<strong>Thiếu từ khóa bắt buộc (Q1–5):</strong> ${esc(ev.toeicRequiredCheck.missing.join(', '))} (trần 55/100đ)` : `<strong>✓ Đủ từ khóa bắt buộc (Q1–5):</strong> ${esc(ev.toeicRequiredCheck.matched.join(', '))}`}
+                            </div>
+                        ` : ''}
                         <div class="grid grid-cols-2 sm:grid-cols-4 gap-2 text-xs">
                             <div class="p-2.5 rounded-xl bg-white/90 dark:bg-slate-900 border border-slate-200/70 dark:border-slate-700">
                                 <div class="text-[10px] font-bold text-slate-400 uppercase">Độ dài (${ev.wordCount}w)</div>
@@ -3544,7 +3863,7 @@
                                 <span class="text-sm font-extrabold ${se.passed ? 'text-emerald-800 dark:text-emerald-200' : 'text-amber-800 dark:text-amber-200'}">
                                     ${titleText}
                                 </span>
-                                <span class="text-xl font-black tabular-nums text-slate-900 dark:text-white">${se.total}/100</span>
+                                <span class="text-xl font-black tabular-nums text-slate-900 dark:text-white">${se.total}/100${Number.isFinite(se.toeicScaled) ? ` <span class="text-xs font-extrabold text-indigo-600 dark:text-indigo-300">· ~${se.toeicScaled}/200 TOEIC</span>` : ''}</span>
                             </div>
                             <div class="grid grid-cols-3 gap-2 text-xs">
                                 <div class="p-2 rounded-xl bg-white/90 dark:bg-slate-900 border border-slate-200/70 dark:border-slate-700"><div class="text-[10px] font-bold text-slate-400 uppercase">${isImpRes ? `Từ khóa mục tiêu (${se.hits}/${se.totalTarget})` : 'Chuẩn từ &amp; âm cuối'}</div><div class="font-extrabold">${se.accuracyScore}/${isImpRes ? 40 : 50}</div></div>

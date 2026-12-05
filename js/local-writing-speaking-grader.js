@@ -1458,6 +1458,10 @@
         let cohesionScore = Math.min(15, usedConnectors.length * 5);
         if (rawSentences.length >= 3 && avgLen >= 7) cohesionScore += 10;
         else if (rawSentences.length >= 2) cohesionScore += 5;
+        if (level === 'TOEIC' && Array.isArray(prompt.requiredWords) && prompt.requiredWords.length > 0 && rawSentences.length >= 1 && validity.isValid) {
+            const hasClausePrep = /\b(?:while|beside|near|next to|on|in|at|behind|in front of|with|using|before|after|during|to|and)\b/i.test(lower);
+            cohesionScore = Math.max(cohesionScore, (avgLen >= 10 ? 15 : 8) + (hasClausePrep ? 8 : 0));
+        }
         if (duplicateSentences > 0) cohesionScore = Math.max(0, cohesionScore - duplicateSentences * 6);
         if (uniqueRatio < 45 && wordCount >= 20) cohesionScore = Math.max(0, cohesionScore - 5);
         cohesionScore = Math.min(25, cohesionScore);

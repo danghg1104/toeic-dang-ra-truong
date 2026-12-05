@@ -3739,6 +3739,11 @@ window.PersonalizedRoadmapEngine = {
     renderMockArena50Tests(stageFilter) {
         const grid = document.getElementById('toeic50ArenaGrid');
         const filterBar = document.getElementById('toeic50StageFilters');
+        const swBanner = document.getElementById('toeic4MockSwBanner');
+        if (swBanner) {
+            swBanner.classList.toggle('hidden', !this.isToeic4Skill());
+        }
+
         if (!grid) return;
 
         if (stageFilter !== undefined && stageFilter !== null) {

@@ -65,6 +65,32 @@
                     </div>
                 </div>
 
+                <!-- TOEIC 4-Skill Speaking & Writing Banner (Visible ONLY in TOEIC 4-Skill mode) -->
+                <div id="toeic4MockSwBanner" class="hidden glass-panel rounded-[20px] p-4 flex flex-wrap items-center justify-between gap-3 border border-indigo-200/80 dark:border-indigo-800/70">
+                    <div class="flex items-center gap-3">
+                        <div class="w-9 h-9 rounded-xl bg-indigo-600 text-white flex items-center justify-center shrink-0">
+                            <i class="fa-solid fa-microphone-lines text-xs"></i>
+                        </div>
+                        <div>
+                            <div class="flex flex-wrap items-center gap-2">
+                                <span class="text-sm font-extrabold text-slate-900 dark:text-white">Đấu trường TOEIC Speaking &amp; Writing (0–400đ)</span>
+                                <span class="px-2 py-0.5 rounded-full bg-indigo-50 dark:bg-indigo-950/60 text-indigo-700 dark:text-indigo-300 border border-indigo-200 dark:border-indigo-800 text-[11px] font-bold">32 bài Q1–11 &amp; Q1–8</span>
+                            </div>
+                            <p class="text-xs text-slate-500 dark:text-slate-400">Luyện 16 đề TOEIC Speaking (0–200) và 16 đề TOEIC Writing (0–200) chuẩn đồng hồ thi thật.</p>
+                        </div>
+                    </div>
+                    <div class="flex flex-wrap items-center gap-2">
+                        <button type="button" onclick="PersonalizedRoadmapEngine.openToeicSwWorkstation('speaking')" class="os-btn-primary px-4 py-2 rounded-xl text-xs font-extrabold flex items-center gap-1.5 cursor-pointer">
+                            <i class="fa-solid fa-microphone text-[11px]"></i>
+                            <span>Thi thử TOEIC Speaking · 16 bài</span>
+                        </button>
+                        <button type="button" onclick="PersonalizedRoadmapEngine.openToeicSwWorkstation('writing')" class="os-btn-secondary px-4 py-2 rounded-xl text-xs font-bold flex items-center gap-1.5 cursor-pointer">
+                            <i class="fa-solid fa-pen-nib text-[11px] text-indigo-600"></i>
+                            <span>Thi thử TOEIC Writing · 16 bài</span>
+                        </button>
+                    </div>
+                </div>
+
                 <!-- Kho 50 Đề Chuẩn TOEIC (Lazy-loaded · Always Accessible) -->
                 <section id="toeic50ArenaSection" class="space-y-3.5">
                     <div class="glass-panel rounded-[20px] p-4 flex flex-col gap-3">

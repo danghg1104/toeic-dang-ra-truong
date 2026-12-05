@@ -166,7 +166,7 @@
             _bundleUrls: {
                 grammar: '/js/dist/grammar.bundle.js?v=67b408cab4',
                 'vocab-dict': '/js/dist/vocab-dict.bundle.js?v=11289f3857',
-                'listening-roadmap': '/js/dist/listening-roadmap.bundle.js?v=8465b141b2'
+                'listening-roadmap': '/js/dist/listening-roadmap.bundle.js?v=6e4fdf66c0'
             },
             loadScript(url) {
                 if (this._loaded[url]) return Promise.resolve();
@@ -206,8 +206,8 @@
             async ensureSpeakingWriting() {
                 if (window.SpeakingWritingWorkstation) return window.SpeakingWritingWorkstation;
                 await this.loadScriptsSeq([
-                    '/js/local-writing-speaking-grader.js?v=20261201_ielts_s7b',
-                    '/js/speaking-writing-workstation.js?v=20261201_ielts_s7b'
+                    '/js/local-writing-speaking-grader.js?v=20261205_toeic_sw_c2',
+                    '/js/speaking-writing-workstation.js?v=20261205_toeic_sw_c2'
                 ]);
                 return window.SpeakingWritingWorkstation;
             },
