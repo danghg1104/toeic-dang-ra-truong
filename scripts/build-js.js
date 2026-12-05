@@ -159,6 +159,44 @@ function syncBundleUrl(sourceText, outRelPath, hash, label) {
   return sourceText.replace(rx, `${urlPath}?v=${hash}`);
 }
 
+function syncPartialsBrotli(verifyOnly = false) {
+  const partialsDir = path.join(ROOT, 'partials');
+  if (!fs.existsSync(partialsDir)) return 0;
+  let count = 0;
+  for (const file of fs.readdirSync(partialsDir)) {
+    if (!file.endsWith('.html')) continue;
+    const htmlAbs = path.join(partialsDir, file);
+    const brAbs = `${htmlAbs}.br`;
+    const raw = fs.readFileSync(htmlAbs);
+    if (verifyOnly) {
+      if (!fs.existsSync(brAbs)) continue;
+      const dec = zlib.brotliDecompressSync(fs.readFileSync(brAbs));
+      if (!raw.equals(dec)) {
+        throw new Error(`[build:js --check] partials/${file}.br is out of sync with partials/${file} — run npm run build:js`);
+      }
+      count++;
+      continue;
+    }
+    let needsWrite = !fs.existsSync(brAbs);
+    if (!needsWrite) {
+      try {
+        const dec = zlib.brotliDecompressSync(fs.readFileSync(brAbs));
+        if (!raw.equals(dec)) needsWrite = true;
+      } catch (e) {
+        needsWrite = true;
+      }
+    }
+    if (needsWrite) {
+      const compressed = zlib.brotliCompressSync(raw, {
+        params: { [zlib.constants.BROTLI_PARAM_QUALITY]: 11 }
+      });
+      fs.writeFileSync(brAbs, compressed);
+    }
+    count++;
+  }
+  return count;
+}
+
 function buildJsBundles() {
   const distDir = path.join(ROOT, 'js', 'dist');
   fs.mkdirSync(distDir, { recursive: true });
@@ -192,6 +230,7 @@ function buildJsBundles() {
 
   fs.writeFileSync(INDEX_PATH, indexHtml, 'utf8');
   fs.writeFileSync(SW_PATH, swSrc, 'utf8');
+  syncPartialsBrotli(false);
 
   const summary = results.map(r => `${r.name}(${r.fileCount}f/${r.kb}KB#${r.hash})`).join(', ');
   console.log(`[build:js] OK — ${results.length} bundles: ${summary}`);
@@ -242,6 +281,7 @@ function verifyJsBundles() {
     });
   }
 
+  syncPartialsBrotli(true);
   return results;
 }
 

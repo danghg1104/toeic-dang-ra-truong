@@ -1304,7 +1304,7 @@ window.PersonalizedRoadmapEngine = {
     hasChosenTrack() {
         try {
             const saved = localStorage.getItem('roadmap_active_track_v1');
-            return saved === 'toeic' || saved === 'cefr' || saved === 'thpt';
+            return saved === 'toeic' || saved === 'toeic4' || saved === 'cefr' || saved === 'thpt';
         } catch (e) {
             return false;
         }
@@ -1313,12 +1313,17 @@ window.PersonalizedRoadmapEngine = {
     getActiveTrack() {
         try {
             const saved = localStorage.getItem('roadmap_active_track_v1');
+            if (saved === 'toeic4') return 'toeic4';
             if (saved === 'cefr') return 'cefr';
             if (saved === 'thpt') return 'thpt';
             return 'toeic';
         } catch (e) {
             return 'toeic';
         }
+    },
+
+    isToeic4Skill() {
+        return this.getActiveTrack() === 'toeic4';
     },
 
     _syncBodyTrackAttr(trackVal) {
@@ -1335,7 +1340,7 @@ window.PersonalizedRoadmapEngine = {
     },
 
     switchTrack(track) {
-        const next = track === 'cefr' ? 'cefr' : track === 'thpt' ? 'thpt' : 'toeic';
+        const next = track === 'toeic4' ? 'toeic4' : track === 'cefr' ? 'cefr' : track === 'thpt' ? 'thpt' : 'toeic';
         try { localStorage.setItem('roadmap_active_track_v1', next); } catch (e) {}
         this._syncBodyTrackAttr(next);
         this.renderRoadmapView();
@@ -2527,7 +2532,7 @@ window.PersonalizedRoadmapEngine = {
                 user.completedNodes = merged;
             }
         }
-        if (this.getActiveTrack() === 'toeic') {
+        if (this.getActiveTrack() === 'toeic' || this.getActiveTrack() === 'toeic4') {
             this.renderRoadmapView();
         }
         return merged;
@@ -4311,7 +4316,7 @@ window.PersonalizedRoadmapEngine = {
         const totalThptStages = (this.thptStages || []).length || 10;
         const totalThpt = (this.thptStages || []).reduce((s, st) => s + (st.steps ? st.steps.length : 0), 0) || 360;
 
-        // If user has not explicitly picked a track yet, show clean 3-option chooser (1. TOEIC / 2. CEFR / 3. THPT)
+        // If user has not explicitly picked a track yet, show clean 4-option chooser (TOEIC 2K / TOEIC 4K / CEFR / THPT)
         if (!this.hasChosenTrack()) {
             this._syncBodyTrackAttr('');
             const toeicDoneN = Object.values(this.calculateNodeStates().nodeStates || {}).filter(s => s && (s.status === 'completed' || s.status === 'exempted')).length;
@@ -4321,24 +4326,41 @@ window.PersonalizedRoadmapEngine = {
                 <div class="rm-shell">
                     <div class="rm-card p-6 sm:p-8 space-y-6">
                         <div class="max-w-3xl space-y-1.5">
-                            <span class="rm-pill rm-pill--cobalt">Hệ thống 3 Trục Đào Tạo Độc Lập</span>
+                            <span class="rm-pill rm-pill--cobalt">Hệ thống 4 Lộ Trình Chuyên Biệt</span>
                             <h2 class="text-xl sm:text-2xl font-extrabold text-slate-900 dark:text-white tracking-tight">Chọn lộ trình bạn muốn theo học</h2>
-                            <p class="text-xs sm:text-sm text-slate-500 dark:text-slate-400">Mỗi hệ có kho bài tập, từ vựng và cách tính tiến độ riêng. Bạn có thể chuyển đổi qua lại bất cứ lúc nào.</p>
+                            <p class="text-xs sm:text-sm text-slate-500 dark:text-slate-400">TOEIC 2 Kỹ năng và 4 Kỹ năng dùng chung tiến độ L&amp;R; giao diện tự ẩn phần không liên quan để bạn tập trung tối đa.</p>
                         </div>
-                        <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+                        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
                             <button type="button" data-pick-track="toeic" onclick="PersonalizedRoadmapEngine.switchTrack('toeic')" class="group text-left p-5 rounded-2xl border border-slate-200 dark:border-slate-700 bg-slate-50/70 dark:bg-slate-800/60 hover:border-blue-600 dark:hover:border-blue-500 hover:bg-white dark:hover:bg-slate-800 transition space-y-3 cursor-pointer flex flex-col justify-between">
                                 <div class="space-y-2.5">
                                     <div class="flex items-center justify-between gap-2">
-                                        <span class="px-2.5 py-0.5 rounded-md bg-blue-50 dark:bg-blue-950/60 text-blue-700 dark:text-blue-300 text-xs font-bold">Lựa chọn 1 · TOEIC</span>
+                                        <span class="px-2.5 py-0.5 rounded-md bg-blue-50 dark:bg-blue-950/60 text-blue-700 dark:text-blue-300 text-xs font-bold">TOEIC 2 Kỹ năng</span>
                                         <span class="text-xs font-semibold text-slate-400 tabular-nums">${toeicDoneN}/${toeicTotalLessons}</span>
                                     </div>
                                     <div>
-                                        <h3 class="text-base sm:text-lg font-extrabold text-slate-900 dark:text-white group-hover:text-blue-600 transition">TOEIC Thực chiến (0 → 990)</h3>
-                                        <p class="text-xs text-slate-600 dark:text-slate-300 mt-1 leading-relaxed">${toeicTotalStages} chặng Part 1–7, 10 đề ETS 2026 Offline &amp; 30 Bẫy kinh điển (${toeicTotalLessons} bài).</p>
+                                        <h3 class="text-base sm:text-lg font-extrabold text-slate-900 dark:text-white group-hover:text-blue-600 transition">Nghe &amp; Đọc (0 → 990)</h3>
+                                        <p class="text-xs text-slate-600 dark:text-slate-300 mt-1 leading-relaxed">${toeicTotalStages} chặng Part 1–7 &amp; 60 bộ đề chuẩn (${toeicTotalLessons} bài). Ẩn hoàn toàn Nói &amp; Viết cho gọn tối đa.</p>
                                     </div>
                                 </div>
                                 <div class="pt-1 text-xs font-bold text-blue-600 dark:text-blue-400 inline-flex items-center gap-1.5">
-                                    <span>Vào lộ trình TOEIC</span>
+                                    <span>Vào TOEIC 2 Kỹ năng</span>
+                                    <i class="fa-solid fa-arrow-right text-[10px]"></i>
+                                </div>
+                            </button>
+
+                            <button type="button" data-pick-track="toeic4" onclick="PersonalizedRoadmapEngine.switchTrack('toeic4')" class="group text-left p-5 rounded-2xl border border-indigo-200/90 dark:border-indigo-900/60 bg-indigo-50/40 dark:bg-indigo-950/20 hover:border-indigo-600 dark:hover:border-indigo-500 hover:bg-white dark:hover:bg-slate-800 transition space-y-3 cursor-pointer flex flex-col justify-between">
+                                <div class="space-y-2.5">
+                                    <div class="flex items-center justify-between gap-2">
+                                        <span class="px-2.5 py-0.5 rounded-md bg-indigo-100 dark:bg-indigo-950/80 text-indigo-700 dark:text-indigo-300 text-xs font-bold">TOEIC 4 Kỹ năng</span>
+                                        <span class="text-xs font-semibold text-slate-400 tabular-nums">990 + 400</span>
+                                    </div>
+                                    <div>
+                                        <h3 class="text-base sm:text-lg font-extrabold text-slate-900 dark:text-white group-hover:text-indigo-600 transition">L&amp;R + Speaking &amp; Writing</h3>
+                                        <p class="text-xs text-slate-600 dark:text-slate-300 mt-1 leading-relaxed">Trọn bộ 10 chặng L&amp;R + Khu vực Speaking (0–200) &amp; Writing (0–200) tách riêng rành mạch.</p>
+                                    </div>
+                                </div>
+                                <div class="pt-1 text-xs font-bold text-indigo-600 dark:text-indigo-400 inline-flex items-center gap-1.5">
+                                    <span>Vào TOEIC 4 Kỹ năng</span>
                                     <i class="fa-solid fa-arrow-right text-[10px]"></i>
                                 </div>
                             </button>
@@ -4346,7 +4368,7 @@ window.PersonalizedRoadmapEngine = {
                             <button type="button" data-pick-track="cefr" onclick="PersonalizedRoadmapEngine.switchTrack('cefr')" class="group text-left p-5 rounded-2xl border border-slate-200 dark:border-slate-700 bg-slate-50/70 dark:bg-slate-800/60 hover:border-emerald-600 dark:hover:border-emerald-500 hover:bg-white dark:hover:bg-slate-800 transition space-y-3 cursor-pointer flex flex-col justify-between">
                                 <div class="space-y-2.5">
                                     <div class="flex items-center justify-between gap-2">
-                                        <span class="px-2.5 py-0.5 rounded-md bg-emerald-50 dark:bg-emerald-950/60 text-emerald-700 dark:text-emerald-300 text-xs font-bold">Lựa chọn 2 · CEFR</span>
+                                        <span class="px-2.5 py-0.5 rounded-md bg-emerald-50 dark:bg-emerald-950/60 text-emerald-700 dark:text-emerald-300 text-xs font-bold">CEFR Giao tiếp</span>
                                         <span class="text-xs font-semibold text-slate-400 tabular-nums">${cefrDoneN}/${totalCefr}</span>
                                     </div>
                                     <div>
@@ -4363,12 +4385,12 @@ window.PersonalizedRoadmapEngine = {
                             <button type="button" data-pick-track="thpt" onclick="PersonalizedRoadmapEngine.switchTrack('thpt')" class="group text-left p-5 rounded-2xl border border-rose-200/90 dark:border-rose-900/60 bg-rose-50/40 dark:bg-rose-950/20 hover:border-rose-600 dark:hover:border-rose-500 hover:bg-white dark:hover:bg-slate-800 transition space-y-3 cursor-pointer flex flex-col justify-between">
                                 <div class="space-y-2.5">
                                     <div class="flex items-center justify-between gap-2">
-                                        <span class="px-2.5 py-0.5 rounded-md bg-rose-100 dark:bg-rose-950/80 text-rose-700 dark:text-rose-300 text-xs font-bold">Lựa chọn 3 · THPT QG</span>
+                                        <span class="px-2.5 py-0.5 rounded-md bg-rose-100 dark:bg-rose-950/80 text-rose-700 dark:text-rose-300 text-xs font-bold">THPT Quốc gia</span>
                                         <span class="text-xs font-semibold text-slate-400 tabular-nums">${thptDoneN}/${totalThpt}</span>
                                     </div>
                                     <div>
                                         <h3 class="text-base sm:text-lg font-extrabold text-slate-900 dark:text-white group-hover:text-rose-600 transition">Tốt nghiệp THPT (0.0 → 10.0)</h3>
-                                        <p class="text-xs text-slate-600 dark:text-slate-300 mt-1 leading-relaxed">${totalThptStages} chặng lặp xoắn ốc 70/30 (${totalThpt} bước) · Từ vựng B2–C2 siêu khó &amp; Form 40 câu / 50 phút (0% Nghe).</p>
+                                        <p class="text-xs text-slate-600 dark:text-slate-300 mt-1 leading-relaxed">${totalThptStages} chặng lặp xoắn ốc 70/30 (${totalThpt} bước) · Từ vựng B2–C2 siêu khó &amp; Form 40 câu / 50 phút.</p>
                                     </div>
                                 </div>
                                 <div class="pt-1 text-xs font-bold text-rose-600 dark:text-rose-400 inline-flex items-center gap-1.5">
@@ -4387,7 +4409,8 @@ window.PersonalizedRoadmapEngine = {
         this._syncBodyTrackAttr(activeTrack);
         const trackMetaMap = {
             cefr: '6 chặng A1–C2 · Đủ Từ vựng · Ngữ pháp X-Ray · Nghe & Đọc',
-            toeic: `${toeicTotalStages} chặng 0–990 · Nền Từ vựng/Ngữ pháp + ${toeicTotalLessons} bài Part 1–7`,
+            toeic: `TOEIC 2 Kỹ năng (L&R) · ${toeicTotalStages} chặng 0–990 · ${toeicTotalLessons} bài Part 1–7 · 60 bộ đề`,
+            toeic4: `TOEIC 4 Kỹ năng (L&R + S&W) · ${toeicTotalStages} chặng 0–990 + Speaking & Writing (0–400)`,
             thpt: `${totalThptStages} chặng 0.0–10.0 · ${totalThpt} bước lặp xoắn ốc 70/30 · Từ vựng B2–C2`
         };
         const trackSwitchHtml = `
@@ -5018,6 +5041,8 @@ window.PersonalizedRoadmapEngine = {
                     ${this.getScholarSeal(overallPct)}
                 </div>
 
+                ${this.renderToeic4SkillPanelHtml()}
+
                 <!-- 3. LINEAR MULTI-STAGE CURRICULUM STEPPER -->
                 <div class="rm-card" id="roadmapVerticalMapContainer">
                     <div class="rm-sec-head">
@@ -5256,10 +5281,63 @@ window.PersonalizedRoadmapEngine = {
                                 Thi Thử 200 Câu (120p) ➔
                             </button>
                         `}
-                        <button type="button" onclick="window.SpeakingWritingWorkstation && window.SpeakingWritingWorkstation.open({ mode: 'writing', level: 'TOEIC' })" class="rm-btn rm-btn--ghost" style="height:30px;padding:0 12px;font-size:12px">
+                        ${this.isToeic4Skill() ? `
+                        <button type="button" onclick="PersonalizedRoadmapEngine.openToeicSwWorkstation('writing')" class="rm-btn rm-btn--ghost" style="height:30px;padding:0 12px;font-size:12px">
                             Luyện TOEIC S&amp;W
                         </button>
+                        ` : ''}
                     </div>
+                </div>
+            </div>
+        `;
+    },
+
+    async openToeicSwWorkstation(mode = 'speaking') {
+        try {
+            if (!window.SpeakingWritingWorkstation && window.DocumentToolkit && typeof window.DocumentToolkit.ensureSpeakingWriting === 'function') {
+                await window.DocumentToolkit.ensureSpeakingWriting();
+            }
+            if (window.SpeakingWritingWorkstation && typeof window.SpeakingWritingWorkstation.open === 'function') {
+                window.SpeakingWritingWorkstation.open({ mode: mode === 'writing' ? 'writing' : 'speaking', level: 'TOEIC' });
+                return true;
+            }
+        } catch (e) {}
+        return false;
+    },
+
+    renderToeic4SkillPanelHtml() {
+        if (!this.isToeic4Skill()) return '';
+        let swScores = { speakingBest: null, writingBest: null };
+        try {
+            const raw = localStorage.getItem(this._scopedKey('toeic_sw_scores_v1'));
+            if (raw) {
+                const parsed = JSON.parse(raw);
+                if (parsed && typeof parsed === 'object') swScores = { ...swScores, ...parsed };
+            }
+        } catch (e) {}
+        const spText = Number.isFinite(Number(swScores.speakingBest)) ? `${swScores.speakingBest}/200` : 'Chưa chấm';
+        const wrText = Number.isFinite(Number(swScores.writingBest)) ? `${swScores.writingBest}/200` : 'Chưa chấm';
+
+        return `
+            <div class="rm-card" data-toeic4-sw-panel="1" style="border-color:rgba(99,102,241,0.35);background:linear-gradient(135deg,rgba(99,102,241,0.06),rgba(14,165,233,0.03))">
+                <div class="rm-sec-head" style="margin-bottom:10px">
+                    <div>
+                        <span class="rm-pill rm-pill--cobalt" style="margin-bottom:6px">CHẾ ĐỘ 4 KỸ NĂNG · SPEAKING &amp; WRITING (0–400)</span>
+                        <h3 class="rm-sec-title">Trạm Luyện TOEIC Speaking &amp; Writing</h3>
+                    </div>
+                    <div style="display:flex;flex-wrap:wrap;gap:8px;font-size:12px">
+                        <span class="rm-pill">Speaking: <strong>${spText}</strong></span>
+                        <span class="rm-pill">Writing: <strong>${wrText}</strong></span>
+                    </div>
+                </div>
+                <p style="font-size:12.5px;color:var(--ink-secondary);margin:0 0 12px">Toàn bộ tiến độ 10 chặng Nghe &amp; Đọc bên dưới vẫn giữ nguyên. Dùng 2 trạm dưới đây để luyện Nói (Q1–Q11) và Viết (Q1–Q8) theo khung mẫu + chấm trực tiếp trên trình duyệt.</p>
+                <div style="display:flex;flex-wrap:wrap;gap:10px">
+                    <button type="button" data-toeic4-btn="speaking" onclick="PersonalizedRoadmapEngine.openToeicSwWorkstation('speaking')" class="rm-btn rm-btn--primary" style="height:34px;padding:0 14px;font-size:12.5px">
+                        <i class="fa-solid fa-microphone" style="margin-right:6px"></i>Luyện TOEIC Speaking (0–200)
+                    </button>
+                    <button type="button" data-toeic4-btn="writing" onclick="PersonalizedRoadmapEngine.openToeicSwWorkstation('writing')" class="rm-btn rm-btn--ghost" style="height:34px;padding:0 14px;font-size:12.5px">
+                        <i class="fa-solid fa-pen-nib" style="margin-right:6px"></i>Luyện TOEIC Writing (0–200)
+                    </button>
                 </div>
             </div>
         `;
