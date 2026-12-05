@@ -194,7 +194,7 @@ async function waitForMessage(messages, type, timeoutMs = 3000) {
     const serviceWorker = await request(port, '/sw.js', 'GET');
     assert.strictEqual(serviceWorker.status, 200);
     assert.match(serviceWorker.raw, /study-studio-cache-v\d+-[a-z0-9-]+/i, 'service worker cache must use a versioned cache key');
-    assert.ok(serviceWorker.raw.includes('study-studio-cache-v143-thpt-g33'), 'service worker cache version must match the current Stage 33 release');
+    assert.ok(serviceWorker.raw.includes('study-studio-cache-v144-toeic-d4'), 'service worker cache version must match the current Stage D4 release');
     assert.ok(serviceWorker.raw.includes('/js/reading-practice-independent.js?v=20261112_independent3'), 'independent Reading bank must be prefetched by the current service worker');
     assert.ok(serviceWorker.raw.includes('/js/dist/app-shell.bundle.js?v='), 'app-shell bundle must be prefetched by the current service worker');
     assert.ok(serviceWorker.raw.includes('/js/dist/listening-roadmap.bundle.js?v='), 'listening-roadmap bundle (including internal-dictation) must be prefetched by the current service worker');

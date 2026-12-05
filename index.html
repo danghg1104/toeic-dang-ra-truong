@@ -166,7 +166,7 @@
             _bundleUrls: {
                 grammar: '/js/dist/grammar.bundle.js?v=67b408cab4',
                 'vocab-dict': '/js/dist/vocab-dict.bundle.js?v=11289f3857',
-                'listening-roadmap': '/js/dist/listening-roadmap.bundle.js?v=681fea7745'
+                'listening-roadmap': '/js/dist/listening-roadmap.bundle.js?v=4a27fc8c24'
             },
             loadScript(url) {
                 if (this._loaded[url]) return Promise.resolve();
@@ -2163,9 +2163,40 @@
     <!-- Cloud Multi-User Realtime Sync (Firestore) -->
     <script type="module" src="/js/cloud-realtime-sync.js?v=studystudio_phase4_cloud"></script>
     <script>
+        window.showPwaUpdateBanner = function () {
+            if (document.getElementById('pwaUpdateToast')) return;
+            const toast = document.createElement('div');
+            toast.id = 'pwaUpdateToast';
+            toast.setAttribute('role', 'status');
+            toast.setAttribute('aria-live', 'polite');
+            toast.className = 'fixed bottom-4 right-4 z-[10060] max-w-xs rounded-2xl bg-slate-900 border border-teal-500/60 text-white shadow-2xl px-4 py-3 flex items-center gap-3 text-xs';
+            toast.innerHTML = `<span class="font-bold flex-1">🚀 Đã có bản cập nhật mới</span>
+                <button type="button" id="btnPwaReloadNow" class="px-2.5 py-1 rounded-lg bg-teal-500 hover:bg-teal-400 text-slate-950 font-extrabold cursor-pointer">Tải lại ngay</button>
+                <button type="button" id="btnPwaDismissToast" class="text-slate-400 hover:text-white px-1 cursor-pointer" aria-label="Đóng thông báo">✕</button>`;
+            document.body.appendChild(toast);
+            const reloadBtn = toast.querySelector('#btnPwaReloadNow');
+            if (reloadBtn) reloadBtn.addEventListener('click', () => window.location.reload());
+            const closeBtn = toast.querySelector('#btnPwaDismissToast');
+            if (closeBtn) closeBtn.addEventListener('click', () => toast.remove());
+        };
         if ('serviceWorker' in navigator) {
+            const hadController = Boolean(navigator.serviceWorker.controller);
+            navigator.serviceWorker.addEventListener('controllerchange', () => {
+                if (hadController) window.showPwaUpdateBanner();
+            });
             navigator.serviceWorker.getRegistrations().then(regs => {
-                for (let r of regs) r.update();
+                for (const r of regs) {
+                    r.addEventListener('updatefound', () => {
+                        const nw = r.installing;
+                        if (!nw) return;
+                        nw.addEventListener('statechange', () => {
+                            if (nw.state === 'installed' && navigator.serviceWorker.controller) {
+                                window.showPwaUpdateBanner();
+                            }
+                        });
+                    });
+                    r.update();
+                }
             }).catch(() => {});
         }
     </script>

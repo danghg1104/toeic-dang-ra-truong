@@ -61,6 +61,7 @@
             this.showEvidence = true;
             this.showExplanation = true; // Mặc định mở giải thích như ảnh mẫu
             this.activeBlankFocus = null;
+            this._mobileScrollMem = { passage: 0, questions: 0 };
 
             this.dom = {};
             this.initKeyboardShortcuts();
@@ -177,6 +178,7 @@
             this.strategyTip = options.strategyTip || '';
             this.timeLimitSec = Number(options.timeLimitSec) || (this.isFullRc ? 75 * 60 : 0);
             this.isTimeUp = false;
+            this._mobileScrollMem = { passage: 0, questions: 0 };
             this.sessionStartAt = Date.now();
             this.stopTimer();
 
@@ -339,11 +341,17 @@
         }
 
         switchMobileTab(targetTab = 'passage') {
+            this._mobileScrollMem = this._mobileScrollMem || { passage: 0, questions: 0 };
+            const prevTab = this.activeMobileTab || 'passage';
+            const leftCol = this.dom.leftCol || document.getElementById('trwLeftCol');
+            const rightCol = this.dom.rightCol || document.getElementById('trwRightCol');
+            if (window.innerWidth < 1024 && prevTab !== targetTab) {
+                if (prevTab === 'passage' && leftCol) this._mobileScrollMem.passage = leftCol.scrollTop || 0;
+                if (prevTab === 'questions' && rightCol) this._mobileScrollMem.questions = rightCol.scrollTop || 0;
+            }
             this.activeMobileTab = targetTab;
             const tabPassage = document.getElementById('trwMobileTabPassage');
             const tabQuestions = document.getElementById('trwMobileTabQuestions');
-            const leftCol = this.dom.leftCol || document.getElementById('trwLeftCol');
-            const rightCol = this.dom.rightCol || document.getElementById('trwRightCol');
 
             if (window.innerWidth < 1024) {
                 if (targetTab === 'passage') {
@@ -355,6 +363,10 @@
                     if (tabQuestions) {
                         tabQuestions.className = 'flex-1 py-2 rounded-xl text-xs font-bold text-slate-600 dark:text-slate-400 flex items-center justify-center gap-1.5 transition active:scale-95 cursor-pointer';
                     }
+                    if (leftCol && typeof requestAnimationFrame === 'function') {
+                        const saved = this._mobileScrollMem.passage || 0;
+                        requestAnimationFrame(() => { leftCol.scrollTop = saved; });
+                    }
                 } else {
                     if (leftCol) leftCol.style.display = 'none';
                     if (rightCol) rightCol.style.display = 'flex';
@@ -363,6 +375,10 @@
                     }
                     if (tabPassage) {
                         tabPassage.className = 'flex-1 py-2 rounded-xl text-xs font-bold text-slate-600 dark:text-slate-400 flex items-center justify-center gap-1.5 transition active:scale-95 cursor-pointer';
+                    }
+                    if (rightCol && typeof requestAnimationFrame === 'function') {
+                        const saved = this._mobileScrollMem.questions || 0;
+                        requestAnimationFrame(() => { rightCol.scrollTop = saved; });
                     }
                 }
             } else {
@@ -1879,6 +1895,7 @@
             if (this.currentIndex < this.items.length - 1) {
                 this.currentIndex++;
                 this.activeBlankFocus = null;
+                this._mobileScrollMem = { passage: 0, questions: 0 };
                 this.render();
                 if (this.dom.rightCol) this.dom.rightCol.scrollTop = 0;
                 if (this.dom.leftCol) this.dom.leftCol.scrollTop = 0;
@@ -1985,6 +2002,7 @@
             if (this.currentIndex > 0) {
                 this.currentIndex--;
                 this.activeBlankFocus = null;
+                this._mobileScrollMem = { passage: 0, questions: 0 };
                 this.render();
                 if (this.dom.rightCol) this.dom.rightCol.scrollTop = 0;
                 if (this.dom.leftCol) this.dom.leftCol.scrollTop = 0;
@@ -1995,6 +2013,7 @@
             if (index >= 0 && index < this.items.length) {
                 this.currentIndex = index;
                 this.activeBlankFocus = null;
+                this._mobileScrollMem = { passage: 0, questions: 0 };
                 this.render();
                 this.closeQuestionPalette();
                 if (this.dom.rightCol) this.dom.rightCol.scrollTop = 0;

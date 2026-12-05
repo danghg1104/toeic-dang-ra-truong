@@ -1,5 +1,5 @@
 ﻿// Service Worker cho ứng dụng TOEIC & THPT Việt Nam (Study Studio 2026) - Offline Audio & Dynamic Caching
-const CACHE_NAME = 'study-studio-cache-v143-thpt-g33';
+const CACHE_NAME = 'study-studio-cache-v144-toeic-d4';
 const AUDIO_CACHE_NAME = 'study-studio-audio-offline-v1';
 
 const ASSETS_TO_CACHE = [
@@ -27,11 +27,11 @@ const ASSETS_TO_CACHE = [
   '/js/vn-portfolio-3d.js?v=20261202_mlh_g21',
   '/js/dist/grammar.bundle.js?v=67b408cab4',
   '/js/dist/vocab-dict.bundle.js?v=11289f3857',
-  '/js/dist/listening-roadmap.bundle.js?v=681fea7745',
+  '/js/dist/listening-roadmap.bundle.js?v=4a27fc8c24',
   '/js/dist/core-ui.bundle.js?v=814fa3fdd7',
   '/js/dist/app-shell.bundle.js?v=424bb12cae',
-  '/js/local-writing-speaking-grader.js?v=20261201_ielts_s7b',
-  '/js/speaking-writing-workstation.js?v=20261201_ielts_s7b',
+  '/js/local-writing-speaking-grader.js?v=20261205_toeic_sw_c2',
+  '/js/speaking-writing-workstation.js?v=20261205_toeic_sw_d2',
   '/js/reading-practice-independent.js?v=20261112_independent3'
 ];
 

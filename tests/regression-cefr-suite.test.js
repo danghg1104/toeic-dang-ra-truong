@@ -1698,7 +1698,7 @@ function makeSandbox({ hasSpeechRec = true, isIOS = false } = {}) {
       const escaped = `/${rel}`.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
       assert(!new RegExp(`<script\\s+src="${escaped}`).test(indexHtml), `Stage 22: bundled source ${rel} must not remain as a standalone <script> tag in index.html`);
     });
-    assert(swSrc.includes('study-studio-cache-v143-thpt-g33'), 'Stage 33: sw.js cache version bumped to v143-thpt-g33');
+    assert(swSrc.includes('study-studio-cache-v144-toeic-d4'), 'Stage D4: sw.js cache version bumped to v144-toeic-d4');
     const verifiedBundles = verifyJsBundles();
     assert.strictEqual(verifiedBundles.length, 5, 'Stage 22: verifyJsBundles verified all 5 bundles');
 
