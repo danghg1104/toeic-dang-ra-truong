@@ -32,6 +32,8 @@
             this.currentItem = null;
             this._usingSpeech = false;
             this._speechRunId = 0;
+            this._speechTimer = null;
+            this._activeUtter = null;
             this.roadmapNodeId = null;
             this.stageId = 1;
             this.strategyTip = '';
@@ -1075,6 +1077,11 @@
 
         _stopSpeech() {
             this._speechRunId = (this._speechRunId || 0) + 1;
+            if (this._speechTimer) {
+                clearTimeout(this._speechTimer);
+                this._speechTimer = null;
+            }
+            this._activeUtter = null;
             if (typeof window !== 'undefined' && 'speechSynthesis' in window && window.speechSynthesis && typeof window.speechSynthesis.cancel === 'function') {
                 window.speechSynthesis.cancel();
             }
@@ -1082,6 +1089,153 @@
                 this.isPlaying = false;
                 this.updatePlayPauseButton();
             }
+        }
+
+        _pickSpeechVoice(synth, accentCode, preferFemale) {
+            const localeMap = { US: 'en-US', UK: 'en-GB', AU: 'en-AU', CA: 'en-CA' };
+            const targetLang = localeMap[String(accentCode || 'US').toUpperCase()] || 'en-US';
+            const voices = (synth && typeof synth.getVoices === 'function' ? synth.getVoices() : []) || [];
+            const enVoices = voices.filter(v => v && /^en[-_]/i.test(String(v.lang || '')));
+            if (!enVoices.length) return { voice: null, lang: targetLang, genderMatched: false };
+
+            const naturalRe = /natural|online|google|neural|aria|jenny|guy|sonia|ryan|libby|natasha|william|clara|liam/i;
+            const femaleRe = /\b(?:aria|jenny|sonia|libby|natasha|clara|zira|hazel|susan|heather|linda|samantha|victoria|karen|kate|emily|female|woman)\b/i;
+            const maleRe = /\b(?:guy|ryan|william|liam|david|mark|george|daniel|sean|richard|alex|thomas|james|male|man)\b/i;
+
+            let bestVoice = null;
+            let bestScore = -1;
+            let bestGenderMatched = false;
+
+            for (const v of enVoices) {
+                const vLang = String(v.lang || '').replace('_', '-');
+                const vName = String(v.name || '');
+                let score = 0;
+                if (vLang.toLowerCase().startsWith(targetLang.toLowerCase())) score += 40;
+                else if (/^en-US/i.test(vLang)) score += 10;
+                if (naturalRe.test(vName)) score += 30;
+
+                const isFemale = femaleRe.test(vName);
+                const isMale = !isFemale && maleRe.test(vName);
+                const genderMatch = preferFemale ? isFemale : isMale;
+                if (genderMatch) score += 15;
+
+                if (score > bestScore) {
+                    bestScore = score;
+                    bestVoice = v;
+                    bestGenderMatched = genderMatch;
+                }
+            }
+
+            return {
+                voice: bestVoice,
+                lang: (bestVoice && bestVoice.lang) || targetLang,
+                genderMatched: bestGenderMatched
+            };
+        }
+
+        _buildSpeechTurns(item, rawScript) {
+            const primaryAccent = String(item?.accent || 'US').toUpperCase();
+            const secondaryAccent = String(item?.secondaryAccent || (primaryAccent === 'US' ? 'UK' : 'US')).toUpperCase();
+
+            // Part 2: Question followed by distinct paced (A), (B), (C) responses
+            if (Number(item?.part) === 2 && Array.isArray(item.options) && item.options.length >= 3 && item.q) {
+                const turns = [{
+                    text: String(item.q).trim(),
+                    isWoman: false,
+                    accent: primaryAccent,
+                    pauseAfterMs: 650
+                }];
+                const letters = ['A', 'B', 'C', 'D'];
+                item.options.slice(0, 4).forEach((opt, idx) => {
+                    const body = String(opt || '').replace(/^[A-D]\s*[.)]\s*/i, '').trim();
+                    if (body) {
+                        turns.push({
+                            text: `${letters[idx]}. ${body}`,
+                            isWoman: true,
+                            accent: secondaryAccent,
+                            pauseAfterMs: idx === item.options.length - 1 ? 0 : 550
+                        });
+                    }
+                });
+                return turns;
+            }
+
+            // Part 3: Multi-speaker dialogue turns
+            if (/\b(?:M\d?|W\d?|F\d?|Man|Woman):\s/i.test(rawScript)) {
+                let rawLines = rawScript.split(/\n+/).map(s => s.trim()).filter(Boolean);
+                if (rawLines.length === 1) {
+                    rawLines = rawScript.split(/(?=(?:^|\s)(?:M\d?|W\d?|F\d?|Man|Woman):\s)/i).map(s => s.trim()).filter(Boolean);
+                }
+                return rawLines.map((line, idx) => {
+                    const match = line.match(/^(M\d?|W\d?|F\d?|Man|Woman):\s*(.+)$/i);
+                    if (match) {
+                        const isWoman = /^(?:w|f)/i.test(match[1]);
+                        return {
+                            text: match[2].trim(),
+                            isWoman,
+                            accent: isWoman ? secondaryAccent : primaryAccent,
+                            pauseAfterMs: idx === rawLines.length - 1 ? 0 : 320
+                        };
+                    }
+                    return {
+                        text: line.replace(/\(([A-D])\)/g, 'Option $1.'),
+                        isWoman: false,
+                        accent: primaryAccent,
+                        pauseAfterMs: idx === rawLines.length - 1 ? 0 : 320
+                    };
+                });
+            }
+
+            // Part 1: Picture statement choices (A)-(D)
+            if (Number(item?.part) === 1 && /\([A-D]\)/.test(rawScript)) {
+                const parts = rawScript.split(/(?=\([A-D]\))/).map(s => s.trim()).filter(Boolean);
+                return parts.map((p, idx) => ({
+                    text: p.replace(/\(([A-D])\)/g, 'Statement $1.'),
+                    isWoman: false,
+                    accent: primaryAccent,
+                    pauseAfterMs: idx === parts.length - 1 ? 0 : 550
+                }));
+            }
+
+            // Part 4 / Monologue: chunk into <= 220 char segments to prevent Chromium TTS cutoff
+            const sentences = rawScript.match(/[^.!?]+[.!?]+(?:\s+|$)|[^.!?]+$/g) || [rawScript];
+            const chunks = [];
+            let current = '';
+            const pushChunk = (s) => {
+                const clean = s.trim();
+                if (!clean) return;
+                if (clean.length <= 220) {
+                    chunks.push(clean);
+                    return;
+                }
+                let rem = clean;
+                while (rem.length > 220) {
+                    let cut = rem.lastIndexOf(',', 220);
+                    if (cut < 80) cut = rem.lastIndexOf(' ', 220);
+                    if (cut < 40) cut = 220;
+                    chunks.push(rem.slice(0, cut + 1).trim());
+                    rem = rem.slice(cut + 1).trim();
+                }
+                if (rem) chunks.push(rem);
+            };
+            for (const sent of sentences) {
+                const s = sent.trim();
+                if (!s) continue;
+                if (current && (current.length + 1 + s.length) > 220) {
+                    pushChunk(current);
+                    current = s;
+                } else {
+                    current = current ? `${current} ${s}` : s;
+                }
+            }
+            if (current) pushChunk(current);
+
+            return chunks.map((text, idx) => ({
+                text: text.replace(/\(([A-D])\)/g, 'Option $1.'),
+                isWoman: false,
+                accent: primaryAccent,
+                pauseAfterMs: idx === chunks.length - 1 ? 0 : 220
+            }));
         }
 
         _speakCurrentItem() {
@@ -1095,49 +1249,55 @@
             const rawScript = String(item.audioScript || item.transcript || item.dialogue || item.talk || item.q || '').trim();
             if (!rawScript) return;
 
-            synth.cancel();
+            this._stopSpeech();
             const runId = ++this._speechRunId;
             this.isPlaying = true;
             this.updatePlayPauseButton();
 
-            // Split Part 3 speaker turns (M:/W:/M1:/W1:) or Part 1/2 option labels cleanly
-            let rawLines = rawScript.split(/\n+/).map(s => s.trim()).filter(Boolean);
-            if (rawLines.length === 1 && /\b(?:M\d?|W\d?|Man|Woman):\s/.test(rawScript)) {
-                rawLines = rawScript.split(/(?=(?:^|\s)(?:M\d?|W\d?|Man|Woman):\s)/).map(s => s.trim()).filter(Boolean);
-            }
-            const turns = [];
-            for (const line of rawLines) {
-                const match = line.match(/^(M\d?|W\d?|Man|Woman):\s*(.+)$/i);
-                if (match) {
-                    const who = match[1].toLowerCase();
-                    turns.push({ text: match[2].trim(), isWoman: who.startsWith('w') });
-                } else {
-                    const cleanLine = line.replace(/\(([A-D])\)/g, 'Option $1.');
-                    turns.push({ text: cleanLine, isWoman: false });
-                }
+            const turns = this._buildSpeechTurns(item, rawScript);
+            if (!turns.length) {
+                this.isPlaying = false;
+                this.updatePlayPauseButton();
+                return;
             }
 
-            turns.forEach((turn, idx) => {
+            const speakTurn = (idx) => {
+                if (runId !== this._speechRunId || idx >= turns.length) return;
+                const turn = turns[idx];
                 const utter = new UtterCtor(turn.text);
-                utter.lang = 'en-US';
+                this._activeUtter = utter;
+                const picked = this._pickSpeechVoice(synth, turn.accent, turn.isWoman);
+                utter.lang = picked.lang;
+                if (picked.voice) utter.voice = picked.voice;
                 utter.rate = this.playbackRate || 1.0;
                 utter.volume = typeof this.volume === 'number' ? this.volume : 0.9;
-                utter.pitch = turn.isWoman ? 1.08 : 0.95;
-                if (idx === turns.length - 1) {
-                    utter.onend = () => {
-                        if (runId !== this._speechRunId) return;
+                utter.pitch = picked.genderMatched ? 1.0 : (turn.isWoman ? 1.05 : 0.96);
+
+                utter.onend = () => {
+                    if (runId !== this._speechRunId) return;
+                    if (idx < turns.length - 1) {
+                        this._speechTimer = setTimeout(() => {
+                            this._speechTimer = null;
+                            speakTurn(idx + 1);
+                        }, turn.pauseAfterMs || 0);
+                    } else {
+                        this._activeUtter = null;
                         if (this.mode === 'exam') this.examPlaysCount++;
                         this.isPlaying = false;
                         this.updatePlayPauseButton();
-                    };
-                    utter.onerror = () => {
-                        if (runId !== this._speechRunId) return;
-                        this.isPlaying = false;
-                        this.updatePlayPauseButton();
-                    };
-                }
+                    }
+                };
+                utter.onerror = () => {
+                    if (runId !== this._speechRunId) return;
+                    this._activeUtter = null;
+                    this.isPlaying = false;
+                    this.updatePlayPauseButton();
+                };
+
                 synth.speak(utter);
-            });
+            };
+
+            speakTurn(0);
         }
 
         togglePlay() {
