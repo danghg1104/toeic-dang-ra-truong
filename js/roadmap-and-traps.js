@@ -2346,14 +2346,14 @@ window.PersonalizedRoadmapEngine = {
             let wMap = {};
             try { wMap = JSON.parse(localStorage.getItem(this._scopedKey('cefr_writing_done_v1')) || '{}') || {}; } catch (e) {}
             const doneW = Array.isArray(wMap[step.level]) ? wMap[step.level].length : 0;
-            return { current: Math.min(doneW, 3), target: 3, totalPool: 6, unit: 'bài viết', met: doneW >= 3, label: doneW >= 3 ? `${doneW}/6 bài viết ✓` : `${doneW}/3 bài viết ≥ 65đ` };
+            return { current: Math.min(doneW, 3), target: 3, totalPool: 10, unit: 'bài viết', met: doneW >= 3, label: doneW >= 3 ? `${doneW}/10 bài viết ✓` : `${doneW}/3 bài viết ≥ 65đ` };
         }
 
         if (step.action === 'speaking') {
             let sMap = {};
             try { sMap = JSON.parse(localStorage.getItem(this._scopedKey('cefr_speaking_done_v1')) || '{}') || {}; } catch (e) {}
             const doneS = Array.isArray(sMap[step.level]) ? sMap[step.level].length : 0;
-            return { current: Math.min(doneS, 3), target: 3, totalPool: 6, unit: 'bài nói', met: doneS >= 3, label: doneS >= 3 ? `${doneS}/6 bài nói ✓` : `${doneS}/3 bài nói (≥ 65đ / thu âm)` };
+            return { current: Math.min(doneS, 3), target: 3, totalPool: 10, unit: 'bài nói', met: doneS >= 3, label: doneS >= 3 ? `${doneS}/10 bài nói ✓` : `${doneS}/3 bài nói (≥ 65đ / thu âm)` };
         }
 
         if (step.action === 'srs-clear') {
@@ -3477,6 +3477,10 @@ window.PersonalizedRoadmapEngine = {
                 }
                 return false;
             }
+        }
+
+        if (isCefr) {
+            return this.openCefrCapstoneModal(stNum, minPct);
         }
 
         const listenPart = stNum <= 2 ? 2 : 3;
@@ -5187,6 +5191,316 @@ window.PersonalizedRoadmapEngine = {
             </div>`;
     },
 
+    evaluateCefrCapstone(exam, answersMap = {}) {
+        if (!exam) return { correct: 0, total: 0, acc: 0, sections: {}, wrongItems: [], clearedKeys: [] };
+        const level = exam.level || 'A1';
+        const sections = {
+            reading: { correct: 0, total: 0 },
+            useOfEnglish: { correct: 0, total: 0 },
+            listening: { correct: 0, total: 0 }
+        };
+        const wrongItems = [];
+        const clearedKeys = [];
+
+        const scoreQuestion = (q, secKey, passageText = '') => {
+            if (!q) return;
+            sections[secKey].total += 1;
+            const picked = answersMap ? answersMap[q.id] : undefined;
+            if (picked === q.answerIndex) {
+                sections[secKey].correct += 1;
+                if (q.id) clearedKeys.push(q.id);
+            } else {
+                wrongItems.push({
+                    key: q.id,
+                    level,
+                    skill: secKey === 'useOfEnglish' ? 'grammar' : secKey,
+                    stem: q.stem || '',
+                    passage: passageText || '',
+                    options: Array.isArray(q.options) ? q.options : [],
+                    answerIndex: Number(q.answerIndex || 0),
+                    explanationVi: q.explanationVi || ''
+                });
+            }
+        };
+
+        (exam.readingPassages || []).forEach(p => {
+            (p?.questions || []).forEach(q => scoreQuestion(q, 'reading', p.text || ''));
+        });
+        (exam.useOfEnglish || []).forEach(q => scoreQuestion(q, 'useOfEnglish', ''));
+        const listenText = Array.isArray(exam.listening?.scriptLines) ? exam.listening.scriptLines.join(' ') : '';
+        (exam.listening?.questions || []).forEach(q => scoreQuestion(q, 'listening', listenText));
+
+        const total = sections.reading.total + sections.useOfEnglish.total + sections.listening.total;
+        const correct = sections.reading.correct + sections.useOfEnglish.correct + sections.listening.correct;
+        const acc = total > 0 ? Math.round((correct / total) * 100) : 0;
+        return { correct, total, acc, sections, wrongItems, clearedKeys };
+    },
+
+    closeCefrCapstoneModal() {
+        if (this._cefrCapTimer) {
+            clearInterval(this._cefrCapTimer);
+            this._cefrCapTimer = null;
+        }
+        if (this._cefrCapEscHandler) {
+            document.removeEventListener('keydown', this._cefrCapEscHandler);
+            this._cefrCapEscHandler = null;
+        }
+        try {
+            if (typeof window !== 'undefined' && window.speechSynthesis) {
+                window.speechSynthesis.cancel();
+            }
+        } catch (e) {}
+        const modal = document.getElementById('cefrCapstoneModal');
+        if (modal) modal.remove();
+        document.body.style.overflow = '';
+    },
+
+    async openCefrCapstoneModal(stageNum = 1, minPct = 75) {
+        this.closeCefrCapstoneModal();
+        const stNum = Math.min(6, Math.max(1, Number(stageNum) || 1));
+        const lvl = ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'][stNum - 1] || 'A1';
+        if (!this._cefrCapstoneBank) {
+            try {
+                const res = await fetch('/assets/cefr/capstone_bank.json');
+                if (res && res.ok) this._cefrCapstoneBank = await res.json();
+            } catch (e) {}
+        }
+        const exam = this._cefrCapstoneBank?.exams?.[lvl];
+        if (!exam) {
+            if (typeof showToast === 'function') showToast(`⚠️ Chưa tải được đề Capstone CEFR ${lvl}.`);
+            return false;
+        }
+
+        this._cefrCapState = {
+            stageNum: stNum,
+            level: lvl,
+            minPct: Number(minPct || exam.minPassPct || 75),
+            exam,
+            tab: 'reading',
+            answers: {},
+            showTranscript: false,
+            remainingSec: (Number(exam.durationMinutes) || 15) * 60,
+            result: null
+        };
+        document.body.style.overflow = 'hidden';
+        this._cefrCapTimer = setInterval(() => {
+            if (!this._cefrCapState || this._cefrCapState.result) return;
+            this._cefrCapState.remainingSec = Math.max(0, this._cefrCapState.remainingSec - 1);
+            const tEl = document.getElementById('cefrCapTimerLabel');
+            if (tEl) {
+                const mm = String(Math.floor(this._cefrCapState.remainingSec / 60)).padStart(2, '0');
+                const ss = String(this._cefrCapState.remainingSec % 60).padStart(2, '0');
+                tEl.textContent = `${mm}:${ss}`;
+            }
+            if (this._cefrCapState.remainingSec === 0) {
+                this.submitCefrCapstone();
+            }
+        }, 1000);
+        this._cefrCapEscHandler = (e) => {
+            if (e.key === 'Escape') this.closeCefrCapstoneModal();
+        };
+        document.addEventListener('keydown', this._cefrCapEscHandler);
+        this._renderCefrCapstoneModal();
+        return true;
+    },
+
+    setCefrCapstoneTab(tab) {
+        if (!this._cefrCapState) return;
+        this._cefrCapState.tab = ['reading', 'useOfEnglish', 'listening'].includes(tab) ? tab : 'reading';
+        this._renderCefrCapstoneModal();
+    },
+
+    toggleCefrCapstoneTranscript() {
+        if (!this._cefrCapState) return;
+        this._cefrCapState.showTranscript = !this._cefrCapState.showTranscript;
+        this._renderCefrCapstoneModal();
+    },
+
+    selectCefrCapstoneOption(qId, optIdx) {
+        if (!this._cefrCapState || this._cefrCapState.result) return;
+        this._cefrCapState.answers[qId] = Number(optIdx);
+        this._renderCefrCapstoneModal();
+    },
+
+    playCefrCapstoneAudio() {
+        const st = this._cefrCapState;
+        const lines = st?.exam?.listening?.scriptLines;
+        if (!Array.isArray(lines) || !lines.length) return;
+        try {
+            if (typeof window !== 'undefined' && window.speechSynthesis && typeof SpeechSynthesisUtterance === 'function') {
+                window.speechSynthesis.cancel();
+                const utt = new SpeechSynthesisUtterance(lines.join(' '));
+                utt.lang = st.stageNum >= 4 ? 'en-GB' : 'en-US';
+                utt.rate = st.stageNum <= 2 ? 0.92 : 1.0;
+                window.speechSynthesis.speak(utt);
+                if (typeof showToast === 'function') showToast('🔊 Đang phát đoạn nghe Capstone CEFR...');
+                return;
+            }
+        } catch (e) {}
+        this._cefrCapState.showTranscript = true;
+        this._renderCefrCapstoneModal();
+    },
+
+    submitCefrCapstone() {
+        const st = this._cefrCapState;
+        if (!st || st.result) return null;
+        if (this._cefrCapTimer) {
+            clearInterval(this._cefrCapTimer);
+            this._cefrCapTimer = null;
+        }
+        const res = this.evaluateCefrCapstone(st.exam, st.answers);
+        st.result = res;
+        st.showTranscript = true;
+
+        if (res.wrongItems.length || res.clearedKeys.length) {
+            this.recordCefrSrsOutcomes(res.wrongItems, res.clearedKeys);
+        }
+
+        const total = res.total || 18;
+        const passed = res.acc >= st.minPct;
+        this.saveCefrCapstoneScore(st.stageNum, res.acc);
+        if (passed) {
+            this.passStageCheck(st.stageNum, 'cefr');
+        } else if (typeof showToast === 'function') {
+            showToast(`⚠️ Capstone CEFR ${st.level} chưa đạt (${res.correct}/${total} · ${res.acc}% < chuẩn ${st.minPct}%). Câu sai đã lưu vào SRS CEFR.`);
+        }
+        this._renderCefrCapstoneModal();
+        return res;
+    },
+
+    _renderCefrCapstoneModal() {
+        if (typeof document === 'undefined' || !this._cefrCapState) return;
+        let modal = document.getElementById('cefrCapstoneModal');
+        if (!modal) {
+            modal = document.createElement('div');
+            modal.id = 'cefrCapstoneModal';
+            modal.className = 'fixed inset-0 z-[9600] bg-slate-900/75 backdrop-blur-sm flex items-center justify-center p-3 sm:p-5';
+            document.body.appendChild(modal);
+        }
+
+        const st = this._cefrCapState;
+        const exam = st.exam;
+        const LETTERS = ['A', 'B', 'C', 'D'];
+        const mm = String(Math.floor(st.remainingSec / 60)).padStart(2, '0');
+        const ss = String(st.remainingSec % 60).padStart(2, '0');
+        const answeredCount = Object.keys(st.answers).length;
+        const totalQuestions = 18;
+
+        const renderQuestion = (q) => {
+            const picked = st.answers[q.id];
+            const isSub = !!st.result;
+            return `
+                <div class="rounded-xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800/60 p-3.5 space-y-2" data-cap-q="${this._escArenaHtml(q.id)}">
+                    <div class="text-sm font-bold text-slate-900 dark:text-white">${this._escArenaHtml(q.stem)}</div>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-2">
+                        ${(q.options || []).map((opt, oIdx) => {
+                            let cls = 'border-slate-200 dark:border-slate-700 bg-slate-50/70 dark:bg-slate-900/40 text-slate-800 dark:text-slate-200';
+                            if (isSub) {
+                                if (oIdx === q.answerIndex) cls = 'border-emerald-600 bg-emerald-50 dark:bg-emerald-950/50 text-emerald-900 dark:text-emerald-200 font-bold';
+                                else if (picked === oIdx) cls = 'border-rose-500 bg-rose-50 dark:bg-rose-950/50 text-rose-800 dark:text-rose-200';
+                            } else if (picked === oIdx) {
+                                cls = 'border-indigo-600 bg-indigo-50 dark:bg-indigo-950/50 text-indigo-900 dark:text-indigo-200 font-bold';
+                            }
+                            return `<button type="button" ${isSub ? 'disabled' : ''} data-cap-opt="${oIdx}" onclick="PersonalizedRoadmapEngine.selectCefrCapstoneOption('${this._escArenaHtml(q.id)}', ${oIdx})" class="text-left px-3 py-2 rounded-xl border text-xs sm:text-sm cursor-pointer flex gap-2 ${cls}">
+                                <span class="font-black">${LETTERS[oIdx]}.</span>
+                                <span>${this._escArenaHtml(opt)}</span>
+                            </button>`;
+                        }).join('')}
+                    </div>
+                    ${isSub && q.explanationVi ? `<div class="text-xs text-slate-600 dark:text-slate-300 bg-slate-100 dark:bg-slate-900/60 rounded-lg px-2.5 py-1.5">💡 ${this._escArenaHtml(q.explanationVi)}</div>` : ''}
+                </div>`;
+        };
+
+        let bodyHtml = '';
+        if (st.tab === 'reading') {
+            bodyHtml = (exam.readingPassages || []).map(p => `
+                <div class="space-y-3">
+                    <div class="rounded-xl bg-slate-50 dark:bg-slate-800/70 border border-slate-200 dark:border-slate-700 p-4 space-y-1.5">
+                        <div class="text-xs font-extrabold text-indigo-600 dark:text-indigo-300">${this._escArenaHtml(p.topic)} · ${this._escArenaHtml(p.title)}</div>
+                        <p class="text-sm leading-relaxed text-slate-800 dark:text-slate-200">${this._escArenaHtml(p.text)}</p>
+                    </div>
+                    ${(p.questions || []).map(renderQuestion).join('')}
+                </div>`).join('<hr class="border-slate-200 dark:border-slate-800">');
+        } else if (st.tab === 'useOfEnglish') {
+            bodyHtml = `<div class="space-y-3">${(exam.useOfEnglish || []).map(renderQuestion).join('')}</div>`;
+        } else {
+            const linesHtml = (exam.listening?.scriptLines || []).map(l => `<p class="text-xs leading-relaxed text-slate-700 dark:text-slate-300">${this._escArenaHtml(l)}</p>`).join('');
+            bodyHtml = `
+                <div class="space-y-3">
+                    <div class="rounded-xl bg-teal-50/70 dark:bg-teal-950/30 border border-teal-200 dark:border-teal-800 p-4 flex flex-wrap items-center justify-between gap-2">
+                        <div>
+                            <div class="text-xs font-extrabold text-teal-800 dark:text-teal-200">${this._escArenaHtml(exam.listening?.title || 'CEFR Listening')}</div>
+                            <div class="text-[11px] text-teal-700 dark:text-teal-300">Nghe đoạn hội thoại chuẩn ${st.level} rồi chọn đáp án bên dưới.</div>
+                        </div>
+                        <div class="flex gap-2">
+                            <button type="button" onclick="PersonalizedRoadmapEngine.playCefrCapstoneAudio()" class="px-3.5 py-2 rounded-xl bg-teal-600 hover:bg-teal-500 text-white text-xs font-extrabold cursor-pointer">🔊 Phát Audio</button>
+                            <button type="button" onclick="PersonalizedRoadmapEngine.toggleCefrCapstoneTranscript()" class="px-3 py-2 rounded-xl bg-white dark:bg-slate-800 border border-teal-300 dark:border-teal-700 text-xs font-bold cursor-pointer">${st.showTranscript ? 'Ẩn lời thoại' : 'Xem lời thoại'}</button>
+                        </div>
+                    </div>
+                    ${st.showTranscript ? `<div class="rounded-xl bg-slate-50 dark:bg-slate-800/70 border border-slate-200 dark:border-slate-700 p-3.5 space-y-1.5">${linesHtml}</div>` : ''}
+                    ${(exam.listening?.questions || []).map(renderQuestion).join('')}
+                </div>`;
+        }
+
+        const resBanner = st.result ? (() => {
+            const pass = st.result.acc >= st.minPct;
+            return `
+                <div id="cefrCapstoneResultBanner" class="rounded-2xl p-4 border ${pass ? 'border-emerald-300 bg-emerald-50 dark:bg-emerald-950/40' : 'border-rose-300 bg-rose-50 dark:bg-rose-950/40'} space-y-2">
+                    <div class="flex flex-wrap items-center justify-between gap-2">
+                        <div class="text-sm font-black ${pass ? 'text-emerald-800 dark:text-emerald-200' : 'text-rose-800 dark:text-rose-200'}">
+                            ${pass ? `🎓 Đạt chuẩn Capstone ${st.level}! Mở khóa Chương kế tiếp.` : `⚠️ Chưa đạt chuẩn ${st.minPct}% (${st.result.acc}%). Câu sai đã vào Sổ SRS CEFR.`}
+                        </div>
+                        <span class="text-sm font-black">${st.result.correct}/${st.result.total} (${st.result.acc}%)</span>
+                    </div>
+                    <div class="flex flex-wrap gap-3 text-xs font-bold text-slate-700 dark:text-slate-200">
+                        <span>Đọc hiểu: ${st.result.sections.reading.correct}/${st.result.sections.reading.total}</span>
+                        <span>Ngữ pháp &amp; Từ: ${st.result.sections.useOfEnglish.correct}/${st.result.sections.useOfEnglish.total}</span>
+                        <span>Nghe: ${st.result.sections.listening.correct}/${st.result.sections.listening.total}</span>
+                    </div>
+                </div>`;
+        })() : '';
+
+        const tabBtn = (key, label) => {
+            const act = st.tab === key;
+            return `<button type="button" data-cap-tab="${key}" onclick="PersonalizedRoadmapEngine.setCefrCapstoneTab('${key}')" class="px-3.5 py-2 rounded-xl text-xs cursor-pointer transition ${act ? 'font-extrabold bg-slate-900 text-white dark:bg-indigo-600' : 'font-bold bg-slate-100 text-slate-700 dark:bg-slate-800 dark:text-slate-300'}">${label}</button>`;
+        };
+
+        modal.innerHTML = `
+            <div class="w-full max-w-3xl rounded-[22px] bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 shadow-2xl p-5 sm:p-6 space-y-4 max-h-[92vh] flex flex-col">
+                <div class="flex items-center justify-between gap-2 border-b border-slate-100 dark:border-slate-800 pb-3 shrink-0">
+                    <div>
+                        <div class="flex items-center gap-2">
+                            <span class="px-2.5 py-0.5 rounded-full bg-indigo-50 dark:bg-indigo-950/60 text-indigo-700 dark:text-indigo-300 text-xs font-extrabold">Capstone CEFR ${this._escArenaHtml(st.level)}</span>
+                            <span class="text-[11px] font-bold text-slate-500">Đề chuẩn CEFR độc lập (0% TOEIC)</span>
+                        </div>
+                        <h3 class="text-base font-black text-slate-900 dark:text-white mt-0.5">${this._escArenaHtml(exam.title)}</h3>
+                    </div>
+                    <div class="flex items-center gap-2 shrink-0">
+                        <span id="cefrCapTimerLabel" class="px-2.5 py-1 rounded-lg bg-slate-100 dark:bg-slate-800 text-xs font-black tabular-nums">${mm}:${ss}</span>
+                        <button type="button" onclick="PersonalizedRoadmapEngine.closeCefrCapstoneModal()" class="w-8 h-8 rounded-full bg-slate-100 dark:bg-slate-800 text-slate-600 font-bold cursor-pointer">✕</button>
+                    </div>
+                </div>
+
+                ${resBanner}
+
+                <div class="flex flex-wrap items-center gap-2 shrink-0">
+                    ${tabBtn('reading', '1. Đọc hiểu CEFR (8c)')}
+                    ${tabBtn('useOfEnglish', '2. Ngữ pháp & Từ (6c)')}
+                    ${tabBtn('listening', '3. Nghe ngữ cảnh (4c)')}
+                </div>
+
+                <div class="flex-1 overflow-y-auto space-y-4 pr-1">${bodyHtml}</div>
+
+                <div class="flex flex-wrap items-center justify-between gap-2 pt-3 border-t border-slate-100 dark:border-slate-800 shrink-0">
+                    <span class="text-xs text-slate-500">Đã trả lời ${answeredCount}/${totalQuestions} câu · Chuẩn qua: ${st.minPct}%</span>
+                    <div class="flex gap-2">
+                        <button type="button" onclick="PersonalizedRoadmapEngine.closeCefrCapstoneModal()" class="px-4 py-2 rounded-xl text-xs font-bold bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-200 cursor-pointer">Đóng</button>
+                        ${!st.result ? `<button type="button" id="btnSubmitCefrCapstone" onclick="PersonalizedRoadmapEngine.submitCefrCapstone()" class="px-5 py-2 rounded-xl text-xs font-extrabold bg-emerald-600 hover:bg-emerald-500 text-white cursor-pointer">Nộp Capstone ${this._escArenaHtml(st.level)} ✓</button>` : ''}
+                    </div>
+                </div>
+            </div>`;
+    },
+
     closeWeakestPartSummary() {
         const existing = document.getElementById('toeicResultSummaryModal');
         if (existing) existing.remove();
@@ -6096,7 +6410,7 @@ window.PersonalizedRoadmapEngine = {
                                     Lộ trình <span class="rm-title-accent">A1 → C2 · 4 Kỹ năng</span> Toàn diện
                                 </h2>
                                 <p class="rm-subtitle">
-                                    Lộ trình <strong>6 Chương · ${totalCefr} bài</strong> tích lũy thật: Từ vựng Recall ≥ 80% · 35 Ngữ pháp ≥ 80% · ${cefrAudioTotal} Audio + 600 Chép · Đọc hiểu &amp; Capstone 25–40 câu.
+                                    Lộ trình <strong>6 Chương · ${totalCefr} bài</strong> tích lũy thật: Từ vựng Recall ≥ 80% · 35 Ngữ pháp ≥ 80% · ${cefrAudioTotal} Audio + 600 Chép · 60W / 60S AI · Capstone CEFR độc lập.
                                 </p>
                                 <div class="rm-actions-row">
                                     <button type="button" id="btnOpenCefrPlacement" onclick="PersonalizedRoadmapEngine.openCefrPlacementModal()" class="rm-btn rm-btn--primary">

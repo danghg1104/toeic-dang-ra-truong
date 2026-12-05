@@ -1,0 +1,993 @@
+{
+  "version": "cefr-capstone-v1",
+  "license": "CC-BY-4.0 / Original CEFR-aligned (aligned with UniversalCEFR A1-C2 descriptors)",
+  "levels": ["A1", "A2", "B1", "B2", "C1", "C2"],
+  "exams": {
+    "A1": {
+      "level": "A1",
+      "stageNum": 1,
+      "title": "Capstone CEFR A1 · Sinh tồn & Giao tiếp Đời sống",
+      "durationMinutes": 15,
+      "minPassPct": 70,
+      "readingPassages": [
+        {
+          "id": "cefr_cap_a1_r1",
+          "title": "Morning Market & Daily Routine",
+          "topic": "A1 · Everyday Life",
+          "text": "Every Sunday morning, Mai walks ten minutes from her apartment to the Green Market with her mother. The market opens at six o'clock and sells fresh vegetables, yellow bananas, and warm bread. Mai usually buys two bottles of milk for the week, while her mother chooses red tomatoes and fish for lunch. After shopping, they sit at a quiet tea shop across the street and drink iced green tea before walking home at nine o'clock.",
+          "questions": [
+            {
+              "id": "cefr_cap_a1_rq1",
+              "stem": "How does Mai go to the Green Market on Sunday?",
+              "options": ["She rides a blue bus", "She walks with her mother", "She takes a taxi alone", "She goes by train"],
+              "answerIndex": 1,
+              "explanationVi": "Đoạn văn nêu rõ 'Mai walks ten minutes from her apartment to the Green Market with her mother'."
+            },
+            {
+              "id": "cefr_cap_a1_rq2",
+              "stem": "What time does the Green Market open?",
+              "options": ["At 6:00 a.m.", "At 7:30 a.m.", "At 9:00 a.m.", "At 12:00 p.m."],
+              "answerIndex": 0,
+              "explanationVi": "Câu thứ hai ghi 'The market opens at six o'clock'."
+            },
+            {
+              "id": "cefr_cap_a1_rq3",
+              "stem": "What does Mai buy at the market?",
+              "options": ["Red apples and rice", "Two bottles of milk", "Coffee and sugar", "Tea cups"],
+              "answerIndex": 1,
+              "explanationVi": "'Mai usually buys two bottles of milk for the week'."
+            },
+            {
+              "id": "cefr_cap_a1_rq4",
+              "stem": "Where do Mai and her mother go after shopping?",
+              "options": ["To the post office", "To a park gate", "To a quiet tea shop", "To a bookstore"],
+              "answerIndex": 2,
+              "explanationVi": "'After shopping, they sit at a quiet tea shop across the street'."
+            }
+          ]
+        },
+        {
+          "id": "cefr_cap_a1_r2",
+          "title": "Community Library Notice",
+          "topic": "A1 · Public Notice",
+          "text": "Welcome to Sunrise Town Library! We are open from Tuesday to Sunday, 8:30 a.m. to 5:30 p.m. The library is closed on Monday for book cleaning. Students can borrow up to four books for two weeks using a free student card. Please keep your phone silent in Room A and Room B. Free Wi-Fi is available on the second floor.",
+          "questions": [
+            {
+              "id": "cefr_cap_a1_rq5",
+              "stem": "When is the Sunrise Town Library closed?",
+              "options": ["On Sunday", "On Saturday", "On Monday", "On Tuesday"],
+              "answerIndex": 2,
+              "explanationVi": "Thông báo viết rõ 'The library is closed on Monday for book cleaning'."
+            },
+            {
+              "id": "cefr_cap_a1_rq6",
+              "stem": "How many books can students borrow at one time?",
+              "options": ["Up to four books", "Only two books", "Six books", "Ten books"],
+              "answerIndex": 0,
+              "explanationVi": "'Students can borrow up to four books for two weeks'."
+            },
+            {
+              "id": "cefr_cap_a1_rq7",
+              "stem": "What must visitors do in Room A and Room B?",
+              "options": ["Pay for Wi-Fi", "Keep their phones silent", "Bring their own chairs", "Leave bags outside"],
+              "answerIndex": 1,
+              "explanationVi": "'Please keep your phone silent in Room A and Room B'."
+            },
+            {
+              "id": "cefr_cap_a1_rq8",
+              "stem": "Where is free Wi-Fi offered?",
+              "options": ["On the first floor", "Outside the door", "On the second floor", "In the garden"],
+              "answerIndex": 2,
+              "explanationVi": "'Free Wi-Fi is available on the second floor'."
+            }
+          ]
+        }
+      ],
+      "useOfEnglish": [
+        {
+          "id": "cefr_cap_a1_u1",
+          "stem": "My brother is a mechanic. He ______ cars at a small garage near our house.",
+          "options": ["fix", "fixes", "fixing", "to fix"],
+          "answerIndex": 1,
+          "explanationVi": "Chủ ngữ ngôi thứ 3 số ít 'He' ở thì Hiện tại đơn cần thêm -es vào sau động từ 'fix' -> 'fixes'."
+        },
+        {
+          "id": "cefr_cap_a1_u2",
+          "stem": "Look! There are ______ fresh oranges in the kitchen basket.",
+          "options": ["some", "any", "much", "a"],
+          "answerIndex": 0,
+          "explanationVi": "Câu khẳng định với danh từ đếm được số nhiều 'oranges' dùng 'some'."
+        },
+        {
+          "id": "cefr_cap_a1_u3",
+          "stem": "Our English class starts ______ eight o'clock every Thursday morning.",
+          "options": ["in", "on", "at", "to"],
+          "answerIndex": 2,
+          "explanationVi": "Trước giờ cụ thể dùng giới từ 'at'."
+        },
+        {
+          "id": "cefr_cap_a1_u4",
+          "stem": "That blue backpack belongs to Nam. It is ______.",
+          "options": ["he", "him", "his", "himself"],
+          "answerIndex": 2,
+          "explanationVi": "Đại từ sở hữu đứng cuối câu thay thế cho 'his backpack' là 'his'."
+        },
+        {
+          "id": "cefr_cap_a1_u5",
+          "stem": "Excuse me, ______ is the nearest bus stop from here? — About 200 meters straight ahead.",
+          "options": ["how often", "how far", "how many", "how old"],
+          "answerIndex": 1,
+          "explanationVi": "Hỏi khoảng cách địa lý ('About 200 meters') dùng 'how far'."
+        },
+        {
+          "id": "cefr_cap_a1_u6",
+          "stem": "Yesterday was cold, so we stayed ______ and watched a funny film.",
+          "options": ["indoors", "slowly", "early", "quiet"],
+          "answerIndex": 0,
+          "explanationVi": "'stay indoors' nghĩa là ở trong nhà khi trời lạnh."
+        }
+      ],
+      "listening": {
+        "title": "Hội thoại A1: Đặt đồ ăn trưa tại quán",
+        "scriptLines": [
+          "Waiter: Good afternoon. Are you ready to order lunch?",
+          "Linh: Yes, please. I would like one bowl of chicken soup and a small glass of orange juice.",
+          "Waiter: Sure. Would you like ice in your orange juice?",
+          "Linh: No ice, thank you. Also, how much is the chicken soup?",
+          "Waiter: It is forty thousand dong. Your meal will be ready in ten minutes at Table 5."
+        ],
+        "questions": [
+          {
+            "id": "cefr_cap_a1_lq1",
+            "stem": "What food does Linh order?",
+            "options": ["Fried fish", "Chicken soup", "Beef noodles", "Cheese bread"],
+            "answerIndex": 1,
+            "explanationVi": "Linh nói 'I would like one bowl of chicken soup'."
+          },
+          {
+            "id": "cefr_cap_a1_lq2",
+            "stem": "How does Linh want her orange juice?",
+            "options": ["With extra sugar", "Hot with lemon", "Without ice", "In a big bottle"],
+            "answerIndex": 2,
+            "explanationVi": "Linh trả lời 'No ice, thank you'."
+          },
+          {
+            "id": "cefr_cap_a1_lq3",
+            "stem": "How much does the soup cost?",
+            "options": ["Thirty thousand dong", "Forty thousand dong", "Fifty thousand dong", "Twenty thousand dong"],
+            "answerIndex": 1,
+            "explanationVi": "Người phục vụ báo 'It is forty thousand dong'."
+          },
+          {
+            "id": "cefr_cap_a1_lq4",
+            "stem": "Which table is Linh sitting at?",
+            "options": ["Table 3", "Table 4", "Table 5", "Table 10"],
+            "answerIndex": 2,
+            "explanationVi": "Cuối hội thoại có nhắc 'in ten minutes at Table 5'."
+          }
+        ]
+      }
+    },
+    "A2": {
+      "level": "A2",
+      "stageNum": 2,
+      "title": "Capstone CEFR A2 · Du lịch, Dịch vụ & Giao tiếp Cơ bản",
+      "durationMinutes": 15,
+      "minPassPct": 70,
+      "readingPassages": [
+        {
+          "id": "cefr_cap_a2_r1",
+          "title": "Cycling Tour Around Hoi An",
+          "topic": "A2 · Travel & Experiences",
+          "text": "Last month, my cousin Tuan and I joined a half-day bicycle tour in Hoi An. We met our friendly local guide, Hung, at seven thirty because the morning sun was cool and soft. First, we rode past green rice fields where farmers were watering young plants. Around ten o'clock, we stopped at a pottery village to try shaping small clay bowls by hand. Mine looked a bit uneven, yet the artist smiled and baked it for me to take home as a souvenir.",
+          "questions": [
+            {
+              "id": "cefr_cap_a2_rq1",
+              "stem": "Why did the bicycle group start early at 7:30 a.m.?",
+              "options": ["Bikes were cheaper before eight", "The morning weather was cool", "The pottery shop closed at nine", "Tuan had to catch a flight"],
+              "answerIndex": 1,
+              "explanationVi": "Đoạn văn viết 'because the morning sun was cool and soft'."
+            },
+            {
+              "id": "cefr_cap_a2_rq2",
+              "stem": "What did the riders see first along the route?",
+              "options": ["Tall shopping malls", "Farmers watering green rice fields", "Fishing boats in a harbor", "Old stone bridges"],
+              "answerIndex": 1,
+              "explanationVi": "'First, we rode past green rice fields where farmers were watering young plants'."
+            },
+            {
+              "id": "cefr_cap_a2_rq3",
+              "stem": "What activity did they try around ten o'clock?",
+              "options": ["Cooking noodle soup", "Making small clay bowls", "Painting wooden lanterns", "Buying bamboo hats"],
+              "answerIndex": 1,
+              "explanationVi": "'we stopped at a pottery village to try shaping small clay bowls by hand'."
+            },
+            {
+              "id": "cefr_cap_a2_rq4",
+              "stem": "How did the local artist react to the writer's uneven bowl?",
+              "options": ["He asked the writer to pay twice", "He smiled and baked it as a souvenir", "He threw it back into clay", "He gave a plastic cup instead"],
+              "answerIndex": 1,
+              "explanationVi": "'the artist smiled and baked it for me to take home as a souvenir'."
+            }
+          ]
+        },
+        {
+          "id": "cefr_cap_a2_r2",
+          "title": "Neighborhood Repair Cafe",
+          "topic": "A2 · Community Living",
+          "text": "Once a month, volunteers open a free Repair Cafe inside the Ward 4 community hall. Residents bring broken toasters, torn jackets, or wobbly wooden chairs instead of throwing them away. Skilled neighbors sit beside owners and teach them step by step how to sew a button or replace a loose plug safely. Last Saturday alone, forty-two household items were saved from the trash, while people shared homemade cakes and tea.",
+          "questions": [
+            {
+              "id": "cefr_cap_a2_rq5",
+              "stem": "How often does the Repair Cafe open?",
+              "options": ["Every weekend", "Once a month", "Twice a week", "Once a year"],
+              "answerIndex": 1,
+              "explanationVi": "Mở đầu viết 'Once a month, volunteers open a free Repair Cafe'."
+            },
+            {
+              "id": "cefr_cap_a2_rq6",
+              "stem": "What makes the Repair Cafe special for visitors?",
+              "options": ["Volunteers teach owners how to fix items themselves", "Shoppers must buy new chairs first", "Only bicycles are accepted", "Doctors check blood pressure"],
+              "answerIndex": 0,
+              "explanationVi": "'teach them step by step how to sew a button or replace a loose plug'."
+            },
+            {
+              "id": "cefr_cap_a2_rq7",
+              "stem": "How many items were saved last Saturday?",
+              "options": ["Fourteen", "Twenty-four", "Forty-two", "One hundred"],
+              "answerIndex": 2,
+              "explanationVi": "'Last Saturday alone, forty-two household items were saved from the trash'."
+            },
+            {
+              "id": "cefr_cap_a2_rq8",
+              "stem": "What is the main goal of this community project?",
+              "options": ["Selling expensive tools", "Reducing waste and sharing practical skills", "Building a new coffee chain", "Cleaning river bridges"],
+              "answerIndex": 1,
+              "explanationVi": "Dự án hướng tới việc sửa đồ thay vì vứt đi (giảm rác) và chia sẻ kỹ năng cho hàng xóm."
+            }
+          ]
+        }
+      ],
+      "useOfEnglish": [
+        {
+          "id": "cefr_cap_a2_u1",
+          "stem": "We missed the first ferry because we ______ at the pier ten minutes late.",
+          "options": ["arrive", "arrived", "were arriving", "will arrive"],
+          "answerIndex": 1,
+          "explanationVi": "Kể lại sự việc đã xảy ra và kết thúc trong quá khứ ('missed') dùng Quá khứ đơn 'arrived'."
+        },
+        {
+          "id": "cefr_cap_a2_u2",
+          "stem": "Taking the express train is ______ than riding a slow coach in heavy rain.",
+          "options": ["comfortable", "more comfortable", "most comfortable", "as comfortable"],
+          "answerIndex": 1,
+          "explanationVi": "So sánh hơn với tính từ dài 'comfortable' có từ 'than' dùng 'more comfortable'."
+        },
+        {
+          "id": "cefr_cap_a2_u3",
+          "stem": "Please remember ______ your passport before leaving for the airport tonight.",
+          "options": ["pack", "packing", "to pack", "packed"],
+          "answerIndex": 2,
+          "explanationVi": "'remember + to V' diễn tả nhắc nhở nhớ phải làm việc sắp tới ('hãy nhớ mang theo/đóng gói')."
+        },
+        {
+          "id": "cefr_cap_a2_u4",
+          "stem": "Have you ever ______ Thai green curry? — Yes, I tried it twice in Bangkok.",
+          "options": ["eat", "ate", "eaten", "eating"],
+          "answerIndex": 2,
+          "explanationVi": "Thì Hiện tại hoàn thành hỏi trải nghiệm 'Have you ever + V3' -> 'eaten'."
+        },
+        {
+          "id": "cefr_cap_a2_u5",
+          "stem": "The concert hall was quite crowded, ______ we still found two seats near the front.",
+          "options": ["but", "because", "if", "until"],
+          "answerIndex": 0,
+          "explanationVi": "Hai vế tương phản ('đông đúc' nhưng 'vẫn tìm được 2 chỗ') nối bằng 'but'."
+        },
+        {
+          "id": "cefr_cap_a2_u6",
+          "stem": "I need to ______ a doctor's appointment for Friday morning because of my toothache.",
+          "options": ["do", "make", "give", "say"],
+          "answerIndex": 1,
+          "explanationVi": "Collocation chuẩn: 'make an appointment' (đặt lịch hẹn)."
+        }
+      ],
+      "listening": {
+        "title": "Hội thoại A2: Hỏi thông tin lớp bơi buổi tối",
+        "scriptLines": [
+          "Receptionist: Good evening, City Sports Center. How may I help you?",
+          "Minh: Hello! I want to join the beginner swimming class next week.",
+          "Receptionist: Great. Beginner classes run on Tuesday and Thursday evenings from six thirty to seven thirty.",
+          "Minh: That suits my work schedule. Do I need to bring my own swimming goggles?",
+          "Receptionist: Yes, please bring goggles and a towel. Swim caps are provided free at reception, and the monthly fee is five hundred thousand dong."
+        ],
+        "questions": [
+          {
+            "id": "cefr_cap_a2_lq1",
+            "stem": "Which swimming level does Minh want to join?",
+            "options": ["Advanced racing", "Beginner class", "Children's group", "Weekend diving"],
+            "answerIndex": 1,
+            "explanationVi": "Minh hỏi đăng ký 'the beginner swimming class'."
+          },
+          {
+            "id": "cefr_cap_a2_lq2",
+            "stem": "On which days are the beginner classes held?",
+            "options": ["Monday and Wednesday", "Tuesday and Thursday", "Friday and Saturday", "Every Sunday"],
+            "answerIndex": 1,
+            "explanationVi": "'on Tuesday and Thursday evenings'."
+          },
+          {
+            "id": "cefr_cap_a2_lq3",
+            "stem": "What item is given free at the reception desk?",
+            "options": ["Swimming goggles", "A bath towel", "A swim cap", "Running shoes"],
+            "answerIndex": 2,
+            "explanationVi": "'Swim caps are provided free at reception'."
+          },
+          {
+            "id": "cefr_cap_a2_lq4",
+            "stem": "How much is the monthly course fee?",
+            "options": ["300,000 dong", "450,000 dong", "500,000 dong", "750,000 dong"],
+            "answerIndex": 2,
+            "explanationVi": "'the monthly fee is five hundred thousand dong'."
+          }
+        ]
+      }
+    },
+    "B1": {
+      "level": "B1",
+      "stageNum": 3,
+      "title": "Capstone CEFR B1 · Độc lập Xử lý Tình huống & Đọc hiểu",
+      "durationMinutes": 15,
+      "minPassPct": 75,
+      "readingPassages": [
+        {
+          "id": "cefr_cap_b1_r1",
+          "title": "Why Short Walking Breaks Boost Afternoon Focus",
+          "topic": "B1 · Health & Productivity",
+          "text": "Many office workers drink a second or third cup of coffee after lunch when their concentration drops, yet sleep specialists caution that caffeine taken after two o'clock can disturb deep rest hours later. A recent university trial compared employees who stayed seated with those who walked briskly outdoors for twelve minutes every afternoon. Interestingly, the walking group completed afternoon editing tasks with fewer errors and reported calmer moods without relying on extra caffeine.",
+          "questions": [
+            {
+              "id": "cefr_cap_b1_rq1",
+              "stem": "Why do sleep specialists warn against drinking coffee after 2:00 p.m.?",
+              "options": ["It slows down digestion immediately", "It can interfere with deep sleep at night", "It causes morning headaches", "It raises midday hunger"],
+              "answerIndex": 1,
+              "explanationVi": "Đoạn văn nêu 'caffeine taken after two o'clock can disturb deep rest hours later'."
+            },
+            {
+              "id": "cefr_cap_b1_rq2",
+              "stem": "How long were the outdoor walking breaks in the trial?",
+              "options": ["Five minutes", "Twelve minutes", "Thirty minutes", "Forty-five minutes"],
+              "answerIndex": 1,
+              "explanationVi": "'walked briskly outdoors for twelve minutes every afternoon'."
+            },
+            {
+              "id": "cefr_cap_b1_rq3",
+              "stem": "What outcome did the walking group achieve?",
+              "options": ["They finished editing with fewer mistakes", "They drank twice as much coffee", "They skipped lunch completely", "They left work two hours early"],
+              "answerIndex": 0,
+              "explanationVi": "'completed afternoon editing tasks with fewer errors and reported calmer moods'."
+            },
+            {
+              "id": "cefr_cap_b1_rq4",
+              "stem": "What is the writer's main takeaway?",
+              "options": ["Coffee should be banned at offices", "Brief movement refreshes focus more safely than late caffeine", "Working outdoors is impossible in cities", "Afternoon tasks require longer meetings"],
+              "answerIndex": 1,
+              "explanationVi": "Thông điệp chính: vận động ngắn giúp lấy lại tập trung hiệu quả và an toàn hơn nạp thêm caffeine buổi chiều."
+            }
+          ]
+        },
+        {
+          "id": "cefr_cap_b1_r2",
+          "title": "Public Book-Sharing Cabinets in Metro Stations",
+          "topic": "B1 · Society & Culture",
+          "text": "To encourage reading during daily commutes, several Asian transit authorities have installed glass book cabinets near subway exits. Any passenger may take a novel home for free and leave a finished book behind on the shelf. Critics initially doubted the system would survive, predicting empty shelves within weeks. Six months later, however, local volunteers say donations arrive slightly faster than pickups, turning lonely waiting areas into lively community corners.",
+          "questions": [
+            {
+              "id": "cefr_cap_b1_rq5",
+              "stem": "How does the subway book cabinet system work?",
+              "options": ["Passengers scan a paid membership card", "Travelers take a book free and return or share another later", "Only library staff may touch the shelves", "Books must be read inside the station only"],
+              "answerIndex": 1,
+              "explanationVi": "'Any passenger may take a novel home for free and leave a finished book behind'."
+            },
+            {
+              "id": "cefr_cap_b1_rq6",
+              "stem": "What did critics expect when the project started?",
+              "options": ["Trains would run late", "The shelves would soon become empty", "Paper prices would triple", "Commuters would ignore stations"],
+              "answerIndex": 1,
+              "explanationVi": "'predicting empty shelves within weeks'."
+            },
+            {
+              "id": "cefr_cap_b1_rq7",
+              "stem": "What happened after six months according to volunteers?",
+              "options": ["The cabinets were removed", "Donations slightly outnumbered pickups", "Only textbooks remained", "Stations charged a small fine"],
+              "answerIndex": 1,
+              "explanationVi": "'donations arrive slightly faster than pickups'."
+            },
+            {
+              "id": "cefr_cap_b1_rq8",
+              "stem": "How has the initiative changed station platforms?",
+              "options": ["Platforms became noisier than markets", "Waiting areas turned into friendlier community spaces", "Ticket queues grew twice as long", "Staff banned backpacks near exits"],
+              "answerIndex": 1,
+              "explanationVi": "'turning lonely waiting areas into lively community corners'."
+            }
+          ]
+        }
+      ],
+      "useOfEnglish": [
+        {
+          "id": "cefr_cap_b1_u1",
+          "stem": "By the time our coach arrived at the stadium, the warm-up session ______ already started.",
+          "options": ["has", "had", "was", "would"],
+          "answerIndex": 1,
+          "explanationVi": "Hành động xảy ra trước một mốc quá khứ ('arrived') dùng Quá khứ hoàn thành 'had + P2'."
+        },
+        {
+          "id": "cefr_cap_b1_u2",
+          "stem": "If we book the mountain cabin a month in advance, we ______ get a 20% early-bird discount.",
+          "options": ["will", "would", "did", "had"],
+          "answerIndex": 0,
+          "explanationVi": "Điều kiện loại 1 diễn tả khả năng có thật ở hiện tại/tương lai: If + Hiện tại đơn, S + will + V."
+        },
+        {
+          "id": "cefr_cap_b1_u3",
+          "stem": "She is really looking forward ______ her architecture degree in Kyoto next autumn.",
+          "options": ["start", "starting", "to start", "to starting"],
+          "answerIndex": 3,
+          "explanationVi": "Cấu trúc cố định 'look forward to + V-ing' (mong chờ điều gì)."
+        },
+        {
+          "id": "cefr_cap_b1_u4",
+          "stem": "The documentary ______ we watched in geography class explained how coral reefs recover.",
+          "options": ["who", "whose", "which", "where"],
+          "answerIndex": 2,
+          "explanationVi": "Đại từ quan hệ thay cho danh từ chỉ vật 'documentary' đóng vai trò tân ngữ là 'which'."
+        },
+        {
+          "id": "cefr_cap_b1_u5",
+          "stem": "Although the hiking trail looked steep on the map, it was ______ easier than we expected.",
+          "options": ["considerably", "considerable", "considering", "consider"],
+          "answerIndex": 0,
+          "explanationVi": "Trạng từ mức độ 'considerably' bổ nghĩa cho tính từ so sánh hơn 'easier'."
+        },
+        {
+          "id": "cefr_cap_b1_u6",
+          "stem": "Could you turn the radio down? I need to ______ on finishing this lab report.",
+          "options": ["depend", "concentrate", "consist", "apologize"],
+          "answerIndex": 1,
+          "explanationVi": "'concentrate on + V-ing' nghĩa là tập trung vào làm việc gì."
+        }
+      ],
+      "listening": {
+        "title": "Hội thoại B1: Phản hồi dịch vụ sửa laptop",
+        "scriptLines": [
+          "Technician: Hi Hung, I just finished checking your laptop. The battery swells slightly when charging, which made the keyboard rise.",
+          "Hung: Oh, that explains why the spacebar felt stiff yesterday! Can you replace it before Wednesday?",
+          "Technician: Yes, we have an original battery in stock. Replacing it takes about two hours, and we will also clean the cooling fan for free.",
+          "Hung: Sounds fair. Please go ahead, and send me a text message as soon as it is ready."
+        ],
+        "questions": [
+          {
+            "id": "cefr_cap_b1_lq1",
+            "stem": "What caused Hung's laptop keyboard to feel stiff?",
+            "options": ["Spilled coffee under keys", "A slightly swollen battery", "A broken Wi-Fi card", "An outdated operating system"],
+            "answerIndex": 1,
+            "explanationVi": "'The battery swells slightly when charging, which made the keyboard rise'."
+          },
+          {
+            "id": "cefr_cap_b1_lq2",
+            "stem": "How long will the battery replacement take?",
+            "options": ["Thirty minutes", "About two hours", "Until next Friday", "Four full days"],
+            "answerIndex": 1,
+            "explanationVi": "'Replacing it takes about two hours'."
+          },
+          {
+            "id": "cefr_cap_b1_lq3",
+            "stem": "What extra service will the shop do free of charge?",
+            "options": ["Upgrade memory", "Install antivirus software", "Clean the cooling fan", "Provide a laptop bag"],
+            "answerIndex": 2,
+            "explanationVi": "'we will also clean the cooling fan for free'."
+          },
+          {
+            "id": "cefr_cap_b1_lq4",
+            "stem": "How should the technician contact Hung when finished?",
+            "options": ["Call his landline", "Send a text message", "Mail an invoice", "Email his office"],
+            "answerIndex": 1,
+            "explanationVi": "Hùng dặn 'send me a text message as soon as it is ready'."
+          }
+        ]
+      }
+    },
+    "B2": {
+      "level": "B2",
+      "stageNum": 4,
+      "title": "Capstone CEFR B2 · Phân tích Phản biện & Ngôn ngữ Nghề nghiệp",
+      "durationMinutes": 15,
+      "minPassPct": 75,
+      "readingPassages": [
+        {
+          "id": "cefr_cap_b2_r1",
+          "title": "The Hidden Cost of Constant Task Switching",
+          "topic": "B2 · Cognitive Psychology",
+          "text": "Digital workplaces reward rapid responsiveness, yet cognitive scientists highlight an expensive mental tax known as attention residue. Whenever an employee interrupts spreadsheet analysis to skim an urgent chat notification, part of their working memory remains anchored to that message for up to twenty minutes after returning to the original file. Consequently, teams that batch message checks into predictable windows frequently outperform peers who leave alerts pinging all day, even when both groups log identical hours.",
+          "questions": [
+            {
+              "id": "cefr_cap_b2_rq1",
+              "stem": "What does 'attention residue' refer to in the passage?",
+              "options": ["Eye strain caused by bright monitors", "Mental focus lingering on an earlier interruption after switching back", "Files accidentally deleted during backups", "Fatigue from working overtime"],
+              "answerIndex": 1,
+              "explanationVi": "Đoạn văn giải thích trí nhớ làm việc vẫn còn neo vào tin nhắn vừa lướt suốt nhiều phút sau khi quay lại việc chính."
+            },
+            {
+              "id": "cefr_cap_b2_rq2",
+              "stem": "How long can focus suffer after checking a single interruption?",
+              "options": ["For barely ten seconds", "For up to twenty minutes", "Only until lunch", "For an entire week"],
+              "answerIndex": 1,
+              "explanationVi": "'remains anchored to that message for up to twenty minutes'."
+            },
+            {
+              "id": "cefr_cap_b2_rq3",
+              "stem": "Which work habit tends to yield stronger output?",
+              "options": ["Checking chat notifications in scheduled batches", "Keeping audio alerts loud at every desk", "Doubling daily meeting length", "Opening ten browser tabs simultaneously"],
+              "answerIndex": 0,
+              "explanationVi": "'teams that batch message checks into predictable windows frequently outperform peers'."
+            },
+            {
+              "id": "cefr_cap_b2_rq4",
+              "stem": "What comparison strengthens the author's conclusion?",
+              "options": ["Smaller desks save electricity", "Batching teams achieve more even while logging the same total hours", "Remote workers use faster laptops", "Managers write shorter emails"],
+              "answerIndex": 1,
+              "explanationVi": "Hai nhóm làm cùng số giờ ('log identical hours') nhưng nhóm gom khung kiểm tra tin nhắn lại đạt hiệu suất cao hơn."
+            }
+          ]
+        },
+        {
+          "id": "cefr_cap_b2_r2",
+          "title": "Sponge Cities & Urban Heat Adaptation",
+          "topic": "B2 · Environment & Urban Planning",
+          "text": "Traditional urban drainage treats rainwater as a nuisance to channel rapidly into concrete pipes—an approach that overwhelms rivers during cloudbursts while leaving soils parched in dry spells. By contrast, sponge-city designs replace impervious asphalt with porous pavements, sunken bioswales, and restored wetlands. Not only do these features slow peak runoff and replenish groundwater, they also cool summer neighborhoods noticeably through natural evaporation.",
+          "questions": [
+            {
+              "id": "cefr_cap_b2_rq5",
+              "stem": "What double drawback does traditional concrete drainage create?",
+              "options": ["It floods rivers in heavy storms yet leaves ground dry afterward", "It blocks bicycle paths and street lights", "It raises subway noise during winter", "It prevents wind flow near harbors"],
+              "answerIndex": 0,
+              "explanationVi": "'overwhelms rivers during cloudbursts while leaving soils parched in dry spells'."
+            },
+            {
+              "id": "cefr_cap_b2_rq6",
+              "stem": "In this context, what does 'impervious' most likely mean?",
+              "options": ["Inexpensive to pave", "Not allowing water to pass through", "Covered in bright paint", "Built exclusively underground"],
+              "answerIndex": 1,
+              "explanationVi": "'impervious asphalt' đối lập với 'porous pavements' (bề mặt thấm nước), nên mang nghĩa không thấm nước."
+            },
+            {
+              "id": "cefr_cap_b2_rq7",
+              "stem": "Besides flood control, what benefit do sponge-city wetlands provide?",
+              "options": ["Cheaper subway tickets", "Replenishing groundwater and cooling hot streets", "Eliminating street cleaning altogether", "Generating hydroelectricity for factories"],
+              "answerIndex": 1,
+              "explanationVi": "'replenish groundwater' và 'cool summer neighborhoods noticeably through natural evaporation'."
+            },
+            {
+              "id": "cefr_cap_b2_rq8",
+              "stem": "What is the author's attitude toward sponge-city infrastructure?",
+              "options": ["Dismissive of its costs", "Constructively supportive based on multi-benefit outcomes", "Doubtful that rainfall varies", "Indifferent to urban heat"],
+              "answerIndex": 1,
+              "explanationVi": "Tác giả đánh giá tích cực thông qua chuỗi lợi ích kép chống ngập, bổ sung nước ngầm và làm mát đô thị."
+            }
+          ]
+        }
+      ],
+      "useOfEnglish": [
+        {
+          "id": "cefr_cap_b2_u1",
+          "stem": "Rarely ______ such unanimous agreement among competing logistics providers.",
+          "options": ["we have witnessed", "have we witnessed", "we witnessed", "did we witnessed"],
+          "answerIndex": 1,
+          "explanationVi": "Trạng từ phủ định 'Rarely' đứng đầu câu đòi hỏi đảo ngữ: Rarely + have/has + S + V3."
+        },
+        {
+          "id": "cefr_cap_b2_u2",
+          "stem": "The regional branch decided to ______ the outdated billing software with an automated cloud platform.",
+          "options": ["phase out", "turn into", "bring about", "look up to"],
+          "answerIndex": 0,
+          "explanationVi": "'phase out' nghĩa là loại bỏ dần phần mềm/quy trình lỗi thời."
+        },
+        {
+          "id": "cefr_cap_b2_u3",
+          "stem": "Had the engineering team tested the valve under sub-zero pressure, the leak ______ prevented.",
+          "options": ["would have been", "will be", "has been", "was"],
+          "answerIndex": 0,
+          "explanationVi": "Đảo ngữ điều kiện loại 3 bị động: Had + S + P2, S + would have been + P2."
+        },
+        {
+          "id": "cefr_cap_b2_u4",
+          "stem": "Auditors flagged a sharp ______ between the warehouse ledger and the physical pallet count.",
+          "options": ["discrepancy", "harmony", "compliment", "generosity"],
+          "answerIndex": 0,
+          "explanationVi": "'discrepancy' (sự sai lệch, chênh lệch số liệu) khớp ngữ cảnh kiểm toán."
+        },
+        {
+          "id": "cefr_cap_b2_u5",
+          "stem": "Despite ______ tight deadlines, the translation crew refused to compromise on terminology accuracy.",
+          "options": ["facing", "to face", "faced", "face"],
+          "answerIndex": 0,
+          "explanationVi": "Giới từ 'Despite' theo sau bởi danh từ hoặc V-ing ('Despite facing...')."
+        },
+        {
+          "id": "cefr_cap_b2_u6",
+          "stem": "The proposal is financially sound; ______, we still need legal clearance before signing.",
+          "options": ["nonetheless", "for instance", "therefore", "as a result"],
+          "answerIndex": 0,
+          "explanationVi": "'nonetheless' (tuy nhiên / dù vậy) nối ý nhượng bộ chuyển sang điều kiện pháp lý còn thiếu."
+        }
+      ],
+      "listening": {
+        "title": "Thảo luận B2: Chiến lược giữ chân người dùng SaaS",
+        "scriptLines": [
+          "Elena: Our Q2 campaign doubled free-trial sign-ups, so marketing metrics initially looked fantastic.",
+          "David: True, yet digging into week-four retention shows sixty percent of users drop off before configuring their first dashboard.",
+          "Elena: That discrepancy suggests our onboarding checklist asks for too many manual imports on day one.",
+          "David: Exactly. If we launch a two-minute interactive template, new teams will see real value immediately instead of abandoning setup."
+        ],
+        "questions": [
+          {
+            "id": "cefr_cap_b2_lq1",
+            "stem": "Why did Q2 campaign metrics look strong on the surface?",
+            "options": ["Paid upgrades tripled", "Free-trial sign-ups doubled", "Support tickets fell to zero", "Competitors closed down"],
+            "answerIndex": 1,
+            "explanationVi": "Elena nói 'Our Q2 campaign doubled free-trial sign-ups'."
+          },
+          {
+            "id": "cefr_cap_b2_lq2",
+            "stem": "What hidden problem did David discover in week-four data?",
+            "options": ["Server speeds halved", "Sixty percent left before setting up their first dashboard", "Invoices arrived late", "Users forgot passwords"],
+            "answerIndex": 1,
+            "explanationVi": "'sixty percent of users drop off before configuring their first dashboard'."
+          },
+          {
+            "id": "cefr_cap_b2_lq3",
+            "stem": "What flaw do they blame for early user drop-off?",
+            "options": ["Too many manual imports required on day one", "Missing dark-mode colors", "High subscription prices", "Short password limits"],
+            "answerIndex": 0,
+            "explanationVi": "'our onboarding checklist asks for too many manual imports on day one'."
+          },
+          {
+            "id": "cefr_cap_b2_lq4",
+            "stem": "What solution does David propose?",
+            "options": ["A longer PDF manual", "A two-minute interactive template", "Weekly phone interviews", "Removing free trials"],
+            "answerIndex": 1,
+            "explanationVi": "David đề xuất 'launch a two-minute interactive template'."
+          }
+        ]
+      }
+    },
+    "C1": {
+      "level": "C1",
+      "stageNum": 5,
+      "title": "Capstone CEFR C1 · Học thuật Chuyên sâu & Sắc thái Lập luận",
+      "durationMinutes": 15,
+      "minPassPct": 80,
+      "readingPassages": [
+        {
+          "id": "cefr_cap_c1_r1",
+          "title": "Goodhart's Law in Modern Performance Metrics",
+          "topic": "C1 · Management & Economics",
+          "text": "Economist Charles Goodhart famously observed that when a proxy measure becomes an institutional target, it ceases to be a reliable measure. Hospital dashboards illustrate this paradox vividly: when administrators penalized emergency wards solely for wait times exceeding four hours, several clinics met the benchmark by delaying ambulance unloading until bays were ready—improving headline compliance while silently degrading patient safety. Robust governance therefore pairs quantitative indicators with qualitative audits so staff optimize genuine outcomes rather than cosmetic scores.",
+          "questions": [
+            {
+              "id": "cefr_cap_c1_rq1",
+              "stem": "What core mechanism defines Goodhart's Law according to the passage?",
+              "options": ["Staff ignore targets unless bonuses rise", "A proxy indicator loses reliability once turned into a strict target", "Statistical software undercounts emergency admissions", "Qualitative surveys always contradict numerical budgets"],
+              "answerIndex": 1,
+              "explanationVi": "Câu mở đầu khẳng định 'when a proxy measure becomes an institutional target, it ceases to be a reliable measure'."
+            },
+            {
+              "id": "cefr_cap_c1_rq2",
+              "stem": "How did some clinics technically satisfy the four-hour wait rule?",
+              "options": ["By hiring twice as many surgeons", "By keeping patients waiting inside ambulances before formal admission", "By closing emergency rooms overnight", "By abolishing computer records"],
+              "answerIndex": 1,
+              "explanationVi": "'delaying ambulance unloading until bays were ready' giúp đẹp chỉ số thời gian chờ trên giấy."
+            },
+            {
+              "id": "cefr_cap_c1_rq3",
+              "stem": "What does 'cosmetic scores' imply in the final sentence?",
+              "options": ["Skin-care clinic ratings", "Superficially attractive metrics that mask real problems", "Low-cost survey forms", "Seasonal hiring targets"],
+              "answerIndex": 1,
+              "explanationVi": "'cosmetic scores' chỉ các con số đẹp bề mặt nhưng che lấp thực chất an toàn bệnh nhân."
+            },
+            {
+              "id": "cefr_cap_c1_rq4",
+              "stem": "What safeguard does the author recommend?",
+              "options": ["Combining numerical KPIs with qualitative audits", "Eliminating all quantitative metrics immediately", "Replacing hospital directors yearly", "Outsourcing ambulance dispatch"],
+              "answerIndex": 0,
+              "explanationVi": "'pairs quantitative indicators with qualitative audits'."
+            }
+          ]
+        },
+        {
+          "id": "cefr_cap_c1_r2",
+          "title": "Precision Fermentation & Land-Use Efficiency",
+          "topic": "C1 · Biotechnology & Climate",
+          "text": "While plant-based milk alternatives have gained mainstream shelf space, replicating the stretchy melt of dairy cheese has remained chemically elusive without casein proteins. Precision fermentation tackles this bottleneck by programming harmless microbes inside steel bioreactors to synthesize identical casein molecules without livestock pastures. Still, energy analysts stress that scaling bioreactors profitably hinges on cheap renewable electricity; otherwise, factory emissions could offset much of the agricultural land savings.",
+          "questions": [
+            {
+              "id": "cefr_cap_c1_rq5",
+              "stem": "Why has plant-based cheese struggled to mimic traditional melted cheese?",
+              "options": ["Consumers dislike steel packaging", "It lacks casein proteins needed for dairy-like melt", "Microbes contaminate soy milk rapidly", "Supermarkets refuse chilled shelves"],
+              "answerIndex": 1,
+              "explanationVi": "'replicating the stretchy melt of dairy cheese has remained chemically elusive without casein proteins'."
+            },
+            {
+              "id": "cefr_cap_c1_rq6",
+              "stem": "How does precision fermentation produce casein?",
+              "options": ["By extracting grass nutrients directly", "By using programmed microbes inside bioreactors", "By freezing almond oil at high pressure", "By cross-breeding mountain goats"],
+              "answerIndex": 1,
+              "explanationVi": "'programming harmless microbes inside steel bioreactors to synthesize identical casein molecules'."
+            },
+            {
+              "id": "cefr_cap_c1_rq7",
+              "stem": "What caveat do energy analysts raise?",
+              "options": ["Microbes grow too slowly in summer", "High fossil-fuel power demand in factories could negate land-use climate gains", "Dairy farmers refuse to sell steel tanks", "Cheese consumers reject identical proteins"],
+              "answerIndex": 1,
+              "explanationVi": "'factory emissions could offset much of the agricultural land savings' nếu thiếu điện tái tạo giá rẻ."
+            },
+            {
+              "id": "cefr_cap_c1_rq8",
+              "stem": "What is the author's tone across the passage?",
+              "options": ["Uncritically celebratory", "Balanced and analytically cautious", "Hostile toward food science", "Satirical"],
+              "answerIndex": 1,
+              "explanationVi": "Văn phong cân bằng: trình bày bước đột phá công nghệ và nhấn mạnh điều kiện ràng buộc về năng lượng."
+            }
+          ]
+        }
+      ],
+      "useOfEnglish": [
+        {
+          "id": "cefr_cap_c1_u1",
+          "stem": "Scarcely ______ the treaty been ratified when cross-border tariffs began to unwind.",
+          "options": ["has", "had", "was", "did"],
+          "answerIndex": 1,
+          "explanationVi": "Cấu trúc đảo ngữ tương quan: 'Scarcely + had + S + P2 + when + S + V(quá khứ đơn)'."
+        },
+        {
+          "id": "cefr_cap_c1_u2",
+          "stem": "The committee's findings were compelling, ______ somewhat constrained by the three-year observation window.",
+          "options": ["albeit", "inasmuch", "lest", "whereby"],
+          "answerIndex": 0,
+          "explanationVi": "'albeit' (= mặc dù/tuy rằng) gọn gàng trước cụm phân từ/tính từ rút gọn ('albeit somewhat constrained...')."
+        },
+        {
+          "id": "cefr_cap_c1_u3",
+          "stem": "Analysts warned against reading too much into a single quarter's spike, calling it a temporary ______ rather than a structural shift.",
+          "options": ["anomaly", "consensus", "incentive", "doctrine"],
+          "answerIndex": 0,
+          "explanationVi": "'anomaly' (hiện tượng bất thường/dị biệt nhất thời) đối lập với 'structural shift' (chuyển dịch mang tính cấu trúc)."
+        },
+        {
+          "id": "cefr_cap_c1_u4",
+          "stem": "Had investors ______ the liquidity crunch earlier, the mid-year sell-off might have been far milder.",
+          "options": ["foreseen", "foresee", "foreseeing", "to foresee"],
+          "answerIndex": 0,
+          "explanationVi": "Đảo ngữ điều kiện loại 3: 'Had + S + V3' -> 'foreseen'."
+        },
+        {
+          "id": "cefr_cap_c1_u5",
+          "stem": "The monograph reconciles seemingly ______ archival accounts into a remarkably coherent timeline.",
+          "options": ["disparate", "redundant", "lenient", "placid"],
+          "answerIndex": 0,
+          "explanationVi": "'disparate' (rời rạc, khác biệt hoàn toàn) đối lập với 'coherent timeline'."
+        },
+        {
+          "id": "cefr_cap_c1_u6",
+          "stem": "Central banks tightened reserve rules ______ sudden capital flight unsettle smaller lenders.",
+          "options": ["lest", "provided", "whereas", "unless"],
+          "answerIndex": 0,
+          "explanationVi": "'lest + S + (should) V nguyên mẫu' nghĩa là 'vì e rằng / để tránh việc...'."
+        }
+      ],
+      "listening": {
+        "title": "Bài giảng C1: Phản xạ ngược & Thành kiến Xác nhận (Confirmation Bias)",
+        "scriptLines": [
+          "Lecturer: When designing policy pilots, we rarely notice how selectively we interpret ambiguous evidence.",
+          "Confirmation bias leads evaluators to scrutinize flawed methodology intensely only when results contradict their prior hypothesis.",
+          "Conversely, supportive figures sail past peer review with minimal skepticism.",
+          "One practical remedy is pre-registration: teams commit publicly to their analytical thresholds before unblinding trial outcomes."
+        ],
+        "questions": [
+          {
+            "id": "cefr_cap_c1_lq1",
+            "stem": "When do evaluators scrutinize methods most aggressively according to the lecturer?",
+            "options": ["When sample sizes are large", "When findings challenge their existing hypothesis", "Before data collection begins", "During budget approvals"],
+            "answerIndex": 1,
+            "explanationVi": "'only when results contradict their prior hypothesis'."
+          },
+          {
+            "id": "cefr_cap_c1_lq2",
+            "stem": "How are hypothesis-confirming numbers often treated?",
+            "options": ["They undergo stricter audits", "They pass review with little skepticism", "They are discarded automatically", "They trigger mandatory re-testing"],
+            "answerIndex": 1,
+            "explanationVi": "'supportive figures sail past peer review with minimal skepticism'."
+          },
+          {
+            "id": "cefr_cap_c1_lq3",
+            "stem": "What does 'pre-registration' require research teams to do?",
+            "options": ["Publish raw names of patients", "Commit publicly to success criteria before seeing unblinded results", "Rewrite hypotheses after publishing", "Pay external reviewers extra fees"],
+            "answerIndex": 1,
+            "explanationVi": "'commit publicly to their analytical thresholds before unblinding trial outcomes'."
+          },
+          {
+            "id": "cefr_cap_c1_lq4",
+            "stem": "What bias is the lecture primarily addressing?",
+            "options": ["Loss aversion", "Confirmation bias", "Survivorship bias", "Anchoring on prices"],
+            "answerIndex": 1,
+            "explanationVi": "Bài giảng xoay quanh 'Confirmation bias' trong nghiên cứu và đánh giá chính sách."
+          }
+        ]
+      }
+    },
+    "C2": {
+      "level": "C2",
+      "stageNum": 6,
+      "title": "Capstone CEFR C2 · Tinh thông Tu từ, Hàm ẩn & Diễn ngôn Học thuật",
+      "durationMinutes": 15,
+      "minPassPct": 80,
+      "readingPassages": [
+        {
+          "id": "cefr_cap_c2_r1",
+          "title": "Epistemic Humility in Algorithmic Governance",
+          "topic": "C2 · Philosophy & Technology",
+          "text": "The allure of predictive risk scoring lies in its promise to purge human caprice from institutional decisions—replacing fallible intuition with purportedly neutral arithmetic. Yet mathematical formalism often smuggles past value judgments inside seemingly objective weightings: deciding whether a false negative outweighs a false positive is inherently moral, not computational. Without institutional channels through which affected citizens can contest opaque thresholds, algorithmic impartiality risks hardening historical inequities beneath a veneer of scientific certitude.",
+          "questions": [
+            {
+              "id": "cefr_cap_c2_rq1",
+              "stem": "What paradox does the author expose in 'purportedly neutral arithmetic'?",
+              "options": ["Computers frequently miscalculate addition", "Statistical weightings embed hidden moral trade-offs disguised as pure objectivity", "Citizens prefer intuition over spreadsheets", "Algorithms require more electricity than courts"],
+              "answerIndex": 1,
+              "explanationVi": "Tác giả chỉ ra công thức toán vẫn gài các lựa chọn giá trị ('deciding whether a false negative outweighs a false positive is inherently moral')."
+            },
+            {
+              "id": "cefr_cap_c2_rq2",
+              "stem": "In this context, 'caprice' is closest in meaning to:",
+              "options": ["Consistent rigor", "Unpredictable whim or bias", "Statutory penalty", "Open deliberation"],
+              "answerIndex": 1,
+              "explanationVi": "'human caprice' đối lập với tính nhất quán mong muốn, mang nghĩa sự tùy hứng / thất thường của con người."
+            },
+            {
+              "id": "cefr_cap_c2_rq3",
+              "stem": "What danger arises when opaque scoring thresholds cannot be contested?",
+              "options": ["Software updates stall", "Existing social inequities solidify behind false scientific certainty", "Lawyers abandon public practice", "Data centers run out of storage"],
+              "answerIndex": 1,
+              "explanationVi": "'hardening historical inequities beneath a veneer of scientific certitude'."
+            },
+            {
+              "id": "cefr_cap_c2_rq4",
+              "stem": "What civic safeguard is implicitly essential to legitimate scoring systems?",
+              "options": ["Removing all statistical models", "Accessible appeal mechanisms allowing citizens to challenge thresholds", "Hiding source code permanently", "Increasing weighting decimals"],
+              "answerIndex": 1,
+              "explanationVi": "Cụm 'Without institutional channels through which affected citizens can contest opaque thresholds' hàm ý quyền khiếu nại và phản biện minh bạch là điều kiện tất yếu."
+            }
+          ]
+        },
+        {
+          "id": "cefr_cap_c2_r2",
+          "title": "Archival Silences and Historical Reconstruction",
+          "topic": "C2 · Historiography",
+          "text": "Novice historians are tempted to equate the surviving archive with the totality of past experience, forgetting that preservation itself is an artifact of power. Tax ledgers, royal decrees, and merchant charters endure precisely because literate elites possessed both the ink and the institutional continuity to safeguard them. Reconstructing the lives of itinerant laborers or coastal fisherfolk therefore demands reading official documents 'against the grain'—inferring suppressed agency from passing complaints, margin notes, and telling omissions.",
+          "questions": [
+            {
+              "id": "cefr_cap_c2_rq5",
+              "stem": "What misconception does the opening sentence warn novice historians against?",
+              "options": ["Writing overly long footnotes", "Assuming surviving documents represent the full breadth of historical reality", "Using digital scanners on old parchment", "Studying royal decrees in Latin"],
+              "answerIndex": 1,
+              "explanationVi": "'equate the surviving archive with the totality of past experience, forgetting that preservation itself is an artifact of power'."
+            },
+            {
+              "id": "cefr_cap_c2_rq6",
+              "stem": "Why are merchant charters and tax ledgers disproportionately preserved?",
+              "options": ["Paper merchants donated free ink", "Powerful literate groups had resources and institutions to maintain them", "Fishermen burned wooden boats", "Law courts banned private diaries"],
+              "answerIndex": 1,
+              "explanationVi": "'literate elites possessed both the ink and the institutional continuity to safeguard them'."
+            },
+            {
+              "id": "cefr_cap_c2_rq7",
+              "stem": "What does reading official texts 'against the grain' entail here?",
+              "options": ["Dismissing archives as complete fabrications", "Extracting hidden voices of marginalized groups from complaints and omissions", "Translating charters word for word into verse", "Destroying damaged tax registers"],
+              "answerIndex": 1,
+              "explanationVi": "Đoạn cuối giải thích rõ phương pháp suy luận vai trò bị che khuất từ 'passing complaints, margin notes, and telling omissions'."
+            },
+            {
+              "id": "cefr_cap_c2_rq8",
+              "stem": "Which phrase best captures 'telling omissions'?",
+              "options": ["Deliberate jokes in royal letters", "Revealing absences that signal what elites ignored or concealed", "Faded ink stains on maps", "Repeated dates in accounting books"],
+              "answerIndex": 1,
+              "explanationVi": "'telling omissions' là những khoảng trống/sự bỏ sót giàu ý nghĩa tố cáo điều tầng lớp cầm quyền bỏ qua hoặc che giấu."
+            }
+          ]
+        }
+      ],
+      "useOfEnglish": [
+        {
+          "id": "cefr_cap_c2_u1",
+          "stem": "Were the tribunal ______ the sealed depositions, the entire verdict would unravel within hours.",
+          "options": ["to unseal", "unsealed", "unsealing", "having unsealed"],
+          "answerIndex": 0,
+          "explanationVi": "Đảo ngữ điều kiện loại 2 giả định tương lai ít khả năng xảy ra: 'Were + S + to V'."
+        },
+        {
+          "id": "cefr_cap_c2_u2",
+          "stem": "The envoy's remarks were studiously ______, affording every faction enough ambiguity to claim victory.",
+          "options": ["equivocal", "strident", "trenchant", "exhaustive"],
+          "answerIndex": 0,
+          "explanationVi": "'equivocal' (nước đôi, đa nghĩa có chủ đích) khớp hoàn toàn với 'affording every faction enough ambiguity'."
+        },
+        {
+          "id": "cefr_cap_c2_u3",
+          "stem": "Far from ______ public anxiety, the minister's brisk dismissal only inflamed skepticism.",
+          "options": ["allaying", "exacerbating", "fomenting", "eliciting"],
+          "answerIndex": 0,
+          "explanationVi": "'Far from allaying anxiety' (chẳng những không làm dịu nỗi lo mà còn thổi bùng hoài nghi)."
+        },
+        {
+          "id": "cefr_cap_c2_u4",
+          "stem": "So ______ was the playwright's command of register that every line betrayed the speaker's class without exposition.",
+          "options": ["deft", "clumsy", "cursory", "turbulent"],
+          "answerIndex": 0,
+          "explanationVi": "Đảo ngữ với 'So + adj + be + S': 'deft' (tinh tế, điêu luyện)."
+        },
+        {
+          "id": "cefr_cap_c2_u5",
+          "stem": "To treat correlation as causation in observational cohorts is to commit a ______ error in epidemiology.",
+          "options": ["cardinal", "marginal", "venial", "fleeting"],
+          "answerIndex": 0,
+          "explanationVi": "'a cardinal error' (lỗi sai căn bản/nghiêm trọng nhất) là collocation chuẩn học thuật C2."
+        },
+        {
+          "id": "cefr_cap_c2_u6",
+          "stem": "Be that as it ______, the consortium refused to underwrite an untested deep-sea cable.",
+          "options": ["may", "shall", "could", "did"],
+          "answerIndex": 0,
+          "explanationVi": "Thành ngữ nhượng bộ cố định bậc C2: 'Be that as it may'."
+        }
+      ],
+      "listening": {
+        "title": "Chuyên đề C2: Kiến trúc Tu từ trong Phản biện Học thuật",
+        "scriptLines": [
+          "Speaker: Notice how seasoned essayists avoid straw-manning opposing schools of thought.",
+          "Instead, they adopt steel-manning: reconstructing the rival position in its most intellectually formidable form before introducing a decisive counterexample.",
+          "Paradoxically, granting maximum charitable weight to an opponent's premise makes the subsequent refutation far harder for readers to dismiss.",
+          "What looks like rhetorical generosity is, in fact, the sharpest form of analytical rigor."
+        ],
+        "questions": [
+          {
+            "id": "cefr_cap_c2_lq1",
+            "stem": "What does 'steel-manning' entail in the speaker's description?",
+            "options": ["Mocking weak phrasing in rival articles", "Formulating the opposing view in its strongest possible version before critiquing it", "Summarizing only statistical appendices", "Avoiding counterexamples altogether"],
+            "answerIndex": 1,
+            "explanationVi": "'reconstructing the rival position in its most intellectually formidable form before introducing a decisive counterexample'."
+          },
+          {
+            "id": "cefr_cap_c2_lq2",
+            "stem": "Why does the speaker consider this strategy paradoxical?",
+            "options": ["It lengthens bibliographies unnecessarily", "Strengthening an opponent's case ultimately makes the writer's own rebuttal more convincing", "Readers forget which side the essay supports", "Journal editors reject polite tone"],
+            "answerIndex": 1,
+            "explanationVi": "Nhượng bộ công bằng cho tiền đề đối phương lại khiến phản bác sau đó khó bị bác bỏ hơn."
+          },
+          {
+            "id": "cefr_cap_c2_lq3",
+            "stem": "How does the speaker characterize steel-manning at the close?",
+            "options": ["As wasted word count", "As rigorous analysis disguised as generosity", "As an outdated classical rule", "As suitable only for oral debates"],
+            "answerIndex": 1,
+            "explanationVi": "'What looks like rhetorical generosity is, in fact, the sharpest form of analytical rigor'."
+          },
+          {
+            "id": "cefr_cap_c2_lq4",
+            "stem": "Which practice do seasoned essayists deliberately reject?",
+            "options": ["Straw-manning weak caricatures", "Using counterexamples", "Testing rival premises", "Citing empirical data"],
+            "answerIndex": 0,
+            "explanationVi": "Câu đầu tiên nêu rõ 'avoid straw-manning opposing schools of thought'."
+          }
+        ]
+      }
+    }
+  }
+}

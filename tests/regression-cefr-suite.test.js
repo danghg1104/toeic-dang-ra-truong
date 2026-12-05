@@ -133,12 +133,13 @@ function makeSandbox({ hasSpeechRec = true, isIOS = false } = {}) {
   loadInto('js/speaking-writing-workstation.js', sandbox, code =>
     code.replace(
       'window.SpeakingWritingWorkstation = new SpeakingWritingStudio();',
-      'window.SpeakingWritingWorkstation = new SpeakingWritingStudio(); window.__SPEAKING_PROMPTS = SPEAKING_PROMPTS;'
+      'window.SpeakingWritingWorkstation = new SpeakingWritingStudio(); window.__SPEAKING_PROMPTS = SPEAKING_PROMPTS; window.__WRITING_PROMPTS = WRITING_PROMPTS;'
     )
   );
 
   const rpPrompts = sandbox.__SPEAKING_PROMPTS.filter(p => p.mode === 'roleplay');
-  assert.strictEqual(sandbox.__SPEAKING_PROMPTS.length, 48, 'Total speaking prompts = 48');
+  assert.strictEqual(sandbox.__SPEAKING_PROMPTS.length, 60, 'Total speaking prompts = 60 (10 per level)');
+  assert.strictEqual(sandbox.__WRITING_PROMPTS.length, 60, 'Total writing prompts = 60 (10 per level)');
   assert.strictEqual(rpPrompts.length, 12, 'Roleplay prompts = 12 (2 per level)');
 
   const sww = sandbox.SpeakingWritingWorkstation;
@@ -2365,6 +2366,39 @@ function makeSandbox({ hasSpeechRec = true, isIOS = false } = {}) {
     gBox.localStorage.removeItem(`roadmap_cefr_checks_${prevUid}`);
     gBox.localStorage.removeItem(rm._scopedKey('cefr_placement_result_v1'));
     gBox.localStorage.removeItem(rm._scopedKey('cefr_srs_wrong_bank_v1'));
+
+    // Stage E3 check: Independent CEFR Capstone bank (108 unique Qs A1-C2, 0 TOEIC overlap) & evaluation
+    const capBank = JSON.parse(fs.readFileSync(path.join(ROOT, 'assets/cefr/capstone_bank.json'), 'utf8'));
+    const seenCapIds = new Set();
+    ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'].forEach((lvl, idx) => {
+      const ex = capBank.exams?.[lvl];
+      assert(ex && ex.stageNum === idx + 1, `Stage E3: capstone_bank has exam for ${lvl}`);
+      assert.strictEqual((ex.readingPassages || []).length, 2, `Stage E3: ${lvl} has 2 CEFR reading passages`);
+      const rq = (ex.readingPassages || []).flatMap(p => p.questions || []);
+      const uq = ex.useOfEnglish || [];
+      const lq = ex.listening?.questions || [];
+      assert.strictEqual(rq.length, 8, `Stage E3: ${lvl} has 8 reading questions`);
+      assert.strictEqual(uq.length, 6, `Stage E3: ${lvl} has 6 useOfEnglish questions`);
+      assert.strictEqual(lq.length, 4, `Stage E3: ${lvl} has 4 listening questions`);
+      [...rq, ...uq, ...lq].forEach(q => {
+        assert(!seenCapIds.has(q.id), `Stage E3: unique capstone question id ${q.id}`);
+        seenCapIds.add(q.id);
+        assert(Array.isArray(q.options) && q.options.length === 4 && q.answerIndex >= 0 && q.answerIndex <= 3, `Stage E3: valid MCQ ${q.id}`);
+      });
+    });
+    assert.strictEqual(seenCapIds.size, 108, 'Stage E3: 108 total unique CEFR Capstone questions across A1-C2');
+
+    const b2Exam = capBank.exams.B2;
+    const b2AllQs = [...b2Exam.readingPassages.flatMap(p => p.questions), ...b2Exam.useOfEnglish, ...b2Exam.listening.questions];
+    const b2Ans = {};
+    b2AllQs.forEach((q, i) => { b2Ans[q.id] = i === 0 ? ((q.answerIndex + 1) % 4) : q.answerIndex; });
+    const capEval = rm.evaluateCefrCapstone(b2Exam, b2Ans);
+    assert.strictEqual(capEval.correct, 17);
+    assert.strictEqual(capEval.total, 18);
+    assert.strictEqual(capEval.sections.reading.correct, 7);
+    assert.strictEqual(capEval.sections.useOfEnglish.correct, 6);
+    assert.strictEqual(capEval.sections.listening.correct, 4);
+    assert.strictEqual(capEval.wrongItems.length, 1, 'Stage E3: evaluateCefrCapstone isolates wrong items for CEFR SRS');
 
     rm.resetTrackChoice();
     assert.strictEqual(rm.hasChosenTrack(), false, 'Stage 33: resetTrackChoice clears active track');

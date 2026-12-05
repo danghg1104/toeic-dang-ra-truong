@@ -27,11 +27,11 @@ const ASSETS_TO_CACHE = [
   '/js/vn-portfolio-3d.js?v=20261202_mlh_g21',
   '/js/dist/grammar.bundle.js?v=67b408cab4',
   '/js/dist/vocab-dict.bundle.js?v=11289f3857',
-  '/js/dist/listening-roadmap.bundle.js?v=1a5e594d7b',
+  '/js/dist/listening-roadmap.bundle.js?v=c0164b128b',
   '/js/dist/core-ui.bundle.js?v=814fa3fdd7',
   '/js/dist/app-shell.bundle.js?v=424bb12cae',
   '/js/local-writing-speaking-grader.js?v=20261205_toeic_sw_c2',
-  '/js/speaking-writing-workstation.js?v=20261205_toeic_sw_d2',
+  '/js/speaking-writing-workstation.js?v=20261205_cefr_sw_e3',
   '/js/reading-practice-independent.js?v=20261112_independent3'
 ];
 

@@ -303,6 +303,198 @@
             minWords: 150, targetMaxWords: 255,
             keywords: ['intergenerational', 'discount', 'irreversible', 'stewardship', 'nevertheless', 'thereby', 'asymmetry', 'mandate'],
             sample: 'Conventional cost-benefit frameworks routinely apply steep discount rates that render catastrophic risks fifty years hence negligible in present ledger terms. Built upon an acute political asymmetry—wherein living voters bear visible transition taxes while unborn citizens possess neither voice nor ballot—short electoral horizons encourage deferring structural adaptation. Nevertheless, tipping points in cryosphere loss and biodiversity collapse impose irreversible physical thresholds indifferent to fiscal accounting conventions. Only by embedding long-horizon stewardship mandates into constitutional fiscal rules can democratic societies prevent present convenience from foreclosing future livability.'
+        },
+        {
+            id: 'wr_a1_7', level: 'A1', category: 'Thời tiết & Trang phục',
+            title: 'Nhắn bạn mang áo khoác vì trời hôm nay có gió lạnh',
+            instruction: 'Viết 25–55 từ báo thời tiết buổi tối mát lạnh và dặn bạn mang áo ấm hoặc khăn.',
+            minWords: 25, targetMaxWords: 60,
+            keywords: ['cold', 'windy', 'evening', 'jacket', 'warm', 'rain', 'umbrella', 'today'],
+            sample: 'Hi An, the weather is quite cold and windy outside today. Please wear a warm jacket when you come to class this evening. Bring a small umbrella too because light rain may start after six o’clock.'
+        },
+        {
+            id: 'wr_a1_8', level: 'A1', category: 'Thú cưng & Chăm sóc',
+            title: 'Viết lời dặn hàng xóm cho mèo ăn giúp một ngày',
+            instruction: 'Viết 25–55 từ dặn giờ cho ăn, vị trí bát nước và số điện thoại liên hệ.',
+            minWords: 25, targetMaxWords: 60,
+            keywords: ['cat', 'food', 'water', 'bowl', 'morning', 'door', 'thank', 'call'],
+            sample: 'Hello Aunt Mai, please help me feed my small cat Mimi tomorrow morning. Her dry food is on the table near the kitchen door, and please fill her water bowl with fresh water. Call me if anything happens. Thank you!'
+        },
+        {
+            id: 'wr_a1_9', level: 'A1', category: 'Phương tiện & Đi lại',
+            title: 'Kể ngắn cách bạn đi làm hoặc đi học mỗi ngày',
+            instruction: 'Viết 3–5 câu đơn giản về phương tiện, thời gian mất bao lâu và lý do bạn thích nó.',
+            minWords: 25, targetMaxWords: 60,
+            keywords: ['ride', 'bus', 'station', 'twenty', 'minutes', 'early', 'listen', 'music'],
+            sample: 'Every weekday morning, I walk five minutes to the bus station near my home. The number 12 bus takes about twenty minutes to reach my office. I arrive early, listen to soft music, and read the news on the way.'
+        },
+        {
+            id: 'wr_a1_10', level: 'A1', category: 'Đồ thất lạc',
+            title: 'Viết tin nhắn ngắn hỏi quầy bảo vệ về chiếc ví bị quên',
+            instruction: 'Viết 25–55 từ mô tả màu sắc ví, phòng họp bỏ quên và số điện thoại nhận lại.',
+            minWords: 25, targetMaxWords: 60,
+            keywords: ['wallet', 'black', 'room', 'left', 'table', 'card', 'phone', 'please'],
+            sample: 'Hello Security Desk, I think I left my small black wallet on a chair in Room 102 after noon today. My student card is inside the front pocket. Please call me at 0901-234-567 if someone finds it. Thank you.'
+        },
+        {
+            id: 'wr_a2_7', level: 'A2', category: 'Phòng tập & Lịch hẹn',
+            title: 'Viết email hỏi đổi khung giờ lớp yoga buổi tối',
+            instruction: 'Viết 45–85 từ báo lịch tăng ca và xin chuyển sang lớp cuối tuần.',
+            minWords: 45, targetMaxWords: 90,
+            keywords: ['class', 'evening', 'work', 'change', 'saturday', 'schedule', 'member', 'confirm'],
+            sample: 'Dear Lotus Studio, I am a regular member in the Tuesday evening yoga class, but my office recently changed our shift hours until seven thirty. Could I move my spot to the Saturday morning session starting next week? Please confirm if a mat space is free. Thanks!'
+        },
+        {
+            id: 'wr_a2_8', level: 'A2', category: 'Cảm ơn sau phỏng vấn nhẹ',
+            title: 'Viết email cảm ơn anh/chị hướng dẫn sau buổi tham quan công ty',
+            instruction: 'Viết 45–85 từ cảm ơn thời gian chia sẻ, nhắc lại 1 điều ấn tượng và giữ liên lạc.',
+            minWords: 45, targetMaxWords: 90,
+            keywords: ['thank', 'visit', 'team', 'tour', 'learned', 'friendly', 'future', 'regards'],
+            sample: 'Dear Ms. Trang, thank you very much for giving our student group a helpful tour of your design office yesterday afternoon. I really enjoyed seeing how your engineers test new lamps and talk with clients. Everyone in your team was friendly and patient. Best regards, Tuan.'
+        },
+        {
+            id: 'wr_a2_9', level: 'A2', category: 'Chia sẻ món ăn địa phương',
+            title: 'Giới thiệu cho bạn nước ngoài món ăn quen thuộc ở quê bạn',
+            instruction: 'Viết 45–85 từ nêu nguyên liệu chính, hương vị và quán bạn hay ăn cùng gia đình.',
+            minWords: 45, targetMaxWords: 90,
+            keywords: ['delicious', 'noodles', 'fresh', 'herbs', 'breakfast', 'market', 'try', 'visit'],
+            sample: 'If you ever visit my hometown, you must try a warm bowl of crab noodle soup for breakfast. The cooks prepare a sweet tomato broth and serve it with fresh green herbs and soft rice noodles. My family eats at a clean corner shop behind the central market every weekend.'
+        },
+        {
+            id: 'wr_a2_10', level: 'A2', category: 'Chuẩn bị chuyến cắm trại',
+            title: 'Nhắn nhóm bạn phân công đồ mang theo cho buổi dã ngoại',
+            instruction: 'Viết 45–85 từ phân chia ai mang lều, nước uống, đồ ăn nhẹ và giờ xuất phát.',
+            minWords: 45, targetMaxWords: 90,
+            keywords: ['picnic', 'tent', 'bring', 'water', 'fruit', 'park', 'morning', 'ready'],
+            sample: 'Hi everyone, let us check our list for Sunday’s park picnic. Hung will bring the folding table and two mats, while Mai is buying cold water and fresh fruit on Saturday evening. I already packed paper plates and snacks. Please be ready at the main gate at eight sharp.'
+        },
+        {
+            id: 'wr_b1_7', level: 'B1', category: 'Giáo dục & Kỹ năng số',
+            title: 'Viết đoạn nêu cách hạn chế xao nhãng mạng xã hội khi ôn thi',
+            instruction: 'Viết 80–135 từ trình bày 2 thói quen thực tế (đặt giờ, tắt thông báo) kèm từ nối rõ ràng.',
+            minWords: 75, targetMaxWords: 145,
+            keywords: ['focus', 'notifications', 'study', 'however', 'schedule', 'therefore', 'habit', 'screen'],
+            sample: 'Many learners lose valuable study evenings to endless short videos without noticing the clock. Simply deleting every app rarely works long term; however, keeping phones in another room during forty-minute focus blocks cuts interruptions sharply. Turning off non-urgent notifications also protects attention while reading long passages. Therefore, setting clear screen breaks after completing one practice chapter builds steady discipline without feeling exhausted.'
+        },
+        {
+            id: 'wr_b1_8', level: 'B1', category: 'Giao thông Đô thị Xanh',
+            title: 'Viết thư góp ý mở thêm điểm gửi xe đạp gần ga tàu điện',
+            instruction: 'Viết 85–135 từ đề xuất lắp mái che xe đạp miễn phí tại nhà ga để giảm kẹt xe.',
+            minWords: 75, targetMaxWords: 145,
+            keywords: ['station', 'bicycle', 'commuters', 'traffic', 'safe', 'suggest', 'because', 'moreover'],
+            sample: 'Dear Transit Office, many residents near Le Loi Avenue would gladly ride bicycles to the metro station instead of driving motorbikes. At present, however, safe covered racks are limited to only twelve spots near the south entrance. Adding sixty secure racks under the awning would reduce morning street congestion and encourage cleaner commutes. Moreover, simple camera lighting could prevent theft after dark.'
+        },
+        {
+            id: 'wr_b1_9', level: 'B1', category: 'Quản lý Tài chính Cá nhân',
+            title: 'Chia sẻ lợi ích của việc ghi chép chi tiêu hằng tuần cho sinh viên',
+            instruction: 'Viết 80–135 từ giải thích cách tách chi phí cố định và quỹ dự phòng nhỏ.',
+            minWords: 75, targetMaxWords: 145,
+            keywords: ['budget', 'expenses', 'savings', 'unexpected', 'track', 'despite', 'habits', 'stress'],
+            sample: 'Tracking daily expenses in a simple spreadsheet often surprises university students during their first month away from home. Small impulse drinks and late delivery fees quickly add up to half a rent payment. Despite seeming tedious at first, reviewing weekly totals every Sunday night clarifies which costs truly matter. As a result, setting aside even ten percent into an emergency savings envelope lowers financial stress before exam season.'
+        },
+        {
+            id: 'wr_b1_10', level: 'B1', category: 'Du lịch Có Trách Nhiệm',
+            title: 'Viết đoạn khuyên du khách tôn trọng văn hóa bản địa khi tham quan làng nghề',
+            instruction: 'Viết 80–135 từ nêu 2 nguyên tắc lịch sự (xin phép chụp ảnh, mua sản phẩm thủ công thật).',
+            minWords: 75, targetMaxWords: 145,
+            keywords: ['respect', 'village', 'permission', 'local', 'artisans', 'traditions', 'furthermore', 'support'],
+            sample: 'Visiting traditional craft villages offers travelers rare insight into centuries-old skills, provided guests behave respectfully. Before taking close-up photographs of elderly artisans at work, visitors should always ask polite permission and avoid blocking workshop aisles. Furthermore, purchasing handmade items directly from family workshops supports fair incomes more reliably than buying imported souvenirs elsewhere. Thoughtful curiosity ensures local traditions remain welcoming rather than staged for cameras.'
+        },
+        {
+            id: 'wr_b2_7', level: 'B2', category: 'Quy hoạch Đô thị & Thời tiết cực đoan',
+            title: 'Viết luận ngắn đánh giá giải pháp tăng mảng xanh thay cho mở rộng bãi xe bê tông',
+            instruction: 'Viết 125–185 từ cân bằng nhu cầu đỗ xe với hiệu quả giảm nhiệt đảo đô thị và thoát nước mưa.',
+            minWords: 115, targetMaxWords: 195,
+            keywords: ['canopy', 'drainage', 'heatwave', 'impervious', 'whereas', 'consequently', 'pedestrian', 'resilient'],
+            sample: 'Rapid motorization tempts municipal planners to pave scarce neighborhood squares into flat concrete parking lots. Whereas extra bays relieve short-term curbside crowding, vast impervious surfaces absorb solar radiation and intensify summer heatwaves well into midnight. Conversely, replacing a third of surface lots with porous pavers and shade canopy trees cools ambient streets while slowing stormwater drainage during cloudbursts. Consequently, shifting car storage underground and prioritizing shaded pedestrian corridors makes dense districts markedly more resilient.'
+        },
+        {
+            id: 'wr_b2_8', level: 'B2', category: 'Đạo đức Dữ liệu & Quyền riêng tư',
+            title: 'Phân tích lý do ứng dụng học tập chỉ nên thu thập dữ liệu tối thiểu',
+            instruction: 'Viết 125–185 từ phản biện mô hình thu thập tràn lan và đề xuất lưu trữ minh bạch.',
+            minWords: 115, targetMaxWords: 195,
+            keywords: ['consent', 'minimal', 'breach', 'trust', 'nonetheless', 'furthermore', 'transparent', 'accountable'],
+            sample: 'Modern educational platforms routinely justify harvesting broad behavioral telemetry as fuel for personalized recommendations. Nonetheless, accumulating unnecessary contact lists, background location pings, or voice archives dramatically widens the blast radius of any future security breach. When learners realize progress syncing works seamlessly using strictly minimal study identifiers, intrusive permissions look indefensible. Furthermore, publishing plain-language deletion controls keeps developers accountable and earns durable user trust.'
+        },
+        {
+          id: 'wr_b2_9', level: 'B2', category: 'Chuyển đổi Năng lượng Sạch',
+          title: 'So sánh ưu – nhược điểm của pin lưu trữ lưới điện với thủy điện tích năng',
+          instruction: 'Viết 125–185 từ phân tích tốc độ phản hồi giây của pin lithium với độ bền hàng chục năm của hồ tích năng.',
+          minWords: 115, targetMaxWords: 195,
+          keywords: ['grid', 'intermittent', 'storage', 'latency', 'nonetheless', 'geography', 'lifespan', 'balanced'],
+          sample: 'Scaling solar and wind generation introduces acute midday surpluses followed by sharp evening ramps once households switch on cooling units. Utility-scale lithium batteries stabilize grid frequency within milliseconds and require minimal land; nonetheless, their chemical cells degrade over a decade and cover short duration peaks best. By contrast, pumped-storage hydro demands rugged mountain geography and heavy civil capital, yet delivers multi-hour capacity across fifty-year lifespans. A balanced transition pairs rapid batteries with durable topographical reservoirs.'
+        },
+        {
+          id: 'wr_b2_10', level: 'B2', category: 'Văn hóa Đọc Sâu Thời AI',
+          title: 'Bàn về ranh giới giữa tóm tắt nhanh bằng AI và tự đọc tài liệu gốc',
+          instruction: 'Viết 125–185 từ chỉ ra khi nào tóm tắt hữu ích và rủi ro mất tư duy phản biện nếu bỏ qua ngữ cảnh gốc.',
+          minWords: 115, targetMaxWords: 195,
+          keywords: ['synthesis', 'nuance', 'primary', 'efficiency', 'however', 'thereby', 'skepticism', 'judgment'],
+          sample: 'Automated document summaries save analysts precious hours when screening dozens of preliminary industry briefs for relevant leads. However, treating compressed bullet points as a full substitute for reading primary research risks stripping away critical caveats, sample limitations, and dissenting footnotes. Over time, habitual reliance on pre-digested synthesis can dull the healthy skepticism needed to spot subtle flawed premises. Sound professional judgment therefore pairs initial triage speed with deep primary reading on decisive files.'
+        },
+        {
+            id: 'wr_c1_7', level: 'C1', category: 'Kinh tế Học & Đo lường Hiệu suất',
+            title: 'Phân tích Định luật Goodhart khi chỉ số định lượng biến thành mục tiêu cứng nhắc',
+            instruction: 'Viết 150–215 từ giải thích cơ chế thao túng chỉ số và cách phối hợp kiểm định định tính.',
+            minWords: 140, targetMaxWords: 225,
+            keywords: ['proxy', 'distort', 'compliance', 'rigor', 'whereas', 'albeit', 'qualitative', 'incentive'],
+            sample: 'Quantitative benchmarks bring welcome clarity to sprawling organizations, yet elevating a single proxy metric into an inflexible target routinely distorts underlying behavior. In customer-support centers graded exclusively on call-handling speed, agents predictably fragment complex inquiries into repeated transfers—satisfying compliance dashboards while aggravating users. Whereas numeric thresholds deter blatant slack, metric-driven incentives erode institutional rigor whenever nuance is sacrificed to speed. Governance remains durable only when leaders pair dashboard ratios with qualitative file audits, albeit at slightly higher oversight cost.'
+        },
+        {
+            id: 'wr_c1_8', level: 'C1', category: 'Đổi mới Y tế & Tự động hóa Sàng lọc',
+            title: 'Đánh giá mô hình "Bác sĩ kiểm chứng cuối" trong chẩn đoán hình ảnh hỗ trợ AI',
+            instruction: 'Viết 150–215 từ phân tích rủi ro chủ quan (automation complacency) và trách nhiệm pháp lý lâm sàng.',
+            minWords: 140, targetMaxWords: 225,
+            keywords: ['triage', 'complacency', 'diagnostic', 'liability', 'nevertheless', 'thereby', 'vigilance', 'calibrated'],
+            sample: 'Computer-vision models now screen thousands of thoracic scans overnight with enviable consistency, flagging subtle nodules that fatigued human eyes might miss at the end of a long shift. Nevertheless, integrating automated triage into routine clinics introduces an insidious behavioral hazard: automation complacency. Once clinicians trust high-accuracy alerts implicitly, their diagnostic vigilance during edge-case anomalies quietly erodes—raising thorny questions of clinical liability when false negatives slip past unnoticed. Training curricula must therefore cultivate calibrated skepticism alongside workflow speed.'
+        },
+        {
+            id: 'wr_c1_9', level: 'C1', category: 'Chính sách Nhà ở & Hạ tầng Giao thông',
+            title: 'Biện luận mối liên hệ giữa phát triển định hướng giao thông công cộng (TOD) và công bằng nhà ở',
+            instruction: 'Viết 150–215 từ lý giải vì sao xây metro dễ đẩy giá thuê quanh ga nếu thiếu quỹ nhà ở thu nhập hỗn hợp.',
+            minWords: 140, targetMaxWords: 225,
+            keywords: ['displacement', 'transit', 'affordability', 'zoning', 'conversely', 'consequently', 'commuter', 'equitable'],
+            sample: 'High-capacity rail corridors promise to slash regional emissions and untangle chronic highway bottlenecks across expanding metropolitan basins. Conversely, upgrading station districts without parallel zoning reform frequently triggers land speculation that prices out long-standing service workers—forcing low-income commuters back into distant, car-dependent suburbs. Consequently, transit investment achieves equitable climate impact only when paired upfront with mixed-income inclusionary housing covenants near major interchanges, preventing clean mobility from displacing the households that rely on it daily.'
+        },
+        {
+            id: 'wr_c1_10', level: 'C1', category: 'Ngôn ngữ Học thuật & Phản biện Sách',
+            title: 'So sánh cách tiếp cận bảo chứng nguồn dữ liệu mở trong nghiên cứu khoa học xã hội',
+            instruction: 'Viết 150–215 từ đánh giá lợi ích tái lập (replication) với gánh nặng chi phí làm sạch dữ liệu ẩn danh.',
+            minWords: 140, targetMaxWords: 225,
+            keywords: ['replication', 'anonymize', 'credibility', 'burden', 'whereas', 'furthermore', 'transparency', 'protocol'],
+            sample: 'Open-data mandates have dramatically improved empirical credibility across social science journals by allowing independent reviewers to stress-test statistical models against raw observations. Whereas full repository disclosure exposes fragile p-hacking patterns early, small field teams face a steep operational burden when attempting to anonymize longitudinal household interviews without stripping vital demographic texture. Furthermore, funders seldom reimburse the weeks spent writing clean replication code. Sustainable scientific transparency therefore requires dedicated data-curation grants alongside strict publication protocols.'
+        },
+        {
+            id: 'wr_c2_7', level: 'C2', category: 'Triết học Khoa học & Dữ liệu Lớn',
+            title: 'Phê phán ảo tưởng "dữ liệu tự nói lên sự thật" khi bỏ qua khung lý thuyết dẫn đường',
+            instruction: 'Viết 160–240 từ biện luận về tính tải lý thuyết của quan sát (theory-ladenness) và nhiễu tương quan giả.',
+            minWords: 150, targetMaxWords: 255,
+            keywords: ['spurious', 'epistemic', 'framework', 'empiricism', 'albeit', 'conversely', 'inductive', 'taxonomy'],
+            sample: 'Enthusiasts of massive data mining occasionally proclaim the obsolescence of causal theory, insinuating that sufficiently dense correlation matrices allow numbers to speak unmediated truth. Such naive empiricism overlooks a foundational epistemic constraint: every measurement taxonomy already embeds prior theoretical assumptions about which phenomena deserve counting and which anomalies remain invisible. Albeit impressive for pattern triage, pure inductive scanning proliferates spurious coincidences indistinguishable from genuine mechanism without disciplined counterfactual hypotheses. Rigorous inquiry therefore pairs computational scale with explicit explanatory models.'
+        },
+        {
+            id: 'wr_c2_8', level: 'C2', category: 'Luật Quốc tế & Quản trị Đại dương',
+            title: 'Đánh giá ranh giới đạo đức và pháp lý trong khai thác khoáng sản đáy biển sâu',
+            instruction: 'Viết 160–240 từ đối chiếu nhu cầu kim loại chuyển đổi xanh với nguyên tắc Di sản Chung của Nhân loại.',
+            minWords: 150, targetMaxWords: 255,
+            keywords: ['abyssal', 'precautionary', 'extractive', 'heritage', 'whereas', 'notwithstanding', 'irreparable', 'stewardship'],
+            sample: 'Advocates for seabed polymetallic harvesting frame abyssal dredging as an indispensable shortcut to securing cobalt and nickel for electric-vehicle supply chains without clearing terrestrial rainforests. Notwithstanding such green utilitarian calculus, benthic ecologists emphasize that sediment plumes across millennia-old nodule fields could inflict irreparable harm upon poorly cataloged deep-sea ecosystems. Under the Common Heritage of Mankind doctrine, commercial expediency cannot justly override strict precautionary stewardship while baseline recovery rates remain largely speculative.'
+        },
+        {
+            id: 'wr_c2_9', level: 'C2', category: 'Lý luận Đô thị & Ký ức Kiến trúc',
+            title: 'Bàn về ranh giới giữa bảo tồn di sản sống và biến phố cổ thành bảo tàng thương mại hóa',
+            instruction: 'Viết 160–240 từ phân tích nghịch lý chỉnh trang đô thị làm mất cư dân gốc (disneyfication).',
+            minWords: 150, targetMaxWords: 255,
+            keywords: ['authenticity', 'gentrification', 'vernacular', 'facade', 'conversely', 'thereby', 'tenancy', 'continuity'],
+            sample: 'Well-intentioned heritage ordinances routinely rescue crumbling vernacular timber facades from wholesale demolition, yet aesthetic preservation frequently unleashes commercial gentrification that hollows out neighborhood continuity. When rising property levies replace neighborhood tailors and wet markets with boutique souvenir galleries catering solely to weekend visitors, intact streetscapes atrophy into curated stage sets devoid of everyday civic tenancy. Authentic urban stewardship must therefore safeguard affordable residential leases alongside historic masonry, preserving a living community rather than an embalmed facade.'
+        },
+        {
+            id: 'wr_c2_10', level: 'C2', category: 'Tu từ Chính sách & Quản trị Rủi ro',
+            title: 'Phân tích nghệ thuật truyền thông bất định khoa học trước công chúng trong khủng hoảng',
+            instruction: 'Viết 160–240 từ lý giải vì sao che giấu sai số lại hủy hoại niềm tin nhanh hơn việc thừa nhận cập nhật bằng chứng.',
+            minWords: 150, targetMaxWords: 255,
+            keywords: ['candor', 'uncertainty', 'credibility', 'provisional', 'whereas', 'nonetheless', 'recalibration', 'patronizing'],
+            sample: 'During fast-moving public emergencies, nervous officials frequently suppress confidence intervals out of fear that admitting provisional knowledge will breed panic or invite partisan ridicule. Yet such patronizing certainty extracts a far steeper toll once emerging evidence forces abrupt guidance recalibration: audiences interpret revised mandates not as honest scientific learning, but as concealed incompetence. Conversely, transparent candor about what early datasets resolve—and what remains genuinely contingent—builds resilient public credibility across unavoidable policy pivots.'
         }
     ];
 
@@ -1388,6 +1580,150 @@
                     sampleReply: 'Let us mandate a thirty-day executive escalation and confidential mediation window prior to binding arbitration so proprietary trade secrets never enter public court filings.'
                 }
             ]
+        },
+        {
+            id: 'sp_a1_9', level: 'A1', mode: 'impromptu',
+            topic: 'Phản xạ: Kể về bữa ăn yêu thích buổi tối',
+            title: 'Nói 25 giây kể món ăn quen thuộc và người nấu cùng bạn',
+            prepSec: 10, speakSec: 25, minWords: 24,
+            situation: 'Bạn bè hỏi tối nay bạn thường ăn gì ở nhà cùng gia đình.',
+            cuePoints: ['Nói món ăn chính (rice, soup, vegetables)', 'Nói thời gian ăn tối và cảm giác vui'],
+            targetKeywords: ['dinner', 'family', 'rice', 'soup', 'home', 'happy'],
+            ipaNotes: ['dinner /ˈdɪn.ər/', 'vegetables /ˈvedʒ.tə.bəlz/'],
+            tip: 'Dùng câu ngắn Hiện tại đơn, phát âm rõ âm cuối /s/ trong “vegetables”.',
+            sample: 'At seven o’clock every evening, I have a warm dinner at home with my family. My mother usually cooks steamed rice, hot vegetable soup, and fried fish. We talk happily about our day together.'
+        },
+        {
+            id: 'sp_a1_10', level: 'A1', mode: 'impromptu',
+            topic: 'Phản xạ: Giới thiệu góc học tập nhỏ của bạn',
+            title: 'Nói 25 giây mô tả bàn học, đèn bàn và giờ học buổi tối',
+            prepSec: 10, speakSec: 25, minWords: 24,
+            situation: 'Bạn chia sẻ về góc bàn học giúp bạn tập trung tại phòng.',
+            cuePoints: ['Mô tả 2 món đồ trên bàn', 'Nói khung giờ bạn ngồi học'],
+            targetKeywords: ['desk', 'lamp', 'notebook', 'study', 'quiet', 'evening'],
+            ipaNotes: ['quiet /ˈkwaɪ.ət/', 'notebook /ˈnəʊt.bʊk/'],
+            tip: 'Nhấn nhẹ vào tính từ “quiet” và nối tự nhiên “on my desk”.',
+            sample: 'My study desk stands near the window in a quiet corner of my room. On the desk, I keep a small lamp, a blue notebook, and my laptop. Every evening after eight, I study English there for thirty minutes.'
+        },
+        {
+            id: 'sp_a2_9', level: 'A2', mode: 'impromptu',
+            topic: 'Phản xạ: Đề xuất một bộ phim hoặc kênh nghe hay cuối tuần',
+            title: 'Nói 30 giây gợi ý cho bạn một hoạt động thư giãn cuối tuần',
+            prepSec: 12, speakSec: 30, minWords: 34,
+            situation: 'Đồng nghiệp hỏi gợi ý hoạt động nhẹ nhàng để xả stress vào sáng Chủ nhật.',
+            cuePoints: ['Gợi ý đi đạp xe công viên hoặc xem phim tài liệu nhẹ', 'Nêu lý do tốt cho tinh thần'],
+            targetKeywords: ['weekend', 'relax', 'morning', 'bicycle', 'park', 'coffee', 'fresh'],
+            ipaNotes: ['bicycle /ˈbaɪ.sɪ.kəl/', 'recommend /ˌrek.əˈmend/'],
+            tip: 'Lên giọng nhẹ khi dùng cấu trúc gợi ý “Why don’t you try...”.',
+            sample: 'If you want a calm Sunday morning, why don’t you ride a bicycle around the river park before nine? The fresh air helps you relax after a busy week at the office. Afterward, you can stop at a small cafe nearby for breakfast and read a short book.'
+        },
+        {
+            id: 'sp_a2_10', level: 'A2', mode: 'impromptu',
+            topic: 'Phản xạ: Báo ngắn lý do đến muộn 15 phút vì kẹt xe',
+            title: 'Nói 30 giây gọi điện xin lỗi và báo giờ có mặt chính xác',
+            prepSec: 12, speakSec: 30, minWords: 34,
+            situation: 'Đường phố ngập nhẹ sau cơn mưa lớn nên bạn sẽ tới muộn buổi hẹn.',
+            cuePoints: ['Xin lỗi lịch sự và nêu nguyên nhân thời tiết', 'Cam kết giờ có mặt và nhờ bắt đầu trước phần mở đầu'],
+            targetKeywords: ['sorry', 'traffic', 'rain', 'delay', 'fifteen', 'arrive', 'please'],
+            ipaNotes: ['apologize /əˈpɒl.ə.dʒaɪz/', 'arrive /əˈraɪv/'],
+            tip: 'Giữ tông chân thành, nhấn rõ con số “fifteen minutes”.',
+            sample: 'Hello Lan, I am really sorry for calling at short notice. Heavy rain slowed down traffic on the main bridge, so my bus is running fifteen minutes late. Please go ahead and order drinks first; I will definitely arrive by nine fifteen.'
+        },
+        {
+            id: 'sp_b1_9', level: 'B1', mode: 'impromptu',
+            topic: 'Phản xạ: So sánh học nhóm trực tiếp và tự học ở nhà',
+            title: 'Nói 40 giây nêu 1 ưu điểm của tự học và 1 điểm mạnh của học nhóm',
+            prepSec: 15, speakSec: 40, minWords: 48,
+            situation: 'Một bạn cùng lớp phân vân nên tự ôn ở nhà hay ra thư viện ôn nhóm.',
+            cuePoints: ['Tự học giúp kiểm soát tốc độ và sự yên tĩnh', 'Học nhóm giúp giải đáp lỗ hổng nhanh'],
+            targetKeywords: ['quiet', 'pace', 'whereas', 'group', 'explain', 'therefore', 'balanced'],
+            ipaNotes: ['whereas /weərˈæz/', 'effective /ɪˈfek.tɪv/'],
+            tip: 'Ngắt nhịp rõ ở “Whereas” và “Therefore” để bài nói có khung đối chiếu mượt.',
+            sample: 'Studying alone at home lets you control your own pace in complete quiet, which helps when memorizing grammar notes. Whereas solo review builds deep concentration, a small two-hour library group lets friends explain tricky questions immediately. Therefore, combining solo practice on weekdays with weekend group checks creates the most balanced routine.'
+        },
+        {
+            id: 'sp_b1_10', level: 'B1', mode: 'impromptu',
+            topic: 'Phản xạ: Thuyết phục giảm đồ nhựa dùng một lần tại văn phòng',
+            title: 'Nói 40 giây đề xuất dùng bình cá nhân và ly sứ ở khu pantry',
+            prepSec: 15, speakSec: 40, minWords: 48,
+            situation: 'Mỗi ngày đội của bạn thải hàng chục ly nhựa cà phê ra sọt rác chung.',
+            cuePoints: ['Nêu thực trạng lãng phí mỗi tuần', 'Đề xuất mua bình cá nhân hoặc đặt ly sứ tại quầy nước'],
+            targetKeywords: ['plastic', 'waste', 'reusable', 'however', 'budget', 'environment', 'simple'],
+            ipaNotes: ['reusable /ˌriːˈjuː.zə.bəl/', 'environment /ɪnˈvaɪ.rən.mənt/'],
+            tip: 'Tránh nuốt âm /t/ cuối trong “waste” và trọng âm “en-VI-ron-ment”.',
+            sample: 'Every week our team throws away nearly a hundred single-use plastic coffee cups in the pantry bin. Asking everyone to wash cups at home might feel inconvenient; however, keeping twenty clean ceramic mugs beside the water cooler solves the issue simply. It lowers office plastic waste right away and even saves supplies budget each quarter.'
+        },
+        {
+            id: 'sp_b2_9', level: 'B2', mode: 'impromptu',
+            topic: 'Phản xạ: Phân tích tác động của thông báo liên tục lên năng suất',
+            title: 'Nói 45 giây giải thích cơ chế "attention residue" và đề xuất khung giờ check chat',
+            prepSec: 15, speakSec: 45, minWords: 60,
+            situation: 'Nhóm dự án luôn bật pop-up chat cả ngày dẫn đến hay sót lỗi số liệu báo cáo.',
+            cuePoints: ['Chỉ ra chi phí chuyển đổi sự chú ý (context switching)', 'Đề xuất 2 khung giờ yên tĩnh buổi sáng không notification'],
+            targetKeywords: ['interruption', 'residue', 'focus', 'consequently', 'batch', 'productivity', 'deep'],
+            ipaNotes: ['interruption /ˌɪn.təˈrʌp.ʃən/', 'residue /ˈrez.ɪ.djuː/'],
+            tip: 'Nhấn mạnh cặp “attention REsidue” và dừng 0.3s trước “Consequently”.',
+            sample: 'Constant chat pop-ups feel productive on the surface, yet each glance leaves attention residue that fragments complex spreadsheet checks for twenty minutes afterward. When writers switch tasks repeatedly, error rates climb sharply even during normal hours. Consequently, we should batch non-urgent messages twice a day and protect a quiet ninety-minute morning block for uninterrupted deep work.'
+        },
+        {
+            id: 'sp_b2_10', level: 'B2', mode: 'impromptu',
+            topic: 'Phản xạ: Đề xuất chuẩn hóa tài liệu bàn giao trước khi nhân sự nghỉ phép',
+            title: 'Nói 45 giây nêu quy trình checklist 5 phút để không đứt gãy tiến độ',
+            prepSec: 15, speakSec: 45, minWords: 60,
+            situation: 'Tuần trước có người nghỉ phép đột xuất nhưng không ai nắm mật khẩu và hạn chót hồ sơ.',
+            cuePoints: ['Hậu quả khi thông tin chỉ nằm trong hộp thư cá nhân', 'Đề xuất bảng bàn giao ngắn gọn gồm đầu mối, link file và hạn chót'],
+            targetKeywords: ['handover', 'checklist', 'visibility', 'whereas', 'therefore', 'prevent', 'continuity'],
+            ipaNotes: ['continuity /ˌkɒn.tɪˈnjuː.ə.ti/', 'visibility /ˌvɪz.əˈbɪl.ə.ti/'],
+            tip: 'Phát âm rõ 5 âm tiết “con-ti-NU-i-ty” để giữ độ chắc chuyên nghiệp B2.',
+            sample: 'Last week showed how fragile project timelines become when critical client statuses sit inside a single employee’s private inbox. Writing twenty-page manuals takes too long; whereas a five-minute shared handover checklist listing active links, deadlines, and backup contacts gives the whole desk instant visibility. Therefore, making that checklist mandatory before annual leave prevents avoidable delays.'
+        },
+        {
+            id: 'sp_c1_9', level: 'C1', mode: 'impromptu',
+            topic: 'Phản biện C1: Đánh đổi giữa tốc độ mở rộng và chất lượng kiểm thử sản phẩm',
+            title: 'Nói 55 giây lý giải vì sao "nợ kỹ thuật" chậm hiển thị trên báo cáo ngắn hạn',
+            prepSec: 20, speakSec: 55, minWords: 75,
+            situation: 'Ban sản phẩm muốn bỏ qua vòng kiểm thử hồi quy (regression check) để kịp ra mắt tuần này.',
+            cuePoints: ['Thừa nhận áp lực thị trường trước mắt', 'Phân tích chi phí lãi kép của lỗi tiềm ẩn lên đội hỗ trợ khách hàng', 'Đề xuất phạm vi cắt giảm tính năng thay vì cắt giảm kiểm thử'],
+            targetKeywords: ['expediency', 'regression', 'compounding', 'albeit', 'conversely', 'integrity', 'scope'],
+            ipaNotes: ['expediency /ɪkˈspiː.di.ən.si/', 'integrity /ɪnˈteɡ.rə.ti/'],
+            tip: 'Dùng ngữ điệu trầm ổn ở phần nhượng bộ “Albeit tempting...” rồi nhấn rõ vào giải pháp cắt scope.',
+            sample: 'Skipping our final regression check feels tempting when competitors are preparing launch announcements this Friday. Albeit attractive on this week’s milestone chart, releasing untested edge cases exports hidden technical debt directly onto customer support teams, eroding brand integrity silently over months. Conversely, trimming one secondary feature from the release scope preserves launch timing while safeguarding core reliability.'
+        },
+        {
+            id: 'sp_c1_10', level: 'C1', mode: 'impromptu',
+            topic: 'Phản biện C1: Minh bạch thuật toán đề xuất & thiên kiến xác nhận',
+            title: 'Nói 55 giây phân tích nguy cơ buồng vang thông tin (echo chamber) trong học tập',
+            prepSec: 20, speakSec: 55, minWords: 75,
+            situation: 'Trong hội thảo công nghệ giáo dục, bạn bàn về việc thuật toán chỉ gợi ý bài dễ đúng sở thích người học.',
+            cuePoints: ['Chỉ ra thuật toán tối ưu thời gian ở lại màn hình thay vì sự tiến bộ thật', 'Nhấn tầm quan trọng của bài tập thử thách có kiểm soát', 'Kết luận về thiết kế cân bằng'],
+            targetKeywords: ['engagement', 'challenge', 'algorithmic', 'whereas', 'nonetheless', 'stagnation', 'calibrated'],
+            ipaNotes: ['algorithmic /ˌæl.ɡəˈrɪð.mɪk/', 'stagnation /stæɡˈneɪ.ʃən/'],
+            tip: 'Tách rõ trọng âm đối lập “comfortable engagement” vs “genuine progression”.',
+            sample: 'Recommendation feeds excel at maximizing comfortable screen engagement by serving learners familiar exercises they already answer effortlessly. Whereas high completion streaks feel gratifying in the short term, insulating users from calibrated difficulty breeds quiet skill stagnation. Nonetheless, platforms need not discourage beginners; pairing gentle confidence builders with deliberate edge-case drills ensures steady cognitive progression rather than passive scrolling.'
+        },
+        {
+            id: 'sp_c2_9', level: 'C2', mode: 'impromptu',
+            topic: 'Diễn ngôn C2: Chủ nghĩa hoàn hảo ngụy trang thành sự cẩn trọng chuyên môn',
+            title: 'Nói 60 giây phân biệt "rigor thực chất" và "chần chừ cầu toàn"',
+            prepSec: 20, speakSec: 60, minWords: 85,
+            situation: 'Tại buổi mentoring lãnh đạo trẻ, bạn bình luận về hiện tượng trì hoãn công bố dự án vì chỉnh tiểu tiết vô tận.',
+            cuePoints: ['Chỉ ra ranh giới tinh tế giữa chuẩn xác học thuật và nỗi sợ bị phê bình', 'Phân tích chi phí cơ hội của phản hồi muộn', 'Chốt nguyên tắc kiểm định theo tác động thực tế'],
+            targetKeywords: ['rigor', 'procrastination', 'paradoxically', 'albeit', 'margin', 'critique', 'proportionate'],
+            ipaNotes: ['paradoxically /ˌpær.əˈdɒk.sɪ.kəl.i/', 'proportionate /prəˈpɔːr.ʃən.ət/'],
+            tip: 'Kiểm soát nhịp thở ở câu dài; dừng 0.4s sau “Paradoxically,” để làm nổi bật luận điểm C2.',
+            sample: 'Seasoned analysts frequently mask defensive procrastination behind the respectable vocabulary of perfectionist rigor, refining peripheral formatting long after substantive premises have stabilized. Paradoxically, withholding workable drafts out of fear of peer critique deprives projects of real-world empirical feedback when course corrections remain inexpensive. Albeit indispensable on safety thresholds, scrutiny must stay proportionate to decision reversibility rather than serving as armor against vulnerability.'
+        },
+        {
+            id: 'sp_c2_10', level: 'C2', mode: 'impromptu',
+            topic: 'Diễn ngôn C2: Ngôn ngữ trung lập và tính minh bạch trong báo cáo công',
+            title: 'Nói 60 giây phê bình lối viết bị động né tránh trách nhiệm ("Mistakes were made")',
+            prepSec: 20, speakSec: 60, minWords: 85,
+            situation: 'Bạn góp ý cho bản dự thảo thông cáo sự cố của một cơ quan công quyền.',
+            cuePoints: ['Phân tích chức năng ẩn chủ thể của câu bị động vô nhân xưng', 'Hậu quả lên niềm tin của công chúng', 'Đề xuất cấu trúc chủ động gắn với phương án khắc phục cụ thể'],
+            targetKeywords: ['agency', 'passive', 'evasion', 'credibility', 'conversely', 'candor', 'accountability'],
+            ipaNotes: ['evasion /ɪˈveɪ.ʒən/', 'accountability /əˌkaʊn.təˈbɪl.ə.ti/'],
+            tip: 'Nhấn dứt khoát cặp đối lập “grammatical Evasion” và “explicit ACcountability”.',
+            sample: 'Public incident memos routinely hide behind agentless passive phrasing—declaring simply that files were misrouted—as though technical glitches materialized without human configuration choices. Far from soothing readers, such grammatical evasion signals institutional reluctance to diagnose root causes honestly. Conversely, naming exact procedural oversights in crisp active prose demonstrates credible candor, reassures stakeholders, and anchors concrete accountability for subsequent safeguards.'
         }
     ];
 
