@@ -1347,8 +1347,10 @@ window.PersonalizedRoadmapEngine = {
 
     switchTrack(track) {
         const next = track === 'toeic4' ? 'toeic4' : track === 'cefr' ? 'cefr' : track === 'thpt' ? 'thpt' : 'toeic';
+        this._mockArenaMode = null;
         try { localStorage.setItem('roadmap_active_track_v1', next); } catch (e) {}
         this._syncBodyTrackAttr(next);
+        this._applyMockArenaModeVisibility();
         this.renderRoadmapView();
         if (typeof window.updateDashboardStudioHero === 'function') {
             window.updateDashboardStudioHero();
@@ -3743,6 +3745,7 @@ window.PersonalizedRoadmapEngine = {
     },
 
     renderMockArena50Tests(stageFilter) {
+        this._applyMockArenaModeVisibility();
         this.renderToeicD1Analytics();
         const grid = document.getElementById('toeic50ArenaGrid');
         const filterBar = document.getElementById('toeic50StageFilters');
@@ -4213,6 +4216,329 @@ window.PersonalizedRoadmapEngine = {
                 </div>
                 <div class="grid grid-cols-2 sm:grid-cols-4 gap-2">${cardsHtml}</div>`;
         }
+    },
+
+    _escArenaHtml(str) {
+        return String(str || '')
+            .replace(/&/g, '&amp;')
+            .replace(/</g, '&lt;')
+            .replace(/>/g, '&gt;')
+            .replace(/"/g, '&quot;')
+            .replace(/'/g, '&#39;');
+    },
+
+    getMockArenaMode() {
+        if (this._mockArenaMode === 'thpt' || this._mockArenaMode === 'toeic') return this._mockArenaMode;
+        return this.getActiveTrack() === 'thpt' ? 'thpt' : 'toeic';
+    },
+
+    setMockArenaMode(mode) {
+        this._mockArenaMode = mode === 'thpt' ? 'thpt' : 'toeic';
+        this._applyMockArenaModeVisibility();
+    },
+
+    _applyMockArenaModeVisibility() {
+        if (typeof document === 'undefined') return 'toeic';
+        const mode = this.getMockArenaMode();
+        const toeicWrap = document.getElementById('toeicMockArenaWrapper');
+        const thptWrap = document.getElementById('thptMockArenaWrapper');
+        if (toeicWrap) toeicWrap.classList.toggle('hidden', mode === 'thpt');
+        if (thptWrap) thptWrap.classList.toggle('hidden', mode !== 'thpt');
+
+        const modeBar = document.getElementById('mockArenaModeBar');
+        if (modeBar) {
+            modeBar.querySelectorAll('[data-mock-arena]').forEach(btn => {
+                const isThis = btn.getAttribute('data-mock-arena') === mode;
+                btn.className = isThis
+                    ? 'px-3.5 py-2 rounded-xl text-xs font-extrabold transition cursor-pointer bg-slate-900 text-white dark:bg-teal-600'
+                    : 'px-3.5 py-2 rounded-xl text-xs font-bold transition cursor-pointer bg-slate-100 text-slate-700 hover:bg-slate-200 dark:bg-slate-800 dark:text-slate-300';
+            });
+        }
+        if (mode === 'thpt' && thptWrap) {
+            this.renderThptMockArena();
+        }
+        return mode;
+    },
+
+    getThptMockScores() {
+        try {
+            const raw = JSON.parse(localStorage.getItem(this._scopedKey('thpt_mock_scores_v1')) || '{}');
+            return raw && typeof raw === 'object' ? raw : {};
+        } catch (e) {
+            return {};
+        }
+    },
+
+    getThptFormatHistory() {
+        try {
+            const raw = JSON.parse(localStorage.getItem(this._scopedKey('thpt_format_history_v1')) || '[]');
+            return Array.isArray(raw) ? raw : [];
+        } catch (e) {
+            return [];
+        }
+    },
+
+    async startRandomThptMock(triggerBtn = null) {
+        if (!window.DocumentToolkit || typeof window.DocumentToolkit.ensureThptWorkstation !== 'function') return false;
+        return this._withLoadingBtn(triggerBtn, 'Đang mở đề 40 câu...', async () => {
+            const ws = await window.DocumentToolkit.ensureThptWorkstation();
+            if (ws && typeof ws.openRandomMockExam === 'function') {
+                return await ws.openRandomMockExam();
+            }
+            if (ws && typeof ws.openLibrary === 'function') {
+                return await ws.openLibrary();
+            }
+            return false;
+        });
+    },
+
+    async openThptMockExamById(examId, triggerBtn = null) {
+        if (!examId || !window.DocumentToolkit || typeof window.DocumentToolkit.ensureThptWorkstation !== 'function') return false;
+        const manifestExams = this._thptManifestCache?.exams || [];
+        const ex = manifestExams.find(item => item && item.examId === examId) || {};
+        return this._withLoadingBtn(triggerBtn, 'Đang mở đề...', async () => {
+            const ws = await window.DocumentToolkit.ensureThptWorkstation();
+            if (!ws || typeof ws.open !== 'function') return false;
+            return await ws.open({
+                examId,
+                title: ex.title || examId,
+                durationMinutes: ex.durationMinutes || 50,
+                questionsCount: ex.totalQuestions || 40
+            });
+        });
+    },
+
+    async startThptRematchFromArena(triggerBtn = null) {
+        const wrongItems = this.getThptWrongQuestions(0);
+        if (!wrongItems.length) {
+            if (typeof showToast === 'function') showToast('✨ Hiện không còn câu sai THPT tồn đọng để Rematch.');
+            return false;
+        }
+        if (!window.DocumentToolkit || typeof window.DocumentToolkit.ensureThptWorkstation !== 'function') return false;
+        const firstStage = Number(wrongItems[0]?.stageNum) || 1;
+        return this._withLoadingBtn(triggerBtn, 'Đang mở Rematch...', async () => {
+            const ws = await window.DocumentToolkit.ensureThptWorkstation();
+            if (!ws || typeof ws.open !== 'function') return false;
+            return await ws.open({
+                isThpt: true,
+                thptStageNum: firstStage,
+                thptMode: 'rematch_wrong',
+                wrongItems: wrongItems.slice(-20),
+                title: `Rematch THPT · ${Math.min(20, wrongItems.length)} câu sai tích lũy`,
+                freshRestart: true
+            });
+        });
+    },
+
+    _renderThptMockQuickCards(manifest) {
+        const gridEl = document.getElementById('thptMockQuickGrid');
+        const filterEl = document.getElementById('thptMockQuickFilters');
+        const bankEl = document.getElementById('thptMockBankCount');
+        const allMock = (manifest?.exams || []).filter(e => e && e.pool === 'mock');
+        if (bankEl && allMock.length) bankEl.textContent = `${allMock.length} Đề`;
+        if (!gridEl) return;
+
+        const filter = String(this._thptQuickFilter || 'all');
+        const scores = this.getThptMockScores();
+
+        if (filterEl) {
+            const filters = [
+                { key: 'all', label: `Tất cả (${allMock.length})` },
+                { key: 'so_gd', label: 'Đề Sở GD&ĐT' },
+                { key: 'bo_gd', label: 'Bộ GD & Chuẩn 2025+' },
+                { key: 'hard', label: 'Mức khó B2–C2' },
+                { key: 'todo', label: 'Chưa làm' }
+            ];
+            filterEl.innerHTML = filters.map(f => {
+                const isAct = filter === f.key;
+                return `<button type="button" data-thpt-quick-filter="${f.key}" onclick="PersonalizedRoadmapEngine.renderThptMockArena('${f.key}')" class="px-3 py-1 rounded-full text-xs cursor-pointer transition ${isAct ? 'font-extrabold bg-slate-900 text-white dark:bg-rose-600' : 'font-bold bg-slate-100 text-slate-700 hover:bg-slate-200 dark:bg-slate-800 dark:text-slate-300'}">${f.label}</button>`;
+            }).join('');
+        }
+
+        const filtered = allMock.filter(ex => {
+            if (filter === 'so_gd') return ex.sourceType === 'so_gd';
+            if (filter === 'bo_gd') return ex.sourceType === 'bo_chinh_thuc' || ex.sourceType === 'bo_minh_hoa';
+            if (filter === 'hard') return ex.difficultyBand === 'hard';
+            if (filter === 'todo') return !scores[ex.examId];
+            return true;
+        });
+
+        const visible = filtered.slice(0, 12);
+        if (!visible.length) {
+            gridEl.innerHTML = `<div class="glass-panel rounded-[20px] p-5 text-xs text-slate-500 dark:text-slate-400 col-span-full text-center">Không có đề nào khớp bộ lọc hiện tại.</div>`;
+            return;
+        }
+
+        gridEl.innerHTML = visible.map((ex, idx) => {
+            const sc = scores[ex.examId];
+            let hasDraft = false;
+            try {
+                hasDraft = !!localStorage.getItem(this._scopedKey(`thpt_exam_draft_mock_${ex.examId}`));
+            } catch (e) {}
+            const srcBadge = ex.sourceType === 'bo_chinh_thuc' ? 'CHÍNH THỨC BỘ' : ex.sourceType === 'bo_minh_hoa' ? 'CHUẨN CẤU TRÚC' : 'SỞ GD&ĐT';
+            const bandLabel = ex.difficultyBand === 'hard' ? 'Khó 9+' : ex.difficultyBand === 'medium' ? 'Chuẩn Bộ' : 'Nền tảng';
+            return `
+                <div class="glass-panel rounded-[20px] p-5 flex flex-col justify-between space-y-4" data-thpt-mock-card="${this._escArenaHtml(ex.examId)}">
+                    <div class="space-y-2.5">
+                        <div class="flex items-start justify-between gap-2">
+                            <div class="flex items-center gap-2.5 min-w-0">
+                                <div class="w-10 h-10 rounded-xl bg-rose-950 dark:bg-rose-900 text-white flex items-center justify-center shrink-0 font-black text-xs">#${String(idx + 1).padStart(2, '0')}</div>
+                                <div class="min-w-0">
+                                    <h3 class="text-[14px] font-extrabold text-slate-900 dark:text-white line-clamp-2 leading-snug">${this._escArenaHtml(ex.title)}</h3>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="flex flex-wrap items-center gap-1.5 text-[10.5px] font-extrabold">
+                            <span class="px-2 py-0.5 rounded-full bg-rose-50 dark:bg-rose-950/60 text-rose-700 dark:text-rose-300 border border-rose-200 dark:border-rose-800">${srcBadge}</span>
+                            <span class="px-2 py-0.5 rounded-full bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300">${bandLabel}</span>
+                            ${hasDraft ? '<span class="px-2 py-0.5 rounded-full bg-amber-50 dark:bg-amber-950/60 text-amber-700 dark:text-amber-300 border border-amber-200 dark:border-amber-800">ĐANG LÀM DỞ</span>' : ''}
+                            ${sc ? `<span class="px-2 py-0.5 rounded-full bg-emerald-50 dark:bg-emerald-950/60 text-emerald-700 dark:text-emerald-300 border border-emerald-200 dark:border-emerald-800">CAO NHẤT: ${Number(sc.score10).toFixed(2)}/10</span>` : ''}
+                        </div>
+                        <div class="flex items-center justify-between text-xs text-slate-600 dark:text-slate-300 pt-2 border-t border-slate-100 dark:border-slate-800">
+                            <span><i class="fa-regular fa-clock text-slate-400 mr-1"></i>${ex.durationMinutes || 50} phút</span>
+                            <span>${ex.totalQuestions || 40} câu · Năm ${ex.year || 2025}</span>
+                        </div>
+                    </div>
+                    <button type="button" onclick="PersonalizedRoadmapEngine.openThptMockExamById('${this._escArenaHtml(ex.examId)}', this)" class="os-btn-primary w-full py-2.5 rounded-xl text-xs font-extrabold flex items-center justify-center gap-2 cursor-pointer">
+                        <i class="fa-solid fa-play text-[10px]"></i>
+                        <span>${hasDraft ? 'Tiếp tục làm đề (40c · 50p)' : 'Làm Full 40 Câu (50p)'}</span>
+                    </button>
+                </div>
+            `;
+        }).join('');
+    },
+
+    renderThptMockArena(filter) {
+        if (typeof document === 'undefined') return;
+        if (filter !== undefined && filter !== null) {
+            this._thptQuickFilter = filter;
+        }
+        const thptWrap = document.getElementById('thptMockArenaWrapper');
+        if (!thptWrap) return;
+
+        const scoresMap = this.getThptMockScores();
+        const history = this.getThptFormatHistory();
+        const scoreEntries = Object.values(scoresMap || {});
+        const bestFromMap = scoreEntries.reduce((mx, s) => Math.max(mx, Number(s?.score10) || 0), 0);
+        const bestFromHist = history.reduce((mx, h) => Math.max(mx, Number(h?.score10) || 0), 0);
+        const bestScore = Math.max(bestFromMap, bestFromHist);
+        const latestHist = history.length ? history[history.length - 1] : null;
+        const latestScore = latestHist && typeof latestHist.score10 === 'number'
+            ? Number(latestHist.score10)
+            : (scoreEntries.sort((a, b) => new Date(b.updatedAt || 0) - new Date(a.updatedAt || 0))[0]?.lastScore10 ?? null);
+
+        const bestEl = document.getElementById('thptMockBestScore');
+        const latestEl = document.getElementById('thptMockLatestScore');
+        const countEl = document.getElementById('thptMockCompletedCount');
+        if (bestEl) bestEl.textContent = bestScore > 0 ? `${bestScore.toFixed(2)} / 10` : '—';
+        if (latestEl) latestEl.textContent = (latestScore !== null && latestScore !== undefined) ? `${Number(latestScore).toFixed(2)} / 10` : '—';
+        if (countEl) countEl.textContent = `${Math.max(scoreEntries.length, history.length)} lượt`;
+
+        const rematchEl = document.getElementById('thptWrongRematchCard');
+        if (rematchEl) {
+            const wrongList = this.getThptWrongQuestions(0);
+            const pendingCount = wrongList.length;
+            const subCounts = {};
+            wrongList.forEach(w => {
+                const key = String(w?.subSkill || 'thpt_trap');
+                subCounts[key] = (subCounts[key] || 0) + 1;
+            });
+            const topWeak = Object.entries(subCounts).sort((a, b) => b[1] - a[1]).slice(0, 3);
+            const badgesHtml = topWeak.length
+                ? topWeak.map(([sk, cnt]) => `<span class="px-2 py-0.5 rounded-full text-[10.5px] font-bold bg-rose-50 dark:bg-rose-950/60 text-rose-700 dark:text-rose-300 border border-rose-200 dark:border-rose-800">${this._escArenaHtml(sk)} (${cnt})</span>`).join('')
+                : `<span class="text-[11px] text-emerald-600 dark:text-emerald-400 font-semibold">Chưa có câu sai THPT tồn đọng — làm đề để tự động ghi bẫy sai.</span>`;
+
+            rematchEl.innerHTML = `
+                <div class="flex items-start justify-between gap-2">
+                    <div class="flex items-center gap-2.5">
+                        <div class="w-9 h-9 rounded-xl bg-rose-50 dark:bg-rose-950/50 text-rose-600 dark:text-rose-300 border border-rose-200 dark:border-rose-800 flex items-center justify-center shrink-0">
+                            <i class="fa-solid fa-fire-flame-curved text-xs"></i>
+                        </div>
+                        <div>
+                            <div class="text-sm font-extrabold text-slate-900 dark:text-white">Sổ Câu Sai &amp; Rematch THPT</div>
+                            <div class="text-[11px] text-slate-500 dark:text-slate-400">Tự động gom câu sai từ đề 40 câu để xử lý dứt điểm</div>
+                        </div>
+                    </div>
+                    <span id="thptPendingWrongBadge" class="px-2.5 py-0.5 rounded-full text-[11px] font-extrabold ${pendingCount > 0 ? 'bg-rose-100 text-rose-700 dark:bg-rose-950/70 dark:text-rose-300' : 'bg-emerald-50 text-emerald-700 dark:bg-emerald-950/50 dark:text-emerald-300'}">${pendingCount} câu tồn</span>
+                </div>
+                <div class="flex flex-wrap items-center gap-1.5 min-h-[24px]">${badgesHtml}</div>
+                <button type="button" id="btnStartThptRematchFromMock" onclick="PersonalizedRoadmapEngine.startThptRematchFromArena(this)" ${pendingCount === 0 ? 'disabled' : ''} class="w-full py-2 px-3 rounded-xl text-xs font-extrabold transition ${pendingCount === 0 ? 'bg-slate-100 dark:bg-slate-800 text-slate-400 cursor-not-allowed' : 'bg-slate-900 hover:bg-slate-800 dark:bg-rose-600 dark:hover:bg-rose-500 text-white cursor-pointer'}">
+                    ${pendingCount > 0 ? `Rematch ngay ${Math.min(20, pendingCount)} câu vừa sai →` : 'Sạch câu sai THPT'}
+                </button>`;
+        }
+
+        const trendEl = document.getElementById('thptFormatTrendPanel');
+        if (trendEl) {
+            const formatsMeta = [
+                { key: 'leaflet_combo', label: 'Thông báo / Tờ rơi' },
+                { key: 'arrangement', label: 'Sắp xếp a–e' },
+                { key: 'info_filling', label: 'Điền mệnh đề' },
+                { key: 'reading_8', label: 'Đọc hiểu 8c' },
+                { key: 'reading_10', label: 'Đọc hiểu 10c' }
+            ];
+            const cardsHtml = formatsMeta.map(fmt => {
+                const pts = history.filter(h => h && h.formats && h.formats[fmt.key]).map(h => Number(h.formats[fmt.key].pct || 0)).slice(-8);
+                const latest = pts.length ? pts[pts.length - 1] : null;
+                const prev = pts.length >= 2 ? pts[pts.length - 2] : null;
+                const delta = (latest !== null && prev !== null) ? (latest - prev) : null;
+                const deltaHtml = delta === null
+                    ? ''
+                    : `<span class="text-[10px] font-extrabold ${delta > 0 ? 'text-emerald-600 dark:text-emerald-400' : delta < 0 ? 'text-rose-500' : 'text-slate-400'}">${delta > 0 ? '+' : ''}${delta}%</span>`;
+                let visual = `<div class="h-5 flex items-center text-[10px] text-slate-400">Chưa có dữ liệu</div>`;
+                if (pts.length >= 2) {
+                    const polyPts = pts.map((v, i) => {
+                        const x = Math.round((i / (pts.length - 1)) * 76) + 2;
+                        const y = Math.round(20 - (Math.max(0, Math.min(100, v)) / 100) * 16) + 2;
+                        return `${x},${y}`;
+                    }).join(' ');
+                    const strokeCls = delta !== null && delta < 0 ? 'text-rose-500' : 'text-rose-600 dark:text-rose-400';
+                    visual = `<svg viewBox="0 0 80 24" class="w-full h-6 ${strokeCls}" aria-hidden="true"><polyline fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" points="${polyPts}"></polyline></svg>`;
+                } else if (pts.length === 1) {
+                    visual = `<div class="w-full h-1.5 rounded-full bg-slate-200 dark:bg-slate-700 overflow-hidden my-2"><div class="h-full bg-rose-500" style="width:${latest}%"></div></div>`;
+                }
+                return `<div data-thpt-format-trend="${fmt.key}" class="rounded-xl bg-slate-50/90 dark:bg-slate-800/70 border border-slate-200/80 dark:border-slate-700 px-2.5 py-2">
+                    <div class="flex items-center justify-between gap-1 text-[11px] font-bold">
+                        <span class="text-slate-700 dark:text-slate-200 truncate">${fmt.label}</span>
+                        <span class="tabular-nums text-slate-900 dark:text-white shrink-0">${latest !== null ? `${latest}%` : '—'} ${deltaHtml}</span>
+                    </div>
+                    ${visual}
+                </div>`;
+            }).join('');
+
+            trendEl.innerHTML = `
+                <div class="flex items-center justify-between gap-2">
+                    <div class="flex items-center gap-2.5">
+                        <div class="w-9 h-9 rounded-xl bg-indigo-50 dark:bg-indigo-950/50 text-indigo-600 dark:text-indigo-300 border border-indigo-200 dark:border-indigo-800 flex items-center justify-center shrink-0">
+                            <i class="fa-solid fa-chart-line text-xs"></i>
+                        </div>
+                        <div>
+                            <div class="text-sm font-extrabold text-slate-900 dark:text-white">Xu hướng 5 Dạng Câu THPT</div>
+                            <div class="text-[11px] text-slate-500 dark:text-slate-400">Tỉ lệ đúng theo từng dạng bài qua ${history.length} lượt thi</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="grid grid-cols-2 sm:grid-cols-3 gap-2">${cardsHtml}</div>`;
+        }
+
+        const gridEl = document.getElementById('thptMockQuickGrid');
+        if (!gridEl) return;
+        if (this._thptManifestCache && Array.isArray(this._thptManifestCache.exams)) {
+            this._renderThptMockQuickCards(this._thptManifestCache);
+            return;
+        }
+        if (this._thptManifestPromise || typeof fetch !== 'function') return;
+        this._thptManifestPromise = fetch('/data/thpt/manifest.json')
+            .then(r => (r && r.ok ? r.json() : null))
+            .then(data => {
+                this._thptManifestPromise = null;
+                if (data && Array.isArray(data.exams)) {
+                    this._thptManifestCache = data;
+                    this._renderThptMockQuickCards(data);
+                }
+            })
+            .catch(() => {
+                this._thptManifestPromise = null;
+            });
     },
 
     closeWeakestPartSummary() {

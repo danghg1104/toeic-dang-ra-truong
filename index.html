@@ -166,7 +166,7 @@
             _bundleUrls: {
                 grammar: '/js/dist/grammar.bundle.js?v=67b408cab4',
                 'vocab-dict': '/js/dist/vocab-dict.bundle.js?v=11289f3857',
-                'listening-roadmap': '/js/dist/listening-roadmap.bundle.js?v=4a27fc8c24'
+                'listening-roadmap': '/js/dist/listening-roadmap.bundle.js?v=ff32ce5ef0'
             },
             loadScript(url) {
                 if (this._loaded[url]) return Promise.resolve();
@@ -320,7 +320,7 @@
             },
             async ensureThptWorkstation() {
                 if (window.ThptExamWorkstation) return window.ThptExamWorkstation;
-                await this.loadScript('/js/thpt-exam-workstation.js?v=20261203_p5');
+                await this.loadScript('/js/thpt-exam-workstation.js?v=20261205_thpt_e1');
                 return window.ThptExamWorkstation;
             },
             async ensureThptVocabBanks() {
@@ -1323,7 +1323,7 @@
             <!-- ========================================== -->
             <!-- VIEW 6: THI THỬ (MOCK TEST)                -->
             <!-- ========================================== -->
-            <section id="view-thi-thu" class="hidden space-y-4" data-partial="/partials/view-thi-thu.html?v=20261205_50tests"></section>
+            <section id="view-thi-thu" class="hidden space-y-4" data-partial="/partials/view-thi-thu.html?v=20261205_thpt_e1"></section>
 
             <!-- ========================================== -->
             <!-- VIEW: BẪY ĐỀ THI KINH ĐIỂN (2023 - 2027)    -->

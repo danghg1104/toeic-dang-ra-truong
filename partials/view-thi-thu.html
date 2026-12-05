@@ -1,3 +1,17 @@
+                <!-- Arena Mode Switcher (TOEIC 200c / THPT Quốc Gia 40c) -->
+                <div id="mockArenaModeBar" class="glass-panel rounded-[18px] p-2.5 flex flex-wrap items-center justify-between gap-2">
+                    <div class="flex flex-wrap items-center gap-2">
+                        <button type="button" data-mock-arena="toeic" onclick="PersonalizedRoadmapEngine.setMockArenaMode('toeic')" class="px-3.5 py-2 rounded-xl text-xs font-extrabold transition cursor-pointer bg-slate-900 text-white dark:bg-teal-600">
+                            <i class="fa-solid fa-headphones mr-1.5"></i>TOEIC · 60 Bộ đề (200 câu)
+                        </button>
+                        <button type="button" data-mock-arena="thpt" onclick="PersonalizedRoadmapEngine.setMockArenaMode('thpt')" class="px-3.5 py-2 rounded-xl text-xs font-bold transition cursor-pointer bg-slate-100 text-slate-700 hover:bg-slate-200 dark:bg-slate-800 dark:text-slate-300">
+                            <i class="fa-solid fa-graduation-cap mr-1.5 text-rose-500"></i>THPT Quốc Gia · 78 Đề (40 câu / 50p)
+                        </button>
+                    </div>
+                    <span class="text-[11px] font-semibold text-slate-500 dark:text-slate-400 px-2">Chuyển nhanh phòng thi theo lộ trình</span>
+                </div>
+
+                <div id="toeicMockArenaWrapper" class="space-y-4">
                 <!-- Top Hero Banner -->
                 <div class="banner-mock rounded-[20px] p-5 flex flex-col lg:flex-row items-start lg:items-center justify-between gap-4">
                     <div class="flex-1 w-full">
@@ -398,3 +412,93 @@
                         </div>
                     </div>
                 </div>
+                </div>
+
+                <!-- THPT Quốc Gia 2025+ Mock Test Arena (40 câu / 50 phút · thang 0.0 - 10.0) -->
+                <section id="thptMockArenaWrapper" class="hidden space-y-4">
+                    <div class="banner-mock rounded-[20px] p-5 flex flex-col lg:flex-row items-start lg:items-center justify-between gap-4">
+                        <div class="flex-1 w-full">
+                            <div class="flex flex-wrap items-center justify-between gap-4">
+                                <div class="flex items-center gap-3.5">
+                                    <div class="w-12 h-12 rounded-xl bg-rose-600 text-white flex items-center justify-center shadow-sm shrink-0">
+                                        <i class="fa-solid fa-graduation-cap text-base"></i>
+                                    </div>
+                                    <div>
+                                        <h1 class="text-[22px] font-extrabold text-slate-900 dark:text-white">Phòng Thi Thử THPT Quốc Gia · 78 Bộ Đề Chuẩn 2025+</h1>
+                                        <p class="text-[12.5px] text-slate-600 dark:text-slate-300">40 câu · 50 phút · Chấm thang 0.0–10.0 (0.25đ/câu) · Split-screen đề/câu hỏi, bôi vàng &amp; chấm tốc độ 5–5–7–12–21p.</p>
+                                    </div>
+                                </div>
+
+                                <div class="flex flex-wrap items-center gap-2.5">
+                                    <div class="bg-slate-50/90 dark:bg-slate-800 rounded-xl px-3.5 py-2 min-w-[98px] border border-slate-200/80 dark:border-slate-700">
+                                        <div class="text-xs text-slate-500 flex items-center gap-1"><i class="fa-solid fa-trophy text-amber-500"></i> Kỷ lục</div>
+                                        <div id="thptMockBestScore" class="text-[15px] font-extrabold text-slate-900 dark:text-white mt-0.5">—</div>
+                                    </div>
+                                    <div class="bg-slate-50/90 dark:bg-slate-800 rounded-xl px-3.5 py-2 min-w-[98px] border border-slate-200/80 dark:border-slate-700">
+                                        <div class="text-xs text-slate-500 flex items-center gap-1"><i class="fa-solid fa-bullseye text-rose-600 dark:text-rose-400"></i> Gần nhất</div>
+                                        <div id="thptMockLatestScore" class="text-[15px] font-extrabold text-slate-900 dark:text-white mt-0.5">—</div>
+                                    </div>
+                                    <div class="bg-slate-50/90 dark:bg-slate-800 rounded-xl px-3.5 py-2 min-w-[98px] border border-slate-200/80 dark:border-slate-700">
+                                        <div class="text-xs text-slate-500 flex items-center gap-1"><i class="fa-solid fa-list-check text-emerald-600"></i> Đã làm</div>
+                                        <div id="thptMockCompletedCount" class="text-[15px] font-extrabold text-slate-900 dark:text-white mt-0.5">0 đề</div>
+                                    </div>
+                                    <div class="bg-slate-50/90 dark:bg-slate-800 rounded-xl px-3.5 py-2 min-w-[98px] border border-slate-200/80 dark:border-slate-700">
+                                        <div class="text-xs text-slate-500 flex items-center gap-1"><i class="fa-solid fa-book-open text-slate-500"></i> Ngân hàng</div>
+                                        <div id="thptMockBankCount" class="text-[15px] font-extrabold text-slate-900 dark:text-white mt-0.5">78 Đề</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="glass-panel rounded-[20px] p-4 flex flex-wrap items-center justify-between gap-3">
+                        <div class="flex items-center gap-3">
+                            <div class="w-9 h-9 rounded-xl bg-rose-50 dark:bg-rose-950/60 text-rose-600 dark:text-rose-300 border border-rose-200 dark:border-rose-800 flex items-center justify-center shrink-0">
+                                <i class="fa-solid fa-stopwatch text-xs"></i>
+                            </div>
+                            <div>
+                                <div class="text-sm font-extrabold text-slate-900 dark:text-white">Thi Thử Trực Tiếp Chuẩn Bộ GD&amp;ĐT 2025+</div>
+                                <p class="text-xs text-slate-500 dark:text-slate-400">Tự động lưu nháp mỗi 5 giây · Sắp xếp a–e tương tác · Chèn câu [I–IV] · Nhấn giữ đáp án để gạch bỏ nhiễu.</p>
+                            </div>
+                        </div>
+                        <div class="flex flex-wrap items-center gap-2">
+                            <button type="button" id="btnThptQuickRandomMock" onclick="PersonalizedRoadmapEngine.startRandomThptMock(this)" class="os-btn-primary px-4 py-2 rounded-xl text-xs font-extrabold flex items-center gap-1.5 cursor-pointer">
+                                <i class="fa-solid fa-shuffle text-[11px]"></i>
+                                <span>Thi ngẫu nhiên 1 đề 40 câu (50p)</span>
+                            </button>
+                            <button type="button" id="btnThptOpenFullLibrary" onclick="PersonalizedRoadmapEngine.openThptMockLibrary(this)" class="os-btn-secondary px-4 py-2 rounded-xl text-xs font-bold flex items-center gap-1.5 cursor-pointer">
+                                <i class="fa-solid fa-layer-group text-[11px] text-rose-600"></i>
+                                <span>Mở Kho 78 Đề (Tìm &amp; Lọc Sở/Bộ)</span>
+                            </button>
+                        </div>
+                    </div>
+
+                    <div id="thptE1AnalyticsGrid" class="grid grid-cols-1 lg:grid-cols-2 gap-4">
+                        <div id="thptWrongRematchCard" class="glass-panel rounded-[20px] p-4 space-y-3">
+                            <div class="text-xs text-slate-500 dark:text-slate-400">⏳ Đang tải Sổ câu sai THPT...</div>
+                        </div>
+                        <div id="thptFormatTrendPanel" class="glass-panel rounded-[20px] p-4 space-y-3">
+                            <div class="text-xs text-slate-500 dark:text-slate-400">⏳ Đang tải biểu đồ 5 dạng câu THPT...</div>
+                        </div>
+                    </div>
+
+                    <div id="thptMockQuickSection" class="space-y-3.5">
+                        <div class="glass-panel rounded-[20px] p-4 flex flex-col gap-3">
+                            <div class="flex flex-wrap items-center justify-between gap-2">
+                                <div>
+                                    <div class="text-sm font-extrabold text-slate-900 dark:text-white">Đề Thi Thử THPT Đề Xuất (40 câu / 50 phút)</div>
+                                    <div class="text-xs text-slate-500 dark:text-slate-400">Chọn nhanh đề tiêu biểu theo nguồn Sở GD, Bộ GD, mức B2–C2 hoặc đề chưa làm.</div>
+                                </div>
+                            </div>
+                            <div id="thptMockQuickFilters" class="flex flex-wrap items-center gap-2"></div>
+                        </div>
+                        <div id="thptMockQuickGrid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
+                            <div class="glass-panel rounded-[20px] p-5 text-xs text-slate-500 dark:text-slate-400">⏳ Đang tải danh sách đề thi thử THPT...</div>
+                        </div>
+                        <div class="flex justify-center pt-1">
+                            <button type="button" onclick="PersonalizedRoadmapEngine.openThptMockLibrary(this)" class="os-btn-secondary px-5 py-2.5 rounded-xl text-xs font-extrabold cursor-pointer">
+                                Xem &amp; Lọc toàn bộ 78 Đề THPT Quốc Gia →
+                            </button>
+                        </div>
+                    </div>
+                </section>

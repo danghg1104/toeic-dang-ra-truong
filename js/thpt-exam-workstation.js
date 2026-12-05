@@ -371,6 +371,26 @@
             this.renderLibrary();
         }
 
+        async openRandomMockExam() {
+            if (!this._cachedManifest) {
+                this._cachedManifest = await this._fetchThptJson('manifest.json');
+            }
+            const allMock = (this._cachedManifest?.exams || []).filter(e => e && e.pool === 'mock');
+            if (!allMock.length) {
+                return this.openLibrary();
+            }
+            const scores = safeJsonGet(scopedKey('thpt_mock_scores_v1'), {});
+            const todo = allMock.filter(e => !scores[e.examId]);
+            const pool = todo.length ? todo : allMock;
+            const ex = pool[Math.floor(Math.random() * pool.length)];
+            return this.open({
+                examId: ex.examId,
+                title: ex.title,
+                durationMinutes: ex.durationMinutes || 50,
+                questionsCount: ex.totalQuestions || 40
+            });
+        }
+
         async open(options = {}) {
             this._ensureModalDom();
             this.isOpen = true;
@@ -1745,6 +1765,37 @@
                 safeJsonSet(scoresKey, scores);
             }
 
+            const trackedFormats = new Set(['leaflet_combo', 'arrangement', 'info_filling', 'reading_8', 'reading_10']);
+            const formatsObj = {};
+            (formatBreakdown || []).forEach(row => {
+                if (row && trackedFormats.has(row.key) && Number(row.total) > 0) {
+                    const rowCorrect = Number(row.correct) || 0;
+                    const rowTotal = Number(row.total) || 0;
+                    formatsObj[row.key] = {
+                        correct: rowCorrect,
+                        total: rowTotal,
+                        pct: Math.round((rowCorrect / rowTotal) * 100)
+                    };
+                }
+            });
+            if (Object.keys(formatsObj).length > 0) {
+                const histKey = scopedKey('thpt_format_history_v1');
+                const prevHist = safeJsonGet(histKey, []);
+                const nextHist = Array.isArray(prevHist) ? prevHist : [];
+                nextHist.push({
+                    ts: Date.now(),
+                    examId: this.examId || '',
+                    mode: this.mode || '',
+                    stageNum: Number(this.stageNum) || 0,
+                    score10,
+                    acc,
+                    correct,
+                    total,
+                    formats: formatsObj
+                });
+                safeJsonSet(histKey, nextHist.slice(-30));
+            }
+
             const rm = global.PersonalizedRoadmapEngine;
             if (rm) {
                 if (typeof rm.updateThptWrongQuestions === 'function') {
@@ -1789,6 +1840,9 @@
             this.render();
             const rCol = document.getElementById('thptWsRightCol');
             if (rCol) rCol.scrollTop = 0;
+            if (global.PersonalizedRoadmapEngine && typeof global.PersonalizedRoadmapEngine.renderThptMockArena === 'function') {
+                global.PersonalizedRoadmapEngine.renderThptMockArena();
+            }
         }
 
         _buildDiagnosticAdvice(formatBreakdown = [], wrongCount = 0) {
@@ -1910,6 +1964,9 @@
             document.body.style.overflow = '';
             if (global.PersonalizedRoadmapEngine && global.PersonalizedRoadmapEngine.getActiveTrack?.() === 'thpt') {
                 global.PersonalizedRoadmapEngine.renderRoadmapView();
+            }
+            if (global.PersonalizedRoadmapEngine && typeof global.PersonalizedRoadmapEngine.renderThptMockArena === 'function') {
+                global.PersonalizedRoadmapEngine.renderThptMockArena();
             }
         }
     }

@@ -2266,6 +2266,45 @@ function makeSandbox({ hasSpeechRec = true, isIOS = false } = {}) {
     assert.strictEqual(thptStates0['thpt_s01_01']?.status, 'current', 'Stage 33: first THPT step thpt_s01_01 starts current');
     assert.strictEqual(thptStates0['thpt_s02_01']?.status, 'locked', 'Stage 33: THPT Stage 2 initially locked');
     assert.strictEqual(Object.keys(rm.getThptFormatStats()).length, 5, 'Stage 33: 5 THPT exam formats tracked');
+
+    // Stage E1 check: THPT 40-question/50-minute Mock Arena in Thi thu + 5-format trend history + Rematch card
+    const viewThiThuHtml = fs.readFileSync(path.join(ROOT, 'partials/view-thi-thu.html'), 'utf8');
+    ['mockArenaModeBar', 'toeicMockArenaWrapper', 'thptMockArenaWrapper', 'thptWrongRematchCard', 'thptFormatTrendPanel', 'thptMockQuickGrid'].forEach(id => {
+      assert(viewThiThuHtml.includes(`id="${id}"`), `Stage E1: partials/view-thi-thu.html contains #${id}`);
+    });
+
+    await ws.open({ examId: 'thpt-2026-01', durationMinutes: 50, questionsCount: 40, freshRestart: true });
+    ws.selectOption(ws.sections[0].questions[0].qKey, ws.sections[0].questions[0].ans);
+    ws.submit(false);
+    const e1Hist = JSON.parse(mockStorage.get('thpt_format_history_v1') || '[]');
+    assert(Array.isArray(e1Hist) && e1Hist.some(h => h.examId === 'thpt-2026-01' && h.formats && h.formats.leaflet_combo),
+      'Stage E1: ThptExamWorkstation.submit persists thpt_format_history_v1 with 5-format accuracy breakdown');
+    ws.close();
+
+    const thptManifest = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/thpt/manifest.json'), 'utf8'));
+    const e1Els = {
+      toeicMockArenaWrapper: { classList: { toggle: () => {} } },
+      thptMockArenaWrapper: { classList: { toggle: () => {} } },
+      thptMockBestScore: { textContent: '' },
+      thptMockLatestScore: { textContent: '' },
+      thptMockCompletedCount: { textContent: '' },
+      thptWrongRematchCard: { innerHTML: '' },
+      thptFormatTrendPanel: { innerHTML: '' },
+      thptMockQuickGrid: { innerHTML: '' },
+      thptMockQuickFilters: { innerHTML: '' }
+    };
+    const origGetById = gBox.document.getElementById;
+    gBox.document.getElementById = (id) => e1Els[id] || (typeof origGetById === 'function' ? origGetById(id) : null);
+    gBox.localStorage.setItem(rm._scopedKey('thpt_format_history_v1'), JSON.stringify([e1Hist[e1Hist.length - 1], e1Hist[e1Hist.length - 1]]));
+    rm._thptManifestCache = thptManifest;
+    rm.setMockArenaMode('thpt');
+    rm.renderThptMockArena();
+    gBox.document.getElementById = origGetById;
+    assert(e1Els.thptWrongRematchCard.innerHTML.includes('btnStartThptRematchFromMock'), 'Stage E1: Rematch CTA renders inside #thptWrongRematchCard');
+    assert(e1Els.thptFormatTrendPanel.innerHTML.includes('data-thpt-format-trend="reading_10"'), 'Stage E1: 5-format trend panel renders all THPT formats');
+    assert(e1Els.thptFormatTrendPanel.innerHTML.includes('<polyline'), 'Stage E1: 5-format trend panel draws SVG polyline when >= 2 attempts exist');
+    assert((e1Els.thptMockQuickGrid.innerHTML.match(/data-thpt-mock-card=/g) || []).length === 12, 'Stage E1: THPT Quick Grid renders 12 featured 40-question mock cards');
+
     rm.resetTrackChoice();
     assert.strictEqual(rm.hasChosenTrack(), false, 'Stage 33: resetTrackChoice clears active track');
   }
