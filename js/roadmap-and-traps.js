@@ -3962,6 +3962,124 @@ window.PersonalizedRoadmapEngine = {
         return false;
     },
 
+    closeWeakestPartSummary() {
+        const existing = document.getElementById('toeicResultSummaryModal');
+        if (existing) existing.remove();
+        if (this._summaryEscHandler) {
+            document.removeEventListener('keydown', this._summaryEscHandler);
+            this._summaryEscHandler = null;
+        }
+    },
+
+    startWeakestPartDrill(partNum) {
+        this.closeWeakestPartSummary();
+        const p = Number(partNum) || 5;
+        if (p >= 1 && p <= 4) {
+            if (window.ToeicListeningWorkstation && typeof window.ToeicListeningWorkstation.open === 'function') {
+                window.ToeicListeningWorkstation.open({
+                    type: `part${p}`,
+                    part: p,
+                    mode: 'practice',
+                    count: 15,
+                    title: `Vá lỗ hổng · TOEIC Listening Part ${p}`
+                });
+            }
+            return;
+        }
+        if (p >= 5 && p <= 7) {
+            if (window.ToeicReadingWorkstation && typeof window.ToeicReadingWorkstation.open === 'function') {
+                window.ToeicReadingWorkstation.open({
+                    part: p,
+                    count: 15,
+                    title: `Vá lỗ hổng · TOEIC Reading Part ${p}`
+                });
+            }
+        }
+    },
+
+    _pickWeakestPart(partStats) {
+        const rows = Object.values(partStats || {})
+            .filter(p => p && Number(p.total) > 0)
+            .sort((a, b) => Number(a.part) - Number(b.part));
+        if (!rows.length) return { rows, weakest: null };
+        let weakest = rows[0];
+        rows.forEach(r => {
+            const rWrong = Number(r.wrong || 0);
+            const wWrong = Number(weakest.wrong || 0);
+            const rAcc = Number(r.correct || 0) / Math.max(1, Number(r.total));
+            const wAcc = Number(weakest.correct || 0) / Math.max(1, Number(weakest.total));
+            if (rWrong > wWrong || (rWrong === wWrong && rAcc < wAcc)) {
+                weakest = r;
+            }
+        });
+        return { rows, weakest };
+    },
+
+    showWeakestPartSummary(summary = {}) {
+        this.closeWeakestPartSummary();
+        const esc = s => String(s || '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+        const { rows, weakest } = this._pickWeakestPart(summary.partStats);
+        if (!rows.length) return;
+
+        const targetPart = weakest ? Number(weakest.part) : 5;
+        const total = Number(summary.total || 0);
+        const correct = Number(summary.correct || 0);
+        const accPct = total > 0 ? Math.round((correct / total) * 100) : 0;
+        const scoreHeadline = summary.skill === 'FULL' && summary.totalScore !== undefined
+            ? `<div class="text-2xl font-black text-emerald-400">${Number(summary.totalScore)}<span class="text-sm font-bold text-slate-400">/990 điểm</span></div>
+               <div class="text-xs text-slate-300 mt-1">LC ${Number(summary.lcScaled || 0)}/495 · RC ${Number(summary.rcScaled || 0)}/495 · Đúng ${correct}/${total} (${accPct}%)</div>`
+            : `<div class="text-2xl font-black text-emerald-400">${correct}/${total} <span class="text-sm font-bold text-slate-400">câu đúng (${accPct}%)</span></div>`;
+
+        const partCardsHtml = rows.map(r => {
+            const pAcc = r.total > 0 ? Math.round((r.correct / r.total) * 100) : 0;
+            const isWeakest = weakest && Number(r.part) === Number(weakest.part) && Number(r.wrong) > 0;
+            return `<div class="rounded-xl px-3 py-2 border ${isWeakest ? 'border-rose-500/70 bg-rose-500/10' : 'border-slate-700/80 bg-slate-800/70'} flex items-center justify-between gap-2 text-xs">
+                <span class="font-extrabold ${isWeakest ? 'text-rose-300' : 'text-slate-200'}">Part ${Number(r.part)}${isWeakest ? ' · Sai nhiều nhất' : ''}</span>
+                <span class="font-bold ${isWeakest ? 'text-rose-300' : 'text-slate-300'}">${Number(r.correct)}/${Number(r.total)} (${pAcc}% · sai ${Number(r.wrong)})</span>
+            </div>`;
+        }).join('');
+
+        const ctaLabel = weakest && Number(weakest.wrong) > 0
+            ? `🎯 Vá ngay Part ${targetPart} (sai ${Number(weakest.wrong)}/${Number(weakest.total)} câu)`
+            : `✨ 0 lỗi! Luyện nâng cao Part ${targetPart}`;
+
+        const modal = document.createElement('div');
+        modal.id = 'toeicResultSummaryModal';
+        modal.className = 'fixed inset-0 z-[10050] bg-slate-950/80 backdrop-blur-sm flex items-center justify-center p-4';
+        modal.innerHTML = `<div class="w-full max-w-lg rounded-2xl bg-slate-900 border border-slate-700/80 shadow-2xl p-5 text-slate-100">
+            <div class="flex items-start justify-between gap-3">
+                <div>
+                    <div class="text-[11px] font-bold uppercase tracking-wider text-teal-400">Tổng kết theo từng Part</div>
+                    <h3 class="text-base font-extrabold text-white mt-0.5">${esc(summary.title || 'Kết quả luyện thi TOEIC')}</h3>
+                </div>
+                <button type="button" id="btnCloseWeakestSummaryTop" class="text-slate-400 hover:text-white text-sm px-2 py-1 rounded-lg cursor-pointer" aria-label="Đóng">✕</button>
+            </div>
+            <div class="mt-3 p-3 rounded-xl bg-slate-800/60 border border-slate-700/60">${scoreHeadline}</div>
+            <div class="mt-3 grid grid-cols-1 sm:grid-cols-2 gap-2">${partCardsHtml}</div>
+            <div class="mt-4 flex flex-col sm:flex-row gap-2">
+                <button type="button" id="btnRemediateWeakestPart" data-weakest-part="${targetPart}" class="flex-1 py-2.5 px-4 rounded-xl bg-gradient-to-r from-teal-500 to-emerald-500 hover:from-teal-400 hover:to-emerald-400 text-slate-950 font-extrabold text-xs shadow-lg cursor-pointer">${ctaLabel}</button>
+                <button type="button" id="btnCloseWeakestSummary" class="py-2.5 px-4 rounded-xl bg-slate-800 hover:bg-slate-700 border border-slate-600 text-slate-200 font-bold text-xs cursor-pointer">Đóng</button>
+            </div>
+        </div>`;
+
+        modal.addEventListener('click', ev => {
+            if (ev.target === modal) this.closeWeakestPartSummary();
+        });
+        document.body.appendChild(modal);
+
+        const btnRemediate = modal.querySelector('#btnRemediateWeakestPart');
+        if (btnRemediate) btnRemediate.addEventListener('click', () => this.startWeakestPartDrill(targetPart));
+        const btnClose = modal.querySelector('#btnCloseWeakestSummary');
+        if (btnClose) btnClose.addEventListener('click', () => this.closeWeakestPartSummary());
+        const btnCloseTop = modal.querySelector('#btnCloseWeakestSummaryTop');
+        if (btnCloseTop) btnCloseTop.addEventListener('click', () => this.closeWeakestPartSummary());
+
+        this._summaryEscHandler = ev => {
+            if (ev.key === 'Escape') this.closeWeakestPartSummary();
+        };
+        document.addEventListener('keydown', this._summaryEscHandler);
+    },
+
     async handleWorkstationComplete(nodeId, correct, total, meta = {}) {
         if (!nodeId) return false;
         if (nodeId === '__full_mock_lc__' || nodeId === '__full_mock_rc__') {
@@ -3975,6 +4093,7 @@ window.PersonalizedRoadmapEngine = {
             m.lcCorrect = correct;
             m.lcTotal = total || 100;
             m.lcScaled = lcScaled;
+            m.lcPartStats = meta && meta.partStats ? meta.partStats : null;
             this._saveActiveFullMock(m);
             if (window.ToeicListeningWorkstation && typeof window.ToeicListeningWorkstation.close === 'function') {
                 window.ToeicListeningWorkstation.close();
@@ -4005,6 +4124,18 @@ window.PersonalizedRoadmapEngine = {
                 : Math.min(495, Math.max(5, Math.round((correct / Math.max(1, total || 100)) * 495)));
             const totalScore = Math.min(990, (m.lcScaled || 5) + rcScaled);
             const weakestSkill = (m.lcScaled || 0) < rcScaled ? 'Listening' : 'Reading';
+            const allPartStats = {};
+            [m.lcPartStats, meta && meta.partStats].forEach(src => {
+                Object.values(src || {}).forEach(row => {
+                    if (!row || !row.total) return;
+                    const p = Number(row.part);
+                    if (!allPartStats[p]) allPartStats[p] = { part: p, total: 0, correct: 0, wrong: 0 };
+                    allPartStats[p].total += Number(row.total || 0);
+                    allPartStats[p].correct += Number(row.correct || 0);
+                    allPartStats[p].wrong += Number(row.wrong || 0);
+                });
+            });
+            const { weakest: weakestPart } = this._pickWeakestPart(allPartStats);
             const uid = this.getActiveUser()?.id || 'guest';
             const histKey = 'toeic_exam_history_' + uid;
             try {
@@ -4018,6 +4149,7 @@ window.PersonalizedRoadmapEngine = {
                     rcScore: rcScaled,
                     totalScore,
                     weakestSkill,
+                    weakestPart: weakestPart ? weakestPart.part : null,
                     date: new Date().toISOString()
                 });
                 localStorage.setItem(histKey, JSON.stringify(nextList.slice(0, 50)));
@@ -4032,9 +4164,22 @@ window.PersonalizedRoadmapEngine = {
             if (typeof showToast === 'function') {
                 showToast(`🎯 Kết quả Full Mock #${m.testNum}: ${totalScore}/990 (LC ${m.lcScaled}/495 · RC ${rcScaled}/495) — Cần ưu tiên vá: ${weakestSkill}!`);
             }
+            const totalLcQ = m.lcTotal || 100;
+            const lcCorrect = m.lcCorrect || 0;
+            const lcScaled = m.lcScaled || 5;
             this._activeFullMock = null;
             this._saveActiveFullMock(null);
             this.renderRoadmapView();
+            this.showWeakestPartSummary({
+                title: `Full Mock #${m.testNum}`,
+                correct: lcCorrect + correct,
+                total: totalLcQ + (total || 100),
+                totalScore,
+                lcScaled,
+                rcScaled,
+                skill: 'FULL',
+                partStats: allPartStats
+            });
             return true;
         }
         if (String(nodeId).startsWith('thpt_')) {

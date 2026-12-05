@@ -131,6 +131,9 @@
         // OPEN & INITIALIZE WORKSTATION
         // =========================================================================
         async open(options = {}) {
+            if (!document.getElementById('toeicReadingWorkstation') && typeof window.ensureHostPartialLoaded === 'function') {
+                await Promise.resolve(window.ensureHostPartialLoaded('lazyWorkstationsHost', '/partials/workstation-reading.html?v=20261202_g27', 'toeicReadingWorkstation')).catch(() => {});
+            }
             this.cacheDom();
             if (!this.dom.modal) {
                 console.error('Workstation modal #toeicReadingWorkstation not found');
@@ -1820,6 +1823,31 @@
             }
         }
 
+        _computePartStats() {
+            const stats = {};
+            (this.items || []).forEach((it, idx) => {
+                const p = Number(it?._renderPart || it?.part || this.part || 5);
+                if (!stats[p]) {
+                    stats[p] = { part: p, total: 0, correct: 0, wrong: 0 };
+                }
+                const bucket = stats[p];
+                if (Array.isArray(it?.questions) && it.questions.length > 0) {
+                    it.questions.forEach(q => {
+                        const qId = q?.id || (p === 6 ? `p6_q_${q?.qNum}` : `p7_q_${q?.qNum}`);
+                        bucket.total++;
+                        if (this.answeredState?.[qId]?.isCorrect) bucket.correct++;
+                        else bucket.wrong++;
+                    });
+                } else {
+                    const qId = it?.id || `q_${it?.qNum || idx}`;
+                    bucket.total++;
+                    if (this.answeredState?.[qId]?.isCorrect) bucket.correct++;
+                    else bucket.wrong++;
+                }
+            });
+            return stats;
+        }
+
         next() {
             if (this.currentIndex < this.items.length - 1) {
                 this.currentIndex++;
@@ -1835,6 +1863,7 @@
                 const sessionTotal = this.items.reduce((s, it) => s + (Array.isArray(it.questions) ? it.questions.length : 1), 0) || this.items.length;
                 const elapsedSec = Math.max(1, Math.round((Date.now() - (this.sessionStartAt || Date.now())) / 1000));
                 const avgSecPerQ = sessionTotal > 0 ? Math.round(elapsedSec / sessionTotal) : 0;
+                const partStats = this.isThpt ? null : this._computePartStats();
 
                 if (this.miniCheckConfig && window.PersonalizedRoadmapEngine) {
                     const cfg = this.miniCheckConfig;
@@ -1891,13 +1920,27 @@
                         timedOut: this.isTimeUp,
                         isThpt: this.isThpt,
                         wrongItems,
-                        clearedIds
+                        clearedIds,
+                        partStats
                     });
                     setTimeout(() => this.close(), 400);
                     return;
                 }
                 if (typeof showToast === 'function') {
                     showToast(`🎉 Hoàn thành bài luyện (${correct}/${sessionTotal} câu đúng · ${avgSecPerQ}s/câu)!`);
+                }
+                if (!this.isThpt) {
+                    this.close();
+                    if (window.PersonalizedRoadmapEngine && typeof window.PersonalizedRoadmapEngine.showWeakestPartSummary === 'function') {
+                        window.PersonalizedRoadmapEngine.showWeakestPartSummary({
+                            title: this.title || 'TOEIC Reading',
+                            correct,
+                            total: sessionTotal,
+                            avgSecPerQ,
+                            skill: 'RC',
+                            partStats
+                        });
+                    }
                 }
             }
         }

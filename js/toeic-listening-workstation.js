@@ -162,6 +162,9 @@
         // MỞ WORKSTATION TỪ CÁC THẺ BÀI THI
         // =========================================================================
         async open(config = {}) {
+            if (!document.getElementById('toeicListeningWorkstation') && typeof window.ensureHostPartialLoaded === 'function') {
+                await Promise.resolve(window.ensureHostPartialLoaded('lazyWorkstationsHost', '/partials/workstation-listening.html?v=20261202_g27', 'toeicListeningWorkstation')).catch(() => {});
+            }
             let type = config.type || 'listening_part1';
             let title = config.title || 'Luyện nghe TOEIC';
             let count = config.count || 50;
@@ -1006,6 +1009,31 @@
             }
         }
 
+        _computePartStats() {
+            const stats = {};
+            (this.items || []).forEach((item, idx) => {
+                const partNum = Number(item?.part || this.part || 1);
+                if (!stats[partNum]) {
+                    stats[partNum] = { part: partNum, total: 0, correct: 0, wrong: 0 };
+                }
+                const bucket = stats[partNum];
+                if (Array.isArray(item?.questions) && item.questions.length > 0) {
+                    item.questions.forEach((q, qIdx) => {
+                        const qId = q?.id || `lc_p${partNum}_${idx}_${qIdx}`;
+                        bucket.total++;
+                        if (this.answeredState?.[qId]?.isCorrect) bucket.correct++;
+                        else bucket.wrong++;
+                    });
+                } else {
+                    const qId = item?.id || `lc_p${partNum}_${idx}`;
+                    bucket.total++;
+                    if (this.answeredState?.[qId]?.isCorrect) bucket.correct++;
+                    else bucket.wrong++;
+                }
+            });
+            return stats;
+        }
+
         finishQuiz() {
             let correctCount = 0;
             let totalCount = 0;
@@ -1015,6 +1043,7 @@
             }
 
             const sessionTotal = this.items.reduce((s, it) => s + (Array.isArray(it.questions) ? it.questions.length : 1), 0) || this.items.length;
+            const partStats = this._computePartStats();
 
             if (this.miniCheckConfig && window.PersonalizedRoadmapEngine && typeof window.PersonalizedRoadmapEngine.continueMiniCheckReading === 'function') {
                 const cfg = { ...this.miniCheckConfig, listenCorrect: correctCount, listenTotal: sessionTotal };
@@ -1024,7 +1053,7 @@
             }
 
             if (this.roadmapNodeId && window.PersonalizedRoadmapEngine && typeof window.PersonalizedRoadmapEngine.handleWorkstationComplete === 'function') {
-                window.PersonalizedRoadmapEngine.handleWorkstationComplete(this.roadmapNodeId, correctCount, sessionTotal);
+                window.PersonalizedRoadmapEngine.handleWorkstationComplete(this.roadmapNodeId, correctCount, sessionTotal, { partStats });
             } else if (typeof showToast === 'function') {
                 showToast(`🎉 Chúc mừng bạn đã hoàn thành bài thi với ${correctCount}/${sessionTotal} câu đúng!`);
             }
@@ -1035,6 +1064,16 @@
             }
 
             this.close();
+
+            if (!this.miniCheckConfig && !this.roadmapNodeId && window.PersonalizedRoadmapEngine && typeof window.PersonalizedRoadmapEngine.showWeakestPartSummary === 'function') {
+                window.PersonalizedRoadmapEngine.showWeakestPartSummary({
+                    title: this.title || 'TOEIC Listening',
+                    correct: correctCount,
+                    total: sessionTotal,
+                    skill: 'LC',
+                    partStats
+                });
+            }
         }
 
         // =========================================================================
