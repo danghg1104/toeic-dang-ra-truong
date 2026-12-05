@@ -4391,23 +4391,10 @@ window.PersonalizedRoadmapEngine = {
             thpt: `${totalThptStages} chặng 0.0–10.0 · ${totalThpt} bước lặp xoắn ốc 70/30 · Từ vựng B2–C2`
         };
         const trackSwitchHtml = `
-            <div class="rm-card" style="padding:14px 18px">
+            <div class="rm-card" style="padding:12px 18px">
                 <div style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px">
-                    <div class="rm-track-switch" role="tablist" aria-label="Chọn hệ lộ trình học">
-                        <button type="button" onclick="PersonalizedRoadmapEngine.switchTrack('cefr')" class="rm-track-btn ${activeTrack === 'cefr' ? 'is-active' : ''}">
-                            Luồng A: CEFR (A1 → C2)
-                        </button>
-                        <button type="button" onclick="PersonalizedRoadmapEngine.switchTrack('toeic')" class="rm-track-btn ${activeTrack === 'toeic' ? 'is-active' : ''}">
-                            Luồng B: TOEIC (0 → 990)
-                        </button>
-                        <button type="button" onclick="PersonalizedRoadmapEngine.switchTrack('thpt')" class="rm-track-btn ${activeTrack === 'thpt' ? 'is-active' : ''}">
-                            Luồng C: THPT QG (0 → 10.0)
-                        </button>
-                    </div>
-                    <div class="flex items-center gap-3 flex-wrap">
-                        <span class="rm-sec-meta">${trackMetaMap[activeTrack] || trackMetaMap.toeic}</span>
-                        <button type="button" onclick="PersonalizedRoadmapEngine.resetTrackChoice()" class="text-xs font-semibold text-slate-500 hover:text-blue-600 transition cursor-pointer">Đổi lựa chọn</button>
-                    </div>
+                    <span class="rm-sec-meta">${trackMetaMap[activeTrack] || trackMetaMap.toeic}</span>
+                    <button type="button" onclick="PersonalizedRoadmapEngine.resetTrackChoice()" class="text-xs font-semibold text-slate-500 hover:text-blue-600 transition cursor-pointer">Đổi lựa chọn</button>
                 </div>
             </div>
         `;

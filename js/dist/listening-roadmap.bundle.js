@@ -1197,23 +1197,10 @@ NGUYÊN`,name:"Trạng Nguyên",next:"Đỉnh cao học thuật"}],i=s.find(t=>a
                     </div>
                 </div>
             `;return}const g=this.getActiveTrack();this._syncBodyTrackAttr(g);const m={cefr:"6 chặng A1–C2 · Đủ Từ vựng · Ngữ pháp X-Ray · Nghe & Đọc",toeic:`${l} chặng 0–990 · Nền Từ vựng/Ngữ pháp + ${h} bài Part 1–7`,thpt:`${d} chặng 0.0–10.0 · ${u} bước lặp xoắn ốc 70/30 · Từ vựng B2–C2`},b=`
-            <div class="rm-card" style="padding:14px 18px">
+            <div class="rm-card" style="padding:12px 18px">
                 <div style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px">
-                    <div class="rm-track-switch" role="tablist" aria-label="Chọn hệ lộ trình học">
-                        <button type="button" onclick="PersonalizedRoadmapEngine.switchTrack('cefr')" class="rm-track-btn ${g==="cefr"?"is-active":""}">
-                            Luồng A: CEFR (A1 → C2)
-                        </button>
-                        <button type="button" onclick="PersonalizedRoadmapEngine.switchTrack('toeic')" class="rm-track-btn ${g==="toeic"?"is-active":""}">
-                            Luồng B: TOEIC (0 → 990)
-                        </button>
-                        <button type="button" onclick="PersonalizedRoadmapEngine.switchTrack('thpt')" class="rm-track-btn ${g==="thpt"?"is-active":""}">
-                            Luồng C: THPT QG (0 → 10.0)
-                        </button>
-                    </div>
-                    <div class="flex items-center gap-3 flex-wrap">
-                        <span class="rm-sec-meta">${m[g]||m.toeic}</span>
-                        <button type="button" onclick="PersonalizedRoadmapEngine.resetTrackChoice()" class="text-xs font-semibold text-slate-500 hover:text-blue-600 transition cursor-pointer">Đổi lựa chọn</button>
-                    </div>
+                    <span class="rm-sec-meta">${m[g]||m.toeic}</span>
+                    <button type="button" onclick="PersonalizedRoadmapEngine.resetTrackChoice()" class="text-xs font-semibold text-slate-500 hover:text-blue-600 transition cursor-pointer">Đổi lựa chọn</button>
                 </div>
             </div>
         `;if(g==="thpt"){const{unlockedMaxStage:N,doneSteps:R,passed:ee}=this.calculateThptUnlockState();!this._lazyThptVocabTriggered&&window.DocumentToolkit&&typeof window.DocumentToolkit.ensureThptVocabBanks=="function"?(this._lazyThptVocabTriggered=!0,window.DocumentToolkit.ensureThptVocabBanks().then(()=>{this.getActiveTrack()==="thpt"&&this.renderRoadmapView()}).catch(()=>{})):!this._lazyVocabTriggered&&window.DocumentToolkit&&typeof window.DocumentToolkit.ensureVocabBank=="function"&&(this._lazyVocabTriggered=!0,window.DocumentToolkit.ensureVocabBank(N>=6?"all":"b2").catch(()=>{}));const Y=this.getThptStepStates(),j=(this.thptStages||[]).reduce((P,E)=>P+E.steps.filter(M=>R.includes(M.id)).length,0),C=u>0?Math.round(j/u*100):0,v=this.getThptTargetScore(),q=(this.thptStages||[]).find(P=>P.stageNum===N)||this.thptStages[0],B=(q?.steps||[]).find(P=>Y[P.id]?.status==="current")||q?.steps?.[0],$=this.getThptFormatStats(R);n.innerHTML=`
