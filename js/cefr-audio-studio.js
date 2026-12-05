@@ -222,6 +222,7 @@ function renderCefrTrackList() {
                     <div class="pt-2 space-y-2">
                         ${track.audioUrl ? `
                             <audio id="cefrStudioAudio" controls preload="metadata" src="${track.audioUrl}" class="w-full h-10"></audio>
+                            ${track.attribution ? `<div id="cefrAudioAttribution" class="flex flex-wrap items-center justify-between gap-2 text-[11px] text-slate-500 dark:text-slate-400 px-1"><span>🎙 Giọng người thật · <strong>${esc(track.attribution.author)}</strong> · <span class="text-emerald-700 dark:text-emerald-300 font-semibold">${esc(track.attribution.license)}</span></span><a href="${esc(track.attribution.url)}" target="_blank" rel="noopener noreferrer" class="underline hover:text-slate-800 dark:hover:text-slate-200">Nguồn ${esc(track.attribution.source || 'Tatoeba')} ↗</a></div>` : ''}
                         ` : `
                             <div class="flex flex-wrap items-center justify-between gap-2 p-3 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700">
                                 <span class="text-xs font-medium text-slate-600 dark:text-slate-300"><i class="fa-solid fa-microphone-lines text-emerald-600 mr-1.5"></i>Bài học thuật ${esc(track.level)} · 0% Giọng AI — Tự đọc &amp; Thu âm đối chiếu bằng Micro của bạn</span>

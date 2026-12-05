@@ -2400,6 +2400,33 @@ function makeSandbox({ hasSpeechRec = true, isIOS = false } = {}) {
     assert.strictEqual(capEval.sections.listening.correct, 4);
     assert.strictEqual(capEval.wrongItems.length, 1, 'Stage E3: evaluateCefrCapstone isolates wrong items for CEFR SRS');
 
+    // Stage E4 check: Open-licensed human audio batch (CC-BY / CC0) in assets/cefr/open_audio_manifest.json + cefr-media-service
+    const cryptoMod = require('crypto');
+    const openManifest = JSON.parse(fs.readFileSync(path.join(ROOT, 'assets/cefr/open_audio_manifest.json'), 'utf8'));
+    assert.strictEqual(openManifest.summary?.neuralTtsFiles, 0, 'Stage E4: 0 neural TTS files in open_audio_manifest.json');
+    assert.strictEqual(openManifest.summary?.humanRecordedFiles, 24, 'Stage E4: 24 human-recorded open audio files');
+    assert(Array.isArray(openManifest.tracks) && openManifest.tracks.length === 24, 'Stage E4: 24 track entries present');
+    openManifest.tracks.forEach(tr => {
+      assert.strictEqual(tr.humanRecorded, true, `Stage E4: ${tr.key} humanRecorded === true`);
+      assert.strictEqual(tr.neuralTts, false, `Stage E4: ${tr.key} neuralTts === false`);
+      assert(/^CC[- ]?BY(?!.*NC)|^CC0/i.test(String(tr.license || '').trim()), `Stage E4: ${tr.key} uses commercial-safe CC-BY/CC0`);
+      assert(tr.author && tr.attributionUrl, `Stage E4: ${tr.key} retains author & attributionUrl`);
+      const absMp3 = path.join(ROOT, tr.audioFile);
+      assert(fs.existsSync(absMp3), `Stage E4: MP3 missing on disk: ${tr.audioFile}`);
+      const rawBuf = fs.readFileSync(absMp3);
+      assert(rawBuf.length >= 2500 && rawBuf.length === tr.bytes, `Stage E4: MP3 byte size matches manifest for ${tr.key}`);
+      const digest = cryptoMod.createHash('sha256').update(rawBuf).digest('hex');
+      assert.strictEqual(digest, tr.sha256, `Stage E4: SHA-256 matches manifest for ${tr.key}`);
+    });
+    const { createCefrMediaService } = require('../lib/cefr-media-service');
+    const mediaSvc = createCefrMediaService({ publicDir: ROOT, dataDir: path.join(ROOT, 'data') });
+    const loadedPacks = mediaSvc.loadCefrPacks();
+    ['A1', 'A2', 'B1', 'B2'].forEach(lvl => {
+      const openRows = (loadedPacks.levels[lvl] || []).filter(x => String(x.key || '').startsWith(`open_${lvl.toLowerCase()}_tatoeba_`));
+      assert.strictEqual(openRows.length, 6, `Stage E4: cefr-media-service loads 6 open human tracks for ${lvl}`);
+      assert(openRows.every(r => r.attribution && r.audioUrl.startsWith('/assets/cefr/audio/')), `Stage E4: ${lvl} tracks carry local URL + attribution`);
+    });
+
     rm.resetTrackChoice();
     assert.strictEqual(rm.hasChosenTrack(), false, 'Stage 33: resetTrackChoice clears active track');
   }
