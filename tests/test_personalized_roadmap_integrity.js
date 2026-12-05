@@ -66,7 +66,7 @@ assert.ok(engine,'PersonalizedRoadmapEngine should initialize');
  window.currentUserAccount=guest;
  store.set('cung_dang_completed_nodes_guest',JSON.stringify(['t1_v1']));
  const guestStates=engine.calculateNodeStates();
- assert.strictEqual(guestStates.currentActiveNodeId,'t1_v2','guest-scoped completion should advance only the guest progress');
+ assert.strictEqual(guestStates.currentActiveNodeId,'t1_v1b','guest-scoped completion should advance only the guest progress');
 
  // Completion requires passing stage accuracy threshold, confirmation, and syncs to server for an authenticated account.
  window.currentUserAccount=user;

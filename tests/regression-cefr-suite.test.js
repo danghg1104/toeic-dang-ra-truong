@@ -1227,12 +1227,12 @@ function makeSandbox({ hasSpeechRec = true, isIOS = false } = {}) {
       assert(cefrGrammarSlugs.has(t.slug), `Stage 13: canonical slug "${t.slug}" missing in CEFR cefrStages`);
     });
 
-    // Option B invariants: standalone 254 TOEIC nodes / 192 CEFR steps, 0 optional grammar topics, 0 duplicate IDs, tier ordering
+    // Option B invariants: standalone 260 TOEIC nodes / 192 CEFR steps, 0 optional grammar topics, 0 duplicate IDs, tier ordering
     const toeicAllNodes = rm.roadmapStages.flatMap(st => st.nodes || []);
     const cefrAllSteps = rm.cefrStages.flatMap(st => st.steps || []);
-    assert.strictEqual(toeicAllNodes.length, 254, `Option B: TOEIC total nodes should be 254 (got ${toeicAllNodes.length})`);
+    assert.strictEqual(toeicAllNodes.length, 260, `Option B: TOEIC total nodes should be 260 (got ${toeicAllNodes.length})`);
     assert.strictEqual(cefrAllSteps.length, 192, `Option B: CEFR total steps should be 192 (got ${cefrAllSteps.length})`);
-    assert.strictEqual(new Set(toeicAllNodes.map(n => n.id)).size, 254, 'Option B: zero duplicate TOEIC node IDs');
+    assert.strictEqual(new Set(toeicAllNodes.map(n => n.id)).size, 260, 'Option B: zero duplicate TOEIC node IDs');
     assert.strictEqual(new Set(cefrAllSteps.map(s => s.id)).size, 192, 'Option B: zero duplicate CEFR step IDs');
     const cefrGramSteps = cefrAllSteps.filter(s => s.action === 'grammar-group');
     assert.strictEqual(cefrGramSteps.length, 49, `Option B: CEFR standalone grammar steps should equal 49 (got ${cefrGramSteps.length})`);

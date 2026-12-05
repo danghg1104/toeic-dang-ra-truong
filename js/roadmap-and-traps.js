@@ -55,8 +55,10 @@ function buildToeicV2Stages() {
                 'Học phần 4 · Recall Từ vựng ≥ 80%, Dọn SRS & Tổng ôn Chặng 1'
             ],
             nodes: [
-                tv(1, 't1_v1', 'Từ Vựng Thời Gian, Nghề Nghiệp, Địa Điểm & Sinh Hoạt A1 (100 từ)', 'Nắm mặt chữ & IPA 4 bộ từ vựng A1 thuần căn bản nhất.', ['Daily Routines & Home (A1)', 'A1 · Numbers, Time & Calendar', 'A1 · Jobs & Occupations', 'A1 · City Places & Directions']),
-                tv(1, 't1_v2', 'Từ Vựng Con Người, Trường Lớp & Động Từ Gốc A1 (75 từ)', 'Ghi nhớ 75 động từ & danh từ sinh hoạt tần suất cao chuẩn A1.', ['A1 · Family, Friends & People', 'A1 · School & Classroom Basics', 'A1 · Essential Action Verbs']),
+                tv(1, 't1_v1', 'Từ Vựng A1 Công Sở · Phần 1: Sinh Hoạt & Thời Gian (50 từ)', 'Nắm mặt chữ & IPA 2 bộ từ vựng A1 đầu tiên (~12 phút).', ['Daily Routines & Home (A1)', 'A1 · Numbers, Time & Calendar'], false, '12 phút'),
+                tv(1, 't1_v1b', 'Từ Vựng A1 Công Sở · Phần 2: Nghề Nghiệp & Địa Điểm (50 từ)', 'Ghi nhớ nhanh tên nghề nghiệp và vị trí trong thành phố (~12 phút).', ['A1 · Jobs & Occupations', 'A1 · City Places & Directions'], false, '12 phút'),
+                tv(1, 't1_v2', 'Từ Vựng A1 · Phần 3: Gia Đình & Trường Lớp (50 từ)', 'Nắm mặt chữ nhóm từ con người và lớp học căn bản A1 (~12 phút).', ['A1 · Family, Friends & People', 'A1 · School & Classroom Basics'], false, '12 phút'),
+                tv(1, 't1_v2b', 'Từ Vựng A1 · Phần 4: Động Từ Hành Động Gốc (25 từ)', 'Thuộc 25 động từ sinh hoạt tần suất cao nhất A1 (~10 phút).', ['A1 · Essential Action Verbs'], false, '10 phút'),
                 tg(1, 't1_g1', 'nouns-and-noun-phrases', 'Danh từ', 'Ngữ pháp 1: Danh từ & Cụm danh từ', 'Nhận diện hậu tố & vị trí danh từ (≥ 80%).'),
                 tg(1, 't1_g1b', 'possessive-nouns', 'Sở hữu cách (\'s)', 'Ngữ pháp 2: Sở hữu cách (\'s / s\' / of)', 'Phân biệt sở hữu cách với người/vật, danh từ ghép & sở hữu kép (≥ 80%).'),
                 tg(1, 't1_g2', 'pronouns-reflexive-possessive', 'Đại từ', 'Ngữ pháp 3: Đại từ Nhân xưng & Sở hữu', 'Phân biệt chủ ngữ, tân ngữ và sở hữu (≥ 80%).'),
@@ -68,7 +70,8 @@ function buildToeicV2Stages() {
                 tl(2, 't1_l2', 1, 10, 'Part 1: Tranh Tả Vật & Bối Cảnh', 'Phân biệt cấu trúc bị động be V3/ed trong tranh không người.', { duration: '12 phút' }),
                 tl(2, 't1_l3', 2, 10, 'Part 2: Câu Hỏi Wh- (Who/Where/When)', 'Bắt chính xác từ để hỏi 0.5 giây đầu.', { duration: '12 phút' }),
                 td(2, 't1_d1', 1, 2, 20, 'Chép Chính Tả ETS Test 1–2 · Đợt 1 (20 câu)', 'Chép sáng từng câu ngắn khắc phục rớt âm cuối.'),
-                td(2, 't1_d2', 1, 2, 40, 'Chép Chính Tả ETS Test 1–2 · Đợt 2 (40 câu)', 'Hoàn tất trọn 40 câu chép nền từ Test 1–2.'),
+                td(2, 't1_d2', 1, 2, 30, 'Chép Chính Tả ETS Test 1–2 · Đợt 2 (+10 → 30 câu)', 'Nâng dần lên mốc 30 câu ngắn nghe tách âm rõ chữ.'),
+                td(2, 't1_d3', 1, 2, 40, 'Chép Chính Tả ETS Test 1–2 · Đợt 3 (+10 → 40 câu)', 'Hoàn tất trọn 40 câu chép nền từ Test 1–2.'),
                 tt(2, 't1_t1', ['trap-p1-being', 'trap-p1-wearing'], 'Phá 2 Bẫy Part 1: Being/Been & Wearing', 'Không nhầm đang được tác động với trạng thái tĩnh (≥ 70%).'),
 
                 tl(3, 't1_l4', 1, 6, 'Part 1: ETS 2026 Test 1 Thực Chiến (6 câu)', 'Giải trọn 6 tranh chuẩn đề ETS 2026 Test 1.', { etsTestNum: 1, etsOffset: 0 }),
@@ -99,8 +102,10 @@ function buildToeicV2Stages() {
                 'Học phần 4 · Recall Từ vựng, ETS Test 1 & Dọn 0 nợ SRS'
             ],
             nodes: [
-                tv(1, 't2_v1', 'Từ Vựng Gọi Điện, Lịch Họp & Giao Tiếp Công Sở A2 (100 từ)', 'Chinh phục từ khóa nhắn tin, gọi điện, lịch họp và phản hồi đơn hàng chuẩn A2.', ['A2 · Phone Calls & Messaging', 'A2 · Workplace Meetings & Schedules', 'A2 · Internet, Apps & Online Safety', 'A2 · Complaints, Returns & Refunds']),
-                tv(1, 't2_v2', 'Từ Vựng Thanh Toán, Bưu Điện, Từ Nối & Phrasal A2 (100 từ)', 'Nắm trọn vốn từ thanh toán, gửi hàng, từ nối và cụm động từ thiết yếu chuẩn A2.', ['A2 · Banking, Cash & Payments', 'A2 · Post Office & Delivery', 'A2 · Connectors, Time & Frequency', 'A2 · Everyday Phrasal & Action Verbs']),
+                tv(1, 't2_v1', 'Từ Vựng A2 · Phần 1: Gọi Điện & Lịch Họp (50 từ)', 'Chinh phục 2 bộ từ khóa nhắn tin, gọi điện và lịch họp chuẩn A2 (~12 phút).', ['A2 · Phone Calls & Messaging', 'A2 · Workplace Meetings & Schedules'], false, '12 phút'),
+                tv(1, 't2_v1b', 'Từ Vựng A2 · Phần 2: App & Khiếu Nại Hoàn Tiền (50 từ)', 'Nắm chắc từ vựng ứng dụng trực tuyến và xử lý hoàn đơn A2 (~12 phút).', ['A2 · Internet, Apps & Online Safety', 'A2 · Complaints, Returns & Refunds'], false, '12 phút'),
+                tv(1, 't2_v2', 'Từ Vựng A2 · Phần 3: Thanh Toán & Bưu Điện (50 từ)', 'Ghi nhớ từ khóa ngân hàng, thanh toán và gửi hàng hóa A2 (~12 phút).', ['A2 · Banking, Cash & Payments', 'A2 · Post Office & Delivery'], false, '12 phút'),
+                tv(1, 't2_v2b', 'Từ Vựng A2 · Phần 4: Từ Nối & Phrasal Verbs (50 từ)', 'Thuộc trọn bộ từ nối thời gian và cụm động từ thiết yếu A2 (~12 phút).', ['A2 · Connectors, Time & Frequency', 'A2 · Everyday Phrasal & Action Verbs'], false, '12 phút'),
                 tg(1, 't2_g1', 'past-tenses', 'Thì Quá khứ', 'Ngữ pháp 1: Thì Quá khứ đơn & Tiếp diễn', 'Nhận diện mốc thời gian quá khứ trong Part 5 (≥ 80%).'),
                 tg(1, 't2_g2', 'future-tenses', 'Thì Tương lai', 'Ngữ pháp 2: Thì Tương lai & Kế hoạch', 'Dùng đúng will / be going to / thì tương lai (≥ 80%).'),
                 tg(1, 't2_g3', 'adjectives-ing-ed', 'Tính từ V-ing/ed', 'Ngữ pháp 3: Tính từ V-ing & V-ed', 'Phân biệt tính từ chỉ bản chất vs cảm xúc (≥ 80%).'),
@@ -114,7 +119,8 @@ function buildToeicV2Stages() {
                 tl(2, 't2_l2', 2, 10, 'Part 2: Câu Hỏi Lựa Chọn "Or" & Đề Nghị', 'Tránh trả lời Yes/No cho câu hỏi lựa chọn A or B.', { duration: '12 phút' }),
                 tl(2, 't2_l3', 2, 13, 'Part 2: ETS 2026 Test 1 · Nửa sau (13 câu)', 'Hoàn tất trọn vẹn 25/25 câu Part 2 của ETS Test 1.', { etsTestNum: 1, etsOffset: 12 }),
                 td(2, 't2_d1', 3, 5, 30, 'Chép Chính Tả ETS Test 3–5 · Đợt 1 (30 câu)', 'Luyện bắt âm nối phụ âm – nguyên âm tốc độ tự nhiên.'),
-                td(2, 't2_d2', 3, 5, 60, 'Chép Chính Tả ETS Test 3–5 · Đợt 2 (60 câu)', 'Đạt mốc 60 câu chép chuẩn xác trong cụm Test 3–5.'),
+                td(2, 't2_d2', 3, 5, 45, 'Chép Chính Tả ETS Test 3–5 · Đợt 2 (+15 → 45 câu)', 'Củng cố phản xạ nối âm ở nhịp 45 câu.'),
+                td(2, 't2_d3', 3, 5, 60, 'Chép Chính Tả ETS Test 3–5 · Đợt 3 (+15 → 60 câu)', 'Đạt mốc 60 câu chép chuẩn xác trong cụm Test 3–5.'),
                 tt(2, 't2_t1', ['trap-p1-sound', 'trap-p2-yes-no-wh', 'trap-p5-special-noun'], 'Phá 3 Bẫy: Đồng Âm, Yes/No cho Wh- & Danh Từ -ive/-al', 'Vượt ≥ 70% cả 3 chuyên đề bẫy hay rớt điểm nhất Band 300.'),
 
                 tl(3, 't2_l4', 3, 5, 'Part 3: Hội Thoại Công Sở Cơ Bản (5 cụm)', 'Xác định người nói đang làm nghề gì và ở đâu.', { duration: '15 phút' }),
@@ -5948,7 +5954,7 @@ window.PersonalizedRoadmapEngine = {
         const isThpt = this.getActiveTrack() === 'thpt';
         const dateVal = (document.getElementById('rmGoalDateInput')?.value || '').trim();
         let remaining = 0;
-        let totalLabel = '254 bài TOEIC';
+        let totalLabel = '260 bài TOEIC';
         if (isThpt) {
             const totalThpt = (this.thptStages || []).reduce((s, st) => s + (st.steps ? st.steps.length : 0), 0) || 360;
             const done = (this.calculateThptUnlockState().doneSteps || []).length;
