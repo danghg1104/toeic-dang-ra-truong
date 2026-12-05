@@ -1833,6 +1833,9 @@
             this.spokenTranscript = '';
             this.lastSpeakingEval = null;
             this.aiWritingCritique = null;
+            this.aiSpeakingCritique = null;
+            this.lastAudioBlob = null;
+            this.toeicFullExam = null;
             this.prepTimer = null;
             this.prepRemainingSec = 0;
 
@@ -2277,6 +2280,8 @@
                 try { URL.revokeObjectURL(this.recordedUrl); } catch (e) {}
             }
             this.recordedUrl = '';
+            this.lastAudioBlob = null;
+            this.aiSpeakingCritique = null;
             this.recordElapsedSec = 0;
             this.micRmsPeak = 0;
             this.lastSpeakingEval = null;
@@ -2291,6 +2296,8 @@
         setMode(mode) {
             this.cancelPrepTimer();
             this._stopExamTimer();
+            this._stopToeicFullTimer();
+            this.toeicFullExam = null;
             this.stopRecording(true);
             this.mode = mode === 'speaking' ? 'speaking' : 'writing';
             if (this.mode === 'speaking' && this.level === 'IELTS') {
@@ -2315,6 +2322,8 @@
             if (!LEVELS.includes(level) && !validSpecial) return;
             this.cancelPrepTimer();
             this._stopExamTimer();
+            this._stopToeicFullTimer();
+            this.toeicFullExam = null;
             this.stopRecording(true);
             this.level = level;
             this.customTranscriptTrack = null;
@@ -2343,6 +2352,305 @@
             this._resetSpeakingSession();
             this.statusMessage = '';
             this.render();
+        }
+
+        _buildToeicFullQueue(mode) {
+            if (mode === 'speaking') {
+                const q12 = TOEIC_SPEAKING_PROMPTS.filter(p => String(p.topic || '').startsWith('Q1–2')).slice(0, 2);
+                const q34 = TOEIC_SPEAKING_PROMPTS.filter(p => String(p.topic || '').startsWith('Q3–4')).slice(0, 2);
+                const q57 = TOEIC_SPEAKING_PROMPTS.filter(p => String(p.topic || '').startsWith('Q5–7')).slice(0, 3);
+                const q810 = TOEIC_SPEAKING_PROMPTS.filter(p => String(p.topic || '').startsWith('Q8–10')).slice(0, 3);
+                const q11 = TOEIC_SPEAKING_PROMPTS.filter(p => String(p.topic || '').startsWith('Q11')).slice(0, 1);
+                return [...q12, ...q34, ...q57, ...q810, ...q11].map(p => p.id);
+            }
+            const q15 = TOEIC_WRITING_PROMPTS.filter(p => String(p.category || p.topic || '').startsWith('Q1–5')).slice(0, 5);
+            const q67 = TOEIC_WRITING_PROMPTS.filter(p => String(p.category || p.topic || '').startsWith('Q6–7')).slice(0, 2);
+            const q8 = TOEIC_WRITING_PROMPTS.filter(p => String(p.category || p.topic || '').startsWith('Q8')).slice(0, 1);
+            return [...q15, ...q67, ...q8].map(p => p.id);
+        }
+
+        _stopToeicFullTimer() {
+            if (this.toeicFullExam && this.toeicFullExam.timerId) {
+                clearInterval(this.toeicFullExam.timerId);
+                this.toeicFullExam.timerId = null;
+            }
+        }
+
+        _formatClock(sec) {
+            const s = Math.max(0, Number(sec) || 0);
+            const mm = String(Math.floor(s / 60)).padStart(2, '0');
+            const ss = String(s % 60).padStart(2, '0');
+            return `${mm}:${ss}`;
+        }
+
+        startToeicFullExam(mode = 'writing') {
+            const targetMode = mode === 'speaking' ? 'speaking' : 'writing';
+            this.cancelPrepTimer();
+            this._stopExamTimer();
+            this._stopToeicFullTimer();
+            this.stopRecording(true);
+            this.level = 'TOEIC';
+            this.mode = targetMode;
+            const queue = this._buildToeicFullQueue(targetMode);
+            if (!queue.length) return;
+            const totalSec = targetMode === 'speaking' ? 20 * 60 : 60 * 60;
+            this.toeicFullExam = {
+                mode: targetMode,
+                queue,
+                index: 0,
+                remainingSec: totalSec,
+                timerId: null,
+                responses: {},
+                scores: {},
+                finished: false,
+                summary: null
+            };
+            if (targetMode === 'writing') {
+                this.selectedWritingId = queue[0];
+                this.lastEvaluation = null;
+                this.aiWritingCritique = null;
+            } else {
+                this.selectedSpeakingId = queue[0];
+                this._resetSpeakingSession();
+            }
+            this.toeicFullExam.timerId = setInterval(() => {
+                if (!this.toeicFullExam || this.toeicFullExam.finished) {
+                    this._stopToeicFullTimer();
+                    return;
+                }
+                this.toeicFullExam.remainingSec = Math.max(0, this.toeicFullExam.remainingSec - 1);
+                const el = document.getElementById('swwFullExamTimer');
+                if (el) el.textContent = this._formatClock(this.toeicFullExam.remainingSec);
+                if (this.toeicFullExam.remainingSec <= 0) {
+                    this.finishToeicFullExam();
+                }
+            }, 1000);
+            this.statusMessage = targetMode === 'speaking'
+                ? 'Đã bắt đầu Full TOEIC Speaking (11 câu · 20 phút). Trả lời từng câu rồi bấm Tiếp theo.'
+                : 'Đã bắt đầu Full TOEIC Writing (8 câu · 60 phút). Hoàn thành từng câu rồi bấm Tiếp theo.';
+            this.render();
+        }
+
+        _snapshotCurrentFullExamItem() {
+            const fe = this.toeicFullExam;
+            if (!fe || fe.finished) return;
+            const curId = fe.queue[fe.index];
+            if (!curId) return;
+            if (fe.mode === 'writing') {
+                const area = document.getElementById('swwWritingArea');
+                const text = String(area ? area.value : (this.drafts[curId] || '')).trim();
+                this.drafts[curId] = area ? area.value : (this.drafts[curId] || '');
+                fe.responses[curId] = text;
+                const prompt = TOEIC_WRITING_PROMPTS.find(p => p.id === curId);
+                if (prompt && text) {
+                    const ev = this.evaluateWritingText(text, prompt);
+                    fe.scores[curId] = Number(ev?.total || 0);
+                } else {
+                    fe.scores[curId] = 0;
+                }
+            } else {
+                const inp = document.getElementById('swwSpokenInput');
+                const spoken = String(inp ? inp.value : (this.spokenTranscript || '')).trim();
+                fe.responses[curId] = spoken;
+                const prompt = TOEIC_SPEAKING_PROMPTS.find(p => p.id === curId);
+                if (prompt && spoken && window.LocalWritingSpeakingGrader && typeof window.LocalWritingSpeakingGrader.gradeSpeaking === 'function') {
+                    const se = window.LocalWritingSpeakingGrader.gradeSpeaking(spoken, prompt, { elapsedSec: Number(this.recordElapsedSec || 15) });
+                    fe.scores[curId] = Number(se?.total || 0);
+                } else {
+                    fe.scores[curId] = 0;
+                }
+            }
+        }
+
+        nextToeicFullExamQuestion() {
+            const fe = this.toeicFullExam;
+            if (!fe || fe.finished) return;
+            this._snapshotCurrentFullExamItem();
+            if (fe.index >= fe.queue.length - 1) {
+                return this.finishToeicFullExam();
+            }
+            fe.index += 1;
+            const nextId = fe.queue[fe.index];
+            if (fe.mode === 'writing') {
+                this.selectedWritingId = nextId;
+                this.lastEvaluation = null;
+                this.aiWritingCritique = null;
+            } else {
+                this.selectedSpeakingId = nextId;
+                this._resetSpeakingSession();
+                this.spokenTranscript = fe.responses[nextId] || '';
+            }
+            this.render();
+        }
+
+        prevToeicFullExamQuestion() {
+            const fe = this.toeicFullExam;
+            if (!fe || fe.finished || fe.index <= 0) return;
+            this._snapshotCurrentFullExamItem();
+            fe.index -= 1;
+            const prevId = fe.queue[fe.index];
+            if (fe.mode === 'writing') {
+                this.selectedWritingId = prevId;
+                this.lastEvaluation = null;
+                this.aiWritingCritique = null;
+            } else {
+                this.selectedSpeakingId = prevId;
+                this._resetSpeakingSession();
+                this.spokenTranscript = fe.responses[prevId] || '';
+            }
+            this.render();
+        }
+
+        finishToeicFullExam() {
+            const fe = this.toeicFullExam;
+            if (!fe) return;
+            this._snapshotCurrentFullExamItem();
+            this._stopToeicFullTimer();
+            const perQuestion = fe.queue.map((id, idx) => {
+                const prompt = fe.mode === 'writing'
+                    ? TOEIC_WRITING_PROMPTS.find(p => p.id === id)
+                    : TOEIC_SPEAKING_PROMPTS.find(p => p.id === id);
+                const resp = String(fe.responses[id] || '').trim();
+                let score = Number(fe.scores[id] || 0);
+                if (resp && score === 0) {
+                    if (fe.mode === 'writing' && prompt) {
+                        score = Number(this.evaluateWritingText(resp, prompt)?.total || 0);
+                    } else if (fe.mode === 'speaking' && prompt && window.LocalWritingSpeakingGrader?.gradeSpeaking) {
+                        score = Number(window.LocalWritingSpeakingGrader.gradeSpeaking(resp, prompt, { elapsedSec: 15 })?.total || 0);
+                    }
+                }
+                return {
+                    num: idx + 1,
+                    id,
+                    title: prompt?.title || id,
+                    topic: prompt?.topic || prompt?.category || '',
+                    answered: Boolean(resp),
+                    score100: score
+                };
+            });
+            const avg100 = Math.round(perQuestion.reduce((s, q) => s + q.score100, 0) / Math.max(1, perQuestion.length));
+            const scaled200 = this._toToeic200Scale(avg100);
+            this._recordToeicSwScore(fe.mode, scaled200);
+            fe.finished = true;
+            fe.summary = {
+                scaled200,
+                avg100,
+                answeredCount: perQuestion.filter(q => q.answered).length,
+                totalQuestions: perQuestion.length,
+                perQuestion
+            };
+            this.statusMessage = `Hoàn thành Full TOEIC ${fe.mode === 'speaking' ? 'Speaking' : 'Writing'}: ~${scaled200}/200 điểm!`;
+            this.render();
+            return fe.summary;
+        }
+
+        exitToeicFullExam() {
+            this._stopToeicFullTimer();
+            this.toeicFullExam = null;
+            this.render();
+        }
+
+        async requestAiWritingCritique() {
+            const prompt = this.getActiveWritingPrompt();
+            const area = document.getElementById('swwWritingArea');
+            const text = String(area ? area.value : (this.drafts[prompt?.id] || '')).trim();
+            if (!prompt || !text) {
+                this.statusMessage = 'Hãy viết bài trước khi yêu cầu AI chấm sâu.';
+                this.render();
+                return null;
+            }
+            const localEval = this.lastEvaluation || this.evaluateWritingText(text, prompt);
+            this.aiWritingCritique = { loading: true, engine: 'Đang chấm...' };
+            this.render();
+            try {
+                const headers = { 'Content-Type': 'application/json' };
+                const token = localStorage.getItem('study_auth_token') || '';
+                if (token) headers.Authorization = `Bearer ${token}`;
+                const res = await fetch('/api/ai/grade-writing', {
+                    method: 'POST',
+                    headers,
+                    body: JSON.stringify({
+                        text,
+                        promptTitle: prompt.title,
+                        level: prompt.level,
+                        minWords: prompt.minWords,
+                        keywords: prompt.keywords,
+                        localEval
+                    })
+                });
+                const data = await res.json();
+                this.aiWritingCritique = {
+                    loading: false,
+                    engine: data?.engine || 'local-rubric',
+                    feedback: data?.feedback || data?.error || 'Không có phản hồi.'
+                };
+            } catch (e) {
+                this.aiWritingCritique = {
+                    loading: false,
+                    engine: 'offline',
+                    feedback: 'Không kết nối được máy chủ chấm bài — hãy tham khảo điểm Rubric cục bộ ở trên.'
+                };
+            }
+            this.render();
+            return this.aiWritingCritique;
+        }
+
+        async requestAiSpeakingCritique() {
+            const prompt = this.getActiveSpeakingPrompt();
+            const inp = document.getElementById('swwSpokenInput');
+            const transcript = String(inp ? inp.value : (this.spokenTranscript || '')).trim();
+            if (!prompt || (!transcript && !this.lastAudioBlob)) {
+                this.statusMessage = 'Hãy thu âm hoặc nhập câu bạn đã nói trước khi chấm sâu AI.';
+                this.render();
+                return null;
+            }
+            this.aiSpeakingCritique = { loading: true, engine: 'Đang chấm...' };
+            this.render();
+
+            let audioBase64 = '';
+            let audioMime = 'audio/webm';
+            if (this.lastAudioBlob && this.lastAudioBlob.size > 0 && this.lastAudioBlob.size <= 2500000) {
+                audioMime = this.lastAudioBlob.type || 'audio/webm';
+                audioBase64 = await new Promise(resolve => {
+                    const reader = new FileReader();
+                    reader.onload = () => resolve(String(reader.result || ''));
+                    reader.onerror = () => resolve('');
+                    reader.readAsDataURL(this.lastAudioBlob);
+                });
+            }
+
+            try {
+                const headers = { 'Content-Type': 'application/json' };
+                const token = localStorage.getItem('study_auth_token') || '';
+                if (token) headers.Authorization = `Bearer ${token}`;
+                const res = await fetch('/api/ai/grade-speaking', {
+                    method: 'POST',
+                    headers,
+                    body: JSON.stringify({
+                        transcript,
+                        audioBase64,
+                        audioMime,
+                        promptTitle: prompt.title,
+                        promptInstruction: prompt.situation || prompt.text || '',
+                        level: prompt.level,
+                        localEval: this.lastSpeakingEval
+                    })
+                });
+                const data = await res.json();
+                this.aiSpeakingCritique = {
+                    loading: false,
+                    engine: data?.engine || 'local-rubric',
+                    feedback: data?.feedback || data?.error || 'Không có phản hồi.'
+                };
+            } catch (e) {
+                this.aiSpeakingCritique = {
+                    loading: false,
+                    engine: 'offline',
+                    feedback: 'Không kết nối được máy chủ chấm nói — hãy dùng bộ chấm phát âm cục bộ ở trên.'
+                };
+            }
+            this.render();
+            return this.aiSpeakingCritique;
         }
 
         selectPrompt(id) {
@@ -2789,6 +3097,8 @@
                 try { URL.revokeObjectURL(this.recordedUrl); } catch (e) {}
             }
             this.recordedUrl = '';
+            this.lastAudioBlob = null;
+            this.aiSpeakingCritique = null;
             this.recordElapsedSec = 0;
             this.micRmsPeak = 0;
 
@@ -2932,6 +3242,7 @@
                         try { URL.revokeObjectURL(this.recordedUrl); } catch (e) {}
                     }
                     const blob = new Blob(this.audioChunks, { type: this.mediaRecorder?.mimeType || 'audio/webm' });
+                    this.lastAudioBlob = blob.size > 0 ? blob : null;
                     this.recordedUrl = blob.size > 0 ? URL.createObjectURL(blob) : '';
                     const elapsed = Math.max(1, Math.floor((Date.now() - this.recordStartTs) / 1000));
                     this._cleanupStream();
@@ -3179,8 +3490,62 @@
 
                         <!-- Accessible live status banner -->
                         <p id="swwStatus" role="status" aria-live="polite" class="${this.statusMessage ? 'text-xs font-semibold px-3.5 py-2 rounded-xl bg-teal-50 dark:bg-teal-950/40 text-teal-800 dark:text-teal-200 border border-teal-200 dark:border-teal-800' : 'sr-only'}">${esc(this.statusMessage)}</p>
+
+                        ${this.level === 'TOEIC' && !this.toeicFullExam ? `
+                            <div class="pt-2 border-t border-slate-100 dark:border-slate-800 flex flex-wrap items-center justify-between gap-2">
+                                <div class="text-xs font-semibold text-slate-600 dark:text-slate-300">
+                                    <strong class="text-indigo-700 dark:text-indigo-300">Chế độ Thi Full S&amp;W (bấm giờ liên hoàn):</strong> Xuất phiếu điểm chuẩn TOEIC 0–200đ.
+                                </div>
+                                <div class="flex flex-wrap gap-2">
+                                    <button type="button" id="btnStartFullToeicSpeaking" onclick="SpeakingWritingWorkstation.startToeicFullExam('speaking')" class="px-3.5 py-1.5 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white text-xs font-extrabold cursor-pointer transition">⚡ Thi Full Speaking (11 câu · 20p)</button>
+                                    <button type="button" id="btnStartFullToeicWriting" onclick="SpeakingWritingWorkstation.startToeicFullExam('writing')" class="px-3.5 py-1.5 rounded-xl bg-sky-600 hover:bg-sky-700 text-white text-xs font-extrabold cursor-pointer transition">⚡ Thi Full Writing (8 câu · 60p)</button>
+                                </div>
+                            </div>
+                        ` : ''}
+
+                        ${this.toeicFullExam && !this.toeicFullExam.finished ? `
+                            <div id="swwFullExamBar" class="pt-2 border-t border-indigo-200/80 dark:border-indigo-800 flex flex-wrap items-center justify-between gap-2 text-xs">
+                                <div class="flex items-center gap-2 font-extrabold text-indigo-700 dark:text-indigo-300">
+                                    <span>Đang thi Full ${this.toeicFullExam.mode === 'speaking' ? 'Speaking' : 'Writing'}</span>
+                                    <span class="px-2 py-0.5 rounded-lg bg-indigo-100 dark:bg-indigo-950 text-indigo-800 dark:text-indigo-200">Câu ${this.toeicFullExam.index + 1}/${this.toeicFullExam.queue.length}</span>
+                                    <span id="swwFullExamTimer" class="px-2 py-0.5 rounded-lg bg-slate-900 text-white tabular-nums">${this._formatClock(this.toeicFullExam.remainingSec)}</span>
+                                </div>
+                                <div class="flex flex-wrap items-center gap-1.5">
+                                    <button type="button" onclick="SpeakingWritingWorkstation.prevToeicFullExamQuestion()" ${this.toeicFullExam.index === 0 ? 'disabled' : ''} class="px-3 py-1.5 rounded-lg border border-slate-200 dark:border-slate-700 text-xs font-bold cursor-pointer disabled:opacity-40">← Câu trước</button>
+                                    <button type="button" onclick="SpeakingWritingWorkstation.nextToeicFullExamQuestion()" class="px-3 py-1.5 rounded-lg bg-indigo-600 hover:bg-indigo-700 text-white text-xs font-bold cursor-pointer">${this.toeicFullExam.index >= this.toeicFullExam.queue.length - 1 ? 'Nộp trọn bài ✓' : 'Câu tiếp theo →'}</button>
+                                    <button type="button" onclick="SpeakingWritingWorkstation.finishToeicFullExam()" class="px-3 py-1.5 rounded-lg bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-bold cursor-pointer">Chấm trọn bộ</button>
+                                    <button type="button" onclick="SpeakingWritingWorkstation.exitToeicFullExam()" class="px-2.5 py-1.5 rounded-lg text-rose-600 hover:bg-rose-50 dark:hover:bg-rose-950/40 text-xs font-bold cursor-pointer">Thoát</button>
+                                </div>
+                            </div>
+                        ` : ''}
                     </section>
 
+                    ${this.toeicFullExam && this.toeicFullExam.finished && this.toeicFullExam.summary ? `
+                        <section id="swwFullExamResult" class="rounded-2xl border border-emerald-300/80 dark:border-emerald-800 bg-white/95 dark:bg-slate-900/95 p-6 space-y-4">
+                            <div class="flex flex-wrap items-center justify-between gap-3">
+                                <div>
+                                    <div class="text-xs font-extrabold uppercase tracking-wider text-teal-600 dark:text-teal-400">Phiếu điểm Full TOEIC ${this.toeicFullExam.mode === 'speaking' ? 'Speaking' : 'Writing'}</div>
+                                    <h2 class="text-2xl font-black text-slate-900 dark:text-white mt-0.5">${this.toeicFullExam.summary.scaled200}<span class="text-sm font-bold text-slate-400">/200 điểm ETS</span></h2>
+                                    <div class="text-xs text-slate-500 dark:text-slate-400 mt-0.5">Đã trả lời ${this.toeicFullExam.summary.answeredCount}/${this.toeicFullExam.summary.totalQuestions} câu · Điểm thô trung bình ${this.toeicFullExam.summary.avg100}/100</div>
+                                </div>
+                                <div class="flex gap-2">
+                                    <button type="button" onclick="SpeakingWritingWorkstation.startToeicFullExam('${this.toeicFullExam.mode}')" class="px-4 py-2 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white text-xs font-extrabold cursor-pointer">Thi lại trọn bộ</button>
+                                    <button type="button" onclick="SpeakingWritingWorkstation.exitToeicFullExam()" class="px-4 py-2 rounded-xl border border-slate-200 dark:border-slate-700 text-xs font-bold cursor-pointer">Quay lại luyện lẻ</button>
+                                </div>
+                            </div>
+                            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-2.5 text-xs">
+                                ${this.toeicFullExam.summary.perQuestion.map(q => `
+                                    <div class="p-3 rounded-xl border ${q.answered ? 'border-emerald-200 bg-emerald-50/50 dark:border-emerald-800 dark:bg-emerald-950/20' : 'border-slate-200 bg-slate-50/70 dark:border-slate-700 dark:bg-slate-800/60'}">
+                                        <div class="flex items-center justify-between font-extrabold">
+                                            <span>Câu ${q.num}</span>
+                                            <span class="${q.score100 >= 65 ? 'text-emerald-600 dark:text-emerald-300' : 'text-amber-600 dark:text-amber-300'}">${q.score100}/100</span>
+                                        </div>
+                                        <div class="text-[11px] text-slate-500 dark:text-slate-400 truncate mt-1">${esc(q.topic)}</div>
+                                    </div>
+                                `).join('')}
+                            </div>
+                        </section>
+                    ` : `
                     <!-- Main Split Grid (Airy 3:9 Studio Proportion) -->
                     <div class="grid grid-cols-1 lg:grid-cols-12 gap-5 items-start">
                         <!-- Left Prompt Picker -->
@@ -3212,6 +3577,7 @@
                             ${this.mode === 'writing' ? this._renderWritingPane(activeW, curDraft, wordCountNow) : this._renderSpeakingPane(activeS)}
                         </section>
                     </div>
+                    `}
                 </div>
             `;
         }
@@ -3575,10 +3941,15 @@
                                 </ul>
                             </div>
                         ` : ''}
+                        <div class="pt-1 flex flex-wrap items-center gap-2">
+                            <button type="button" id="btnAiGradeWriting" onclick="SpeakingWritingWorkstation.requestAiWritingCritique()" ${this.aiWritingCritique?.loading ? 'disabled' : ''} class="px-3.5 py-2 rounded-xl bg-indigo-600 hover:bg-indigo-700 disabled:opacity-60 text-white text-xs font-extrabold cursor-pointer transition">
+                                <i class="fa-solid fa-wand-magic-sparkles mr-1"></i>${this.aiWritingCritique?.loading ? 'Đang chấm sâu AI...' : 'Chấm sâu & Sửa câu nâng band (AI 0đ)'}
+                            </button>
+                        </div>
                         ${this.aiWritingCritique ? `
-                            <div id="swwAiCritiqueBox" class="p-3 rounded-xl bg-white/90 dark:bg-slate-900 border border-indigo-200/80 dark:border-indigo-800 text-xs space-y-1">
+                            <div id="swwAiWritingCritiqueBox" class="p-3 rounded-xl bg-white/90 dark:bg-slate-900 border border-indigo-200/80 dark:border-indigo-800 text-xs space-y-1">
                                 <div class="font-extrabold text-indigo-700 dark:text-indigo-300">
-                                    <i class="fa-solid fa-wand-magic-sparkles mr-1"></i>Nhận xét chi tiết (${this.aiWritingCritique.loading ? 'Đang phân tích...' : esc(this.aiWritingCritique.engine || 'Rubric')})
+                                    <i class="fa-solid fa-wand-magic-sparkles mr-1"></i>Nhận xét AI (${this.aiWritingCritique.loading ? 'Đang phân tích...' : esc(this.aiWritingCritique.engine || 'Rubric')})
                                 </div>
                                 ${this.aiWritingCritique.loading ? '<p class="text-slate-500">Đang tổng hợp nhận xét...</p>' : `<div class="text-slate-700 dark:text-slate-200 whitespace-pre-line leading-relaxed">${esc(this.aiWritingCritique.feedback)}</div>`}
                             </div>
@@ -3880,6 +4251,23 @@
                         </div>
                     `;
                 })() : ''}
+
+                ${this.lastSpeakingEval || this.recordedUrl ? `
+                    <div class="flex flex-wrap items-center gap-2">
+                        <button type="button" id="btnAiGradeSpeaking" onclick="SpeakingWritingWorkstation.requestAiSpeakingCritique()" ${this.aiSpeakingCritique?.loading ? 'disabled' : ''} class="px-3.5 py-2 rounded-xl bg-indigo-600 hover:bg-indigo-700 disabled:opacity-60 text-white text-xs font-extrabold cursor-pointer transition">
+                            <i class="fa-solid fa-wand-magic-sparkles mr-1"></i>${this.aiSpeakingCritique?.loading ? 'Đang phân tích audio/bài nói...' : 'Chấm sâu Phát âm & Nội dung (AI 0đ)'}
+                        </button>
+                    </div>
+                ` : ''}
+
+                ${this.aiSpeakingCritique ? `
+                    <div id="swwAiSpeakingCritiqueBox" class="p-3.5 rounded-2xl bg-indigo-50/70 dark:bg-indigo-950/30 border border-indigo-200 dark:border-indigo-800 text-xs space-y-1.5">
+                        <div class="font-extrabold text-indigo-700 dark:text-indigo-300">
+                            <i class="fa-solid fa-wand-magic-sparkles mr-1"></i>Nhận xét AI Speaking (${this.aiSpeakingCritique.loading ? 'Đang phân tích...' : esc(this.aiSpeakingCritique.engine || 'Rubric')})
+                        </div>
+                        ${this.aiSpeakingCritique.loading ? '<p class="text-slate-500">Đang phân tích phát âm & câu trả lời...</p>' : `<div class="text-slate-700 dark:text-slate-200 whitespace-pre-line leading-relaxed">${esc(this.aiSpeakingCritique.feedback)}</div>`}
+                    </div>
+                ` : ''}
 
                 ${this.recordedUrl ? `
                     <div class="p-3.5 rounded-2xl bg-emerald-50/70 dark:bg-emerald-950/30 border border-emerald-200 dark:border-emerald-800 space-y-2">
