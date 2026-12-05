@@ -4541,6 +4541,652 @@ window.PersonalizedRoadmapEngine = {
             });
     },
 
+    getCefrGlobalFourSkillStats() {
+        const doneSteps = this.calculateCefrUnlockState().doneSteps || [];
+        let wMap = {};
+        let sMap = {};
+        try {
+            wMap = JSON.parse(localStorage.getItem(this._scopedKey('cefr_writing_done_v1')) || '{}') || {};
+            sMap = JSON.parse(localStorage.getItem(this._scopedKey('cefr_speaking_done_v1')) || '{}') || {};
+        } catch (e) {}
+
+        const buckets = {
+            listening: { key: 'listening', label: 'Nghe (Listening)', color: '#0d9488', done: 0, total: 0 },
+            speaking: { key: 'speaking', label: 'Nói (Speaking)', color: '#6366f1', done: 0, total: 0 },
+            reading: { key: 'reading', label: 'Đọc (Reading)', color: '#0284c7', done: 0, total: 0 },
+            writing: { key: 'writing', label: 'Viết (Writing)', color: '#d97706', done: 0, total: 0 }
+        };
+
+        (this.cefrStages || []).forEach(st => {
+            (st.steps || []).forEach(step => {
+                const isDone = doneSteps.includes(step.id);
+                if (step.action === 'audio-and-dict' || step.action === 'dictation-and-talk' || step.action === 'listening-part') {
+                    buckets.listening.total += 1;
+                    if (isDone) buckets.listening.done += 1;
+                } else if (step.action === 'speaking') {
+                    buckets.speaking.total += 3;
+                    const sDone = Array.isArray(sMap[st.level]) ? Math.min(3, sMap[st.level].length) : 0;
+                    buckets.speaking.done += isDone ? 3 : sDone;
+                } else if (step.action === 'reading' || step.action === 'grammar-group' || step.action === 'vocab') {
+                    if (step.action === 'reading') {
+                        buckets.reading.total += 1;
+                        if (isDone) buckets.reading.done += 1;
+                    }
+                } else if (step.action === 'writing') {
+                    buckets.writing.total += 3;
+                    const wDone = Array.isArray(wMap[st.level]) ? Math.min(3, wMap[st.level].length) : 0;
+                    buckets.writing.done += isDone ? 3 : wDone;
+                }
+            });
+        });
+
+        const skills = Object.values(buckets).map(b => ({
+            ...b,
+            pct: b.total > 0 ? Math.min(100, Math.round((b.done / b.total) * 100)) : 0
+        }));
+        const weakest = skills.slice().sort((a, b) => a.pct - b.pct)[0] || skills[0];
+        return { skills, weakest };
+    },
+
+    getCefrSrsWrongBank() {
+        try {
+            const raw = JSON.parse(localStorage.getItem(this._scopedKey('cefr_srs_wrong_bank_v1')) || '[]');
+            return Array.isArray(raw) ? raw : [];
+        } catch (e) {
+            return [];
+        }
+    },
+
+    _saveCefrSrsWrongBank(list) {
+        const key = this._scopedKey('cefr_srs_wrong_bank_v1');
+        const arr = Array.isArray(list) ? list : [];
+        const active = arr.filter(x => x && !x.mastered).sort((a, b) => (a.nextReviewAt || 0) - (b.nextReviewAt || 0));
+        const mastered = arr.filter(x => x && x.mastered).sort((a, b) => (b.updatedAt || 0) - (a.updatedAt || 0));
+        const trimmed = [...active, ...mastered].slice(0, 80);
+        try {
+            localStorage.setItem(key, JSON.stringify(trimmed));
+        } catch (e) {
+            try { localStorage.setItem(key, JSON.stringify(trimmed.slice(0, 30))); } catch (err) {}
+        }
+    },
+
+    recordCefrSrsOutcomes(wrongItems = [], clearedKeys = []) {
+        const DAY_MS = 86400000;
+        const SRS_STEPS = [1, 3, 7];
+        const now = Date.now();
+        const map = new Map();
+        this.getCefrSrsWrongBank().forEach(entry => {
+            if (entry && entry.key) map.set(entry.key, entry);
+        });
+
+        (wrongItems || []).forEach(w => {
+            if (!w || !w.key || !w.stem) return;
+            const prev = map.get(w.key);
+            map.set(w.key, {
+                key: String(w.key),
+                level: String(w.level || prev?.level || 'A1'),
+                skill: String(w.skill || prev?.skill || 'reading'),
+                stem: String(w.stem),
+                passage: String(w.passage || prev?.passage || ''),
+                options: Array.isArray(w.options) ? w.options.slice(0, 4) : (prev?.options || []),
+                answerIndex: Number.isInteger(w.answerIndex) ? w.answerIndex : Number(prev?.answerIndex || 0),
+                explanationVi: String(w.explanationVi || prev?.explanationVi || ''),
+                wrongCount: Number(prev?.wrongCount || 0) + 1,
+                streak: 0,
+                intervalDays: 0,
+                nextReviewAt: now,
+                mastered: false,
+                updatedAt: now
+            });
+        });
+
+        (clearedKeys || []).forEach(k => {
+            const entry = map.get(k);
+            if (!entry || entry.mastered) return;
+            const nextStreak = Number(entry.streak || 0) + 1;
+            if (nextStreak >= 4) {
+                entry.streak = nextStreak;
+                entry.intervalDays = 7;
+                entry.mastered = true;
+                entry.nextReviewAt = now + 7 * DAY_MS;
+            } else {
+                const days = SRS_STEPS[nextStreak - 1] || 7;
+                entry.streak = nextStreak;
+                entry.intervalDays = days;
+                entry.mastered = false;
+                entry.nextReviewAt = now + days * DAY_MS;
+            }
+            entry.updatedAt = now;
+            map.set(k, entry);
+        });
+
+        this._saveCefrSrsWrongBank(Array.from(map.values()));
+    },
+
+    getCefrPlacementResult() {
+        try {
+            const raw = JSON.parse(localStorage.getItem(this._scopedKey('cefr_placement_result_v1')) || 'null');
+            return raw && typeof raw === 'object' ? raw : null;
+        } catch (e) {
+            return null;
+        }
+    },
+
+    evaluateCefrPlacement(questions = [], answersMap = {}) {
+        const LEVELS = ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'];
+        const perLevel = {};
+        LEVELS.forEach((lvl, i) => {
+            perLevel[lvl] = { stageNum: i + 1, level: lvl, correct: 0, total: 0 };
+        });
+
+        let totalCorrect = 0;
+        const wrongItems = [];
+        const clearedKeys = [];
+
+        (questions || []).forEach((q, idx) => {
+            if (!q) return;
+            const lvl = LEVELS.includes(q.level) ? q.level : (LEVELS[(Number(q.stageNum) || 1) - 1] || 'A1');
+            perLevel[lvl].total += 1;
+            const picked = answersMap ? answersMap[q.id || idx] : undefined;
+            if (picked === q.answerIndex) {
+                perLevel[lvl].correct += 1;
+                totalCorrect += 1;
+                if (q.id) clearedKeys.push(q.id);
+            } else if (q.stem && Array.isArray(q.options) && q.options.length >= 2) {
+                wrongItems.push({
+                    key: q.id || `cefr_pl_${idx}`,
+                    level: lvl,
+                    skill: q.skill || 'vocab',
+                    stem: q.stem,
+                    passage: q.passage || '',
+                    options: q.options,
+                    answerIndex: q.answerIndex,
+                    explanationVi: q.explanationVi || ''
+                });
+            }
+        });
+
+        let placedStageNum = 1;
+        for (let s = 1; s <= 5; s++) {
+            const row = perLevel[LEVELS[s - 1]];
+            if (row && row.total > 0 && (row.correct / row.total) >= (2 / 3)) {
+                placedStageNum = s + 1;
+            } else {
+                break;
+            }
+        }
+        const placedLevel = LEVELS[placedStageNum - 1] || 'A1';
+        return {
+            placedStageNum,
+            placedLevel,
+            totalCorrect,
+            totalQuestions: (questions || []).length,
+            perLevel,
+            wrongItems,
+            clearedKeys
+        };
+    },
+
+    applyCefrPlacementResult(res) {
+        if (!res || !res.placedLevel) return null;
+        const placedStageNum = Math.min(6, Math.max(1, Number(res.placedStageNum) || 1));
+        const uid = this.getActiveUser()?.id || 'guest';
+        const checksKey = `roadmap_cefr_checks_${uid}`;
+        const existingChecks = this.getPassedCefrChecks();
+        const mergedChecks = new Set(existingChecks);
+        for (let s = 1; s < placedStageNum; s++) {
+            mergedChecks.add(s);
+        }
+        try {
+            localStorage.setItem(checksKey, JSON.stringify(Array.from(mergedChecks).sort((a, b) => a - b)));
+            localStorage.setItem(this._scopedKey('cefr_placement_result_v1'), JSON.stringify({
+                placedStageNum,
+                placedLevel: res.placedLevel,
+                totalCorrect: res.totalCorrect || 0,
+                totalQuestions: res.totalQuestions || 18,
+                perLevel: res.perLevel || {},
+                completedAt: new Date().toISOString()
+            }));
+        } catch (e) {}
+
+        if (Array.isArray(res.wrongItems) || Array.isArray(res.clearedKeys)) {
+            this.recordCefrSrsOutcomes(res.wrongItems || [], res.clearedKeys || []);
+        }
+        if (window.AuthSyncManager && typeof window.AuthSyncManager.saveUserData === 'function') {
+            window.AuthSyncManager.saveUserData({ action: 'CEFR_PLACEMENT_COMPLETE' });
+        }
+        this.renderRoadmapView();
+        return this.calculateCefrUnlockState();
+    },
+
+    closeCefrPlacementModal() {
+        if (this._cefrPlTimer) {
+            clearInterval(this._cefrPlTimer);
+            this._cefrPlTimer = null;
+        }
+        if (this._cefrPlEscHandler) {
+            document.removeEventListener('keydown', this._cefrPlEscHandler);
+            this._cefrPlEscHandler = null;
+        }
+        const el = document.getElementById('cefrPlacementModal');
+        if (el) el.remove();
+        document.body.style.overflow = '';
+    },
+
+    async openCefrPlacementModal() {
+        this.closeCefrPlacementModal();
+        if (!this._cefrPlacementBank) {
+            try {
+                const res = await fetch('/assets/cefr/placement_bank.json');
+                if (res && res.ok) this._cefrPlacementBank = await res.json();
+            } catch (e) {}
+        }
+        const questions = Array.isArray(this._cefrPlacementBank?.questions) ? this._cefrPlacementBank.questions : [];
+        if (!questions.length) {
+            if (typeof showToast === 'function') showToast('⚠️ Không tải được bộ câu hỏi định bậc CEFR.');
+            return false;
+        }
+        this._cefrPlState = {
+            questions,
+            idx: 0,
+            answers: {},
+            remainingSec: 10 * 60,
+            result: null
+        };
+        document.body.style.overflow = 'hidden';
+        this._cefrPlTimer = setInterval(() => {
+            if (!this._cefrPlState || this._cefrPlState.result) return;
+            this._cefrPlState.remainingSec = Math.max(0, this._cefrPlState.remainingSec - 1);
+            const tEl = document.getElementById('cefrPlTimerLabel');
+            if (tEl) {
+                const mm = String(Math.floor(this._cefrPlState.remainingSec / 60)).padStart(2, '0');
+                const ss = String(this._cefrPlState.remainingSec % 60).padStart(2, '0');
+                tEl.textContent = `${mm}:${ss}`;
+            }
+            if (this._cefrPlState.remainingSec === 0) {
+                this.submitCefrPlacement();
+            }
+        }, 1000);
+        this._cefrPlEscHandler = (e) => {
+            if (e.key === 'Escape') this.closeCefrPlacementModal();
+        };
+        document.addEventListener('keydown', this._cefrPlEscHandler);
+        this._renderCefrPlacementModal();
+        return true;
+    },
+
+    selectCefrPlacementOption(qId, optIdx) {
+        if (!this._cefrPlState || this._cefrPlState.result) return;
+        this._cefrPlState.answers[qId] = Number(optIdx);
+        this._renderCefrPlacementModal();
+    },
+
+    stepCefrPlacement(delta) {
+        if (!this._cefrPlState || this._cefrPlState.result) return;
+        const maxIdx = Math.max(0, this._cefrPlState.questions.length - 1);
+        this._cefrPlState.idx = Math.min(maxIdx, Math.max(0, this._cefrPlState.idx + Number(delta || 0)));
+        this._renderCefrPlacementModal();
+    },
+
+    submitCefrPlacement() {
+        if (!this._cefrPlState || this._cefrPlState.result) return;
+        if (this._cefrPlTimer) {
+            clearInterval(this._cefrPlTimer);
+            this._cefrPlTimer = null;
+        }
+        const res = this.evaluateCefrPlacement(this._cefrPlState.questions, this._cefrPlState.answers);
+        this._cefrPlState.result = res;
+        this.applyCefrPlacementResult(res);
+        this._renderCefrPlacementModal();
+        return res;
+    },
+
+    jumpToPlacedCefrStage(level) {
+        this.closeCefrPlacementModal();
+        const target = document.getElementById(`cefr-stage-${level}`);
+        if (target) {
+            target.open = true;
+            this._loadDetailsState()[`cefr-stage-${level}`] = true;
+            this._saveDetailsState();
+            target.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+        }
+    },
+
+    _renderCefrPlacementModal() {
+        if (typeof document === 'undefined' || !this._cefrPlState) return;
+        let modal = document.getElementById('cefrPlacementModal');
+        if (!modal) {
+            modal = document.createElement('div');
+            modal.id = 'cefrPlacementModal';
+            modal.className = 'fixed inset-0 z-[9600] bg-slate-900/75 backdrop-blur-sm flex items-center justify-center p-3 sm:p-5';
+            document.body.appendChild(modal);
+        }
+
+        const st = this._cefrPlState;
+        const mm = String(Math.floor(st.remainingSec / 60)).padStart(2, '0');
+        const ss = String(st.remainingSec % 60).padStart(2, '0');
+
+        if (st.result) {
+            const r = st.result;
+            const barsHtml = ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'].map(lvl => {
+                const row = r.perLevel?.[lvl] || { correct: 0, total: 3 };
+                const pct = row.total > 0 ? Math.round((row.correct / row.total) * 100) : 0;
+                const pass = row.total > 0 && (row.correct / row.total) >= (2 / 3);
+                return `
+                    <div class="rounded-xl p-2.5 border ${pass ? 'border-emerald-200 bg-emerald-50/70 dark:border-emerald-800 dark:bg-emerald-950/30' : 'border-slate-200 bg-slate-50 dark:border-slate-700 dark:bg-slate-800/60'}">
+                        <div class="flex items-center justify-between text-xs font-extrabold mb-1">
+                            <span>${lvl}</span>
+                            <span>${row.correct}/${row.total}</span>
+                        </div>
+                        <div class="w-full h-1.5 rounded-full bg-slate-200 dark:bg-slate-700 overflow-hidden">
+                            <div class="h-full ${pass ? 'bg-emerald-500' : 'bg-rose-400'}" style="width:${pct}%"></div>
+                        </div>
+                    </div>`;
+            }).join('');
+
+            modal.innerHTML = `
+                <div class="w-full max-w-xl rounded-[22px] bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 shadow-2xl p-6 space-y-5 max-h-[90vh] overflow-y-auto">
+                    <div class="flex items-start justify-between gap-3">
+                        <div>
+                            <div class="text-xs font-extrabold uppercase tracking-wider text-emerald-600 dark:text-emerald-400">Kết quả Định bậc CEFR</div>
+                            <h3 class="text-xl font-black text-slate-900 dark:text-white mt-0.5">Bậc xuất phát của bạn: <span id="cefrPlacedLevelResult" class="text-emerald-600 dark:text-emerald-400">${this._escArenaHtml(r.placedLevel)}</span></h3>
+                            <p class="text-xs text-slate-500 dark:text-slate-400 mt-1">Đúng ${r.totalCorrect}/${r.totalQuestions} câu · Đã mở khóa tới Chương ${r.placedLevel} và nạp ${r.wrongItems.length} câu sai vào Sổ SRS CEFR.</p>
+                        </div>
+                        <button type="button" onclick="PersonalizedRoadmapEngine.closeCefrPlacementModal()" class="w-8 h-8 rounded-full bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 font-bold cursor-pointer">✕</button>
+                    </div>
+                    <div class="grid grid-cols-3 sm:grid-cols-6 gap-2">${barsHtml}</div>
+                    <div class="flex flex-wrap gap-2 pt-2">
+                        <button type="button" id="btnJumpPlacedCefr" onclick="PersonalizedRoadmapEngine.jumpToPlacedCefrStage('${this._escArenaHtml(r.placedLevel)}')" class="flex-1 py-2.5 px-4 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white text-xs font-extrabold cursor-pointer">
+                            Vào thẳng Chương ${this._escArenaHtml(r.placedLevel)} →
+                        </button>
+                        <button type="button" onclick="PersonalizedRoadmapEngine.closeCefrPlacementModal()" class="py-2.5 px-4 rounded-xl bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-200 text-xs font-bold cursor-pointer">
+                            Đóng
+                        </button>
+                    </div>
+                </div>`;
+            return;
+        }
+
+        const q = st.questions[st.idx] || st.questions[0];
+        const answeredCount = Object.keys(st.answers).length;
+        const picked = st.answers[q.id];
+        const LETTERS = ['A', 'B', 'C', 'D'];
+        const skillLabel = q.skill === 'vocab' ? 'Từ vựng' : q.skill === 'grammar' ? 'Ngữ pháp' : 'Đọc hiểu';
+
+        modal.innerHTML = `
+            <div class="w-full max-w-2xl rounded-[22px] bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 shadow-2xl p-5 sm:p-6 space-y-4 max-h-[92vh] overflow-y-auto">
+                <div class="flex items-center justify-between gap-2 border-b border-slate-100 dark:border-slate-800 pb-3">
+                    <div class="flex items-center gap-2">
+                        <span class="px-2.5 py-1 rounded-full bg-emerald-50 dark:bg-emerald-950/60 text-emerald-700 dark:text-emerald-300 text-xs font-extrabold">CEFR Placement · Câu ${st.idx + 1}/${st.questions.length}</span>
+                        <span class="px-2 py-0.5 rounded-full bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 text-[11px] font-bold">${this._escArenaHtml(q.level)} · ${skillLabel}</span>
+                    </div>
+                    <div class="flex items-center gap-2">
+                        <span id="cefrPlTimerLabel" class="px-2.5 py-1 rounded-lg bg-slate-100 dark:bg-slate-800 text-xs font-black tabular-nums">${mm}:${ss}</span>
+                        <button type="button" onclick="PersonalizedRoadmapEngine.closeCefrPlacementModal()" class="w-8 h-8 rounded-full bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 font-bold cursor-pointer">✕</button>
+                    </div>
+                </div>
+
+                ${q.passage ? `<div class="rounded-xl bg-slate-50 dark:bg-slate-800/70 border border-slate-200 dark:border-slate-700 p-3.5 text-sm leading-relaxed text-slate-800 dark:text-slate-200">${this._escArenaHtml(q.passage)}</div>` : ''}
+
+                <div class="text-[15px] font-bold text-slate-900 dark:text-white leading-snug">${this._escArenaHtml(q.stem)}</div>
+
+                <div class="space-y-2">
+                    ${(q.options || []).map((opt, oIdx) => {
+                        const isSel = picked === oIdx;
+                        return `<button type="button" data-pl-opt="${oIdx}" onclick="PersonalizedRoadmapEngine.selectCefrPlacementOption('${this._escArenaHtml(q.id)}', ${oIdx})" class="w-full text-left px-3.5 py-2.5 rounded-xl border text-sm transition cursor-pointer flex items-start gap-2.5 ${isSel ? 'border-emerald-600 bg-emerald-50 dark:bg-emerald-950/50 text-emerald-900 dark:text-emerald-200 font-bold' : 'border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800/50 hover:border-slate-300 text-slate-800 dark:text-slate-200'}">
+                            <span class="font-black shrink-0">${LETTERS[oIdx]}.</span>
+                            <span>${this._escArenaHtml(opt)}</span>
+                        </button>`;
+                    }).join('')}
+                </div>
+
+                <div class="flex flex-wrap items-center justify-between gap-2 pt-3 border-t border-slate-100 dark:border-slate-800">
+                    <span class="text-xs text-slate-500">Đã chọn ${answeredCount}/${st.questions.length} câu</span>
+                    <div class="flex items-center gap-2">
+                        <button type="button" onclick="PersonalizedRoadmapEngine.stepCefrPlacement(-1)" ${st.idx === 0 ? 'disabled' : ''} class="px-3.5 py-2 rounded-xl text-xs font-bold border border-slate-200 dark:border-slate-700 ${st.idx === 0 ? 'opacity-40 cursor-not-allowed' : 'cursor-pointer hover:bg-slate-100 dark:hover:bg-slate-800'}">← Trước</button>
+                        ${st.idx < st.questions.length - 1
+                            ? `<button type="button" onclick="PersonalizedRoadmapEngine.stepCefrPlacement(1)" class="px-4 py-2 rounded-xl text-xs font-extrabold bg-slate-900 dark:bg-slate-700 text-white cursor-pointer">Câu tiếp →</button>`
+                            : ''
+                        }
+                        <button type="button" id="btnSubmitCefrPlacement" onclick="PersonalizedRoadmapEngine.submitCefrPlacement()" class="px-4 py-2 rounded-xl text-xs font-extrabold bg-emerald-600 hover:bg-emerald-500 text-white cursor-pointer">Nộp định bậc ✓</button>
+                    </div>
+                </div>
+            </div>`;
+    },
+
+    closeCefrSrsReviewModal() {
+        if (this._cefrSrsEscHandler) {
+            document.removeEventListener('keydown', this._cefrSrsEscHandler);
+            this._cefrSrsEscHandler = null;
+        }
+        const el = document.getElementById('cefrSrsReviewModal');
+        if (el) el.remove();
+        document.body.style.overflow = '';
+    },
+
+    openCefrSrsReviewModal(includeFuture = false) {
+        this.closeCefrSrsReviewModal();
+        const now = Date.now();
+        const items = this.getCefrSrsWrongBank()
+            .filter(e => e && !e.mastered && (includeFuture || Number(e.nextReviewAt || 0) <= now))
+            .sort((a, b) => Number(a.nextReviewAt || 0) - Number(b.nextReviewAt || 0))
+            .slice(0, 15);
+        if (!items.length) {
+            if (typeof showToast === 'function') showToast('✨ Hiện chưa có câu sai CEFR đến hạn ôn.');
+            return false;
+        }
+        this._cefrSrsState = {
+            items,
+            idx: 0,
+            chosenIdx: null,
+            clearedKeys: [],
+            wrongItems: [],
+            done: false
+        };
+        document.body.style.overflow = 'hidden';
+        this._cefrSrsEscHandler = (e) => {
+            if (e.key === 'Escape') this.closeCefrSrsReviewModal();
+        };
+        document.addEventListener('keydown', this._cefrSrsEscHandler);
+        this._renderCefrSrsReviewModal();
+        return true;
+    },
+
+    pickCefrSrsOption(optIdx) {
+        const st = this._cefrSrsState;
+        if (!st || st.done || st.chosenIdx !== null) return;
+        const item = st.items[st.idx];
+        if (!item) return;
+        st.chosenIdx = Number(optIdx);
+        if (st.chosenIdx === Number(item.answerIndex)) {
+            st.clearedKeys.push(item.key);
+        } else {
+            st.wrongItems.push(item);
+        }
+        this._renderCefrSrsReviewModal();
+    },
+
+    nextCefrSrsCard() {
+        const st = this._cefrSrsState;
+        if (!st || st.done) return;
+        if (st.idx < st.items.length - 1) {
+            st.idx += 1;
+            st.chosenIdx = null;
+        } else {
+            st.done = true;
+            this.recordCefrSrsOutcomes(st.wrongItems, st.clearedKeys);
+            this.renderRoadmapView();
+        }
+        this._renderCefrSrsReviewModal();
+    },
+
+    _renderCefrSrsReviewModal() {
+        if (typeof document === 'undefined' || !this._cefrSrsState) return;
+        let modal = document.getElementById('cefrSrsReviewModal');
+        if (!modal) {
+            modal = document.createElement('div');
+            modal.id = 'cefrSrsReviewModal';
+            modal.className = 'fixed inset-0 z-[9600] bg-slate-900/75 backdrop-blur-sm flex items-center justify-center p-3 sm:p-5';
+            document.body.appendChild(modal);
+        }
+
+        const st = this._cefrSrsState;
+        if (st.done) {
+            modal.innerHTML = `
+                <div class="w-full max-w-md rounded-[22px] bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 shadow-2xl p-6 text-center space-y-4">
+                    <div class="text-3xl">🔁</div>
+                    <h3 class="text-lg font-black text-slate-900 dark:text-white">Hoàn thành phiên ôn SRS CEFR</h3>
+                    <p class="text-xs text-slate-600 dark:text-slate-300">Đúng <strong>${st.clearedKeys.length}/${st.items.length}</strong> câu (giãn lịch 1 → 3 → 7 ngày) · Còn sai ${st.wrongItems.length} câu sẽ ưu tiên nhắc lại ngay.</p>
+                    <button type="button" onclick="PersonalizedRoadmapEngine.closeCefrSrsReviewModal()" class="w-full py-2.5 rounded-xl bg-emerald-600 text-white text-xs font-extrabold cursor-pointer">Hoàn tất</button>
+                </div>`;
+            return;
+        }
+
+        const item = st.items[st.idx];
+        const LETTERS = ['A', 'B', 'C', 'D'];
+        const answered = st.chosenIdx !== null;
+        const isOk = answered && st.chosenIdx === Number(item.answerIndex);
+
+        modal.innerHTML = `
+            <div class="w-full max-w-xl rounded-[22px] bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 shadow-2xl p-5 sm:p-6 space-y-4 max-h-[90vh] overflow-y-auto">
+                <div class="flex items-center justify-between gap-2 border-b border-slate-100 dark:border-slate-800 pb-3">
+                    <div class="flex items-center gap-2">
+                        <span class="px-2.5 py-1 rounded-full bg-rose-50 dark:bg-rose-950/60 text-rose-700 dark:text-rose-300 text-xs font-extrabold">Ôn SRS CEFR · ${st.idx + 1}/${st.items.length}</span>
+                        <span class="px-2 py-0.5 rounded-full bg-slate-100 dark:bg-slate-800 text-[11px] font-bold">${this._escArenaHtml(item.level)} · Chuỗi đúng ${Number(item.streak || 0)}/4</span>
+                    </div>
+                    <button type="button" onclick="PersonalizedRoadmapEngine.closeCefrSrsReviewModal()" class="w-8 h-8 rounded-full bg-slate-100 dark:bg-slate-800 text-slate-600 font-bold cursor-pointer">✕</button>
+                </div>
+                ${item.passage ? `<div class="rounded-xl bg-slate-50 dark:bg-slate-800/70 border border-slate-200 dark:border-slate-700 p-3 text-xs leading-relaxed">${this._escArenaHtml(item.passage)}</div>` : ''}
+                <div class="text-sm font-bold text-slate-900 dark:text-white">${this._escArenaHtml(item.stem)}</div>
+                <div class="space-y-2">
+                    ${(item.options || []).map((opt, oIdx) => {
+                        let cls = 'border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800/50';
+                        if (answered) {
+                            if (oIdx === Number(item.answerIndex)) cls = 'border-emerald-600 bg-emerald-50 dark:bg-emerald-950/50 font-bold text-emerald-900 dark:text-emerald-200';
+                            else if (oIdx === st.chosenIdx) cls = 'border-rose-500 bg-rose-50 dark:bg-rose-950/50 text-rose-800 dark:text-rose-200';
+                        }
+                        return `<button type="button" data-srs-opt="${oIdx}" ${answered ? 'disabled' : ''} onclick="PersonalizedRoadmapEngine.pickCefrSrsOption(${oIdx})" class="w-full text-left px-3.5 py-2.5 rounded-xl border text-xs sm:text-sm cursor-pointer flex gap-2 ${cls}">
+                            <span class="font-black">${LETTERS[oIdx]}.</span>
+                            <span>${this._escArenaHtml(opt)}</span>
+                        </button>`;
+                    }).join('')}
+                </div>
+                ${answered ? `
+                    <div class="rounded-xl p-3 text-xs ${isOk ? 'bg-emerald-50 dark:bg-emerald-950/40 text-emerald-800 dark:text-emerald-200' : 'bg-rose-50 dark:bg-rose-950/40 text-rose-800 dark:text-rose-200'}">
+                        <strong>${isOk ? '✓ Chính xác! Giãn lịch SRS.' : '✕ Chưa đúng — giữ ôn lại.'}</strong>
+                        ${item.explanationVi ? `<div class="mt-1">${this._escArenaHtml(item.explanationVi)}</div>` : ''}
+                    </div>
+                    <button type="button" id="btnNextCefrSrsCard" onclick="PersonalizedRoadmapEngine.nextCefrSrsCard()" class="w-full py-2.5 rounded-xl bg-slate-900 dark:bg-teal-600 text-white text-xs font-extrabold cursor-pointer">
+                        ${st.idx < st.items.length - 1 ? 'Thẻ tiếp theo →' : 'Hoàn tất phiên ôn ✓'}
+                    </button>
+                ` : ''}
+            </div>`;
+    },
+
+    _renderCefr4SkillChartHtml() {
+        const { skills, weakest } = this.getCefrGlobalFourSkillStats();
+        const cx = 90;
+        const cy = 90;
+        const rMax = 56;
+        const minVis = 0.14;
+        const dirs = [[0, -1], [1, 0], [0, 1], [-1, 0]];
+        const polyPts = skills.map((s, i) => {
+            const ratio = Math.max(minVis, s.pct / 100);
+            const x = Math.round(cx + dirs[i][0] * rMax * ratio);
+            const y = Math.round(cy + dirs[i][1] * rMax * ratio);
+            return `${x},${y}`;
+        }).join(' ');
+        const outerPoly = dirs.map(d => `${cx + d[0] * rMax},${cy + d[1] * rMax}`).join(' ');
+        const midPoly = dirs.map(d => `${Math.round(cx + d[0] * rMax * 0.5)},${Math.round(cy + d[1] * rMax * 0.5)}`).join(' ');
+
+        const barsHtml = skills.map(s => `
+            <div data-cefr-skill-bar="${s.key}" class="space-y-1">
+                <div class="flex items-center justify-between text-[11px] font-bold">
+                    <span class="text-slate-700 dark:text-slate-200">${s.label}</span>
+                    <span class="tabular-nums text-slate-900 dark:text-white">${s.pct}% <span class="text-[10px] font-normal text-slate-400">(${s.done}/${s.total})</span></span>
+                </div>
+                <div class="w-full h-1.5 rounded-full bg-slate-200 dark:bg-slate-700 overflow-hidden">
+                    <div class="h-full rounded-full" style="width:${s.pct}%;background:${s.color}"></div>
+                </div>
+            </div>`).join('');
+
+        return `
+            <div id="cefr4SkillChartCard" class="rm-card" style="padding:16px">
+                <div class="flex items-center justify-between gap-2 mb-3">
+                    <div class="flex items-center gap-2.5">
+                        <div class="w-9 h-9 rounded-xl bg-teal-50 dark:bg-teal-950/50 text-teal-600 dark:text-teal-300 border border-teal-200 dark:border-teal-800 flex items-center justify-center shrink-0">
+                            <i class="fa-solid fa-chart-pie text-xs"></i>
+                        </div>
+                        <div>
+                            <div class="text-sm font-extrabold text-slate-900 dark:text-white">Biểu đồ 4 Kỹ năng CEFR</div>
+                            <div class="text-[11px] text-slate-500 dark:text-slate-400">Ưu tiên bù: <strong>${weakest ? weakest.label : 'Nghe'}</strong></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="flex flex-col sm:flex-row items-center gap-4">
+                    <svg viewBox="0 0 180 180" class="w-36 h-36 shrink-0" aria-label="Biểu đồ radar 4 kỹ năng CEFR">
+                        <polygon points="${outerPoly}" fill="none" stroke="rgba(148,163,184,0.45)" stroke-width="1"></polygon>
+                        <polygon points="${midPoly}" fill="none" stroke="rgba(148,163,184,0.3)" stroke-width="1" stroke-dasharray="3 2"></polygon>
+                        <line x1="${cx}" y1="${cy - rMax}" x2="${cx}" y2="${cy + rMax}" stroke="rgba(148,163,184,0.35)" stroke-width="1"></line>
+                        <line x1="${cx - rMax}" y1="${cy}" x2="${cx + rMax}" y2="${cy}" stroke="rgba(148,163,184,0.35)" stroke-width="1"></line>
+                        <polygon points="${polyPts}" fill="rgba(13,148,136,0.24)" stroke="#0d9488" stroke-width="2"></polygon>
+                        <text x="90" y="20" text-anchor="middle" font-size="10" font-weight="800" fill="currentColor">Nghe ${skills[0].pct}%</text>
+                        <text x="150" y="94" text-anchor="start" font-size="10" font-weight="800" fill="currentColor">Nói ${skills[1].pct}%</text>
+                        <text x="90" y="168" text-anchor="middle" font-size="10" font-weight="800" fill="currentColor">Đọc ${skills[2].pct}%</text>
+                        <text x="30" y="94" text-anchor="end" font-size="10" font-weight="800" fill="currentColor">Viết ${skills[3].pct}%</text>
+                    </svg>
+                    <div class="flex-1 w-full space-y-2.5">${barsHtml}</div>
+                </div>
+            </div>`;
+    },
+
+    _renderCefrSrsCardHtml() {
+        const now = Date.now();
+        const bank = this.getCefrSrsWrongBank();
+        const active = bank.filter(e => e && !e.mastered);
+        const due = active.filter(e => Number(e.nextReviewAt || 0) <= now).length;
+        const mastered = bank.filter(e => e && e.mastered).length;
+        const pl = this.getCefrPlacementResult();
+
+        return `
+            <div id="cefrSrsWrongCard" class="rm-card space-y-3" style="padding:16px">
+                <div class="flex items-start justify-between gap-2">
+                    <div class="flex items-center gap-2.5">
+                        <div class="w-9 h-9 rounded-xl bg-rose-50 dark:bg-rose-950/50 text-rose-600 dark:text-rose-300 border border-rose-200 dark:border-rose-800 flex items-center justify-center shrink-0">
+                            <i class="fa-solid fa-repeat text-xs"></i>
+                        </div>
+                        <div>
+                            <div class="text-sm font-extrabold text-slate-900 dark:text-white">Sổ Câu Sai CEFR (SRS 1–3–7)</div>
+                            <div class="text-[11px] text-slate-500 dark:text-slate-400">${pl ? `Đã định bậc: <strong>${this._escArenaHtml(pl.placedLevel)}</strong> (${pl.totalCorrect}/${pl.totalQuestions})` : 'Chưa làm bài Định bậc A1→C2'}</div>
+                        </div>
+                    </div>
+                    <span class="px-2 py-0.5 rounded-full text-[11px] font-bold bg-emerald-50 dark:bg-emerald-950/50 text-emerald-700 dark:text-emerald-300 border border-emerald-200 dark:border-emerald-800">Đã sạch: ${mastered}</span>
+                </div>
+                <div class="grid grid-cols-3 gap-2 text-center">
+                    <div class="rounded-xl bg-slate-50 dark:bg-slate-800/70 border border-slate-200/80 dark:border-slate-700 py-2 px-2">
+                        <div class="text-[10px] font-bold text-slate-500">Đang nợ</div>
+                        <div id="cefrSrsActiveCount" class="text-sm font-black text-slate-900 dark:text-white">${active.length}</div>
+                    </div>
+                    <div class="rounded-xl bg-slate-50 dark:bg-slate-800/70 border border-slate-200/80 dark:border-slate-700 py-2 px-2">
+                        <div class="text-[10px] font-bold text-slate-500">Đến hạn</div>
+                        <div id="cefrSrsDueCount" class="text-sm font-black ${due > 0 ? 'text-rose-600 dark:text-rose-400' : 'text-emerald-600'}">${due}</div>
+                    </div>
+                    <div class="rounded-xl bg-slate-50 dark:bg-slate-800/70 border border-slate-200/80 dark:border-slate-700 py-2 px-2">
+                        <div class="text-[10px] font-bold text-slate-500">Định bậc</div>
+                        <div id="cefrPlacementLevelBadge" class="text-sm font-black text-teal-600 dark:text-teal-400">${pl ? this._escArenaHtml(pl.placedLevel) : 'A1'}</div>
+                    </div>
+                </div>
+                <div class="flex flex-wrap gap-2">
+                    <button type="button" id="btnStartCefrSrsReview" onclick="PersonalizedRoadmapEngine.openCefrSrsReviewModal(${due === 0 && active.length > 0})" ${active.length === 0 ? 'disabled' : ''} class="flex-1 py-2 px-3 rounded-xl text-xs font-extrabold transition ${active.length === 0 ? 'bg-slate-100 dark:bg-slate-800 text-slate-400 cursor-not-allowed' : 'bg-slate-900 hover:bg-slate-800 dark:bg-teal-600 dark:hover:bg-teal-500 text-white cursor-pointer'}">
+                        ${due > 0 ? `Ôn ngay ${due} câu sai CEFR` : active.length > 0 ? `Ôn sớm ${active.length} câu CEFR` : 'Chưa có câu sai CEFR'}
+                    </button>
+                    <button type="button" onclick="PersonalizedRoadmapEngine.openCefrPlacementModal()" class="py-2 px-3 rounded-xl text-xs font-bold os-btn-secondary cursor-pointer">
+                        ${pl ? 'Định bậc lại' : 'Test nhảy bậc'}
+                    </button>
+                </div>
+            </div>`;
+    },
+
     closeWeakestPartSummary() {
         const existing = document.getElementById('toeicResultSummaryModal');
         if (existing) existing.remove();
@@ -5434,6 +6080,7 @@ window.PersonalizedRoadmapEngine = {
             const doneCefrCount = this.cefrStages.reduce((s, st) => s + st.steps.filter(x => doneSteps.includes(x.id)).length, 0);
             const cefrPct = totalCefr > 0 ? Math.round((doneCefrCount / totalCefr) * 100) : 0;
             const cefrAudioTotal = Number(window._cefrPacksTotalCount) || 383;
+            const cefrPl = this.getCefrPlacementResult();
 
             container.innerHTML = `
                 <div class="rm-shell">
@@ -5452,7 +6099,11 @@ window.PersonalizedRoadmapEngine = {
                                     Lộ trình <strong>6 Chương · ${totalCefr} bài</strong> tích lũy thật: Từ vựng Recall ≥ 80% · 35 Ngữ pháp ≥ 80% · ${cefrAudioTotal} Audio + 600 Chép · Đọc hiểu &amp; Capstone 25–40 câu.
                                 </p>
                                 <div class="rm-actions-row">
-                                    <button type="button" onclick="if(typeof openEllloModal==='function') openEllloModal('A1')" class="rm-btn rm-btn--primary">
+                                    <button type="button" id="btnOpenCefrPlacement" onclick="PersonalizedRoadmapEngine.openCefrPlacementModal()" class="rm-btn rm-btn--primary">
+                                        <i class="fa-solid fa-compass text-[11px]"></i>
+                                        <span>${cefrPl ? `Định bậc lại (Hiện: ${this._escArenaHtml(cefrPl.placedLevel)})` : 'Kiểm tra đầu vào A1→C2 (Nhảy bậc)'}</span>
+                                    </button>
+                                    <button type="button" onclick="if(typeof openEllloModal==='function') openEllloModal('A1')" class="rm-btn rm-btn--ghost">
                                         <i class="fa-solid fa-headphones text-[11px]"></i>
                                         <span>Phòng Audio Bản Xứ (A1–C2)</span>
                                     </button>
@@ -5465,8 +6116,8 @@ window.PersonalizedRoadmapEngine = {
                             <div class="rm-kpis">
                                 <div class="rm-kpi-col">
                                     <span class="rm-kpi-label">Cấp độ</span>
-                                    <span class="rm-kpi-val">A1–C2</span>
-                                    <span class="rm-kpi-sub">6 chặng</span>
+                                    <span class="rm-kpi-val">${cefrPl ? this._escArenaHtml(cefrPl.placedLevel) : 'A1–C2'}</span>
+                                    <span class="rm-kpi-sub">${cefrPl ? 'đã định bậc' : '6 chặng'}</span>
                                 </div>
                                 <div class="rm-kpi-col">
                                     <span class="rm-kpi-label">Nghe thật</span>
@@ -5481,6 +6132,11 @@ window.PersonalizedRoadmapEngine = {
                             </div>
                         </div>
                         ${this.getScholarSeal(cefrPct)}
+                    </div>
+
+                    <div id="cefrE2AnalyticsGrid" class="grid grid-cols-1 lg:grid-cols-2 gap-4">
+                        ${this._renderCefr4SkillChartHtml()}
+                        ${this._renderCefrSrsCardHtml()}
                     </div>
 
                     <div class="rm-card">

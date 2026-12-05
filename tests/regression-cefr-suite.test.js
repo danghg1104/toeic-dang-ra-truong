@@ -2305,6 +2305,67 @@ function makeSandbox({ hasSpeechRec = true, isIOS = false } = {}) {
     assert(e1Els.thptFormatTrendPanel.innerHTML.includes('<polyline'), 'Stage E1: 5-format trend panel draws SVG polyline when >= 2 attempts exist');
     assert((e1Els.thptMockQuickGrid.innerHTML.match(/data-thpt-mock-card=/g) || []).length === 12, 'Stage E1: THPT Quick Grid renders 12 featured 40-question mock cards');
 
+    // Stage E2 check: CEFR Placement Test (A1-C2 ladder jump), CEFR SRS Wrong Bank (1-3-7), & 4-Skill Chart
+    const cefrPlBank = JSON.parse(fs.readFileSync(path.join(ROOT, 'assets/cefr/placement_bank.json'), 'utf8'));
+    assert.strictEqual(cefrPlBank.questions.length, 18, 'Stage E2: assets/cefr/placement_bank.json has 18 calibrated questions');
+    const seenPlIds = new Set();
+    ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'].forEach((lvl, i) => {
+      const grp = cefrPlBank.questions.filter(q => q.level === lvl && q.stageNum === i + 1);
+      assert.strictEqual(grp.length, 3, `Stage E2: placement_bank has 3 items for ${lvl}`);
+      grp.forEach(q => {
+        assert(!seenPlIds.has(q.id), `Stage E2: unique placement id ${q.id}`);
+        seenPlIds.add(q.id);
+        assert(Array.isArray(q.options) && q.options.length === 4 && q.answerIndex >= 0 && q.answerIndex <= 3, `Stage E2: valid options for ${q.id}`);
+      });
+    });
+
+    // Ladder rule test: pass A1 (3/3), A2 (2/3), B1 (2/3), fail B2 (1/3), lucky C1+C2 -> placed at B2 (stage 4), NOT C2
+    const plAnswers = {};
+    cefrPlBank.questions.forEach(q => {
+      if (q.level === 'A1' || q.level === 'C1' || q.level === 'C2') {
+        plAnswers[q.id] = q.answerIndex;
+      } else if (q.level === 'A2' || q.level === 'B1') {
+        plAnswers[q.id] = q.id.endsWith('_3') ? ((q.answerIndex + 1) % 4) : q.answerIndex;
+      } else {
+        plAnswers[q.id] = q.id.endsWith('_1') ? q.answerIndex : ((q.answerIndex + 1) % 4);
+      }
+    });
+    const plEval = rm.evaluateCefrPlacement(cefrPlBank.questions, plAnswers);
+    assert.strictEqual(plEval.placedStageNum, 4, `Stage E2: ladder rule places broken-B2 at stage 4 (got ${plEval.placedStageNum})`);
+    assert.strictEqual(plEval.placedLevel, 'B2', 'Stage E2: placedLevel matches B2');
+    assert.strictEqual(plEval.wrongItems.length, 4, `Stage E2: 4 missed items collected for CEFR SRS (got ${plEval.wrongItems.length})`);
+
+    const prevUid = rm.getActiveUser()?.id || 'guest';
+    const viewLoTrinhEl = { innerHTML: '', querySelectorAll: () => [], addEventListener: () => {} };
+    const origGetIdE2 = gBox.document.getElementById;
+    gBox.document.getElementById = (id) => (id === 'view-lo-trinh' ? viewLoTrinhEl : (typeof origGetIdE2 === 'function' ? origGetIdE2(id) : null));
+    rm.switchTrack('cefr');
+    const unlockAfterPl = rm.applyCefrPlacementResult(plEval);
+    gBox.document.getElementById = origGetIdE2;
+
+    assert.strictEqual(unlockAfterPl.unlockedMaxStage, 4, 'Stage E2: applyCefrPlacementResult unlocks CEFR stages up to B2 (stage 4)');
+    assert.strictEqual(rm.getCefrSrsWrongBank().length, 4, 'Stage E2: missed placement questions seeded into cefr_srs_wrong_bank_v1');
+    const srsSampleKey = rm.getCefrSrsWrongBank()[0].key;
+    rm.recordCefrSrsOutcomes([], [srsSampleKey]);
+    assert.strictEqual(rm.getCefrSrsWrongBank().find(x => x.key === srsSampleKey)?.intervalDays, 1, 'Stage E2: 1st SRS review sets 1-day interval');
+    rm.recordCefrSrsOutcomes([], [srsSampleKey]);
+    assert.strictEqual(rm.getCefrSrsWrongBank().find(x => x.key === srsSampleKey)?.intervalDays, 3, 'Stage E2: 2nd SRS review sets 3-day interval');
+    rm.recordCefrSrsOutcomes([], [srsSampleKey]);
+    assert.strictEqual(rm.getCefrSrsWrongBank().find(x => x.key === srsSampleKey)?.intervalDays, 7, 'Stage E2: 3rd SRS review sets 7-day interval');
+    rm.recordCefrSrsOutcomes([], [srsSampleKey]);
+    assert.strictEqual(rm.getCefrSrsWrongBank().find(x => x.key === srsSampleKey)?.mastered, true, 'Stage E2: 4th SRS review marks card mastered');
+
+    const fourSkills = rm.getCefrGlobalFourSkillStats();
+    assert.strictEqual(fourSkills.skills.length, 4, 'Stage E2: getCefrGlobalFourSkillStats covers 4 skills');
+    assert(viewLoTrinhEl.innerHTML.includes('id="btnOpenCefrPlacement"'), 'Stage E2: CEFR roadmap renders placement button');
+    assert(viewLoTrinhEl.innerHTML.includes('id="cefr4SkillChartCard"') && viewLoTrinhEl.innerHTML.includes('<polygon'), 'Stage E2: CEFR 4-skill SVG polygon chart rendered');
+    assert(viewLoTrinhEl.innerHTML.includes('id="cefrSrsWrongCard"') && viewLoTrinhEl.innerHTML.includes('id="btnStartCefrSrsReview"'), 'Stage E2: CEFR SRS card rendered');
+
+    // Clean up Stage E2 mock placement state so resetTrackChoice invariant remains crisp
+    gBox.localStorage.removeItem(`roadmap_cefr_checks_${prevUid}`);
+    gBox.localStorage.removeItem(rm._scopedKey('cefr_placement_result_v1'));
+    gBox.localStorage.removeItem(rm._scopedKey('cefr_srs_wrong_bank_v1'));
+
     rm.resetTrackChoice();
     assert.strictEqual(rm.hasChosenTrack(), false, 'Stage 33: resetTrackChoice clears active track');
   }

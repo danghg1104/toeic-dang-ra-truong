@@ -1,0 +1,205 @@
+{
+  "version": "cefr-placement-v1",
+  "sourceNote": "Calibrated A1–C2 diagnostic aligned with Words-CEFR-Dataset (MIT) & CEFR Can-Do descriptors",
+  "totalQuestions": 18,
+  "questions": [
+    {
+      "id": "cefr_pl_a1_1",
+      "level": "A1",
+      "stageNum": 1,
+      "skill": "vocab",
+      "passage": "",
+      "stem": "My sister works in a hospital and looks after sick people. She is a ______.",
+      "options": ["nurse", "teacher", "waiter", "driver"],
+      "answerIndex": 0,
+      "explanationVi": "Người làm việc ở bệnh viện và chăm sóc bệnh nhân là 'nurse' (y tá)."
+    },
+    {
+      "id": "cefr_pl_a1_2",
+      "level": "A1",
+      "stageNum": 1,
+      "skill": "grammar",
+      "passage": "",
+      "stem": "Tom and I ______ from Da Nang, and we go to the same school every morning.",
+      "options": ["am", "is", "are", "be"],
+      "answerIndex": 2,
+      "explanationVi": "Chủ ngữ số nhiều 'Tom and I' (= we) đi với động từ to-be 'are' ở hiện tại đơn."
+    },
+    {
+      "id": "cefr_pl_a1_3",
+      "level": "A1",
+      "stageNum": 1,
+      "skill": "reading",
+      "passage": "Hi Minh, our English club meets on Saturday at 9:30 a.m. in Room 204. Please bring a notebook and a blue pen. See you there! — Lan",
+      "stem": "When does the English club meet?",
+      "options": ["On Friday morning", "At 9:30 on Saturday morning", "In the afternoon at 2:04", "On Sunday evening"],
+      "answerIndex": 1,
+      "explanationVi": "Tin nhắn ghi rõ 'meets on Saturday at 9:30 a.m.' (9:30 sáng thứ Bảy)."
+    },
+    {
+      "id": "cefr_pl_a2_1",
+      "level": "A2",
+      "stageNum": 2,
+      "skill": "vocab",
+      "passage": "",
+      "stem": "It is starting to rain heavily, so please ______ an umbrella before leaving home.",
+      "options": ["borrow", "take", "spend", "make"],
+      "answerIndex": 1,
+      "explanationVi": "Cụm tự nhiên khi mang theo đồ vật ra ngoài là 'take an umbrella'."
+    },
+    {
+      "id": "cefr_pl_a2_2",
+      "level": "A2",
+      "stageNum": 2,
+      "skill": "grammar",
+      "passage": "",
+      "stem": "While we ______ dinner last night, the electricity suddenly went out.",
+      "options": ["cook", "cooked", "were cooking", "have cooked"],
+      "answerIndex": 2,
+      "explanationVi": "Hành động đang diễn ra trong quá khứ ('were cooking') thì hành động khác xen vào ('went out')."
+    },
+    {
+      "id": "cefr_pl_a2_3",
+      "level": "A2",
+      "stageNum": 2,
+      "skill": "reading",
+      "passage": "Notice: The Central Library will close two hours earlier this Friday for floor cleaning. All borrowed books due on Friday can be returned on Monday without a fine.",
+      "stem": "What happens if students return Friday's books on Monday?",
+      "options": ["They must pay an extra fee.", "They will not be charged a late fine.", "They have to clean the reading room.", "They cannot borrow books for a month."],
+      "answerIndex": 1,
+      "explanationVi": "Thông báo nêu rõ có thể trả vào thứ Hai 'without a fine' (không bị phạt trễ hạn)."
+    },
+    {
+      "id": "cefr_pl_b1_1",
+      "level": "B1",
+      "stageNum": 3,
+      "skill": "vocab",
+      "passage": "",
+      "stem": "To save commuting costs and reduce traffic, the firm lets staff work remotely on ______ days.",
+      "options": ["alternate", "confident", "eager", "fragile"],
+      "answerIndex": 0,
+      "explanationVi": "'Alternate days' nghĩa là các ngày xen kẽ (cách nhật), khớp ngữ cảnh giảm đi lại."
+    },
+    {
+      "id": "cefr_pl_b1_2",
+      "level": "B1",
+      "stageNum": 3,
+      "skill": "grammar",
+      "passage": "",
+      "stem": "If Mai had checked the train schedule earlier, she ______ missed the express departure.",
+      "options": ["won't have", "wouldn't have", "didn't", "hadn't"],
+      "answerIndex": 1,
+      "explanationVi": "Câu điều kiện loại 3 diễn tả sự việc không có thật trong quá khứ: If + S + had P2, S + wouldn't have + P2."
+    },
+    {
+      "id": "cefr_pl_b1_3",
+      "level": "B1",
+      "stageNum": 3,
+      "skill": "reading",
+      "passage": "Many commuters switch from driving to cycling expecting lower expenses, yet the biggest surprise they report after three months is steadier afternoon energy and deeper sleep.",
+      "stem": "According to the passage, what unexpected benefit do new cyclists frequently notice?",
+      "options": ["Free bicycle repairs from employers", "More consistent energy and better sleep", "Shorter office hours on Fridays", "Faster motorway speed limits"],
+      "answerIndex": 1,
+      "explanationVi": "Đoạn văn chỉ ra điều bất ngờ lớn nhất là 'steadier afternoon energy and deeper sleep'."
+    },
+    {
+      "id": "cefr_pl_b2_1",
+      "level": "B2",
+      "stageNum": 4,
+      "skill": "vocab",
+      "passage": "",
+      "stem": "The pilot study yielded promising figures, but researchers cautioned that the sample size was too small to ______ broad conclusions.",
+      "options": ["warrant", "comply", "disperse", "resign"],
+      "answerIndex": 0,
+      "explanationVi": "'Warrant conclusions' nghĩa là làm cơ sở hợp lý / biện minh cho những kết luận rộng."
+    },
+    {
+      "id": "cefr_pl_b2_2",
+      "level": "B2",
+      "stageNum": 4,
+      "skill": "grammar",
+      "passage": "",
+      "stem": "Not until the final audit was released ______ the true scale of the logistics bottleneck.",
+      "options": ["did management recognize", "management recognized", "was management recognizing", "had recognized management"],
+      "answerIndex": 0,
+      "explanationVi": "Cấu trúc đảo ngữ 'Not until + mệnh đề + trợ động từ + S + V nguyên mẫu'."
+    },
+    {
+      "id": "cefr_pl_b2_3",
+      "level": "B2",
+      "stageNum": 4,
+      "skill": "reading",
+      "passage": "Urban tree canopies do more than soften concrete skylines; by shading asphalt surfaces and releasing moisture, mature trees can trim peak neighborhood street temperatures by up to 4°C during heatwaves.",
+      "stem": "What primary mechanism explains how urban trees cool hot streets?",
+      "options": ["Reflecting sunlight back through glass towers", "Blocking wind from entering side alleys", "Combining surface shade with moisture release", "Replacing asphalt roads with gravel paths"],
+      "answerIndex": 2,
+      "explanationVi": "Đoạn văn nêu rõ cơ chế 'shading asphalt surfaces and releasing moisture'."
+    },
+    {
+      "id": "cefr_pl_c1_1",
+      "level": "C1",
+      "stageNum": 5,
+      "skill": "vocab",
+      "passage": "",
+      "stem": "Rather than issuing a blunt refusal, the diplomat offered a ______ response that kept future negotiations open.",
+      "options": ["nuanced", "negligent", "redundant", "arbitrary"],
+      "answerIndex": 0,
+      "explanationVi": "'Nuanced' (tinh tế, giàu sắc thái) đối lập với 'blunt refusal' và giữ cánh cửa đàm phán mở."
+    },
+    {
+      "id": "cefr_pl_c1_2",
+      "level": "C1",
+      "stageNum": 5,
+      "skill": "grammar",
+      "passage": "",
+      "stem": "______ the regulatory hurdle been anticipated in Q1, the product launch would not have stalled in September.",
+      "options": ["Should", "Had", "Were", "Did"],
+      "answerIndex": 1,
+      "explanationVi": "Đảo ngữ điều kiện loại 3 lược 'If': 'Had + S + (been) P2, S + would not have P2'."
+    },
+    {
+      "id": "cefr_pl_c1_3",
+      "level": "C1",
+      "stageNum": 5,
+      "skill": "reading",
+      "passage": "Proponents of open-plan offices argue that removing partitions sparks spontaneous collaboration, whereas empirical studies repeatedly reveal that workers compensate for constant acoustic intrusion by wearing headphones and messaging colleagues beside them.",
+      "stem": "What irony does the author highlight about open-plan offices?",
+      "options": ["Employees move faster between meeting rooms.", "Noise prompts staff to retreat into silent digital channels instead of talking.", "Acoustic panels cost less than brick walls.", "Managers rarely sit near glass windows."],
+      "answerIndex": 1,
+      "explanationVi": "Sự trớ trêu là mở không gian để tăng giao tiếp trực tiếp nhưng tiếng ồn lại khiến nhân viên đeo tai nghe và nhắn tin cho người ngồi ngay cạnh."
+    },
+    {
+      "id": "cefr_pl_c2_1",
+      "level": "C2",
+      "stageNum": 6,
+      "skill": "vocab",
+      "passage": "",
+      "stem": "The historian dismissed the memoir as ______, noting that three independent letters from the same week flatly contradicted its central claim.",
+      "options": ["apocryphal", "unanimous", "lucrative", "perpetual"],
+      "answerIndex": 0,
+      "explanationVi": "'Apocryphal' nghĩa là đáng ngờ về tính xác thực / hư cấu, khớp với dữ kiện 3 lá thư phản bác."
+    },
+    {
+      "id": "cefr_pl_c2_2",
+      "level": "C2",
+      "stageNum": 6,
+      "skill": "grammar",
+      "passage": "",
+      "stem": "Be that as it ______, the committee insisted on ratifying the amended charter before the fiscal quarter closed.",
+      "options": ["may", "might be", "will", "could have"],
+      "answerIndex": 0,
+      "explanationVi": "Thành ngữ trang trọng cố định bậc C2: 'Be that as it may' (= dù vậy đi nữa)."
+    },
+    {
+      "id": "cefr_pl_c2_3",
+      "level": "C2",
+      "stageNum": 6,
+      "skill": "reading",
+      "passage": "By framing technological disruption solely as an engineering triumph, commentators risk treating social dislocation as an unavoidable byproduct rather than the foreseeable consequence of deliberate policy choices.",
+      "stem": "What critique does the author level against prevailing commentary on technological disruption?",
+      "options": ["It overstates the speed of hardware manufacturing.", "It obscures policy accountability behind a narrative of technical inevitability.", "It underestimates engineering salaries across Europe.", "It discourages young graduates from studying computer science."],
+      "answerIndex": 1,
+      "explanationVi": "Tác giả phê phán cách nhìn coi công nghệ như thắng lợi kỹ thuật tất yếu làm lu mờ trách nhiệm của các lựa chọn chính sách."
+    }
+  ]
+}

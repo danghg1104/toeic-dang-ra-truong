@@ -1938,11 +1938,32 @@
                 }
                 if (!this.isThpt && window.PersonalizedRoadmapEngine) {
                     const { wrongItems, clearedKeys } = this._extractOutcomeItems();
-                    if (typeof window.PersonalizedRoadmapEngine.recordToeicSrsOutcomes === 'function') {
-                        window.PersonalizedRoadmapEngine.recordToeicSrsOutcomes('RC', wrongItems, clearedKeys);
-                    }
-                    if (this.roadmapNodeId !== '__toeic_srs_rc__' && typeof window.PersonalizedRoadmapEngine.recordToeicPartHistory === 'function') {
-                        window.PersonalizedRoadmapEngine.recordToeicPartHistory('RC', partStats);
+                    const isCefrNode = String(this.roadmapNodeId || '').startsWith('cefr_');
+                    if (isCefrNode && typeof window.PersonalizedRoadmapEngine.recordCefrSrsOutcomes === 'function') {
+                        const lvlMatch = String(this.roadmapNodeId || '').match(/^cefr_(a1|a2|b1|b2|c1|c2)_/i);
+                        const cefrLevel = lvlMatch ? lvlMatch[1].toUpperCase() : 'A1';
+                        const cefrWrong = (wrongItems || []).map(w => {
+                            const it = w.item || {};
+                            const firstQ = Array.isArray(it.questions) && it.questions.length ? it.questions[0] : it;
+                            return {
+                                key: w.key,
+                                level: cefrLevel,
+                                skill: 'reading',
+                                stem: firstQ.q || it.q || 'CEFR Reading',
+                                passage: it.passage || it.text || '',
+                                options: firstQ.options || it.options || [],
+                                answerIndex: typeof firstQ.ans === 'number' ? firstQ.ans : Number(it.ans || 0),
+                                explanationVi: firstQ.explanation_vi || it.explanation_vi || ''
+                            };
+                        }).filter(x => x.stem && Array.isArray(x.options) && x.options.length >= 2);
+                        window.PersonalizedRoadmapEngine.recordCefrSrsOutcomes(cefrWrong, clearedKeys);
+                    } else {
+                        if (typeof window.PersonalizedRoadmapEngine.recordToeicSrsOutcomes === 'function') {
+                            window.PersonalizedRoadmapEngine.recordToeicSrsOutcomes('RC', wrongItems, clearedKeys);
+                        }
+                        if (this.roadmapNodeId !== '__toeic_srs_rc__' && typeof window.PersonalizedRoadmapEngine.recordToeicPartHistory === 'function') {
+                            window.PersonalizedRoadmapEngine.recordToeicPartHistory('RC', partStats);
+                        }
                     }
                 }
                 if (this.roadmapNodeId && window.PersonalizedRoadmapEngine && typeof window.PersonalizedRoadmapEngine.handleWorkstationComplete === 'function') {
