@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T09:47:17.347215Z",
+  "generatedAt": "2026-12-05T11:46:34.339574Z",
   "source": "Tatoeba Open Human Audio (CC-BY / CC0)",
   "summary": {
     "totalFiles": 24,
@@ -75,26 +75,6 @@
       "sha256": "e862a02cc8088016ed71558e5c25636e616f8724c61732c115fb2010b0ca9752"
     },
     {
-      "key": "open_a1_tatoeba_1110100",
-      "level": "A1",
-      "title": "I just ate sushi and drank beer.",
-      "blurb": "Giọng người thật bản xứ (Tatoeba · CC BY 4.0) — Nghe & Shadowing chuẩn A1.",
-      "audioFile": "assets/cefr/audio/tatoeba_1110100.mp3",
-      "audioUrl": "/assets/cefr/audio/tatoeba_1110100.mp3",
-      "transcript": [
-        "I just ate sushi and drank beer."
-      ],
-      "humanRecorded": true,
-      "neuralTts": false,
-      "author": "Them",
-      "license": "CC BY 4.0",
-      "attributionUrl": "https://tatoeba.org/en/sentences/show/833290",
-      "sentenceId": 833290,
-      "audioId": 1110100,
-      "bytes": 20476,
-      "sha256": "b607cb804e13fe38fb23e710c7e814eb85a076b83d8e7202f34daa093a46c46c"
-    },
-    {
       "key": "open_a1_tatoeba_1285309",
       "level": "A1",
       "title": "My cousin is from Egypt. He is Egyptian.",
@@ -133,6 +113,26 @@
       "audioId": 1123756,
       "bytes": 16465,
       "sha256": "904e5d90866e6ad8fbe74c4bd0e6a4e0cd01549545c069518e71db862626d650"
+    },
+    {
+      "key": "open_a1_tatoeba_1158055",
+      "level": "A1",
+      "title": "Leave me out of this!",
+      "blurb": "Giọng người thật bản xứ (Tatoeba · CC BY 4.0) — Nghe & Shadowing chuẩn A1.",
+      "audioFile": "assets/cefr/audio/tatoeba_1158055.mp3",
+      "audioUrl": "/assets/cefr/audio/tatoeba_1158055.mp3",
+      "transcript": [
+        "Leave me out of this!"
+      ],
+      "humanRecorded": true,
+      "neuralTts": false,
+      "author": "Them",
+      "license": "CC BY 4.0",
+      "attributionUrl": "https://tatoeba.org/en/sentences/show/1575116",
+      "sentenceId": 1575116,
+      "audioId": 1158055,
+      "bytes": 17539,
+      "sha256": "3dc6eddb4f72df0f7bd1f919fc0ebb5cbcc8387e663256415d2e8a1a60dfea5b"
     },
     {
       "key": "open_a2_tatoeba_1158636",
@@ -255,44 +255,64 @@
       "sha256": "7a9c41f67f2c2926fc3ded6dd49f14039bb7a8bad8f6a88c149009c08facdbd9"
     },
     {
-      "key": "open_b1_tatoeba_1140580",
+      "key": "open_b1_tatoeba_1140628",
       "level": "B1",
-      "title": "I'm so dumb... I'm trying to explain things to you that...",
+      "title": "The official languages of Somalia are Arabic and Somali.",
       "blurb": "Giọng người thật bản xứ (Tatoeba · CC BY 4.0) — Nghe & Shadowing chuẩn B1.",
-      "audioFile": "assets/cefr/audio/tatoeba_1140580.mp3",
-      "audioUrl": "/assets/cefr/audio/tatoeba_1140580.mp3",
+      "audioFile": "assets/cefr/audio/tatoeba_1140628.mp3",
+      "audioUrl": "/assets/cefr/audio/tatoeba_1140628.mp3",
       "transcript": [
-        "I'm so dumb... I'm trying to explain things to you that I don't understand myself."
+        "The official languages of Somalia are Arabic and Somali."
       ],
       "humanRecorded": true,
       "neuralTts": false,
       "author": "Them",
       "license": "CC BY 4.0",
-      "attributionUrl": "https://tatoeba.org/en/sentences/show/1497",
-      "sentenceId": 1497,
-      "audioId": 1140580,
-      "bytes": 41683,
-      "sha256": "2be62e19846eaac203ed2e1010475fddc1a0edab6924d7f3dbce0cfe6bd7a816"
+      "attributionUrl": "https://tatoeba.org/en/sentences/show/9012290",
+      "sentenceId": 9012290,
+      "audioId": 1140628,
+      "bytes": 35667,
+      "sha256": "9bc98a46a373b745cca303c7434e9b1333b452e30b1bc1e6fba136a91f76452a"
     },
     {
-      "key": "open_b1_tatoeba_1123680",
+      "key": "open_b1_tatoeba_1130435",
       "level": "B1",
-      "title": "Gluteus Maximus was one of the cheekiest Roman emperors.",
+      "title": "Thanks to the internet, we're living in the era of proc...",
       "blurb": "Giọng người thật bản xứ (Tatoeba · CC BY 4.0) — Nghe & Shadowing chuẩn B1.",
-      "audioFile": "assets/cefr/audio/tatoeba_1123680.mp3",
-      "audioUrl": "/assets/cefr/audio/tatoeba_1123680.mp3",
+      "audioFile": "assets/cefr/audio/tatoeba_1130435.mp3",
+      "audioUrl": "/assets/cefr/audio/tatoeba_1130435.mp3",
       "transcript": [
-        "Gluteus Maximus was one of the cheekiest Roman emperors."
+        "Thanks to the internet, we're living in the era of procrastination."
       ],
       "humanRecorded": true,
       "neuralTts": false,
       "author": "Them",
       "license": "CC BY 4.0",
-      "attributionUrl": "https://tatoeba.org/en/sentences/show/666335",
-      "sentenceId": 666335,
-      "audioId": 1123680,
-      "bytes": 28988,
-      "sha256": "890a98cf70cd0c7445cd825f0ee4b330d2613979bcbb1700a18320edec633059"
+      "attributionUrl": "https://tatoeba.org/en/sentences/show/9353145",
+      "sentenceId": 9353145,
+      "audioId": 1130435,
+      "bytes": 33815,
+      "sha256": "5ef21de899a71fcaef98e139122f417113bab93e1a6f4f5f5875befe6e2e7829"
+    },
+    {
+      "key": "open_b1_tatoeba_1111717",
+      "level": "B1",
+      "title": "The drag queens applied glitter to their eyes to comple...",
+      "blurb": "Giọng người thật bản xứ (Tatoeba · CC BY 4.0) — Nghe & Shadowing chuẩn B1.",
+      "audioFile": "assets/cefr/audio/tatoeba_1111717.mp3",
+      "audioUrl": "/assets/cefr/audio/tatoeba_1111717.mp3",
+      "transcript": [
+        "The drag queens applied glitter to their eyes to complete their makeup."
+      ],
+      "humanRecorded": true,
+      "neuralTts": false,
+      "author": "Them",
+      "license": "CC BY 4.0",
+      "attributionUrl": "https://tatoeba.org/en/sentences/show/9471576",
+      "sentenceId": 9471576,
+      "audioId": 1111717,
+      "bytes": 32773,
+      "sha256": "2dc8a8063e8428c118210283e4b0f31570fa070f15930932dd7871266210ce1c"
     },
     {
       "key": "open_b1_tatoeba_1284509",
@@ -313,26 +333,6 @@
       "audioId": 1284509,
       "bytes": 44856,
       "sha256": "b083c9c463d00eecc5f1898869765b7223c304df9aed38c28257458c77050d56"
-    },
-    {
-      "key": "open_b1_tatoeba_1278605",
-      "level": "B1",
-      "title": "I hate going shopping because you always make me tote a...",
-      "blurb": "Giọng người thật bản xứ (Tatoeba · CC BY 4.0) — Nghe & Shadowing chuẩn B1.",
-      "audioFile": "assets/cefr/audio/tatoeba_1278605.mp3",
-      "audioUrl": "/assets/cefr/audio/tatoeba_1278605.mp3",
-      "transcript": [
-        "I hate going shopping because you always make me tote around everything you buy."
-      ],
-      "humanRecorded": true,
-      "neuralTts": false,
-      "author": "amychang",
-      "license": "CC BY 4.0",
-      "attributionUrl": "https://tatoeba.org/en/sentences/show/13549529",
-      "sentenceId": 13549529,
-      "audioId": 1278605,
-      "bytes": 55445,
-      "sha256": "e9708685552d0bf9490c8539ca3a4ee643299ac149104c80013f662ea08f296c"
     },
     {
       "key": "open_b1_tatoeba_1247891",
@@ -375,46 +375,6 @@
       "sha256": "6ca6096fcfc32e6343095ddbc9efb2ce7af18a74beabd8e6e565f0c3c6c7de37"
     },
     {
-      "key": "open_b2_tatoeba_1114079",
-      "level": "B2",
-      "title": "Every year on November 20th, the transgender community...",
-      "blurb": "Giọng người thật bản xứ (Tatoeba · CC BY 4.0) — Nghe & Shadowing chuẩn B2.",
-      "audioFile": "assets/cefr/audio/tatoeba_1114079.mp3",
-      "audioUrl": "/assets/cefr/audio/tatoeba_1114079.mp3",
-      "transcript": [
-        "Every year on November 20th, the transgender community observes Transgender Day of Remembrance to memorialize members of the community who have been murdered over the last year."
-      ],
-      "humanRecorded": true,
-      "neuralTts": false,
-      "author": "Them",
-      "license": "CC BY 4.0",
-      "attributionUrl": "https://tatoeba.org/en/sentences/show/7487990",
-      "sentenceId": 7487990,
-      "audioId": 1114079,
-      "bytes": 85284,
-      "sha256": "a5d7fc80d1322ba113bfabd7aff2af6d24b6e35a06db26fd2037f22bf259def0"
-    },
-    {
-      "key": "open_b2_tatoeba_1285663",
-      "level": "B2",
-      "title": "Globasa's design, reminiscent of the world's creole lan...",
-      "blurb": "Giọng người thật bản xứ (Tatoeba · CC BY 4.0) — Nghe & Shadowing chuẩn B2.",
-      "audioFile": "assets/cefr/audio/tatoeba_1285663.mp3",
-      "audioUrl": "/assets/cefr/audio/tatoeba_1285663.mp3",
-      "transcript": [
-        "Globasa's design, reminiscent of the world's creole languages, is the result of the following guiding principles: optimal simplicity, balance, and internationality."
-      ],
-      "humanRecorded": true,
-      "neuralTts": false,
-      "author": "rul",
-      "license": "CC BY 4.0",
-      "attributionUrl": "https://tatoeba.org/en/sentences/show/13319769",
-      "sentenceId": 13319769,
-      "audioId": 1285663,
-      "bytes": 120510,
-      "sha256": "8cf5c4655cf933d9c1387ccf4e41da16f62744110fb6821c4bcf3b482bbb0ab4"
-    },
-    {
       "key": "open_b2_tatoeba_1278606",
       "level": "B2",
       "title": "Although Italian dressing looks uniform after you shake...",
@@ -435,64 +395,104 @@
       "sha256": "f1348909624bebede667f5e1c1160266e7175647b84482de1453b5296bfc43f3"
     },
     {
-      "key": "open_b2_tatoeba_1285668",
+      "key": "open_b2_tatoeba_1285740",
       "level": "B2",
-      "title": "Globasa has no verb conjugation, meaning that verbs don...",
+      "title": "Detective Dan Anderson returned to Linda's house armed...",
       "blurb": "Giọng người thật bản xứ (Tatoeba · CC BY 4.0) — Nghe & Shadowing chuẩn B2.",
-      "audioFile": "assets/cefr/audio/tatoeba_1285668.mp3",
-      "audioUrl": "/assets/cefr/audio/tatoeba_1285668.mp3",
+      "audioFile": "assets/cefr/audio/tatoeba_1285740.mp3",
+      "audioUrl": "/assets/cefr/audio/tatoeba_1285740.mp3",
       "transcript": [
-        "Globasa has no verb conjugation, meaning that verbs don't change according to the subject (or doer) of the sentence."
+        "Detective Dan Anderson returned to Linda's house armed with a search warrant."
       ],
       "humanRecorded": true,
       "neuralTts": false,
       "author": "rul",
       "license": "CC BY 4.0",
-      "attributionUrl": "https://tatoeba.org/en/sentences/show/13320547",
-      "sentenceId": 13320547,
-      "audioId": 1285668,
-      "bytes": 85328,
-      "sha256": "718dd6f996c9557cf941e9c12274e7099f03ecc5692eea2027b7750bdb2fd10f"
+      "attributionUrl": "https://tatoeba.org/en/sentences/show/4009245",
+      "sentenceId": 4009245,
+      "audioId": 1285740,
+      "bytes": 32797,
+      "sha256": "ea3bce17d5184ababc5bb8345a9394337fb913167b00c64b2e5b56f8f57b4f9d"
     },
     {
-      "key": "open_b2_tatoeba_1285665",
+      "key": "open_b2_tatoeba_1247375",
       "level": "B2",
-      "title": "In Globasa, only a handful of words, such as matre and...",
+      "title": "Are increases in life expectancy accompanied by a concu...",
       "blurb": "Giọng người thật bản xứ (Tatoeba · CC BY 4.0) — Nghe & Shadowing chuẩn B2.",
-      "audioFile": "assets/cefr/audio/tatoeba_1285665.mp3",
-      "audioUrl": "/assets/cefr/audio/tatoeba_1285665.mp3",
+      "audioFile": "assets/cefr/audio/tatoeba_1247375.mp3",
+      "audioUrl": "/assets/cefr/audio/tatoeba_1247375.mp3",
       "transcript": [
-        "In Globasa, only a handful of words, such as matre and patre, indicate gender. Otherwise, words denoting people are gender-neutral."
+        "Are increases in life expectancy accompanied by a concurrent postponement of disability and functional limitations?"
       ],
       "humanRecorded": true,
       "neuralTts": false,
       "author": "rul",
       "license": "CC BY 4.0",
-      "attributionUrl": "https://tatoeba.org/en/sentences/show/13319790",
-      "sentenceId": 13319790,
-      "audioId": 1285665,
-      "bytes": 102408,
-      "sha256": "d41a16ac46c4462162b7002f79f2e145c8dc1fe0564005d685ae67ebe975dc09"
+      "attributionUrl": "https://tatoeba.org/en/sentences/show/3152987",
+      "sentenceId": 3152987,
+      "audioId": 1247375,
+      "bytes": 69426,
+      "sha256": "b9ac6ec3aed8541eee9ca62c290e9d1ed9a99973b79f7c7c868613062633a09d"
     },
     {
-      "key": "open_b2_tatoeba_1249502",
+      "key": "open_b2_tatoeba_1285657",
       "level": "B2",
-      "title": "Trans women over 50 who have been on hormone therapy fo...",
+      "title": "The missiles were 23m long, of which 19m were boosters...",
       "blurb": "Giọng người thật bản xứ (Tatoeba · CC BY 4.0) — Nghe & Shadowing chuẩn B2.",
-      "audioFile": "assets/cefr/audio/tatoeba_1249502.mp3",
-      "audioUrl": "/assets/cefr/audio/tatoeba_1249502.mp3",
+      "audioFile": "assets/cefr/audio/tatoeba_1285657.mp3",
+      "audioUrl": "/assets/cefr/audio/tatoeba_1285657.mp3",
       "transcript": [
-        "Trans women over 50 who have been on hormone therapy for at least 5-10 years need regular breast cancer screenings, typically with a gynecologist."
+        "The missiles were 23m long, of which 19m were boosters and 4 meters were the cap of the nuclear missile with radioactive plutonium."
       ],
       "humanRecorded": true,
       "neuralTts": false,
       "author": "rul",
       "license": "CC BY 4.0",
-      "attributionUrl": "https://tatoeba.org/en/sentences/show/13024496",
-      "sentenceId": 13024496,
-      "audioId": 1249502,
-      "bytes": 92346,
-      "sha256": "b5e5b87ba2c4e41d4b79d1072e304598b4459082297c6af17e1e8c78b052ccbb"
+      "attributionUrl": "https://tatoeba.org/en/sentences/show/13306203",
+      "sentenceId": 13306203,
+      "audioId": 1285657,
+      "bytes": 104952,
+      "sha256": "3dc13e27de7e0b599a7ac3ab14deedd0c36f235328c8f63ab339945fe6df89ec"
+    },
+    {
+      "key": "open_b2_tatoeba_1247906",
+      "level": "B2",
+      "title": "Around the fall of the Roman Empire, which occurred in...",
+      "blurb": "Giọng người thật bản xứ (Tatoeba · CC BY 4.0) — Nghe & Shadowing chuẩn B2.",
+      "audioFile": "assets/cefr/audio/tatoeba_1247906.mp3",
+      "audioUrl": "/assets/cefr/audio/tatoeba_1247906.mp3",
+      "transcript": [
+        "Around the fall of the Roman Empire, which occurred in 476, Latin evolved differently in each major region of the West."
+      ],
+      "humanRecorded": true,
+      "neuralTts": false,
+      "author": "rul",
+      "license": "CC BY 4.0",
+      "attributionUrl": "https://tatoeba.org/en/sentences/show/13006560",
+      "sentenceId": 13006560,
+      "audioId": 1247906,
+      "bytes": 73392,
+      "sha256": "28cb63e20afba3fe154678285f4b0ee9e50d8c54ec069019ff1c14184379f5ac"
+    },
+    {
+      "key": "open_b2_tatoeba_1247756",
+      "level": "B2",
+      "title": "The global rate of economic growth in 2024 is 3.1 perce...",
+      "blurb": "Giọng người thật bản xứ (Tatoeba · CC BY 4.0) — Nghe & Shadowing chuẩn B2.",
+      "audioFile": "assets/cefr/audio/tatoeba_1247756.mp3",
+      "audioUrl": "/assets/cefr/audio/tatoeba_1247756.mp3",
+      "transcript": [
+        "The global rate of economic growth in 2024 is 3.1 percent, so 0.2 percentage points higher than in October 2023."
+      ],
+      "humanRecorded": true,
+      "neuralTts": false,
+      "author": "rul",
+      "license": "CC BY 4.0",
+      "attributionUrl": "https://tatoeba.org/en/sentences/show/12503115",
+      "sentenceId": 12503115,
+      "audioId": 1247756,
+      "bytes": 86160,
+      "sha256": "64db50a2773cb5496a0d575a2c9dfaa2ed26d9d48c32f84d3936d0fed22ce8bc"
     }
   ]
 }

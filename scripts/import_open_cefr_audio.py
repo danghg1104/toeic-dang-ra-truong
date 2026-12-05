@@ -24,6 +24,10 @@ UA = "StudyStudio-OpenAudioImporter/1.0 (+https://vient-u.onrender.com)"
 
 LICENSE_RE = re.compile(r"^(?:CC[- ]?BY(?:\s+\d\.\d(?:\s+[A-Z]{2})?)?|CC0(?:\s+\d\.\d)?)$", re.IGNORECASE)
 SAFE_TEXT_RE = re.compile(r"^[A-Za-z0-9 ,.;:?!'\"()-]+$")
+BLOCKED_TERMS_RE = re.compile(
+    r"\b(?:globasa|esperanto|transgender|hormone|trans\s+women|dumb|idiot|stupid|beer|alcohol|wine|drunk|smoking|smoke|cigarette|gluteus|cheekiest|bomb|atomic|kill|murder|died|death|dead|gun|weapon|suicide|sex|naked|drug|prison|blood|war|nazi|racist|hate|swear|hell|damn|prostitut\w*|ass)\b",
+    re.IGNORECASE,
+)
 TARGET_PER_LEVEL = 6
 LEVELS = ("A1", "A2", "B1", "B2")
 
@@ -54,7 +58,9 @@ def is_valid_mp3(data: bytes) -> bool:
 
 
 def classify_cefr_level(text: str) -> str | None:
-    if not text or not SAFE_TEXT_RE.match(text):
+    if not text or not SAFE_TEXT_RE.match(text) or "..." in text:
+        return None
+    if BLOCKED_TERMS_RE.search(text):
         return None
     words = re.findall(r"[A-Za-z]+(?:'[A-Za-z]+)?", text)
     n = len(words)
