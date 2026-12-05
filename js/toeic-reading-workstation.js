@@ -1848,6 +1848,33 @@
             return stats;
         }
 
+        _extractOutcomeItems() {
+            const wrongItems = [];
+            const clearedKeys = [];
+            (this.items || []).forEach((it, idx) => {
+                const p = Number(it?._renderPart || it?.part || this.part || 5);
+                const isSet = Array.isArray(it?.questions) && it.questions.length > 0;
+                const qs = isSet ? it.questions : [it];
+                let answeredCount = 0;
+                let wrongCount = 0;
+                qs.forEach(q => {
+                    const qId = isSet ? (q?.id || (p === 6 ? `p6_q_${q?.qNum}` : `p7_q_${q?.qNum}`)) : (it?.id || `q_${it?.qNum || idx}`);
+                    const st = this.answeredState?.[qId];
+                    if (st && st.checked) {
+                        answeredCount++;
+                        if (!st.isCorrect) wrongCount++;
+                    }
+                });
+                const key = it?.id || `rc_p${p}_${qs[0]?.id || qs[0]?.qNum || idx}`;
+                if (wrongCount > 0) {
+                    wrongItems.push({ key, part: p, skill: 'RC', item: { ...it, _renderPart: p, part: p } });
+                } else if (answeredCount === qs.length && qs.length > 0) {
+                    clearedKeys.push(key);
+                }
+            });
+            return { wrongItems, clearedKeys };
+        }
+
         next() {
             if (this.currentIndex < this.items.length - 1) {
                 this.currentIndex++;
@@ -1891,6 +1918,15 @@
                         showToast(`Bạn đạt ${correct}/${sessionTotal} câu (cần ≥ ${Math.ceil(sessionTotal * 0.75)}/${sessionTotal} để vượt Chặng ${this.miniCheckStageId}).`);
                     }
                     return;
+                }
+                if (!this.isThpt && window.PersonalizedRoadmapEngine) {
+                    const { wrongItems, clearedKeys } = this._extractOutcomeItems();
+                    if (typeof window.PersonalizedRoadmapEngine.recordToeicSrsOutcomes === 'function') {
+                        window.PersonalizedRoadmapEngine.recordToeicSrsOutcomes('RC', wrongItems, clearedKeys);
+                    }
+                    if (this.roadmapNodeId !== '__toeic_srs_rc__' && typeof window.PersonalizedRoadmapEngine.recordToeicPartHistory === 'function') {
+                        window.PersonalizedRoadmapEngine.recordToeicPartHistory('RC', partStats);
+                    }
                 }
                 if (this.roadmapNodeId && window.PersonalizedRoadmapEngine && typeof window.PersonalizedRoadmapEngine.handleWorkstationComplete === 'function') {
                     const wrongItems = [];

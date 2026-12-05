@@ -3737,6 +3737,7 @@ window.PersonalizedRoadmapEngine = {
     },
 
     renderMockArena50Tests(stageFilter) {
+        this.renderToeicD1Analytics();
         const grid = document.getElementById('toeic50ArenaGrid');
         const filterBar = document.getElementById('toeic50StageFilters');
         const swBanner = document.getElementById('toeic4MockSwBanner');
@@ -3962,6 +3963,252 @@ window.PersonalizedRoadmapEngine = {
         return false;
     },
 
+    getToeicSrsWrongBank() {
+        try {
+            const raw = JSON.parse(localStorage.getItem(this._scopedKey('toeic_srs_wrong_bank_v1')) || '[]');
+            return Array.isArray(raw) ? raw : [];
+        } catch (e) {
+            return [];
+        }
+    },
+
+    _saveToeicSrsWrongBank(list) {
+        const key = this._scopedKey('toeic_srs_wrong_bank_v1');
+        const active = (Array.isArray(list) ? list : []).filter(x => x && !x.mastered)
+            .sort((a, b) => (a.nextReviewAt || 0) - (b.nextReviewAt || 0));
+        const mastered = (Array.isArray(list) ? list : []).filter(x => x && x.mastered)
+            .sort((a, b) => (b.updatedAt || 0) - (a.updatedAt || 0));
+        const trimmed = [...active, ...mastered].slice(0, 80);
+        try {
+            localStorage.setItem(key, JSON.stringify(trimmed));
+        } catch (e) {
+            try { localStorage.setItem(key, JSON.stringify(trimmed.slice(0, 30))); } catch (err) {}
+        }
+    },
+
+    recordToeicSrsOutcomes(skill, wrongItems = [], clearedKeys = []) {
+        const DAY_MS = 86400000;
+        const SRS_STEPS = [1, 3, 7];
+        const now = Date.now();
+        const map = new Map();
+        this.getToeicSrsWrongBank().forEach(entry => {
+            if (entry && entry.key) map.set(entry.key, entry);
+        });
+
+        (wrongItems || []).forEach(w => {
+            if (!w || !w.key || !w.item) return;
+            const prev = map.get(w.key);
+            map.set(w.key, {
+                key: w.key,
+                part: Number(w.part || prev?.part || 5),
+                skill: w.skill || skill || prev?.skill || 'RC',
+                item: w.item,
+                wrongCount: Number(prev?.wrongCount || 0) + 1,
+                streak: 0,
+                intervalDays: 0,
+                nextReviewAt: now,
+                mastered: false,
+                updatedAt: now
+            });
+        });
+
+        (clearedKeys || []).forEach(k => {
+            const entry = map.get(k);
+            if (!entry || entry.mastered) return;
+            const nextStreak = Number(entry.streak || 0) + 1;
+            if (nextStreak >= 4) {
+                entry.streak = nextStreak;
+                entry.intervalDays = 7;
+                entry.mastered = true;
+                entry.nextReviewAt = now + 7 * DAY_MS;
+            } else {
+                const days = SRS_STEPS[nextStreak - 1] || 7;
+                entry.streak = nextStreak;
+                entry.intervalDays = days;
+                entry.mastered = false;
+                entry.nextReviewAt = now + days * DAY_MS;
+            }
+            entry.updatedAt = now;
+            map.set(k, entry);
+        });
+
+        this._saveToeicSrsWrongBank(Array.from(map.values()));
+        this.renderToeicD1Analytics();
+    },
+
+    startToeicSrsReview(skill = 'RC', includeFuture = false) {
+        const targetSkill = String(skill || 'RC').toUpperCase() === 'LC' ? 'LC' : 'RC';
+        const now = Date.now();
+        const picked = this.getToeicSrsWrongBank()
+            .filter(e => e && !e.mastered && String(e.skill || 'RC').toUpperCase() === targetSkill)
+            .filter(e => includeFuture || Number(e.nextReviewAt || 0) <= now)
+            .sort((a, b) => Number(a.nextReviewAt || 0) - Number(b.nextReviewAt || 0))
+            .slice(0, 15);
+        if (!picked.length) {
+            if (typeof showToast === 'function') showToast(`✨ Chưa có câu ${targetSkill} nào đến hạn ôn SRS.`);
+            return false;
+        }
+        this.closeWeakestPartSummary();
+        const customItems = picked.map(e => e.item).filter(Boolean);
+        if (targetSkill === 'LC' && window.ToeicListeningWorkstation && typeof window.ToeicListeningWorkstation.open === 'function') {
+            window.ToeicListeningWorkstation.open({
+                type: 'full_lc',
+                part: 'full_lc',
+                mode: 'practice',
+                customItems,
+                title: `Sổ Câu Sai SRS · Listening (${customItems.length} bài)`,
+                count: customItems.length,
+                roadmapNodeId: '__toeic_srs_lc__'
+            });
+            return true;
+        }
+        if (targetSkill === 'RC' && window.ToeicReadingWorkstation && typeof window.ToeicReadingWorkstation.open === 'function') {
+            window.ToeicReadingWorkstation.open({
+                part: 'full_rc',
+                customItems,
+                title: `Sổ Câu Sai SRS · Reading (${customItems.length} bài)`,
+                count: customItems.length,
+                roadmapNodeId: '__toeic_srs_rc__'
+            });
+            return true;
+        }
+        return false;
+    },
+
+    getToeicPartHistory() {
+        try {
+            const raw = JSON.parse(localStorage.getItem(this._scopedKey('toeic_part_history_v1')) || '[]');
+            return Array.isArray(raw) ? raw : [];
+        } catch (e) {
+            return [];
+        }
+    },
+
+    recordToeicPartHistory(skill, partStats = {}) {
+        const parts = {};
+        let hasValid = false;
+        Object.values(partStats || {}).forEach(row => {
+            const total = Number(row?.total || 0);
+            const p = Number(row?.part || 0);
+            if (p >= 1 && p <= 7 && total > 0) {
+                const correct = Number(row?.correct || 0);
+                parts[p] = { correct, total, pct: Math.round((correct / total) * 100) };
+                hasValid = true;
+            }
+        });
+        if (!hasValid) return;
+        const list = this.getToeicPartHistory();
+        list.push({ ts: Date.now(), skill: String(skill || 'RC').toUpperCase(), parts });
+        try {
+            localStorage.setItem(this._scopedKey('toeic_part_history_v1'), JSON.stringify(list.slice(-60)));
+        } catch (e) {}
+        this.renderToeicD1Analytics();
+    },
+
+    renderToeicD1Analytics() {
+        const srsEl = document.getElementById('toeicSrsWrongCard');
+        const trendEl = document.getElementById('toeicPartTrendPanel');
+        if (!srsEl && !trendEl) return;
+
+        if (srsEl) {
+            const now = Date.now();
+            const bank = this.getToeicSrsWrongBank();
+            const active = bank.filter(e => e && !e.mastered);
+            const masteredCount = bank.filter(e => e && e.mastered).length;
+            const dueRc = active.filter(e => e.skill !== 'LC' && Number(e.nextReviewAt || 0) <= now).length;
+            const dueLc = active.filter(e => e.skill === 'LC' && Number(e.nextReviewAt || 0) <= now).length;
+            const activeRc = active.filter(e => e.skill !== 'LC').length;
+            const activeLc = active.filter(e => e.skill === 'LC').length;
+            const futureNext = active.filter(e => Number(e.nextReviewAt || 0) > now)
+                .sort((a, b) => Number(a.nextReviewAt || 0) - Number(b.nextReviewAt || 0))[0];
+            const nextLabel = futureNext
+                ? `Lịch kế tiếp: ${futureNext.intervalDays || 1} ngày (${new Date(futureNext.nextReviewAt).toLocaleDateString('vi-VN')})`
+                : 'Chu kỳ nhắc: 1 → 3 → 7 ngày';
+
+            srsEl.innerHTML = `
+                <div class="flex items-start justify-between gap-2">
+                    <div class="flex items-center gap-2.5">
+                        <div class="w-9 h-9 rounded-xl bg-rose-50 dark:bg-rose-950/50 text-rose-600 dark:text-rose-300 border border-rose-200 dark:border-rose-800 flex items-center justify-center shrink-0">
+                            <i class="fa-solid fa-repeat text-xs"></i>
+                        </div>
+                        <div>
+                            <div class="text-sm font-extrabold text-slate-900 dark:text-white">Sổ Câu Sai 50 Đề (SRS 1–3–7)</div>
+                            <div class="text-[11px] text-slate-500 dark:text-slate-400">${nextLabel}</div>
+                        </div>
+                    </div>
+                    <span class="px-2 py-0.5 rounded-full text-[11px] font-bold bg-emerald-50 dark:bg-emerald-950/50 text-emerald-700 dark:text-emerald-300 border border-emerald-200 dark:border-emerald-800">Đã sạch: ${masteredCount}</span>
+                </div>
+                <div class="grid grid-cols-3 gap-2 text-center">
+                    <div class="rounded-xl bg-slate-50 dark:bg-slate-800/70 border border-slate-200/80 dark:border-slate-700 py-2 px-2">
+                        <div class="text-[10px] font-bold text-slate-500">Đang nợ RC</div>
+                        <div id="toeicSrsActiveRcCount" class="text-sm font-black text-slate-900 dark:text-white">${activeRc} <span class="text-[10px] font-semibold text-rose-500">(${dueRc} đến hạn)</span></div>
+                    </div>
+                    <div class="rounded-xl bg-slate-50 dark:bg-slate-800/70 border border-slate-200/80 dark:border-slate-700 py-2 px-2">
+                        <div class="text-[10px] font-bold text-slate-500">Đang nợ LC</div>
+                        <div id="toeicSrsActiveLcCount" class="text-sm font-black text-slate-900 dark:text-white">${activeLc} <span class="text-[10px] font-semibold text-rose-500">(${dueLc} đến hạn)</span></div>
+                    </div>
+                    <div class="rounded-xl bg-slate-50 dark:bg-slate-800/70 border border-slate-200/80 dark:border-slate-700 py-2 px-2">
+                        <div class="text-[10px] font-bold text-slate-500">Cần ôn ngay</div>
+                        <div id="toeicSrsTotalDueCount" class="text-sm font-black ${dueRc + dueLc > 0 ? 'text-rose-600 dark:text-rose-400' : 'text-emerald-600'}">${dueRc + dueLc}</div>
+                    </div>
+                </div>
+                <div class="flex flex-wrap gap-2">
+                    <button type="button" id="btnReviewToeicSrsRc" onclick="PersonalizedRoadmapEngine.startToeicSrsReview('RC', ${dueRc === 0 && activeRc > 0})" ${activeRc === 0 ? 'disabled' : ''} class="flex-1 py-2 px-3 rounded-xl text-xs font-extrabold cursor-pointer transition ${activeRc === 0 ? 'bg-slate-100 dark:bg-slate-800 text-slate-400 cursor-not-allowed' : 'bg-slate-900 hover:bg-slate-800 dark:bg-teal-600 dark:hover:bg-teal-500 text-white'}">
+                        ${dueRc > 0 ? `Ôn ngay ${dueRc} câu sai RC` : activeRc > 0 ? `Ôn sớm ${activeRc} câu RC` : 'Chưa có nợ câu RC'}
+                    </button>
+                    <button type="button" id="btnReviewToeicSrsLc" onclick="PersonalizedRoadmapEngine.startToeicSrsReview('LC', ${dueLc === 0 && activeLc > 0})" ${activeLc === 0 ? 'disabled' : ''} class="flex-1 py-2 px-3 rounded-xl text-xs font-bold border cursor-pointer transition ${activeLc === 0 ? 'bg-slate-100 dark:bg-slate-800 border-slate-200 dark:border-slate-700 text-slate-400 cursor-not-allowed' : 'os-btn-secondary'}">
+                        ${dueLc > 0 ? `Ôn ngay ${dueLc} câu sai LC` : activeLc > 0 ? `Ôn sớm ${activeLc} câu LC` : 'Chưa có nợ câu LC'}
+                    </button>
+                </div>`;
+        }
+
+        if (trendEl) {
+            const history = this.getToeicPartHistory();
+            const cardsHtml = [1, 2, 3, 4, 5, 6, 7].map(p => {
+                const pts = history.filter(h => h && h.parts && h.parts[p]).map(h => Number(h.parts[p].pct || 0)).slice(-8);
+                const latest = pts.length ? pts[pts.length - 1] : null;
+                const prev = pts.length >= 2 ? pts[pts.length - 2] : null;
+                const delta = (latest !== null && prev !== null) ? (latest - prev) : null;
+                const deltaHtml = delta === null
+                    ? ''
+                    : `<span class="text-[10px] font-extrabold ${delta > 0 ? 'text-emerald-600 dark:text-emerald-400' : delta < 0 ? 'text-rose-500' : 'text-slate-400'}">${delta > 0 ? '+' : ''}${delta}%</span>`;
+                let visual = `<div class="h-5 flex items-center text-[10px] text-slate-400">Chưa có dữ liệu</div>`;
+                if (pts.length >= 2) {
+                    const polyPts = pts.map((v, i) => {
+                        const x = Math.round((i / (pts.length - 1)) * 76) + 2;
+                        const y = Math.round(20 - (Math.max(0, Math.min(100, v)) / 100) * 16) + 2;
+                        return `${x},${y}`;
+                    }).join(' ');
+                    const strokeCls = delta !== null && delta < 0 ? 'text-rose-500' : 'text-teal-500';
+                    visual = `<svg viewBox="0 0 80 24" class="w-full h-6 ${strokeCls}" aria-hidden="true"><polyline fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" points="${polyPts}"></polyline></svg>`;
+                } else if (pts.length === 1) {
+                    visual = `<div class="w-full h-1.5 rounded-full bg-slate-200 dark:bg-slate-700 overflow-hidden my-2"><div class="h-full bg-teal-500" style="width:${latest}%"></div></div>`;
+                }
+                return `<div data-part-trend="${p}" class="rounded-xl bg-slate-50/90 dark:bg-slate-800/70 border border-slate-200/80 dark:border-slate-700 px-2.5 py-2">
+                    <div class="flex items-center justify-between gap-1 text-[11px] font-bold">
+                        <span class="text-slate-700 dark:text-slate-200">Part ${p}</span>
+                        <span class="tabular-nums text-slate-900 dark:text-white">${latest !== null ? `${latest}%` : '—'} ${deltaHtml}</span>
+                    </div>
+                    ${visual}
+                </div>`;
+            }).join('');
+
+            trendEl.innerHTML = `
+                <div class="flex items-center justify-between gap-2">
+                    <div class="flex items-center gap-2.5">
+                        <div class="w-9 h-9 rounded-xl bg-teal-50 dark:bg-teal-950/50 text-teal-600 dark:text-teal-300 border border-teal-200 dark:border-teal-800 flex items-center justify-center shrink-0">
+                            <i class="fa-solid fa-chart-line text-xs"></i>
+                        </div>
+                        <div>
+                            <div class="text-sm font-extrabold text-slate-900 dark:text-white">Biểu đồ tiến bộ Part 1–7</div>
+                            <div class="text-[11px] text-slate-500 dark:text-slate-400">Xu hướng % đúng qua ${history.length} lượt làm bài</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="grid grid-cols-2 sm:grid-cols-4 gap-2">${cardsHtml}</div>`;
+        }
+    },
+
     closeWeakestPartSummary() {
         const existing = document.getElementById('toeicResultSummaryModal');
         if (existing) existing.remove();
@@ -4042,6 +4289,13 @@ window.PersonalizedRoadmapEngine = {
         const ctaLabel = weakest && Number(weakest.wrong) > 0
             ? `🎯 Vá ngay Part ${targetPart} (sai ${Number(weakest.wrong)}/${Number(weakest.total)} câu)`
             : `✨ 0 lỗi! Luyện nâng cao Part ${targetPart}`;
+        const srsSkill = summary.skill === 'LC' ? 'LC' : 'RC';
+        const now = Date.now();
+        const dueSrsCount = this.getToeicSrsWrongBank()
+            .filter(e => e && !e.mastered && String(e.skill || 'RC').toUpperCase() === srsSkill && Number(e.nextReviewAt || 0) <= now).length;
+        const srsBtnHtml = dueSrsCount > 0
+            ? `<button type="button" id="btnOpenSrsFromSummary" class="py-2.5 px-3.5 rounded-xl bg-rose-500/15 hover:bg-rose-500/25 border border-rose-500/40 text-rose-200 font-bold text-xs cursor-pointer">🔁 Ôn ${dueSrsCount} câu sai SRS</button>`
+            : '';
 
         const modal = document.createElement('div');
         modal.id = 'toeicResultSummaryModal';
@@ -4058,6 +4312,7 @@ window.PersonalizedRoadmapEngine = {
             <div class="mt-3 grid grid-cols-1 sm:grid-cols-2 gap-2">${partCardsHtml}</div>
             <div class="mt-4 flex flex-col sm:flex-row gap-2">
                 <button type="button" id="btnRemediateWeakestPart" data-weakest-part="${targetPart}" class="flex-1 py-2.5 px-4 rounded-xl bg-gradient-to-r from-teal-500 to-emerald-500 hover:from-teal-400 hover:to-emerald-400 text-slate-950 font-extrabold text-xs shadow-lg cursor-pointer">${ctaLabel}</button>
+                ${srsBtnHtml}
                 <button type="button" id="btnCloseWeakestSummary" class="py-2.5 px-4 rounded-xl bg-slate-800 hover:bg-slate-700 border border-slate-600 text-slate-200 font-bold text-xs cursor-pointer">Đóng</button>
             </div>
         </div>`;
@@ -4069,6 +4324,8 @@ window.PersonalizedRoadmapEngine = {
 
         const btnRemediate = modal.querySelector('#btnRemediateWeakestPart');
         if (btnRemediate) btnRemediate.addEventListener('click', () => this.startWeakestPartDrill(targetPart));
+        const btnSrs = modal.querySelector('#btnOpenSrsFromSummary');
+        if (btnSrs) btnSrs.addEventListener('click', () => this.startToeicSrsReview(srsSkill, false));
         const btnClose = modal.querySelector('#btnCloseWeakestSummary');
         if (btnClose) btnClose.addEventListener('click', () => this.closeWeakestPartSummary());
         const btnCloseTop = modal.querySelector('#btnCloseWeakestSummaryTop');
@@ -4082,6 +4339,13 @@ window.PersonalizedRoadmapEngine = {
 
     async handleWorkstationComplete(nodeId, correct, total, meta = {}) {
         if (!nodeId) return false;
+        if (nodeId === '__toeic_srs_lc__' || nodeId === '__toeic_srs_rc__') {
+            if (typeof showToast === 'function') {
+                showToast(`🔁 Hoàn thành ôn Sổ câu sai SRS (${correct}/${total} câu đúng)!`);
+            }
+            this.renderToeicD1Analytics();
+            return true;
+        }
         if (nodeId === '__full_mock_lc__' || nodeId === '__full_mock_rc__') {
             this._activeFullMock = this._activeFullMock || this._loadActiveFullMock();
         }

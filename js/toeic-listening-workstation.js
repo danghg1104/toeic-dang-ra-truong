@@ -1034,6 +1034,33 @@
             return stats;
         }
 
+        _extractOutcomeItems() {
+            const wrongItems = [];
+            const clearedKeys = [];
+            (this.items || []).forEach((item, idx) => {
+                const part = Number(item?.part || this.part || 1);
+                const isSet = Array.isArray(item?.questions) && item.questions.length > 0;
+                const qs = isSet ? item.questions : [item];
+                let answeredCount = 0;
+                let wrongCount = 0;
+                qs.forEach((q, qIdx) => {
+                    const qId = isSet ? (q?.id || `lc_p${part}_${idx}_${qIdx}`) : (item?.id || `lc_p${part}_${idx}`);
+                    const st = this.answeredState?.[qId];
+                    if (st && st.isCorrect !== undefined) {
+                        answeredCount++;
+                        if (!st.isCorrect) wrongCount++;
+                    }
+                });
+                const key = item?.id || `lc_p${part}_${qs[0]?.id || idx}`;
+                if (wrongCount > 0) {
+                    wrongItems.push({ key, part, skill: 'LC', item: { ...item, part } });
+                } else if (answeredCount === qs.length && qs.length > 0) {
+                    clearedKeys.push(key);
+                }
+            });
+            return { wrongItems, clearedKeys };
+        }
+
         finishQuiz() {
             let correctCount = 0;
             let totalCount = 0;
@@ -1050,6 +1077,16 @@
                 this.close();
                 window.PersonalizedRoadmapEngine.continueMiniCheckReading(cfg);
                 return;
+            }
+
+            if (window.PersonalizedRoadmapEngine) {
+                const { wrongItems, clearedKeys } = this._extractOutcomeItems();
+                if (typeof window.PersonalizedRoadmapEngine.recordToeicSrsOutcomes === 'function') {
+                    window.PersonalizedRoadmapEngine.recordToeicSrsOutcomes('LC', wrongItems, clearedKeys);
+                }
+                if (this.roadmapNodeId !== '__toeic_srs_lc__' && typeof window.PersonalizedRoadmapEngine.recordToeicPartHistory === 'function') {
+                    window.PersonalizedRoadmapEngine.recordToeicPartHistory('LC', partStats);
+                }
             }
 
             if (this.roadmapNodeId && window.PersonalizedRoadmapEngine && typeof window.PersonalizedRoadmapEngine.handleWorkstationComplete === 'function') {
