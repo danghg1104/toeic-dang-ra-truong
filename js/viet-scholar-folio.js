@@ -50,7 +50,12 @@
             const rm = window.PersonalizedRoadmapEngine;
             if (rm && typeof rm.getActiveTrack === 'function') {
                 const tr = rm.getActiveTrack();
-                if (tr === 'thpt') {
+                if (tr === 'hsk') {
+                    trackLabel = 'Tiếng Trung HSK (0 → 9)';
+                    const total = (rm.hskStages || []).reduce((s, st) => s + (st.steps ? st.steps.length : 0), 0) || 1;
+                    const done = (rm.calculateHskUnlockState().doneSteps || []).length;
+                    pct = Math.round((done / total) * 100);
+                } else if (tr === 'thpt') {
                     trackLabel = 'Tốt nghiệp THPT (0.0 → 10.0)';
                     const total = (rm.thptStages || []).reduce((s, st) => s + (st.steps ? st.steps.length : 0), 0) || 1;
                     const done = (rm.calculateThptUnlockState().doneSteps || []).length;

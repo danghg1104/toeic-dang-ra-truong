@@ -1,0 +1,662 @@
+[
+  {
+    "id": "h6_dlg_1",
+    "topic": "Chào hỏi & Xưng hô",
+    "goal": "[HSK 6] Giao tiếp ngoại giao học thuật với thành ngữ và kính ngữ chuẩn xác",
+    "lines": [
+      {
+        "speaker": "A",
+        "zh": "周院长，久仰大名！今日有幸拜读您的最新专著，真是字字珠玑、发人深省。",
+        "py": "Zhōu yuànzhǎng, jiǔyǎng dàmíng! Jīnrì yǒuxìng bàidú nín de zuìxīn zhuānzhù, zhēn shì zìzìzhūjī, fārénsēnxǐng.",
+        "vi": "Chào Viện trưởng Chu, ngưỡng mộ đã lâu! Hôm nay vinh hạnh đọc chuyên khảo mới nhất của ngài, từng câu từng chữ sâu sắc đáng suy ngẫm."
+      },
+      {
+        "speaker": "B",
+        "zh": "谬赞了！不过是些抛砖引玉的浅见，还望各位同仁不吝赐教。",
+        "py": "Miùzàn le! Búguò shì xiē pāozhuānyǐnyù de qiǎnjiàn, hái wàng gèwèi tóngrén búlìn cìjiào.",
+        "vi": "Quá lời rồi! Chỉ là vài thiển kiến nhằm gợi mở thảo luận, mong các đồng nghiệp không ngại chỉ giáo."
+      },
+      {
+        "speaker": "A",
+        "zh": "您太谦虚了，您在跨文化语用学领域的耕耘，早已是业界楷模。",
+        "py": "Nín tài qiānxū le, nín zài kuàwénhuà yǔyòngxué lǐngyù de gēngyún, zǎoyǐ shì yèjiè kǎimó.",
+        "vi": "Ngài khiêm tốn quá, những cống hiến của ngài trong ngữ dụng học liên văn hóa từ lâu đã là chuẩn mực trong giới."
+      },
+      {
+        "speaker": "B",
+        "zh": "日后若有机会，欢迎贵院与我们携手开展联合课题。",
+        "py": "Rìhòu ruò yǒu jīhuì, huānyíng guìyuàn yǔ wǒmen xiéshǒu kāizhǎn liánhé kètí.",
+        "vi": "Sau này nếu có dịp, hoan nghênh quý viện cùng chúng tôi bắt tay triển khai đề tài chung."
+      }
+    ],
+    "questions": [
+      {
+        "id": "q1",
+        "prompt": "Thành ngữ '抛砖引玉' mà Viện trưởng Chu dùng thể hiện thái độ gì?",
+        "options": [
+          "Khiêm tốn gọi ý kiến của mình là gợi mở để đón nhận ý kiến hay hơn",
+          "Chê bai người khác",
+          "Từ chối hợp tác"
+        ],
+        "answer": 0,
+        "explain": "抛砖引玉 = ném gạch thu ngọc (cách nói khiêm nhường khi nêu ý kiến trước)."
+      },
+      {
+        "id": "q2",
+        "prompt": "Viện trưởng Chu đề xuất điều gì ở cuối cuộc trao đổi?",
+        "options": [
+          "Cùng hợp tác triển khai đề tài nghiên cứu chung",
+          "Ngừng xuất bản sách",
+          "Chuyển sang lĩnh vực khác"
+        ],
+        "answer": 0,
+        "explain": "B mời: 携手开展联合课题."
+      }
+    ]
+  },
+  {
+    "id": "h6_dlg_2",
+    "topic": "Số đếm, Lượng từ & Tài chính",
+    "goal": "[HSK 6] Phân tích rủi ro tài chính, tỷ trọng đầu tư và biên độ an toàn",
+    "lines": [
+      {
+        "speaker": "A",
+        "zh": "面对宏观周期波动，资产配置绝不能孤注一掷，而应讲究分散与对冲。",
+        "py": "Miànduì hóngguān zhōuqī bōdòng, zīchǎn pèizhì jué bù néng gūzhùyízhì, ér yīng jiǎngjiu fēnsàn yǔ duìchōng.",
+        "vi": "Trước biến động chu kỳ vĩ mô, phân bổ tài sản tuyệt đối không thể dồn hết vào một cửa mà cần phân tán và phòng ngừa rủi ro."
+      },
+      {
+        "speaker": "B",
+        "zh": "赞同，我们将高流动性储备提高到总盘子的三成，以备不时之需。",
+        "py": "Zàntóng, wǒmen jiāng gāo liúdòngxìng chǔbèi tígāo dào zǒng pánzi de sānchéng, yǐbèi bùshízhīxū.",
+        "vi": "Đồng ý, ta nâng dự trữ thanh khoản cao lên 30% tổng quy mô để phòng khi bất trắc."
+      },
+      {
+        "speaker": "A",
+        "zh": "至于长期收益，则把重心放在现金流稳健、抗周期能力强的核心项目上。",
+        "py": "Zhìyú chángqī shōuyì, zé bǎ zhòngxīn fàng zài xiànjīnliú wěnjiàn, kàngzhōuqī nénglì qiáng de héxīn xiàngmù shàng.",
+        "vi": "Còn về lợi nhuận dài hạn thì dồn trọng tâm vào các dự án lõi có dòng tiền vững và sức chống chịu chu kỳ tốt."
+      },
+      {
+        "speaker": "B",
+        "zh": "进可攻、退可守，方能在不确定性中行稳致远。",
+        "py": "Jìn kě gōng, tuì kě shǒu, fāng néng zài búquèdìngxìng zhōng xíngwěnzhìyuǎn.",
+        "vi": "Tiến có thể công, lùi có thể thủ, mới đi vững đi xa giữa nhiều bất định."
+      }
+    ],
+    "questions": [
+      {
+        "id": "q1",
+        "prompt": "Tỷ trọng dự trữ thanh khoản cao được nâng lên mức nào?",
+        "options": [
+          "30% tổng quy mô (三成)",
+          "10%",
+          "80%"
+        ],
+        "answer": 0,
+        "explain": "B nói: 提高到总盘子的三成 (30%)."
+      },
+      {
+        "id": "q2",
+        "prompt": "Thành ngữ '孤注一掷' trong câu A khuyên tránh điều gì?",
+        "options": [
+          "Dồn hết vốn liếng vào một canh bạc duy nhất",
+          "Gửi tiết kiệm dài hạn",
+          "Đa dạng hóa danh mục"
+        ],
+        "answer": 0,
+        "explain": "孤注一掷 = dốc sạch vốn đánh một ván."
+      }
+    ]
+  },
+  {
+    "id": "h6_dlg_3",
+    "topic": "Gia đình, Con người & Nghề nghiệp",
+    "goal": "[HSK 6] Bàn về di sản nghề nghiệp, bản sắc cá nhân và truyền thừa thế hệ",
+    "lines": [
+      {
+        "speaker": "A",
+        "zh": "如今年轻一代择业越来越看重自我价值实现，不再盲从传统体面职业。",
+        "py": "Rújīn niánqīng yídài zéyè yuèláiyuè kànzhòng zìwǒ jiàzhí shíxiàn, bú zài mángcóng chuántǒng tǐmiàn zhíyè.",
+        "vi": "Thế hệ trẻ ngày nay chọn nghề ngày càng coi trọng hiện thực hóa giá trị bản thân, không còn chạy theo nghề 'danh giá' truyền thống một cách mù quáng."
+      },
+      {
+        "speaker": "B",
+        "zh": "我家那位本来学的是法律，最后却义无反顾地回乡接手父亲的非遗工坊。",
+        "py": "Wǒ jiā nà wèi běnlái xué de shì fǎlǜ, zuìhòu què yìwúfǎngù de huíxiāng jiēshǒu fùqīn de fēiyí gōngfāng.",
+        "vi": "Bạn nhà tôi vốn học luật, cuối cùng lại dứt khoát về quê tiếp quản xưởng di sản phi vật thể của bố."
+      },
+      {
+        "speaker": "A",
+        "zh": "把现代管理思维带入老手艺，既尽了孝心，又闯出了新天地。",
+        "py": "Bǎ xiàndài guǎnlǐ sīwéi dàirù lǎo shǒuyì, jì jìn le xiàoxīn, yòu chuǎng chū le xīn tiāndì.",
+        "vi": "Đưa tư duy quản trị hiện đại vào nghề cũ vừa tròn chữ hiếu, vừa mở ra chân trời mới."
+      },
+      {
+        "speaker": "B",
+        "zh": "家人最初虽有顾虑，如今看到他的坚持与成绩，也都由衷感到欣慰。",
+        "py": "Jiārén zuìchū suī yǒu gùlǜ, rújīn kàndào tā de jiānchí yǔ chéngjì, yě dōu yóuzhōng gǎndào xīnwèi.",
+        "vi": "Gia đình ban đầu tuy có lo ngại, nay thấy sự kiên trì và thành quả của anh ấy đều thực lòng mãn nguyện."
+      }
+    ],
+    "questions": [
+      {
+        "id": "q1",
+        "prompt": "Người được nhắc tới vốn học ngành gì trước khi về quê tiếp quản xưởng nghề?",
+        "options": [
+          "Ngành Luật (法律)",
+          "Ngành Y",
+          "Ngành Kiến trúc"
+        ],
+        "answer": 0,
+        "explain": "B nói: 本来学的是法律."
+      },
+      {
+        "id": "q2",
+        "prompt": "Thái độ hiện tại của gia đình ra sao?",
+        "options": [
+          "Thực lòng mãn nguyện trước thành quả của anh ấy",
+          "Vẫn phản đối kịch liệt",
+          "Không biết gì"
+        ],
+        "answer": 0,
+        "explain": "B nói: 都由衷感到欣慰."
+      }
+    ]
+  },
+  {
+    "id": "h6_dlg_4",
+    "topic": "Thời gian & Lịch trình",
+    "goal": "[HSK 6] Điều phối khủng hoảng tiến độ dự án và sắp xếp thứ tự ưu tiên",
+    "lines": [
+      {
+        "speaker": "A",
+        "zh": "距离项目验收仅剩十天，核心接口却临时出现兼容性故障，真是迫在眉睫。",
+        "py": "Jùlí xiàngmù yànshōu jǐn shèng shí tiān, héxīn jiēkǒu què línshí chūxiàn jiānróngxìng gùzhàng, zhēn shì pòzàiméijié.",
+        "vi": "Chỉ còn 10 ngày nữa là nghiệm thu dự án mà cổng kết nối lõi lại gặp lỗi tương thích đột xuất, thật sự cấp bách."
+      },
+      {
+        "speaker": "B",
+        "zh": "越是千钧一发，越要分清轻重缓急：先保主干流程，非核心功能顺延迭代。",
+        "py": "Yuè shì qiānjūnyífà, yuè yào fēnqīng qīngzhònghuǎnjí: xiān bǎo zhǔgàn liúchéng, fēi héxīn gōngnéng shùnyán diédài.",
+        "vi": "Càng trong lúc ngàn cân treo sợi tóc càng phải phân rõ việc nặng nhẹ khẩn cấp: giữ luồng chính trước, tính năng phụ dời sang bản sau."
+      },
+      {
+        "speaker": "A",
+        "zh": "我已统筹研发和测试组实行两班倒排查，力争四十八小时内定位根因。",
+        "py": "Wǒ yǐ tǒngchóu yánfā hé cèshì zǔ shíxíng liǎng bān dǎo páichá, lìzhēng sìshíbā xiǎoshí nèi dìngwèi gēnyīn.",
+        "vi": "Tôi đã điều phối đội R&D và kiểm thử trực hai ca rà soát, phấn đấu xác định nguyên nhân gốc trong 48 giờ."
+      },
+      {
+        "speaker": "B",
+        "zh": "好，我同步与客户坦诚沟通进展，争取充足的缓冲余地。",
+        "py": "Hǎo, wǒ tóngbù yǔ kèhù tǎnchéng gōutōng jìnzhǎn, zhēngqǔ chōngzú de huǎnchōng yúdì.",
+        "vi": "Tốt, tôi đồng thời trao đổi thẳng thắn tiến độ với khách hàng để tranh thủ khoảng đệm cần thiết."
+      }
+    ],
+    "questions": [
+      {
+        "id": "q1",
+        "prompt": "Nguyên tắc xử lý khủng hoảng tiến độ được B nêu là gì?",
+        "options": [
+          "Phân rõ nặng nhẹ khẩn cấp, giữ luồng chính trước",
+          "Làm lại toàn bộ từ đầu",
+          "Dừng dự án vô thời hạn"
+        ],
+        "answer": 0,
+        "explain": "B nói: 分清轻重缓急：先保主干流程."
+      },
+      {
+        "id": "q2",
+        "prompt": "Đội R&D và kiểm thử đặt mục tiêu tìm ra nguyên nhân gốc trong bao lâu?",
+        "options": [
+          "48 giờ",
+          "1 tuần",
+          "1 tháng"
+        ],
+        "answer": 0,
+        "explain": "A nói: 力争四十八小时内定位根因."
+      }
+    ]
+  },
+  {
+    "id": "h6_dlg_5",
+    "topic": "Ăn uống & Đời sống",
+    "goal": "[HSK 6] Bình luận triết lý ẩm thực dưỡng sinh và nhịp sống chậm",
+    "lines": [
+      {
+        "speaker": "A",
+        "zh": "古人讲究‘不时不食’，其实蕴含着顺应自然节律的生活智慧。",
+        "py": "Gǔrén jiǎngjiu 'bù shí bù shí', qíshí yùnhánzhe shùnyìng zìrán jiélǜ de shēnghuó zhìhuì.",
+        "vi": "Người xưa coi trọng 'mùa nào thức nấy', thực chất hàm chứa trí tuệ sống thuận theo nhịp điệu tự nhiên."
+      },
+      {
+        "speaker": "B",
+        "zh": "确实，反季催熟的食材固然一年四季皆可购得，风味却总觉寡淡。",
+        "py": "Quèshí, fǎnjì cuīshú de shícái gùrán yìniánsìjì jiē kě gòudé, fēngwèi què zǒng jué guǎdàn.",
+        "vi": "Đúng thế, thực phẩm thúc chín trái mùa tuy mua được quanh năm nhưng hương vị luôn thấy nhạt nhòa."
+      },
+      {
+        "speaker": "A",
+        "zh": "周末亲手烹制一桌当季家常菜，不仅滋养脾胃，更能抚慰连日奔波的身心。",
+        "py": "Zhōumò qīnshǒu pēngzhì yì zhuō dāngjì jiāchángcài, bùjǐn zīyǎng píwèi, gèng néng fǔwèi liánrì bēnbō de shēnxīn.",
+        "vi": "Cuối tuần tự tay nấu mâm cơm mùa nào thức nấy không chỉ bổ dưỡng tỳ vị mà còn xoa dịu tâm thân sau những ngày bôn ba."
+      },
+      {
+        "speaker": "B",
+        "zh": "把一饭一蔬过成仪式感，浮躁的心也就自然沉静下来了。",
+        "py": "Bǎ yífàn yìshū guò chéng yíshìgǎn, fúzào de xīn yě jiù zìrán chénjìng xiàlái le.",
+        "vi": "Sống trọn vẹn với từng bữa cơm ngọn rau, tâm trí xao động cũng tự nhiên lắng dịu lại."
+      }
+    ],
+    "questions": [
+      {
+        "id": "q1",
+        "prompt": "Cụm '不时不食' thể hiện quan điểm ẩm thực nào?",
+        "options": [
+          "Ăn đúng mùa vụ thuận theo tự nhiên",
+          "Ăn bất cứ lúc nào",
+          "Chỉ ăn đồ chế biến sẵn"
+        ],
+        "answer": 0,
+        "explain": "不时不食 = không phải mùa thì không ăn (mùa nào thức nấy)."
+      },
+      {
+        "id": "q2",
+        "prompt": "Theo B, điểm hạn chế của thực phẩm trái mùa là gì?",
+        "options": [
+          "Hương vị nhạt nhòa kém đậm đà",
+          "Không có bán ở chợ",
+          "Không thể nấu chín"
+        ],
+        "answer": 0,
+        "explain": "B nhận xét: 风味却总觉寡淡."
+      }
+    ]
+  },
+  {
+    "id": "h6_dlg_6",
+    "topic": "Đi lại, Địa điểm & Không gian",
+    "goal": "[HSK 6] Thảo luận kiến trúc công cộng và ký ức không gian đô thị",
+    "lines": [
+      {
+        "speaker": "A",
+        "zh": "一座城市的魅力往往不在于摩天大楼有多高，而在于街巷尺度是否宜人。",
+        "py": "Yí zuò chéngshì de mèilì wǎngwǎng bú zàiyú mótiān dàlóu yǒu duō gāo, ér zàiyú jiēxiàng chǐdù shìfǒu yírén.",
+        "vi": "Sức hút của một đô thị thường không nằm ở tòa nhà chọc trời cao bao nhiêu mà ở tỷ lệ ngõ phố có thân thiện với con người hay không."
+      },
+      {
+        "speaker": "B",
+        "zh": "说得好，‘十五分钟生活圈’让居民步行即可触及菜场、书屋与绿地。",
+        "py": "Shuō de hǎo, 'shíwǔ fēnzhōng shēnghuóquān' ràng jūmín bùxíng jí kě chùjí càichǎng, shūwū yǔ lǜdì.",
+        "vi": "Nói hay lắm, 'vòng đời sống 15 phút' giúp cư dân chỉ cần đi bộ là chạm tới chợ, nhà sách và mảng xanh."
+      },
+      {
+        "speaker": "A",
+        "zh": "老厂房改造成的文创园区更是神来之笔，工业遗存与当代艺术相映成趣。",
+        "py": "Lǎo chǎngfáng gǎizào chéng de wénchuàng yuánqū gèng shì shénláizhībǐ, gōngyè yícún yǔ dāngdài yìshù xiāngyìngchéngqù.",
+        "vi": "Khu sáng tạo cải tạo từ nhà máy cũ càng là nét chấm phá tài tình, di tích công nghiệp và nghệ thuật đương đại tôn nhau lên."
+      },
+      {
+        "speaker": "B",
+        "zh": "保留城市记忆的更新，才不至于陷入千城一面的尴尬。",
+        "py": "Bǎoliú chéngshì jìyì de gēngxīn, cái búzhìyú xiànrù qiānchéngyímiàn de gāngà.",
+        "vi": "Đổi mới mà giữ được ký ức đô thị mới không rơi vào cảnh trăm thành phố giống hệt một khuôn."
+      }
+    ],
+    "questions": [
+      {
+        "id": "q1",
+        "prompt": "'Vòng đời sống 15 phút' mang lại lợi ích trực tiếp gì cho cư dân?",
+        "options": [
+          "Đi bộ 15 phút là tiếp cận được chợ, nhà sách và mảng xanh",
+          "Đi máy bay mất 15 phút",
+          "Chỉ dùng xe hơi trong phố"
+        ],
+        "answer": 0,
+        "explain": "B nói: 步行即可触及菜场、书屋与绿地."
+      },
+      {
+        "id": "q2",
+        "prompt": "Thành ngữ '千城一面' phê phán hiện tượng gì?",
+        "options": [
+          "Đô thị phát triển giống hệt nhau, mất bản sắc riêng",
+          "Đường phố quá hẹp",
+          "Thiếu cây xanh"
+        ],
+        "answer": 0,
+        "explain": "千城一面 = nghìn thành một mặt (thiếu bản sắc)."
+      }
+    ]
+  },
+  {
+    "id": "h6_dlg_7",
+    "topic": "Học tập, Ngôn ngữ & Công nghệ",
+    "goal": "[HSK 6] Phân tích kỹ năng đọc sâu và phân biệt sắc thái từ đồng nghĩa",
+    "lines": [
+      {
+        "speaker": "A",
+        "zh": "到了高级阶段，很多近义词意思相近但搭配完全不同，真容易混淆。",
+        "py": "Dào le gāojí jiēduàn, hěn duō jìnyìcí yìsi xiāngjìn dàn dāpèi wánquán bùtóng, zhēn róngyì hùnxiáo.",
+        "vi": "Lên trình độ cao, nhiều từ đồng nghĩa ý gần giống nhưng cách kết hợp hoàn toàn khác, rất dễ nhầm."
+      },
+      {
+        "speaker": "B",
+        "zh": "所以不能只看汉语词典的中文释义，还要对比真实例句里的语境。",
+        "py": "Suǒyǐ bù néng zhǐ kàn Hànyǔ cídiǎn de Zhōngwén shìyì, hái yào duìbǐ zhēnshí lìjù lǐ de yǔjìng.",
+        "vi": "Vì vậy không thể chỉ xem nghĩa giải thích mà phải đối chiếu ngữ cảnh trong câu ví dụ thật."
+      },
+      {
+        "speaker": "A",
+        "zh": "比如书面语和口语的语体色彩，确实需要在大量阅读中慢慢体会。",
+        "py": "Bǐrú shūmiànyǔ hé kǒuyǔ de yǔtǐ sècǎi, quèshí xūyào zài dàliàng yuèdú zhōng mànman tǐhuì.",
+        "vi": "Ví dụ sắc thái văn viết và văn nói đúng là cần cảm nhận dần qua việc đọc nhiều."
+      },
+      {
+        "speaker": "B",
+        "zh": "把常用搭配记在笔记本上，写作时随时翻看，效果特别好。",
+        "py": "Bǎ chángyòng dāpèi jì zài bǐjìběn shàng, xiězuò shí suíshí fānkàn, xiàoguǒ tèbié hǎo.",
+        "vi": "Ghi các cụm kết hợp hay dùng vào sổ tay, lúc viết lật xem lại hiệu quả cực tốt."
+      }
+    ],
+    "questions": [
+      {
+        "id": "q1",
+        "prompt": "B khuyên cách nào để phân biệt chính xác các từ gần nghĩa?",
+        "options": [
+          "Đối chiếu ngữ cảnh trong câu ví dụ thật",
+          "Chỉ học thuộc nghĩa đơn bằng tiếng Việt",
+          "Bỏ qua sắc thái văn viết"
+        ],
+        "answer": 0,
+        "explain": "B nói: 对比真实例句里的语境."
+      },
+      {
+        "id": "q2",
+        "prompt": "Thói quen nào B đánh giá hiệu quả cao khi luyện viết?",
+        "options": [
+          "Ghi lại các cụm kết hợp từ thường dùng vào sổ tay",
+          "Dùng máy dịch toàn bộ",
+          "Chỉ viết câu 3 chữ"
+        ],
+        "answer": 0,
+        "explain": "B khuyên: 把常用搭配记在笔记本上."
+      }
+    ]
+  },
+  {
+    "id": "h6_dlg_8",
+    "topic": "Công việc, Kinh tế & Xã hội",
+    "goal": "[HSK 6] Phân tích cơ chế minh bạch, quản trị rủi ro và uy tín thương hiệu",
+    "lines": [
+      {
+        "speaker": "A",
+        "zh": "企业遭遇舆论危机时，遮掩推诿只会令公信力雪上加霜。",
+        "py": "Qǐyè zāoyù yúlùn wēijī shí, zhēyǎn tuīwěi zhǐ huì lìng gōngxìnlì xuěshàngjiāshuāng.",
+        "vi": "Khi doanh nghiệp gặp khủng hoảng truyền thông, che giấu đùn đẩy chỉ khiến uy tín tệ hại thêm."
+      },
+      {
+        "speaker": "B",
+        "zh": "诚然，第一时间直面问题、公布整改时间表，才是止损的根本。",
+        "py": "Chéngrán, dì yī shíjiān zhímiàn wèntí, gōngbù zhěnggǎi shíjiānbiǎo, cái shì zhǐsǔn de gēnběn.",
+        "vi": "Đúng vậy, nhìn thẳng vấn đề ngay từ đầu và công bố lộ trình khắc phục mới là gốc rễ cắt lỗ."
+      },
+      {
+        "speaker": "A",
+        "zh": "不仅如此，事后还须建立闭环复盘机制，防止同类隐患死灰复燃。",
+        "py": "Bùjǐn rúcǐ, shìhòu hái xū jiànlì bìhuán fùpán jīzhì, fángzhǐ tónglèi yǐnhuàn sǐhuīfùrán.",
+        "vi": "Không chỉ vậy, sau sự cố còn phải lập cơ chế rà soát khép kín để ngăn mầm họa tương tự tái diễn."
+      },
+      {
+        "speaker": "B",
+        "zh": "唯有将合规意识融入日常治理，品牌护城河才算真正筑牢。",
+        "py": "Wéiyǒu jiāng héguī yìshi róngrù rìcháng zhìlǐ, pǐnpái hùchénghé cái suàn zhēnzhèng zhùláo.",
+        "vi": "Chỉ khi đưa ý thức tuân thủ vào quản trị hằng ngày thì hào bảo vệ thương hiệu mới thật sự vững chắc."
+      }
+    ],
+    "questions": [
+      {
+        "id": "q1",
+        "prompt": "Hành động nào khiến uy tín doanh nghiệp 'tuyết thêm sương' (tệ hơn) khi gặp khủng hoảng?",
+        "options": [
+          "Che giấu và đùn đẩy trách nhiệm",
+          "Công bố lộ trình khắc phục sớm",
+          "Rà soát khép kín"
+        ],
+        "answer": 0,
+        "explain": "A nói: 遮掩推诿只会令公信力雪上加霜."
+      },
+      {
+        "id": "q2",
+        "prompt": "Cơ chế rà soát khép kín sau sự cố nhằm mục đích gì?",
+        "options": [
+          "Ngăn ngừa rủi ro tương tự tái phát",
+          "Tăng chi phí quảng cáo",
+          "Giảm số nhân viên"
+        ],
+        "answer": 0,
+        "explain": "A nêu: 防止同类隐患死灰复燃."
+      }
+    ]
+  },
+  {
+    "id": "h6_dlg_9",
+    "topic": "Sức khỏe, Tâm lý & Thiên nhiên",
+    "goal": "[HSK 6] Bàn về tâm lý học tích cực, khả năng phục hồi và đa dạng sinh học",
+    "lines": [
+      {
+        "speaker": "A",
+        "zh": "心理学所谓的‘心理韧性’，并非从不感到脆弱，而是在受挫后迅速复原的能力。",
+        "py": "Xīnlǐxué suǒwèi de 'xīnlǐ rènxìng', bìngfēi cóng bù gǎndào cuìruò, ér shì zài shòucuò hòu xùnsù fùyuán de nénglì.",
+        "vi": "Cái gọi là 'độ dẻo dai tâm lý' không phải là chưa từng thấy yếu đuối, mà là khả năng phục hồi nhanh sau vấp ngã."
+      },
+      {
+        "speaker": "B",
+        "zh": "就像湿地生态系统一样，物种越丰富、自我调节余地越大的群落，抗冲击力越强。",
+        "py": "Jiù xiàng shīdì shēngtài xìtǒng yíyàng, wùzhǒng yuè fēngfù, zìwǒ tiáojié yúdì yuè dà de qúnluò, kàng chōngjīlì yuè qiáng.",
+        "vi": "Giống như hệ sinh thái đất ngập nước vậy, quần xã càng đa dạng loài và dư địa tự điều tiết càng lớn thì sức chống chịu càng mạnh."
+      },
+      {
+        "speaker": "A",
+        "zh": "因此人也不必把全部情绪寄托在单一目标上，多培养几个热爱与社交支点很有必要。",
+        "py": "Yīncǐ rén yě búbì bǎ quánbù qíngxù jìtuō zài dānyī mùbiāo shàng, duō péiyǎng jǐ gè rè'ài yǔ shèjiāo zhīdiǎn hěn yǒu bìyào.",
+        "vi": "Vì vậy con người cũng đừng đặt hết cảm xúc vào một mục tiêu duy nhất, nên nuôi dưỡng vài niềm đam mê và điểm tựa xã hội."
+      },
+      {
+        "speaker": "B",
+        "zh": "心灵的生态多样化，确实是最好的抗焦虑良方。",
+        "py": "Xīnlíng de shēngtài duōyànghuà, quèshí shì zuì hǎo de kàng jiāolǜ liángfāng.",
+        "vi": "Đa dạng hóa hệ sinh thái tâm hồn đúng là phương thuốc chống lo âu tốt nhất."
+      }
+    ],
+    "questions": [
+      {
+        "id": "q1",
+        "prompt": "'Độ dẻo dai tâm lý' (心理韧性) được định nghĩa như thế nào?",
+        "options": [
+          "Khả năng phục hồi nhanh sau khi vấp ngã/thất bại",
+          "Không bao giờ có cảm xúc buồn",
+          "Luôn né tránh thử thách"
+        ],
+        "answer": 0,
+        "explain": "A nói: 在受挫后迅速复原的能力."
+      },
+      {
+        "id": "q2",
+        "prompt": "A gợi ý cách nào để giảm áp lực cảm xúc?",
+        "options": [
+          "Không dồn hết kỳ vọng vào một mục tiêu duy nhất, nuôi dưỡng nhiều điểm tựa",
+          "Làm việc không nghỉ",
+          "Cắt đứt mọi mối quan hệ"
+        ],
+        "answer": 0,
+        "explain": "A khuyên: 多培养几个热爱与社交支点."
+      }
+    ]
+  },
+  {
+    "id": "h6_dlg_10",
+    "topic": "Tính chất & Miêu tả",
+    "goal": "[HSK 6] Phê bình nghệ thuật điện ảnh bằng từ ngữ gợi hình và đánh giá cấu trúc",
+    "lines": [
+      {
+        "speaker": "A",
+        "zh": "这部文艺片没有刻意煽情，却凭借克制的长镜头留给观众绵长的回味。",
+        "py": "Zhè bù wényìpiān méiyǒu kèyì shānqíng, què píngjiè kèzhì de chángjìngtóu liúgěi guānzhòng miáncháng de huíwèi.",
+        "vi": "Bộ phim nghệ thuật này không cố tình lấy nước mắt, nhưng nhờ những cú máy dài tiết chế lại để lại dư âm sâu lắng cho khán giả."
+      },
+      {
+        "speaker": "B",
+        "zh": "难能可贵的是剪辑毫不拖沓，每一处留白都恰如其分地推动了人物心理转变。",
+        "py": "Nánnéngkěguì de shì jiǎnjí háo bù tuōtà, měi yí chù liúbái dōu qiàrúqífèn de tuīdòng le rénwù xīnlǐ zhuǎnbiàn.",
+        "vi": "Điều đáng quý là dựng phim không hề lê thê, mỗi khoảng lặng đều thúc đẩy chuyển biến tâm lý nhân vật rất vừa vặn."
+      },
+      {
+        "speaker": "A",
+        "zh": "相比那些靠视觉特效堆砌的大片，这种返璞归真的叙事更见功力。",
+        "py": "Xiāngbǐ nàxiē kào shìjué tèxiào duīqì de dàpiàn, zhè zhǒng fǎnpúguīzhēn de xùshì gèng jiàn gōnglì.",
+        "vi": "So với những phim bom tấn chồng chất kỹ xảo, lối tự sự trở về giản dị chân thực thế này càng thấy rõ nội lực."
+      },
+      {
+        "speaker": "B",
+        "zh": "好作品经得起时间淘洗，十年后再看依然耐人寻味。",
+        "py": "Hǎo zuòpǐn jīngdeqǐ shíjiān táoxǐ, shí nián hòu zài kàn yīrán nàirénxúnwèi.",
+        "vi": "Tác phẩm hay đứng vững trước sự sàng lọc của thời gian, mười năm sau xem lại vẫn đáng suy ngẫm."
+      }
+    ],
+    "questions": [
+      {
+        "id": "q1",
+        "prompt": "Thủ pháp nào giúp bộ phim tạo dư âm sâu lắng dù không cố tình bi lụy?",
+        "options": [
+          "Những cú máy dài tiết chế và dựng phim chặt chẽ",
+          "Kỹ xảo cháy nổ dày đặc",
+          "Nhạc nền ồn ào"
+        ],
+        "answer": 0,
+        "explain": "A & B khen: 克制的长镜头 + 剪辑毫不拖沓."
+      },
+      {
+        "id": "q2",
+        "prompt": "Cụm '返璞归真' trong lời A mang sắc thái gì?",
+        "options": [
+          "Trở về vẻ mộc mạc, chân thực không phô trương",
+          "Quá lỗi thời",
+          "Thiếu kinh phí"
+        ],
+        "answer": 0,
+        "explain": "返璞归真 = bỏ hoa mỹ quay về chất phác chân thật."
+      }
+    ]
+  },
+  {
+    "id": "h6_dlg_11",
+    "topic": "Hành động & Tương tác",
+    "goal": "[HSK 6] Thuyết phục hợp tác liên phòng ban và hóa giải bất đồng lợi ích",
+    "lines": [
+      {
+        "speaker": "A",
+        "zh": "市场部急于抢占窗口期，技术部却坚持先做全链路压测，双方僵持不下。",
+        "py": "Shìchǎngbù jíyú qiǎngzhàn chuāngkǒuqī, jìshùbù què jiānchí xiān zuò quánliànlù yācè, shuāngfāng jiāngchí búxià.",
+        "vi": "Phòng Marketing nôn nóng chiếm khung thời gian vàng, phòng Kỹ thuật lại kiên quyết kiểm thử chịu tải toàn tuyến trước, hai bên giằng co mãi."
+      },
+      {
+        "speaker": "B",
+        "zh": "其实两者的出发点并无矛盾，只是各自承担的考核指标不同罢了。",
+        "py": "Qíshí liǎngzhě de chūfādiǎn bìng wú máodùn, zhǐshì gèzì chéngdān de kǎohé zhǐbiāo bùtóng bàle.",
+        "vi": "Thực ra xuất phát điểm hai bên chẳng mâu thuẫn, chỉ là chỉ số đánh giá mỗi bên gánh vác khác nhau thôi."
+      },
+      {
+        "speaker": "A",
+        "zh": "那我们可否采取灰度发布策略：先对百分之十用户开放，边监测边扩量？",
+        "py": "Nà wǒmen kěfǒu cǎiqǔ huīdù fābù cèlüè: xiān duì bǎifēnzhī shí yònghù kāifàng, biān jiāncè biān kuòliàng?",
+        "vi": "Vậy ta có thể áp dụng chiến lược phát hành từng phần: mở trước cho 10% người dùng, vừa giám sát vừa mở rộng quy mô?"
+      },
+      {
+        "speaker": "B",
+        "zh": "妙计！既不延误市场节奏，又把系统风险控制在可承受范围内。",
+        "py": "Miàojì! Jì bù yánwù shìchǎng jiézòu, yòu bǎ xìtǒng fēngxiǎn kòngzhì zài kě chéngshòu fànwéi nèi.",
+        "vi": "Kế hay! Vừa không trễ nhịp thị trường, vừa kiểm soát rủi ro hệ thống trong ngưỡng chịu đựng."
+      }
+    ],
+    "questions": [
+      {
+        "id": "q1",
+        "prompt": "Nguyên nhân khiến hai phòng ban giằng co theo B là gì?",
+        "options": [
+          "Mỗi bên chịu chỉ số KPI/đánh giá khác nhau",
+          "Ghét bỏ cá nhân",
+          "Thiếu nhân lực"
+        ],
+        "answer": 0,
+        "explain": "B chỉ ra: 各自承担的考核指标不同."
+      },
+      {
+        "id": "q2",
+        "prompt": "Giải pháp dung hòa mà A đề xuất là gì?",
+        "options": [
+          "Phát hành từng phần cho 10% người dùng để vừa theo dõi vừa mở rộng",
+          "Dừng ra mắt cả năm",
+          "Bỏ qua kiểm thử"
+        ],
+        "answer": 0,
+        "explain": "A đề xuất: 灰度发布策略：先对百分之十用户开放."
+      }
+    ]
+  },
+  {
+    "id": "h6_dlg_12",
+    "topic": "Phó từ, Liên từ & Cấu trúc",
+    "goal": "[HSK 6] Lập luận phản biện đa chiều với cấu trúc văn viết học thuật",
+    "lines": [
+      {
+        "speaker": "A",
+        "zh": "纵观历史进程，任何重大变革莫不是在破除陈规与吸纳新知之间反复博弈的结果。",
+        "py": "Zòngguān lìshǐ jìnchéng, rènhé zhòngdà biàngé mòbúshì zài pòchú chénguī yǔ xīnà xīnzhī zhījiān fǎnfù bóyì de jiéguǒ.",
+        "vi": "Nhìn suốt tiến trình lịch sử, mọi cải cách lớn đều là kết quả của sự giằng co giữa phá bỏ lối cũ và tiếp thu tri thức mới."
+      },
+      {
+        "speaker": "B",
+        "zh": "诚然如此，但若一味求新而割裂传统脉络，往往会陷入根基不稳的困境。",
+        "py": "Chéngrán rúcǐ, dàn ruò yíwèi qiúxīn ér gēliè chuántǒng màiluò, wǎngwǎng huì xiànrù gēnjī bùwěn de kùnjìng.",
+        "vi": "Đúng là như vậy, nhưng nếu cứ chạy theo cái mới mà cắt đứt mạch truyền thống thì dễ rơi vào thế nền tảng bất ổn."
+      },
+      {
+        "speaker": "A",
+        "zh": "因此“守正创新”方能兼顾传承与突破，使文化焕发持久生命力。",
+        "py": "Yīncǐ 'shǒuzhèng chuàngxīn' fāng néng jiāngù chuánchéng yǔ tūpò, shǐ wénhuà huànfā chíjiǔ shēngmìnglì.",
+        "vi": "Vì vậy 'giữ gốc chính đạo đi đôi với đổi mới' mới dung hòa được kế thừa và đột phá."
+      },
+      {
+        "speaker": "B",
+        "zh": "可谓一针见血！这正是当代文明对话最核心的立足点。",
+        "py": "Kěwèi yìzhēnjiànxiě! Zhè zhèng shì dāngdài wénmíng duìhuà zuì héxīn de lìzúdiǎn.",
+        "vi": "Thật đúng trọng tâm! Đây chính là điểm tựa cốt lõi nhất của đối thoại văn minh đương đại."
+      }
+    ],
+    "questions": [
+      {
+        "id": "q1",
+        "prompt": "Cảnh báo của B nếu chạy theo cái mới mà tách rời truyền thống là gì?",
+        "options": [
+          "Rơi vào thế nền tảng thiếu vững chắc",
+          "Phát triển nhanh hơn",
+          "Tiết kiệm thời gian"
+        ],
+        "answer": 0,
+        "explain": "B nêu: 往往会陷入根基不稳的困境."
+      },
+      {
+        "id": "q2",
+        "prompt": "Thành ngữ '一针见血' cuối đoạn mang nghĩa gì?",
+        "options": [
+          "Nói trúng ngay trọng tâm vấn đề",
+          "Nói vòng vo khó hiểu",
+          "Phản đối gay gắt"
+        ],
+        "answer": 0,
+        "explain": "一针见血 = một mũi kim thấy máu (nhận xét cực kỳ sắc bén, trúng bản chất)."
+      }
+    ]
+  }
+]

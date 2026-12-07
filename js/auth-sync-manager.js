@@ -210,6 +210,42 @@
             }
         },
 
+        _mergeHskTelemetry(curH = {}, incH = {}) {
+            const safeCur = (curH && typeof curH === 'object') ? curH : {};
+            const safeInc = (incH && typeof incH === 'object') ? incH : {};
+            const mergeArr = (a, b) => Array.from(new Set([...(Array.isArray(a) ? a : []), ...(Array.isArray(b) ? b : [])]));
+            const curS = (safeCur.masteredStrokes && typeof safeCur.masteredStrokes === 'object') ? safeCur.masteredStrokes : {};
+            const incS = (safeInc.masteredStrokes && typeof safeInc.masteredStrokes === 'object') ? safeInc.masteredStrokes : {};
+            const masteredStrokes = { ...curS };
+            Object.keys(incS).forEach(ch => {
+                const a = masteredStrokes[ch];
+                const b = incS[ch];
+                masteredStrokes[ch] = !a ? b : {
+                    score: Math.max(Number(a.score || 0), Number(b.score || 0)),
+                    at: Math.max(Number(a.at || 0), Number(b.at || 0))
+                };
+            });
+            const curD = (safeCur.srsDeck && typeof safeCur.srsDeck === 'object') ? safeCur.srsDeck : {};
+            const incD = (safeInc.srsDeck && typeof safeInc.srsDeck === 'object') ? safeInc.srsDeck : {};
+            const srsDeck = { ...curD };
+            Object.keys(incD).forEach(id => {
+                const a = srsDeck[id];
+                const b = incD[id];
+                if (!a) { srsDeck[id] = b; return; }
+                srsDeck[id] = Number(b.lastReview || 0) >= Number(a.lastReview || 0) ? { ...a, ...b } : { ...b, ...a };
+            });
+            return {
+                activeLevel: Number(safeInc.activeLevel || safeCur.activeLevel || 1),
+                placementLevel: Math.max(Number(safeCur.placementLevel || 0), Number(safeInc.placementLevel || 0)),
+                learnedWords: mergeArr(safeCur.learnedWords, safeInc.learnedWords),
+                completedGrammar: mergeArr(safeCur.completedGrammar, safeInc.completedGrammar),
+                masteredStrokes,
+                srsDeck,
+                skillRadar: (safeInc.skillRadar && typeof safeInc.skillRadar === 'object') ? safeInc.skillRadar : (safeCur.skillRadar || null),
+                mockScores: { ...(safeCur.mockScores || {}), ...(safeInc.mockScores || {}) }
+            };
+        },
+
         _mergeThptTelemetry(curT = {}, incT = {}) {
             const safeCur = (curT && typeof curT === 'object') ? curT : {};
             const safeInc = (incT && typeof incT === 'object') ? incT : {};
@@ -419,6 +455,20 @@
                         localStorage.setItem(hk, JSON.stringify(mergedHist));
                     } catch (e) {}
                 }
+            }
+
+            if (ld.hskTelemetry && typeof ld.hskTelemetry === 'object') {
+                try {
+                    const hskKey = this._scopedKey('hsk_telemetry_v1');
+                    const localH = JSON.parse(localStorage.getItem(hskKey) || '{}');
+                    const strokeLegacy = JSON.parse(localStorage.getItem('hsk_stroke_mastered_v1') || '{}');
+                    localH.masteredStrokes = { ...strokeLegacy, ...(localH.masteredStrokes || {}) };
+                    const mergedH = this._mergeHskTelemetry(localH, ld.hskTelemetry);
+                    localStorage.setItem(hskKey, JSON.stringify(mergedH));
+                    if (mergedH.masteredStrokes) {
+                        localStorage.setItem('hsk_stroke_mastered_v1', JSON.stringify(mergedH.masteredStrokes));
+                    }
+                } catch (e) {}
             }
 
             if (ld.thptTelemetry && typeof ld.thptTelemetry === 'object') {
@@ -773,7 +823,15 @@
                         clearedWrongIds: (() => { try { return JSON.parse(localStorage.getItem(this._scopedKey('thpt_cleared_wrong_ids_v1')) || '[]'); } catch (e) { return []; } })(),
                         mockScores: (() => { try { return JSON.parse(localStorage.getItem(this._scopedKey('thpt_mock_scores_v1')) || '{}'); } catch (e) { return {}; } })(),
                         fsrsDeck: (() => { try { return JSON.parse(localStorage.getItem(this._scopedKey('thpt_fsrs_deck')) || '{}'); } catch (e) { return {}; } })()
-                    }
+                    },
+                    hskTelemetry: (() => {
+                        try {
+                            const h = JSON.parse(localStorage.getItem(this._scopedKey('hsk_telemetry_v1')) || '{}');
+                            const legacyS = JSON.parse(localStorage.getItem('hsk_stroke_mastered_v1') || '{}');
+                            h.masteredStrokes = { ...legacyS, ...(h.masteredStrokes || {}) };
+                            return h;
+                        } catch (e) { return {}; }
+                    })()
                 },
                 lastUpdated: Date.now()
             };
@@ -836,6 +894,7 @@
                     savedWords: snapshot.learningData.savedWords,
                     cefrTelemetry: snapshot.learningData.cefrTelemetry,
                     thptTelemetry: snapshot.learningData.thptTelemetry,
+                    hskTelemetry: snapshot.learningData.hskTelemetry,
                     dailyTasks: snapshot.dailyMissions,
                     goals: snapshot.goals,
                     timestamp: Date.now()
@@ -934,6 +993,10 @@
                         localData.learningData?.thptTelemetry || {},
                         cloudData.thptTelemetry || {}
                     );
+                    const mergedHsk = this._mergeHskTelemetry(
+                        localData.learningData?.hskTelemetry || {},
+                        cloudData.hskTelemetry || {}
+                    );
 
                     const finalData = {
                         ...localData,
@@ -964,6 +1027,7 @@
                                 }
                             },
                             thptTelemetry: mergedThpt,
+                            hskTelemetry: mergedHsk,
                             takeNotesList: Array.from(notesMap.values()),
                             learnedVocabItems: Array.from(vocabMap.values()),
                             savedVocabItems: Array.from(savedVocabMap.values()),

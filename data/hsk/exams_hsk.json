@@ -1,0 +1,2603 @@
+{
+  "schemaVersion": "1.0.0",
+  "placementTest": [
+    {
+      "id": "p_listen_1",
+      "skill": "listen",
+      "lv": 1,
+      "prompt": "Nghe âm tiết Pinyin và chọn đúng thanh điệu vừa nghe:",
+      "pinyinAudio": "ma3.mp3",
+      "options": [
+        "mā (Thanh 1)",
+        "má (Thanh 2)",
+        "mǎ (Thanh 3)",
+        "mà (Thanh 4)"
+      ],
+      "answer": 2,
+      "explain": "ma3 đọc trầm xuống rồi vút nhẹ lên (Thanh 3 · Thượng thanh)."
+    },
+    {
+      "id": "p_listen_2",
+      "skill": "listen",
+      "lv": 2,
+      "prompt": "Nghe từ vựng bản xứ và chọn nghĩa đúng:",
+      "wordAudio": "hsk/cmn-高兴.mp3",
+      "options": [
+        "vui vẻ, phấn khởi (高兴 gāoxìng)",
+        "lo lắng (担心 dānxīn)",
+        "mệt mỏi (累 lèi)",
+        "tức giận (生气 shēngqì)"
+      ],
+      "answer": 0,
+      "explain": "高兴 (gāoxìng · cao hứng) nghĩa là vui mừng, hài lòng."
+    },
+    {
+      "id": "p_listen_3",
+      "skill": "listen",
+      "lv": 4,
+      "prompt": "Nghe từ trung cấp HSK 4 và chọn mặt chữ + nghĩa đúng:",
+      "wordAudio": "hsk/cmn-坚持.mp3",
+      "options": [
+        "支持 (zhīchí · ủng hộ)",
+        "坚持 (jiānchí · kiên trì)",
+        "解释 (jiěshì · giải thích)",
+        "经验 (jīngyàn · kinh nghiệm)"
+      ],
+      "answer": 1,
+      "explain": "坚持 (jiānchí · kiên trì) mang nghĩa kiên quyết giữ vững, không bỏ cuộc."
+    },
+    {
+      "id": "p_hanzi_1",
+      "skill": "hanzi",
+      "lv": 1,
+      "prompt": "Chữ 「学」 (Hán-Việt: học) gồm phần trên là đầu chữ học và bộ dưới nào?",
+      "options": [
+        "Bộ 子 (tử — đứa trẻ)",
+        "Bộ 木 (mộc — cây)",
+        "Bộ 水 (thủy — nước)",
+        "Bộ 心 (tâm — tim)"
+      ],
+      "answer": 0,
+      "explain": "学 (học) có bộ 子 (tử) ở phía dưới: đứa trẻ dưới mái nhà chăm chỉ học tập."
+    },
+    {
+      "id": "p_hanzi_2",
+      "skill": "hanzi",
+      "lv": 3,
+      "prompt": "Từ cặp chữ đồng thanh bộ thủ: bộ 氵 (ba chấm thủy) thường xuất hiện trong nhóm chữ nào?",
+      "options": [
+        "河 (sông), 海 (biển), 洗 (rửa)",
+        "树 (cây), 林 (rừng), 桥 (cầu)",
+        "吃 (ăn), 喝 (uống), 叫 (gọi)",
+        "想 (nghĩ), 忘 (quên), 忙 (bận)"
+      ],
+      "answer": 0,
+      "explain": "Bộ 氵 (thủy) luôn liên quan tới nước: 河 (hà), 海 (hải), 洗 (tẩy/rửa)."
+    },
+    {
+      "id": "p_hanzi_3",
+      "skill": "hanzi",
+      "lv": 6,
+      "prompt": "Âm Hán-Việt của chữ 「爱」 (tổng 10 nét) và chữ 「国」 là gì?",
+      "options": [
+        "Ái & Quốc",
+        "An & Gia",
+        "Ân & Đức",
+        "Ái & Dân"
+      ],
+      "answer": 0,
+      "explain": "爱 (ài) = Ái (yêu thương); 国 (guó) = Quốc (nước nhà)."
+    },
+    {
+      "id": "p_vocab_1",
+      "skill": "vocab",
+      "lv": 1,
+      "prompt": "Từ 「天气」 (tiānqì) mang nghĩa nào sau đây?",
+      "options": [
+        "thời tiết",
+        "thời gian",
+        "không khí",
+        "mùa xuân"
+      ],
+      "answer": 0,
+      "explain": "天气 (tiānqì · thiên khí) = thời tiết (HSK 1)."
+    },
+    {
+      "id": "p_vocab_2",
+      "skill": "vocab",
+      "lv": 3,
+      "prompt": "Chọn từ điền hợp lý: 我已经______去北京出差了，下个月才回来。",
+      "options": [
+        "决定 (juédìng · quyết định)",
+        "以为 (yǐwéi · tưởng rằng)",
+        "发现 (fāxiàn · phát hiện)",
+        "希望 (xīwàng · hy vọng)"
+      ],
+      "answer": 0,
+      "explain": "决定 (quyết định đi công tác Bắc Kinh, tháng sau mới về)."
+    },
+    {
+      "id": "p_vocab_3",
+      "skill": "vocab",
+      "lv": 5,
+      "prompt": "Trong văn cảnh HSK 5, từ 「尽管」 (jǐnguǎn) tương đương liên từ tiếng Việt nào?",
+      "options": [
+        "mặc dù / cho dù",
+        "bởi vì",
+        "chỉ cần",
+        "vì vậy"
+      ],
+      "answer": 0,
+      "explain": "尽管……，但是/还是…… = Mặc dù ..., nhưng/vẫn ..."
+    },
+    {
+      "id": "p_vocab_4",
+      "skill": "vocab",
+      "lv": 8,
+      "prompt": "Ở trình độ HSK 7–9, thành ngữ 「循序渐进」 (xúnxù jiànjìn) chỉ phương pháp học nào?",
+      "options": [
+        "Tuần tự từng bước một, chắc chắn tiến lên",
+        "Học nhồi nhét cấp tốc qua đêm",
+        "Học vẹt không cần hiểu bản chất",
+        "Bỏ qua nền tảng làm ngay đề khó"
+      ],
+      "answer": 0,
+      "explain": "循序渐进 (tuần tự tiệm tiến): đi đúng thứ tự từ gốc lên ngọn để tiến bộ bền vững."
+    },
+    {
+      "id": "p_gram_1",
+      "skill": "grammar",
+      "lv": 2,
+      "prompt": "Chọn câu đúng ngữ pháp dùng từ 「正在」 (đang diễn ra):",
+      "options": [
+        "我正在看书呢。",
+        "我把看书正在。",
+        "我看书了正在。",
+        "正在看我书。"
+      ],
+      "answer": 0,
+      "explain": "Cấu trúc: Chủ ngữ + 正在 + Động từ + Tân ngữ + (呢)."
+    },
+    {
+      "id": "p_gram_2",
+      "skill": "grammar",
+      "lv": 4,
+      "prompt": "Điền đúng câu chữ 「把」 (bǎ): 请你______桌子上的那本书拿给我。",
+      "options": [
+        "把",
+        "被",
+        "给",
+        "对"
+      ],
+      "answer": 0,
+      "explain": "Câu chữ 把 đưa tân ngữ xác định (桌子上的那本书) lên trước động từ tác động (拿给我)."
+    },
+    {
+      "id": "p_gram_3",
+      "skill": "grammar",
+      "lv": 7,
+      "prompt": "Hoàn thành cặp liên từ trang trọng HSK 7–9: ______半途而废，______再咬牙坚持一下。",
+      "options": [
+        "与其……不如……",
+        "哪怕……也……",
+        "既然……就……",
+        "除非……才……"
+      ],
+      "answer": 0,
+      "explain": "与其 A，不如 B (Thà bỏ giữa chừng thì không bằng cố thêm một chút nữa)."
+    },
+    {
+      "id": "p_read_1",
+      "skill": "read",
+      "lv": 4,
+      "prompt": "Đọc đoạn ngắn: 「每天花二十分钟大声朗读课文，坚持三个月后，你会发现自己的语感明显提高了。」 Ý chính của câu là gì?",
+      "options": [
+        "Đọc to 20 phút mỗi ngày trong 3 tháng sẽ cải thiện rõ cảm thụ ngôn ngữ.",
+        "Mỗi tuần chỉ cần đọc thầm 20 phút trước khi đi ngủ.",
+        "Nghe nhạc tiếng Trung 3 ngày là nói lưu loát ngay.",
+        "Không nên đọc thành tiếng vì dễ mệt."
+      ],
+      "answer": 0,
+      "explain": "每天二十分钟 (20 phút mỗi ngày) + 大声朗读 (đọc to) + 坚持三个月 (kiên trì 3 tháng) -> 语感明显提高."
+    },
+    {
+      "id": "p_read_2",
+      "skill": "read",
+      "lv": 8,
+      "prompt": "Dịch chuẩn câu học thuật HSK 7–9: 「语言学习不仅在于掌握词汇量，更在于在真实语境中灵活运用。」",
+      "options": [
+        "Việc học ngôn ngữ không chỉ nằm ở số lượng từ vựng mà quan trọng hơn là vận dụng linh hoạt trong ngữ cảnh thật.",
+        "Chỉ cần nhớ thật nhiều từ đơn là đủ để giao tiếp chuyên sâu mọi chủ đề.",
+        "Ngữ pháp quan trọng hơn từ vựng nhưng không cần luyện trong đời sống.",
+        "Học ngoại ngữ chỉ cần dịch từng chữ một từ từ điển."
+      ],
+      "answer": 0,
+      "explain": "不仅在于 A，更在于 B = không chỉ nằm ở A, mà quan trọng hơn ở B (vận dụng linh hoạt trong ngữ cảnh thực tế)."
+    }
+  ],
+  "splitPassages": [
+    {
+      "id": "hsk_read_1_2",
+      "level": "HSK 1–2 · Sơ cấp",
+      "lvNum": 2,
+      "title": "Kế hoạch cuối tuần của Tiểu Minh",
+      "subtitle": "Chia đôi màn hình · Chạm từng chữ tra Pinyin & Hán-Việt · Bấm xem dẫn chứng",
+      "sentences": [
+        {
+          "sid": "s1",
+          "zh": "今天是星期六，天气非常晴朗，一点儿也不冷。"
+        },
+        {
+          "sid": "s2",
+          "zh": "早上八点，小明跟妈妈一起去超市买水果和牛奶。"
+        },
+        {
+          "sid": "s3",
+          "zh": "下午两点，他坐公共汽车去图书馆学习汉语，复习了三十个生词。"
+        },
+        {
+          "sid": "s4",
+          "zh": "晚上七点回家后，他用手机听音频练习发音，十点半就睡觉了。"
+        }
+      ],
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "Thứ Bảy, Tiểu Minh đi siêu thị cùng ai vào lúc 8 giờ sáng?",
+          "options": [
+            "Đi cùng mẹ (妈妈)",
+            "Đi cùng thầy giáo",
+            "Đi một mình",
+            "Đi cùng bạn cùng lớp"
+          ],
+          "answer": 0,
+          "evidenceSid": "s2",
+          "explain": "Câu [2] ghi rõ: 小明跟妈妈一起去超市买水果和牛奶 (Tiểu Minh cùng mẹ đi siêu thị mua trái cây và sữa)."
+        },
+        {
+          "id": "q2",
+          "prompt": "Buổi chiều Tiểu Minh tới thư viện bằng phương tiện gì và làm gì?",
+          "options": [
+            "Đi xe đạp chơi thể thao",
+            "Đi xe buýt, học tiếng Trung & ôn 30 từ mới",
+            "Đi tàu điện ngầm mua sách",
+            "Đi bộ thăm bạn"
+          ],
+          "answer": 1,
+          "evidenceSid": "s3",
+          "explain": "Câu [3]: 坐公共汽车 (đi xe buýt) 去图书馆学习汉语，复习了三十个生词 (ôn 30 từ mới)."
+        },
+        {
+          "id": "q3",
+          "prompt": "Thời tiết hôm Thứ Bảy được mô tả ra sao?",
+          "options": [
+            "Trời mưa rất to",
+            "Nắng đẹp, không lạnh chút nào",
+            "Rất lạnh có tuyết",
+            "Gió lớn âm u"
+          ],
+          "answer": 1,
+          "evidenceSid": "s1",
+          "explain": "Câu [1]: 天气非常晴朗，一点儿也不冷 (Thời tiết cực kỳ quang đãng, không lạnh chút nào)."
+        }
+      ]
+    },
+    {
+      "id": "hsk_read_3_4",
+      "level": "HSK 3–4 · Trung cấp",
+      "lvNum": 4,
+      "title": "Bí quyết ghi nhớ chữ Hán bền vững",
+      "subtitle": "Phương pháp chiết tự bộ thủ + Sổ nhắc ôn SRS 1–3–7",
+      "sentences": [
+        {
+          "sid": "s1",
+          "zh": "很多刚开始学中文的朋友觉得汉字又多又难记，写完很快就忘了。"
+        },
+        {
+          "sid": "s2",
+          "zh": "其实，大部分汉字都是由常用的偏旁部首组合而成的，并不是乱画的线条。"
+        },
+        {
+          "sid": "s3",
+          "zh": "例如“明”字由太阳的“日”和月亮的“月”组成，合起来就表示光明和明白。"
+        },
+        {
+          "sid": "s4",
+          "zh": "只要按照正确的笔顺练习，再配合隔天复习的方法，你的记忆效率一定会提高。"
+        }
+      ],
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "Tác giả giải thích phần lớn chữ Hán được cấu tạo như thế nào?",
+          "options": [
+            "Vẽ ngẫu hứng các nét tùy ý",
+            "Ghép từ các thiên bàng & bộ thủ thông dụng",
+            "Chỉ dựa vào âm đọc Latin",
+            "Mượn hoàn toàn từ chữ Latin"
+          ],
+          "answer": 1,
+          "evidenceSid": "s2",
+          "explain": "Câu [2]: 大部分汉字都是由常用的偏旁部首组合而成的 (phần lớn được ghép từ thiên bàng/bộ thủ quen thuộc)."
+        },
+        {
+          "id": "q2",
+          "prompt": "Ví dụ chữ 「明」 trong đoạn văn mang logic ghép nghĩa nào?",
+          "options": [
+            "Nhật (日) + Nguyệt (月) cùng tỏa sáng",
+            "Sơn (山) + Thủy (水) tạo phong cảnh",
+            "Nhân (人) + Mộc (木) để nghỉ ngơi",
+            "Khẩu (口) + Điền (田) chỉ ruộng vườn"
+          ],
+          "answer": 0,
+          "evidenceSid": "s3",
+          "explain": "Câu [3] giải thích ghép 日 (mặt trời) và 月 (mặt trăng) thành 明 (quang minh, hiểu rõ)."
+        },
+        {
+          "id": "q3",
+          "prompt": "Để tăng hiệu quả ghi nhớ, câu cuối khuyên người học kết hợp 2 yếu tố nào?",
+          "options": [
+            "Viết đúng bút thuận + ôn tập ngắt quãng",
+            "Đọc thầm không viết bao giờ",
+            "Chỉ học thuộc mặt chữ phồn thể",
+            "Học 100 chữ một lúc không cần ôn lại"
+          ],
+          "answer": 0,
+          "evidenceSid": "s4",
+          "explain": "Câu [4]: 按照正确的笔顺练习 (luyện đúng bút thuận) + 隔天复习 (ôn lại cách ngày)."
+        }
+      ]
+    },
+    {
+      "id": "hsk_read_5_6",
+      "level": "HSK 5–6 · Cao trung cấp",
+      "lvNum": 6,
+      "title": "Thói quen đọc chậm trong thời đại video ngắn",
+      "subtitle": "Văn nghị luận xã hội · Tách từ thông minh 42.000 mục từ",
+      "sentences": [
+        {
+          "sid": "s1",
+          "zh": "在短视频盛行的今天，人们每天习惯用几十秒获取一条信息，注意力变得越来越分散。"
+        },
+        {
+          "sid": "s2",
+          "zh": "然而，真正能够培养深度思考能力的，往往是静下心来阅读完整文章的过程。"
+        },
+        {
+          "sid": "s3",
+          "zh": "虽然慢阅读在短期内看似耗时，但它能帮助大脑建立严密的逻辑框架。"
+        },
+        {
+          "sid": "s4",
+          "zh": "因此，每天留出半小时远离手机屏幕，坚持深度阅读，对个人成长格外重要。"
+        }
+      ],
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "Theo đoạn [1], video ngắn gây ra hệ quả gì đối với người xem hằng ngày?",
+          "options": [
+            "Tăng khả năng tập trung sâu",
+            "Khiến sự chú ý ngày càng bị phân tán",
+            "Giúp ghi nhớ kiến thức lâu gấp đôi",
+            "Loại bỏ nhu cầu đọc chữ"
+          ],
+          "answer": 1,
+          "evidenceSid": "s1",
+          "explain": "Câu [1]: 注意力变得越来越分散 (sự chú ý ngày càng phân tán)."
+        },
+        {
+          "id": "q2",
+          "prompt": "Dù đọc chậm tưởng tốn thời gian ngắn hạn, lợi ích thật sự được nêu ở câu [3] là gì?",
+          "options": [
+            "Giúp não bộ xây dựng khung tư duy logic chặt chẽ",
+            "Giúp lướt mạng xã hội nhanh hơn",
+            "Thay thế hoàn toàn việc nghe nói",
+            "Giảm lượng từ vựng phải học"
+          ],
+          "answer": 0,
+          "evidenceSid": "s3",
+          "explain": "Câu [3]: 帮助大脑建立严密的逻辑框架 (giúp não thiết lập khung logic chặt chẽ)."
+        }
+      ]
+    },
+    {
+      "id": "hsk_read_7_9",
+      "level": "HSK 7–9 · Cao cấp & Học thuật",
+      "lvNum": 7,
+      "title": "Chuyển đổi số và gìn giữ bản sắc văn hóa",
+      "subtitle": "Văn phong học thuật HSK 3.0 bậc cao + câu dịch Việt ↔ Trung",
+      "sentences": [
+        {
+          "sid": "s1",
+          "zh": "随着人工智能与数字化技术的飞速发展，传统文化遗产的保护迎来了前所未有的机遇。"
+        },
+        {
+          "sid": "s2",
+          "zh": "通过高精度三维建模与开源数据库，濒危古籍和民间工艺得以永久保存并面向公众免费开放。"
+        },
+        {
+          "sid": "s3",
+          "zh": "值得注意的是，技术只是手段而非目的，如何让年轻一代产生文化认同才是核心所在。"
+        }
+      ],
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "Cơ sở dữ liệu mở và dựng hình 3D độ nét cao giúp ích gì cho di sản ở câu [2]?",
+          "options": [
+            "Bảo tồn vĩnh viễn cổ thư, nghề truyền thống & mở miễn phí cho công chúng",
+            "Thương mại hóa toàn bộ bảo tàng với giá cao",
+            "Xóa bỏ sách giấy truyền thống hoàn toàn",
+            "Chỉ phục vụ nghiên cứu nội bộ không công khai"
+          ],
+          "answer": 0,
+          "evidenceSid": "s2",
+          "explain": "Câu [2]: 永久保存并面向公众免费开放 (lưu giữ vĩnh viễn và mở miễn phí cho công chúng)."
+        },
+        {
+          "id": "q2",
+          "prompt": "Câu [3] nhấn mạnh điều gì là 'trọng tâm cốt lõi' (核心所在)?",
+          "options": [
+            "Mua phần cứng đắt tiền nhất",
+            "Công nghệ là mục đích cuối cùng",
+            "Làm sao khơi gợi được sự đồng cảm, bản sắc văn hóa ở thế hệ trẻ",
+            "Hạn chế công chúng tiếp cận tư liệu cổ"
+          ],
+          "answer": 2,
+          "evidenceSid": "s3",
+          "explain": "Câu [3]: 技术只是手段而非目的 (công nghệ chỉ là phương tiện), 让年轻一代产生文化认同才是核心所在 (tạo sự gắn kết bản sắc nơi thế hệ trẻ mới là cốt lõi)."
+        }
+      ]
+    },
+    {
+      "id": "hsk_read_0",
+      "level": "HSK 0 · Khởi đầu",
+      "lvNum": 1,
+      "title": "Buổi sáng đầu tiên làm quen tiếng Trung",
+      "subtitle": "Chia đôi màn hình · Chạm từng chữ tra Pinyin & Hán-Việt · Bấm xem dẫn chứng",
+      "sentences": [
+        {
+          "sid": "s1",
+          "zh": "你好！我叫小兰，我是越南人。"
+        },
+        {
+          "sid": "s2",
+          "zh": "今天早上我喝一杯茶，然后读五个汉字。"
+        },
+        {
+          "sid": "s3",
+          "zh": "我的老师姓王，他每天教我们说汉语。"
+        },
+        {
+          "sid": "s4",
+          "zh": "我觉得拼音很有意思，也不太难。"
+        }
+      ],
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "Nhân vật tôi tên là gì và là người nước nào?",
+          "options": [
+            "Tiểu Lan, người Việt Nam",
+            "Tiểu Minh, người Trung Quốc",
+            "Thầy Vương, người Việt Nam",
+            "Tiểu Lan, người Nhật Bản"
+          ],
+          "answer": 0,
+          "evidenceSid": "s1",
+          "explain": "Câu [1]: 我叫小兰，我是越南人 (Tôi tên Tiểu Lan, tôi là người Việt Nam)."
+        },
+        {
+          "id": "q2",
+          "prompt": "Buổi sáng nay Tiểu Lan làm gì trước khi đọc 5 chữ Hán?",
+          "options": [
+            "Ăn một bát phở",
+            "Uống một tách trà",
+            "Đi xe buýt",
+            "Ngủ dậy muộn"
+          ],
+          "answer": 1,
+          "evidenceSid": "s2",
+          "explain": "Câu [2]: 今天早上我喝一杯茶，然后读五个汉字 (Sáng nay tôi uống một tách trà, sau đó đọc 5 chữ Hán)."
+        },
+        {
+          "id": "q3",
+          "prompt": "Tiểu Lan cảm thấy Pinyin thế nào?",
+          "options": [
+            "Rất chán và quá khó",
+            "Rất thú vị và không quá khó",
+            "Không cần học",
+            "Khó hơn viết chữ"
+          ],
+          "answer": 1,
+          "evidenceSid": "s4",
+          "explain": "Câu [4]: 我觉得拼音很有意思，也不太难 (Tôi thấy Pinyin rất thú vị, cũng không quá khó)."
+        }
+      ]
+    },
+    {
+      "id": "hsk_read_2",
+      "level": "HSK 2 · Sơ cấp nâng cao",
+      "lvNum": 2,
+      "title": "Chuyến đi hiệu sách chiều Chủ nhật",
+      "subtitle": "Chia đôi màn hình · Chạm từng chữ tra Pinyin & Hán-Việt · Bấm xem dẫn chứng",
+      "sentences": [
+        {
+          "sid": "s1",
+          "zh": "上个星期天下午，我和弟弟去市中心的书店买词典。"
+        },
+        {
+          "sid": "s2",
+          "zh": "外面的天气有点儿阴，但是书店里又安静又舒服。"
+        },
+        {
+          "sid": "s3",
+          "zh": "弟弟买了一本画报，我挑了一本带拼音的中文故事书。"
+        },
+        {
+          "sid": "s4",
+          "zh": "回家的路上我们买了两个面包，花了二十五块钱。"
+        }
+      ],
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "Hai chị em đi hiệu sách ở đâu vào chiều Chủ nhật trước?",
+          "options": [
+            "Ở gần trường học",
+            "Ở trung tâm thành phố (市中心)",
+            "Ở cạnh ga tàu",
+            "Ở trong công viên"
+          ],
+          "answer": 1,
+          "evidenceSid": "s1",
+          "explain": "Câu [1]: 去市中心的书店买词典 (Đi hiệu sách ở trung tâm thành phố mua từ điển)."
+        },
+        {
+          "id": "q2",
+          "prompt": "Ai mua truyện tiếng Trung có kèm Pinyin?",
+          "options": [
+            "Em trai mua",
+            "Người kể chuyện (我) mua",
+            "Cả hai không mua",
+            "Mẹ mua hộ"
+          ],
+          "answer": 1,
+          "evidenceSid": "s3",
+          "explain": "Câu [3]: 我挑了一本带拼音的中文故事书 (Tôi chọn một cuốn truyện tiếng Trung có Pinyin)."
+        },
+        {
+          "id": "q3",
+          "prompt": "Trên đường về họ mua gì và hết bao nhiêu tiền?",
+          "options": [
+            "Hai chai nước, 15 tệ",
+            "Hai cái bánh mì, 25 tệ",
+            "Ba quyển vở, 20 tệ",
+            "Một túi táo, 30 tệ"
+          ],
+          "answer": 1,
+          "evidenceSid": "s4",
+          "explain": "Câu [4]: 买了两个面包，花了二十五块钱 (Mua 2 cái bánh mì, hết 25 tệ)."
+        }
+      ]
+    },
+    {
+      "id": "hsk_read_3",
+      "level": "HSK 3 · Sơ-Trung cấp",
+      "lvNum": 3,
+      "title": "Thói quen chạy bộ ở công viên buổi sáng",
+      "subtitle": "Chia đôi màn hình · Chạm từng chữ tra Pinyin & Hán-Việt · Bấm xem dẫn chứng",
+      "sentences": [
+        {
+          "sid": "s1",
+          "zh": "为了提高身体素质，张华决定每天早上六点半起床去公园跑步。"
+        },
+        {
+          "sid": "s2",
+          "zh": "刚开始的一周他总是觉得很累，甚至想过放弃。"
+        },
+        {
+          "sid": "s3",
+          "zh": "后来，他在公园认识了几位喜欢运动的新朋友，大家互相鼓励。"
+        },
+        {
+          "sid": "s4",
+          "zh": "坚持了三个月以后，张华不仅精神更好了，工作效率也提高了。"
+        }
+      ],
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "Trương Hoa dậy lúc mấy giờ để đi chạy bộ ở công viên?",
+          "options": [
+            "5 giờ sáng",
+            "6 giờ rưỡi sáng",
+            "7 giờ tối",
+            "8 giờ sáng"
+          ],
+          "answer": 1,
+          "evidenceSid": "s1",
+          "explain": "Câu [1]: 每天早上六点半起床去公园跑步 (6h30 mỗi sáng)."
+        },
+        {
+          "id": "q2",
+          "prompt": "Điều gì giúp Trương Hoa không bỏ cuộc sau tuần đầu tiên mệt mỏi?",
+          "options": [
+            "Quen vài người bạn mới thích thể thao và động viên nhau",
+            "Mua giày chạy đắt tiền",
+            "Được công ty thưởng tiền",
+            "Nghe nhạc khi ngủ"
+          ],
+          "answer": 0,
+          "evidenceSid": "s3",
+          "explain": "Câu [3]: 认识了几位喜欢运动的新朋友，大家互相鼓励."
+        },
+        {
+          "id": "q3",
+          "prompt": "Sau 3 tháng kiên trì, Trương Hoa nhận được kết quả gì?",
+          "options": [
+            "Tinh thần tốt hơn và hiệu suất công việc tăng lên",
+            "Chuyển sang bơi lội",
+            "Nghỉ làm ở công ty",
+            "Ngủ ít đi"
+          ],
+          "answer": 0,
+          "evidenceSid": "s4",
+          "explain": "Câu [4]: 不仅精神更好了，工作效率也提高了."
+        }
+      ]
+    },
+    {
+      "id": "hsk_read_5",
+      "level": "HSK 5 · Cao trung cấp",
+      "lvNum": 5,
+      "title": "Nghệ thuật lắng nghe trong giao tiếp hiện đại",
+      "subtitle": "Chia đôi màn hình · Chạm từng chữ tra Pinyin & Hán-Việt · Bấm xem dẫn chứng",
+      "sentences": [
+        {
+          "sid": "s1",
+          "zh": "在快节奏的社会里，人们往往急于表达自己的观点，却忽略了倾听的重要性。"
+        },
+        {
+          "sid": "s2",
+          "zh": "真正的倾听并不仅仅是保持沉默，而是用心理解对方话语背后的情绪与需求。"
+        },
+        {
+          "sid": "s3",
+          "zh": "当一个人感到自己被充分理解时，双方的信任感就会自然地建立起来。"
+        },
+        {
+          "sid": "s4",
+          "zh": "因此，学会耐心倾听往往比单纯追求口才更能改善人际关系。"
+        }
+      ],
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "Trong xã hội nhịp sống nhanh, con người thường bỏ qua điều gì?",
+          "options": [
+            "Tầm quan trọng của việc lắng nghe (倾听)",
+            "Cách viết email nhanh",
+            "Việc ăn uống đúng giờ",
+            "Kỹ năng thuyết trình"
+          ],
+          "answer": 0,
+          "evidenceSid": "s1",
+          "explain": "Câu [1]: 人们往往急于表达自己的观点，却忽略了倾听的重要性."
+        },
+        {
+          "id": "q2",
+          "prompt": "Lắng nghe thực sự khác với chỉ giữ im lặng ở điểm nào?",
+          "options": [
+            "Nói chen vào để hỏi liên tục",
+            "Dùng tâm để thấu hiểu cảm xúc và nhu cầu sau lời nói của đối phương",
+            "Ghi chép lại mọi từ",
+            "Đồng ý với mọi ý kiến"
+          ],
+          "answer": 1,
+          "evidenceSid": "s2",
+          "explain": "Câu [2]: 用心理解对方话语背后的情绪与需求."
+        },
+        {
+          "id": "q3",
+          "prompt": "Tác giả kết luận điều gì cải thiện quan hệ giữa người với người tốt hơn tài ăn nói đơn thuần?",
+          "options": [
+            "Học cách kiên nhẫn lắng nghe",
+            "Tranh luận gay gắt",
+            "Hạn chế gặp mặt",
+            "Chỉ nhắn tin văn bản"
+          ],
+          "answer": 0,
+          "evidenceSid": "s4",
+          "explain": "Câu [4]: 学会耐心倾听往往比单纯追求口才更能改善人际关系."
+        }
+      ]
+    },
+    {
+      "id": "hsk_read_6",
+      "level": "HSK 6 · Cao cấp",
+      "lvNum": 6,
+      "title": "Kinh tế tuần hoàn và trách nhiệm tiêu dùng",
+      "subtitle": "Chia đôi màn hình · Chạm từng chữ tra Pinyin & Hán-Việt · Bấm xem dẫn chứng",
+      "sentences": [
+        {
+          "sid": "s1",
+          "zh": "长期以来，“生产—使用—丢弃”的线性经济模式给全球生态环境带来了沉重负担。"
+        },
+        {
+          "sid": "s2",
+          "zh": "循环经济则倡导通过再设计、维修与回收，尽可能延长每一件产品的生命周期。"
+        },
+        {
+          "sid": "s3",
+          "zh": "这一转型不仅要求企业改进工艺，也需要消费者反思盲目追逐新品的习惯。"
+        },
+        {
+          "sid": "s4",
+          "zh": "当绿色理念真正融入日常选择时，可持续发展才能从口号转化为现实。"
+        }
+      ],
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "Mô hình kinh tế tuyến tính truyền thống gây hệ quả gì?",
+          "options": [
+            "Giảm giá hàng hóa quá nhanh",
+            "Tạo gánh nặng lớn cho môi trường sinh thái toàn cầu",
+            "Làm thiếu nhân công",
+            "Tăng tuổi thọ sản phẩm"
+          ],
+          "answer": 1,
+          "evidenceSid": "s1",
+          "explain": "Câu [1]: 给全球生态环境带来了沉重负担."
+        },
+        {
+          "id": "q2",
+          "prompt": "Kinh tế tuần hoàn kéo dài vòng đời sản phẩm bằng cách nào?",
+          "options": [
+            "Tái thiết kế, sửa chữa và tái chế",
+            "Tăng cường quảng cáo",
+            "Sản xuất nhiều bao bì hơn",
+            "Bán giảm giá cuối năm"
+          ],
+          "answer": 0,
+          "evidenceSid": "s2",
+          "explain": "Câu [2]: 通过再设计、维修与回收，尽可能延长每一件产品的生命周期."
+        },
+        {
+          "id": "q3",
+          "prompt": "Quá trình chuyển đổi này đòi hỏi sự thay đổi từ những phía nào?",
+          "options": [
+            "Chỉ chính phủ",
+            "Cả doanh nghiệp cải tiến quy trình và người tiêu dùng nhìn lại thói quen chạy theo đồ mới",
+            "Chỉ các nhà máy tái chế",
+            "Không cần thay đổi thói quen"
+          ],
+          "answer": 1,
+          "evidenceSid": "s3",
+          "explain": "Câu [3]: 不仅要求企业改进工艺，也需要消费者反思盲目追逐新品的习惯."
+        }
+      ]
+    },
+    {
+      "id": "hsk_read_9",
+      "level": "HSK 9 · Học thuật & Tổng hợp",
+      "lvNum": 7,
+      "title": "Ngôn ngữ học tri nhận và ẩn dụ không gian",
+      "subtitle": "Chia đôi màn hình · Chạm từng chữ tra Pinyin & Hán-Việt · Bấm xem dẫn chứng",
+      "sentences": [
+        {
+          "sid": "s1",
+          "zh": "认知语言学认为，人类往往借助具体的空间概念来理解和构建抽象的时间维度。"
+        },
+        {
+          "sid": "s2",
+          "zh": "汉语中诸如“前天”“后天”“上个月”“下周”等表达，正是空间隐喻映射于时间的典型例证。"
+        },
+        {
+          "sid": "s3",
+          "zh": "有趣的是，不同文化在时间轴的朝向认知上存在微妙差异，反映出民族思维的独特理据。"
+        },
+        {
+          "sid": "s4",
+          "zh": "深入探究此类隐喻机制，有助于外语学习者摆脱母语负迁移，真正把握目的语的认知框架。"
+        }
+      ],
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "Theo ngôn ngữ học tri nhận, con người dùng khái niệm nào để hiểu chiều thời gian trừu tượng?",
+          "options": [
+            "Khái niệm không gian cụ thể",
+            "Công thức toán học thuần túy",
+            "Âm nhạc cổ điển",
+            "Màu sắc hội họa"
+          ],
+          "answer": 0,
+          "evidenceSid": "s1",
+          "explain": "Câu [1]: 借助具体的空间概念来理解和构建抽象的时间维度."
+        },
+        {
+          "id": "q2",
+          "prompt": "Các từ “前天”, “后天”, “上个月”, “下周” minh họa cho cơ chế gì?",
+          "options": [
+            "Ẩn dụ không gian ánh xạ vào thời gian",
+            "Lỗi dịch thuật cổ đại",
+            "Hiện tượng đồng âm khác nghĩa",
+            "Sự biến đổi thanh điệu"
+          ],
+          "answer": 0,
+          "evidenceSid": "s2",
+          "explain": "Câu [2]: 正是空间隐喻映射于时间的典型例证."
+        },
+        {
+          "id": "q3",
+          "prompt": "Nghiên cứu cơ chế ẩn dụ này giúp ích gì cho người học ngoại ngữ?",
+          "options": [
+            "Thuộc nhanh bảng chữ cái",
+            "Thoát khỏi chuyển di tiêu cực của tiếng mẹ đẻ và nắm khung tri nhận ngôn ngữ đích",
+            "Không cần học ngữ pháp",
+            "Viết chữ đẹp hơn"
+          ],
+          "answer": 1,
+          "evidenceSid": "s4",
+          "explain": "Câu [4]: 摆脱母语负迁移，真正把握目的语的认知框架."
+        }
+      ]
+    },
+    {
+      "id": "hsk_read_ext_11",
+      "level": "HSK 1 · Sơ cấp",
+      "lvNum": 1,
+      "title": "Một ngày đi học của Tiểu Lan",
+      "sentences": [
+        {
+          "sid": "s1",
+          "zh": "小兰今年二十岁，是河内大学的学生。"
+        },
+        {
+          "sid": "s2",
+          "zh": "她每天早上七点半坐公共汽车去学校。"
+        },
+        {
+          "sid": "s3",
+          "zh": "上午她上两节汉语课，中午在学校食堂吃午饭。"
+        },
+        {
+          "sid": "s4",
+          "zh": "下午四点放学后，她去书店买了一本新词典。"
+        }
+      ],
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "Tiểu Lan đi học bằng phương tiện gì?",
+          "options": [
+            "Xe buýt",
+            "Xe đạp",
+            "Đi bộ",
+            "Tàu điện"
+          ],
+          "answer": 0,
+          "evidenceSid": "s2",
+          "explain": "Câu [2]: 坐公共汽车去学校."
+        },
+        {
+          "id": "q2",
+          "prompt": "Buổi sáng Tiểu Lan học mấy tiết tiếng Hán?",
+          "options": [
+            "1 tiết",
+            "2 tiết",
+            "3 tiết",
+            "4 tiết"
+          ],
+          "answer": 1,
+          "evidenceSid": "s3",
+          "explain": "Câu [3]: 上午她上两节汉语课."
+        },
+        {
+          "id": "q3",
+          "prompt": "Sau khi tan học lúc 4 giờ chiều, cô ấy mua gì ở hiệu sách?",
+          "options": [
+            "Bút viết",
+            "Từ điển mới",
+            "Vở ghi",
+            "Báo"
+          ],
+          "answer": 1,
+          "evidenceSid": "s4",
+          "explain": "Câu [4]: 去书店买了一本新词典."
+        }
+      ]
+    },
+    {
+      "id": "hsk_read_ext_12",
+      "level": "HSK 1 · Sơ cấp",
+      "lvNum": 1,
+      "title": "Bữa tối ấm áp cuối tuần",
+      "sentences": [
+        {
+          "sid": "s1",
+          "zh": "今天星期天，爸爸妈妈都不去上班。"
+        },
+        {
+          "sid": "s2",
+          "zh": "上午妈妈去水果店买了苹果和西瓜。"
+        },
+        {
+          "sid": "s3",
+          "zh": "爸爸在厨房做鱼和青菜，味道非常好。"
+        },
+        {
+          "sid": "s4",
+          "zh": "晚上六点，我们一家四口人一起吃晚饭，非常高兴。"
+        }
+      ],
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "Vì sao hôm nay bố mẹ không đi làm?",
+          "options": [
+            "Vì hôm nay là Chủ Nhật",
+            "Vì trời mưa",
+            "Vì bị ốm",
+            "Vì đang du lịch"
+          ],
+          "answer": 0,
+          "evidenceSid": "s1",
+          "explain": "Câu [1]: 今天星期天，爸爸妈妈都不去上班."
+        },
+        {
+          "id": "q2",
+          "prompt": "Mẹ đã mua những gì ở cửa hàng trái cây?",
+          "options": [
+            "Cam và chuối",
+            "Táo và dưa hấu",
+            "Nho và lê",
+            "Xoài và cam"
+          ],
+          "answer": 1,
+          "evidenceSid": "s2",
+          "explain": "Câu [2]: 买了苹果和西瓜."
+        },
+        {
+          "id": "q3",
+          "prompt": "Gia đình họ có mấy người cùng ăn tối?",
+          "options": [
+            "3 người",
+            "4 người",
+            "5 người",
+            "6 người"
+          ],
+          "answer": 1,
+          "evidenceSid": "s4",
+          "explain": "Câu [4]: 我们一家四口人一起吃晚饭."
+        }
+      ]
+    },
+    {
+      "id": "hsk_read_ext_13",
+      "level": "HSK 2 · Sơ cấp",
+      "lvNum": 2,
+      "title": "Chuyển nhà gần ga tàu điện ngầm",
+      "sentences": [
+        {
+          "sid": "s1",
+          "zh": "上个月，小华从旧公寓搬到了地铁站旁边的新小区。"
+        },
+        {
+          "sid": "s2",
+          "zh": "虽然新房子比以前小了一点儿，但是周围环境非常安静。"
+        },
+        {
+          "sid": "s3",
+          "zh": "现在他每天坐地铁上班只需要十五分钟，省了很多时间。"
+        },
+        {
+          "sid": "s4",
+          "zh": "周末的时候，他还可以去楼下的公园跑步锻炼身体。"
+        }
+      ],
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "Khu nhà mới của Tiểu Hoa có điểm gì hơn chỗ cũ?",
+          "options": [
+            "Rộng hơn nhiều",
+            "Yên tĩnh và gần ga tàu điện ngầm",
+            "Có hồ bơi",
+            "Miễn phí tiền thuê"
+          ],
+          "answer": 1,
+          "evidenceSid": "s2",
+          "explain": "Câu [2]: 周围环境非常安静; Câu [1]: 地铁站旁边."
+        },
+        {
+          "id": "q2",
+          "prompt": "Hiện tại anh ấy đi làm bằng tàu điện ngầm mất bao lâu?",
+          "options": [
+            "15 phút",
+            "30 phút",
+            "45 phút",
+            "1 tiếng"
+          ],
+          "answer": 0,
+          "evidenceSid": "s3",
+          "explain": "Câu [3]: 坐地铁上班只需要十五分钟."
+        },
+        {
+          "id": "q3",
+          "prompt": "Cuối tuần anh ấy thường làm gì ở công viên dưới lầu?",
+          "options": [
+            "Đọc báo",
+            "Chạy bộ rèn luyện sức khỏe",
+            "Chụp ảnh",
+            "Câu cá"
+          ],
+          "answer": 1,
+          "evidenceSid": "s4",
+          "explain": "Câu [4]: 去楼下的公园跑步锻炼身体."
+        }
+      ]
+    },
+    {
+      "id": "hsk_read_ext_14",
+      "level": "HSK 2 · Sơ cấp",
+      "lvNum": 2,
+      "title": "Thói quen đọc sách trước khi ngủ",
+      "sentences": [
+        {
+          "sid": "s1",
+          "zh": "以前，小李每天晚上睡前都要看两个小时手机。"
+        },
+        {
+          "sid": "s2",
+          "zh": "结果他常常睡得很晚，第二天上课总是觉得很累。"
+        },
+        {
+          "sid": "s3",
+          "zh": "后来，医生建议他睡前半小时把手机放到客厅。"
+        },
+        {
+          "sid": "s4",
+          "zh": "现在他睡前只看二十分钟纸质书，睡眠质量好多了。"
+        }
+      ],
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "Trước đây Tiểu Lý làm gì mỗi tối trước khi ngủ?",
+          "options": [
+            "Đọc sách 2 tiếng",
+            "Xem điện thoại 2 tiếng",
+            "Chạy bộ",
+            "Nghe nhạc"
+          ],
+          "answer": 1,
+          "evidenceSid": "s1",
+          "explain": "Câu [1]: 睡前都要看两个小时手机."
+        },
+        {
+          "id": "q2",
+          "prompt": "Bác sĩ khuyên anh ấy để điện thoại ở đâu trước khi ngủ?",
+          "options": [
+            "Trên bàn học",
+            "Ở phòng khách",
+            "Trong cặp",
+            "Ở bếp"
+          ],
+          "answer": 1,
+          "evidenceSid": "s3",
+          "explain": "Câu [3]: 把手机放到客厅."
+        },
+        {
+          "id": "q3",
+          "prompt": "Sau khi đổi sang đọc sách giấy 20 phút, giấc ngủ của anh ấy ra sao?",
+          "options": [
+            "Tốt hơn nhiều",
+            "Vẫn khó ngủ",
+            "Ngủ ít hơn",
+            "Không thay đổi"
+          ],
+          "answer": 0,
+          "evidenceSid": "s4",
+          "explain": "Câu [4]: 睡眠质量好多了."
+        }
+      ]
+    },
+    {
+      "id": "hsk_read_ext_15",
+      "level": "HSK 3 · Trung cấp",
+      "lvNum": 3,
+      "title": "Trải nghiệm mua sắm tại chợ nông sản",
+      "sentences": [
+        {
+          "sid": "s1",
+          "zh": "周末的早市热闹极了，摆满了刚从农村运来的新鲜蔬菜。"
+        },
+        {
+          "sid": "s2",
+          "zh": "这里的菜不仅价格比超市便宜，而且种类也特别丰富。"
+        },
+        {
+          "sid": "s3",
+          "zh": "张阿姨挑了两斤西红柿和一捆青菜，一共才花了八块钱。"
+        },
+        {
+          "sid": "s4",
+          "zh": "她还顺便和摊主聊起做法，学到了两道简单又营养的家常菜。"
+        }
+      ],
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "Rau ở chợ sớm cuối tuần có hai ưu điểm gì so với siêu thị?",
+          "options": [
+            "Rẻ hơn và đa dạng chủng loại",
+            "Đóng gói sang trọng hơn",
+            "Mở cửa cả đêm",
+            "Giao hàng tận nhà"
+          ],
+          "answer": 0,
+          "evidenceSid": "s2",
+          "explain": "Câu [2]: 不仅价格比超市便宜，而且种类也特别丰富."
+        },
+        {
+          "id": "q2",
+          "prompt": "Cô Trương đã mua hết tổng cộng bao nhiêu tiền?",
+          "options": [
+            "5 tệ",
+            "8 tệ",
+            "12 tệ",
+            "20 tệ"
+          ],
+          "answer": 1,
+          "evidenceSid": "s3",
+          "explain": "Câu [3]: 一共才花了八块钱."
+        },
+        {
+          "id": "q3",
+          "prompt": "Ngoài mua rau, cô Trương còn học được gì từ người bán hàng?",
+          "options": [
+            "Cách trồng rau",
+            "Hai món ăn gia đình đơn giản giàu dinh dưỡng",
+            "Cách mặc cả",
+            "Tiếng địa phương"
+          ],
+          "answer": 1,
+          "evidenceSid": "s4",
+          "explain": "Câu [4]: 学到了两道简单又营养的家常菜."
+        }
+      ]
+    },
+    {
+      "id": "hsk_read_ext_16",
+      "level": "HSK 3 · Trung cấp",
+      "lvNum": 3,
+      "title": "Chuyến tàu cao tốc đầu tiên",
+      "sentences": [
+        {
+          "sid": "s1",
+          "zh": "今年国庆节，我第一次坐高铁从北京去上海旅游。"
+        },
+        {
+          "sid": "s2",
+          "zh": "以前坐普通火车需要十几个小时，现在坐高铁不到五个小时就到了。"
+        },
+        {
+          "sid": "s3",
+          "zh": "车厢里既宽敞又整洁，还可以免费连接无线网络看资料。"
+        },
+        {
+          "sid": "s4",
+          "zh": "看着窗外飞速后退的风景，我真切感受到了科技带来的便利。"
+        }
+      ],
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "Tác giả đi tàu cao tốc từ Bắc Kinh đến Thượng Hải mất bao lâu?",
+          "options": [
+            "Hơn 10 tiếng",
+            "Chưa đầy 5 tiếng",
+            "8 tiếng",
+            "2 tiếng"
+          ],
+          "answer": 1,
+          "evidenceSid": "s2",
+          "explain": "Câu [2]: 不到五个小时就到了."
+        },
+        {
+          "id": "q2",
+          "prompt": "Trên khoang tàu cao tốc có tiện ích gì được nhắc tới?",
+          "options": [
+            "Rộng rãi, sạch sẽ và có Wi-Fi miễn phí",
+            "Có rạp chiếu phim",
+            "Có bể bơi",
+            "Phát bữa trưa miễn phí"
+          ],
+          "answer": 0,
+          "evidenceSid": "s3",
+          "explain": "Câu [3]: 既宽敞又整洁，还可以免费连接无线网络."
+        },
+        {
+          "id": "q3",
+          "prompt": "Tác giả cảm nhận được điều gì qua chuyến đi?",
+          "options": [
+            "Sự tiện lợi mà công nghệ mang lại",
+            "Giá vé quá cao",
+            "Tàu chạy hơi rung",
+            "Đông đúc chật chội"
+          ],
+          "answer": 0,
+          "evidenceSid": "s4",
+          "explain": "Câu [4]: 真切感受到了科技带来的便利."
+        }
+      ]
+    },
+    {
+      "id": "hsk_read_ext_17",
+      "level": "HSK 4 · Trung cấp",
+      "lvNum": 4,
+      "title": "Quản lý thời gian bằng phương pháp Pomodoro",
+      "sentences": [
+        {
+          "sid": "s1",
+          "zh": "很多年轻人工作时容易被手机通知打断，导致注意力难以集中。"
+        },
+        {
+          "sid": "s2",
+          "zh": "番茄工作法建议每专注工作二十五分钟，就起身休息五分钟。"
+        },
+        {
+          "sid": "s3",
+          "zh": "在这二十五分钟里，最好关闭不必要的消息提醒，只处理一件事。"
+        },
+        {
+          "sid": "s4",
+          "zh": "实践证明，这种有张有弛的节奏能显著提高学习和工作效率。"
+        }
+      ],
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "Nguyên nhân phổ biến khiến người trẻ khó tập trung là gì?",
+          "options": [
+            "Dễ bị thông báo điện thoại làm gián đoạn",
+            "Thiếu ánh sáng",
+            "Bàn làm việc nhỏ",
+            "Ngủ quá nhiều"
+          ],
+          "answer": 0,
+          "evidenceSid": "s1",
+          "explain": "Câu [1]: 容易被手机通知打断，导致注意力难以集中."
+        },
+        {
+          "id": "q2",
+          "prompt": "Theo phương pháp Pomodoro, chu kỳ làm việc và nghỉ ngơi là bao nhiêu?",
+          "options": [
+            "25 phút tập trung, 5 phút nghỉ",
+            "60 phút làm, 30 phút nghỉ",
+            "10 phút làm, 10 phút nghỉ",
+            "45 phút làm, 15 phút nghỉ"
+          ],
+          "answer": 0,
+          "evidenceSid": "s2",
+          "explain": "Câu [2]: 专注工作二十五分钟，就起身休息五分钟."
+        },
+        {
+          "id": "q3",
+          "prompt": "Trong 25 phút tập trung nên làm gì để đạt hiệu quả?",
+          "options": [
+            "Tắt thông báo không cần thiết và chỉ xử lý 1 việc",
+            "Kiểm tra email liên tục",
+            "Nghe nhạc lớn",
+            "Làm cùng lúc 4 việc"
+          ],
+          "answer": 0,
+          "evidenceSid": "s3",
+          "explain": "Câu [3]: 关闭不必要的消息提醒，只处理一件事."
+        }
+      ]
+    },
+    {
+      "id": "hsk_read_ext_18",
+      "level": "HSK 4 · Trung cấp",
+      "lvNum": 4,
+      "title": "Giá trị của việc ghi chép bằng tay",
+      "sentences": [
+        {
+          "sid": "s1",
+          "zh": "尽管电脑打字速度很快，但越来越多研究表明手写笔记更有助于长期记忆。"
+        },
+        {
+          "sid": "s2",
+          "zh": "因为手写速度较慢，大脑不得不先提炼关键信息，而不是机械照抄。"
+        },
+        {
+          "sid": "s3",
+          "zh": "在用笔勾画思维导图的过程中，知识点之间的逻辑联系也会更加清晰。"
+        },
+        {
+          "sid": "s4",
+          "zh": "因此，备考阶段不妨把电子整理和手写复盘结合起来使用。"
+        }
+      ],
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "Vì sao viết tay giúp nhớ lâu hơn gõ máy tính?",
+          "options": [
+            "Vì viết chậm hơn nên não buộc phải chắt lọc ý chính",
+            "Vì giấy trắng dễ nhìn",
+            "Vì bút đẹp hơn bàn phím",
+            "Vì gõ máy dễ mất điện"
+          ],
+          "answer": 0,
+          "evidenceSid": "s2",
+          "explain": "Câu [2]: 大脑不得不先提炼关键信息，而不是机械照抄."
+        },
+        {
+          "id": "q2",
+          "prompt": "Việc vẽ sơ đồ tư duy bằng tay mang lại lợi ích gì?",
+          "options": [
+            "Làm rõ liên kết logic giữa các điểm kiến thức",
+            "Tiết kiệm giấy",
+            "Viết nhanh hơn máy",
+            "Thay thế sách giáo khoa"
+          ],
+          "answer": 0,
+          "evidenceSid": "s3",
+          "explain": "Câu [3]: 知识点之间的逻辑联系也会更加清晰."
+        },
+        {
+          "id": "q3",
+          "prompt": "Tác giả khuyên nên kết hợp gì khi ôn thi?",
+          "options": [
+            "Hệ thống điện tử và ôn tập viết tay",
+            "Chỉ học thuộc bằng tai",
+            "Không cần ghi chép",
+            "Chỉ chép lại nguyên văn"
+          ],
+          "answer": 0,
+          "evidenceSid": "s4",
+          "explain": "Câu [4]: 把电子整理和手写复盘结合起来使用."
+        }
+      ]
+    },
+    {
+      "id": "hsk_read_ext_19",
+      "level": "HSK 4 · Trung cấp",
+      "lvNum": 4,
+      "title": "Du lịch xanh và bảo vệ điểm đến",
+      "sentences": [
+        {
+          "sid": "s1",
+          "zh": "近年来，生态旅游逐渐受到追求深度体验的游客青睐。"
+        },
+        {
+          "sid": "s2",
+          "zh": "与走马观花式的打卡不同，生态旅游强调尊重当地自然环境与民俗文化。"
+        },
+        {
+          "sid": "s3",
+          "zh": "许多景区鼓励游客自带水杯、减少一次性塑料制品的使用。"
+        },
+        {
+          "sid": "s4",
+          "zh": "只有当游客与居民共同守护家园，风景名胜才能长久保持原本的魅力。"
+        }
+      ],
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "Du lịch sinh thái khác với kiểu 'cưỡi ngựa xem hoa check-in' ở điểm nào?",
+          "options": [
+            "Nhấn mạnh tôn trọng môi trường tự nhiên và văn hóa bản địa",
+            "Chi phí đắt gấp mười lần",
+            "Chỉ đi bằng máy bay",
+            "Không cho chụp ảnh"
+          ],
+          "answer": 0,
+          "evidenceSid": "s2",
+          "explain": "Câu [2]: 强调尊重当地自然环境与民俗文化."
+        },
+        {
+          "id": "q2",
+          "prompt": "Nhiều khu danh thắng khuyến khích du khách làm gì?",
+          "options": [
+            "Tự mang bình nước, giảm đồ nhựa dùng một lần",
+            "Mua thật nhiều đồ lưu niệm",
+            "Cắm trại tự do",
+            "Hái hoa làm kỷ niệm"
+          ],
+          "answer": 0,
+          "evidenceSid": "s3",
+          "explain": "Câu [3]: 鼓励游客自带水杯、减少一次性塑料制品的使用."
+        },
+        {
+          "id": "q3",
+          "prompt": "Điều kiện để danh thắng giữ được sức hút lâu dài là gì?",
+          "options": [
+            "Du khách và người dân cùng chung tay bảo vệ",
+            "Xây thêm thật nhiều khách sạn cao tầng",
+            "Đóng cửa hoàn toàn",
+            "Mở thêm đường cao tốc xuyên rừng"
+          ],
+          "answer": 0,
+          "evidenceSid": "s4",
+          "explain": "Câu [4]: 当游客与居民共同守护家园."
+        }
+      ]
+    },
+    {
+      "id": "hsk_read_ext_20",
+      "level": "HSK 5 · Cao trung cấp",
+      "lvNum": 5,
+      "title": "Kinh tế tuần hoàn trong đời sống đô thị",
+      "sentences": [
+        {
+          "sid": "s1",
+          "zh": "面对资源消耗与垃圾激增的双重压力，循环经济理念正从工业领域走向日常社区。"
+        },
+        {
+          "sid": "s2",
+          "zh": "越来越多的城市建立了闲置物品共享平台，让旧家具、旧书籍重新找到使用者。"
+        },
+        {
+          "sid": "s3",
+          "zh": "与此同时，维修咖啡馆等新兴空间也鼓励居民修补破损家电，而非直接丢弃。"
+        },
+        {
+          "sid": "s4",
+          "zh": "这种‘物尽其用’的生活方式不仅降低了碳足迹，也拉近了邻里之间的距离。"
+        }
+      ],
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "Nền kinh tế tuần hoàn đang mở rộng từ lĩnh vực nào vào cộng đồng dân cư?",
+          "options": [
+            "Từ lĩnh vực công nghiệp",
+            "Từ ngành hàng không",
+            "Từ thể thao chuyên nghiệp",
+            "Từ nông nghiệp cổ truyền"
+          ],
+          "answer": 0,
+          "evidenceSid": "s1",
+          "explain": "Câu [1]: 循环经济理念正从工业领域走向日常社区."
+        },
+        {
+          "id": "q2",
+          "prompt": "Mô hình 'Repair Café' khuyến khích cư dân làm gì?",
+          "options": [
+            "Sửa chữa đồ gia dụng hỏng thay vì vứt bỏ ngay",
+            "Mua sắm đồ mới mỗi tháng",
+            "Bán đấu giá đồ cổ",
+            "Uống cà phê miễn phí"
+          ],
+          "answer": 0,
+          "evidenceSid": "s3",
+          "explain": "Câu [3]: 鼓励居民修补破损家电，而非直接丢弃."
+        },
+        {
+          "id": "q3",
+          "prompt": "Ngoài giảm dấu chân carbon, lối sống 'vật tận kỳ dụng' còn mang lại lợi ích nào?",
+          "options": [
+            "Gắn kết khoảng cách giữa hàng xóm láng giềng",
+            "Giúp tăng doanh thu bán rác",
+            "Giảm giá điện",
+            "Tăng số lượng siêu thị"
+          ],
+          "answer": 0,
+          "evidenceSid": "s4",
+          "explain": "Câu [4]: 也拉近了邻里之间的距离."
+        }
+      ]
+    },
+    {
+      "id": "hsk_read_ext_21",
+      "level": "HSK 5 · Cao trung cấp",
+      "lvNum": 5,
+      "title": "Nghệ thuật lắng nghe trong đàm phán",
+      "sentences": [
+        {
+          "sid": "s1",
+          "zh": "在商业谈判桌上，许多人往往把精力集中在如何反驳对方，却忽略了倾听的力量。"
+        },
+        {
+          "sid": "s2",
+          "zh": "事实上，真正高明的谈判者善于通过提问引导对方说出核心诉求。"
+        },
+        {
+          "sid": "s3",
+          "zh": "当对方感受到自己的立场被充分理解时，防备心理便会随之减弱。"
+        },
+        {
+          "sid": "s4",
+          "zh": "由此可见，找准双方利益的交集远比一味争辩胜负更具建设性。"
+        }
+      ],
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "Sai lầm phổ biến trên bàn đàm phán được tác giả chỉ ra là gì?",
+          "options": [
+            "Chỉ lo phản bác đối phương mà xem nhẹ việc lắng nghe",
+            "Nói quá nhỏ",
+            "Đọc quá nhiều tài liệu",
+            "Không mang danh thiếp"
+          ],
+          "answer": 0,
+          "evidenceSid": "s1",
+          "explain": "Câu [1]: 把精力集中在如何反驳对方，却忽略了倾听的力量."
+        },
+        {
+          "id": "q2",
+          "prompt": "Khi đối phương cảm thấy lập trường của mình được thấu hiểu thì tâm lý sẽ ra sao?",
+          "options": [
+            "Tâm lý phòng vệ giảm xuống",
+            "Càng trở nên căng thẳng",
+            "Bỏ về ngay lập tức",
+            "Đòi tăng giá"
+          ],
+          "answer": 0,
+          "evidenceSid": "s3",
+          "explain": "Câu [3]: 防备心理便会随之减弱."
+        },
+        {
+          "id": "q3",
+          "prompt": "Kết luận bài đọc đề cao điều gì hơn việc tranh thắng thua?",
+          "options": [
+            "Tìm đúng điểm giao thoa lợi ích của đôi bên",
+            "Ký hợp đồng thật nhanh",
+            "Giữ im lặng hoàn toàn",
+            "Áp đảo bằng giọng nói lớn"
+          ],
+          "answer": 0,
+          "evidenceSid": "s4",
+          "explain": "Câu [4]: 找准双方利益的交集远比一味争辩胜负更具建设性."
+        }
+      ]
+    },
+    {
+      "id": "hsk_read_ext_22",
+      "level": "HSK 5 · Cao trung cấp",
+      "lvNum": 5,
+      "title": "Sức sống mới của thư viện công cộng",
+      "sentences": [
+        {
+          "sid": "s1",
+          "zh": "曾几何时，传统图书馆被视为仅仅用来借还纸质图书的安静场所。"
+        },
+        {
+          "sid": "s2",
+          "zh": "如今，各地公共图书馆纷纷转型，增设了数字阅读区、创客空间与文化沙龙。"
+        },
+        {
+          "sid": "s3",
+          "zh": "每逢周末，这里既有准备考证的青年，也有参加亲子共读的家庭。"
+        },
+        {
+          "sid": "s4",
+          "zh": "从单一藏书楼到城市公共客厅，图书馆正在以更开放的姿态融入市民生活。"
+        }
+      ],
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "Ngày nay các thư viện công cộng đã bổ sung thêm những không gian nào?",
+          "options": [
+            "Khu đọc số, không gian sáng tạo (makerspace) và salon văn hóa",
+            "Rạp chiếu phim thương mại",
+            "Sân bóng đá",
+            "Siêu thị đồ ăn nhanh"
+          ],
+          "answer": 0,
+          "evidenceSid": "s2",
+          "explain": "Câu [2]: 增设了数字阅读区、创客空间与文化沙龙."
+        },
+        {
+          "id": "q2",
+          "prompt": "Những nhóm đối tượng nào thường đến thư viện vào cuối tuần?",
+          "options": [
+            "Thanh niên ôn thi chứng chỉ và các gia đình đọc sách cùng con",
+            "Chỉ có sinh viên đại học",
+            "Chỉ có nhà nghiên cứu",
+            "Khách du lịch nước ngoài"
+          ],
+          "answer": 0,
+          "evidenceSid": "s3",
+          "explain": "Câu [3]: 准备考证的青年 + 参加亲子共读的家庭."
+        },
+        {
+          "id": "q3",
+          "prompt": "Vai trò mới của thư viện được ví như gì trong thành phố?",
+          "options": [
+            "Phòng khách công cộng của đô thị",
+            "Kho chứa sách cổ",
+            "Văn phòng hành chính",
+            "Khu vui chơi giải trí"
+          ],
+          "answer": 0,
+          "evidenceSid": "s4",
+          "explain": "Câu [4]: 从单一藏书楼到城市公共客厅."
+        }
+      ]
+    },
+    {
+      "id": "hsk_read_ext_23",
+      "level": "HSK 6 · Cao cấp",
+      "lvNum": 6,
+      "title": "Phục hưng nghề thủ công truyền thống",
+      "sentences": [
+        {
+          "sid": "s1",
+          "zh": "工业化批量生产曾一度让许多精巧的传统手工艺面临后继无人的窘境。"
+        },
+        {
+          "sid": "s2",
+          "zh": "近年来，一批年轻设计师走进乡村作坊，与老匠人合作重构产品形态。"
+        },
+        {
+          "sid": "s3",
+          "zh": "他们保留了植物染、竹编等核心技艺，却将器物设计得更符合现代审美与实用需求。"
+        },
+        {
+          "sid": "s4",
+          "zh": "当古老手艺重新进入年轻人的日常使用清单，传承便有了源源不断的活水。"
+        }
+      ],
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "Yếu tố nào từng đẩy nhiều nghề thủ công truyền thống vào cảnh thiếu người kế cận?",
+          "options": [
+            "Sản xuất hàng loạt công nghiệp hóa",
+            "Thiếu nguyên liệu gỗ",
+            "Luật cấm xuất khẩu",
+            "Thay đổi khí hậu"
+          ],
+          "answer": 0,
+          "evidenceSid": "s1",
+          "explain": "Câu [1]: 工业化批量生产曾一度让许多传统手工艺面临后继无人的窘境."
+        },
+        {
+          "id": "q2",
+          "prompt": "Các nhà thiết kế trẻ hợp tác với nghệ nhân già theo hướng nào?",
+          "options": [
+            "Giữ kỹ nghệ cốt lõi như nhuộm thực vật, đan tre nhưng đổi mới thiết kế phù hợp hiện đại",
+            "Thay bằng máy in 3D toàn bộ",
+            "Chỉ bán cho bảo tàng",
+            "Bỏ hết công đoạn thủ công"
+          ],
+          "answer": 0,
+          "evidenceSid": "s3",
+          "explain": "Câu [3]: 保留了核心技艺，却将器物设计得更符合现代审美与实用需求."
+        },
+        {
+          "id": "q3",
+          "prompt": "Sự kế thừa nghề truyền thống có được nguồn sống bền vững khi nào?",
+          "options": [
+            "Khi sản phẩm thủ công quay lại danh sách đồ dùng hằng ngày của giới trẻ",
+            "Khi tăng giá bán gấp mười lần",
+            "Khi chỉ trưng bày trong tủ kính",
+            "Khi giảm chất lượng"
+          ],
+          "answer": 0,
+          "evidenceSid": "s4",
+          "explain": "Câu [4]: 当古老手艺重新进入年轻人的日常使用清单."
+        }
+      ]
+    },
+    {
+      "id": "hsk_read_ext_24",
+      "level": "HSK 6 · Cao cấp",
+      "lvNum": 6,
+      "title": "Nghịch lý lựa chọn trong kỷ nguyên số",
+      "sentences": [
+        {
+          "sid": "s1",
+          "zh": "人们常以为选项越多越自由，然而心理学家却提出了‘选择的悖论’这一概念。"
+        },
+        {
+          "sid": "s2",
+          "zh": "当商品或课程多达上百种时，消费者反而更容易陷入决策疲劳甚至放弃选择。"
+        },
+        {
+          "sid": "s3",
+          "zh": "更微妙的是，即便勉强做出决定，人们事后也更容易怀疑自己是否错过了更优方案。"
+        },
+        {
+          "sid": "s4",
+          "zh": "因此，优质平台往往懂得精简推荐清单，帮用户把注意力留给真正匹配的内容。"
+        }
+      ],
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "Hiện tượng gì xảy ra khi người dùng đứng trước hàng trăm lựa chọn?",
+          "options": [
+            "Rơi vào trạng thái mệt mỏi quyết định hoặc bỏ cuộc",
+            "Quyết định nhanh gấp đôi",
+            "Luôn hài lòng tuyệt đối",
+            "Không cần suy nghĩ"
+          ],
+          "answer": 0,
+          "evidenceSid": "s2",
+          "explain": "Câu [2]: 反而更容易陷入决策疲劳甚至放弃选择."
+        },
+        {
+          "id": "q2",
+          "prompt": "Tâm lý phổ biến sau khi đã chọn trong 'nghịch lý lựa chọn' là gì?",
+          "options": [
+            "Dễ nghi ngờ bản thân đã bỏ lỡ phương án tốt hơn",
+            "Quên ngay lập tức",
+            "Không bao giờ hối tiếc",
+            "Mua thêm tất cả các món khác"
+          ],
+          "answer": 0,
+          "evidenceSid": "s3",
+          "explain": "Câu [3]: 更容易怀疑自己是否错过了更优方案."
+        },
+        {
+          "id": "q3",
+          "prompt": "Các nền tảng chất lượng cao xử lý nghịch lý này ra sao?",
+          "options": [
+            "Tinh giản danh sách đề xuất để giữ sự tập trung vào nội dung phù hợp",
+            "Hiển thị càng nhiều quảng cáo càng tốt",
+            "Ẩn toàn bộ sản phẩm",
+            "Buộc người dùng tung đồng xu"
+          ],
+          "answer": 0,
+          "evidenceSid": "s4",
+          "explain": "Câu [4]: 懂得精简推荐清单，帮用户把注意力留给真正匹配的内容."
+        }
+      ]
+    },
+    {
+      "id": "hsk_read_ext_25",
+      "level": "HSK 6 · Cao cấp",
+      "lvNum": 6,
+      "title": "Sức mạnh của sự im lặng có chủ ý",
+      "sentences": [
+        {
+          "sid": "s1",
+          "zh": "在信息喧嚣的社会里，人们习惯用密集的发言来证明自己的存在感。"
+        },
+        {
+          "sid": "s2",
+          "zh": "然而在深度对话中，恰当的留白与沉默往往比急于表态更能传递思考的重量。"
+        },
+        {
+          "sid": "s3",
+          "zh": "几秒钟的停顿既能给听众消化观点的时间，也能让发言者审视措辞是否严密。"
+        },
+        {
+          "sid": "s4",
+          "zh": "懂得何时发声、何时克制，正是表达成熟与内心笃定的体现。"
+        }
+      ],
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "Trong đối thoại sâu sắc, sự im lặng đúng lúc có tác dụng gì so với vội vã phát biểu?",
+          "options": [
+            "Truyền tải sức nặng của tư duy tốt hơn",
+            "Gây khó hiểu cho người nghe",
+            "Làm mất thời gian cuộc họp",
+            "Thể hiện sự thiếu chuẩn bị"
+          ],
+          "answer": 0,
+          "evidenceSid": "s2",
+          "explain": "Câu [2]: 恰当的留白与沉默往往比急于表态更能传递思考的重量."
+        },
+        {
+          "id": "q2",
+          "prompt": "Khoảng dừng vài giây mang lại lợi ích cho cả hai phía như thế nào?",
+          "options": [
+            "Người nghe kịp tiêu hóa ý, người nói kịp kiểm tra độ chặt chẽ ngôn từ",
+            "Để kiểm tra đồng hồ",
+            "Để kết thúc sớm",
+            "Để đổi chủ đề"
+          ],
+          "answer": 0,
+          "evidenceSid": "s3",
+          "explain": "Câu [3]: 给听众消化观点的时间 + 让发言者审视措辞是否严密."
+        },
+        {
+          "id": "q3",
+          "prompt": "Biết khi nào nên nói và khi nào nên tiết chế thể hiện phẩm chất gì?",
+          "options": [
+            "Sự chín chắn trong diễn đạt và bản lĩnh vững vàng bên trong",
+            "Sự nhút nhát",
+            "Thiếu tự tin",
+            "Thói quen im lặng tuyệt đối"
+          ],
+          "answer": 0,
+          "evidenceSid": "s4",
+          "explain": "Câu [4]: 正是表达成熟与内心笃定的体现."
+        }
+      ]
+    },
+    {
+      "id": "hsk_read_ext_26",
+      "level": "HSK 7–9 · Cao cấp",
+      "lvNum": 7,
+      "title": "Tính liên văn bản trong văn học đương đại",
+      "sentences": [
+        {
+          "sid": "s1",
+          "zh": "文学理论中的‘互文性’强调，任何文本都不是孤立诞生的，而是对前人作品的回应与改写。"
+        },
+        {
+          "sid": "s2",
+          "zh": "当代作家常将古典神话意象嵌入都市叙事之中，借古喻今以拓展文本的多义空间。"
+        },
+        {
+          "sid": "s3",
+          "zh": "对于具备跨文化阅读视野的读者而言，识别这些隐含典故犹如开启一重隐藏的诠释维度。"
+        },
+        {
+          "sid": "s4",
+          "zh": "正因如此，阅读经典绝非怀旧仪式，而是理解现代创作语法不可或缺的密钥。"
+        }
+      ],
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "Khái niệm 'liên văn bản' (互文性) nhấn mạnh điều gì?",
+          "options": [
+            "Không văn bản nào ra đời cô lập mà luôn đối thoại/viết lại tác phẩm đi trước",
+            "Mọi tác phẩm phải viết cùng một thể loại",
+            "Không được trích dẫn cổ thư",
+            "Chỉ đọc tác phẩm hiện đại"
+          ],
+          "answer": 0,
+          "evidenceSid": "s1",
+          "explain": "Câu [1]: 任何文本都不是孤立诞生的，而是对前人作品的回应与改写."
+        },
+        {
+          "id": "q2",
+          "prompt": "Nhà văn đương đại thường đưa hình tượng thần thoại cổ điển vào tự sự đô thị nhằm mục đích gì?",
+          "options": [
+            "Mượn xưa nói nay để mở rộng không gian đa nghĩa cho văn bản",
+            "Rút ngắn độ dài tiểu thuyết",
+            "Giảm số lượng nhân vật",
+            "Tránh phải sáng tạo cốt truyện"
+          ],
+          "answer": 0,
+          "evidenceSid": "s2",
+          "explain": "Câu [2]: 借古喻今以拓展文本的多义空间."
+        },
+        {
+          "id": "q3",
+          "prompt": "Theo đoạn cuối, việc đọc tác phẩm kinh điển đóng vai trò gì?",
+          "options": [
+            "Chìa khóa thiết yếu để giải mã ngữ pháp sáng tác hiện đại",
+            "Chỉ là nghi thức hoài cổ",
+            "Thay thế hoàn toàn ngôn ngữ nói",
+            "Chỉ dành cho sinh viên sử học"
+          ],
+          "answer": 0,
+          "evidenceSid": "s4",
+          "explain": "Câu [4]: 是理解现代创作语法不可或缺的密钥."
+        }
+      ]
+    },
+    {
+      "id": "hsk_read_ext_27",
+      "level": "HSK 7–9 · Cao cấp",
+      "lvNum": 7,
+      "title": "Độ tin cậy của dữ liệu và thiên kiến chọn mẫu",
+      "sentences": [
+        {
+          "sid": "s1",
+          "zh": "大数据时代常给人一种‘数据足够多就不会出错’的错觉，实则不然。"
+        },
+        {
+          "sid": "s2",
+          "zh": "若采集样本本身存在系统性偏差，即便样本量扩大百倍，得出的结论依然可能南辕北辙。"
+        },
+        {
+          "sid": "s3",
+          "zh": "历史上著名的‘幸存者偏差’便是典型案例——只统计可见样本而忽略沉默的大多数。"
+        },
+        {
+          "sid": "s4",
+          "zh": "因此，严谨的实证研究在建模前必须先审视数据生成机制与覆盖边界。"
+        }
+      ],
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "Ngộ nhận phổ biến trong kỷ nguyên dữ liệu lớn là gì?",
+          "options": [
+            "Cho rằng cứ đủ nhiều dữ liệu thì không thể sai sót",
+            "Cho rằng dữ liệu không cần lưu trữ",
+            "Phủ nhận toàn bộ thống kê",
+            "Chỉ tin vào trực giác"
+          ],
+          "answer": 0,
+          "evidenceSid": "s1",
+          "explain": "Câu [1]: 常给人一种‘数据足够多就不会出错’的错觉."
+        },
+        {
+          "id": "q2",
+          "prompt": "'Thiên kiến kẻ sống sót' (幸存者偏差) xảy ra khi nào?",
+          "options": [
+            "Chỉ thống kê mẫu hữu hình mà bỏ qua phần đông thầm lặng không hiện diện",
+            "Khi máy tính bị lỗi phần cứng",
+            "Khi mẫu quá nhỏ dưới 10 người",
+            "Khi dùng sai đơn vị đo"
+          ],
+          "answer": 0,
+          "evidenceSid": "s3",
+          "explain": "Câu [3]: 只统计可见样本而忽略沉默的大多数."
+        },
+        {
+          "id": "q3",
+          "prompt": "Trước khi lập mô hình, nghiên cứu thực chứng nghiêm ngặt phải làm gì?",
+          "options": [
+            "Kiểm tra cơ chế sinh dữ liệu và biên độ bao phủ mẫu",
+            "Tăng gấp đôi tốc độ CPU",
+            "Xóa dữ liệu ngoại lai tùy tiện",
+            "Bỏ qua giả thuyết khoa học"
+          ],
+          "answer": 0,
+          "evidenceSid": "s4",
+          "explain": "Câu [4]: 必须先审视数据生成机制与覆盖边界."
+        }
+      ]
+    },
+    {
+      "id": "hsk_read_ext_28",
+      "level": "HSK 8 · Học thuật",
+      "lvNum": 8,
+      "title": "Chuyển dịch nghĩa từ vựng trong lịch sử ngôn ngữ",
+      "sentences": [
+        {
+          "sid": "s1",
+          "zh": "汉语词汇在几千年的演变中，词义扩大、缩小与感情色彩转移的现象屡见不鲜。"
+        },
+        {
+          "sid": "s2",
+          "zh": "例如‘江’与‘河’在先秦时期分别特指长江与黄河，后来才泛化为一般大水道的统称。"
+        },
+        {
+          "sid": "s3",
+          "zh": "相反，‘瓦’在古代可指一切烧制的陶器，如今则主要专指屋顶建筑材料。"
+        },
+        {
+          "sid": "s4",
+          "zh": "梳理这种历时演变脉络，能帮助高级学习者避开‘望文生义’的阅读陷阱。"
+        }
+      ],
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "Cặp chữ '江' và '河' thời Tiên Tần là ví dụ cho hiện tượng biến đổi nghĩa nào?",
+          "options": [
+            "Mở rộng nghĩa (từ tên riêng sông Trường Giang/Hoàng Hà thành danh từ chung)",
+            "Thu hẹp nghĩa",
+            "Chuyển từ nghĩa tốt sang nghĩa xấu",
+            "Biến mất khỏi ngôn ngữ"
+          ],
+          "answer": 0,
+          "evidenceSid": "s2",
+          "explain": "Câu [2]: 分别特指长江与黄河，后来才泛化为一般大水道的统称."
+        },
+        {
+          "id": "q2",
+          "prompt": "Chữ '瓦' (ngói) biến đổi nghĩa theo chiều hướng nào?",
+          "options": [
+            "Thu hẹp nghĩa (từ mọi đồ gốm nung thành vật liệu lợp mái)",
+            "Mở rộng nghĩa",
+            "Không hề thay đổi",
+            "Chỉ dùng làm động từ"
+          ],
+          "answer": 0,
+          "evidenceSid": "s3",
+          "explain": "Câu [3]: 古代可指一切烧制的陶器，如今则主要专指屋顶建筑材料."
+        },
+        {
+          "id": "q3",
+          "prompt": "Nắm mạch biến đổi lịch sử từ vựng giúp người học cao cấp tránh lỗi nào?",
+          "options": [
+            "Lỗi 'vọng văn sinh nghĩa' (nhìn mặt chữ đoán bừa theo nghĩa hiện đại)",
+            "Lỗi viết sai nét",
+            "Lỗi phát âm thanh 3",
+            "Lỗi đánh máy"
+          ],
+          "answer": 0,
+          "evidenceSid": "s4",
+          "explain": "Câu [4]: 避开‘望文生义’的阅读陷阱."
+        }
+      ]
+    },
+    {
+      "id": "hsk_read_ext_29",
+      "level": "HSK 8 · Học thuật",
+      "lvNum": 8,
+      "title": "Đạo đức thuật toán và tính giải trình",
+      "sentences": [
+        {
+          "sid": "s1",
+          "zh": "随着推荐算法与自动决策系统深度介入信贷、招聘等公共领域，算法公平性备受关注。"
+        },
+        {
+          "sid": "s2",
+          "zh": "‘黑箱模型’虽能凭借海量参数提升预测精度，却难以向受影响者解释判定依据。"
+        },
+        {
+          "sid": "s3",
+          "zh": "若缺乏可解释性与人工复核通道，潜在的历史偏见便可能在自动化流程中被无声放大。"
+        },
+        {
+          "sid": "s4",
+          "zh": "构建透明、可问责的治理框架，已成为人工智能稳健落地的制度前提。"
+        }
+      ],
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "Nhược điểm chính của 'mô hình hộp đen' trong các quyết định công là gì?",
+          "options": [
+            "Khó giải thích căn cứ phán quyết cho người chịu tác động",
+            "Tốc độ tính toán quá chậm",
+            "Không đọc được văn bản",
+            "Tốn ít điện năng"
+          ],
+          "answer": 0,
+          "evidenceSid": "s2",
+          "explain": "Câu [2]: 难以向受影响者解释判定依据."
+        },
+        {
+          "id": "q2",
+          "prompt": "Nếu thiếu tính giải thích và kênh rà soát thủ công, rủi ro gì xảy ra?",
+          "options": [
+            "Thiên kiến lịch sử tiềm ẩn bị khuếch đại thầm lặng trong quy trình tự động",
+            "Hệ thống tự động tắt nguồn",
+            "Dữ liệu bị mã hóa vĩnh viễn",
+            "Người dùng tăng đột biến"
+          ],
+          "answer": 0,
+          "evidenceSid": "s3",
+          "explain": "Câu [3]: 潜在的历史偏见便可能在自动化流程中被无声放大."
+        },
+        {
+          "id": "q3",
+          "prompt": "Tiền đề thể chế để AI ứng dụng vững chắc là gì?",
+          "options": [
+            "Xây dựng khung quản trị minh bạch và có trách nhiệm giải trình",
+            "Loại bỏ hoàn toàn sự giám sát của con người",
+            "Cấm mọi thuật toán",
+            "Chỉ dùng trên điện thoại"
+          ],
+          "answer": 0,
+          "evidenceSid": "s4",
+          "explain": "Câu [4]: 构建透明、可问责的治理框架."
+        }
+      ]
+    },
+    {
+      "id": "hsk_read_ext_30",
+      "level": "HSK 9 · Học thuật & Tổng hợp",
+      "lvNum": 9,
+      "title": "Cân bằng sinh thái ngôn ngữ trong toàn cầu hóa",
+      "sentences": [
+        {
+          "sid": "s1",
+          "zh": "全球化在加速跨国沟通的同时，也使少数强势语言在学术发表与数字空间中占据绝对主导。"
+        },
+        {
+          "sid": "s2",
+          "zh": "语言生态学者指出，每一种地方语言的消逝，都意味着人类丧失了一套独特的自然认知分类体系。"
+        },
+        {
+          "sid": "s3",
+          "zh": "令人欣慰的是，多语种语料库建设与开源语音技术正为濒危方言提供数字化留存的契机。"
+        },
+        {
+          "sid": "s4",
+          "zh": "兼顾通用语的效率与地方语的多样性，方能维系人类文明图谱的丰富与韧性。"
+        }
+      ],
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "Theo các nhà sinh thái học ngôn ngữ, khi một ngôn ngữ địa phương biến mất thì nhân loại mất đi gì?",
+          "options": [
+            "Một hệ thống phân loại nhận thức tự nhiên độc đáo",
+            "Một loại tiền tệ",
+            "Một tuyến đường thương mại",
+            "Một công thức toán học"
+          ],
+          "answer": 0,
+          "evidenceSid": "s2",
+          "explain": "Câu [2]: 丧失了一套独特的自然认知分类体系."
+        },
+        {
+          "id": "q2",
+          "prompt": "Công cụ nào đang mở ra cơ hội bảo tồn số cho các phương ngữ có nguy cơ biến mất?",
+          "options": [
+            "Kho ngữ liệu đa ngôn ngữ và công nghệ giọng nói mã nguồn mở",
+            "Cấm sử dụng ngôn ngữ phổ thông",
+            "In sách giấy cỡ lớn",
+            "Dịch máy đơn ngữ"
+          ],
+          "answer": 0,
+          "evidenceSid": "s3",
+          "explain": "Câu [3]: 多语种语料库建设与开源语音技术."
+        },
+        {
+          "id": "q3",
+          "prompt": "Thông điệp cốt lõi ở câu kết bài viết là gì?",
+          "options": [
+            "Cần dung hòa hiệu quả của ngôn ngữ chung và sự đa dạng của ngôn ngữ địa phương",
+            "Chỉ nên giữ lại một ngôn ngữ toàn cầu",
+            "Loại bỏ công nghệ số khỏi giáo dục",
+            "Ngừng giao lưu quốc tế"
+          ],
+          "answer": 0,
+          "evidenceSid": "s4",
+          "explain": "Câu [4]: 兼顾通用语的效率与地方语的多样性."
+        }
+      ]
+    }
+  ],
+  "sentenceDrills": [
+    {
+      "id": "ord_1",
+      "lv": 1,
+      "viPrompt": "Xếp câu: Ngày mai tôi đi Bắc Kinh học tiếng Hán.",
+      "tokens": [
+        "我",
+        "明天",
+        "去",
+        "北京",
+        "学习",
+        "汉语。"
+      ],
+      "answer": "我明天去北京学习汉语。",
+      "explain": "Trật tự chuẩn: Chủ ngữ (我) + Thời gian (明天) + Động từ hướng (去北京) + Mục đích (学习汉语)."
+    },
+    {
+      "id": "ord_2",
+      "lv": 3,
+      "viPrompt": "Xếp câu chữ 把: Bạn hãy dọn sạch căn phòng một chút nhé.",
+      "tokens": [
+        "你",
+        "把",
+        "房间",
+        "打扫",
+        "干净",
+        "吧。"
+      ],
+      "answer": "你把房间打扫干净吧。",
+      "explain": "Câu chữ 把: Chủ ngữ + 把 + Tân ngữ (房间) + Động từ (打扫) + Bổ ngữ kết quả (干净)."
+    },
+    {
+      "id": "ord_3",
+      "lv": 5,
+      "viPrompt": "Xếp câu: Mặc dù nhiệm vụ lần này rất khó, chúng tôi vẫn kiên trì hoàn thành.",
+      "tokens": [
+        "虽然",
+        "这次任务",
+        "很难，",
+        "但是",
+        "我们还是",
+        "坚持完成了。"
+      ],
+      "answer": "虽然这次任务很难，但是我们还是坚持完成了。",
+      "explain": "Cặp quan hệ từ nhượng bộ: 虽然……，但是……还是……"
+    },
+    {
+      "id": "ord_4",
+      "lv": 8,
+      "viPrompt": "Luyện dịch Việt → Trung (HSK 7–9): Công nghệ chỉ là phương tiện chứ không phải mục đích cuối cùng.",
+      "tokens": [
+        "技术",
+        "只是",
+        "手段",
+        "而非",
+        "最终",
+        "目的。"
+      ],
+      "answer": "技术只是手段而非最终目的。",
+      "explain": "Cấu trúc trang trọng: ……只是 A 而非 B (…chỉ là A chứ không phải B)."
+    },
+    {
+      "id": "ord_0",
+      "lv": 0,
+      "viPrompt": "Xếp câu: Chào bạn, tôi là học sinh.",
+      "tokens": [
+        "你好，",
+        "我",
+        "是",
+        "学生。"
+      ],
+      "answer": "你好，我是学生。",
+      "explain": "Cấu trúc cơ bản: Lời chào (你好，) + Chủ ngữ (我) + 是 + Danh từ (学生)."
+    },
+    {
+      "id": "ord_5",
+      "lv": 2,
+      "viPrompt": "Xếp câu: Hôm qua anh ấy đến thư viện đọc sách rồi.",
+      "tokens": [
+        "他",
+        "昨天",
+        "去",
+        "图书馆",
+        "看书",
+        "了。"
+      ],
+      "answer": "他昨天去图书馆看书了。",
+      "explain": "Trật tự: Chủ ngữ (他) + Thời gian (昨天) + Địa điểm (去图书馆) + Hành động (看书了)."
+    },
+    {
+      "id": "ord_6",
+      "lv": 4,
+      "viPrompt": "Xếp câu: Chỉ cần kiên trì luyện tập, trình độ tiếng Hán nhất định sẽ nâng cao.",
+      "tokens": [
+        "只要",
+        "坚持",
+        "练习，",
+        "汉语",
+        "水平",
+        "一定",
+        "会",
+        "提高。"
+      ],
+      "answer": "只要坚持练习，汉语水平一定会提高。",
+      "explain": "Cấu trúc điều kiện: 只要... 一定/就... (Chỉ cần... nhất định sẽ...)."
+    },
+    {
+      "id": "ord_7",
+      "lv": 6,
+      "viPrompt": "Xếp câu: Dự án này nhờ mọi người cùng nỗ lực mới hoàn thành suôn sẻ.",
+      "tokens": [
+        "这个",
+        "项目",
+        "多亏",
+        "大家",
+        "共同",
+        "努力",
+        "才",
+        "顺利",
+        "完成。"
+      ],
+      "answer": "这个项目多亏大家共同努力才顺利完成。",
+      "explain": "Cấu trúc: Chủ ngữ + 多亏 (nhờ có) + Nguyên nhân + 才 (mới) + Kết quả."
+    },
+    {
+      "id": "ord_8",
+      "lv": 7,
+      "viPrompt": "Xếp câu: Trước khi đưa ra quyết định cuối cùng, chúng ta cần cân nhắc kỹ lưỡng mọi phương diện.",
+      "tokens": [
+        "在",
+        "做出",
+        "最终",
+        "决定",
+        "之前，",
+        "我们",
+        "应当",
+        "全面",
+        "权衡",
+        "利弊。"
+      ],
+      "answer": "在做出最终决定之前，我们应当全面权衡利弊。",
+      "explain": "Khung thời gian: 在...之前 (Trước khi...) + Chủ ngữ (我们) + 应当 + Trạng ngữ + Động từ."
+    },
+    {
+      "id": "ord_9",
+      "lv": 9,
+      "viPrompt": "Xếp câu: Nghiên cứu liên ngành không chỉ mở rộng tầm nhìn học thuật mà còn thúc đẩy đổi mới thực tiễn.",
+      "tokens": [
+        "跨学科",
+        "研究",
+        "不仅",
+        "拓宽了",
+        "学术",
+        "视野，",
+        "而且",
+        "推动了",
+        "实践",
+        "创新。"
+      ],
+      "answer": "跨学科研究不仅拓宽了学术视野，而且推动了实践创新。",
+      "explain": "Câu phức tăng tiến học thuật: 不仅..., 而且... (Không những... mà còn...)."
+    },
+    {
+      "id": "ord_11",
+      "lv": 1,
+      "viPrompt": "Xếp câu: Bây giờ là tám giờ rưỡi sáng.",
+      "tokens": [
+        "现在",
+        "是",
+        "早上",
+        "八点半。"
+      ],
+      "answer": "现在是早上八点半。",
+      "explain": "Trạng ngữ thời gian / chủ ngữ 现在 + 是 + thời gian cụ thể 早上八点半."
+    },
+    {
+      "id": "ord_12",
+      "lv": 1,
+      "viPrompt": "Xếp câu: Bạn muốn uống trà hay uống sữa bò?",
+      "tokens": [
+        "你",
+        "喝茶",
+        "还是",
+        "喝牛奶？"
+      ],
+      "answer": "你喝茶还是喝牛奶？",
+      "explain": "Câu hỏi lựa chọn dùng 还是 nối hai vế động-tân."
+    },
+    {
+      "id": "ord_13",
+      "lv": 2,
+      "viPrompt": "Xếp câu: Hôm qua trời mưa nên tôi không đi chạy bộ.",
+      "tokens": [
+        "昨天",
+        "下雨了，",
+        "所以",
+        "我",
+        "没有",
+        "去跑步。"
+      ],
+      "answer": "昨天下雨了，所以我没有去跑步。",
+      "explain": "Mệnh đề nguyên nhân + 所以 + mệnh đề kết quả phủ định 没有."
+    },
+    {
+      "id": "ord_14",
+      "lv": 2,
+      "viPrompt": "Xếp câu: Anh trai tôi cao hơn tôi một chút.",
+      "tokens": [
+        "我哥哥",
+        "比我",
+        "高",
+        "一点儿。"
+      ],
+      "answer": "我哥哥比我高一点儿。",
+      "explain": "Cấu trúc so sánh hơn: A 比 B + Tính từ + 一点儿."
+    },
+    {
+      "id": "ord_15",
+      "lv": 3,
+      "viPrompt": "Xếp câu: Tuy căn phòng không lớn nhưng rất sạch sẽ.",
+      "tokens": [
+        "这间房间",
+        "虽然",
+        "不大，",
+        "但是",
+        "很干净。"
+      ],
+      "answer": "这间房间虽然不大，但是很干净。",
+      "explain": "Chủ ngữ đứng đầu hoặc sau 虽然, nối vế nhượng bộ bằng 但是."
+    },
+    {
+      "id": "ord_16",
+      "lv": 3,
+      "viPrompt": "Xếp câu: Xin bạn giúp tôi gửi email này cho quản lý.",
+      "tokens": [
+        "请你",
+        "帮我",
+        "把这封邮件",
+        "发给",
+        "经理。"
+      ],
+      "answer": "请你帮我把这封邮件发给经理。",
+      "explain": "Câu chữ 把: 请你帮我 + 把 + Tân ngữ + Động từ + 给 + Người nhận."
+    },
+    {
+      "id": "ord_17",
+      "lv": 4,
+      "viPrompt": "Xếp câu: Bất kể gặp khó khăn gì, chúng ta đều không nên bỏ cuộc.",
+      "tokens": [
+        "无论",
+        "遇到",
+        "什么困难，",
+        "我们",
+        "都不应该",
+        "放弃。"
+      ],
+      "answer": "无论遇到什么困难，我们都不应该放弃。",
+      "explain": "Cấu trúc điều kiện bao hàm: 无论 + (nghi vấn từ)… + 都…"
+    },
+    {
+      "id": "ord_18",
+      "lv": 4,
+      "viPrompt": "Xếp câu: Không chỉ biết nói tiếng Hán, cô ấy còn hiểu rất rõ văn hóa Trung Quốc.",
+      "tokens": [
+        "她",
+        "不仅",
+        "会说汉语，",
+        "而且",
+        "非常了解",
+        "中国文化。"
+      ],
+      "answer": "她不仅会说汉语，而且非常了解中国文化。",
+      "explain": "Cùng một chủ ngữ 她 đứng trước 不仅…而且…"
+    },
+    {
+      "id": "ord_19",
+      "lv": 4,
+      "viPrompt": "Xếp câu: Nhờ kiên trì ôn tập mỗi ngày mà thành tích của anh ấy tiến bộ rõ rệt.",
+      "tokens": [
+        "由于",
+        "每天坚持复习，",
+        "他的成绩",
+        "有了",
+        "明显的进步。"
+      ],
+      "answer": "由于每天坚持复习，他的成绩有了明显的进步。",
+      "explain": "Cụm nguyên nhân 由于… đặt trước kết quả."
+    },
+    {
+      "id": "ord_20",
+      "lv": 5,
+      "viPrompt": "Xếp câu: Thay vì phàn nàn vấn đề, thà bình tĩnh tìm giải pháp.",
+      "tokens": [
+        "与其",
+        "抱怨问题，",
+        "不如",
+        "冷静地",
+        "寻找",
+        "解决办法。"
+      ],
+      "answer": "与其抱怨问题，不如冷静地寻找解决办法。",
+      "explain": "Cấu trúc lựa chọn ưu tiên: 与其 A，不如 B."
+    },
+    {
+      "id": "ord_21",
+      "lv": 5,
+      "viPrompt": "Xếp câu: Cho dù nền tảng còn yếu, chỉ cần phương pháp đúng vẫn có thể tiến bộ.",
+      "tokens": [
+        "即使",
+        "基础比较薄弱，",
+        "只要",
+        "方法得当",
+        "也能",
+        "取得进步。"
+      ],
+      "answer": "即使基础比较薄弱，只要方法得当也能取得进步。",
+      "explain": "Kết hợp giả định nhượng bộ 即使… và điều kiện đủ 只要…"
+    },
+    {
+      "id": "ord_22",
+      "lv": 5,
+      "viPrompt": "Xếp câu: Sự phát triển của công nghệ đã làm thay đổi sâu sắc thói quen đọc sách.",
+      "tokens": [
+        "数字技术的",
+        "发展",
+        "深刻地",
+        "改变了",
+        "人们的",
+        "阅读习惯。"
+      ],
+      "answer": "数字技术的发展深刻地改变了人们的阅读习惯。",
+      "explain": "Trạng ngữ mức độ 深刻地 đứng trước động từ trung tâm 改变了."
+    },
+    {
+      "id": "ord_23",
+      "lv": 6,
+      "viPrompt": "Xếp câu: Thông qua cuộc giao lưu lần này, mọi người hiểu sâu sắc hơn truyền thống của nhau.",
+      "tokens": [
+        "通过",
+        "这次交流，",
+        "大家",
+        "加深了",
+        "对彼此传统的",
+        "理解。"
+      ],
+      "answer": "通过这次交流，大家加深了对彼此传统的理解。",
+      "explain": "Tránh lỗi mất chủ ngữ khi dùng 通过… + 使… (dùng thẳng chủ ngữ 大家)."
+    },
+    {
+      "id": "ord_24",
+      "lv": 6,
+      "viPrompt": "Xếp câu: Giữ vững cội nguồn đi đôi với đổi mới là chìa khóa giúp văn hóa trường tồn.",
+      "tokens": [
+        "守正创新",
+        "才是",
+        "让文化",
+        "保持",
+        "长久生命力的",
+        "关键。"
+      ],
+      "answer": "守正创新才是让文化保持长久生命力的关键。",
+      "explain": "Cấu trúc phán đoán nhấn mạnh: Chủ ngữ + 才是 + Định ngữ + 关键."
+    },
+    {
+      "id": "ord_25",
+      "lv": 6,
+      "viPrompt": "Xếp câu: Bất kỳ thành tựu nào cũng không thể đạt được chỉ sau một bước.",
+      "tokens": [
+        "任何",
+        "重大成果",
+        "都",
+        "绝非",
+        "一蹴而就的。"
+      ],
+      "answer": "任何重大成果都绝非一蹴而就的。",
+      "explain": "Phủ định mạnh trang trọng: 任何…都绝非…的."
+    },
+    {
+      "id": "ord_26",
+      "lv": 7,
+      "viPrompt": "Xếp câu: Nếu mẫu thu thập có thiên kiến, kết luận có thể đi ngược lại thực tế.",
+      "tokens": [
+        "倘若",
+        "采集样本",
+        "存在偏差，",
+        "结论",
+        "便可能",
+        "南辕北辙。"
+      ],
+      "answer": "倘若采集样本存在偏差，结论便可能南辕北辙。",
+      "explain": "Văn phong học thuật: 倘若 (nếu như)…，…便可能…"
+    },
+    {
+      "id": "ord_27",
+      "lv": 7,
+      "viPrompt": "Xếp câu: Nghiên cứu khoa học đòi hỏi vừa có tầm nhìn tiên phong vừa phải kiểm chứng thực nghiệm.",
+      "tokens": [
+        "科学研究",
+        "既要",
+        "具备前瞻性，",
+        "又要",
+        "经得起",
+        "实证检验。"
+      ],
+      "answer": "科学研究既要具备前瞻性，又要经得起实证检验。",
+      "explain": "Cặp song song 既要…，又要…"
+    },
+    {
+      "id": "ord_28",
+      "lv": 8,
+      "viPrompt": "Xếp câu: Hiểu mạch biến đổi lịch sử từ vựng giúp tránh lỗi nhìn mặt chữ đoán bừa.",
+      "tokens": [
+        "梳理",
+        "词义演变脉络",
+        "有助于",
+        "避开",
+        "望文生义的",
+        "误区。"
+      ],
+      "answer": "梳理词义演变脉络有助于避开望文生义的误区。",
+      "explain": "Cụm động-tân làm chủ ngữ + 有助于 + hành động kết quả."
+    },
+    {
+      "id": "ord_29",
+      "lv": 8,
+      "viPrompt": "Xếp câu: Quản trị minh bạch và có trách nhiệm giải trình là tiền đề để AI ứng dụng bền vững.",
+      "tokens": [
+        "构建",
+        "透明可问责的",
+        "治理框架",
+        "是",
+        "人工智能",
+        "稳健落地的前提。"
+      ],
+      "answer": "构建透明可问责的治理框架是人工智能稳健落地的前提。",
+      "explain": "Cụm động-tân 构建…框架 làm chủ ngữ định nghĩa."
+    },
+    {
+      "id": "ord_30",
+      "lv": 9,
+      "viPrompt": "Xếp câu: Dung hòa hiệu quả ngôn ngữ chung và đa dạng ngôn ngữ địa phương giúp duy trì sức sống văn minh.",
+      "tokens": [
+        "兼顾",
+        "通用语效率",
+        "与",
+        "地方语多样性，",
+        "方能维系",
+        "文明的韧性。"
+      ],
+      "answer": "兼顾通用语效率与地方语多样性，方能维系文明的韧性。",
+      "explain": "Văn viết cấp HSK 9: 兼顾 A 与 B，方能…"
+    }
+  ]
+}

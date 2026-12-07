@@ -1,6 +1,6 @@
 ﻿// Service Worker cho ứng dụng TOEIC & THPT Việt Nam (Study Studio 2026) - Offline Audio & Dynamic Caching
-const CACHE_NAME = 'study-studio-cache-v144-toeic-d4';
-const AUDIO_CACHE_NAME = 'study-studio-audio-offline-v1';
+const CACHE_NAME = 'study-studio-cache-v145-hsk-h5';
+const AUDIO_CACHE_NAME = 'study-studio-audio-offline-v3';
 
 const ASSETS_TO_CACHE = [
   '/',
@@ -27,12 +27,20 @@ const ASSETS_TO_CACHE = [
   '/js/vn-portfolio-3d.js?v=20261202_mlh_g21',
   '/js/dist/grammar.bundle.js?v=67b408cab4',
   '/js/dist/vocab-dict.bundle.js?v=11289f3857',
-  '/js/dist/listening-roadmap.bundle.js?v=3cd38ef640',
-  '/js/dist/core-ui.bundle.js?v=814fa3fdd7',
-  '/js/dist/app-shell.bundle.js?v=424bb12cae',
+  '/js/dist/listening-roadmap.bundle.js?v=3c34bf370b',
+  '/js/dist/core-ui.bundle.js?v=4a6d9ece4a',
+  '/js/dist/app-shell.bundle.js?v=0911804a44',
   '/js/local-writing-speaking-grader.js?v=20261205_toeic_sw_c2',
   '/js/speaking-writing-workstation.js?v=20261205_cefr_sw_e3',
-  '/js/reading-practice-independent.js?v=20261112_independent3'
+  '/js/reading-practice-independent.js?v=20261112_independent3',
+  '/js/hsk-segmenter.js?v=20261206_hsk_h4',
+  '/js/hsk-stroke-studio.js?v=20261206_hsk_h4',
+  '/js/hsk-vocab-grammar-studio.js?v=20261206_hsk_h3',
+  '/js/hsk-exam-studio.js?v=20261206_hsk_h4',
+  '/data/hsk/meta.json',
+  '/data/hsk/hsk0_pinyin.json',
+  '/data/hsk/exams_hsk.json',
+  '/data/hsk/roadmap_topics.json'
 ];
 
 self.addEventListener('install', (event) => {

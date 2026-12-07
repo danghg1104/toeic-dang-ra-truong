@@ -11,6 +11,7 @@ const IPAHelper = require(path.join(__dirname, 'lib', 'dictionary', 'ipa-helper.
 const VocabAIService = require(path.join(__dirname, 'lib', 'vocab-ai-service.js'));
 const YouTubeLyricsService = require(path.join(__dirname, 'lib', 'youtube-lyrics-service.js'));
 const { createCefrMediaService } = require(path.join(__dirname, 'lib', 'cefr-media-service.js'));
+const { createHskMediaService } = require(path.join(__dirname, 'lib', 'hsk-media-service.js'));
 const { createStaticServer } = require(path.join(__dirname, 'lib', 'static-server.js'));
 const { createAuthService } = require(path.join(__dirname, 'lib', 'auth-routes.js'));
 const { createSyncService } = require(path.join(__dirname, 'lib', 'sync-routes.js'));
@@ -111,6 +112,11 @@ const { isAllowedOrigin, getCorsHeaders } = staticServer;
 
 const cefrMediaService = createCefrMediaService({
   publicDir: PUBLIC_DIR,
+  dataDir: DATA_DIR,
+  getCorsHeaders: (req) => getCorsHeaders(req)
+});
+
+const hskMediaService = createHskMediaService({
   dataDir: DATA_DIR,
   getCorsHeaders: (req) => getCorsHeaders(req)
 });
@@ -344,8 +350,9 @@ async function handleRequest(req, res) {
   if (authService.handleRoutes(req, res, reqPath)) return;
   if (syncService.handleRoutes(req, res, reqPath)) return;
 
-  // Internal CEFR listening packs & cached media stream -> lib/cefr-media-service.js
+  // Internal CEFR & HSK listening packs + cached media streams
   if (cefrMediaService.handleCefrMediaRequest(req, res, reqPath)) return;
+  if (hskMediaService.handleHskMediaRequest(req, res, reqPath)) return;
 
   // Static files, privacy pages & SPA fallback -> lib/static-server.js
   staticServer.serveStatic(req, res, reqPath);

@@ -1,0 +1,906 @@
+{
+  "hsk1_s2": {
+    "label": "HSK 1 · Đề 2",
+    "maxScore": 200,
+    "passScore": 120,
+    "durationSec": 720,
+    "questions": [
+      {
+        "id": "m1b_l1",
+        "sec": "listening",
+        "title": "Nghe hiểu 1 (HSK 1 · Đề 2)",
+        "audioText": "请问，图书馆在学校右边吗？",
+        "audioPy": "Qǐngwèn, túshūguǎn zài xuéxiào yòubian ma?",
+        "prompt": "Người nói đang hỏi vị trí của nơi nào?",
+        "options": [
+          "Thư viện",
+          "Bệnh viện",
+          "Ga tàu"
+        ],
+        "answer": 0,
+        "explain": "图书馆 = Thư viện."
+      },
+      {
+        "id": "m1b_l2",
+        "sec": "listening",
+        "title": "Nghe hiểu 2 (HSK 1 · Đề 2)",
+        "audioText": "我每天早上六点半起床，七点吃早饭。",
+        "audioPy": "Wǒ měitiān zǎoshang liù diǎn bàn qǐchuáng, qī diǎn chī zǎofàn.",
+        "prompt": "Người nói ăn sáng lúc mấy giờ?",
+        "options": [
+          "6:30",
+          "7:00",
+          "7:30"
+        ],
+        "answer": 1,
+        "explain": "七点吃早饭 = 7 giờ ăn sáng."
+      },
+      {
+        "id": "m1b_l3",
+        "sec": "listening",
+        "title": "Nghe hiểu 3 (HSK 1 · Đề 2)",
+        "audioText": "A: 你想喝茶还是牛奶？ B: 我想喝一杯热牛奶。",
+        "audioPy": "Nǐ xiǎng hē chá háishi niúnǎi? Wǒ xiǎng hē yì bēi rè niúnǎi.",
+        "prompt": "Nhân vật B muốn uống gì?",
+        "options": [
+          "Trà nóng",
+          "Sữa bò nóng",
+          "Nước lạnh"
+        ],
+        "answer": 1,
+        "explain": "B nói: 我想喝一杯热牛奶."
+      },
+      {
+        "id": "m1b_l4",
+        "sec": "listening",
+        "title": "Nghe hiểu 4 (HSK 1 · Đề 2)",
+        "audioText": "桌子上有一本中文书和两个杯子。",
+        "audioPy": "Zhuōzi shàng yǒu yì běn Zhōngwén shū hé liǎng gè bēizi.",
+        "prompt": "Trên bàn có mấy cái cốc?",
+        "options": [
+          "1 cái",
+          "2 cái",
+          "3 cái"
+        ],
+        "answer": 1,
+        "explain": "两个杯子 = 2 cái cốc."
+      },
+      {
+        "id": "m1b_r1",
+        "sec": "reading",
+        "title": "Đọc hiểu 1 (HSK 1 · Đề 2)",
+        "context": "昨天我和朋友一起去电影院看电影。",
+        "prompt": "Họ đã đi đâu hôm qua?",
+        "options": [
+          "Rạp chiếu phim",
+          "Siêu thị",
+          "Công viên"
+        ],
+        "answer": 0,
+        "explain": "电影院 = rạp chiếu phim."
+      },
+      {
+        "id": "m1b_r2",
+        "sec": "reading",
+        "title": "Đọc hiểu 2 (HSK 1 · Đề 2)",
+        "context": "她是我妹妹，今年九岁，上小学三年级。",
+        "prompt": "Em gái năm nay bao nhiêu tuổi?",
+        "options": [
+          "7 tuổi",
+          "9 tuổi",
+          "11 tuổi"
+        ],
+        "answer": 1,
+        "explain": "今年九岁 = năm nay 9 tuổi."
+      },
+      {
+        "id": "m1b_r3",
+        "sec": "reading",
+        "title": "Đọc hiểu 3 (HSK 1 · Đề 2)",
+        "context": "外面下雨了，请把窗户（___）。",
+        "prompt": "Chọn từ điền đúng:",
+        "options": [
+          "关上 (đóng lại)",
+          "坐下 (ngồi xuống)",
+          "起床 (thức dậy)"
+        ],
+        "answer": 0,
+        "explain": "Trời mưa thì 关上窗户 (đóng cửa sổ)."
+      },
+      {
+        "id": "m1b_r4",
+        "sec": "reading",
+        "title": "Đọc hiểu 4 (HSK 1 · Đề 2)",
+        "context": "这个苹果很大，也（___）甜。",
+        "prompt": "Chọn phó từ mức độ đúng:",
+        "options": [
+          "很 (rất)",
+          "谁 (ai)",
+          "几 (mấy)"
+        ],
+        "answer": 0,
+        "explain": "也很甜 = cũng rất ngọt."
+      },
+      {
+        "id": "m1b_r5",
+        "sec": "reading",
+        "title": "Đọc hiểu 5 (HSK 1 · Đề 2)",
+        "context": "王老师教（___）说汉语。",
+        "prompt": "Điền đại từ thích hợp:",
+        "options": [
+          "我们 (chúng tôi)",
+          "今天 (hôm nay)",
+          "多少 (bao nhiêu)"
+        ],
+        "answer": 0,
+        "explain": "教我们说汉语 = dạy chúng tôi nói tiếng Hán."
+      },
+      {
+        "id": "m1b_r6",
+        "sec": "reading",
+        "title": "Đọc hiểu 6 (HSK 1 · Đề 2)",
+        "context": "A: 对不起！ B: （___）。",
+        "prompt": "Đáp lại lời xin lỗi tự nhiên nhất:",
+        "options": [
+          "没关系 (Không sao đâu)",
+          "谢谢你",
+          "再见"
+        ],
+        "answer": 0,
+        "explain": "对不起 -> 没关系."
+      }
+    ]
+  },
+  "hsk2_s2": {
+    "label": "HSK 2 · Đề 2",
+    "maxScore": 200,
+    "passScore": 120,
+    "durationSec": 780,
+    "questions": [
+      {
+        "id": "m2b_l1",
+        "sec": "listening",
+        "title": "Nghe hiểu 1 (HSK 2 · Đề 2)",
+        "audioText": "A: 周末我们去爬山吧？ B: 天气预报说周六会下雨，还是下周再去吧。",
+        "audioPy": "Zhōumò wǒmen qù páshān ba? Tiānqì yùbào shuō zhōuliù huì xiàyǔ, háishi xiàzhōu zài qù ba.",
+        "prompt": "Vì sao B đề nghị tuần sau mới đi leo núi?",
+        "options": [
+          "Vì dự báo thời tiết thứ Bảy sẽ mưa",
+          "Vì B bị ốm",
+          "Vì núi đóng cửa"
+        ],
+        "answer": 0,
+        "explain": "周六会下雨 = Thứ Bảy sẽ mưa."
+      },
+      {
+        "id": "m2b_l2",
+        "sec": "listening",
+        "title": "Nghe hiểu 2 (HSK 2 · Đề 2)",
+        "audioText": "我已经等了二十分钟了，公共汽车怎么还没来？",
+        "audioPy": "Wǒ yǐjīng děng le èrshí fēnzhōng le, gōnggòng qìchē zěnme hái méi lái?",
+        "prompt": "Người nói đã đợi xe buýt bao lâu rồi?",
+        "options": [
+          "10 phút",
+          "20 phút",
+          "30 phút"
+        ],
+        "answer": 1,
+        "explain": "等了二十分钟 = đợi 20 phút."
+      },
+      {
+        "id": "m2b_l3",
+        "sec": "listening",
+        "title": "Nghe hiểu 3 (HSK 2 · Đề 2)",
+        "audioText": "虽然这件衣服有点儿贵，但是质量非常好。",
+        "audioPy": "Suīrán zhè jiàn yīfu yǒudiǎnr guì, dànshì zhìliàng fēicháng hǎo.",
+        "prompt": "Chiếc áo này có ưu điểm gì?",
+        "options": [
+          "Rất rẻ",
+          "Chất lượng rất tốt",
+          "Màu sắc sặc sỡ"
+        ],
+        "answer": 1,
+        "explain": "质量非常好 = chất lượng rất tốt."
+      },
+      {
+        "id": "m2b_l4",
+        "sec": "listening",
+        "title": "Nghe hiểu 4 (HSK 2 · Đề 2)",
+        "audioText": "下班以后我先去超市买菜，再回家做晚饭。",
+        "audioPy": "Xiàbān yǐhòu wǒ xiān qù chāoshì mǎi cài, zài huí jiā zuò wǎnfàn.",
+        "prompt": "Sau khi tan làm người nói làm gì trước?",
+        "options": [
+          "Đi siêu thị mua rau",
+          "Về nhà ngủ",
+          "Đi xem phim"
+        ],
+        "answer": 0,
+        "explain": "先去超市买菜 = đi siêu thị mua rau trước."
+      },
+      {
+        "id": "m2b_r1",
+        "sec": "reading",
+        "title": "Đọc hiểu 1 (HSK 2 · Đề 2)",
+        "context": "姐姐比我大三岁，她在银行工作。",
+        "prompt": "Chị gái hơn nhân vật 'tôi' mấy tuổi?",
+        "options": [
+          "2 tuổi",
+          "3 tuổi",
+          "5 tuổi"
+        ],
+        "answer": 1,
+        "explain": "比我大三岁 = lớn hơn tôi 3 tuổi."
+      },
+      {
+        "id": "m2b_r2",
+        "sec": "reading",
+        "title": "Đọc hiểu 2 (HSK 2 · Đề 2)",
+        "context": "每天早上跑步对身体很（___）。",
+        "prompt": "Chọn tính từ thích hợp:",
+        "options": [
+          "好 (tốt)",
+          "慢 (chậm)",
+          "贵 (đắt)"
+        ],
+        "answer": 0,
+        "explain": "对身体很好 = rất tốt cho sức khỏe."
+      },
+      {
+        "id": "m2b_r3",
+        "sec": "reading",
+        "title": "Đọc hiểu 3 (HSK 2 · Đề 2)",
+        "context": "我已经把作业（___）完了，现在可以休息了。",
+        "prompt": "Điền bổ ngữ kết quả đúng:",
+        "options": [
+          "写 (viết)",
+          "走 (đi)",
+          "坐 (ngồi)"
+        ],
+        "answer": 0,
+        "explain": "把作业写完了 = làm/viết xong bài tập."
+      },
+      {
+        "id": "m2b_r4",
+        "sec": "reading",
+        "title": "Đọc hiểu 4 (HSK 2 · Đề 2)",
+        "context": "今天风很大，你出门别（___）多穿点儿衣服。",
+        "prompt": "Chọn động từ thích hợp:",
+        "options": [
+          "忘了 (quên)",
+          "认识 (quen)",
+          "喜欢 (thích)"
+        ],
+        "answer": 0,
+        "explain": "别忘了 = đừng quên."
+      },
+      {
+        "id": "m2b_r5",
+        "sec": "reading",
+        "title": "Đọc hiểu 5 (HSK 2 · Đề 2)",
+        "context": "从我家到学校（___）地铁只要十分钟。",
+        "prompt": "Chọn động từ đi phương tiện:",
+        "options": [
+          "坐 (ngồi/đi)",
+          "穿 (mặc)",
+          "拿 (cầm)"
+        ],
+        "answer": 0,
+        "explain": "坐地铁 = đi tàu điện ngầm."
+      },
+      {
+        "id": "m2b_r6",
+        "sec": "reading",
+        "title": "Đọc hiểu 6 (HSK 2 · Đề 2)",
+        "context": "请问，去火车站往左拐还是往（___）拐？",
+        "prompt": "Chọn từ trái nghĩa với 左 (trái):",
+        "options": [
+          "右 (phải)",
+          "上 (trên)",
+          "前 (trước)"
+        ],
+        "answer": 0,
+        "explain": "左 (trái) đối với 右 (phải)."
+      }
+    ]
+  },
+  "hsk3_s2": {
+    "label": "HSK 3 · Đề 2",
+    "maxScore": 300,
+    "passScore": 180,
+    "durationSec": 900,
+    "questions": [
+      {
+        "id": "m3b_l1",
+        "sec": "listening",
+        "title": "Nghe hiểu 1 (HSK 3 · Đề 2)",
+        "audioText": "A: 你怎么这么快就到了？ B: 今天路上不堵车，所以我提前十分钟到了。",
+        "audioPy": "Nǐ zěnme zhème kuài jiù dào le? Jīntiān lùshang bù dǔchē, suǒyǐ wǒ tíqián shí fēnzhōng dào le.",
+        "prompt": "Vì sao B đến sớm hơn 10 phút?",
+        "options": [
+          "Vì hôm nay trên đường không tắc xe",
+          "Vì đi máy bay",
+          "Vì nhà ngay sát bên"
+        ],
+        "answer": 0,
+        "explain": "路上不堵车 = trên đường không tắc xe."
+      },
+      {
+        "id": "m3b_l2",
+        "sec": "listening",
+        "title": "Nghe hiểu 2 (HSK 3 · Đề 2)",
+        "audioText": "请大家把手机调成静音，会议马上就要开始了。",
+        "audioPy": "Qǐng dàjiā bǎ shǒujī tiáochéng jìngyīn, huìyì mǎshàng jiù yào kāishǐ le.",
+        "prompt": "Mọi người được nhắc nhở làm gì trước cuộc họp?",
+        "options": [
+          "Chuyển điện thoại sang chế độ im lặng",
+          "Tắt đèn phòng họp",
+          "Ghi chép bằng máy tính"
+        ],
+        "answer": 0,
+        "explain": "把手机调成静音 = chuyển điện thoại sang im lặng."
+      },
+      {
+        "id": "m3b_l3",
+        "sec": "listening",
+        "title": "Nghe hiểu 3 (HSK 3 · Đề 2)",
+        "audioText": "A: 这个字怎么读？ B: 你查一下词典吧，我也记不太清楚了。",
+        "audioPy": "Zhège zì zěnme dú? Nǐ chá yíxià cídiǎn ba, wǒ yě jì bú tài qīngchu le.",
+        "prompt": "B khuyên A làm gì?",
+        "options": [
+          "Tra từ điển",
+          "Hỏi bạn khác",
+          "Viết lại 10 lần"
+        ],
+        "answer": 0,
+        "explain": "查一下词典 = tra từ điển thử xem."
+      },
+      {
+        "id": "m3b_l4",
+        "sec": "listening",
+        "title": "Nghe hiểu 4 (HSK 3 · Đề 2)",
+        "audioText": "自从开始每天跑步以后，我的睡眠质量提高了很多。",
+        "audioPy": "Zìcóng kāishǐ měitiān pǎobù yǐhòu, wǒ de shuìmián zhìliàng tígāo le hěn duō.",
+        "prompt": "Thói quen chạy bộ mỗi ngày mang lại thay đổi gì?",
+        "options": [
+          "Chất lượng giấc ngủ tăng lên nhiều",
+          "Chân bị đau",
+          "Ăn ít hơn"
+        ],
+        "answer": 0,
+        "explain": "睡眠质量提高了很多."
+      },
+      {
+        "id": "m3b_r1",
+        "sec": "reading",
+        "title": "Đọc hiểu 1 (HSK 3 · Đề 2)",
+        "context": "这道数学题太难了，我算了半天也没算（___）。",
+        "prompt": "Chọn bổ ngữ khả năng đúng:",
+        "options": [
+          "出来 (ra)",
+          "进去 (vào)",
+          "起来 (lên)"
+        ],
+        "answer": 0,
+        "explain": "算出来 = tính ra đáp án."
+      },
+      {
+        "id": "m3b_r2",
+        "sec": "reading",
+        "title": "Đọc hiểu 2 (HSK 3 · Đề 2)",
+        "context": "她不但会弹钢琴，而且歌唱得也非常（___）。",
+        "prompt": "Chọn bổ ngữ trạng thái đúng:",
+        "options": [
+          "好听 (hay)",
+          "干净 (sạch)",
+          "热情 (nhiệt tình)"
+        ],
+        "answer": 0,
+        "explain": "唱得好听 = hát hay."
+      },
+      {
+        "id": "m3b_r3",
+        "sec": "reading",
+        "title": "Đọc hiểu 3 (HSK 3 · Đề 2)",
+        "context": "关于周末秋游的安排，班长已经通知大家了。",
+        "prompt": "Ai đã thông báo lịch dã ngoại cuối tuần?",
+        "options": [
+          "Lớp trưởng (班长)",
+          "Cô giáo",
+          "Hiệu trưởng"
+        ],
+        "answer": 0,
+        "explain": "班长已经通知大家了."
+      },
+      {
+        "id": "m3b_r4",
+        "sec": "reading",
+        "title": "Đọc hiểu 4 (HSK 3 · Đề 2)",
+        "context": "只要认真准备，这次考试一定（___）取得好成绩。",
+        "prompt": "Chọn động từ năng nguyện đúng:",
+        "options": [
+          "能 (có thể)",
+          "敢 (dám)",
+          "怕 (sợ)"
+        ],
+        "answer": 0,
+        "explain": "只要…一定能… = chỉ cần… nhất định có thể…"
+      },
+      {
+        "id": "m3b_w1",
+        "sec": "writing",
+        "title": "Sắp xếp câu (HSK 3 · Đề 2)",
+        "context": "1) 把护照   2) 放进了   3) 他   4) 书包里",
+        "prompt": "Chọn thứ tự ghép câu đúng ngữ pháp chữ 把:",
+        "options": [
+          "3 - 1 - 2 - 4 (他把护照放进了书包里)",
+          "1 - 3 - 2 - 4",
+          "3 - 2 - 1 - 4"
+        ],
+        "answer": 0,
+        "explain": "Chủ ngữ (他) + 把 + Tân ngữ (护照) + Động từ (放进了) + Địa điểm (书包里)."
+      },
+      {
+        "id": "m3b_w2",
+        "sec": "writing",
+        "title": "Sắp xếp câu (HSK 3 · Đề 2)",
+        "context": "1) 被我   2) 喝完了   3) 那杯茶",
+        "prompt": "Chọn thứ tự ghép câu bị động chữ 被:",
+        "options": [
+          "3 - 1 - 2 (那杯茶被我喝完了)",
+          "1 - 3 - 2",
+          "2 - 1 - 3"
+        ],
+        "answer": 0,
+        "explain": "Đối tượng (那杯茶) + 被 + Tác nhân (我) + Động từ kết quả (喝完了)."
+      }
+    ]
+  },
+  "hsk4_s2": {
+    "label": "HSK 4 · Đề 2",
+    "maxScore": 300,
+    "passScore": 180,
+    "durationSec": 960,
+    "questions": [
+      {
+        "id": "m4b_l1",
+        "sec": "listening",
+        "title": "Nghe hiểu 1 (HSK 4 · Đề 2)",
+        "audioText": "A: 这份合同的细节我们明天再确认一下吧。 B: 好的，我先整理出需要修改的条款。",
+        "audioPy": "Zhè fèn hétong de xìjié wǒmen míngtiān zài quèrèn yíxià ba. Hǎo de, wǒ xiān zhěnglǐ chū xūyào xiūgǎi de tiáokuǎn.",
+        "prompt": "Nhân vật B sẽ chuẩn bị gì trước ngày mai?",
+        "options": [
+          "Tổng hợp các điều khoản cần chỉnh sửa",
+          "Ký hợp đồng ngay lập tức",
+          "Hủy cuộc hẹn"
+        ],
+        "answer": 0,
+        "explain": "整理出需要修改的条款."
+      },
+      {
+        "id": "m4b_l2",
+        "sec": "listening",
+        "title": "Nghe hiểu 2 (HSK 4 · Đề 2)",
+        "audioText": "真正的朋友不是只在你顺利时祝贺你，而是在你遇到困难时依然支持你。",
+        "audioPy": "Zhēnzhèng de péngyou bú shì zhǐ zài nǐ shùnlì shí zhùhè nǐ, ér shì zài nǐ yùdào kùnnan shí yīrán zhīchí nǐ.",
+        "prompt": "Đoạn văn nhấn mạnh phẩm chất nào của người bạn thật sự?",
+        "options": [
+          "Vẫn ủng hộ khi bạn gặp khó khăn",
+          "Luôn tặng quà đắt tiền",
+          "Chỉ gặp mặt khi rảnh rỗi"
+        ],
+        "answer": 0,
+        "explain": "在你遇到困难时依然支持你."
+      },
+      {
+        "id": "m4b_l3",
+        "sec": "listening",
+        "title": "Nghe hiểu 3 (HSK 4 · Đề 2)",
+        "audioText": "由于台风影响，原定于周五起飞的航班推迟到了周六上午。",
+        "audioPy": "Yóuyú táifēng yǐngxiǎng, yuándìng yú Zhōuwǔ qǐfēi de hángbān tuīchí dào le Zhōuliù shàngwǔ.",
+        "prompt": "Chuyến bay bị dời sang khi nào?",
+        "options": [
+          "Sáng thứ Bảy",
+          "Chiều thứ Sáu",
+          "Chủ Nhật"
+        ],
+        "answer": 0,
+        "explain": "推迟到了周六上午 = hoãn sang sáng thứ Bảy."
+      },
+      {
+        "id": "m4b_l4",
+        "sec": "listening",
+        "title": "Nghe hiểu 4 (HSK 4 · Đề 2)",
+        "audioText": "多参加户外活动不仅能增强体质，还能缓解学习带来的压力。",
+        "audioPy": "Duō cānjiā hùwài huódòng bùjǐn néng zēngqiáng tǐzhì, hái néng huǎnjiě xuéxí dàilái de yālì.",
+        "prompt": "Hoạt động ngoài trời có lợi ích gì được nhắc tới?",
+        "options": [
+          "Tăng cường thể chất và giảm áp lực học tập",
+          "Tốn nhiều tiền",
+          "Gây mệt mỏi"
+        ],
+        "answer": 0,
+        "explain": "增强体质 + 缓解压力."
+      },
+      {
+        "id": "m4b_r1",
+        "sec": "reading",
+        "title": "Đọc hiểu 1 (HSK 4 · Đề 2)",
+        "context": "无论工作多忙，他每天都会抽出半小时陪孩子读书，从未（___）。",
+        "prompt": "Chọn động từ hợp ngữ cảnh 'chưa từng gián đoạn':",
+        "options": [
+          "间断 (gián đoạn)",
+          "放弃 (bỏ cuộc)",
+          "拒绝 (từ chối)"
+        ],
+        "answer": 0,
+        "explain": "从未间断 = chưa từng bị ngắt quãng."
+      },
+      {
+        "id": "m4b_r2",
+        "sec": "reading",
+        "title": "Đọc hiểu 2 (HSK 4 · Đề 2)",
+        "context": "阅读经典书籍可以拓宽视野，让我们学会从不同（___）思考问题。",
+        "prompt": "Điền danh từ phù hợp:",
+        "options": [
+          "角度 (góc độ)",
+          "速度 (tốc độ)",
+          "温度 (nhiệt độ)"
+        ],
+        "answer": 0,
+        "explain": "从不同角度思考问题 = suy nghĩ từ nhiều góc độ khác nhau."
+      },
+      {
+        "id": "m4b_r3",
+        "sec": "reading",
+        "title": "Đọc hiểu 3 (HSK 4 · Đề 2)",
+        "context": "在团队合作中，及时沟通比盲目加快速度更重要。",
+        "prompt": "Đoạn văn đề cao điều gì trong làm việc nhóm?",
+        "options": [
+          "Trao đổi kịp thời quan trọng hơn chạy nhanh mù quáng",
+          "Càng làm nhanh càng tốt",
+          "Mỗi người tự làm một mình"
+        ],
+        "answer": 0,
+        "explain": "及时沟通比盲目加快速度更重要."
+      },
+      {
+        "id": "m4b_w1",
+        "sec": "writing",
+        "title": "Sắp xếp câu (HSK 4 · Đề 2)",
+        "context": "1) 积累了   2) 他   3) 丰富的   4) 教学经验",
+        "prompt": "Chọn thứ tự câu đúng:",
+        "options": [
+          "2 - 1 - 3 - 4 (他积累了丰富的教学经验)",
+          "2 - 3 - 1 - 4",
+          "1 - 2 - 3 - 4"
+        ],
+        "answer": 0,
+        "explain": "Chủ ngữ (他) + Động từ (积累了) + Định ngữ (丰富的) + Tân ngữ (教学经验)."
+      },
+      {
+        "id": "m4b_w2",
+        "sec": "writing",
+        "title": "Sắp xếp câu (HSK 4 · Đề 2)",
+        "context": "1) 对身体   2) 熬夜   3) 非常不好   4) 经常",
+        "prompt": "Chọn thứ tự câu đúng:",
+        "options": [
+          "4 - 2 - 1 - 3 (经常熬夜对身体非常不好)",
+          "2 - 4 - 3 - 1",
+          "1 - 4 - 2 - 3"
+        ],
+        "answer": 0,
+        "explain": "Cụm chủ ngữ (经常熬夜) + Giới từ (对身体) + Vị ngữ (非常不好)."
+      }
+    ]
+  },
+  "hsk5_s2": {
+    "label": "HSK 5 · Đề 2",
+    "maxScore": 300,
+    "passScore": 180,
+    "durationSec": 1080,
+    "questions": [
+      {
+        "id": "m5b_l1",
+        "sec": "listening",
+        "title": "Nghe hiểu 1 (HSK 5 · Đề 2)",
+        "audioText": "A: 这个方案成本低、见效快，为什么专家组还是没有通过？ B: 因为它缺乏长期可持续性，半年后可能面临瓶颈。",
+        "audioPy": "Zhège fāng'àn chéngběn dī, jiànxiào kuài, wèishénme zhuānjiāzǔ háishi méiyǒu tōngguò? Yīnwèi tā quēfá chángqī kěchíxùxìng, bàn nián hòu kěnéng miànlín píngjǐng.",
+        "prompt": "Vì sao hội đồng chuyên gia không thông qua phương án?",
+        "options": [
+          "Thiếu tính bền vững dài hạn, dễ gặp nút thắt sau nửa năm",
+          "Vì chi phí quá cao",
+          "Vì hiệu quả quá chậm"
+        ],
+        "answer": 0,
+        "explain": "缺乏长期可持续性."
+      },
+      {
+        "id": "m5b_l2",
+        "sec": "listening",
+        "title": "Nghe hiểu 2 (HSK 5 · Đề 2)",
+        "audioText": "情绪管理并非压抑自己的感受，而是觉察情绪背后的需求并理性表达。",
+        "audioPy": "Qíngxù guǎnlǐ bìngfēi yāyì zìjǐ de gǎnshòu, ér shì juéchá qíngxù bèihòu de xūqiú bìng lǐxìng biǎodá.",
+        "prompt": "Theo đoạn nghe, quản lý cảm xúc là gì?",
+        "options": [
+          "Nhận diện nhu cầu đằng sau cảm xúc và diễn đạt lý trí",
+          "Kìm nén toàn bộ cảm xúc bên trong",
+          "Tránh giao tiếp với mọi người"
+        ],
+        "answer": 0,
+        "explain": "觉察情绪背后的需求并理性表达."
+      },
+      {
+        "id": "m5b_l3",
+        "sec": "listening",
+        "title": "Nghe hiểu 3 (HSK 5 · Đề 2)",
+        "audioText": "老街改造既保留了手工作坊的烟火气，又引入了青年文创工作室。",
+        "audioPy": "Lǎojiē gǎizào jì bǎoliú le shǒugōng zuōfāng de yānhuǒqì, yòu yǐnrù le qīngnián wénchuàng gōngzuòshì.",
+        "prompt": "Khu phố cổ sau cải tạo kết hợp hai yếu tố nào?",
+        "options": [
+          "Nét sinh hoạt nghề thủ công cũ và studio sáng tạo trẻ",
+          "Nhà máy hóa chất và siêu thị",
+          "Bến xe và chung cư cao tầng"
+        ],
+        "answer": 0,
+        "explain": "保留手工作坊烟火气 + 引入青年文创工作室."
+      },
+      {
+        "id": "m5b_r1",
+        "sec": "reading",
+        "title": "Đọc hiểu 1 (HSK 5 · Đề 2)",
+        "context": "在信息爆炸的年代，学会（___）筛选可靠信源比盲目转发更显专业素养。",
+        "prompt": "Chọn từ hợp ngữ cảnh 'tỉ mỉ / bình tĩnh':",
+        "options": [
+          "审慎 (thận trọng)",
+          "草率 (cẩu thả)",
+          "随意 (tùy tiện)"
+        ],
+        "answer": 0,
+        "explain": "审慎筛选 = sàng lọc một cách thận trọng."
+      },
+      {
+        "id": "m5b_r2",
+        "sec": "reading",
+        "title": "Đọc hiểu 2 (HSK 5 · Đề 2)",
+        "context": "真正的节俭不是降低生活品质，而是拒绝为虚荣和冲动买单。",
+        "prompt": "Quan điểm về 'tiết kiệm thực sự' trong câu là gì?",
+        "options": [
+          "Không phải hạ thấp chất lượng sống mà là từ chối chi trả cho hư vinh và bốc đồng",
+          "Không tiêu bất kỳ đồng nào",
+          "Chỉ mua đồ giảm giá hết hạn"
+        ],
+        "answer": 0,
+        "explain": "拒绝为虚荣和冲动买单."
+      },
+      {
+        "id": "m5b_r3",
+        "sec": "reading",
+        "title": "Đọc hiểu 3 (HSK 5 · Đề 2)",
+        "context": "这项绿色能源技术历经五年试验，终于实现了（___）突破。",
+        "prompt": "Chọn cụm từ chuẩn:",
+        "options": [
+          "实质性 (mang tính thực chất)",
+          "表面化 (hình thức bề ngoài)",
+          "偶然性 (ngẫu nhiên)"
+        ],
+        "answer": 0,
+        "explain": "实质性突破 = bước đột phá mang tính thực chất."
+      },
+      {
+        "id": "m5b_w1",
+        "sec": "writing",
+        "title": "Sắp xếp câu (HSK 5 · Đề 2)",
+        "context": "1) 培养独立的   2) 广泛阅读   3) 思考能力   4) 有助于",
+        "prompt": "Chọn thứ tự đúng:",
+        "options": [
+          "2 - 4 - 1 - 3 (广泛阅读有助于培养独立的思考能力)",
+          "4 - 2 - 1 - 3",
+          "1 - 3 - 4 - 2"
+        ],
+        "answer": 0,
+        "explain": "Chủ ngữ (广泛阅读) + Động từ (有助于) + Cụm tân ngữ (培养独立的思考能力)."
+      },
+      {
+        "id": "m5b_w2",
+        "sec": "writing",
+        "title": "Sắp xếp câu (HSK 5 · Đề 2)",
+        "context": "1) 与其抱怨   2) 不如主动   3) 环境不佳   4) 提升自己",
+        "prompt": "Chọn thứ tự đúng:",
+        "options": [
+          "1 - 3 - 2 - 4 (与其抱怨环境不佳，不如主动提升自己)",
+          "2 - 4 - 1 - 3",
+          "3 - 1 - 4 - 2"
+        ],
+        "answer": 0,
+        "explain": "Cấu trúc 与其 A，不如 B."
+      }
+    ]
+  },
+  "hsk6_s2": {
+    "label": "HSK 6 · Đề 2",
+    "maxScore": 300,
+    "passScore": 180,
+    "durationSec": 1200,
+    "questions": [
+      {
+        "id": "m6b_l1",
+        "sec": "listening",
+        "title": "Nghe hiểu 1 (HSK 6 · Đề 2)",
+        "audioText": "任何跨文化传播若只做表层符号的拼贴，而缺乏对受众语境的体察，终究难以引发深层共鸣。",
+        "audioPy": "Rènhé kuàwénhuà chuánbō ruò zhǐ zuò biǎocéng fúhào de pīntiē, ér quēfá duì shòuzhòng yǔjìng de tǐchá, zhōngjiū nányǐ yǐnfā shēncéng gòngmíng.",
+        "prompt": "Vì sao truyền thông liên văn hóa khó tạo đồng cảm sâu sắc?",
+        "options": [
+          "Nếu chỉ ghép biểu tượng bề mặt mà thiếu thấu hiểu ngữ cảnh người tiếp nhận",
+          "Nếu dùng nhiều hình ảnh",
+          "Nếu dịch sang nhiều thứ tiếng"
+        ],
+        "answer": 0,
+        "explain": "只做表层符号拼贴 + 缺乏对受众语境的体察."
+      },
+      {
+        "id": "m6b_l2",
+        "sec": "listening",
+        "title": "Nghe hiểu 2 (HSK 6 · Đề 2)",
+        "audioText": "学术争鸣的可贵之处，在于不同学派在严格遵循论证规范的前提下彼此砥砺、互相启发。",
+        "audioPy": "Xuéshù zhēngmíng de kěguì zhīchù, zàiyú bùtóng xuépài zài yángé zūnxún lùnzhèng guīfàn de qiántí xià bǐcǐ dǐlì, hùxiāng qǐfā.",
+        "prompt": "Giá trị đáng quý của tranh luận học thuật nằm ở đâu?",
+        "options": [
+          "Các học phái tôn trọng chuẩn mực lập luận để cùng mài giũa và gợi mở cho nhau",
+          "Phải thắng bằng mọi giá",
+          "Chỉ giữ một quan điểm duy nhất"
+        ],
+        "answer": 0,
+        "explain": "严格遵循论证规范 + 彼此砥砺、互相启发."
+      },
+      {
+        "id": "m6b_r1",
+        "sec": "reading",
+        "title": "Ngữ bệnh (HSK 6 · Đề 2)",
+        "context": "选出下列没有语病的一项：",
+        "prompt": "Chọn câu không mắc lỗi ngữ pháp:",
+        "options": [
+          "能否保持高度自律，是决定长期目标能否实现的关键。",
+          "能否保持高度自律，是决定长期目标实现的关键。",
+          "保持高度自律，是决定长期目标能否实现的关键。"
+        ],
+        "answer": 0,
+        "explain": "Lỗi hai mặt 一面与两面搭配不当: vế trước có 能否 (2 mặt) thì vế sau cũng phải có 能否 (2 mặt)."
+      },
+      {
+        "id": "m6b_r2",
+        "sec": "reading",
+        "title": "Từ vựng cao cấp (HSK 6 · Đề 2)",
+        "context": "在复杂的国际局势下，制定决策既要洞察秋毫，更需具备着眼长远的战略（___）。",
+        "prompt": "Chọn từ chuẩn nhất:",
+        "options": [
+          "定力 (bản lĩnh/định lực)",
+          "动力 (động lực vật lý)",
+          "体力 (thể lực)"
+        ],
+        "answer": 0,
+        "explain": "战略定力 = bản lĩnh chiến lược vững vàng."
+      },
+      {
+        "id": "m6b_r3",
+        "sec": "reading",
+        "title": "Thành ngữ (HSK 6 · Đề 2)",
+        "context": "面对赞誉，他始终保持谦逊，绝不因一时顺境而（___）。",
+        "prompt": "Chọn thành ngữ phù hợp ngữ cảnh:",
+        "options": [
+          "沾沾自喜 (tự mãn đắc ý)",
+          "雪中送炭 (tặng than ngày tuyết)",
+          "锲而不舍 (kiên trì không bỏ)"
+        ],
+        "answer": 0,
+        "explain": "Phủ định tự đắc trước lời khen -> 绝不沾沾自喜."
+      },
+      {
+        "id": "m6b_r4",
+        "sec": "reading",
+        "title": "Đọc hiểu (HSK 6 · Đề 2)",
+        "context": "真正的创新往往诞生于学科交叉的边缘地带，而非固守单一范式的舒适区。",
+        "prompt": "Theo câu văn, đổi mới thực sự thường nảy sinh từ đâu?",
+        "options": [
+          "Từ vùng giao thoa liên ngành chứ không phải cố thủ trong một khuôn mẫu đơn lẻ",
+          "Từ việc lặp lại quy trình cũ",
+          "Từ tránh né hợp tác"
+        ],
+        "answer": 0,
+        "explain": "诞生于学科交叉的边缘地带."
+      },
+      {
+        "id": "m6b_w1",
+        "sec": "writing",
+        "title": "Sắp xếp câu (HSK 6 · Đề 2)",
+        "context": "1) 方能使   2) 文化传承   3) 守正与创新   4) 相得益彰   5) 兼顾",
+        "prompt": "Chọn thứ tự ghép câu chuẩn văn phong HSK 6:",
+        "options": [
+          "5 - 3 - 1 - 2 - 4 (兼顾守正与创新，方能使文化传承相得益彰)",
+          "3 - 5 - 1 - 4 - 2",
+          "1 - 2 - 5 - 3 - 4"
+        ],
+        "answer": 0,
+        "explain": "兼顾 A 与 B，方能使…相得益彰."
+      },
+      {
+        "id": "m6b_w2",
+        "sec": "writing",
+        "title": "Sắp xếp câu (HSK 6 · Đề 2)",
+        "context": "1) 而忽略   2) 不可只看   3) 短期波动   4) 评估改革成效   5) 长期结构性收益",
+        "prompt": "Chọn thứ tự ghép câu chuẩn:",
+        "options": [
+          "4 - 2 - 3 - 1 - 5 (评估改革成效，不可只看短期波动而忽略长期结构性收益)",
+          "2 - 3 - 4 - 1 - 5",
+          "1 - 5 - 4 - 2 - 3"
+        ],
+        "answer": 0,
+        "explain": "评估…，不可只看…而忽略…"
+      }
+    ]
+  },
+  "7_9_s2": {
+    "label": "HSK 7–9 · Đề 2",
+    "maxScore": 300,
+    "passScore": 180,
+    "durationSec": 1200,
+    "questions": [
+      {
+        "id": "m79b_l1",
+        "sec": "listening",
+        "title": "Nghe hiểu học thuật (HSK 7–9 · Đề 2)",
+        "audioText": "数字人文研究并非以定量统计取代细读阐释，而是借助计算工具揭示传统阅读难以察觉的宏观文本脉络。",
+        "audioPy": "Shùzì rénwén yánjiū bìngfēi yǐ dìngliàng tǒngjì qǔdài xìdú chǎnshì, ér shì jièzhù jìsuàn gōngjù jiēshì chuántǒng yuèdú nányǐ chájué de hóngguān wénběn màiluò.",
+        "prompt": "Bản chất của nghiên cứu Nhân văn số (Digital Humanities) theo đoạn nghe là gì?",
+        "options": [
+          "Dùng công cụ tính toán để soi rõ mạch văn bản vĩ mô chứ không thay thế đọc sâu",
+          "Loại bỏ hoàn toàn phương pháp đọc sâu",
+          "Chỉ nghiên cứu phần cứng máy tính"
+        ],
+        "answer": 0,
+        "explain": "并非取代细读，而是揭示宏观文本脉络."
+      },
+      {
+        "id": "m79b_r1",
+        "sec": "reading",
+        "title": "Đọc hiểu & Ngữ dụng (HSK 7–9 · Đề 2)",
+        "context": "若将古人的只言片语抽离具体历史语境而强加现代概念，无异于（___），难免曲解原意。",
+        "prompt": "Chọn thành ngữ chuẩn nhất chỉ việc gán ghép cứng nhắc:",
+        "options": [
+          "削足适履 (gọt chân cho vừa giày)",
+          "水到渠成 (nước chảy thành sông)",
+          "相辅相成 (bổ trợ lẫn nhau)"
+        ],
+        "answer": 0,
+        "explain": "削足适履 = gò ép thực tế cho vừa khung có sẵn."
+      },
+      {
+        "id": "m79b_r2",
+        "sec": "reading",
+        "title": "Sửa lỗi logic (HSK 7–9 · Đề 2)",
+        "context": "下列句子逻辑与表述最严密的一项是：",
+        "prompt": "Chọn câu lập luận chặt chẽ nhất:",
+        "options": [
+          "技术演进在提升信息获取效率的同时，也对公民的信息甄别素养提出了更高要求。",
+          "技术演进虽然提升了信息获取效率，而且对公民的信息甄别素养提出了更高要求。",
+          "由于技术演进提升了效率，因此公民的信息甄别素养必然自动降低。"
+        ],
+        "answer": 0,
+        "explain": "Cấu trúc 在…的同时，也… thể hiện quan hệ song song chuẩn xác."
+      },
+      {
+        "id": "m79b_w1",
+        "sec": "writing",
+        "title": "Sắp xếp câu học thuật (HSK 7–9 · Đề 2)",
+        "context": "1) 唯有在   2) 方可避免   3) 充分实证的基础上   4) 得出   5) 武断结论",
+        "prompt": "Chọn thứ tự ghép câu chuẩn xác:",
+        "options": [
+          "1 - 3 - 2 - 4 - 5 (唯有在充分实证的基础上，方可避免得出武断结论)",
+          "2 - 4 - 5 - 1 - 3",
+          "3 - 1 - 2 - 5 - 4"
+        ],
+        "answer": 0,
+        "explain": "Cấu trúc điều kiện duy nhất: 唯有在…的基础上，方可避免…"
+      }
+    ]
+  }
+}

@@ -1,0 +1,662 @@
+[
+  {
+    "id": "h5_dlg_1",
+    "topic": "Chào hỏi & Xưng hô",
+    "goal": "Chào hỏi học thuật tại hội thảo chuyên ngành và trao đổi danh thiếp",
+    "lines": [
+      {
+        "speaker": "A",
+        "zh": "陈教授，久仰大名！今天能聆听您的主题演讲，真是受益匪浅。",
+        "py": "Chén jiàoshòu, jiǔyǎng dàmíng! Jīntiān néng língtīng nín de zhǔtí yǎnjiǎng, zhēn shì shòuyì fěiqiǎn.",
+        "vi": "Giáo sư Trần, ngưỡng mộ danh tiếng đã lâu! Hôm nay được nghe bài phát biểu của ngài thật sự thu hoạch rất nhiều."
+      },
+      {
+        "speaker": "B",
+        "zh": "过奖了，请问您怎么称呼？在哪个研究机构工作？",
+        "py": "Guòjiǎng le, qǐngwèn nín zěnme chēnghu? Zài nǎge yánjiū jīgòu gōngzuò?",
+        "vi": "Quá khen rồi, xin hỏi ngài xưng hô thế nào và đang công tác ở viện nghiên cứu nào?"
+      },
+      {
+        "speaker": "A",
+        "zh": "我姓阮，目前负责东南亚语言教育的数据化项目。",
+        "py": "Wǒ xìng Ruǎn, mùqián fùzé Dōngnányà yǔyán jiàoyù de shùjùhuà xiàngmù.",
+        "vi": "Tôi họ Nguyễn, hiện phụ trách dự án số hóa giáo dục ngôn ngữ Đông Nam Á."
+      },
+      {
+        "speaker": "B",
+        "zh": "太巧了，我们下个月正好要开展相关合作，会后保持联系。",
+        "py": "Tài qiǎo le, wǒmen xià gè yuè zhènghǎo yào kāizhǎn xiāngguān hézuò, huìhòu bǎochí liánxì.",
+        "vi": "Trùng hợp quá, tháng sau chúng tôi vừa hay sắp triển khai hợp tác liên quan, sau hội thảo giữ liên lạc nhé."
+      }
+    ],
+    "questions": [
+      {
+        "id": "q1",
+        "prompt": "Nhân vật A hiện đang phụ trách lĩnh vực nào?",
+        "options": [
+          "Dự án số hóa giáo dục ngôn ngữ Đông Nam Á",
+          "Du lịch sinh thái",
+          "Xây dựng cầu đường"
+        ],
+        "answer": 0,
+        "explain": "A nói: 负责东南亚语言教育的数据化项目."
+      },
+      {
+        "id": "q2",
+        "prompt": "Vì sao Giáo sư Trần muốn giữ liên lạc sau hội thảo?",
+        "options": [
+          "Vì tháng sau sắp triển khai hợp tác liên quan",
+          "Vì muốn hỏi đường",
+          "Vì quên đồ"
+        ],
+        "answer": 0,
+        "explain": "B nói: 下个月正好要开展相关合作."
+      }
+    ]
+  },
+  {
+    "id": "h5_dlg_2",
+    "topic": "Số đếm, Lượng từ & Tài chính",
+    "goal": "Đánh giá tỷ lệ ngân sách, hoàn vốn và phân bổ tài nguyên",
+    "lines": [
+      {
+        "speaker": "A",
+        "zh": "今年研发经费占总支出的比重提高了五个百分点。",
+        "py": "Jīnnián yánfā jīngfèi zhàn zǒng zhīchū de bǐzhòng tígāo le wǔ gè bǎifēndiǎn.",
+        "vi": "Năm nay tỷ trọng kinh phí R&D trong tổng chi tiêu đã tăng thêm 5 điểm phần trăm."
+      },
+      {
+        "speaker": "B",
+        "zh": "从长远来看，加大核心技术投入是十分必要的。",
+        "py": "Cóng chángyuǎn lái kàn, jiādà héxīn jìshù tóurù shì shífēn bìyào de.",
+        "vi": "Xét về dài hạn, tăng cường đầu tư cho công nghệ lõi là hết sức cần thiết."
+      },
+      {
+        "speaker": "A",
+        "zh": "不过短期内利润率可能会受到轻微影响。",
+        "py": "Búguò duǎnqī nèi lìrùnlǜ kěnéng huì shòudào qīngwēi yǐngxiǎng.",
+        "vi": "Tuy nhiên trong ngắn hạn tỷ suất lợi nhuận có thể bị ảnh hưởng nhẹ."
+      },
+      {
+        "speaker": "B",
+        "zh": "只要现金流稳健，暂时的投入很快会转化为竞争优势。",
+        "py": "Zhǐyào xiànjīnliú wěnjiàn, zànshí de tóurù hěn kuài huì zhuǎnhuà wéi jìngzhēng yōushì.",
+        "vi": "Chỉ cần dòng tiền vững vàng, khoản đầu tư tạm thời sẽ nhanh chóng chuyển hóa thành lợi thế cạnh tranh."
+      }
+    ],
+    "questions": [
+      {
+        "id": "q1",
+        "prompt": "Tỷ trọng kinh phí nghiên cứu và phát triển năm nay thay đổi thế nào?",
+        "options": [
+          "Giảm 5%",
+          "Tăng thêm 5 điểm phần trăm",
+          "Giữ nguyên"
+        ],
+        "answer": 1,
+        "explain": "A báo cáo: 提高了五个百分点."
+      },
+      {
+        "id": "q2",
+        "prompt": "Theo B, điều kiện để khoản đầu tư phát huy hiệu quả dài hạn là gì?",
+        "options": [
+          "Dòng tiền vững vàng",
+          "Cắt giảm toàn bộ nhân sự",
+          "Vay nợ tối đa"
+        ],
+        "answer": 0,
+        "explain": "B nhấn mạnh: 只要现金流稳健."
+      }
+    ]
+  },
+  {
+    "id": "h5_dlg_3",
+    "topic": "Gia đình, Con người & Nghề nghiệp",
+    "goal": "Trao đổi về chuyển đổi nghề nghiệp và học tập suốt đời",
+    "lines": [
+      {
+        "speaker": "A",
+        "zh": "听说你表姐辞去银行工作，转行做自由插画师了？",
+        "py": "Tīngshuō nǐ biǎojiě cíqù yínháng gōngzuò, zhuǎnháng zuò zìyóu chāhuàshī le?",
+        "vi": "Nghe nói chị họ bạn nghỉ việc ngân hàng để chuyển sang làm họa sĩ minh họa tự do rồi à?"
+      },
+      {
+        "speaker": "B",
+        "zh": "是的，她其实业余坚持画画已经七八年了，并不是一时冲动。",
+        "py": "Shì de, tā qíshí yèyú jiānchí huàhuà yǐjīng qībā nián le, bìng bú shì yìshí chōngdòng.",
+        "vi": "Đúng vậy, thực ra chị ấy kiên trì vẽ nghiệp dư suốt 7-8 năm rồi, không phải bốc đồng nhất thời."
+      },
+      {
+        "speaker": "A",
+        "zh": "有充分的积累才敢迈出这一步，真佩服她的勇气。",
+        "py": "Yǒu chōngfèn de jīlěi cái gǎn màichū zhè yí bù, zhēn pèifú tā de yǒngqì.",
+        "vi": "Có tích lũy đầy đủ mới dám bước đi bước này, thật khâm phục dũng khí của chị ấy."
+      },
+      {
+        "speaker": "B",
+        "zh": "现在她还开办了线上课程，收入比以前更稳定了。",
+        "py": "Xiànzài tā hái kāibàn le xiànshàng kèchéng, shōurù bǐ yǐqián gèng wěndìng le.",
+        "vi": "Giờ chị ấy còn mở khóa học trực tuyến, thu nhập ổn định hơn trước nhiều."
+      }
+    ],
+    "questions": [
+      {
+        "id": "q1",
+        "prompt": "Chị họ B đã chuẩn bị kỹ năng vẽ trong bao lâu trước khi chuyển nghề?",
+        "options": [
+          "Vài tuần",
+          "7 đến 8 năm",
+          "1 tháng"
+        ],
+        "answer": 1,
+        "explain": "B nói: 业余坚持画画已经七八年了."
+      },
+      {
+        "id": "q2",
+        "prompt": "Hiện tại nguồn thu nhập của chị họ B như thế nào?",
+        "options": [
+          "Ổn định hơn trước nhờ mở thêm khóa học online",
+          "Không có thu nhập",
+          "Quay lại ngân hàng"
+        ],
+        "answer": 0,
+        "explain": "B nói: 开办了线上课程，收入比以前更稳定."
+      }
+    ]
+  },
+  {
+    "id": "h5_dlg_4",
+    "topic": "Thời gian & Lịch trình",
+    "goal": "Điều phối lịch trình sự kiện nhiều bên tham gia",
+    "lines": [
+      {
+        "speaker": "A",
+        "zh": "下周国际论坛的议程安排得太紧凑了，嘉宾之间几乎没有互动时间。",
+        "py": "Xiàzhōu guójì lùntán de yìchéng ānpái de tài jǐncòu le, jiābīn zhījiān jīhū méiyǒu hùdòng shíjiān.",
+        "vi": "Lịch trình diễn đàn quốc tế tuần tới sắp xếp gấp quá, khách mời hầu như không có thời gian tương tác."
+      },
+      {
+        "speaker": "B",
+        "zh": "确实，我们可以把上午的两场分论坛合并，留出半小时茶歇交流。",
+        "py": "Quèshí, wǒmen kěyǐ bǎ shàngwǔ de liǎng chǎng fēnlùntán hébìng, liúchū bàn xiǎoshí cháxiē jiāoliú.",
+        "vi": "Đúng vậy, ta có thể gộp hai phiên buổi sáng lại để dành 30 phút giao lưu giải lao."
+      },
+      {
+        "speaker": "A",
+        "zh": "另外，闭幕式最好提前十五分钟结束，方便外地代表赶高铁。",
+        "py": "Lìngwài, bìmùshì zuìhǎo tíqián shíwǔ fēnzhōng jiéshù, fāngbiàn wàidì dàibiǎo gǎn gāotiě.",
+        "vi": "Ngoài ra lễ bế mạc nên kết thúc sớm hơn 15 phút để đại biểu tỉnh khác kịp tàu cao tốc."
+      },
+      {
+        "speaker": "B",
+        "zh": "很周全的考虑，我立即更新日程表并通知各部门。",
+        "py": "Hěn zhōuquán de kǎolǜ, wǒ lìjí gēngxīn rìchéngbiǎo bìng tōngzhī gè bùmén.",
+        "vi": "Suy tính rất chu đáo, tôi cập nhật lịch ngay và báo các bộ phận."
+      }
+    ],
+    "questions": [
+      {
+        "id": "q1",
+        "prompt": "B đề xuất gộp hai phiên buổi sáng để làm gì?",
+        "options": [
+          "Dành 30 phút giải lao và giao lưu cho khách mời",
+          "Hủy diễn đàn",
+          "Giảm chi phí ăn trưa"
+        ],
+        "answer": 0,
+        "explain": "B nói: 留出半小时茶歇交流."
+      },
+      {
+        "id": "q2",
+        "prompt": "Vì sao lễ bế mạc được đề nghị kết thúc sớm 15 phút?",
+        "options": [
+          "Để dọn phòng sớm",
+          "Để đại biểu ngoại tỉnh kịp chuyến tàu cao tốc",
+          "Để đi xem phim"
+        ],
+        "answer": 1,
+        "explain": "A nói: 方便外地代表赶高铁."
+      }
+    ]
+  },
+  {
+    "id": "h5_dlg_5",
+    "topic": "Ăn uống & Đời sống",
+    "goal": "Bàn về lối sống tối giản và tiêu dùng có trách nhiệm",
+    "lines": [
+      {
+        "speaker": "A",
+        "zh": "你最近把家里整理得这么清爽，是开始践行极简生活了吗？",
+        "py": "Nǐ zuìjìn bǎ jiālǐ zhěnglǐ de zhème qīngshuǎng, shì kāishǐ jiànxíng jíjiǎn shēnghuó le ma?",
+        "vi": "Dạo này bạn dọn nhà thoáng đãng thế, bắt đầu thực hành lối sống tối giản rồi à?"
+      },
+      {
+        "speaker": "B",
+        "zh": "是的，我把闲置物品捐给了公益组织，只保留真正必需的东西。",
+        "py": "Shì de, wǒ bǎ xiánzhì wùpǐn juān gěi le gōngyì zǔzhī, zhǐ bǎoliú zhēnzhèng bìxū de dōngxi.",
+        "vi": "Đúng, tôi quyên góp đồ không dùng tới cho tổ chức thiện nguyện, chỉ giữ thứ thật sự cần."
+      },
+      {
+        "speaker": "A",
+        "zh": "减少无谓的消费，不仅空间宽敞了，心情也轻松不少。",
+        "py": "Jiǎnshǎo wúwèi de xiāofèi, bùjǐn kōngjiān kuānchang le, xīnqíng yě qīngsōng bùshǎo.",
+        "vi": "Giảm tiêu dùng dư thừa không chỉ giúp không gian rộng rãi mà tâm trạng cũng nhẹ nhõm hơn nhiều."
+      },
+      {
+        "speaker": "B",
+        "zh": "确实，购物前先问自己是否真的需要，能避免很多冲动消费。",
+        "py": "Quèshí, gòuwù qián xiān wèn zìjǐ shìfǒu zhēn de xūyào, néng bìmiǎn hěn duō chōngdòng xiāofèi.",
+        "vi": "Đúng thế, trước khi mua tự hỏi có thật sự cần không sẽ tránh được nhiều lần mua sắm bốc đồng."
+      }
+    ],
+    "questions": [
+      {
+        "id": "q1",
+        "prompt": "B đã xử lý đồ đạc dư thừa không dùng tới bằng cách nào?",
+        "options": [
+          "Vứt ra bãi rác",
+          "Quyên góp cho tổ chức thiện nguyện",
+          "Chất đầy trong kho"
+        ],
+        "answer": 1,
+        "explain": "B nói: 把闲置物品捐给了公益组织."
+      },
+      {
+        "id": "q2",
+        "prompt": "Bí quyết tránh mua sắm bốc đồng được B nêu ở cuối là gì?",
+        "options": [
+          "Hỏi bản thân xem có thật sự cần không trước khi mua",
+          "Không bao giờ dùng tiền",
+          "Xóa hết ứng dụng"
+        ],
+        "answer": 0,
+        "explain": "B nói: 购物前先问自己是否真的需要."
+      }
+    ]
+  },
+  {
+    "id": "h5_dlg_6",
+    "topic": "Đi lại, Địa điểm & Không gian",
+    "goal": "Thảo luận về quy hoạch đô thị và bảo tồn di sản kiến trúc",
+    "lines": [
+      {
+        "speaker": "A",
+        "zh": "这座古镇既保留了青石板路，又配套了现代化的无障碍设施。",
+        "py": "Zhè zuò gǔzhèn jì bǎoliú le qīngshíbǎnlù, yòu pèitào le xiàndàihuà de wúzhàng'ài shèshī.",
+        "vi": "Cổ trấn này vừa giữ được con đường đá xanh, vừa trang bị thêm tiện ích tiếp cận hiện đại."
+      },
+      {
+        "speaker": "B",
+        "zh": "这样一来，老年人出行方便了，古镇的历史风貌也没被破坏。",
+        "py": "Zhèyàng yì lái, lǎoniánrén chūxíng fāngbiàn le, gǔzhèn de lìshǐ fēngmào yě méi bèi pòhuài.",
+        "vi": "Nhờ vậy người cao tuổi đi lại thuận tiện mà diện mạo lịch sử của cổ trấn cũng không bị phá vỡ."
+      },
+      {
+        "speaker": "A",
+        "zh": "而且景区实行预约限流制度，游览体验比以前舒适得多。",
+        "py": "Érqiě jǐngqū shíxíng yùyuē xiànliú zhìdù, yóulǎn tǐyàn bǐ yǐqián shūshì de duō.",
+        "vi": "Hơn nữa khu danh thắng áp dụng đặt lịch giới hạn lượng khách nên trải nghiệm tham quan dễ chịu hơn trước nhiều."
+      },
+      {
+        "speaker": "B",
+        "zh": "可持续发展才是旅游业长盛不衰的关键。",
+        "py": "Kěchíxù fāzhǎn cái shì lǚyóuyè chángshèng bùshuāi de guānjiàn.",
+        "vi": "Phát triển bền vững mới là chìa khóa giúp ngành du lịch trường tồn."
+      }
+    ],
+    "questions": [
+      {
+        "id": "q1",
+        "prompt": "Việc bổ sung tiện ích không rào cản ở cổ trấn giúp ích cho đối tượng nào?",
+        "options": [
+          "Người cao tuổi đi lại thuận tiện hơn",
+          "Xe tải lớn vào phố cổ",
+          "Thay thế toàn bộ nhà cổ"
+        ],
+        "answer": 0,
+        "explain": "B nói: 老年人出行方便了."
+      },
+      {
+        "id": "q2",
+        "prompt": "Biện pháp nào giúp trải nghiệm tham quan cổ trấn thoải mái hơn?",
+        "options": [
+          "Đặt lịch và giới hạn lượng khách",
+          "Tăng giá vé gấp 5 lần",
+          "Đóng cửa cuối tuần"
+        ],
+        "answer": 0,
+        "explain": "A nêu: 实行预约限流制度."
+      }
+    ]
+  },
+  {
+    "id": "h5_dlg_7",
+    "topic": "Học tập, Ngôn ngữ & Công nghệ",
+    "goal": "Phân tích kỹ năng đọc sâu và phân biệt sắc thái từ đồng nghĩa",
+    "lines": [
+      {
+        "speaker": "A",
+        "zh": "到了高级阶段，很多近义词意思相近但搭配完全不同，真容易混淆。",
+        "py": "Dào le gāojí jiēduàn, hěn duō jìnyìcí yìsi xiāngjìn dàn dāpèi wánquán bùtóng, zhēn róngyì hùnxiáo.",
+        "vi": "Lên trình độ cao, nhiều từ đồng nghĩa ý gần giống nhưng cách kết hợp hoàn toàn khác, rất dễ nhầm."
+      },
+      {
+        "speaker": "B",
+        "zh": "所以不能只看汉语词典的中文释义，还要对比真实例句里的语境。",
+        "py": "Suǒyǐ bù néng zhǐ kàn Hànyǔ cídiǎn de Zhōngwén shìyì, hái yào duìbǐ zhēnshí lìjù lǐ de yǔjìng.",
+        "vi": "Vì vậy không thể chỉ xem nghĩa giải thích mà phải đối chiếu ngữ cảnh trong câu ví dụ thật."
+      },
+      {
+        "speaker": "A",
+        "zh": "比如书面语和口语的语体色彩，确实需要在大量阅读中慢慢体会。",
+        "py": "Bǐrú shūmiànyǔ hé kǒuyǔ de yǔtǐ sècǎi, quèshí xūyào zài dàliàng yuèdú zhōng mànman tǐhuì.",
+        "vi": "Ví dụ sắc thái văn viết và văn nói đúng là cần cảm nhận dần qua việc đọc nhiều."
+      },
+      {
+        "speaker": "B",
+        "zh": "把常用搭配记在笔记本上，写作时随时翻看，效果特别好。",
+        "py": "Bǎ chángyòng dāpèi jì zài bǐjìběn shàng, xiězuò shí suíshí fānkàn, xiàoguǒ tèbié hǎo.",
+        "vi": "Ghi các cụm kết hợp hay dùng vào sổ tay, lúc viết lật xem lại hiệu quả cực tốt."
+      }
+    ],
+    "questions": [
+      {
+        "id": "q1",
+        "prompt": "B khuyên cách nào để phân biệt chính xác các từ gần nghĩa?",
+        "options": [
+          "Đối chiếu ngữ cảnh trong câu ví dụ thật",
+          "Chỉ học thuộc nghĩa đơn bằng tiếng Việt",
+          "Bỏ qua sắc thái văn viết"
+        ],
+        "answer": 0,
+        "explain": "B nói: 对比真实例句里的语境."
+      },
+      {
+        "id": "q2",
+        "prompt": "Thói quen nào B đánh giá hiệu quả cao khi luyện viết?",
+        "options": [
+          "Ghi lại các cụm kết hợp từ thường dùng vào sổ tay",
+          "Dùng máy dịch toàn bộ",
+          "Chỉ viết câu 3 chữ"
+        ],
+        "answer": 0,
+        "explain": "B khuyên: 把常用搭配记在笔记本上."
+      }
+    ]
+  },
+  {
+    "id": "h5_dlg_8",
+    "topic": "Công việc, Kinh tế & Xã hội",
+    "goal": "Trao đổi về chuyển đổi số và nâng cấp kỹ năng nghề nghiệp",
+    "lines": [
+      {
+        "speaker": "A",
+        "zh": "面对自动化浪潮，传统岗位的员工最担心被技术替代。",
+        "py": "Miànduì zìdònghuà làngcháo, chuántǒng gǎngwèi de yuángōng zuì dānxīn bèi jìshù tìdài.",
+        "vi": "Trước làn sóng tự động hóa, nhân viên ở vị trí truyền thống lo nhất bị công nghệ thay thế."
+      },
+      {
+        "speaker": "B",
+        "zh": "其实技术取代的是重复性劳动，企业更需要能驾驭新工具的人才。",
+        "py": "Qíshí jìshù qǔdài de shì chóngfùxìng láodòng, qǐyè gèng xūyào néng jiàyù xīn gōngjù de réncái.",
+        "vi": "Thực ra công nghệ thay thế lao động lặp lại, doanh nghiệp càng cần nhân tài làm chủ công cụ mới."
+      },
+      {
+        "speaker": "A",
+        "zh": "因此公司组织内部技能培训，帮助大家平稳实现岗位转型。",
+        "py": "Yīncǐ gōngsī zǔzhī nèibù jìnéng péixùn, bāngzhù dàjiā píngwěn shíxiàn gǎngwèi zhuǎnxíng.",
+        "vi": "Do đó công ty tổ chức đào tạo kỹ năng nội bộ giúp mọi người chuyển đổi vị trí êm đẹp."
+      },
+      {
+        "speaker": "B",
+        "zh": "主动学习、保持适应力，才是职场最可靠的护城河。",
+        "py": "Zhǔdòng xuéxí, bǎochí shìyìnglì, cái shì zhíchǎng zuì kěkào de hùchénghé.",
+        "vi": "Chủ động học hỏi và giữ năng lực thích nghi mới là lá chắn đáng tin nhất chốn công sở."
+      }
+    ],
+    "questions": [
+      {
+        "id": "q1",
+        "prompt": "Theo B, công nghệ chủ yếu thay thế dạng công việc nào?",
+        "options": [
+          "Lao động lặp đi lặp lại",
+          "Sáng tạo nghệ thuật",
+          "Quản trị con người"
+        ],
+        "answer": 0,
+        "explain": "B nói: 技术取代的是重复性劳动."
+      },
+      {
+        "id": "q2",
+        "prompt": "Công ty đã làm gì để hỗ trợ nhân viên thích ứng?",
+        "options": [
+          "Tổ chức đào tạo kỹ năng nội bộ",
+          "Sa thải toàn bộ",
+          "Cắt giảm lương"
+        ],
+        "answer": 0,
+        "explain": "A cho biết: 公司组织内部技能培训."
+      }
+    ]
+  },
+  {
+    "id": "h5_dlg_9",
+    "topic": "Sức khỏe, Tâm lý & Thiên nhiên",
+    "goal": "Chia sẻ phương pháp giữ cân bằng tâm lý trước áp lực thông tin",
+    "lines": [
+      {
+        "speaker": "A",
+        "zh": "我发现睡前刷手机时间越长，第二天反而越觉得疲惫焦虑。",
+        "py": "Wǒ fāxiàn shuìqián shuā shǒujī shíjiān yuè cháng, dì èr tiān fǎn'ér yuè juéde píbèi jiāolǜ.",
+        "vi": "Tôi phát hiện càng lướt điện thoại lâu trước khi ngủ thì hôm sau càng thấy mệt mỏi và lo âu."
+      },
+      {
+        "speaker": "B",
+        "zh": "因为大脑一直处在信息过载状态，根本没有得到真正的休息。",
+        "py": "Yīnwèi dànǎo yìzhí chǔzài xìnxī guòzài zhuàngtài, gēnběn méiyǒu dédào zhēnzhèng de xiūxi.",
+        "vi": "Vì não bộ luôn ở trạng thái quá tải thông tin, hoàn toàn không được nghỉ ngơi thật sự."
+      },
+      {
+        "speaker": "A",
+        "zh": "所以我打算睡前一小时把手机放到客厅，改成看纸质书或冥想。",
+        "py": "Suǒyǐ wǒ dǎsuàn shuìqián yì xiǎoshí bǎ shǒujī fàngdào kètīng, gǎichéng kàn zhǐzhì shū huò míngxiǎng.",
+        "vi": "Nên tôi định trước khi ngủ 1 tiếng để điện thoại ra phòng khách, chuyển sang đọc sách giấy hoặc thiền."
+      },
+      {
+        "speaker": "B",
+        "zh": "坚持两周试试，你会明显感受到睡眠质量的提升。",
+        "py": "Jiānchí liǎng zhōu shìshi, nǐ huì míngxiǎn gǎnshòudào shuìmián zhìliàng de tíshēng.",
+        "vi": "Kiên trì thử hai tuần xem, bạn sẽ cảm nhận rõ rệt chất lượng giấc ngủ cải thiện."
+      }
+    ],
+    "questions": [
+      {
+        "id": "q1",
+        "prompt": "Nguyên nhân gây mệt mỏi sau khi lướt điện thoại khuya là gì?",
+        "options": [
+          "Não bị quá tải thông tin, không được nghỉ thật sự",
+          "Màn hình quá nhỏ",
+          "Hết pin điện thoại"
+        ],
+        "answer": 0,
+        "explain": "B giải thích: 大脑一直处在信息过载状态."
+      },
+      {
+        "id": "q2",
+        "prompt": "A dự định thay thế việc lướt điện thoại trước giờ ngủ bằng hoạt động nào?",
+        "options": [
+          "Đọc sách giấy hoặc thiền",
+          "Xem ti vi tới sáng",
+          "Uống cà phê"
+        ],
+        "answer": 0,
+        "explain": "A nói: 改成看纸质书或冥想."
+      }
+    ]
+  },
+  {
+    "id": "h5_dlg_10",
+    "topic": "Tính chất & Miêu tả",
+    "goal": "Đánh giá đa chiều một tác phẩm nghệ thuật hoặc thiết kế sáng tạo",
+    "lines": [
+      {
+        "speaker": "A",
+        "zh": "这次非遗主题展的布展设计很有新意，把传统纹样和现代光影结合了起来。",
+        "py": "Zhè cì fēiyí zhǔtízhǎn de bùzhǎn shèjì hěn yǒu xīnyì, bǎ chuántǒng wényàng hé xiàndài guāngyǐng jiéhé le qǐlái.",
+        "vi": "Thiết kế trưng bày của triển lãm di sản phi vật thể lần này rất sáng tạo, kết hợp hoa văn truyền thống với ánh sáng hiện đại."
+      },
+      {
+        "speaker": "B",
+        "zh": "而且每个展区都配有详细的语音导览，让年轻观众也能轻松读懂背后的故事。",
+        "py": "Érqiě měi gè zhǎnqū dōu pèiyǒu xiángxì de yǔyīn dǎolǎn, ràng niánqīng guānzhòng yě néng qīngsōng dúdǒng bèihòu de gùshi.",
+        "vi": "Hơn nữa mỗi khu đều có thuyết minh âm thanh chi tiết, giúp khán giả trẻ dễ dàng hiểu câu chuyện phía sau."
+      },
+      {
+        "speaker": "A",
+        "zh": "唯一遗憾的是展期只有十天，周末排队入场的人实在太多了。",
+        "py": "Wéiyī yíhàn de shì zhǎnqī zhǐ yǒu shí tiān, zhōumò páiduì rùchǎng de rén shízài tài duō le.",
+        "vi": "Điều đáng tiếc duy nhất là thời gian triển lãm chỉ có 10 ngày, cuối tuần người xếp hàng đông quá."
+      },
+      {
+        "speaker": "B",
+        "zh": "听说主办方正在考虑延长展期，方便更多市民前来参观。",
+        "py": "Tīngshuō zhǔbànfāng zhèngzài kǎolǜ yáncháng zhǎnqī, fāngbiàn gèng duō shìmín qiánlái cānguān.",
+        "vi": "Nghe nói ban tổ chức đang cân nhắc gia hạn thời gian triển lãm để nhiều người dân tới xem hơn."
+      }
+    ],
+    "questions": [
+      {
+        "id": "q1",
+        "prompt": "Triển lãm gây ấn tượng nhờ sự kết hợp nào?",
+        "options": [
+          "Hoa văn truyền thống và công nghệ ánh sáng hiện đại",
+          "Âm nhạc rock và múa rối",
+          "Giảm giá vé"
+        ],
+        "answer": 0,
+        "explain": "A khen: 把传统纹样和现代光影结合了起来."
+      },
+      {
+        "id": "q2",
+        "prompt": "Điểm tiếc nuối duy nhất được A nhắc tới là gì?",
+        "options": [
+          "Thời gian triển lãm quá ngắn (chỉ 10 ngày)",
+          "Ánh sáng tối",
+          "Không có người hướng dẫn"
+        ],
+        "answer": 0,
+        "explain": "A nói: 唯一遗憾的是展期只有十天."
+      }
+    ]
+  },
+  {
+    "id": "h5_dlg_11",
+    "topic": "Hành động & Tương tác",
+    "goal": "Điều phối xung đột ý kiến trong nhóm một cách tôn trọng",
+    "lines": [
+      {
+        "speaker": "A",
+        "zh": "刚才讨论时大家的意见分歧比较大，气氛一度有点儿紧张。",
+        "py": "Gāngcái tǎolùn shí dàjiā de yìjiàn fēnqí bǐjiào dà, qìfēn yídù yǒudiǎnr jǐnzhāng.",
+        "vi": "Lúc nãy thảo luận ý kiến mọi người bất đồng khá lớn, không khí có lúc hơi căng thẳng."
+      },
+      {
+        "speaker": "B",
+        "zh": "有不同声音其实是好事，说明每个人都在认真思考这个方案。",
+        "py": "Yǒu bùtóng shēngyīn qíshí shì hǎoshì, shuōmíng měi gè rén dōu zài rènzhēn sīkǎo zhège fāng'àn.",
+        "vi": "Có ý kiến khác nhau thực ra là chuyện tốt, chứng tỏ ai cũng nghiêm túc suy nghĩ cho phương án này."
+      },
+      {
+        "speaker": "A",
+        "zh": "关键在于对事不对人，把各自方案的数据依据摆出来对比。",
+        "py": "Guānjiàn zàiyú duì shì bú duì rén, bǎ gèzì fāng'àn de shùjù yījù bǎi chūlái duìbǐ.",
+        "vi": "Mấu chốt là nhắm vào việc chứ không nhắm vào người, đưa cơ sở dữ liệu từng phương án ra đối chiếu."
+      },
+      {
+        "speaker": "B",
+        "zh": "赞同，下午我们用试点测试的结果来说话，这样最客观。",
+        "py": "Zàntóng, xiàwǔ wǒmen yòng shìdiǎn cèshì de jiéguǒ lái shuōhuà, zhèyàng zuì kèguān.",
+        "vi": "Tán thành, chiều nay ta dùng kết quả thử nghiệm thí điểm để quyết định, thế là khách quan nhất."
+      }
+    ],
+    "questions": [
+      {
+        "id": "q1",
+        "prompt": "Theo B, vì sao việc có nhiều ý kiến trái chiều lại tích cực?",
+        "options": [
+          "Chứng tỏ mọi người đều nghiêm túc suy nghĩ cho phương án",
+          "Để kéo dài cuộc họp",
+          "Để tranh cãi vui hơn"
+        ],
+        "answer": 0,
+        "explain": "B nói: 说明每个人都在认真思考这个方案."
+      },
+      {
+        "id": "q2",
+        "prompt": "Hai bên chốt giải quyết bất đồng bằng cách nào?",
+        "options": [
+          "Dùng dữ liệu và kết quả thử nghiệm thí điểm",
+          "Bỏ phiếu kín theo cảm tính",
+          "Hủy dự án"
+        ],
+        "answer": 0,
+        "explain": "B nói: 用试点测试的结果来说话."
+      }
+    ]
+  },
+  {
+    "id": "h5_dlg_12",
+    "topic": "Phó từ, Liên từ & Cấu trúc",
+    "goal": "Sử dụng cặp cấu trúc 即使...也... và 与其...不如... để lập luận",
+    "lines": [
+      {
+        "speaker": "A",
+        "zh": "即使基础再薄弱，只要方法得当，长期坚持也一定能看到成效。",
+        "py": "Jíshǐ jīchǔ zài bóruò, zhǐyào fāngfǎ dédàng, chángqī jiānchí yě yídìng néng kàndào chéngxiào.",
+        "vi": "Cho dù nền tảng có yếu thế nào, chỉ cần phương pháp đúng và kiên trì lâu dài cũng nhất định thấy hiệu quả."
+      },
+      {
+        "speaker": "B",
+        "zh": "说得好，与其羡慕别人的成绩，不如从今天就踏踏实实打好每一步。",
+        "py": "Shuō de hǎo, yǔqí xiànmù biérén de chéngjì, bùrú cóng jīntiān jiù tātāshíshí dǎhǎo měi yí bù.",
+        "vi": "Nói hay lắm, thay vì ngưỡng mộ thành tích của người khác, thà ngay từ hôm nay đi từng bước thật vững chắc."
+      },
+      {
+        "speaker": "A",
+        "zh": "哪怕每天只掌握十个高频表达，一年下来也是惊人的积累。",
+        "py": "Nǎpà měitiān zhǐ zhǎngwò shí gè gāopín biǎodá, yì nián xiàlái yě shì jīngrén de jīlěi.",
+        "vi": "Cho dù mỗi ngày chỉ nắm vững 10 cách diễn đạt tần suất cao, sau một năm cũng là tích lũy đáng kinh ngạc."
+      },
+      {
+        "speaker": "B",
+        "zh": "把宏大目标拆解成每日小任务，执行起来就毫无压力了。",
+        "py": "Bǎ hóngdà mùbiāo chāijiě chéng měirì xiǎo rènwu, zhíxíng qǐlái jiù háowú yālì le.",
+        "vi": "Chia mục tiêu lớn thành nhiệm vụ nhỏ mỗi ngày thì khi thực hiện sẽ không còn áp lực nữa."
+      }
+    ],
+    "questions": [
+      {
+        "id": "q1",
+        "prompt": "Câu '与其羡慕别人，不如从今天打好每一步' khuyên điều gì?",
+        "options": [
+          "Thay vì ghen tị/ngưỡng mộ người khác, hãy bắt tay hành động từng bước ngay hôm nay",
+          "Chỉ cần đặt mục tiêu thật cao rồi chờ đợi",
+          "Không cần học mỗi ngày"
+        ],
+        "answer": 0,
+        "explain": "与其…不如… = Thay vì… thà…"
+      },
+      {
+        "id": "q2",
+        "prompt": "Làm sao để thực hiện mục tiêu lớn mà không bị áp lực theo B?",
+        "options": [
+          "Chia nhỏ thành nhiệm vụ hằng ngày",
+          "Làm tất cả trong 1 đêm",
+          "Nhờ người khác làm hộ"
+        ],
+        "answer": 0,
+        "explain": "B nói: 把宏大目标拆解成每日小任务."
+      }
+    ]
+  }
+]

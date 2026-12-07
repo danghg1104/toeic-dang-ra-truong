@@ -1,0 +1,662 @@
+[
+  {
+    "id": "h3_dlg_1",
+    "topic": "Chào hỏi & Xưng hô",
+    "goal": "Giao tiếp trang trọng khi gặp đối tác hoặc thầy cô",
+    "lines": [
+      {
+        "speaker": "A",
+        "zh": "张经理，您好！非常荣幸今天能和您见面。",
+        "py": "Zhāng jīnglǐ, nín hǎo! Fēicháng róngxìng jīntiān néng hé nín jiànmiàn.",
+        "vi": "Chào Giám đốc Trương! Rất vinh hạnh hôm nay được gặp ngài."
+      },
+      {
+        "speaker": "B",
+        "zh": "你好，请坐！一路上辛苦了吧？",
+        "py": "Nǐ hǎo, qǐng zuò! Yílù shàng xīnkǔ le ba?",
+        "vi": "Chào bạn, mời ngồi! Đi đường vất vả rồi phải không?"
+      },
+      {
+        "speaker": "A",
+        "zh": "不辛苦，这是我们公司的名片，请您过目。",
+        "py": "Bù xīnkǔ, zhè shì wǒmen gōngsī de míngpiàn, qǐng nín guòmù.",
+        "vi": "Không vất vả ạ, đây là danh thiếp công ty chúng tôi, xin ngài xem qua."
+      },
+      {
+        "speaker": "B",
+        "zh": "谢谢，希望我们这次合作顺利！",
+        "py": "Xièxie, xīwàng wǒmen zhè cì hézuò shùnlì!",
+        "vi": "Cảm ơn, hy vọng lần hợp tác này của chúng ta thuận lợi!"
+      }
+    ],
+    "questions": [
+      {
+        "id": "q1",
+        "prompt": "A xưng hô với B bằng chức danh nào?",
+        "options": [
+          "Thầy Trương",
+          "Giám đốc Trương (张经理)",
+          "Bạn Trương"
+        ],
+        "answer": 1,
+        "explain": "A chào: 张经理，您好！"
+      },
+      {
+        "id": "q2",
+        "prompt": "A đưa cho Giám đốc Trương vật gì?",
+        "options": [
+          "Hợp đồng",
+          "Danh thiếp công ty",
+          "Quà lưu niệm"
+        ],
+        "answer": 1,
+        "explain": "A nói: 这是我们公司的名片."
+      }
+    ]
+  },
+  {
+    "id": "h3_dlg_2",
+    "topic": "Số đếm, Lượng từ & Tài chính",
+    "goal": "Trao đổi về chi phí dự toán và hình thức thanh toán",
+    "lines": [
+      {
+        "speaker": "A",
+        "zh": "这次活动的总预算大概是多少？",
+        "py": "Zhè cì huódòng de zǒng yùsuàn dàgài shì duōshao?",
+        "vi": "Tổng ngân sách cho hoạt động lần này khoảng bao nhiêu?"
+      },
+      {
+        "speaker": "B",
+        "zh": "大约两万块左右，其中包括场地费和资料费。",
+        "py": "Dàyuē liǎngwàn kuài zuǒyòu, qízhōng bāokuò chǎngdìfèi hé zīliàofèi.",
+        "vi": "Khoảng tầm 20.000 tệ, bao gồm cả phí thuê địa điểm và phí tài liệu."
+      },
+      {
+        "speaker": "A",
+        "zh": "我们可以先付百分之三十的定金吗？",
+        "py": "Wǒmen kěyǐ xiān fù bǎifēnzhī sānshí de dìngjīn ma?",
+        "vi": "Chúng tôi có thể thanh toán trước 30% tiền đặt cọc được không?"
+      },
+      {
+        "speaker": "B",
+        "zh": "没问题，剩下的部分活动结束后再结清。",
+        "py": "Méi wèntí, shèngxià de bùfen huódòng jiéshù hòu zài jiéqīng.",
+        "vi": "Không vấn đề gì, phần còn lại sau khi kết thúc hoạt động thanh toán nốt."
+      }
+    ],
+    "questions": [
+      {
+        "id": "q1",
+        "prompt": "Tổng ngân sách dự kiến khoảng bao nhiêu?",
+        "options": [
+          "2.000 tệ",
+          "20.000 tệ",
+          "30.000 tệ"
+        ],
+        "answer": 1,
+        "explain": "B báo: 大约两万块左右 (khoảng 2 vạn = 20.000 tệ)."
+      },
+      {
+        "id": "q2",
+        "prompt": "A đề nghị đặt cọc trước bao nhiêu phần trăm?",
+        "options": [
+          "20%",
+          "30%",
+          "50%"
+        ],
+        "answer": 1,
+        "explain": "A hỏi: 先付百分之三十的定金 (trả trước 30% tiền cọc)."
+      }
+    ]
+  },
+  {
+    "id": "h3_dlg_3",
+    "topic": "Gia đình, Con người & Nghề nghiệp",
+    "goal": "Thảo luận định hướng nghề nghiệp và sở thích cá nhân",
+    "lines": [
+      {
+        "speaker": "A",
+        "zh": "毕业以后你打算找什么方向的工作？",
+        "py": "Bìyè yǐhòu nǐ dǎsuàn zhǎo shénme fāngxiàng de gōngzuò?",
+        "vi": "Sau khi tốt nghiệp bạn định tìm việc theo hướng nào?"
+      },
+      {
+        "speaker": "B",
+        "zh": "我对教育行业很有兴趣，想成为一名中文翻译或老师。",
+        "py": "Wǒ duì jiàoyù hángyè hěn yǒu xìngqù, xiǎng chéngwéi yì míng Zhōngwén fānyì huò lǎoshī.",
+        "vi": "Tôi rất hứng thú với ngành giáo dục, muốn trở thành phiên dịch viên hoặc giáo viên tiếng Trung."
+      },
+      {
+        "speaker": "A",
+        "zh": "你父母支持你的选择吗？",
+        "py": "Nǐ fùmǔ zhīchí nǐ de xuǎnzé ma?",
+        "vi": "Bố mẹ bạn có ủng hộ lựa chọn của bạn không?"
+      },
+      {
+        "speaker": "B",
+        "zh": "他们很尊重我的决定，说只要努力就一定能做好。",
+        "py": "Tāmen hěn zūnzhòng wǒ de juédìng, shuō zhǐyào nǔlì jiù yídìng néng zuòhǎo.",
+        "vi": "Họ rất tôn trọng quyết định của tôi, bảo chỉ cần nỗ lực thì nhất định làm tốt."
+      }
+    ],
+    "questions": [
+      {
+        "id": "q1",
+        "prompt": "B muốn làm công việc gì sau khi tốt nghiệp?",
+        "options": [
+          "Kỹ sư phần mềm",
+          "Phiên dịch viên hoặc giáo viên tiếng Trung",
+          "Bác sĩ"
+        ],
+        "answer": 1,
+        "explain": "B nói: 想成为一名中文翻译或老师."
+      },
+      {
+        "id": "q2",
+        "prompt": "Thái độ của bố mẹ B ra sao?",
+        "options": [
+          "Phản đối",
+          "Tôn trọng và động viên cố gắng",
+          "Không quan tâm"
+        ],
+        "answer": 1,
+        "explain": "B nói: 他们很尊重我的决定."
+      }
+    ]
+  },
+  {
+    "id": "h3_dlg_4",
+    "topic": "Thời gian & Lịch trình",
+    "goal": "Thay đổi lịch hẹn lịch sự và thông báo sớm",
+    "lines": [
+      {
+        "speaker": "A",
+        "zh": "抱歉通知你，原定明天的会议推迟到周五上午了。",
+        "py": "Bàoqiàn tōngzhī nǐ, yuándìng míngtiān de huìyì tuīchí dào Zhōuwǔ shàngwǔ le.",
+        "vi": "Xin lỗi phải báo bạn, cuộc họp dự kiến ngày mai đã hoãn sang sáng thứ Sáu rồi."
+      },
+      {
+        "speaker": "B",
+        "zh": "好的，请问具体几点开始？",
+        "py": "Hǎo de, qǐngwèn jùtǐ jǐ diǎn kāishǐ?",
+        "vi": "Vâng, xin hỏi cụ thể mấy giờ bắt đầu?"
+      },
+      {
+        "speaker": "A",
+        "zh": "上午九点半，地点还是三楼会议室。",
+        "py": "Shàngwǔ jiǔ diǎn bàn, dìdiǎn háishi sān lóu huìyìshì.",
+        "vi": "9 giờ rưỡi sáng, địa điểm vẫn ở phòng họp tầng 3."
+      },
+      {
+        "speaker": "B",
+        "zh": "收到，我这就把日程表改过来。",
+        "py": "Shōudào, wǒ zhè jiù bǎ rìchéngbiǎo gǎi guòlái.",
+        "vi": "Đã nhận thông tin, tôi sửa lại lịch trình ngay đây."
+      }
+    ],
+    "questions": [
+      {
+        "id": "q1",
+        "prompt": "Cuộc họp được dời sang thời điểm nào?",
+        "options": [
+          "Sáng thứ Năm",
+          "Sáng thứ Sáu lúc 9:30",
+          "Chiều thứ Sáu"
+        ],
+        "answer": 1,
+        "explain": "A thông báo: 推迟到周五上午九点半."
+      },
+      {
+        "id": "q2",
+        "prompt": "Địa điểm họp có thay đổi không?",
+        "options": [
+          "Không, vẫn ở phòng họp tầng 3",
+          "Đổi sang tầng 1",
+          "Họp online"
+        ],
+        "answer": 0,
+        "explain": "A xác nhận: 地点还是三楼会议室."
+      }
+    ]
+  },
+  {
+    "id": "h3_dlg_5",
+    "topic": "Ăn uống & Đời sống",
+    "goal": "Nói về thói quen ăn uống lành mạnh và tự nấu ăn",
+    "lines": [
+      {
+        "speaker": "A",
+        "zh": "你最近怎么很少点外卖了？",
+        "py": "Nǐ zuìjìn zěnme hěn shǎo diǎn wàimài le?",
+        "vi": "Dạo này sao bạn ít gọi đồ ăn ngoài thế?"
+      },
+      {
+        "speaker": "B",
+        "zh": "外卖太油腻了，我最近开始自己做健康的晚饭。",
+        "py": "Wàimài tài yóunì le, wǒ zuìjìn kāishǐ zìjǐ zuò jiànkāng de wǎnfàn.",
+        "vi": "Đồ gọi ngoài nhiều dầu mỡ quá, gần đây tôi bắt đầu tự nấu bữa tối lành mạnh."
+      },
+      {
+        "speaker": "A",
+        "zh": "自己做确实既省钱又卫生。",
+        "py": "Zìjǐ zuò quèshí jì shěngqián yòu wèishēng.",
+        "vi": "Tự nấu đúng là vừa tiết kiệm vừa hợp vệ sinh."
+      },
+      {
+        "speaker": "B",
+        "zh": "下周周末来我家尝尝我的手艺吧！",
+        "py": "Xiàzhōu zhōumò lái wǒ jiā chángchang wǒ de shǒuyì ba!",
+        "vi": "Cuối tuần sau qua nhà tôi nếm thử tay nghề của tôi nhé!"
+      }
+    ],
+    "questions": [
+      {
+        "id": "q1",
+        "prompt": "Tại sao B ít gọi đồ ăn ngoài?",
+        "options": [
+          "Vì quá đắt",
+          "Vì đồ gọi ngoài quá nhiều dầu mỡ",
+          "Vì giao chậm"
+        ],
+        "answer": 1,
+        "explain": "B nói: 外卖太油腻了."
+      },
+      {
+        "id": "q2",
+        "prompt": "Theo A, tự nấu ăn có hai lợi ích gì?",
+        "options": [
+          "Tiết kiệm và hợp vệ sinh",
+          "Nhanh và ít rửa bát",
+          "Ngon như nhà hàng"
+        ],
+        "answer": 0,
+        "explain": "A nhận xét: 既省钱又卫生 (vừa tiết kiệm vừa vệ sinh)."
+      }
+    ]
+  },
+  {
+    "id": "h3_dlg_6",
+    "topic": "Đi lại, Địa điểm & Không gian",
+    "goal": "Mô tả vị trí khu dân cư và phương tiện di chuyển thuận tiện",
+    "lines": [
+      {
+        "speaker": "A",
+        "zh": "听说你搬新家了，新小区周围环境怎么样？",
+        "py": "Tīngshuō nǐ bān xīnjiā le, xīn xiǎoqū zhōuwéi huánjìng zěnmeyàng?",
+        "vi": "Nghe nói bạn chuyển nhà mới rồi, môi trường quanh khu chung cư mới thế nào?"
+      },
+      {
+        "speaker": "B",
+        "zh": "环境很好，楼下就是公园，马路对面还有一家大超市。",
+        "py": "Huánjìng hěn hǎo, lóu xià jiù shì gōngyuán, mǎlù duìmiàn hái yǒu yì jiā dà chāoshì.",
+        "vi": "Rất tốt, ngay dưới lầu là công viên, đối diện đường còn có một siêu thị lớn."
+      },
+      {
+        "speaker": "A",
+        "zh": "那你每天上班要坐多长时间的车？",
+        "py": "Nà nǐ měitiān shàngbān yào zuò duō cháng shíjiān de chē?",
+        "vi": "Thế mỗi ngày bạn đi làm mất bao lâu đi xe?"
+      },
+      {
+        "speaker": "B",
+        "zh": "坐地铁只需要二十分钟，比以前方便多了。",
+        "py": "Zuò dìtiě zhǐ xūyào èrshí fēnzhōng, bǐ yǐqián fāngbiàn duō le.",
+        "vi": "Đi tàu điện ngầm chỉ mất 20 phút, tiện hơn trước nhiều."
+      }
+    ],
+    "questions": [
+      {
+        "id": "q1",
+        "prompt": "Đối diện khu nhà mới của B có gì?",
+        "options": [
+          "Trường học",
+          "Một siêu thị lớn",
+          "Bệnh viện"
+        ],
+        "answer": 1,
+        "explain": "B nói: 马路对面还有一家大超市."
+      },
+      {
+        "id": "q2",
+        "prompt": "B đi làm bằng tàu điện ngầm mất bao lâu?",
+        "options": [
+          "10 phút",
+          "20 phút",
+          "40 phút"
+        ],
+        "answer": 1,
+        "explain": "B nói: 坐地铁只需要二十分钟."
+      }
+    ]
+  },
+  {
+    "id": "h3_dlg_7",
+    "topic": "Học tập, Ngôn ngữ & Công nghệ",
+    "goal": "Chia sẻ cách dùng ứng dụng học từ vựng theo ngữ cảnh",
+    "lines": [
+      {
+        "speaker": "A",
+        "zh": "你用的这个汉语学习软件效果怎么样？",
+        "py": "Nǐ yòng de zhège Hànyǔ xuéxí ruǎnjiàn xiàoguǒ zěnmeyàng?",
+        "vi": "Phần mềm học tiếng Hán bạn đang dùng hiệu quả thế nào?"
+      },
+      {
+        "speaker": "B",
+        "zh": "很实用！它把词放进句子和对话里，还会提醒我按时复习。",
+        "py": "Hěn shíyòng! Tā bǎ cí fàngjìn jùzi hé duìhuà lǐ, hái huì tíxǐng wǒ ànshí fùxí.",
+        "vi": "Rất thực tế! Nó đưa từ vào câu và hội thoại, lại còn nhắc tôi ôn tập đúng hạn."
+      },
+      {
+        "speaker": "A",
+        "zh": "那难怪你最近词汇量涨得这么快。",
+        "py": "Nà nánguài nǐ zuìjìn cíhuìliàng zhǎng de zhème kuài.",
+        "vi": "Thảo nào dạo này vốn từ của bạn tăng nhanh thế."
+      },
+      {
+        "speaker": "B",
+        "zh": "是啊，坚持每天复习比突击背书有效得多。",
+        "py": "Shì a, jiānchí měitiān fùxí bǐ tūjī bèishū yǒuxiào de duō.",
+        "vi": "Đúng vậy, kiên trì ôn mỗi ngày hiệu quả hơn học nhồi nhét nhiều."
+      }
+    ],
+    "questions": [
+      {
+        "id": "q1",
+        "prompt": "Điểm mạnh của phần mềm học tiếng Hán mà B nhắc tới là gì?",
+        "options": [
+          "Đưa từ vào câu/hội thoại và nhắc ôn đúng hạn",
+          "Chỉ có trò chơi",
+          "Có video dài"
+        ],
+        "answer": 0,
+        "explain": "B nói phần mềm đưa từ vào câu, hội thoại và nhắc ôn tập đúng hạn."
+      },
+      {
+        "id": "q2",
+        "prompt": "Theo B, phương pháp nào hiệu quả hơn học nhồi nhét?",
+        "options": [
+          "Kiên trì ôn tập mỗi ngày",
+          "Học 1 lần rồi bỏ",
+          "Chỉ xem phim"
+        ],
+        "answer": 0,
+        "explain": "B nói: 坚持每天复习比突击背书有效得多."
+      }
+    ]
+  },
+  {
+    "id": "h3_dlg_8",
+    "topic": "Công việc, Kinh tế & Xã hội",
+    "goal": "Trao đổi về kỹ năng làm việc nhóm và giải quyết sự cố",
+    "lines": [
+      {
+        "speaker": "A",
+        "zh": "这次项目能按时完成，真的多亏了大家的配合。",
+        "py": "Zhè cì xiàngmù néng ànshí wánchéng, zhēn de duōkuī le dàjiā de pèihé.",
+        "vi": "Dự án lần này hoàn thành đúng hạn thật sự nhờ vào sự phối hợp của mọi người."
+      },
+      {
+        "speaker": "B",
+        "zh": "没错，遇到问题的时候大家马上沟通，效率特别高。",
+        "py": "Méicuò, yùdào wèntí de shíhou dàjiā mǎshàng gōutōng, xiàolǜ tèbié gāo.",
+        "vi": "Đúng thế, khi gặp vấn đề mọi người trao đổi ngay, hiệu suất cực kỳ cao."
+      },
+      {
+        "speaker": "A",
+        "zh": "接下来我们要总结一下经验，为下个阶段做准备。",
+        "py": "Jiēxiàlái wǒmen yào zǒngjié yíxià jīngyàn, wèi xià gè jiēduàn zuò zhǔnbèi.",
+        "vi": "Tiếp theo chúng ta cần tổng kết kinh nghiệm để chuẩn bị cho giai đoạn sau."
+      },
+      {
+        "speaker": "B",
+        "zh": "好，我把客户反馈整理成一份报告。",
+        "py": "Hǎo, wǒ bǎ kèhù fǎnkuì zhěnglǐ chéng yí fèn bàogào.",
+        "vi": "Được, tôi sẽ tổng hợp phản hồi khách hàng thành một bản báo cáo."
+      }
+    ],
+    "questions": [
+      {
+        "id": "q1",
+        "prompt": "Vì sao dự án lần này có hiệu suất cao?",
+        "options": [
+          "Vì gặp vấn đề là mọi người trao đổi ngay",
+          "Vì dự án rất ngắn",
+          "Vì có 1 người làm hết"
+        ],
+        "answer": 0,
+        "explain": "B nói: 遇到问题的时候大家马上沟通，效率特别高."
+      },
+      {
+        "id": "q2",
+        "prompt": "B nhận trách nhiệm làm gì tiếp theo?",
+        "options": [
+          "Tổ chức tiệc",
+          "Tổng hợp phản hồi khách hàng thành báo cáo",
+          "Nghỉ phép"
+        ],
+        "answer": 1,
+        "explain": "B nói: 把客户反馈整理成一份报告."
+      }
+    ]
+  },
+  {
+    "id": "h3_dlg_9",
+    "topic": "Sức khỏe, Tâm lý & Thiên nhiên",
+    "goal": "Chia sẻ cách giảm căng thẳng và bảo vệ môi trường",
+    "lines": [
+      {
+        "speaker": "A",
+        "zh": "最近压力太大了，我晚上常常睡不好觉。",
+        "py": "Zuìjìn yālì tài dà le, wǒ wǎnshang chángcháng shuì bù hǎo jiào.",
+        "vi": "Dạo này áp lực lớn quá, buổi tối tôi thường xuyên ngủ không ngon."
+      },
+      {
+        "speaker": "B",
+        "zh": "建议你周末去郊区爬山，呼吸一下新鲜空气。",
+        "py": "Jiànyì nǐ zhōumò qù jiāoqū páshān, hūxī yíxià xīnxiān kōngqì.",
+        "vi": "Gợi ý bạn cuối tuần ra ngoại ô leo núi, hít thở chút không khí trong lành."
+      },
+      {
+        "speaker": "A",
+        "zh": "好主意！亲近大自然确实能让人放松下来。",
+        "py": "Hǎo zhǔyì! Qīnjìn dàzìrán quèshí néng ràng rén fàngsōng xiàlái.",
+        "vi": "Ý hay đấy! Gần gũi thiên nhiên đúng là giúp con người thư giãn hơn."
+      },
+      {
+        "speaker": "B",
+        "zh": "记得自带水杯，不要随便扔垃圾哦。",
+        "py": "Jìde zì dài shuǐbēi, búyào suíbiàn rēng lājī o.",
+        "vi": "Nhớ tự mang bình nước và đừng vứt rác bừa bãi nhé."
+      }
+    ],
+    "questions": [
+      {
+        "id": "q1",
+        "prompt": "B gợi ý A cuối tuần đi đâu để giảm căng thẳng?",
+        "options": [
+          "Đi trung tâm mua sắm",
+          "Ra ngoại ô leo núi hít thở không khí trong lành",
+          "Ở nhà xem phim"
+        ],
+        "answer": 1,
+        "explain": "B khuyên: 周末去郊区爬山，呼吸一下新鲜空气."
+      },
+      {
+        "id": "q2",
+        "prompt": "B nhắc A chú ý điều gì để bảo vệ môi trường?",
+        "options": [
+          "Tự mang bình nước, không vứt rác bừa bãi",
+          "Đi bằng ô tô riêng",
+          "Mua nhiều đồ nhựa"
+        ],
+        "answer": 0,
+        "explain": "B dặn: 自带水杯，不要随便扔垃圾."
+      }
+    ]
+  },
+  {
+    "id": "h3_dlg_10",
+    "topic": "Tính chất & Miêu tả",
+    "goal": "Nhận xét chi tiết một bộ phim hoặc cuốn sách hay",
+    "lines": [
+      {
+        "speaker": "A",
+        "zh": "昨天你推荐的那部电影我看完了，拍得真精彩！",
+        "py": "Zuótiān nǐ tuījiàn de nà bù diànyǐng wǒ kànwán le, pāi de zhēn jīngcǎi!",
+        "vi": "Bộ phim hôm qua bạn giới thiệu tôi xem xong rồi, quay thật xuất sắc!"
+      },
+      {
+        "speaker": "B",
+        "zh": "你最喜欢哪个部分？我觉得结局特别感人。",
+        "py": "Nǐ zuì xǐhuan nǎge bùfen? Wǒ juéde jiéjú tèbié gǎnrén.",
+        "vi": "Bạn thích phần nào nhất? Tôi thấy đoạn kết vô cùng cảm động."
+      },
+      {
+        "speaker": "A",
+        "zh": "我也这么认为，而且配乐和画面搭配得非常自然。",
+        "py": "Wǒ yě zhème rènwéi, érqiě pèiyuè hé huàmiàn dāpèi de fēicháng zìrán.",
+        "vi": "Tôi cũng nghĩ vậy, hơn nữa nhạc nền và hình ảnh kết hợp rất tự nhiên."
+      },
+      {
+        "speaker": "B",
+        "zh": "下次有好作品我再分享给你。",
+        "py": "Xià cì yǒu hǎo zuòpǐn wǒ zài fēnxiǎng gěi nǐ.",
+        "vi": "Lần sau có tác phẩm hay tôi lại chia sẻ cho bạn."
+      }
+    ],
+    "questions": [
+      {
+        "id": "q1",
+        "prompt": "B ấn tượng nhất với phần nào của bộ phim?",
+        "options": [
+          "Cảnh hành động",
+          "Đoạn kết cảm động",
+          "Lời thoại hài hước"
+        ],
+        "answer": 1,
+        "explain": "B nói: 我觉得结局特别感人."
+      },
+      {
+        "id": "q2",
+        "prompt": "A khen thêm điểm gì ngoài nội dung?",
+        "options": [
+          "Nhạc nền và hình ảnh kết hợp tự nhiên",
+          "Vé rẻ",
+          "Rạp chiếu to"
+        ],
+        "answer": 0,
+        "explain": "A khen: 配乐和画面搭配得非常自然."
+      }
+    ]
+  },
+  {
+    "id": "h3_dlg_11",
+    "topic": "Hành động & Tương tác",
+    "goal": "Xử lý tình huống hiểu lầm và xin lỗi chân thành",
+    "lines": [
+      {
+        "speaker": "A",
+        "zh": "刚才因为急着出门，我拿错了你的雨伞，真不好意思！",
+        "py": "Gāngcái yīnwèi jízhe chūmén, wǒ nácuò le nǐ de yǔsǎn, zhēn bù hǎoyìsi!",
+        "vi": "Lúc nãy vì vội ra ngoài nên tôi cầm nhầm ô của bạn, thật ngại quá!"
+      },
+      {
+        "speaker": "B",
+        "zh": "没关系，两把伞的颜色几乎一模一样，很容易搞错。",
+        "py": "Méi guānxi, liǎng bǎ sǎn de yánsè jīhū yìmúyíyàng, hěn róngyì gǎocuò.",
+        "vi": "Không sao đâu, màu hai chiếc ô gần như giống hệt nhau, rất dễ nhầm."
+      },
+      {
+        "speaker": "A",
+        "zh": "我已经把你的伞放回门口了，请检查一下。",
+        "py": "Wǒ yǐjīng bǎ nǐ de sǎn fànghuí ménkǒu le, qǐng jiǎnchá yíxià.",
+        "vi": "Tôi đã để lại ô của bạn ở cửa rồi, bạn kiểm tra giúp nhé."
+      },
+      {
+        "speaker": "B",
+        "zh": "谢谢你特意送回来，太客气了。",
+        "py": "Xièxie nǐ tèyì sòng huílái, tài kèqi le.",
+        "vi": "Cảm ơn bạn đã cất công mang trả lại, khách sáo quá."
+      }
+    ],
+    "questions": [
+      {
+        "id": "q1",
+        "prompt": "Chuyện gì đã xảy ra khiến A xin lỗi B?",
+        "options": [
+          "A làm mất sách",
+          "A cầm nhầm ô của B",
+          "A đến trễ"
+        ],
+        "answer": 1,
+        "explain": "A nói: 我拿错了你的雨伞 (tôi cầm nhầm ô của bạn)."
+      },
+      {
+        "id": "q2",
+        "prompt": "Vì sao B nói rất dễ nhầm lẫn?",
+        "options": [
+          "Vì hai chiếc ô màu gần giống hệt nhau",
+          "Vì trời tối",
+          "Vì để cùng hộp"
+        ],
+        "answer": 0,
+        "explain": "B giải thích: 两把伞的颜色几乎一模一样."
+      }
+    ]
+  },
+  {
+    "id": "h3_dlg_12",
+    "topic": "Phó từ, Liên từ & Cấu trúc",
+    "goal": "Dùng cấu trúc 不但...而且... và 只要...就... trong hội thoại",
+    "lines": [
+      {
+        "speaker": "A",
+        "zh": "学习中文不但能了解中国文化，而且还能交到很多新朋友。",
+        "py": "Xuéxí Zhōngwén búdàn néng liǎojiě Zhōngguó wénhuà, érqiě hái néng jiāodào hěn duō xīn péngyou.",
+        "vi": "Học tiếng Trung không những hiểu được văn hóa Trung Quốc mà còn kết giao được nhiều bạn mới."
+      },
+      {
+        "speaker": "B",
+        "zh": "对，而且只要每天坚持练习半小时，进步就会非常明显。",
+        "py": "Duì, érqiě zhǐyào měitiān jiānchí liànxí bàn xiǎoshí, jìnbù jiù huì fēicháng míngxiǎn.",
+        "vi": "Đúng, hơn nữa chỉ cần mỗi ngày kiên trì luyện nửa tiếng, tiến bộ sẽ rất rõ rệt."
+      },
+      {
+        "speaker": "A",
+        "zh": "那我们互相监督，一起打卡吧！",
+        "py": "Nà wǒmen hùxiāng jiāndū, yìqǐ dǎkǎ ba!",
+        "vi": "Vậy chúng ta cùng giám sát lẫn nhau, cùng điểm danh học bài nhé!"
+      },
+      {
+        "speaker": "B",
+        "zh": "一言为定，从今天晚上就开始！",
+        "py": "Yìyánwéidìng, cóng jīntiān wǎnshang jiù kāishǐ!",
+        "vi": "Nhất ngôn cửu đỉnh, bắt đầu từ tối nay luôn!"
+      }
+    ],
+    "questions": [
+      {
+        "id": "q1",
+        "prompt": "Theo B, điều kiện để tiến bộ rõ rệt là gì?",
+        "options": [
+          "Chỉ cần mỗi ngày kiên trì luyện nửa tiếng",
+          "Đi du học ngay",
+          "Mua thật nhiều sách"
+        ],
+        "answer": 0,
+        "explain": "B nói: 只要每天坚持练习半小时，进步就会非常明显."
+      },
+      {
+        "id": "q2",
+        "prompt": "Hai bạn quyết định hợp tác học tập bằng cách nào?",
+        "options": [
+          "Cùng giám sát và điểm danh học bài",
+          "Học riêng mỗi người một nơi",
+          "Chỉ học cuối tuần"
+        ],
+        "answer": 0,
+        "explain": "A đề nghị: 互相监督，一起打卡."
+      }
+    ]
+  }
+]

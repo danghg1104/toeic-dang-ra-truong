@@ -128,7 +128,7 @@
     </noscript>
     <!-- Google Identity Services is lazy-injected on auth interaction via initGoogleIdentityServices() -->
     <!-- Consolidated JS Bundles (core-ui & app-shell deferred at boot; grammar/vocab-dict/listening-roadmap lazy-loaded on demand) -->
-    <script src="/js/dist/core-ui.bundle.js?v=814fa3fdd7" defer></script>
+    <script src="/js/dist/core-ui.bundle.js?v=4a6d9ece4a" defer></script>
     <script>
         (function() {
             const wireEditorialThemeMeta = function() {
@@ -166,7 +166,7 @@
             _bundleUrls: {
                 grammar: '/js/dist/grammar.bundle.js?v=67b408cab4',
                 'vocab-dict': '/js/dist/vocab-dict.bundle.js?v=11289f3857',
-                'listening-roadmap': '/js/dist/listening-roadmap.bundle.js?v=3cd38ef640'
+                'listening-roadmap': '/js/dist/listening-roadmap.bundle.js?v=3c34bf370b'
             },
             loadScript(url) {
                 if (this._loaded[url]) return Promise.resolve();
@@ -534,6 +534,12 @@
                 if (typeof showToast === 'function') showToast('⏳ Đang tải bộ đọc bảng tính Excel...');
                 await this.loadScript('https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js');
             },
+            async ensureHskStrokeStudio() {
+                if (window.HskStrokeStudio) return window.HskStrokeStudio;
+                if (typeof showToast === 'function') showToast('⏳ Đang mở HSK 0–9 · Studio Viết Chữ Hán...');
+                await this.loadScript('/js/hsk-stroke-studio.js?v=20261206_hsk_h4');
+                return window.HskStrokeStudio;
+            },
             async ensurePdfJs() {
                 if (window.pdfjsLib) return;
                 if (typeof showToast === 'function') showToast('⏳ Đang tải trình trích xuất nội dung PDF...');
@@ -551,6 +557,23 @@
                 }
             }
         };
+
+        // Lazy launcher for HSK 0-9 Studio & sync telemetry back into HSK Roadmap
+        window.openHskStudio = async function(opts) {
+            const studio = await window.DocumentToolkit.ensureHskStrokeStudio();
+            return studio.open(opts || {});
+        };
+
+        window.addEventListener('hsk-telemetry-updated', () => {
+            try {
+                if (window.PersonalizedRoadmapEngine && typeof window.PersonalizedRoadmapEngine.syncHskCredits === 'function') {
+                    window.PersonalizedRoadmapEngine.syncHskCredits();
+                }
+                if (typeof window.updateDashboardStudioHero === 'function') {
+                    window.updateDashboardStudioHero();
+                }
+            } catch (e) {}
+        });
 
         // Lightweight proxy stub until /js/ets2026-data.js (~978KB) is lazy-loaded on demand
         window.Ets2026Database = {
@@ -879,6 +902,7 @@
                 <button type="button" onclick="switchTab('tu-dien')" class="macos-menubar-btn">Từ điển</button>
                 <button type="button" onclick="switchTab('noi-viet')" class="macos-menubar-btn">Viết &amp; Nói</button>
                 <button type="button" onclick="window.VnPortfolio3D && window.VnPortfolio3D.open({mode:'preview'})" class="macos-menubar-btn">Giới thiệu 3D</button>
+                <button type="button" onclick="window.openHskStudio && window.openHskStudio({ tab: 'strokes' })" class="macos-menubar-btn font-bold text-rose-700 dark:text-amber-300">汉字 HSK 0 · Viết Nét</button>
                 <button type="button" onclick="typeof openAITutorModal === 'function' && openAITutorModal()" class="macos-menubar-btn">Mây AI</button>
             </div>
         </div>
@@ -1025,6 +1049,10 @@
                                         <i class="fa-solid fa-microphone-lines text-teal-600 text-xs w-4 text-center"></i>
                                         <span>Trạm Bóc Băng Audio</span>
                                     </button>
+                                    <button type="button" onclick="window.openHskStudio && window.openHskStudio({ tab: 'strokes' }); toggleMemberProfileDropdown();" class="w-full flex items-center gap-2.5 px-3 py-2 rounded-xl hover:bg-rose-50 dark:hover:bg-slate-800 text-rose-700 dark:text-amber-300 text-xs font-bold transition text-left cursor-pointer">
+                                        <span class="w-4 text-center font-black text-xs">汉</span>
+                                        <span>HSK 0 · Viết Chữ Hán</span>
+                                    </button>
                                     <button type="button" onclick="toggleDarkMode()" class="w-full flex items-center gap-2.5 px-3 py-2 rounded-xl hover:bg-slate-100 dark:hover:bg-slate-800 text-slate-800 dark:text-slate-200 text-xs font-bold transition text-left cursor-pointer">
                                         <i id="themeIcon" class="fa-regular fa-sun text-amber-500 text-xs w-4 text-center"></i>
                                         <span>Đổi giao diện Sáng / Tối</span>
@@ -1138,7 +1166,11 @@
                                 </div>
                             </div>
 
-                            <div class="flex items-center gap-3 shrink-0">
+                            <div class="flex flex-wrap items-center justify-end gap-2.5 shrink-0">
+                                <button type="button" id="btnOpenHskStudioHero" onclick="window.openHskStudio && window.openHskStudio({ tab: 'strokes' })" class="whitespace-nowrap px-3 py-1.5 rounded-full bg-rose-50 hover:bg-rose-100 dark:bg-amber-950/60 dark:hover:bg-amber-900/60 border border-rose-200 dark:border-amber-700/60 text-rose-700 dark:text-amber-300 font-extrabold text-xs inline-flex items-center gap-1.5 transition cursor-pointer">
+                                    <span aria-hidden="true">✍️</span>
+                                    <span>HSK 0 · Viết Hán</span>
+                                </button>
                                 <button type="button" onclick="window.resetHeroRoadmapTrack ? window.resetHeroRoadmapTrack() : switchTab('lo-trinh');" class="whitespace-nowrap text-xs font-semibold text-[#6B6255] hover:text-[#1E242B] dark:text-slate-400 dark:hover:text-white transition cursor-pointer">
                                     Đổi lộ trình
                                 </button>
@@ -2159,7 +2191,7 @@
         </div>
     </div>
 
-    <script src="/js/dist/app-shell.bundle.js?v=424bb12cae" defer></script>
+    <script src="/js/dist/app-shell.bundle.js?v=0911804a44" defer></script>
     <!-- Cloud Multi-User Realtime Sync (Firestore) -->
     <script type="module" src="/js/cloud-realtime-sync.js?v=studystudio_phase4_cloud"></script>
     <script>

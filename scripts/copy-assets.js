@@ -19,6 +19,8 @@ function shouldCopyAsset(srcPath, { includeWasm = false } = {}) {
   if (!rel || rel.startsWith('..')) return false;
   if (
     rel.includes('ets2026_raw') ||
+    rel.includes('hsk_raw') ||
+    rel.includes('.media_cache') ||
     rel.includes('listening_neural_archive') ||
     rel.includes('sample_documents') ||
     rel === 'data/profiles' ||

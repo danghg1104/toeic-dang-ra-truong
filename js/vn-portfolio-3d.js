@@ -123,11 +123,11 @@
                         <article class="vn3d-tilt-card">
                             <div class="vn3d-pop">
                                 <div class="vn3d-card-top">
-                                    <span class="vn3d-card-badge">3 Trục Đào Tạo</span>
+                                    <span class="vn3d-card-badge">4 Trục Đào Tạo</span>
                                     <span class="vn3d-card-icon"><i class="fa-solid fa-route" aria-hidden="true"></i></span>
                                 </div>
-                                <h3 class="vn3d-card-title">3 Lộ trình Độc lập: TOEIC · CEFR · THPT</h3>
-                                <p class="vn3d-card-desc">Chọn 1 trong 3 hệ học rõ ràng: TOEIC 10 chặng (0 → 990 · 254 bài), CEFR 6 chặng (A1 → C2 · 192 bước) hoặc Tốt nghiệp THPT 10 chặng (360 bước lặp xoắn ốc).</p>
+                                <h3 class="vn3d-card-title">Lộ trình Độc lập: TOEIC · CEFR · THPT · HSK</h3>
+                                <p class="vn3d-card-desc">Chọn 1 hệ học rõ ràng: TOEIC 10 chặng (0 → 990), CEFR (A1 → C2), Tốt nghiệp THPT (10 chặng) hoặc Tiếng Trung HSK (0 → 9).</p>
                             </div>
                         </article>
 

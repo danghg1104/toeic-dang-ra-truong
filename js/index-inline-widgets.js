@@ -165,6 +165,11 @@
                 { title: 'Bộ Bẫy Đề Thi Kinh Điển', sub: 'Tổng hợp bẫy ngữ pháp & nghe hay sai', icon: 'fa-solid fa-triangle-exclamation text-red-600', run: () => switchTab('bay-de-thi') },
                 { title: 'Sổ tay Take Note', sub: 'Ghi chú học tập cá nhân hóa', icon: 'fa-solid fa-book-open-reader text-amber-700', run: () => switchTab('take-note') },
                 { title: 'Từ điển Anh – Việt tích hợp', sub: 'Tra từ, phiên âm IPA & ví dụ', icon: 'fa-solid fa-book-atlas text-sky-600', run: () => switchTab('tu-dien') },
+                { title: 'HSK 0 · Pinyin & Viết Chữ Hán Từng Nét', sub: 'Tập viết 3.000 chữ Hán chuẩn bút thuận & nghe 4 thanh điệu', icon: 'fa-solid fa-pen-nib text-rose-600', run: () => window.openHskStudio && window.openHskStudio({ tab: 'strokes' }) },
+                { title: 'HSK 1–9 · Từ Vựng, Mạng Chữ & Ngữ Pháp', sub: '11.092 từ HSK 3.0/2025, 573 ngữ pháp bấm tra từ & Sổ SRS', icon: 'fa-solid fa-language text-amber-600', run: () => window.openHskStudio && window.openHskStudio({ tab: 'vocab' }) },
+                { title: 'HSK · Ôn Tập Sổ SRS Tiếng Trung', sub: 'Thuật toán FSRS v5 nhắc ôn từ & chữ Hán đúng hạn', icon: 'fa-solid fa-brain text-emerald-600', run: () => window.openHskStudio && window.openHskStudio({ tab: 'srs' }) },
+                { title: 'HSK 1–9 · Test Định Bậc & Radar 5 Kỹ Năng', sub: 'Chẩn đoán trình độ HSK 0→9 và vẽ biểu đồ 5 trục năng lực', icon: 'fa-solid fa-bullseye text-rose-600', run: () => window.openHskStudio && window.openHskStudio({ tab: 'placement' }) },
+                { title: 'HSK · Phòng Đọc Chia Đôi & Sắp Xếp Câu', sub: 'Bôi vàng dẫn chứng + bấm tra từ trực tiếp trên đoạn văn', icon: 'fa-solid fa-newspaper text-amber-600', run: () => window.openHskStudio && window.openHskStudio({ tab: 'exam' }) },
                 { title: 'Hỏi Trợ lý Gia sư Mây AI', sub: 'Giải thích ngữ pháp & mẹo 3 giây', icon: 'fa-solid fa-wand-magic-sparkles text-purple-600', run: () => typeof openAITutorModal === 'function' && openAITutorModal() },
                 { title: 'Chuyển giao diện Sáng / Tối', sub: 'Đổi nhanh chế độ nền Sáng hoặc Tối', icon: 'fa-solid fa-circle-half-stroke text-slate-600', run: () => typeof toggleDarkMode === 'function' && toggleDarkMode() }
             ];

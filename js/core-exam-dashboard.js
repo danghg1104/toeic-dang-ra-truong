@@ -1512,20 +1512,21 @@
             let activeTrack = '';
             try { activeTrack = localStorage.getItem('roadmap_active_track_v1') || ''; } catch (e) {}
             const isThpt = (rm && rm.hasChosenTrack?.() && rm.getActiveTrack() === 'thpt') || activeTrack === 'thpt';
+            const isHsk = (rm && rm.hasChosenTrack?.() && rm.getActiveTrack() === 'hsk') || activeTrack === 'hsk';
 
             if (user && user.id) {
                 if (nameEl) nameEl.textContent = user.name || user.displayName || 'Học viên';
                 const score = isThpt ? (user.thptTargetScore || (guestTarget && guestTarget.thptTargetScore) || '8.5') : (user.targetScore || '');
-                if (targetScoreEl) targetScoreEl.textContent = isThpt ? `${score}/10 THPT` : (score || '600');
+                if (targetScoreEl) targetScoreEl.textContent = isHsk ? 'HSK 9 (GF0025-2021)' : isThpt ? `${score}/10 THPT` : (score || '600');
                 const daysRemaining = rm && typeof rm.calculateDaysRemaining === 'function' ? rm.calculateDaysRemaining() : null;
                 if (examDateEl) examDateEl.textContent = daysRemaining !== null ? `Còn ${daysRemaining} ngày` : (user.examDate ? `Thi: ${user.examDate}` : 'Đặt ngày thi');
-                if (subTextEl) subTextEl.textContent = score ? `Mục tiêu ${isThpt ? `${score}/10 THPT` : `${score} TOEIC`}${daysRemaining !== null ? ` · Còn ${daysRemaining} ngày` : ''}` : 'Đặt mục tiêu & ngày thi để mở lộ trình';
+                if (subTextEl) subTextEl.textContent = isHsk ? `Hệ Tiếng Trung HSK 0→9${daysRemaining !== null ? ` · Còn ${daysRemaining} ngày` : ''}` : score ? `Mục tiêu ${isThpt ? `${score}/10 THPT` : `${score} TOEIC`}${daysRemaining !== null ? ` · Còn ${daysRemaining} ngày` : ''}` : 'Đặt mục tiêu & ngày thi để mở lộ trình';
             } else {
                 if (nameEl) nameEl.textContent = 'Học viên';
-                const tScore = isThpt ? ((guestTarget && guestTarget.thptTargetScore) || '8.5/10 THPT') : ((guestTarget && guestTarget.targetScore) || 'Chưa đặt');
+                const tScore = isHsk ? 'HSK 9' : isThpt ? ((guestTarget && guestTarget.thptTargetScore) || '8.5/10 THPT') : ((guestTarget && guestTarget.targetScore) || 'Chưa đặt');
                 if (targetScoreEl) targetScoreEl.textContent = tScore;
                 if (examDateEl) examDateEl.textContent = (guestTarget && guestTarget.examDate) ? `Thi: ${guestTarget.examDate}` : 'Đặt ngày thi';
-                if (subTextEl) subTextEl.textContent = isThpt ? `Hệ Tốt nghiệp THPT · Mục tiêu ${tScore}` : 'Chế độ Khách · Chọn lộ trình để bắt đầu';
+                if (subTextEl) subTextEl.textContent = isHsk ? 'Hệ Tiếng Trung HSK 0→9 · Tự chủ 0% API' : isThpt ? `Hệ Tốt nghiệp THPT · Mục tiêu ${tScore}` : 'Chế độ Khách · Chọn lộ trình để bắt đầu';
             }
 
             if (rm) {
@@ -1533,15 +1534,34 @@
                     const toeicTotal = (rm.roadmapStages || []).reduce((s, st) => s + (st.nodes?.length || 0), 0) || 254;
                     const cefrTotal = (rm.cefrStages || []).reduce((s, st) => s + (st.steps?.length || 0), 0) || 192;
                     const thptTotal = (rm.thptStages || []).reduce((s, st) => s + (st.steps?.length || 0), 0) || 360;
+                    const hskTotal = (rm.hskStages || []).reduce((s, st) => s + (st.steps?.length || 0), 0) || 40;
                     if (badgeText) badgeText.textContent = 'BƯỚC 1 · CHỌN HỆ HỌC';
-                    if (titleEl) titleEl.textContent = 'Chọn Lộ trình TOEIC, Xây gốc CEFR hoặc THPT Quốc gia';
-                    if (countEl) countEl.textContent = `${toeicTotal} bài TOEIC (0 → 990) · ${cefrTotal} bài CEFR (A1 → C2) · ${thptTotal} bước THPT (0.0 → 10.0).`;
-                    if (trackLabelEl) trackLabelEl.textContent = '3 hệ lộ trình';
+                    if (titleEl) titleEl.textContent = 'Chọn Lộ trình TOEIC, CEFR, THPT hoặc Tiếng Trung HSK 0→9';
+                    if (countEl) countEl.textContent = `${toeicTotal} bài TOEIC · ${cefrTotal} bài CEFR · ${thptTotal} bước THPT · ${hskTotal} bước Tiếng Trung HSK (0→9).`;
+                    if (trackLabelEl) trackLabelEl.textContent = '5 hệ lộ trình';
                     if (progValEl) progValEl.textContent = 'Chưa chọn hệ';
                     if (progBarEl) progBarEl.style.width = '0%';
                     if (ctaText) ctaText.textContent = 'Chọn Lộ trình →';
                     window._heroNextTabTarget = 'lo-trinh';
                     window._heroActionRunner = () => { if (typeof switchTab === 'function') switchTab('lo-trinh'); };
+                    return;
+                }
+
+                if (rm.getActiveTrack() === 'hsk' && typeof rm.calculateHskUnlockState === 'function') {
+                    const { curStage, doneSteps, snap } = rm.calculateHskUnlockState();
+                    const totalHsk = (rm.hskStages || []).reduce((s, st) => s + (st.steps?.length || 0), 0) || 40;
+                    const pct = totalHsk > 0 ? Math.round((doneSteps.length / totalHsk) * 100) : 0;
+                    const curSt = (rm.hskStages || []).find(s => s.stageNum === curStage) || rm.hskStages[0];
+                    const nextStep = (curSt?.steps || []).find(sp => !doneSteps.includes(sp.id)) || curSt?.steps?.[0];
+                    if (badgeText) badgeText.textContent = `LUỒNG D · HSK CHẶNG ${curStage}/10 (${curSt?.lvLabel || 'HSK 0'})`;
+                    if (titleEl) titleEl.textContent = nextStep ? nextStep.title : `Chặng ${curStage} · Tiếng Trung HSK 0→9`;
+                    if (countEl) countEl.textContent = `${snap.vocabCount}/11.092 từ · ${snap.strokeCount}/3.000 nét · ${snap.grammarCount}/573 ngữ pháp${snap.placementLevel ? ` · Định bậc ${snap.placementLevel >= 7 ? 'HSK 7–9' : 'HSK ' + snap.placementLevel}` : ''}`;
+                    if (trackLabelEl) trackLabelEl.textContent = 'Tiến độ HSK';
+                    if (progValEl) progValEl.textContent = `${doneSteps.length} / ${totalHsk} bước (${pct}%)`;
+                    if (progBarEl) progBarEl.style.width = `${pct}%`;
+                    if (ctaText) ctaText.textContent = 'Học tiếp HSK →';
+                    window._heroNextTabTarget = 'lo-trinh';
+                    window._heroActionRunner = () => nextStep ? rm.startHskStep(nextStep.id) : switchTab('lo-trinh');
                     return;
                 }
 

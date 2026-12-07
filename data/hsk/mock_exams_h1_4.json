@@ -1,0 +1,70 @@
+{
+  "hsk1": {
+    "label": "HSK 1",
+    "maxScore": 200,
+    "passScore": 120,
+    "durationSec": 480,
+    "questions": [
+      { "id": "m1_l1", "sec": "listening", "title": "Phần 1 · Nghe hiểu (HSK 1)", "audioText": "你好，请问你叫什么名字？", "audioPy": "Nǐ hǎo, qǐngwèn nǐ jiào shénme míngzi?", "prompt": "Người nói đang hỏi điều gì?", "options": ["Hỏi tên", "Hỏi giá tiền", "Hỏi đường đi"], "answer": 0, "explain": "你叫什么名字？ = Bạn tên là gì?" },
+      { "id": "m1_l2", "sec": "listening", "title": "Phần 1 · Nghe hiểu (HSK 1)", "audioText": "这个苹果十块钱。", "audioPy": "Zhè ge píngguǒ shí kuài qián.", "prompt": "Quả táo giá bao nhiêu tiền?", "options": ["5 tệ", "10 tệ (十块)", "15 tệ"], "answer": 1, "explain": "十块钱 = 10 tệ." },
+      { "id": "m1_l3", "sec": "listening", "title": "Phần 1 · Nghe hiểu (HSK 1)", "audioText": "A: 你是哪国人？ B: 我是越南人。", "audioPy": "Nǐ shì nǎ guó rén? Wǒ shì Yuènán rén.", "prompt": "Nhân vật B là người nước nào?", "options": ["Trung Quốc", "Việt Nam (越南人)", "Hàn Quốc"], "answer": 1, "explain": "B trả lời: 我是越南人." },
+      { "id": "m1_l4", "sec": "listening", "title": "Phần 1 · Nghe hiểu (HSK 1)", "audioText": "明天上午九点我去学校。", "audioPy": "Míngtiān shàngwǔ jiǔ diǎn wǒ qù xuéxiào.", "prompt": "Sáng mai mấy giờ người nói đi trường?", "options": ["8 giờ", "9 giờ (九点)", "10 giờ"], "answer": 1, "explain": "明天上午九点 = 9 giờ sáng mai." },
+      { "id": "m1_r1", "sec": "reading", "title": "Phần 2 · Đọc hiểu (HSK 1)", "context": "我爸爸是医生，他在医院工作。", "prompt": "Bố của nhân vật 'tôi' làm nghề gì?", "options": ["Giáo viên", "Bác sĩ (医生)", "Sinh viên"], "answer": 1, "explain": "我爸爸是医生 = Bố tôi là bác sĩ." },
+      { "id": "m1_r2", "sec": "reading", "title": "Phần 2 · Đọc hiểu (HSK 1)", "context": "今天天气很热，我想喝一杯冷茶。", "prompt": "Vì sao người nói muốn uống trà lạnh?", "options": ["Vì trời rất nóng (很热)", "Vì trời mưa", "Vì rất đói"], "answer": 0, "explain": "今天天气很热 = Hôm nay thời tiết rất nóng." },
+      { "id": "m1_r3", "sec": "reading", "title": "Phần 2 · Đọc hiểu (HSK 1)", "context": "我的书在桌子（___）边。", "prompt": "Chọn từ điền đúng vào chỗ trống chỉ vị trí 'ở trên bàn':", "options": ["上 (trên)", "几 (mấy)", "谁 (ai)"], "answer": 0, "explain": "桌子上边 = Phía trên bàn." },
+      { "id": "m1_r4", "sec": "reading", "title": "Phần 2 · Đọc hiểu (HSK 1)", "context": "A: 谢谢你！ B: （___）。", "prompt": "Chọn câu đáp lại tự nhiên nhất:", "options": ["对不起", "不客气 (Đừng khách sáo)", "再见"], "answer": 1, "explain": "Đáp lại 谢谢 (Cảm ơn) dùng 不客气." }
+    ]
+  },
+  "hsk2": {
+    "label": "HSK 2",
+    "maxScore": 200,
+    "passScore": 120,
+    "durationSec": 540,
+    "questions": [
+      { "id": "m2_l1", "sec": "listening", "title": "Phần 1 · Nghe hiểu (HSK 2)", "audioText": "A: 你每天怎么去上班？ B: 我坐公共汽车去，因为离家有点儿远。", "audioPy": "Nǐ měitiān zěnme qù shàngbān? Wǒ zuò gōnggòng qìchē qù, yīnwèi lí jiā yǒudiǎnr yuǎn.", "prompt": "B đi làm bằng phương tiện gì?", "options": ["Đi bộ", "Xe buýt (公共汽车)", "Tàu hỏa"], "answer": 1, "explain": "坐公共汽车 = đi xe buýt." },
+      { "id": "m2_l2", "sec": "listening", "title": "Phần 1 · Nghe hiểu (HSK 2)", "audioText": "A: 这件白色的衣服多少钱？ B: 二百块，今天打八折。", "audioPy": "Zhè jiàn báisè de yīfu duōshao qián? Èrbǎi kuài, jīntiān dǎ bā zhé.", "prompt": "Chiếc áo màu trắng đang được giảm giá bao nhiêu?", "options": ["Giảm 20% (còn 80% - 八折)", "Giảm 50%", "Không giảm giá"], "answer": 0, "explain": "打八折 nghĩa là tính 80% giá gốc (giảm 20%)." },
+      { "id": "m2_l3", "sec": "listening", "title": "Phần 1 · Nghe hiểu (HSK 2)", "audioText": "昨天下雨了，所以我没有去跑步。", "audioPy": "Zuótiān xiàyǔ le, suǒyǐ wǒ méiyǒu qù pǎobù.", "prompt": "Hôm qua người nói có đi chạy bộ không?", "options": ["Có đi", "Không đi vì trời mưa", "Đi cùng bạn"], "answer": 1, "explain": "没有去跑步 = Không đi chạy bộ." },
+      { "id": "m2_l4", "sec": "listening", "title": "Phần 1 · Nghe hiểu (HSK 2)", "audioText": "A: 喂，请问张老师在吗？ B: 他正在上课呢，你下午两点再打吧。", "audioPy": "Wèi, qǐngwèn Zhāng lǎoshī zài ma? Tā zhèngzài shàngkè ne, nǐ xiàwǔ liǎng diǎn zài dǎ ba.", "prompt": "Thầy Trương hiện tại đang làm gì?", "options": ["Đang lên lớp (正在上课)", "Đang ăn cơm", "Đã về nhà"], "answer": 0, "explain": "正在上课 = Đang giảng bài / lên lớp." },
+      { "id": "m2_r1", "sec": "reading", "title": "Phần 2 · Đọc hiểu (HSK 2)", "context": "虽然汉语有点儿难，但是我非常喜欢学。", "prompt": "Chọn cặp liên từ đúng ý câu trên:", "options": ["Tuy... nhưng... (虽然…但是…)", "Vì... nên...", "Nếu... thì..."], "answer": 0, "explain": "虽然…但是… biểu thị quan hệ nhượng bộ (Tuy... nhưng...)." },
+      { "id": "m2_r2", "sec": "reading", "title": "Phần 2 · Đọc hiểu (HSK 2)", "context": "弟弟比哥哥（___）五岁。", "prompt": "Điền từ đúng để diễn đạt 'Em trai nhỏ hơn anh trai 5 tuổi':", "options": ["小", "高", "贵"], "answer": 0, "explain": "So sánh tuổi nhỏ hơn dùng A 比 B 小 + số tuổi." },
+      { "id": "m2_r3", "sec": "reading", "title": "Phần 2 · Đọc hiểu (HSK 2)", "context": "我已经学了一年汉语，现在能跟中国朋友聊天了。", "prompt": "Người nói đã học tiếng Trung bao lâu?", "options": ["Nửa năm", "Một năm (一年)", "Ba năm"], "answer": 1, "explain": "学了一年汉语 = Đã học tiếng Trung 1 năm." },
+      { "id": "m2_r4", "sec": "reading", "title": "Phần 2 · Đọc hiểu (HSK 2)", "context": "别说话了，电影就要开始（___）。", "prompt": "Điền trợ từ hoàn chỉnh cấu trúc sắp diễn ra:", "options": ["了", "过", "着"], "answer": 0, "explain": "就要…了 = sắp sửa..." }
+    ]
+  },
+  "hsk3": {
+    "label": "HSK 3",
+    "maxScore": 300,
+    "passScore": 180,
+    "durationSec": 600,
+    "questions": [
+      { "id": "m3_l1", "sec": "listening", "title": "Phần 1 · Nghe hiểu (HSK 3)", "audioText": "A: 你的手机怎么没电了？ B: 昨晚忘了充电，能借你的用一下吗？", "audioPy": "Nǐ de shǒujī zěnme méi diàn le? Zuówǎn wàngle chōngdiàn, néng jiè nǐ de yòng yíxià ma?", "prompt": "Tại sao điện thoại của B hết pin?", "options": ["Bị hỏng", "Tối qua quên sạc (忘了充电)", "Để quên ở công ty"], "answer": 1, "explain": "忘了充电 = Quên sạc pin." },
+      { "id": "m3_l2", "sec": "listening", "title": "Phần 1 · Nghe hiểu (HSK 3)", "audioText": "A: 明天周末，我们去爬山还是看电影？ B: 天气预报说要刮风，还是在家看电影吧。", "audioPy": "Míngtiān zhōumò, wǒmen qù páshān háishi kàn diànyǐng? Tiānqì yùbào shuō yào guāfēng, háishi zài jiā kàn diànyǐng ba.", "prompt": "Cuối cùng hai người quyết định làm gì?", "options": ["Đi leo núi", "Ở nhà xem phim (在家看电影)", "Đi siêu thị"], "answer": 1, "explain": "还是在家看电影吧 = Thôi ở nhà xem phim nhé." },
+      { "id": "m3_l3", "sec": "listening", "title": "Phần 1 · Nghe hiểu (HSK 3)", "audioText": "小王刚才把护照放在桌子上就出去了。", "audioPy": "Xiǎo Wáng gāngcái bǎ hùzhào fàng zài zhuōzi shàng jiù chūqù le.", "prompt": "Tiểu Vương để hộ chiếu ở đâu?", "options": ["Trong túi", "Trên bàn (桌子上)", "Ở sân bay"], "answer": 1, "explain": "把护照放在桌子上 = Đặt hộ chiếu lên bàn." },
+      { "id": "m3_l4", "sec": "listening", "title": "Phần 1 · Nghe hiểu (HSK 3)", "audioText": "为了准备下个月的HSK考试，她每天晚上都复习到十一点。", "audioPy": "Wèile zhǔnbèi xià gè yuè de HSK kǎoshì, tā měitiān wǎnshang dōu fùxí dào shíyī diǎn.", "prompt": "Cô ấy ôn tập tới 11 giờ đêm để làm gì?", "options": ["Chuẩn bị thi HSK tháng sau", "Chuẩn bị đi du lịch", "Tìm việc làm"], "answer": 0, "explain": "为了准备下个月的HSK考试 = Để chuẩn bị kỳ thi HSK tháng sau." },
+      { "id": "m3_r1", "sec": "reading", "title": "Phần 2 · Đọc hiểu (HSK 3)", "context": "这个地方环境很好，而且离地铁站特别近，交通非常（___）。", "prompt": "Chọn từ thích hợp nhất điền vào chỗ trống:", "options": ["方便 (thuận tiện)", "着急 (sốt ruột)", "聪明 (thông minh)"], "answer": 0, "explain": "交通非常方便 = Giao thông rất thuận tiện." },
+      { "id": "m3_r2", "sec": "reading", "title": "Phần 2 · Đọc hiểu (HSK 3)", "context": "他刚来中国的时候，一句汉语也不会说。经过半年的努力，现在已经能看懂中文报纸了。", "prompt": "Đoạn văn nói điều gì về anh ấy?", "options": ["Không biết tiếng Trung", "Tiến bộ rất nhanh sau nửa năm nỗ lực", "Sống ở Trung Quốc 10 năm"], "answer": 1, "explain": "经过半年的努力…已经能看懂中文报纸了 = Sau nửa năm nỗ lực đã đọc hiểu được báo tiếng Trung." },
+      { "id": "m3_r3", "sec": "reading", "title": "Phần 2 · Đọc hiểu (HSK 3)", "context": "门被风吹（___）了。", "prompt": "Chọn bổ ngữ kết quả đúng cho 'Cửa bị gió thổi mở ra':", "options": ["开", "完", "懂"], "answer": 0, "explain": "吹开 = thổi mở ra." },
+      { "id": "m3_r4", "sec": "reading", "title": "Phần 2 · Đọc hiểu (HSK 3)", "context": "他除了会说英语（___），还会说一点儿法语。", "prompt": "Chọn từ hoàn thiện cấu trúc 'Ngoài... ra còn...':", "options": ["以外", "以后", "以前"], "answer": 0, "explain": "除了…以外，还… = Ngoài... ra còn..." },
+      { "id": "m3_w1", "sec": "writing", "title": "Phần 3 · Viết & Trật tự câu (HSK 3)", "context": "Các từ cho sẵn: 把 / 我 / 作业 / 写完了", "prompt": "Chọn câu xếp đúng ngữ pháp chữ 把:", "options": ["我把作业写完了。", "我作业把写完了。", "把作业我写完了。"], "answer": 0, "explain": "Chủ ngữ + 把 + Tân ngữ + Động từ + Bổ ngữ kết quả: 我把作业写完了。" },
+      { "id": "m3_w2", "sec": "writing", "title": "Phần 3 · Viết & Trật tự câu (HSK 3)", "context": "Các từ cho sẵn: 决定 / 我们 / 坐飞机 / 去北京", "prompt": "Chọn câu đúng trật tự tiếng Trung:", "options": ["我们决定坐飞机去北京。", "我们去北京决定坐飞机。", "坐飞机我们决定去北京。"], "answer": 0, "explain": "Chủ ngữ + 决定 + Phương tiện (坐飞机) + Hành động (去北京)." }
+    ]
+  },
+  "hsk4": {
+    "label": "HSK 4",
+    "maxScore": 300,
+    "passScore": 180,
+    "durationSec": 600,
+    "questions": [
+      { "id": "m4_l1", "sec": "listening", "title": "Phần 1 · Nghe hiểu (HSK 4)", "audioText": "A: 这次面试怎么样？ B: 刚开始有点儿紧张，不过后来发挥得还不错，下周等通知。", "audioPy": "Zhè cì miànshì zěnmeyàng? Gāng kāishǐ yǒudiǎnr jǐnzhāng, búguò hòulái fāhuī de hái búcuò, xià zhōu děng tōngzhī.", "prompt": "Buổi phỏng vấn của B diễn ra thế nào?", "options": ["Thất bại hoàn toàn", "Ban đầu hơi run nhưng sau thể hiện khá tốt", "Chưa đi phỏng vấn"], "answer": 1, "explain": "后来发挥得还不错 = Sau đó thể hiện khá ổn." },
+      { "id": "m4_l2", "sec": "listening", "title": "Phần 1 · Nghe hiểu (HSK 4)", "audioText": "很多人认为成功靠运气，其实更重要的是平时的积累和坚持。", "audioPy": "Hěn duō rén rènwéi chénggōng kào yùnqì, qíshí gèng zhòngyào de shì píngshí de jīlěi hé jiānchí.", "prompt": "Theo người nói, điều gì quan trọng hơn để thành công?", "options": ["Chỉ cần may mắn", "Sự tích lũy và kiên trì hằng ngày", "Có nhiều tiền"], "answer": 1, "explain": "更重要的是平时的积累和坚持." },
+      { "id": "m4_l3", "sec": "listening", "title": "Phần 1 · Nghe hiểu (HSK 4)", "audioText": "A: 这份报告你什么时候能交？ B: 恐怕得等到明天早上，还有几个数据需要核对。", "audioPy": "Zhè fèn bàogào nǐ shénme shíhou néng jiāo? Kǒngpà děi děngdào míngtiān zǎoshang, hái yǒu jǐ gè shùjù xūyào héduì.", "prompt": "Vì sao B phải sáng mai mới nộp được báo cáo?", "options": ["Vì máy tính hỏng", "Vì còn vài số liệu cần đối chiếu (核对)", "Vì hôm nay nghỉ phép"], "answer": 1, "explain": "还有几个数据需要核对 = Còn vài số liệu cần kiểm tra đối chiếu." },
+      { "id": "m4_l4", "sec": "listening", "title": "Phần 1 · Nghe hiểu (HSK 4)", "audioText": "无论遇到什么困难，我们都应该保持积极的心态。", "audioPy": "Wúlùn yùdào shénme kùnnan, wǒmen dōu yīnggāi bǎochí jījí de xīntài.", "prompt": "Câu nói khuyên chúng ta điều gì?", "options": ["Luôn giữ tâm thế tích cực dù gặp khó khăn", "Bỏ cuộc khi gặp khó", "Tránh mọi thử thách"], "answer": 0, "explain": "保持积极的心态 = Giữ thái độ tích cực." },
+      { "id": "m4_r1", "sec": "reading", "title": "Phần 2 · Đọc hiểu (HSK 4)", "context": "与人交流时，不仅要学会表达自己的观点，更要学会认真（___）别人的意见。", "prompt": "Chọn động từ trang trọng phù hợp ngữ cảnh HSK 4:", "options": ["倾听 (lắng nghe)", "拒绝 (từ chối)", "忘记 (quên)"], "answer": 0, "explain": "倾听别人的意见 = Lắng nghe ý kiến của người khác." },
+      { "id": "m4_r2", "sec": "reading", "title": "Phần 2 · Đọc hiểu (HSK 4)", "context": "随着科技的发展，无现金支付在中国已经非常普遍，人们出门几乎不用带现金。", "prompt": "Ý chính của đoạn văn là gì?", "options": ["Người Trung Quốc thích mang nhiều tiền mặt", "Thanh toán không tiền mặt đã rất phổ biến nhờ công nghệ phát triển", "Công nghệ đang phát triển chậm lại"], "answer": 1, "explain": "无现金支付…已经非常普遍 = Thanh toán không tiền mặt đã rất phổ biến." },
+      { "id": "m4_r3", "sec": "reading", "title": "Phần 2 · Đọc hiểu (HSK 4)", "context": "只要坚持每天练习半小时，（___）一定能提高口语水平。", "prompt": "Chọn liên từ đi cặp với 只要:", "options": ["就", "才", "却"], "answer": 0, "explain": "只要…就… = Chỉ cần... thì..." },
+      { "id": "m4_r4", "sec": "reading", "title": "Phần 2 · Đọc hiểu (HSK 4)", "context": "这次活动之所以很成功，是因为大家提前做好了充分的（___）。", "prompt": "Điền danh từ phù hợp nghĩa 'sự chuẩn bị đầy đủ':", "options": ["准备", "结果", "原因"], "answer": 0, "explain": "做好充分的准备 = Chuẩn bị đầy đủ." },
+      { "id": "m4_w1", "sec": "writing", "title": "Phần 3 · Viết & Sắp xếp câu (HSK 4)", "context": "Các từ cho sẵn: 养成 / 良好的 / 我们 / 应该 / 阅读习惯", "prompt": "Chọn câu ghép chuẩn ngữ pháp HSK 4:", "options": ["我们应该养成良好的阅读习惯。", "我们养成应该良好的阅读习惯。", "良好的阅读习惯我们应该养成。"], "answer": 0, "explain": "Cụm động-tân chuẩn: 养成良好的阅读习惯 (hình thành thói quen đọc sách tốt)." },
+      { "id": "m4_w2", "sec": "writing", "title": "Phần 3 · Viết & Sắp xếp câu (HSK 4)", "context": "Các từ cho sẵn: 即使 / 也要 / 很难 / 坚持下去", "prompt": "Chọn câu hoàn chỉnh đúng cấu trúc 即使…也…:", "options": ["即使很难，也要坚持下去。", "即使坚持下去，也很难。", "也要即使很难，坚持下去。"], "answer": 0, "explain": "即使…也… = Cho dù... vẫn..." }
+    ]
+  }
+}

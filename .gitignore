@@ -21,6 +21,7 @@ yarn-error.log*
 Thumbs.db
 
 data/ets2026_raw/
+data/hsk_raw/
 _backup_version_1.0/
 *.pdf
 scratch/
@@ -57,6 +58,7 @@ a1-cram/.human_phrase_cache.json
 .theme-assets/
 mock-gps-app/
 recordings/
+_ref_repos/
 STATE.md
 *.pem
 *.key

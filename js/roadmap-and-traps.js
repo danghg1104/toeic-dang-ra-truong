@@ -1136,6 +1136,300 @@ function buildThptStages() {
     });
 }
 
+function buildHskStages(topicsMap = null) {
+    const chunkRange = (baseOff, totalLen, count, idx) => {
+        const start = baseOff + Math.floor((totalLen * idx) / count);
+        const end = baseOff + Math.floor((totalLen * (idx + 1)) / count);
+        return [start, Math.max(start + 1, end)];
+    };
+
+    // Chặng 1: HSK 0 — 24 bước (Pinyin Tones, Thanh mẫu, Vần kép/mũi, Bẫy người Việt, 100 Chữ/Từ vỡ lòng)
+    const pyLessonSpecs = [
+        { mod: 1, tag: 'Thanh điệu & Vần đơn', title: 'Bài 1 · 4 Thanh điệu + Thanh nhẹ (mā · má · mǎ · mà · ma)', desc: 'Nghe chuẩn 5 thanh điệu mẫu trên âm gốc ma (mā · má · mǎ · mà · ma) và phân biệt đúng 4 thanh điệu trong bài luyện nghe.', guideHint: '1) Bấm nghe hết 5 thẻ thanh điệu bên trái → 2) Bấm 🔊 Nghe câu hỏi bên phải rồi chọn thanh điệu bạn nghe được → 3) Đạt 3 câu để Hoàn thành.', pyGuide: { kind: 'tones', targetQuiz: 3, pool: ['ma'] } },
+        { mod: 1, tag: 'Nhóm Âm Môi', title: 'Bài 2 · 4 Thanh mẫu Môi: b · p · m · f', desc: 'Phân biệt âm không bật hơi (b) với âm bật hơi mạnh (p) và âm mũi/răng môi (m, f) qua file thu bản xứ thật.', guideHint: '1) Bấm nghe các âm b/p/m/f bên trái → 2) Vượt 3 câu Quiz lọc riêng nhóm b/p/m/f → 3) Hoàn thành Bước.', pyGuide: { kind: 'initials', initials: ['b', 'p', 'm', 'f'], targetQuiz: 3 } },
+        { mod: 1, tag: 'Nhóm Đầu Lưỡi', title: 'Bài 3 · 4 Thanh mẫu Đầu lưỡi: d · t · n · l', desc: 'Luyện bật hơi đầu lưỡi (d vs t) và phân biệt rõ âm mũi n với âm biên l.', guideHint: '1) Nghe so sánh d/t và n/l → 2) Đạt 3 câu Quiz nhóm d/t/n/l → 3) Hoàn thành Bước.', pyGuide: { kind: 'initials', initials: ['d', 't', 'n', 'l'], targetQuiz: 3 } },
+        { mod: 1, tag: 'Nhóm Cuống Lưỡi', title: 'Bài 4 · 3 Thanh mẫu Cuống lưỡi: g · k · h', desc: 'Luyện phát âm sâu từ vòm mềm g/k và âm xát họng nhẹ h (không phát như "kh" nặng của tiếng Việt).', guideHint: '1) Nghe kỹ g/k/h với 4 thanh điệu → 2) Đạt 3 câu Quiz g/k/h → 3) Hoàn thành Bước.', pyGuide: { kind: 'initials', initials: ['g', 'k', 'h'], targetQuiz: 3 } },
+        { mod: 1, tag: 'Nhóm Mặt Lưỡi', title: 'Bài 5 · 3 Âm Mặt lưỡi: j · q · x', desc: 'Lưỡi phẳng chạm vòm cứng khi ghép với vần i và ü (j/q/x đi với u đọc như ü). Bẫy rất hay gặp với người Việt!', guideHint: '1) Nghe thử j/q/x (chú ý âm gió ở q) → 2) Đạt 3 câu Quiz j/q/x → 3) Hoàn thành Bước.', pyGuide: { kind: 'initials', initials: ['j', 'q', 'x'], targetQuiz: 3 } },
+        { mod: 1, tag: 'Nhóm Cong Lưỡi', title: 'Bài 6 · 4 Âm Uốn lưỡi: zh · ch · sh · r', desc: 'Cuộn đầu lưỡi ra sau ngạc cứng để phát chuẩn nhóm zh, ch, sh, r khác hoàn toàn z, c, s.', guideHint: '1) Nghe từng âm zhi/chi/shi/ri → 2) Đạt 3 câu Quiz nhóm cong lưỡi → 3) Hoàn thành Bước.', pyGuide: { kind: 'initials', initials: ['zh', 'ch', 'sh', 'r'], targetQuiz: 3 } },
+        { mod: 1, tag: 'Nhóm Đầu Răng', title: 'Bài 7 · 3 Âm Đầu răng thẳng lưỡi: z · c · s', desc: 'Giữ thẳng đầu lưỡi chạm mặt sau răng cửa để phát z (không bật hơi), c (bật xì mạnh) và s.', guideHint: '1) Nghe bộ ba zi/ci/si → 2) Đạt 3 câu Quiz nhóm z/c/s → 3) Hoàn thành Bước.', pyGuide: { kind: 'initials', initials: ['z', 'c', 's'], targetQuiz: 3 } },
+        { mod: 1, tag: 'Tổng kết Thanh mẫu', title: 'Bài 8 · Kiểm tra Nghe 21 Thanh mẫu & Vần đơn', desc: 'Tổng duyệt phản xạ tai nghe phân biệt toàn bộ 21 thanh mẫu tiếng Quan Thoại đạt 5 câu đúng.', guideHint: '1) Hoàn thành 5 câu nghe tổng hợp 21 thanh mẫu → 2) Bấm Hoàn thành Học phần 1.', pyGuide: { kind: 'quiz', targetQuiz: 5, pool: ['ba', 'pa', 'ma', 'da', 'ta', 'ga', 'ka', 'ji', 'qi', 'xi', 'zhi', 'chi', 'shi', 'zi', 'ci', 'si'] } },
+
+        { mod: 2, tag: 'Vần kép mở rộng', title: 'Bài 9 · Vận mẫu kép: ai · ei · ao · ou', desc: 'Luyện lướt mượt giữa 2 nguyên âm ghép ai, ei, ao, ou và cách đặt dấu thanh điệu chuẩn lên nguyên âm chính.', guideHint: '1) Bấm nghe các âm chứa ai/ei/ao/ou → 2) Vượt 3 câu Quiz vần kép → 3) Hoàn thành Bước.', pyGuide: { kind: 'finals', finals: ['ai', 'ei', 'ao', 'ou'], targetQuiz: 3 } },
+        { mod: 2, tag: 'Vần mũi trước', title: 'Bài 10 · Vận mẫu mũi trước (-n): an · en · in · un', desc: 'Phát âm gọn lưỡi chạm lợi trên kết thúc bằng -n (khác -ng mở sâu).', guideHint: '1) Nghe thử an/en/in/un → 2) Vượt 3 câu Quiz vần mũi trước → 3) Hoàn thành Bước.', pyGuide: { kind: 'finals', finals: ['an', 'en', 'in', 'un'], targetQuiz: 3 } },
+        { mod: 2, tag: 'Vần mũi sau', title: 'Bài 11 · Vận mẫu mũi sau (-ng): ang · eng · ing · ong', desc: 'Mở khoang miệng đẩy âm vang mũi cuống họng khi kết thúc bằng -ng.', guideHint: '1) Nghe đối chiếu ang/eng/ing/ong → 2) Vượt 3 câu Quiz vần mũi sau → 3) Hoàn thành Bước.', pyGuide: { kind: 'finals', finals: ['ang', 'eng', 'ing', 'ong'], targetQuiz: 3 } },
+        { mod: 2, tag: 'Bẫy Người Việt #1', title: 'Bài 12 · Phá Bẫy Cong lưỡi (zh/ch/sh) vs Đầu lưỡi (z/c/s)', desc: 'Nghe trực tiếp cặp đối chiếu kinh điển zhi/zi, chi/ci, shi/si, shan/san để không bao giờ nói ngọng.', guideHint: '1) Bấm nghe từng cặp đối chiếu zhi/zi, chi/ci... → 2) Đạt 4 câu Quiz cặp bẫy → 3) Hoàn thành Bước.', pyGuide: { kind: 'traps', trapIndexes: [0], targetQuiz: 4, pool: ['zhi', 'zi', 'chi', 'ci', 'shi', 'si', 'zhao', 'zao', 'shan', 'san'] } },
+        { mod: 2, tag: 'Bẫy Người Việt #2', title: 'Bài 13 · Phá Bẫy Bật hơi (p/t/k/q) & Mặt lưỡi (j/q/x)', desc: 'Phân biệt chính xác b/p, d/t, g/k và nhóm mặt lưỡi j/q/x trước âm u/i.', guideHint: '1) Nghe cặp bật hơi b/p, d/t, g/k, j/q/x → 2) Đạt 4 câu Quiz → 3) Hoàn thành Bước.', pyGuide: { kind: 'traps', trapIndexes: [1, 2], targetQuiz: 4, pool: ['ba', 'pa', 'da', 'ta', 'ga', 'ka', 'ji', 'qi', 'xi', 'ju', 'qu', 'xu'] } },
+        { mod: 2, tag: 'Kiểm tra HSK 0', title: 'Bài 14 · Tổng Duyệt Tai Nghe 413 Pinyin (≥ 5 câu)', desc: 'Bài chốt phần Pinyin HSK 0: nghe ngẫu nhiên trên toàn kho 413 âm tiết người thật trước khi viết Hán tự.', guideHint: '1) Hoàn thành 5 câu nghe tổng duyệt Pinyin → 2) Chuyển sang Học phần 3 Tập Viết Nét.', pyGuide: { kind: 'quiz', targetQuiz: 5 } }
+    ];
+
+    const stage1Steps = pyLessonSpecs.map((p, idx) => ({
+        id: `hsk_s1_${idx + 1}`,
+        moduleNum: p.mod,
+        skill: 'listen',
+        tag: p.tag,
+        title: p.title,
+        desc: p.desc,
+        guideHint: p.guideHint,
+        action: 'pinyin',
+        level: 1,
+        pyGuide: p.pyGuide
+    }));
+
+    for (let i = 0; i < 2; i++) {
+        const [a, b] = chunkRange(0, 16, 2, i);
+        stage1Steps.push({
+            id: `hsk_s1_${15 + i}`,
+            moduleNum: 3,
+            skill: 'write',
+            tag: `8 Nét Cơ Bản (${a + 1}–${b})`,
+            title: `Bài ${15 + i} · Tập Viết 8 Nét Cơ Bản · Phần ${i + 1}/2 (${b - a} chữ)`,
+            desc: `Luyện đúng 8 nét cơ bản và quy tắc bút thuận trên ${b - a} chữ Hán minh họa vỡ lòng (ngang trước sổ sau, phẩy trước mác sau).`,
+            guideHint: `1) Lưới bên phải chỉ hiển thị ${b - a} chữ của phần này → 2) Viết đúng chiều theo chấm đỏ ít nhất 2 chữ → 3) Bấm Hoàn thành Bước.`,
+            action: 'strokes',
+            level: 1,
+            slice: [a, b],
+            reqStrokeCountInSlice: 2
+        });
+    }
+    const survivalChunks = [
+        [
+            { s: '你好', p: 'nǐ hǎo', hv: 'nhĩ hảo', vi: 'Xin chào!', topic: 'Giao tiếp sinh tồn' },
+            { s: '早上好', p: 'zǎo shang hǎo', hv: 'tảo thượng hảo', vi: 'Chào buổi sáng!', topic: 'Giao tiếp sinh tồn' },
+            { s: '谢谢', p: 'xiè xie', hv: 'tạ tạ', vi: 'Cảm ơn!', topic: 'Giao tiếp sinh tồn' },
+            { s: '不客气', p: 'bú kè qi', hv: 'bất khách khí', vi: 'Không có gì / Đừng khách sáo!', topic: 'Giao tiếp sinh tồn' },
+            { s: '对不起', p: 'duì bu qǐ', hv: 'đối bất khởi', vi: 'Xin lỗi!', topic: 'Giao tiếp sinh tồn' },
+            { s: '没关系', p: 'méi guān xi', hv: 'một quan hệ', vi: 'Không sao đâu!', topic: 'Giao tiếp sinh tồn' },
+            { s: '再见', p: 'zài jiàn', hv: 'tái kiến', vi: 'Tạm biệt!', topic: 'Giao tiếp sinh tồn' },
+            { s: '好的', p: 'hǎo de', hv: 'hảo đích', vi: 'Được / Vâng ạ!', topic: 'Giao tiếp sinh tồn' }
+        ],
+        [
+            { s: '请问', p: 'qǐng wèn', hv: 'thỉnh vấn', vi: 'Xin hỏi...', topic: 'Giao tiếp sinh tồn' },
+            { s: '多少钱', p: 'duō shao qián', hv: 'đa thiểu tiền', vi: 'Bao nhiêu tiền?', topic: 'Giao tiếp sinh tồn' },
+            { s: '太贵了', p: 'tài guì le', hv: 'thái quý liễu', vi: 'Đắt quá rồi!', topic: 'Giao tiếp sinh tồn' },
+            { s: '我要这个', p: 'wǒ yào zhè ge', hv: 'ngã yếu giá cá', vi: 'Tôi lấy cái này.', topic: 'Giao tiếp sinh tồn' },
+            { s: '我听不懂', p: 'wǒ tīng bu dǒng', hv: 'ngã thính bất đổng', vi: 'Tôi nghe không hiểu.', topic: 'Giao tiếp sinh tồn' },
+            { s: '请再说一遍', p: 'qǐng zài shuō yí biàn', hv: 'thỉnh tái thuyết nhất biến', vi: 'Làm ơn nói lại một lần nữa.', topic: 'Giao tiếp sinh tồn' },
+            { s: '洗手间在哪', p: 'xǐ shǒu jiān zài nǎ', hv: 'tẩy thủ gian tại na', vi: 'Nhà vệ sinh ở đâu?', topic: 'Giao tiếp sinh tồn' },
+            { s: '没问题', p: 'méi wèn tí', hv: 'một vấn đề', vi: 'Không vấn đề gì!', topic: 'Giao tiếp sinh tồn' }
+        ]
+    ];
+    for (let i = 0; i < survivalChunks.length; i++) {
+        stage1Steps.push({
+            id: `hsk_s1_v${i + 1}`,
+            moduleNum: 3,
+            skill: 'vocab',
+            tag: i === 0 ? 'Sinh Tồn (1–8)' : 'Sinh Tồn (9–16)',
+            title: `Bài ${17 + i} · 16 Câu Giao Tiếp Sinh Tồn · Phần ${i + 1}/2 (8 câu)`,
+            desc: `Làm quen 8 câu/cụm giao tiếp mở miệng đầu tiên theo thẻ Flashcard 3D (kèm Pinyin, Hán-Việt, nghĩa Việt & phát âm bản xứ) rồi làm Quiz nhanh.`,
+            guideHint: `1) Lật từng thẻ Flashcard (8 câu) → 2) Bấm Bắt đầu Quiz → 3) Bấm Hoàn thành Bước.`,
+            action: 'vocab',
+            level: 1,
+            customItems: survivalChunks[i]
+        });
+    }
+    stage1Steps.push(
+        { id: 'hsk_s1_21', moduleNum: 4, skill: 'read', tag: 'Sổ SRS HSK', title: 'Bài 19 · Khởi Động Sổ Ôn Tập Thông Minh SRS 1–3–7', desc: 'Nạp thẻ HSK đầu tiên vào hàng đợi FSRS v5 và tập lật thẻ ôn ngắt quãng để không quên chữ.', guideHint: '1) Lật thẻ và chấm mức nhớ (Tốt / Dễ) → 2) Bấm Hoàn thành Bước.', action: 'srs', level: 1 },
+        { id: 'hsk_s1_22', moduleNum: 4, skill: 'read', tag: 'Ghép Câu Cơ Bản', title: 'Bài 20 · Làm Quen Trật Tự Câu Tiếng Trung & Dịch', desc: 'Thực hành ghép các mảnh từ thành câu Chủ – Vị – Tân chuẩn ngữ pháp.', guideHint: '1) Bấm chọn lần lượt từng từ ghép thành câu đúng → 2) Bấm Hoàn thành Bước.', action: 'exam', subMode: 'ordering', level: 1, drillIdx: 4, drillId: 'ord_0' },
+        { id: 'hsk_s1_23', moduleNum: 4, skill: 'read', tag: 'Định Bậc Radar', title: 'Bài 21 · Test Định Bậc & Vẽ Biểu Đồ Radar 5 Kỹ Năng', desc: 'Làm bài 15 câu đánh giá tổng lực 5 trục (Nghe · Hán tự · Từ vựng · Ngữ pháp · Đọc dịch).', guideHint: '1) Chọn đáp án 15 câu và bấm Chấm Định Bậc → 2) Xem Radar 5 trục và bấm Hoàn thành Bước.', action: 'placement', level: 1 },
+        { id: 'hsk_s1_24', moduleNum: 4, skill: 'srs', tag: 'Chốt Chặng 1', title: 'Bài 22 · Tổng Kết Chặng 1 (HSK 0) Vào Sổ Take Note', desc: 'Lưu bộ ghi chú phát âm Pinyin và bẫy cong lưỡi vào Sổ tay cá nhân để chính thức sang HSK 1.', guideHint: 'Ghi lưu tổng kết Chặng 1 HSK 0 và mở đà sang Chặng 2.', action: 'hsk-postmortem', level: 1 }
+    );
+
+    const hskSpecs = [
+        { s: 2, lv: 1, studioLv: 1, label: 'HSK 1', art: '/assets/vn-art/truc-thu-phap.jpg', title: 'Chặng 2 · HSK 1: Giao Tiếp & Chữ Hán Nền Tảng', sub: '500 từ (~9 từ/bài) · 300 chữ · 48 ngữ pháp', desc: 'Nạp trọn bộ 500 từ vựng HSK 1 chia nhỏ theo chủ đề (~9 từ/bài), viết hết 300 chữ Hán nền tảng và nắm 48 điểm ngữ pháp cốt lõi.', vOff: 0, vLen: 500, vSteps: 56, sOff: 0, sLen: 300, sSteps: 8, gOff: 0, gLen: 48, gSteps: 6, passageIdx: 0, passageId: 'hsk_read_1_2', drillIdx: 0, drillId: 'ord_1' },
+        { s: 3, lv: 2, studioLv: 2, label: 'HSK 2', art: '/assets/vn-art/sen-lua.jpg', title: 'Chặng 3 · HSK 2: Đời Sống Hàng Ngày & Bổ Ngữ', sub: '772 từ (~9 từ/bài) · 300 chữ · 82 ngữ pháp', desc: 'Phủ 772 từ giao tiếp hàng ngày HSK 2 theo từng bài nhỏ (~9 từ/bài), rèn nét viết 300 chữ và làm chủ 82 điểm ngữ pháp.', vOff: 0, vLen: 772, vSteps: 86, sOff: 0, sLen: 300, sSteps: 8, gOff: 0, gLen: 82, gSteps: 8, passageIdx: 5, passageId: 'hsk_read_2', drillIdx: 5, drillId: 'ord_5' },
+        { s: 4, lv: 3, studioLv: 3, label: 'HSK 3', art: '/assets/vn-art/hoa-mai-van-may.jpg', title: 'Chặng 4 · HSK 3: Câu Phức & Bấm Tách Từ Ngữ Cảnh', sub: '973 từ (~9 từ/bài) · 300 chữ · 81 ngữ pháp', desc: 'Làm chủ 973 từ vựng trung-sơ cấp chia nhỏ ~9 từ/bài, viết thành thạo 300 chữ HSK 3 và chinh phục 81 cấu trúc câu phức.', vOff: 0, vLen: 973, vSteps: 109, sOff: 0, sLen: 300, sSteps: 8, gOff: 0, gLen: 81, gSteps: 8, passageIdx: 6, passageId: 'hsk_read_3', drillIdx: 1, drillId: 'ord_2' },
+        { s: 5, lv: 4, studioLv: 4, label: 'HSK 4', art: '/assets/vn-art/den-dau-trang-sach.jpg', title: 'Chặng 5 · HSK 4: Công Sở, Xã Hội & Đoạn Văn', sub: '1.000 từ (~9 từ/bài) · 300 chữ · 76 ngữ pháp', desc: 'Chinh phục 1.000 từ vựng HSK 4 chia lô nhỏ ~9 từ/bài, viết 300 chữ HSK 4 và giải mã 76 điểm ngữ pháp đoạn văn liên kết.', vOff: 0, vLen: 1000, vSteps: 112, sOff: 0, sLen: 300, sSteps: 8, gOff: 0, gLen: 76, gSteps: 8, passageIdx: 1, passageId: 'hsk_read_3_4', drillIdx: 6, drillId: 'ord_6' },
+        { s: 6, lv: 5, studioLv: 5, label: 'HSK 5', art: '/assets/vn-art/cuon-thu-hoa-cuc.jpg', title: 'Chặng 6 · HSK 5: Báo Chí, Bình Luận & Thành Ngữ', sub: '1.071 từ (~9 từ/bài) · 300 chữ · 71 ngữ pháp', desc: 'Xử lý 1.071 từ HSK 5 chia nhỏ ~9 từ/bài, viết 300 chữ khó và 71 cấu trúc văn viết báo chí – nghị luận.', vOff: 0, vLen: 1071, vSteps: 119, sOff: 0, sLen: 300, sSteps: 8, gOff: 0, gLen: 71, gSteps: 8, passageIdx: 7, passageId: 'hsk_read_5', drillIdx: 2, drillId: 'ord_3' },
+        { s: 7, lv: 6, studioLv: 6, label: 'HSK 6', art: '/assets/vn-art/phap-lam-hue-ngu-phap.jpg', title: 'Chặng 7 · HSK 6: Văn Phong Trang Trọng & Cận Nghĩa', sub: '1.140 từ (~9 từ/bài) · 300 chữ · 67 ngữ pháp', desc: 'Phân biệt tinh tế 1.140 từ vựng HSK 6 chia nhỏ ~9 từ/bài, viết 300 chữ học thuật và bóc tách 67 cấu trúc ngữ pháp cao cấp.', vOff: 0, vLen: 1140, vSteps: 127, sOff: 0, sLen: 300, sSteps: 8, gOff: 0, gLen: 67, gSteps: 8, passageIdx: 8, passageId: 'hsk_read_6', drillIdx: 7, drillId: 'ord_7' },
+        { s: 8, lv: 7, studioLv: 7, label: 'HSK 7', art: '/assets/vn-art/sao-truc-song-nuoc.jpg', title: 'Chặng 8 · HSK 7: Tiền Cao Cấp GF0025-2021', sub: '1.880 từ (~9 từ/bài) · 400 chữ · 50 ngữ pháp', desc: 'Phần 1 kho Cao cấp 7–9 mới GF0025-2021: 1.880 từ vựng chia nhỏ ~9 từ/bài, 400 chữ Hán mở rộng và 50 cấu trúc cao cấp đầu.', vOff: 0, vLen: 1880, vSteps: 209, sOff: 0, sLen: 400, sSteps: 8, gOff: 0, gLen: 50, gSteps: 8, passageIdx: 2, passageId: 'hsk_read_5_6', drillIdx: 8, drillId: 'ord_8' },
+        { s: 9, lv: 8, studioLv: 7, label: 'HSK 8', art: '/assets/vn-art/tam-quan-suong.jpg', title: 'Chặng 9 · HSK 8: Học Thuật, Nghị Luận & Biên Dịch', sub: '1.880 từ (~9 từ/bài) · 400 chữ · 50 ngữ pháp', desc: 'Phần 2 kho Cao cấp 7–9 GF0025-2021: 1.880 từ học thuật chia nhỏ ~9 từ/bài, 400 chữ viết hiếm và 50 cấu trúc nghị luận chuyên sâu.', vOff: 1880, vLen: 1880, vSteps: 209, sOff: 400, sLen: 400, sSteps: 8, gOff: 50, gLen: 50, gSteps: 8, passageIdx: 3, passageId: 'hsk_read_7_9', drillIdx: 3, drillId: 'ord_4' },
+        { s: 10, lv: 9, studioLv: 7, label: 'HSK 9', art: '/assets/vn-art/khue-van-cac-suong.jpg', title: 'Chặng 10 · HSK 9: Tinh Thông Toàn Diện (3.000 Chữ · 11.092 Từ)', sub: '1.876 từ (~9 từ/bài) · 400 chữ · 48 ngữ pháp', desc: 'Chặng về đích tinh thông toàn bộ kho 11.092 từ chia nhỏ ~9 từ/bài, hoàn tất 400 chữ Hán cuối cùng, 48 ngữ pháp đỉnh và tốt nghiệp HSK 9.', vOff: 3760, vLen: 1876, vSteps: 209, sOff: 800, sLen: 400, sSteps: 8, gOff: 100, gLen: 48, gSteps: 8, passageIdx: 9, passageId: 'hsk_read_9', drillIdx: 9, drillId: 'ord_9' }
+    ];
+
+    const stages = [{
+        stageNum: 1,
+        lv: 0,
+        studioLevel: 1,
+        lvLabel: 'HSK 0',
+        art: '/assets/vn-art/trong-dong-but-long.jpg',
+        title: 'Chặng 1 · HSK 0: Khai Môn Pinyin, 8 Nét Cơ Bản & Sinh Tồn (22 bước)',
+        subtitle: '413 âm Pinyin · 16 chữ 8 nét cơ bản · 16 câu sinh tồn · Test Đầu Vào',
+        description: 'Học có lộ trình từng nhóm thanh điệu, thanh mẫu (b/p/m/f... zh/ch/sh/r), bẫy người Việt hay nhầm, 16 chữ minh họa 8 nét cơ bản và 16 từ/cụm giao tiếp mở miệng đầu tiên.',
+        modules: [
+            'Học phần 1 · 4 Thanh điệu & 21 Thanh mẫu (8 bước)',
+            'Học phần 2 · Vận mẫu kép, Vần mũi & Phá bẫy phát âm (6 bước)',
+            'Học phần 3 · 8 Nét Cơ Bản (16 chữ) & 16 Câu Sinh Tồn (4 bước)',
+            'Học phần 4 · Khởi động SRS, Ghép câu & Test Định Bậc (4 bước)'
+        ],
+        steps: stage1Steps
+    }];
+
+    const HSK1_TOPIC_GOALS = [
+        '🎯 Nói được: "你好！我叫明，请问你叫什么名字？" (Chào hỏi, tự giới thiệu tên & hỏi tên)',
+        '🎯 Nói được: "这个多少钱？十块钱。" (Đếm số, hỏi giá & dùng lượng từ 个 / 块)',
+        '🎯 Nói được: "我是越南人，我爸爸是医生。" (Nói quốc tịch, gia đình & nghề nghiệp)',
+        '🎯 Nói được: "今天星期几？现在八点。" (Hỏi giờ, thứ, ngày tháng & lịch hẹn)',
+        '🎯 Nói được: "我想喝茶，吃米饭。" (Gọi đồ ăn thức uống & nói sở thích)',
+        '🎯 Nói được: "请问，火车站在哪儿？" (Hỏi đường, vị trí & phương tiện đi lại)',
+        '🎯 Nói được: "我在学汉语，用手机听音频。" (Nói về việc học tiếng Trung & thiết bị)',
+        '🎯 Nói được: "你在哪儿工作？我在公司上班。" (Hỏi nơi làm việc & giao tiếp công sở)',
+        '🎯 Nói được: "今天天气很好，我很高兴。" (Miêu tả thời tiết, cảm xúc & sức khỏe)',
+        '🎯 Nói được: "这个很大，那个很便宜。" (So sánh, khen chê tính chất sự vật)',
+        '🎯 Nói được: "请进，请坐，谢谢你的帮忙！" (Mời mọc, nhờ vả & tương tác hằng ngày)',
+        '🎯 Nói được: "因为下雨，所以我没去。" (Nối câu hoàn chỉnh bằng phó từ & liên từ)'
+    ];
+
+    hskSpecs.forEach(sp => {
+        const prefix = `hsk_s${sp.s}`;
+        const steps = [];
+        const modules = [];
+        const topicList = topicsMap && Array.isArray(topicsMap[String(sp.lv)]) ? topicsMap[String(sp.lv)] : null;
+
+        if (topicList && topicList.length) {
+            let lessonNum = 1;
+            let vGlobalIdx = 0;
+            topicList.forEach((tp, tIdx) => {
+                const modNum = tIdx + 1;
+                const vChunks = Math.max(1, Math.ceil(tp.count / 9));
+                for (let ci = 0; ci < vChunks; ci++) {
+                    const [a, b] = chunkRange(tp.start, tp.count, vChunks, ci);
+                    vGlobalIdx += 1;
+                    steps.push({
+                        id: `${prefix}_v${vGlobalIdx}`,
+                        moduleNum: modNum,
+                        skill: 'vocab',
+                        tag: tp.name,
+                        title: `Bài ${lessonNum++} · ${tp.name} (${ci + 1}/${vChunks} · ${b - a} từ)`,
+                        desc: `Học ${b - a} từ chủ đề "${tp.name}" (Dễ → Khó) bằng thẻ Flashcard 3D và làm 4 câu kiểm tra nhanh.`,
+                        guideHint: `1) Lật thẻ Flashcard 3D (${b - a} từ) → 2) Bấm Làm Quiz 4 câu → 3) Bấm Hoàn thành Bước.`,
+                        action: 'vocab',
+                        level: sp.studioLv,
+                        slice: [a, b]
+                    });
+                }
+                const hasStroke = tIdx < sp.sSteps;
+                if (hasStroke) {
+                    const [sa, sb] = chunkRange(sp.sOff, sp.sLen, sp.sSteps, tIdx);
+                    steps.push({
+                        id: `${prefix}_w${tIdx + 1}`,
+                        moduleNum: modNum,
+                        skill: 'write',
+                        tag: `Tập viết · ${tp.name}`,
+                        title: `Bài ${lessonNum++} · Tập Viết Nét · ${tp.name} (${sb - sa} chữ)`,
+                        desc: `Tập viết từng nét đúng chiều bút thuận cho ${sb - sa} chữ Hán sau chủ đề "${tp.name}".`,
+                        guideHint: `1) Lưới bên phải lọc đúng ${sb - sa} chữ phần này → 2) Viết đúng nét ít nhất 2 chữ → 3) Bấm Hoàn thành Bước.`,
+                        action: 'strokes',
+                        level: sp.studioLv,
+                        slice: [sa, sb],
+                        reqStrokeCountInSlice: 2
+                    });
+                }
+                const hasGram = tIdx < sp.gSteps;
+                if (hasGram) {
+                    const [ga, gb] = chunkRange(sp.gOff, sp.gLen, sp.gSteps, tIdx);
+                    steps.push({
+                        id: `${prefix}_g${tIdx + 1}`,
+                        moduleNum: modNum,
+                        skill: 'grammar',
+                        tag: `Ngữ pháp · ${tp.name}`,
+                        title: `Bài ${lessonNum++} · Ngữ Pháp · ${tp.name} (${gb - ga} điểm)`,
+                        desc: `Học ${gb - ga} điểm ngữ pháp (bấm tách từ xem Pinyin/Hán-Việt & làm nhanh 3 câu nhận diện).`,
+                        guideHint: `1) Đọc ${gb - ga} điểm ngữ pháp → 2) Trả lời Quiz nhận diện ngữ pháp → 3) Bấm Hoàn thành Bước.`,
+                        action: 'grammar',
+                        level: sp.studioLv,
+                        slice: [ga, gb]
+                    });
+                }
+                modules.push(`Chủ đề ${tIdx + 1} · ${tp.name} (${tp.count} từ${hasStroke ? ' · Tập viết' : ''}${hasGram ? ' · Ngữ pháp' : ''})`);
+            });
+            const endMod = topicList.length + 1;
+            steps.push(
+                { id: `${prefix}_e1`, moduleNum: endMod, skill: 'read', tag: `Đọc Chia Đôi`, title: `Bài ${lessonNum++} · Luyện Đọc Chia Đôi & Dẫn Chứng ${sp.label}`, desc: 'Đọc đoạn văn 2 cột, bôi vàng câu dẫn chứng và bấm tra từ trực tiếp.', guideHint: '1) Chọn câu dẫn chứng & tra từ → 2) Trả lời 3 câu hỏi & Nộp bài → 3) Hoàn thành Bước.', action: 'exam', subMode: 'reading', level: sp.studioLv, passageIdx: sp.passageIdx, passageId: sp.passageId },
+                { id: `${prefix}_e2`, moduleNum: endMod, skill: 'read', tag: `Sắp Xếp Câu`, title: `Bài ${lessonNum++} · Ghép Trật Tự Câu & Dịch Việt–Trung ${sp.label}`, desc: 'Rèn tư duy trật tự ngữ pháp Tiếng Trung chuẩn qua bài tập ghép mảnh từ.', guideHint: '1) Xếp đúng thứ tự câu ở tab Sắp xếp câu → 2) Kiểm tra & Hoàn thành Bước.', action: 'exam', subMode: 'ordering', level: sp.studioLv, drillIdx: sp.drillIdx, drillId: sp.drillId },
+                { id: `${prefix}_srs`, moduleNum: endMod, skill: 'srs', tag: `Dọn Sổ SRS`, title: `Bài ${lessonNum++} · Dọn Hàng Đợi Ôn Tập FSRS v5 (${sp.label})`, desc: 'Ôn toàn bộ thẻ từ HSK đến hạn trong Sổ SRS theo chu kỳ 1–3–7 ngày.', guideHint: '1) Ôn hết thẻ đến hạn (hoặc nạp thêm 10 thẻ từ cấp này) → 2) Hoàn thành Bước.', action: 'srs', level: sp.studioLv },
+                { id: `${prefix}_end`, moduleNum: endMod, skill: 'srs', tag: `Chốt ${sp.label}`, title: `Bài ${lessonNum++} · Tổng Kết ${sp.label} & Take Note Chặng ${sp.s}`, desc: sp.s === 10 ? 'Tổng duyệt hoàn tất 10 Chặng · Tốt nghiệp Hán ngữ HSK 9!' : `Lưu tổng kết ${sp.label} vào Sổ Take Note và chuyển sang Chặng ${sp.s + 1}.`, guideHint: 'Bấm hoàn thành để ghi nhật ký học tập vào Take Note và mở Chặng tiếp theo.', action: 'hsk-postmortem', level: sp.studioLv }
+            );
+            modules.push(`Tổng kết Chặng ${sp.s} · Đọc Chia Đôi, Xếp Câu, Dọn Sổ SRS & Chốt Chặng`);
+        } else {
+            for (let i = 0; i < sp.vSteps; i++) {
+                const [a, b] = chunkRange(sp.vOff, sp.vLen, sp.vSteps, i);
+                steps.push({
+                    id: `${prefix}_v${i + 1}`,
+                    moduleNum: 1,
+                    skill: 'vocab',
+                    tag: `Từ ${sp.label} (${i + 1}/${sp.vSteps})`,
+                    title: `Bài ${i + 1} · Từ vựng ${sp.label} · Phần ${i + 1}/${sp.vSteps} (${b - a} từ)`,
+                    desc: `Học ${b - a} từ vựng theo chủ đề bằng thẻ Flashcard (kèm Pinyin, Hán-Việt, phát âm bản xứ) và vượt 4 câu kiểm tra nhanh.`,
+                    guideHint: `1) Học thẻ từ #${a + 1}–#${b} & bấm '+ Học & SRS' → 2) Trả lời 4 câu Trắc nghiệm Nhanh ở đầu trang → 3) Bấm Hoàn thành Bước.`,
+                    action: 'vocab',
+                    level: sp.studioLv,
+                    slice: [a, b]
+                });
+            }
+            for (let i = 0; i < sp.sSteps; i++) {
+                const [a, b] = chunkRange(sp.sOff, sp.sLen, sp.sSteps, i);
+                steps.push({
+                    id: `${prefix}_w${i + 1}`,
+                    moduleNum: 2,
+                    skill: 'write',
+                    tag: `Viết ${sp.label} (${i + 1}/${sp.sSteps})`,
+                    title: `Bài ${sp.vSteps + i + 1} · Tập Viết Nét ${sp.label} · Phần ${i + 1}/${sp.sSteps} (${b - a} chữ)`,
+                    desc: `Tập viết từng nét đúng chiều bút thuận cho ${b - a} chữ Hán trong phần này (có tô màu bộ thủ & Mù nét SRS).`,
+                    guideHint: `1) Lưới bên phải lọc đúng ${b - a} chữ của phần này → 2) Viết đúng nét ít nhất 2 chữ → 3) Bấm Hoàn thành Bước.`,
+                    action: 'strokes',
+                    level: sp.studioLv,
+                    slice: [a, b],
+                    reqStrokeCountInSlice: 2
+                });
+            }
+            for (let i = 0; i < sp.gSteps; i++) {
+                const [a, b] = chunkRange(sp.gOff, sp.gLen, sp.gSteps, i);
+                steps.push({
+                    id: `${prefix}_g${i + 1}`,
+                    moduleNum: 3,
+                    skill: 'grammar',
+                    tag: `Ngữ pháp ${sp.label} (${i + 1}/${sp.gSteps})`,
+                    title: `Bài ${sp.vSteps + sp.sSteps + i + 1} · Ngữ Pháp ${sp.label} · Phần ${i + 1}/${sp.gSteps} (${b - a} điểm)`,
+                    desc: `Phân tích ${b - a} điểm ngữ pháp chuẩn GF0025-2021; bấm trực tiếp lên bất kỳ chữ Hán nào để tách từ xem Pinyin, Hán-Việt và nghĩa ngay.`,
+                    guideHint: `1) Đọc ${b - a} điểm ngữ pháp đang lọc & bấm tách từ trên câu mẫu → 2) Bấm 'Đánh dấu đã học' → 3) Hoàn thành Bước.`,
+                    action: 'grammar',
+                    level: sp.studioLv,
+                    slice: [a, b]
+                });
+            }
+            const bIdx = sp.vSteps + sp.sSteps + sp.gSteps;
+            steps.push(
+                { id: `${prefix}_e1`, moduleNum: 4, skill: 'read', tag: `Đọc Chia Đôi`, title: `Bài ${bIdx + 1} · Luyện Đọc Chia Đôi & Dẫn Chứng ${sp.label}`, desc: 'Đọc đoạn văn 2 cột, bôi vàng câu dẫn chứng và bấm tra từ trực tiếp bằng Trie Việt–Trung.', guideHint: '1) Chọn câu dẫn chứng & bấm tra từ trên đoạn văn → 2) Trả lời 3 câu hỏi & Nộp bài → 3) Hoàn thành Bước.', action: 'exam', subMode: 'reading', level: sp.studioLv, passageIdx: sp.passageIdx, passageId: sp.passageId },
+                { id: `${prefix}_e2`, moduleNum: 4, skill: 'read', tag: `Sắp Xếp Câu`, title: `Bài ${bIdx + 2} · Ghép Trật Tự Câu & Dịch Việt–Trung ${sp.label}`, desc: 'Rèn tư duy trật tự ngữ pháp Tiếng Trung chuẩn qua bài tập ghép mảnh từ & giải thích chi tiết.', guideHint: '1) Xếp đúng thứ tự câu ở tab Sắp xếp câu → 2) Kiểm tra & Hoàn thành Bước.', action: 'exam', subMode: 'ordering', level: sp.studioLv, drillIdx: sp.drillIdx, drillId: sp.drillId },
+                { id: `${prefix}_srs`, moduleNum: 4, skill: 'srs', tag: `Dọn Sổ SRS`, title: `Bài ${bIdx + 3} · Dọn Hàng Đợi Ôn Tập FSRS v5 (${sp.label})`, desc: 'Ôn toàn bộ thẻ từ HSK đến hạn trong Sổ SRS theo chu kỳ 1–3–7 ngày để khóa trí nhớ dài hạn.', guideHint: '1) Ôn hết thẻ đến hạn (hoặc nạp thêm 10 thẻ từ cấp này) → 2) Hoàn thành Bước.', action: 'srs', level: sp.studioLv },
+                { id: `${prefix}_end`, moduleNum: 4, skill: 'srs', tag: `Chốt ${sp.label}`, title: `Bài ${bIdx + 4} · Tổng Kết ${sp.label} & Take Note Chặng ${sp.s}`, desc: sp.s === 10 ? 'Tổng duyệt hoàn tất 10 Chặng (310 bước) · Tốt nghiệp Hán ngữ HSK 9!' : `Lưu tổng kết ngữ pháp & từ khóa ${sp.label} vào Sổ Take Note và chuyển sang Chặng ${sp.s + 1}.`, guideHint: 'Bấm hoàn thành để ghi nhật ký học tập vào Take Note và mở bước Chặng tiếp theo.', action: 'hsk-postmortem', level: sp.studioLv }
+            );
+            modules.push(
+                `Học phần 1 · Kho Từ Vựng ${sp.label} (${sp.vLen} từ · ${sp.vSteps} bài)`,
+                `Học phần 2 · Tập Viết Từng Nét SVG ${sp.label} (${sp.sLen} chữ · ${sp.sSteps} bài)`,
+                `Học phần 3 · Ngữ Pháp Thực Chiến & Tách Từ ${sp.label} (${sp.gLen} điểm · ${sp.gSteps} bài)`,
+                `Học phần 4 · Đọc Chia Đôi, Xếp Câu, Dọn FSRS & Chốt Chặng ${sp.s} (4 bước)`
+            );
+        }
+
+        stages.push({
+            stageNum: sp.s,
+            lv: sp.lv,
+            studioLevel: sp.studioLv,
+            lvLabel: sp.label,
+            art: sp.art,
+            title: `${sp.title} (${steps.length} bước)`,
+            subtitle: sp.sub,
+            description: sp.desc,
+            modules,
+            moduleGoals: sp.s === 2 ? HSK1_TOPIC_GOALS : null,
+            steps
+        });
+    });
+
+    return stages;
+}
+
 window.PersonalizedRoadmapEngine = {
     // 6 Trụ cột kiến thức cốt lõi được chẩn đoán
     pillars: [
@@ -1243,6 +1537,29 @@ window.PersonalizedRoadmapEngine = {
         };
     },
 
+    _isGuestUser(user) {
+        return !user || !user.email || !user.id || !!user.isGuest || String(user.id).startsWith('acc-guest');
+    },
+
+    _getToeicExamHistory() {
+        try {
+            const user = this.getActiveUser();
+            const isGuest = this._isGuestUser(user);
+            let raw = null;
+            if (isGuest) {
+                const uid = user?.id || 'guest';
+                raw = localStorage.getItem('toeic_exam_history_' + uid)
+                    || localStorage.getItem('toeic_exam_history_guest')
+                    || localStorage.getItem('toeic_exam_history_acc-guest-tested')
+                    || localStorage.getItem('toeic_exam_history');
+            } else {
+                raw = localStorage.getItem('toeic_exam_history_' + user.id);
+            }
+            const parsed = JSON.parse(raw || '[]');
+            return Array.isArray(parsed) ? parsed : [];
+        } catch (e) { return []; }
+    },
+
     // Strictly parse dd/mm/yyyy or yyyy-mm-dd; impossible dates are invalid.
     calculateDaysRemaining() {
         const user = this.getActiveUser();
@@ -1278,12 +1595,7 @@ window.PersonalizedRoadmapEngine = {
 
     getMockExamStats() {
         try {
-            const uid = this.getActiveUser()?.id || 'guest';
-            const raw = localStorage.getItem('toeic_exam_history_' + uid)
-                || localStorage.getItem('toeic_exam_history_guest')
-                || localStorage.getItem('toeic_exam_history')
-                || '[]';
-            const list = JSON.parse(raw);
+            const list = this._getToeicExamHistory();
             if (!Array.isArray(list) || !list.length) return { attempts: 0, bestScore: null, latestScore: null };
             const scores = list.map(x => Number(x?.totalScore)).filter(n => Number.isFinite(n) && n >= 0);
             return {
@@ -1310,7 +1622,7 @@ window.PersonalizedRoadmapEngine = {
     hasChosenTrack() {
         try {
             const saved = localStorage.getItem('roadmap_active_track_v1');
-            return saved === 'toeic' || saved === 'toeic4' || saved === 'cefr' || saved === 'thpt';
+            return saved === 'toeic' || saved === 'toeic4' || saved === 'cefr' || saved === 'thpt' || saved === 'hsk';
         } catch (e) {
             return false;
         }
@@ -1322,6 +1634,7 @@ window.PersonalizedRoadmapEngine = {
             if (saved === 'toeic4') return 'toeic4';
             if (saved === 'cefr') return 'cefr';
             if (saved === 'thpt') return 'thpt';
+            if (saved === 'hsk') return 'hsk';
             return 'toeic';
         } catch (e) {
             return 'toeic';
@@ -1346,7 +1659,7 @@ window.PersonalizedRoadmapEngine = {
     },
 
     switchTrack(track) {
-        const next = track === 'toeic4' ? 'toeic4' : track === 'cefr' ? 'cefr' : track === 'thpt' ? 'thpt' : 'toeic';
+        const next = track === 'toeic4' ? 'toeic4' : track === 'cefr' ? 'cefr' : track === 'thpt' ? 'thpt' : track === 'hsk' ? 'hsk' : 'toeic';
         this._mockArenaMode = null;
         try { localStorage.setItem('roadmap_active_track_v1', next); } catch (e) {}
         this._syncBodyTrackAttr(next);
@@ -1374,6 +1687,286 @@ window.PersonalizedRoadmapEngine = {
 
     cefrStages: buildCefrStages(),
     thptStages: buildThptStages(),
+    hskStages: buildHskStages(),
+
+    getHskTelemetrySnapshot() {
+        try {
+            const k = (window.AuthSyncManager && typeof window.AuthSyncManager._scopedKey === 'function')
+                ? window.AuthSyncManager._scopedKey('hsk_telemetry_v1')
+                : this._scopedKey('hsk_telemetry_v1');
+            const tel = JSON.parse(localStorage.getItem(k) || '{}') || {};
+            const legacyStrokes = JSON.parse(localStorage.getItem('hsk_stroke_mastered_v1') || '{}') || {};
+            const strokes = Object.assign({}, legacyStrokes, tel.masteredStrokes || {});
+            const vocabList = Array.isArray(tel.learnedWords) ? tel.learnedWords : [];
+            const grammarList = Array.isArray(tel.completedGrammar) ? tel.completedGrammar : [];
+            const mockScores = tel.mockScores && typeof tel.mockScores === 'object' ? tel.mockScores : {};
+            const srsCards = Object.values(tel.srsDeck || {});
+            const srsDue = srsCards.filter(c => !c.nextReview || Number(c.nextReview) <= Date.now()).length;
+            const readingDone = Object.keys(mockScores).filter(id => id.startsWith('rd_') || id.startsWith('dr_')).length;
+            return {
+                tel,
+                vocabCount: vocabList.length,
+                strokeCount: Object.keys(strokes).length,
+                grammarCount: grammarList.length,
+                srsTotal: srsCards.length,
+                srsDue,
+                readingDone,
+                placementLevel: Number(tel.placementLevel || 0),
+                mockScores
+            };
+        } catch (e) {
+            return { tel: {}, vocabCount: 0, strokeCount: 0, grammarCount: 0, srsTotal: 0, srsDue: 0, readingDone: 0, placementLevel: 0, mockScores: {} };
+        }
+    },
+
+    getHskCompletedSteps() {
+        try {
+            const raw = JSON.parse(localStorage.getItem(this._scopedKey('hsk_completed_steps_v1')) || '[]');
+            return Array.isArray(raw) ? Array.from(new Set(raw)) : [];
+        } catch (e) { return []; }
+    },
+
+    toggleHskStepDone(stepId, forceDone = null) {
+        const set = new Set(this.getHskCompletedSteps());
+        const next = forceDone === null ? !set.has(stepId) : !!forceDone;
+        if (next) set.add(stepId);
+        else set.delete(stepId);
+        try { localStorage.setItem(this._scopedKey('hsk_completed_steps_v1'), JSON.stringify(Array.from(set))); } catch (e) {}
+        this.renderRoadmapView();
+        if (typeof window.updateDashboardStudioHero === 'function') window.updateDashboardStudioHero();
+    },
+
+    getHskStepProgress(step, snap) {
+        const s = snap || this.getHskTelemetrySnapshot();
+        const doneManual = this.getHskCompletedSteps().includes(step.id);
+        let met = doneManual;
+        let label = doneManual ? 'Đã hoàn thành ✓' : (step.slice ? `${step.slice[1] - step.slice[0]} mục` : 'Sẵn sàng học');
+        if (doneManual) return { met: true, label: 'Đã hoàn thành ✓' };
+        if (step.action === 'placement') {
+            met = s.placementLevel > 0;
+            label = s.placementLevel > 0 ? `✓ HSK ${s.placementLevel >= 7 ? '7–9' : s.placementLevel}` : 'Làm 15 câu Radar';
+        } else if (step.action === 'exam') {
+            const targetKey = step.subMode === 'ordering' ? step.drillId : step.passageId;
+            const entry = targetKey && s.mockScores ? s.mockScores[targetKey] : null;
+            met = Boolean(entry && (entry.ok || Number(entry.correct) > 0));
+            label = met ? '✓ Đã đạt bài này' : 'Chờ thực hành';
+        } else if (step.action === 'srs') {
+            met = false;
+            label = s.srsTotal > 0 ? (s.srsDue === 0 ? 'Sẵn sàng chốt (0 đến hạn)' : `${s.srsDue} thẻ đến hạn`) : 'Nạp thẻ SRS';
+        }
+        return { met, label };
+    },
+
+    calculateHskUnlockState() {
+        const snap = this.getHskTelemetrySnapshot();
+        const manualSet = new Set(this.getHskCompletedSteps());
+        const doneSteps = [];
+        let curStage = 1;
+        let foundCurrent = false;
+        (this.hskStages || []).forEach(st => {
+            let stDone = 0;
+            (st.steps || []).forEach(step => {
+                const prog = this.getHskStepProgress(step, snap);
+                if (manualSet.has(step.id) || prog.met) {
+                    doneSteps.push(step.id);
+                    stDone++;
+                } else if (!foundCurrent) {
+                    curStage = st.stageNum;
+                    foundCurrent = true;
+                }
+            });
+            if (!foundCurrent && stDone === st.steps.length) {
+                curStage = Math.min((this.hskStages || []).length, st.stageNum + 1);
+            }
+        });
+        if (snap.placementLevel >= 1 && doneSteps.length < 4) {
+            const placedStage = snap.placementLevel >= 7 ? 8 : Math.min(7, snap.placementLevel + 1);
+            if (curStage < placedStage) curStage = placedStage;
+        }
+        return { curStage, doneSteps, snap };
+    },
+
+    syncHskCredits() {
+        if (!Array.isArray(this.hskStages)) return;
+        if (this.getActiveTrack() === 'hsk') {
+            this.renderRoadmapView();
+        } else {
+            this.renderHomeSeal();
+        }
+    },
+
+    findHskStep(stepId) {
+        for (const st of (this.hskStages || [])) {
+            const step = (st.steps || []).find(x => x.id === stepId);
+            if (step) return { step, stage: st };
+        }
+        return null;
+    },
+
+    findNextHskStep(afterStepId) {
+        const flat = [];
+        (this.hskStages || []).forEach(st => (st.steps || []).forEach(sp => flat.push({ step: sp, stage: st })));
+        const idx = flat.findIndex(x => x.step.id === afterStepId);
+        return idx >= 0 && idx + 1 < flat.length ? flat[idx + 1] : null;
+    },
+
+    async completeHskStepAndAdvance(stepId, advance = true) {
+        const found = this.findHskStep(stepId);
+        if (found && found.step.action === 'hsk-postmortem' && typeof window.appendSnippetToTakeNote === 'function') {
+            try {
+                window.appendSnippetToTakeNote(
+                    `[${found.stage.lvLabel}] ${found.stage.title}`,
+                    'Tiếng Trung HSK',
+                    `<p><strong>Hoàn tất ${found.stage.title}:</strong> ${found.stage.description}</p><hr>`
+                );
+            } catch (e) {}
+        }
+        this.toggleHskStepDone(stepId, true);
+        if (advance) {
+            const nxt = this.findNextHskStep(stepId);
+            if (nxt) {
+                if (typeof showToast === 'function') showToast(`✅ Hoàn thành bước! Chuyển sang: ${nxt.step.title}`);
+                return this.startHskStep(nxt.step.id);
+            }
+        }
+        const dlg = document.getElementById('hskStudioDialog');
+        if (dlg && dlg.open) dlg.close();
+        if (typeof showToast === 'function') showToast('✅ Đã lưu hoàn thành bước!');
+    },
+
+    openHskStageRecapModal(stepId) {
+        const found = this.findHskStep(stepId);
+        if (!found) return this.completeHskStepAndAdvance(stepId, false);
+        const { step, stage } = found;
+        const { doneSteps, snap } = this.calculateHskUnlockState();
+        const doneInStage = stage.steps.filter(x => doneSteps.includes(x.id) || this.getHskStepProgress(x, snap).met).length;
+        const nextAfter = this.findNextHskStep(stepId);
+
+        let dlg = document.getElementById('hskStageRecapDialog');
+        if (!dlg) {
+            dlg = document.createElement('dialog');
+            dlg.id = 'hskStageRecapDialog';
+            dlg.className = 'rounded-2xl p-0 max-w-lg w-[92vw] shadow-2xl';
+            dlg.style.cssText = 'background:#FEF7ED;color:#2C221E;border:1.5px solid #D4B483;margin:auto;';
+            document.body.appendChild(dlg);
+        }
+        dlg.innerHTML = `
+            <div class="p-5 sm:p-6 space-y-4">
+                <div class="flex items-start justify-between gap-3">
+                    <div>
+                        <span class="inline-block px-2.5 py-0.5 rounded-full text-[11px] font-black" style="background:#A62B21;color:#FEF7ED">🏆 TỔNG KẾT ${stage.lvLabel} · CHẶNG ${stage.stageNum}/10</span>
+                        <h3 class="text-base sm:text-lg font-extrabold mt-2" style="color:#2C221E">${stage.title}</h3>
+                    </div>
+                    <button type="button" id="hskRecapCloseBtn" aria-label="Đóng" class="w-8 h-8 rounded-full flex items-center justify-center text-sm font-bold cursor-pointer" style="background:#FFFDF9;border:1px solid #E5D3B8;color:#2C221E">✕</button>
+                </div>
+                <p class="text-xs leading-relaxed" style="color:#5E4B3E">${stage.description}</p>
+                <div class="grid grid-cols-2 sm:grid-cols-4 gap-2">
+                    <div class="rounded-xl p-2.5 text-center" style="background:#FFFDF9;border:1px solid #E5D3B8">
+                        <div class="text-base font-black" style="color:#A62B21">${doneInStage}/${stage.steps.length}</div>
+                        <div class="text-[10.5px] font-bold" style="color:#766254">Bước chặng này</div>
+                    </div>
+                    <div class="rounded-xl p-2.5 text-center" style="background:#FFFDF9;border:1px solid #E5D3B8">
+                        <div class="text-base font-black text-emerald-700">${snap.vocabCount}</div>
+                        <div class="text-[10.5px] font-bold" style="color:#766254">Từ đã học</div>
+                    </div>
+                    <div class="rounded-xl p-2.5 text-center" style="background:#FFFDF9;border:1px solid #E5D3B8">
+                        <div class="text-base font-black text-amber-700">${snap.strokeCount}</div>
+                        <div class="text-[10.5px] font-bold" style="color:#766254">Chữ viết nét</div>
+                    </div>
+                    <div class="rounded-xl p-2.5 text-center" style="background:#FFFDF9;border:1px solid #E5D3B8">
+                        <div class="text-base font-black text-sky-700">${snap.grammarCount}</div>
+                        <div class="text-[10.5px] font-bold" style="color:#766254">Ngữ pháp</div>
+                    </div>
+                </div>
+                <div class="space-y-1.5">
+                    <label for="hskRecapNoteInput" class="block text-xs font-extrabold" style="color:#2C221E">📝 Ghi chú lưu vào Sổ tay (tùy chọn):</label>
+                    <textarea id="hskRecapNoteInput" rows="2" placeholder="Ví dụ: Đã nhớ kỹ cặp bật hơi b/p và 16 câu sinh tồn..." class="w-full px-3 py-2 rounded-xl text-xs outline-none" style="background:#FFFDF9;border:1px solid #D4B483;color:#2C221E"></textarea>
+                </div>
+                <div class="flex flex-wrap items-center justify-end gap-2 pt-1">
+                    <button type="button" id="hskRecapCancelBtn" class="px-3.5 py-2 rounded-xl text-xs font-bold cursor-pointer" style="background:#FFFDF9;border:1px solid #E5D3B8;color:#2C221E">Để sau</button>
+                    <button type="button" id="hskRecapConfirmBtn" class="px-4 py-2 rounded-xl text-xs font-extrabold cursor-pointer" style="background:#2F6F5E;color:#FFFFFF">✓ Chốt Chặng &amp; Lưu Sổ Tay${nextAfter ? ` · Sang ${nextAfter.stage.lvLabel} →` : ''}</button>
+                </div>
+            </div>
+        `;
+        if (typeof dlg.showModal === 'function') {
+            if (!dlg.open) dlg.showModal();
+        } else {
+            dlg.setAttribute('open', '');
+        }
+        const closeDlg = () => { if (dlg.open) dlg.close(); else dlg.removeAttribute('open'); };
+        dlg.querySelector('#hskRecapCloseBtn').onclick = closeDlg;
+        dlg.querySelector('#hskRecapCancelBtn').onclick = closeDlg;
+        dlg.querySelector('#hskRecapConfirmBtn').onclick = () => {
+            const noteText = (dlg.querySelector('#hskRecapNoteInput')?.value || '').trim();
+            if (noteText && typeof window.appendSnippetToTakeNote === 'function') {
+                try {
+                    window.appendSnippetToTakeNote(`[${stage.lvLabel}] Ghi chú cá nhân`, 'Tiếng Trung HSK', `<p>${noteText}</p>`);
+                } catch (e) {}
+            }
+            closeDlg();
+            this.completeHskStepAndAdvance(stepId, Boolean(nextAfter));
+        };
+    },
+
+    applyHskRoadmapFilter(filterKey = 'all') {
+        const root = document.getElementById('hskRoadmapRoot');
+        if (!root) return;
+        this._hskFilter = filterKey;
+        root.querySelectorAll('[data-hsk-filter]').forEach(btn => {
+            const active = btn.getAttribute('data-hsk-filter') === filterKey;
+            btn.classList.toggle('rm-btn--primary', active);
+            btn.classList.toggle('rm-btn--ghost', !active);
+        });
+        root.querySelectorAll('.rm-lesson-row[data-hsk-action]').forEach(row => {
+            const act = row.getAttribute('data-hsk-action') || '';
+            const done = row.getAttribute('data-hsk-done') === '1';
+            let show = true;
+            if (filterKey === 'todo') show = !done;
+            else if (filterKey === 'vocab') show = act === 'vocab';
+            else if (filterKey === 'strokes') show = act === 'strokes';
+            else if (filterKey === 'grammar') show = act === 'grammar';
+            else if (filterKey === 'other') show = !['vocab', 'strokes', 'grammar'].includes(act);
+            row.style.display = show ? '' : 'none';
+        });
+    },
+
+    async startHskStep(stepId, triggerBtn = null) {
+        const found = this.findHskStep(stepId);
+        if (!found) {
+            if (typeof window.openHskStudio === 'function') await window.openHskStudio({ tab: 'strokes' });
+            return;
+        }
+        const { step, stage } = found;
+        if (step.action === 'hsk-postmortem') {
+            return this.openHskStageRecapModal(stepId);
+        }
+        return this._withLoadingBtn(triggerBtn, 'Đang mở bài học HSK...', async () => {
+            if (typeof window.openHskStudio === 'function') {
+                await window.openHskStudio({
+                    tab: step.action || 'strokes',
+                    level: step.level || 1,
+                    subMode: step.subMode || '',
+                    roadmapStep: {
+                        id: step.id,
+                        stageNum: stage.stageNum,
+                        lvLabel: stage.lvLabel,
+                        title: step.title,
+                        desc: step.desc,
+                        guideHint: step.guideHint || step.desc,
+                        action: step.action,
+                        level: step.level || 1,
+                        subMode: step.subMode || '',
+                        slice: step.slice || null,
+                        customItems: step.customItems || null,
+                        pyGuide: step.pyGuide || null,
+                        passageIdx: Number.isInteger(step.passageIdx) ? step.passageIdx : null,
+                        drillIdx: Number.isInteger(step.drillIdx) ? step.drillIdx : null,
+                        reqStrokeCountInSlice: step.reqStrokeCountInSlice || 0
+                    }
+                });
+            }
+        });
+    },
 
     thptPillars: [
         { id: 'thpt-leaflet', label: '1. Leaflet / Tờ rơi (6 câu)', tone: 'listen' },
@@ -1438,16 +2031,7 @@ window.PersonalizedRoadmapEngine = {
         const doneSteps = this.getThptCompletedSteps();
         const passed = this.getPassedThptChecks();
         const maxStage = this.thptStages?.length || 10;
-        let unlockedMaxStage = 1;
-        while (unlockedMaxStage < maxStage) {
-            const stObj = this.thptStages.find(s => s.stageNum === unlockedMaxStage);
-            const allStepsDone = !!stObj && stObj.steps.every(x => doneSteps.includes(x.id));
-            if (allStepsDone || passed.includes(unlockedMaxStage)) {
-                unlockedMaxStage++;
-            } else {
-                break;
-            }
-        }
+        const unlockedMaxStage = maxStage;
         return { unlockedMaxStage, doneSteps, passed };
     },
 
@@ -1622,7 +2206,7 @@ window.PersonalizedRoadmapEngine = {
                     states[step.id] = { status: 'current', prog };
                     foundCurrent = true;
                 } else {
-                    states[step.id] = { status: 'locked', prog };
+                    states[step.id] = { status: 'available', prog };
                 }
             }
         }
@@ -2072,16 +2656,7 @@ window.PersonalizedRoadmapEngine = {
     calculateCefrUnlockState() {
         const doneSteps = this.getCefrCompletedSteps();
         const passed = this.getPassedCefrChecks();
-        let unlockedMaxStage = 1;
-        while (unlockedMaxStage < 6) {
-            const stObj = this.cefrStages.find(s => s.stageNum === unlockedMaxStage);
-            const allStepsDone = !!stObj && stObj.steps.every(x => doneSteps.includes(x.id));
-            if (allStepsDone || passed.includes(unlockedMaxStage)) {
-                unlockedMaxStage++;
-            } else {
-                break;
-            }
-        }
+        const unlockedMaxStage = 6;
         return { unlockedMaxStage, doneSteps, passed };
     },
 
@@ -2125,7 +2700,7 @@ window.PersonalizedRoadmapEngine = {
             totalPool: totalW,
             unit: 'từ',
             met: totalW > 0 && doneW >= reqW,
-            label: totalW > 0 ? `${doneW}/${totalW} từ (${suffix})` : (recall ? 'Recall ≥ 85% (bấm Học ngay)' : 'Bấm Học ngay để nạp bộ từ')
+            label: totalW > 0 ? `${doneW}/${totalW} từ (${suffix})` : (recall ? `Chưa nạp từ · Recall ≥ ${Math.round(reqRatio * 100)}%` : 'Chưa nạp bộ từ · Bấm Học ngay')
         };
     },
 
@@ -2467,19 +3042,28 @@ window.PersonalizedRoadmapEngine = {
             return { current: done, target: req, totalPool: req, unit: 'bẫy', met: trapList.length > 0 && done >= req, label: `${done}/${req} bẫy ≥70%` };
         }
         if (ct === 'srs-clear') {
-            const pending = window.ToeicListeningSRS && typeof window.ToeicListeningSRS.getItems === 'function'
-                ? window.ToeicListeningSRS.getItems().length : 0;
+            let listenPending = 0;
+            if (window.ToeicListeningSRS && typeof window.ToeicListeningSRS.getItems === 'function') {
+                listenPending = window.ToeicListeningSRS.getItems().length;
+            } else {
+                try {
+                    const raw = localStorage.getItem(this._scopedKey('toeic_listening_srs_v2')) || localStorage.getItem('toeic_listening_srs_v2') || '[]';
+                    const arr = JSON.parse(raw);
+                    listenPending = Array.isArray(arr) ? arr.length : 0;
+                } catch (e) {}
+            }
+            const rcPending = this.getToeicSrsWrongBank().filter(x => x && !x.mastered).length;
+            const pending = listenPending + rcPending;
             const met = pending === 0;
             return { current: met ? 1 : 0, target: 1, totalPool: 1, unit: 'SRS', met, label: met ? '0 nợ SRS ✓' : `Còn ${pending} câu sai` };
         }
         if (ct === 'ets-mock') {
-            const uid = this.getActiveUser()?.id || 'guest';
-            let history = [];
-            try { history = JSON.parse(localStorage.getItem(`toeic_exam_history_${uid}`) || localStorage.getItem('toeic_exam_history_guest') || '[]') || []; } catch (e) {}
+            const history = this._getToeicExamHistory();
             const reqScore = Number(node.minScore) || Number(stage?.bandMin) || 350;
             const passedMock = history.some(h => {
                 const sc = Number(h?.totalScore || 0);
-                const matchesTest = !node.testNum || !h?.testNumber || Number(h.testNumber) === Number(node.testNum);
+                const histTestNum = Number(h?.testNumber || h?.testNum || 0);
+                const matchesTest = !node.testNum || histTestNum === Number(node.testNum);
                 return matchesTest && sc >= reqScore;
             });
             return { current: passedMock ? 1 : 0, target: 1, totalPool: 1, unit: 'đề', met: passedMock, label: passedMock ? `Đạt ≥ ${reqScore} ✓` : `Mock ≥ ${reqScore}đ` };
@@ -2515,7 +3099,7 @@ window.PersonalizedRoadmapEngine = {
 
     syncToeicCredits() {
         const user = this.getActiveUser();
-        const isGuest = !user || !user.email || user.id === 'acc-guest-tested';
+        const isGuest = this._isGuestUser(user);
         const earned = this._collectEarnedToeicCreditIds();
         if (!earned.length) return [];
         let changed = false;
@@ -2588,7 +3172,7 @@ window.PersonalizedRoadmapEngine = {
                     states[step.id] = { status: 'current', prog };
                     foundCurrent = true;
                 } else {
-                    states[step.id] = { status: 'locked', prog };
+                    states[step.id] = { status: 'available', prog };
                 }
             }
         }
@@ -3092,7 +3676,7 @@ window.PersonalizedRoadmapEngine = {
 
         // Lấy danh sách các node người dùng đã thực sự hoàn thành trong quá trình học
         let completedNodes = Array.isArray(user?.completedNodes) ? user.completedNodes : [];
-        const isGuestProgress = !user || !user.email || user.id === 'acc-guest-tested';
+        const isGuestProgress = this._isGuestUser(user);
         if (isGuestProgress) {
             try {
                 const guestSaved = localStorage.getItem('cung_dang_completed_nodes_guest');
@@ -3109,16 +3693,17 @@ window.PersonalizedRoadmapEngine = {
 
         const maxStageId = this.roadmapStages.reduce((m, s) => Math.max(m, s.stageId), 1);
         const passedChecks = this.getPassedStageChecks();
-        let unlockedMaxStage = baselineStageId;
-        while (unlockedMaxStage < maxStageId) {
-            const stObj = this.roadmapStages.find(s => s.stageId === unlockedMaxStage);
+        let currentStageId = baselineStageId;
+        while (currentStageId < maxStageId) {
+            const stObj = this.roadmapStages.find(s => s.stageId === currentStageId);
             const allNodesDone = !!stObj && stObj.nodes.every(n => completedNodes.includes(n.id));
-            if (allNodesDone || passedChecks.includes(unlockedMaxStage)) {
-                unlockedMaxStage++;
+            if (allNodesDone || passedChecks.includes(currentStageId)) {
+                currentStageId++;
             } else {
                 break;
             }
         }
+        const unlockedMaxStage = maxStageId;
 
         // Map từ weakestPillarId sang PartNum
         let weakestPartNum = null;
@@ -3128,7 +3713,6 @@ window.PersonalizedRoadmapEngine = {
         else if (weakestPillarId && weakestPillarId.includes('part6')) weakestPartNum = 6;
         else if (weakestPillarId && weakestPillarId.includes('part7')) weakestPartNum = 7;
 
-        let currentStageId = unlockedMaxStage;
         let foundCurrentStage = false;
         let foundCurrent = false;
 
@@ -3162,9 +3746,9 @@ window.PersonalizedRoadmapEngine = {
                             foundCurrent = true;
                         } else {
                             nodeStates[node.id] = {
-                                status: 'locked',
+                                status: 'available',
                                 progressPct: 0,
-                                note: 'Hoàn thành bài trước để mở khóa',
+                                note: isWeakest ? 'Trọng tâm cần bù đắp' : 'Mở tự do · Bấm để học ngay',
                                 isWeakest: isWeakest
                             };
                         }
@@ -3176,7 +3760,7 @@ window.PersonalizedRoadmapEngine = {
                 }
             } else {
                 stage.nodes.forEach(node => {
-                    nodeStates[node.id] = { status: 'locked', progressPct: 0, note: 'Cần hoàn tất 7 bài hoặc Mini-Check chặng trước' };
+                    nodeStates[node.id] = { status: 'available', progressPct: 0, note: 'Mở tự do · Bấm để học ngay' };
                 });
             }
         });
@@ -3223,8 +3807,12 @@ window.PersonalizedRoadmapEngine = {
 
     getNodeScoresMap() {
         try {
-            const uid = this.getActiveUser()?.id || 'guest';
-            return JSON.parse(localStorage.getItem('roadmap_node_scores_' + uid) || localStorage.getItem('roadmap_node_scores_guest') || '{}') || {};
+            const user = this.getActiveUser();
+            const isGuest = this._isGuestUser(user);
+            const uid = isGuest ? (user?.id || 'guest') : user.id;
+            const raw = localStorage.getItem('roadmap_node_scores_' + uid)
+                || (isGuest ? localStorage.getItem('roadmap_node_scores_guest') : null);
+            return JSON.parse(raw || '{}') || {};
         } catch (e) { return {}; }
     },
 
@@ -3237,7 +3825,19 @@ window.PersonalizedRoadmapEngine = {
         } catch (e) {}
     },
 
-    startLesson(nodeId) {
+    async openToeicSrsModal() {
+        if (!window.ToeicListeningSRS && window.DocumentToolkit && typeof window.DocumentToolkit.ensureBundle === 'function') {
+            await window.DocumentToolkit.ensureBundle('listening-roadmap').catch(() => {});
+        }
+        if (window.ToeicListeningSRS && typeof window.ToeicListeningSRS.openReviewModal === 'function') {
+            window.ToeicListeningSRS.openReviewModal();
+            return true;
+        }
+        if (typeof showToast === 'function') showToast('⚠️ Không thể mở sổ SRS lúc này, vui lòng thử lại.');
+        return false;
+    },
+
+    async startLesson(nodeId, triggerBtn = null) {
         const node = this.findNode(nodeId);
         if (!node) return;
 
@@ -3258,16 +3858,14 @@ window.PersonalizedRoadmapEngine = {
         if (ct === 'vocab') {
             const decks = node.decks || ['A1 · Family, Friends & People'];
             const nextDeck = this._pickNextVocabDeck(decks, !!node.recall);
-            this.openVocabDeck(nextDeck, {
+            return this.openVocabDeck(nextDeck, {
                 tab: node.recall ? 'quiz' : 'word',
                 queue: { id: node.id, decks, recall: !!node.recall, title: node.title },
-                triggerBtn: arguments[1] || null
+                triggerBtn: triggerBtn || null
             });
-            return;
         }
         if (ct === 'grammar') {
-            this.openGrammarSlug(node.topics?.[0]?.slug || node.topic || '', !!node.speedDrill);
-            return;
+            return this.openGrammarSlug(node.topics?.[0]?.slug || node.topic || '', !!node.speedDrill);
         }
         if (ct === 'dictation') {
             const launchYoutubeToeic = () => {
@@ -3302,87 +3900,103 @@ window.PersonalizedRoadmapEngine = {
             return;
         }
         if (ct === 'srs-clear') {
-            if (window.ToeicListeningSRS && typeof window.ToeicListeningSRS.openReviewModal === 'function') {
-                window.ToeicListeningSRS.openReviewModal();
-            } else {
-                this.syncToeicCredits();
-            }
-            return;
-        }
-        if (ct === 'ets-mock') {
-            if (window.Ets2026Database && typeof window.Ets2026Database.startPractice === 'function') {
-                window.Ets2026Database.startPractice('full_test', node.testNum || 1, {
-                    roadmapNodeId: node.id,
-                    stageId: node.stageId,
-                    testNum: node.testNum || 1,
-                    mode: 'exam',
-                    durationMinutes: 120
-                });
-            } else {
-                this.startToeicFullMock200(node.testNum || 1, {
-                    roadmapNodeId: node.id,
-                    stageId: node.stageId,
-                    minScore: node.minScore || 0
-                });
-            }
+            const okSrs = await this.openToeicSrsModal();
+            if (!okSrs) this.syncToeicCredits();
             return;
         }
 
-        if (node.practiceType === 'listening') {
-            if (window.ToeicListeningWorkstation && typeof window.ToeicListeningWorkstation.open === 'function') {
-                const isFullLc = node.partNum === 'full_lc';
-                const targetRate = (this.roadmapStages?.length || 6) >= 8
-                    ? (node.stageId >= 10 ? 1.2 : node.stageId === 9 ? 1.15 : 1.0)
-                    : 1.0;
-                window.ToeicListeningWorkstation.open({
-                    type: node.etsTestNum ? (isFullLc ? 'ets2026_full_lc' : `ets2026_t${node.etsTestNum}_p${node.partNum}`) : `listening_part${node.partNum}`,
-                    part: isFullLc ? 'full_lc' : node.partNum,
-                    mode: examFlag,
-                    playbackRate: targetRate,
-                    title: `${node.title} · Chặng ${node.stageId}`,
-                    count: node.questionsCount,
+        const runWorkstation = async () => {
+            if (window.DocumentToolkit && typeof window.DocumentToolkit.ensureBundle === 'function') {
+                const needsListenBundle = (ct === 'ets-mock' && !window.Ets2026Database)
+                    || (node.practiceType === 'listening' && !window.ToeicListeningWorkstation)
+                    || (node.practiceType !== 'listening' && !window.ToeicReadingWorkstation);
+                if (needsListenBundle) {
+                    await window.DocumentToolkit.ensureBundle('listening-roadmap').catch(() => {});
+                }
+                if ((ct === 'ets-mock' || node.etsTestNum) && window.Ets2026Database && window.Ets2026Database._isLazyProxy && typeof window.DocumentToolkit.ensureEts2026Data === 'function') {
+                    await window.DocumentToolkit.ensureEts2026Data().catch(() => {});
+                }
+            }
+            if (ct === 'ets-mock') {
+                if (window.Ets2026Database && typeof window.Ets2026Database.startPractice === 'function') {
+                    window.Ets2026Database.startPractice('full_test', node.testNum || 1, {
+                        roadmapNodeId: node.id,
+                        stageId: node.stageId,
+                        testNum: node.testNum || 1,
+                        mode: 'exam',
+                        durationMinutes: 120
+                    });
+                } else {
+                    this.startToeicFullMock200(node.testNum || 1, {
+                        roadmapNodeId: node.id,
+                        stageId: node.stageId,
+                        minScore: node.minScore || 0
+                    });
+                }
+                return;
+            }
+
+            if (node.practiceType === 'listening') {
+                if (window.ToeicListeningWorkstation && typeof window.ToeicListeningWorkstation.open === 'function') {
+                    const isFullLc = node.partNum === 'full_lc';
+                    const targetRate = (this.roadmapStages?.length || 6) >= 8
+                        ? (node.stageId >= 10 ? 1.2 : node.stageId === 9 ? 1.15 : 1.0)
+                        : 1.0;
+                    window.ToeicListeningWorkstation.open({
+                        type: node.etsTestNum ? (isFullLc ? 'ets2026_full_lc' : `ets2026_t${node.etsTestNum}_p${node.partNum}`) : `listening_part${node.partNum}`,
+                        part: isFullLc ? 'full_lc' : node.partNum,
+                        mode: examFlag,
+                        playbackRate: targetRate,
+                        title: `${node.title} · Chặng ${node.stageId}`,
+                        count: node.questionsCount,
+                        offset: node.etsOffset || 0,
+                        isEts2026: !!node.etsTestNum,
+                        testNumber: node.etsTestNum,
+                        roadmapNodeId: node.id,
+                        stageId: node.stageId,
+                        bandMin: node.stage.bandMin,
+                        strategyTip: `${node.objective} (Yêu cầu đạt ≥ ${minPct}%${node.stageId >= examStartStage ? ' · Phòng thi 1 lượt nghe' : ''}${targetRate > 1 ? ` · Tốc độ ${targetRate}x` : ''})`
+                    });
+                } else {
+                    switchTab('nghe');
+                }
+            } else if (node.etsTestNum && window.Ets2026Database && typeof window.Ets2026Database.startPractice === 'function') {
+                const paceMins = node.durationMinutes || (node.partNum === 'full_rc' ? 75 : (node.stageId >= 5 ? Math.max(5, Math.ceil((node.questionsCount || 15) * (node.partNum === 5 ? 0.45 : node.partNum === 6 ? 0.55 : 0.95))) : undefined));
+                window.Ets2026Database.startPractice(node.partNum, node.etsTestNum, {
+                    roadmapNodeId: node.id,
+                    stageId: node.stageId,
+                    testNum: node.etsTestNum,
                     offset: node.etsOffset || 0,
-                    isEts2026: !!node.etsTestNum,
-                    testNumber: node.etsTestNum,
-                    roadmapNodeId: node.id,
-                    stageId: node.stageId,
-                    bandMin: node.stage.bandMin,
-                    strategyTip: `${node.objective} (Yêu cầu đạt ≥ ${minPct}%${node.stageId >= examStartStage ? ' · Phòng thi 1 lượt nghe' : ''}${targetRate > 1 ? ` · Tốc độ ${targetRate}x` : ''})`
-                });
-            } else {
-                switchTab('nghe');
-            }
-        } else if (node.etsTestNum && window.Ets2026Database && typeof window.Ets2026Database.startPractice === 'function') {
-            const paceMins = node.durationMinutes || (node.partNum === 'full_rc' ? 75 : (node.stageId >= 5 ? Math.max(5, Math.ceil((node.questionsCount || 15) * (node.partNum === 5 ? 0.45 : node.partNum === 6 ? 0.55 : 0.95))) : undefined));
-            window.Ets2026Database.startPractice(node.partNum, node.etsTestNum, {
-                roadmapNodeId: node.id,
-                stageId: node.stageId,
-                testNum: node.etsTestNum,
-                offset: node.etsOffset || 0,
-                count: node.questionsCount,
-                title: node.title.includes('ETS 2026') ? node.title : `${node.title} · ETS 2026 Test ${node.etsTestNum}`,
-                mode: node.partNum === 'full_rc' ? 'exam' : 'practice',
-                durationMinutes: paceMins
-            });
-        } else {
-            if (window.ToeicReadingWorkstation && typeof window.ToeicReadingWorkstation.open === 'function') {
-                window.ToeicReadingWorkstation.open({
-                    part: node.partNum,
-                    topic: node.topic || '',
-                    title: `${node.title} · Chặng ${node.stageId}`,
                     count: node.questionsCount,
-                    testNum: node.etsTestNum || node.stageId,
-                    testNumber: node.etsTestNum || node.stageId,
-                    timeLimitSec: node.durationMinutes ? node.durationMinutes * 60 : 0,
-                    roadmapNodeId: node.id,
-                    stageId: node.stageId,
-                    bandMin: node.stage.bandMin,
-                    strategyTip: `${node.objective} (Đạt ≥ ${minPct}% để qua bài${node.stageId >= clockStartStage ? ' · Có đồng hồ giới hạn giờ' : ''})`
+                    title: node.title.includes('ETS 2026') ? node.title : `${node.title} · ETS 2026 Test ${node.etsTestNum}`,
+                    mode: node.partNum === 'full_rc' ? 'exam' : 'practice',
+                    durationMinutes: paceMins
                 });
             } else {
-                switchTab('doc');
+                if (window.ToeicReadingWorkstation && typeof window.ToeicReadingWorkstation.open === 'function') {
+                    window.ToeicReadingWorkstation.open({
+                        part: node.partNum,
+                        topic: node.topic || '',
+                        title: `${node.title} · Chặng ${node.stageId}`,
+                        count: node.questionsCount,
+                        testNum: node.etsTestNum || node.stageId,
+                        testNumber: node.etsTestNum || node.stageId,
+                        timeLimitSec: node.durationMinutes ? node.durationMinutes * 60 : 0,
+                        roadmapNodeId: node.id,
+                        stageId: node.stageId,
+                        bandMin: node.stage.bandMin,
+                        strategyTip: `${node.objective} (Đạt ≥ ${minPct}% để qua bài${node.stageId >= clockStartStage ? ' · Có đồng hồ giới hạn giờ' : ''})`
+                    });
+                } else {
+                    switchTab('doc');
+                }
             }
+        };
+
+        if (triggerBtn) {
+            return this._withLoadingBtn(triggerBtn, 'Đang mở bài...', runWorkstation);
         }
+        return runWorkstation();
     },
 
     startMiniCheck(stageId, track = 'toeic') {
@@ -3392,31 +4006,6 @@ window.PersonalizedRoadmapEngine = {
         const minPct = isThpt ? (this.thptStages?.find(s => s.stageNum === stNum)?.minPassPct || 80) : this.getStageMinPassPct(stNum);
 
         if (isThpt) {
-            const stObj = (this.thptStages || []).find(s => s.stageNum === stNum);
-            const doneSteps = this.getThptCompletedSteps();
-            const totalInStage = stObj ? stObj.steps.length : 36;
-            const doneInStage = stObj ? stObj.steps.filter(x => doneSteps.includes(x.id)).length : 0;
-            const minStepsReq = Math.max(12, Math.ceil(totalInStage * 0.65));
-            if (doneInStage < minStepsReq) {
-                if (typeof showToast === 'function') {
-                    showToast(`🔒 Mới hoàn thành ${doneInStage}/${totalInStage} bước THPT Chặng ${stNum}. Cần đạt tối thiểu ${minStepsReq}/${totalInStage} bước (≥ 65%) trước khi thi vượt Chặng!`);
-                }
-                return false;
-            }
-            const debt = this.getMultiSkillSrsDebt(stObj);
-            const thptDebt = (debt.grammarDebt || 0) + (debt.vocabDebt || 0);
-            if (thptDebt > 0) {
-                if (typeof showToast === 'function') {
-                    showToast(`🔒 Còn ${thptDebt} nợ FSRS (${debt.grammarDebt} Ngữ pháp · ${debt.vocabDebt} Từ vựng). Hãy dọn về 0 trước khi thi chốt THPT Chặng ${stNum}!`);
-                }
-                if (debt.grammarDebt > 0 && debt.firstGrammarSlug) {
-                    this.openGrammarSlug(debt.firstGrammarSlug, true);
-                } else if (debt.vocabDebt > 0 && debt.firstVocabDeck) {
-                    this.openVocabDeck(debt.firstVocabDeck, { tab: 'srs' });
-                }
-                return false;
-            }
-            // THPT has 0% Listening -> jump straight to Reading + Passage Mini-Check!
             this.continueMiniCheckReading({
                 track: 'thpt',
                 stageId: stNum,
@@ -3428,55 +4017,6 @@ window.PersonalizedRoadmapEngine = {
                 minPct
             });
             return true;
-        }
-
-        if (isCefr) {
-            const stObj = this.cefrStages.find(s => s.stageNum === stNum);
-            const doneSteps = this.getCefrCompletedSteps();
-            const totalInStage = stObj ? stObj.steps.length : 24;
-            const doneInStage = stObj ? stObj.steps.filter(x => doneSteps.includes(x.id)).length : 0;
-            const minStepsReq = Math.max(5, Math.ceil(totalInStage * 0.70));
-            if (doneInStage < minStepsReq) {
-                if (typeof showToast === 'function') {
-                    showToast(`🔒 Mới hoàn thành ${doneInStage}/${totalInStage} bài ở ${stObj?.level || stNum}. Cần hoàn tất ít nhất ${minStepsReq}/${totalInStage} bài (≥ 70%) trước khi thi Capstone!`);
-                }
-                return false;
-            }
-            const writeSpeakSteps = (stObj?.steps || []).filter(x => x.action === 'writing' || x.action === 'speaking');
-            const missingWS = writeSpeakSteps.filter(x => !doneSteps.includes(x.id) && !this.getCefrStepProgress(x, stObj).met);
-            if (missingWS.length > 0) {
-                const missingLabels = [...new Set(missingWS.map(x => x.action === 'writing' ? 'Viết' : 'Nói'))].join(' & ');
-                if (typeof showToast === 'function') {
-                    showToast(`🔒 Cần hoàn thành phần ${missingLabels} của chương ${stObj?.level} trước khi thi Capstone!`);
-                }
-                return false;
-            }
-            const debt = this.getMultiSkillSrsDebt(stObj);
-            if (debt.totalDebt > 0) {
-                if (typeof showToast === 'function') {
-                    showToast(`🔒 Còn ${debt.totalDebt} mục nợ SRS (${debt.listenDebt} Nghe · ${debt.grammarDebt} NP · ${debt.vocabDebt} TV). Hãy dọn sạch trước khi thi Capstone ${stObj?.level}!`);
-                }
-                if (debt.listenDebt > 0 && window.ToeicListeningSRS && typeof window.ToeicListeningSRS.openReviewModal === 'function') {
-                    window.ToeicListeningSRS.openReviewModal();
-                } else if (debt.grammarDebt > 0 && debt.firstGrammarSlug) {
-                    this.openGrammarSlug(debt.firstGrammarSlug, true);
-                } else if (debt.vocabDebt > 0 && debt.firstVocabDeck) {
-                    this.openVocabDeck(debt.firstVocabDeck, { tab: 'srs' });
-                }
-                return false;
-            }
-        } else {
-            const stObj = this.roadmapStages.find(s => s.stageId === stNum);
-            const { nodeStates } = this.calculateNodeStates();
-            const stTotal = stObj ? stObj.nodes.length : 7;
-            const minNodesReq = stTotal <= 7 ? 4 : Math.ceil(stTotal * 0.55);
-            const doneInStage = stObj ? stObj.nodes.filter(n => ['completed', 'exempted'].includes(nodeStates[n.id]?.status)).length : 0;
-            if (doneInStage < minNodesReq) {
-                if (typeof showToast === 'function') {
-                    showToast(`🔒 Mới đạt ${doneInStage}/${stTotal} bài Chặng ${stNum}. Phải luyện đạt chuẩn tối thiểu ${minNodesReq}/${stTotal} bài trước khi thi vượt Chặng ${stNum + 1}!`);
-                }
-                return false;
-            }
         }
 
         if (isCefr) {
@@ -3793,12 +4333,7 @@ window.PersonalizedRoadmapEngine = {
             ].join('');
         }
 
-        let history = [];
-        try {
-            const uid = this.getActiveUser()?.id || 'guest';
-            history = JSON.parse(localStorage.getItem('toeic_exam_history_' + uid) || localStorage.getItem('toeic_exam_history_guest') || '[]');
-            if (!Array.isArray(history)) history = [];
-        } catch (e) { history = []; }
+        const history = this._getToeicExamHistory();
 
         const visible = activeFilter === 'all'
             ? allTests
@@ -3845,12 +4380,7 @@ window.PersonalizedRoadmapEngine = {
             : [];
         if (tests.length === 0) return '';
 
-        let history = [];
-        try {
-            const uid = this.getActiveUser()?.id || 'guest';
-            history = JSON.parse(localStorage.getItem('toeic_exam_history_' + uid) || localStorage.getItem('toeic_exam_history_guest') || '[]');
-            if (!Array.isArray(history)) history = [];
-        } catch (e) { history = []; }
+        const history = this._getToeicExamHistory();
 
         return `
             <details class="rounded-xl border border-indigo-200/80 dark:border-indigo-900/60 bg-indigo-50/40 dark:bg-indigo-950/20 overflow-hidden">
@@ -3944,11 +4474,7 @@ window.PersonalizedRoadmapEngine = {
         }
         let weakest = 'Reading';
         try {
-            const uid = this.getActiveUser()?.id || 'guest';
-            const raw = localStorage.getItem('toeic_exam_history_' + uid)
-                || localStorage.getItem('toeic_exam_history_guest')
-                || '[]';
-            const list = JSON.parse(raw);
+            const list = this._getToeicExamHistory();
             if (Array.isArray(list) && list.length && list[0]?.weakestSkill) {
                 weakest = list[0].weakestSkill;
             }
@@ -5838,12 +6364,11 @@ window.PersonalizedRoadmapEngine = {
         target.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
     },
 
-    _renderToeicNodeRow(node, stage, st, isStageUnlocked = true) {
-        const stateObj = st || { status: 'locked', progressPct: 0 };
+    _renderToeicNodeRow(node, stage, st) {
+        const stateObj = st || { status: 'available', progressPct: 0 };
         const isCompleted = stateObj.status === 'completed';
         const isExempted = stateObj.status === 'exempted';
         const isCurrent = stateObj.status === 'current';
-        const isLocked = stateObj.status === 'locked';
         const cleanTitle = node.title.split(':')[1] ? node.title.split(':')[1].trim() : node.title;
         const ct = node.creditType;
         const prog = ct ? this.getToeicNodeProgress(node, stage) : null;
@@ -5865,20 +6390,18 @@ window.PersonalizedRoadmapEngine = {
             dotClass = 'is-done';
         } else if (isCurrent) {
             dotClass = 'is-current';
-        } else if (isLocked) {
-            dotContent = '<i class="fa-solid fa-lock" style="font-size:9px"></i>';
         }
 
         let subPills = '';
-        if (!isLocked && Array.isArray(node.decks) && node.decks.length) {
+        if (Array.isArray(node.decks) && node.decks.length) {
             subPills = `<div class="rm-chip-strip">${node.decks.map(d => {
                 const doneD = this._isVocabDeckDone(d, !!node.recall);
                 const qArg = JSON.stringify({ id: node.id, decks: node.decks, recall: !!node.recall, title: node.title }).replace(/"/g, '&quot;');
                 return `<button type="button" onclick="PersonalizedRoadmapEngine.openVocabDeck('${d.replace(/'/g, "\\'")}', { tab: '${node.recall ? 'quiz' : 'word'}', queue: ${qArg} })" class="rm-link-pill">${doneD ? '✓ ' : ''}${d}</button>`;
             }).join('')}</div>`;
-        } else if (!isLocked && Array.isArray(node.topics) && node.topics.length) {
+        } else if (Array.isArray(node.topics) && node.topics.length) {
             subPills = `<div class="rm-chip-strip">${node.topics.map(tp => `<button type="button" onclick="PersonalizedRoadmapEngine.openGrammarSlug('${tp.slug}', ${!!node.speedDrill})" class="rm-link-pill">${tp.label}</button>`).join('')}</div>`;
-        } else if (!isLocked && Array.isArray(node.trapIds) && node.trapIds.length) {
+        } else if (Array.isArray(node.trapIds) && node.trapIds.length) {
             let tMap = {};
             try { tMap = JSON.parse(localStorage.getItem(this._scopedKey('toeic_traps_mastered_v1')) || '{}') || {}; } catch (e) {}
             subPills = `<div class="rm-chip-strip">${node.trapIds.map(tid => {
@@ -5891,12 +6414,10 @@ window.PersonalizedRoadmapEngine = {
 
         const minReq = this.getStageMinPassPct(stage.stageId);
         let ctaHtml = '';
-        if (isLocked) {
-            ctaHtml = '<span class="rm-sec-meta">Chưa mở</span>';
-        } else if (isCompleted) {
+        if (isCompleted) {
             ctaHtml = `
                 <span class="rm-pill rm-pill--emerald">Đã xong</span>
-                <button type="button" onclick="PersonalizedRoadmapEngine.startLesson('${node.id}')" class="rm-btn rm-btn--subtle">${ct === 'ets-mock' ? 'Thi lại' : 'Ôn lại'}</button>
+                <button type="button" onclick="PersonalizedRoadmapEngine.startLesson('${node.id}', this)" class="rm-btn rm-btn--subtle">${ct === 'ets-mock' ? 'Thi lại' : 'Ôn lại'}</button>
             `;
         } else if (isExempted) {
             ctaHtml = `
@@ -5918,7 +6439,7 @@ window.PersonalizedRoadmapEngine = {
 
         const metaText = prog ? (node.duration || '15 phút') : `${node.questionsCount || 15} câu · ${node.duration || '15 phút'}`;
         return `
-            <div class="rm-lesson-row ${isCurrent ? 'is-current' : ''} ${isLocked ? 'is-locked' : ''}" data-node-id="${node.id}">
+            <div class="rm-lesson-row ${isCurrent ? 'is-current' : ''}" data-node-id="${node.id}">
                 ${isCurrent ? '<span class="rm-bookmark-ribbon" title="Bài đang học" aria-hidden="true"></span>' : ''}
                 <div id="node-circle-${node.id}" class="roadmap-node-circle rm-node-dot ${dotClass}" onclick="PersonalizedRoadmapEngine.selectNode('${node.id}')" style="cursor:pointer" title="Chọn bài học">
                     ${dotContent}
@@ -5947,7 +6468,11 @@ window.PersonalizedRoadmapEngine = {
         let pct = 0;
         try {
             const track = this.getActiveTrack();
-            if (track === 'thpt') {
+            if (track === 'hsk') {
+                const total = (this.hskStages || []).reduce((s, st) => s + (st.steps ? st.steps.length : 0), 0) || 1;
+                const done = (this.calculateHskUnlockState().doneSteps || []).length;
+                pct = Math.round((done / total) * 100);
+            } else if (track === 'thpt') {
                 const total = (this.thptStages || []).reduce((s, st) => s + (st.steps ? st.steps.length : 0), 0) || 1;
                 const done = (this.calculateThptUnlockState().doneSteps || []).length;
                 pct = Math.round((done / total) * 100);
@@ -6021,22 +6546,25 @@ window.PersonalizedRoadmapEngine = {
         const totalCefr = this.cefrStages.reduce((s, st) => s + st.steps.length, 0);
         const totalThptStages = (this.thptStages || []).length || 10;
         const totalThpt = (this.thptStages || []).reduce((s, st) => s + (st.steps ? st.steps.length : 0), 0) || 360;
+        const totalHskStages = (this.hskStages || []).length || 10;
+        const totalHsk = (this.hskStages || []).reduce((s, st) => s + (st.steps ? st.steps.length : 0), 0) || 40;
 
-        // If user has not explicitly picked a track yet, show clean 4-option chooser (TOEIC 2K / TOEIC 4K / CEFR / THPT)
+        // If user has not explicitly picked a track yet, show clean 5-option chooser (TOEIC 2K / TOEIC 4K / CEFR / THPT / HSK 0-9)
         if (!this.hasChosenTrack()) {
             this._syncBodyTrackAttr('');
             const toeicDoneN = Object.values(this.calculateNodeStates().nodeStates || {}).filter(s => s && (s.status === 'completed' || s.status === 'exempted')).length;
             const cefrDoneN = (this.calculateCefrUnlockState().doneSteps || []).length;
             const thptDoneN = (this.calculateThptUnlockState().doneSteps || []).length;
+            const hskDoneN = (this.calculateHskUnlockState().doneSteps || []).length;
             container.innerHTML = `
                 <div class="rm-shell">
                     <div class="rm-card p-6 sm:p-8 space-y-6">
                         <div class="max-w-3xl space-y-1.5">
-                            <span class="rm-pill rm-pill--cobalt">Hệ thống 4 Lộ Trình Chuyên Biệt</span>
+                            <span class="rm-pill rm-pill--cobalt">Hệ thống 5 Lộ Trình Chuyên Biệt</span>
                             <h2 class="text-xl sm:text-2xl font-extrabold text-slate-900 dark:text-white tracking-tight">Chọn lộ trình bạn muốn theo học</h2>
-                            <p class="text-xs sm:text-sm text-slate-500 dark:text-slate-400">TOEIC 2 Kỹ năng và 4 Kỹ năng dùng chung tiến độ L&amp;R; giao diện tự ẩn phần không liên quan để bạn tập trung tối đa.</p>
+                            <p class="text-xs sm:text-sm text-slate-500 dark:text-slate-400">TOEIC, CEFR, THPT Tiếng Anh và Tiếng Trung HSK 0→9 tách bạch rành mạch; giao diện tự đồng bộ theo mục tiêu của bạn.</p>
                         </div>
-                        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+                        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
                             <button type="button" data-pick-track="toeic" onclick="PersonalizedRoadmapEngine.switchTrack('toeic')" class="group text-left p-5 rounded-2xl border border-slate-200 dark:border-slate-700 bg-slate-50/70 dark:bg-slate-800/60 hover:border-blue-600 dark:hover:border-blue-500 hover:bg-white dark:hover:bg-slate-800 transition space-y-3 cursor-pointer flex flex-col justify-between">
                                 <div class="space-y-2.5">
                                     <div class="flex items-center justify-between gap-2">
@@ -6104,10 +6632,28 @@ window.PersonalizedRoadmapEngine = {
                                     <i class="fa-solid fa-arrow-right text-[10px]"></i>
                                 </div>
                             </button>
+
+                            <button type="button" data-pick-track="hsk" onclick="PersonalizedRoadmapEngine.switchTrack('hsk')" class="group text-left p-5 rounded-2xl border border-amber-300/90 dark:border-amber-800/60 bg-gradient-to-br from-amber-50/70 to-rose-50/40 dark:from-amber-950/25 dark:to-rose-950/20 hover:border-amber-600 dark:hover:border-amber-500 hover:bg-white dark:hover:bg-slate-800 transition space-y-3 cursor-pointer flex flex-col justify-between">
+                                <div class="space-y-2.5">
+                                    <div class="flex items-center justify-between gap-2">
+                                        <span class="px-2.5 py-0.5 rounded-md bg-amber-100 dark:bg-amber-950/80 text-amber-800 dark:text-amber-300 text-xs font-bold">Tiếng Trung · HSK 0→9</span>
+                                        <span class="text-xs font-semibold text-slate-400 tabular-nums">${hskDoneN}/${totalHsk}</span>
+                                    </div>
+                                    <div>
+                                        <h3 class="text-base sm:text-lg font-extrabold text-slate-900 dark:text-white group-hover:text-amber-700 dark:group-hover:text-amber-400 transition">Tiếng Trung Chuẩn HSK (0 → 9)</h3>
+                                        <p class="text-xs text-slate-600 dark:text-slate-300 mt-1 leading-relaxed">${totalHskStages} chặng chuẩn GF0025-2021 (${totalHsk} bước) · 413 Pinyin, Viết 3.000 chữ từng nét, 11.092 từ &amp; 573 ngữ pháp.</p>
+                                    </div>
+                                </div>
+                                <div class="pt-1 text-xs font-bold text-amber-700 dark:text-amber-400 inline-flex items-center gap-1.5">
+                                    <span>Vào lộ trình Tiếng Trung</span>
+                                    <i class="fa-solid fa-arrow-right text-[10px]"></i>
+                                </div>
+                            </button>
                         </div>
                     </div>
                 </div>
             `;
+            if (this._hskFilter && this._hskFilter !== 'all') this.applyHskRoadmapFilter(this._hskFilter);
             return;
         }
 
@@ -6117,7 +6663,8 @@ window.PersonalizedRoadmapEngine = {
             cefr: '6 chặng A1–C2 · Đủ Từ vựng · Ngữ pháp X-Ray · Nghe & Đọc',
             toeic: `TOEIC 2 Kỹ năng (L&R) · ${toeicTotalStages} chặng 0–990 · ${toeicTotalLessons} bài Part 1–7 · 60 bộ đề`,
             toeic4: `TOEIC 4 Kỹ năng (L&R + S&W) · ${toeicTotalStages} chặng 0–990 + Speaking & Writing (0–400)`,
-            thpt: `${totalThptStages} chặng 0.0–10.0 · ${totalThpt} bước lặp xoắn ốc 70/30 · Từ vựng B2–C2`
+            thpt: `${totalThptStages} chặng 0.0–10.0 · ${totalThpt} bước lặp xoắn ốc 70/30 · Từ vựng B2–C2`,
+            hsk: `${totalHskStages} chặng HSK 0–9 · ${totalHsk} bước · 413 Pinyin · 3.000 chữ viết nét · 11.092 từ · 573 ngữ pháp`
         };
         const trackSwitchHtml = `
             <div class="rm-card" style="padding:12px 18px">
@@ -6127,6 +6674,306 @@ window.PersonalizedRoadmapEngine = {
                 </div>
             </div>
         `;
+
+        if (activeTrack === 'hsk') {
+            if (!this._hskTopicsTriggered && typeof fetch === 'function') {
+                this._hskTopicsTriggered = true;
+                fetch('/data/hsk/roadmap_topics.json')
+                    .then(r => (r.ok ? r.json() : null))
+                    .then(topicsMap => {
+                        if (topicsMap) {
+                            this.hskStages = buildHskStages(topicsMap);
+                            if (this.getActiveTrack() === 'hsk') this.renderRoadmapView();
+                        }
+                    })
+                    .catch(() => {});
+            }
+            const { curStage: hskCurStage, doneSteps: hskDoneSteps, snap } = this.calculateHskUnlockState();
+            const hskDoneCount = hskDoneSteps.length;
+            const hskPct = totalHsk > 0 ? Math.round((hskDoneCount / totalHsk) * 100) : 0;
+            const curHskSt = (this.hskStages || []).find(s => s.stageNum === hskCurStage) || this.hskStages[0];
+            const nextHskStep = (curHskSt?.steps || []).find(sp => !hskDoneSteps.includes(sp.id)) || curHskSt?.steps?.[0];
+            const placedText = snap.placementLevel > 0 ? (snap.placementLevel >= 7 ? 'HSK 7–9' : `HSK ${snap.placementLevel}`) : 'Chưa test';
+            const hskBars = [
+                { label: '1. Pinyin & Thanh điệu', val: Math.min(100, (hskDoneSteps.includes('hsk_s1_1') ? 100 : 10)), meta: hskDoneSteps.includes('hsk_s1_1') ? 'Hoàn thành ✓' : '413 âm tiết', tone: 'listen' },
+                { label: '2. Tập Viết Chữ Hán', val: Math.min(100, Math.round((snap.strokeCount / 300) * 100)), meta: `${snap.strokeCount}/3.000 chữ`, tone: 'write' },
+                { label: '3. Kho Từ Vựng', val: Math.min(100, Math.round((snap.vocabCount / 500) * 100)), meta: `${snap.vocabCount}/11.092 từ`, tone: 'vocab' },
+                { label: '4. Ngữ Pháp Tách Từ', val: Math.min(100, Math.round((snap.grammarCount / 50) * 100)), meta: `${snap.grammarCount}/573 điểm`, tone: 'grammar' },
+                { label: '5. Đọc & Sổ SRS FSRS', val: Math.min(100, snap.readingDone * 25 + (snap.srsTotal > 0 ? 25 : 0)), meta: `${snap.readingDone} bài · ${snap.srsDue} đến hạn`, tone: 'read' }
+            ];
+
+            container.innerHTML = `
+                <style id="hskCulturalRoadmapCss">
+                    #hskRoadmapRoot { display:flex; flex-direction:column; gap:14px; }
+                    #hskRoadmapRoot .hsk-cult-hero {
+                        position:relative; overflow:hidden; border-radius:20px; padding:24px 26px; color:#FFF8EC;
+                        background-color:#2C1E16;
+                        background-image:linear-gradient(90deg, rgba(44,30,22,0.96) 0%, rgba(44,30,22,0.88) 56%, rgba(44,30,22,0.46) 100%), url('/assets/vn-art/khue-van-cac-suong.jpg');
+                        background-size:cover; background-position:center right;
+                        border:1px solid rgba(212,163,115,0.34);
+                        box-shadow:0 18px 40px -18px rgba(44,30,22,0.45);
+                    }
+                    #hskRoadmapRoot .hsk-cult-hero-grid { display:grid; grid-template-columns:minmax(0,1.45fr) minmax(0,1fr); gap:20px; align-items:center; position:relative; z-index:1; }
+                    #hskRoadmapRoot .hsk-cult-hero-grid > * { min-width:0; }
+                    #hskRoadmapRoot .hsk-cult-seal {
+                        display:inline-flex; align-items:center; gap:7px; padding:5px 12px; border-radius:999px; max-width:100%;
+                        background:#9B2C2C; color:#FFF8EC; font-size:10.5px; font-weight:800; letter-spacing:0.06em; text-transform:uppercase;
+                        box-shadow:0 2px 8px rgba(155,44,44,0.45);
+                    }
+                    #hskRoadmapRoot .hsk-cult-title { font-family:'Be Vietnam Pro','Plus Jakarta Sans',system-ui,sans-serif; font-size:25px; font-weight:800; line-height:1.25; color:#FFF8EC; margin:12px 0 8px; letter-spacing:-0.01em; }
+                    #hskRoadmapRoot .hsk-cult-sub { font-size:13.5px; line-height:1.55; color:rgba(255,248,236,0.84); margin:0 0 16px; max-width:560px; }
+                    #hskRoadmapRoot .hsk-cult-actions { display:flex; flex-wrap:wrap; gap:10px; align-items:center; max-width:100%; }
+                    #hskRoadmapRoot .hsk-cult-btn-primary {
+                        display:inline-flex; align-items:center; gap:8px; min-height:40px; padding:8px 16px; border-radius:12px; border:0;
+                        background:linear-gradient(135deg,#B8332A 0%,#8C221B 100%); color:#FFF8EC; font-size:13px; font-weight:700; cursor:pointer;
+                        box-shadow:0 6px 18px rgba(184,51,42,0.45); max-width:100%; text-align:left;
+                    }
+                    #hskRoadmapRoot .hsk-cult-btn-primary span { overflow:hidden; text-overflow:ellipsis; white-space:nowrap; max-width:100%; }
+                    #hskRoadmapRoot .hsk-cult-btn-ghost {
+                        display:inline-flex; align-items:center; gap:8px; height:40px; padding:0 15px; border-radius:12px;
+                        border:1px solid rgba(255,248,236,0.3); background:rgba(255,248,236,0.1); color:#FFF8EC; font-size:12.5px; font-weight:700; cursor:pointer;
+                    }
+                    #hskRoadmapRoot .hsk-cult-kpis { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:10px; }
+                    #hskRoadmapRoot .hsk-cult-kpi {
+                        background:rgba(255,248,236,0.11); border:1px solid rgba(255,248,236,0.18); border-radius:14px;
+                        padding:13px 8px; text-align:center; backdrop-filter:blur(6px);
+                    }
+                    #hskRoadmapRoot .hsk-cult-kpi-val { display:block; font-size:18px; font-weight:800; color:#FFF8EC; line-height:1.2; }
+                    #hskRoadmapRoot .hsk-cult-kpi-lbl { display:block; font-size:10px; font-weight:700; letter-spacing:0.06em; text-transform:uppercase; color:rgba(255,248,236,0.75); margin-top:4px; }
+                    #hskRoadmapRoot .hsk-cult-utilbar {
+                        display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:10px;
+                        background:rgba(255,250,242,0.94); border:1px solid #E5D5BE; border-radius:14px; padding:10px 16px;
+                    }
+                    #hskRoadmapRoot .hsk-cult-util-label { font-size:11px; font-weight:800; letter-spacing:0.06em; text-transform:uppercase; color:#7C5E44; }
+                    #hskRoadmapRoot .hsk-cult-util-pills { display:flex; flex-wrap:wrap; gap:8px; align-items:center; }
+                    #hskRoadmapRoot .hsk-cult-pill {
+                        display:inline-flex; align-items:center; gap:6px; height:32px; padding:0 12px; border-radius:999px;
+                        border:1px solid #DFCBB0; background:#FFFDF8; color:#2C1E16; font-size:12px; font-weight:700; cursor:pointer;
+                    }
+                    #hskRoadmapRoot .hsk-cult-pill:hover { border-color:#B8332A; color:#8C221B; background:#FEF7ED; }
+                    #hskRoadmapRoot .hsk-cult-timeline { position:relative; padding-left:34px; display:flex; flex-direction:column; gap:14px; }
+                    #hskRoadmapRoot .hsk-cult-timeline::before {
+                        content:''; position:absolute; left:13px; top:24px; bottom:24px; width:2px;
+                        background:linear-gradient(180deg,#B8332A 0%,#D9C3A3 40%,#E5D5BE 100%);
+                    }
+                    #hskRoadmapRoot .hsk-cult-stage {
+                        position:relative; border-radius:18px !important; border:1px solid #E5D5BE !important;
+                        background:#FFFDF8 !important; overflow:visible !important;
+                        box-shadow:0 8px 22px -14px rgba(44,30,22,0.26);
+                    }
+                    #hskRoadmapRoot .hsk-cult-node {
+                        position:absolute; left:-34px; top:22px; width:28px; height:28px; border-radius:999px;
+                        display:flex; align-items:center; justify-content:center; font-size:12px; font-weight:800; z-index:2;
+                        background:#FFF8EC; color:#6E533B; border:2px solid #D4B483; box-shadow:0 2px 8px rgba(44,30,22,0.18);
+                    }
+                    #hskRoadmapRoot .hsk-cult-node.is-current { background:#B8332A; color:#FFF8EC; border-color:#FFF8EC; }
+                    #hskRoadmapRoot .hsk-cult-node.is-done { background:#2F6F5E; color:#FFF8EC; border-color:#FFF8EC; }
+                    #hskRoadmapRoot .hsk-cult-summary {
+                        list-style:none; cursor:pointer; position:relative; overflow:hidden; border-radius:17px;
+                        padding:18px 22px; min-height:84px; display:flex; align-items:center; justify-content:space-between; gap:16px;
+                        background-color:#2C1E16; background-size:cover; background-position:center; color:#FFF8EC;
+                    }
+                    #hskRoadmapRoot .hsk-cult-summary::-webkit-details-marker { display:none; }
+                    #hskRoadmapRoot details[open] > .hsk-cult-summary { border-bottom-left-radius:0; border-bottom-right-radius:0; }
+                    #hskRoadmapRoot .hsk-cult-st-badge {
+                        display:inline-flex; align-items:center; gap:6px; padding:3px 10px; border-radius:999px;
+                        font-size:10.5px; font-weight:800; letter-spacing:0.05em; text-transform:uppercase; margin-bottom:6px;
+                    }
+                    #hskRoadmapRoot .hsk-cult-st-badge--active { background:#B8332A; color:#FFF8EC; }
+                    #hskRoadmapRoot .hsk-cult-st-badge--done { background:#2F6F5E; color:#FFF8EC; }
+                    #hskRoadmapRoot .hsk-cult-st-badge--muted { background:rgba(255,248,236,0.14); color:#F5D799; border:1px solid rgba(245,215,153,0.28); }
+                    #hskRoadmapRoot .hsk-cult-st-title { font-family:'Be Vietnam Pro','Plus Jakarta Sans',system-ui,sans-serif; font-size:16.5px; font-weight:800; color:#FFF8EC; margin:0 0 3px; line-height:1.35; }
+                    #hskRoadmapRoot .hsk-cult-st-desc { font-size:12px; color:rgba(255,248,236,0.82); margin:0; line-height:1.45; }
+                    #hskRoadmapRoot .hsk-cult-st-right { text-align:right; flex-shrink:0; }
+                    #hskRoadmapRoot .hsk-cult-st-count { font-size:20px; font-weight:800; color:#FFF8EC; line-height:1.1; }
+                    #hskRoadmapRoot .hsk-cult-st-sub { font-size:11px; color:rgba(255,248,236,0.75); margin-top:2px; }
+                    #hskRoadmapRoot .hsk-cult-st-openbtn {
+                        display:inline-flex; align-items:center; gap:6px; padding:6px 12px; border-radius:9px;
+                        background:rgba(255,248,236,0.16); border:1px solid rgba(255,248,236,0.3); color:#FFF8EC; font-size:11.5px; font-weight:700;
+                    }
+                    @media (max-width: 768px) {
+                        #hskRoadmapRoot .hsk-cult-hero { padding:16px 14px; border-radius:16px; }
+                        #hskRoadmapRoot .hsk-cult-hero-grid { grid-template-columns:minmax(0,1fr); gap:12px; }
+                        #hskRoadmapRoot .hsk-cult-seal { font-size:9.5px; padding:4px 10px; letter-spacing:0.04em; }
+                        #hskRoadmapRoot .hsk-cult-title { font-size:20px; }
+                        #hskRoadmapRoot .hsk-cult-sub { font-size:12.5px; }
+                        #hskRoadmapRoot .hsk-cult-kpis { gap:6px; }
+                        #hskRoadmapRoot .hsk-cult-kpi { padding:10px 4px; border-radius:11px; }
+                        #hskRoadmapRoot .hsk-cult-kpi-val { font-size:13.5px; }
+                        #hskRoadmapRoot .hsk-cult-kpi-lbl { font-size:9px; }
+                        #hskRoadmapRoot .hsk-cult-timeline { padding-left:26px; }
+                        #hskRoadmapRoot .hsk-cult-timeline::before { left:10px; }
+                        #hskRoadmapRoot .hsk-cult-node { left:-26px; width:22px; height:22px; font-size:10.5px; top:18px; }
+                        #hskRoadmapRoot .hsk-cult-summary { padding:14px 14px; flex-direction:column; align-items:flex-start; }
+                        #hskRoadmapRoot .hsk-cult-st-right { width:100%; display:flex; align-items:center; justify-content:space-between; text-align:left; }
+                    }
+                </style>
+                <div class="rm-shell" id="hskRoadmapRoot">
+                    ${trackSwitchHtml}
+                    <div class="hsk-cult-hero">
+                        <div class="hsk-cult-hero-grid">
+                            <div>
+                                <span class="hsk-cult-seal">汉 · LỘ TRÌNH HÁN NGỮ VĂN HIẾN · HSK 0 → 9</span>
+                                <h2 class="hsk-cult-title">Hành Trình Chinh Phục Tiếng Trung</h2>
+                                <p class="hsk-cult-sub">
+                                    Từ 413 âm Pinyin chuẩn xác đến 11.092 từ vựng, 3.000 chữ viết nét và luyện thi HSK – HSKK. Mỗi chặng là một trạm dừng, bấm vào là học tập trung tuyệt đối.
+                                </p>
+                                <div class="hsk-cult-actions">
+                                    ${nextHskStep ? `
+                                        <button type="button" id="btnHskRoadmapContinue" onclick="PersonalizedRoadmapEngine.startHskStep('${nextHskStep.id}', this)" class="hsk-cult-btn-primary">
+                                            <i class="fa-solid fa-play text-[11px]"></i>
+                                            <span>Tiếp tục: ${nextHskStep.title}</span>
+                                        </button>
+                                    ` : ''}
+                                    <button type="button" id="btnHskRoadmapPlacement" onclick="window.openHskStudio && window.openHskStudio({ tab: 'placement' })" class="hsk-cult-btn-ghost">
+                                        <span>🎯 Test Định Bậc Radar</span>
+                                    </button>
+                                </div>
+                            </div>
+                            <div class="hsk-cult-kpis">
+                                <div class="hsk-cult-kpi">
+                                    <span class="hsk-cult-kpi-val" id="hskRoadmapPlacementVal">${placedText}</span>
+                                    <span class="hsk-cult-kpi-lbl">Định bậc</span>
+                                </div>
+                                <div class="hsk-cult-kpi">
+                                    <span class="hsk-cult-kpi-val">${snap.vocabCount}/${snap.strokeCount}</span>
+                                    <span class="hsk-cult-kpi-lbl">Từ / Nét</span>
+                                </div>
+                                <div class="hsk-cult-kpi">
+                                    <span class="hsk-cult-kpi-val">${hskPct}%</span>
+                                    <span class="hsk-cult-kpi-lbl">Chặng ${hskCurStage}/${totalHskStages}</span>
+                                </div>
+                            </div>
+                        </div>
+                        ${this.getScholarSeal(hskPct)}
+                    </div>
+
+                    <div class="hsk-cult-utilbar">
+                        <span class="hsk-cult-util-label">Phòng luyện tự do ngoài lộ trình:</span>
+                        <div class="hsk-cult-util-pills">
+                            <button type="button" id="btnHskRoadmapVocab" onclick="window.openHskStudio && window.openHskStudio({ tab: 'vocab' })" class="hsk-cult-pill">📚 Kho 11.092 Từ</button>
+                            <button type="button" onclick="window.openHskStudio && window.openHskStudio({ tab: 'strokes' })" class="hsk-cult-pill">✍️ 3.000 Chữ Viết Nét</button>
+                            <button type="button" onclick="window.openHskStudio && window.openHskStudio({ tab: 'exam', subMode: 'mock' })" class="hsk-cult-pill">⏱️ Thi Thử HSK 1–9</button>
+                            <button type="button" onclick="window.openHskStudio && window.openHskStudio({ tab: 'exam', subMode: 'hskk' })" class="hsk-cult-pill">🎤 Luyện Nói HSKK</button>
+                            <button type="button" id="hskQuickSrsBtn" onclick="window.openHskStudio && window.openHskStudio({ tab: 'srs' })" class="hsk-cult-pill">🧠 Ôn SRS (${snap.srsDue} đến hạn)</button>
+                        </div>
+                    </div>
+
+                    <div id="hskQuickToolbar" class="flex flex-wrap items-center justify-between gap-2 px-3 py-2 rounded-xl" style="background:#FFFDF8;border:1px solid #E5D5BE">
+                        <div class="flex flex-wrap items-center gap-1.5">
+                            <span class="text-[11px] font-bold" style="color:#7C5E44">Lọc ${totalHskStages} Chặng · ${totalHsk} bước:</span>
+                            ${nextHskStep ? `<button type="button" id="hskQuickResumeBtn" onclick="PersonalizedRoadmapEngine.startHskStep('${nextHskStep.id}', this)" class="text-[11px] font-bold underline" style="color:#8C221B">Học tiếp ngay →</button>` : ''}
+                        </div>
+                        <div class="flex flex-wrap items-center gap-1" role="group" aria-label="Lọc bài học HSK">
+                            ${[
+                                ['all', `Tất cả (${totalHsk})`],
+                                ['todo', 'Chưa xong'],
+                                ['vocab', '📚 Từ'],
+                                ['strokes', '✍️ Nét'],
+                                ['grammar', '📖 Ngữ pháp'],
+                                ['other', '🎧 Khác']
+                            ].map(([fk, fl]) => `
+                                <button type="button" data-hsk-filter="${fk}" onclick="PersonalizedRoadmapEngine.applyHskRoadmapFilter('${fk}')" class="rm-btn ${(this._hskFilter || 'all') === fk ? 'rm-btn--primary' : 'rm-btn--ghost'}" style="height:26px;padding:0 9px;font-size:11px">${fl}</button>
+                            `).join('')}
+                        </div>
+                    </div>
+
+                    <div class="hsk-cult-timeline">
+                        ${(this.hskStages || []).map(st => {
+                            const stDone = st.steps.filter(x => hskDoneSteps.includes(x.id)).length;
+                            const isDoneAll = stDone === st.steps.length;
+                            const isActive = st.stageNum === hskCurStage && !isDoneAll;
+                            const isOpen = this._isDetailsOpen(`hsk-stage-${st.stageNum}`, st.stageNum === hskCurStage);
+                            const artUrl = st.art || '/assets/vn-art/khue-van-cac-suong.jpg';
+                            const badgeHtml = isDoneAll
+                                ? `<span class="hsk-cult-st-badge hsk-cult-st-badge--done">✓ Hoàn thành · Chặng ${st.stageNum}</span>`
+                                : isActive
+                                    ? `<span class="hsk-cult-st-badge hsk-cult-st-badge--active">Đang học · Chặng ${st.stageNum} / ${totalHskStages}</span>`
+                                    : `<span class="hsk-cult-st-badge hsk-cult-st-badge--muted">Chặng ${st.stageNum} · ${st.lvLabel}</span>`;
+                            return `
+                                <details class="rm-stage rm-stage--t${st.stageNum} hsk-cult-stage ${isActive ? 'is-active-stage' : ''}" id="hsk-stage-${st.stageNum}" ${isOpen ? 'open' : ''}>
+                                    <summary class="rm-stage-summary hsk-cult-summary" style="background-image:linear-gradient(90deg, rgba(40,27,20,0.95) 0%, rgba(40,27,20,0.84) 58%, rgba(40,27,20,0.52) 100%), url('${artUrl}')">
+                                        <span class="hsk-cult-node ${isDoneAll ? 'is-done' : isActive ? 'is-current' : ''}">${isDoneAll ? '✓' : st.stageNum}</span>
+                                        <div style="min-width:0;flex:1">
+                                            ${badgeHtml}
+                                            <h4 class="hsk-cult-st-title">${st.title}</h4>
+                                            <p class="hsk-cult-st-desc">${st.description || st.subtitle || ''}</p>
+                                        </div>
+                                        <div class="hsk-cult-st-right">
+                                            ${isActive || isDoneAll ? `
+                                                <div class="hsk-cult-st-count">${stDone} / ${st.steps.length}</div>
+                                                <div class="hsk-cult-st-sub">bước hoàn thành</div>
+                                            ` : `
+                                                <span class="hsk-cult-st-openbtn">Mở Chặng ${st.stageNum} ▾</span>
+                                                <div class="hsk-cult-st-sub" style="margin-top:4px">${stDone}/${st.steps.length} bước</div>
+                                            `}
+                                        </div>
+                                    </summary>
+                                    <div class="rm-lessons" style="gap:10px">
+                                        ${(st.modules || [1, 2, 3, 4]).map((_, mIdx) => {
+                                            const modNum = mIdx + 1;
+                                            const modSteps = st.steps.filter(s => (s.moduleNum || 1) === modNum);
+                                            if (!modSteps.length) return '';
+                                            const modDone = modSteps.filter(x => hskDoneSteps.includes(x.id) || this.getHskStepProgress(x, snap).met).length;
+                                            const modNums = (st.modules || [1, 2, 3, 4]).map((__, idx) => idx + 1);
+                                            const firstUnfinishedMod = (modNums.find(m => st.steps.filter(s => (s.moduleNum || 1) === m).some(x => !hskDoneSteps.includes(x.id))) || 1);
+                                            const modTitle = (st.modules && st.modules[modNum - 1]) || `Học phần ${modNum}`;
+                                            const firstTodoInMod = modSteps.find(x => !hskDoneSteps.includes(x.id) && !this.getHskStepProgress(x, snap).met) || modSteps[0];
+                                            return `
+                                                <details id="hsk-mod-${st.stageNum}-${modNum}" class="rounded-xl border border-slate-200/80 dark:border-slate-800 bg-slate-50/40 dark:bg-slate-900/40" ${this._isDetailsOpen(`hsk-mod-${st.stageNum}-${modNum}`, modNum === firstUnfinishedMod) ? 'open' : ''}>
+                                                    <summary class="px-3.5 py-2.5 flex items-center justify-between gap-2 cursor-pointer select-none text-xs font-bold text-slate-800 dark:text-slate-200">
+                                                        <span>${modTitle}</span>
+                                                        <span class="px-2 py-0.5 rounded-md ${modDone === modSteps.length ? 'bg-emerald-100 text-emerald-800' : 'bg-white dark:bg-slate-800 text-slate-600 dark:text-slate-300 border border-slate-200/80'} text-[11px] font-semibold tabular-nums">${modDone}/${modSteps.length} bước</span>
+                                                    </summary>
+                                                    <div class="px-2.5 pb-2.5 space-y-1.5">
+                                                        <div class="flex flex-wrap items-center justify-between gap-2 px-2.5 py-2 rounded-lg" style="background:#FEF7ED;border:1px dashed #D4B483">
+                                                            <div class="text-[11px] font-bold flex-1 min-w-0" style="color:#8C2119">${(st.moduleGoals && st.moduleGoals[modNum - 1]) ? st.moduleGoals[modNum - 1] : `🎯 Học trọn ${modTitle}`}</div>
+                                                            <div class="flex items-center gap-1.5 shrink-0">
+                                                                ${firstTodoInMod ? `<button type="button" data-hsk-topic-loop="${st.stageNum}-${modNum}" onclick="PersonalizedRoadmapEngine.startHskStep('${firstTodoInMod.id}', this)" class="rm-btn rm-btn--primary" style="height:26px;padding:0 10px;font-size:11px">▶ Học trọn chủ đề</button>` : ''}
+                                                                ${st.stageNum >= 2 && st.stageNum <= 7 && mIdx < 12 ? `<button type="button" data-hsk-topic-dlg="${st.stageNum - 1}-${mIdx}" onclick="window.openHskStudio && window.openHskStudio({ tab: 'exam', subMode: 'dialogue', dialogueIdx: ${mIdx}, level: ${st.stageNum - 1} })" class="rm-btn rm-btn--ghost" style="height:26px;padding:0 10px;font-size:11px">💬 Hội thoại A/B</button>` : ''}
+                                                            </div>
+                                                        </div>
+                                                        ${modSteps.map(step => {
+                                                            const prog = this.getHskStepProgress(step, snap);
+                                                            const isDone = hskDoneSteps.includes(step.id) || prog.met;
+                                                            const isCurrent = isActive && nextHskStep && nextHskStep.id === step.id;
+                                                            const skillCls = `rm-part-tag--${step.skill === 'write' ? 'vocab' : step.skill || 'vocab'}`;
+                                                            return `
+                                                                <div class="rm-lesson-row ${isCurrent ? 'is-current' : ''}" data-hsk-action="${step.action || ''}" data-hsk-done="${isDone ? '1' : '0'}">
+                                                                    ${isCurrent ? '<span class="rm-bookmark-ribbon" title="Bước đang học" aria-hidden="true"></span>' : ''}
+                                                                    <div class="rm-node-dot ${isDone ? 'is-done' : isCurrent ? 'is-current' : ''}">
+                                                                        ${isDone ? '<i class="fa-solid fa-check" style="font-size:10px"></i>' : `H${st.lv}`}
+                                                                    </div>
+                                                                    <div class="rm-lesson-body">
+                                                                        <div class="rm-lesson-top">
+                                                                            <span class="rm-part-tag ${skillCls}">${step.tag}</span>
+                                                                            ${isCurrent ? '<span class="rm-pill rm-pill--cobalt" style="padding:1px 8px;font-size:10.5px">Đang học</span>' : ''}
+                                                                            <span class="rm-sec-meta" style="font-weight:600">${prog.label}</span>
+                                                                        </div>
+                                                                        <h5 class="rm-lesson-title">${step.title}</h5>
+                                                                        <p class="rm-lesson-obj">${step.desc}</p>
+                                                                    </div>
+                                                                    <div class="rm-lesson-cta flex items-center gap-1.5">
+                                                                        <button type="button" onclick="PersonalizedRoadmapEngine.toggleHskStepDone('${step.id}')" class="rm-btn rm-btn--ghost" style="height:30px;padding:0 9px;font-size:11px" title="Đánh dấu hoàn thành bước">${isDone ? '✓ Xong' : 'Chốt'}</button>
+                                                                        <button type="button" data-hsk-step-btn="${step.id}" onclick="PersonalizedRoadmapEngine.startHskStep('${step.id}', this)" class="rm-btn ${isCurrent ? 'rm-btn--primary' : 'rm-btn--subtle'}" style="height:30px;padding:0 12px;font-size:11.5px">${step.action === 'hsk-postmortem' ? 'Chốt Chặng →' : isDone ? 'Ôn lại →' : 'Học ngay →'}</button>
+                                                                    </div>
+                                                                </div>
+                                                            `;
+                                                        }).join('')}
+                                                    </div>
+                                                </details>
+                                            `;
+                                        }).join('')}
+                                    </div>
+                                </details>
+                            `;
+                        }).join('')}
+                    </div>
+                </div>
+            `;
+            if (this._hskFilter && this._hskFilter !== 'all') this.applyHskRoadmapFilter(this._hskFilter);
+            return;
+        }
 
         if (activeTrack === 'thpt') {
             const { unlockedMaxStage: thptUnlockedMax, doneSteps: thptDoneSteps, passed: thptPassed } = this.calculateThptUnlockState();
@@ -6318,6 +7165,9 @@ window.PersonalizedRoadmapEngine = {
                                                         <span class="px-2 py-0.5 rounded-md ${modDone === modSteps.length ? 'bg-emerald-100 text-emerald-800' : 'bg-white dark:bg-slate-800 text-slate-600 dark:text-slate-300 border border-slate-200/80'} text-[11px] font-semibold tabular-nums">${modDone}/${modSteps.length} bước</span>
                                                     </summary>
                                                     <div class="px-2.5 pb-2.5 space-y-1.5">
+                                                        ${st.moduleGoals && st.moduleGoals[modNum - 1] ? `
+                                                            <div class="px-2.5 py-1.5 rounded-lg text-[11px] font-bold" style="background:#FEF7ED;border:1px dashed #D4B483;color:#8C2119">${st.moduleGoals[modNum - 1]}</div>
+                                                        ` : ''}
                                                         ${modSteps.map(step => {
                                                             const stObj = thptStepStates[step.id] || { status: 'locked', prog: this.getThptStepProgress(step, st) };
                                                             const prog = stObj.prog;
@@ -6380,6 +7230,7 @@ window.PersonalizedRoadmapEngine = {
                     </div>
                 </div>
             `;
+            if (this._hskFilter && this._hskFilter !== 'all') this.applyHskRoadmapFilter(this._hskFilter);
             return;
         }
 
@@ -6567,6 +7418,9 @@ window.PersonalizedRoadmapEngine = {
                                                         <span class="px-2 py-0.5 rounded-md ${modDone === modSteps.length ? 'bg-emerald-100 text-emerald-800' : 'bg-white dark:bg-slate-800 text-slate-600 dark:text-slate-300 border border-slate-200/80'} text-[11px] font-semibold tabular-nums">${modDone}/${modSteps.length} bài</span>
                                                     </summary>
                                                     <div class="px-2.5 pb-2.5 space-y-1.5">
+                                                        ${st.moduleGoals && st.moduleGoals[modNum - 1] ? `
+                                                            <div class="px-2.5 py-1.5 rounded-lg text-[11px] font-bold" style="background:#FEF7ED;border:1px dashed #D4B483;color:#8C2119">${st.moduleGoals[modNum - 1]}</div>
+                                                        ` : ''}
                                                         ${modSteps.map(step => {
                                                             const stObj = cefrStepStates[step.id] || { status: 'locked', prog: this.getCefrStepProgress(step, st) };
                                                             const prog = stObj.prog;
@@ -6649,6 +7503,7 @@ window.PersonalizedRoadmapEngine = {
                     ${this.renderAimGuardCardHtml()}
                 </div>
             `;
+            if (this._hskFilter && this._hskFilter !== 'all') this.applyHskRoadmapFilter(this._hskFilter);
             return;
         }
 
@@ -6701,7 +7556,7 @@ window.PersonalizedRoadmapEngine = {
                             </h2>
                             <p class="rm-subtitle">
                                 ${!hasTested
-                                    ? 'Làm bài chẩn đoán nội bộ 7 Part (28 câu · 25 phút) để ước tính mức điểm hiện tại và mở khóa chặng học sát thực lực.'
+                                    ? 'Làm bài chẩn đoán nội bộ 7 Part (28 câu · 25 phút) để ước tính mức điểm hiện tại và gợi ý chặng học sát thực lực.'
                                     : `Ước tính nội bộ ~${user.diagnosticResults.estimatedScore}/990 (LC ${user.diagnosticResults.listeningScore || 0} · RC ${user.diagnosticResults.readingScore || 0}). Chỉ các bài bạn xác nhận hoàn thành mới được tính vào tiến độ.`}
                             </p>
 
@@ -6774,7 +7629,7 @@ window.PersonalizedRoadmapEngine = {
                             const active = st.stageId === currentStageId;
                             return `
                                 <button type="button" data-stage-chip="${st.stageId}" onclick="PersonalizedRoadmapEngine.jumpToStage(${st.stageId})" class="rm-stage-chip rm-stage--t${st.stageId} ${active ? 'is-current' : ''}">
-                                    <span>${done ? '✓' : active ? '●' : st.stageId <= unlockedMaxStage ? '○' : 'Chặng'} ${done || active || st.stageId <= unlockedMaxStage ? 'Chặng ' + st.stageId : st.stageId}</span>
+                                    <span>${done ? '✓' : active ? '●' : '○'} Chặng ${st.stageId}</span>
                                     <span style="opacity:0.75">${st.bandMin}–${st.bandMax}</span>
                                 </button>
                             `;
@@ -6790,25 +7645,23 @@ window.PersonalizedRoadmapEngine = {
                                 return st === 'completed' || st === 'exempted';
                             }).length;
                             const isStageCompleted = stage.stageId < baselineStageId || stageDoneNodes === stage.nodes.length;
-                            const isStageUnlocked = stage.stageId <= unlockedMaxStage;
                             const isStageActive = stage.stageId === currentStageId;
                             const minReqNodes = stageTotal <= 7 ? 4 : Math.ceil(stageTotal * 0.55);
 
                             const statusPill = isStageCompleted
                                 ? '<span class="rm-pill rm-pill--emerald">✓ Đã vượt qua</span>'
-                                : isStageUnlocked
-                                    ? '<span class="rm-pill rm-pill--cobalt">' + (isStageActive ? 'Đang học' : 'Đã mở') + ' · ' + stageDoneNodes + '/' + stageTotal + ' bài</span>'
-                                    : '<span class="rm-pill"><i class="fa-solid fa-lock" style="font-size:10px"></i> Khóa</span>';
+                                : '<span class="rm-pill rm-pill--cobalt">' + (isStageActive ? 'Đang học' : 'Đã mở') + ' · ' + stageDoneNodes + '/' + stageTotal + ' bài</span>';
 
                             const fd = this.toeicStageFoundations[stage.stageId];
                             let dictDoneTotal = 0;
-                            if (fd && isStageUnlocked && !Array.isArray(stage.modules)) {
+                            if (fd && !Array.isArray(stage.modules)) {
                                 try {
                                     const dk = JSON.parse(localStorage.getItem(this._scopedKey('dailydictation_completed_keys')) || '[]');
-                                    if (Array.isArray(dk)) dictDoneTotal = dk.length;
+                                    const yk = JSON.parse(localStorage.getItem(this._scopedKey('toeic_dictation_completed_keys')) || '[]');
+                                    dictDoneTotal = new Set([...(Array.isArray(dk) ? dk : []), ...(Array.isArray(yk) ? yk : [])]).size;
                                 } catch (e) {}
                             }
-                            const foundationHtml = (fd && isStageUnlocked && !Array.isArray(stage.modules)) ? `
+                            const foundationHtml = (fd && !Array.isArray(stage.modules)) ? `
                                 <div class="rm-foundation-grid">
                                     <div class="rm-foundation-card rm-foundation-card--vocab">
                                         <div class="rm-foundation-head" style="color:#0369a1">Từ vựng Band ${stage.bandMin}–${stage.bandMax}</div>
@@ -6832,25 +7685,6 @@ window.PersonalizedRoadmapEngine = {
                                 </div>
                             ` : '';
 
-                            if (!isStageUnlocked) {
-                                return `
-                                    <div class="rm-stage rm-stage--t${stage.stageId} is-locked" id="roadmap-stage-${stage.stageId}" style="opacity:0.72">
-                                        <div class="rm-stage-summary" style="cursor:default">
-                                            <div class="rm-stage-left">
-                                                <div class="rm-stage-num"><i class="fa-solid fa-lock" style="font-size:11px"></i></div>
-                                                <div class="rm-stage-info">
-                                                    <div class="rm-stage-title-row">
-                                                        <h4 class="rm-stage-title">Chặng ${stage.stageId} · ${stage.bandMin}–${stage.bandMax} điểm</h4>
-                                                        <span class="rm-sec-meta">${stageTotal} bài</span>
-                                                    </div>
-                                                </div>
-                                            </div>
-                                            <div class="rm-stage-right">${statusPill}</div>
-                                        </div>
-                                    </div>
-                                `;
-                            }
-
                             let bodyHtml = '';
                             if (Array.isArray(stage.modules) && stage.modules.length) {
                                 const firstUnfinishedMod = [1, 2, 3, 4].find(m => stage.nodes.some(n => (n.moduleNum || 1) === m && !['completed', 'exempted'].includes(nodeStates[n.id]?.status))) || 1;
@@ -6859,15 +7693,6 @@ window.PersonalizedRoadmapEngine = {
                                     if (!modNodes.length) return '';
                                     const modDone = modNodes.filter(n => ['completed', 'exempted'].includes(nodeStates[n.id]?.status)).length;
                                     const modTitle = stage.modules[modNum - 1] || `Học phần ${modNum}`;
-                                    const modAllLocked = modNodes.every(n => (nodeStates[n.id]?.status || 'locked') === 'locked');
-                                    if (modAllLocked) {
-                                        return `
-                                            <div id="toeic-mod-${stage.stageId}-${modNum}" class="rounded-xl border border-slate-200/70 dark:border-slate-800 bg-slate-50/40 dark:bg-slate-900/30 px-3.5 py-2.5 flex items-center justify-between gap-2 text-xs text-slate-500 dark:text-slate-400">
-                                                <span class="font-semibold"><i class="fa-solid fa-lock text-[10px] mr-1.5 opacity-70"></i>${modTitle}</span>
-                                                <span class="text-[11px] font-medium shrink-0">Chưa mở · ${modNodes.length} bài</span>
-                                            </div>
-                                        `;
-                                    }
                                     return `
                                         <details id="toeic-mod-${stage.stageId}-${modNum}" class="rounded-xl border border-slate-200/80 dark:border-slate-800 bg-slate-50/40 dark:bg-slate-900/40" ${this._isDetailsOpen(`toeic-mod-${stage.stageId}-${modNum}`, modNum === firstUnfinishedMod) ? 'open' : ''}>
                                             <summary class="px-3.5 py-2.5 flex items-center justify-between gap-2 cursor-pointer select-none text-xs font-bold text-slate-800 dark:text-slate-200">
@@ -6875,13 +7700,13 @@ window.PersonalizedRoadmapEngine = {
                                                 <span class="px-2 py-0.5 rounded-md ${modDone === modNodes.length ? 'bg-emerald-100 text-emerald-800' : 'bg-white dark:bg-slate-800 text-slate-600 dark:text-slate-300 border border-slate-200/80'} text-[11px] font-semibold tabular-nums">${modDone}/${modNodes.length} bài</span>
                                             </summary>
                                             <div class="px-2.5 pb-2.5 space-y-1.5">
-                                                ${modNodes.map(node => this._renderToeicNodeRow(node, stage, nodeStates[node.id], isStageUnlocked)).join('')}
+                                                ${modNodes.map(node => this._renderToeicNodeRow(node, stage, nodeStates[node.id])).join('')}
                                             </div>
                                         </details>
                                     `;
                                 }).join('');
                             } else {
-                                bodyHtml = stage.nodes.map(node => this._renderToeicNodeRow(node, stage, nodeStates[node.id], isStageUnlocked)).join('');
+                                bodyHtml = stage.nodes.map(node => this._renderToeicNodeRow(node, stage, nodeStates[node.id])).join('');
                             }
 
                             return `
@@ -6909,9 +7734,9 @@ window.PersonalizedRoadmapEngine = {
                                         ${foundationHtml}
                                         ${bodyHtml}
                                         ${this.renderStageLazyTestsHtml(stage.stageId)}
-                                        ${isStageUnlocked && !isStageCompleted && stage.stageId < maxStageId ? `
+                                        ${!isStageCompleted && stage.stageId < maxStageId ? `
                                             <div style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px;padding:12px 14px;border-top:1px dashed var(--border-hairline);background:rgba(37,99,235,0.03)">
-                                                <span style="font-size:12px;color:var(--ink-secondary)">Muốn mở khóa nhanh <strong>Chặng ${stage.stageId + 1}</strong>? Hoàn tất ${stageTotal}/${stageTotal} bài hoặc xong ≥ ${minReqNodes}/${stageTotal} bài (${stageDoneNodes}/${stageTotal}) rồi vượt Mini-Check 3 kỹ năng.</span>
+                                                <span style="font-size:12px;color:var(--ink-secondary)">Kiểm tra tổng kết <strong>Chặng ${stage.stageId}</strong>? Hoàn tất ${stageTotal}/${stageTotal} bài hoặc xong ≥ ${minReqNodes}/${stageTotal} bài (${stageDoneNodes}/${stageTotal}) rồi làm Mini-Check 3 kỹ năng.</span>
                                                 <button type="button" onclick="PersonalizedRoadmapEngine.startMiniCheck(${stage.stageId}, 'toeic')" class="rm-btn rm-btn--ghost" style="height:30px;padding:0 12px;font-size:12px">
                                                     Mini-Check Chặng ${stage.stageId} (${stageDoneNodes}/${stageTotal} bài)
                                                 </button>
@@ -6970,7 +7795,7 @@ window.PersonalizedRoadmapEngine = {
                         </p>
                     </div>
                     <div style="margin-top:8px;display:flex;flex-wrap:wrap;gap:6px">
-                        <button type="button" onclick="window.ToeicListeningSRS && window.ToeicListeningSRS.openReviewModal()" class="rm-btn rm-btn--ghost" style="height:30px;padding:0 12px;font-size:12px">
+                        <button type="button" onclick="PersonalizedRoadmapEngine.openToeicSrsModal()" class="rm-btn rm-btn--ghost" style="height:30px;padding:0 12px;font-size:12px">
                             ${activeWrongCount > 0 ? `Ôn ngay ${activeWrongCount} câu sai` : 'Kiểm tra sổ SRS'}
                         </button>
                         <button type="button" onclick="PersonalizedRoadmapEngine.startSmartWeaknessDrill()" class="rm-btn rm-btn--ghost" style="height:30px;padding:0 12px;font-size:12px">
@@ -7046,7 +7871,7 @@ window.PersonalizedRoadmapEngine = {
                         <span class="rm-pill">Writing: <strong>${wrText}</strong></span>
                     </div>
                 </div>
-                <p style="font-size:12.5px;color:var(--ink-secondary);margin:0 0 12px">Toàn bộ tiến độ 10 chặng Nghe &amp; Đọc bên dưới vẫn giữ nguyên. Dùng 2 trạm dưới đây để luyện Nói (Q1–Q11) và Viết (Q1–Q8) theo khung mẫu + chấm trực tiếp trên trình duyệt.</p>
+                <p style="font-size:12.5px;color:var(--ink-secondary);margin:0 0 12px">Điểm Speaking &amp; Writing (0–400) được chấm và lưu riêng, không cộng vào bộ đếm bài Nghe &amp; Đọc bên dưới. Dùng 2 trạm dưới đây để luyện Nói (Q1–Q11) và Viết (Q1–Q8) theo khung mẫu + chấm trực tiếp trên trình duyệt.</p>
                 <div style="display:flex;flex-wrap:wrap;gap:10px">
                     <button type="button" data-toeic4-btn="speaking" onclick="PersonalizedRoadmapEngine.openToeicSwWorkstation('speaking')" class="rm-btn rm-btn--primary" style="height:34px;padding:0 14px;font-size:12.5px">
                         <i class="fa-solid fa-microphone" style="margin-right:6px"></i>Luyện TOEIC Speaking (0–200)
@@ -7068,7 +7893,7 @@ window.PersonalizedRoadmapEngine = {
             user = { id: 'acc-guest-tested', name: 'Học viên', targetScore: '600', examDate: '', completedNodes: [] };
         }
         const status = this.calculateNodeStates().nodeStates[nodeId]?.status;
-        if (status !== 'current' && status !== 'unlocked') {
+        if (status !== 'current' && status !== 'unlocked' && status !== 'available') {
             if (typeof showToast === 'function') showToast('Bài học này đã xong hoặc chưa mở khóa.');
             return false;
         }
@@ -7082,7 +7907,7 @@ window.PersonalizedRoadmapEngine = {
             if (!window.confirm('Xác nhận bạn đã học xong bài này để mở tiến độ tiếp theo?')) return false;
         }
         const completed = new Set(Array.isArray(user.completedNodes) ? user.completedNodes : []);
-        const isGuestUser = !user.email || !user.id || user.id === 'acc-guest-tested';
+        const isGuestUser = this._isGuestUser(user);
         if (isGuestUser) {
             try {
                 const savedGuest = JSON.parse(localStorage.getItem('cung_dang_completed_nodes_guest') || '[]');
@@ -7090,7 +7915,7 @@ window.PersonalizedRoadmapEngine = {
             } catch (e) {}
         }
         completed.add(nodeId);
-        user.completedNodes = Array.from(completed).filter(id => /^(?:s[1-6]_n[1-7]|t(?:[1-9]|10)_[a-z0-9_]{2,18})$/.test(id)).slice(0, 300);
+        user.completedNodes = Array.from(completed).filter(id => /^(?:s[1-6]_n[1-7]|t\d{1,2}_[a-z0-9_]{2,40})$/.test(id)).slice(0, 300);
         const signedIn = !isGuestUser;
         let synced = !signedIn;
         if (signedIn) {
@@ -7250,7 +8075,7 @@ window.PersonalizedRoadmapEngine = {
         const isThpt = this.getActiveTrack() === 'thpt';
         const dateVal = (document.getElementById('rmGoalDateInput')?.value || '').trim();
         let remaining = 0;
-        let totalLabel = '260 bài TOEIC';
+        let totalLabel = '';
         if (isThpt) {
             const totalThpt = (this.thptStages || []).reduce((s, st) => s + (st.steps ? st.steps.length : 0), 0) || 360;
             const done = (this.calculateThptUnlockState().doneSteps || []).length;
@@ -7258,7 +8083,9 @@ window.PersonalizedRoadmapEngine = {
             totalLabel = `${totalThpt} bước THPT`;
         } else {
             const { nodeStates } = this.calculateNodeStates();
+            const totalToeic = (this.roadmapStages || []).reduce((s, st) => s + (st.nodes ? st.nodes.length : 0), 0);
             remaining = Object.values(nodeStates).filter(s => s && s.status !== 'completed' && s.status !== 'exempted').length;
+            totalLabel = `${totalToeic} bài TOEIC`;
         }
         if (!dateVal || !this.isValidExamDateValue(dateVal)) {
             preview.textContent = `Còn ${remaining} bước chưa hoàn thành (${totalLabel}). Chọn ngày thi để tính nhịp học mỗi ngày.`;
@@ -7289,7 +8116,7 @@ window.PersonalizedRoadmapEngine = {
             if (typeof showToast === 'function') showToast('Ngày thi không hợp lệ.');
             return false;
         }
-        if (window.currentUserAccount && window.currentUserAccount.id !== 'acc-guest-tested') {
+        if (window.currentUserAccount && !this._isGuestUser(window.currentUserAccount)) {
             if (isThpt) {
                 window.currentUserAccount.thptTargetScore = scoreStr;
                 if (dateVal) window.currentUserAccount.thptExamDate = dateVal;
@@ -7308,6 +8135,16 @@ window.PersonalizedRoadmapEngine = {
                 });
             } catch (e) {}
         } else {
+            if (window.currentUserAccount) {
+                if (isThpt) {
+                    window.currentUserAccount.thptTargetScore = scoreStr;
+                    if (dateVal) window.currentUserAccount.thptExamDate = dateVal;
+                } else {
+                    window.currentUserAccount.targetScore = scoreStr;
+                    window.currentUserAccount.examDate = dateVal;
+                }
+                try { localStorage.setItem('cung_dang_session_user', JSON.stringify(window.currentUserAccount)); } catch (e) {}
+            }
             try {
                 const prev = JSON.parse(localStorage.getItem('cung_dang_guest_goal_v1') || '{}') || {};
                 const next = isThpt

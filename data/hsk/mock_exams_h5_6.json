@@ -1,0 +1,316 @@
+{
+  "hsk5": {
+    "label": "HSK 5",
+    "maxScore": 300,
+    "passScore": 180,
+    "durationSec": 900,
+    "questions": [
+      {
+        "id": "m5_l1",
+        "sec": "listening",
+        "title": "Phần 1 · Nghe hiểu (HSK 5)",
+        "audioText": "A: 这份市场调研报告的数据还不够充分，恐怕得补充近三年的对比分析。 B: 明白，我今晚加班把图表和趋势预测都完善一下。",
+        "audioPy": "A: Zhè fèn shìchǎng diàoyán bàogào de shùjù hái búgòu chōngfèn, kǒngpà děi bǔchōng jìn sān nián de duìbǐ fēnxī. B: Míngbai, wǒ jīnwǎn jiābān bǎ túbiǎo hé qūshì yùcè dōu wánshàn yíxià.",
+        "prompt": "Nhân vật B sẽ làm gì vào tối nay?",
+        "options": [
+          "Hoàn thiện biểu đồ và dự báo xu hướng trong báo cáo",
+          "Hủy cuộc họp thị trường",
+          "Đi công tác ba năm"
+        ],
+        "answer": 0,
+        "explain": "B nói: 我今晚加班把图表和趋势预测都完善一下."
+      },
+      {
+        "id": "m5_l2",
+        "sec": "listening",
+        "title": "Phần 1 · Nghe hiểu (HSK 5)",
+        "audioText": "很多人总把失败归咎于运气不好，却忽略了自己在准备阶段投入的精力远远不够。",
+        "audioPy": "Hěn duō rén zǒng bǎ shībài guījiù yú yùnqì bù hǎo, què hūlüè le zìjǐ zài zhǔnbèi jiēduàn tóurù de jīnglì yuǎnyuǎn búgòu.",
+        "prompt": "Đoạn văn phê phán tâm lý nào?",
+        "options": [
+          "Đổ lỗi cho vận may thay vì nhìn lại sự chuẩn bị của bản thân",
+          "Làm việc quá sức không nghỉ ngơi",
+          "Tin tưởng quá mức vào người khác"
+        ],
+        "answer": 0,
+        "explain": "把失败归咎于运气不好，却忽略了准备阶段投入不够 = đổ lỗi vận may mà bỏ qua khâu chuẩn bị."
+      },
+      {
+        "id": "m5_l3",
+        "sec": "listening",
+        "title": "Phần 1 · Nghe hiểu (HSK 5)",
+        "audioText": "A: 听说你们把那栋百年老建筑改造成了一家艺术书店？ B: 是的，既保留了原有的木质结构，又融入了现代阅读空间。",
+        "audioPy": "A: Tīngshuō nǐmen bǎ nà dòng bǎinián lǎo jiànzhù gǎizào chéng le yì jiā yìshù shūdiàn? B: Shì de, jì bǎoliú le yuányǒu de mùzhì jiégòu, yòu róngrù le xiàndài yuèdú kōngjiān.",
+        "prompt": "Tòa nhà cổ trăm năm đã được cải tạo như thế nào?",
+        "options": [
+          "Giữ lại kết cấu gỗ cũ và kết hợp không gian đọc hiện đại",
+          "Phá bỏ toàn bộ để xây siêu thị",
+          "Biến thành bãi đỗ xe ngầm"
+        ],
+        "answer": 0,
+        "explain": "保留原有的木质结构 + 融入现代阅读空间."
+      },
+      {
+        "id": "m5_l4",
+        "sec": "listening",
+        "title": "Phần 1 · Nghe hiểu (HSK 5)",
+        "audioText": "在人工智能迅速普及的时代，独立思考和跨界整合能力反而变得更加稀缺和宝贵。",
+        "audioPy": "Zài réngōng zhìnéng xùnsù pǔjí de shídài, dúlì sīkǎo hé kuàjiè zhěnghé nénglì fǎn'ér biànde gèngjiā xīquē hé bǎoguì.",
+        "prompt": "Trong kỷ nguyên AI, năng lực nào trở nên quý giá hơn?",
+        "options": [
+          "Tư duy độc lập và khả năng tích hợp liên ngành",
+          "Ghi nhớ máy móc danh bạ điện thoại",
+          "Sao chép văn bản nhanh"
+        ],
+        "answer": 0,
+        "explain": "独立思考和跨界整合能力变得更加稀缺和宝贵."
+      },
+      {
+        "id": "m5_r1",
+        "sec": "reading",
+        "title": "Phần 2 · Đọc hiểu (HSK 5)",
+        "context": "面对突发状况，与其慌乱地抱怨，不如先（___）客观信息，再冷静制定应对方案。",
+        "prompt": "Chọn động từ thích hợp nhất điền vào chỗ trống:",
+        "options": [
+          "搜集 (thu thập)",
+          "浪费 (lãng phí)",
+          "拒绝 (từ chối)"
+        ],
+        "answer": 0,
+        "explain": "搜集客观信息 = thu thập thông tin khách quan."
+      },
+      {
+        "id": "m5_r2",
+        "sec": "reading",
+        "title": "Phần 2 · Đọc hiểu (HSK 5)",
+        "context": "真正成熟的沟通，不在于用犀利的语言压倒对方，而在于站在对方的立场上倾听并寻找共识。",
+        "prompt": "Theo đoạn văn, thế nào là giao tiếp trưởng thành?",
+        "options": [
+          "Lắng nghe trên lập trường đối phương và tìm điểm đồng thuận",
+          "Dùng lời lẽ sắc bén để áp đảo người nghe",
+          "Tránh né mọi cuộc trò chuyện"
+        ],
+        "answer": 0,
+        "explain": "站在对方的立场上倾听并寻找共识 = đứng trên lập trường đối phương để lắng nghe và tìm đồng thuận."
+      },
+      {
+        "id": "m5_r3",
+        "sec": "reading",
+        "title": "Phần 2 · Đọc hiểu (HSK 5)",
+        "context": "城市慢行系统的完善，不仅降低了短途出行的碳排放，也让居民的日常锻炼变得（___）。",
+        "prompt": "Chọn cụm từ phù hợp nhất hoàn chỉnh câu:",
+        "options": [
+          "触手可及 (trong tầm tay / dễ tiếp cận)",
+          "微不足道 (không đáng kể)",
+          "半途而废 (bỏ dở giữa chừng)"
+        ],
+        "answer": 0,
+        "explain": "触手可及 = ngay trong tầm tay, rất dễ thực hiện hằng ngày."
+      },
+      {
+        "id": "m5_r4",
+        "sec": "reading",
+        "title": "Phần 2 · Đọc hiểu (HSK 5)",
+        "context": "学习一门外语就像植树，前几年根系默默向下扎得越深，日后枝叶才能舒展得越茂盛。",
+        "prompt": "Hình ảnh ẩn dụ 'rễ cây ăn sâu' trong câu muốn nhấn mạnh điều gì?",
+        "options": [
+          "Nền tảng cơ bản càng vững chắc thì phát triển về sau càng mạnh",
+          "Học ngoại ngữ chỉ cần học thuộc lòng 1 tuần",
+          "Cần tưới nước cho sách vở mỗi ngày"
+        ],
+        "answer": 0,
+        "explain": "Rễ cắm sâu tượng trưng cho nền tảng căn bản vững chắc giúp phát triển bền vững sau này."
+      }
+    ]
+  },
+  "hsk6": {
+    "label": "HSK 6",
+    "maxScore": 300,
+    "passScore": 180,
+    "durationSec": 1020,
+    "questions": [
+      {
+        "id": "m6_l1",
+        "sec": "listening",
+        "title": "Phần 1 · Nghe hiểu (HSK 6)",
+        "audioText": "A: 这项文化遗产修复工程为何进展如此缓慢？ B: 因为工匠们坚持采用传统天然矿物颜料，每道工序都必须严格遵循古法，急不得。",
+        "audioPy": "A: Zhè xiàng wénhuà yíchǎn xiūfù gōngchéng wèihé jìnzhǎn rúcǐ huǎnmàn? B: Yīnwèi gōngjiàngmen jiānchí cǎiyòng chuántǒng tiānrán kuàngwù yánliào, měi dào gōngxù dōu bìxū yángé zūnxún gǔfǎ, jíbudé.",
+        "prompt": "Nguyên nhân khiến công trình tu bổ tiến triển chậm là gì?",
+        "options": [
+          "Nghệ nhân kiên trì dùng màu khoáng tự nhiên và làm đúng quy trình cổ truyền",
+          "Thiếu kinh phí mua vật liệu công nghiệp",
+          "Thời tiết mưa bão quanh năm"
+        ],
+        "answer": 0,
+        "explain": "坚持采用传统天然矿物颜料，严格遵循古法 = kiên trì dùng màu khoáng truyền thống và tuân thủ nghiêm ngặt cổ pháp."
+      },
+      {
+        "id": "m6_l2",
+        "sec": "listening",
+        "title": "Phần 1 · Nghe hiểu (HSK 6)",
+        "audioText": "科学史反复证明，许多颠覆性的理论突破，最初往往源自研究者对看似常识的细节提出质疑。",
+        "audioPy": "Kēxuéshǐ fǎnfù zhèngmíng, xǔduō diānfùxìng de lǐlùn tūpò, zuìchū wǎngwǎng yuánzì yánjiūzhě duì kànsì chángshí de xìjié tíchū zhìyí.",
+        "prompt": "Đoạn nghe rút ra quy luật gì trong lịch sử khoa học?",
+        "options": [
+          "Đột phá lý thuyết thường khởi nguồn từ việc đặt nghi vấn trước những điều tưởng như hiển nhiên",
+          "Khoa học chỉ phát triển nhờ ngẫu nhiên may mắn",
+          "Không bao giờ nên nghi ngờ sách giáo khoa"
+        ],
+        "answer": 0,
+        "explain": "对看似常识的细节提出质疑 = đặt câu hỏi nghi vấn với những chi tiết tưởng như thường thức."
+      },
+      {
+        "id": "m6_l3",
+        "sec": "listening",
+        "title": "Phần 1 · Nghe hiểu (HSK 6)",
+        "audioText": "A: 面对海量碎片化信息，普通读者该如何保持判断力？ B: 最有效的办法是交叉核验权威信源，警惕情绪化的单一叙事。",
+        "audioPy": "A: Miànduì hǎiliàng suìpiànhuà xìnxī, pǔtōng dúzhě gāi rúhé bǎochí pànduànlì? B: Zuì yǒuxiào de bànfǎ shì jiāochā héyàn quánwēi xìnyuán, jǐngtì qíngxùhuà de dānyī xùshì.",
+        "prompt": "B đề xuất cách nào để giữ khả năng phán đoán trước tin tức phân mảnh?",
+        "options": [
+          "Đối chiếu chéo các nguồn tin uy tín và cảnh giác trước cách kể một chiều giàu cảm xúc",
+          "Chỉ đọc tiêu đề ngắn trên mạng xã hội",
+          "Ngừng đọc toàn bộ tin tức"
+        ],
+        "answer": 0,
+        "explain": "交叉核验权威信源，警惕情绪化的单一叙事."
+      },
+      {
+        "id": "m6_l4",
+        "sec": "listening",
+        "title": "Phần 1 · Nghe hiểu (HSK 6)",
+        "audioText": "优秀的制度设计应当兼顾激励与约束，既为创新留出试错空间，又守住底线风险。",
+        "audioPy": "Yōuxiù de zhìdù shèjì yīngdāng jiāngù jīlì yǔ yuēshù, jì wèi chuàngxīn liúchū shìcuò kōngjiān, yòu shǒuzhù dǐxiàn fēngxiǎn.",
+        "prompt": "Một thiết kế thể chế tốt cần cân bằng hai yếu tố nào?",
+        "options": [
+          "Khích lệ đổi mới (cho phép thử sai) và ràng buộc giữ vững giới hạn rủi ro",
+          "Cấm toàn bộ sáng tạo mới",
+          "Loại bỏ mọi quy định kiểm soát"
+        ],
+        "answer": 0,
+        "explain": "兼顾激励与约束 + 留出试错空间 + 守住底线风险."
+      },
+      {
+        "id": "m6_r1",
+        "sec": "reading",
+        "title": "Phần 2 · Đọc hiểu & Ngữ bệnh (HSK 6)",
+        "context": "选出下列没有语病的一项：",
+        "prompt": "Chọn câu tiếng Trung chuẩn ngữ pháp, không mắc lỗi diễn đạt:",
+        "options": [
+          "通过这次跨文化交流，大家加深了对彼此传统的理解。",
+          "通过这次跨文化交流，使大家加深了对彼此传统的理解。",
+          "这次跨文化交流，令大家对彼此传统深刻了理解。"
+        ],
+        "answer": 0,
+        "explain": "Trong câu có '通过…' không dùng đồng thời '使…' khiến câu mất chủ ngữ (lỗi ngữ bệnh kinh điển HSK 6)."
+      },
+      {
+        "id": "m6_r2",
+        "sec": "reading",
+        "title": "Phần 2 · Đọc hiểu (HSK 6)",
+        "context": "在快速城市化进程中，保留老街区的（___）并非怀旧，而是为了维系一座城市独一无二的精神坐标。",
+        "prompt": "Chọn từ chính xác nhất điền vào chỗ trống:",
+        "options": [
+          "肌理 (kết cấu / mạch sống đặc trưng)",
+          "机器 (máy móc)",
+          "纪律 (kỷ luật)"
+        ],
+        "answer": 0,
+        "explain": "老街区的肌理 = kết cấu, diện mạo mạch sống lịch sử của khu phố cổ."
+      },
+      {
+        "id": "m6_r3",
+        "sec": "reading",
+        "title": "Phần 2 · Đọc hiểu (HSK 6)",
+        "context": "古人云“兼听则明，偏信则暗”。在决策过程中，如果只愿听取迎合自己的声音，往往容易陷入盲区。",
+        "prompt": "Câu '兼听则明，偏信则暗' khuyên người ra quyết định điều gì?",
+        "options": [
+          "Lắng nghe đa chiều sẽ sáng suốt, chỉ tin một phía sẽ mù quáng",
+          "Chỉ nên nghe người có chức vụ cao nhất",
+          "Không cần tham khảo ý kiến ai"
+        ],
+        "answer": 0,
+        "explain": "兼听则明，偏信则暗 = nghe nhiều phía thì sáng suốt, thiên lệch nghe một chiều sẽ tối tăm."
+      },
+      {
+        "id": "m6_r4",
+        "sec": "reading",
+        "title": "Phần 2 · Đọc hiểu (HSK 6)",
+        "context": "这项环保技术从实验室走向规模化应用，经历了长达十年的反复验证与工艺迭代，绝非（___）。",
+        "prompt": "Chọn thành ngữ phù hợp nhất với ngữ cảnh 'không phải thành công một sớm một chiều':",
+        "options": [
+          "一蹴而就 (một bước thành công ngay)",
+          "画蛇添足 (vẽ rắn thêm chân)",
+          "掩耳盗铃 (bịt tai trộm chuông)"
+        ],
+        "answer": 0,
+        "explain": "一蹴而就 = đạt được ngay lập tức chỉ sau một bước (thường dùng dạng phủ định 绝非一蹴而就)."
+      }
+    ]
+  },
+  "7_9": {
+    "label": "HSK 7–9",
+    "maxScore": 300,
+    "passScore": 180,
+    "durationSec": 1200,
+    "questions": [
+      {
+        "id": "m79_l1",
+        "sec": "listening",
+        "title": "Phần 1 · Nghe hiểu học thuật (HSK 7–9)",
+        "audioText": "语言不仅是交际工具，更是承载民族集体记忆与思维范式的精神载体。",
+        "audioPy": "Yǔyán bùjǐn shì jiāojì gōngjù, gèng shì chéngzài mínzú jítǐ jìyì yǔ sīwéi fànshì de jīngshén zàitǐ.",
+        "prompt": "Đoạn văn nhấn mạnh vai trò sâu xa nào của ngôn ngữ ngoài chức năng giao tiếp?",
+        "options": [
+          "Lưu giữ ký ức tập thể và hệ hình tư duy của dân tộc",
+          "Chỉ dùng để ghi chép con số thương mại",
+          "Thay thế hoàn toàn âm nhạc"
+        ],
+        "answer": 0,
+        "explain": "承载民族集体记忆与思维范式的精神载体."
+      },
+      {
+        "id": "m79_l2",
+        "sec": "listening",
+        "title": "Phần 1 · Nghe hiểu học thuật (HSK 7–9)",
+        "audioText": "在宏观政策制定中，短期刺激与结构性改革之间的张力往往考验着治理者的战略定力。",
+        "audioPy": "Zài hóngguān zhèngcè zhìdìng zhōng, duǎnqī cìjī yǔ jiégòuxìng gǎigé zhījiān de zhānglì wǎngwǎng kǎoyànzhe zhìlǐzhě de zhànlüè dìnglì.",
+        "prompt": "Điều gì thử thách bản lĩnh chiến lược của nhà hoạch định chính sách?",
+        "options": [
+          "Sự giằng co giữa kích thích ngắn hạn và cải cách cơ cấu dài hạn",
+          "Thiếu nhân viên hành chính",
+          "Thay đổi thời tiết theo mùa"
+        ],
+        "answer": 0,
+        "explain": "短期刺激与结构性改革之间的张力."
+      },
+      {
+        "id": "m79_r1",
+        "sec": "reading",
+        "title": "Phần 2 · Đọc hiểu & Ngữ dụng cao cấp (HSK 7–9)",
+        "context": "学者治学当秉持“板凳要坐十年冷”的定力，切忌（___），追逐一时之热点。",
+        "prompt": "Chọn thành ngữ phù hợp nhất điền vào chỗ trống:",
+        "options": [
+          "急功近利 (nóng vội cầu lợi trước mắt)",
+          "循序渐进 (từng bước tuần tự)",
+          "精益求精 (càng làm càng tinh xảo)"
+        ],
+        "answer": 0,
+        "explain": "Ngữ cảnh khuyên tránh nóng vội chạy theo lợi ích nhất thời -> 急功近利."
+      },
+      {
+        "id": "m79_r2",
+        "sec": "reading",
+        "title": "Phần 2 · Đọc hiểu & Tu từ (HSK 7–9)",
+        "context": "这项研究虽然在理论模型上颇具前瞻性，但样本覆盖面仍显局促，其结论的普适性尚待进一步实证检验。",
+        "prompt": "Thái độ đánh giá của tác giả đối với nghiên cứu này là gì?",
+        "options": [
+          "Ghi nhận tính tiên phong của mô hình nhưng chỉ ra hạn chế về độ phủ mẫu cần kiểm chứng thêm",
+          "Phủ nhận hoàn toàn giá trị lý thuyết",
+          "Khẳng định kết luận đã tuyệt đối đúng với mọi trường hợp"
+        ],
+        "answer": 0,
+        "explain": "虽然…颇具前瞻性，但样本覆盖面仍显局促，尚待检验."
+      }
+    ]
+  }
+}
