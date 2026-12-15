@@ -57,7 +57,10 @@
       ],
       "exam_tip": "Khi nghe đáp án có danh từ chỉ người khác (patient, customer), hãy liếc thật nhanh xem trong ảnh có người đó hay không.",
       "gender": "Male",
-      "audioMode": "speech"
+      "audio_url": "/audio/listening/kokoro/test_12/p1_item01.mp3",
+      "voice_source": "kokoro_82m",
+      "human_recorded": false,
+      "recording_type": "neural_tts"
     },
     {
       "id": "p1_q03_v2",
@@ -109,7 +112,10 @@
       ],
       "exam_tip": "Động từ 'stack', 'shelve', 'arrange' là từ khóa ăn điểm kinh điển trong tranh thư viện và kho hàng.",
       "gender": "Female",
-      "audioMode": "speech"
+      "audio_url": "/audio/listening/kokoro/test_12/p1_item02.mp3",
+      "voice_source": "kokoro_82m",
+      "human_recorded": false,
+      "recording_type": "neural_tts"
     },
     {
       "id": "p1_q04_v2",
@@ -161,7 +167,10 @@
       ],
       "exam_tip": "Hành động lau dọn ('wiping', 'cleaning', 'sweeping') thường xuất hiện trong tranh nhà hàng, khách sạn.",
       "gender": "Male",
-      "audioMode": "speech"
+      "audio_url": "/audio/listening/kokoro/test_12/p1_item03.mp3",
+      "voice_source": "kokoro_82m",
+      "human_recorded": false,
+      "recording_type": "neural_tts"
     },
     {
       "id": "p1_q05_v2",
@@ -213,7 +222,10 @@
       ],
       "exam_tip": "Tranh công trường TOEICrất hay bẫy hành động 'operating heavy machinery' khi thực tế nhân vật chỉ đang xem bản vẽ hoặc đo đạc.",
       "gender": "Female",
-      "audioMode": "speech"
+      "audio_url": "/audio/listening/kokoro/test_12/p1_item04.mp3",
+      "voice_source": "kokoro_82m",
+      "human_recorded": false,
+      "recording_type": "neural_tts"
     },
     {
       "id": "p1_q06_v2",
@@ -265,7 +277,10 @@
       ],
       "exam_tip": "Động từ 'address' trong TOEIC Listening thường mang nghĩa là phát biểu trước một cử tọa ('addressing a gathering/audience').",
       "gender": "Male",
-      "audioMode": "speech"
+      "audio_url": "/audio/listening/kokoro/test_12/p1_item05.mp3",
+      "voice_source": "kokoro_82m",
+      "human_recorded": false,
+      "recording_type": "neural_tts"
     },
     {
       "id": "p1_q07_v2",
@@ -317,7 +332,10 @@
       ],
       "exam_tip": "Chú ý phát âm từ 'aisle' (/aɪl/) có âm 's' câm, rất hay xuất hiện trong tranh kho hàng, siêu thị và máy bay.",
       "gender": "Female",
-      "audioMode": "speech"
+      "audio_url": "/audio/listening/kokoro/test_12/p1_item06.mp3",
+      "voice_source": "kokoro_82m",
+      "human_recorded": false,
+      "recording_type": "neural_tts"
     },
     {
       "id": "b2_dream_p2_0127",
@@ -325,8 +343,7 @@
       "topic": "Hỏi & Đáp (Open TOEIC)",
       "difficulty": "550+",
       "accent": "AU",
-      "audioMode": "speech",
-      "audio_url": "",
+      "audio_url": "/audio/listening/kokoro/test_12/p2_item07.mp3",
       "q": "Don't you usually leave for the airport at four o'clock?",
       "audioScript": "Don't you usually leave for the airport at four o'clock? A. Yes. I usually do. B. In that case, I'll begin working on the master's degree in the fall. C. He's away at a conference until tomorrow.",
       "transcript": "Don't you usually leave for the airport at four o'clock?\n(A) Yes. I usually do.\n(B) In that case, I'll begin working on the master's degree in the fall.\n(C) He's away at a conference until tomorrow.",
@@ -337,7 +354,10 @@
       ],
       "ans": 0,
       "ansLetter": "A",
-      "explanation_vi": "Đáp án đúng: (A) \"Yes. I usually do.\" — [Câu hỏi Yes/No hoặc câu hỏi đuôi]. Loại trừ các phương án lệch trọng tâm câu hỏi."
+      "explanation_vi": "Đáp án đúng: (A) \"Yes. I usually do.\" — [Câu hỏi Yes/No hoặc câu hỏi đuôi]. Loại trừ các phương án lệch trọng tâm câu hỏi.",
+      "voice_source": "kokoro_82m",
+      "human_recorded": false,
+      "recording_type": "neural_tts"
     },
     {
       "id": "b2_dream_p2_0128",
@@ -345,8 +365,7 @@
       "topic": "Hỏi & Đáp (Open TOEIC)",
       "difficulty": "550+",
       "accent": "US",
-      "audioMode": "speech",
-      "audio_url": "",
+      "audio_url": "/audio/listening/kokoro/test_12/p2_item08.mp3",
       "q": "Well, why are you leaving so early?",
       "audioScript": "Well, why are you leaving so early? A. Yes, it has a long history of about 4500 years. B. It's going to snow, so I have to leave half an hour earlier. C. I'm too busy, so I only call them once a week.",
       "transcript": "Well, why are you leaving so early?\n(A) Yes, it has a long history of about 4500 years.\n(B) It's going to snow, so I have to leave half an hour earlier.\n(C) I'm too busy, so I only call them once a week.",
@@ -357,7 +376,10 @@
       ],
       "ans": 1,
       "ansLetter": "B",
-      "explanation_vi": "Đáp án đúng: (B) \"It's going to snow, so I have to leave half an hour earlier.\" — [Câu hỏi Wh- (xác định thông tin)]. Loại trừ các phương án lệch trọng tâm câu hỏi."
+      "explanation_vi": "Đáp án đúng: (B) \"It's going to snow, so I have to leave half an hour earlier.\" — [Câu hỏi Wh- (xác định thông tin)]. Loại trừ các phương án lệch trọng tâm câu hỏi.",
+      "voice_source": "kokoro_82m",
+      "human_recorded": false,
+      "recording_type": "neural_tts"
     },
     {
       "id": "b2_dream_p2_0129",
@@ -365,8 +387,7 @@
       "topic": "Hỏi & Đáp (Open TOEIC)",
       "difficulty": "550+",
       "accent": "UK",
-      "audioMode": "speech",
-      "audio_url": "",
+      "audio_url": "/audio/listening/kokoro/test_12/p2_item09.mp3",
       "q": "Did you say you were driving to town this morning?",
       "audioScript": "Did you say you were driving to town this morning? A. I had to do overtime work in my office. B. I fell off my bike and hurt my leg yesterday. C. Yes. I have to withdraw some money from the bank to pay my bookstore bills.",
       "transcript": "Did you say you were driving to town this morning?\n(A) I had to do overtime work in my office.\n(B) I fell off my bike and hurt my leg yesterday.\n(C) Yes. I have to withdraw some money from the bank to pay my bookstore bills.",
@@ -377,7 +398,10 @@
       ],
       "ans": 2,
       "ansLetter": "C",
-      "explanation_vi": "Đáp án đúng: (C) \"Yes. I have to withdraw some money from the bank to pay my bookstore bills.\" — [Câu hỏi Yes/No hoặc câu hỏi đuôi]. Loại trừ các phương án lệch trọng tâm câu hỏi."
+      "explanation_vi": "Đáp án đúng: (C) \"Yes. I have to withdraw some money from the bank to pay my bookstore bills.\" — [Câu hỏi Yes/No hoặc câu hỏi đuôi]. Loại trừ các phương án lệch trọng tâm câu hỏi.",
+      "voice_source": "kokoro_82m",
+      "human_recorded": false,
+      "recording_type": "neural_tts"
     },
     {
       "id": "b2_dream_p2_0130",
@@ -385,8 +409,7 @@
       "topic": "Hỏi & Đáp (Open TOEIC)",
       "difficulty": "550+",
       "accent": "CA",
-      "audioMode": "speech",
-      "audio_url": "",
+      "audio_url": "/audio/listening/kokoro/test_12/p2_item10.mp3",
       "q": "Can I have a look at that suit, please?",
       "audioScript": "Can I have a look at that suit, please? A. Sure. Here you are. B. In Ludlow Street. Near the traffic lights. C. They quadrupled to 20,000 units a month just for the Japanese market!",
       "transcript": "Can I have a look at that suit, please?\n(A) Sure. Here you are.\n(B) In Ludlow Street. Near the traffic lights.\n(C) They quadrupled to 20,000 units a month just for the Japanese market!",
@@ -397,7 +420,10 @@
       ],
       "ans": 0,
       "ansLetter": "A",
-      "explanation_vi": "Đáp án đúng: (A) \"Sure. Here you are.\" — [Câu hỏi Yes/No hoặc câu hỏi đuôi]. Loại trừ các phương án lệch trọng tâm câu hỏi."
+      "explanation_vi": "Đáp án đúng: (A) \"Sure. Here you are.\" — [Câu hỏi Yes/No hoặc câu hỏi đuôi]. Loại trừ các phương án lệch trọng tâm câu hỏi.",
+      "voice_source": "kokoro_82m",
+      "human_recorded": false,
+      "recording_type": "neural_tts"
     },
     {
       "id": "b2_dream_p2_0131",
@@ -405,8 +431,7 @@
       "topic": "Hỏi & Đáp (Open TOEIC)",
       "difficulty": "550+",
       "accent": "AU",
-      "audioMode": "speech",
-      "audio_url": "",
+      "audio_url": "/audio/listening/kokoro/test_12/p2_item11.mp3",
       "q": "Could I try it on, please?",
       "audioScript": "Could I try it on, please? A. It's right there in the cupboard with your other ties. B. Yes, the fitting room is over there. C. Tomorrow is October 24th, United Nations Day.",
       "transcript": "Could I try it on, please?\n(A) It's right there in the cupboard with your other ties.\n(B) Yes, the fitting room is over there.\n(C) Tomorrow is October 24th, United Nations Day.",
@@ -417,7 +442,10 @@
       ],
       "ans": 1,
       "ansLetter": "B",
-      "explanation_vi": "Đáp án đúng: (B) \"Yes, the fitting room is over there.\" — [Câu hỏi Yes/No hoặc câu hỏi đuôi]. Loại trừ các phương án lệch trọng tâm câu hỏi."
+      "explanation_vi": "Đáp án đúng: (B) \"Yes, the fitting room is over there.\" — [Câu hỏi Yes/No hoặc câu hỏi đuôi]. Loại trừ các phương án lệch trọng tâm câu hỏi.",
+      "voice_source": "kokoro_82m",
+      "human_recorded": false,
+      "recording_type": "neural_tts"
     },
     {
       "id": "b2_dream_p2_0132",
@@ -425,8 +453,7 @@
       "topic": "Hỏi & Đáp (Open TOEIC)",
       "difficulty": "550+",
       "accent": "US",
-      "audioMode": "speech",
-      "audio_url": "",
+      "audio_url": "/audio/listening/kokoro/test_12/p2_item12.mp3",
       "q": "How's your dinner, sir?",
       "audioScript": "How's your dinner, sir? A. Yes, it's open till six. I'm sure. B. That's the date in 1945 when the United Nations began. C. It's just fine.",
       "transcript": "How's your dinner, sir?\n(A) Yes, it's open till six. I'm sure.\n(B) That's the date in 1945 when the United Nations began.\n(C) It's just fine.",
@@ -437,7 +464,10 @@
       ],
       "ans": 2,
       "ansLetter": "C",
-      "explanation_vi": "Đáp án đúng: (C) \"It's just fine.\" — [Câu hỏi Wh- (xác định thông tin)]. Loại trừ các phương án lệch trọng tâm câu hỏi."
+      "explanation_vi": "Đáp án đúng: (C) \"It's just fine.\" — [Câu hỏi Wh- (xác định thông tin)]. Loại trừ các phương án lệch trọng tâm câu hỏi.",
+      "voice_source": "kokoro_82m",
+      "human_recorded": false,
+      "recording_type": "neural_tts"
     },
     {
       "id": "b2_dream_p2_0133",
@@ -445,8 +475,7 @@
       "topic": "Hỏi & Đáp (Open TOEIC)",
       "difficulty": "550+",
       "accent": "UK",
-      "audioMode": "speech",
-      "audio_url": "",
+      "audio_url": "/audio/listening/kokoro/test_12/p2_item13.mp3",
       "q": "Can I bring you any thing?",
       "audioScript": "Can I bring you any thing? A. No, thanks. Everything's fine. B. It will say on the machine. C. Yeah. We saw Police Partners II last Saturday.",
       "transcript": "Can I bring you any thing?\n(A) No, thanks. Everything's fine.\n(B) It will say on the machine.\n(C) Yeah. We saw Police Partners II last Saturday.",
@@ -457,7 +486,10 @@
       ],
       "ans": 0,
       "ansLetter": "A",
-      "explanation_vi": "Đáp án đúng: (A) \"No, thanks. Everything's fine.\" — [Câu hỏi Yes/No hoặc câu hỏi đuôi]. Loại trừ các phương án lệch trọng tâm câu hỏi."
+      "explanation_vi": "Đáp án đúng: (A) \"No, thanks. Everything's fine.\" — [Câu hỏi Yes/No hoặc câu hỏi đuôi]. Loại trừ các phương án lệch trọng tâm câu hỏi.",
+      "voice_source": "kokoro_82m",
+      "human_recorded": false,
+      "recording_type": "neural_tts"
     },
     {
       "id": "b2_dream_p2_0134",
@@ -465,8 +497,7 @@
       "topic": "Hỏi & Đáp (Open TOEIC)",
       "difficulty": "550+",
       "accent": "CA",
-      "audioMode": "speech",
-      "audio_url": "",
+      "audio_url": "/audio/listening/kokoro/test_12/p2_item14.mp3",
       "q": "Haven't I told you to finish this project before 5 o'clock?",
       "audioScript": "Haven't I told you to finish this project before 5 o'clock? A. Alice. She said you were going to take them back to the library. B. Yes, you have, but there is really too much to do. C. For almost three years, ever since I got my degree.",
       "transcript": "Haven't I told you to finish this project before 5 o'clock?\n(A) Alice. She said you were going to take them back to the library.\n(B) Yes, you have, but there is really too much to do.\n(C) For almost three years, ever since I got my degree.",
@@ -477,7 +508,10 @@
       ],
       "ans": 1,
       "ansLetter": "B",
-      "explanation_vi": "Đáp án đúng: (B) \"Yes, you have, but there is really too much to do.\" — [Câu hỏi Yes/No hoặc câu hỏi đuôi]. Loại trừ các phương án lệch trọng tâm câu hỏi."
+      "explanation_vi": "Đáp án đúng: (B) \"Yes, you have, but there is really too much to do.\" — [Câu hỏi Yes/No hoặc câu hỏi đuôi]. Loại trừ các phương án lệch trọng tâm câu hỏi.",
+      "voice_source": "kokoro_82m",
+      "human_recorded": false,
+      "recording_type": "neural_tts"
     },
     {
       "id": "b2_dream_p2_0135",
@@ -485,8 +519,7 @@
       "topic": "Hỏi & Đáp (Open TOEIC)",
       "difficulty": "550+",
       "accent": "AU",
-      "audioMode": "speech",
-      "audio_url": "",
+      "audio_url": "/audio/listening/kokoro/test_12/p2_item15.mp3",
       "q": "Can I keep this book over the weekend?",
       "audioScript": "Can I keep this book over the weekend? A. Certainly not. I'm a machine operator working in the assembly workshop. B. It's supposed to clear up this week. C. You must return it before Friday.",
       "transcript": "Can I keep this book over the weekend?\n(A) Certainly not. I'm a machine operator working in the assembly workshop.\n(B) It's supposed to clear up this week.\n(C) You must return it before Friday.",
@@ -497,7 +530,10 @@
       ],
       "ans": 2,
       "ansLetter": "C",
-      "explanation_vi": "Đáp án đúng: (C) \"You must return it before Friday.\" — [Câu hỏi Yes/No hoặc câu hỏi đuôi]. Loại trừ các phương án lệch trọng tâm câu hỏi."
+      "explanation_vi": "Đáp án đúng: (C) \"You must return it before Friday.\" — [Câu hỏi Yes/No hoặc câu hỏi đuôi]. Loại trừ các phương án lệch trọng tâm câu hỏi.",
+      "voice_source": "kokoro_82m",
+      "human_recorded": false,
+      "recording_type": "neural_tts"
     },
     {
       "id": "b2_dream_p2_0136",
@@ -505,8 +541,7 @@
       "topic": "Hỏi & Đáp (Open TOEIC)",
       "difficulty": "550+",
       "accent": "US",
-      "audioMode": "speech",
-      "audio_url": "",
+      "audio_url": "/audio/listening/kokoro/test_12/p2_item16.mp3",
       "q": "Where is it located?",
       "audioScript": "Where is it located? A. It's on Montreal Road. B. Yes, I have to write an article on a poem we read in class. C. Well...it starts at six thirty, and will lasts three hours.",
       "transcript": "Where is it located?\n(A) It's on Montreal Road.\n(B) Yes, I have to write an article on a poem we read in class.\n(C) Well...it starts at six thirty, and will lasts three hours.",
@@ -517,7 +552,10 @@
       ],
       "ans": 0,
       "ansLetter": "A",
-      "explanation_vi": "Đáp án đúng: (A) \"It's on Montreal Road.\" — [Câu hỏi Where (hỏi địa điểm)]. Loại trừ các phương án lệch trọng tâm câu hỏi."
+      "explanation_vi": "Đáp án đúng: (A) \"It's on Montreal Road.\" — [Câu hỏi Where (hỏi địa điểm)]. Loại trừ các phương án lệch trọng tâm câu hỏi.",
+      "voice_source": "kokoro_82m",
+      "human_recorded": false,
+      "recording_type": "neural_tts"
     },
     {
       "id": "b2_dream_p2_0137",
@@ -525,8 +563,7 @@
       "topic": "Hỏi & Đáp (Open TOEIC)",
       "difficulty": "550+",
       "accent": "UK",
-      "audioMode": "speech",
-      "audio_url": "",
+      "audio_url": "/audio/listening/kokoro/test_12/p2_item17.mp3",
       "q": "How much is the rent?",
       "audioScript": "How much is the rent? A. No, we don't. If you make a mess, you clean up yourself. B. It's five hundred dollars per month, including utilities. C. It's a furnished two-bedroom flat in a three-story building on campus.",
       "transcript": "How much is the rent?\n(A) No, we don't. If you make a mess, you clean up yourself.\n(B) It's five hundred dollars per month, including utilities.\n(C) It's a furnished two-bedroom flat in a three-story building on campus.",
@@ -537,7 +574,10 @@
       ],
       "ans": 1,
       "ansLetter": "B",
-      "explanation_vi": "Đáp án đúng: (B) \"It's five hundred dollars per month, including utilities.\" — [Câu hỏi How much/many (hỏi số lượng/giá)]. Loại trừ các phương án lệch trọng tâm câu hỏi."
+      "explanation_vi": "Đáp án đúng: (B) \"It's five hundred dollars per month, including utilities.\" — [Câu hỏi How much/many (hỏi số lượng/giá)]. Loại trừ các phương án lệch trọng tâm câu hỏi.",
+      "voice_source": "kokoro_82m",
+      "human_recorded": false,
+      "recording_type": "neural_tts"
     },
     {
       "id": "b2_dream_p2_0138",
@@ -545,8 +585,7 @@
       "topic": "Hỏi & Đáp (Open TOEIC)",
       "difficulty": "550+",
       "accent": "CA",
-      "audioMode": "speech",
-      "audio_url": "",
+      "audio_url": "/audio/listening/kokoro/test_12/p2_item18.mp3",
       "q": "You mean gas, electricity and heat?",
       "audioScript": "You mean gas, electricity and heat? A. No, unfortunately. My phone's still out of order. B. I did. But he said he had something important to do tonight. C. Yes, that's right.",
       "transcript": "You mean gas, electricity and heat?\n(A) No, unfortunately. My phone's still out of order.\n(B) I did. But he said he had something important to do tonight.\n(C) Yes, that's right.",
@@ -557,7 +596,10 @@
       ],
       "ans": 2,
       "ansLetter": "C",
-      "explanation_vi": "Đáp án đúng: (C) \"Yes, that's right.\" — [Câu hỏi Wh- (xác định thông tin)]. Loại trừ các phương án lệch trọng tâm câu hỏi."
+      "explanation_vi": "Đáp án đúng: (C) \"Yes, that's right.\" — [Câu hỏi Wh- (xác định thông tin)]. Loại trừ các phương án lệch trọng tâm câu hỏi.",
+      "voice_source": "kokoro_82m",
+      "human_recorded": false,
+      "recording_type": "neural_tts"
     },
     {
       "id": "b2_dream_p2_0139",
@@ -565,8 +607,7 @@
       "topic": "Hỏi & Đáp (Open TOEIC)",
       "difficulty": "550+",
       "accent": "AU",
-      "audioMode": "speech",
-      "audio_url": "",
+      "audio_url": "/audio/listening/kokoro/test_12/p2_item19.mp3",
       "q": "Yes, how about one o'clock this afternoon?",
       "audioScript": "Yes, how about one o'clock this afternoon? A. One o'clock sounds fine. See you then. B. Yes, Madam. It should be arriving in about ten minutes. C. Girl: Down at the Campus Plaza Movie Theater.",
       "transcript": "Yes, how about one o'clock this afternoon?\n(A) One o'clock sounds fine. See you then.\n(B) Yes, Madam. It should be arriving in about ten minutes.\n(C) Girl: Down at the Campus Plaza Movie Theater.",
@@ -577,7 +618,10 @@
       ],
       "ans": 0,
       "ansLetter": "A",
-      "explanation_vi": "Đáp án đúng: (A) \"One o'clock sounds fine. See you then.\" — [Câu hỏi Wh- (xác định thông tin)]. Loại trừ các phương án lệch trọng tâm câu hỏi."
+      "explanation_vi": "Đáp án đúng: (A) \"One o'clock sounds fine. See you then.\" — [Câu hỏi Wh- (xác định thông tin)]. Loại trừ các phương án lệch trọng tâm câu hỏi.",
+      "voice_source": "kokoro_82m",
+      "human_recorded": false,
+      "recording_type": "neural_tts"
     },
     {
       "id": "b2_dream_p2_0140",
@@ -585,8 +629,7 @@
       "topic": "Hỏi & Đáp (Open TOEIC)",
       "difficulty": "550+",
       "accent": "US",
-      "audioMode": "speech",
-      "audio_url": "",
+      "audio_url": "/audio/listening/kokoro/test_12/p2_item20.mp3",
       "q": "Did you know the news about the bank robbers?",
       "audioScript": "Did you know the news about the bank robbers? A. She was here. Hm... Try then next room. B. Yes, but I don't know whether they have been caught or not. C. It's no trouble at all. It only takes about 15 minutes.",
       "transcript": "Did you know the news about the bank robbers?\n(A) She was here. Hm... Try then next room.\n(B) Yes, but I don't know whether they have been caught or not.\n(C) It's no trouble at all. It only takes about 15 minutes.",
@@ -597,7 +640,10 @@
       ],
       "ans": 1,
       "ansLetter": "B",
-      "explanation_vi": "Đáp án đúng: (B) \"Yes, but I don't know whether they have been caught or not.\" — [Câu hỏi Yes/No hoặc câu hỏi đuôi]. Loại trừ các phương án lệch trọng tâm câu hỏi."
+      "explanation_vi": "Đáp án đúng: (B) \"Yes, but I don't know whether they have been caught or not.\" — [Câu hỏi Yes/No hoặc câu hỏi đuôi]. Loại trừ các phương án lệch trọng tâm câu hỏi.",
+      "voice_source": "kokoro_82m",
+      "human_recorded": false,
+      "recording_type": "neural_tts"
     },
     {
       "id": "b2_dream_p2_0141",
@@ -605,8 +651,7 @@
       "topic": "Hỏi & Đáp (Open TOEIC)",
       "difficulty": "550+",
       "accent": "UK",
-      "audioMode": "speech",
-      "audio_url": "",
+      "audio_url": "/audio/listening/kokoro/test_12/p2_item21.mp3",
       "q": "Sir, did you see the \"NO PARKING\" sign?",
       "audioScript": "Sir, did you see the \"NO PARKING\" sign? A. No, I can't. But I'm sure I can learn it quickly. B. Oh, our car broke down on the way, and we didn't get there. C. I won't be here long. My wife will finish the movie in five minutes.",
       "transcript": "Sir, did you see the \"NO PARKING\" sign?\n(A) No, I can't. But I'm sure I can learn it quickly.\n(B) Oh, our car broke down on the way, and we didn't get there.\n(C) I won't be here long. My wife will finish the movie in five minutes.",
@@ -617,7 +662,10 @@
       ],
       "ans": 2,
       "ansLetter": "C",
-      "explanation_vi": "Đáp án đúng: (C) \"I won't be here long. My wife will finish the movie in five minutes.\" — [Câu hỏi Wh- (xác định thông tin)]. Loại trừ các phương án lệch trọng tâm câu hỏi."
+      "explanation_vi": "Đáp án đúng: (C) \"I won't be here long. My wife will finish the movie in five minutes.\" — [Câu hỏi Wh- (xác định thông tin)]. Loại trừ các phương án lệch trọng tâm câu hỏi.",
+      "voice_source": "kokoro_82m",
+      "human_recorded": false,
+      "recording_type": "neural_tts"
     },
     {
       "id": "b2_dream_p2_0142",
@@ -625,8 +673,7 @@
       "topic": "Hỏi & Đáp (Open TOEIC)",
       "difficulty": "550+",
       "accent": "CA",
-      "audioMode": "speech",
-      "audio_url": "",
+      "audio_url": "/audio/listening/kokoro/test_12/p2_item22.mp3",
       "q": "How can I help you?",
       "audioScript": "How can I help you? A. I'd like to return this sweater. I bought it a week ago. B. Yes, she often goes for weeks at a time. C. Oh, I've still got a few months in Britain.",
       "transcript": "How can I help you?\n(A) I'd like to return this sweater. I bought it a week ago.\n(B) Yes, she often goes for weeks at a time.\n(C) Oh, I've still got a few months in Britain.",
@@ -637,7 +684,10 @@
       ],
       "ans": 0,
       "ansLetter": "A",
-      "explanation_vi": "Đáp án đúng: (A) \"I'd like to return this sweater. I bought it a week ago.\" — [Câu hỏi Wh- (xác định thông tin)]. Loại trừ các phương án lệch trọng tâm câu hỏi."
+      "explanation_vi": "Đáp án đúng: (A) \"I'd like to return this sweater. I bought it a week ago.\" — [Câu hỏi Wh- (xác định thông tin)]. Loại trừ các phương án lệch trọng tâm câu hỏi.",
+      "voice_source": "kokoro_82m",
+      "human_recorded": false,
+      "recording_type": "neural_tts"
     },
     {
       "id": "b2_dream_p2_0143",
@@ -645,8 +695,7 @@
       "topic": "Hỏi & Đáp (Open TOEIC)",
       "difficulty": "550+",
       "accent": "AU",
-      "audioMode": "speech",
-      "audio_url": "",
+      "audio_url": "/audio/listening/kokoro/test_12/p2_item23.mp3",
       "q": "Right you are! Can you give me some tips as to how to keep fit?",
       "audioScript": "Right you are! Can you give me some tips as to how to keep fit? A. No, he found his way home at last. B. To my mind, the best way to keep fit is to go in for sports. C. Ron: Ah, nothing. I'm just looking up some information on the Internet.",
       "transcript": "Right you are! Can you give me some tips as to how to keep fit?\n(A) No, he found his way home at last.\n(B) To my mind, the best way to keep fit is to go in for sports.\n(C) Ron: Ah, nothing. I'm just looking up some information on the Internet.",
@@ -657,7 +706,10 @@
       ],
       "ans": 1,
       "ansLetter": "B",
-      "explanation_vi": "Đáp án đúng: (B) \"To my mind, the best way to keep fit is to go in for sports.\" — [Câu hỏi Wh- (xác định thông tin)]. Loại trừ các phương án lệch trọng tâm câu hỏi."
+      "explanation_vi": "Đáp án đúng: (B) \"To my mind, the best way to keep fit is to go in for sports.\" — [Câu hỏi Wh- (xác định thông tin)]. Loại trừ các phương án lệch trọng tâm câu hỏi.",
+      "voice_source": "kokoro_82m",
+      "human_recorded": false,
+      "recording_type": "neural_tts"
     },
     {
       "id": "b2_dream_p2_0144",
@@ -665,8 +717,7 @@
       "topic": "Hỏi & Đáp (Open TOEIC)",
       "difficulty": "550+",
       "accent": "US",
-      "audioMode": "speech",
-      "audio_url": "",
+      "audio_url": "/audio/listening/kokoro/test_12/p2_item24.mp3",
       "q": "What kind of sports do you participate in?",
       "audioScript": "What kind of sports do you participate in? A. Yes, this is the third time that I've been in Yantai. B. Daughter: It's only for six months. C. I go swimming once a week. I do this even in cold winter.",
       "transcript": "What kind of sports do you participate in?\n(A) Yes, this is the third time that I've been in Yantai.\n(B) Daughter: It's only for six months.\n(C) I go swimming once a week. I do this even in cold winter.",
@@ -677,7 +728,10 @@
       ],
       "ans": 2,
       "ansLetter": "C",
-      "explanation_vi": "Đáp án đúng: (C) \"I go swimming once a week. I do this even in cold winter.\" — [Câu hỏi Wh- (xác định thông tin)]. Loại trừ các phương án lệch trọng tâm câu hỏi."
+      "explanation_vi": "Đáp án đúng: (C) \"I go swimming once a week. I do this even in cold winter.\" — [Câu hỏi Wh- (xác định thông tin)]. Loại trừ các phương án lệch trọng tâm câu hỏi.",
+      "voice_source": "kokoro_82m",
+      "human_recorded": false,
+      "recording_type": "neural_tts"
     },
     {
       "id": "b2_dream_p2_0145",
@@ -685,8 +739,7 @@
       "topic": "Hỏi & Đáp (Open TOEIC)",
       "difficulty": "550+",
       "accent": "UK",
-      "audioMode": "speech",
-      "audio_url": "",
+      "audio_url": "/audio/listening/kokoro/test_12/p2_item25.mp3",
       "q": "Susan, who joined your birthday party last week?",
       "audioScript": "Susan, who joined your birthday party last week? A. Oh, all my friends except you, Martin. B. No, I haven't seen him since the day before yesterday. C. Cut it short in the back, and part it in the middle.",
       "transcript": "Susan, who joined your birthday party last week?\n(A) Oh, all my friends except you, Martin.\n(B) No, I haven't seen him since the day before yesterday.\n(C) Cut it short in the back, and part it in the middle.",
@@ -697,7 +750,10 @@
       ],
       "ans": 0,
       "ansLetter": "A",
-      "explanation_vi": "Đáp án đúng: (A) \"Oh, all my friends except you, Martin.\" — [Câu hỏi Wh- (xác định thông tin)]. Loại trừ các phương án lệch trọng tâm câu hỏi."
+      "explanation_vi": "Đáp án đúng: (A) \"Oh, all my friends except you, Martin.\" — [Câu hỏi Wh- (xác định thông tin)]. Loại trừ các phương án lệch trọng tâm câu hỏi.",
+      "voice_source": "kokoro_82m",
+      "human_recorded": false,
+      "recording_type": "neural_tts"
     },
     {
       "id": "b2_dream_p2_0146",
@@ -705,8 +761,7 @@
       "topic": "Hỏi & Đáp (Open TOEIC)",
       "difficulty": "550+",
       "accent": "CA",
-      "audioMode": "speech",
-      "audio_url": "",
+      "audio_url": "/audio/listening/kokoro/test_12/p2_item26.mp3",
       "q": "What's the matter, Alice?",
       "audioScript": "What's the matter, Alice? A. Yes, I have some bread, and a cup of tea. Sometimes I have an egg or two. B. Sorry, Mr. Harrison. I missed my train. C. That will be two dollars for the first three minutes.",
       "transcript": "What's the matter, Alice?\n(A) Yes, I have some bread, and a cup of tea. Sometimes I have an egg or two.\n(B) Sorry, Mr. Harrison. I missed my train.\n(C) That will be two dollars for the first three minutes.",
@@ -717,7 +772,10 @@
       ],
       "ans": 1,
       "ansLetter": "B",
-      "explanation_vi": "Đáp án đúng: (B) \"Sorry, Mr. Harrison. I missed my train.\" — [Câu hỏi Wh- (xác định thông tin)]. Loại trừ các phương án lệch trọng tâm câu hỏi."
+      "explanation_vi": "Đáp án đúng: (B) \"Sorry, Mr. Harrison. I missed my train.\" — [Câu hỏi Wh- (xác định thông tin)]. Loại trừ các phương án lệch trọng tâm câu hỏi.",
+      "voice_source": "kokoro_82m",
+      "human_recorded": false,
+      "recording_type": "neural_tts"
     },
     {
       "id": "b2_dream_p2_0147",
@@ -725,8 +783,7 @@
       "topic": "Hỏi & Đáp (Open TOEIC)",
       "difficulty": "550+",
       "accent": "AU",
-      "audioMode": "speech",
-      "audio_url": "",
+      "audio_url": "/audio/listening/kokoro/test_12/p2_item27.mp3",
       "q": "Why did you miss the train?",
       "audioScript": "Why did you miss the train? A. Yes, before you leave, I want my nurse to give you an injection. B. There's a good art film at the Green House Cinema. C. Because I left home a little late.",
       "transcript": "Why did you miss the train?\n(A) Yes, before you leave, I want my nurse to give you an injection.\n(B) There's a good art film at the Green House Cinema.\n(C) Because I left home a little late.",
@@ -737,7 +794,10 @@
       ],
       "ans": 2,
       "ansLetter": "C",
-      "explanation_vi": "Đáp án đúng: (C) \"Because I left home a little late.\" — [Câu hỏi Why (hỏi lý do)]. Loại trừ các phương án lệch trọng tâm câu hỏi."
+      "explanation_vi": "Đáp án đúng: (C) \"Because I left home a little late.\" — [Câu hỏi Why (hỏi lý do)]. Loại trừ các phương án lệch trọng tâm câu hỏi.",
+      "voice_source": "kokoro_82m",
+      "human_recorded": false,
+      "recording_type": "neural_tts"
     },
     {
       "id": "b2_dream_p2_0148",
@@ -745,8 +805,7 @@
       "topic": "Hỏi & Đáp (Open TOEIC)",
       "difficulty": "550+",
       "accent": "US",
-      "audioMode": "speech",
-      "audio_url": "",
+      "audio_url": "/audio/listening/kokoro/test_12/p2_item28.mp3",
       "q": "Did you get up late or something?",
       "audioScript": "Did you get up late or something? A. No. My aunt called me at the last minute. B. No, I'm going to wait another twenty minutes. C. I have been here for about 8 years. I came here when I was twenty-one.",
       "transcript": "Did you get up late or something?\n(A) No. My aunt called me at the last minute.\n(B) No, I'm going to wait another twenty minutes.\n(C) I have been here for about 8 years. I came here when I was twenty-one.",
@@ -757,7 +816,10 @@
       ],
       "ans": 0,
       "ansLetter": "A",
-      "explanation_vi": "Đáp án đúng: (A) \"No. My aunt called me at the last minute.\" — [Câu hỏi lựa chọn (A or B)]. Loại trừ các phương án lệch trọng tâm câu hỏi."
+      "explanation_vi": "Đáp án đúng: (A) \"No. My aunt called me at the last minute.\" — [Câu hỏi lựa chọn (A or B)]. Loại trừ các phương án lệch trọng tâm câu hỏi.",
+      "voice_source": "kokoro_82m",
+      "human_recorded": false,
+      "recording_type": "neural_tts"
     },
     {
       "id": "b2_dream_p2_0149",
@@ -765,8 +827,7 @@
       "topic": "Hỏi & Đáp (Open TOEIC)",
       "difficulty": "550+",
       "accent": "UK",
-      "audioMode": "speech",
-      "audio_url": "",
+      "audio_url": "/audio/listening/kokoro/test_12/p2_item29.mp3",
       "q": "How about the pink one?",
       "audioScript": "How about the pink one? A. Yes, it's Number 45 Station Road. B. Yes, that's nice. I'll take it. C. Certainly. Tickets at the door are usually sold at a higher price.",
       "transcript": "How about the pink one?\n(A) Yes, it's Number 45 Station Road.\n(B) Yes, that's nice. I'll take it.\n(C) Certainly. Tickets at the door are usually sold at a higher price.",
@@ -777,7 +838,10 @@
       ],
       "ans": 1,
       "ansLetter": "B",
-      "explanation_vi": "Đáp án đúng: (B) \"Yes, that's nice. I'll take it.\" — [Câu hỏi Wh- (xác định thông tin)]. Loại trừ các phương án lệch trọng tâm câu hỏi."
+      "explanation_vi": "Đáp án đúng: (B) \"Yes, that's nice. I'll take it.\" — [Câu hỏi Wh- (xác định thông tin)]. Loại trừ các phương án lệch trọng tâm câu hỏi.",
+      "voice_source": "kokoro_82m",
+      "human_recorded": false,
+      "recording_type": "neural_tts"
     },
     {
       "id": "b2_dream_p2_0150",
@@ -785,8 +849,7 @@
       "topic": "Hỏi & Đáp (Open TOEIC)",
       "difficulty": "550+",
       "accent": "CA",
-      "audioMode": "speech",
-      "audio_url": "",
+      "audio_url": "/audio/listening/kokoro/test_12/p2_item30.mp3",
       "q": "Are you staying at a hotel?",
       "audioScript": "Are you staying at a hotel? A. Look, they are right over there, on the coffee table. B. It's about 15 minutes bus ride. C. Yes, at the Star Hotel, next door to this building.",
       "transcript": "Are you staying at a hotel?\n(A) Look, they are right over there, on the coffee table.\n(B) It's about 15 minutes bus ride.\n(C) Yes, at the Star Hotel, next door to this building.",
@@ -797,7 +860,10 @@
       ],
       "ans": 2,
       "ansLetter": "C",
-      "explanation_vi": "Đáp án đúng: (C) \"Yes, at the Star Hotel, next door to this building.\" — [Câu hỏi Yes/No hoặc câu hỏi đuôi]. Loại trừ các phương án lệch trọng tâm câu hỏi."
+      "explanation_vi": "Đáp án đúng: (C) \"Yes, at the Star Hotel, next door to this building.\" — [Câu hỏi Yes/No hoặc câu hỏi đuôi]. Loại trừ các phương án lệch trọng tâm câu hỏi.",
+      "voice_source": "kokoro_82m",
+      "human_recorded": false,
+      "recording_type": "neural_tts"
     },
     {
       "id": "b2_dream_p2_0151",
@@ -805,8 +871,7 @@
       "topic": "Hỏi & Đáp (Open TOEIC)",
       "difficulty": "550+",
       "accent": "AU",
-      "audioMode": "speech",
-      "audio_url": "",
+      "audio_url": "/audio/listening/kokoro/test_12/p2_item31.mp3",
       "q": "Did you listen to the weather report this morning?",
       "audioScript": "Did you listen to the weather report this morning? A. Yes, I did. It will be cloudy in the afternoon. I hope that it won't rain. B. It was lying under a big tree between the park and the apartment building. C. Paul: Yeah. I have to get up early tomorrow...",
       "transcript": "Did you listen to the weather report this morning?\n(A) Yes, I did. It will be cloudy in the afternoon. I hope that it won't rain.\n(B) It was lying under a big tree between the park and the apartment building.\n(C) Paul: Yeah. I have to get up early tomorrow...",
@@ -817,7 +882,10 @@
       ],
       "ans": 0,
       "ansLetter": "A",
-      "explanation_vi": "Đáp án đúng: (A) \"Yes, I did. It will be cloudy in the afternoon. I hope that it won't rain.\" — [Câu hỏi Yes/No hoặc câu hỏi đuôi]. Loại trừ các phương án lệch trọng tâm câu hỏi."
+      "explanation_vi": "Đáp án đúng: (A) \"Yes, I did. It will be cloudy in the afternoon. I hope that it won't rain.\" — [Câu hỏi Yes/No hoặc câu hỏi đuôi]. Loại trừ các phương án lệch trọng tâm câu hỏi.",
+      "voice_source": "kokoro_82m",
+      "human_recorded": false,
+      "recording_type": "neural_tts"
     },
     {
       "setId": "a2_dream_p3_079",
@@ -826,8 +894,7 @@
       "topic": "Open TOEIC Part 3 · Hội thoại #79",
       "accent": "US",
       "secondaryAccent": "UK",
-      "audioMode": "speech",
-      "audio_url": "",
+      "audio_url": "/audio/listening/kokoro/test_12/p3_item32.mp3",
       "audioScript": "M: I'm sorry I haven't, Mrs. Smith. I've already finished the exercises, but I can't find my exercise book anywhere now.\nW: Really? I don't understand why you are always forgetting to hand in your exercise book. You are lying.\nM: Mrs. Smith, I'm not lying this time.\nW: I'm really angry with you. If you don't tell me the truth, I'll have to call your parents after class.\nM: I'm sorry my parents have gone to Beijing. They'll be back in half a month.\nW: I don't believe you. It was yesterday that I saw your parents in the supermarket. You're very clever, but you never spend your time doing your math exercises. Sit down, please. Let's get down to business.",
       "transcript": "M: I'm sorry I haven't, Mrs. Smith. I've already finished the exercises, but I can't find my exercise book anywhere now.\nW: Really? I don't understand why you are always forgetting to hand in your exercise book. You are lying.\nM: Mrs. Smith, I'm not lying this time.\nW: I'm really angry with you. If you don't tell me the truth, I'll have to call your parents after class.\nM: I'm sorry my parents have gone to Beijing. They'll be back in half a month.\nW: I don't believe you. It was yesterday that I saw your parents in the supermarket. You're very clever, but you never spend your time doing your math exercises. Sit down, please. Let's get down to business.",
       "dialogue": "M: I'm sorry I haven't, Mrs. Smith. I've already finished the exercises, but I can't find my exercise book anywhere now.\nW: Really? I don't understand why you are always forgetting to hand in your exercise book. You are lying.\nM: Mrs. Smith, I'm not lying this time.\nW: I'm really angry with you. If you don't tell me the truth, I'll have to call your parents after class.\nM: I'm sorry my parents have gone to Beijing. They'll be back in half a month.\nW: I don't believe you. It was yesterday that I saw your parents in the supermarket. You're very clever, but you never spend your time doing your math exercises. Sit down, please. Let's get down to business.",
@@ -871,7 +938,10 @@
           "explanation_vi": "Đáp án đúng: (B) He is not honest. — Thông tin nêu trực tiếp trong hội thoại.",
           "audio_url": ""
         }
-      ]
+      ],
+      "voice_source": "kokoro_82m",
+      "human_recorded": false,
+      "recording_type": "neural_tts"
     },
     {
       "setId": "a2_dream_p3_080",
@@ -880,8 +950,7 @@
       "topic": "Open TOEIC Part 3 · Hội thoại #80",
       "accent": "US",
       "secondaryAccent": "UK",
-      "audioMode": "speech",
-      "audio_url": "",
+      "audio_url": "/audio/listening/kokoro/test_12/p3_item33.mp3",
       "audioScript": "W: What part of the paper are you reading?\nM: The travel section.\nW: Are you thinking about our vacation already?\nM: Yes, it's not so far away. I've been looking at these advertisements.\nW: Why don't we go to the same place we went last year?\nM: I won't stay at that hotel again. I have a better idea for this year. Look at this advertisement. This looks like a wonderful vacation to me.\nW: \"Three weeks.\" \"Ten exciting ports.\" \"Use the ship as a hotel.\" How much does it cost?\nM: The price isn't given.\nW: It must be expensive if they don't give the price in the paper. And besides, I'd rather stay in one place.\nM: I don't want to sit on the same beach and eat the same food and look at the same walls every day for three or four weeks.",
       "transcript": "W: What part of the paper are you reading?\nM: The travel section.\nW: Are you thinking about our vacation already?\nM: Yes, it's not so far away. I've been looking at these advertisements.\nW: Why don't we go to the same place we went last year?\nM: I won't stay at that hotel again. I have a better idea for this year. Look at this advertisement. This looks like a wonderful vacation to me.\nW: \"Three weeks.\" \"Ten exciting ports.\" \"Use the ship as a hotel.\" How much does it cost?\nM: The price isn't given.\nW: It must be expensive if they don't give the price in the paper. And besides, I'd rather stay in one place.\nM: I don't want to sit on the same beach and eat the same food and look at the same walls every day for three or four weeks.",
       "dialogue": "W: What part of the paper are you reading?\nM: The travel section.\nW: Are you thinking about our vacation already?\nM: Yes, it's not so far away. I've been looking at these advertisements.\nW: Why don't we go to the same place we went last year?\nM: I won't stay at that hotel again. I have a better idea for this year. Look at this advertisement. This looks like a wonderful vacation to me.\nW: \"Three weeks.\" \"Ten exciting ports.\" \"Use the ship as a hotel.\" How much does it cost?\nM: The price isn't given.\nW: It must be expensive if they don't give the price in the paper. And besides, I'd rather stay in one place.\nM: I don't want to sit on the same beach and eat the same food and look at the same walls every day for three or four weeks.",
@@ -925,7 +994,10 @@
           "explanation_vi": "Đáp án đúng: (B) She prefers to stay in one place. — Thông tin nêu trực tiếp trong hội thoại.",
           "audio_url": ""
         }
-      ]
+      ],
+      "voice_source": "kokoro_82m",
+      "human_recorded": false,
+      "recording_type": "neural_tts"
     },
     {
       "setId": "a2_dream_p3_081",
@@ -934,8 +1006,7 @@
       "topic": "Open TOEIC Part 3 · Hội thoại #81",
       "accent": "US",
       "secondaryAccent": "UK",
-      "audioMode": "speech",
-      "audio_url": "",
+      "audio_url": "/audio/listening/kokoro/test_12/p3_item34.mp3",
       "audioScript": "W: Hi, John! Long time no see.\nM: Julia! It must be over two years. The last time we met was at Kate's birthday party, wasn't it?\nW: Oh, yes. That's right. How is life with you?\nM: Not too bad. You're getting a little fat. Your husband must be feeding you too much.\nW: Yeah. He enjoys cooking and the dishes he cooks are very delicious. But that's not the reason. The only trouble is I have no time for exercise. Anyway I should lose weight from now on.\nM: Are you still working in that factory? You ought to have taken the job at our place when the manager offered the job to you. We have a strict five-day week and you're free at weekends.\nW: I ought to have. Michael often complains about my working too long. Often when I come back home from work, my children have already fallen asleep.\nM: Michael is right. You should spend more time with your family. Think it over, Julia. I could ask our manager; maybe he'll offer you a job.",
       "transcript": "W: Hi, John! Long time no see.\nM: Julia! It must be over two years. The last time we met was at Kate's birthday party, wasn't it?\nW: Oh, yes. That's right. How is life with you?\nM: Not too bad. You're getting a little fat. Your husband must be feeding you too much.\nW: Yeah. He enjoys cooking and the dishes he cooks are very delicious. But that's not the reason. The only trouble is I have no time for exercise. Anyway I should lose weight from now on.\nM: Are you still working in that factory? You ought to have taken the job at our place when the manager offered the job to you. We have a strict five-day week and you're free at weekends.\nW: I ought to have. Michael often complains about my working too long. Often when I come back home from work, my children have already fallen asleep.\nM: Michael is right. You should spend more time with your family. Think it over, Julia. I could ask our manager; maybe he'll offer you a job.",
       "dialogue": "W: Hi, John! Long time no see.\nM: Julia! It must be over two years. The last time we met was at Kate's birthday party, wasn't it?\nW: Oh, yes. That's right. How is life with you?\nM: Not too bad. You're getting a little fat. Your husband must be feeding you too much.\nW: Yeah. He enjoys cooking and the dishes he cooks are very delicious. But that's not the reason. The only trouble is I have no time for exercise. Anyway I should lose weight from now on.\nM: Are you still working in that factory? You ought to have taken the job at our place when the manager offered the job to you. We have a strict five-day week and you're free at weekends.\nW: I ought to have. Michael often complains about my working too long. Often when I come back home from work, my children have already fallen asleep.\nM: Michael is right. You should spend more time with your family. Think it over, Julia. I could ask our manager; maybe he'll offer you a job.",
@@ -979,7 +1050,10 @@
           "explanation_vi": "Đáp án đúng: (A) Change her job. — Câu hỏi suy luận dựa trên ngữ cảnh hội thoại.",
           "audio_url": ""
         }
-      ]
+      ],
+      "voice_source": "kokoro_82m",
+      "human_recorded": false,
+      "recording_type": "neural_tts"
     },
     {
       "setId": "a2_dream_p3_082",
@@ -988,8 +1062,7 @@
       "topic": "Open TOEIC Part 3 · Hội thoại #82",
       "accent": "US",
       "secondaryAccent": "UK",
-      "audioMode": "speech",
-      "audio_url": "",
+      "audio_url": "/audio/listening/kokoro/test_12/p3_item35.mp3",
       "audioScript": "W: Well, look at the words. Someone gave this book as a present, and wrote a note on the inside of the front cover. It's dated 1893. Maybe it's worth something.\nM: Everything on that shelf is worth fifty cents.\nW: But if this is the signature of someone who is well-known, it might bring a lot more. I hear William Shakespeare's signature is worth about a million dollars.\nM: Oh? I can hardly read what that one says. Who wrote it?\nW: The name looks like \"Harold Dickson\". Wasn't he a politician or something? I'm going to buy this book and see if I can find a name looks like that in the library.\nM: Good luck. Your poetry book may make you rich, but I think my seventy-five-cent story is a better buy.",
       "transcript": "W: Well, look at the words. Someone gave this book as a present, and wrote a note on the inside of the front cover. It's dated 1893. Maybe it's worth something.\nM: Everything on that shelf is worth fifty cents.\nW: But if this is the signature of someone who is well-known, it might bring a lot more. I hear William Shakespeare's signature is worth about a million dollars.\nM: Oh? I can hardly read what that one says. Who wrote it?\nW: The name looks like \"Harold Dickson\". Wasn't he a politician or something? I'm going to buy this book and see if I can find a name looks like that in the library.\nM: Good luck. Your poetry book may make you rich, but I think my seventy-five-cent story is a better buy.",
       "dialogue": "W: Well, look at the words. Someone gave this book as a present, and wrote a note on the inside of the front cover. It's dated 1893. Maybe it's worth something.\nM: Everything on that shelf is worth fifty cents.\nW: But if this is the signature of someone who is well-known, it might bring a lot more. I hear William Shakespeare's signature is worth about a million dollars.\nM: Oh? I can hardly read what that one says. Who wrote it?\nW: The name looks like \"Harold Dickson\". Wasn't he a politician or something? I'm going to buy this book and see if I can find a name looks like that in the library.\nM: Good luck. Your poetry book may make you rich, but I think my seventy-five-cent story is a better buy.",
@@ -1033,7 +1106,10 @@
           "explanation_vi": "Đáp án đúng: (C) Do some research. — Thông tin nêu trực tiếp trong hội thoại.",
           "audio_url": ""
         }
-      ]
+      ],
+      "voice_source": "kokoro_82m",
+      "human_recorded": false,
+      "recording_type": "neural_tts"
     },
     {
       "setId": "a2_dream_p3_083",
@@ -1042,8 +1118,7 @@
       "topic": "Open TOEIC Part 3 · Hội thoại #83",
       "accent": "US",
       "secondaryAccent": "UK",
-      "audioMode": "speech",
-      "audio_url": "",
+      "audio_url": "/audio/listening/kokoro/test_12/p3_item36.mp3",
       "audioScript": "W: Harry! What's the matter? You look pale. Are you sick?\nM: I just had a terrible experience.\nW: Sit down. Let me get you a glass of water.\nM: No thanks, I'll be fine in a minute.\nW: Did you have an accident?\nM: Not quite, but almost. I was crossing the street and was almost hit by a car. Fortunately, I jumped back in time.\nW: How awful?",
       "transcript": "W: Harry! What's the matter? You look pale. Are you sick?\nM: I just had a terrible experience.\nW: Sit down. Let me get you a glass of water.\nM: No thanks, I'll be fine in a minute.\nW: Did you have an accident?\nM: Not quite, but almost. I was crossing the street and was almost hit by a car. Fortunately, I jumped back in time.\nW: How awful?",
       "dialogue": "W: Harry! What's the matter? You look pale. Are you sick?\nM: I just had a terrible experience.\nW: Sit down. Let me get you a glass of water.\nM: No thanks, I'll be fine in a minute.\nW: Did you have an accident?\nM: Not quite, but almost. I was crossing the street and was almost hit by a car. Fortunately, I jumped back in time.\nW: How awful?",
@@ -1087,7 +1162,10 @@
           "explanation_vi": "Đáp án đúng: (A) An experience. — Thông tin nêu trực tiếp trong hội thoại.",
           "audio_url": ""
         }
-      ]
+      ],
+      "voice_source": "kokoro_82m",
+      "human_recorded": false,
+      "recording_type": "neural_tts"
     },
     {
       "setId": "a2_dream_p3_084",
@@ -1096,8 +1174,7 @@
       "topic": "Open TOEIC Part 3 · Hội thoại #84",
       "accent": "US",
       "secondaryAccent": "UK",
-      "audioMode": "speech",
-      "audio_url": "",
+      "audio_url": "/audio/listening/kokoro/test_12/p3_item37.mp3",
       "audioScript": "W: Chris,I would like to know, what kind of food you eat in Belgium.\nM: We have our fish, our meat, our wines, our fruit ...\nW: I mean what is popular about Belgian food?\nM: Well, it's a bit different in Belgium as I think it is here in New York. We really enjoy the tables. We don't go out for dinner that often but when we go out we stay at a table for three or four hours. It starts with appetizers, then it may be a soup, then it's the main dish, then it's still an ice-cream or something.\nW: It takes so much time to have dinner in your country!\nM: Yeah. We really enjoy eating and it goes slow. Last winter, a friend from Portugal went to Belgium with me. For Christmas dinner, we met at 5:30 and then we started with some drinks. I think we ate from 6 o'clock in the afternoon till 12 o'clock that night.\nW: Wow! You must be fat there if you eat that much.\nM: In fact we don't. We don't do it that often, but if we do, then of course the next day or the next few days you see people just don't eat much.",
       "transcript": "W: Chris,I would like to know, what kind of food you eat in Belgium.\nM: We have our fish, our meat, our wines, our fruit ...\nW: I mean what is popular about Belgian food?\nM: Well, it's a bit different in Belgium as I think it is here in New York. We really enjoy the tables. We don't go out for dinner that often but when we go out we stay at a table for three or four hours. It starts with appetizers, then it may be a soup, then it's the main dish, then it's still an ice-cream or something.\nW: It takes so much time to have dinner in your country!\nM: Yeah. We really enjoy eating and it goes slow. Last winter, a friend from Portugal went to Belgium with me. For Christmas dinner, we met at 5:30 and then we started with some drinks. I think we ate from 6 o'clock in the afternoon till 12 o'clock that night.\nW: Wow! You must be fat there if you eat that much.\nM: In fact we don't. We don't do it that often, but if we do, then of course the next day or the next few days you see people just don't eat much.",
       "dialogue": "W: Chris,I would like to know, what kind of food you eat in Belgium.\nM: We have our fish, our meat, our wines, our fruit ...\nW: I mean what is popular about Belgian food?\nM: Well, it's a bit different in Belgium as I think it is here in New York. We really enjoy the tables. We don't go out for dinner that often but when we go out we stay at a table for three or four hours. It starts with appetizers, then it may be a soup, then it's the main dish, then it's still an ice-cream or something.\nW: It takes so much time to have dinner in your country!\nM: Yeah. We really enjoy eating and it goes slow. Last winter, a friend from Portugal went to Belgium with me. For Christmas dinner, we met at 5:30 and then we started with some drinks. I think we ate from 6 o'clock in the afternoon till 12 o'clock that night.\nW: Wow! You must be fat there if you eat that much.\nM: In fact we don't. We don't do it that often, but if we do, then of course the next day or the next few days you see people just don't eat much.",
@@ -1141,7 +1218,10 @@
           "explanation_vi": "Đáp án đúng: (C) They eat less in the following days. — Thông tin nêu trực tiếp trong hội thoại.",
           "audio_url": ""
         }
-      ]
+      ],
+      "voice_source": "kokoro_82m",
+      "human_recorded": false,
+      "recording_type": "neural_tts"
     },
     {
       "setId": "a2_dream_p3_085",
@@ -1150,8 +1230,7 @@
       "topic": "Open TOEIC Part 3 · Hội thoại #85",
       "accent": "US",
       "secondaryAccent": "UK",
-      "audioMode": "speech",
-      "audio_url": "",
+      "audio_url": "/audio/listening/kokoro/test_12/p3_item38.mp3",
       "audioScript": "M: How time flies! The summer holidays are coming next week.\nW: Yes, do you have any plan?\nM: Certainly. I want to go to Egypt. What about you?\nW: I'm afraid I can't go anywhere. I failed my English written exam. You know my parents are so strict with me.\nM: Bad luck!\nW: I say, is Egypt an Asian country? Is it far?\nM: Yes, quite far. But it's not in Asia, it's an African country.\nW: Oh, yes. I've heard of not only the Pyramids but also the Aswan Dam. Do you want to see them?\nM: Of course. I'll go there by boat on the Nile.\nW: That'll be wonderful and interesting. How will you go to Egypt?\nM: By air---by flight No. CA 808! My sister works on it! And then I'll be treated as a king!\nW: Don't be so proud. I'll be off now. I wish you a good trip.\nM: Oh, sorry. I didn't mean to hurt you.",
       "transcript": "M: How time flies! The summer holidays are coming next week.\nW: Yes, do you have any plan?\nM: Certainly. I want to go to Egypt. What about you?\nW: I'm afraid I can't go anywhere. I failed my English written exam. You know my parents are so strict with me.\nM: Bad luck!\nW: I say, is Egypt an Asian country? Is it far?\nM: Yes, quite far. But it's not in Asia, it's an African country.\nW: Oh, yes. I've heard of not only the Pyramids but also the Aswan Dam. Do you want to see them?\nM: Of course. I'll go there by boat on the Nile.\nW: That'll be wonderful and interesting. How will you go to Egypt?\nM: By air---by flight No. CA 808! My sister works on it! And then I'll be treated as a king!\nW: Don't be so proud. I'll be off now. I wish you a good trip.\nM: Oh, sorry. I didn't mean to hurt you.",
       "dialogue": "M: How time flies! The summer holidays are coming next week.\nW: Yes, do you have any plan?\nM: Certainly. I want to go to Egypt. What about you?\nW: I'm afraid I can't go anywhere. I failed my English written exam. You know my parents are so strict with me.\nM: Bad luck!\nW: I say, is Egypt an Asian country? Is it far?\nM: Yes, quite far. But it's not in Asia, it's an African country.\nW: Oh, yes. I've heard of not only the Pyramids but also the Aswan Dam. Do you want to see them?\nM: Of course. I'll go there by boat on the Nile.\nW: That'll be wonderful and interesting. How will you go to Egypt?\nM: By air---by flight No. CA 808! My sister works on it! And then I'll be treated as a king!\nW: Don't be so proud. I'll be off now. I wish you a good trip.\nM: Oh, sorry. I didn't mean to hurt you.",
@@ -1195,7 +1274,10 @@
           "explanation_vi": "Đáp án đúng: (B) She may be hurt by the boy's pride. — Thông tin nêu trực tiếp trong hội thoại.",
           "audio_url": ""
         }
-      ]
+      ],
+      "voice_source": "kokoro_82m",
+      "human_recorded": false,
+      "recording_type": "neural_tts"
     },
     {
       "setId": "a2_dream_p3_086",
@@ -1204,8 +1286,7 @@
       "topic": "Open TOEIC Part 3 · Hội thoại #86",
       "accent": "US",
       "secondaryAccent": "UK",
-      "audioMode": "speech",
-      "audio_url": "",
+      "audio_url": "/audio/listening/kokoro/test_12/p3_item39.mp3",
       "audioScript": "M: Hi, you're new here, aren't you? What's your name?\nW: Sally.\nM: Want to come and play?\nW: I'd like to, but I can't, My mum sys I've got to stay and help her. It's my brother's birthday and we're having a party, too.\nM: Oh, you've got a brother, have you?\nW: Yes, not very far away. Cathy, my sister-in-law, works in the bookshop over there. They've got a new baby called Liz. I mean Elizabeth really, and we call her Liz.\nM: Is that your mum over there calling you?\nW: No, that's my Aunt May, my mum's twin sister. I'd better go. Bye.\nM: Bye.",
       "transcript": "M: Hi, you're new here, aren't you? What's your name?\nW: Sally.\nM: Want to come and play?\nW: I'd like to, but I can't, My mum sys I've got to stay and help her. It's my brother's birthday and we're having a party, too.\nM: Oh, you've got a brother, have you?\nW: Yes, not very far away. Cathy, my sister-in-law, works in the bookshop over there. They've got a new baby called Liz. I mean Elizabeth really, and we call her Liz.\nM: Is that your mum over there calling you?\nW: No, that's my Aunt May, my mum's twin sister. I'd better go. Bye.\nM: Bye.",
       "dialogue": "M: Hi, you're new here, aren't you? What's your name?\nW: Sally.\nM: Want to come and play?\nW: I'd like to, but I can't, My mum sys I've got to stay and help her. It's my brother's birthday and we're having a party, too.\nM: Oh, you've got a brother, have you?\nW: Yes, not very far away. Cathy, my sister-in-law, works in the bookshop over there. They've got a new baby called Liz. I mean Elizabeth really, and we call her Liz.\nM: Is that your mum over there calling you?\nW: No, that's my Aunt May, my mum's twin sister. I'd better go. Bye.\nM: Bye.",
@@ -1249,7 +1330,10 @@
           "explanation_vi": "Đáp án đúng: (C) Her aunt. — Thông tin nêu trực tiếp trong hội thoại.",
           "audio_url": ""
         }
-      ]
+      ],
+      "voice_source": "kokoro_82m",
+      "human_recorded": false,
+      "recording_type": "neural_tts"
     },
     {
       "setId": "a2_dream_p3_087",
@@ -1258,8 +1342,7 @@
       "topic": "Open TOEIC Part 3 · Hội thoại #87",
       "accent": "US",
       "secondaryAccent": "UK",
-      "audioMode": "speech",
-      "audio_url": "",
+      "audio_url": "/audio/listening/kokoro/test_12/p3_item40.mp3",
       "audioScript": "M: Do you have any direct flight to New Zealand?\nW: Sorry, we don't. But I think you can fly on Northwest 212 to Tokyo and then have a connecting flight on Japan Airline 123 to Auckland, New Zealand's gateway city. And it is the most economical flight, just 580.\nM: When does the Flight 212 leave?\nW: At 11:30 am, by the way, it also makes a stop at Chicago.\nM: How long will it stay at Chicago?\nW: Less than one hour.\nM: And how long do I have to stay in Tokyo for the connecting flight?\nW: Not so long, just one hour.\nM: So the time for the whole journey is about...\nW: About eleven hours.\nM: Let me count...OK, it works out for my time schedule. Thanks a lot.\nW: You are welcome.",
       "transcript": "M: Do you have any direct flight to New Zealand?\nW: Sorry, we don't. But I think you can fly on Northwest 212 to Tokyo and then have a connecting flight on Japan Airline 123 to Auckland, New Zealand's gateway city. And it is the most economical flight, just 580.\nM: When does the Flight 212 leave?\nW: At 11:30 am, by the way, it also makes a stop at Chicago.\nM: How long will it stay at Chicago?\nW: Less than one hour.\nM: And how long do I have to stay in Tokyo for the connecting flight?\nW: Not so long, just one hour.\nM: So the time for the whole journey is about...\nW: About eleven hours.\nM: Let me count...OK, it works out for my time schedule. Thanks a lot.\nW: You are welcome.",
       "dialogue": "M: Do you have any direct flight to New Zealand?\nW: Sorry, we don't. But I think you can fly on Northwest 212 to Tokyo and then have a connecting flight on Japan Airline 123 to Auckland, New Zealand's gateway city. And it is the most economical flight, just 580.\nM: When does the Flight 212 leave?\nW: At 11:30 am, by the way, it also makes a stop at Chicago.\nM: How long will it stay at Chicago?\nW: Less than one hour.\nM: And how long do I have to stay in Tokyo for the connecting flight?\nW: Not so long, just one hour.\nM: So the time for the whole journey is about...\nW: About eleven hours.\nM: Let me count...OK, it works out for my time schedule. Thanks a lot.\nW: You are welcome.",
@@ -1303,7 +1386,10 @@
           "explanation_vi": "Đáp án đúng: (C) About eleven hours. — Thông tin nêu trực tiếp trong hội thoại.",
           "audio_url": ""
         }
-      ]
+      ],
+      "voice_source": "kokoro_82m",
+      "human_recorded": false,
+      "recording_type": "neural_tts"
     },
     {
       "setId": "a2_dream_p3_088",
@@ -1312,8 +1398,7 @@
       "topic": "Open TOEIC Part 3 · Hội thoại #88",
       "accent": "US",
       "secondaryAccent": "UK",
-      "audioMode": "speech",
-      "audio_url": "",
+      "audio_url": "/audio/listening/kokoro/test_12/p3_item41.mp3",
       "audioScript": "Waiter: Hi. Welcome to Heavenly Pies. May I take your order?\nMan: Uh ... yes. I'd like the chicken fried steak.\nWaiter: Okay. Would you like fries, bread, or rice with your meal?\nMan: Umm. I'll take the rice?\nWaiter: Would you care for anything to drink?\nMan: Yeah. I'll take a medium orange juice.\nWaiter: I'm sorry. We only have large or small.\nMan: Well, in that case, uh, I'll have a small one.\nWaiter: Okay. A small juice. And what kind of dressing would you like with your salad. It comes with the fried steak.\nMan: What dressings do you have?\nWaiter: We have French, Italian, blue cheese, and ranch.\nMan: Oh! Ranch, please.\nWaiter: Would you like anything else?\nMan: Well, I'd like to see your pie menu. That's the main reason why I like to dine here.\nWaiter: Oh, I'm so sorry, but we aren't serving pies today.\nMan: Huh? I thought this was Heavenly Pies Restaurant.\nWaiter: Well, it usually is, but, Dave, our baker, slipped in the kitchen on a banana two days ago, and hurt his leg. [Oh] He'll be out for at least two weeks. In the meantime, we're serving ice cream sundaes instead. Sorry.\nMan: Wow. I'm sorry to hear that. Well in that case, I'll have an ice cream sundae.\nWoman: I'll be back with your order in a few minutes",
       "transcript": "Waiter: Hi. Welcome to Heavenly Pies. May I take your order?\nMan: Uh ... yes. I'd like the chicken fried steak.\nWaiter: Okay. Would you like fries, bread, or rice with your meal?\nMan: Umm. I'll take the rice?\nWaiter: Would you care for anything to drink?\nMan: Yeah. I'll take a medium orange juice.\nWaiter: I'm sorry. We only have large or small.\nMan: Well, in that case, uh, I'll have a small one.\nWaiter: Okay. A small juice. And what kind of dressing would you like with your salad. It comes with the fried steak.\nMan: What dressings do you have?\nWaiter: We have French, Italian, blue cheese, and ranch.\nMan: Oh! Ranch, please.\nWaiter: Would you like anything else?\nMan: Well, I'd like to see your pie menu. That's the main reason why I like to dine here.\nWaiter: Oh, I'm so sorry, but we aren't serving pies today.\nMan: Huh? I thought this was Heavenly Pies Restaurant.\nWaiter: Well, it usually is, but, Dave, our baker, slipped in the kitchen on a banana two days ago, and hurt his leg. [Oh] He'll be out for at least two weeks. In the meantime, we're serving ice cream sundaes instead. Sorry.\nMan: Wow. I'm sorry to hear that. Well in that case, I'll have an ice cream sundae.\nWoman: I'll be back with your order in a few minutes",
       "dialogue": "Waiter: Hi. Welcome to Heavenly Pies. May I take your order?\nMan: Uh ... yes. I'd like the chicken fried steak.\nWaiter: Okay. Would you like fries, bread, or rice with your meal?\nMan: Umm. I'll take the rice?\nWaiter: Would you care for anything to drink?\nMan: Yeah. I'll take a medium orange juice.\nWaiter: I'm sorry. We only have large or small.\nMan: Well, in that case, uh, I'll have a small one.\nWaiter: Okay. A small juice. And what kind of dressing would you like with your salad. It comes with the fried steak.\nMan: What dressings do you have?\nWaiter: We have French, Italian, blue cheese, and ranch.\nMan: Oh! Ranch, please.\nWaiter: Would you like anything else?\nMan: Well, I'd like to see your pie menu. That's the main reason why I like to dine here.\nWaiter: Oh, I'm so sorry, but we aren't serving pies today.\nMan: Huh? I thought this was Heavenly Pies Restaurant.\nWaiter: Well, it usually is, but, Dave, our baker, slipped in the kitchen on a banana two days ago, and hurt his leg. [Oh] He'll be out for at least two weeks. In the meantime, we're serving ice cream sundaes instead. Sorry.\nMan: Wow. I'm sorry to hear that. Well in that case, I'll have an ice cream sundae.\nWoman: I'll be back with your order in a few minutes",
@@ -1357,7 +1442,10 @@
           "explanation_vi": "Đáp án đúng: (A) small juice — Thông tin nêu trực tiếp trong hội thoại.",
           "audio_url": ""
         }
-      ]
+      ],
+      "voice_source": "kokoro_82m",
+      "human_recorded": false,
+      "recording_type": "neural_tts"
     },
     {
       "setId": "a2_dream_p3_089",
@@ -1366,8 +1454,7 @@
       "topic": "Open TOEIC Part 3 · Hội thoại #89",
       "accent": "US",
       "secondaryAccent": "UK",
-      "audioMode": "speech",
-      "audio_url": "",
+      "audio_url": "/audio/listening/kokoro/test_12/p3_item42.mp3",
       "audioScript": "M: Anna, come in, please.\nW: Yes, Mr. Green. What would you like me to do?\nM: I need a bus ticket to Seattle.\nW: What time do you want to leave, Mr. Green?\nM: Well, tomorrow morning, as early as I can. I have an appointment before noon.\nW: There's a bus every thirty minutes starting at 5:30 a.m.\nM: In that ease, I'd like to leave then. Wait...My wife's going to drop me off here on her way to work. Could you book me a 6:30 ticket instead?\nW: Sure. Will it be one way or round-trip?\nM: Oh, I probably should buy a round-trip ticket now, since I'll be coming back tomorrow evening. Oh, is there a bus around 6?\nW: Yes, there's one at 5:45. You'd get back before 8 o'clock?\nM: OK, I'll take that one. I told my wife we'd see a movie at 9:30.",
       "transcript": "M: Anna, come in, please.\nW: Yes, Mr. Green. What would you like me to do?\nM: I need a bus ticket to Seattle.\nW: What time do you want to leave, Mr. Green?\nM: Well, tomorrow morning, as early as I can. I have an appointment before noon.\nW: There's a bus every thirty minutes starting at 5:30 a.m.\nM: In that ease, I'd like to leave then. Wait...My wife's going to drop me off here on her way to work. Could you book me a 6:30 ticket instead?\nW: Sure. Will it be one way or round-trip?\nM: Oh, I probably should buy a round-trip ticket now, since I'll be coming back tomorrow evening. Oh, is there a bus around 6?\nW: Yes, there's one at 5:45. You'd get back before 8 o'clock?\nM: OK, I'll take that one. I told my wife we'd see a movie at 9:30.",
       "dialogue": "M: Anna, come in, please.\nW: Yes, Mr. Green. What would you like me to do?\nM: I need a bus ticket to Seattle.\nW: What time do you want to leave, Mr. Green?\nM: Well, tomorrow morning, as early as I can. I have an appointment before noon.\nW: There's a bus every thirty minutes starting at 5:30 a.m.\nM: In that ease, I'd like to leave then. Wait...My wife's going to drop me off here on her way to work. Could you book me a 6:30 ticket instead?\nW: Sure. Will it be one way or round-trip?\nM: Oh, I probably should buy a round-trip ticket now, since I'll be coming back tomorrow evening. Oh, is there a bus around 6?\nW: Yes, there's one at 5:45. You'd get back before 8 o'clock?\nM: OK, I'll take that one. I told my wife we'd see a movie at 9:30.",
@@ -1411,7 +1498,10 @@
           "explanation_vi": "Đáp án đúng: (B) Watch a movie. — Hành động hoặc quyết định tiếp theo của người nói.",
           "audio_url": ""
         }
-      ]
+      ],
+      "voice_source": "kokoro_82m",
+      "human_recorded": false,
+      "recording_type": "neural_tts"
     },
     {
       "setId": "a2_dream_p3_090",
@@ -1420,8 +1510,7 @@
       "topic": "Open TOEIC Part 3 · Hội thoại #90",
       "accent": "US",
       "secondaryAccent": "UK",
-      "audioMode": "speech",
-      "audio_url": "",
+      "audio_url": "/audio/listening/kokoro/test_12/p3_item43.mp3",
       "audioScript": "M: Excuse me, I'm a reporter from China Daily. I'd like to know what types of newspaper people often read. Would you mind answering a few questions?\nW: No, not at all.\nM: Can you tell me where you're from, please?\nW: Er, I was born in Japan and grew up in Italy.\nM: Oh, sounds interesting. Are you used to living here, in New York city?\nW: Very much so. I've been working in a college for three years.\nM: Woo, a college teacher. And when do you normally read newspapers?\nW: Well, I'm busy during the day, so usually after 8:00 o'clock at night.\nM: What sections do you prefer?\nW: I'm mainly interested in the shopping. Other than that, I also like the news.",
       "transcript": "M: Excuse me, I'm a reporter from China Daily. I'd like to know what types of newspaper people often read. Would you mind answering a few questions?\nW: No, not at all.\nM: Can you tell me where you're from, please?\nW: Er, I was born in Japan and grew up in Italy.\nM: Oh, sounds interesting. Are you used to living here, in New York city?\nW: Very much so. I've been working in a college for three years.\nM: Woo, a college teacher. And when do you normally read newspapers?\nW: Well, I'm busy during the day, so usually after 8:00 o'clock at night.\nM: What sections do you prefer?\nW: I'm mainly interested in the shopping. Other than that, I also like the news.",
       "dialogue": "M: Excuse me, I'm a reporter from China Daily. I'd like to know what types of newspaper people often read. Would you mind answering a few questions?\nW: No, not at all.\nM: Can you tell me where you're from, please?\nW: Er, I was born in Japan and grew up in Italy.\nM: Oh, sounds interesting. Are you used to living here, in New York city?\nW: Very much so. I've been working in a college for three years.\nM: Woo, a college teacher. And when do you normally read newspapers?\nW: Well, I'm busy during the day, so usually after 8:00 o'clock at night.\nM: What sections do you prefer?\nW: I'm mainly interested in the shopping. Other than that, I also like the news.",
@@ -1465,7 +1554,10 @@
           "explanation_vi": "Đáp án đúng: (B) Journalist and passer-by. — Thông tin nêu trực tiếp trong hội thoại.",
           "audio_url": ""
         }
-      ]
+      ],
+      "voice_source": "kokoro_82m",
+      "human_recorded": false,
+      "recording_type": "neural_tts"
     },
     {
       "setId": "a2_dream_p3_091",
@@ -1474,8 +1566,7 @@
       "topic": "Open TOEIC Part 3 · Hội thoại #91",
       "accent": "US",
       "secondaryAccent": "UK",
-      "audioMode": "speech",
-      "audio_url": "",
+      "audio_url": "/audio/listening/kokoro/test_12/p3_item44.mp3",
       "audioScript": "Tom: Hi. I don't think we've met. My name's Tom.\nJenny: Hi, Tom. Nice to meet you. My name is Juanita, but everybody calls me Jenny.\nTom: Nice to meet you, Jenny. So, where are you from?\nJenny: Well, originally I'm from Argentina, but we moved to the United States when I was about five years old. My parents now live in Chile. That's where they first met. How about you, Tom?\nTom: I was born in Fresno, California, and we lived there until I was seven. Then, since my father worked for the military, we moved all over the place.\nJenny: Oh yeah? Where are some of the places you've lived?\nTom: Mostly, we were overseas. We spent ten years in Korea, Germany, and Okinawa, Japan, and then, we were transferred back to the States three years ago.\nJenny: Wow. It sounds like you've had an interesting life. So, what do you do now?\nTom: I'm a university student.\nJenny: Oh really? What are you studying?\nTom: I'm majoring in psychology. How about you? What do you do?\nJenny: Well, I'm working as a sales representative for computer company called CompTech downtown.\nTom: No kidding! My brother works there too.",
       "transcript": "Tom: Hi. I don't think we've met. My name's Tom.\nJenny: Hi, Tom. Nice to meet you. My name is Juanita, but everybody calls me Jenny.\nTom: Nice to meet you, Jenny. So, where are you from?\nJenny: Well, originally I'm from Argentina, but we moved to the United States when I was about five years old. My parents now live in Chile. That's where they first met. How about you, Tom?\nTom: I was born in Fresno, California, and we lived there until I was seven. Then, since my father worked for the military, we moved all over the place.\nJenny: Oh yeah? Where are some of the places you've lived?\nTom: Mostly, we were overseas. We spent ten years in Korea, Germany, and Okinawa, Japan, and then, we were transferred back to the States three years ago.\nJenny: Wow. It sounds like you've had an interesting life. So, what do you do now?\nTom: I'm a university student.\nJenny: Oh really? What are you studying?\nTom: I'm majoring in psychology. How about you? What do you do?\nJenny: Well, I'm working as a sales representative for computer company called CompTech downtown.\nTom: No kidding! My brother works there too.",
       "dialogue": "Tom: Hi. I don't think we've met. My name's Tom.\nJenny: Hi, Tom. Nice to meet you. My name is Juanita, but everybody calls me Jenny.\nTom: Nice to meet you, Jenny. So, where are you from?\nJenny: Well, originally I'm from Argentina, but we moved to the United States when I was about five years old. My parents now live in Chile. That's where they first met. How about you, Tom?\nTom: I was born in Fresno, California, and we lived there until I was seven. Then, since my father worked for the military, we moved all over the place.\nJenny: Oh yeah? Where are some of the places you've lived?\nTom: Mostly, we were overseas. We spent ten years in Korea, Germany, and Okinawa, Japan, and then, we were transferred back to the States three years ago.\nJenny: Wow. It sounds like you've had an interesting life. So, what do you do now?\nTom: I'm a university student.\nJenny: Oh really? What are you studying?\nTom: I'm majoring in psychology. How about you? What do you do?\nJenny: Well, I'm working as a sales representative for computer company called CompTech downtown.\nTom: No kidding! My brother works there too.",
@@ -1519,7 +1610,10 @@
           "explanation_vi": "Đáp án đúng: (C) 17 years old — Thông tin nêu trực tiếp trong hội thoại.",
           "audio_url": ""
         }
-      ]
+      ],
+      "voice_source": "kokoro_82m",
+      "human_recorded": false,
+      "recording_type": "neural_tts"
     },
     {
       "setId": "ocean_p4_set15",
@@ -1527,8 +1621,7 @@
       "setNumber": 25,
       "topic": "Open TOEIC Part 4 · Bài nói #15",
       "accent": "US",
-      "audioMode": "speech",
-      "audio_url": "",
+      "audio_url": "/audio/listening/kokoro/test_12/p4_item45.mp3",
       "audioScript": "This Friday's employee volunteer event will begin at eight thirty in the north parking lot. Buses will transport participants to the Riverside Park cleanup site. Gloves and trash bags will be provided, but volunteers should bring drinking water and wear comfortable shoes.",
       "transcript": "This Friday's employee volunteer event will begin at eight thirty in the north parking lot. Buses will transport participants to the Riverside Park cleanup site. Gloves and trash bags will be provided, but volunteers should bring drinking water and wear comfortable shoes.",
       "talk": "This Friday's employee volunteer event will begin at eight thirty in the north parking lot. Buses will transport participants to the Riverside Park cleanup site. Gloves and trash bags will be provided, but volunteers should bring drinking water and wear comfortable shoes.",
@@ -1575,7 +1668,10 @@
           "explanation_vi": "Đáp án đúng: (A) Drinking water — Chi tiết cụ thể được nêu trực tiếp trong băng.",
           "audio_url": ""
         }
-      ]
+      ],
+      "voice_source": "kokoro_82m",
+      "human_recorded": false,
+      "recording_type": "neural_tts"
     },
     {
       "setId": "ocean_p4_set16",
@@ -1583,8 +1679,7 @@
       "setNumber": 26,
       "topic": "Open TOEIC Part 4 · Bài nói #16",
       "accent": "US",
-      "audioMode": "speech",
-      "audio_url": "",
+      "audio_url": "/audio/listening/kokoro/test_12/p4_item46.mp3",
       "audioScript": "Good morning. Beginning Monday, employees who visit the client center may use the company mobile app to check in at the lobby kiosk. After opening the app, select Client Center Visit and scan the code displayed on the kiosk screen. A printed badge will still be required, so please pick it up before entering the meeting area. If you have trouble with the app, ask the reception team for assistance.",
       "transcript": "Good morning. Beginning Monday, employees who visit the client center may use the company mobile app to check in at the lobby kiosk. After opening the app, select Client Center Visit and scan the code displayed on the kiosk screen. A printed badge will still be required, so please pick it up before entering the meeting area. If you have trouble with the app, ask the reception team for assistance.",
       "talk": "Good morning. Beginning Monday, employees who visit the client center may use the company mobile app to check in at the lobby kiosk. After opening the app, select Client Center Visit and scan the code displayed on the kiosk screen. A printed badge will still be required, so please pick it up before entering the meeting area. If you have trouble with the app, ask the reception team for assistance.",
@@ -1631,7 +1726,10 @@
           "explanation_vi": "Đáp án đúng: (A) A printed badge — Chi tiết cụ thể được nêu trực tiếp trong băng.",
           "audio_url": ""
         }
-      ]
+      ],
+      "voice_source": "kokoro_82m",
+      "human_recorded": false,
+      "recording_type": "neural_tts"
     },
     {
       "setId": "ocean_p4_set17",
@@ -1639,8 +1737,7 @@
       "setNumber": 27,
       "topic": "Open TOEIC Part 4 · Bài nói #17",
       "accent": "US",
-      "audioMode": "speech",
-      "audio_url": "",
+      "audio_url": "/audio/listening/kokoro/test_12/p4_item47.mp3",
       "audioScript": "Attention hotel guests. Due to construction near the main entrance, airport shuttle pickup will move to the north entrance beginning this evening. Please follow the blue signs through the lobby and arrive at least five minutes before your scheduled departure. Staff members will be available to assist guests with luggage.",
       "transcript": "Attention hotel guests. Due to construction near the main entrance, airport shuttle pickup will move to the north entrance beginning this evening. Please follow the blue signs through the lobby and arrive at least five minutes before your scheduled departure. Staff members will be available to assist guests with luggage.",
       "talk": "Attention hotel guests. Due to construction near the main entrance, airport shuttle pickup will move to the north entrance beginning this evening. Please follow the blue signs through the lobby and arrive at least five minutes before your scheduled departure. Staff members will be available to assist guests with luggage.",
@@ -1687,7 +1784,10 @@
           "explanation_vi": "Đáp án đúng: (A) Carrying luggage — Chi tiết cụ thể được nêu trực tiếp trong băng.",
           "audio_url": ""
         }
-      ]
+      ],
+      "voice_source": "kokoro_82m",
+      "human_recorded": false,
+      "recording_type": "neural_tts"
     },
     {
       "setId": "ocean_p4_set18",
@@ -1695,8 +1795,7 @@
       "setNumber": 28,
       "topic": "Open TOEIC Part 4 · Bài nói #18",
       "accent": "US",
-      "audioMode": "speech",
-      "audio_url": "",
+      "audio_url": "/audio/listening/kokoro/test_12/p4_item48.mp3",
       "audioScript": "Attention all employees. The lobby check-in kiosk will be offline tomorrow while a software patch is installed. During this time, visitors should check in at the security desk and show a photo ID. Employees expecting guests should send the guest list to reception by 5 P.M. today.",
       "transcript": "Attention all employees. The lobby check-in kiosk will be offline tomorrow while a software patch is installed. During this time, visitors should check in at the security desk and show a photo ID. Employees expecting guests should send the guest list to reception by 5 P.M. today.",
       "talk": "Attention all employees. The lobby check-in kiosk will be offline tomorrow while a software patch is installed. During this time, visitors should check in at the security desk and show a photo ID. Employees expecting guests should send the guest list to reception by 5 P.M. today.",
@@ -1743,7 +1842,10 @@
           "explanation_vi": "Đáp án đúng: (A) Send a guest list to reception — Chi tiết cụ thể được nêu trực tiếp trong băng.",
           "audio_url": ""
         }
-      ]
+      ],
+      "voice_source": "kokoro_82m",
+      "human_recorded": false,
+      "recording_type": "neural_tts"
     },
     {
       "setId": "ocean_p4_set19",
@@ -1751,8 +1853,7 @@
       "setNumber": 29,
       "topic": "Open TOEIC Part 4 · Bài nói #19",
       "accent": "US",
-      "audioMode": "speech",
-      "audio_url": "",
+      "audio_url": "/audio/listening/kokoro/test_12/p4_item49.mp3",
       "audioScript": "Hello, this is Marisa from BrightLine Office Equipment. I am calling to let you know that your color printer has been repaired and is ready for pickup. The technician also replaced the paper tray at no additional charge. Please bring your service receipt when you come to our store.",
       "transcript": "Hello, this is Marisa from BrightLine Office Equipment. I am calling to let you know that your color printer has been repaired and is ready for pickup. The technician also replaced the paper tray at no additional charge. Please bring your service receipt when you come to our store.",
       "talk": "Hello, this is Marisa from BrightLine Office Equipment. I am calling to let you know that your color printer has been repaired and is ready for pickup. The technician also replaced the paper tray at no additional charge. Please bring your service receipt when you come to our store.",
@@ -1799,7 +1900,10 @@
           "explanation_vi": "Đáp án đúng: (A) A service receipt — Chi tiết cụ thể được nêu trực tiếp trong băng.",
           "audio_url": ""
         }
-      ]
+      ],
+      "voice_source": "kokoro_82m",
+      "human_recorded": false,
+      "recording_type": "neural_tts"
     },
     {
       "setId": "ocean_p4_set20",
@@ -1807,8 +1911,7 @@
       "setNumber": 30,
       "topic": "Open TOEIC Part 4 · Bài nói #20",
       "accent": "US",
-      "audioMode": "speech",
-      "audio_url": "",
+      "audio_url": "/audio/listening/kokoro/test_12/p4_item50.mp3",
       "audioScript": "Registration is now open for the Saturday workshop, Managing Remote Project Teams. The session is designed for new project managers and will include practical exercises on scheduling, feedback, and conflict resolution. Register by Friday to receive a 15 percent discount and a digital workbook.",
       "transcript": "Registration is now open for the Saturday workshop, Managing Remote Project Teams. The session is designed for new project managers and will include practical exercises on scheduling, feedback, and conflict resolution. Register by Friday to receive a 15 percent discount and a digital workbook.",
       "talk": "Registration is now open for the Saturday workshop, Managing Remote Project Teams. The session is designed for new project managers and will include practical exercises on scheduling, feedback, and conflict resolution. Register by Friday to receive a 15 percent discount and a digital workbook.",
@@ -1855,7 +1958,10 @@
           "explanation_vi": "Đáp án đúng: (A) A discount and a digital workbook — Chi tiết cụ thể được nêu trực tiếp trong băng.",
           "audio_url": ""
         }
-      ]
+      ],
+      "voice_source": "kokoro_82m",
+      "human_recorded": false,
+      "recording_type": "neural_tts"
     },
     {
       "setId": "ocean_p4_set21",
@@ -1863,8 +1969,7 @@
       "setNumber": 31,
       "topic": "Open TOEIC Part 4 · Bài nói #21",
       "accent": "US",
-      "audioMode": "speech",
-      "audio_url": "",
+      "audio_url": "/audio/listening/kokoro/test_12/p4_item51.mp3",
       "audioScript": "Speaker: Attention, distribution staff. Starting Monday, small indoor drones will scan shelf labels after the warehouse closes. Please keep the main aisles clear by eight thirty P.M. During the first week, technicians will be on site to monitor each flight. If a drone stops unexpectedly, do not move it. Submit an incident through the operations app. Manual cycle counts will continue in the refrigerated zone until its safety test is complete.",
       "transcript": "Speaker: Attention, distribution staff. Starting Monday, small indoor drones will scan shelf labels after the warehouse closes. Please keep the main aisles clear by eight thirty P.M. During the first week, technicians will be on site to monitor each flight. If a drone stops unexpectedly, do not move it. Submit an incident through the operations app. Manual cycle counts will continue in the refrigerated zone until its safety test is complete.",
       "talk": "Speaker: Attention, distribution staff. Starting Monday, small indoor drones will scan shelf labels after the warehouse closes. Please keep the main aisles clear by eight thirty P.M. During the first week, technicians will be on site to monitor each flight. If a drone stops unexpectedly, do not move it. Submit an incident through the operations app. Manual cycle counts will continue in the refrigerated zone until its safety test is complete.",
@@ -1911,7 +2016,10 @@
           "explanation_vi": "Đáp án đúng: (D) In the refrigerated zone — Chi tiết cụ thể được nêu trực tiếp trong băng.",
           "audio_url": ""
         }
-      ]
+      ],
+      "voice_source": "kokoro_82m",
+      "human_recorded": false,
+      "recording_type": "neural_tts"
     },
     {
       "setId": "ocean_p4_set22",
@@ -1919,8 +2027,7 @@
       "setNumber": 32,
       "topic": "Open TOEIC Part 4 · Bài nói #22",
       "accent": "US",
-      "audioMode": "speech",
-      "audio_url": "",
+      "audio_url": "/audio/listening/kokoro/test_12/p4_item52.mp3",
       "audioScript": "Speaker: This message is for suppliers enrolled in our reusable-packaging program. Beginning August first, eligible deliveries should arrive in the blue tracking totes. Scan the barcode on each tote when it is received, and return the empty container within ten business days. Report damaged containers through the supplier portal rather than sending them back. A packaging discount will appear on the invoice following each completed return.",
       "transcript": "Speaker: This message is for suppliers enrolled in our reusable-packaging program. Beginning August first, eligible deliveries should arrive in the blue tracking totes. Scan the barcode on each tote when it is received, and return the empty container within ten business days. Report damaged containers through the supplier portal rather than sending them back. A packaging discount will appear on the invoice following each completed return.",
       "talk": "Speaker: This message is for suppliers enrolled in our reusable-packaging program. Beginning August first, eligible deliveries should arrive in the blue tracking totes. Scan the barcode on each tote when it is received, and return the empty container within ten business days. Report damaged containers through the supplier portal rather than sending them back. A packaging discount will appear on the invoice following each completed return.",
@@ -1967,7 +2074,10 @@
           "explanation_vi": "Đáp án đúng: (A) A discount on a following invoice — Chi tiết cụ thể được nêu trực tiếp trong băng.",
           "audio_url": ""
         }
-      ]
+      ],
+      "voice_source": "kokoro_82m",
+      "human_recorded": false,
+      "recording_type": "neural_tts"
     },
     {
       "setId": "ocean_p4_set23",
@@ -1975,8 +2085,7 @@
       "setNumber": 33,
       "topic": "Open TOEIC Part 4 · Bài nói #23",
       "accent": "US",
-      "audioMode": "speech",
-      "audio_url": "",
+      "audio_url": "/audio/listening/kokoro/test_12/p4_item53.mp3",
       "audioScript": "Speaker: Please note that the MetroLink mobile ticketing app will be unavailable this Sunday from one to four A.M. while we install a security upgrade. Ticket kiosks at all stations will remain in service. Tickets purchased before the outage and saved on a device can still be displayed to station staff. Monthly-pass users do not need to take any action. When the updated app returns on Monday, it will also provide alerts when a train's departure platform changes.",
       "transcript": "Speaker: Please note that the MetroLink mobile ticketing app will be unavailable this Sunday from one to four A.M. while we install a security upgrade. Ticket kiosks at all stations will remain in service. Tickets purchased before the outage and saved on a device can still be displayed to station staff. Monthly-pass users do not need to take any action. When the updated app returns on Monday, it will also provide alerts when a train's departure platform changes.",
       "talk": "Speaker: Please note that the MetroLink mobile ticketing app will be unavailable this Sunday from one to four A.M. while we install a security upgrade. Ticket kiosks at all stations will remain in service. Tickets purchased before the outage and saved on a device can still be displayed to station staff. Monthly-pass users do not need to take any action. When the updated app returns on Monday, it will also provide alerts when a train's departure platform changes.",
@@ -2023,7 +2132,10 @@
           "explanation_vi": "Đáp án đúng: (C) Departure-platform change alerts — Chi tiết cụ thể được nêu trực tiếp trong băng.",
           "audio_url": ""
         }
-      ]
+      ],
+      "voice_source": "kokoro_82m",
+      "human_recorded": false,
+      "recording_type": "neural_tts"
     },
     {
       "setId": "ocean_p4_set24",
@@ -2031,8 +2143,7 @@
       "setNumber": 34,
       "topic": "Open TOEIC Part 4 · Bài nói #24",
       "accent": "US",
-      "audioMode": "speech",
-      "audio_url": "",
+      "audio_url": "/audio/listening/kokoro/test_12/p4_item54.mp3",
       "audioScript": "Speaker: Travelers arriving on Flight 482 should collect checked luggage at Carousel Six. Because one scanning station is being repaired, the airline's mobile app may show a baggage update several minutes late. Please rely on the display above the carousel for the most current information. Oversized items, including bicycles and musical instruments, will be delivered to the service counter beside Carousel Eight. Keep your baggage receipt until you have collected all of your items.",
       "transcript": "Speaker: Travelers arriving on Flight 482 should collect checked luggage at Carousel Six. Because one scanning station is being repaired, the airline's mobile app may show a baggage update several minutes late. Please rely on the display above the carousel for the most current information. Oversized items, including bicycles and musical instruments, will be delivered to the service counter beside Carousel Eight. Keep your baggage receipt until you have collected all of your items.",
       "talk": "Speaker: Travelers arriving on Flight 482 should collect checked luggage at Carousel Six. Because one scanning station is being repaired, the airline's mobile app may show a baggage update several minutes late. Please rely on the display above the carousel for the most current information. Oversized items, including bicycles and musical instruments, will be delivered to the service counter beside Carousel Eight. Keep your baggage receipt until you have collected all of your items.",
@@ -2079,7 +2190,10 @@
           "explanation_vi": "Đáp án đúng: (C) At the counter beside Carousel Eight — Chi tiết cụ thể được nêu trực tiếp trong băng.",
           "audio_url": ""
         }
-      ]
+      ],
+      "voice_source": "kokoro_82m",
+      "human_recorded": false,
+      "recording_type": "neural_tts"
     }
   ],
   "reading": [

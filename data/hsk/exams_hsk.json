@@ -225,19 +225,23 @@
       "sentences": [
         {
           "sid": "s1",
-          "zh": "今天是星期六，天气非常晴朗，一点儿也不冷。"
+          "zh": "今天是星期六，天气非常晴朗，一点儿也不冷。",
+          "audioUrl": "/audio/hsk/passages/hsk_read_1_2_s1.mp3"
         },
         {
           "sid": "s2",
-          "zh": "早上八点，小明跟妈妈一起去超市买水果和牛奶。"
+          "zh": "早上八点，小明跟妈妈一起去超市买水果和牛奶。",
+          "audioUrl": "/audio/hsk/passages/hsk_read_1_2_s2.mp3"
         },
         {
           "sid": "s3",
-          "zh": "下午两点，他坐公共汽车去图书馆学习汉语，复习了三十个生词。"
+          "zh": "下午两点，他坐公共汽车去图书馆学习汉语，复习了三十个生词。",
+          "audioUrl": "/audio/hsk/passages/hsk_read_1_2_s3.mp3"
         },
         {
           "sid": "s4",
-          "zh": "晚上七点回家后，他用手机听音频练习发音，十点半就睡觉了。"
+          "zh": "晚上七点回家后，他用手机听音频练习发音，十点半就睡觉了。",
+          "audioUrl": "/audio/hsk/passages/hsk_read_1_2_s4.mp3"
         }
       ],
       "questions": [
@@ -280,7 +284,8 @@
           "evidenceSid": "s1",
           "explain": "Câu [1]: 天气非常晴朗，一点儿也不冷 (Thời tiết cực kỳ quang đãng, không lạnh chút nào)."
         }
-      ]
+      ],
+      "audioUrl": "/audio/hsk/passages/hsk_read_1_2.mp3"
     },
     {
       "id": "hsk_read_3_4",
@@ -291,19 +296,23 @@
       "sentences": [
         {
           "sid": "s1",
-          "zh": "很多刚开始学中文的朋友觉得汉字又多又难记，写完很快就忘了。"
+          "zh": "很多刚开始学中文的朋友觉得汉字又多又难记，写完很快就忘了。",
+          "audioUrl": "/audio/hsk/passages/hsk_read_3_4_s1.mp3"
         },
         {
           "sid": "s2",
-          "zh": "其实，大部分汉字都是由常用的偏旁部首组合而成的，并不是乱画的线条。"
+          "zh": "其实，大部分汉字都是由常用的偏旁部首组合而成的，并不是乱画的线条。",
+          "audioUrl": "/audio/hsk/passages/hsk_read_3_4_s2.mp3"
         },
         {
           "sid": "s3",
-          "zh": "例如“明”字由太阳的“日”和月亮的“月”组成，合起来就表示光明和明白。"
+          "zh": "例如“明”字由太阳的“日”和月亮的“月”组成，合起来就表示光明和明白。",
+          "audioUrl": "/audio/hsk/passages/hsk_read_3_4_s3.mp3"
         },
         {
           "sid": "s4",
-          "zh": "只要按照正确的笔顺练习，再配合隔天复习的方法，你的记忆效率一定会提高。"
+          "zh": "只要按照正确的笔顺练习，再配合隔天复习的方法，你的记忆效率一定会提高。",
+          "audioUrl": "/audio/hsk/passages/hsk_read_3_4_s4.mp3"
         }
       ],
       "questions": [
@@ -346,7 +355,8 @@
           "evidenceSid": "s4",
           "explain": "Câu [4]: 按照正确的笔顺练习 (luyện đúng bút thuận) + 隔天复习 (ôn lại cách ngày)."
         }
-      ]
+      ],
+      "audioUrl": "/audio/hsk/passages/hsk_read_3_4.mp3"
     },
     {
       "id": "hsk_read_5_6",
@@ -357,19 +367,23 @@
       "sentences": [
         {
           "sid": "s1",
-          "zh": "在短视频盛行的今天，人们每天习惯用几十秒获取一条信息，注意力变得越来越分散。"
+          "zh": "在短视频盛行的今天，人们每天习惯用几十秒获取一条信息，注意力变得越来越分散。",
+          "audioUrl": "/audio/hsk/passages/hsk_read_5_6_s1.mp3"
         },
         {
           "sid": "s2",
-          "zh": "然而，真正能够培养深度思考能力的，往往是静下心来阅读完整文章的过程。"
+          "zh": "然而，真正能够培养深度思考能力的，往往是静下心来阅读完整文章的过程。",
+          "audioUrl": "/audio/hsk/passages/hsk_read_5_6_s2.mp3"
         },
         {
           "sid": "s3",
-          "zh": "虽然慢阅读在短期内看似耗时，但它能帮助大脑建立严密的逻辑框架。"
+          "zh": "虽然慢阅读在短期内看似耗时，但它能帮助大脑建立严密的逻辑框架。",
+          "audioUrl": "/audio/hsk/passages/hsk_read_5_6_s3.mp3"
         },
         {
           "sid": "s4",
-          "zh": "因此，每天留出半小时远离手机屏幕，坚持深度阅读，对个人成长格外重要。"
+          "zh": "因此，每天留出半小时远离手机屏幕，坚持深度阅读，对个人成长格外重要。",
+          "audioUrl": "/audio/hsk/passages/hsk_read_5_6_s4.mp3"
         }
       ],
       "questions": [
@@ -399,7 +413,8 @@
           "evidenceSid": "s3",
           "explain": "Câu [3]: 帮助大脑建立严密的逻辑框架 (giúp não thiết lập khung logic chặt chẽ)."
         }
-      ]
+      ],
+      "audioUrl": "/audio/hsk/passages/hsk_read_5_6.mp3"
     },
     {
       "id": "hsk_read_7_9",
@@ -410,15 +425,18 @@
       "sentences": [
         {
           "sid": "s1",
-          "zh": "随着人工智能与数字化技术的飞速发展，传统文化遗产的保护迎来了前所未有的机遇。"
+          "zh": "随着人工智能与数字化技术的飞速发展，传统文化遗产的保护迎来了前所未有的机遇。",
+          "audioUrl": "/audio/hsk/passages/hsk_read_7_9_s1.mp3"
         },
         {
           "sid": "s2",
-          "zh": "通过高精度三维建模与开源数据库，濒危古籍和民间工艺得以永久保存并面向公众免费开放。"
+          "zh": "通过高精度三维建模与开源数据库，濒危古籍和民间工艺得以永久保存并面向公众免费开放。",
+          "audioUrl": "/audio/hsk/passages/hsk_read_7_9_s2.mp3"
         },
         {
           "sid": "s3",
-          "zh": "值得注意的是，技术只是手段而非目的，如何让年轻一代产生文化认同才是核心所在。"
+          "zh": "值得注意的是，技术只是手段而非目的，如何让年轻一代产生文化认同才是核心所在。",
+          "audioUrl": "/audio/hsk/passages/hsk_read_7_9_s3.mp3"
         }
       ],
       "questions": [
@@ -448,7 +466,8 @@
           "evidenceSid": "s3",
           "explain": "Câu [3]: 技术只是手段而非目的 (công nghệ chỉ là phương tiện), 让年轻一代产生文化认同才是核心所在 (tạo sự gắn kết bản sắc nơi thế hệ trẻ mới là cốt lõi)."
         }
-      ]
+      ],
+      "audioUrl": "/audio/hsk/passages/hsk_read_7_9.mp3"
     },
     {
       "id": "hsk_read_0",
@@ -459,19 +478,23 @@
       "sentences": [
         {
           "sid": "s1",
-          "zh": "你好！我叫小兰，我是越南人。"
+          "zh": "你好！我叫小兰，我是越南人。",
+          "audioUrl": "/audio/hsk/passages/hsk_read_0_s1.mp3"
         },
         {
           "sid": "s2",
-          "zh": "今天早上我喝一杯茶，然后读五个汉字。"
+          "zh": "今天早上我喝一杯茶，然后读五个汉字。",
+          "audioUrl": "/audio/hsk/passages/hsk_read_0_s2.mp3"
         },
         {
           "sid": "s3",
-          "zh": "我的老师姓王，他每天教我们说汉语。"
+          "zh": "我的老师姓王，他每天教我们说汉语。",
+          "audioUrl": "/audio/hsk/passages/hsk_read_0_s3.mp3"
         },
         {
           "sid": "s4",
-          "zh": "我觉得拼音很有意思，也不太难。"
+          "zh": "我觉得拼音很有意思，也不太难。",
+          "audioUrl": "/audio/hsk/passages/hsk_read_0_s4.mp3"
         }
       ],
       "questions": [
@@ -514,7 +537,8 @@
           "evidenceSid": "s4",
           "explain": "Câu [4]: 我觉得拼音很有意思，也不太难 (Tôi thấy Pinyin rất thú vị, cũng không quá khó)."
         }
-      ]
+      ],
+      "audioUrl": "/audio/hsk/passages/hsk_read_0.mp3"
     },
     {
       "id": "hsk_read_2",
@@ -525,19 +549,23 @@
       "sentences": [
         {
           "sid": "s1",
-          "zh": "上个星期天下午，我和弟弟去市中心的书店买词典。"
+          "zh": "上个星期天下午，我和弟弟去市中心的书店买词典。",
+          "audioUrl": "/audio/hsk/passages/hsk_read_2_s1.mp3"
         },
         {
           "sid": "s2",
-          "zh": "外面的天气有点儿阴，但是书店里又安静又舒服。"
+          "zh": "外面的天气有点儿阴，但是书店里又安静又舒服。",
+          "audioUrl": "/audio/hsk/passages/hsk_read_2_s2.mp3"
         },
         {
           "sid": "s3",
-          "zh": "弟弟买了一本画报，我挑了一本带拼音的中文故事书。"
+          "zh": "弟弟买了一本画报，我挑了一本带拼音的中文故事书。",
+          "audioUrl": "/audio/hsk/passages/hsk_read_2_s3.mp3"
         },
         {
           "sid": "s4",
-          "zh": "回家的路上我们买了两个面包，花了二十五块钱。"
+          "zh": "回家的路上我们买了两个面包，花了二十五块钱。",
+          "audioUrl": "/audio/hsk/passages/hsk_read_2_s4.mp3"
         }
       ],
       "questions": [
@@ -580,7 +608,8 @@
           "evidenceSid": "s4",
           "explain": "Câu [4]: 买了两个面包，花了二十五块钱 (Mua 2 cái bánh mì, hết 25 tệ)."
         }
-      ]
+      ],
+      "audioUrl": "/audio/hsk/passages/hsk_read_2.mp3"
     },
     {
       "id": "hsk_read_3",
@@ -591,19 +620,23 @@
       "sentences": [
         {
           "sid": "s1",
-          "zh": "为了提高身体素质，张华决定每天早上六点半起床去公园跑步。"
+          "zh": "为了提高身体素质，张华决定每天早上六点半起床去公园跑步。",
+          "audioUrl": "/audio/hsk/passages/hsk_read_3_s1.mp3"
         },
         {
           "sid": "s2",
-          "zh": "刚开始的一周他总是觉得很累，甚至想过放弃。"
+          "zh": "刚开始的一周他总是觉得很累，甚至想过放弃。",
+          "audioUrl": "/audio/hsk/passages/hsk_read_3_s2.mp3"
         },
         {
           "sid": "s3",
-          "zh": "后来，他在公园认识了几位喜欢运动的新朋友，大家互相鼓励。"
+          "zh": "后来，他在公园认识了几位喜欢运动的新朋友，大家互相鼓励。",
+          "audioUrl": "/audio/hsk/passages/hsk_read_3_s3.mp3"
         },
         {
           "sid": "s4",
-          "zh": "坚持了三个月以后，张华不仅精神更好了，工作效率也提高了。"
+          "zh": "坚持了三个月以后，张华不仅精神更好了，工作效率也提高了。",
+          "audioUrl": "/audio/hsk/passages/hsk_read_3_s4.mp3"
         }
       ],
       "questions": [
@@ -646,7 +679,8 @@
           "evidenceSid": "s4",
           "explain": "Câu [4]: 不仅精神更好了，工作效率也提高了."
         }
-      ]
+      ],
+      "audioUrl": "/audio/hsk/passages/hsk_read_3.mp3"
     },
     {
       "id": "hsk_read_5",
@@ -657,19 +691,23 @@
       "sentences": [
         {
           "sid": "s1",
-          "zh": "在快节奏的社会里，人们往往急于表达自己的观点，却忽略了倾听的重要性。"
+          "zh": "在快节奏的社会里，人们往往急于表达自己的观点，却忽略了倾听的重要性。",
+          "audioUrl": "/audio/hsk/passages/hsk_read_5_s1.mp3"
         },
         {
           "sid": "s2",
-          "zh": "真正的倾听并不仅仅是保持沉默，而是用心理解对方话语背后的情绪与需求。"
+          "zh": "真正的倾听并不仅仅是保持沉默，而是用心理解对方话语背后的情绪与需求。",
+          "audioUrl": "/audio/hsk/passages/hsk_read_5_s2.mp3"
         },
         {
           "sid": "s3",
-          "zh": "当一个人感到自己被充分理解时，双方的信任感就会自然地建立起来。"
+          "zh": "当一个人感到自己被充分理解时，双方的信任感就会自然地建立起来。",
+          "audioUrl": "/audio/hsk/passages/hsk_read_5_s3.mp3"
         },
         {
           "sid": "s4",
-          "zh": "因此，学会耐心倾听往往比单纯追求口才更能改善人际关系。"
+          "zh": "因此，学会耐心倾听往往比单纯追求口才更能改善人际关系。",
+          "audioUrl": "/audio/hsk/passages/hsk_read_5_s4.mp3"
         }
       ],
       "questions": [
@@ -712,7 +750,8 @@
           "evidenceSid": "s4",
           "explain": "Câu [4]: 学会耐心倾听往往比单纯追求口才更能改善人际关系."
         }
-      ]
+      ],
+      "audioUrl": "/audio/hsk/passages/hsk_read_5.mp3"
     },
     {
       "id": "hsk_read_6",
@@ -723,19 +762,23 @@
       "sentences": [
         {
           "sid": "s1",
-          "zh": "长期以来，“生产—使用—丢弃”的线性经济模式给全球生态环境带来了沉重负担。"
+          "zh": "长期以来，“生产—使用—丢弃”的线性经济模式给全球生态环境带来了沉重负担。",
+          "audioUrl": "/audio/hsk/passages/hsk_read_6_s1.mp3"
         },
         {
           "sid": "s2",
-          "zh": "循环经济则倡导通过再设计、维修与回收，尽可能延长每一件产品的生命周期。"
+          "zh": "循环经济则倡导通过再设计、维修与回收，尽可能延长每一件产品的生命周期。",
+          "audioUrl": "/audio/hsk/passages/hsk_read_6_s2.mp3"
         },
         {
           "sid": "s3",
-          "zh": "这一转型不仅要求企业改进工艺，也需要消费者反思盲目追逐新品的习惯。"
+          "zh": "这一转型不仅要求企业改进工艺，也需要消费者反思盲目追逐新品的习惯。",
+          "audioUrl": "/audio/hsk/passages/hsk_read_6_s3.mp3"
         },
         {
           "sid": "s4",
-          "zh": "当绿色理念真正融入日常选择时，可持续发展才能从口号转化为现实。"
+          "zh": "当绿色理念真正融入日常选择时，可持续发展才能从口号转化为现实。",
+          "audioUrl": "/audio/hsk/passages/hsk_read_6_s4.mp3"
         }
       ],
       "questions": [
@@ -778,7 +821,8 @@
           "evidenceSid": "s3",
           "explain": "Câu [3]: 不仅要求企业改进工艺，也需要消费者反思盲目追逐新品的习惯."
         }
-      ]
+      ],
+      "audioUrl": "/audio/hsk/passages/hsk_read_6.mp3"
     },
     {
       "id": "hsk_read_9",
@@ -789,19 +833,23 @@
       "sentences": [
         {
           "sid": "s1",
-          "zh": "认知语言学认为，人类往往借助具体的空间概念来理解和构建抽象的时间维度。"
+          "zh": "认知语言学认为，人类往往借助具体的空间概念来理解和构建抽象的时间维度。",
+          "audioUrl": "/audio/hsk/passages/hsk_read_9_s1.mp3"
         },
         {
           "sid": "s2",
-          "zh": "汉语中诸如“前天”“后天”“上个月”“下周”等表达，正是空间隐喻映射于时间的典型例证。"
+          "zh": "汉语中诸如“前天”“后天”“上个月”“下周”等表达，正是空间隐喻映射于时间的典型例证。",
+          "audioUrl": "/audio/hsk/passages/hsk_read_9_s2.mp3"
         },
         {
           "sid": "s3",
-          "zh": "有趣的是，不同文化在时间轴的朝向认知上存在微妙差异，反映出民族思维的独特理据。"
+          "zh": "有趣的是，不同文化在时间轴的朝向认知上存在微妙差异，反映出民族思维的独特理据。",
+          "audioUrl": "/audio/hsk/passages/hsk_read_9_s3.mp3"
         },
         {
           "sid": "s4",
-          "zh": "深入探究此类隐喻机制，有助于外语学习者摆脱母语负迁移，真正把握目的语的认知框架。"
+          "zh": "深入探究此类隐喻机制，有助于外语学习者摆脱母语负迁移，真正把握目的语的认知框架。",
+          "audioUrl": "/audio/hsk/passages/hsk_read_9_s4.mp3"
         }
       ],
       "questions": [
@@ -844,7 +892,8 @@
           "evidenceSid": "s4",
           "explain": "Câu [4]: 摆脱母语负迁移，真正把握目的语的认知框架."
         }
-      ]
+      ],
+      "audioUrl": "/audio/hsk/passages/hsk_read_9.mp3"
     },
     {
       "id": "hsk_read_ext_11",
@@ -854,19 +903,23 @@
       "sentences": [
         {
           "sid": "s1",
-          "zh": "小兰今年二十岁，是河内大学的学生。"
+          "zh": "小兰今年二十岁，是河内大学的学生。",
+          "audioUrl": "/audio/hsk/passages/hsk_read_ext_11_s1.mp3"
         },
         {
           "sid": "s2",
-          "zh": "她每天早上七点半坐公共汽车去学校。"
+          "zh": "她每天早上七点半坐公共汽车去学校。",
+          "audioUrl": "/audio/hsk/passages/hsk_read_ext_11_s2.mp3"
         },
         {
           "sid": "s3",
-          "zh": "上午她上两节汉语课，中午在学校食堂吃午饭。"
+          "zh": "上午她上两节汉语课，中午在学校食堂吃午饭。",
+          "audioUrl": "/audio/hsk/passages/hsk_read_ext_11_s3.mp3"
         },
         {
           "sid": "s4",
-          "zh": "下午四点放学后，她去书店买了一本新词典。"
+          "zh": "下午四点放学后，她去书店买了一本新词典。",
+          "audioUrl": "/audio/hsk/passages/hsk_read_ext_11_s4.mp3"
         }
       ],
       "questions": [
@@ -909,7 +962,8 @@
           "evidenceSid": "s4",
           "explain": "Câu [4]: 去书店买了一本新词典."
         }
-      ]
+      ],
+      "audioUrl": "/audio/hsk/passages/hsk_read_ext_11.mp3"
     },
     {
       "id": "hsk_read_ext_12",
@@ -919,19 +973,23 @@
       "sentences": [
         {
           "sid": "s1",
-          "zh": "今天星期天，爸爸妈妈都不去上班。"
+          "zh": "今天星期天，爸爸妈妈都不去上班。",
+          "audioUrl": "/audio/hsk/passages/hsk_read_ext_12_s1.mp3"
         },
         {
           "sid": "s2",
-          "zh": "上午妈妈去水果店买了苹果和西瓜。"
+          "zh": "上午妈妈去水果店买了苹果和西瓜。",
+          "audioUrl": "/audio/hsk/passages/hsk_read_ext_12_s2.mp3"
         },
         {
           "sid": "s3",
-          "zh": "爸爸在厨房做鱼和青菜，味道非常好。"
+          "zh": "爸爸在厨房做鱼和青菜，味道非常好。",
+          "audioUrl": "/audio/hsk/passages/hsk_read_ext_12_s3.mp3"
         },
         {
           "sid": "s4",
-          "zh": "晚上六点，我们一家四口人一起吃晚饭，非常高兴。"
+          "zh": "晚上六点，我们一家四口人一起吃晚饭，非常高兴。",
+          "audioUrl": "/audio/hsk/passages/hsk_read_ext_12_s4.mp3"
         }
       ],
       "questions": [
@@ -974,7 +1032,8 @@
           "evidenceSid": "s4",
           "explain": "Câu [4]: 我们一家四口人一起吃晚饭."
         }
-      ]
+      ],
+      "audioUrl": "/audio/hsk/passages/hsk_read_ext_12.mp3"
     },
     {
       "id": "hsk_read_ext_13",
@@ -984,19 +1043,23 @@
       "sentences": [
         {
           "sid": "s1",
-          "zh": "上个月，小华从旧公寓搬到了地铁站旁边的新小区。"
+          "zh": "上个月，小华从旧公寓搬到了地铁站旁边的新小区。",
+          "audioUrl": "/audio/hsk/passages/hsk_read_ext_13_s1.mp3"
         },
         {
           "sid": "s2",
-          "zh": "虽然新房子比以前小了一点儿，但是周围环境非常安静。"
+          "zh": "虽然新房子比以前小了一点儿，但是周围环境非常安静。",
+          "audioUrl": "/audio/hsk/passages/hsk_read_ext_13_s2.mp3"
         },
         {
           "sid": "s3",
-          "zh": "现在他每天坐地铁上班只需要十五分钟，省了很多时间。"
+          "zh": "现在他每天坐地铁上班只需要十五分钟，省了很多时间。",
+          "audioUrl": "/audio/hsk/passages/hsk_read_ext_13_s3.mp3"
         },
         {
           "sid": "s4",
-          "zh": "周末的时候，他还可以去楼下的公园跑步锻炼身体。"
+          "zh": "周末的时候，他还可以去楼下的公园跑步锻炼身体。",
+          "audioUrl": "/audio/hsk/passages/hsk_read_ext_13_s4.mp3"
         }
       ],
       "questions": [
@@ -1039,7 +1102,8 @@
           "evidenceSid": "s4",
           "explain": "Câu [4]: 去楼下的公园跑步锻炼身体."
         }
-      ]
+      ],
+      "audioUrl": "/audio/hsk/passages/hsk_read_ext_13.mp3"
     },
     {
       "id": "hsk_read_ext_14",
@@ -1049,19 +1113,23 @@
       "sentences": [
         {
           "sid": "s1",
-          "zh": "以前，小李每天晚上睡前都要看两个小时手机。"
+          "zh": "以前，小李每天晚上睡前都要看两个小时手机。",
+          "audioUrl": "/audio/hsk/passages/hsk_read_ext_14_s1.mp3"
         },
         {
           "sid": "s2",
-          "zh": "结果他常常睡得很晚，第二天上课总是觉得很累。"
+          "zh": "结果他常常睡得很晚，第二天上课总是觉得很累。",
+          "audioUrl": "/audio/hsk/passages/hsk_read_ext_14_s2.mp3"
         },
         {
           "sid": "s3",
-          "zh": "后来，医生建议他睡前半小时把手机放到客厅。"
+          "zh": "后来，医生建议他睡前半小时把手机放到客厅。",
+          "audioUrl": "/audio/hsk/passages/hsk_read_ext_14_s3.mp3"
         },
         {
           "sid": "s4",
-          "zh": "现在他睡前只看二十分钟纸质书，睡眠质量好多了。"
+          "zh": "现在他睡前只看二十分钟纸质书，睡眠质量好多了。",
+          "audioUrl": "/audio/hsk/passages/hsk_read_ext_14_s4.mp3"
         }
       ],
       "questions": [
@@ -1104,7 +1172,8 @@
           "evidenceSid": "s4",
           "explain": "Câu [4]: 睡眠质量好多了."
         }
-      ]
+      ],
+      "audioUrl": "/audio/hsk/passages/hsk_read_ext_14.mp3"
     },
     {
       "id": "hsk_read_ext_15",
@@ -1114,19 +1183,23 @@
       "sentences": [
         {
           "sid": "s1",
-          "zh": "周末的早市热闹极了，摆满了刚从农村运来的新鲜蔬菜。"
+          "zh": "周末的早市热闹极了，摆满了刚从农村运来的新鲜蔬菜。",
+          "audioUrl": "/audio/hsk/passages/hsk_read_ext_15_s1.mp3"
         },
         {
           "sid": "s2",
-          "zh": "这里的菜不仅价格比超市便宜，而且种类也特别丰富。"
+          "zh": "这里的菜不仅价格比超市便宜，而且种类也特别丰富。",
+          "audioUrl": "/audio/hsk/passages/hsk_read_ext_15_s2.mp3"
         },
         {
           "sid": "s3",
-          "zh": "张阿姨挑了两斤西红柿和一捆青菜，一共才花了八块钱。"
+          "zh": "张阿姨挑了两斤西红柿和一捆青菜，一共才花了八块钱。",
+          "audioUrl": "/audio/hsk/passages/hsk_read_ext_15_s3.mp3"
         },
         {
           "sid": "s4",
-          "zh": "她还顺便和摊主聊起做法，学到了两道简单又营养的家常菜。"
+          "zh": "她还顺便和摊主聊起做法，学到了两道简单又营养的家常菜。",
+          "audioUrl": "/audio/hsk/passages/hsk_read_ext_15_s4.mp3"
         }
       ],
       "questions": [
@@ -1169,7 +1242,8 @@
           "evidenceSid": "s4",
           "explain": "Câu [4]: 学到了两道简单又营养的家常菜."
         }
-      ]
+      ],
+      "audioUrl": "/audio/hsk/passages/hsk_read_ext_15.mp3"
     },
     {
       "id": "hsk_read_ext_16",
@@ -1179,19 +1253,23 @@
       "sentences": [
         {
           "sid": "s1",
-          "zh": "今年国庆节，我第一次坐高铁从北京去上海旅游。"
+          "zh": "今年国庆节，我第一次坐高铁从北京去上海旅游。",
+          "audioUrl": "/audio/hsk/passages/hsk_read_ext_16_s1.mp3"
         },
         {
           "sid": "s2",
-          "zh": "以前坐普通火车需要十几个小时，现在坐高铁不到五个小时就到了。"
+          "zh": "以前坐普通火车需要十几个小时，现在坐高铁不到五个小时就到了。",
+          "audioUrl": "/audio/hsk/passages/hsk_read_ext_16_s2.mp3"
         },
         {
           "sid": "s3",
-          "zh": "车厢里既宽敞又整洁，还可以免费连接无线网络看资料。"
+          "zh": "车厢里既宽敞又整洁，还可以免费连接无线网络看资料。",
+          "audioUrl": "/audio/hsk/passages/hsk_read_ext_16_s3.mp3"
         },
         {
           "sid": "s4",
-          "zh": "看着窗外飞速后退的风景，我真切感受到了科技带来的便利。"
+          "zh": "看着窗外飞速后退的风景，我真切感受到了科技带来的便利。",
+          "audioUrl": "/audio/hsk/passages/hsk_read_ext_16_s4.mp3"
         }
       ],
       "questions": [
@@ -1234,7 +1312,8 @@
           "evidenceSid": "s4",
           "explain": "Câu [4]: 真切感受到了科技带来的便利."
         }
-      ]
+      ],
+      "audioUrl": "/audio/hsk/passages/hsk_read_ext_16.mp3"
     },
     {
       "id": "hsk_read_ext_17",
@@ -1244,19 +1323,23 @@
       "sentences": [
         {
           "sid": "s1",
-          "zh": "很多年轻人工作时容易被手机通知打断，导致注意力难以集中。"
+          "zh": "很多年轻人工作时容易被手机通知打断，导致注意力难以集中。",
+          "audioUrl": "/audio/hsk/passages/hsk_read_ext_17_s1.mp3"
         },
         {
           "sid": "s2",
-          "zh": "番茄工作法建议每专注工作二十五分钟，就起身休息五分钟。"
+          "zh": "番茄工作法建议每专注工作二十五分钟，就起身休息五分钟。",
+          "audioUrl": "/audio/hsk/passages/hsk_read_ext_17_s2.mp3"
         },
         {
           "sid": "s3",
-          "zh": "在这二十五分钟里，最好关闭不必要的消息提醒，只处理一件事。"
+          "zh": "在这二十五分钟里，最好关闭不必要的消息提醒，只处理一件事。",
+          "audioUrl": "/audio/hsk/passages/hsk_read_ext_17_s3.mp3"
         },
         {
           "sid": "s4",
-          "zh": "实践证明，这种有张有弛的节奏能显著提高学习和工作效率。"
+          "zh": "实践证明，这种有张有弛的节奏能显著提高学习和工作效率。",
+          "audioUrl": "/audio/hsk/passages/hsk_read_ext_17_s4.mp3"
         }
       ],
       "questions": [
@@ -1299,7 +1382,8 @@
           "evidenceSid": "s3",
           "explain": "Câu [3]: 关闭不必要的消息提醒，只处理一件事."
         }
-      ]
+      ],
+      "audioUrl": "/audio/hsk/passages/hsk_read_ext_17.mp3"
     },
     {
       "id": "hsk_read_ext_18",
@@ -1309,19 +1393,23 @@
       "sentences": [
         {
           "sid": "s1",
-          "zh": "尽管电脑打字速度很快，但越来越多研究表明手写笔记更有助于长期记忆。"
+          "zh": "尽管电脑打字速度很快，但越来越多研究表明手写笔记更有助于长期记忆。",
+          "audioUrl": "/audio/hsk/passages/hsk_read_ext_18_s1.mp3"
         },
         {
           "sid": "s2",
-          "zh": "因为手写速度较慢，大脑不得不先提炼关键信息，而不是机械照抄。"
+          "zh": "因为手写速度较慢，大脑不得不先提炼关键信息，而不是机械照抄。",
+          "audioUrl": "/audio/hsk/passages/hsk_read_ext_18_s2.mp3"
         },
         {
           "sid": "s3",
-          "zh": "在用笔勾画思维导图的过程中，知识点之间的逻辑联系也会更加清晰。"
+          "zh": "在用笔勾画思维导图的过程中，知识点之间的逻辑联系也会更加清晰。",
+          "audioUrl": "/audio/hsk/passages/hsk_read_ext_18_s3.mp3"
         },
         {
           "sid": "s4",
-          "zh": "因此，备考阶段不妨把电子整理和手写复盘结合起来使用。"
+          "zh": "因此，备考阶段不妨把电子整理和手写复盘结合起来使用。",
+          "audioUrl": "/audio/hsk/passages/hsk_read_ext_18_s4.mp3"
         }
       ],
       "questions": [
@@ -1364,7 +1452,8 @@
           "evidenceSid": "s4",
           "explain": "Câu [4]: 把电子整理和手写复盘结合起来使用."
         }
-      ]
+      ],
+      "audioUrl": "/audio/hsk/passages/hsk_read_ext_18.mp3"
     },
     {
       "id": "hsk_read_ext_19",
@@ -1374,19 +1463,23 @@
       "sentences": [
         {
           "sid": "s1",
-          "zh": "近年来，生态旅游逐渐受到追求深度体验的游客青睐。"
+          "zh": "近年来，生态旅游逐渐受到追求深度体验的游客青睐。",
+          "audioUrl": "/audio/hsk/passages/hsk_read_ext_19_s1.mp3"
         },
         {
           "sid": "s2",
-          "zh": "与走马观花式的打卡不同，生态旅游强调尊重当地自然环境与民俗文化。"
+          "zh": "与走马观花式的打卡不同，生态旅游强调尊重当地自然环境与民俗文化。",
+          "audioUrl": "/audio/hsk/passages/hsk_read_ext_19_s2.mp3"
         },
         {
           "sid": "s3",
-          "zh": "许多景区鼓励游客自带水杯、减少一次性塑料制品的使用。"
+          "zh": "许多景区鼓励游客自带水杯、减少一次性塑料制品的使用。",
+          "audioUrl": "/audio/hsk/passages/hsk_read_ext_19_s3.mp3"
         },
         {
           "sid": "s4",
-          "zh": "只有当游客与居民共同守护家园，风景名胜才能长久保持原本的魅力。"
+          "zh": "只有当游客与居民共同守护家园，风景名胜才能长久保持原本的魅力。",
+          "audioUrl": "/audio/hsk/passages/hsk_read_ext_19_s4.mp3"
         }
       ],
       "questions": [
@@ -1429,7 +1522,8 @@
           "evidenceSid": "s4",
           "explain": "Câu [4]: 当游客与居民共同守护家园."
         }
-      ]
+      ],
+      "audioUrl": "/audio/hsk/passages/hsk_read_ext_19.mp3"
     },
     {
       "id": "hsk_read_ext_20",
@@ -1439,19 +1533,23 @@
       "sentences": [
         {
           "sid": "s1",
-          "zh": "面对资源消耗与垃圾激增的双重压力，循环经济理念正从工业领域走向日常社区。"
+          "zh": "面对资源消耗与垃圾激增的双重压力，循环经济理念正从工业领域走向日常社区。",
+          "audioUrl": "/audio/hsk/passages/hsk_read_ext_20_s1.mp3"
         },
         {
           "sid": "s2",
-          "zh": "越来越多的城市建立了闲置物品共享平台，让旧家具、旧书籍重新找到使用者。"
+          "zh": "越来越多的城市建立了闲置物品共享平台，让旧家具、旧书籍重新找到使用者。",
+          "audioUrl": "/audio/hsk/passages/hsk_read_ext_20_s2.mp3"
         },
         {
           "sid": "s3",
-          "zh": "与此同时，维修咖啡馆等新兴空间也鼓励居民修补破损家电，而非直接丢弃。"
+          "zh": "与此同时，维修咖啡馆等新兴空间也鼓励居民修补破损家电，而非直接丢弃。",
+          "audioUrl": "/audio/hsk/passages/hsk_read_ext_20_s3.mp3"
         },
         {
           "sid": "s4",
-          "zh": "这种‘物尽其用’的生活方式不仅降低了碳足迹，也拉近了邻里之间的距离。"
+          "zh": "这种‘物尽其用’的生活方式不仅降低了碳足迹，也拉近了邻里之间的距离。",
+          "audioUrl": "/audio/hsk/passages/hsk_read_ext_20_s4.mp3"
         }
       ],
       "questions": [
@@ -1494,7 +1592,8 @@
           "evidenceSid": "s4",
           "explain": "Câu [4]: 也拉近了邻里之间的距离."
         }
-      ]
+      ],
+      "audioUrl": "/audio/hsk/passages/hsk_read_ext_20.mp3"
     },
     {
       "id": "hsk_read_ext_21",
@@ -1504,19 +1603,23 @@
       "sentences": [
         {
           "sid": "s1",
-          "zh": "在商业谈判桌上，许多人往往把精力集中在如何反驳对方，却忽略了倾听的力量。"
+          "zh": "在商业谈判桌上，许多人往往把精力集中在如何反驳对方，却忽略了倾听的力量。",
+          "audioUrl": "/audio/hsk/passages/hsk_read_ext_21_s1.mp3"
         },
         {
           "sid": "s2",
-          "zh": "事实上，真正高明的谈判者善于通过提问引导对方说出核心诉求。"
+          "zh": "事实上，真正高明的谈判者善于通过提问引导对方说出核心诉求。",
+          "audioUrl": "/audio/hsk/passages/hsk_read_ext_21_s2.mp3"
         },
         {
           "sid": "s3",
-          "zh": "当对方感受到自己的立场被充分理解时，防备心理便会随之减弱。"
+          "zh": "当对方感受到自己的立场被充分理解时，防备心理便会随之减弱。",
+          "audioUrl": "/audio/hsk/passages/hsk_read_ext_21_s3.mp3"
         },
         {
           "sid": "s4",
-          "zh": "由此可见，找准双方利益的交集远比一味争辩胜负更具建设性。"
+          "zh": "由此可见，找准双方利益的交集远比一味争辩胜负更具建设性。",
+          "audioUrl": "/audio/hsk/passages/hsk_read_ext_21_s4.mp3"
         }
       ],
       "questions": [
@@ -1559,7 +1662,8 @@
           "evidenceSid": "s4",
           "explain": "Câu [4]: 找准双方利益的交集远比一味争辩胜负更具建设性."
         }
-      ]
+      ],
+      "audioUrl": "/audio/hsk/passages/hsk_read_ext_21.mp3"
     },
     {
       "id": "hsk_read_ext_22",
@@ -1569,19 +1673,23 @@
       "sentences": [
         {
           "sid": "s1",
-          "zh": "曾几何时，传统图书馆被视为仅仅用来借还纸质图书的安静场所。"
+          "zh": "曾几何时，传统图书馆被视为仅仅用来借还纸质图书的安静场所。",
+          "audioUrl": "/audio/hsk/passages/hsk_read_ext_22_s1.mp3"
         },
         {
           "sid": "s2",
-          "zh": "如今，各地公共图书馆纷纷转型，增设了数字阅读区、创客空间与文化沙龙。"
+          "zh": "如今，各地公共图书馆纷纷转型，增设了数字阅读区、创客空间与文化沙龙。",
+          "audioUrl": "/audio/hsk/passages/hsk_read_ext_22_s2.mp3"
         },
         {
           "sid": "s3",
-          "zh": "每逢周末，这里既有准备考证的青年，也有参加亲子共读的家庭。"
+          "zh": "每逢周末，这里既有准备考证的青年，也有参加亲子共读的家庭。",
+          "audioUrl": "/audio/hsk/passages/hsk_read_ext_22_s3.mp3"
         },
         {
           "sid": "s4",
-          "zh": "从单一藏书楼到城市公共客厅，图书馆正在以更开放的姿态融入市民生活。"
+          "zh": "从单一藏书楼到城市公共客厅，图书馆正在以更开放的姿态融入市民生活。",
+          "audioUrl": "/audio/hsk/passages/hsk_read_ext_22_s4.mp3"
         }
       ],
       "questions": [
@@ -1624,7 +1732,8 @@
           "evidenceSid": "s4",
           "explain": "Câu [4]: 从单一藏书楼到城市公共客厅."
         }
-      ]
+      ],
+      "audioUrl": "/audio/hsk/passages/hsk_read_ext_22.mp3"
     },
     {
       "id": "hsk_read_ext_23",
@@ -1634,19 +1743,23 @@
       "sentences": [
         {
           "sid": "s1",
-          "zh": "工业化批量生产曾一度让许多精巧的传统手工艺面临后继无人的窘境。"
+          "zh": "工业化批量生产曾一度让许多精巧的传统手工艺面临后继无人的窘境。",
+          "audioUrl": "/audio/hsk/passages/hsk_read_ext_23_s1.mp3"
         },
         {
           "sid": "s2",
-          "zh": "近年来，一批年轻设计师走进乡村作坊，与老匠人合作重构产品形态。"
+          "zh": "近年来，一批年轻设计师走进乡村作坊，与老匠人合作重构产品形态。",
+          "audioUrl": "/audio/hsk/passages/hsk_read_ext_23_s2.mp3"
         },
         {
           "sid": "s3",
-          "zh": "他们保留了植物染、竹编等核心技艺，却将器物设计得更符合现代审美与实用需求。"
+          "zh": "他们保留了植物染、竹编等核心技艺，却将器物设计得更符合现代审美与实用需求。",
+          "audioUrl": "/audio/hsk/passages/hsk_read_ext_23_s3.mp3"
         },
         {
           "sid": "s4",
-          "zh": "当古老手艺重新进入年轻人的日常使用清单，传承便有了源源不断的活水。"
+          "zh": "当古老手艺重新进入年轻人的日常使用清单，传承便有了源源不断的活水。",
+          "audioUrl": "/audio/hsk/passages/hsk_read_ext_23_s4.mp3"
         }
       ],
       "questions": [
@@ -1689,7 +1802,8 @@
           "evidenceSid": "s4",
           "explain": "Câu [4]: 当古老手艺重新进入年轻人的日常使用清单."
         }
-      ]
+      ],
+      "audioUrl": "/audio/hsk/passages/hsk_read_ext_23.mp3"
     },
     {
       "id": "hsk_read_ext_24",
@@ -1699,19 +1813,23 @@
       "sentences": [
         {
           "sid": "s1",
-          "zh": "人们常以为选项越多越自由，然而心理学家却提出了‘选择的悖论’这一概念。"
+          "zh": "人们常以为选项越多越自由，然而心理学家却提出了‘选择的悖论’这一概念。",
+          "audioUrl": "/audio/hsk/passages/hsk_read_ext_24_s1.mp3"
         },
         {
           "sid": "s2",
-          "zh": "当商品或课程多达上百种时，消费者反而更容易陷入决策疲劳甚至放弃选择。"
+          "zh": "当商品或课程多达上百种时，消费者反而更容易陷入决策疲劳甚至放弃选择。",
+          "audioUrl": "/audio/hsk/passages/hsk_read_ext_24_s2.mp3"
         },
         {
           "sid": "s3",
-          "zh": "更微妙的是，即便勉强做出决定，人们事后也更容易怀疑自己是否错过了更优方案。"
+          "zh": "更微妙的是，即便勉强做出决定，人们事后也更容易怀疑自己是否错过了更优方案。",
+          "audioUrl": "/audio/hsk/passages/hsk_read_ext_24_s3.mp3"
         },
         {
           "sid": "s4",
-          "zh": "因此，优质平台往往懂得精简推荐清单，帮用户把注意力留给真正匹配的内容。"
+          "zh": "因此，优质平台往往懂得精简推荐清单，帮用户把注意力留给真正匹配的内容。",
+          "audioUrl": "/audio/hsk/passages/hsk_read_ext_24_s4.mp3"
         }
       ],
       "questions": [
@@ -1754,7 +1872,8 @@
           "evidenceSid": "s4",
           "explain": "Câu [4]: 懂得精简推荐清单，帮用户把注意力留给真正匹配的内容."
         }
-      ]
+      ],
+      "audioUrl": "/audio/hsk/passages/hsk_read_ext_24.mp3"
     },
     {
       "id": "hsk_read_ext_25",
@@ -1764,19 +1883,23 @@
       "sentences": [
         {
           "sid": "s1",
-          "zh": "在信息喧嚣的社会里，人们习惯用密集的发言来证明自己的存在感。"
+          "zh": "在信息喧嚣的社会里，人们习惯用密集的发言来证明自己的存在感。",
+          "audioUrl": "/audio/hsk/passages/hsk_read_ext_25_s1.mp3"
         },
         {
           "sid": "s2",
-          "zh": "然而在深度对话中，恰当的留白与沉默往往比急于表态更能传递思考的重量。"
+          "zh": "然而在深度对话中，恰当的留白与沉默往往比急于表态更能传递思考的重量。",
+          "audioUrl": "/audio/hsk/passages/hsk_read_ext_25_s2.mp3"
         },
         {
           "sid": "s3",
-          "zh": "几秒钟的停顿既能给听众消化观点的时间，也能让发言者审视措辞是否严密。"
+          "zh": "几秒钟的停顿既能给听众消化观点的时间，也能让发言者审视措辞是否严密。",
+          "audioUrl": "/audio/hsk/passages/hsk_read_ext_25_s3.mp3"
         },
         {
           "sid": "s4",
-          "zh": "懂得何时发声、何时克制，正是表达成熟与内心笃定的体现。"
+          "zh": "懂得何时发声、何时克制，正是表达成熟与内心笃定的体现。",
+          "audioUrl": "/audio/hsk/passages/hsk_read_ext_25_s4.mp3"
         }
       ],
       "questions": [
@@ -1819,7 +1942,8 @@
           "evidenceSid": "s4",
           "explain": "Câu [4]: 正是表达成熟与内心笃定的体现."
         }
-      ]
+      ],
+      "audioUrl": "/audio/hsk/passages/hsk_read_ext_25.mp3"
     },
     {
       "id": "hsk_read_ext_26",
@@ -1829,19 +1953,23 @@
       "sentences": [
         {
           "sid": "s1",
-          "zh": "文学理论中的‘互文性’强调，任何文本都不是孤立诞生的，而是对前人作品的回应与改写。"
+          "zh": "文学理论中的‘互文性’强调，任何文本都不是孤立诞生的，而是对前人作品的回应与改写。",
+          "audioUrl": "/audio/hsk/passages/hsk_read_ext_26_s1.mp3"
         },
         {
           "sid": "s2",
-          "zh": "当代作家常将古典神话意象嵌入都市叙事之中，借古喻今以拓展文本的多义空间。"
+          "zh": "当代作家常将古典神话意象嵌入都市叙事之中，借古喻今以拓展文本的多义空间。",
+          "audioUrl": "/audio/hsk/passages/hsk_read_ext_26_s2.mp3"
         },
         {
           "sid": "s3",
-          "zh": "对于具备跨文化阅读视野的读者而言，识别这些隐含典故犹如开启一重隐藏的诠释维度。"
+          "zh": "对于具备跨文化阅读视野的读者而言，识别这些隐含典故犹如开启一重隐藏的诠释维度。",
+          "audioUrl": "/audio/hsk/passages/hsk_read_ext_26_s3.mp3"
         },
         {
           "sid": "s4",
-          "zh": "正因如此，阅读经典绝非怀旧仪式，而是理解现代创作语法不可或缺的密钥。"
+          "zh": "正因如此，阅读经典绝非怀旧仪式，而是理解现代创作语法不可或缺的密钥。",
+          "audioUrl": "/audio/hsk/passages/hsk_read_ext_26_s4.mp3"
         }
       ],
       "questions": [
@@ -1884,7 +2012,8 @@
           "evidenceSid": "s4",
           "explain": "Câu [4]: 是理解现代创作语法不可或缺的密钥."
         }
-      ]
+      ],
+      "audioUrl": "/audio/hsk/passages/hsk_read_ext_26.mp3"
     },
     {
       "id": "hsk_read_ext_27",
@@ -1894,19 +2023,23 @@
       "sentences": [
         {
           "sid": "s1",
-          "zh": "大数据时代常给人一种‘数据足够多就不会出错’的错觉，实则不然。"
+          "zh": "大数据时代常给人一种‘数据足够多就不会出错’的错觉，实则不然。",
+          "audioUrl": "/audio/hsk/passages/hsk_read_ext_27_s1.mp3"
         },
         {
           "sid": "s2",
-          "zh": "若采集样本本身存在系统性偏差，即便样本量扩大百倍，得出的结论依然可能南辕北辙。"
+          "zh": "若采集样本本身存在系统性偏差，即便样本量扩大百倍，得出的结论依然可能南辕北辙。",
+          "audioUrl": "/audio/hsk/passages/hsk_read_ext_27_s2.mp3"
         },
         {
           "sid": "s3",
-          "zh": "历史上著名的‘幸存者偏差’便是典型案例——只统计可见样本而忽略沉默的大多数。"
+          "zh": "历史上著名的‘幸存者偏差’便是典型案例——只统计可见样本而忽略沉默的大多数。",
+          "audioUrl": "/audio/hsk/passages/hsk_read_ext_27_s3.mp3"
         },
         {
           "sid": "s4",
-          "zh": "因此，严谨的实证研究在建模前必须先审视数据生成机制与覆盖边界。"
+          "zh": "因此，严谨的实证研究在建模前必须先审视数据生成机制与覆盖边界。",
+          "audioUrl": "/audio/hsk/passages/hsk_read_ext_27_s4.mp3"
         }
       ],
       "questions": [
@@ -1949,7 +2082,8 @@
           "evidenceSid": "s4",
           "explain": "Câu [4]: 必须先审视数据生成机制与覆盖边界."
         }
-      ]
+      ],
+      "audioUrl": "/audio/hsk/passages/hsk_read_ext_27.mp3"
     },
     {
       "id": "hsk_read_ext_28",
@@ -1959,19 +2093,23 @@
       "sentences": [
         {
           "sid": "s1",
-          "zh": "汉语词汇在几千年的演变中，词义扩大、缩小与感情色彩转移的现象屡见不鲜。"
+          "zh": "汉语词汇在几千年的演变中，词义扩大、缩小与感情色彩转移的现象屡见不鲜。",
+          "audioUrl": "/audio/hsk/passages/hsk_read_ext_28_s1.mp3"
         },
         {
           "sid": "s2",
-          "zh": "例如‘江’与‘河’在先秦时期分别特指长江与黄河，后来才泛化为一般大水道的统称。"
+          "zh": "例如‘江’与‘河’在先秦时期分别特指长江与黄河，后来才泛化为一般大水道的统称。",
+          "audioUrl": "/audio/hsk/passages/hsk_read_ext_28_s2.mp3"
         },
         {
           "sid": "s3",
-          "zh": "相反，‘瓦’在古代可指一切烧制的陶器，如今则主要专指屋顶建筑材料。"
+          "zh": "相反，‘瓦’在古代可指一切烧制的陶器，如今则主要专指屋顶建筑材料。",
+          "audioUrl": "/audio/hsk/passages/hsk_read_ext_28_s3.mp3"
         },
         {
           "sid": "s4",
-          "zh": "梳理这种历时演变脉络，能帮助高级学习者避开‘望文生义’的阅读陷阱。"
+          "zh": "梳理这种历时演变脉络，能帮助高级学习者避开‘望文生义’的阅读陷阱。",
+          "audioUrl": "/audio/hsk/passages/hsk_read_ext_28_s4.mp3"
         }
       ],
       "questions": [
@@ -2014,7 +2152,8 @@
           "evidenceSid": "s4",
           "explain": "Câu [4]: 避开‘望文生义’的阅读陷阱."
         }
-      ]
+      ],
+      "audioUrl": "/audio/hsk/passages/hsk_read_ext_28.mp3"
     },
     {
       "id": "hsk_read_ext_29",
@@ -2024,19 +2163,23 @@
       "sentences": [
         {
           "sid": "s1",
-          "zh": "随着推荐算法与自动决策系统深度介入信贷、招聘等公共领域，算法公平性备受关注。"
+          "zh": "随着推荐算法与自动决策系统深度介入信贷、招聘等公共领域，算法公平性备受关注。",
+          "audioUrl": "/audio/hsk/passages/hsk_read_ext_29_s1.mp3"
         },
         {
           "sid": "s2",
-          "zh": "‘黑箱模型’虽能凭借海量参数提升预测精度，却难以向受影响者解释判定依据。"
+          "zh": "‘黑箱模型’虽能凭借海量参数提升预测精度，却难以向受影响者解释判定依据。",
+          "audioUrl": "/audio/hsk/passages/hsk_read_ext_29_s2.mp3"
         },
         {
           "sid": "s3",
-          "zh": "若缺乏可解释性与人工复核通道，潜在的历史偏见便可能在自动化流程中被无声放大。"
+          "zh": "若缺乏可解释性与人工复核通道，潜在的历史偏见便可能在自动化流程中被无声放大。",
+          "audioUrl": "/audio/hsk/passages/hsk_read_ext_29_s3.mp3"
         },
         {
           "sid": "s4",
-          "zh": "构建透明、可问责的治理框架，已成为人工智能稳健落地的制度前提。"
+          "zh": "构建透明、可问责的治理框架，已成为人工智能稳健落地的制度前提。",
+          "audioUrl": "/audio/hsk/passages/hsk_read_ext_29_s4.mp3"
         }
       ],
       "questions": [
@@ -2079,7 +2222,8 @@
           "evidenceSid": "s4",
           "explain": "Câu [4]: 构建透明、可问责的治理框架."
         }
-      ]
+      ],
+      "audioUrl": "/audio/hsk/passages/hsk_read_ext_29.mp3"
     },
     {
       "id": "hsk_read_ext_30",
@@ -2089,19 +2233,23 @@
       "sentences": [
         {
           "sid": "s1",
-          "zh": "全球化在加速跨国沟通的同时，也使少数强势语言在学术发表与数字空间中占据绝对主导。"
+          "zh": "全球化在加速跨国沟通的同时，也使少数强势语言在学术发表与数字空间中占据绝对主导。",
+          "audioUrl": "/audio/hsk/passages/hsk_read_ext_30_s1.mp3"
         },
         {
           "sid": "s2",
-          "zh": "语言生态学者指出，每一种地方语言的消逝，都意味着人类丧失了一套独特的自然认知分类体系。"
+          "zh": "语言生态学者指出，每一种地方语言的消逝，都意味着人类丧失了一套独特的自然认知分类体系。",
+          "audioUrl": "/audio/hsk/passages/hsk_read_ext_30_s2.mp3"
         },
         {
           "sid": "s3",
-          "zh": "令人欣慰的是，多语种语料库建设与开源语音技术正为濒危方言提供数字化留存的契机。"
+          "zh": "令人欣慰的是，多语种语料库建设与开源语音技术正为濒危方言提供数字化留存的契机。",
+          "audioUrl": "/audio/hsk/passages/hsk_read_ext_30_s3.mp3"
         },
         {
           "sid": "s4",
-          "zh": "兼顾通用语的效率与地方语的多样性，方能维系人类文明图谱的丰富与韧性。"
+          "zh": "兼顾通用语的效率与地方语的多样性，方能维系人类文明图谱的丰富与韧性。",
+          "audioUrl": "/audio/hsk/passages/hsk_read_ext_30_s4.mp3"
         }
       ],
       "questions": [
@@ -2144,7 +2292,8 @@
           "evidenceSid": "s4",
           "explain": "Câu [4]: 兼顾通用语的效率与地方语的多样性."
         }
-      ]
+      ],
+      "audioUrl": "/audio/hsk/passages/hsk_read_ext_30.mp3"
     }
   ],
   "sentenceDrills": [

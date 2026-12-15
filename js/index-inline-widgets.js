@@ -20,10 +20,11 @@
 
             function stepDockSpring() {
                 let moving = false;
+                const lerpFactor = pointerX === null ? 0.38 : 0.26;
                 for (let i = 0; i < items.length; i++) {
                     const diff = targetScales[i] - curScales[i];
                     if (Math.abs(diff) > 0.002) {
-                        curScales[i] += diff * 0.26;
+                        curScales[i] += diff * lerpFactor;
                         moving = true;
                     } else {
                         curScales[i] = targetScales[i];
@@ -60,22 +61,26 @@
             }
 
             if (dock) {
+                const resetDockTracking = () => {
+                    pointerX = null;
+                    updateDockTargets();
+                };
                 dock.addEventListener('pointermove', (ev) => {
                     if (ev.pointerType === 'touch' || window.innerWidth < 768) return;
                     pointerX = ev.clientX;
                     dock.classList.add('is-tracking');
                     updateDockTargets();
                 });
-                dock.addEventListener('pointerleave', () => {
-                    pointerX = null;
-                    updateDockTargets();
-                });
+                dock.addEventListener('pointerleave', resetDockTracking);
+                dock.addEventListener('pointercancel', resetDockTracking);
+                window.addEventListener('blur', resetDockTracking);
                 dock.addEventListener('scroll', () => {
                     const atEnd = dock.scrollLeft + dock.clientWidth >= dock.scrollWidth - 8;
                     dock.classList.toggle('is-scrolled-end', atEnd);
                 }, { passive: true });
                 items.forEach((btn) => {
                     btn.addEventListener('click', () => {
+                        resetDockTracking();
                         if (window.UIMotion && window.UIMotion.sound) window.UIMotion.sound.pop();
                         if (!reducedMotion || !reducedMotion.matches) {
                             btn.classList.remove('is-bouncing');

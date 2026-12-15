@@ -1236,6 +1236,8 @@ window.FullPartPracticeEngine = {
         this.recordedAnswers = new Set();
         const modal = document.getElementById('fullPartPracticeModal');
         if (modal) modal.remove();
+        document.body.classList.remove('in-workstation-mode', 'overflow-hidden');
+        document.body.style.overflow = '';
         if (window.SoiMayCompanion && typeof window.SoiMayCompanion.showFloating === 'function') {
             window.SoiMayCompanion.showFloating();
         } else {
@@ -1246,10 +1248,7 @@ window.FullPartPracticeEngine = {
 
     confirmExit() {
         if (this.isSubmitted || confirm('Bạn có chắc chắn muốn rời khỏi bài luyện Part này không? Kết quả chưa nộp sẽ không được lưu.')) {
-            if (this.timerInterval) clearInterval(this.timerInterval);
-            if (this.player) this.player.pause();
-            const modal = document.getElementById('fullPartPracticeModal');
-            if (modal) modal.remove();
+            this.closeModal();
         }
     },
 

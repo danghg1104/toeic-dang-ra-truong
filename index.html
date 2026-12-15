@@ -164,9 +164,9 @@
             _loaded: {},
             _loading: {},
             _bundleUrls: {
-                grammar: '/js/dist/grammar.bundle.js?v=67b408cab4',
+                grammar: '/js/dist/grammar.bundle.js?v=f8b0b6335c',
                 'vocab-dict': '/js/dist/vocab-dict.bundle.js?v=11289f3857',
-                'listening-roadmap': '/js/dist/listening-roadmap.bundle.js?v=b8e4cccc32'
+                'listening-roadmap': '/js/dist/listening-roadmap.bundle.js?v=61dae84f5b'
             },
             loadScript(url) {
                 if (this._loaded[url]) return Promise.resolve();
@@ -537,7 +537,7 @@
             async ensureHskStrokeStudio() {
                 if (window.HskStrokeStudio) return window.HskStrokeStudio;
                 if (typeof showToast === 'function') showToast('⏳ Đang mở HSK 0–9 · Studio Viết Chữ Hán...');
-                await this.loadScript('/js/hsk-stroke-studio.js?v=20261206_hsk_h4');
+                await this.loadScript('/js/hsk-stroke-studio.js?v=20261209_hsk_studio_v1');
                 return window.HskStrokeStudio;
             },
             async ensurePdfJs() {
@@ -2191,7 +2191,7 @@
         </div>
     </div>
 
-    <script src="/js/dist/app-shell.bundle.js?v=0911804a44" defer></script>
+    <script src="/js/dist/app-shell.bundle.js?v=71db19fb9d" defer></script>
     <!-- Cloud Multi-User Realtime Sync (Firestore) -->
     <script type="module" src="/js/cloud-realtime-sync.js?v=studystudio_phase4_cloud"></script>
     <script>

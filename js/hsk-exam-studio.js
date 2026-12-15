@@ -736,12 +736,12 @@
     if (playAll && dlg) playAll.addEventListener('click', () => {
       const fullZh = (dlg.lines || []).map(l => l.zh).join(' ');
       const fullPy = (dlg.lines || []).map(l => l.py).join(' ');
-      ctx.playCharAudio({ s: fullZh, p: fullPy });
+      ctx.playCharAudio({ s: fullZh, p: fullPy, audioUrl: dlg.audioUrl || '', lv: examState.dialogueLevel });
     });
     body.querySelectorAll('[data-play-dlg-line]').forEach(btn => {
       btn.addEventListener('click', () => {
         const ln = dlg && dlg.lines ? dlg.lines[Number(btn.getAttribute('data-play-dlg-line'))] : null;
-        if (ln) ctx.playCharAudio({ s: ln.zh, p: ln.py });
+        if (ln) ctx.playCharAudio({ s: ln.zh, p: ln.py, audioUrl: ln.audioUrl || '', lv: examState.dialogueLevel });
       });
     });
     body.querySelectorAll('[data-read-tok]').forEach(btn => {
@@ -877,14 +877,14 @@
     if (playPassageBtn) playPassageBtn.addEventListener('click', () => {
       const fullZh = passage.sentences.map(s => s.zh).join('。');
       const fullPy = examState.dictTrie ? examState.dictTrie.segment(fullZh).filter(t => t.isHanzi && t.p).map(t => t.p).join(' ') : '';
-      ctx.playCharAudio({ s: fullZh, p: fullPy });
+      ctx.playCharAudio({ s: fullZh, p: fullPy, audioUrl: passage.audioUrl || '', lv: passage.lvNum || 3 });
     });
     body.querySelectorAll('[data-play-sent]').forEach(btn => {
       btn.addEventListener('click', () => {
         const s = passage.sentences[Number(btn.getAttribute('data-play-sent'))];
         if (!s) return;
         const pStr = examState.dictTrie ? examState.dictTrie.segment(s.zh).filter(t => t.isHanzi && t.p).map(t => t.p).join(' ') : '';
-        ctx.playCharAudio({ s: s.zh, p: pStr });
+        ctx.playCharAudio({ s: s.zh, p: pStr, audioUrl: s.audioUrl || '', lv: passage.lvNum || 3 });
       });
     });
 
@@ -1169,7 +1169,7 @@
         const left = examState.mockPlaysLeft[qid] !== undefined ? examState.mockPlaysLeft[qid] : 2;
         if (left <= 0 && !examState.mockSubmitted) return;
         if (!examState.mockSubmitted) examState.mockPlaysLeft[qid] = left - 1;
-        ctx.playCharAudio({ s: q.audioText || '', p: q.audioPy || '' });
+        ctx.playCharAudio({ s: q.audioText || '', p: q.audioPy || '', audioUrl: q.audioUrl || '', lv: examState.mockLevel === '7_9' ? 7 : (parseInt(String(examState.mockLevel || '').replace(/\D/g, ''), 10) || 3) });
         renderExamTab(body, ctx);
       });
     });
@@ -1319,7 +1319,7 @@
     const playRep = document.getElementById('hskkPlayRepeatBtn');
     if (playRep) playRep.addEventListener('click', () => {
       const curR = bank.repeats[examState.hskkRepeatIdx || 0];
-      if (curR) ctx.playCharAudio({ s: curR.zh, p: curR.py });
+      if (curR) ctx.playCharAudio({ s: curR.zh, p: curR.py, lv: examState.hskkLevel === 'inter' ? 4 : 3 });
     });
     const nextRep = document.getElementById('hskkNextRepeatBtn');
     if (nextRep) nextRep.addEventListener('click', () => {
@@ -1342,7 +1342,7 @@
       btn.addEventListener('click', () => {
         const curT = bank.topics[examState.hskkTopicIdx || 0];
         const it = curT && curT.outline ? curT.outline[Number(btn.getAttribute('data-hskk-outline'))] : null;
-        if (it) ctx.playCharAudio({ s: it.zh, p: '' });
+        if (it) ctx.playCharAudio({ s: it.zh, p: '', lv: examState.hskkLevel === 'inter' ? 4 : 3 });
       });
     });
     const replayBtn = document.getElementById('hskkReplaySelfBtn');
@@ -1637,7 +1637,7 @@
     const smp = document.getElementById('hskWritingSampleBtn');
     if (smp) smp.addEventListener('click', () => { examState.writingShowSample = !examState.writingShowSample; renderExamTab(body, ctx); });
     const ply = document.getElementById('hskWritingPlayBtn');
-    if (ply) ply.addEventListener('click', () => ctx.playCharAudio({ s: pr.sampleZh, p: pr.samplePy }));
+    if (ply) ply.addEventListener('click', () => ctx.playCharAudio({ s: pr.sampleZh, p: pr.samplePy, lv: pr.lv || 4 }));
   }
 
   async function render(tab, body, ctx) {

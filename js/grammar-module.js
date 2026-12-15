@@ -860,6 +860,7 @@
 
         showTheoryView(slug, shouldScroll = true) {
             if (slug && (!this.topic || this.activeSlug !== slug)) {
+                this.activeTheoryTab = 'gtSecEssence';
                 this.loadTopic(slug);
             }
             this.hideAllGrammarViews();
@@ -1102,6 +1103,11 @@
                 (t.traps && t.traps.length) ? { id: 'gtSecTraps', label: 'III. Bẫy đề thi' } : null,
                 (t.examples && t.examples.length) ? { id: 'gtSecExamples', label: 'IV. Ví dụ' } : null
             ].filter(Boolean);
+            this._theoryTocLinks = tocLinks;
+            const activeTab = (this.activeTheoryTab === 'all' || tocLinks.some(lk => lk.id === this.activeTheoryTab))
+                ? this.activeTheoryTab
+                : (tocLinks[0]?.id || 'all');
+            this.activeTheoryTab = activeTab;
 
             container.innerHTML = `
                 <div class="gt-shell space-y-4 pb-16 max-w-6xl mx-auto">
@@ -1147,11 +1153,14 @@
                         <!-- LEFT: LUỒNG ĐỌC TỪ TRÊN XUỐNG I -> II -> III -> IV -->
                         <div class="lg:col-span-8 space-y-4">
                             ${tocLinks.length > 1 ? `
-                                <nav id="gtQuickTocBar" aria-label="Mục lục bài học" class="gt-section-card rounded-2xl px-4 py-2.5 flex flex-wrap items-center gap-1.5">
-                                    <span class="text-[11px] font-bold uppercase tracking-wider text-[#7A6648] dark:text-slate-400 mr-1">Mục lục:</span>
-                                    ${tocLinks.map(lk => `
-                                        <button type="button" onclick="GrammarEngine.scrollToTheorySection('${lk.id}')" class="px-2.5 py-1 rounded-lg bg-[#FBF7EE] hover:bg-[#EFE6D2] dark:bg-slate-800 dark:hover:bg-slate-700 border border-[#DFC99B]/80 dark:border-slate-700 text-[11px] font-bold text-[#4A3B22] dark:text-slate-200 transition cursor-pointer">${lk.label}</button>
-                                    `).join('')}
+                                <nav id="gtQuickTocBar" aria-label="Mục lục bài học" class="gt-section-card rounded-2xl px-4 py-2.5 flex flex-wrap items-center justify-between gap-2">
+                                    <div class="flex flex-wrap items-center gap-1.5">
+                                        <span class="text-[11px] font-bold uppercase tracking-wider text-[#7A6648] dark:text-slate-400 mr-1">Mục lục:</span>
+                                        ${tocLinks.map(lk => `
+                                            <button type="button" data-toc-tab="${lk.id}" onclick="GrammarEngine.setTheoryTab('${lk.id}')" class="px-3 py-1.5 rounded-full text-[11.5px] font-bold border transition cursor-pointer">${lk.label}</button>
+                                        `).join('')}
+                                    </div>
+                                    <button type="button" data-toc-tab="all" onclick="GrammarEngine.setTheoryTab('all')" class="px-3 py-1.5 rounded-xl text-[11px] font-bold border transition cursor-pointer shrink-0">Xem toàn bộ</button>
                                 </nav>
                             ` : ''}
 
@@ -1396,6 +1405,7 @@
                                     </div>
                                 </div>
                             ` : ''}
+                            <div id="gtTheoryTabFooter" class="gt-section-card rounded-2xl px-5 py-3.5 flex flex-wrap items-center justify-between gap-2"></div>
                         </div>
 
                         <!-- RIGHT: TÓM TẮT BỎ TÚI (STICKY SIDEBAR - CÔNG THỨC + MẸO + BẮT ĐẦU) -->
@@ -1419,20 +1429,24 @@
                                     </div>
                                 </div>
 
-                                <div class="pt-3.5 border-t border-dashed border-[#DFC99B] dark:border-slate-700 space-y-2.5 relative z-[1]">
-                                    <div class="gt-side-label">Mẹo nhớ nhanh</div>
-                                    <div class="space-y-2">
+                                <details class="pt-3.5 border-t border-dashed border-[#DFC99B] dark:border-slate-700 relative z-[1] group">
+                                    <summary class="flex items-center justify-between cursor-pointer select-none list-none">
+                                        <span class="gt-side-label">Mẹo nhớ nhanh (${(t.quickTips || []).length})</span>
+                                        <span class="text-[11px] font-bold text-[#1B5E5B] dark:text-emerald-400 group-open:hidden">Mở ▾</span>
+                                        <span class="text-[11px] font-bold text-[#7A6648] dark:text-slate-400 hidden group-open:inline">Thu gọn ▴</span>
+                                    </summary>
+                                    <div class="space-y-2 pt-2.5">
                                         ${(t.quickTips || []).map(tip => `
                                             <div class="text-[13px] text-[#3F372C] dark:text-slate-200 flex items-start gap-2 leading-relaxed">
                                                 <i class="fa-solid fa-check text-[#266150] dark:text-emerald-400 text-[10px] mt-1.5 shrink-0"></i>
                                                 <span>${tip}</span>
                                             </div>
                                         `).join('')}
+                                        ${t.mascotTip ? `
+                                            <p class="text-xs text-[#7A6648] dark:text-slate-400 pt-1 italic leading-relaxed">${t.mascotTip}</p>
+                                        ` : ''}
                                     </div>
-                                    ${t.mascotTip ? `
-                                        <p class="text-xs text-[#7A6648] dark:text-slate-400 pt-1 italic leading-relaxed">${t.mascotTip}</p>
-                                    ` : ''}
-                                </div>
+                                </details>
 
                                 <div class="pt-3.5 border-t border-dashed border-[#DFC99B] dark:border-slate-700 space-y-2.5 relative z-[1]">
                                     <div class="flex items-center justify-between text-xs text-[#6E542B] dark:text-slate-400">
@@ -1448,6 +1462,7 @@
                     </div>
                 </div>
             `;
+            this.setTheoryTab(activeTab, false);
         },
 
         // =========================================================================
@@ -2147,13 +2162,56 @@
             } catch (e) {}
         },
 
-        scrollToTheorySection(secId) {
-            try {
-                const el = document.getElementById(secId);
-                if (el && typeof el.scrollIntoView === 'function') {
-                    el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        setTheoryTab(tabId, shouldScroll = true) {
+            const links = Array.isArray(this._theoryTocLinks) ? this._theoryTocLinks : [];
+            if (!links.length) return;
+            const nextTab = (tabId === 'all' || links.some(lk => lk.id === tabId)) ? tabId : links[0].id;
+            this.activeTheoryTab = nextTab;
+
+            links.forEach(lk => {
+                const sec = document.getElementById(lk.id);
+                if (sec) sec.classList.toggle('hidden', nextTab !== 'all' && lk.id !== nextTab);
+            });
+
+            document.querySelectorAll('#gtQuickTocBar [data-toc-tab]').forEach(btn => {
+                const isAct = btn.getAttribute('data-toc-tab') === nextTab;
+                btn.className = isAct
+                    ? 'gt-btn-primary px-3 py-1.5 rounded-full text-[11.5px] font-bold border transition cursor-pointer'
+                    : 'gt-btn-ghost px-3 py-1.5 rounded-full text-[11.5px] font-bold transition cursor-pointer';
+            });
+
+            const footer = document.getElementById('gtTheoryTabFooter');
+            if (footer) {
+                if (nextTab === 'all' || links.length <= 1) {
+                    footer.classList.add('hidden');
+                } else {
+                    footer.classList.remove('hidden');
+                    const idx = Math.max(0, links.findIndex(lk => lk.id === nextTab));
+                    const prev = idx > 0 ? links[idx - 1] : null;
+                    const next = idx < links.length - 1 ? links[idx + 1] : null;
+                    const slug = this.activeSlug || this.topic?.slug || '';
+                    footer.innerHTML = `
+                        <button type="button" ${prev ? `onclick="GrammarEngine.setTheoryTab('${prev.id}')"` : 'disabled'} class="gt-btn-ghost px-3.5 py-2 rounded-xl text-xs font-bold transition ${prev ? 'cursor-pointer' : 'opacity-50 cursor-not-allowed'}">← ${prev ? prev.label : 'Phần trước'}</button>
+                        <span class="text-xs font-bold text-[#7A6648] dark:text-slate-400 tabular-nums">Phần ${idx + 1} / ${links.length}</span>
+                        ${next
+                            ? `<button type="button" onclick="GrammarEngine.setTheoryTab('${next.id}')" class="gt-btn-primary px-4 py-2 rounded-xl text-xs font-bold transition cursor-pointer">Phần tiếp: ${next.label} →</button>`
+                            : `<button type="button" onclick="GrammarEngine.navigateToPractice('${slug}')" class="gt-btn-primary px-4 py-2 rounded-xl text-xs font-bold transition cursor-pointer">Bắt đầu Luyện tập →</button>`}
+                    `;
                 }
-            } catch (e) {}
+            }
+
+            if (shouldScroll) {
+                try {
+                    const bar = document.getElementById('gtQuickTocBar');
+                    if (bar && typeof bar.scrollIntoView === 'function') {
+                        bar.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+                    }
+                } catch (e) {}
+            }
+        },
+
+        scrollToTheorySection(secId) {
+            this.setTheoryTab(secId, true);
         },
 
         invalidateCountCache() {

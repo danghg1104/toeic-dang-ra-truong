@@ -4370,6 +4370,14 @@ window.PersonalizedRoadmapEngine = {
             const best = history.filter(h => Number(h?.testNum) === Number(t.testNum)).reduce((mx, h) => Math.max(mx, Number(h?.totalScore) || 0), 0);
             const lcPct = Math.round((Number(t.uniqueListeningRatio) || 0) * 100);
             const freshLabel = lcPct >= 100 ? '100% mới' : `100% Đọc · ${lcPct}% Nghe mới`;
+            const audioSrc = t.audioSource || (Number(t.testNum) === 1 ? 'human' : 'tts');
+            const audioBadgeText = audioSrc === 'human'
+                ? 'Giọng người thật'
+                : audioSrc === 'hybrid_human_kokoro'
+                    ? 'Người thật + Kokoro-82M'
+                    : audioSrc === 'kokoro'
+                        ? 'Kokoro-82M Studio'
+                        : 'TTS Trình duyệt';
             const shortCode = `#${String(t.testNum).padStart(2, '0')}`;
             return `
                 <div class="glass-panel rounded-[20px] p-5 flex flex-col justify-between space-y-4" data-toeic50-card="${t.id}">
@@ -4379,7 +4387,7 @@ window.PersonalizedRoadmapEngine = {
                                 <div class="w-10 h-10 rounded-xl bg-indigo-950 dark:bg-indigo-900 text-white flex items-center justify-center shrink-0 font-black text-xs">${shortCode}</div>
                                 <div class="min-w-0">
                                     <h3 class="text-[14.5px] font-extrabold text-slate-900 dark:text-white truncate">${t.title}</h3>
-                                    <p class="text-xs text-slate-500 dark:text-slate-400">Aim ${t.band} · ${freshLabel}</p>
+                                    <p class="text-xs text-slate-500 dark:text-slate-400">Aim ${t.band} · ${freshLabel} · ${audioBadgeText}</p>
                                 </div>
                             </div>
                             <span class="px-2 py-0.5 rounded-full bg-indigo-50 dark:bg-indigo-950/60 text-indigo-700 dark:text-indigo-300 border border-indigo-200 dark:border-indigo-800 text-[11px] font-bold shrink-0">Chặng ${t.stageId}</span>

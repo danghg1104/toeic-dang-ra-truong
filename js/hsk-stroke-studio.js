@@ -260,6 +260,8 @@
     cache: {
       pinyin: null,
       chars: null,
+      studioMap: null,
+      studioMapPromise: null,
       strokesByTier: {}
     },
     audioEl: null,
@@ -295,13 +297,28 @@
     return state.cache.strokesByTier[tierKey];
   }
 
+  function ensureStudioAudioMap() {
+    if (state.cache.studioMap) return Promise.resolve(state.cache.studioMap);
+    if (state.cache.studioMapPromise) return state.cache.studioMapPromise;
+    state.cache.studioMapPromise = fetchJsonCached('/data/hsk/studio_audio_map.json')
+      .then(map => {
+        state.cache.studioMap = map && typeof map === 'object' ? map : {};
+        return state.cache.studioMap;
+      })
+      .catch(() => {
+        state.cache.studioMap = {};
+        return state.cache.studioMap;
+      });
+    return state.cache.studioMapPromise;
+  }
+
   function getPinyinUrl(fileOrBase) {
     const fn = String(fileOrBase || '').endsWith('.mp3') ? fileOrBase : `${fileOrBase}.mp3`;
     const qs = (/5\.mp3$/i.test(fn) || fn === 'ao4.mp3' || fn === 'lian4.mp3') ? '?v=f1' : '';
     return `/api/hsk/audio/pinyin/${encodeURIComponent(fn)}${qs}`;
   }
 
-  function playAudioUrl(url, rate = 1.0, onDone = null) {
+  function playAudioUrl(url, rate = 1.0, onDone = null, onError = null) {
     try {
       if (typeof window !== 'undefined' && window.speechSynthesis) {
         try { window.speechSynthesis.cancel(); } catch (_) {}
@@ -310,12 +327,25 @@
         state.audioEl = new Audio();
       }
       if (!state.audioEl) {
-        if (typeof onDone === 'function') onDone();
+        if (typeof onError === 'function') onError();
+        else if (typeof onDone === 'function') onDone();
         return;
       }
       if (typeof window !== 'undefined' && typeof window.pauseAllOtherAudio === 'function') {
         window.pauseAllOtherAudio(state.audioEl);
       }
+      let settled = false;
+      const doneOk = () => {
+        if (settled) return;
+        settled = true;
+        if (typeof onDone === 'function') onDone();
+      };
+      const doneErr = () => {
+        if (settled) return;
+        settled = true;
+        if (typeof onError === 'function') onError();
+        else if (typeof onDone === 'function') onDone();
+      };
       state.audioEl.onended = null;
       state.audioEl.onerror = null;
       state.audioEl.pause();
@@ -324,14 +354,13 @@
       state.audioEl.src = url;
       state.audioEl.playbackRate = rate;
       state.audioEl.currentTime = 0;
-      if (typeof onDone === 'function') {
-        state.audioEl.onended = onDone;
-        state.audioEl.onerror = onDone;
-      }
+      state.audioEl.onended = doneOk;
+      state.audioEl.onerror = doneErr;
       const p = state.audioEl.play();
-      if (p && typeof p.catch === 'function') p.catch(() => { if (typeof onDone === 'function') onDone(); });
+      if (p && typeof p.catch === 'function') p.catch(() => doneErr());
     } catch (_) {
-      if (typeof onDone === 'function') onDone();
+      if (typeof onError === 'function') onError();
+      else if (typeof onDone === 'function') onDone();
     }
   }
 
@@ -463,39 +492,68 @@
       } catch (_) {}
       if (onDone) onDone();
     };
-    const hanziCount = charObj.s ? Array.from(charObj.s).filter(c => /[\u4e00-\u9fff]/.test(c)).length : 0;
-    if (!charObj.audio && hanziCount >= 1 && typeof window !== 'undefined' && window.speechSynthesis && typeof SpeechSynthesisUtterance === 'function') {
-      try {
-        const zhVoice = await resolveZhVoice();
-        if (zhVoice || hanziCount >= 2) {
-          state.audioSeqId += 1;
-          const mySeq = state.audioSeqId;
-          window.speechSynthesis.cancel();
-          const u = new SpeechSynthesisUtterance(charObj.s);
-          if (zhVoice) {
-            u.voice = zhVoice;
-            u.lang = zhVoice.lang || 'zh-CN';
-          } else {
-            u.lang = 'zh-CN';
+    const playWebSpeechFallback = async () => {
+      const hanziCount = charObj.s ? Array.from(charObj.s).filter(c => /[\u4e00-\u9fff]/.test(c)).length : 0;
+      if (hanziCount >= 1 && typeof window !== 'undefined' && window.speechSynthesis && typeof SpeechSynthesisUtterance === 'function') {
+        try {
+          const zhVoice = await resolveZhVoice();
+          if (zhVoice || hanziCount >= 2) {
+            state.audioSeqId += 1;
+            const mySeq = state.audioSeqId;
+            window.speechSynthesis.cancel();
+            const u = new SpeechSynthesisUtterance(charObj.s);
+            if (zhVoice) {
+              u.voice = zhVoice;
+              u.lang = zhVoice.lang || 'zh-CN';
+            } else {
+              u.lang = 'zh-CN';
+            }
+            u.rate = rate;
+            u.onend = () => { if (onDone && state.audioSeqId === mySeq) onDone(); };
+            u.onerror = () => { playPinyinFallback(); };
+            window.speechSynthesis.speak(u);
+            return;
           }
-          u.rate = rate;
-          u.onend = () => { if (onDone && state.audioSeqId === mySeq) onDone(); };
-          u.onerror = () => { playPinyinFallback(); };
-          window.speechSynthesis.speak(u);
-          return;
-        }
-      } catch (_) {}
+        } catch (_) {}
+      }
+      await playPinyinFallback();
+    };
+
+    if (charObj.audioUrl) {
+      state.audioSeqId += 1;
+      playAudioUrl(charObj.audioUrl, rate, onDone, playWebSpeechFallback);
+      return;
     }
+
     if (charObj.audio) {
       state.audioSeqId += 1;
       const safePath = charObj.audio.split('/').map(encodeURIComponent).join('/');
-      playAudioUrl(`/api/hsk/audio/word/${safePath}`, rate, () => {
-        if (state.audioEl && state.audioEl.error) playPinyinFallback();
-        else if (onDone) onDone();
-      });
+      playAudioUrl(`/api/hsk/audio/word/${safePath}`, rate, onDone, playWebSpeechFallback);
       return;
     }
-    await playPinyinFallback();
+
+    const rawText = String(charObj.s || '').trim();
+    const hanziCount = rawText ? Array.from(rawText).filter(c => /[\u4e00-\u9fff]/.test(c)).length : 0;
+    if (hanziCount >= 1) {
+      const studioMap = state.cache.studioMap || await ensureStudioAudioMap();
+      const staticMappedUrl = studioMap && studioMap[rawText];
+      if (staticMappedUrl) {
+        state.audioSeqId += 1;
+        playAudioUrl(staticMappedUrl, rate, onDone, () => {
+          const lvParam = charObj.lv ? `&lv=${encodeURIComponent(String(charObj.lv))}` : '';
+          playAudioUrl(`/api/hsk/audio/tts?text=${encodeURIComponent(rawText)}${lvParam}`, rate, onDone, playWebSpeechFallback);
+        });
+        return;
+      }
+      if (typeof fetch === 'function') {
+        state.audioSeqId += 1;
+        const lvParam = charObj.lv ? `&lv=${encodeURIComponent(String(charObj.lv))}` : '';
+        playAudioUrl(`/api/hsk/audio/tts?text=${encodeURIComponent(rawText)}${lvParam}`, rate, onDone, playWebSpeechFallback);
+        return;
+      }
+    }
+
+    await playWebSpeechFallback();
   }
 
   function ensureDialogElement() {
@@ -3144,7 +3202,7 @@
   async function ensureExamModule() {
     if (typeof window !== 'undefined' && window.HskExamStudio) return window.HskExamStudio;
     if (typeof window !== 'undefined' && window.DocumentToolkit && typeof window.DocumentToolkit.loadScript === 'function') {
-      await window.DocumentToolkit.loadScript('/js/hsk-exam-studio.js?v=20261206_hsk_h4');
+      await window.DocumentToolkit.loadScript('/js/hsk-exam-studio.js?v=20261209_hsk_studio_v1');
     }
     return typeof window !== 'undefined' ? window.HskExamStudio : null;
   }

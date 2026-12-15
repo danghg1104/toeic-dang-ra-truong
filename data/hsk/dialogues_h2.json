@@ -8,25 +8,29 @@
         "speaker": "A",
         "zh": "好久不见！你最近身体怎么样？",
         "py": "Hǎojiǔ bújiàn! Nǐ zuìjìn shēntǐ zěnmeyàng?",
-        "vi": "Lâu rồi không gặp! Dạo này sức khỏe bạn thế nào?"
+        "vi": "Lâu rồi không gặp! Dạo này sức khỏe bạn thế nào?",
+        "audioUrl": "/audio/hsk/dialogues/h2_dlg_1_l0.mp3"
       },
       {
         "speaker": "B",
         "zh": "我很好，谢谢！介绍一下，这是我表弟小华。",
         "py": "Wǒ hěn hǎo, xièxie! Jièshào yíxià, zhè shì wǒ biǎodì Xiǎohuá.",
-        "vi": "Tôi rất khỏe, cảm ơn! Xin giới thiệu, đây là em họ tôi Tiểu Hoa."
+        "vi": "Tôi rất khỏe, cảm ơn! Xin giới thiệu, đây là em họ tôi Tiểu Hoa.",
+        "audioUrl": "/audio/hsk/dialogues/h2_dlg_1_l1.mp3"
       },
       {
         "speaker": "A",
         "zh": "小华你好！请问你贵姓？",
         "py": "Xiǎohuá nǐ hǎo! Qǐngwèn nǐ guìxìng?",
-        "vi": "Chào Tiểu Hoa! Xin hỏi bạn họ gì?"
+        "vi": "Chào Tiểu Hoa! Xin hỏi bạn họ gì?",
+        "audioUrl": "/audio/hsk/dialogues/h2_dlg_1_l2.mp3"
       },
       {
         "speaker": "B",
         "zh": "他姓陈，刚来河内工作。",
         "py": "Tā xìng Chén, gāng lái Hénèi gōngzuò.",
-        "vi": "Cậu ấy họ Trần, vừa mới đến Hà Nội làm việc."
+        "vi": "Cậu ấy họ Trần, vừa mới đến Hà Nội làm việc.",
+        "audioUrl": "/audio/hsk/dialogues/h2_dlg_1_l3.mp3"
       }
     ],
     "questions": [
@@ -52,7 +56,8 @@
         "answer": 2,
         "explain": "B nói: 刚来河内工作 (Vừa đến Hà Nội làm việc)."
       }
-    ]
+    ],
+    "audioUrl": "/audio/hsk/dialogues/h2_dlg_1.mp3"
   },
   {
     "id": "h2_dlg_2",
@@ -63,25 +68,29 @@
         "speaker": "A",
         "zh": "这双运动鞋多少钱？",
         "py": "Zhè shuāng yùndòngxié duōshao qián?",
-        "vi": "Đôi giày thể thao này bao nhiêu tiền?"
+        "vi": "Đôi giày thể thao này bao nhiêu tiền?",
+        "audioUrl": "/audio/hsk/dialogues/h2_dlg_2_l0.mp3"
       },
       {
         "speaker": "B",
         "zh": "原价三百块，今天打八折，只要两百四。",
         "py": "Yuánjià sānbǎi kuài, jīntiān dǎ bā zhé, zhǐ yào liǎngbǎi sì.",
-        "vi": "Giá gốc 300 tệ, hôm nay giảm 20%, chỉ còn 240 tệ."
+        "vi": "Giá gốc 300 tệ, hôm nay giảm 20%, chỉ còn 240 tệ.",
+        "audioUrl": "/audio/hsk/dialogues/h2_dlg_2_l1.mp3"
       },
       {
         "speaker": "A",
         "zh": "便宜一点儿吧，两百二十块行吗？",
         "py": "Piányi yìdiǎnr ba, liǎngbǎi èrshí kuài xíng ma?",
-        "vi": "Rẻ hơn chút đi, 220 tệ được không?"
+        "vi": "Rẻ hơn chút đi, 220 tệ được không?",
+        "audioUrl": "/audio/hsk/dialogues/h2_dlg_2_l2.mp3"
       },
       {
         "speaker": "B",
         "zh": "好吧，看你是老顾客，给你开张发票。",
         "py": "Hǎo ba, kàn nǐ shì lǎo gùkè, gěi nǐ kāi zhāng fāpiào.",
-        "vi": "Được thôi, nể bạn là khách quen, tôi xuất cho bạn tờ hóa đơn."
+        "vi": "Được thôi, nể bạn là khách quen, tôi xuất cho bạn tờ hóa đơn.",
+        "audioUrl": "/audio/hsk/dialogues/h2_dlg_2_l3.mp3"
       }
     ],
     "questions": [
@@ -107,7 +116,8 @@
         "answer": 0,
         "explain": "B đồng ý bán với giá A đề nghị là 220 tệ."
       }
-    ]
+    ],
+    "audioUrl": "/audio/hsk/dialogues/h2_dlg_2.mp3"
   },
   {
     "id": "h2_dlg_3",
@@ -118,25 +128,29 @@
         "speaker": "A",
         "zh": "你哥哥现在还在那家公司上班吗？",
         "py": "Nǐ gēge xiànzài hái zài nà jiā gōngsī shàngbān ma?",
-        "vi": "Anh trai bạn giờ vẫn làm ở công ty đó chứ?"
+        "vi": "Anh trai bạn giờ vẫn làm ở công ty đó chứ?",
+        "audioUrl": "/audio/hsk/dialogues/h2_dlg_3_l0.mp3"
       },
       {
         "speaker": "B",
         "zh": "不在了，他去年考上教师，现在在中学教英语。",
         "py": "Bú zài le, tā qùnián kǎoshàng jiàoshī, xiànzài zài zhōngxué jiāo Yīngyǔ.",
-        "vi": "Không còn nữa, năm ngoái anh ấy thi đỗ giáo viên, giờ dạy tiếng Anh ở trường cấp 2."
+        "vi": "Không còn nữa, năm ngoái anh ấy thi đỗ giáo viên, giờ dạy tiếng Anh ở trường cấp 2.",
+        "audioUrl": "/audio/hsk/dialogues/h2_dlg_3_l1.mp3"
       },
       {
         "speaker": "A",
         "zh": "真厉害！他一定很受学生欢迎吧？",
         "py": "Zhēn lìhai! Tā yídìng hěn shòu xuésheng huānyíng ba?",
-        "vi": "Giỏi thật! Chắc anh ấy được học sinh yêu quý lắm nhỉ?"
+        "vi": "Giỏi thật! Chắc anh ấy được học sinh yêu quý lắm nhỉ?",
+        "audioUrl": "/audio/hsk/dialogues/h2_dlg_3_l2.mp3"
       },
       {
         "speaker": "B",
         "zh": "是啊，因为他性格开朗，对学生特别耐心。",
         "py": "Shì a, yīnwèi tā xìnggé kāilǎng, duì xuésheng tèbié nàixīn.",
-        "vi": "Đúng vậy, vì tính anh ấy cởi mở và rất kiên nhẫn với học sinh."
+        "vi": "Đúng vậy, vì tính anh ấy cởi mở và rất kiên nhẫn với học sinh.",
+        "audioUrl": "/audio/hsk/dialogues/h2_dlg_3_l3.mp3"
       }
     ],
     "questions": [
@@ -162,7 +176,8 @@
         "answer": 0,
         "explain": "Vì 性格开朗 (cởi mở) và 特 biệt 耐心 (kiên nhẫn)."
       }
-    ]
+    ],
+    "audioUrl": "/audio/hsk/dialogues/h2_dlg_3.mp3"
   },
   {
     "id": "h2_dlg_4",
@@ -173,25 +188,29 @@
         "speaker": "A",
         "zh": "你这周六上午有空吗？我们一起去博物馆吧。",
         "py": "Nǐ zhè zhōuliù shàngwǔ yǒukòng ma? Wǒmen yìqǐ qù bówùguǎn ba.",
-        "vi": "Sáng thứ Bảy này bạn rảnh không? Chúng ta cùng đi bảo tàng nhé."
+        "vi": "Sáng thứ Bảy này bạn rảnh không? Chúng ta cùng đi bảo tàng nhé.",
+        "audioUrl": "/audio/hsk/dialogues/h2_dlg_4_l0.mp3"
       },
       {
         "speaker": "B",
         "zh": "周六上午我得去医院看奶奶，下午两点以后才行。",
         "py": "Zhōuliù shàngwǔ wǒ děi qù yīyuàn kàn nǎinai, xiàwǔ liǎng diǎn yǐhòu cái xíng.",
-        "vi": "Sáng thứ Bảy tôi phải vào viện thăm bà nội, sau 2 giờ chiều mới được."
+        "vi": "Sáng thứ Bảy tôi phải vào viện thăm bà nội, sau 2 giờ chiều mới được.",
+        "audioUrl": "/audio/hsk/dialogues/h2_dlg_4_l1.mp3"
       },
       {
         "speaker": "A",
         "zh": "那没问题，我们两点半在博物馆门口见面。",
         "py": "Nà méi wèntí, wǒmen liǎng diǎn bàn zài bówùguǎn ménkǒu jiànmiàn.",
-        "vi": "Vậy không vấn đề, 2 giờ rưỡi chúng ta gặp nhau ở cổng bảo tàng."
+        "vi": "Vậy không vấn đề, 2 giờ rưỡi chúng ta gặp nhau ở cổng bảo tàng.",
+        "audioUrl": "/audio/hsk/dialogues/h2_dlg_4_l2.mp3"
       },
       {
         "speaker": "B",
         "zh": "好的，我一定准时到，不见不散！",
         "py": "Hǎo de, wǒ yídìng zhǔnshí dào, bújiàn búsàn!",
-        "vi": "Ok, tôi nhất định đến đúng giờ, không gặp không về!"
+        "vi": "Ok, tôi nhất định đến đúng giờ, không gặp không về!",
+        "audioUrl": "/audio/hsk/dialogues/h2_dlg_4_l3.mp3"
       }
     ],
     "questions": [
@@ -217,7 +236,8 @@
         "answer": 1,
         "explain": "A hẹn: 我们两点半在博物馆门口见面 (2 giờ rưỡi)."
       }
-    ]
+    ],
+    "audioUrl": "/audio/hsk/dialogues/h2_dlg_4.mp3"
   },
   {
     "id": "h2_dlg_5",
@@ -228,25 +248,29 @@
         "speaker": "A",
         "zh": "服务员，请帮我们点菜：一盘宫保鸡丁和一碗酸辣汤。",
         "py": "Fúwùyuán, qǐng bāng wǒmen diǎncài: yì pán Gōngbǎo Jīdīng hé yì wǎn suānlàtāng.",
-        "vi": "Phục vụ ơi, gọi giúp chúng tôi: một đĩa gà Kung Pao và một bát canh chua cay."
+        "vi": "Phục vụ ơi, gọi giúp chúng tôi: một đĩa gà Kung Pao và một bát canh chua cay.",
+        "audioUrl": "/audio/hsk/dialogues/h2_dlg_5_l0.mp3"
       },
       {
         "speaker": "B",
         "zh": "好的，请问你们能吃辣吗？",
         "py": "Hǎo de, qǐngwèn nǐmen néng chī là ma?",
-        "vi": "Vâng ạ, xin hỏi hai vị ăn cay được không?"
+        "vi": "Vâng ạ, xin hỏi hai vị ăn cay được không?",
+        "audioUrl": "/audio/hsk/dialogues/h2_dlg_5_l1.mp3"
       },
       {
         "speaker": "A",
         "zh": "少放一点儿辣椒吧，我朋友不太能吃辣。",
         "py": "Shǎo fàng yìdiǎnr làjiāo ba, wǒ péngyou bú tài néng chī là.",
-        "vi": "Cho ít ớt thôi nhé, bạn tôi không ăn cay được lắm."
+        "vi": "Cho ít ớt thôi nhé, bạn tôi không ăn cay được lắm.",
+        "audioUrl": "/audio/hsk/dialogues/h2_dlg_5_l2.mp3"
       },
       {
         "speaker": "B",
         "zh": "明白了，菜马上做好，请稍等。",
         "py": "Míngbai le, cài mǎshàng zuòhǎo, qǐng shāoděng.",
-        "vi": "Rõ rồi ạ, món ăn sẽ xong ngay, xin vui lòng đợi chút."
+        "vi": "Rõ rồi ạ, món ăn sẽ xong ngay, xin vui lòng đợi chút.",
+        "audioUrl": "/audio/hsk/dialogues/h2_dlg_5_l3.mp3"
       }
     ],
     "questions": [
@@ -272,7 +296,8 @@
         "answer": 0,
         "explain": "Họ gọi 宫保鸡丁 (gà Kung Pao) và 酸辣汤 (canh chua cay)."
       }
-    ]
+    ],
+    "audioUrl": "/audio/hsk/dialogues/h2_dlg_5.mp3"
   },
   {
     "id": "h2_dlg_6",
@@ -283,25 +308,29 @@
         "speaker": "A",
         "zh": "请问，坐地铁去动物园怎么走？",
         "py": "Qǐngwèn, zuò dìtiě qù dòngwùyuán zěnme zǒu?",
-        "vi": "Xin hỏi, đi tàu điện ngầm đến sở thú đi thế nào?"
+        "vi": "Xin hỏi, đi tàu điện ngầm đến sở thú đi thế nào?",
+        "audioUrl": "/audio/hsk/dialogues/h2_dlg_6_l0.mp3"
       },
       {
         "speaker": "B",
         "zh": "你先坐一号线，坐三站在人民广场换乘四号线。",
         "py": "Nǐ xiān zuò Yīhàoxiàn, zuò sān zhàn zài Rénmín Guǎngchǎng huànchéng Sìhàoxiàn.",
-        "vi": "Bạn đi tuyến số 1 trước, đi 3 trạm rồi đổi sang tuyến số 4 ở Quảng trường Nhân dân."
+        "vi": "Bạn đi tuyến số 1 trước, đi 3 trạm rồi đổi sang tuyến số 4 ở Quảng trường Nhân dân.",
+        "audioUrl": "/audio/hsk/dialogues/h2_dlg_6_l1.mp3"
       },
       {
         "speaker": "A",
         "zh": "出站以后还要走多远？",
         "py": "Chū zhàn yǐhòu hái yào zǒu duō yuǎn?",
-        "vi": "Ra khỏi ga còn phải đi bao xa nữa?"
+        "vi": "Ra khỏi ga còn phải đi bao xa nữa?",
+        "audioUrl": "/audio/hsk/dialogues/h2_dlg_6_l2.mp3"
       },
       {
         "speaker": "B",
         "zh": "从B口出来，往右拐走两百米就到了。",
         "py": "Cóng B kǒu chūlái, wǎng yòu guǎi zǒu liǎngbǎi mǐ jiù dào le.",
-        "vi": "Ra từ cửa B, rẽ phải đi 200 mét là tới."
+        "vi": "Ra từ cửa B, rẽ phải đi 200 mét là tới.",
+        "audioUrl": "/audio/hsk/dialogues/h2_dlg_6_l3.mp3"
       }
     ],
     "questions": [
@@ -327,7 +356,8 @@
         "answer": 2,
         "explain": "B nói: 往右拐走两百米 (rẽ phải đi 200 mét)."
       }
-    ]
+    ],
+    "audioUrl": "/audio/hsk/dialogues/h2_dlg_6.mp3"
   },
   {
     "id": "h2_dlg_7",
@@ -338,25 +368,29 @@
         "speaker": "A",
         "zh": "你的汉语说得越来越流利了，有什么好方法吗？",
         "py": "Nǐ de Hànyǔ shuō de yuèláiyuè liúlì le, yǒu shénme hǎo fāngfǎ ma?",
-        "vi": "Tiếng Hán của bạn nói càng ngày càng trôi chảy, có bí quyết gì không?"
+        "vi": "Tiếng Hán của bạn nói càng ngày càng trôi chảy, có bí quyết gì không?",
+        "audioUrl": "/audio/hsk/dialogues/h2_dlg_7_l0.mp3"
       },
       {
         "speaker": "B",
         "zh": "我每天用手机听二十分钟中文广播，还常跟读。",
         "py": "Wǒ měitiān yòng shǒujī tīng èrshí fēnzhōng Zhōngwén guǎngbō, hái cháng gēndú.",
-        "vi": "Mỗi ngày tôi dùng điện thoại nghe đài tiếng Trung 20 phút, còn thường xuyên đọc nhại theo."
+        "vi": "Mỗi ngày tôi dùng điện thoại nghe đài tiếng Trung 20 phút, còn thường xuyên đọc nhại theo.",
+        "audioUrl": "/audio/hsk/dialogues/h2_dlg_7_l1.mp3"
       },
       {
         "speaker": "A",
         "zh": "那记汉字呢？我总是写完就忘。",
         "py": "Nà jì Hànzì ne? Wǒ zǒngshì xiěwán jiù wàng.",
-        "vi": "Thế còn nhớ chữ Hán? Tôi cứ viết xong là quên ngay."
+        "vi": "Thế còn nhớ chữ Hán? Tôi cứ viết xong là quên ngay.",
+        "audioUrl": "/audio/hsk/dialogues/h2_dlg_7_l2.mp3"
       },
       {
         "speaker": "B",
         "zh": "把新词放到句子里去背，比单独背字容易多啦！",
         "py": "Bǎ xīncí fàngdào jùzi lǐ qù bèi, bǐ dāndú bèi zì róngyì duō la!",
-        "vi": "Đưa từ mới vào trong câu để học thuộc dễ hơn học từng chữ rời rạc nhiều lắm!"
+        "vi": "Đưa từ mới vào trong câu để học thuộc dễ hơn học từng chữ rời rạc nhiều lắm!",
+        "audioUrl": "/audio/hsk/dialogues/h2_dlg_7_l3.mp3"
       }
     ],
     "questions": [
@@ -382,7 +416,8 @@
         "answer": 0,
         "explain": "B khuyên: 把新词放到句子里去背."
       }
-    ]
+    ],
+    "audioUrl": "/audio/hsk/dialogues/h2_dlg_7.mp3"
   },
   {
     "id": "h2_dlg_8",
@@ -393,25 +428,29 @@
         "speaker": "A",
         "zh": "小王，下周的计划书你写完了吗？",
         "py": "Xiǎo Wáng, xiàzhōu de jìhuàshū nǐ xiěwán le ma?",
-        "vi": "Tiểu Vương, bản kế hoạch tuần sau bạn viết xong chưa?"
+        "vi": "Tiểu Vương, bản kế hoạch tuần sau bạn viết xong chưa?",
+        "audioUrl": "/audio/hsk/dialogues/h2_dlg_8_l0.mp3"
       },
       {
         "speaker": "B",
         "zh": "差不多了，还有几页数据需要再核对一下。",
         "py": "Chàbuduō le, hái yǒu jǐ yè shùjù xūyào zài héduì yíxià.",
-        "vi": "Gần xong rồi, còn vài trang số liệu cần đối chiếu lại một chút."
+        "vi": "Gần xong rồi, còn vài trang số liệu cần đối chiếu lại một chút.",
+        "audioUrl": "/audio/hsk/dialogues/h2_dlg_8_l1.mp3"
       },
       {
         "speaker": "A",
         "zh": "没关系，今天下班前发到我邮箱就行。",
         "py": "Méi guānxi, jīntiān xiàbān qián fā dào wǒ yóuxiāng jiù xíng.",
-        "vi": "Không sao, trước khi tan làm hôm nay gửi vào email tôi là được."
+        "vi": "Không sao, trước khi tan làm hôm nay gửi vào email tôi là được.",
+        "audioUrl": "/audio/hsk/dialogues/h2_dlg_8_l2.mp3"
       },
       {
         "speaker": "B",
         "zh": "好的，我马上检查好发给您。",
         "py": "Hǎo de, wǒ mǎshàng jiǎnchá hǎo fā gěi nín.",
-        "vi": "Vâng ạ, tôi kiểm tra xong sẽ gửi anh/chị ngay."
+        "vi": "Vâng ạ, tôi kiểm tra xong sẽ gửi anh/chị ngay.",
+        "audioUrl": "/audio/hsk/dialogues/h2_dlg_8_l3.mp3"
       }
     ],
     "questions": [
@@ -437,7 +476,8 @@
         "answer": 1,
         "explain": "A yêu cầu: 今天下班前发到我邮箱."
       }
-    ]
+    ],
+    "audioUrl": "/audio/hsk/dialogues/h2_dlg_8.mp3"
   },
   {
     "id": "h2_dlg_9",
@@ -448,25 +488,29 @@
         "speaker": "A",
         "zh": "你脸色不太好，是不是感冒了？",
         "py": "Nǐ liǎnsè bú tài hǎo, shì bu shì gǎnmào le?",
-        "vi": "Sắc mặt bạn không được tốt, có phải bị cảm rồi không?"
+        "vi": "Sắc mặt bạn không được tốt, có phải bị cảm rồi không?",
+        "audioUrl": "/audio/hsk/dialogues/h2_dlg_9_l0.mp3"
       },
       {
         "speaker": "B",
         "zh": "昨晚降温了，我穿得太少，今天有点儿发烧。",
         "py": "Zuówǎn jiàngwēn le, wǒ chuān de tài shǎo, jīntiān yǒudiǎnr fāshāo.",
-        "vi": "Tối qua trời giảm nhiệt, tôi mặc ít quá nên hôm nay hơi sốt."
+        "vi": "Tối qua trời giảm nhiệt, tôi mặc ít quá nên hôm nay hơi sốt.",
+        "audioUrl": "/audio/hsk/dialogues/h2_dlg_9_l1.mp3"
       },
       {
         "speaker": "A",
         "zh": "快去吃点儿药，多喝热水，今天别去锻炼了。",
         "py": "Kuài qù chī diǎnr yào, duō hē rè shuǐ, jīntiān bié qù duànliàn le.",
-        "vi": "Mau uống chút thuốc, uống nhiều nước ấm, hôm nay đừng đi tập thể dục nữa."
+        "vi": "Mau uống chút thuốc, uống nhiều nước ấm, hôm nay đừng đi tập thể dục nữa.",
+        "audioUrl": "/audio/hsk/dialogues/h2_dlg_9_l2.mp3"
       },
       {
         "speaker": "B",
         "zh": "谢谢关心，我下午请假回家休息。",
         "py": "Xièxie guānxīn, wǒ xiàwǔ qǐngjià huí jiā xiūxi.",
-        "vi": "Cảm ơn đã quan tâm, chiều nay tôi xin nghỉ về nhà nghỉ ngơi."
+        "vi": "Cảm ơn đã quan tâm, chiều nay tôi xin nghỉ về nhà nghỉ ngơi.",
+        "audioUrl": "/audio/hsk/dialogues/h2_dlg_9_l3.mp3"
       }
     ],
     "questions": [
@@ -492,7 +536,8 @@
         "answer": 1,
         "explain": "B nói: 我下午请假回家休息."
       }
-    ]
+    ],
+    "audioUrl": "/audio/hsk/dialogues/h2_dlg_9.mp3"
   },
   {
     "id": "h2_dlg_10",
@@ -503,25 +548,29 @@
         "speaker": "A",
         "zh": "这两套房子你觉得哪一套更合适？",
         "py": "Zhè liǎng tào fángzi nǐ juéde nǎ yí tào gèng héshì?",
-        "vi": "Hai căn hộ này bạn thấy căn nào phù hợp hơn?"
+        "vi": "Hai căn hộ này bạn thấy căn nào phù hợp hơn?",
+        "audioUrl": "/audio/hsk/dialogues/h2_dlg_10_l0.mp3"
       },
       {
         "speaker": "B",
         "zh": "第一套虽然小一点儿，但是离地铁站近，交通非常方便。",
         "py": "Dì yī tào suīrán xiǎo yìdiǎnr, dànshì lí dìtiězhàn jìn, jiāotōng fēicháng fāngbiàn.",
-        "vi": "Căn thứ nhất tuy hơi nhỏ, nhưng gần ga tàu điện ngầm, đi lại rất tiện."
+        "vi": "Căn thứ nhất tuy hơi nhỏ, nhưng gần ga tàu điện ngầm, đi lại rất tiện.",
+        "audioUrl": "/audio/hsk/dialogues/h2_dlg_10_l1.mp3"
       },
       {
         "speaker": "A",
         "zh": "第二套呢？我听说那边环境很安静。",
         "py": "Dì èr tào ne? Wǒ tīngshuō nàbiān huánjìng hěn ānjìng.",
-        "vi": "Còn căn thứ hai? Tôi nghe nói bên đó môi trường rất yên tĩnh."
+        "vi": "Còn căn thứ hai? Tôi nghe nói bên đó môi trường rất yên tĩnh.",
+        "audioUrl": "/audio/hsk/dialogues/h2_dlg_10_l2.mp3"
       },
       {
         "speaker": "B",
         "zh": "确实安静，不过房租比第一套贵了一千块。",
         "py": "Quèshí ānjìng, búguò fángzū bǐ dì yī tào guì le yìqiān kuài.",
-        "vi": "Đúng là yên tĩnh, nhưng tiền thuê đắt hơn căn thứ nhất 1.000 tệ."
+        "vi": "Đúng là yên tĩnh, nhưng tiền thuê đắt hơn căn thứ nhất 1.000 tệ.",
+        "audioUrl": "/audio/hsk/dialogues/h2_dlg_10_l3.mp3"
       }
     ],
     "questions": [
@@ -547,7 +596,8 @@
         "answer": 1,
         "explain": "B nói: 房租比第一套贵了一千块."
       }
-    ]
+    ],
+    "audioUrl": "/audio/hsk/dialogues/h2_dlg_10.mp3"
   },
   {
     "id": "h2_dlg_11",
@@ -558,25 +608,29 @@
         "speaker": "A",
         "zh": "不好意思，能帮我拿一下书架最上面的那本词典吗？",
         "py": "Bù hǎoyìsi, néng bāng wǒ ná yíxià shūjià zuì shàngmiàn de nà běn cídiǎn ma?",
-        "vi": "Ngại quá, bạn có thể lấy giúp tôi quyển từ điển ở tầng trên cùng giá sách không?"
+        "vi": "Ngại quá, bạn có thể lấy giúp tôi quyển từ điển ở tầng trên cùng giá sách không?",
+        "audioUrl": "/audio/hsk/dialogues/h2_dlg_11_l0.mp3"
       },
       {
         "speaker": "B",
         "zh": "当然可以，给你！小心别掉了。",
         "py": "Dāngrán kěyǐ, gěi nǐ! Xiǎoxīn bié diào le.",
-        "vi": "Tất nhiên rồi, của bạn đây! Cẩn thận kẻo rơi nhé."
+        "vi": "Tất nhiên rồi, của bạn đây! Cẩn thận kẻo rơi nhé.",
+        "audioUrl": "/audio/hsk/dialogues/h2_dlg_11_l1.mp3"
       },
       {
         "speaker": "A",
         "zh": "太感谢你了，你帮了我大忙！",
         "py": "Tài gǎnxiè nǐ le, nǐ bāng le wǒ dàmáng!",
-        "vi": "Cảm ơn bạn nhiều lắm, bạn giúp tôi việc lớn rồi!"
+        "vi": "Cảm ơn bạn nhiều lắm, bạn giúp tôi việc lớn rồi!",
+        "audioUrl": "/audio/hsk/dialogues/h2_dlg_11_l2.mp3"
       },
       {
         "speaker": "B",
         "zh": "别客气，以后有什么需要帮忙的尽管说。",
         "py": "Bié kèqi, yǐhòu yǒu shénme xūyào bāngmáng de jǐnguǎn shuō.",
-        "vi": "Đừng khách sáo, sau này cần giúp gì cứ nói nhé."
+        "vi": "Đừng khách sáo, sau này cần giúp gì cứ nói nhé.",
+        "audioUrl": "/audio/hsk/dialogues/h2_dlg_11_l3.mp3"
       }
     ],
     "questions": [
@@ -602,7 +656,8 @@
         "answer": 0,
         "explain": "B vui vẻ giúp ngay và nói: 别客气，以后有需要尽管说."
       }
-    ]
+    ],
+    "audioUrl": "/audio/hsk/dialogues/h2_dlg_11.mp3"
   },
   {
     "id": "h2_dlg_12",
@@ -613,25 +668,29 @@
         "speaker": "A",
         "zh": "今天虽然下着大雨，但是来上课的同学还是很多。",
         "py": "Jīntiān suīrán xiàzhe dàyǔ, dànshì lái shàngkè de tóngxué háishi hěn duō.",
-        "vi": "Hôm nay tuy trời mưa to, nhưng bạn học đến lớp vẫn rất đông."
+        "vi": "Hôm nay tuy trời mưa to, nhưng bạn học đến lớp vẫn rất đông.",
+        "audioUrl": "/audio/hsk/dialogues/h2_dlg_12_l0.mp3"
       },
       {
         "speaker": "B",
         "zh": "因为下周就要期末考试了，所以大家都不想缺课。",
         "py": "Yīnwèi xiàzhōu jiù yào qīmò kǎoshì le, suǒyǐ dàjiā dōu bù xiǎng quēkè.",
-        "vi": "Bởi vì tuần sau sắp thi cuối kỳ rồi, nên mọi người đều không muốn nghỉ học."
+        "vi": "Bởi vì tuần sau sắp thi cuối kỳ rồi, nên mọi người đều không muốn nghỉ học.",
+        "audioUrl": "/audio/hsk/dialogues/h2_dlg_12_l1.mp3"
       },
       {
         "speaker": "A",
         "zh": "你复习得怎么样？准备好了吗？",
         "py": "Nǐ fùxí de zěnmeyàng? Zhǔnbèi hǎo le ma?",
-        "vi": "Bạn ôn tập thế nào rồi? Chuẩn bị xong chưa?"
+        "vi": "Bạn ôn tập thế nào rồi? Chuẩn bị xong chưa?",
+        "audioUrl": "/audio/hsk/dialogues/h2_dlg_12_l2.mp3"
       },
       {
         "speaker": "B",
         "zh": "我已经把重点内容都整理好了，一起加油吧！",
         "py": "Wǒ yǐjīng bǎ zhòngdiǎn nèiróng dōu zhěnglǐ hǎo le, yìqǐ jiāyóu ba!",
-        "vi": "Tôi đã hệ thống hết nội dung trọng tâm rồi, cùng cố lên nhé!"
+        "vi": "Tôi đã hệ thống hết nội dung trọng tâm rồi, cùng cố lên nhé!",
+        "audioUrl": "/audio/hsk/dialogues/h2_dlg_12_l3.mp3"
       }
     ],
     "questions": [
@@ -657,6 +716,7 @@
         "answer": 1,
         "explain": "B nói: 我已经把重点内容都整理好了."
       }
-    ]
+    ],
+    "audioUrl": "/audio/hsk/dialogues/h2_dlg_12.mp3"
   }
 ]

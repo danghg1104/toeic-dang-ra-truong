@@ -486,10 +486,17 @@
                 questionNumberText = `Ngân hàng độc lập · Câu ${qRange} (Set ${this.currentIndex + 1} / ${this.items.length})`;
             }
 
-            const hasAudioUrl = Boolean(item.audio_url || (item.questions && item.questions[0]?.audio_url));
+            const audioUrl = item.audio_url || (item.questions && item.questions[0]?.audio_url) || '';
+            const hasAudioUrl = Boolean(audioUrl);
+            const isKokoro = item.voice_source === 'kokoro_82m' || audioUrl.includes('/kokoro/');
+            const isHuman = hasAudioUrl && !isKokoro && item.human_recorded !== false && item.recording_type !== 'neural_tts';
             const audioLabel = (item.audioMode === 'speech' || !hasAudioUrl)
                 ? 'Audio Đọc Trình Duyệt (Web Speech)'
-                : 'Audio Giọng Người Thật';
+                : isKokoro
+                    ? 'Audio Kokoro-82M Studio'
+                    : isHuman
+                        ? 'Audio Giọng Người Thật'
+                        : 'Audio Giọng Đọc';
             if (subtitleEl) subtitleEl.textContent = `${audioLabel} · ${questionNumberText}`;
             if (badgeEl) badgeEl.textContent = `Ngân hàng độc lập · Part ${this.part}`;
         }

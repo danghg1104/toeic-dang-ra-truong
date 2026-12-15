@@ -1,6 +1,6 @@
 ﻿// Service Worker cho ứng dụng TOEIC & THPT Việt Nam (Study Studio 2026) - Offline Audio & Dynamic Caching
-const CACHE_NAME = 'study-studio-cache-v145-hsk-h5';
-const AUDIO_CACHE_NAME = 'study-studio-audio-offline-v3';
+const CACHE_NAME = 'study-studio-cache-v147-hsk-studio-v1';
+const AUDIO_CACHE_NAME = 'study-studio-audio-offline-v4';
 
 const ASSETS_TO_CACHE = [
   '/',
@@ -25,22 +25,23 @@ const ASSETS_TO_CACHE = [
   '/css/fonts-icons.local.css?v=20261202_g26',
   '/css/index-inline-theme.min.css?v=20261202_g30',
   '/js/vn-portfolio-3d.js?v=20261202_mlh_g21',
-  '/js/dist/grammar.bundle.js?v=67b408cab4',
+  '/js/dist/grammar.bundle.js?v=f8b0b6335c',
   '/js/dist/vocab-dict.bundle.js?v=11289f3857',
-  '/js/dist/listening-roadmap.bundle.js?v=b8e4cccc32',
+  '/js/dist/listening-roadmap.bundle.js?v=61dae84f5b',
   '/js/dist/core-ui.bundle.js?v=4a6d9ece4a',
-  '/js/dist/app-shell.bundle.js?v=0911804a44',
+  '/js/dist/app-shell.bundle.js?v=71db19fb9d',
   '/js/local-writing-speaking-grader.js?v=20261205_toeic_sw_c2',
   '/js/speaking-writing-workstation.js?v=20261205_cefr_sw_e3',
   '/js/reading-practice-independent.js?v=20261112_independent3',
   '/js/hsk-segmenter.js?v=20261206_hsk_h4',
-  '/js/hsk-stroke-studio.js?v=20261206_hsk_h4',
+  '/js/hsk-stroke-studio.js?v=20261209_hsk_studio_v1',
   '/js/hsk-vocab-grammar-studio.js?v=20261206_hsk_h3',
-  '/js/hsk-exam-studio.js?v=20261206_hsk_h4',
+  '/js/hsk-exam-studio.js?v=20261209_hsk_studio_v1',
   '/data/hsk/meta.json',
   '/data/hsk/hsk0_pinyin.json',
   '/data/hsk/exams_hsk.json',
-  '/data/hsk/roadmap_topics.json'
+  '/data/hsk/roadmap_topics.json',
+  '/data/hsk/studio_audio_map.json'
 ];
 
 self.addEventListener('install', (event) => {
@@ -72,10 +73,24 @@ self.addEventListener('fetch', (event) => {
   if (url.pathname.endsWith('.wasm')) return;
 
   // 1. XỬ LÝ AUDIO NGOẠI TUYẾN (Offline Audio Cache)
+  // Với Kokoro Studio (/audio/listening/kokoro/) và HSK Studio (/audio/hsk/), dùng Network-first để luôn lấy bản master mới nhất nếu có nâng cấp giọng
   const isAudio = url.pathname.endsWith('.mp3') || url.pathname.endsWith('.wav') || url.pathname.endsWith('.ogg');
   if (isAudio) {
+    const isKokoroAudio = url.pathname.includes('/audio/listening/kokoro/') || url.pathname.startsWith('/audio/hsk/');
     event.respondWith(
       caches.open(AUDIO_CACHE_NAME).then(async (audioCache) => {
+        if (isKokoroAudio) {
+          try {
+            const networkResponse = await fetch(event.request, { cache: 'no-cache' });
+            if (networkResponse && networkResponse.status === 200) {
+              audioCache.put(event.request, networkResponse.clone());
+            }
+            return networkResponse;
+          } catch (e) {
+            const cachedFallback = await audioCache.match(event.request);
+            return cachedFallback || new Response('Offline audio not available', { status: 503 });
+          }
+        }
         const cachedResponse = await audioCache.match(event.request);
         if (cachedResponse) {
           // Trả về file đã tải offline ngay lập tức
@@ -95,8 +110,8 @@ self.addEventListener('fetch', (event) => {
     return;
   }
 
-  // 2. NETWORK-FIRST VỚI CACHE FALLBACK CHO HTML, JS, CSS, MANIFEST, ICONS
-  // Đảm bảo luôn lấy mã nguồn mới nhất khi online, và vẫn mở được ứng dụng khi offline
+  // 2. NETWORK-FIRST VỚI CACHE FALLBACK CHO HTML, JS, CSS, MANIFEST, ICONS & TOEIC TEST PACKS
+  // Đảm bảo luôn lấy mã nguồn và metadata đề thi mới nhất khi online, và vẫn mở được ứng dụng khi offline
   const isCoreAsset = (
     event.request.headers.get('accept')?.includes('text/html') ||
     url.pathname === '/' ||
@@ -104,6 +119,8 @@ self.addEventListener('fetch', (event) => {
     url.pathname.endsWith('.js') ||
     url.pathname.endsWith('.mjs') ||
     url.pathname.endsWith('.css') ||
+    url.pathname.startsWith('/assets/toeic_tests/') ||
+    url.pathname.startsWith('/data/hsk/') ||
     url.pathname.includes('manifest.json') ||
     url.pathname.includes('icon') ||
     url.pathname.endsWith('.ico')

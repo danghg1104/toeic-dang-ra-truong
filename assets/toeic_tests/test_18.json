@@ -57,7 +57,10 @@
       ],
       "exam_tip": "Bẫy xe đạp: TOEIChay ra tranh một chiếc xe tựa tường và cho đáp án nhiễu là 'locked to a rack' hoặc 'riding a bicycle'.",
       "gender": "Female",
-      "audioMode": "speech"
+      "audio_url": "/audio/listening/kokoro/test_18/p1_item01.mp3",
+      "voice_source": "kokoro_82m",
+      "human_recorded": false,
+      "recording_type": "neural_tts"
     },
     {
       "id": "p1_q14_v3",
@@ -109,7 +112,10 @@
       ],
       "exam_tip": "Từ 'drawer' phát âm là /drɔːr/, chỉ ngăn kéo. Hãy chú ý trạng thái 'left open' hoặc 'pulled open'.",
       "gender": "Male",
-      "audioMode": "speech"
+      "audio_url": "/audio/listening/kokoro/test_18/p1_item02.mp3",
+      "voice_source": "kokoro_82m",
+      "human_recorded": false,
+      "recording_type": "neural_tts"
     },
     {
       "id": "p1_q15_v3",
@@ -161,7 +167,10 @@
       ],
       "exam_tip": "'Garment' là từ đồng nghĩa trang trọng của 'clothes/clothing', xuất hiện liên tục trong đề thi Part 1 và Part 7.",
       "gender": "Female",
-      "audioMode": "speech"
+      "audio_url": "/audio/listening/kokoro/test_18/p1_item03.mp3",
+      "voice_source": "kokoro_82m",
+      "human_recorded": false,
+      "recording_type": "neural_tts"
     },
     {
       "id": "p1_q16_v3",
@@ -213,7 +222,10 @@
       ],
       "exam_tip": "'Luggage' và 'baggage' là danh từ không đếm được, thường dùng với đơn vị 'a piece of luggage' / 'pieces of luggage'.",
       "gender": "Male",
-      "audioMode": "speech"
+      "audio_url": "/audio/listening/kokoro/test_18/p1_item04.mp3",
+      "voice_source": "kokoro_82m",
+      "human_recorded": false,
+      "recording_type": "neural_tts"
     },
     {
       "id": "p1_q17_v3",
@@ -265,7 +277,10 @@
       ],
       "exam_tip": "'Diner' (/ˈdaɪ.nər/) là người ăn, tránh nhầm với 'dinner' (/ˈdɪn.ər/) là bữa tối.",
       "gender": "Female",
-      "audioMode": "speech"
+      "audio_url": "/audio/listening/kokoro/test_18/p1_item05.mp3",
+      "voice_source": "kokoro_82m",
+      "human_recorded": false,
+      "recording_type": "neural_tts"
     },
     {
       "id": "p1_q18_v3",
@@ -317,7 +332,10 @@
       ],
       "exam_tip": "Khi tranh tả máy móc văn phòng tĩnh, hãy để ý khay giấy ('tray') và các nút điều khiển ('control panel').",
       "gender": "Male",
-      "audioMode": "speech"
+      "audio_url": "/audio/listening/kokoro/test_18/p1_item06.mp3",
+      "voice_source": "kokoro_82m",
+      "human_recorded": false,
+      "recording_type": "neural_tts"
     },
     {
       "id": "b2_dream_p2_0277",
@@ -325,8 +343,7 @@
       "topic": "Hỏi & Đáp (Open TOEIC)",
       "difficulty": "550+",
       "accent": "UK",
-      "audioMode": "speech",
-      "audio_url": "",
+      "audio_url": "/audio/listening/kokoro/test_18/p2_item07.mp3",
       "q": "Why do you want another apartment?",
       "audioScript": "Why do you want another apartment? A. The man who lives upstairs plays music all night and I can't fall asleep. B. Yes, the sun shone every day and it didn't rain at all. C. I am sure I left it in the coffee shop on the 5th floor.",
       "transcript": "Why do you want another apartment?\n(A) The man who lives upstairs plays music all night and I can't fall asleep.\n(B) Yes, the sun shone every day and it didn't rain at all.\n(C) I am sure I left it in the coffee shop on the 5th floor.",
@@ -337,7 +354,10 @@
       ],
       "ans": 0,
       "ansLetter": "A",
-      "explanation_vi": "Đáp án đúng: (A) \"The man who lives upstairs plays music all night and I can't fall asleep.\" — [Câu hỏi Why (hỏi lý do)]. Loại trừ các phương án lệch trọng tâm câu hỏi."
+      "explanation_vi": "Đáp án đúng: (A) \"The man who lives upstairs plays music all night and I can't fall asleep.\" — [Câu hỏi Why (hỏi lý do)]. Loại trừ các phương án lệch trọng tâm câu hỏi.",
+      "voice_source": "kokoro_82m",
+      "human_recorded": false,
+      "recording_type": "neural_tts"
     },
     {
       "id": "b2_dream_p2_0278",
@@ -345,8 +365,7 @@
       "topic": "Hỏi & Đáp (Open TOEIC)",
       "difficulty": "550+",
       "accent": "CA",
-      "audioMode": "speech",
-      "audio_url": "",
+      "audio_url": "/audio/listening/kokoro/test_18/p2_item08.mp3",
       "q": "What kind of apartment do you want?",
       "audioScript": "What kind of apartment do you want? A. Yes, they were friendly. We met some farmers and had tea in their houses. B. Not a big one. One bedroom is fine. C. Sorry, I left it home this morning.",
       "transcript": "What kind of apartment do you want?\n(A) Yes, they were friendly. We met some farmers and had tea in their houses.\n(B) Not a big one. One bedroom is fine.\n(C) Sorry, I left it home this morning.",
@@ -357,7 +376,10 @@
       ],
       "ans": 1,
       "ansLetter": "B",
-      "explanation_vi": "Đáp án đúng: (B) \"Not a big one. One bedroom is fine.\" — [Câu hỏi Wh- (xác định thông tin)]. Loại trừ các phương án lệch trọng tâm câu hỏi."
+      "explanation_vi": "Đáp án đúng: (B) \"Not a big one. One bedroom is fine.\" — [Câu hỏi Wh- (xác định thông tin)]. Loại trừ các phương án lệch trọng tâm câu hỏi.",
+      "voice_source": "kokoro_82m",
+      "human_recorded": false,
+      "recording_type": "neural_tts"
     },
     {
       "id": "b2_dream_p2_0279",
@@ -365,8 +387,7 @@
       "topic": "Hỏi & Đáp (Open TOEIC)",
       "difficulty": "550+",
       "accent": "AU",
-      "audioMode": "speech",
-      "audio_url": "",
+      "audio_url": "/audio/listening/kokoro/test_18/p2_item09.mp3",
       "q": "Does he live near the ocean?",
       "audioScript": "Does he live near the ocean? A. I just thought that it was right up my street, you know. B. We were given 150 minutes, but I finished in less than half the time. C. Yes, he does.",
       "transcript": "Does he live near the ocean?\n(A) I just thought that it was right up my street, you know.\n(B) We were given 150 minutes, but I finished in less than half the time.\n(C) Yes, he does.",
@@ -377,7 +398,10 @@
       ],
       "ans": 2,
       "ansLetter": "C",
-      "explanation_vi": "Đáp án đúng: (C) \"Yes, he does.\" — [Câu hỏi Yes/No hoặc câu hỏi đuôi]. Loại trừ các phương án lệch trọng tâm câu hỏi."
+      "explanation_vi": "Đáp án đúng: (C) \"Yes, he does.\" — [Câu hỏi Yes/No hoặc câu hỏi đuôi]. Loại trừ các phương án lệch trọng tâm câu hỏi.",
+      "voice_source": "kokoro_82m",
+      "human_recorded": false,
+      "recording_type": "neural_tts"
     },
     {
       "id": "b2_dream_p2_0280",
@@ -385,8 +409,7 @@
       "topic": "Hỏi & Đáp (Open TOEIC)",
       "difficulty": "550+",
       "accent": "US",
-      "audioMode": "speech",
-      "audio_url": "",
+      "audio_url": "/audio/listening/kokoro/test_18/p2_item10.mp3",
       "q": "Would you like some hot coffee or tea?",
       "audioScript": "Would you like some hot coffee or tea? A. Neither. Thanks. But a glass of cold water will be fine. B. Yes, basketball, tennis, dancing. You have a lot of choices. C. They are 6 or 9 months long and the next course begins next Monday.",
       "transcript": "Would you like some hot coffee or tea?\n(A) Neither. Thanks. But a glass of cold water will be fine.\n(B) Yes, basketball, tennis, dancing. You have a lot of choices.\n(C) They are 6 or 9 months long and the next course begins next Monday.",
@@ -397,7 +420,10 @@
       ],
       "ans": 0,
       "ansLetter": "A",
-      "explanation_vi": "Đáp án đúng: (A) \"Neither. Thanks. But a glass of cold water will be fine.\" — [Câu hỏi lựa chọn (A or B)]. Loại trừ các phương án lệch trọng tâm câu hỏi."
+      "explanation_vi": "Đáp án đúng: (A) \"Neither. Thanks. But a glass of cold water will be fine.\" — [Câu hỏi lựa chọn (A or B)]. Loại trừ các phương án lệch trọng tâm câu hỏi.",
+      "voice_source": "kokoro_82m",
+      "human_recorded": false,
+      "recording_type": "neural_tts"
     },
     {
       "id": "b2_dream_p2_0281",
@@ -405,8 +431,7 @@
       "topic": "Hỏi & Đáp (Open TOEIC)",
       "difficulty": "550+",
       "accent": "UK",
-      "audioMode": "speech",
-      "audio_url": "",
+      "audio_url": "/audio/listening/kokoro/test_18/p2_item11.mp3",
       "q": "You mean to go to the bank?",
       "audioScript": "You mean to go to the bank? A. No, she wants to work and save some money in the summer. B. Yes, I'd like to go with you if I may. C. I got a job at the restaurant, but it doesn't sound very interesting.",
       "transcript": "You mean to go to the bank?\n(A) No, she wants to work and save some money in the summer.\n(B) Yes, I'd like to go with you if I may.\n(C) I got a job at the restaurant, but it doesn't sound very interesting.",
@@ -417,7 +442,10 @@
       ],
       "ans": 1,
       "ansLetter": "B",
-      "explanation_vi": "Đáp án đúng: (B) \"Yes, I'd like to go with you if I may.\" — [Câu hỏi Wh- (xác định thông tin)]. Loại trừ các phương án lệch trọng tâm câu hỏi."
+      "explanation_vi": "Đáp án đúng: (B) \"Yes, I'd like to go with you if I may.\" — [Câu hỏi Wh- (xác định thông tin)]. Loại trừ các phương án lệch trọng tâm câu hỏi.",
+      "voice_source": "kokoro_82m",
+      "human_recorded": false,
+      "recording_type": "neural_tts"
     },
     {
       "id": "b2_dream_p2_0282",
@@ -425,8 +453,7 @@
       "topic": "Hỏi & Đáp (Open TOEIC)",
       "difficulty": "550+",
       "accent": "CA",
-      "audioMode": "speech",
-      "audio_url": "",
+      "audio_url": "/audio/listening/kokoro/test_18/p2_item12.mp3",
       "q": "Wasn't our appointment at 10:30?",
       "audioScript": "Wasn't our appointment at 10:30? A. Yes, it's more expensive than here. B. 9: 15 Thursday. That's fine. C. It was. But I had to be 15 minutes late.",
       "transcript": "Wasn't our appointment at 10:30?\n(A) Yes, it's more expensive than here.\n(B) 9: 15 Thursday. That's fine.\n(C) It was. But I had to be 15 minutes late.",
@@ -437,7 +464,10 @@
       ],
       "ans": 2,
       "ansLetter": "C",
-      "explanation_vi": "Đáp án đúng: (C) \"It was. But I had to be 15 minutes late.\" — [Câu hỏi Wh- (xác định thông tin)]. Loại trừ các phương án lệch trọng tâm câu hỏi."
+      "explanation_vi": "Đáp án đúng: (C) \"It was. But I had to be 15 minutes late.\" — [Câu hỏi Wh- (xác định thông tin)]. Loại trừ các phương án lệch trọng tâm câu hỏi.",
+      "voice_source": "kokoro_82m",
+      "human_recorded": false,
+      "recording_type": "neural_tts"
     },
     {
       "id": "b2_dream_p2_0283",
@@ -445,8 +475,7 @@
       "topic": "Hỏi & Đáp (Open TOEIC)",
       "difficulty": "550+",
       "accent": "AU",
-      "audioMode": "speech",
-      "audio_url": "",
+      "audio_url": "/audio/listening/kokoro/test_18/p2_item13.mp3",
       "q": "Is Lily at her grandmother's home?",
       "audioScript": "Is Lily at her grandmother's home? A. Yes, she wants to be there for a month. B. In that case, I'll begin working on the master's degree in the fall. C. Our store will open two weeks before Christmas.",
       "transcript": "Is Lily at her grandmother's home?\n(A) Yes, she wants to be there for a month.\n(B) In that case, I'll begin working on the master's degree in the fall.\n(C) Our store will open two weeks before Christmas.",
@@ -457,7 +486,10 @@
       ],
       "ans": 0,
       "ansLetter": "A",
-      "explanation_vi": "Đáp án đúng: (A) \"Yes, she wants to be there for a month.\" — [Câu hỏi Yes/No hoặc câu hỏi đuôi]. Loại trừ các phương án lệch trọng tâm câu hỏi."
+      "explanation_vi": "Đáp án đúng: (A) \"Yes, she wants to be there for a month.\" — [Câu hỏi Yes/No hoặc câu hỏi đuôi]. Loại trừ các phương án lệch trọng tâm câu hỏi.",
+      "voice_source": "kokoro_82m",
+      "human_recorded": false,
+      "recording_type": "neural_tts"
     },
     {
       "id": "b2_dream_p2_0284",
@@ -465,8 +497,7 @@
       "topic": "Hỏi & Đáp (Open TOEIC)",
       "difficulty": "550+",
       "accent": "US",
-      "audioMode": "speech",
-      "audio_url": "",
+      "audio_url": "/audio/listening/kokoro/test_18/p2_item14.mp3",
       "q": "Why are you packing?",
       "audioScript": "Why are you packing? A. Yes, madam, we do have tickets for that show. B. Because I'm going on a business trip. C. It started yesterday.",
       "transcript": "Why are you packing?\n(A) Yes, madam, we do have tickets for that show.\n(B) Because I'm going on a business trip.\n(C) It started yesterday.",
@@ -477,7 +508,10 @@
       ],
       "ans": 1,
       "ansLetter": "B",
-      "explanation_vi": "Đáp án đúng: (B) \"Because I'm going on a business trip.\" — [Câu hỏi Why (hỏi lý do)]. Loại trừ các phương án lệch trọng tâm câu hỏi."
+      "explanation_vi": "Đáp án đúng: (B) \"Because I'm going on a business trip.\" — [Câu hỏi Why (hỏi lý do)]. Loại trừ các phương án lệch trọng tâm câu hỏi.",
+      "voice_source": "kokoro_82m",
+      "human_recorded": false,
+      "recording_type": "neural_tts"
     },
     {
       "id": "b2_dream_p2_0285",
@@ -485,8 +519,7 @@
       "topic": "Hỏi & Đáp (Open TOEIC)",
       "difficulty": "550+",
       "accent": "UK",
-      "audioMode": "speech",
-      "audio_url": "",
+      "audio_url": "/audio/listening/kokoro/test_18/p2_item15.mp3",
       "q": "What color is his face?",
       "audioScript": "What color is his face? A. No, I'm too busy with another project. B. I had to do overtime work in my office. C. It's blue and he says his chest hurts.",
       "transcript": "What color is his face?\n(A) No, I'm too busy with another project.\n(B) I had to do overtime work in my office.\n(C) It's blue and he says his chest hurts.",
@@ -497,7 +530,10 @@
       ],
       "ans": 2,
       "ansLetter": "C",
-      "explanation_vi": "Đáp án đúng: (C) \"It's blue and he says his chest hurts.\" — [Câu hỏi Wh- (xác định thông tin)]. Loại trừ các phương án lệch trọng tâm câu hỏi."
+      "explanation_vi": "Đáp án đúng: (C) \"It's blue and he says his chest hurts.\" — [Câu hỏi Wh- (xác định thông tin)]. Loại trừ các phương án lệch trọng tâm câu hỏi.",
+      "voice_source": "kokoro_82m",
+      "human_recorded": false,
+      "recording_type": "neural_tts"
     },
     {
       "id": "b2_dream_p2_0286",
@@ -505,8 +541,7 @@
       "topic": "Hỏi & Đáp (Open TOEIC)",
       "difficulty": "550+",
       "accent": "CA",
-      "audioMode": "speech",
-      "audio_url": "",
+      "audio_url": "/audio/listening/kokoro/test_18/p2_item16.mp3",
       "q": "How long can I keep the books?",
       "audioScript": "How long can I keep the books? A. Three weeks. Then you'll have to pay a fine for each day when they are overdue. B. Yes, she is in the campus bank, applying for the student's loan. C. In Ludlow Street. Near the traffic lights.",
       "transcript": "How long can I keep the books?\n(A) Three weeks. Then you'll have to pay a fine for each day when they are overdue.\n(B) Yes, she is in the campus bank, applying for the student's loan.\n(C) In Ludlow Street. Near the traffic lights.",
@@ -517,7 +552,10 @@
       ],
       "ans": 0,
       "ansLetter": "A",
-      "explanation_vi": "Đáp án đúng: (A) \"Three weeks. Then you'll have to pay a fine for each day when they are overdue.\" — [Câu hỏi When/Time (hỏi thời gian)]. Loại trừ các phương án lệch trọng tâm câu hỏi."
+      "explanation_vi": "Đáp án đúng: (A) \"Three weeks. Then you'll have to pay a fine for each day when they are overdue.\" — [Câu hỏi When/Time (hỏi thời gian)]. Loại trừ các phương án lệch trọng tâm câu hỏi.",
+      "voice_source": "kokoro_82m",
+      "human_recorded": false,
+      "recording_type": "neural_tts"
     },
     {
       "id": "b2_dream_p2_0287",
@@ -525,8 +563,7 @@
       "topic": "Hỏi & Đáp (Open TOEIC)",
       "difficulty": "550+",
       "accent": "AU",
-      "audioMode": "speech",
-      "audio_url": "",
+      "audio_url": "/audio/listening/kokoro/test_18/p2_item17.mp3",
       "q": "Jenny, could you prepare the report for tomorrow's meeting?",
       "audioScript": "Jenny, could you prepare the report for tomorrow's meeting? A. No, I'm sorry, but I have to catch up with my homework. B. OK. I'll do it right away. C. It will say on the machine.",
       "transcript": "Jenny, could you prepare the report for tomorrow's meeting?\n(A) No, I'm sorry, but I have to catch up with my homework.\n(B) OK. I'll do it right away.\n(C) It will say on the machine.",
@@ -537,7 +574,10 @@
       ],
       "ans": 1,
       "ansLetter": "B",
-      "explanation_vi": "Đáp án đúng: (B) \"OK. I'll do it right away.\" — [Câu hỏi Wh- (xác định thông tin)]. Loại trừ các phương án lệch trọng tâm câu hỏi."
+      "explanation_vi": "Đáp án đúng: (B) \"OK. I'll do it right away.\" — [Câu hỏi Wh- (xác định thông tin)]. Loại trừ các phương án lệch trọng tâm câu hỏi.",
+      "voice_source": "kokoro_82m",
+      "human_recorded": false,
+      "recording_type": "neural_tts"
     },
     {
       "id": "b2_dream_p2_0288",
@@ -545,8 +585,7 @@
       "topic": "Hỏi & Đáp (Open TOEIC)",
       "difficulty": "550+",
       "accent": "US",
-      "audioMode": "speech",
-      "audio_url": "",
+      "audio_url": "/audio/listening/kokoro/test_18/p2_item18.mp3",
       "q": "May I have your name and your room number?",
       "audioScript": "May I have your name and your room number? A. Alice. She said you were going to take them back to the library. B. He won't be free until tomorrow. C. Bill Johnson, Room 203.",
       "transcript": "May I have your name and your room number?\n(A) Alice. She said you were going to take them back to the library.\n(B) He won't be free until tomorrow.\n(C) Bill Johnson, Room 203.",
@@ -557,7 +596,10 @@
       ],
       "ans": 2,
       "ansLetter": "C",
-      "explanation_vi": "Đáp án đúng: (C) \"Bill Johnson, Room 203.\" — [Câu hỏi Yes/No hoặc câu hỏi đuôi]. Loại trừ các phương án lệch trọng tâm câu hỏi."
+      "explanation_vi": "Đáp án đúng: (C) \"Bill Johnson, Room 203.\" — [Câu hỏi Yes/No hoặc câu hỏi đuôi]. Loại trừ các phương án lệch trọng tâm câu hỏi.",
+      "voice_source": "kokoro_82m",
+      "human_recorded": false,
+      "recording_type": "neural_tts"
     },
     {
       "id": "b2_dream_p2_0289",
@@ -565,8 +607,7 @@
       "topic": "Hỏi & Đáp (Open TOEIC)",
       "difficulty": "550+",
       "accent": "UK",
-      "audioMode": "speech",
-      "audio_url": "",
+      "audio_url": "/audio/listening/kokoro/test_18/p2_item19.mp3",
       "q": "When will you be arriving?",
       "audioScript": "When will you be arriving? A. Friday afternoon, July 9th. B. No, it was as large as a room and worked very slow. C. Certainly not. I'm a machine operator working in the assembly workshop.",
       "transcript": "When will you be arriving?\n(A) Friday afternoon, July 9th.\n(B) No, it was as large as a room and worked very slow.\n(C) Certainly not. I'm a machine operator working in the assembly workshop.",
@@ -577,7 +618,10 @@
       ],
       "ans": 0,
       "ansLetter": "A",
-      "explanation_vi": "Đáp án đúng: (A) \"Friday afternoon, July 9th.\" — [Câu hỏi When/Time (hỏi thời gian)]. Loại trừ các phương án lệch trọng tâm câu hỏi."
+      "explanation_vi": "Đáp án đúng: (A) \"Friday afternoon, July 9th.\" — [Câu hỏi When/Time (hỏi thời gian)]. Loại trừ các phương án lệch trọng tâm câu hỏi.",
+      "voice_source": "kokoro_82m",
+      "human_recorded": false,
+      "recording_type": "neural_tts"
     },
     {
       "id": "b2_dream_p2_0290",
@@ -585,8 +629,7 @@
       "topic": "Hỏi & Đáp (Open TOEIC)",
       "difficulty": "550+",
       "accent": "CA",
-      "audioMode": "speech",
-      "audio_url": "",
+      "audio_url": "/audio/listening/kokoro/test_18/p2_item20.mp3",
       "q": "Do you think my husband would like one like that?",
       "audioScript": "Do you think my husband would like one like that? A. It's a furnished two-bedroom flat in a three-story building on campus. B. I'm sure he would. The only problem is that they're a little bit heavy. C. 7:30 pm, and it will last an hour and a half.",
       "transcript": "Do you think my husband would like one like that?\n(A) It's a furnished two-bedroom flat in a three-story building on campus.\n(B) I'm sure he would. The only problem is that they're a little bit heavy.\n(C) 7:30 pm, and it will last an hour and a half.",
@@ -597,7 +640,10 @@
       ],
       "ans": 1,
       "ansLetter": "B",
-      "explanation_vi": "Đáp án đúng: (B) \"I'm sure he would. The only problem is that they're a little bit heavy.\" — [Câu hỏi Yes/No hoặc câu hỏi đuôi]. Loại trừ các phương án lệch trọng tâm câu hỏi."
+      "explanation_vi": "Đáp án đúng: (B) \"I'm sure he would. The only problem is that they're a little bit heavy.\" — [Câu hỏi Yes/No hoặc câu hỏi đuôi]. Loại trừ các phương án lệch trọng tâm câu hỏi.",
+      "voice_source": "kokoro_82m",
+      "human_recorded": false,
+      "recording_type": "neural_tts"
     },
     {
       "id": "b2_dream_p2_0291",
@@ -605,8 +651,7 @@
       "topic": "Hỏi & Đáp (Open TOEIC)",
       "difficulty": "550+",
       "accent": "AU",
-      "audioMode": "speech",
-      "audio_url": "",
+      "audio_url": "/audio/listening/kokoro/test_18/p2_item21.mp3",
       "q": "How do you like the way I've arranged the furniture in my living room?",
       "audioScript": "How do you like the way I've arranged the furniture in my living room? A. No, everyone aboard, including the crew, was killed instantly. B. Girl: Down at the Campus Plaza Movie Theater. C. Fine, but I think the walls could do with a few paintings.",
       "transcript": "How do you like the way I've arranged the furniture in my living room?\n(A) No, everyone aboard, including the crew, was killed instantly.\n(B) Girl: Down at the Campus Plaza Movie Theater.\n(C) Fine, but I think the walls could do with a few paintings.",
@@ -617,7 +662,10 @@
       ],
       "ans": 2,
       "ansLetter": "C",
-      "explanation_vi": "Đáp án đúng: (C) \"Fine, but I think the walls could do with a few paintings.\" — [Câu hỏi Wh- (xác định thông tin)]. Loại trừ các phương án lệch trọng tâm câu hỏi."
+      "explanation_vi": "Đáp án đúng: (C) \"Fine, but I think the walls could do with a few paintings.\" — [Câu hỏi Wh- (xác định thông tin)]. Loại trừ các phương án lệch trọng tâm câu hỏi.",
+      "voice_source": "kokoro_82m",
+      "human_recorded": false,
+      "recording_type": "neural_tts"
     },
     {
       "id": "b2_dream_p2_0292",
@@ -625,8 +673,7 @@
       "topic": "Hỏi & Đáp (Open TOEIC)",
       "difficulty": "550+",
       "accent": "US",
-      "audioMode": "speech",
-      "audio_url": "",
+      "audio_url": "/audio/listening/kokoro/test_18/p2_item22.mp3",
       "q": "Will you please take this recorder to my office for me?",
       "audioScript": "Will you please take this recorder to my office for me? A. With pleasure. And let me carry some of the exercise books for you. B. She was here. Hm... Try then next room. C. At ten o'clock. Oh dear! It's already a quarter past ten.",
       "transcript": "Will you please take this recorder to my office for me?\n(A) With pleasure. And let me carry some of the exercise books for you.\n(B) She was here. Hm... Try then next room.\n(C) At ten o'clock. Oh dear! It's already a quarter past ten.",
@@ -637,7 +684,10 @@
       ],
       "ans": 0,
       "ansLetter": "A",
-      "explanation_vi": "Đáp án đúng: (A) \"With pleasure. And let me carry some of the exercise books for you.\" — [Câu hỏi Yes/No hoặc câu hỏi đuôi]. Loại trừ các phương án lệch trọng tâm câu hỏi."
+      "explanation_vi": "Đáp án đúng: (A) \"With pleasure. And let me carry some of the exercise books for you.\" — [Câu hỏi Yes/No hoặc câu hỏi đuôi]. Loại trừ các phương án lệch trọng tâm câu hỏi.",
+      "voice_source": "kokoro_82m",
+      "human_recorded": false,
+      "recording_type": "neural_tts"
     },
     {
       "id": "b2_dream_p2_0293",
@@ -645,8 +695,7 @@
       "topic": "Hỏi & Đáp (Open TOEIC)",
       "difficulty": "550+",
       "accent": "UK",
-      "audioMode": "speech",
-      "audio_url": "",
+      "audio_url": "/audio/listening/kokoro/test_18/p2_item23.mp3",
       "q": "May I help you, sir?",
       "audioScript": "May I help you, sir? A. Oh, our car broke down on the way, and we didn't get there. B. Yes. I'm looking for a coat for my daughter. C. At about 8 o'clock.",
       "transcript": "May I help you, sir?\n(A) Oh, our car broke down on the way, and we didn't get there.\n(B) Yes. I'm looking for a coat for my daughter.\n(C) At about 8 o'clock.",
@@ -657,7 +706,10 @@
       ],
       "ans": 1,
       "ansLetter": "B",
-      "explanation_vi": "Đáp án đúng: (B) \"Yes. I'm looking for a coat for my daughter.\" — [Câu hỏi Yes/No hoặc câu hỏi đuôi]. Loại trừ các phương án lệch trọng tâm câu hỏi."
+      "explanation_vi": "Đáp án đúng: (B) \"Yes. I'm looking for a coat for my daughter.\" — [Câu hỏi Yes/No hoặc câu hỏi đuôi]. Loại trừ các phương án lệch trọng tâm câu hỏi.",
+      "voice_source": "kokoro_82m",
+      "human_recorded": false,
+      "recording_type": "neural_tts"
     },
     {
       "id": "b2_dream_p2_0294",
@@ -665,8 +717,7 @@
       "topic": "Hỏi & Đáp (Open TOEIC)",
       "difficulty": "550+",
       "accent": "CA",
-      "audioMode": "speech",
-      "audio_url": "",
+      "audio_url": "/audio/listening/kokoro/test_18/p2_item24.mp3",
       "q": "Did a lot of people attend the lecture?",
       "audioScript": "Did a lot of people attend the lecture? A. Ron: Ah, nothing. I'm just looking up some information on the Internet. B. I've got a sixteen day vacation starting from July 1. C. Well, yes and no.",
       "transcript": "Did a lot of people attend the lecture?\n(A) Ron: Ah, nothing. I'm just looking up some information on the Internet.\n(B) I've got a sixteen day vacation starting from July 1.\n(C) Well, yes and no.",
@@ -677,7 +728,10 @@
       ],
       "ans": 2,
       "ansLetter": "C",
-      "explanation_vi": "Đáp án đúng: (C) \"Well, yes and no.\" — [Câu hỏi Yes/No hoặc câu hỏi đuôi]. Loại trừ các phương án lệch trọng tâm câu hỏi."
+      "explanation_vi": "Đáp án đúng: (C) \"Well, yes and no.\" — [Câu hỏi Yes/No hoặc câu hỏi đuôi]. Loại trừ các phương án lệch trọng tâm câu hỏi.",
+      "voice_source": "kokoro_82m",
+      "human_recorded": false,
+      "recording_type": "neural_tts"
     },
     {
       "id": "b2_dream_p2_0295",
@@ -685,8 +739,7 @@
       "topic": "Hỏi & Đáp (Open TOEIC)",
       "difficulty": "550+",
       "accent": "AU",
-      "audioMode": "speech",
-      "audio_url": "",
+      "audio_url": "/audio/listening/kokoro/test_18/p2_item25.mp3",
       "q": "Is the meeting held in Room 302 or 303?",
       "audioScript": "Is the meeting held in Room 302 or 303? A. It should be 302. But I hear that it has been put off till tomorrow. B. Yes, I've got three. Geography, maths and physics. C. Cut it short in the back, and part it in the middle.",
       "transcript": "Is the meeting held in Room 302 or 303?\n(A) It should be 302. But I hear that it has been put off till tomorrow.\n(B) Yes, I've got three. Geography, maths and physics.\n(C) Cut it short in the back, and part it in the middle.",
@@ -697,7 +750,10 @@
       ],
       "ans": 0,
       "ansLetter": "A",
-      "explanation_vi": "Đáp án đúng: (A) \"It should be 302. But I hear that it has been put off till tomorrow.\" — [Câu hỏi lựa chọn (A or B)]. Loại trừ các phương án lệch trọng tâm câu hỏi."
+      "explanation_vi": "Đáp án đúng: (A) \"It should be 302. But I hear that it has been put off till tomorrow.\" — [Câu hỏi lựa chọn (A or B)]. Loại trừ các phương án lệch trọng tâm câu hỏi.",
+      "voice_source": "kokoro_82m",
+      "human_recorded": false,
+      "recording_type": "neural_tts"
     },
     {
       "id": "b2_dream_p2_0296",
@@ -705,8 +761,7 @@
       "topic": "Hỏi & Đáp (Open TOEIC)",
       "difficulty": "550+",
       "accent": "US",
-      "audioMode": "speech",
-      "audio_url": "",
+      "audio_url": "/audio/listening/kokoro/test_18/p2_item26.mp3",
       "q": "Customer: And if she doesn't forgive me?",
       "audioScript": "Customer: And if she doesn't forgive me? A. No, it was a three-year water irrigation project. B. Sales Associate: Well, that's just the consequence of not telling the truth. C. I have joined a singing group and we practice two afternoons each week.",
       "transcript": "Customer: And if she doesn't forgive me?\n(A) No, it was a three-year water irrigation project.\n(B) Sales Associate: Well, that's just the consequence of not telling the truth.\n(C) I have joined a singing group and we practice two afternoons each week.",
@@ -717,7 +772,10 @@
       ],
       "ans": 1,
       "ansLetter": "B",
-      "explanation_vi": "Đáp án đúng: (B) \"Sales Associate: Well, that's just the consequence of not telling the truth.\" — [Câu hỏi Wh- (xác định thông tin)]. Loại trừ các phương án lệch trọng tâm câu hỏi."
+      "explanation_vi": "Đáp án đúng: (B) \"Sales Associate: Well, that's just the consequence of not telling the truth.\" — [Câu hỏi Wh- (xác định thông tin)]. Loại trừ các phương án lệch trọng tâm câu hỏi.",
+      "voice_source": "kokoro_82m",
+      "human_recorded": false,
+      "recording_type": "neural_tts"
     },
     {
       "id": "b2_dream_p2_0297",
@@ -725,8 +783,7 @@
       "topic": "Hỏi & Đáp (Open TOEIC)",
       "difficulty": "550+",
       "accent": "UK",
-      "audioMode": "speech",
-      "audio_url": "",
+      "audio_url": "/audio/listening/kokoro/test_18/p2_item27.mp3",
       "q": "Are you going to London next weekend?",
       "audioScript": "Are you going to London next weekend? A. There's a good art film at the Green House Cinema. B. Well, I couldn't call three packets a week a heavy smoker. C. Yes, I will visit a friend of mine while I am there.",
       "transcript": "Are you going to London next weekend?\n(A) There's a good art film at the Green House Cinema.\n(B) Well, I couldn't call three packets a week a heavy smoker.\n(C) Yes, I will visit a friend of mine while I am there.",
@@ -737,7 +794,10 @@
       ],
       "ans": 2,
       "ansLetter": "C",
-      "explanation_vi": "Đáp án đúng: (C) \"Yes, I will visit a friend of mine while I am there.\" — [Câu hỏi Yes/No hoặc câu hỏi đuôi]. Loại trừ các phương án lệch trọng tâm câu hỏi."
+      "explanation_vi": "Đáp án đúng: (C) \"Yes, I will visit a friend of mine while I am there.\" — [Câu hỏi Yes/No hoặc câu hỏi đuôi]. Loại trừ các phương án lệch trọng tâm câu hỏi.",
+      "voice_source": "kokoro_82m",
+      "human_recorded": false,
+      "recording_type": "neural_tts"
     },
     {
       "id": "b2_dream_p2_0298",
@@ -745,8 +805,7 @@
       "topic": "Hỏi & Đáp (Open TOEIC)",
       "difficulty": "550+",
       "accent": "CA",
-      "audioMode": "speech",
-      "audio_url": "",
+      "audio_url": "/audio/listening/kokoro/test_18/p2_item28.mp3",
       "q": "Why don't you wait here for a few minutes and I'll get my car?",
       "audioScript": "Why don't you wait here for a few minutes and I'll get my car? A. No, thank you. I'd like to take the bus home. B. No, I finished school a year before he died. C. I'm sorry. They are all booked that day.",
       "transcript": "Why don't you wait here for a few minutes and I'll get my car?\n(A) No, thank you. I'd like to take the bus home.\n(B) No, I finished school a year before he died.\n(C) I'm sorry. They are all booked that day.",
@@ -757,7 +816,10 @@
       ],
       "ans": 0,
       "ansLetter": "A",
-      "explanation_vi": "Đáp án đúng: (A) \"No, thank you. I'd like to take the bus home.\" — [Câu hỏi Why (hỏi lý do)]. Loại trừ các phương án lệch trọng tâm câu hỏi."
+      "explanation_vi": "Đáp án đúng: (A) \"No, thank you. I'd like to take the bus home.\" — [Câu hỏi Why (hỏi lý do)]. Loại trừ các phương án lệch trọng tâm câu hỏi.",
+      "voice_source": "kokoro_82m",
+      "human_recorded": false,
+      "recording_type": "neural_tts"
     },
     {
       "id": "b2_dream_p2_0299",
@@ -765,8 +827,7 @@
       "topic": "Hỏi & Đáp (Open TOEIC)",
       "difficulty": "550+",
       "accent": "AU",
-      "audioMode": "speech",
-      "audio_url": "",
+      "audio_url": "/audio/listening/kokoro/test_18/p2_item29.mp3",
       "q": "What would you like to eat?",
       "audioScript": "What would you like to eat? A. Yes, I've found it under the table. B. Give me an apple,please. C. Certainly. Tickets at the door are usually sold at a higher price.",
       "transcript": "What would you like to eat?\n(A) Yes, I've found it under the table.\n(B) Give me an apple,please.\n(C) Certainly. Tickets at the door are usually sold at a higher price.",
@@ -777,7 +838,10 @@
       ],
       "ans": 1,
       "ansLetter": "B",
-      "explanation_vi": "Đáp án đúng: (B) \"Give me an apple,please.\" — [Câu hỏi Wh- (xác định thông tin)]. Loại trừ các phương án lệch trọng tâm câu hỏi."
+      "explanation_vi": "Đáp án đúng: (B) \"Give me an apple,please.\" — [Câu hỏi Wh- (xác định thông tin)]. Loại trừ các phương án lệch trọng tâm câu hỏi.",
+      "voice_source": "kokoro_82m",
+      "human_recorded": false,
+      "recording_type": "neural_tts"
     },
     {
       "id": "b2_dream_p2_0300",
@@ -785,8 +849,7 @@
       "topic": "Hỏi & Đáp (Open TOEIC)",
       "difficulty": "550+",
       "accent": "US",
-      "audioMode": "speech",
-      "audio_url": "",
+      "audio_url": "/audio/listening/kokoro/test_18/p2_item30.mp3",
       "q": "Dave: What are you talking about?",
       "audioScript": "Dave: What are you talking about? A. Yes, it's a potluck party, so you should prepare something to eat. B. She won't finish work until 4:30. It will take her 15 minutes to get here. C. Dave's Sister: Well, uh, it's...",
       "transcript": "Dave: What are you talking about?\n(A) Yes, it's a potluck party, so you should prepare something to eat.\n(B) She won't finish work until 4:30. It will take her 15 minutes to get here.\n(C) Dave's Sister: Well, uh, it's...",
@@ -797,7 +860,10 @@
       ],
       "ans": 2,
       "ansLetter": "C",
-      "explanation_vi": "Đáp án đúng: (C) \"Dave's Sister: Well, uh, it's...\" — [Câu hỏi Wh- (xác định thông tin)]. Loại trừ các phương án lệch trọng tâm câu hỏi."
+      "explanation_vi": "Đáp án đúng: (C) \"Dave's Sister: Well, uh, it's...\" — [Câu hỏi Wh- (xác định thông tin)]. Loại trừ các phương án lệch trọng tâm câu hỏi.",
+      "voice_source": "kokoro_82m",
+      "human_recorded": false,
+      "recording_type": "neural_tts"
     },
     {
       "id": "b2_dream_p2_0301",
@@ -805,8 +871,7 @@
       "topic": "Hỏi & Đáp (Open TOEIC)",
       "difficulty": "550+",
       "accent": "UK",
-      "audioMode": "speech",
-      "audio_url": "",
+      "audio_url": "/audio/listening/kokoro/test_18/p2_item31.mp3",
       "q": "Come on, Julie, how are we going to convince everybody that I'm the best candidate?",
       "audioScript": "Come on, Julie, how are we going to convince everybody that I'm the best candidate? A. It won't be easy! B. Yes, but I haven't finished reading it yet. C. Look, they are right over there, on the coffee table.",
       "transcript": "Come on, Julie, how are we going to convince everybody that I'm the best candidate?\n(A) It won't be easy!\n(B) Yes, but I haven't finished reading it yet.\n(C) Look, they are right over there, on the coffee table.",
@@ -817,7 +882,10 @@
       ],
       "ans": 0,
       "ansLetter": "A",
-      "explanation_vi": "Đáp án đúng: (A) \"It won't be easy!\" — [Câu hỏi Wh- (xác định thông tin)]. Loại trừ các phương án lệch trọng tâm câu hỏi."
+      "explanation_vi": "Đáp án đúng: (A) \"It won't be easy!\" — [Câu hỏi Wh- (xác định thông tin)]. Loại trừ các phương án lệch trọng tâm câu hỏi.",
+      "voice_source": "kokoro_82m",
+      "human_recorded": false,
+      "recording_type": "neural_tts"
     },
     {
       "setId": "a3_dream_p3_027",
@@ -826,8 +894,7 @@
       "topic": "Open TOEIC Part 3 · Hội thoại #222",
       "accent": "CA",
       "secondaryAccent": "AU",
-      "audioMode": "speech",
-      "audio_url": "",
+      "audio_url": "/audio/listening/kokoro/test_18/p3_item32.mp3",
       "audioScript": "M: Operator, I want to make a person-to-person call to Miss Marilyn Peters in Washington, D.C. The number is 393-5331.\nW: One moment, please. I'll get that number for you. Hello. Is this 393-5331? Is this Miss Marilyn Peters? It is? I have a long distance call for you.\nM: How much is it, Operator?\nW: That will be two dollars for the first three minutes.\nM: Hello? Hello? Marilyn? Operator! Operator, we've been disconnected.\nW: One moment, please. I'll see if I can connect you again.",
       "transcript": "M: Operator, I want to make a person-to-person call to Miss Marilyn Peters in Washington, D.C. The number is 393-5331.\nW: One moment, please. I'll get that number for you. Hello. Is this 393-5331? Is this Miss Marilyn Peters? It is? I have a long distance call for you.\nM: How much is it, Operator?\nW: That will be two dollars for the first three minutes.\nM: Hello? Hello? Marilyn? Operator! Operator, we've been disconnected.\nW: One moment, please. I'll see if I can connect you again.",
       "dialogue": "M: Operator, I want to make a person-to-person call to Miss Marilyn Peters in Washington, D.C. The number is 393-5331.\nW: One moment, please. I'll get that number for you. Hello. Is this 393-5331? Is this Miss Marilyn Peters? It is? I have a long distance call for you.\nM: How much is it, Operator?\nW: That will be two dollars for the first three minutes.\nM: Hello? Hello? Marilyn? Operator! Operator, we've been disconnected.\nW: One moment, please. I'll see if I can connect you again.",
@@ -871,7 +938,10 @@
           "explanation_vi": "Đáp án đúng: (A) $ 2 for the first three minutes. — Thông tin nêu trực tiếp trong hội thoại.",
           "audio_url": ""
         }
-      ]
+      ],
+      "voice_source": "kokoro_82m",
+      "human_recorded": false,
+      "recording_type": "neural_tts"
     },
     {
       "setId": "a3_dream_p3_028",
@@ -880,8 +950,7 @@
       "topic": "Open TOEIC Part 3 · Hội thoại #223",
       "accent": "US",
       "secondaryAccent": "CA",
-      "audioMode": "speech",
-      "audio_url": "",
+      "audio_url": "/audio/listening/kokoro/test_18/p3_item33.mp3",
       "audioScript": "W: Hi, my name is Christa and I have a friend Mary, whose son is taking guitar lessons from you, and she suggested I call you.\nM: OK. Will the lessons be for yourself or your son?\nW: I want to learn. My son is only three.\nM: Fine. Have you had any musical experience before?\nW: Well, I studied the piano for about three months but that was 6 years ago.\nM: That's good. So we needn't start right from the beginning again.\nW: When can I take lessons and how much do they cost?\nM: Well, that depends on you. We have a small group that meets on Monday and Wednesday evenings for two hours, that costs $4 an hour. Then on Tuesdays and Thursdays I give private lessons which cost $8 an hour.\nW: I'm afraid that I can't make it on Mondays but I can come on Wednesdays.",
       "transcript": "W: Hi, my name is Christa and I have a friend Mary, whose son is taking guitar lessons from you, and she suggested I call you.\nM: OK. Will the lessons be for yourself or your son?\nW: I want to learn. My son is only three.\nM: Fine. Have you had any musical experience before?\nW: Well, I studied the piano for about three months but that was 6 years ago.\nM: That's good. So we needn't start right from the beginning again.\nW: When can I take lessons and how much do they cost?\nM: Well, that depends on you. We have a small group that meets on Monday and Wednesday evenings for two hours, that costs $4 an hour. Then on Tuesdays and Thursdays I give private lessons which cost $8 an hour.\nW: I'm afraid that I can't make it on Mondays but I can come on Wednesdays.",
       "dialogue": "W: Hi, my name is Christa and I have a friend Mary, whose son is taking guitar lessons from you, and she suggested I call you.\nM: OK. Will the lessons be for yourself or your son?\nW: I want to learn. My son is only three.\nM: Fine. Have you had any musical experience before?\nW: Well, I studied the piano for about three months but that was 6 years ago.\nM: That's good. So we needn't start right from the beginning again.\nW: When can I take lessons and how much do they cost?\nM: Well, that depends on you. We have a small group that meets on Monday and Wednesday evenings for two hours, that costs $4 an hour. Then on Tuesdays and Thursdays I give private lessons which cost $8 an hour.\nW: I'm afraid that I can't make it on Mondays but I can come on Wednesdays.",
@@ -925,7 +994,10 @@
           "explanation_vi": "Đáp án đúng: (B) The group class on Wednesday. — Thông tin nêu trực tiếp trong hội thoại.",
           "audio_url": ""
         }
-      ]
+      ],
+      "voice_source": "kokoro_82m",
+      "human_recorded": false,
+      "recording_type": "neural_tts"
     },
     {
       "setId": "a3_dream_p3_029",
@@ -934,8 +1006,7 @@
       "topic": "Open TOEIC Part 3 · Hội thoại #224",
       "accent": "AU",
       "secondaryAccent": "UK",
-      "audioMode": "speech",
-      "audio_url": "",
+      "audio_url": "/audio/listening/kokoro/test_18/p3_item34.mp3",
       "audioScript": "M: Steve: Hey, Ranae. Do you happen to know where the movie theater is downtown? The one near the hospital.\nW: Ranae: Yeah. Why do you want to know?\nM: Steve: Well, on Monday, I asked Jennifer out on a date for this coming Saturday night.\nW: Ranae: Wow. You've really been seeing a lot of her lately. Sounds great. Okay, write down these directions so you don't get lost.\nM: Steve: Okay, go ahead.\nW: Ranae: First, drive down 1st street going west, cross the river, and keep going straight until Pine Street.\nM: Steve: Until Pine Street, right?\nW: Ranae: Right. Then turn left, and the movie theater is the second building on the right. It's next to the church.\nM: Steve: Second building on the right. Got it. Now, can you recommend any nice restaurants?\nW: Ranae: Yeah. The Pink Flamingo serves excellent Spanish food.\nM: Steve: Well where's that?\nW: Ranae: Well, starting from the movie theater, go south on Pine Street, cross 2nd Street, and drive to 3rd Street. You'll see a parking lot on the left side of the street. Okay so far?\nM: Steve: A parking lot on the left. Okay. Then what?\nW: Ranae: Okay, then turn left on 3rd Street and drive east. The Pink Flamingo is the building just before the river on the left side. I think it's open weekdays from 10:30 in the morning to 11:30 at night, but it stays open until midnight on the weekends.\nM: Steve: Okay, I think I've driven by there before. Oh, last thing. Where can I buy some flowers? We're going out to celebrate Jennifer's birthday.\nW: Ranae: Well the only florist I know is in front of the stadium on 2nd Street. Try that one.\nM: Steve: Great. Thanks a lot.",
       "transcript": "M: Steve: Hey, Ranae. Do you happen to know where the movie theater is downtown? The one near the hospital.\nW: Ranae: Yeah. Why do you want to know?\nM: Steve: Well, on Monday, I asked Jennifer out on a date for this coming Saturday night.\nW: Ranae: Wow. You've really been seeing a lot of her lately. Sounds great. Okay, write down these directions so you don't get lost.\nM: Steve: Okay, go ahead.\nW: Ranae: First, drive down 1st street going west, cross the river, and keep going straight until Pine Street.\nM: Steve: Until Pine Street, right?\nW: Ranae: Right. Then turn left, and the movie theater is the second building on the right. It's next to the church.\nM: Steve: Second building on the right. Got it. Now, can you recommend any nice restaurants?\nW: Ranae: Yeah. The Pink Flamingo serves excellent Spanish food.\nM: Steve: Well where's that?\nW: Ranae: Well, starting from the movie theater, go south on Pine Street, cross 2nd Street, and drive to 3rd Street. You'll see a parking lot on the left side of the street. Okay so far?\nM: Steve: A parking lot on the left. Okay. Then what?\nW: Ranae: Okay, then turn left on 3rd Street and drive east. The Pink Flamingo is the building just before the river on the left side. I think it's open weekdays from 10:30 in the morning to 11:30 at night, but it stays open until midnight on the weekends.\nM: Steve: Okay, I think I've driven by there before. Oh, last thing. Where can I buy some flowers? We're going out to celebrate Jennifer's birthday.\nW: Ranae: Well the only florist I know is in front of the stadium on 2nd Street. Try that one.\nM: Steve: Great. Thanks a lot.",
       "dialogue": "M: Steve: Hey, Ranae. Do you happen to know where the movie theater is downtown? The one near the hospital.\nW: Ranae: Yeah. Why do you want to know?\nM: Steve: Well, on Monday, I asked Jennifer out on a date for this coming Saturday night.\nW: Ranae: Wow. You've really been seeing a lot of her lately. Sounds great. Okay, write down these directions so you don't get lost.\nM: Steve: Okay, go ahead.\nW: Ranae: First, drive down 1st street going west, cross the river, and keep going straight until Pine Street.\nM: Steve: Until Pine Street, right?\nW: Ranae: Right. Then turn left, and the movie theater is the second building on the right. It's next to the church.\nM: Steve: Second building on the right. Got it. Now, can you recommend any nice restaurants?\nW: Ranae: Yeah. The Pink Flamingo serves excellent Spanish food.\nM: Steve: Well where's that?\nW: Ranae: Well, starting from the movie theater, go south on Pine Street, cross 2nd Street, and drive to 3rd Street. You'll see a parking lot on the left side of the street. Okay so far?\nM: Steve: A parking lot on the left. Okay. Then what?\nW: Ranae: Okay, then turn left on 3rd Street and drive east. The Pink Flamingo is the building just before the river on the left side. I think it's open weekdays from 10:30 in the morning to 11:30 at night, but it stays open until midnight on the weekends.\nM: Steve: Okay, I think I've driven by there before. Oh, last thing. Where can I buy some flowers? We're going out to celebrate Jennifer's birthday.\nW: Ranae: Well the only florist I know is in front of the stadium on 2nd Street. Try that one.\nM: Steve: Great. Thanks a lot.",
@@ -979,7 +1050,10 @@
           "explanation_vi": "Đáp án đúng: (B) 11 — Thông tin nêu trực tiếp trong hội thoại.",
           "audio_url": ""
         }
-      ]
+      ],
+      "voice_source": "kokoro_82m",
+      "human_recorded": false,
+      "recording_type": "neural_tts"
     },
     {
       "setId": "a3_dream_p3_030",
@@ -988,8 +1062,7 @@
       "topic": "Open TOEIC Part 3 · Hội thoại #225",
       "accent": "US",
       "secondaryAccent": "UK",
-      "audioMode": "speech",
-      "audio_url": "",
+      "audio_url": "/audio/listening/kokoro/test_18/p3_item35.mp3",
       "audioScript": "M: Do you still see the people we went to school with?\nW: I did for a while, I suppose, until I left university, but after that not really.\nM: Yeah, I've lost touch with most people as well, but I still see Pat occasionally.\nW: Oh, yes, how's she getting on?\nM: Okay. I suppose but she's had a rough time in the last few years. She got divorced.\nW: What, from Peter?\nM: Oh, of course. You knew him, didn't you?\nW: They seemed very close. What happened?\nM: Yes, they were. Oh, it was all fine until they decided to have children. I think she basically didn't want them, but he did. Well, she had two girls, one after the other, and that meant she had to give up work.\nW: Didn't she like being at home?\nM: I think she liked working better, but she felt she should be at home with the children.\nW: So what happened?\nM: It all happened very quickly. She rang me one day to say that Peter had left home. He had a new girlfriend. It was strange because he seemed so devoted to his children. They got divorced in a few months and he was married three days later.\nW: Did He take the children?\nM: No, that was the amazing thing. He seemed to have lost interest in all of them.\nW: Does Pat work?\nM: Oh, yes, she has to...",
       "transcript": "M: Do you still see the people we went to school with?\nW: I did for a while, I suppose, until I left university, but after that not really.\nM: Yeah, I've lost touch with most people as well, but I still see Pat occasionally.\nW: Oh, yes, how's she getting on?\nM: Okay. I suppose but she's had a rough time in the last few years. She got divorced.\nW: What, from Peter?\nM: Oh, of course. You knew him, didn't you?\nW: They seemed very close. What happened?\nM: Yes, they were. Oh, it was all fine until they decided to have children. I think she basically didn't want them, but he did. Well, she had two girls, one after the other, and that meant she had to give up work.\nW: Didn't she like being at home?\nM: I think she liked working better, but she felt she should be at home with the children.\nW: So what happened?\nM: It all happened very quickly. She rang me one day to say that Peter had left home. He had a new girlfriend. It was strange because he seemed so devoted to his children. They got divorced in a few months and he was married three days later.\nW: Did He take the children?\nM: No, that was the amazing thing. He seemed to have lost interest in all of them.\nW: Does Pat work?\nM: Oh, yes, she has to...",
       "dialogue": "M: Do you still see the people we went to school with?\nW: I did for a while, I suppose, until I left university, but after that not really.\nM: Yeah, I've lost touch with most people as well, but I still see Pat occasionally.\nW: Oh, yes, how's she getting on?\nM: Okay. I suppose but she's had a rough time in the last few years. She got divorced.\nW: What, from Peter?\nM: Oh, of course. You knew him, didn't you?\nW: They seemed very close. What happened?\nM: Yes, they were. Oh, it was all fine until they decided to have children. I think she basically didn't want them, but he did. Well, she had two girls, one after the other, and that meant she had to give up work.\nW: Didn't she like being at home?\nM: I think she liked working better, but she felt she should be at home with the children.\nW: So what happened?\nM: It all happened very quickly. She rang me one day to say that Peter had left home. He had a new girlfriend. It was strange because he seemed so devoted to his children. They got divorced in a few months and he was married three days later.\nW: Did He take the children?\nM: No, that was the amazing thing. He seemed to have lost interest in all of them.\nW: Does Pat work?\nM: Oh, yes, she has to...",
@@ -1033,7 +1106,10 @@
           "explanation_vi": "Đáp án đúng: (B) A few months. — Thông tin nêu trực tiếp trong hội thoại.",
           "audio_url": ""
         }
-      ]
+      ],
+      "voice_source": "kokoro_82m",
+      "human_recorded": false,
+      "recording_type": "neural_tts"
     },
     {
       "setId": "a3_dream_p3_031",
@@ -1042,8 +1118,7 @@
       "topic": "Open TOEIC Part 3 · Hội thoại #226",
       "accent": "UK",
       "secondaryAccent": "US",
-      "audioMode": "speech",
-      "audio_url": "",
+      "audio_url": "/audio/listening/kokoro/test_18/p3_item36.mp3",
       "audioScript": "M: Hello, Milton Hotel Reservations. How may I assist you?\nW: Hi, I'm calling to make some changes to an existing reservation.\nM: Certainly. Do you have the reservation number?\nW: Sure, it's 219.\nM: That's a reservation for Sally Menkel. Is that right?\nW: Yes, that's right. I'd like to change the check-in date from September 15 to September 16.\nM: Certainly. I can make that change for you. Is that the only change?\nW: No, the check-out date will also change from the 23rd to the 24th.\nM: No problem. We have you arriving on the 16th of September and leaving the 24th of September - altogether, eight nights. Will there be anything else?\nW: Yes. Instead of a courtyard room, I'd like a room with a view, preferably on an upper floor.\nM: I can certainly change that for you, but there will be a change in the room rate. The new rate is $199 per night, instead of the original $179.\nW: That's OK. These are all the changes. Thank you very much.\nM: You're welcome. Have a nice day!",
       "transcript": "M: Hello, Milton Hotel Reservations. How may I assist you?\nW: Hi, I'm calling to make some changes to an existing reservation.\nM: Certainly. Do you have the reservation number?\nW: Sure, it's 219.\nM: That's a reservation for Sally Menkel. Is that right?\nW: Yes, that's right. I'd like to change the check-in date from September 15 to September 16.\nM: Certainly. I can make that change for you. Is that the only change?\nW: No, the check-out date will also change from the 23rd to the 24th.\nM: No problem. We have you arriving on the 16th of September and leaving the 24th of September - altogether, eight nights. Will there be anything else?\nW: Yes. Instead of a courtyard room, I'd like a room with a view, preferably on an upper floor.\nM: I can certainly change that for you, but there will be a change in the room rate. The new rate is $199 per night, instead of the original $179.\nW: That's OK. These are all the changes. Thank you very much.\nM: You're welcome. Have a nice day!",
       "dialogue": "M: Hello, Milton Hotel Reservations. How may I assist you?\nW: Hi, I'm calling to make some changes to an existing reservation.\nM: Certainly. Do you have the reservation number?\nW: Sure, it's 219.\nM: That's a reservation for Sally Menkel. Is that right?\nW: Yes, that's right. I'd like to change the check-in date from September 15 to September 16.\nM: Certainly. I can make that change for you. Is that the only change?\nW: No, the check-out date will also change from the 23rd to the 24th.\nM: No problem. We have you arriving on the 16th of September and leaving the 24th of September - altogether, eight nights. Will there be anything else?\nW: Yes. Instead of a courtyard room, I'd like a room with a view, preferably on an upper floor.\nM: I can certainly change that for you, but there will be a change in the room rate. The new rate is $199 per night, instead of the original $179.\nW: That's OK. These are all the changes. Thank you very much.\nM: You're welcome. Have a nice day!",
@@ -1087,7 +1162,10 @@
           "explanation_vi": "Đáp án đúng: (B) $199. — Thông tin nêu trực tiếp trong hội thoại.",
           "audio_url": ""
         }
-      ]
+      ],
+      "voice_source": "kokoro_82m",
+      "human_recorded": false,
+      "recording_type": "neural_tts"
     },
     {
       "setId": "a3_dream_p3_032",
@@ -1096,8 +1174,7 @@
       "topic": "Open TOEIC Part 3 · Hội thoại #227",
       "accent": "CA",
       "secondaryAccent": "AU",
-      "audioMode": "speech",
-      "audio_url": "",
+      "audio_url": "/audio/listening/kokoro/test_18/p3_item37.mp3",
       "audioScript": "W: Why are you interested in our company?\nM: Your company is world-famous. So, I think there will be better chances for persona development.\nW: You're right. Do you think you have the qualifications for this job?\nM: Sure. My qualifications meet your job description.\nW: But you have no experience for this job.\nM: That's true. But I am eager to learn, and also quick at learning.\nW: Since you need further training, are you familiar with training salary?\nM: No. What is the monthly salary?\nW: 800 yuan per month.\nM: Do you mind if I give an answer tomorrow?\nW: Not at all.",
       "transcript": "W: Why are you interested in our company?\nM: Your company is world-famous. So, I think there will be better chances for persona development.\nW: You're right. Do you think you have the qualifications for this job?\nM: Sure. My qualifications meet your job description.\nW: But you have no experience for this job.\nM: That's true. But I am eager to learn, and also quick at learning.\nW: Since you need further training, are you familiar with training salary?\nM: No. What is the monthly salary?\nW: 800 yuan per month.\nM: Do you mind if I give an answer tomorrow?\nW: Not at all.",
       "dialogue": "W: Why are you interested in our company?\nM: Your company is world-famous. So, I think there will be better chances for persona development.\nW: You're right. Do you think you have the qualifications for this job?\nM: Sure. My qualifications meet your job description.\nW: But you have no experience for this job.\nM: That's true. But I am eager to learn, and also quick at learning.\nW: Since you need further training, are you familiar with training salary?\nM: No. What is the monthly salary?\nW: 800 yuan per month.\nM: Do you mind if I give an answer tomorrow?\nW: Not at all.",
@@ -1141,7 +1218,10 @@
           "explanation_vi": "Đáp án đúng: (A) Because he has no work experience. — Thông tin nêu trực tiếp trong hội thoại.",
           "audio_url": ""
         }
-      ]
+      ],
+      "voice_source": "kokoro_82m",
+      "human_recorded": false,
+      "recording_type": "neural_tts"
     },
     {
       "setId": "a3_dream_p3_033",
@@ -1150,8 +1230,7 @@
       "topic": "Open TOEIC Part 3 · Hội thoại #228",
       "accent": "US",
       "secondaryAccent": "CA",
-      "audioMode": "speech",
-      "audio_url": "",
+      "audio_url": "/audio/listening/kokoro/test_18/p3_item38.mp3",
       "audioScript": "M: The Bacon Bacon food truck is down the street. I'm going to get lunch. Can I get you something?\nW: I was wondering why I was so hungry. I skipped breakfast. I have been working straight since I got here to work at 8:00 a.m. I even didn't have time to drink my morning coffee. A big juicy bacon burger would be awesome.\nM: I always get a burger. Today, I'm going to try their grilled cheese sandwich. I hear it has three different kinds of cheese, bacon, and bacon jam.\nW: Jam made out of bacon? Wow. I'd buy a big jar of that bacon jam right now if they have it!\nM: They might. Okay, I'll go down and pick up lunch for you and me.\nW: No, wait. I need a break, and I need to make sure I can buy that jam.\nM: OK, let's hurry. If we wait too long, the lunch crowd will be there, and they might run out of everything.",
       "transcript": "M: The Bacon Bacon food truck is down the street. I'm going to get lunch. Can I get you something?\nW: I was wondering why I was so hungry. I skipped breakfast. I have been working straight since I got here to work at 8:00 a.m. I even didn't have time to drink my morning coffee. A big juicy bacon burger would be awesome.\nM: I always get a burger. Today, I'm going to try their grilled cheese sandwich. I hear it has three different kinds of cheese, bacon, and bacon jam.\nW: Jam made out of bacon? Wow. I'd buy a big jar of that bacon jam right now if they have it!\nM: They might. Okay, I'll go down and pick up lunch for you and me.\nW: No, wait. I need a break, and I need to make sure I can buy that jam.\nM: OK, let's hurry. If we wait too long, the lunch crowd will be there, and they might run out of everything.",
       "dialogue": "M: The Bacon Bacon food truck is down the street. I'm going to get lunch. Can I get you something?\nW: I was wondering why I was so hungry. I skipped breakfast. I have been working straight since I got here to work at 8:00 a.m. I even didn't have time to drink my morning coffee. A big juicy bacon burger would be awesome.\nM: I always get a burger. Today, I'm going to try their grilled cheese sandwich. I hear it has three different kinds of cheese, bacon, and bacon jam.\nW: Jam made out of bacon? Wow. I'd buy a big jar of that bacon jam right now if they have it!\nM: They might. Okay, I'll go down and pick up lunch for you and me.\nW: No, wait. I need a break, and I need to make sure I can buy that jam.\nM: OK, let's hurry. If we wait too long, the lunch crowd will be there, and they might run out of everything.",
@@ -1195,7 +1274,10 @@
           "explanation_vi": "Đáp án đúng: (A) So there will be food left. — Thông tin nêu trực tiếp trong hội thoại.",
           "audio_url": ""
         }
-      ]
+      ],
+      "voice_source": "kokoro_82m",
+      "human_recorded": false,
+      "recording_type": "neural_tts"
     },
     {
       "setId": "a3_dream_p3_034",
@@ -1204,8 +1286,7 @@
       "topic": "Open TOEIC Part 3 · Hội thoại #229",
       "accent": "AU",
       "secondaryAccent": "UK",
-      "audioMode": "speech",
-      "audio_url": "",
+      "audio_url": "/audio/listening/kokoro/test_18/p3_item39.mp3",
       "audioScript": "W: Do you know Tom?\nW: Tom what?\nM: Tom Smith.\nW: No. But I know a Tim Smith.\nM: Oh, yes, you are right. It was Tim Smith I meant. You know what happened to him the other day?\nW: No, what happened then?\nM: Well, he told me he saw his dead grandfather in London.\nW: Oh, come on. You are not telling a ghost story, are you?\nM: But he told me it was true. You see, his grandfather used to be an army officer during the war. And because he didn't return home after the war, everybody thought he had been killed in the war.\nW: But then, he suddenly appeared alive, like in those films.\nM: Exactly. Tom, oh no, Tim, told me that by chance he saw an old man at the railway station selling newspapers. And he was surprised to see someone like his grandfather in a picture he had seen. So naturally he went to the man and asked him whether his name was Smith. And the man, I mean, his grandfather, said yes, and after that everything happened just like a film.\nW: Amazing. But why didn't the old man go back to his hometown after the war?\nM: Well, that's another long story. I'll tell you later.",
       "transcript": "W: Do you know Tom?\nW: Tom what?\nM: Tom Smith.\nW: No. But I know a Tim Smith.\nM: Oh, yes, you are right. It was Tim Smith I meant. You know what happened to him the other day?\nW: No, what happened then?\nM: Well, he told me he saw his dead grandfather in London.\nW: Oh, come on. You are not telling a ghost story, are you?\nM: But he told me it was true. You see, his grandfather used to be an army officer during the war. And because he didn't return home after the war, everybody thought he had been killed in the war.\nW: But then, he suddenly appeared alive, like in those films.\nM: Exactly. Tom, oh no, Tim, told me that by chance he saw an old man at the railway station selling newspapers. And he was surprised to see someone like his grandfather in a picture he had seen. So naturally he went to the man and asked him whether his name was Smith. And the man, I mean, his grandfather, said yes, and after that everything happened just like a film.\nW: Amazing. But why didn't the old man go back to his hometown after the war?\nM: Well, that's another long story. I'll tell you later.",
       "dialogue": "W: Do you know Tom?\nW: Tom what?\nM: Tom Smith.\nW: No. But I know a Tim Smith.\nM: Oh, yes, you are right. It was Tim Smith I meant. You know what happened to him the other day?\nW: No, what happened then?\nM: Well, he told me he saw his dead grandfather in London.\nW: Oh, come on. You are not telling a ghost story, are you?\nM: But he told me it was true. You see, his grandfather used to be an army officer during the war. And because he didn't return home after the war, everybody thought he had been killed in the war.\nW: But then, he suddenly appeared alive, like in those films.\nM: Exactly. Tom, oh no, Tim, told me that by chance he saw an old man at the railway station selling newspapers. And he was surprised to see someone like his grandfather in a picture he had seen. So naturally he went to the man and asked him whether his name was Smith. And the man, I mean, his grandfather, said yes, and after that everything happened just like a film.\nW: Amazing. But why didn't the old man go back to his hometown after the war?\nM: Well, that's another long story. I'll tell you later.",
@@ -1249,7 +1330,10 @@
           "explanation_vi": "Đáp án đúng: (B) The man hasn't told the woman yet. — Thông tin nêu trực tiếp trong hội thoại.",
           "audio_url": ""
         }
-      ]
+      ],
+      "voice_source": "kokoro_82m",
+      "human_recorded": false,
+      "recording_type": "neural_tts"
     },
     {
       "setId": "a3_dream_p3_035",
@@ -1258,8 +1342,7 @@
       "topic": "Open TOEIC Part 3 · Hội thoại #230",
       "accent": "US",
       "secondaryAccent": "UK",
-      "audioMode": "speech",
-      "audio_url": "",
+      "audio_url": "/audio/listening/kokoro/test_18/p3_item40.mp3",
       "audioScript": "M: Susan: Are you looking forward to your trip to Canada, Julie? I hear you have planned it for a long time.\nW: Julie: I can't wait to see Canada, Susan, but I'm somehow scared of the journey. My husband insists on flying but I want to sail. Planes make me nervous.\nM: Susan: There's nothing to be frightened. How many planes fly across the Atlantic every day?\nW: Julie: I've no idea. Hundreds, I suppose. But any accident in a flight will lead to tragedy.\nM: Susan: And how often do you hear of a crash? Once or twice a year?\nW: Julie: Yes, but planes fly so high and fast that once was enough.\nM: Susan: Look, there are more road casualties per day than air deaths per year. Air transport is really safe compared with road transport.\nW: Julie: I'd still prefer to go by sea. Ships may not travel fast and at least you can relax. I'd love a trip on a luxury liner like the Queen Elizabeth II.\nM: Susan: It's fine if you're a good sailor. But have you ever traveled far in a rough sea?\nW: Julie: No. I've only been in a boat once. I sailed down the River Thames on a sightseeing tour. But in many eases I'd rather to be sea - sick than dead.",
       "transcript": "M: Susan: Are you looking forward to your trip to Canada, Julie? I hear you have planned it for a long time.\nW: Julie: I can't wait to see Canada, Susan, but I'm somehow scared of the journey. My husband insists on flying but I want to sail. Planes make me nervous.\nM: Susan: There's nothing to be frightened. How many planes fly across the Atlantic every day?\nW: Julie: I've no idea. Hundreds, I suppose. But any accident in a flight will lead to tragedy.\nM: Susan: And how often do you hear of a crash? Once or twice a year?\nW: Julie: Yes, but planes fly so high and fast that once was enough.\nM: Susan: Look, there are more road casualties per day than air deaths per year. Air transport is really safe compared with road transport.\nW: Julie: I'd still prefer to go by sea. Ships may not travel fast and at least you can relax. I'd love a trip on a luxury liner like the Queen Elizabeth II.\nM: Susan: It's fine if you're a good sailor. But have you ever traveled far in a rough sea?\nW: Julie: No. I've only been in a boat once. I sailed down the River Thames on a sightseeing tour. But in many eases I'd rather to be sea - sick than dead.",
       "dialogue": "M: Susan: Are you looking forward to your trip to Canada, Julie? I hear you have planned it for a long time.\nW: Julie: I can't wait to see Canada, Susan, but I'm somehow scared of the journey. My husband insists on flying but I want to sail. Planes make me nervous.\nM: Susan: There's nothing to be frightened. How many planes fly across the Atlantic every day?\nW: Julie: I've no idea. Hundreds, I suppose. But any accident in a flight will lead to tragedy.\nM: Susan: And how often do you hear of a crash? Once or twice a year?\nW: Julie: Yes, but planes fly so high and fast that once was enough.\nM: Susan: Look, there are more road casualties per day than air deaths per year. Air transport is really safe compared with road transport.\nW: Julie: I'd still prefer to go by sea. Ships may not travel fast and at least you can relax. I'd love a trip on a luxury liner like the Queen Elizabeth II.\nM: Susan: It's fine if you're a good sailor. But have you ever traveled far in a rough sea?\nW: Julie: No. I've only been in a boat once. I sailed down the River Thames on a sightseeing tour. But in many eases I'd rather to be sea - sick than dead.",
@@ -1303,7 +1386,10 @@
           "explanation_vi": "Đáp án đúng: (C) It can make you sea-sick. — Thông tin nêu trực tiếp trong hội thoại.",
           "audio_url": ""
         }
-      ]
+      ],
+      "voice_source": "kokoro_82m",
+      "human_recorded": false,
+      "recording_type": "neural_tts"
     },
     {
       "setId": "a3_dream_p3_036",
@@ -1312,8 +1398,7 @@
       "topic": "Open TOEIC Part 3 · Hội thoại #231",
       "accent": "UK",
       "secondaryAccent": "US",
-      "audioMode": "speech",
-      "audio_url": "",
+      "audio_url": "/audio/listening/kokoro/test_18/p3_item41.mp3",
       "audioScript": "W: Stan, do you have a minute?\nM: Oh, hi, Cathy. Sure. What's up?\nW: Well, I've been meaning to talk to you about the situation in the office.\nM: I'm not in there very often. It's so noisy that I can't work.\nW: That's exactly what I'm getting at. We're supposed to be able to do our preparation in that office, but have you noticed? Jack constantly has students coming in and get help with his course.\nM: We can't really ask him to stop having students come in for help, can we?\nW: No, of course not. But I'm not able to do my work and neither are you. I imagine it's the same for the others in the office.\nM: Hmm, could we ask for a kind of meeting room? When we have to talk to students, we could go to the meeting room.\nW: Good idea.",
       "transcript": "W: Stan, do you have a minute?\nM: Oh, hi, Cathy. Sure. What's up?\nW: Well, I've been meaning to talk to you about the situation in the office.\nM: I'm not in there very often. It's so noisy that I can't work.\nW: That's exactly what I'm getting at. We're supposed to be able to do our preparation in that office, but have you noticed? Jack constantly has students coming in and get help with his course.\nM: We can't really ask him to stop having students come in for help, can we?\nW: No, of course not. But I'm not able to do my work and neither are you. I imagine it's the same for the others in the office.\nM: Hmm, could we ask for a kind of meeting room? When we have to talk to students, we could go to the meeting room.\nW: Good idea.",
       "dialogue": "W: Stan, do you have a minute?\nM: Oh, hi, Cathy. Sure. What's up?\nW: Well, I've been meaning to talk to you about the situation in the office.\nM: I'm not in there very often. It's so noisy that I can't work.\nW: That's exactly what I'm getting at. We're supposed to be able to do our preparation in that office, but have you noticed? Jack constantly has students coming in and get help with his course.\nM: We can't really ask him to stop having students come in for help, can we?\nW: No, of course not. But I'm not able to do my work and neither are you. I imagine it's the same for the others in the office.\nM: Hmm, could we ask for a kind of meeting room? When we have to talk to students, we could go to the meeting room.\nW: Good idea.",
@@ -1357,7 +1442,10 @@
           "explanation_vi": "Đáp án đúng: (C) Ask for a meeting room. — Thông tin nêu trực tiếp trong hội thoại.",
           "audio_url": ""
         }
-      ]
+      ],
+      "voice_source": "kokoro_82m",
+      "human_recorded": false,
+      "recording_type": "neural_tts"
     },
     {
       "setId": "a3_dream_p3_037",
@@ -1366,8 +1454,7 @@
       "topic": "Open TOEIC Part 3 · Hội thoại #232",
       "accent": "CA",
       "secondaryAccent": "AU",
-      "audioMode": "speech",
-      "audio_url": "",
+      "audio_url": "/audio/listening/kokoro/test_18/p3_item42.mp3",
       "audioScript": "W: Hi, David! Mr. Harper has just asked me if you'd finished your project yet. It was supposed to be handed in yesterday.\nM: I know. I'm just finishing it now.\nW: He wanted to know if we'd done them together. I said no. What's yours on? It took me ages to do mine.\nM: Well, I was really lucky. I found this book all about the population in New Zealand cities.\nW: Is it good?\nM: Yes, it's a great book! I photocopied three chapters. There are some brilliant charts and...\nW: What are you going to do with all that?\nM: Well, now I'm going to copy these pages and these charts and then I'll finish my project!\nW: You're not supposed to just copy the book.\nM: Oh! I think Mr. Harper won't know.\nW: He will know! He asked us to write a list of all the books we'd used. Remember? That's not the point anyway.\nM: What is the point then?\nW: Well, the point is that you're supposed to write your own project--you can't copy someone else's writing.\nM: Er... er... Well, you're right. Thank you for your reminding me of that.",
       "transcript": "W: Hi, David! Mr. Harper has just asked me if you'd finished your project yet. It was supposed to be handed in yesterday.\nM: I know. I'm just finishing it now.\nW: He wanted to know if we'd done them together. I said no. What's yours on? It took me ages to do mine.\nM: Well, I was really lucky. I found this book all about the population in New Zealand cities.\nW: Is it good?\nM: Yes, it's a great book! I photocopied three chapters. There are some brilliant charts and...\nW: What are you going to do with all that?\nM: Well, now I'm going to copy these pages and these charts and then I'll finish my project!\nW: You're not supposed to just copy the book.\nM: Oh! I think Mr. Harper won't know.\nW: He will know! He asked us to write a list of all the books we'd used. Remember? That's not the point anyway.\nM: What is the point then?\nW: Well, the point is that you're supposed to write your own project--you can't copy someone else's writing.\nM: Er... er... Well, you're right. Thank you for your reminding me of that.",
       "dialogue": "W: Hi, David! Mr. Harper has just asked me if you'd finished your project yet. It was supposed to be handed in yesterday.\nM: I know. I'm just finishing it now.\nW: He wanted to know if we'd done them together. I said no. What's yours on? It took me ages to do mine.\nM: Well, I was really lucky. I found this book all about the population in New Zealand cities.\nW: Is it good?\nM: Yes, it's a great book! I photocopied three chapters. There are some brilliant charts and...\nW: What are you going to do with all that?\nM: Well, now I'm going to copy these pages and these charts and then I'll finish my project!\nW: You're not supposed to just copy the book.\nM: Oh! I think Mr. Harper won't know.\nW: He will know! He asked us to write a list of all the books we'd used. Remember? That's not the point anyway.\nM: What is the point then?\nW: Well, the point is that you're supposed to write your own project--you can't copy someone else's writing.\nM: Er... er... Well, you're right. Thank you for your reminding me of that.",
@@ -1411,7 +1498,10 @@
           "explanation_vi": "Đáp án đúng: (B) He will probably write his own project. — Thông tin nêu trực tiếp trong hội thoại.",
           "audio_url": ""
         }
-      ]
+      ],
+      "voice_source": "kokoro_82m",
+      "human_recorded": false,
+      "recording_type": "neural_tts"
     },
     {
       "setId": "a3_dream_p3_038",
@@ -1420,8 +1510,7 @@
       "topic": "Open TOEIC Part 3 · Hội thoại #233",
       "accent": "US",
       "secondaryAccent": "CA",
-      "audioMode": "speech",
-      "audio_url": "",
+      "audio_url": "/audio/listening/kokoro/test_18/p3_item43.mp3",
       "audioScript": "M: Are you interested in music?\nW: Yes. I like classical music. Beethoven is my favourite composer. How about you?\nM: I like all kinds of music, but jazz is my favourite and my wife is fond of rock music.\nW: You play the piano, don't you?\nM: A little bit, but my wife is much better than me. She can also play the violin.\nW: Really? I hope I can hear her play some day.\nM: Why not come to our house this weekend? We are going to have a party.\nW: I'd love to.",
       "transcript": "M: Are you interested in music?\nW: Yes. I like classical music. Beethoven is my favourite composer. How about you?\nM: I like all kinds of music, but jazz is my favourite and my wife is fond of rock music.\nW: You play the piano, don't you?\nM: A little bit, but my wife is much better than me. She can also play the violin.\nW: Really? I hope I can hear her play some day.\nM: Why not come to our house this weekend? We are going to have a party.\nW: I'd love to.",
       "dialogue": "M: Are you interested in music?\nW: Yes. I like classical music. Beethoven is my favourite composer. How about you?\nM: I like all kinds of music, but jazz is my favourite and my wife is fond of rock music.\nW: You play the piano, don't you?\nM: A little bit, but my wife is much better than me. She can also play the violin.\nW: Really? I hope I can hear her play some day.\nM: Why not come to our house this weekend? We are going to have a party.\nW: I'd love to.",
@@ -1465,7 +1554,10 @@
           "explanation_vi": "Đáp án đúng: (B) This weekend. — Thông tin nêu trực tiếp trong hội thoại.",
           "audio_url": ""
         }
-      ]
+      ],
+      "voice_source": "kokoro_82m",
+      "human_recorded": false,
+      "recording_type": "neural_tts"
     },
     {
       "setId": "a3_dream_p3_039",
@@ -1474,8 +1566,7 @@
       "topic": "Open TOEIC Part 3 · Hội thoại #234",
       "accent": "AU",
       "secondaryAccent": "UK",
-      "audioMode": "speech",
-      "audio_url": "",
+      "audio_url": "/audio/listening/kokoro/test_18/p3_item44.mp3",
       "audioScript": "M: Hi, Natasha. I see you're going out for a run. You don't have to go to work today?\nW: I've started running to work instead of taking the bus. It's good for the environment.\nM: I drive to work. I keep fit at the gym.\nW: Well, running gives me a wonderful feeling of freedom-it's just what I need before sitting down in the office every day.\nM: Are you going to join in the big race next month?\nW: I'd like to. Are you going to take part in it?\nM: Oh, yes. But I'm not going to train by running to work. I'll run around the park a few times when I get home in the evenings.\nW: OK. Anyway I must go now or I'll be late. Bye.",
       "transcript": "M: Hi, Natasha. I see you're going out for a run. You don't have to go to work today?\nW: I've started running to work instead of taking the bus. It's good for the environment.\nM: I drive to work. I keep fit at the gym.\nW: Well, running gives me a wonderful feeling of freedom-it's just what I need before sitting down in the office every day.\nM: Are you going to join in the big race next month?\nW: I'd like to. Are you going to take part in it?\nM: Oh, yes. But I'm not going to train by running to work. I'll run around the park a few times when I get home in the evenings.\nW: OK. Anyway I must go now or I'll be late. Bye.",
       "dialogue": "M: Hi, Natasha. I see you're going out for a run. You don't have to go to work today?\nW: I've started running to work instead of taking the bus. It's good for the environment.\nM: I drive to work. I keep fit at the gym.\nW: Well, running gives me a wonderful feeling of freedom-it's just what I need before sitting down in the office every day.\nM: Are you going to join in the big race next month?\nW: I'd like to. Are you going to take part in it?\nM: Oh, yes. But I'm not going to train by running to work. I'll run around the park a few times when I get home in the evenings.\nW: OK. Anyway I must go now or I'll be late. Bye.",
@@ -1519,7 +1610,10 @@
           "explanation_vi": "Đáp án đúng: (C) Run around a park. — Thông tin nêu trực tiếp trong hội thoại.",
           "audio_url": ""
         }
-      ]
+      ],
+      "voice_source": "kokoro_82m",
+      "human_recorded": false,
+      "recording_type": "neural_tts"
     },
     {
       "setId": "a3_racem_p4_021",
@@ -1527,8 +1621,7 @@
       "setNumber": 121,
       "topic": "Open TOEIC Part 4 · Bài nói #61",
       "accent": "UK",
-      "audioMode": "speech",
-      "audio_url": "",
+      "audio_url": "/audio/listening/kokoro/test_18/p4_item45.mp3",
       "audioScript": "Last Sunday afternoon, I was having dinner in a restaurant when my friend Poor came in. Poor is working in a bank and is quite rich, but he is always borrowing money from his friends and never pays it back. Poor saw me and came to sit at my table. He had never borrowed any money from me. When he was eating, I asked him to lend me two dollars. To my surprise, he gave me the money at once.\"I have never borrowed any money from you,\"Poor said,\"So you can pay for my dinner.\" Read the passage and choose the best answers.(,. )",
       "transcript": "Last Sunday afternoon, I was having dinner in a restaurant when my friend Poor came in. Poor is working in a bank and is quite rich, but he is always borrowing money from his friends and never pays it back. Poor saw me and came to sit at my table. He had never borrowed any money from me. When he was eating, I asked him to lend me two dollars. To my surprise, he gave me the money at once.\"I have never borrowed any money from you,\"Poor said,\"So you can pay for my dinner.\" Read the passage and choose the best answers.(,. )",
       "talk": "Last Sunday afternoon, I was having dinner in a restaurant when my friend Poor came in. Poor is working in a bank and is quite rich, but he is always borrowing money from his friends and never pays it back. Poor saw me and came to sit at my table. He had never borrowed any money from me. When he was eating, I asked him to lend me two dollars. To my surprise, he gave me the money at once.\"I have never borrowed any money from you,\"Poor said,\"So you can pay for my dinner.\" Read the passage and choose the best answers.(,. )",
@@ -1575,7 +1668,10 @@
           "explanation_vi": "Đáp án đúng: (C) rich — Chi tiết được nêu trực tiếp trong bài nói.",
           "audio_url": ""
         }
-      ]
+      ],
+      "voice_source": "kokoro_82m",
+      "human_recorded": false,
+      "recording_type": "neural_tts"
     },
     {
       "setId": "a3_racem_p4_022",
@@ -1583,8 +1679,7 @@
       "setNumber": 122,
       "topic": "Open TOEIC Part 4 · Bài nói #62",
       "accent": "CA",
-      "audioMode": "speech",
-      "audio_url": "",
+      "audio_url": "/audio/listening/kokoro/test_18/p4_item46.mp3",
       "audioScript": "One day my wife and I went shopping at the shop. We took the car as we had a lot of things to buy because my brother and his family were going to spend the weekend with us. We stopped the car in front of the shop. An hour later we came back to the car with a lot of things. Then the trouble started. We could not open the car door. \"Oh, dear,\" said my wife, \"What are you going to do?\" \"Let's ask that policeman,\" I said. The policeman was very kind and glad to help us. A few minutes later he got the door open. Just at that moment an angry man came up and shouted, \"What are you doing with my car?\" We looked at the number of the car and our faces turned very red.",
       "transcript": "One day my wife and I went shopping at the shop. We took the car as we had a lot of things to buy because my brother and his family were going to spend the weekend with us. We stopped the car in front of the shop. An hour later we came back to the car with a lot of things. Then the trouble started. We could not open the car door. \"Oh, dear,\" said my wife, \"What are you going to do?\" \"Let's ask that policeman,\" I said. The policeman was very kind and glad to help us. A few minutes later he got the door open. Just at that moment an angry man came up and shouted, \"What are you doing with my car?\" We looked at the number of the car and our faces turned very red.",
       "talk": "One day my wife and I went shopping at the shop. We took the car as we had a lot of things to buy because my brother and his family were going to spend the weekend with us. We stopped the car in front of the shop. An hour later we came back to the car with a lot of things. Then the trouble started. We could not open the car door. \"Oh, dear,\" said my wife, \"What are you going to do?\" \"Let's ask that policeman,\" I said. The policeman was very kind and glad to help us. A few minutes later he got the door open. Just at that moment an angry man came up and shouted, \"What are you doing with my car?\" We looked at the number of the car and our faces turned very red.",
@@ -1631,7 +1726,10 @@
           "explanation_vi": "Đáp án đúng: (D) The policeman. — Chi tiết được nêu trực tiếp trong bài nói.",
           "audio_url": ""
         }
-      ]
+      ],
+      "voice_source": "kokoro_82m",
+      "human_recorded": false,
+      "recording_type": "neural_tts"
     },
     {
       "setId": "a3_racem_p4_023",
@@ -1639,8 +1737,7 @@
       "setNumber": 123,
       "topic": "Open TOEIC Part 4 · Bài nói #63",
       "accent": "AU",
-      "audioMode": "speech",
-      "audio_url": "",
+      "audio_url": "/audio/listening/kokoro/test_18/p4_item47.mp3",
       "audioScript": "In some countries, people eat rice every day. Sometimes they eat it twice or three times a day for breakfast, lunch and supper. Some people do not eat some kinds of meat. Muslims, for example, do not eat pork. Japanese eat lots of fish. They are near the sea. So it is easy for them to get fish. In the West, such as England and the USA, the most important food is potatoes. People there can cook potatoes in many different ways. Some people eat only fruit and vegetables. They do not eat meat or fish or anything else from animals. They eat food only from plants . They say the food from plants is better for us than meat. These people are called _",
       "transcript": "In some countries, people eat rice every day. Sometimes they eat it twice or three times a day for breakfast, lunch and supper. Some people do not eat some kinds of meat. Muslims, for example, do not eat pork. Japanese eat lots of fish. They are near the sea. So it is easy for them to get fish. In the West, such as England and the USA, the most important food is potatoes. People there can cook potatoes in many different ways. Some people eat only fruit and vegetables. They do not eat meat or fish or anything else from animals. They eat food only from plants . They say the food from plants is better for us than meat. These people are called _",
       "talk": "In some countries, people eat rice every day. Sometimes they eat it twice or three times a day for breakfast, lunch and supper. Some people do not eat some kinds of meat. Muslims, for example, do not eat pork. Japanese eat lots of fish. They are near the sea. So it is easy for them to get fish. In the West, such as England and the USA, the most important food is potatoes. People there can cook potatoes in many different ways. Some people eat only fruit and vegetables. They do not eat meat or fish or anything else from animals. They eat food only from plants . They say the food from plants is better for us than meat. These people are called _",
@@ -1687,7 +1784,10 @@
           "explanation_vi": "Đáp án đúng: (B) Potatoes — Chi tiết được nêu trực tiếp trong bài nói.",
           "audio_url": ""
         }
-      ]
+      ],
+      "voice_source": "kokoro_82m",
+      "human_recorded": false,
+      "recording_type": "neural_tts"
     },
     {
       "setId": "a3_racem_p4_024",
@@ -1695,8 +1795,7 @@
       "setNumber": 124,
       "topic": "Open TOEIC Part 4 · Bài nói #64",
       "accent": "US",
-      "audioMode": "speech",
-      "audio_url": "",
+      "audio_url": "/audio/listening/kokoro/test_18/p4_item48.mp3",
       "audioScript": "Chinese young people love their smart phones.They play with phone apps every day.But now, a book has let them forget about their phones.The book is called Secret Garden. It is a colouring book for adults'.You don't have to read it, because it has almost no words.All the pages are pictures but no colours.You just need to use colour pens to paint it.An artist in Britain made the book. The book is now the biggest selling book on amazon.Cn.last month, it sold 25,000 copies in China.Many young people bought this book.They like it so much that they stop playing games or surfing the Internet on their phones.These people are mainly young mothers and workers.It is very difficult to take care of babies or do a good job at first, so they feel a lot of pressure.Drawing the book can help them become less nervous. In the past, people thought colouring books are only for children.With Secret Garden getting more and more popular, many young adults also begin to paint as a hobby.",
       "transcript": "Chinese young people love their smart phones.They play with phone apps every day.But now, a book has let them forget about their phones.The book is called Secret Garden. It is a colouring book for adults'.You don't have to read it, because it has almost no words.All the pages are pictures but no colours.You just need to use colour pens to paint it.An artist in Britain made the book. The book is now the biggest selling book on amazon.Cn.last month, it sold 25,000 copies in China.Many young people bought this book.They like it so much that they stop playing games or surfing the Internet on their phones.These people are mainly young mothers and workers.It is very difficult to take care of babies or do a good job at first, so they feel a lot of pressure.Drawing the book can help them become less nervous. In the past, people thought colouring books are only for children.With Secret Garden getting more and more popular, many young adults also begin to paint as a hobby.",
       "talk": "Chinese young people love their smart phones.They play with phone apps every day.But now, a book has let them forget about their phones.The book is called Secret Garden. It is a colouring book for adults'.You don't have to read it, because it has almost no words.All the pages are pictures but no colours.You just need to use colour pens to paint it.An artist in Britain made the book. The book is now the biggest selling book on amazon.Cn.last month, it sold 25,000 copies in China.Many young people bought this book.They like it so much that they stop playing games or surfing the Internet on their phones.These people are mainly young mothers and workers.It is very difficult to take care of babies or do a good job at first, so they feel a lot of pressure.Drawing the book can help them become less nervous. In the past, people thought colouring books are only for children.With Secret Garden getting more and more popular, many young adults also begin to paint as a hobby.",
@@ -1743,7 +1842,10 @@
           "explanation_vi": "Đáp án đúng: (B) Young adults. — Chi tiết được nêu trực tiếp trong bài nói.",
           "audio_url": ""
         }
-      ]
+      ],
+      "voice_source": "kokoro_82m",
+      "human_recorded": false,
+      "recording_type": "neural_tts"
     },
     {
       "setId": "a3_racem_p4_025",
@@ -1751,8 +1853,7 @@
       "setNumber": 125,
       "topic": "Open TOEIC Part 4 · Bài nói #65",
       "accent": "UK",
-      "audioMode": "speech",
-      "audio_url": "",
+      "audio_url": "/audio/listening/kokoro/test_18/p4_item49.mp3",
       "audioScript": "Joe Read studied in this school for fourteen years. When he finished school, he was already eighteen years old. And then his father said to him, \"You finished school, and you are a good student. Now you may go to town and get a good job. They need some clever people to work in the office. The people there can get a lot of money now. If you stay at home, you can't get money from our family.\" A few weeks later, Joe went to the office and asked for a job there. A man took him into a small room and gave him some questions on a piece of paper. Joe answered the questions quickly, and he gave the paper to the man. The man looked at the paper for a few minutes and then asked, \"You were born on Sep. 23. But which year were you born in?\" Joe answered, \"Oh, every year.\"",
       "transcript": "Joe Read studied in this school for fourteen years. When he finished school, he was already eighteen years old. And then his father said to him, \"You finished school, and you are a good student. Now you may go to town and get a good job. They need some clever people to work in the office. The people there can get a lot of money now. If you stay at home, you can't get money from our family.\" A few weeks later, Joe went to the office and asked for a job there. A man took him into a small room and gave him some questions on a piece of paper. Joe answered the questions quickly, and he gave the paper to the man. The man looked at the paper for a few minutes and then asked, \"You were born on Sep. 23. But which year were you born in?\" Joe answered, \"Oh, every year.\"",
       "talk": "Joe Read studied in this school for fourteen years. When he finished school, he was already eighteen years old. And then his father said to him, \"You finished school, and you are a good student. Now you may go to town and get a good job. They need some clever people to work in the office. The people there can get a lot of money now. If you stay at home, you can't get money from our family.\" A few weeks later, Joe went to the office and asked for a job there. A man took him into a small room and gave him some questions on a piece of paper. Joe answered the questions quickly, and he gave the paper to the man. The man looked at the paper for a few minutes and then asked, \"You were born on Sep. 23. But which year were you born in?\" Joe answered, \"Oh, every year.\"",
@@ -1799,7 +1900,10 @@
           "explanation_vi": "Đáp án đúng: (A) He was a good student. — Chi tiết được nêu trực tiếp trong bài nói.",
           "audio_url": ""
         }
-      ]
+      ],
+      "voice_source": "kokoro_82m",
+      "human_recorded": false,
+      "recording_type": "neural_tts"
     },
     {
       "setId": "a3_racem_p4_026",
@@ -1807,8 +1911,7 @@
       "setNumber": 126,
       "topic": "Open TOEIC Part 4 · Bài nói #66",
       "accent": "CA",
-      "audioMode": "speech",
-      "audio_url": "",
+      "audio_url": "/audio/listening/kokoro/test_18/p4_item50.mp3",
       "audioScript": "Dan was the doorman of a club in a big city. Every day, thousands of people passed his door, and a lot of them stopped and asked him, \"What's the time, please?\" After a few months, Dan said to himself, \"I'm not going to answer all those stupid people any more. I'm going to buy a big clock and put it on the wall here.\" Then he did so. \"Now people aren't going to stop and ask me the time.\" He thought happily. But after that, a lot of people stopped, looked at the clock and asked Dan, \"Is that clock right?\"",
       "transcript": "Dan was the doorman of a club in a big city. Every day, thousands of people passed his door, and a lot of them stopped and asked him, \"What's the time, please?\" After a few months, Dan said to himself, \"I'm not going to answer all those stupid people any more. I'm going to buy a big clock and put it on the wall here.\" Then he did so. \"Now people aren't going to stop and ask me the time.\" He thought happily. But after that, a lot of people stopped, looked at the clock and asked Dan, \"Is that clock right?\"",
       "talk": "Dan was the doorman of a club in a big city. Every day, thousands of people passed his door, and a lot of them stopped and asked him, \"What's the time, please?\" After a few months, Dan said to himself, \"I'm not going to answer all those stupid people any more. I'm going to buy a big clock and put it on the wall here.\" Then he did so. \"Now people aren't going to stop and ask me the time.\" He thought happily. But after that, a lot of people stopped, looked at the clock and asked Dan, \"Is that clock right?\"",
@@ -1855,7 +1958,10 @@
           "explanation_vi": "Đáp án đúng: (C) No, he didn't — Chi tiết được nêu trực tiếp trong bài nói.",
           "audio_url": ""
         }
-      ]
+      ],
+      "voice_source": "kokoro_82m",
+      "human_recorded": false,
+      "recording_type": "neural_tts"
     },
     {
       "setId": "a3_racem_p4_027",
@@ -1863,8 +1969,7 @@
       "setNumber": 127,
       "topic": "Open TOEIC Part 4 · Bài nói #67",
       "accent": "AU",
-      "audioMode": "speech",
-      "audio_url": "",
+      "audio_url": "/audio/listening/kokoro/test_18/p4_item51.mp3",
       "audioScript": "On a hot summer day, Holmes and Dr. Watson went on a camping trip. After a good meal and a bottle of wine, they lay down in a tent for the night and went to sleep. Some hours later, Holmes woke up and pushed his friend. \"Watson, look! What can you see in the sky?\" Watson replied, \"I see millions and millions of stars.\" \"What does that tell you?\" asked Holmes. Watson thought for a while. \"First, it tells me that we will have a beautiful clear day tomorrow. Second, it tells me that the time is about twelve o'clock. And...\" \"What else?\" Holmes asked. \"Well, it also reminds me that the world is so big and we are so small. What does that tell you?\" Holmes said with a grin on his face, \"You silly guy! It only tells me that someone has stolen our tent!\"",
       "transcript": "On a hot summer day, Holmes and Dr. Watson went on a camping trip. After a good meal and a bottle of wine, they lay down in a tent for the night and went to sleep. Some hours later, Holmes woke up and pushed his friend. \"Watson, look! What can you see in the sky?\" Watson replied, \"I see millions and millions of stars.\" \"What does that tell you?\" asked Holmes. Watson thought for a while. \"First, it tells me that we will have a beautiful clear day tomorrow. Second, it tells me that the time is about twelve o'clock. And...\" \"What else?\" Holmes asked. \"Well, it also reminds me that the world is so big and we are so small. What does that tell you?\" Holmes said with a grin on his face, \"You silly guy! It only tells me that someone has stolen our tent!\"",
       "talk": "On a hot summer day, Holmes and Dr. Watson went on a camping trip. After a good meal and a bottle of wine, they lay down in a tent for the night and went to sleep. Some hours later, Holmes woke up and pushed his friend. \"Watson, look! What can you see in the sky?\" Watson replied, \"I see millions and millions of stars.\" \"What does that tell you?\" asked Holmes. Watson thought for a while. \"First, it tells me that we will have a beautiful clear day tomorrow. Second, it tells me that the time is about twelve o'clock. And...\" \"What else?\" Holmes asked. \"Well, it also reminds me that the world is so big and we are so small. What does that tell you?\" Holmes said with a grin on his face, \"You silly guy! It only tells me that someone has stolen our tent!\"",
@@ -1911,7 +2016,10 @@
           "explanation_vi": "Đáp án đúng: (B) They had some wine before they went to sleep. — Chi tiết được nêu trực tiếp trong bài nói.",
           "audio_url": ""
         }
-      ]
+      ],
+      "voice_source": "kokoro_82m",
+      "human_recorded": false,
+      "recording_type": "neural_tts"
     },
     {
       "setId": "a3_racem_p4_028",
@@ -1919,8 +2027,7 @@
       "setNumber": 128,
       "topic": "Open TOEIC Part 4 · Bài nói #68",
       "accent": "US",
-      "audioMode": "speech",
-      "audio_url": "",
+      "audio_url": "/audio/listening/kokoro/test_18/p4_item52.mp3",
       "audioScript": "Do you know \"World Reading Day\"? It is on April 23rd. It is the eighteenth \"World Reading Day\". As we know books are very important for us. In Germany, more than 70% of people like reading: They often read. They read in their homes. They read in libraries. They read in parks. They even read in hospitals. Parents often read books for kids. It is easy to buy books in Germany. There are many bookshops in Germany. They are in big cities and small town. A bookshop can sell many books every day. Germans also like to buy books on the Internet. More and more people buy books on the Internet. In Germany, people often have reading parties. They are happy at the parties. Do you love reading? Hope you enjoy it!",
       "transcript": "Do you know \"World Reading Day\"? It is on April 23rd. It is the eighteenth \"World Reading Day\". As we know books are very important for us. In Germany, more than 70% of people like reading: They often read. They read in their homes. They read in libraries. They read in parks. They even read in hospitals. Parents often read books for kids. It is easy to buy books in Germany. There are many bookshops in Germany. They are in big cities and small town. A bookshop can sell many books every day. Germans also like to buy books on the Internet. More and more people buy books on the Internet. In Germany, people often have reading parties. They are happy at the parties. Do you love reading? Hope you enjoy it!",
       "talk": "Do you know \"World Reading Day\"? It is on April 23rd. It is the eighteenth \"World Reading Day\". As we know books are very important for us. In Germany, more than 70% of people like reading: They often read. They read in their homes. They read in libraries. They read in parks. They even read in hospitals. Parents often read books for kids. It is easy to buy books in Germany. There are many bookshops in Germany. They are in big cities and small town. A bookshop can sell many books every day. Germans also like to buy books on the Internet. More and more people buy books on the Internet. In Germany, people often have reading parties. They are happy at the parties. Do you love reading? Hope you enjoy it!",
@@ -1967,7 +2074,10 @@
           "explanation_vi": "Đáp án đúng: (C) seven. — Chi tiết được nêu trực tiếp trong bài nói.",
           "audio_url": ""
         }
-      ]
+      ],
+      "voice_source": "kokoro_82m",
+      "human_recorded": false,
+      "recording_type": "neural_tts"
     },
     {
       "setId": "a3_racem_p4_029",
@@ -1975,8 +2085,7 @@
       "setNumber": 129,
       "topic": "Open TOEIC Part 4 · Bài nói #69",
       "accent": "UK",
-      "audioMode": "speech",
-      "audio_url": "",
+      "audio_url": "/audio/listening/kokoro/test_18/p4_item53.mp3",
       "audioScript": "Kids have unbelievable imaginations. We asked one hundred kids how robots might help them learn better. This is what they thought. Roberts can make learning fun Kids dreamed robots would make learning fun. One 9-year-old boy in Germany says, \"When I get home, my robot helps me with my homework. My mother and father came in and said 'no video games now, homework first'. When they saw that I had finished my homework, they'd be surprised\". Robots take care of the dirty work Dirty dishes? No problem. A quarter of kids surveyed imagined that their robots could do chores and boring work so that they might be freed up. Robots are our friends Two-thirds of the kids thought that their robots could be friends. One 10-year-old French boy describes his dream robot: \"He created books for me to read, we played with toy cars. He keeps my secrets. I can tell him anything, and he gives me suggestions.\" Robots are cool An 8-year-old girl in the U.S. imagines that her robot is \"really smart and everyone likes to talk to her. She has a funny voice, but we do not laugh at her.\"",
       "transcript": "Kids have unbelievable imaginations. We asked one hundred kids how robots might help them learn better. This is what they thought. Roberts can make learning fun Kids dreamed robots would make learning fun. One 9-year-old boy in Germany says, \"When I get home, my robot helps me with my homework. My mother and father came in and said 'no video games now, homework first'. When they saw that I had finished my homework, they'd be surprised\". Robots take care of the dirty work Dirty dishes? No problem. A quarter of kids surveyed imagined that their robots could do chores and boring work so that they might be freed up. Robots are our friends Two-thirds of the kids thought that their robots could be friends. One 10-year-old French boy describes his dream robot: \"He created books for me to read, we played with toy cars. He keeps my secrets. I can tell him anything, and he gives me suggestions.\" Robots are cool An 8-year-old girl in the U.S. imagines that her robot is \"really smart and everyone likes to talk to her. She has a funny voice, but we do not laugh at her.\"",
       "talk": "Kids have unbelievable imaginations. We asked one hundred kids how robots might help them learn better. This is what they thought. Roberts can make learning fun Kids dreamed robots would make learning fun. One 9-year-old boy in Germany says, \"When I get home, my robot helps me with my homework. My mother and father came in and said 'no video games now, homework first'. When they saw that I had finished my homework, they'd be surprised\". Robots take care of the dirty work Dirty dishes? No problem. A quarter of kids surveyed imagined that their robots could do chores and boring work so that they might be freed up. Robots are our friends Two-thirds of the kids thought that their robots could be friends. One 10-year-old French boy describes his dream robot: \"He created books for me to read, we played with toy cars. He keeps my secrets. I can tell him anything, and he gives me suggestions.\" Robots are cool An 8-year-old girl in the U.S. imagines that her robot is \"really smart and everyone likes to talk to her. She has a funny voice, but we do not laugh at her.\"",
@@ -2023,7 +2132,10 @@
           "explanation_vi": "Đáp án đúng: (D) Robots make movies. — Chi tiết được nêu trực tiếp trong bài nói.",
           "audio_url": ""
         }
-      ]
+      ],
+      "voice_source": "kokoro_82m",
+      "human_recorded": false,
+      "recording_type": "neural_tts"
     },
     {
       "setId": "a3_racem_p4_030",
@@ -2031,8 +2143,7 @@
       "setNumber": 130,
       "topic": "Open TOEIC Part 4 · Bài nói #70",
       "accent": "CA",
-      "audioMode": "speech",
-      "audio_url": "",
+      "audio_url": "/audio/listening/kokoro/test_18/p4_item54.mp3",
       "audioScript": "A long time ago, in 1893, in the United States, some people were talking about fruits and vegetables. They asked, \"What are fruits and what are vegetables? How are fruits different from vegetables and vegetables different from fruits?\" They talked for a long time and then they decided, \"We eat vegetables as part of a meal, but we eat fruits before or after a meal.\" In real life, people do not think the dictionaries give the right meaning of a word. For example, the dictionaries say that tomatoes are fruits. But few people know that. Most people think they are vegetables. They call them vegetables and eat them as vegetables. To most people, fruits mean sweet things like apples, pears, oranges and watermelons. What are vegetables then? We call many plants and grasses vegetables. Some people think some fruits are vegetables, such as apples, pears and bananas. But to most people, vegetables mean things like potatoes, onions and carrots.",
       "transcript": "A long time ago, in 1893, in the United States, some people were talking about fruits and vegetables. They asked, \"What are fruits and what are vegetables? How are fruits different from vegetables and vegetables different from fruits?\" They talked for a long time and then they decided, \"We eat vegetables as part of a meal, but we eat fruits before or after a meal.\" In real life, people do not think the dictionaries give the right meaning of a word. For example, the dictionaries say that tomatoes are fruits. But few people know that. Most people think they are vegetables. They call them vegetables and eat them as vegetables. To most people, fruits mean sweet things like apples, pears, oranges and watermelons. What are vegetables then? We call many plants and grasses vegetables. Some people think some fruits are vegetables, such as apples, pears and bananas. But to most people, vegetables mean things like potatoes, onions and carrots.",
       "talk": "A long time ago, in 1893, in the United States, some people were talking about fruits and vegetables. They asked, \"What are fruits and what are vegetables? How are fruits different from vegetables and vegetables different from fruits?\" They talked for a long time and then they decided, \"We eat vegetables as part of a meal, but we eat fruits before or after a meal.\" In real life, people do not think the dictionaries give the right meaning of a word. For example, the dictionaries say that tomatoes are fruits. But few people know that. Most people think they are vegetables. They call them vegetables and eat them as vegetables. To most people, fruits mean sweet things like apples, pears, oranges and watermelons. What are vegetables then? We call many plants and grasses vegetables. Some people think some fruits are vegetables, such as apples, pears and bananas. But to most people, vegetables mean things like potatoes, onions and carrots.",
@@ -2079,7 +2190,10 @@
           "explanation_vi": "Đáp án đúng: (B) They are sweet things. — Chi tiết được nêu trực tiếp trong bài nói.",
           "audio_url": ""
         }
-      ]
+      ],
+      "voice_source": "kokoro_82m",
+      "human_recorded": false,
+      "recording_type": "neural_tts"
     }
   ],
   "reading": [
