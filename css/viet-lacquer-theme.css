@@ -1,0 +1,302 @@
+/* VieNT-U Lacquer & Dó Parchment Editorial Theme (zero new features — pure visual upgrade) */
+
+:root {
+    --vl-ivory: #F5EDE0;
+    --vl-paper: #FCF7EE;
+    --vl-paper-deep: #EFE3D0;
+    --vl-ink: #211614;
+    --vl-ink-soft: #5F4E45;
+    --vl-crimson: #6B1D1F;
+    --vl-crimson-deep: #431012;
+    --vl-crimson-soft: #F3E2DD;
+    --vl-gold: #B0823A;
+    --vl-border: #DECBB2;
+}
+
+/* Warm rice-paper page backdrop with subtle lacquer mist edges */
+html:not(.dark) body {
+    background-color: var(--vl-ivory) !important;
+    background-image:
+        radial-gradient(ellipse 68% 42% at 92% 0%, rgba(122, 30, 32, 0.08) 0%, rgba(122, 30, 32, 0) 70%),
+        radial-gradient(ellipse 60% 38% at 6% 100%, rgba(107, 29, 31, 0.07) 0%, rgba(107, 29, 31, 0) 72%),
+        linear-gradient(180deg, #F8F2E7 0%, #F3E9D9 100%) !important;
+}
+
+/* Clean Top Header matching lacquer-parchment palette */
+html:not(.dark) #sanhTopHeaderBar {
+    background: rgba(252, 247, 238, 0.88) !important;
+    border-color: rgba(176, 130, 58, 0.28) !important;
+    box-shadow: 0 10px 28px rgba(67, 16, 18, 0.08) !important;
+}
+
+html:not(.dark) #sanhTopHeaderBar a[href="#hom-nay"] {
+    border-color: rgba(107, 29, 31, 0.20) !important;
+    background: #FFFDF9 !important;
+}
+
+html:not(.dark) #sanhGreetingPrefix,
+html:not(.dark) #sanhMemberGreetingName {
+    color: var(--vl-ink) !important;
+}
+
+html:not(.dark) #sanhHeaderSubText {
+    color: var(--vl-ink-soft) !important;
+}
+
+/* Login / primary button in header -> deep lacquer crimson */
+html:not(.dark) #sanhTopHeaderBar button.bg-blue-600,
+html:not(.dark) #sanhTopHeaderBar button[onclick*="openAuthModal"] {
+    background: linear-gradient(135deg, #6E1C1E 0%, #431012 100%) !important;
+    border-color: rgba(255, 238, 224, 0.25) !important;
+    color: #FFF8EE !important;
+    box-shadow: 0 6px 16px rgba(67, 16, 18, 0.24) !important;
+}
+
+/* 1. HERO / CHỮ MỖI NGÀY — Khuê Văn Các (multiply-blended!) IN FRONT OF Crimson Sun Disc */
+html:not(.dark) #dailyProverbCard.viet-proverb-card {
+    position: relative;
+    min-height: 224px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 26px 34px !important;
+    border-radius: 26px !important;
+    border: 1px solid var(--vl-border) !important;
+    background: linear-gradient(125deg, #FCF6EA 0%, #F5EBDA 100%) !important;
+    box-shadow: 0 18px 44px rgba(67, 16, 18, 0.10), inset 0 1px 0 rgba(255, 255, 255, 0.78) !important;
+    overflow: hidden;
+}
+
+/* Crimson lacquer sun disc sits centered RIGHT BEHIND Khuê Văn Các */
+html:not(.dark) #dailyProverbCard.viet-proverb-card::before {
+    content: "";
+    position: absolute;
+    right: 68px;
+    top: 50%;
+    width: 174px;
+    height: 174px;
+    margin-top: -92px;
+    border-radius: 50%;
+    background: radial-gradient(circle at 42% 38%, #A52A2E 0%, #7B1E21 58%, #5B1417 100%);
+    opacity: 0.90;
+    z-index: 0;
+    pointer-events: none;
+}
+
+/* Ink-wash Khuê Văn Các floats crisply IN FRONT OF the sun disc (seamless soft left fade!) */
+html:not(.dark) #dailyProverbCard.viet-proverb-card::after {
+    content: "";
+    position: absolute;
+    right: 16px;
+    bottom: -14px;
+    width: 390px;
+    height: 252px;
+    background: url('/assets/vn-art/khue-van-cac-suong.jpg') right bottom / contain no-repeat;
+    mix-blend-mode: multiply;
+    filter: brightness(1.06) contrast(1.06);
+    -webkit-mask-image: linear-gradient(to right, transparent 0%, black 42%, black 100%);
+    mask-image: linear-gradient(to right, transparent 0%, black 42%, black 100%);
+    opacity: 0.98;
+    z-index: 1;
+    pointer-events: none;
+}
+
+html:not(.dark) #dailyProverbCard > :not(.viet-margin-tag) {
+    position: relative;
+    z-index: 2;
+}
+
+html:not(.dark) #dailyProverbCard .viet-margin-tag {
+    position: absolute !important;
+    right: 11px;
+    top: 50%;
+    transform: translateY(-50%);
+    z-index: 3;
+    color: rgba(107, 29, 31, 0.42) !important;
+    font-family: 'Lora', Georgia, serif;
+}
+
+/* Keep controls tucked on the left side on desktop so the pavilion art stays 100% clean */
+@media (min-width: 768px) {
+    html:not(.dark) #dailyProverbCard > .flex.flex-wrap {
+        max-width: 58%;
+    }
+    html:not(.dark) #dailyProverbCard .text-center.space-y-2,
+    html:not(.dark) #dailyProverbCard .mt-2\.5.flex.items-center,
+    html:not(.dark) #dailyProverbMeaningWrap {
+        text-align: left !important;
+        justify-content: flex-start !important;
+        max-width: 58%;
+    }
+    html:not(.dark) #dailyProverbMeaningWrap p {
+        margin-left: 0 !important;
+    }
+}
+
+html:not(.dark) #dailyProverbCard .viet-proverb-label {
+    color: var(--vl-crimson) !important;
+    font-weight: 800 !important;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    font-size: 11px !important;
+}
+
+html:not(.dark) #dailyProverbType {
+    background: rgba(107, 29, 31, 0.10) !important;
+    color: var(--vl-crimson) !important;
+    border: 1px solid rgba(107, 29, 31, 0.18) !important;
+}
+
+html:not(.dark) #dailyProverbCard .viet-proverb-icon-btn {
+    background: rgba(252, 247, 238, 0.90) !important;
+    border: 1px solid var(--vl-border) !important;
+    color: var(--vl-crimson) !important;
+}
+
+html:not(.dark) #dailyProverbCard .viet-proverb-icon-btn:hover {
+    background: var(--vl-crimson) !important;
+    color: #FFF8EE !important;
+    border-color: var(--vl-crimson) !important;
+}
+
+/* Align text beautifully to the left air on desktop so Khuê Văn Các breathes cleanly on right */
+@media (min-width: 768px) {
+    html:not(.dark) #dailyProverbCard .text-center.space-y-2,
+    html:not(.dark) #dailyProverbCard .mt-2\.5.flex.items-center,
+    html:not(.dark) #dailyProverbMeaningWrap {
+        text-align: left !important;
+        justify-content: flex-start !important;
+        max-width: 60%;
+    }
+    html:not(.dark) #dailyProverbMeaningWrap p {
+        margin-left: 0 !important;
+    }
+}
+
+html:not(.dark) #dailyProverbVi {
+    font-family: 'Lora', Georgia, serif !important;
+    font-size: clamp(22px, 2.7vw, 31px) !important;
+    font-weight: 600 !important;
+    line-height: 1.32 !important;
+    color: var(--vl-ink) !important;
+    text-shadow: 0 2px 10px rgba(250, 243, 230, 0.9);
+}
+
+html:not(.dark) #dailyProverbEn {
+    font-size: 13.5px !important;
+    color: var(--vl-ink-soft) !important;
+    font-weight: 500 !important;
+}
+
+html:not(.dark) #dailyProverbEn .rounded-full {
+    background: rgba(107, 29, 31, 0.09) !important;
+    color: var(--vl-crimson) !important;
+    border: 1px solid rgba(107, 29, 31, 0.16);
+}
+
+/* 2. KHOA BẢNG / LỘ TRÌNH CARD — Matching crisp warm parchment + crimson lacquer bar & CTA */
+html:not(.dark) #heroActionCardContainer.viet-hero-card {
+    background: linear-gradient(180deg, #FCF7EE 0%, #F7EFE1 100%) !important;
+    border: 1px solid var(--vl-border) !important;
+    border-radius: 26px !important;
+    box-shadow: 0 18px 42px rgba(67, 16, 18, 0.10), inset 0 1px 0 rgba(255, 255, 255, 0.8) !important;
+}
+
+html:not(.dark) #heroLessonBadge {
+    background: var(--vl-crimson-soft) !important;
+    color: var(--vl-crimson) !important;
+    border: 1px solid rgba(107, 29, 31, 0.18);
+}
+
+html:not(.dark) #heroLessonTitle {
+    font-family: 'Lora', 'Be Vietnam Pro', Georgia, serif !important;
+    color: var(--vl-ink) !important;
+}
+
+html:not(.dark) #heroRoadmapProgressVal,
+html:not(.dark) #heroRoadmapTrackLabel {
+    color: var(--vl-ink-soft) !important;
+}
+
+html:not(.dark) #heroRoadmapProgressBar {
+    background: linear-gradient(90deg, #8F2B2E 0%, #521416 100%) !important;
+}
+
+html:not(.dark) #heroPrimaryCtaBtn {
+    background: linear-gradient(135deg, #6E1C1E 0%, #431012 100%) !important;
+    color: #FFF8EE !important;
+    border: 1px solid rgba(255, 238, 224, 0.25) !important;
+    border-radius: 999px !important;
+    padding: 10px 22px !important;
+    box-shadow: 0 10px 22px rgba(67, 16, 18, 0.28) !important;
+}
+
+html:not(.dark) #heroPrimaryCtaBtn:hover {
+    background: linear-gradient(135deg, #802326 0%, #4E1316 100%) !important;
+    transform: translateY(-1px);
+}
+
+html:not(.dark) #heroActionCardContainer .viet-margin-tag {
+    color: rgba(107, 29, 31, 0.34) !important;
+    font-family: 'Lora', Georgia, serif;
+}
+
+/* 3. BOTTOM FLOATING DOCK — Deep Lacquer Espresso-Crimson Bar (matching bottom of mockup!) */
+html:not(.dark) #macosFloatingDock {
+    background: linear-gradient(135deg, rgba(78, 27, 26, 0.96) 0%, rgba(45, 14, 13, 0.97) 100%) !important;
+    border: 1px solid rgba(226, 186, 128, 0.28) !important;
+    box-shadow: 0 18px 42px rgba(45, 14, 13, 0.34), inset 0 1px 0 rgba(255, 238, 214, 0.14) !important;
+}
+
+html:not(.dark) .mac-dock-icon {
+    background: rgba(255, 244, 228, 0.10) !important;
+    color: #F6E8D4 !important;
+    border: 1px solid rgba(255, 232, 202, 0.14) !important;
+}
+
+html:not(.dark) .mac-dock-item:hover .mac-dock-icon {
+    background: rgba(255, 244, 228, 0.22) !important;
+    color: #FFFFFF !important;
+}
+
+html:not(.dark) .mac-dock-item.is-active .mac-dock-icon {
+    background: linear-gradient(135deg, #FCF3E4 0%, #EED9BC 100%) !important;
+    color: #4A1214 !important;
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.28) !important;
+}
+
+html:not(.dark) .mac-dock-item.is-active .mac-dock-dot {
+    background: #F4C46A !important;
+}
+
+html:not(.dark) .mac-dock-divider {
+    background: rgba(255, 228, 196, 0.22) !important;
+}
+
+html:not(.dark) .mac-dock-tooltip {
+    background: #2D0E0D !important;
+    color: #FFF5E6 !important;
+    border: 1px solid rgba(226, 186, 128, 0.32) !important;
+}
+
+/* Mobile balance: soften hero art so text always reads crisply */
+@media (max-width: 767px) {
+    html:not(.dark) #dailyProverbCard.viet-proverb-card {
+        padding: 20px 18px !important;
+        min-height: 176px;
+    }
+    html:not(.dark) #dailyProverbCard.viet-proverb-card::before {
+        width: 140px;
+        height: 140px;
+        margin-top: -70px;
+        right: -24px;
+        opacity: 0.24;
+    }
+    html:not(.dark) #dailyProverbCard.viet-proverb-card::after {
+        width: 260px;
+        height: 160px;
+        right: -36px;
+        bottom: -10px;
+        opacity: 0.22;
+    }
+}
