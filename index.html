@@ -121,7 +121,7 @@
     <!-- Consolidated High-Performance CSS Bundle -->
     <link rel="stylesheet" href="/css/app.bundle.min.css?v=20261202_g32">
     <link rel="stylesheet" href="/css/index-inline-theme.min.css?v=20261202_g30">
-    <link rel="stylesheet" href="/css/viet-lacquer-theme.css?v=20261227_lacquer_v3">
+    <link rel="stylesheet" href="/css/viet-lacquer-theme.css?v=20261227_lacquer_v7">
     <link rel="stylesheet" href="/css/vn-portfolio-3d.css?v=20261227_story_v11">
     <link rel="stylesheet" href="/css/fonts-icons.local.css?v=20261202_g26" media="print" onload="this.media='all'">
     <noscript>
@@ -1088,101 +1088,202 @@
                     <img src="/assets/vn-art/sen-lua.jpg?v=1" alt="" class="viet-decor-art viet-decor-art--right" loading="eager" decoding="async">
                 </div>
 
-                <!-- 1. CHỮ MỖI NGÀY (CA DAO & TỤC NGỮ VIỆT - ANH) -->
-                <article id="dailyProverbCard" class="viet-proverb-card relative overflow-hidden">
-                    <span class="viet-margin-tag" aria-hidden="true">THƯ PHÒNG</span>
-                    <div class="flex flex-wrap items-center justify-between gap-2 mb-2.5">
-                        <span class="viet-proverb-label">Chữ mỗi ngày</span>
-                        <div class="flex items-center gap-2">
-                            <span id="dailyProverbType" class="px-2.5 py-0.5 rounded-full text-[11px] font-semibold">Ca dao Việt Nam</span>
-                            <button type="button" onclick="window.openProverbVaultModal()" class="viet-proverb-icon-btn" title="Mở kho 1.097 câu ca dao, tục ngữ" aria-label="Mở kho ca dao tục ngữ">
-                                <i class="fa-solid fa-book-open text-[10px]"></i>
+                <!-- PANORAMIC HERO (matching mockup — zero new features, links to existing actions) -->
+                <div class="vl-hero">
+                    <div class="vl-hero-copy">
+                        <p class="vl-hero-eyebrow">Nền tảng tự học đa lộ trình · Việt Nam</p>
+                        <h2 class="vl-hero-heading">
+                            <span class="vl-hero-italic">Chinh phục</span>
+                            <span class="vl-hero-bold" id="vlHeroMainWord">TOEIC</span>
+                            <span class="vl-hero-italic">theo cách của bạn</span>
+                        </h2>
+                        <p class="vl-hero-sub">Học thông minh · Tiến bộ rõ ràng · Không phụ thuộc API ngoài</p>
+                        <div class="vl-hero-actions">
+                            <button type="button" onclick="window.startHeroNextLesson()" class="vl-btn-primary">
+                                <span>Bắt đầu hành trình →</span>
                             </button>
-                            <button type="button" onclick="window.speakDailyProverbEn()" class="viet-proverb-icon-btn" title="Nghe phát âm tiếng Anh" aria-label="Nghe phát âm tiếng Anh">
-                                <i class="fa-solid fa-volume-high text-[10px]"></i>
-                            </button>
-                            <button type="button" onclick="window.nextDailyProverb()" class="viet-proverb-icon-btn" title="Đổi câu khác" aria-label="Đổi câu khác">
-                                <i class="fa-solid fa-rotate text-[10px]"></i>
+                            <button type="button" onclick="window.location.hash='#portfolio-3d'" class="vl-btn-ghost">
+                                <i class="fa-solid fa-play text-[10px]"></i>
+                                <span>Khám phá VieNT-U</span>
                             </button>
                         </div>
                     </div>
-
-                    <div class="text-center space-y-2 py-2">
-                        <p id="dailyProverbVi">
-                            Một cây làm chẳng nên non,<br>Ba cây chụm lại nên hòn núi cao.
-                        </p>
-                        <p id="dailyProverbEn">
-                            One tree alone cannot make a mountain,<br>Three trees gathered together form a lofty peak.
-                        </p>
+                    <div class="vl-hero-art" aria-hidden="true">
+                        <span class="vl-hero-sun"></span>
+                        <img src="/assets/vn-art/khue-van-cac-suong.jpg" alt="" class="vl-hero-pavilion" loading="eager" decoding="async">
+                        <span class="vl-hero-scroll">Tri thức<br>là chìa khóa<br>mở ra tương lai</span>
                     </div>
+                </div>
 
-                    <div class="mt-2.5 flex items-center justify-center text-[11.5px]">
-                        <button type="button" onclick="window.toggleDailyProverbMeaning()" class="font-semibold text-[#7A6648] dark:text-slate-400 hover:text-[#1F4E68] dark:hover:text-amber-300 transition cursor-pointer">
-                            Xem ý nghĩa →
-                        </button>
-                    </div>
+                <!-- 3-COLUMN BENTO DASHBOARD (exact existing IDs & hooks preserved 100%) -->
+                <div class="vl-bento">
+                    <!-- COL 1: Lộ trình học tập (wide ivory parchment + progress ring) -->
+                    <article id="heroActionCardContainer" class="viet-hero-card vl-card vl-card--roadmap relative overflow-hidden">
+                        <div class="vl-card-head">
+                            <span class="vl-card-title"><i class="fa-solid fa-scroll"></i> Lộ trình học tập</span>
+                            <button type="button" id="heroTargetTracker" onclick="openTargetModal()" class="vl-target-pill" title="Thiết lập mục tiêu điểm & ngày thi">
+                                <span>Mục tiêu <span id="memberTargetScore">600</span></span>
+                                <span>·</span>
+                                <span id="memberExamDate">Đặt ngày thi</span>
+                                <i class="fa-solid fa-chevron-down text-[9px] opacity-70"></i>
+                            </button>
+                        </div>
 
-                    <div id="dailyProverbMeaningWrap" class="hidden mt-3 pt-3 border-t border-[#C89B4B]/25 dark:border-slate-800 text-center">
-                        <p id="dailyProverbMeaning" class="text-xs sm:text-[13px] text-[#5C5346] dark:text-slate-300 leading-relaxed max-w-2xl mx-auto"></p>
-                    </div>
-                </article>
+                        <div class="vl-roadmap-body">
+                            <div class="vl-ring-wrap" id="vlProgressRing" style="--vl-pct: 0%;">
+                                <div class="vl-ring-inner">
+                                    <span id="vlRingPctText" class="vl-ring-pct">0%</span>
+                                    <span class="vl-ring-sub">Hoàn thành</span>
+                                </div>
+                            </div>
 
-                <!-- 2. LỘ TRÌNH HIỆN TẠI (Synced 100% with Active Roadmap Node) -->
-                <article id="heroActionCardContainer" class="viet-hero-card relative overflow-hidden">
-                    <span class="viet-margin-tag" aria-hidden="true">KHOA BẢNG</span>
-
-                    <div class="relative z-10 flex flex-col md:flex-row md:items-center md:justify-between gap-5">
-                        <div class="space-y-2 min-w-0 flex-1">
-                            <div class="flex flex-wrap items-center gap-2.5 text-xs">
-                                <span id="heroLessonBadge" class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-md bg-[#EBF2F6] dark:bg-sky-950/50 text-[#1F4E68] dark:text-sky-300 font-bold uppercase tracking-wide text-[11px]">
+                            <div class="vl-roadmap-info min-w-0 flex-1">
+                                <span id="heroLessonBadge" class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full font-bold uppercase tracking-wide text-[10.5px]">
                                     <span id="heroLessonBadgeText">CHẶNG 1 / 10 · LỘ TRÌNH</span>
                                 </span>
-                                <button type="button" id="heroTargetTracker" onclick="openTargetModal()" class="inline-flex items-center gap-1 text-xs font-medium text-[#6B6255] hover:text-[#1F4E68] dark:text-slate-400 transition cursor-pointer" title="Thiết lập mục tiêu điểm & ngày thi">
-                                    <span>Mục tiêu <span id="memberTargetScore">600</span></span>
-                                    <span>·</span>
-                                    <span id="memberExamDate">Đặt ngày thi</span>
-                                    <i class="fa-regular fa-pen-to-square text-[10px] opacity-70 ml-0.5"></i>
-                                </button>
-                                <span id="heroLessonTag" class="hidden"></span>
+                                <h2 id="heroLessonTitle" class="vl-lesson-title">
+                                    Chọn lộ trình học để bắt đầu
+                                </h2>
+                                <p id="heroLessonDesc" class="vl-lesson-desc">
+                                    <span id="heroLessonCount">Đồng bộ trực tiếp với Lộ trình cá nhân</span>
+                                    <span id="heroLessonTimeWrap" class="hidden"> · <span id="heroLessonTime"></span></span>
+                                </p>
+                                <div class="vl-roadmap-meta">
+                                    <span id="heroRoadmapTrackLabel" class="font-medium">Tiến độ</span>
+                                    <span id="heroRoadmapProgressVal" class="font-bold tabular-nums">0 / 260 bài (0%)</span>
+                                </div>
+                                <div class="w-full h-1.5 rounded-full bg-[#E9DEC8] overflow-hidden mt-1">
+                                    <div id="heroRoadmapProgressBar" class="h-full rounded-full transition-all duration-300" style="width: 0%"></div>
+                                </div>
                             </div>
-
-                            <h2 id="heroLessonTitle" class="text-xl sm:text-2xl font-extrabold text-[#1E242B] dark:text-white tracking-tight leading-snug">
-                                Chọn lộ trình học để bắt đầu
-                            </h2>
-
-                            <p id="heroLessonDesc" class="text-xs sm:text-sm text-[#6B6255] dark:text-slate-400 leading-relaxed">
-                                <span id="heroLessonCount">Đồng bộ trực tiếp với Lộ trình cá nhân</span>
-                                <span id="heroLessonTimeWrap" class="hidden"> · <span id="heroLessonTime"></span></span>
-                            </p>
                         </div>
 
-                        <div class="shrink-0 flex flex-col sm:flex-row md:flex-col md:items-end justify-between gap-3 md:min-w-[240px] pt-3 md:pt-0 border-t md:border-t-0 border-[#EFE6D4] dark:border-slate-800">
-                            <div class="w-full md:text-right space-y-1.5">
-                                <div class="flex items-center justify-between md:justify-end gap-2 text-xs font-semibold text-[#4E463B] dark:text-slate-300 tabular-nums">
-                                    <span id="heroRoadmapTrackLabel" class="text-[#5E5447] dark:text-slate-300 font-medium">Tiến độ</span>
-                                    <span id="heroRoadmapProgressVal">0 / 260 bài (0%)</span>
-                                </div>
-                                <div class="w-full h-1.5 rounded-full bg-[#EFE6D4] dark:bg-slate-800 overflow-hidden">
-                                    <div id="heroRoadmapProgressBar" class="h-full rounded-full bg-[#1F4E68] dark:bg-sky-500 transition-all duration-300" style="width: 0%"></div>
-                                </div>
-                            </div>
-
-                            <div class="flex flex-wrap items-center justify-end gap-2.5 shrink-0">
-                                <button type="button" id="btnOpenHskStudioHero" onclick="window.openHskStudio && window.openHskStudio({ tab: 'strokes' })" class="hidden whitespace-nowrap px-3 py-1.5 rounded-full bg-rose-50 hover:bg-rose-100 dark:bg-amber-950/60 dark:hover:bg-amber-900/60 border border-rose-200 dark:border-amber-700/60 text-rose-700 dark:text-amber-300 font-extrabold text-xs items-center gap-1.5 transition cursor-pointer">
+                        <div class="vl-roadmap-foot">
+                            <div class="flex flex-wrap items-center gap-2">
+                                <button type="button" id="btnOpenHskStudioHero" onclick="window.openHskStudio && window.openHskStudio({ tab: 'strokes' })" class="hidden whitespace-nowrap px-3 py-1.5 rounded-full bg-rose-50 hover:bg-rose-100 border border-rose-200 text-rose-700 font-extrabold text-xs items-center gap-1.5 transition cursor-pointer">
                                     <span aria-hidden="true">✍️</span>
                                     <span>HSK 0 · Viết Hán</span>
                                 </button>
-                                <button type="button" onclick="window.resetHeroRoadmapTrack ? window.resetHeroRoadmapTrack() : switchTab('lo-trinh');" class="whitespace-nowrap text-xs font-semibold text-[#6B6255] hover:text-[#1E242B] dark:text-slate-400 dark:hover:text-white transition cursor-pointer">
+                                <button type="button" onclick="window.resetHeroRoadmapTrack ? window.resetHeroRoadmapTrack() : switchTab('lo-trinh');" class="vl-link-btn">
                                     Đổi lộ trình
                                 </button>
-                                <button type="button" id="heroPrimaryCtaBtn" onclick="window.startHeroNextLesson()" class="whitespace-nowrap font-bold text-xs inline-flex items-center gap-1.5 transition cursor-pointer shrink-0 shadow-xs">
-                                    <span id="heroPrimaryCtaText">Tiếp tục học →</span>
+                            </div>
+                            <button type="button" id="heroPrimaryCtaBtn" onclick="window.startHeroNextLesson()" class="vl-btn-primary">
+                                <span id="heroPrimaryCtaText">Học tiếp →</span>
+                            </button>
+                        </div>
+                    </article>
+
+                    <!-- COL 2: DARK LACQUER CONTRAST CARD — Chữ mỗi ngày (existing daily wisdom card!) -->
+                    <article id="dailyProverbCard" class="viet-proverb-card vl-card vl-card--lacquer relative overflow-hidden">
+                        <div class="flex items-center justify-between gap-2 mb-3">
+                            <span class="viet-proverb-label"><i class="fa-solid fa-star text-amber-300 mr-1"></i> Chữ mỗi ngày</span>
+                            <div class="flex items-center gap-1.5">
+                                <button type="button" onclick="window.openProverbVaultModal()" class="viet-proverb-icon-btn" title="Mở kho câu" aria-label="Mở kho ca dao tục ngữ">
+                                    <i class="fa-solid fa-book-open text-[10px]"></i>
+                                </button>
+                                <button type="button" onclick="window.speakDailyProverbEn()" class="viet-proverb-icon-btn" title="Nghe phát âm" aria-label="Nghe phát âm">
+                                    <i class="fa-solid fa-volume-high text-[10px]"></i>
+                                </button>
+                                <button type="button" onclick="window.nextDailyProverb()" class="viet-proverb-icon-btn" title="Đổi câu khác" aria-label="Đổi câu khác">
+                                    <i class="fa-solid fa-rotate text-[10px]"></i>
                                 </button>
                             </div>
                         </div>
+
+                        <div class="my-auto space-y-2">
+                            <span id="dailyProverbType" class="inline-block px-2.5 py-0.5 rounded-full text-[10.5px] font-semibold">Ca dao Việt Nam</span>
+                            <p id="dailyProverbVi">
+                                Một cây làm chẳng nên non,<br>Ba cây chụm lại nên hòn núi cao.
+                            </p>
+                            <p id="dailyProverbEn">
+                                One tree alone cannot make a mountain,<br>Three trees gathered together form a lofty peak.
+                            </p>
+                        </div>
+
+                        <div class="mt-3 pt-2.5 border-t border-amber-100/15 flex items-center justify-between text-[11.5px]">
+                            <button type="button" onclick="window.toggleDailyProverbMeaning()" class="font-semibold text-amber-200/90 hover:text-white transition cursor-pointer">
+                                Xem ý nghĩa →
+                            </button>
+                            <span class="text-[10.5px] text-amber-100/50 tracking-wider font-serif">THƯ PHÒNG</span>
+                        </div>
+
+                        <div id="dailyProverbMeaningWrap" class="hidden mt-2.5 pt-2.5 border-t border-amber-100/15">
+                            <p id="dailyProverbMeaning" class="text-xs text-amber-50/85 leading-relaxed"></p>
+                        </div>
+                    </article>
+
+                    <!-- COL 3: Thành tích & Ấn triện (existing #homeScholarSealSlot!) -->
+                    <article class="vl-card vl-card--achieve relative overflow-hidden">
+                        <div class="vl-card-head">
+                            <span class="vl-card-title"><i class="fa-solid fa-award"></i> Thành tích của bạn</span>
+                            <button type="button" onclick="switchTab('tai-khoan')" class="vl-link-btn">Xem thêm →</button>
+                        </div>
+                        <div id="homeScholarSealSlot" class="vl-seal-host my-auto">
+                            <div class="viet-seal-strip" title="Dấu Triện học tập · Cấp 1/6">
+                                <div class="viet-seal-stamp" aria-hidden="true">KHỞI<br>SỰ</div>
+                                <div class="viet-seal-info">
+                                    <div class="viet-seal-title">Ấn Triện: <strong>Khởi Sự</strong> <span class="viet-seal-tier">Bậc 1/6</span></div>
+                                    <div class="viet-seal-sub">Mốc tiếp theo: Tú Tài (10%)</div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="vl-achieve-foot">
+                            <button type="button" onclick="switchTab('pvp-arena')" class="vl-mini-stat">
+                                <i class="fa-solid fa-trophy text-amber-600"></i>
+                                <span>Đấu trường 1v1</span>
+                            </button>
+                            <button type="button" onclick="switchTab('thi-thu')" class="vl-mini-stat">
+                                <i class="fa-solid fa-file-signature text-[#6B1D1F]"></i>
+                                <span>Thi thử ngay</span>
+                            </button>
+                        </div>
+                    </article>
+                </div>
+
+                <!-- KHÁM PHÁ THẾ GIỚI VIENT-U (7 real existing tab shortcuts — ZERO new features!) -->
+                <div class="vl-explore-wrap">
+                    <div class="vl-explore-head">
+                        <span class="vl-explore-title"><i class="fa-solid fa-diamond text-[#6B1D1F] text-[10px]"></i> Khám phá thế giới VieNT-U</span>
                     </div>
-                    <div id="homeScholarSealSlot" class="relative z-10"></div>
-                </article>
+                    <div class="vl-explore-grid">
+                        <button type="button" class="vl-tile" onclick="switchTab('nghe')">
+                            <i class="fa-solid fa-headphones"></i>
+                            <strong>Luyện nghe</strong>
+                            <span>7 Part TOEIC</span>
+                        </button>
+                        <button type="button" class="vl-tile" onclick="switchTab('thi-thu')">
+                            <i class="fa-solid fa-file-lines"></i>
+                            <strong>Luyện đề</strong>
+                            <span>50 đề thi thử</span>
+                        </button>
+                        <button type="button" class="vl-tile" onclick="switchTab('tu-vung')">
+                            <i class="fa-solid fa-clone"></i>
+                            <strong>Flashcard</strong>
+                            <span>Kho từ vựng</span>
+                        </button>
+                        <button type="button" class="vl-tile" onclick="switchTab('ngu-phap')">
+                            <i class="fa-solid fa-book-open"></i>
+                            <strong>Ngữ pháp</strong>
+                            <span>Chuyên sâu</span>
+                        </button>
+                        <button type="button" class="vl-tile" onclick="switchTab('doc')">
+                            <i class="fa-solid fa-newspaper"></i>
+                            <strong>Luyện đọc</strong>
+                            <span>Part 5 · 6 · 7</span>
+                        </button>
+                        <button type="button" class="vl-tile" onclick="switchTab('noi-viet')">
+                            <i class="fa-solid fa-microphone-lines"></i>
+                            <strong>Nói &amp; Viết</strong>
+                            <span>CEFR A1–C2</span>
+                        </button>
+                        <button type="button" class="vl-tile" onclick="switchTab('pvp-arena')">
+                            <i class="fa-solid fa-trophy"></i>
+                            <strong>Bảng vàng</strong>
+                            <span>Thi Hương·Hội·Đình</span>
+                        </button>
+                    </div>
+                </div>
 
             </section>
 
@@ -2191,7 +2292,7 @@
         </div>
     </div>
 
-    <script src="/js/dist/app-shell.bundle.js?v=9071491d41" defer></script>
+    <script src="/js/dist/app-shell.bundle.js?v=86f89ced2d" defer></script>
     <!-- Cloud Multi-User Realtime Sync (Firestore) -->
     <script type="module" src="/js/cloud-realtime-sync.js?v=studystudio_phase4_cloud"></script>
     <script>

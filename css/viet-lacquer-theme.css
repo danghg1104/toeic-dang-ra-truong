@@ -1,302 +1,631 @@
-/* VieNT-U Lacquer & Dó Parchment Editorial Theme (zero new features — pure visual upgrade) */
+/* VieNT-U Lacquer & Dó Parchment Bento Theme (v5 — seamless hero blend, centered seal, fits above dock) */
 
 :root {
-    --vl-ivory: #F5EDE0;
-    --vl-paper: #FCF7EE;
-    --vl-paper-deep: #EFE3D0;
-    --vl-ink: #211614;
-    --vl-ink-soft: #5F4E45;
+    --vl-ivory: #F4EBDD;
+    --vl-paper: #FBF6EC;
+    --vl-paper-deep: #EEE2CE;
+    --vl-ink: #1F1412;
+    --vl-ink-soft: #5E4C42;
     --vl-crimson: #6B1D1F;
-    --vl-crimson-deep: #431012;
-    --vl-crimson-soft: #F3E2DD;
-    --vl-gold: #B0823A;
-    --vl-border: #DECBB2;
+    --vl-crimson-deep: #3E0F10;
+    --vl-crimson-soft: #F3E1DC;
+    --vl-border: #DCC9AF;
+    --vl-lacquer: linear-gradient(145deg, #4B1918 0%, #2B0D0C 100%);
 }
 
-/* Warm rice-paper page backdrop with subtle lacquer mist edges */
 html:not(.dark) body {
     background-color: var(--vl-ivory) !important;
     background-image:
-        radial-gradient(ellipse 68% 42% at 92% 0%, rgba(122, 30, 32, 0.08) 0%, rgba(122, 30, 32, 0) 70%),
-        radial-gradient(ellipse 60% 38% at 6% 100%, rgba(107, 29, 31, 0.07) 0%, rgba(107, 29, 31, 0) 72%),
-        linear-gradient(180deg, #F8F2E7 0%, #F3E9D9 100%) !important;
+        radial-gradient(ellipse 64% 40% at 94% 0%, rgba(122, 28, 30, 0.11) 0%, rgba(122, 28, 30, 0) 70%),
+        radial-gradient(ellipse 62% 38% at 4% 100%, rgba(107, 29, 31, 0.09) 0%, rgba(107, 29, 31, 0) 72%),
+        linear-gradient(180deg, #F7F0E3 0%, #F1E5D3 100%) !important;
 }
 
-/* Clean Top Header matching lacquer-parchment palette */
+/* Keep #view-hom-nay unisolated so multiply artwork blends smoothly into body parchment */
+html:not(.dark) #view-hom-nay {
+    z-index: auto !important;
+    isolation: auto !important;
+    padding-bottom: 112px !important;
+}
+html:not(.dark) #view-hom-nay.space-y-5 > :not([hidden]) ~ :not([hidden]) {
+    margin-top: 12px !important;
+}
+
+/* Header */
 html:not(.dark) #sanhTopHeaderBar {
     background: rgba(252, 247, 238, 0.88) !important;
     border-color: rgba(176, 130, 58, 0.28) !important;
-    box-shadow: 0 10px 28px rgba(67, 16, 18, 0.08) !important;
+    box-shadow: 0 8px 24px rgba(67, 16, 18, 0.08) !important;
 }
-
-html:not(.dark) #sanhTopHeaderBar a[href="#hom-nay"] {
-    border-color: rgba(107, 29, 31, 0.20) !important;
-    background: #FFFDF9 !important;
-}
-
-html:not(.dark) #sanhGreetingPrefix,
-html:not(.dark) #sanhMemberGreetingName {
-    color: var(--vl-ink) !important;
-}
-
-html:not(.dark) #sanhHeaderSubText {
-    color: var(--vl-ink-soft) !important;
-}
-
-/* Login / primary button in header -> deep lacquer crimson */
-html:not(.dark) #sanhTopHeaderBar button.bg-blue-600,
 html:not(.dark) #sanhTopHeaderBar button[onclick*="openAuthModal"] {
-    background: linear-gradient(135deg, #6E1C1E 0%, #431012 100%) !important;
-    border-color: rgba(255, 238, 224, 0.25) !important;
+    background: linear-gradient(135deg, #6E1C1E 0%, #3E0F10 100%) !important;
     color: #FFF8EE !important;
-    box-shadow: 0 6px 16px rgba(67, 16, 18, 0.24) !important;
+    border-color: transparent !important;
+    box-shadow: 0 6px 16px rgba(67, 16, 18, 0.26) !important;
 }
 
-/* 1. HERO / CHỮ MỖI NGÀY — Khuê Văn Các (multiply-blended!) IN FRONT OF Crimson Sun Disc */
-html:not(.dark) #dailyProverbCard.viet-proverb-card {
+/* === 1. PANORAMIC HERO === */
+.vl-hero {
     position: relative;
-    min-height: 224px;
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    padding: 26px 34px !important;
-    border-radius: 26px !important;
-    border: 1px solid var(--vl-border) !important;
-    background: linear-gradient(125deg, #FCF6EA 0%, #F5EBDA 100%) !important;
-    box-shadow: 0 18px 44px rgba(67, 16, 18, 0.10), inset 0 1px 0 rgba(255, 255, 255, 0.78) !important;
-    overflow: hidden;
+    display: grid;
+    grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr);
+    align-items: center;
+    gap: 16px;
+    padding: 8px 8px 2px;
+    min-height: 204px;
+    background: transparent;
 }
 
-/* Crimson lacquer sun disc sits centered RIGHT BEHIND Khuê Văn Các */
-html:not(.dark) #dailyProverbCard.viet-proverb-card::before {
-    content: "";
-    position: absolute;
-    right: 68px;
-    top: 50%;
-    width: 174px;
-    height: 174px;
-    margin-top: -92px;
-    border-radius: 50%;
-    background: radial-gradient(circle at 42% 38%, #A52A2E 0%, #7B1E21 58%, #5B1417 100%);
-    opacity: 0.90;
-    z-index: 0;
-    pointer-events: none;
-}
-
-/* Ink-wash Khuê Văn Các floats crisply IN FRONT OF the sun disc (seamless soft left fade!) */
-html:not(.dark) #dailyProverbCard.viet-proverb-card::after {
-    content: "";
-    position: absolute;
-    right: 16px;
-    bottom: -14px;
-    width: 390px;
-    height: 252px;
-    background: url('/assets/vn-art/khue-van-cac-suong.jpg') right bottom / contain no-repeat;
-    mix-blend-mode: multiply;
-    filter: brightness(1.06) contrast(1.06);
-    -webkit-mask-image: linear-gradient(to right, transparent 0%, black 42%, black 100%);
-    mask-image: linear-gradient(to right, transparent 0%, black 42%, black 100%);
-    opacity: 0.98;
-    z-index: 1;
-    pointer-events: none;
-}
-
-html:not(.dark) #dailyProverbCard > :not(.viet-margin-tag) {
+.vl-hero-copy {
     position: relative;
-    z-index: 2;
-}
-
-html:not(.dark) #dailyProverbCard .viet-margin-tag {
-    position: absolute !important;
-    right: 11px;
-    top: 50%;
-    transform: translateY(-50%);
     z-index: 3;
-    color: rgba(107, 29, 31, 0.42) !important;
+    min-width: 0;
+}
+
+.vl-hero-eyebrow {
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--vl-ink-soft);
+    margin: 0 0 4px;
+    letter-spacing: 0.02em;
+}
+
+.vl-hero-heading {
+    margin: 0;
+    line-height: 0.96;
+    color: var(--vl-ink);
     font-family: 'Lora', Georgia, serif;
 }
 
-/* Keep controls tucked on the left side on desktop so the pavilion art stays 100% clean */
-@media (min-width: 768px) {
-    html:not(.dark) #dailyProverbCard > .flex.flex-wrap {
-        max-width: 58%;
-    }
-    html:not(.dark) #dailyProverbCard .text-center.space-y-2,
-    html:not(.dark) #dailyProverbCard .mt-2\.5.flex.items-center,
-    html:not(.dark) #dailyProverbMeaningWrap {
-        text-align: left !important;
-        justify-content: flex-start !important;
-        max-width: 58%;
-    }
-    html:not(.dark) #dailyProverbMeaningWrap p {
-        margin-left: 0 !important;
-    }
+.vl-hero-italic {
+    display: block;
+    font-style: italic;
+    font-weight: 600;
+    font-size: clamp(26px, 3.2vw, 38px);
+    letter-spacing: -0.015em;
 }
 
-html:not(.dark) #dailyProverbCard .viet-proverb-label {
-    color: var(--vl-crimson) !important;
-    font-weight: 800 !important;
-    letter-spacing: 0.04em;
-    text-transform: uppercase;
-    font-size: 11px !important;
+.vl-hero-bold {
+    display: block;
+    font-weight: 700;
+    font-size: clamp(44px, 5.2vw, 62px);
+    color: var(--vl-crimson);
+    letter-spacing: 0.01em;
+    line-height: 0.94;
+    padding-left: 30px;
 }
 
-html:not(.dark) #dailyProverbType {
-    background: rgba(107, 29, 31, 0.10) !important;
-    color: var(--vl-crimson) !important;
-    border: 1px solid rgba(107, 29, 31, 0.18) !important;
+.vl-hero-sub {
+    margin: 9px 0 0;
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--vl-ink-soft);
 }
 
-html:not(.dark) #dailyProverbCard .viet-proverb-icon-btn {
-    background: rgba(252, 247, 238, 0.90) !important;
-    border: 1px solid var(--vl-border) !important;
-    color: var(--vl-crimson) !important;
+.vl-hero-actions {
+    margin-top: 13px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 10px;
 }
 
-html:not(.dark) #dailyProverbCard .viet-proverb-icon-btn:hover {
-    background: var(--vl-crimson) !important;
+.vl-btn-primary,
+html:not(.dark) #heroPrimaryCtaBtn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 9px 20px !important;
+    border-radius: 999px !important;
+    background: linear-gradient(135deg, #6E1C1E 0%, #3E0F10 100%) !important;
     color: #FFF8EE !important;
-    border-color: var(--vl-crimson) !important;
+    font-size: 12.5px !important;
+    font-weight: 700 !important;
+    border: 1px solid rgba(255, 232, 200, 0.22) !important;
+    box-shadow: 0 10px 22px rgba(62, 15, 16, 0.28) !important;
+    cursor: pointer;
+    white-space: nowrap;
+    transition: transform 0.18s ease, box-shadow 0.18s ease;
+}
+.vl-btn-primary:hover,
+html:not(.dark) #heroPrimaryCtaBtn:hover {
+    background: linear-gradient(135deg, #7E2225 0%, #4A1214 100%) !important;
+    transform: translateY(-1px);
+    box-shadow: 0 14px 26px rgba(62, 15, 16, 0.34) !important;
 }
 
-/* Align text beautifully to the left air on desktop so Khuê Văn Các breathes cleanly on right */
-@media (min-width: 768px) {
-    html:not(.dark) #dailyProverbCard .text-center.space-y-2,
-    html:not(.dark) #dailyProverbCard .mt-2\.5.flex.items-center,
-    html:not(.dark) #dailyProverbMeaningWrap {
-        text-align: left !important;
-        justify-content: flex-start !important;
-        max-width: 60%;
-    }
-    html:not(.dark) #dailyProverbMeaningWrap p {
-        margin-left: 0 !important;
-    }
+.vl-btn-ghost {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 8px 17px;
+    border-radius: 999px;
+    background: rgba(252, 247, 238, 0.78);
+    border: 1px solid var(--vl-border);
+    color: var(--vl-ink);
+    font-size: 12.5px;
+    font-weight: 700;
+    cursor: pointer;
+    white-space: nowrap;
+    transition: background 0.18s ease, border-color 0.18s ease;
+}
+.vl-btn-ghost:hover { background: #FFFDF9; border-color: var(--vl-crimson); color: var(--vl-crimson); }
+
+.vl-hero-art {
+    position: relative;
+    height: 214px;
+    pointer-events: none;
+    background: transparent;
 }
 
-html:not(.dark) #dailyProverbVi {
+.vl-hero-sun {
+    position: absolute;
+    right: 122px;
+    top: 8px;
+    width: 174px;
+    height: 174px;
+    border-radius: 50%;
+    background: radial-gradient(circle at 42% 38%, #B23034 0%, #861F23 62%, #5A1215 100%);
+    z-index: 0;
+}
+
+/* Real <img> with multiply blend & NO filter so Chromium blends straight onto parchment + sun */
+.vl-hero-pavilion {
+    position: absolute;
+    right: 88px;
+    bottom: -16px;
+    width: 490px;
+    max-width: 100%;
+    height: 256px;
+    object-fit: contain;
+    object-position: right bottom;
+    mix-blend-mode: multiply;
+    z-index: 1;
+    -webkit-mask-image: radial-gradient(ellipse 38% 76% at 73% 58%, #000 54%, transparent 94%);
+    mask-image: radial-gradient(ellipse 38% 76% at 73% 58%, #000 54%, transparent 94%);
+}
+
+.vl-hero-scroll {
+    position: absolute;
+    right: 2px;
+    top: 18px;
+    z-index: 2;
+    padding: 13px 14px;
+    border-radius: 4px;
+    background: linear-gradient(180deg, #FCF4E3 0%, #EFE0C4 52%, #E8D5B2 100%);
+    border-left: 1px solid rgba(123, 87, 49, 0.22);
+    border-right: 1px solid rgba(123, 87, 49, 0.22);
+    border-top: 4px solid #6E4728;
+    border-bottom: 4px solid #6E4728;
+    box-shadow: 0 12px 24px rgba(62, 15, 16, 0.16), inset 0 1px 0 rgba(255, 255, 255, 0.65);
+    font-family: 'Lora', Georgia, serif;
+    font-style: italic;
+    font-size: 11px;
+    line-height: 1.45;
+    text-align: center;
+    color: #3B231B;
+    transform: rotate(3.5deg);
+}
+.vl-hero-scroll::before {
+    content: "";
+    position: absolute;
+    top: -12px;
+    left: 50%;
+    width: 34px;
+    height: 10px;
+    transform: translateX(-50%);
+    border-top: 1px solid rgba(110, 71, 40, 0.5);
+    border-left: 1px solid rgba(110, 71, 40, 0.5);
+    border-right: 1px solid rgba(110, 71, 40, 0.5);
+    border-radius: 999px 999px 0 0;
+}
+
+/* === 2. 3-COLUMN BENTO DASHBOARD === */
+.vl-bento {
+    position: relative;
+    z-index: 4;
+    display: grid;
+    grid-template-columns: minmax(0, 1.5fr) minmax(0, 1.05fr) minmax(0, 0.95fr);
+    gap: 14px;
+    align-items: stretch;
+}
+
+.vl-card {
+    display: flex;
+    flex-direction: column;
+    border-radius: 22px;
+    padding: 15px 18px;
+    border: 1px solid var(--vl-border);
+    background: linear-gradient(180deg, #FCF7EE 0%, #F6EDE0 100%);
+    box-shadow: 0 14px 32px rgba(62, 15, 16, 0.09), inset 0 1px 0 rgba(255, 255, 255, 0.78);
+    min-width: 0;
+}
+
+/* DARK LACQUER CONTRAST CARD (centerpiece matching mockup!) */
+html:not(.dark) #dailyProverbCard.vl-card--lacquer {
+    background: var(--vl-lacquer) !important;
+    border: 1px solid rgba(226, 186, 128, 0.30) !important;
+    box-shadow: 0 18px 38px rgba(43, 13, 12, 0.30), inset 0 1px 0 rgba(255, 232, 200, 0.16) !important;
+    color: #FFF8EE !important;
+    padding: 15px 18px !important;
+    min-height: 0 !important;
+}
+
+html:not(.dark) #dailyProverbCard.vl-card--lacquer .viet-proverb-label {
+    color: #FDE68A !important;
+    font-size: 12px !important;
+    font-weight: 800 !important;
+}
+
+html:not(.dark) #dailyProverbCard.vl-card--lacquer #dailyProverbType {
+    background: rgba(255, 236, 204, 0.14) !important;
+    color: #FDE68A !important;
+    border: 1px solid rgba(253, 230, 138, 0.24) !important;
+}
+
+html:not(.dark) #dailyProverbCard.vl-card--lacquer .viet-proverb-icon-btn {
+    background: rgba(255, 244, 228, 0.12) !important;
+    border: 1px solid rgba(255, 232, 200, 0.22) !important;
+    color: #FFF5E4 !important;
+    width: 28px;
+    height: 28px;
+    border-radius: 50%;
+    display: inline-grid;
+    place-items: center;
+    cursor: pointer;
+}
+html:not(.dark) #dailyProverbCard.vl-card--lacquer .viet-proverb-icon-btn:hover {
+    background: rgba(253, 230, 138, 0.25) !important;
+}
+
+html:not(.dark) #dailyProverbCard.vl-card--lacquer #dailyProverbVi {
     font-family: 'Lora', Georgia, serif !important;
-    font-size: clamp(22px, 2.7vw, 31px) !important;
+    font-size: 18px !important;
     font-weight: 600 !important;
-    line-height: 1.32 !important;
-    color: var(--vl-ink) !important;
-    text-shadow: 0 2px 10px rgba(250, 243, 230, 0.9);
+    line-height: 1.35 !important;
+    color: #FFF9EE !important;
+    text-align: left !important;
+    margin-top: 6px;
 }
 
-html:not(.dark) #dailyProverbEn {
-    font-size: 13.5px !important;
-    color: var(--vl-ink-soft) !important;
-    font-weight: 500 !important;
+html:not(.dark) #dailyProverbCard.vl-card--lacquer #dailyProverbEn {
+    font-size: 12px !important;
+    color: rgba(255, 236, 210, 0.80) !important;
+    text-align: left !important;
 }
 
-html:not(.dark) #dailyProverbEn .rounded-full {
-    background: rgba(107, 29, 31, 0.09) !important;
-    color: var(--vl-crimson) !important;
-    border: 1px solid rgba(107, 29, 31, 0.16);
+html:not(.dark) #dailyProverbCard.vl-card--lacquer #dailyProverbEn .rounded-full {
+    background: rgba(253, 230, 138, 0.15) !important;
+    color: #FDE68A !important;
+    border: 1px solid rgba(253, 230, 138, 0.28) !important;
+    margin-top: 6px;
 }
 
-/* 2. KHOA BẢNG / LỘ TRÌNH CARD — Matching crisp warm parchment + crimson lacquer bar & CTA */
-html:not(.dark) #heroActionCardContainer.viet-hero-card {
-    background: linear-gradient(180deg, #FCF7EE 0%, #F7EFE1 100%) !important;
-    border: 1px solid var(--vl-border) !important;
-    border-radius: 26px !important;
-    box-shadow: 0 18px 42px rgba(67, 16, 18, 0.10), inset 0 1px 0 rgba(255, 255, 255, 0.8) !important;
+.vl-card-head {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    margin-bottom: 10px;
 }
 
-html:not(.dark) #heroLessonBadge {
+.vl-card-title {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    font-size: 13px;
+    font-weight: 800;
+    color: var(--vl-ink);
+}
+
+.vl-target-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    padding: 4px 10px;
+    border-radius: 999px;
+    background: rgba(255, 252, 245, 0.85);
+    border: 1px solid var(--vl-border);
+    font-size: 11px;
+    font-weight: 600;
+    color: var(--vl-ink-soft);
+    cursor: pointer;
+}
+.vl-target-pill:hover { border-color: var(--vl-crimson); color: var(--vl-crimson); }
+
+/* Roadmap Circular Progress Ring */
+.vl-roadmap-body {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    margin: auto 0;
+}
+
+.vl-ring-wrap {
+    width: 92px;
+    height: 92px;
+    border-radius: 50%;
+    flex-shrink: 0;
+    display: grid;
+    place-items: center;
+    background: conic-gradient(#6B1D1F var(--vl-pct, 0%), #E7DAC4 0);
+    box-shadow: inset 0 2px 6px rgba(62, 15, 16, 0.10);
+}
+
+.vl-ring-inner {
+    width: 72px;
+    height: 72px;
+    border-radius: 50%;
+    background: #FCF7EE;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    line-height: 1.1;
+}
+
+.vl-ring-pct {
+    font-size: 19px;
+    font-weight: 800;
+    color: var(--vl-ink);
+    font-variant-numeric: tabular-nums;
+}
+
+.vl-ring-sub {
+    font-size: 9.5px;
+    font-weight: 600;
+    color: var(--vl-ink-soft);
+}
+
+#heroLessonBadge {
     background: var(--vl-crimson-soft) !important;
     color: var(--vl-crimson) !important;
     border: 1px solid rgba(107, 29, 31, 0.18);
 }
 
-html:not(.dark) #heroLessonTitle {
-    font-family: 'Lora', 'Be Vietnam Pro', Georgia, serif !important;
-    color: var(--vl-ink) !important;
-}
-
-html:not(.dark) #heroRoadmapProgressVal,
-html:not(.dark) #heroRoadmapTrackLabel {
-    color: var(--vl-ink-soft) !important;
-}
-
-html:not(.dark) #heroRoadmapProgressBar {
-    background: linear-gradient(90deg, #8F2B2E 0%, #521416 100%) !important;
-}
-
-html:not(.dark) #heroPrimaryCtaBtn {
-    background: linear-gradient(135deg, #6E1C1E 0%, #431012 100%) !important;
-    color: #FFF8EE !important;
-    border: 1px solid rgba(255, 238, 224, 0.25) !important;
-    border-radius: 999px !important;
-    padding: 10px 22px !important;
-    box-shadow: 0 10px 22px rgba(67, 16, 18, 0.28) !important;
-}
-
-html:not(.dark) #heroPrimaryCtaBtn:hover {
-    background: linear-gradient(135deg, #802326 0%, #4E1316 100%) !important;
-    transform: translateY(-1px);
-}
-
-html:not(.dark) #heroActionCardContainer .viet-margin-tag {
-    color: rgba(107, 29, 31, 0.34) !important;
+.vl-lesson-title {
     font-family: 'Lora', Georgia, serif;
+    font-size: 17px;
+    font-weight: 700;
+    color: var(--vl-ink);
+    line-height: 1.25;
+    margin: 5px 0 2px;
 }
 
-/* 3. BOTTOM FLOATING DOCK — Deep Lacquer Espresso-Crimson Bar (matching bottom of mockup!) */
+.vl-lesson-desc {
+    font-size: 11.5px;
+    color: var(--vl-ink-soft);
+    margin: 0;
+    line-height: 1.4;
+}
+
+.vl-roadmap-meta {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font-size: 11px;
+    color: var(--vl-ink-soft);
+    margin-top: 6px;
+}
+
+#heroRoadmapProgressBar {
+    background: linear-gradient(90deg, #8F2B2E 0%, #4E1416 100%) !important;
+}
+
+.vl-roadmap-foot {
+    margin-top: 10px;
+    padding-top: 10px;
+    border-top: 1px solid rgba(220, 201, 175, 0.6);
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+}
+
+.vl-link-btn {
+    font-size: 11.5px;
+    font-weight: 700;
+    color: var(--vl-ink-soft);
+    cursor: pointer;
+    background: none;
+    border: none;
+    padding: 0;
+}
+.vl-link-btn:hover { color: var(--vl-crimson); }
+
+/* COL 3: Centered Scholar Seal showcase (matches mockup rank emblem layout!) */
+.vl-seal-host {
+    padding: 2px 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.vl-seal-host .viet-seal-strip {
+    width: 100%;
+    border-top: none !important;
+    padding-top: 0 !important;
+    margin-top: 0 !important;
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: center !important;
+    text-align: center !important;
+    gap: 8px !important;
+}
+.vl-seal-host .viet-seal-stamp {
+    width: 68px !important;
+    height: 68px !important;
+    border-radius: 16px !important;
+    border: 2.5px solid #9E2626 !important;
+    outline: 2px solid rgba(158, 38, 38, 0.24) !important;
+    outline-offset: 2px;
+    background: radial-gradient(circle at 32% 28%, #FDF3E6 0%, #F2DFD5 100%) !important;
+    color: #8E1E20 !important;
+    font-family: 'Lora', Georgia, serif !important;
+    font-weight: 800 !important;
+    font-size: 12px !important;
+    line-height: 1.15 !important;
+    display: grid !important;
+    place-items: center !important;
+    letter-spacing: 0.04em;
+    box-shadow: 0 10px 22px rgba(107, 29, 31, 0.14);
+}
+.vl-seal-host .viet-seal-info {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 3px;
+}
+.vl-seal-host .viet-seal-title {
+    font-size: 13px;
+    color: var(--vl-ink);
+}
+.vl-seal-host .viet-seal-title strong {
+    color: var(--vl-crimson);
+    font-family: 'Lora', Georgia, serif;
+    font-size: 15px;
+}
+.vl-seal-host .viet-seal-tier {
+    display: inline-block;
+    margin-left: 4px;
+    padding: 1px 7px;
+    border-radius: 999px;
+    font-size: 10px;
+    font-weight: 700;
+    background: var(--vl-crimson-soft);
+    color: var(--vl-crimson);
+}
+.vl-seal-host .viet-seal-sub {
+    font-size: 11px;
+    color: var(--vl-ink-soft);
+}
+
+.vl-achieve-foot {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+    margin-top: 10px;
+    padding-top: 10px;
+    border-top: 1px solid rgba(220, 201, 175, 0.6);
+}
+
+.vl-mini-stat {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 3px;
+    padding: 8px 6px;
+    border-radius: 14px;
+    background: rgba(255, 252, 245, 0.72);
+    border: 1px solid var(--vl-border);
+    font-size: 11px;
+    font-weight: 700;
+    color: var(--vl-ink);
+    cursor: pointer;
+    transition: border-color 0.16s ease, transform 0.16s ease;
+}
+.vl-mini-stat:hover { border-color: var(--vl-crimson); transform: translateY(-1px); }
+
+/* === 3. EXPLORE SHORTCUT STRIP (7 real existing tabs) === */
+.vl-explore-wrap {
+    position: relative;
+    z-index: 4;
+    padding-top: 2px;
+}
+
+.vl-explore-head {
+    margin-bottom: 8px;
+}
+
+.vl-explore-title {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    font-size: 12.5px;
+    font-weight: 800;
+    color: var(--vl-ink);
+}
+
+.vl-explore-grid {
+    display: grid;
+    grid-template-columns: repeat(7, minmax(0, 1fr));
+    gap: 9px;
+}
+
+.vl-tile {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 3px;
+    padding: 10px 6px;
+    border-radius: 16px;
+    background: rgba(252, 247, 238, 0.90);
+    border: 1px solid var(--vl-border);
+    color: var(--vl-ink);
+    cursor: pointer;
+    box-shadow: 0 8px 18px rgba(62, 15, 16, 0.06);
+    transition: transform 0.16s ease, border-color 0.16s ease, background 0.16s ease;
+}
+.vl-tile i { font-size: 17px; color: var(--vl-crimson); margin-bottom: 2px; }
+.vl-tile strong { font-size: 11.5px; font-weight: 800; line-height: 1.2; }
+.vl-tile span { font-size: 10px; color: var(--vl-ink-soft); font-weight: 600; }
+.vl-tile:hover { transform: translateY(-2px); border-color: var(--vl-crimson); background: #FFFDF9; }
+
+/* === 4. BOTTOM LACQUER FLOATING DOCK === */
 html:not(.dark) #macosFloatingDock {
-    background: linear-gradient(135deg, rgba(78, 27, 26, 0.96) 0%, rgba(45, 14, 13, 0.97) 100%) !important;
+    background: linear-gradient(135deg, rgba(78, 27, 26, 0.96) 0%, rgba(43, 13, 12, 0.98) 100%) !important;
     border: 1px solid rgba(226, 186, 128, 0.28) !important;
-    box-shadow: 0 18px 42px rgba(45, 14, 13, 0.34), inset 0 1px 0 rgba(255, 238, 214, 0.14) !important;
+    box-shadow: 0 18px 42px rgba(43, 13, 12, 0.36), inset 0 1px 0 rgba(255, 238, 214, 0.14) !important;
 }
-
 html:not(.dark) .mac-dock-icon {
     background: rgba(255, 244, 228, 0.10) !important;
     color: #F6E8D4 !important;
     border: 1px solid rgba(255, 232, 202, 0.14) !important;
 }
-
 html:not(.dark) .mac-dock-item:hover .mac-dock-icon {
     background: rgba(255, 244, 228, 0.22) !important;
     color: #FFFFFF !important;
 }
-
 html:not(.dark) .mac-dock-item.is-active .mac-dock-icon {
     background: linear-gradient(135deg, #FCF3E4 0%, #EED9BC 100%) !important;
     color: #4A1214 !important;
     box-shadow: 0 6px 16px rgba(0, 0, 0, 0.28) !important;
 }
-
-html:not(.dark) .mac-dock-item.is-active .mac-dock-dot {
-    background: #F4C46A !important;
-}
-
-html:not(.dark) .mac-dock-divider {
-    background: rgba(255, 228, 196, 0.22) !important;
-}
-
+html:not(.dark) .mac-dock-item.is-active .mac-dock-dot { background: #F4C46A !important; }
+html:not(.dark) .mac-dock-divider { background: rgba(255, 228, 196, 0.22) !important; }
 html:not(.dark) .mac-dock-tooltip {
     background: #2D0E0D !important;
     color: #FFF5E6 !important;
     border: 1px solid rgba(226, 186, 128, 0.32) !important;
 }
 
-/* Mobile balance: soften hero art so text always reads crisply */
+/* Dark mode clean safety */
+html.dark .vl-hero-heading,
+html.dark .vl-card-title,
+html.dark .vl-lesson-title,
+html.dark .vl-ring-pct,
+html.dark .vl-explore-title,
+html.dark .vl-tile { color: #f1f5f9; }
+html.dark .vl-card,
+html.dark .vl-tile { background: #1e293b; border-color: #334155; }
+html.dark .vl-ring-inner { background: #1e293b; }
+
+/* Responsive */
+@media (max-width: 1024px) {
+    .vl-bento { grid-template-columns: 1fr 1fr; }
+    .vl-card--roadmap { grid-column: span 2; }
+    .vl-explore-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+}
+
 @media (max-width: 767px) {
-    html:not(.dark) #dailyProverbCard.viet-proverb-card {
-        padding: 20px 18px !important;
-        min-height: 176px;
-    }
-    html:not(.dark) #dailyProverbCard.viet-proverb-card::before {
-        width: 140px;
-        height: 140px;
-        margin-top: -70px;
-        right: -24px;
-        opacity: 0.24;
-    }
-    html:not(.dark) #dailyProverbCard.viet-proverb-card::after {
-        width: 260px;
-        height: 160px;
-        right: -36px;
-        bottom: -10px;
-        opacity: 0.22;
-    }
+    .vl-hero { grid-template-columns: 1fr; min-height: 0; padding: 10px 2px 4px; }
+    .vl-hero-art { display: none; }
+    .vl-hero-bold { padding-left: 16px; }
+    .vl-bento { grid-template-columns: 1fr; }
+    .vl-card--roadmap { grid-column: span 1; }
+    .vl-roadmap-body { flex-direction: column; align-items: flex-start; }
+    .vl-explore-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }

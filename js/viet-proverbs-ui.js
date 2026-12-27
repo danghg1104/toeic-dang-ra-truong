@@ -93,11 +93,27 @@
     }
 
     function syncTrackDependentHero() {
+        const onHsk = isHskTrack();
         const hskBtn = document.getElementById('btnOpenHskStudioHero');
         if (hskBtn) {
-            const onHsk = isHskTrack();
             hskBtn.classList.toggle('hidden', !onHsk);
             hskBtn.classList.toggle('inline-flex', onHsk);
+        }
+        const heroWord = document.getElementById('vlHeroMainWord');
+        if (heroWord) {
+            const tr = (document.body && document.body.dataset && document.body.dataset.activeTrack) || 'toeic';
+            heroWord.textContent = tr === 'hsk' ? 'HSK 0–9' : (tr === 'cefr' ? 'CEFR' : (tr === 'thpt' ? 'THPT' : 'TOEIC'));
+        }
+        const bar = document.getElementById('heroRoadmapProgressBar');
+        const ring = document.getElementById('vlProgressRing');
+        const pctEl = document.getElementById('vlRingPctText');
+        if (bar && ring && pctEl) {
+            const pct = Math.max(0, Math.min(100, Math.round(parseFloat(bar.style.width) || 0)));
+            ring.style.setProperty('--vl-pct', pct + '%');
+            pctEl.textContent = pct + '%';
+        }
+        if (window.PersonalizedRoadmapEngine && typeof window.PersonalizedRoadmapEngine.renderHomeSeal === 'function') {
+            window.PersonalizedRoadmapEngine.renderHomeSeal();
         }
     }
 
@@ -446,6 +462,10 @@
             }
         });
         obs.observe(document.body, { attributes: true, attributeFilter: ['data-active-track'] });
+        const bar = document.getElementById('heroRoadmapProgressBar');
+        if (bar) {
+            new MutationObserver(syncTrackDependentHero).observe(bar, { attributes: true, attributeFilter: ['style'] });
+        }
     }
 
     if (document.readyState === 'loading') {
