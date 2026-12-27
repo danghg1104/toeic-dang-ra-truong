@@ -108,11 +108,11 @@
     <meta name="twitter:description" content="Học từ vựng, luyện nghe đọc và chinh phục lộ trình TOEIC ETS 2026.">
     <meta name="twitter:image" content="/icon-512.png">
 
-    <link rel="manifest" href="/manifest.json?v=vn_toeic_v2">
-    <link rel="icon" type="image/x-icon" href="/favicon.ico?v=vn_toeic_v2">
-    <link rel="icon" type="image/png" sizes="192x192" href="/icon-192.png?v=vn_toeic_v2">
-    <link rel="icon" type="image/png" sizes="512x512" href="/icon-512.png?v=vn_toeic_v2">
-    <link rel="apple-touch-icon" sizes="180x180" href="/icon-192.png?v=vn_toeic_v2">
+    <link rel="manifest" href="/manifest.json?v=vn_toeic_v3">
+    <link rel="icon" type="image/x-icon" href="/favicon.ico?v=vn_toeic_v3">
+    <link rel="icon" type="image/png" sizes="192x192" href="/icon-192.png?v=vn_toeic_v3">
+    <link rel="icon" type="image/png" sizes="512x512" href="/icon-512.png?v=vn_toeic_v3">
+    <link rel="apple-touch-icon" sizes="180x180" href="/icon-192.png?v=vn_toeic_v3">
     <title>TOEIC Việt Nam — Luyện thi TOEIC ETS 2026 online miễn phí</title>
     <!-- Critical Font & LCP Image Preloads -->
     <link rel="preload" as="font" type="font/woff2" crossorigin href="/assets/fonts/be-vietnam-pro-400-vietnamese-ebe222.woff2">
@@ -121,14 +121,14 @@
     <!-- Consolidated High-Performance CSS Bundle -->
     <link rel="stylesheet" href="/css/app.bundle.min.css?v=20261202_g32">
     <link rel="stylesheet" href="/css/index-inline-theme.min.css?v=20261202_g30">
-    <link rel="stylesheet" href="/css/vn-portfolio-3d.css?v=20261203_g33">
+    <link rel="stylesheet" href="/css/vn-portfolio-3d.css?v=20261227_story_v11">
     <link rel="stylesheet" href="/css/fonts-icons.local.css?v=20261202_g26" media="print" onload="this.media='all'">
     <noscript>
         <link rel="stylesheet" href="/css/fonts-icons.local.css?v=20261202_g26">
     </noscript>
     <!-- Google Identity Services is lazy-injected on auth interaction via initGoogleIdentityServices() -->
     <!-- Consolidated JS Bundles (core-ui & app-shell deferred at boot; grammar/vocab-dict/listening-roadmap lazy-loaded on demand) -->
-    <script src="/js/dist/core-ui.bundle.js?v=4a6d9ece4a" defer></script>
+    <script src="/js/dist/core-ui.bundle.js?v=912a3f3c68" defer></script>
     <script>
         (function() {
             const wireEditorialThemeMeta = function() {
@@ -1167,7 +1167,7 @@
                             </div>
 
                             <div class="flex flex-wrap items-center justify-end gap-2.5 shrink-0">
-                                <button type="button" id="btnOpenHskStudioHero" onclick="window.openHskStudio && window.openHskStudio({ tab: 'strokes' })" class="whitespace-nowrap px-3 py-1.5 rounded-full bg-rose-50 hover:bg-rose-100 dark:bg-amber-950/60 dark:hover:bg-amber-900/60 border border-rose-200 dark:border-amber-700/60 text-rose-700 dark:text-amber-300 font-extrabold text-xs inline-flex items-center gap-1.5 transition cursor-pointer">
+                                <button type="button" id="btnOpenHskStudioHero" onclick="window.openHskStudio && window.openHskStudio({ tab: 'strokes' })" class="hidden whitespace-nowrap px-3 py-1.5 rounded-full bg-rose-50 hover:bg-rose-100 dark:bg-amber-950/60 dark:hover:bg-amber-900/60 border border-rose-200 dark:border-amber-700/60 text-rose-700 dark:text-amber-300 font-extrabold text-xs items-center gap-1.5 transition cursor-pointer">
                                     <span aria-hidden="true">✍️</span>
                                     <span>HSK 0 · Viết Hán</span>
                                 </button>
@@ -1385,9 +1385,9 @@
                             </div>
                         </div>
                         <div class="vsf-ladder">
-                            <span class="vsf-tier-pill is-done">Thi Hương · Khởi đầu</span>
+                            <span class="vsf-tier-pill is-done">Thi Hương · Vòng loại</span>
                             <span class="vsf-tier-pill is-now">● Thi Hội · Tranh tài</span>
-                            <span class="vsf-tier-pill">Thi Đình · Bảng Vàng</span>
+                            <span class="vsf-tier-pill">Thi Đình · Xếp hạng cao</span>
                         </div>
                     </div>
                 </div>
@@ -1603,7 +1603,7 @@
             <!-- Scrollable Middle Content -->
             <div class="my-4 flex-1 overflow-y-auto pr-1 space-y-3.5" id="quizModalScrollArea">
                 <div class="flex items-center justify-between text-xs text-slate-400 font-semibold">
-                    <span id="quizProgressLabel">Câu hỏi 1 / 3</span>
+                    <span id="quizProgressLabel">Đang tải câu hỏi...</span>
                     <div class="flex items-center gap-2">
                         <button onclick="saveCurrentQuestionToNotebook()" class="text-xs font-bold text-purple-600 dark:text-purple-400 hover:underline flex items-center gap-1">
                             <i class="fa-regular fa-bookmark"></i> Lưu vào sổ tay
@@ -1631,7 +1631,7 @@
                     <div id="quizQuestionsPane" class="space-y-3.5">
                         <!-- Question Text -->
                         <p id="quizQuestionText" class="text-[14.5px] font-bold text-slate-800 dark:text-slate-100 leading-relaxed bg-slate-50 dark:bg-slate-800/70 p-4 rounded-2xl border border-slate-200/60 dark:border-slate-700">
-                            Question text
+                            Đang tải nội dung câu hỏi...
                         </p>
 
                         <!-- Options -->
@@ -1682,7 +1682,7 @@
                     </div>
                     <div>
                         <h4 class="text-sm font-extrabold text-slate-900 dark:text-white">Bảng danh sách câu hỏi</h4>
-                        <p id="paletteStatsLabel" class="text-[11px] text-slate-500">Đã làm 0 / 200 câu • 0 đã đánh dấu</p>
+                        <p id="paletteStatsLabel" class="text-[11px] text-slate-500">Chưa có dữ liệu câu hỏi</p>
                     </div>
                 </div>
                 <button onclick="toggleQuizQuestionPalette()" class="w-7 h-7 rounded-full bg-slate-100 dark:bg-slate-800 text-slate-500 hover:text-slate-800 flex items-center justify-center transition cursor-pointer">
@@ -1719,7 +1719,7 @@
             <div class="flex items-center justify-between mb-4">
                 <div>
                     <span class="px-2.5 py-0.5 rounded-full bg-fuchsia-100 text-fuchsia-700 text-xs font-bold">Flashcard TOEIC & VSTEP</span>
-                    <h3 id="flashcardDeckTitle" class="text-[17px] font-extrabold text-slate-900 dark:text-white mt-0.5">Bộ từ: Contracts</h3>
+                    <h3 id="flashcardDeckTitle" class="text-[17px] font-extrabold text-slate-900 dark:text-white mt-0.5">Đang tải bộ từ...</h3>
                 </div>
                 <div class="flex items-center gap-2">
                     <button onclick="bookmarkCurrentVocab()" class="px-3 py-1.5 rounded-xl bg-amber-50 hover:bg-amber-100 text-amber-700 text-xs font-bold flex items-center gap-1" title="Lưu vào Sổ tay từ vựng">
@@ -1883,7 +1883,7 @@
 
     <!-- 7B. Standalone 3D "Tự hào Việt Nam" Portfolio Showcase -->
     <section id="vnPortfolio3dRoot" class="hidden" aria-label="Trang giới thiệu 3D TOEIC Việt Nam"></section>
-    <script src="/js/vn-portfolio-3d.js?v=20261202_mlh_g21" defer></script>
+    <script src="/js/vn-portfolio-3d.js?v=20261227_story_v11" defer></script>
 
     <!-- 8. Multi-User Authentication Modal (Thiết kế chuẩn Ảnh 4 & Ảnh 3) -->
     <div id="authModal" onclick="if(event.target === this) closeAuthModal()" class="fixed inset-0 bg-slate-900/60 backdrop-blur-sm z-[100] hidden items-center justify-center p-4">
@@ -2004,8 +2004,8 @@
                         <input id="regNameInput" type="text" placeholder="VD: Nguyễn Minh Anh" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-200 dark:bg-slate-800 dark:border-slate-700 text-xs font-semibold">
                     </div>
                     <div>
-                        <label class="block text-xs font-bold text-slate-700 dark:text-slate-300 mb-1">Tên đăng nhập <span class="text-rose-500">*</span></label>
-                        <input id="regUsernameInput" type="text" placeholder="VD: minhanh_ntu" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-200 dark:bg-slate-800 dark:border-slate-700 text-xs font-semibold">
+                        <label class="block text-xs font-bold text-slate-700 dark:text-slate-300 mb-1">Tên đăng nhập <span class="text-slate-400 font-medium">(tùy chọn)</span></label>
+                        <input id="regUsernameInput" type="text" placeholder="Để trống nếu dùng email" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-200 dark:bg-slate-800 dark:border-slate-700 text-xs font-semibold">
                     </div>
                     <div class="sm:col-span-2">
                         <label class="block text-xs font-bold text-slate-700 dark:text-slate-300 mb-1">Địa chỉ Email <span class="text-rose-500">*</span></label>
@@ -2024,24 +2024,23 @@
                 <!-- Thông báo trạng thái khớp mật khẩu theo thời gian thực -->
                 <div id="regPasswordMatchNotice" class="text-xs font-bold text-slate-400 pl-1"></div>
 
-                <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5 pt-1">
-                    <div>
-                        <label class="block text-xs font-bold text-slate-700 dark:text-slate-300 mb-1">Mục tiêu kỳ thi & Điểm số</label>
-                        <div class="flex gap-2">
-                            <select id="regExamInput" class="px-3 py-2.5 rounded-xl border border-slate-200 dark:bg-slate-800 text-xs font-bold">
-                                <option value="TOEIC">TOEIC</option>
-                                <option value="VSTEP">VSTEP</option>
-                            </select>
-                            <input id="regTargetInput" type="number" value="650" min="300" max="990" step="5" class="w-full px-3 py-2.5 rounded-xl border border-slate-200 dark:bg-slate-800 text-xs font-bold">
-                        </div>
+                <details class="pt-1 text-xs">
+                    <summary class="cursor-pointer font-bold text-slate-500 dark:text-slate-400 hover:text-slate-800 dark:hover:text-slate-200 select-none">Tùy chọn mục tiêu thi (có thể chỉnh sau)</summary>
+                    <div class="pt-2.5 flex gap-2">
+                        <select id="regExamInput" class="px-3 py-2.5 rounded-xl border border-slate-200 dark:bg-slate-800 text-xs font-bold">
+                            <option value="TOEIC">TOEIC</option>
+                            <option value="VSTEP">VSTEP</option>
+                        </select>
+                        <input id="regTargetInput" type="number" value="650" min="300" max="990" step="5" class="w-full px-3 py-2.5 rounded-xl border border-slate-200 dark:bg-slate-800 text-xs font-bold">
                     </div>
-                    <div class="flex items-end">
-                        <button id="regSubmitBtn" onclick="handleRegisterSubmit()" class="w-full py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-extrabold shadow-md transition flex items-center justify-center gap-1.5">
-                            <i class="fa-solid fa-user-plus"></i>
-                            <span>Tạo tài khoản & Đăng ký</span>
-                        </button>
-                    </div>
+                </details>
+                <div class="pt-1">
+                    <button id="regSubmitBtn" onclick="handleRegisterSubmit()" class="w-full py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-extrabold shadow-md transition flex items-center justify-center gap-1.5">
+                        <i class="fa-solid fa-user-plus"></i>
+                        <span>Tạo tài khoản & Đăng ký</span>
+                    </button>
                 </div>
+                <p class="text-[11px] text-slate-400 dark:text-slate-500 leading-relaxed text-center">Tài liệu luyện tập biên soạn độc lập phục vụ tự học — không phải sản phẩm chính thức hoặc liên kết với ETS.</p>
 
                 <div class="pt-3 border-t border-slate-100 dark:border-slate-800 flex items-center justify-between">
                     <button type="button" onclick="switchAuthModalTab('login')" class="text-xs font-bold text-slate-500 hover:text-slate-800 dark:hover:text-white">
@@ -2191,7 +2190,7 @@
         </div>
     </div>
 
-    <script src="/js/dist/app-shell.bundle.js?v=71db19fb9d" defer></script>
+    <script src="/js/dist/app-shell.bundle.js?v=9071491d41" defer></script>
     <!-- Cloud Multi-User Realtime Sync (Firestore) -->
     <script type="module" src="/js/cloud-realtime-sync.js?v=studystudio_phase4_cloud"></script>
     <script>

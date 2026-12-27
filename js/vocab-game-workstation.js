@@ -1656,7 +1656,7 @@
                                         <!-- Study Studio Vocabulary Header Banner -->
                     <div class="rounded-3xl p-5 sm:p-6 bg-gradient-to-r from-slate-900 via-indigo-950 to-slate-900 text-white border border-indigo-500/30 shadow-xl flex flex-col sm:flex-row items-center gap-5 relative overflow-hidden">
                         <div class="w-20 sm:w-24 aspect-[219/286] shrink-0 rounded-2xl overflow-hidden border border-indigo-400/40 shadow-lg relative bg-slate-800 flex items-center justify-center">
-                            <img src="/assets/mascot/may_reading.png" alt="Sói Mây Từ Vựng" class="w-full h-full object-contain filter brightness-105 hover:scale-105 transition-transform duration-300">
+                            <img src="/assets/vn/logo-vietnam-sm.webp?v=vn4" alt="TOEIC Việt Nam Từ Vựng" class="w-full h-full object-contain bg-white/95 p-2 hover:scale-105 transition-transform duration-300">
                         </div>
                         <div class="space-y-1.5 text-center sm:text-left flex-1 min-w-0">
                             <div class="flex flex-wrap items-center justify-center sm:justify-start gap-2">
@@ -3590,16 +3590,15 @@ resilience - khả năng phục hồi`;
                                     <!-- Halo Ambient Glow -->
                                     <div class="absolute inset-0 rounded-full bg-gradient-to-t from-blue-500/20 via-cyan-400/10 to-transparent blur-md"></div>
                                     
-                                    <!-- Sói Mây Focus Mascot Avatar -->
-                                    <div class="relative w-24 h-24 rounded-2xl bg-slate-900/85 border-2 border-cyan-400/60 p-1.5 shadow-[0_0_25px_rgba(56,189,248,0.35)] flex items-center justify-center overflow-hidden">
-                                        <img src="/assets/mascot/may_reading.png" alt="Sói Mây Studio" class="w-full h-full object-contain filter drop-shadow">
-                                        <div class="absolute bottom-0 inset-x-0 h-4 bg-gradient-to-t from-slate-950 to-transparent"></div>
+                                    <!-- Study Studio Focus Badge -->
+                                    <div class="relative w-24 h-24 rounded-2xl bg-white/95 border-2 border-cyan-400/60 p-2 shadow-[0_0_25px_rgba(56,189,248,0.35)] flex items-center justify-center overflow-hidden">
+                                        <img src="/assets/vn/logo-vietnam-sm.webp?v=vn4" alt="Study Studio" class="w-full h-full object-contain filter drop-shadow">
                                     </div>
                                     
                                     <!-- Focus Indicator Quill Tip -->
                                     <div class="mt-1 flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-slate-900/90 border border-cyan-500/50 shadow-sm">
                                         <span class="w-1.5 h-1.5 rounded-full bg-cyan-400 animate-ping"></span>
-                                        <span class="text-[10px] font-extrabold text-cyan-300 uppercase tracking-wider font-mono">SÓI MÂY</span>
+                                        <span class="text-[10px] font-extrabold text-cyan-300 uppercase tracking-wider font-mono">STUDIO</span>
                                     </div>
                                 </div>
                             </div>

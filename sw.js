@@ -1,5 +1,5 @@
 ﻿// Service Worker cho ứng dụng TOEIC & THPT Việt Nam (Study Studio 2026) - Offline Audio & Dynamic Caching
-const CACHE_NAME = 'study-studio-cache-v147-hsk-studio-v1';
+const CACHE_NAME = 'study-studio-cache-v163-p0-audit-fixes';
 const AUDIO_CACHE_NAME = 'study-studio-audio-offline-v4';
 
 const ASSETS_TO_CACHE = [
@@ -10,8 +10,7 @@ const ASSETS_TO_CACHE = [
   '/favicon.ico',
   '/app.ico',
   '/assets/vn/logo-vietnam-sm.webp?v=vn4',
-  '/assets/mascot/may_avatar.png',
-  '/assets/mascot/may_reading.png',
+  '/assets/vn-story-10/c01_gate.webp',
   '/assets/theme/aqua_vinyl_turntable.png',
   '/assets/theme/genz_retro_camera_sticker.png',
   '/assets/theme/moodboard_starry_clouds.jpg',
@@ -21,15 +20,15 @@ const ASSETS_TO_CACHE = [
   '/assets/theme/vintage_ocean_waves_bg.jpg',
   '/css/app.bundle.css?v=20261201_phase4_v2',
   '/css/app.bundle.min.css?v=20261202_g32',
-  '/css/vn-portfolio-3d.css?v=20261203_g33',
+  '/css/vn-portfolio-3d.css?v=20261227_story_v11',
   '/css/fonts-icons.local.css?v=20261202_g26',
   '/css/index-inline-theme.min.css?v=20261202_g30',
-  '/js/vn-portfolio-3d.js?v=20261202_mlh_g21',
+  '/js/vn-portfolio-3d.js?v=20261227_story_v11',
   '/js/dist/grammar.bundle.js?v=f8b0b6335c',
   '/js/dist/vocab-dict.bundle.js?v=11289f3857',
   '/js/dist/listening-roadmap.bundle.js?v=61dae84f5b',
-  '/js/dist/core-ui.bundle.js?v=4a6d9ece4a',
-  '/js/dist/app-shell.bundle.js?v=71db19fb9d',
+  '/js/dist/core-ui.bundle.js?v=912a3f3c68',
+  '/js/dist/app-shell.bundle.js?v=9071491d41',
   '/js/local-writing-speaking-grader.js?v=20261205_toeic_sw_c2',
   '/js/speaking-writing-workstation.js?v=20261205_cefr_sw_e3',
   '/js/reading-practice-independent.js?v=20261112_independent3',

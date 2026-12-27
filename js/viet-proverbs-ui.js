@@ -70,6 +70,37 @@
         { id: 'id-60', vi: 'Học đi đôi với hành', en: 'Knowledge without practice is useless.', collocation: 'apply what you learn', meaning_vi: 'Học kiến thức phải gắn liền với vận dụng thực tế mới thực sự làm chủ.' }
     ];
 
+    // Thành ngữ HSK (Chengyu) khi học viên đang ở Hệ Tiếng Trung HSK 0→9
+    const HSK_WISDOM = [
+        { id: 'zh-1', vi: '千里之行，始于足下', en: 'Qiānlǐ zhī xíng, shǐ yú zú xià.', collocation: 'Hành trình vạn dặm bắt đầu từ bước chân đầu tiên', meaning_vi: 'Mọi mục tiêu lớn (như HSK 6–9) đều khởi đầu từ một bước học nhỏ đều đặn mỗi ngày.' },
+        { id: 'zh-2', vi: '熟能生巧', en: 'Shú néng shēng qiǎo.', collocation: 'Luyện nhiều thành khéo', meaning_vi: 'Thực hành lặp lại thường xuyên sẽ giúp phản xạ nghe – nói trở nên tự nhiên.' },
+        { id: 'zh-3', vi: '温故而知新', en: 'Wēn gù ér zhī xīn.', collocation: 'Ôn cũ để hiểu mới', meaning_vi: 'Xem lại kiến thức cũ giúp bạn nắm chắc và mở rộng thêm hiểu biết mới.' },
+        { id: 'zh-4', vi: '水滴石穿', en: 'Shuǐ dī shí chuān.', collocation: 'Nước chảy đá mòn', meaning_vi: 'Kiên trì bền bỉ từng ngày chắc chắn sẽ chinh phục được mục tiêu khó.' },
+        { id: 'zh-5', vi: '学无止境', en: 'Xué wú zhǐ jìng.', collocation: 'Học không có điểm dừng', meaning_vi: 'Con đường trau dồi tri thức và ngoại ngữ luôn mở rộng phía trước.' },
+        { id: 'zh-6', vi: '一举两得', en: 'Yī jǔ liǎng dé.', collocation: 'Một công đôi việc', meaning_vi: 'Làm một việc đúng phương pháp nhưng gặt hái đồng thời hai lợi ích.' },
+        { id: 'zh-7', vi: '有志者事竟成', en: 'Yǒu zhì zhě shì jìng chéng.', collocation: 'Có chí thì nên', meaning_vi: 'Người có ý chí quyết tâm thật sự thì việc gì rồi cũng hoàn thành.' },
+        { id: 'zh-8', vi: '三人行必有我师', en: 'Sān rén xíng bì yǒu wǒ shī.', collocation: 'Ba người đi chung ắt có người là thầy', meaning_vi: 'Luôn khiêm tốn học hỏi từ những người xung quanh mình.' },
+        { id: 'zh-9', vi: '坚持就是胜利', en: 'Jiān chí jiù shì shèng lì.', collocation: 'Kiên trì chính là chiến thắng', meaning_vi: 'Không bỏ cuộc giữa chừng là bí quyết vượt qua mọi kỳ thi.' },
+        { id: 'zh-10', vi: '百闻不如一见', en: 'Bǎi wén bù rú yī jiàn.', collocation: 'Trăm nghe không bằng một thấy', meaning_vi: 'Tự mình trải nghiệm và luyện tập thực tế giá trị hơn nghe nói suông.' }
+    ];
+
+    function isHskTrack() {
+        return (document.body && document.body.dataset && document.body.dataset.activeTrack) === 'hsk';
+    }
+
+    function getActiveCuratedList() {
+        return isHskTrack() ? HSK_WISDOM : IDIOM_CURATED;
+    }
+
+    function syncTrackDependentHero() {
+        const hskBtn = document.getElementById('btnOpenHskStudioHero');
+        if (hskBtn) {
+            const onHsk = isHskTrack();
+            hskBtn.classList.toggle('hidden', !onHsk);
+            hskBtn.classList.toggle('inline-flex', onHsk);
+        }
+    }
+
     function getTodaySeed() {
         const d = new Intl.DateTimeFormat('en-CA', { timeZone: 'Asia/Ho_Chi_Minh' }).format(new Date());
         let hash = 0;
@@ -108,25 +139,30 @@
 
         if (viEl) viEl.innerHTML = formatMultilineHtml(item.vi);
         if (enEl) {
+            const tagLabel = isHskTrack() ? 'Nghĩa Việt:' : 'Collocation:';
             const collocHtml = item.collocation
-                ? `<div class="mt-2 inline-flex flex-wrap items-center justify-center gap-1.5 px-2.5 py-0.5 rounded-full bg-[#EFE6D2] dark:bg-slate-800 text-[#6E542B] dark:text-amber-300 text-[11px] font-bold"><span>Collocation:</span><span>${escapeHtml(item.collocation)}</span></div>`
+                ? `<div class="mt-2 inline-flex flex-wrap items-center justify-center gap-1.5 px-2.5 py-0.5 rounded-full bg-[#EFE6D2] dark:bg-slate-800 text-[#6E542B] dark:text-amber-300 text-[11px] font-bold"><span>${tagLabel}</span><span>${escapeHtml(item.collocation)}</span></div>`
                 : '';
             enEl.innerHTML = `<div>${formatMultilineHtml(item.en)}</div>${collocHtml}`;
         }
         if (typeEl) {
-            typeEl.textContent = item.collocation ? 'Idiom & Collocation' : (item.type === 'ca dao' ? 'Ca dao Việt Nam' : 'Tục ngữ Việt Nam');
+            typeEl.textContent = isHskTrack()
+                ? 'Thành ngữ HSK · Pinyin'
+                : (item.collocation ? 'Idiom & Collocation' : (item.type === 'ca dao' ? 'Ca dao Việt Nam' : 'Tục ngữ Việt Nam'));
         }
         if (meaningEl) meaningEl.textContent = item.meaning_vi || '';
         if (meaningWrap) meaningWrap.classList.add('hidden');
     }
 
     function initDailyProverb() {
-        const idx = getTodaySeed() % IDIOM_CURATED.length;
-        renderProverb(IDIOM_CURATED[idx]);
+        syncTrackDependentHero();
+        const list = getActiveCuratedList();
+        const idx = getTodaySeed() % list.length;
+        renderProverb(list[idx]);
     }
 
     window.nextDailyProverb = async function () {
-        const list = IDIOM_CURATED;
+        const list = getActiveCuratedList();
         if (!list.length) return;
         let idx = Math.floor(Math.random() * list.length);
         if (currentProverb && list.length > 1 && list[idx].id === currentProverb.id) {
@@ -141,12 +177,15 @@
     };
 
     window.speakDailyProverbEn = function () {
-        if (!currentProverb || !currentProverb.en || !('speechSynthesis' in window)) return;
+        if (!currentProverb || !('speechSynthesis' in window)) return;
         try {
             window.speechSynthesis.cancel();
-            const u = new SpeechSynthesisUtterance(currentProverb.en.replace(/\s*\/\s*/g, '. '));
-            u.lang = 'en-US';
-            u.rate = 0.94;
+            const onHsk = isHskTrack();
+            const text = onHsk ? (currentProverb.vi || '') : (currentProverb.en || '');
+            if (!text) return;
+            const u = new SpeechSynthesisUtterance(text.replace(/\s*\/\s*/g, '. '));
+            u.lang = onHsk ? 'zh-CN' : 'en-US';
+            u.rate = onHsk ? 0.88 : 0.94;
             window.speechSynthesis.speak(u);
         } catch (e) {}
     };
@@ -396,9 +435,23 @@
             .replace(/"/g, '&quot;');
     }
 
+    function watchTrackChanges() {
+        if (!document.body || typeof MutationObserver !== 'function') return;
+        let lastTrack = document.body.dataset.activeTrack || '';
+        const obs = new MutationObserver(() => {
+            const nextTrack = document.body.dataset.activeTrack || '';
+            if (nextTrack !== lastTrack) {
+                lastTrack = nextTrack;
+                initDailyProverb();
+            }
+        });
+        obs.observe(document.body, { attributes: true, attributeFilter: ['data-active-track'] });
+    }
+
     if (document.readyState === 'loading') {
-        document.addEventListener('DOMContentLoaded', initDailyProverb);
+        document.addEventListener('DOMContentLoaded', () => { initDailyProverb(); watchTrackChanges(); });
     } else {
         initDailyProverb();
+        watchTrackChanges();
     }
 })();

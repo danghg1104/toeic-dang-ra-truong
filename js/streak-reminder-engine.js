@@ -105,8 +105,8 @@
                 try {
                     const notif = new Notification(title, {
                         body: body,
-                        icon: 'assets/mascot/may_avatar.png',
-                        badge: 'icon-192.png',
+                        icon: 'assets/vn/logo-vietnam-sm.webp?v=vn4',
+                        badge: 'assets/vn/logo-vietnam-sm.webp?v=vn4',
                         vibrate: [100, 50, 100],
                         data: { url: window.location.origin }
                     });

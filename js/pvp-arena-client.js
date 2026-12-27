@@ -420,7 +420,7 @@
             const user = authenticatedUser || { name: 'Khách', isGuest: true };
             const username = user.name || (user.isGuest ? 'Khách' : 'Người chơi');
             const initial = (username.trim()[0] || 'K').toUpperCase();
-            const avatar = user.avatar || '/assets/mascot/may_avatar.png';
+            const avatar = user.avatar || '/assets/vn/logo-vietnam-sm.webp?v=vn4';
 
             const activeTabClass = 'bg-gradient-to-r from-amber-500 via-orange-500 to-red-600 text-slate-950 shadow-lg shadow-orange-500/25 font-black scale-[1.02]';
             const inactiveTabClass = 'text-slate-400 hover:text-white hover:bg-slate-800/60 font-bold';
@@ -495,9 +495,9 @@
                                         </div>
                                         <div class="relative my-1 sm:my-2 flex items-center justify-center">
                                             <div class="w-24 h-24 sm:w-28 sm:h-28 flex items-center justify-center">
-                                                ${window.RankAvatarFrames ? window.RankAvatarFrames.getSvg(user.rankTier || 'diamond', user.avatar || '/assets/mascot/may_avatar.png', { size: 104 }) : `
+                                                ${window.RankAvatarFrames ? window.RankAvatarFrames.getSvg(user.rankTier || 'diamond', user.avatar || '/assets/vn/logo-vietnam-sm.webp?v=vn4', { size: 104 }) : `
                                                     <div class="w-16 h-16 sm:w-20 sm:h-20 rounded-2xl overflow-hidden shadow-xl bg-gradient-to-tr from-purple-600 via-indigo-600 to-purple-800 flex items-center justify-center">
-                                                        <img src="${user.avatar || '/assets/mascot/may_avatar.png'}" class="w-full h-full object-cover">
+                                                        <img src="${user.avatar || '/assets/vn/logo-vietnam-sm.webp?v=vn4'}" class="w-full h-full object-contain bg-white p-1">
                                                     </div>
                                                 `}
                                             </div>
@@ -843,7 +843,7 @@
                     type: 'CREATE_ROOM',
                     userId: user.id || 'guest_' + Date.now(),
                     username: user.name || 'Chủ Phòng TOEIC',
-                    avatar: user.avatar || '/assets/mascot/may_avatar.png'
+                    avatar: user.avatar || '/assets/vn/logo-vietnam-sm.webp?v=vn4'
                 }));
             }
         }
@@ -865,7 +865,7 @@
                     roomCode: cleanCode,
                     userId: user.id || 'guest_' + Date.now(),
                     username: user.name || 'Bạn Học TOEIC',
-                    avatar: user.avatar || '/assets/mascot/may_avatar.png'
+                    avatar: user.avatar || '/assets/vn/logo-vietnam-sm.webp?v=vn4'
                 }));
             }
         }
@@ -963,7 +963,7 @@
             inviteModal.innerHTML = `
                 <div class="flex items-start gap-3">
                     <div class="relative w-12 h-12 shrink-0">
-                        <img src="${fromUser.avatar || '/assets/mascot/soimay_reading_square.png'}" onerror="this.src='/assets/mascot/may_reading.png'" class="w-full h-full rounded-2xl object-cover border-2 border-amber-400">
+                        <img src="${fromUser.avatar || '/assets/vn/logo-vietnam-sm.webp?v=vn4'}" onerror="this.src='/assets/vn/logo-vietnam-sm.webp?v=vn4'" class="w-full h-full rounded-2xl object-contain bg-white p-1 border-2 border-amber-400">
                         <span class="absolute -bottom-1 -right-1 w-4 h-4 rounded-full bg-emerald-500 border-2 border-slate-950"></span>
                     </div>
                     <div class="flex-1 min-w-0">

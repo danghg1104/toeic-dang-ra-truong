@@ -129,10 +129,10 @@
             try {
                 navigator.mediaSession.metadata = new MediaMetadata({
                     title: title,
-                    artist: 'Tôi Đi Đâu Đó · Sói Mây Study Studio',
+                    artist: 'Tôi Đi Đâu Đó · Study Studio',
                     album: 'Luyện thi TOEIC & VSTEP Chuẩn ETS 2026',
                     artwork: [
-                        { src: 'assets/mascot/may_listening.png', sizes: '512x512', type: 'image/png' }
+                        { src: 'assets/vn/logo-vietnam-sm.webp?v=vn4', sizes: '512x512', type: 'image/webp' }
                     ]
                 });
 

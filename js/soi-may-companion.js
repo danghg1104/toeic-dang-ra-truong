@@ -214,15 +214,6 @@
                 heroImg.classList.remove('soi-may-celebrate');
                 void heroImg.offsetWidth;
                 heroImg.classList.add('soi-may-celebrate');
-
-                // Tạm thời đổi sang biểu cảm ăn mừng (may_trophy.png) trong 1.6s
-                const originalSrc = heroImg.src;
-                if (!heroImg.src.includes('may_trophy.png')) {
-                    heroImg.src = 'assets/mascot/may_trophy.png';
-                    setTimeout(() => {
-                        heroImg.src = originalSrc;
-                    }, 1600);
-                }
             }
 
             // Đổi câu nói sinh động tiếp theo

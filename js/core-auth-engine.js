@@ -410,7 +410,7 @@
 
         function renderUserAvatarElement(el, account, options = {}) {
             if (!el) return;
-            const avatar = account?.avatar || '/assets/mascot/may_avatar.png';
+            const avatar = account?.avatar || '/assets/vn/logo-vietnam-sm.webp?v=vn4';
             const avatarColor = account?.avatarColor || 'bg-blue-600';
             const initial = (account?.name || 'U').trim().charAt(0).toUpperCase();
             const rank = account?.rankTier || 'diamond';
@@ -716,7 +716,7 @@
                         if (res && res.success && res.user) {
                             currentUserAccount = res.user;
                             const cachedAvt = localStorage.getItem('toeic_user_avatar_' + res.user.id) || localStorage.getItem('toeic_saved_avatar');
-                            if (cachedAvt && (!currentUserAccount.avatar || currentUserAccount.avatar === '/assets/mascot/may_avatar.png' || currentUserAccount.avatar.length <= 4 || cachedAvt.startsWith('data:image/'))) {
+                            if (cachedAvt && (!currentUserAccount.avatar || currentUserAccount.avatar === '/assets/mascot/may_avatar.png' || currentUserAccount.avatar === '/assets/vn/logo-vietnam-sm.webp?v=vn4' || currentUserAccount.avatar.length <= 4 || cachedAvt.startsWith('data:image/'))) {
                                 currentUserAccount.avatar = cachedAvt;
                             }
                             window.currentUserAccount = currentUserAccount;

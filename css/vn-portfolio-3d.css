@@ -1,579 +1,586 @@
-/* ===== VIET NAM 3D HERITAGE PORTFOLIO SHOWCASE (WARM BEIGE MINIMALIST) ===== */
+/* 10-Chapter Calm WebGL 3D Spatial Photo Portfolio (VieNT-U 2026 · v10)
+ * Zero idle wobble, zero particles, zero topbar — pure solid 3D depth relief.
+ */
 #vnPortfolio3dRoot {
-    --vn-bg: #f7f3ea;
-    --vn-bg-soft: #faf7f0;
-    --vn-surface: #fffdf8;
-    --vn-surface-muted: #f5efe2;
-    --vn-border: #e6ddc8;
-    --vn-border-strong: #d6c8aa;
-    --vn-ink: #1e293b;
-    --vn-ink-muted: #57534e;
-    --vn-crimson: #b91c1c;
-    --vn-crimson-hover: #991b1b;
-    --vn-bronze: #92400e;
-    --vn-gold: #b45309;
     position: fixed;
     inset: 0;
-    z-index: 60;
+    z-index: 9500;
     overflow-y: auto;
     overflow-x: hidden;
-    background:
-        radial-gradient(920px 460px at 80% 0%, rgba(217, 119, 6, 0.08), transparent 64%),
-        radial-gradient(720px 420px at 12% 16%, rgba(185, 28, 28, 0.05), transparent 60%),
-        linear-gradient(180deg, #faf6ec 0%, #f7f3ea 55%, #f3ede0 100%);
-    color: var(--vn-ink);
+    overscroll-behavior: contain;
+    background: #0b0907;
+    color: #fff8eb;
     font-family: 'Be Vietnam Pro', 'Inter', system-ui, -apple-system, sans-serif;
-    scroll-behavior: smooth;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: thin;
+    scrollbar-color: rgba(251, 191, 36, 0.45) rgba(14, 11, 10, 0.35);
 }
 
 #vnPortfolio3dRoot.hidden {
     display: none !important;
 }
 
-.vn3d-shell {
-    max-width: 1080px;
-    margin: 0 auto;
-    padding: 18px 20px 72px;
+.vns-scroll-track {
     position: relative;
+    height: 1020vh;
+    width: 100%;
 }
 
-/* Full-page 3D ambient depth canvas + warm cursor halo */
-#vnPortfolio3dAmbientCanvas {
-    position: fixed;
+.vns-stage {
+    position: sticky;
+    top: 0;
+    width: 100%;
+    height: 100vh;
+    overflow: hidden;
+    perspective: 1400px;
+    background: #0b0907;
+    contain: layout paint style;
+}
+
+/* Real-time WebGL 2.5D Spatial Photo Canvas */
+#vnSpatialCanvas {
+    position: absolute;
     inset: 0;
     width: 100%;
     height: 100%;
+    z-index: 10;
+    display: block;
     pointer-events: none;
-    z-index: 0;
 }
 
-#vn3dCursorHalo {
-    position: fixed;
-    top: 0;
-    left: 0;
-    width: 380px;
-    height: 380px;
-    border-radius: 999px;
+/* Fallback <img> layer (hidden automatically when WebGL is active) */
+.vns-fallback-world {
+    position: absolute;
+    inset: 0;
+    z-index: 9;
+    display: none;
     pointer-events: none;
-    z-index: 1;
-    background: radial-gradient(circle, rgba(217, 119, 6, 0.12) 0%, rgba(185, 28, 28, 0.045) 42%, transparent 72%);
-    transform: translate3d(-999px, -999px, 0);
 }
 
-/* Sticky Topbar matching sanhTopHeaderBar */
-.vn3d-topbar {
-    position: sticky;
-    top: 12px;
-    z-index: 20;
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 12px;
-    padding: 9px 14px;
-    border-radius: 999px;
-    background:
-        radial-gradient(280px circle at var(--gx, 50%) 50%, rgba(254, 243, 199, 0.65), transparent 65%),
-        rgba(254, 247, 237, 0.97);
-    border: 1px solid #eadfcb;
-    box-shadow: 0 8px 24px rgba(120, 90, 40, 0.08);
-    transform: perspective(1000px) rotateX(var(--rx, 0deg)) rotateY(var(--ry, 0deg));
-    transition: transform 0.2s ease-out;
-}
-
-.vn3d-brand {
-    display: flex;
-    align-items: center;
-    gap: 10px;
-    min-width: 0;
-}
-
-.vn3d-brand-logo {
-    width: 34px;
-    height: 34px;
-    border-radius: 10px;
-    background: #ffffff;
-    border: 1px solid #eadfcb;
-    padding: 2px;
-    object-fit: contain;
-    flex-shrink: 0;
-}
-
-.vn3d-brand-title {
-    font-size: 13px;
-    font-weight: 800;
-    letter-spacing: -0.01em;
-    color: var(--vn-ink);
-    white-space: nowrap;
-}
-
-.vn3d-brand-sub {
-    font-size: 11px;
-    color: var(--vn-ink-muted);
-    white-space: nowrap;
-}
-
-.vn3d-nav-actions {
-    display: flex;
-    align-items: center;
-    gap: 8px;
-    flex-shrink: 0;
-}
-
-.vn3d-btn {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    gap: 6px;
-    height: 35px;
-    padding: 0 14px;
-    border-radius: 999px;
-    font-size: 12.5px;
-    font-weight: 700;
-    cursor: pointer;
-    border: 1px solid transparent;
-    transition: transform 0.16s ease, background-color 0.16s ease, border-color 0.16s ease, box-shadow 0.16s ease;
-    white-space: nowrap;
-}
-
-.vn3d-btn:active {
-    transform: scale(0.98);
-}
-
-.vn3d-btn--ghost {
-    background: rgba(255, 255, 255, 0.85);
-    border-color: var(--vn-border);
-    color: var(--vn-ink);
-}
-
-.vn3d-btn--ghost:hover {
-    background: #ffffff;
-    border-color: var(--vn-border-strong);
-}
-
-.vn3d-btn--crimson {
-    background: var(--vn-crimson);
-    color: #ffffff;
-    box-shadow: 0 6px 16px rgba(185, 28, 28, 0.18);
-}
-
-.vn3d-btn--crimson:hover {
-    background: var(--vn-crimson-hover);
-    transform: translateY(-1px);
-}
-
-.vn3d-btn--bronze {
-    background: #ffffff;
-    color: var(--vn-bronze);
-    border-color: #e6d3ad;
-}
-
-.vn3d-btn--bronze:hover {
-    background: #fef9ee;
-    border-color: #d6b67c;
-}
-
-/* Hero Section */
-.vn3d-hero {
-    position: relative;
-    z-index: 2;
-    display: grid;
-    grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
-    gap: 28px;
-    align-items: center;
-    padding: 36px 0 32px;
-}
-
-.vn3d-kicker {
-    display: inline-flex;
-    align-items: center;
-    gap: 7px;
-    padding: 5px 12px;
-    border-radius: 999px;
-    background: #fef3c7;
-    border: 1px solid #f2dca6;
-    color: var(--vn-bronze);
-    font-size: 11px;
-    font-weight: 800;
-    letter-spacing: 0.05em;
-    text-transform: uppercase;
-}
-
-.vn3d-kicker-star {
-    color: var(--vn-crimson);
-    font-size: 11px;
-}
-
-.vn3d-hero-title {
-    margin: 14px 0 12px;
-    font-size: clamp(27px, 3.8vw, 42px);
-    font-weight: 800;
-    line-height: 1.15;
-    letter-spacing: -0.025em;
-    color: #0f172a;
-}
-
-.vn3d-hero-title-accent {
-    color: var(--vn-crimson);
-}
-
-.vn3d-hero-desc {
-    margin: 0 0 22px;
-    font-size: 14.5px;
-    line-height: 1.65;
-    color: var(--vn-ink-muted);
-    max-width: 510px;
-}
-
-.vn3d-hero-cta-row {
-    display: flex;
-    flex-wrap: wrap;
-    align-items: center;
-    gap: 10px;
-}
-
-.vn3d-btn-lg {
-    height: 42px;
-    padding: 0 19px;
-    font-size: 13px;
-}
-
-/* 3D Interactive Gallery Card */
-.vn3d-stage-wrap {
-    position: relative;
-    perspective: 1200px;
-}
-
-.vn3d-stage-card {
-    position: relative;
-    border-radius: 24px;
-    background: linear-gradient(160deg, #fffdf9 0%, #f5eddc 100%);
-    border: 1px solid var(--vn-border);
-    box-shadow:
-        0 18px 42px rgba(120, 90, 40, 0.1),
-        inset 0 1px 0 rgba(255, 255, 255, 0.9);
-    overflow: hidden;
-    padding: 12px;
-    transform-style: preserve-3d;
-    transform: rotateX(var(--rx, 0deg)) rotateY(var(--ry, 0deg));
-    transition: transform 0.2s ease-out, box-shadow 0.2s ease;
-}
-
-.vn3d-stage-card:hover {
-    box-shadow:
-        0 26px 54px rgba(120, 90, 40, 0.14),
-        inset 0 1px 0 rgba(255, 255, 255, 0.95);
-}
-
-.vn3d-canvas-box {
-    position: relative;
-    width: 100%;
-    height: 380px;
-    border-radius: 18px;
-    background: radial-gradient(circle at 50% 45%, #fffcf4 0%, #f3e9d4 85%);
-    border: 1px solid rgba(214, 200, 170, 0.55);
-    overflow: hidden;
-    cursor: grab;
-    touch-action: pan-y;
-}
-
-.vn3d-canvas-box:active {
-    cursor: grabbing;
-}
-
-#vnPortfolio3dCanvas {
-    width: 100%;
-    height: 100%;
+.vns-fallback-world.is-active {
     display: block;
 }
 
-/* Section Headers */
-.vn3d-section {
-    position: relative;
-    z-index: 2;
-    margin-top: 38px;
-    content-visibility: auto;
-    contain-intrinsic-size: 1px 360px;
-}
-
-.vn3d-section-head {
-    margin-bottom: 16px;
-}
-
-.vn3d-section-kicker {
-    font-size: 11px;
-    font-weight: 800;
-    letter-spacing: 0.07em;
-    text-transform: uppercase;
-    color: var(--vn-crimson);
-    margin-bottom: 4px;
-}
-
-.vn3d-section-title {
-    margin: 0;
-    font-size: clamp(19px, 2.3vw, 24px);
-    font-weight: 800;
-    color: #0f172a;
-    letter-spacing: -0.02em;
-}
-
-/* 3D Interactive Bento Pillars Grid */
-.vn3d-bento-grid {
-    display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 14px;
-    perspective: 1100px;
-}
-
-.vn3d-tilt-card {
-    position: relative;
-    border-radius: 20px;
-    padding: 20px;
-    background: rgba(255, 254, 250, 0.92);
-    border: 1px solid var(--vn-border);
-    box-shadow: 0 6px 20px rgba(120, 90, 40, 0.05);
-    transform-style: preserve-3d;
-    transform: rotateX(var(--rx, 0deg)) rotateY(var(--ry, 0deg)) translateZ(0);
-    transition: transform 0.18s ease-out, border-color 0.2s ease, box-shadow 0.2s ease;
-    overflow: hidden;
-}
-
-.vn3d-tilt-card::before {
-    content: "";
+.vns-fallback-layer {
     position: absolute;
-    inset: 0;
-    background: radial-gradient(320px circle at var(--gx, 50%) var(--gy, 20%), rgba(217, 119, 6, 0.08), transparent 58%);
+    inset: -4%;
+    width: 108%;
+    height: 108%;
     opacity: 0;
-    transition: opacity 0.2s ease;
     pointer-events: none;
 }
 
-.vn3d-tilt-card:hover {
-    border-color: var(--vn-border-strong);
-    box-shadow: 0 14px 30px rgba(120, 90, 40, 0.1);
+.vns-fallback-layer img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
 }
 
-.vn3d-tilt-card:hover::before {
-    opacity: 1;
+/* Soft museum vignette & depth shadow framing (completely static) */
+.vns-scrim {
+    position: absolute;
+    inset: 0;
+    z-index: 20;
+    pointer-events: none;
+    background:
+        radial-gradient(ellipse 72% 66% at 50% 48%, rgba(0, 0, 0, 0) 35%, rgba(10, 8, 7, 0.42) 82%, rgba(6, 5, 6, 0.72) 100%),
+        linear-gradient(180deg, rgba(12, 9, 7, 0.30) 0%, rgba(12, 9, 7, 0.04) 38%, rgba(8, 7, 10, 0.62) 100%);
 }
 
-.vn3d-pop {
-    transform: translateZ(26px);
+/* Compositor-only top progress bar */
+.vns-progress-track {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 3px;
+    z-index: 9570;
+    background: rgba(255, 248, 235, 0.14);
+    pointer-events: none;
+    overflow: hidden;
 }
 
-.vn3d-card-top {
+.vns-progress-bar {
+    height: 100%;
+    width: 100%;
+    transform-origin: left center;
+    transform: scaleX(0);
+    background: linear-gradient(90deg, #facc15, #f97316, #f472b6, #38bdf8, #a78bfa);
+    will-change: transform;
+}
+
+/* Tiny static Time-of-Day badge */
+.vns-clock-badge {
+    position: fixed;
+    top: 16px;
+    left: 18px;
+    z-index: 9560;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 5px 12px;
+    border-radius: 999px;
+    font-size: 11.5px;
+    font-weight: 700;
+    letter-spacing: 0.03em;
+    color: rgba(255, 248, 235, 0.92);
+    background: rgba(14, 11, 10, 0.56);
+    border: 1px solid rgba(255, 232, 185, 0.22);
+    pointer-events: none;
+}
+
+.vns-clock-dot {
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background: #fbbf24;
+    box-shadow: 0 0 8px rgba(251, 191, 36, 0.8);
+}
+
+.vns-clock-time {
+    font-variant-numeric: tabular-nums;
+    font-weight: 800;
+}
+
+/* 3D Floating Typography Plane (hovers calmly in front of spatial photo) */
+.vns-panel-stage {
+    position: absolute;
+    inset: 0;
+    z-index: 35;
+    perspective: 1400px;
+    pointer-events: none;
+    overflow: hidden;
+}
+
+.vns-panel-world {
+    position: absolute;
+    inset: 0;
+    transform-style: preserve-3d;
+    pointer-events: none;
+}
+
+.vns-panel {
+    position: absolute;
+    inset: 0;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    padding: 58px 22px 96px;
+    transform-origin: center center;
+    opacity: 0;
+    pointer-events: none;
+}
+
+.vns-panel.is-vis {
+    display: flex;
+}
+
+.vns-panel.is-interactive .vns-btn,
+.vns-panel.is-interactive .vns-audio-strip,
+.vns-panel.is-interactive a {
+    pointer-events: auto;
+}
+
+.vns-panel-inner {
+    width: min(100%, 940px);
+    margin: 0 auto;
+    text-align: center;
+    pointer-events: none;
+}
+
+.vns-kicker {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 6px 14px;
+    border-radius: 999px;
+    font-size: 11.5px;
+    font-weight: 800;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: #fef3c7;
+    background: rgba(20, 14, 10, 0.72);
+    border: 1px solid rgba(252, 211, 77, 0.44);
+}
+
+.vns-hero-title {
+    margin: 18px 0 0;
+    font-size: clamp(32px, 5.2vw, 62px);
+    font-weight: 900;
+    line-height: 1.08;
+    letter-spacing: -0.025em;
+    color: #fffaf0;
+    text-wrap: balance;
+    text-shadow: 0 10px 36px rgba(0, 0, 0, 0.72);
+}
+
+.vns-chapter-title {
+    margin: 14px 0 10px;
+    font-size: clamp(28px, 4.2vw, 48px);
+    font-weight: 900;
+    line-height: 1.1;
+    letter-spacing: -0.02em;
+    color: #fffaf0;
+    text-wrap: balance;
+    text-shadow: 0 10px 32px rgba(0, 0, 0, 0.68);
+}
+
+/* Scene-matched headline gradients */
+.vns-accent {
+    background: linear-gradient(90deg, #fef08a, #fbbf24, #fb923c);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    filter: drop-shadow(0 4px 14px rgba(0, 0, 0, 0.6));
+}
+.vns-theme-lotus .vns-accent {
+    background: linear-gradient(90deg, #fde68a, #fb7185, #f472b6);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+.vns-theme-lotus .vns-kicker {
+    border-color: rgba(244, 114, 182, 0.52);
+    color: #ffe4e6;
+}
+.vns-theme-horizon .vns-accent {
+    background: linear-gradient(90deg, #fef08a, #f59e0b, #38bdf8);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+.vns-theme-horizon .vns-kicker {
+    border-color: rgba(56, 189, 248, 0.48);
+    color: #e0f2fe;
+}
+.vns-theme-starlit .vns-accent {
+    background: linear-gradient(90deg, #bae6fd, #7dd3fc, #c4b5fd);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+.vns-theme-starlit .vns-kicker {
+    border-color: rgba(167, 139, 250, 0.55);
+    color: #ede9fe;
+}
+
+.vns-chapter-sub {
+    margin: 0 auto;
+    max-width: 610px;
+    font-size: clamp(14.5px, 1.7vw, 17px);
+    line-height: 1.55;
+    color: rgba(255, 246, 226, 0.94);
+    text-shadow: 0 3px 18px rgba(0, 0, 0, 0.72);
+}
+
+.vns-cta-row {
+    margin-top: 26px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+}
+
+/* Calm static hint pill (no bouncing!) */
+.vns-scroll-cue {
+    position: fixed;
+    bottom: 70px;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 9558;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 5px 14px;
+    border-radius: 999px;
+    font-size: 11.5px;
+    font-weight: 700;
+    color: #fef3c7;
+    background: rgba(16, 12, 9, 0.68);
+    border: 1px solid rgba(252, 211, 77, 0.34);
+    pointer-events: none;
+    white-space: nowrap;
+    transition: opacity 0.25s ease;
+}
+
+.vns-scroll-cue.is-hidden {
+    opacity: 0;
+}
+
+/* Inline Glass Audio Strip */
+.vns-audio-strip {
+    margin: 22px auto 0;
+    max-width: 640px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding: 16px;
+    border-radius: 22px;
+    background: rgba(16, 12, 10, 0.76);
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+    border: 1px solid rgba(252, 211, 77, 0.32);
+    box-shadow: 0 22px 48px rgba(0, 0, 0, 0.48);
+    text-align: left;
+}
+
+.vns-audio-item {
     display: flex;
     align-items: center;
     justify-content: space-between;
-    gap: 10px;
-    margin-bottom: 10px;
+    gap: 12px;
+    padding: 11px 14px;
+    border-radius: 15px;
+    background: rgba(255, 248, 235, 0.08);
+    border: 1px solid rgba(255, 232, 185, 0.22);
+    transition: border-color 0.2s ease, background 0.2s ease;
 }
 
-.vn3d-card-badge {
-    font-size: 10.5px;
+.vns-audio-item:hover {
+    border-color: rgba(252, 211, 77, 0.55);
+}
+
+.vns-audio-item.is-playing {
+    border-color: #fbbf24;
+    background: rgba(245, 158, 11, 0.22);
+}
+
+.vns-audio-meta-title {
+    font-size: 13.5px;
     font-weight: 800;
-    letter-spacing: 0.04em;
-    text-transform: uppercase;
-    padding: 3.5px 9px;
-    border-radius: 999px;
-    background: #fef3c7;
-    color: var(--vn-bronze);
-    border: 1px solid #f2dca6;
+    color: #fffaf0;
 }
 
-.vn3d-card-icon {
-    width: 34px;
-    height: 34px;
-    border-radius: 10px;
+.vns-audio-meta-sub {
+    font-size: 11.5px;
+    color: rgba(255, 232, 185, 0.80);
+    margin-top: 2px;
+}
+
+/* Buttons */
+.vns-btn {
     display: inline-flex;
     align-items: center;
     justify-content: center;
-    background: #fef2f2;
-    color: var(--vn-crimson);
-    border: 1px solid #fecaca;
-    font-size: 13px;
-    transform: translateZ(14px);
-}
-
-.vn3d-card-title {
-    margin: 0 0 6px;
-    font-size: 15.5px;
-    font-weight: 800;
-    color: #0f172a;
-}
-
-.vn3d-card-desc {
-    margin: 0;
-    font-size: 13px;
-    line-height: 1.6;
-    color: var(--vn-ink-muted);
-}
-
-/* Cultural Heritage 3D Strip */
-.vn3d-heritage-grid {
-    display: grid;
-    grid-template-columns: repeat(4, minmax(0, 1fr));
-    gap: 12px;
-    perspective: 1000px;
-}
-
-.vn3d-heritage-card {
-    border-radius: 18px;
-    padding: 18px 14px;
-    background: rgba(255, 254, 250, 0.92);
-    border: 1px solid var(--vn-border);
-    text-align: center;
-    box-shadow: 0 4px 16px rgba(120, 90, 40, 0.04);
-    transform-style: preserve-3d;
-    transform: rotateX(var(--rx, 0deg)) rotateY(var(--ry, 0deg));
-    transition: transform 0.18s ease-out, border-color 0.2s ease, box-shadow 0.2s ease;
-}
-
-.vn3d-heritage-card:hover {
-    border-color: var(--vn-border-strong);
-    box-shadow: 0 10px 24px rgba(120, 90, 40, 0.08);
-}
-
-.vn3d-heritage-img-wrap {
-    width: 76px;
-    height: 76px;
-    margin: 0 auto 10px;
+    gap: 8px;
     border-radius: 999px;
-    background: #f8f2e4;
-    border: 1px solid #eadfcb;
+    padding: 8px 16px;
+    font-size: 13px;
+    font-weight: 700;
+    line-height: 1.2;
+    cursor: pointer;
+    border: 1px solid transparent;
+    transition: background 0.18s ease, border-color 0.18s ease, transform 0.16s ease;
+    white-space: nowrap;
+}
+
+.vns-btn:active { transform: scale(0.98); }
+
+.vns-btn-lg {
+    padding: 13px 26px;
+    font-size: 14.5px;
+}
+
+.vns-btn--crimson {
+    background: linear-gradient(135deg, #d92d20 0%, #b42318 100%);
+    color: #fff;
+    border-color: rgba(254, 202, 202, 0.48);
+    box-shadow: 0 10px 26px rgba(217, 45, 32, 0.46);
+}
+
+.vns-btn--gold {
+    background: linear-gradient(135deg, #f59e0b 0%, #d97706 100%);
+    color: #1c1308;
+    border-color: rgba(254, 243, 199, 0.65);
+    box-shadow: 0 10px 24px rgba(245, 158, 11, 0.40);
+}
+
+.vns-btn--ghost {
+    background: rgba(18, 14, 10, 0.70);
+    color: #fff8eb;
+    border-color: rgba(255, 232, 185, 0.36);
+}
+
+.vns-btn--ghost:hover {
+    background: rgba(255, 248, 235, 0.18);
+    border-color: rgba(255, 232, 185, 0.64);
+}
+
+/* Bottom 10-Chapter Navigator Rail */
+.vns-nav-rail {
+    position: fixed;
+    bottom: 18px;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 9560;
     display: flex;
     align-items: center;
-    justify-content: center;
-    transform: translateZ(34px);
-    box-shadow: 0 10px 22px rgba(120, 90, 40, 0.1);
+    gap: 9px;
+    padding: 7px 11px;
+    border-radius: 999px;
+    background: rgba(14, 11, 10, 0.74);
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+    border: 1px solid rgba(252, 211, 77, 0.28);
+    box-shadow: 0 12px 26px rgba(0, 0, 0, 0.40);
+    max-width: calc(100vw - 16px);
 }
 
-.vn3d-heritage-img {
-    width: 54px;
-    height: 54px;
-    object-fit: contain;
-}
-
-.vn3d-heritage-name {
+.vns-step-btn {
+    width: 26px;
+    height: 26px;
+    border-radius: 50%;
+    border: 1px solid rgba(255, 232, 185, 0.28);
+    background: rgba(255, 248, 235, 0.08);
+    color: #fff8eb;
     font-size: 13px;
-    font-weight: 800;
-    color: #0f172a;
-    margin-bottom: 4px;
-    transform: translateZ(18px);
+    cursor: pointer;
+    display: grid;
+    place-items: center;
+    flex-shrink: 0;
+    transition: background 0.18s ease, border-color 0.18s ease;
 }
 
-.vn3d-heritage-sub {
+.vns-step-btn:hover {
+    background: rgba(245, 158, 11, 0.28);
+    border-color: rgba(252, 211, 77, 0.6);
+}
+
+.vns-ticks {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.vns-tick {
+    position: relative;
+    width: 15px;
+    height: 5px;
+    border-radius: 999px;
+    border: none;
+    background: rgba(255, 248, 235, 0.26);
+    cursor: pointer;
+    padding: 0;
+    transition: width 0.2s ease, background 0.2s ease;
+}
+
+.vns-tick:hover {
+    background: rgba(253, 230, 138, 0.72);
+}
+
+.vns-tick::after {
+    content: attr(data-tip);
+    position: absolute;
+    bottom: 16px;
+    left: 50%;
+    transform: translate(-50%, 3px);
+    padding: 3px 8px;
+    border-radius: 8px;
+    font-size: 10.5px;
+    font-weight: 700;
+    white-space: nowrap;
+    color: #fffaf0;
+    background: rgba(14, 11, 10, 0.90);
+    border: 1px solid rgba(252, 211, 77, 0.35);
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.15s ease;
+}
+
+.vns-tick:hover::after {
+    opacity: 1;
+}
+
+.vns-tick.is-passed {
+    background: rgba(251, 191, 36, 0.62);
+}
+
+.vns-tick.is-active {
+    width: 28px;
+    background: linear-gradient(90deg, #fde68a, #f59e0b);
+    box-shadow: 0 0 10px rgba(251, 191, 36, 0.68);
+}
+
+.vns-chapter-indicator {
     font-size: 11.5px;
-    line-height: 1.45;
-    color: var(--vn-ink-muted);
-    transform: translateZ(12px);
+    font-weight: 700;
+    color: #fef3c7;
+    white-space: nowrap;
+    padding-left: 6px;
+    border-left: 1px solid rgba(255, 232, 185, 0.24);
 }
 
-/* Bottom Conversion Footer Card */
-.vn3d-footer-cta {
-    margin-top: 34px;
-    content-visibility: auto;
-    contain-intrinsic-size: 1px 140px;
-    padding: 24px 26px;
-    border-radius: 22px;
-    background:
-        radial-gradient(360px circle at var(--gx, 50%) var(--gy, 50%), rgba(245, 158, 11, 0.11), transparent 60%),
-        linear-gradient(120deg, #fffdf8 0%, #f6efe0 100%);
-    border: 1px solid var(--vn-border-strong);
-    box-shadow: 0 10px 28px rgba(120, 90, 40, 0.06);
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 18px;
-    flex-wrap: wrap;
-    transform-style: preserve-3d;
-    transform: perspective(1100px) rotateX(var(--rx, 0deg)) rotateY(var(--ry, 0deg));
-    transition: transform 0.2s ease-out, box-shadow 0.2s ease;
+.vns-rail-pill {
+    border: 1px solid rgba(255, 232, 185, 0.28);
+    background: rgba(255, 248, 235, 0.08);
+    color: #fef3c7;
+    border-radius: 999px;
+    padding: 4px 9px;
+    font-size: 11px;
+    font-weight: 700;
+    cursor: pointer;
+    white-space: nowrap;
+    flex-shrink: 0;
+    transition: background 0.18s ease, border-color 0.18s ease;
 }
 
-.vn3d-footer-title {
-    margin: 0 0 4px;
-    font-size: 18px;
-    font-weight: 800;
-    color: #0f172a;
+.vns-rail-pill:hover {
+    background: rgba(245, 158, 11, 0.26);
+    border-color: rgba(252, 211, 77, 0.62);
 }
 
-.vn3d-footer-sub {
-    margin: 0;
-    font-size: 13px;
-    color: var(--vn-ink-muted);
+.vns-rail-pill.is-on {
+    background: rgba(245, 158, 11, 0.24);
+    border-color: rgba(252, 211, 77, 0.72);
 }
 
-/* Modern Web Guidance: Native CSS Scroll-Driven Entry Reveal (progressive enhancement) */
-@media (prefers-reduced-motion: no-preference) {
-    @supports ((animation-timeline: view()) and (animation-range: entry)) {
-        @keyframes vn3dScrollReveal {
-            from {
-                opacity: 0.35;
-                transform: translateY(22px) scale(0.98);
-            }
-            to {
-                opacity: 1;
-                transform: translateY(0) scale(1);
-            }
-        }
-
-        .vn3d-scroll-reveal {
-            animation: vn3dScrollReveal linear both;
-            animation-timeline: view(block);
-            animation-range: entry 0% entry 34%;
-        }
+@media (max-width: 640px) {
+    .vns-chapter-label-text,
+    .vns-pill-label,
+    .vns-clock-label {
+        display: none;
     }
-}
-
-@media (prefers-reduced-motion: reduce) {
-    .vn3d-scroll-reveal {
-        animation: none !important;
+    .vns-clock-badge {
+        top: 12px;
+        left: 12px;
+        padding: 4px 9px;
+        font-size: 10.5px;
     }
-}
-
-@media (max-width: 900px) {
-    .vn3d-hero {
-        grid-template-columns: 1fr;
-        padding-top: 22px;
+    .vns-panel {
+        padding: 44px 14px 98px;
     }
-    .vn3d-canvas-box {
-        height: 310px;
+    .vns-scroll-cue {
+        bottom: 68px;
+        font-size: 11px;
     }
-    .vn3d-bento-grid {
-        grid-template-columns: 1fr;
+    .vns-nav-rail {
+        gap: 5px;
+        padding: 6px 8px;
     }
-    .vn3d-heritage-grid {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-    }
-}
-
-@media (max-width: 560px) {
-    .vn3d-shell {
-        padding: 12px 14px 56px;
-    }
-    .vn3d-topbar {
-        padding: 8px 12px;
-        border-radius: 18px;
-    }
-    .vn3d-brand-title {
+    .vns-step-btn {
+        width: 24px;
+        height: 24px;
         font-size: 12px;
-        overflow: hidden;
-        text-overflow: ellipsis;
-        max-width: 120px;
     }
-    .vn3d-brand-sub,
-    .vn3d-hide-xs {
-        display: none !important;
+    .vns-ticks {
+        gap: 4px;
     }
-    .vn3d-btn {
-        height: 34px;
-        padding: 0 11px;
-        font-size: 11.5px;
+    .vns-tick {
+        width: 7px;
     }
-    .vn3d-canvas-box {
-        height: 270px;
+    .vns-tick.is-active {
+        width: 14px;
     }
-    .vn3d-footer-cta {
-        padding: 20px;
+    .vns-chapter-indicator {
+        font-size: 10.5px;
+        padding-left: 5px;
+    }
+    .vns-rail-pill {
+        padding: 4px 7px;
+        font-size: 10.5px;
+    }
+    .vns-tick::after {
+        display: none;
+    }
+    .vns-btn-lg {
+        width: 100%;
     }
 }

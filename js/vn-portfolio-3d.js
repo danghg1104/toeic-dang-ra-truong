@@ -1,640 +1,863 @@
 /**
- * 3D "Tự hào Việt Nam" Portfolio Showcase — Warm Beige Minimalist Heritage Edition
- * Procedural 3D Projection Canvas (Antique Bronze Dong Son Drum & Lac Hong Star)
- * Interactive CSS 3D tilt cards, zero external CDN dependencies, 100% grounded platform facts.
+ * 10-Chapter Physically Linked Walk-In 3D Spatial Journey — VieNT-U (v11)
+ * Continuous one-shot route across Vietnam:
+ * Cổng tre -> Vườn xoài -> Lối cuối vườn -> Cầu tre -> Rạch dừa -> Đầm sen
+ *   -> Lối ra ga quê -> Sân ga tàu chiều -> Cầu vào thành phố -> Thành phố đêm xanh
+ *
+ * Raw WebGL 2.5D depth-map parallax + vanishing-point walk-in zoom (0 external libraries).
+ * ZERO idle wobble, ZERO particles — solid calm 3D relief sleeping at 0% CPU/GPU when idle.
+ * Preserves window.VnPortfolio3D, measureLayout(), #vn3dHeroGuestTrialBtn, and wheel everywhere.
  */
 (function () {
     'use strict';
 
+    const CHAPTERS = [
+        {
+            img: '/assets/vn-story-10/c01_gate.webp',
+            depth: '/assets/vn-story-10/d01_gate.webp',
+            vp: [0.50, 0.54],
+            name: 'Cổng tre',
+            time: '06:30',
+            phase: 'Làng quê',
+            dotColor: '#fde047',
+            theme: '',
+            kicker: '01 / 10 · KHỞI HÀNH TỪ LÀNG QUÊ',
+            titleHtml: 'Học <span class="vns-accent">50 Đề TOEIC &amp; HSK 0–9</span> giữa không gian nắng chiều Việt&nbsp;Nam',
+            sub: '',
+            isHero: true
+        },
+        {
+            img: '/assets/vn-story-10/c02_tunnel.webp',
+            depth: '/assets/vn-story-10/d02_tunnel.webp',
+            vp: [0.50, 0.50],
+            name: 'Vườn xoài',
+            time: '08:40',
+            phase: 'Vào vườn',
+            dotColor: '#facc15',
+            theme: '',
+            kicker: '02 / 10 · BƯỚC QUA CỔNG TRE',
+            titleHtml: 'Đi sâu vào <span class="vns-accent">vòm vườn xoài</span>',
+            sub: 'Qua cổng làng là con đường dẫn thẳng từ căn bản tới thực chiến theo đúng nhịp của bạn.'
+        },
+        {
+            img: '/assets/vn-story-10/c03_orchard.webp',
+            depth: '/assets/vn-story-10/d03_orchard.webp',
+            vp: [0.50, 0.52],
+            name: 'Lối ra kênh',
+            time: '14:50',
+            phase: 'Cuối vườn',
+            dotColor: '#fbbf24',
+            theme: '',
+            kicker: '03 / 10 · TOEIC 0 → 990',
+            titleHtml: '10 chặng lộ trình <span class="vns-accent">liền mạch</span>',
+            sub: 'Hết vườn cây là lối mòn dẫn thẳng ra bến kênh chiều vàng.'
+        },
+        {
+            img: '/assets/vn-story-10/c04_bamboo.webp',
+            depth: '/assets/vn-story-10/d04_bamboo.webp',
+            vp: [0.50, 0.44],
+            name: 'Cầu tre',
+            time: '16:15',
+            phase: 'Qua cầu tre',
+            dotColor: '#f59e0b',
+            theme: '',
+            kicker: '04 / 10 · KOKORO-82M STUDIO V2',
+            titleHtml: 'Nghe rõ từng chữ <span class="vns-accent">A · B · C · D</span>',
+            sub: '50 đề TOEIC master giọng Studio tự nhiên, hội thoại 2 người tách rõ.',
+            audio: [
+                { title: 'TOEIC Part 3 · Hội thoại 2 giọng', sub: 'Kokoro-82M Studio v2 · Đề 02', url: '/audio/listening/kokoro/test_02/p3_item32.mp3', primary: true },
+                { title: 'TOEIC Part 1 · Rõ nét A / B / C / D', sub: 'Kokoro-82M Studio v2 · Đề 50', url: '/audio/listening/kokoro/test_50/p1_item01.mp3' }
+            ]
+        },
+        {
+            img: '/assets/vn-story-10/c05_canal.webp',
+            depth: '/assets/vn-story-10/d05_canal.webp',
+            vp: [0.50, 0.48],
+            name: 'Rạch dừa',
+            time: '17:05',
+            phase: 'Dọc bờ rạch',
+            dotColor: '#fb923c',
+            theme: 'vns-theme-lotus',
+            kicker: '05 / 10 · PHẢN XẠ & BẪY ETS',
+            titleHtml: 'Bắt trọn <span class="vns-accent">30 bẫy kinh điển</span>',
+            sub: 'Men theo bờ rạch dừa nước sau cầu tre để tiến ra đầm sen hồng.'
+        },
+        {
+            img: '/assets/vn-story-10/c06_lotus.webp',
+            depth: '/assets/vn-story-10/d06_lotus.webp',
+            vp: [0.50, 0.44],
+            name: 'Đầm sen',
+            time: '17:35',
+            phase: 'Đầm sen',
+            dotColor: '#f472b6',
+            theme: 'vns-theme-lotus',
+            kicker: '06 / 10 · HSK 0–9 BẢN XỨ',
+            titleHtml: 'Giọng Trung <span class="vns-accent">chuẩn thanh điệu</span>',
+            sub: 'Hội thoại A/B tự nhiên, luyện nghe đọc và bài thi mô phỏng HSK 1–6.',
+            audio: [
+                { title: 'HSK 1 · Hội thoại tiếng Trung A/B', sub: 'Mandarin Studio Neural · Bản xứ', url: '/audio/hsk/dialogues/dlg_1.mp3', primary: true }
+            ]
+        },
+        {
+            img: '/assets/vn-story-10/c11_station_path.webp',
+            depth: '/assets/vn-story-10/d11_station_path.webp',
+            vp: [0.53, 0.56],
+            name: 'Lối ra ga',
+            time: '17:58',
+            phase: 'Ra ga quê',
+            dotColor: '#fb923c',
+            theme: 'vns-theme-lotus',
+            kicker: '07 / 10 · KHO HSK ĐỒ SỘ',
+            titleHtml: '<span class="vns-accent">11.092 từ</span> &amp; đường ra ga quê',
+            sub: 'Rời đầm sen hồng theo lối đất nhỏ tới nhà ga đón chuyến tàu lên thành phố.'
+        },
+        {
+            img: '/assets/vn-story-10/c12_train_platform.webp',
+            depth: '/assets/vn-story-10/d12_train_platform.webp',
+            vp: [0.49, 0.54],
+            name: 'Ga tàu lửa',
+            time: '18:20',
+            phase: 'Lên tàu',
+            dotColor: '#38bdf8',
+            theme: 'vns-theme-horizon',
+            kicker: '08 / 10 · CHUYẾN TÀU LÊN PHỐ',
+            titleHtml: 'Rời làng quê hướng về <span class="vns-accent">ánh đèn phố</span>',
+            sub: 'Đường ray thẳng tắp dẫn tới bóng tòa nhà thành phố phía chân trời · 94 đề THPT sẵn sàng.'
+        },
+        {
+            img: '/assets/vn-story-10/c08_citybridge.webp',
+            depth: '/assets/vn-story-10/d08_citybridge.webp',
+            vp: [0.50, 0.46],
+            name: 'Cầu vào phố',
+            time: '18:55',
+            phase: 'Vào thành phố',
+            dotColor: '#60a5fa',
+            theme: 'vns-theme-horizon',
+            kicker: '09 / 10 · CEFR A1 → C2',
+            titleHtml: 'Tự luyện <span class="vns-accent">Nói &amp; Viết</span> tại chỗ',
+            sub: 'Tàu qua cầu sông tiến thẳng vào đường chân trời — phân tích WPM và sửa bài ngay tại trình duyệt.'
+        },
+        {
+            img: '/assets/vn-story-10/c09_bluehour_bridge.webp',
+            depth: '/assets/vn-story-10/d09_bluehour_bridge.webp',
+            vp: [0.50, 0.46],
+            name: 'Phố đêm xanh',
+            time: '19:45',
+            phase: 'Thành phố',
+            dotColor: '#c4b5fd',
+            theme: 'vns-theme-starlit',
+            kicker: '10 / 10 · ĐÃ TỚI ĐÍCH',
+            titleHtml: 'Bước vào bài học <span class="vns-accent">đầu tiên</span> ngay',
+            sub: 'Học thử không cần tài khoản — đăng ký miễn phí khi muốn lưu tiến độ.',
+            isFinal: true
+        }
+    ];
+
+    const DEPTH_MODES = [
+        { key: 'deep', label: 'Sâu', strength: 0.036 },
+        { key: 'mid', label: 'Vừa', strength: 0.020 },
+        { key: 'off', label: 'Tắt', strength: 0.0 }
+    ];
+    const PENTATONIC = [261.63, 293.66, 329.63, 392.00, 440.00, 523.25, 587.33, 659.25, 783.99, 880.00];
+    const ROOT_ID = 'vnPortfolio3dRoot';
+
+    // GLSL 2.5D Spatial Photo Shaders with vanishing-point walk-in zoom
+    const VERT_SRC = `
+        attribute vec2 aPos;
+        varying vec2 vUv;
+        void main() {
+            vUv = vec2(aPos.x * 0.5 + 0.5, 0.5 - aPos.y * 0.5);
+            gl_Position = vec4(aPos, 0.0, 1.0);
+        }
+    `;
+
+    const FRAG_SRC = `
+        precision mediump float;
+        varying vec2 vUv;
+        uniform sampler2D uImg;
+        uniform sampler2D uDepth;
+        uniform vec2 uOffset;      // normalized mouse tilt (-1..1)
+        uniform vec2 uVp;          // scene vanishing point for forward walk-in zoom
+        uniform float uStrength;   // parallax depth amount
+        uniform float uZoom;       // forward walk-in zoom (>1 walks INTO scene, <1 emerges from far)
+        uniform float uAlpha;      // blend opacity
+        uniform float uCoverScaleX;
+        uniform float uCoverScaleY;
+        uniform float uAspectRatio;
+
+        vec2 coverUv(vec2 uv) {
+            vec2 c = (uv - uVp) / uZoom + uVp;
+            return vec2((c.x - 0.5) * uCoverScaleX + 0.5, (c.y - 0.5) * uCoverScaleY + 0.5);
+        }
+
+        void main() {
+            vec2 baseUv = coverUv(vUv);
+
+            // 2-step self-refining depth parallax lookup prevents edge tearing
+            float d0 = texture2D(uDepth, clamp(baseUv, 0.002, 0.998)).r;
+            vec2 shift0 = uOffset * (d0 - 0.36) * uStrength;
+            vec2 uv1 = baseUv - vec2(shift0.x, shift0.y * uAspectRatio * 0.65);
+            float d1 = texture2D(uDepth, clamp(uv1, 0.002, 0.998)).r;
+
+            vec2 finalUv = baseUv - uOffset * vec2((d1 - 0.36) * uStrength, (d1 - 0.36) * uStrength * 0.62);
+            finalUv = clamp(finalUv, 0.003, 0.997);
+
+            vec3 col = texture2D(uImg, finalUv).rgb;
+
+            // Subtle directional 3D volume shading from depth gradient (calm even when still)
+            float dx = texture2D(uDepth, clamp(finalUv + vec2(0.012, 0.0), 0.0, 1.0)).r
+                     - texture2D(uDepth, clamp(finalUv - vec2(0.012, 0.0), 0.0, 1.0)).r;
+            float dy = texture2D(uDepth, clamp(finalUv + vec2(0.0, 0.012), 0.0, 1.0)).r
+                     - texture2D(uDepth, clamp(finalUv - vec2(0.0, 0.012), 0.0, 1.0)).r;
+            vec3 normal = normalize(vec3(-dx * 4.5, dy * 4.5, 1.0));
+            vec3 lightDir = normalize(vec3(0.28 + uOffset.x * 0.45, 0.35 - uOffset.y * 0.35, 0.85));
+            float rim = clamp(dot(normal, lightDir), 0.0, 1.0);
+            col *= mix(0.91, 1.09, rim) * mix(0.94, 1.07, d1);
+
+            // Subtle aerial depth cooling on far horizon so foreground pops forward in 3D
+            float far = (1.0 - d1) * (1.0 - d1);
+            col = mix(col, col * vec3(0.96, 0.98, 1.04), far * 0.22);
+
+            gl_FragColor = vec4(col, uAlpha);
+        }
+    `;
+
     const STATE = {
         mounted: false,
         isOpen: false,
-        mode: 'preview', // 'preview' | 'gate'
-        preset: 'drum',  // 'drum' | 'star' | 'dual'
+        mode: 'preview',
+        preset: 'drum',
         rafId: 0,
-        lastTs: 0,
-        yaw: 0.28,
-        pitch: 0.54,
-        targetYaw: 0.28,
-        targetPitch: 0.54,
-        autoSpin: 0.0036,
-        dragging: false,
-        dragStartX: 0,
-        dragStartY: 0,
-        cursorX: -999,
-        cursorY: -999,
-        smoothCursorX: -999,
-        smoothCursorY: -999,
-        cursorNormX: 0,
-        cursorNormY: 0,
-        particles: [],
-        ambientNodes: [],
-        reducedMotion: false,
-        boxW: 480,
-        boxH: 380,
-        winW: 1280,
-        winH: 720,
-        heroCanvas: null,
-        heroCtx: null,
-        ambCanvas: null,
-        ambCtx: null,
-        haloEl: null,
-        spinTimer: 0,
         openRafId: 0,
         bindTimer: 0,
         hasOpenedBefore: false,
         interactionsBound: false,
-        lastDrawTs: 0,
-        pointerMoveAt: 0
+        depthModeIdx: 0,
+        soundOn: false,
+        ambientCtx: null,
+        ambientGain: null,
+        winW: 1280,
+        winH: 720,
+        maxScroll: 1,
+        progress: 0,
+        targetProgress: 0,
+        mouseX: 0,
+        mouseY: 0,
+        smoothMX: 0,
+        smoothMY: 0,
+        audioEl: null,
+        playingUrl: '',
+        activeChapter: 0,
+        lastActiveIdx: -1,
+        lastCueHidden: null,
+        keyHandler: null,
+        lastTs: 0,
+        gl: null,
+        prog: null,
+        loc: {},
+        texReady: false,
+        scenes: [],
+        useFallback: false,
+        needsDraw: true
     };
 
-    const ROOT_ID = 'vnPortfolio3dRoot';
+    const DOM = {
+        root: null,
+        canvas: null,
+        fallbackWorld: null,
+        fallbackLayers: [],
+        bar: null,
+        cue: null,
+        clockTime: null,
+        clockLabel: null,
+        clockDot: null,
+        pWorld: null,
+        ind: null,
+        depthBtn: null,
+        soundBtn: null,
+        panels: [],
+        panelVis: [],
+        panelInt: [],
+        ticks: []
+    };
 
-    function isReducedMotion() {
-        return !!(window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches);
+    function clamp01(v) { return v < 0 ? 0 : (v > 1 ? 1 : v); }
+    function smoothstep(t) { return t * t * (3 - 2 * t); }
+
+    function requestFrame() {
+        STATE.needsDraw = true;
+        if (!STATE.rafId && STATE.isOpen) {
+            STATE.lastTs = 0;
+            STATE.rafId = window.requestAnimationFrame(tick);
+        }
+    }
+
+    function updateDepthButton() {
+        const btn = DOM.depthBtn;
+        if (!btn) return;
+        const m = DEPTH_MODES[STATE.depthModeIdx];
+        btn.classList.toggle('is-on', m.strength > 0);
+        btn.title = 'Chỉnh độ sâu 3D (Sâu / Vừa / Tắt)';
+        btn.innerHTML = `3D<span class="vns-pill-label">: ${m.label}</span>`;
+    }
+
+    function updateSoundButton() {
+        const btn = DOM.soundBtn;
+        if (!btn) return;
+        btn.classList.toggle('is-on', STATE.soundOn);
+        btn.setAttribute('aria-pressed', String(STATE.soundOn));
+        btn.title = STATE.soundOn ? 'Tắt âm thanh nền' : 'Bật âm thanh gió chiều & đàn tranh';
+        btn.innerHTML = STATE.soundOn
+            ? '♫<span class="vns-pill-label"> Bật</span>'
+            : '♪<span class="vns-pill-label"> Âm</span>';
+    }
+
+    function ensureAmbientAudio() {
+        const AC = window.AudioContext || window.webkitAudioContext;
+        if (!AC) return null;
+        if (!STATE.ambientCtx) {
+            const ctx = new AC();
+            const master = ctx.createGain();
+            master.gain.value = 0;
+            master.connect(ctx.destination);
+
+            const bufSize = ctx.sampleRate * 2;
+            const buf = ctx.createBuffer(1, bufSize, ctx.sampleRate);
+            const data = buf.getChannelData(0);
+            let lastOut = 0;
+            for (let i = 0; i < bufSize; i++) {
+                const white = Math.random() * 2 - 1;
+                data[i] = (lastOut + 0.02 * white) / 1.02;
+                lastOut = data[i];
+            }
+            const noise = ctx.createBufferSource();
+            noise.buffer = buf;
+            noise.loop = true;
+
+            const filter = ctx.createBiquadFilter();
+            filter.type = 'lowpass';
+            filter.frequency.value = 340;
+            const breezeGain = ctx.createGain();
+            breezeGain.gain.value = 0.085;
+            noise.connect(filter);
+            filter.connect(breezeGain);
+            breezeGain.connect(master);
+            noise.start();
+
+            STATE.ambientCtx = ctx;
+            STATE.ambientGain = master;
+        }
+        return STATE.ambientCtx;
+    }
+
+    function setSoundEnabled(on) {
+        STATE.soundOn = !!on;
+        updateSoundButton();
+        if (STATE.soundOn) {
+            const ctx = ensureAmbientAudio();
+            if (ctx) {
+                if (ctx.state === 'suspended') ctx.resume().catch(() => {});
+                const now = ctx.currentTime;
+                STATE.ambientGain.gain.cancelScheduledValues(now);
+                STATE.ambientGain.gain.setTargetAtTime(STATE.playingUrl ? 0.12 : 1.0, now, 0.35);
+                playChime(STATE.activeChapter);
+            }
+        } else if (STATE.ambientCtx && STATE.ambientGain) {
+            const now = STATE.ambientCtx.currentTime;
+            STATE.ambientGain.gain.cancelScheduledValues(now);
+            STATE.ambientGain.gain.setTargetAtTime(0, now, 0.25);
+        }
+    }
+
+    function playChime(idx) {
+        if (!STATE.soundOn || !STATE.ambientCtx || !STATE.ambientGain || STATE.playingUrl) return;
+        const ctx = STATE.ambientCtx;
+        if (ctx.state === 'suspended') return;
+        const freq = PENTATONIC[Math.max(0, Math.min(PENTATONIC.length - 1, idx))];
+        const now = ctx.currentTime;
+        const osc = ctx.createOscillator();
+        const g = ctx.createGain();
+        osc.type = 'triangle';
+        osc.frequency.setValueAtTime(freq, now);
+        g.gain.setValueAtTime(0.0001, now);
+        g.gain.exponentialRampToValueAtTime(0.055, now + 0.015);
+        g.gain.exponentialRampToValueAtTime(0.0001, now + 1.1);
+        osc.connect(g);
+        g.connect(STATE.ambientGain);
+        osc.start(now);
+        osc.stop(now + 1.15);
+    }
+
+    function createShader(gl, type, src) {
+        const s = gl.createShader(type);
+        gl.shaderSource(s, src);
+        gl.compileShader(s);
+        if (!gl.getShaderParameter(s, gl.COMPILE_STATUS)) {
+            gl.deleteShader(s);
+            return null;
+        }
+        return s;
+    }
+
+    function createTexture(gl, unitFallback) {
+        const tex = gl.createTexture();
+        gl.bindTexture(gl.TEXTURE_2D, tex);
+        gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_S, gl.CLAMP_TO_EDGE);
+        gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_T, gl.CLAMP_TO_EDGE);
+        gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MIN_FILTER, gl.LINEAR);
+        gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MAG_FILTER, gl.LINEAR);
+        gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGBA, 1, 1, 0, gl.RGBA, gl.UNSIGNED_BYTE, new Uint8Array(unitFallback));
+        return tex;
+    }
+
+    function initWebGL() {
+        const canvas = DOM.canvas;
+        if (!canvas) return false;
+        let gl = null;
+        try {
+            gl = canvas.getContext('webgl', { alpha: false, antialias: false, powerPreference: 'high-performance' })
+              || canvas.getContext('experimental-webgl');
+        } catch (_) { gl = null; }
+        if (!gl) return false;
+
+        const vs = createShader(gl, gl.VERTEX_SHADER, VERT_SRC);
+        const fs = createShader(gl, gl.FRAGMENT_SHADER, FRAG_SRC);
+        if (!vs || !fs) return false;
+
+        const prog = gl.createProgram();
+        gl.attachShader(prog, vs);
+        gl.attachShader(prog, fs);
+        gl.linkProgram(prog);
+        if (!gl.getProgramParameter(prog, gl.LINK_STATUS)) return false;
+
+        const buf = gl.createBuffer();
+        gl.bindBuffer(gl.ARRAY_BUFFER, buf);
+        gl.bufferData(gl.ARRAY_BUFFER, new Float32Array([-1, -1, 1, -1, -1, 1, 1, 1]), gl.STATIC_DRAW);
+
+        const aPos = gl.getAttribLocation(prog, 'aPos');
+        gl.enableVertexAttribArray(aPos);
+        gl.vertexAttribPointer(aPos, 2, gl.FLOAT, false, 0, 0);
+
+        gl.useProgram(prog);
+        gl.enable(gl.BLEND);
+        gl.blendFunc(gl.SRC_ALPHA, gl.ONE_MINUS_SRC_ALPHA);
+
+        STATE.gl = gl;
+        STATE.prog = prog;
+        STATE.loc = {
+            uImg: gl.getUniformLocation(prog, 'uImg'),
+            uDepth: gl.getUniformLocation(prog, 'uDepth'),
+            uOffset: gl.getUniformLocation(prog, 'uOffset'),
+            uVp: gl.getUniformLocation(prog, 'uVp'),
+            uStrength: gl.getUniformLocation(prog, 'uStrength'),
+            uZoom: gl.getUniformLocation(prog, 'uZoom'),
+            uAlpha: gl.getUniformLocation(prog, 'uAlpha'),
+            uCoverScaleX: gl.getUniformLocation(prog, 'uCoverScaleX'),
+            uCoverScaleY: gl.getUniformLocation(prog, 'uCoverScaleY'),
+            uAspectRatio: gl.getUniformLocation(prog, 'uAspectRatio')
+        };
+        gl.uniform1i(STATE.loc.uImg, 0);
+        gl.uniform1i(STATE.loc.uDepth, 1);
+
+        STATE.scenes = CHAPTERS.map((ch, idx) => {
+            const entry = {
+                imgTex: createTexture(gl, [14, 11, 9, 255]),
+                depthTex: createTexture(gl, [128, 128, 128, 255]),
+                imgW: 16,
+                imgH: 9
+            };
+            const im = new Image();
+            im.decoding = 'async';
+            im.onload = () => {
+                if (!STATE.gl) return;
+                entry.imgW = im.naturalWidth || 16;
+                entry.imgH = im.naturalHeight || 9;
+                gl.bindTexture(gl.TEXTURE_2D, entry.imgTex);
+                gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGBA, gl.RGBA, gl.UNSIGNED_BYTE, im);
+                if (idx === 0) STATE.texReady = true;
+                requestFrame();
+            };
+            im.src = ch.img;
+
+            const dp = new Image();
+            dp.decoding = 'async';
+            dp.onload = () => {
+                if (!STATE.gl) return;
+                gl.bindTexture(gl.TEXTURE_2D, entry.depthTex);
+                gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGBA, gl.RGBA, gl.UNSIGNED_BYTE, dp);
+                requestFrame();
+            };
+            dp.src = ch.depth;
+            return entry;
+        });
+
+        return true;
+    }
+
+    function measureLayout() {
+        const root = DOM.root || document.getElementById(ROOT_ID);
+        STATE.winW = window.innerWidth || 1280;
+        STATE.winH = window.innerHeight || 720;
+        if (root) {
+            STATE.maxScroll = Math.max(1, root.scrollHeight - root.clientHeight);
+        }
+        if (DOM.canvas && STATE.gl) {
+            const lowMem = (navigator.deviceMemory || 8) <= 4;
+            const dpr = lowMem ? 1 : Math.min(window.devicePixelRatio || 1, 1.25);
+            const cw = Math.round(STATE.winW * dpr);
+            const ch = Math.round(STATE.winH * dpr);
+            if (DOM.canvas.width !== cw || DOM.canvas.height !== ch) {
+                DOM.canvas.width = cw;
+                DOM.canvas.height = ch;
+                STATE.gl.viewport(0, 0, cw, ch);
+            }
+        }
+        requestFrame();
     }
 
     function buildMarkup() {
+        const fallbackHtml = CHAPTERS.map((ch, idx) => `
+            <div id="vnsFb${idx}" class="vns-fallback-layer">
+                <img src="${ch.img}" alt="${ch.name}" ${idx === 0 ? 'fetchpriority="high"' : ''} loading="eager">
+            </div>
+        `).join('');
+
+        const panelsHtml = CHAPTERS.map((ch, idx) => {
+            const subHtml = ch.sub ? `<p class="vns-chapter-sub">${ch.sub}</p>` : '';
+            const titleTag = ch.isHero
+                ? `<h1 class="vns-hero-title">${ch.titleHtml}</h1>`
+                : `<h2 class="vns-chapter-title">${ch.titleHtml}</h2>`;
+            const heroCta = ch.isHero ? `
+                <div class="vns-cta-row">
+                    <button type="button" id="vn3dHeroGuestTrialBtn" class="vns-btn vns-btn--crimson vns-btn-lg" onclick="window.VnPortfolio3D.enterGuestTrial()">
+                        <span>Học thử ngay (không cần đăng nhập) →</span>
+                    </button>
+                    <button type="button" id="vn3dHeroLoginBtn" class="vns-btn vns-btn--ghost vns-btn-lg" onclick="window.VnPortfolio3D.triggerAuth('login')">
+                        <span>Đăng nhập</span>
+                    </button>
+                </div>
+            ` : '';
+            const audioHtml = ch.audio ? `
+                <div class="vns-audio-strip">
+                    ${ch.audio.map((item) => `
+                        <div class="vns-audio-item">
+                            <div>
+                                <div class="vns-audio-meta-title">${item.title}</div>
+                                <div class="vns-audio-meta-sub">${item.sub}</div>
+                            </div>
+                            <button type="button" class="vns-btn ${item.primary ? 'vns-btn--crimson' : 'vns-btn--ghost'}" onclick="window.VnPortfolio3D.toggleSampleAudio('${item.url}', this)">▶ Nghe thử</button>
+                        </div>
+                    `).join('')}
+                </div>
+            ` : '';
+            const finalCta = ch.isFinal ? `
+                <div class="vns-cta-row">
+                    <button type="button" id="vn3dHeroRegisterBtn" class="vns-btn vns-btn--crimson vns-btn-lg" onclick="window.VnPortfolio3D.triggerAuth('register')">
+                        <span>Đăng ký miễn phí →</span>
+                    </button>
+                    <button type="button" class="vns-btn vns-btn--gold vns-btn-lg" onclick="window.VnPortfolio3D.enterGuestTrial()">
+                        <span>Vào học thử ngay</span>
+                    </button>
+                </div>
+            ` : '';
+
+            return `
+                <div id="vnsPanel${idx}" class="vns-panel ${ch.theme}${idx === 0 ? ' is-vis is-interactive' : ''}">
+                    <div class="vns-panel-inner">
+                        <span class="vns-kicker">★ ${ch.kicker}</span>
+                        ${titleTag}
+                        ${subHtml}
+                        ${heroCta}
+                        ${audioHtml}
+                        ${finalCta}
+                    </div>
+                </div>
+            `;
+        }).join('');
+
+        const ticksHtml = CHAPTERS.map((ch, idx) =>
+            `<button type="button" class="vns-tick${idx === 0 ? ' is-active' : ''}" data-vns-idx="${idx}" data-tip="${idx + 1}. ${ch.name}" aria-label="Chặng ${idx + 1}: ${ch.name}"></button>`
+        ).join('');
+
         return `
-            <canvas id="vnPortfolio3dAmbientCanvas" aria-hidden="true"></canvas>
-            <div id="vn3dCursorHalo" aria-hidden="true"></div>
-            <div class="vn3d-shell">
-                <nav class="vn3d-topbar" aria-label="Điều hướng Portfolio 3D">
-                    <div class="vn3d-brand">
-                        <img src="/assets/vn/logo-vietnam-sm.webp?v=vn4" alt="Biểu tượng TOEIC &amp; THPT Việt Nam" width="34" height="24" class="vn3d-brand-logo" decoding="async">
-                        <div class="min-w-0">
-                            <div class="vn3d-brand-title">VieNT-U · Việt Nam</div>
-                            <div class="vn3d-brand-sub">Học thuật Tự chủ · 0% API Phụ thuộc</div>
+            <div class="vns-progress-track" aria-hidden="true"><div id="vnStoryProgressBar" class="vns-progress-bar"></div></div>
+
+            <div class="vns-clock-badge" aria-hidden="true">
+                <span id="vnsClockDot" class="vns-clock-dot"></span>
+                <span id="vnsClockTime" class="vns-clock-time">06:30</span>
+                <span id="vnsClockLabel" class="vns-clock-label">· Làng quê</span>
+            </div>
+
+            <div class="vns-scroll-track">
+                <div class="vns-stage">
+                    <div id="vnsFallbackWorld" class="vns-fallback-world">${fallbackHtml}</div>
+                    <canvas id="vnSpatialCanvas" aria-hidden="true"></canvas>
+                    <div class="vns-scrim" aria-hidden="true"></div>
+                    <div class="vns-panel-stage">
+                        <div id="vnsPanelWorld" class="vns-panel-world">
+                            ${panelsHtml}
                         </div>
                     </div>
-                    <div class="vn3d-nav-actions">
-                        <button type="button" id="vn3dClosePreviewBtn" class="vn3d-btn vn3d-btn--ghost" onclick="window.VnPortfolio3D.close()">
-                            <span>Vào app →</span>
-                        </button>
-                        <button type="button" class="vn3d-btn vn3d-btn--ghost vn3d-hide-xs" onclick="window.VnPortfolio3D.triggerAuth('login')">
-                            <span>Đăng nhập</span>
-                        </button>
-                        <button type="button" class="vn3d-btn vn3d-btn--crimson" onclick="window.VnPortfolio3D.triggerAuth('register')">
-                            <span>Đăng ký</span>
-                        </button>
-                    </div>
-                </nav>
+                </div>
+            </div>
 
-                <section class="vn3d-hero">
-                    <div>
-                        <span class="vn3d-kicker">
-                            <span class="vn3d-kicker-star" aria-hidden="true">★</span>
-                            TỰ HÀO VIỆT NAM · HỌC THUẬT TỰ CHỦ
-                        </span>
-                        <h1 class="vn3d-hero-title">
-                            Chinh phục <span class="vn3d-hero-title-accent">990 TOEIC, C2 CEFR &amp; 10.0 THPT</span> theo cách vững chắc
-                        </h1>
-                        <p class="vn3d-hero-desc">
-                            Ba hệ lộ trình độc lập theo đúng mục tiêu của bạn, từ vựng học thuật B2–C2 chuyên sâu, tự chấm Nói &amp; Viết ngay trên trình duyệt không tốn API ngoài.
-                        </p>
-                        <div class="vn3d-hero-cta-row">
-                            <button type="button" id="vn3dHeroRegisterBtn" class="vn3d-btn vn3d-btn--crimson vn3d-btn-lg" onclick="window.VnPortfolio3D.triggerAuth('register')">
-                                <span>Đăng ký miễn phí →</span>
-                            </button>
-                            <button type="button" id="vn3dHeroLoginBtn" class="vn3d-btn vn3d-btn--ghost vn3d-btn-lg" onclick="window.VnPortfolio3D.triggerAuth('login')">
-                                <span>Đã có tài khoản · Đăng nhập</span>
-                            </button>
-                            <button type="button" id="vn3dHeroGuestTrialBtn" class="vn3d-btn vn3d-btn--ghost vn3d-btn-lg" onclick="window.VnPortfolio3D.enterGuestTrial()">
-                                <span>Học thử ngay (không cần đăng nhập) →</span>
-                            </button>
-                        </div>
-                    </div>
+            <div id="vnsScrollCue" class="vns-scroll-cue" aria-hidden="true">↓ Lướt để đi xuyên 10 cảnh</div>
 
-                    <div class="vn3d-stage-wrap">
-                        <div class="vn3d-stage-card">
-                            <div id="vnPortfolio3dCanvasBox" class="vn3d-canvas-box">
-                                <canvas id="vnPortfolio3dCanvas" aria-label="Mô hình 3D Trống đồng Đông Sơn và Sao vàng Lạc Việt"></canvas>
-                            </div>
-                        </div>
-                    </div>
-                </section>
-
-                <section class="vn3d-section vn3d-scroll-reveal">
-                    <div class="vn3d-section-head">
-                        <div class="vn3d-section-kicker">4 Trụ cột Chính</div>
-                        <h2 class="vn3d-section-title">Gọn gàng, thực chất và tự chủ hoàn toàn</h2>
-                    </div>
-                    <div class="vn3d-bento-grid">
-                        <article class="vn3d-tilt-card">
-                            <div class="vn3d-pop">
-                                <div class="vn3d-card-top">
-                                    <span class="vn3d-card-badge">4 Trục Đào Tạo</span>
-                                    <span class="vn3d-card-icon"><i class="fa-solid fa-route" aria-hidden="true"></i></span>
-                                </div>
-                                <h3 class="vn3d-card-title">Lộ trình Độc lập: TOEIC · CEFR · THPT · HSK</h3>
-                                <p class="vn3d-card-desc">Chọn 1 hệ học rõ ràng: TOEIC 10 chặng (0 → 990), CEFR (A1 → C2), Tốt nghiệp THPT (10 chặng) hoặc Tiếng Trung HSK (0 → 9).</p>
-                            </div>
-                        </article>
-
-                        <article class="vn3d-tilt-card">
-                            <div class="vn3d-pop">
-                                <div class="vn3d-card-top">
-                                    <span class="vn3d-card-badge">Chấm Cục bộ</span>
-                                    <span class="vn3d-card-icon"><i class="fa-solid fa-microphone-lines" aria-hidden="true"></i></span>
-                                </div>
-                                <h3 class="vn3d-card-title">Tự chấm Nói &amp; Viết 0% API ngoài</h3>
-                                <p class="vn3d-card-desc">Phân tích tốc độ nói WPM, âm đuôi (-s/-ed/-t), từ khóa và bố cục bài viết trực tiếp tại máy người học theo chuẩn thời gian thực.</p>
-                            </div>
-                        </article>
-
-                        <article class="vn3d-tilt-card">
-                            <div class="vn3d-pop">
-                                <div class="vn3d-card-top">
-                                    <span class="vn3d-card-badge">Kho Dữ liệu Lõi</span>
-                                    <span class="vn3d-card-icon"><i class="fa-solid fa-layer-group" aria-hidden="true"></i></span>
-                                </div>
-                                <h3 class="vn3d-card-title">10 Đề ETS 2026 &amp; Ngữ pháp X-Ray</h3>
-                                <p class="vn3d-card-desc">Tích hợp 30 Bẫy Kinh điển TOEIC, Nghe chép chính tả nội bộ và chế độ thi thử bấm giờ CBT hoàn toàn ngoại tuyến.</p>
-                            </div>
-                        </article>
-
-                        <article class="vn3d-tilt-card">
-                            <div class="vn3d-pop">
-                                <div class="vn3d-card-top">
-                                    <span class="vn3d-card-badge">Ghi nhớ &amp; PvP</span>
-                                    <span class="vn3d-card-icon"><i class="fa-solid fa-trophy" aria-hidden="true"></i></span>
-                                </div>
-                                <h3 class="vn3d-card-title">Thuật toán FSRS v5 &amp; Đấu trường 1v1</h3>
-                                <p class="vn3d-card-desc">Tự động gom từ sai vào hàng đợi ôn lặp FSRS v5, đi kèm Đấu trường PvP tốc độ và Sổ tay Take Note cá nhân.</p>
-                            </div>
-                        </article>
-                    </div>
-                </section>
-
-                <section class="vn3d-section vn3d-scroll-reveal">
-                    <div class="vn3d-section-head">
-                        <div class="vn3d-section-kicker">Bản sắc Tự hào Việt Nam</div>
-                        <h2 class="vn3d-section-title">Di sản văn hóa đồng hành cùng từng chặng học</h2>
-                    </div>
-                    <div class="vn3d-heritage-grid">
-                        <div class="vn3d-heritage-card">
-                            <div class="vn3d-heritage-img-wrap">
-                                <img src="/assets/vn/sticker-dongson.png" alt="Cổ vật Lạc Việt" class="vn3d-heritage-img" loading="lazy" decoding="async">
-                            </div>
-                            <div class="vn3d-heritage-name">Bản lĩnh Lạc Việt</div>
-                            <div class="vn3d-heritage-sub">Vững bước qua 10 chặng TOEIC.</div>
-                        </div>
-                        <div class="vn3d-heritage-card">
-                            <div class="vn3d-heritage-img-wrap">
-                                <img src="/assets/vn/sticker-cay.png" alt="Di sản ngàn năm" class="vn3d-heritage-img" loading="lazy" decoding="async">
-                            </div>
-                            <div class="vn3d-heritage-name">Gốc rễ Di sản</div>
-                            <div class="vn3d-heritage-sub">Chắc nền CEFR từ A1 đến C2.</div>
-                        </div>
-                        <div class="vn3d-heritage-card">
-                            <div class="vn3d-heritage-img-wrap">
-                                <img src="/assets/vn/sticker-caphe.png" alt="Cà phê sữa đá luyện đề" class="vn3d-heritage-img" loading="lazy" decoding="async">
-                            </div>
-                            <div class="vn3d-heritage-name">Cà phê Luyện đề</div>
-                            <div class="vn3d-heritage-sub">5 nhiệm vụ ngắn gọn mỗi ngày.</div>
-                        </div>
-                        <div class="vn3d-heritage-card">
-                            <div class="vn3d-heritage-img-wrap">
-                                <img src="/assets/vn/sticker-mucoi.png" alt="Mũ cối kiên cường" class="vn3d-heritage-img" loading="lazy" decoding="async">
-                            </div>
-                            <div class="vn3d-heritage-name">Mũ cối Kiên cường</div>
-                            <div class="vn3d-heritage-sub">Tự tin chinh phục chuẩn đầu ra.</div>
-                        </div>
-                    </div>
-                </section>
-
-                <section class="vn3d-footer-cta vn3d-scroll-reveal">
-                    <div>
-                        <h2 class="vn3d-footer-title">Sẵn sàng bắt đầu lộ trình TOEIC, CEFR hoặc THPT của bạn?</h2>
-                        <p class="vn3d-footer-sub">Đăng ký nhanh để lưu tiến độ 254 bài TOEIC, 192 bước CEFR và 360 bước THPT Quốc gia.</p>
-                    </div>
-                    <div class="vn3d-nav-actions">
-                        <button type="button" class="vn3d-btn vn3d-btn--bronze vn3d-btn-lg" onclick="window.VnPortfolio3D.triggerAuth('login')">
-                            <span>Đăng nhập</span>
-                        </button>
-                        <button type="button" class="vn3d-btn vn3d-btn--crimson vn3d-btn-lg" onclick="window.VnPortfolio3D.triggerAuth('register')">
-                            <span>Đăng ký ngay →</span>
-                        </button>
-                    </div>
-                </section>
+            <div class="vns-nav-rail" aria-label="Điều khiển 10 cảnh 3D">
+                <button type="button" id="vnsPrevBtn" class="vns-step-btn" aria-label="Cảnh trước">‹</button>
+                <div class="vns-ticks">${ticksHtml}</div>
+                <button type="button" id="vnsNextBtn" class="vns-step-btn" aria-label="Cảnh sau">›</button>
+                <span id="vnsChapterInd" class="vns-chapter-indicator">01/10<span class="vns-chapter-label-text"> · Cổng tre</span></span>
+                <button type="button" id="vnsSoundToggle" class="vns-rail-pill" aria-label="Bật hoặc tắt âm thanh nền">♪<span class="vns-pill-label"> Âm</span></button>
+                <button type="button" id="vnsDepthToggle" class="vns-rail-pill is-on" aria-label="Chỉnh độ sâu 3D">3D<span class="vns-pill-label">: Sâu</span></button>
             </div>
         `;
     }
 
-    function initParticles() {
-        const list = [];
-        for (let i = 0; i < 20; i++) {
-            const theta = Math.random() * Math.PI * 2;
-            const phi = Math.acos(2 * Math.random() - 1);
-            const r = 132 + Math.random() * 75;
-            list.push({
-                x: r * Math.sin(phi) * Math.cos(theta),
-                y: r * Math.sin(phi) * Math.sin(theta),
-                z: r * Math.cos(phi),
-                size: 1.1 + Math.random() * 1.7,
-                red: i % 5 === 0
-            });
-        }
-        STATE.particles = list;
+    function cacheDom(root) {
+        DOM.root = root;
+        DOM.canvas = document.getElementById('vnSpatialCanvas');
+        DOM.fallbackWorld = document.getElementById('vnsFallbackWorld');
+        DOM.bar = document.getElementById('vnStoryProgressBar');
+        DOM.cue = document.getElementById('vnsScrollCue');
+        DOM.clockTime = document.getElementById('vnsClockTime');
+        DOM.clockLabel = document.getElementById('vnsClockLabel');
+        DOM.clockDot = document.getElementById('vnsClockDot');
+        DOM.pWorld = document.getElementById('vnsPanelWorld');
+        DOM.ind = document.getElementById('vnsChapterInd');
+        DOM.depthBtn = document.getElementById('vnsDepthToggle');
+        DOM.soundBtn = document.getElementById('vnsSoundToggle');
+        DOM.ticks = Array.from(root.querySelectorAll('.vns-tick'));
+        DOM.fallbackLayers = [];
+        DOM.panels = [];
+        DOM.panelVis = [];
+        DOM.panelInt = [];
 
-        const amb = [];
-        for (let i = 0; i < 28; i++) {
-            amb.push({
-                x: (Math.random() - 0.5) * 1400,
-                y: (Math.random() - 0.5) * 900,
-                z: 100 + Math.random() * 520,
-                vx: (Math.random() - 0.5) * 0.22,
-                vy: (Math.random() - 0.5) * 0.18,
-                size: 1.4 + Math.random() * 2.2,
-                red: i % 6 === 0
-            });
+        for (let i = 0; i < CHAPTERS.length; i++) {
+            DOM.fallbackLayers.push(document.getElementById(`vnsFb${i}`));
+            DOM.panels.push(document.getElementById(`vnsPanel${i}`));
+            DOM.panelVis.push(i === 0);
+            DOM.panelInt.push(i === 0);
         }
-        STATE.ambientNodes = amb;
+        STATE.lastActiveIdx = -1;
+        STATE.lastCueHidden = null;
     }
 
-    function measureLayout() {
-        const hc = STATE.heroCanvas || document.getElementById('vnPortfolio3dCanvas');
-        const ac = STATE.ambCanvas || document.getElementById('vnPortfolio3dAmbientCanvas');
-        if (hc) {
-            STATE.heroCanvas = hc;
-            if (!STATE.heroCtx) STATE.heroCtx = hc.getContext('2d');
-            const box = hc.parentElement;
-            const w = Math.max(280, box && box.clientWidth ? box.clientWidth : (window.innerWidth < 600 ? 320 : 480));
-            const h = Math.max(240, box && box.clientHeight ? box.clientHeight : (window.innerWidth < 600 ? 270 : 380));
-            const dpr = Math.min(window.devicePixelRatio || 1, 1.5);
-            STATE.boxW = w;
-            STATE.boxH = h;
-            const tw = Math.round(w * dpr);
-            const th = Math.round(h * dpr);
-            if (hc.width !== tw || hc.height !== th) {
-                hc.width = tw;
-                hc.height = th;
-            }
+    function stopSampleAudio() {
+        if (STATE.audioEl) {
+            try { STATE.audioEl.pause(); } catch (_) {}
+            STATE.audioEl = null;
         }
-        if (ac) {
-            STATE.ambCanvas = ac;
-            if (!STATE.ambCtx) STATE.ambCtx = ac.getContext('2d');
-            const ww = Math.max(320, window.innerWidth || 1280);
-            const wh = Math.max(320, window.innerHeight || 720);
-            const adpr = Math.min(window.devicePixelRatio || 1, 1.25);
-            STATE.winW = ww;
-            STATE.winH = wh;
-            const atw = Math.round(ww * adpr);
-            const ath = Math.round(wh * adpr);
-            if (ac.width !== atw || ac.height !== ath) {
-                ac.width = atw;
-                ac.height = ath;
-            }
+        STATE.playingUrl = '';
+        if (STATE.ambientCtx && STATE.ambientGain && STATE.soundOn) {
+            STATE.ambientGain.gain.setTargetAtTime(1.0, STATE.ambientCtx.currentTime, 0.3);
         }
-        if (!STATE.haloEl) {
-            STATE.haloEl = document.getElementById('vn3dCursorHalo');
+        if (DOM.root) {
+            DOM.root.querySelectorAll('.vns-audio-item.is-playing').forEach((el) => el.classList.remove('is-playing'));
+            DOM.root.querySelectorAll('[onclick*="toggleSampleAudio"]').forEach((btn) => { btn.textContent = '▶ Nghe thử'; });
         }
     }
 
-    function rotatePoint3D(x, y, z, yaw, pitch) {
-        const cy = Math.cos(yaw), sy = Math.sin(yaw);
-        const x1 = x * cy + z * sy;
-        const z1 = -x * sy + z * cy;
-        const cx = Math.cos(pitch), sx = Math.sin(pitch);
-        const y2 = y * cx - z1 * sx;
-        const z2 = y * sx + z1 * cx;
-        return { x: x1, y: y2, z: z2 };
+    function drawWebGLScene(idx, alpha, zoom, strength) {
+        const gl = STATE.gl;
+        const sc = STATE.scenes[idx];
+        const ch = CHAPTERS[idx];
+        if (!gl || !sc || !ch || alpha <= 0.002) return;
+
+        const viewAspect = (STATE.winW || 1280) / Math.max(1, STATE.winH || 720);
+        const imgAspect = sc.imgW / Math.max(1, sc.imgH);
+        let sx = 1.0, sy = 1.0;
+        if (viewAspect > imgAspect) {
+            sy = imgAspect / viewAspect;
+        } else {
+            sx = viewAspect / imgAspect;
+        }
+        // Safe crop margin prevents parallax & emerging zoom from pulling past borders
+        const safeMargin = 1.0 + strength * 2.15;
+        gl.activeTexture(gl.TEXTURE0);
+        gl.bindTexture(gl.TEXTURE_2D, sc.imgTex);
+        gl.activeTexture(gl.TEXTURE1);
+        gl.bindTexture(gl.TEXTURE_2D, sc.depthTex);
+
+        gl.uniform2f(STATE.loc.uOffset, STATE.smoothMX, STATE.smoothMY);
+        gl.uniform2f(STATE.loc.uVp, ch.vp[0], ch.vp[1]);
+        gl.uniform1f(STATE.loc.uStrength, strength);
+        gl.uniform1f(STATE.loc.uZoom, zoom * safeMargin);
+        gl.uniform1f(STATE.loc.uAlpha, alpha);
+        gl.uniform1f(STATE.loc.uCoverScaleX, sx);
+        gl.uniform1f(STATE.loc.uCoverScaleY, sy);
+        gl.uniform1f(STATE.loc.uAspectRatio, viewAspect);
+
+        gl.drawArrays(gl.TRIANGLE_STRIP, 0, 4);
     }
 
-    function projectPoint(p, cx, cy, fov) {
-        const depth = Math.max(80, fov + p.z);
-        const scale = fov / depth;
-        return {
-            sx: cx + p.x * scale,
-            sy: cy + p.y * scale,
-            z: p.z,
-            scale
-        };
+    function renderFrame() {
+        const n = CHAPTERS.length;
+        const p = STATE.progress;
+        const fIdx = p * (n - 1);
+        const i0 = Math.max(0, Math.min(n - 1, Math.floor(fIdx)));
+        const i1 = Math.min(n - 1, i0 + 1);
+        const rawT = clamp01(fIdx - i0);
+        const t = smoothstep(rawT);
+        const activeIdx = Math.max(0, Math.min(n - 1, Math.round(fIdx)));
+        STATE.activeChapter = activeIdx;
+
+        if (DOM.bar) DOM.bar.style.transform = `scaleX(${p.toFixed(4)})`;
+
+        const hideCue = p > 0.025;
+        if (DOM.cue && hideCue !== STATE.lastCueHidden) {
+            STATE.lastCueHidden = hideCue;
+            DOM.cue.classList.toggle('is-hidden', hideCue);
+        }
+
+        const strength = DEPTH_MODES[STATE.depthModeIdx].strength;
+
+        if (!STATE.useFallback && STATE.gl) {
+            const gl = STATE.gl;
+            gl.clearColor(0.043, 0.035, 0.027, 1.0);
+            gl.clear(gl.COLOR_BUFFER_BIT);
+            // TRUE forward walk-in transition straight into each scene's vanishing point:
+            // Outgoing scene walks forward (1.00 -> 1.44); incoming emerges from ahead (0.94 -> 1.00)
+            const outZoom = 1.0 + Math.pow(rawT, 1.15) * 0.44;
+            const inZoom = 0.94 + t * 0.06;
+            const blend = smoothstep(clamp01((rawT - 0.14) / 0.72));
+            drawWebGLScene(i0, 1.0, outZoom, strength);
+            if (i1 !== i0 && blend > 0.002) {
+                drawWebGLScene(i1, blend, inZoom, strength);
+            }
+        } else {
+            for (let i = 0; i < n; i++) {
+                const el = DOM.fallbackLayers[i];
+                if (!el) continue;
+                const d = fIdx - i;
+                if (Math.abs(d) > 1.05) {
+                    el.style.opacity = '0';
+                } else {
+                    const op = d < 0 ? smoothstep(clamp01(1 + d)) : smoothstep(clamp01(1 - d));
+                    const sc = d < 0 ? 0.95 + (1 + d) * 0.05 : 1.0 + d * 0.28;
+                    el.style.opacity = op.toFixed(3);
+                    el.style.transform = `translate3d(${(-STATE.smoothMX * 14).toFixed(1)}px, ${(-STATE.smoothMY * 10).toFixed(1)}px, 0) scale(${sc.toFixed(3)})`;
+                }
+            }
+        }
+
+        if (DOM.pWorld) {
+            const ptx = STATE.smoothMX * (strength > 0 ? 14 : 0);
+            const pty = STATE.smoothMY * (strength > 0 ? 9 : 0);
+            DOM.pWorld.style.transform = `translate3d(${ptx.toFixed(1)}px, ${pty.toFixed(1)}px, 0)`;
+        }
+
+        for (let i = 0; i < n; i++) {
+            const panel = DOM.panels[i];
+            if (!panel) continue;
+            const d = fIdx - i;
+            const ad = Math.abs(d);
+            const isVis = ad <= 0.56;
+            if (isVis !== DOM.panelVis[i]) {
+                DOM.panelVis[i] = isVis;
+                panel.classList.toggle('is-vis', isVis);
+            }
+            if (isVis) {
+                const op = smoothstep(clamp01(1 - ad / 0.42));
+                const isInt = op > 0.45;
+                if (isInt !== DOM.panelInt[i]) {
+                    DOM.panelInt[i] = isInt;
+                    panel.classList.toggle('is-interactive', isInt);
+                }
+                const y = -d * 22;
+                const sc = d > 0 ? (1 + d * 0.10) : (1 + d * 0.06);
+                panel.style.opacity = op.toFixed(3);
+                panel.style.transform = `translate3d(0, ${y.toFixed(1)}px, 0) scale(${sc.toFixed(3)})`;
+            }
+        }
+
+        if (activeIdx !== STATE.lastActiveIdx) {
+            const hadPrev = STATE.lastActiveIdx !== -1;
+            STATE.lastActiveIdx = activeIdx;
+            const ch = CHAPTERS[activeIdx];
+            for (let i = 0; i < DOM.ticks.length; i++) {
+                DOM.ticks[i].classList.toggle('is-active', i === activeIdx);
+                DOM.ticks[i].classList.toggle('is-passed', i < activeIdx);
+            }
+            if (DOM.ind) {
+                const num = String(activeIdx + 1).padStart(2, '0');
+                DOM.ind.innerHTML = `${num}/10<span class="vns-chapter-label-text"> · ${ch.name}</span>`;
+            }
+            if (DOM.clockTime) DOM.clockTime.textContent = ch.time;
+            if (DOM.clockLabel) DOM.clockLabel.textContent = `· ${ch.phase}`;
+            if (DOM.clockDot) {
+                DOM.clockDot.style.background = ch.dotColor;
+                DOM.clockDot.style.boxShadow = `0 0 8px ${ch.dotColor}`;
+            }
+            if (hadPrev) playChime(activeIdx);
+        }
     }
 
-    function renderCanvasFrame(dt) {
-        const canvas = STATE.heroCanvas;
-        const ctx = STATE.heroCtx;
-        if (!canvas || !ctx) return;
-        const w = STATE.boxW || 480;
-        const h = STATE.boxH || 380;
-        const dpr = canvas.width / w || 1;
-
-        ctx.save();
-        ctx.scale(dpr, dpr);
-        ctx.clearRect(0, 0, w, h);
-
-        if (!STATE.dragging && !STATE.reducedMotion) {
-            STATE.targetYaw += STATE.autoSpin * (dt / 16.6);
+    function tick(ts) {
+        if (!STATE.isOpen) {
+            STATE.rafId = 0;
+            return;
         }
-        const hoverYawOffset = STATE.reducedMotion ? 0 : STATE.cursorNormX * 0.38;
-        const hoverPitchOffset = STATE.reducedMotion ? 0 : STATE.cursorNormY * 0.24;
-        STATE.yaw += ((STATE.targetYaw + hoverYawOffset) - STATE.yaw) * 0.14;
-        STATE.pitch += ((STATE.targetPitch + hoverPitchOffset) - STATE.pitch) * 0.14;
+        const now = ts || performance.now();
+        const dt = STATE.lastTs ? Math.min(0.05, Math.max(0.001, (now - STATE.lastTs) * 0.001)) : (1 / 60);
+        STATE.lastTs = now;
 
-        const cx = w * 0.5;
-        const cy = h * 0.5;
-        const radius = Math.min(w, h) * 0.37;
-        const fov = 500;
+        const pFactor = 1 - Math.exp(-11.0 * dt);
+        const mFactor = 1 - Math.exp(-7.5 * dt);
 
-        // Soft warm daylight paper aura (no harsh neon)
-        const glow = ctx.createRadialGradient(cx, cy, radius * 0.15, cx, cy, radius * 1.45);
-        glow.addColorStop(0, 'rgba(245, 158, 11, 0.16)');
-        glow.addColorStop(0.5, 'rgba(180, 83, 9, 0.07)');
-        glow.addColorStop(1, 'rgba(247, 243, 234, 0)');
-        ctx.fillStyle = glow;
-        ctx.fillRect(0, 0, w, h);
+        const prevP = STATE.progress;
+        const prevMX = STATE.smoothMX;
+        const prevMY = STATE.smoothMY;
 
-        const drawOps = [];
+        STATE.progress += (STATE.targetProgress - STATE.progress) * pFactor;
+        if (Math.abs(STATE.targetProgress - STATE.progress) < 0.0004) STATE.progress = STATE.targetProgress;
 
-        // 1. Delicate muted bronze & crimson ambient motes
-        const nowT = performance.now() * 0.00055;
-        for (let i = 0; i < STATE.particles.length; i++) {
-            const pt = STATE.particles[i];
-            const ang = nowT * (1 + i * 0.01);
-            const rx = pt.x * Math.cos(ang * 0.15) - pt.z * Math.sin(ang * 0.15);
-            const rz = pt.x * Math.sin(ang * 0.15) + pt.z * Math.cos(ang * 0.15);
-            const rp = rotatePoint3D(rx * (radius / 125), pt.y * (radius / 125), rz * (radius / 125), STATE.yaw * 0.4, STATE.pitch * 0.4);
-            const pr = projectPoint(rp, cx, cy, fov);
-            drawOps.push({
-                z: pr.z,
-                draw: () => {
-                    const alpha = Math.max(0.16, Math.min(0.55, (pr.scale - 0.55) * 0.8));
-                    ctx.beginPath();
-                    ctx.arc(pr.sx, pr.sy, pt.size * pr.scale, 0, Math.PI * 2);
-                    ctx.fillStyle = pt.red ? `rgba(185, 28, 28, ${alpha})` : `rgba(146, 64, 14, ${alpha})`;
-                    ctx.fill();
-                }
-            });
-        }
+        STATE.smoothMX += (STATE.mouseX - STATE.smoothMX) * mFactor;
+        STATE.smoothMY += (STATE.mouseY - STATE.smoothMY) * mFactor;
+        if (Math.abs(STATE.mouseX - STATE.smoothMX) < 0.001) STATE.smoothMX = STATE.mouseX;
+        if (Math.abs(STATE.mouseY - STATE.smoothMY) < 0.001) STATE.smoothMY = STATE.mouseY;
 
-        // 2. Antique Bronze Dong Son Drum Shell & Rings on Warm Parchment
-        const drumThickness = STATE.preset === 'dual' ? 26 : 18;
-        const rimSegments = 28;
-        const rimPtsFront = [];
-        const rimPtsBack = [];
-        for (let i = 0; i < rimSegments; i++) {
-            const a = (i / rimSegments) * Math.PI * 2;
-            const x = Math.cos(a) * radius;
-            const y = Math.sin(a) * radius;
-            rimPtsFront.push(projectPoint(rotatePoint3D(x, y, drumThickness * 0.5, STATE.yaw, STATE.pitch), cx, cy, fov));
-            rimPtsBack.push(projectPoint(rotatePoint3D(x, y, -drumThickness * 0.5, STATE.yaw, STATE.pitch), cx, cy, fov));
-        }
+        renderFrame();
 
-        drawOps.push({
-            z: 10,
-            draw: () => {
-                ctx.beginPath();
-                for (let i = 0; i < rimSegments; i++) {
-                    const next = (i + 1) % rimSegments;
-                    ctx.moveTo(rimPtsFront[i].sx, rimPtsFront[i].sy);
-                    ctx.lineTo(rimPtsFront[next].sx, rimPtsFront[next].sy);
-                    ctx.lineTo(rimPtsBack[next].sx, rimPtsBack[next].sy);
-                    ctx.lineTo(rimPtsBack[i].sx, rimPtsBack[i].sy);
-                }
-                ctx.fillStyle = 'rgba(180, 83, 9, 0.14)';
-                ctx.strokeStyle = 'rgba(146, 64, 14, 0.24)';
-                ctx.lineWidth = 0.85;
-                ctx.fill();
-                ctx.stroke();
-            }
-        });
+        const stillMoving =
+            STATE.needsDraw ||
+            Math.abs(STATE.targetProgress - STATE.progress) > 0.0004 ||
+            Math.abs(STATE.mouseX - STATE.smoothMX) > 0.001 ||
+            Math.abs(STATE.mouseY - STATE.smoothMY) > 0.001 ||
+            STATE.progress !== prevP ||
+            STATE.smoothMX !== prevMX ||
+            STATE.smoothMY !== prevMY;
+        STATE.needsDraw = false;
 
-        const ringRatios = STATE.preset === 'dual' ? [0.98, 0.78, 0.58, 0.36] : [1.0, 0.84, 0.68, 0.52, 0.34];
-        ringRatios.forEach((ratio, idx) => {
-            const segs = 32;
-            const zLift = (idx % 2 === 0 ? 1 : -1) * 2.5 + drumThickness * 0.5;
-            const pts = [];
-            let zSum = 0;
-            for (let s = 0; s < segs; s++) {
-                const a = (s / segs) * Math.PI * 2;
-                const p3 = rotatePoint3D(Math.cos(a) * radius * ratio, Math.sin(a) * radius * ratio, zLift, STATE.yaw, STATE.pitch);
-                const pr = projectPoint(p3, cx, cy, fov);
-                pts.push(pr);
-                zSum += pr.z;
-            }
-            drawOps.push({
-                z: zSum / segs,
-                draw: () => {
-                    ctx.beginPath();
-                    pts.forEach((pt, idx2) => (idx2 === 0 ? ctx.moveTo(pt.sx, pt.sy) : ctx.lineTo(pt.sx, pt.sy)));
-                    ctx.closePath();
-                    ctx.strokeStyle = idx === 0 ? 'rgba(120, 53, 15, 0.78)' : 'rgba(180, 83, 9, 0.45)';
-                    ctx.lineWidth = idx === 0 ? 1.8 : 1.1;
-                    ctx.stroke();
-                    if (idx === 1) {
-                        for (let s = 0; s < segs; s += 2) {
-                            const pt = pts[s];
-                            ctx.beginPath();
-                            ctx.arc(pt.sx, pt.sy, 1.65 * pt.scale, 0, Math.PI * 2);
-                            ctx.fillStyle = 'rgba(146, 64, 14, 0.65)';
-                            ctx.fill();
-                        }
-                    }
-                }
-            });
-        });
-
-        // 3. Central 3D Bronze-Gold Faceted Star Prism
-        const numRays = STATE.preset === 'star' ? 5 : 14;
-        const outerR = radius * (STATE.preset === 'star' ? 0.5 : 0.36);
-        const innerR = radius * (STATE.preset === 'star' ? 0.21 : 0.14);
-        const apexFront = projectPoint(rotatePoint3D(0, 0, drumThickness * 0.5 + 16, STATE.yaw, STATE.pitch), cx, cy, fov);
-        const starPoints = [];
-        for (let k = 0; k < numRays * 2; k++) {
-            const rCur = k % 2 === 0 ? outerR : innerR;
-            const ang = (k / (numRays * 2)) * Math.PI * 2 - Math.PI * 0.5;
-            const p3 = rotatePoint3D(Math.cos(ang) * rCur, Math.sin(ang) * rCur, drumThickness * 0.5 + 3, STATE.yaw, STATE.pitch);
-            starPoints.push(projectPoint(p3, cx, cy, fov));
-        }
-        for (let k = 0; k < starPoints.length; k++) {
-            const pA = starPoints[k];
-            const pB = starPoints[(k + 1) % starPoints.length];
-            const fz = (pA.z + pB.z + apexFront.z) / 3;
-            const lightFacet = k % 2 === 0;
-            drawOps.push({
-                z: fz,
-                draw: () => {
-                    ctx.beginPath();
-                    ctx.moveTo(apexFront.sx, apexFront.sy);
-                    ctx.lineTo(pA.sx, pA.sy);
-                    ctx.lineTo(pB.sx, pB.sy);
-                    ctx.closePath();
-                    ctx.fillStyle = lightFacet ? 'rgba(217, 119, 6, 0.85)' : 'rgba(180, 83, 9, 0.68)';
-                    ctx.strokeStyle = 'rgba(255, 251, 235, 0.8)';
-                    ctx.lineWidth = 0.75;
-                    ctx.fill();
-                    ctx.stroke();
-                }
-            });
-        }
-
-        // 4. Pure 3D Sculptural Orbital Satellites (Zero text clutter inside 3D visual)
-        const spinPhase = STATE.reducedMotion ? 0.35 : performance.now() * 0.0005;
-        for (let orb = 0; orb < 6; orb++) {
-            const a = (orb / 6) * Math.PI * 2 + spinPhase;
-            const ox = Math.cos(a) * radius * 1.18;
-            const oy = Math.sin(a) * radius * 0.52;
-            const oz = Math.sin(a * 1.5) * 28 + drumThickness * 0.5;
-            const rp = rotatePoint3D(ox, oy, oz, STATE.yaw * 0.65, STATE.pitch * 0.55);
-            const pr = projectPoint(rp, cx, cy, fov);
-            const sz = 4.5 * pr.scale;
-            const isCrimson = orb % 3 === 0;
-            drawOps.push({
-                z: pr.z + 20,
-                draw: () => {
-                    ctx.beginPath();
-                    ctx.moveTo(pr.sx, pr.sy - sz);
-                    ctx.lineTo(pr.sx + sz * 0.78, pr.sy);
-                    ctx.lineTo(pr.sx, pr.sy + sz);
-                    ctx.lineTo(pr.sx - sz * 0.78, pr.sy);
-                    ctx.closePath();
-                    ctx.fillStyle = isCrimson ? 'rgba(185, 28, 28, 0.78)' : 'rgba(217, 119, 6, 0.85)';
-                    ctx.strokeStyle = 'rgba(255, 251, 235, 0.85)';
-                    ctx.lineWidth = 0.8;
-                    ctx.fill();
-                    ctx.stroke();
-                }
-            });
-        }
-
-        drawOps.sort((a, b) => b.z - a.z);
-        for (let i = 0; i < drawOps.length; i++) {
-            drawOps[i].draw();
-        }
-        ctx.restore();
-    }
-
-    function renderAmbientFrame(forceStatic) {
-        const canvas = STATE.ambCanvas;
-        const ctx = STATE.ambCtx;
-        if (!canvas || !ctx) return;
-        const w = STATE.winW || 1280;
-        const h = STATE.winH || 720;
-        const dpr = canvas.width / w || 1;
-        const pointerFresh = (performance.now() - STATE.pointerMoveAt) < 180;
-        if (!forceStatic && !pointerFresh) return;
-
-        ctx.save();
-        ctx.scale(dpr, dpr);
-        ctx.clearRect(0, 0, w, h);
-
-        if (STATE.cursorX > -500) {
-            if (STATE.smoothCursorX < -500) {
-                STATE.smoothCursorX = STATE.cursorX;
-                STATE.smoothCursorY = STATE.cursorY;
-            } else {
-                STATE.smoothCursorX += (STATE.cursorX - STATE.smoothCursorX) * 0.22;
-                STATE.smoothCursorY += (STATE.cursorY - STATE.smoothCursorY) * 0.22;
-            }
-            if (STATE.haloEl && !STATE.reducedMotion) {
-                STATE.haloEl.style.transform = `translate3d(${(STATE.smoothCursorX - 190).toFixed(1)}px, ${(STATE.smoothCursorY - 190).toFixed(1)}px, 0)`;
-            }
-        }
-
-        const fov = 520;
-        const camYaw = STATE.reducedMotion ? 0 : STATE.cursorNormX * 0.12;
-        const camPitch = STATE.reducedMotion ? 0 : STATE.cursorNormY * 0.08;
-        const projected = [];
-
-        for (let i = 0; i < STATE.ambientNodes.length; i++) {
-            const n = STATE.ambientNodes[i];
-            if (!STATE.reducedMotion && pointerFresh) {
-                n.x += n.vx;
-                n.y += n.vy;
-                if (n.x > 740) n.x = -740;
-                if (n.x < -740) n.x = 740;
-                if (n.y > 480) n.y = -480;
-                if (n.y < -480) n.y = 480;
-            }
-            const rp = rotatePoint3D(n.x, n.y, n.z, camYaw, camPitch);
-            const pr = projectPoint(rp, w * 0.5, h * 0.5, fov);
-            projected.push({ sx: pr.sx, sy: pr.sy, scale: pr.scale, size: n.size, red: n.red });
-        }
-
-        for (let i = 0; i < projected.length; i++) {
-            const a = projected[i];
-            if (STATE.cursorX > -500 && !STATE.reducedMotion) {
-                const cdx = a.sx - STATE.smoothCursorX;
-                const cdy = a.sy - STATE.smoothCursorY;
-                const cdist = Math.hypot(cdx, cdy);
-                if (cdist < 220) {
-                    const lineAlpha = (1 - cdist / 220) * 0.18;
-                    ctx.beginPath();
-                    ctx.moveTo(a.sx, a.sy);
-                    ctx.lineTo(STATE.smoothCursorX, STATE.smoothCursorY);
-                    ctx.strokeStyle = `rgba(180, 83, 9, ${lineAlpha.toFixed(3)})`;
-                    ctx.lineWidth = 0.9;
-                    ctx.stroke();
-                }
-            }
-            const dotAlpha = Math.max(0.1, Math.min(0.42, (a.scale - 0.35) * 0.55));
-            ctx.beginPath();
-            ctx.arc(a.sx, a.sy, a.size * a.scale, 0, Math.PI * 2);
-            ctx.fillStyle = a.red ? `rgba(185, 28, 28, ${dotAlpha.toFixed(3)})` : `rgba(146, 64, 14, ${dotAlpha.toFixed(3)})`;
-            ctx.fill();
-        }
-        ctx.restore();
-    }
-
-    function beginLiveCanvasAnimation() {
-        if (!STATE.isOpen || document.hidden || STATE.rafId || STATE.reducedMotion) return;
-        renderAmbientFrame(true);
-        STATE.lastTs = performance.now();
-        STATE.lastDrawTs = STATE.lastTs;
-        const tick = (ts) => {
-            if (!STATE.isOpen || document.hidden) {
-                STATE.rafId = 0;
-                return;
-            }
+        if (stillMoving) {
             STATE.rafId = window.requestAnimationFrame(tick);
-            const elapsed = ts - STATE.lastDrawTs;
-            if (!STATE.dragging && elapsed < 48) return;
-            const dt = Math.min(64, Math.max(16, ts - STATE.lastTs));
-            STATE.lastTs = ts;
-            STATE.lastDrawTs = ts;
-            renderAmbientFrame(false);
-            renderCanvasFrame(dt);
-        };
-        STATE.rafId = window.requestAnimationFrame(tick);
+        } else {
+            STATE.rafId = 0;
+        }
+    }
+
+    function jumpToChapter(idx) {
+        const root = DOM.root || document.getElementById(ROOT_ID);
+        if (!root) return;
+        const clamped = Math.max(0, Math.min(CHAPTERS.length - 1, idx));
+        const frac = clamped / (CHAPTERS.length - 1);
+        STATE.maxScroll = Math.max(1, root.scrollHeight - root.clientHeight);
+        root.scrollTo({ top: frac * STATE.maxScroll, behavior: 'smooth' });
+        requestFrame();
     }
 
     function startLoop() {
-        stopLoop();
-        STATE.reducedMotion = isReducedMotion();
+        updateDepthButton();
+        updateSoundButton();
         measureLayout();
-        renderCanvasFrame(16.6);
-        if (STATE.reducedMotion) {
-            renderAmbientFrame(true);
-            return;
-        }
-
-        // Start continuous 20fps spin only after pointer/touch interaction or post-TTI idle so initial TBT stays low.
-        const wakeAnimation = () => {
-            if (STATE.spinTimer) {
-                window.clearTimeout(STATE.spinTimer);
-                STATE.spinTimer = 0;
-            }
-            beginLiveCanvasAnimation();
-        };
-        const root = document.getElementById(ROOT_ID);
-        if (root && !root._vn3dWakeBound) {
-            root._vn3dWakeBound = true;
-            ['pointerdown', 'touchstart', 'wheel'].forEach((evt) => {
-                root.addEventListener(evt, wakeAnimation, { once: true, passive: true });
-            });
-        }
-        STATE.spinTimer = window.setTimeout(() => {
-            STATE.spinTimer = 0;
-            if (typeof window.requestIdleCallback === 'function') {
-                window.requestIdleCallback(() => beginLiveCanvasAnimation(), { timeout: 1500 });
-            } else {
-                beginLiveCanvasAnimation();
-            }
-        }, 4200);
+        requestFrame();
     }
 
     function stopLoop() {
+        if (STATE.rafId) {
+            window.cancelAnimationFrame(STATE.rafId);
+            STATE.rafId = 0;
+        }
         if (STATE.openRafId) {
             window.cancelAnimationFrame(STATE.openRafId);
             STATE.openRafId = 0;
@@ -643,115 +866,93 @@
             window.clearTimeout(STATE.bindTimer);
             STATE.bindTimer = 0;
         }
-        if (STATE.spinTimer) {
-            window.clearTimeout(STATE.spinTimer);
-            STATE.spinTimer = 0;
-        }
-        if (STATE.rafId) {
-            window.cancelAnimationFrame(STATE.rafId);
-            STATE.rafId = 0;
+        if (STATE.soundOn && STATE.ambientCtx && STATE.ambientGain) {
+            STATE.ambientGain.gain.setTargetAtTime(0, STATE.ambientCtx.currentTime, 0.2);
         }
     }
 
+    function normalizeWheelDelta(e) {
+        let dy = e.deltaY || 0;
+        if (e.deltaMode === 1) dy *= 34;
+        else if (e.deltaMode === 2) dy *= STATE.winH;
+        return dy;
+    }
+
     function bindInteractions(root) {
-        const onRootMove = (e) => {
-            const w = STATE.winW || window.innerWidth || 1280;
-            const h = STATE.winH || window.innerHeight || 720;
-            STATE.cursorX = e.clientX;
-            STATE.cursorY = e.clientY;
-            STATE.cursorNormX = ((e.clientX / w) - 0.5) * 2;
-            STATE.cursorNormY = ((e.clientY / h) - 0.5) * 2;
-            STATE.pointerMoveAt = performance.now();
-        };
-        root.addEventListener('pointermove', onRootMove, { passive: true });
-
-        let resizeTimer = 0;
-        window.addEventListener('resize', () => {
-            if (!STATE.isOpen) return;
-            if (resizeTimer) window.clearTimeout(resizeTimer);
-            resizeTimer = window.setTimeout(() => {
-                measureLayout();
-                renderAmbientFrame(true);
-                renderCanvasFrame(16.6);
-            }, 120);
+        root.addEventListener('scroll', () => {
+            STATE.maxScroll = Math.max(1, root.scrollHeight - root.clientHeight);
+            STATE.targetProgress = clamp01(root.scrollTop / STATE.maxScroll);
+            requestFrame();
         }, { passive: true });
-        document.addEventListener('visibilitychange', () => {
-            if (document.hidden) {
-                stopLoop();
-            } else if (STATE.isOpen) {
-                startLoop();
+
+        root.addEventListener('wheel', (e) => {
+            if (!STATE.isOpen) return;
+            const target = e.target;
+            const isOverFixedChrome = !!(target && target.closest && target.closest('.vns-nav-rail, .vns-audio-strip, .vns-btn'));
+            if (isOverFixedChrome) {
+                const dy = normalizeWheelDelta(e);
+                if (dy !== 0) {
+                    e.preventDefault();
+                    STATE.maxScroll = Math.max(1, root.scrollHeight - root.clientHeight);
+                    root.scrollTop = Math.max(0, Math.min(STATE.maxScroll, root.scrollTop + dy));
+                    STATE.targetProgress = clamp01(root.scrollTop / STATE.maxScroll);
+                    requestFrame();
+                }
             }
+        }, { passive: false });
+
+        root.addEventListener('mousemove', (e) => {
+            STATE.mouseX = ((e.clientX / (STATE.winW || 1)) - 0.5) * 2;
+            STATE.mouseY = ((e.clientY / (STATE.winH || 1)) - 0.5) * 2;
+            requestFrame();
+        }, { passive: true });
+
+        root.addEventListener('mouseleave', () => {
+            STATE.mouseX = 0;
+            STATE.mouseY = 0;
+            requestFrame();
         });
 
-        const canvas = document.getElementById('vnPortfolio3dCanvas');
-        if (canvas) {
-            canvas.addEventListener('pointerdown', (e) => {
-                if (e.target && e.target.closest && e.target.closest('button')) return;
-                STATE.dragging = true;
-                STATE.dragStartX = e.clientX;
-                STATE.dragStartY = e.clientY;
-                if (canvas.setPointerCapture) canvas.setPointerCapture(e.pointerId);
+        DOM.ticks.forEach((btn) => {
+            btn.addEventListener('click', () => {
+                jumpToChapter(Number(btn.getAttribute('data-vns-idx')) || 0);
             });
-            canvas.addEventListener('pointermove', (e) => {
-                if (!STATE.dragging) return;
-                const dx = e.clientX - STATE.dragStartX;
-                const dy = e.clientY - STATE.dragStartY;
-                STATE.dragStartX = e.clientX;
-                STATE.dragStartY = e.clientY;
-                STATE.targetYaw += dx * 0.008;
-                STATE.targetPitch = Math.max(-0.95, Math.min(0.95, STATE.targetPitch + dy * 0.008));
-                if (STATE.reducedMotion) renderCanvasFrame(16.6);
-            });
-            const endDrag = () => { STATE.dragging = false; };
-            canvas.addEventListener('pointerup', endDrag);
-            canvas.addEventListener('pointercancel', endDrag);
-        }
-
-        const surfaces = root.querySelectorAll('.vn3d-topbar, .vn3d-stage-card, .vn3d-tilt-card, .vn3d-heritage-card, .vn3d-footer-cta');
-        surfaces.forEach((surface) => {
-            const maxRx = surface.classList.contains('vn3d-topbar') || surface.classList.contains('vn3d-footer-cta') ? 3.5 : 8;
-            const maxRy = surface.classList.contains('vn3d-topbar') || surface.classList.contains('vn3d-footer-cta') ? 4.5 : 9;
-            const onTiltMove = (e) => {
-                const rect = surface.getBoundingClientRect();
-                if (!rect.width || !rect.height) return;
-                const px = (e.clientX - rect.left) / rect.width;
-                const py = (e.clientY - rect.top) / rect.height;
-                surface.style.setProperty('--rx', ((0.5 - py) * maxRx).toFixed(2) + 'deg');
-                surface.style.setProperty('--ry', ((px - 0.5) * maxRy).toFixed(2) + 'deg');
-                surface.style.setProperty('--gx', (px * 100).toFixed(1) + '%');
-                surface.style.setProperty('--gy', (py * 100).toFixed(1) + '%');
-            };
-            const onTiltLeave = () => {
-                surface.style.setProperty('--rx', '0deg');
-                surface.style.setProperty('--ry', '0deg');
-            };
-            surface.addEventListener('pointermove', onTiltMove);
-            surface.addEventListener('mousemove', onTiltMove);
-            surface.addEventListener('pointerleave', onTiltLeave);
-            surface.addEventListener('mouseleave', onTiltLeave);
         });
 
-        const supportsScrollDriven = typeof CSS !== 'undefined' &&
-            typeof CSS.supports === 'function' &&
-            CSS.supports('(animation-timeline: view()) and (animation-range: entry)');
-        if (!supportsScrollDriven && !isReducedMotion() && typeof IntersectionObserver === 'function') {
-            const targets = root.querySelectorAll('.vn3d-scroll-reveal');
-            targets.forEach((el) => {
-                el.style.opacity = '0.25';
-                el.style.transform = 'translateY(18px)';
-                el.style.transition = 'opacity 0.5s ease, transform 0.5s ease';
-            });
-            const observer = new IntersectionObserver((entries) => {
-                entries.forEach((entry) => {
-                    if (entry.isIntersecting) {
-                        entry.target.style.opacity = '1';
-                        entry.target.style.transform = 'translateY(0)';
-                        observer.unobserve(entry.target);
-                    }
-                });
-            }, { root, threshold: 0.12 });
-            targets.forEach((el) => observer.observe(el));
+        const prevBtn = document.getElementById('vnsPrevBtn');
+        const nextBtn = document.getElementById('vnsNextBtn');
+        if (prevBtn) prevBtn.addEventListener('click', () => jumpToChapter(STATE.activeChapter - 1));
+        if (nextBtn) nextBtn.addEventListener('click', () => jumpToChapter(STATE.activeChapter + 1));
+
+        if (DOM.soundBtn) {
+            DOM.soundBtn.addEventListener('click', () => setSoundEnabled(!STATE.soundOn));
         }
+
+        if (DOM.depthBtn) {
+            DOM.depthBtn.addEventListener('click', () => {
+                STATE.depthModeIdx = (STATE.depthModeIdx + 1) % DEPTH_MODES.length;
+                updateDepthButton();
+                requestFrame();
+            });
+        }
+
+        if (!STATE.keyHandler) {
+            STATE.keyHandler = (e) => {
+                if (!STATE.isOpen) return;
+                if (e.key === 'ArrowDown' || e.key === 'ArrowRight' || e.key === 'PageDown') {
+                    e.preventDefault();
+                    jumpToChapter(STATE.activeChapter + 1);
+                } else if (e.key === 'ArrowUp' || e.key === 'ArrowLeft' || e.key === 'PageUp') {
+                    e.preventDefault();
+                    jumpToChapter(STATE.activeChapter - 1);
+                }
+            };
+            window.addEventListener('keydown', STATE.keyHandler);
+        }
+
+        window.addEventListener('resize', () => {
+            if (STATE.isOpen) measureLayout();
+        }, { passive: true });
     }
 
     const VnPortfolio3D = {
@@ -760,7 +961,13 @@
             if (!root) return false;
             if (!STATE.mounted) {
                 root.innerHTML = buildMarkup();
-                initParticles();
+                cacheDom(root);
+                const glOk = initWebGL();
+                STATE.useFallback = !glOk;
+                if (STATE.useFallback && DOM.fallbackWorld) {
+                    DOM.fallbackWorld.classList.add('is-active');
+                    if (DOM.canvas) DOM.canvas.style.display = 'none';
+                }
                 STATE.mounted = true;
             }
             return true;
@@ -769,55 +976,57 @@
         setPreset(preset) {
             if (!['drum', 'star', 'dual'].includes(preset)) return;
             STATE.preset = preset;
-            if (preset === 'drum') {
-                STATE.targetPitch = 0.54;
-            } else if (preset === 'star') {
-                STATE.targetPitch = 0.22;
-            } else {
-                STATE.targetPitch = 0.78;
-            }
-            const root = document.getElementById(ROOT_ID);
-            if (root) {
-                root.querySelectorAll('[data-vn3d-preset]').forEach((btn) => {
-                    btn.classList.toggle('is-active', btn.dataset.vn3dPreset === preset);
-                });
-            }
-            if (STATE.reducedMotion || !STATE.isOpen) {
-                renderCanvasFrame(16.6);
-            }
         },
 
         triggerAuth(tab) {
+            stopSampleAudio();
             if (typeof window.openAuthModal === 'function') {
                 window.openAuthModal(tab === 'register' ? 'register' : 'login');
             }
         },
 
+        toggleSampleAudio(url, btnEl) {
+            const wasSame = STATE.playingUrl === url;
+            stopSampleAudio();
+            if (wasSame) return;
+
+            const audio = new Audio(url);
+            STATE.audioEl = audio;
+            STATE.playingUrl = url;
+            if (STATE.ambientCtx && STATE.ambientGain && STATE.soundOn) {
+                STATE.ambientGain.gain.setTargetAtTime(0.12, STATE.ambientCtx.currentTime, 0.25);
+            }
+            if (btnEl) btnEl.textContent = '⏸ Tạm dừng';
+            const row = btnEl && btnEl.closest('.vns-audio-item');
+            if (row) row.classList.add('is-playing');
+            audio.onended = () => stopSampleAudio();
+            audio.onerror = () => {
+                stopSampleAudio();
+                if (typeof window.showToast === 'function') {
+                    window.showToast('Không tải được file audio mẫu lúc này.');
+                }
+            };
+            audio.play().catch(() => stopSampleAudio());
+        },
+
         open(opts = {}) {
             if (!this.init()) return;
-            const root = document.getElementById(ROOT_ID);
+            const root = DOM.root || document.getElementById(ROOT_ID);
             if (!root) return;
 
             const nextMode = opts.mode === 'gate' ? 'gate' : 'preview';
-            if (STATE.isOpen && STATE.mode === nextMode && !root.classList.contains('hidden')) {
-                return;
-            }
+            if (STATE.isOpen && STATE.mode === nextMode && !root.classList.contains('hidden')) return;
+
             STATE.mode = nextMode;
             STATE.isOpen = true;
             root.classList.remove('hidden');
             if (STATE.hasOpenedBefore) {
                 root.scrollTop = 0;
+                STATE.progress = 0;
+                STATE.targetProgress = 0;
             }
             STATE.hasOpenedBefore = true;
 
-            const closeBtn = document.getElementById('vn3dClosePreviewBtn');
-            if (closeBtn) {
-                closeBtn.classList.remove('hidden');
-                const spanEl = closeBtn.querySelector('span');
-                if (spanEl) {
-                    spanEl.textContent = STATE.mode === 'gate' ? 'Vào học thử →' : 'Vào app →';
-                }
-            }
             document.body.style.overflow = 'hidden';
             if (STATE.openRafId) window.cancelAnimationFrame(STATE.openRafId);
             STATE.openRafId = window.requestAnimationFrame(() => {
@@ -831,54 +1040,40 @@
                             STATE.interactionsBound = true;
                             bindInteractions(root);
                         }
-                    }, 180);
+                    }, 80);
                 }
             });
         },
 
         enterGuestTrial() {
-            try {
-                sessionStorage.setItem('vn3d_guest_trial_dismissed', '1');
-            } catch (e) {}
+            stopSampleAudio();
+            try { sessionStorage.setItem('vn3d_guest_trial_dismissed', '1'); } catch (e) {}
             this.close();
-            if (typeof window.switchTab === 'function') {
-                window.switchTab('hom-nay');
-            }
+            if (typeof window.switchTab === 'function') window.switchTab('hom-nay');
             if (typeof window.showToast === 'function') {
                 window.showToast('✨ Chế độ Học thử: bạn có thể học mọi bài miễn phí, đăng nhập khi muốn lưu tiến độ!');
             }
         },
 
         close() {
-            const root = document.getElementById(ROOT_ID);
+            stopSampleAudio();
+            const root = DOM.root || document.getElementById(ROOT_ID);
             if (!root) return;
             if (STATE.mode === 'gate') {
-                try {
-                    sessionStorage.setItem('vn3d_guest_trial_dismissed', '1');
-                } catch (e) {}
+                try { sessionStorage.setItem('vn3d_guest_trial_dismissed', '1'); } catch (e) {}
             }
             STATE.isOpen = false;
             stopLoop();
             root.classList.add('hidden');
             document.body.style.overflow = '';
             if (window.location.hash === '#portfolio-3d') {
-                try {
-                    history.replaceState(null, '', '#hom-nay');
-                } catch (e) {}
+                try { history.replaceState(null, '', '#hom-nay'); } catch (e) {}
             }
         },
 
-        isOpen() {
-            return STATE.isOpen;
-        },
-
-        getMode() {
-            return STATE.mode;
-        },
-
-        getPreset() {
-            return STATE.preset;
-        }
+        isOpen() { return STATE.isOpen; },
+        getMode() { return STATE.mode; },
+        getPreset() { return STATE.preset; }
     };
 
     window.VnPortfolio3D = VnPortfolio3D;

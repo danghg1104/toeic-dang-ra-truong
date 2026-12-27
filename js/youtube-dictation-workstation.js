@@ -458,10 +458,10 @@
                             </div>
                             <div class="flex items-center gap-3 bg-slate-900/80 backdrop-blur-md p-3 rounded-2xl border border-indigo-400/30 shrink-0 shadow-lg">
                                 <div class="w-12 h-12 rounded-xl bg-amber-500/20 border border-amber-400/40 p-1 flex items-center justify-center shrink-0">
-                                    <img src="/assets/mascot/may_reading.png" alt="Sói Mây Companion" class="w-full h-full object-contain">
+                                    <img src="/assets/vn/logo-vietnam-sm.webp?v=vn4" alt="TOEIC Việt Nam" class="w-full h-full object-contain bg-white rounded-lg p-0.5">
                                 </div>
                                 <div class="text-xs">
-                                    <div class="font-extrabold text-amber-300 text-xs sm:text-sm">Bạn học Sói Mây</div>
+                                    <div class="font-extrabold text-amber-300 text-xs sm:text-sm">Study Studio</div>
                                     <div class="text-slate-400 font-medium">"Âm nhạc lụa là, học nhẹ như gió!"</div>
                                 </div>
                             </div>

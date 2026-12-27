@@ -167,7 +167,7 @@
             const rank = this.normalizeRank(rankKey);
             const size = options.size || 200;
             const uniqueId = 'rf_' + Math.random().toString(36).substr(2, 9);
-            const imgHref = avatarUrl || '/assets/mascot/may_avatar.png';
+            const imgHref = avatarUrl || '/assets/vn/logo-vietnam-sm.webp?v=vn4';
 
             // Center portrait circle definition: cx=100, cy=100, r=44
             const avatarClip = `
@@ -697,7 +697,7 @@
 
             const u = window.currentUserAccount || {};
             const activeRank = this.getUserActiveRank(u);
-            const avatarUrl = u.avatar || '/assets/mascot/may_avatar.png';
+            const avatarUrl = u.avatar || '/assets/vn/logo-vietnam-sm.webp?v=vn4';
 
             const ranksList = ['bronze', 'silver', 'gold', 'platinum', 'diamond', 'legend'];
 

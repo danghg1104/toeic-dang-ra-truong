@@ -260,31 +260,31 @@ if (typeof module !== 'undefined' && module.exports) module.exports.normalizeDic
         };
         window.state = state;
 
-        // Mascot Mây Engine (Đồng bộ từng chuyên mục + cache-buster)
+        // Brand Logo Engine (no wolf mascot)
         function getOwlSVG(variant = 'wave') {
             if (variant === 'listening') {
                 return `
                 <div class="relative w-full h-full flex flex-col items-center justify-center select-none group">
-                    <img src="/assets/mascot/may_listening.png?v=soimay_20261110" alt="Mascot Sói Mây" class="max-w-full max-h-full object-contain filter drop-shadow hover:scale-105 transition-transform duration-300">
+                    <img src="/assets/vn/logo-vietnam-sm.webp?v=vn4" alt="TOEIC Việt Nam" class="max-w-full max-h-full object-contain p-1.5 filter drop-shadow hover:scale-105 transition-transform duration-300">
                     <span class="absolute -bottom-1 px-2.5 py-0.5 rounded-full bg-teal-900/90 text-teal-200 text-xs font-black tracking-wider uppercase shadow-xs ring-1 ring-teal-400/40">LISTENING</span>
                 </div>`;
             } else if (variant === 'reading') {
                 return `
                 <div class="relative w-full h-full flex flex-col items-center justify-center select-none group">
-                    <img src="/assets/mascot/may_reading.png?v=soimay_20261110" alt="Mascot Sói Mây" class="max-w-full max-h-full object-contain filter drop-shadow hover:scale-105 transition-transform duration-300">
+                    <img src="/assets/vn/logo-vietnam-sm.webp?v=vn4" alt="TOEIC Việt Nam" class="max-w-full max-h-full object-contain p-1.5 filter drop-shadow hover:scale-105 transition-transform duration-300">
                     <span class="absolute -bottom-1 px-2.5 py-0.5 rounded-full bg-sky-900/90 text-sky-200 text-xs font-black tracking-wider uppercase shadow-xs ring-1 ring-sky-400/40">READING</span>
                 </div>`;
             } else if (variant === 'mock') {
                 return `
                 <div class="relative w-full h-full flex flex-col items-center justify-center select-none group">
-                    <img src="/assets/mascot/may_explorer.png?v=soimay_20261110" alt="Mascot Sói Mây" class="max-w-full max-h-full object-contain filter drop-shadow hover:scale-105 transition-transform duration-300">
+                    <img src="/assets/vn/logo-vietnam-sm.webp?v=vn4" alt="TOEIC Việt Nam" class="max-w-full max-h-full object-contain p-1.5 filter drop-shadow hover:scale-105 transition-transform duration-300">
                     <span class="absolute -bottom-1 px-2.5 py-0.5 rounded-full bg-lime-950/90 text-lime-300 text-xs font-black tracking-wider uppercase shadow-xs ring-1 ring-lime-400/40">MOCK</span>
                 </div>`;
             }
 
             return `
             <div class="relative w-full h-full flex flex-col items-center justify-center select-none pointer-events-none group">
-                <img src="/assets/mascot/may_reading.png?v=soimay_20261110" alt="Mascot Mây" class="max-w-full max-h-full object-contain filter drop-shadow hover:scale-105 transition-transform duration-300">
+                <img src="/assets/vn/logo-vietnam-sm.webp?v=vn4" alt="TOEIC Việt Nam" class="max-w-full max-h-full object-contain p-1.5 filter drop-shadow hover:scale-105 transition-transform duration-300">
             </div>`;
         }
 
