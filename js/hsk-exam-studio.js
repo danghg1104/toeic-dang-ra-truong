@@ -530,6 +530,7 @@
     const curDialogue = dialogues[safeDlgIdx] || null;
     const isGuided = !!(ctx && ctx.roadmapStep);
     const hideChrome = !!(ctx && ctx.hideChrome);
+    const cleanTopic = !!(ctx && ctx.cleanTopicMode);
     const parseLvNum = p => {
       const m = String((p && p.level) || '').match(/\d+/);
       return m ? Number(m[0]) : 99;
@@ -578,7 +579,8 @@
             )}</span>
           </div>
         ` : hideChrome ? (
-          examState.subMode === 'reading' ? `<div class="hsk-paper-card px-3.5 py-2.5">${readingPickerHtml}</div>`
+          cleanTopic ? ''
+          : examState.subMode === 'reading' ? `<div class="hsk-paper-card px-3.5 py-2.5">${readingPickerHtml}</div>`
           : examState.subMode === 'dialogue' ? `<div class="hsk-paper-card px-3.5 py-2.5">${dialoguePickerHtml}</div>`
           : ''
         ) : `
@@ -600,7 +602,7 @@
           : (examState.subMode === 'dialogue'
             ? renderDialogueMarkup(curDialogue)
             : (examState.subMode === 'mock'
-              ? renderMockExamMarkup(data, mockBank)
+              ? renderMockExamMarkup(data, mockBank, cleanTopic)
               : (examState.subMode === 'hskk' ? renderHskkMarkup() : (examState.subMode === 'writing' ? renderWritingMarkup() : renderSentenceDrillsMarkup(drills)))))}
       </div>
     `;
@@ -1063,7 +1065,7 @@
     return { total, max: meta.maxScore, passScore: meta.passScore, passed: total >= meta.passScore, secScores };
   }
 
-  function renderMockExamMarkup() {
+  function renderMockExamMarkup(data, mockBank, cleanTopic = false) {
     const mins = String(Math.floor(examState.mockSecondsLeft / 60)).padStart(2, '0');
     const secs = String(examState.mockSecondsLeft % 60).padStart(2, '0');
     const qs = examState.mockQuestions || [];
@@ -1085,6 +1087,7 @@
           </div>
         </div>
 
+        ${cleanTopic ? '' : `
         <div class="flex flex-wrap items-center justify-between gap-2">
           <div class="flex flex-wrap gap-1.5">
             ${[['hsk1', 'HSK 1 (200đ)'], ['hsk2', 'HSK 2 (200đ)'], ['hsk3', 'HSK 3 (300đ)'], ['hsk4', 'HSK 4 (300đ)'], ['hsk5', 'HSK 5 (300đ)'], ['hsk6', 'HSK 6 (300đ)'], ['7_9', 'HSK 7–9 (300đ)']].map(([k, lb]) => `
@@ -1097,6 +1100,7 @@
             `).join('')}
           </div>
         </div>
+        `}
 
         ${qs.length ? `
           <div class="space-y-3">
@@ -1145,7 +1149,7 @@
               ${!examState.mockSubmitted ? `<button type="button" id="hskMockSubmitBtn" class="hsk-btn-son px-4 py-2 rounded-xl text-xs font-extrabold cursor-pointer">✓ Nộp bài Thi Thử</button>` : `<button type="button" id="hskMockRetryBtn" class="hsk-btn-paper px-3.5 py-2 rounded-xl text-xs font-bold cursor-pointer">↺ Thi lại đề này</button>`}
             </div>
           </div>
-        ` : `<div class="hsk-sub-card p-6 text-center text-xs font-semibold text-slate-500">Chọn cấp HSK ở trên và bấm <strong>▶ Bắt đầu Thi Thử</strong> để bắt đầu làm đề Nghe – Đọc – Viết.</div>`}
+        ` : `<div class="hsk-sub-card p-6 text-center text-xs font-semibold text-slate-500">${cleanTopic ? 'Bấm <strong>▶ Bắt đầu Thi Thử</strong> để bắt đầu làm đề Nghe – Đọc – Viết.' : 'Chọn cấp HSK ở trên và bấm <strong>▶ Bắt đầu Thi Thử</strong> để bắt đầu làm đề Nghe – Đọc – Viết.'}</div>`}
       </div>
     `;
   }
@@ -1715,6 +1719,20 @@
       }
       if (ctx && Number.isInteger(ctx.drillIdx) && ctx.drillIdx >= 0) {
         examState.activeDrillIdx = ctx.drillIdx;
+      }
+      if (ctx && ctx.subMode === 'mock' && ctx.mockLevel) {
+        const changedMock = examState.mockLevel !== ctx.mockLevel || Number(examState.mockSet) !== (Number(ctx.mockSet) || 1);
+        examState.mockLevel = ctx.mockLevel;
+        examState.mockSet = Number(ctx.mockSet) || 1;
+        if (changedMock) {
+          if (examState.mockTimer) { clearInterval(examState.mockTimer); examState.mockTimer = null; }
+          examState.mockRunning = false;
+          examState.mockQuestions = [];
+          examState.mockAnswers = {};
+          examState.mockPlaysLeft = {};
+          examState.mockSubmitted = false;
+          examState.mockSecondsLeft = 480;
+        }
       }
       return renderExamTab(body, ctx);
     }

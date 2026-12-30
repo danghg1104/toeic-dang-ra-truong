@@ -240,6 +240,11 @@
     currentStrokeWrongStreak: 0,
     embeddedTarget: null,
     embeddedHideChrome: false,
+    embeddedCleanTopic: false,
+    embeddedStrokeSlice: null,
+    embeddedTopicFilter: null,
+    embeddedMockLevel: '',
+    embeddedMockSet: 1,
     embeddedOnOpenStroke: null,
     isAnimating: false,
     isDrawing: false,
@@ -1414,9 +1419,11 @@
     const lvPool = state.cache.chars.filter(item => item.lv === state.charLevel);
     const basePool = wordOnly
       ? state.practiceWordChars.map(ch => state.cache.chars.find(item => item.c === ch)).filter(Boolean)
-      : (!q && step && Array.isArray(step.slice) && !state.pyShowAllGrid
-        ? lvPool.slice(step.slice[0], step.slice[1])
-        : (!q ? lvPool : state.cache.chars));
+      : (!q && Array.isArray(state.embeddedStrokeSlice) && state.embeddedTarget
+        ? lvPool.slice(state.embeddedStrokeSlice[0], state.embeddedStrokeSlice[1])
+        : (!q && step && Array.isArray(step.slice) && !state.pyShowAllGrid
+          ? lvPool.slice(step.slice[0], step.slice[1])
+          : (!q ? lvPool : state.cache.chars)));
 
     const list = basePool.filter(item => {
       if (!q) return true;
@@ -1522,7 +1529,7 @@
             Đặt bút viết nét 1/${totalStrokes} (ưu tiên kéo đúng chiều chuẩn: từ trái → phải, trên → dưới).
           </div>
 
-          ${meta && (meta.en || meta.hint || meta.rad || (meta.ex && meta.ex.length)) ? `
+          ${meta && !state.embeddedCleanTopic && (meta.en || meta.hint || meta.rad || (meta.ex && meta.ex.length)) ? `
             <div id="hskRadicalBreakdownCard" class="w-full hsk-sub-card p-3 space-y-2 text-[11.5px] text-slate-700 dark:text-slate-200">
               <div class="flex flex-wrap items-center justify-between gap-2">
                 <span class="hsk-kicker">🪷 Chiết tự &amp; Bộ thủ</span>
@@ -1537,7 +1544,12 @@
                 </div>
               ` : ''}
             </div>
-          ` : ''}
+          ` : (meta && state.embeddedCleanTopic ? `
+            <div class="w-full flex flex-wrap items-center justify-between gap-2 px-3 py-2 rounded-xl border border-amber-900/15 dark:border-amber-700/30 text-[11.5px]">
+              <span class="font-extrabold" style="color:#A62B21">Bộ ${escapeHtml(meta.rad || '—')}${radMeaning ? ` · ${escapeHtml(radMeaning)}` : ''}</span>
+              <span class="font-semibold text-slate-600 dark:text-slate-300">${escapeHtml(formatDecomp(meta.dec))}</span>
+            </div>
+          ` : '')}
         </div>
 
         <!-- RIGHT: 3,000 HSK CHARACTERS PICKER (OR FOCUSED WORD CHARS) -->
@@ -1546,9 +1558,10 @@
           return `
         <div class="hsk-paper-card p-4 space-y-3 min-w-0">
           <div class="flex flex-wrap items-center justify-between gap-2">
-            <h2 class="hsk-kicker">${isWordPractice ? `Tập viết theo từ (${state.practiceWordChars.length} chữ)` : 'Kho 3.000 chữ Hán HSK 1 → 9'}</h2>
+            <h2 class="hsk-kicker">${isWordPractice ? `Tập viết theo từ (${state.practiceWordChars.length} chữ)` : (Array.isArray(state.embeddedStrokeSlice) ? `Bộ chữ ${state.charLevel === 7 ? 'HSK 7–9' : 'HSK ' + state.charLevel} (${state.embeddedStrokeSlice[0] + 1}–${state.embeddedStrokeSlice[1]})` : 'Kho 3.000 chữ Hán HSK 1 → 9')}</h2>
             <span class="text-[11px] font-bold text-emerald-700 dark:text-emerald-400">Đã viết xong: ${Object.keys(loadMasteredMap()).length} chữ</span>
           </div>
+          ${state.embeddedCleanTopic ? '' : `
           <div class="relative rounded-xl overflow-hidden border border-amber-900/15 dark:border-slate-700" style="height:74px;">
             <img src="/assets/vn-art/truc-thu-phap.jpg" alt="Bảng Tập Bút" class="w-full h-full object-cover opacity-85" />
             <div class="absolute inset-0 flex items-center px-3.5" style="background:linear-gradient(90deg, rgba(254,247,237,0.92), rgba(254,247,237,0.35))">
@@ -1558,10 +1571,9 @@
               </div>
             </div>
           </div>
+          `}
 
-          ${state.activeRoadmapStep && !state.pyShowAllGrid ? `
-            <div class="text-[11px] font-extrabold text-amber-700 dark:text-amber-300">${isWordPractice ? '🎯 Chỉ hiện chữ thuộc từ bạn đang học' : `🔒 Đang khóa theo lộ trình: ${escapeHtml(state.activeRoadmapStep.lvLabel || '')}`}</div>
-          ` : `
+          ${(state.activeRoadmapStep && !state.pyShowAllGrid) || (state.embeddedCleanTopic && Array.isArray(state.embeddedStrokeSlice)) ? '' : `
           <div class="flex flex-wrap gap-1.5" id="hskCharLevelTabs">
             ${[1, 2, 3, 4, 5, 6, 7].map(lv => `
               <button type="button" data-pick-lv="${lv}" class="px-2.5 py-1 rounded-lg text-xs font-extrabold border cursor-pointer ${state.charLevel === lv
@@ -3230,7 +3242,7 @@
   async function ensureVocabGrammarModule() {
     if (typeof window !== 'undefined' && window.HskVocabGrammarStudio) return window.HskVocabGrammarStudio;
     if (typeof window !== 'undefined' && window.DocumentToolkit && typeof window.DocumentToolkit.loadScript === 'function') {
-      await window.DocumentToolkit.loadScript('/js/hsk-vocab-grammar-studio.js?v=20261230_vogue_v6');
+      await window.DocumentToolkit.loadScript('/js/hsk-vocab-grammar-studio.js?v=20261230_vogue_v8');
     }
     return typeof window !== 'undefined' ? window.HskVocabGrammarStudio : null;
   }
@@ -3238,7 +3250,7 @@
   async function ensureExamModule() {
     if (typeof window !== 'undefined' && window.HskExamStudio) return window.HskExamStudio;
     if (typeof window !== 'undefined' && window.DocumentToolkit && typeof window.DocumentToolkit.loadScript === 'function') {
-      await window.DocumentToolkit.loadScript('/js/hsk-exam-studio.js?v=20261230_vogue_v6');
+      await window.DocumentToolkit.loadScript('/js/hsk-exam-studio.js?v=20261230_vogue_v9');
     }
     return typeof window !== 'undefined' ? window.HskExamStudio : null;
   }
@@ -3266,11 +3278,14 @@
       return exMod.render(state.activeTab, body, {
         level: reqExLevel,
         hideChrome: state.embeddedHideChrome,
+        cleanTopicMode: state.embeddedCleanTopic,
+        mockLevel: state.embeddedMockLevel || '',
+        mockSet: state.embeddedMockSet || 1,
         roadmapStep: state.activeRoadmapStep || null,
         subMode: state.activeRoadmapStep?.subMode || state.requestedSubMode || '',
         dialogueIdx: Number.isInteger(state.requestedDialogueIdx) ? state.requestedDialogueIdx : null,
-        passageIdx: !state.pyShowAllGrid ? state.activeRoadmapStep?.passageIdx : null,
-        drillIdx: !state.pyShowAllGrid ? state.activeRoadmapStep?.drillIdx : null,
+        passageIdx: Number.isInteger(state.requestedPassageIdx) ? state.requestedPassageIdx : (!state.pyShowAllGrid ? state.activeRoadmapStep?.passageIdx : null),
+        drillIdx: Number.isInteger(state.requestedDrillIdx) ? state.requestedDrillIdx : (!state.pyShowAllGrid ? state.activeRoadmapStep?.drillIdx : null),
         playPinyinFile,
         playCharAudio,
         openCharStroke: (ch, lv) => {
@@ -3294,6 +3309,8 @@
     if (reqLevel > 0) state.requestedLevel = 0;
     return mod.render(state.activeTab, body, {
       level: reqLevel,
+      cleanTopicMode: state.embeddedCleanTopic,
+      topicFilter: state.embeddedTopicFilter || null,
       roadmapStep: state.activeRoadmapStep && (state.activeRoadmapStep.action === 'vocab' || state.activeRoadmapStep.action === 'grammar') && !state.pyShowAllGrid
         ? state.activeRoadmapStep
         : null,
@@ -3325,11 +3342,18 @@
     const allowed = ['strokes', 'pinyin', 'vocab', 'grammar', 'srs', 'placement', 'exam'];
     state.embeddedTarget = container;
     state.embeddedHideChrome = opts.hideChrome !== false;
+    state.embeddedCleanTopic = Boolean(opts.cleanTopicMode);
+    state.embeddedStrokeSlice = Array.isArray(opts.strokeSlice) ? opts.strokeSlice : null;
+    state.embeddedTopicFilter = opts.topicFilter || null;
+    state.embeddedMockLevel = opts.mockLevel || '';
+    state.embeddedMockSet = Number(opts.mockSet) || 1;
     state.embeddedOnOpenStroke = typeof opts.onOpenStroke === 'function' ? opts.onOpenStroke : null;
     if (opts.tab && allowed.includes(opts.tab)) state.activeTab = opts.tab;
     state.activeRoadmapStep = null;
     state.requestedSubMode = opts.subMode || '';
     state.requestedDialogueIdx = Number.isInteger(opts.dialogueIdx) ? opts.dialogueIdx : null;
+    state.requestedPassageIdx = Number.isInteger(opts.passageIdx) ? opts.passageIdx : null;
+    state.requestedDrillIdx = Number.isInteger(opts.drillIdx) ? opts.drillIdx : null;
     state.practiceWordChars = null;
     state.returnFromStrokeTab = null;
     state.pyShowAllGrid = false;
@@ -3347,6 +3371,15 @@
       state.completedStrokes = 0;
       state.strokeMistakes = 0;
       state.currentStrokeWrongStreak = 0;
+    } else if (Array.isArray(state.embeddedStrokeSlice) && state.activeTab === 'strokes') {
+      const chars = await ensureCharsData();
+      const sliceChars = chars.filter(c => c.lv === state.charLevel).slice(state.embeddedStrokeSlice[0], state.embeddedStrokeSlice[1]);
+      if (sliceChars[0]) {
+        state.currentChar = sliceChars[0].c;
+        state.completedStrokes = 0;
+        state.strokeMistakes = 0;
+        state.currentStrokeWrongStreak = 0;
+      }
     }
     stopStrokeAnimation();
     await renderActiveTab();
@@ -3355,7 +3388,14 @@
   async function open(opts = {}) {
     state.embeddedTarget = null;
     state.embeddedHideChrome = false;
+    state.embeddedCleanTopic = false;
+    state.embeddedStrokeSlice = null;
+    state.embeddedTopicFilter = null;
+    state.embeddedMockLevel = '';
+    state.embeddedMockSet = 1;
     state.embeddedOnOpenStroke = null;
+    state.requestedPassageIdx = null;
+    state.requestedDrillIdx = null;
     const dlg = ensureDialogElement();
     const allowed = ['strokes', 'pinyin', 'vocab', 'grammar', 'srs', 'placement', 'exam'];
     if (opts.tab && allowed.includes(opts.tab)) state.activeTab = opts.tab;

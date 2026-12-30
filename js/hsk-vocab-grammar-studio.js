@@ -713,9 +713,11 @@
     const learnedSet = new Set(tel.learnedWords || []);
     const q = localState.vocabQuery.trim().toLowerCase();
     const step = ctx && ctx.roadmapStep && (Array.isArray(ctx.roadmapStep.customItems) || Array.isArray(ctx.roadmapStep.slice)) ? ctx.roadmapStep : null;
+    const topicFilter = !step && ctx && ctx.topicFilter && Array.isArray(ctx.topicFilter.slice) ? ctx.topicFilter : null;
+    const cleanTopic = Boolean(ctx && ctx.cleanTopicMode);
     const rawSliceItems = !q && step
       ? (Array.isArray(step.customItems) ? step.customItems : items.slice(step.slice[0], step.slice[1]))
-      : items;
+      : (topicFilter ? items.slice(topicFilter.slice[0], topicFilter.slice[1]) : items);
     let lowerItems = [];
     const curLvNum = Number(localState.vocabLevel) || 1;
     if (!q && step && curLvNum > 1) {
@@ -1316,6 +1318,8 @@
           <div class="flex flex-wrap items-center justify-between gap-2">
             ${ctx && ctx.roadmapStep ? `
               <span class="hsk-stage-pill px-2.5 py-1 rounded-lg text-xs font-extrabold">🔒 Cấp độ Lộ trình: ${localState.vocabLevel === 7 ? 'HSK 7–9' : 'HSK ' + localState.vocabLevel}</span>
+            ` : topicFilter ? `
+              <span class="hsk-stage-pill px-2.5 py-1 rounded-lg text-xs font-extrabold">${localState.vocabLevel === 7 ? 'HSK 7–9' : 'HSK ' + localState.vocabLevel} · ${escapeHtml(topicFilter.name || 'Chủ đề')}</span>
             ` : `
             <div class="flex flex-wrap gap-1.5">
               ${[1, 2, 3, 4, 5, 6, 7].map(lv => `
@@ -1326,7 +1330,9 @@
             </div>
             `}
             <div class="text-xs font-bold text-emerald-700 dark:text-emerald-400">
-              Đã thuộc: <span id="hskVocabLearnedStat">${learnedSet.size}</span> / 11.092 từ · SRS: ${Object.keys(tel.srsDeck).length} thẻ
+              ${topicFilter
+                ? `Đã thuộc trong chủ đề: <span id="hskVocabLearnedStat">${rawSliceItems.filter(w => learnedSet.has(w.s)).length}</span> / ${rawSliceItems.length} từ`
+                : `Đã thuộc: <span id="hskVocabLearnedStat">${learnedSet.size}</span> / 11.092 từ · SRS: ${Object.keys(tel.srsDeck).length} thẻ`}
             </div>
           </div>
 
@@ -1422,8 +1428,8 @@
 
                 <div class="flex flex-wrap items-center gap-1.5 pt-2 border-t border-slate-100 dark:border-slate-800">
                   <button type="button" data-play-word="${escapeHtml(w.s)}" class="px-2.5 py-1 rounded-lg bg-slate-100 hover:bg-slate-200 dark:bg-slate-800 text-[11px] font-bold cursor-pointer" title="${w.audio ? 'Nghe giọng bản xứ thật' : 'Nghe âm tiết Pinyin'}">🔊 ${w.audio ? 'Nghe' : 'Âm'}</button>
-                  ${chars[0] ? `<button type="button" data-write-ch="${escapeHtml(chars[0])}" class="px-2 py-1 rounded-lg bg-amber-50 hover:bg-amber-100 dark:bg-amber-950/60 text-amber-800 dark:text-amber-300 text-[11px] font-bold cursor-pointer">✍️ Viết ${escapeHtml(chars[0])}</button>` : ''}
-                  ${chars[0] ? `<button type="button" data-graph-ch="${escapeHtml(chars[0])}" class="px-2 py-1 rounded-lg bg-slate-50 hover:bg-slate-100 dark:bg-slate-800 text-[11px] font-bold cursor-pointer" title="Xem từ ghép chung rễ chữ">🕸️</button>` : ''}
+                  ${!cleanTopic && chars[0] ? `<button type="button" data-write-ch="${escapeHtml(chars[0])}" class="px-2 py-1 rounded-lg bg-amber-50 hover:bg-amber-100 dark:bg-amber-950/60 text-amber-800 dark:text-amber-300 text-[11px] font-bold cursor-pointer">✍️ Viết ${escapeHtml(chars[0])}</button>` : ''}
+                  ${!cleanTopic && chars[0] ? `<button type="button" data-graph-ch="${escapeHtml(chars[0])}" class="px-2 py-1 rounded-lg bg-slate-50 hover:bg-slate-100 dark:bg-slate-800 text-[11px] font-bold cursor-pointer" title="Xem từ ghép chung rễ chữ">🕸️</button>` : ''}
                   <button type="button" data-learn-word="${escapeHtml(w.s)}" class="ml-auto px-2.5 py-1 rounded-lg text-[11px] font-extrabold cursor-pointer ${isLearned ? 'hsk-btn-done' : 'hsk-btn-son'}">${isLearned ? (inSrs ? '✓ Đã thuộc · SRS' : '✓ Đã thuộc') : '+ Học & SRS'}</button>
                 </div>
               </article>`;
@@ -1673,8 +1679,14 @@
     const doneSet = new Set(tel.completedGrammar || []);
     const q = localState.grammarQuery.trim().toLowerCase();
 
+    const gramTopic = ctx && ctx.topicFilter && ctx.topicFilter.group ? ctx.topicFilter : null;
     const filtered = grammar.filter(g => {
-      if (localState.grammarLevel > 0 && g.lv !== localState.grammarLevel) return false;
+      if (gramTopic) {
+        if (Number(g.lv) !== Number(gramTopic.lv)) return false;
+        if ((g.group || 'Khác') !== gramTopic.group) return false;
+      } else if (localState.grammarLevel > 0 && g.lv !== localState.grammarLevel) {
+        return false;
+      }
       if (!q) return true;
       return (g.category || '').toLowerCase().includes(q)
         || (g.details || '').toLowerCase().includes(q)
@@ -1683,7 +1695,7 @@
     const gramStep = ctx && ctx.roadmapStep && Array.isArray(ctx.roadmapStep.slice) ? ctx.roadmapStep : null;
     const slice = !q && gramStep ? filtered.slice(gramStep.slice[0], gramStep.slice[1]) : filtered.slice(0, 60);
 
-    const focusKey = `${gramStep ? gramStep.id : 'free'}|${localState.grammarLevel}|${q}`;
+    const focusKey = `${gramStep ? gramStep.id : (gramTopic ? `t_${gramTopic.lv}_${gramTopic.group}` : 'free')}|${localState.grammarLevel}|${q}`;
     if (localState.grammarFocusKey !== focusKey) {
       localState.grammarFocusKey = focusKey;
       localState.grammarFocusIdx = 0;
@@ -1728,11 +1740,13 @@
     }).join('') : '';
 
     body.innerHTML = `
-      <div class="space-y-3.5 max-w-[1220px] mx-auto">
+      <div class="space-y-3.5 ${gramTopic ? 'max-w-[920px]' : 'max-w-[1220px]'} mx-auto">
         <div class="hsk-paper-card p-3.5 space-y-2.5">
           <div class="flex flex-wrap items-center justify-between gap-2">
             ${ctx && ctx.roadmapStep ? `
               <span class="hsk-stage-pill px-2.5 py-1 rounded-lg text-xs font-extrabold">🔒 Ngữ pháp Lộ trình: ${localState.grammarLevel === 7 ? 'HSK 7–9' : (localState.grammarLevel > 0 ? 'HSK ' + localState.grammarLevel : 'Tất cả')}</span>
+            ` : gramTopic ? `
+              <span class="hsk-stage-pill px-2.5 py-1 rounded-lg text-xs font-extrabold">${gramTopic.lv === 7 ? 'HSK 7–9' : 'HSK ' + gramTopic.lv} · ${escapeHtml(gramTopic.group)}</span>
             ` : `
             <div class="flex flex-wrap gap-1.5">
               ${[0, 1, 2, 3, 4, 5, 6, 7].map(lv => `
@@ -1745,7 +1759,7 @@
             <div class="flex flex-wrap items-center gap-2">
               <button type="button" id="hskGrammarRateBtn" class="hsk-btn-paper px-2.5 py-1 rounded-lg text-xs font-extrabold cursor-pointer" title="Đổi tốc độ đọc">${localState.vocabSpeechRate < 1 ? '🐢 Chậm 0.75x' : '🐇 Chuẩn 1.0x'}</button>
               <button type="button" id="hskGrammarBilingualToggle" class="px-2.5 py-1 rounded-lg text-xs font-extrabold border cursor-pointer transition ${bilingual ? 'text-white border-[#A62B21]' : 'hsk-sub-card'}" ${bilingual ? 'style="background:#A62B21"' : ''}>${bilingual ? '👁️ Đan xen Việt–Trung' : '🀄 Chỉ chữ Hán'}</button>
-              <span class="text-xs font-bold text-emerald-700 dark:text-emerald-400">Đã nắm: ${doneSet.size} / ${grammar.length} điểm ngữ pháp</span>
+              <span class="text-xs font-bold text-emerald-700 dark:text-emerald-400">${gramTopic ? `Đã nắm: ${filtered.filter(x => doneSet.has(x.no)).length} / ${filtered.length} điểm` : `Đã nắm: ${doneSet.size} / ${grammar.length} điểm ngữ pháp`}</span>
             </div>
           </div>
           <input type="search" id="hskGrammarSearchInput" value="${escapeHtml(localState.grammarQuery)}" placeholder="Lọc theo từ khóa hoặc chữ Hán (把, 虽然, 能愿动词...)"
@@ -1766,7 +1780,7 @@
           </div>
         ` : ''}
 
-        <div class="hsk-pinyin-2col">
+        <div class="${gramTopic && !(gramStep && quizTotalCount) ? '' : 'hsk-pinyin-2col'}">
           <!-- LEFT: GRAMMAR FOCUS CARD -->
           <div class="space-y-3 min-w-0">
             ${slice.length > 1 ? `
@@ -1843,6 +1857,7 @@
             }).join('')}
           </div>
 
+          ${gramTopic && !(gramStep && quizTotalCount) ? '' : `
           <!-- RIGHT: STICKY PRACTICE QUIZ & GUIDE -->
           <aside class="space-y-3.5 min-w-0 hsk-pinyin-sticky">
             ${gramStep && quizTotalCount ? `
@@ -1940,6 +1955,7 @@
               </section>
             `}
           </aside>
+          `}
         </div>
       </div>
     `;

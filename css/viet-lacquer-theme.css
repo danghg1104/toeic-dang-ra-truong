@@ -1434,3 +1434,206 @@ html.dark .hsk-inline-select {
     .hsk-inline-picker:not(:has([data-dlg-level])) { flex-wrap: nowrap; }
     .hsk-inline-picker .hsk-inline-select { flex: 1 1 120px; width: 0; font-size: 12px; padding: 7px 8px; }
 }
+
+/* === 7. HSK VOGUE TOPIC HUB (Clean Level Filter + Live Search + Topic Cards) === */
+.hsk-hub-toolbar {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    padding: 12px 14px;
+    border-radius: 16px;
+    background: #FCF8F1;
+    border: 1px solid rgba(111, 24, 28, 0.14);
+}
+.hsk-hub-filters {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+}
+.hsk-hub-search {
+    flex: 1 1 250px;
+    max-width: 380px;
+    min-width: 0;
+    padding: 8px 14px;
+    border-radius: 999px;
+    border: 1px solid rgba(111, 24, 28, 0.2);
+    background: #FFFDF9;
+    color: #2C221E;
+    font-size: 12.5px;
+    font-weight: 600;
+    outline: none;
+}
+.hsk-hub-search:focus {
+    border-color: #6F181C;
+    box-shadow: 0 0 0 3px rgba(111, 24, 28, 0.08);
+}
+.hsk-hub-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 14px;
+}
+.hsk-topic-card {
+    text-align: left;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    padding: 18px 18px 16px;
+    border-radius: 16px;
+    border: 1px solid rgba(111, 24, 28, 0.14);
+    border-top: 2px solid rgba(167, 130, 70, 0.42);
+    background: #FCF8F1;
+    cursor: pointer;
+    transition: transform 0.18s ease, box-shadow 0.18s ease, border-color 0.18s ease;
+    box-shadow: 0 4px 16px rgba(62, 13, 16, 0.04);
+}
+.hsk-topic-card:hover {
+    transform: translateY(-2px);
+    border-color: rgba(111, 24, 28, 0.45);
+    border-top-color: #6F181C;
+    box-shadow: 0 12px 26px rgba(62, 13, 16, 0.09);
+}
+.hsk-topic-card.is-done {
+    border-top-color: #2F6F5E;
+}
+.hsk-topic-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+}
+.hsk-topic-num {
+    font-family: 'Lora', Georgia, serif;
+    font-style: italic;
+    font-weight: 700;
+    font-size: 13px;
+    color: #6F181C;
+}
+.hsk-topic-badge {
+    padding: 2px 9px;
+    border-radius: 999px;
+    font-size: 10.5px;
+    font-weight: 800;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    background: rgba(111, 24, 28, 0.08);
+    color: #6F181C;
+}
+.hsk-topic-title {
+    margin: 0;
+    font-family: 'Lora', Georgia, serif;
+    font-size: 16.5px;
+    font-weight: 700;
+    line-height: 1.3;
+    color: #231815;
+}
+.hsk-topic-meta {
+    margin: 0;
+    font-size: 12px;
+    line-height: 1.45;
+    color: #6B574C;
+    font-weight: 500;
+}
+.hsk-topic-bar {
+    height: 4px;
+    width: 100%;
+    border-radius: 999px;
+    background: rgba(111, 24, 28, 0.1);
+    overflow: hidden;
+}
+.hsk-topic-bar > span {
+    display: block;
+    height: 100%;
+    background: linear-gradient(90deg, #6F181C, #A78246);
+}
+.hsk-topic-foot {
+    margin-top: auto;
+    padding-top: 10px;
+    border-top: 1px solid rgba(111, 24, 28, 0.08);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font-size: 11.5px;
+    font-weight: 700;
+    color: #7A6355;
+}
+.hsk-topic-cta {
+    color: #6F181C;
+    font-weight: 800;
+}
+.hsk-back-bar {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 12px;
+    padding: 10px 14px;
+    border-radius: 14px;
+    background: #FCF8F1;
+    border: 1px solid rgba(111, 24, 28, 0.14);
+}
+.hsk-back-btn {
+    padding: 6px 14px;
+    border-radius: 999px;
+    border: 1px solid rgba(111, 24, 28, 0.25);
+    background: #FFFDF9;
+    color: #6F181C;
+    font-size: 12px;
+    font-weight: 800;
+    cursor: pointer;
+}
+.hsk-back-btn:hover {
+    background: #6F181C;
+    color: #FBF4E8;
+}
+.hsk-back-title {
+    font-family: 'Lora', Georgia, serif;
+    font-size: 15px;
+    font-weight: 700;
+    color: #231815;
+}
+html.dark .hsk-hub-toolbar,
+html.dark .hsk-topic-card,
+html.dark .hsk-back-bar {
+    background: #1E1614;
+    border-color: rgba(212, 175, 110, 0.22);
+}
+html.dark .hsk-hub-search,
+html.dark .hsk-back-btn {
+    background: #15100F;
+    border-color: rgba(212, 175, 110, 0.28);
+    color: #FBF4E8;
+}
+html.dark .hsk-topic-num,
+html.dark .hsk-topic-cta { color: #F2CFA0; }
+html.dark .hsk-topic-badge {
+    background: rgba(242, 207, 160, 0.14);
+    color: #F2CFA0;
+}
+html.dark .hsk-topic-title,
+html.dark .hsk-back-title { color: #FBF4E8; }
+html.dark .hsk-topic-meta,
+html.dark .hsk-topic-foot { color: rgba(236, 222, 200, 0.72); }
+html.dark .hsk-topic-foot { border-top-color: rgba(212, 175, 110, 0.12); }
+html.dark .hsk-topic-card:hover {
+    border-color: rgba(242, 207, 160, 0.5);
+    border-top-color: #E46F73;
+}
+/* Warm espresso dark polish for HSK option buttons */
+html.dark .hsk-room-shell .hsk-sub-card {
+    background: #1D1815 !important;
+    border-color: rgba(212, 175, 110, 0.22) !important;
+    color: #F5ECE1 !important;
+}
+html.dark .hsk-room-shell input[type="search"] {
+    background: #15100F !important;
+    border-color: rgba(212, 175, 110, 0.26) !important;
+    color: #F5ECE1 !important;
+}
+@media (max-width: 1024px) {
+    .hsk-hub-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 640px) {
+    .hsk-hub-grid { grid-template-columns: 1fr; }
+    .hsk-hub-search { max-width: 100%; }
+}
