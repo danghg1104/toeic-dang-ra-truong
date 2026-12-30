@@ -1379,13 +1379,15 @@ function buildHskStages(topicsMap = null) {
                 modules.push(`Chủ đề ${tIdx + 1} · ${tp.name} (${tp.count} từ${hasStroke ? ' · Tập viết' : ''}${hasGram ? ' · Ngữ pháp' : ''})`);
             });
             const endMod = topicList.length + 1;
+            const mockLvKey = sp.lv >= 7 ? '7_9' : `hsk${sp.lv}`;
             steps.push(
-                { id: `${prefix}_e1`, moduleNum: endMod, skill: 'read', tag: `Đọc Chia Đôi`, title: `Bài ${lessonNum++} · Luyện Đọc Chia Đôi & Dẫn Chứng ${sp.label}`, desc: 'Đọc đoạn văn 2 cột, bôi vàng câu dẫn chứng và bấm tra từ trực tiếp.', guideHint: '1) Chọn câu dẫn chứng & tra từ → 2) Trả lời 3 câu hỏi & Nộp bài → 3) Hoàn thành Bước.', action: 'exam', subMode: 'reading', level: sp.studioLv, passageIdx: sp.passageIdx, passageId: sp.passageId },
-                { id: `${prefix}_e2`, moduleNum: endMod, skill: 'read', tag: `Sắp Xếp Câu`, title: `Bài ${lessonNum++} · Ghép Trật Tự Câu & Dịch Việt–Trung ${sp.label}`, desc: 'Rèn tư duy trật tự ngữ pháp Tiếng Trung chuẩn qua bài tập ghép mảnh từ.', guideHint: '1) Xếp đúng thứ tự câu ở tab Sắp xếp câu → 2) Kiểm tra & Hoàn thành Bước.', action: 'exam', subMode: 'ordering', level: sp.studioLv, drillIdx: sp.drillIdx, drillId: sp.drillId },
-                { id: `${prefix}_srs`, moduleNum: endMod, skill: 'srs', tag: `Dọn Sổ SRS`, title: `Bài ${lessonNum++} · Dọn Hàng Đợi Ôn Tập FSRS v5 (${sp.label})`, desc: 'Ôn toàn bộ thẻ từ HSK đến hạn trong Sổ SRS theo chu kỳ 1–3–7 ngày.', guideHint: '1) Ôn hết thẻ đến hạn (hoặc nạp thêm 10 thẻ từ cấp này) → 2) Hoàn thành Bước.', action: 'srs', level: sp.studioLv },
+                { id: `${prefix}_e1`, moduleNum: endMod, skill: 'read', tag: `Đọc Chia Đôi`, title: `Bài ${lessonNum++} · Luyện Đọc Chia Đôi & Dẫn Chứng ${sp.label}`, desc: 'Đọc đoạn văn 2 cột, bôi vàng câu dẫn chứng và trả lời đạt ≥ 67%.', guideHint: '1) Chọn câu dẫn chứng & tra từ → 2) Trả lời đúng ≥ 2/3 câu & Nộp bài.', action: 'exam', subMode: 'reading', level: sp.studioLv, passageIdx: sp.passageIdx, passageId: sp.passageId },
+                { id: `${prefix}_e2`, moduleNum: endMod, skill: 'read', tag: `Sắp Xếp Câu`, title: `Bài ${lessonNum++} · Ghép Trật Tự Câu & Dịch Việt–Trung ${sp.label}`, desc: 'Rèn tư duy trật tự ngữ pháp Tiếng Trung chuẩn qua bài tập ghép mảnh từ.', guideHint: '1) Xếp đúng thứ tự câu → 2) Kiểm tra đạt chuẩn.', action: 'exam', subMode: 'ordering', level: sp.studioLv, drillIdx: sp.drillIdx, drillId: sp.drillId },
+                { id: `${prefix}_mock`, moduleNum: endMod, skill: 'listen', tag: `Thi Tốt Nghiệp`, title: `Bài ${lessonNum++} · Thi Thử Bấm Giờ ${sp.label} (Đề 1)`, desc: `Cổng đánh giá lên chặng: hoàn thành đề Nghe – Đọc ${sp.label} đạt ≥ 60%.`, guideHint: 'Bấm Bắt đầu Thi Thử và đạt điểm đậu chuẩn để chứng minh năng lực lên chặng.', action: 'exam', subMode: 'mock', level: sp.studioLv, mockLevel: mockLvKey, mockKey: `mock_${mockLvKey}_s1` },
+                { id: `${prefix}_srs`, moduleNum: endMod, skill: 'srs', tag: `Dọn Sổ SRS`, title: `Bài ${lessonNum++} · Dọn Hàng Đợi Ôn Tập FSRS v5 (${sp.label})`, desc: 'Ôn toàn bộ thẻ từ HSK đến hạn trong Sổ SRS theo chu kỳ 1–3–7 ngày.', guideHint: 'Ôn sạch thẻ đến hạn trong Sổ SRS.', action: 'srs', level: sp.studioLv },
                 { id: `${prefix}_end`, moduleNum: endMod, skill: 'srs', tag: `Chốt ${sp.label}`, title: `Bài ${lessonNum++} · Tổng Kết ${sp.label} & Take Note Chặng ${sp.s}`, desc: sp.s === 10 ? 'Tổng duyệt hoàn tất 10 Chặng · Tốt nghiệp Hán ngữ HSK 9!' : `Lưu tổng kết ${sp.label} vào Sổ Take Note và chuyển sang Chặng ${sp.s + 1}.`, guideHint: 'Bấm hoàn thành để ghi nhật ký học tập vào Take Note và mở Chặng tiếp theo.', action: 'hsk-postmortem', level: sp.studioLv }
             );
-            modules.push(`Tổng kết Chặng ${sp.s} · Đọc Chia Đôi, Xếp Câu, Dọn Sổ SRS & Chốt Chặng`);
+            modules.push(`Tổng kết Chặng ${sp.s} · Đọc Chia Đôi, Xếp Câu, Thi Thử ${sp.label}, Dọn Sổ SRS & Chốt Chặng`);
         } else {
             for (let i = 0; i < sp.vSteps; i++) {
                 const [a, b] = chunkRange(sp.vOff, sp.vLen, sp.vSteps, i);
@@ -1733,7 +1735,9 @@ window.PersonalizedRoadmapEngine = {
             const mockScores = tel.mockScores && typeof tel.mockScores === 'object' ? tel.mockScores : {};
             const srsCards = Object.values(tel.srsDeck || {});
             const srsDue = srsCards.filter(c => !c.nextReview || Number(c.nextReview) <= Date.now()).length;
-            const readingDone = Object.keys(mockScores).filter(id => id.startsWith('rd_') || id.startsWith('dr_')).length;
+            const readingDone = Object.entries(mockScores).filter(([id, v]) => (id.startsWith('hsk_read_') || id.startsWith('rd_')) && v && (v.passed || (Number(v.total) > 0 && Number(v.correct) / Number(v.total) >= 0.67))).length;
+            const mockPassed = Object.entries(mockScores).filter(([id, v]) => id.startsWith('mock_') && v && (v.passed || (Number(v.total) > 0 && Number(v.correct) / Number(v.total) >= 0.60))).length;
+            const dialoguePassed = Object.entries(mockScores).filter(([id, v]) => id.startsWith('dlg_') && v && (v.passed || (Number(v.total) > 0 && Number(v.correct) / Number(v.total) >= 0.70))).length;
             return {
                 tel,
                 vocabCount: vocabList.length,
@@ -1742,6 +1746,8 @@ window.PersonalizedRoadmapEngine = {
                 srsTotal: srsCards.length,
                 srsDue,
                 readingDone,
+                mockPassed,
+                dialoguePassed,
                 placementLevel: Number(tel.placementLevel || 0),
                 mockScores
             };
@@ -1777,19 +1783,28 @@ window.PersonalizedRoadmapEngine = {
             met = s.placementLevel > 0;
             label = s.placementLevel > 0 ? `✓ HSK ${s.placementLevel >= 7 ? '7–9' : s.placementLevel}` : 'Làm 15 câu Radar';
         } else if (step.action === 'exam') {
-            const targetKey = step.subMode === 'ordering'
-                ? step.drillId
-                : step.subMode === 'mock'
-                    ? (step.mockKey || `mock_hsk${Math.max(1, Number(step.level) || 1)}`)
-                    : step.subMode === 'writing'
-                        ? step.writingId
-                        : step.passageId;
-            const entry = targetKey && s.mockScores ? s.mockScores[targetKey] : null;
-            met = Boolean(entry && (entry.ok || Number(entry.correct) > 0 || Number(entry.score) >= 70));
-            label = met ? '✓ Đã đạt bài này' : 'Chờ thực hành';
+            if (step.subMode === 'ordering') {
+                const entry = step.drillId && s.mockScores ? s.mockScores[step.drillId] : null;
+                met = Boolean(entry && entry.ok === true);
+                label = met ? '✓ Đã xếp đúng' : 'Chưa đạt';
+            } else if (step.subMode === 'mock') {
+                const lvKey = step.mockLevel || `hsk${Math.max(1, Math.min(6, Number(step.level) || 1))}`;
+                const mKey = step.mockKey || `mock_${lvKey}_s1`;
+                const entry = (s.mockScores && (s.mockScores[mKey] || s.mockScores[`mock_${lvKey}`])) || null;
+                met = Boolean(entry && (entry.passed === true || (Number(entry.total) > 0 && Number(entry.correct) / Number(entry.total) >= 0.60)));
+                label = entry ? `${met ? '✓ Đạt' : 'Chưa đạt'}: ${entry.score != null && entry.max ? `${entry.score}/${entry.max}đ` : `${entry.correct}/${entry.total}`}` : 'Cần đạt ≥ 60%';
+            } else if (step.subMode === 'dialogue') {
+                const entry = step.dialogueId && s.mockScores ? s.mockScores[step.dialogueId] : null;
+                met = Boolean(entry && (entry.passed === true || (Number(entry.total) > 0 && Number(entry.correct) / Number(entry.total) >= 0.70)));
+                label = entry ? `${met ? '✓ Đạt' : 'Chưa đạt'}: ${entry.correct}/${entry.total}` : 'Cần đạt ≥ 70%';
+            } else {
+                const entry = step.passageId && s.mockScores ? s.mockScores[step.passageId] : null;
+                met = Boolean(entry && (entry.passed === true || (Number(entry.total) > 0 && Number(entry.correct) / Number(entry.total) >= 0.67)));
+                label = entry ? `${met ? '✓ Đạt' : 'Chưa đạt'}: ${entry.correct}/${entry.total}` : 'Cần đạt ≥ 67%';
+            }
         } else if (step.action === 'srs') {
-            met = false;
-            label = s.srsTotal > 0 ? (s.srsDue === 0 ? 'Sẵn sàng chốt (0 đến hạn)' : `${s.srsDue} thẻ đến hạn`) : 'Nạp thẻ SRS';
+            met = s.srsTotal > 0 && s.srsDue === 0;
+            label = s.srsTotal > 0 ? (s.srsDue === 0 ? '✓ Đã ôn sạch hàng đợi' : `${s.srsDue} thẻ đến hạn`) : 'Nạp thẻ SRS';
         }
         return { met, label };
     },
@@ -2014,7 +2029,11 @@ window.PersonalizedRoadmapEngine = {
                         customItems: step.customItems || null,
                         pyGuide: step.pyGuide || null,
                         passageIdx: Number.isInteger(step.passageIdx) ? step.passageIdx : null,
+                        passageId: step.passageId || null,
                         drillIdx: Number.isInteger(step.drillIdx) ? step.drillIdx : null,
+                        drillId: step.drillId || null,
+                        mockLevel: step.mockLevel || null,
+                        mockKey: step.mockKey || null,
                         reqStrokeCountInSlice: step.reqStrokeCountInSlice || 0
                     }
                 });
@@ -6717,12 +6736,13 @@ window.PersonalizedRoadmapEngine = {
             const curHskSt = (this.hskStages || []).find(s => s.stageNum === hskCurStage) || this.hskStages[0];
             const nextHskStep = (curHskSt?.steps || []).find(sp => !hskDoneSteps.includes(sp.id)) || curHskSt?.steps?.[0];
             const placedText = snap.placementLevel > 0 ? (snap.placementLevel >= 7 ? 'HSK 7–9' : `HSK ${snap.placementLevel}`) : 'Chưa test';
+            const pyDone = Array.from({ length: 14 }, (_, i) => `hsk_s1_${i + 1}`).filter(id => hskDoneSteps.includes(id)).length;
             const hskBars = [
-                { label: '1. Pinyin & Thanh điệu', val: Math.min(100, (hskDoneSteps.includes('hsk_s1_1') ? 100 : 10)), meta: hskDoneSteps.includes('hsk_s1_1') ? 'Hoàn thành ✓' : '413 âm tiết', tone: 'listen' },
-                { label: '2. Tập Viết Chữ Hán', val: Math.min(100, Math.round((snap.strokeCount / 300) * 100)), meta: `${snap.strokeCount}/3.000 chữ`, tone: 'write' },
-                { label: '3. Kho Từ Vựng', val: Math.min(100, Math.round((snap.vocabCount / 500) * 100)), meta: `${snap.vocabCount}/11.092 từ`, tone: 'vocab' },
+                { label: '1. Pinyin & Nghe hội thoại', val: Math.min(100, Math.round(((pyDone + Math.min(14, snap.dialoguePassed || 0)) / 14) * 100)), meta: `${pyDone}/14 Pinyin · ${snap.dialoguePassed || 0} hội thoại đạt`, tone: 'listen' },
+                { label: '2. Tập Viết Nét SVG', val: Math.min(100, Math.round((snap.strokeCount / 300) * 100)), meta: `${snap.strokeCount}/3.000 chữ`, tone: 'write' },
+                { label: '3. Kho Từ Vựng & SRS', val: Math.min(100, Math.round((snap.vocabCount / 500) * 100)), meta: `${snap.vocabCount}/11.092 từ · ${snap.srsDue} đến hạn`, tone: 'vocab' },
                 { label: '4. Ngữ Pháp Tách Từ', val: Math.min(100, Math.round((snap.grammarCount / 50) * 100)), meta: `${snap.grammarCount}/573 điểm`, tone: 'grammar' },
-                { label: '5. Đọc & Sổ SRS FSRS', val: Math.min(100, snap.readingDone * 25 + (snap.srsTotal > 0 ? 25 : 0)), meta: `${snap.readingDone} bài · ${snap.srsDue} đến hạn`, tone: 'read' }
+                { label: '5. Đọc Hiểu & Thi Thử', val: Math.min(100, Math.round((((snap.readingDone || 0) + (snap.mockPassed || 0) * 2) / 10) * 100)), meta: `${snap.readingDone} bài đọc · ${snap.mockPassed || 0} đề đạt`, tone: 'read' }
             ];
 
             container.innerHTML = `
@@ -6877,7 +6897,6 @@ window.PersonalizedRoadmapEngine = {
                             <button type="button" id="btnHskRoadmapVocab" onclick="typeof switchTab === 'function' ? switchTab('tu-vung') : window.openHskStudio && window.openHskStudio({ tab: 'vocab' })" class="hsk-cult-pill">📚 Kho 11.092 Từ</button>
                             <button type="button" onclick="typeof switchTab === 'function' ? switchTab('noi-viet') : window.openHskStudio && window.openHskStudio({ tab: 'strokes' })" class="hsk-cult-pill">✍️ 3.000 Chữ Viết Nét</button>
                             <button type="button" onclick="typeof switchTab === 'function' ? switchTab('thi-thu') : window.openHskStudio && window.openHskStudio({ tab: 'exam', subMode: 'mock' })" class="hsk-cult-pill">⏱️ Thi Thử HSK 1–9</button>
-                            <button type="button" onclick="window.renderHskRoomView ? (switchTab('noi-viet'), window.renderHskRoomView('noi-viet', { tab: 'exam', subMode: 'hskk' })) : window.openHskStudio && window.openHskStudio({ tab: 'exam', subMode: 'hskk' })" class="hsk-cult-pill">🎤 Luyện Nói HSKK</button>
                             <button type="button" id="hskQuickSrsBtn" onclick="typeof switchTab === 'function' ? (switchTab('tu-vung'), window.renderHskRoomView && window.renderHskRoomView('tu-vung', { tab: 'srs' })) : window.openHskStudio && window.openHskStudio({ tab: 'srs' })" class="hsk-cult-pill">🧠 Ôn SRS (${snap.srsDue} đến hạn)</button>
                         </div>
                     </div>

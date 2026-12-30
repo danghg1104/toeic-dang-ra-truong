@@ -332,14 +332,24 @@
   function renderSegmentedReadingSentence(text) {
     if (!examState.dictTrie) return escapeHtml(text);
     const tokens = examState.dictTrie.segment(text);
-    return tokens.map(tok => {
-      if (!tok.isHanzi) return escapeHtml(tok.text);
+    const out = [];
+    for (let i = 0; i < tokens.length; i++) {
+      const tok = tokens[i];
+      if (!tok.isHanzi) { out.push(escapeHtml(tok.text)); continue; }
       const payload = escapeHtml(JSON.stringify({ text: tok.text, p: tok.p, hv: tok.hv, vi: tok.vi }));
       const inner = examState.readingShowPinyin && tok.p
         ? `<ruby>${escapeHtml(tok.text)}<rt class="text-[10px] font-bold text-[#A62B21] select-none">${escapeHtml(tok.p)}</rt></ruby>`
         : escapeHtml(tok.text);
-      return `<button type="button" data-read-tok='${payload}' class="inline px-0.5 rounded hover:bg-amber-200/80 dark:hover:bg-amber-700/60 border-b border-dotted border-amber-500/60 cursor-pointer transition">${inner}</button>`;
-    }).join('');
+      const btn = `<button type="button" data-read-tok='${payload}' class="inline px-0.5 rounded hover:bg-amber-200/80 dark:hover:bg-amber-700/60 border-b border-dotted border-amber-500/60 cursor-pointer transition">${inner}</button>`;
+      const next = tokens[i + 1];
+      if (next && !next.isHanzi && /^[。！？，,!?.；;：:、]/.test(next.text)) {
+        out.push(`<span class="whitespace-nowrap">${btn}${escapeHtml(next.text)}</span>`);
+        i++;
+      } else {
+        out.push(btn);
+      }
+    }
+    return out.join('');
   }
 
   // =========================================================================
@@ -363,47 +373,47 @@
 
     body.innerHTML = `
       <div class="hsk-split-2col">
-        <div class="space-y-3 min-w-0">
-          <div class="bg-white/95 dark:bg-slate-900/85 rounded-2xl p-4 border border-amber-900/10 dark:border-slate-800 flex flex-wrap items-center justify-between gap-2">
+        <div class="space-y-4 min-w-0">
+          <div class="hsk-paper-card p-5 flex flex-wrap items-center justify-between gap-3">
             <div>
-              <h2 class="text-sm font-extrabold text-slate-900 dark:text-white">Bài kiểm tra Định bậc HSK 1 → 9 (15 câu)</h2>
-              <p class="text-[11px] text-slate-500 dark:text-slate-400">Đo 5 trục năng lực: Nghe thanh điệu · Chữ Hán · Từ vựng · Ngữ pháp · Đọc dịch</p>
+              <h2 class="text-base sm:text-lg font-extrabold text-slate-900 dark:text-white">Bài kiểm tra Định bậc HSK 1 → 9 (15 câu)</h2>
+              <p class="text-sm text-slate-500 dark:text-slate-400 mt-0.5">Đo 5 trục năng lực: Nghe thanh điệu · Chữ Hán · Từ vựng · Ngữ pháp · Đọc dịch</p>
             </div>
-            <span class="px-2.5 py-1 rounded-lg bg-rose-50 dark:bg-rose-950 text-rose-700 dark:text-rose-300 text-xs font-black">Đã chọn ${answeredCount}/${questions.length}</span>
+            <span class="px-3 py-1.5 rounded-full bg-rose-50 dark:bg-rose-950 text-rose-700 dark:text-amber-300 text-sm font-black">Đã chọn ${answeredCount}/${questions.length}</span>
           </div>
 
-          <div class="space-y-2.5 max-h-[54vh] overflow-y-auto pr-1">
+          <div class="space-y-3 overflow-y-auto pr-1" style="max-height:calc(100dvh - 280px)">
             ${questions.map((q, idx) => {
               const picked = examState.placementAnswers[q.id];
               const isSubmitted = !!examState.placementResult;
               return `
-                <article class="rounded-2xl p-3.5 border bg-white/95 dark:bg-slate-900/85 border-slate-200 dark:border-slate-800 space-y-2">
+                <article class="hsk-paper-card p-4 space-y-3">
                   <div class="flex flex-wrap items-center justify-between gap-2">
-                    <span class="text-xs font-extrabold text-slate-900 dark:text-white">Câu ${idx + 1}. ${escapeHtml(q.prompt)}</span>
-                    <span class="px-2 py-0.5 rounded bg-slate-100 dark:bg-slate-800 text-[10px] font-black shrink-0">HSK ${q.lv >= 7 ? '7–9' : q.lv}</span>
+                    <span class="text-base font-extrabold text-slate-900 dark:text-white">Câu ${idx + 1}. ${escapeHtml(q.prompt)}</span>
+                    <span class="hsk-room-badge-pill shrink-0">HSK ${q.lv >= 7 ? '7–9' : q.lv}</span>
                   </div>
-                  ${q.pinyinAudio ? `<button type="button" data-pl-py="${escapeHtml(q.pinyinAudio)}" class="px-3 py-1 rounded-lg bg-rose-600 text-white text-xs font-bold cursor-pointer">🔊 Nghe âm tiết mẫu</button>` : ''}
-                  ${q.wordAudio ? `<button type="button" data-pl-word="${escapeHtml(q.wordAudio)}" class="px-3 py-1 rounded-lg bg-rose-600 text-white text-xs font-bold cursor-pointer">🔊 Nghe phát âm bản xứ</button>` : ''}
-                  <div class="grid grid-cols-1 sm:grid-cols-2 gap-1.5">
+                  ${q.pinyinAudio ? `<button type="button" data-pl-py="${escapeHtml(q.pinyinAudio)}" class="hsk-btn-son px-4 py-2 rounded-xl text-sm font-bold cursor-pointer">🔊 Nghe âm tiết mẫu</button>` : ''}
+                  ${q.wordAudio ? `<button type="button" data-pl-word="${escapeHtml(q.wordAudio)}" class="hsk-btn-son px-4 py-2 rounded-xl text-sm font-bold cursor-pointer">🔊 Nghe phát âm bản xứ</button>` : ''}
+                  <div class="grid grid-cols-1 sm:grid-cols-2 gap-2">
                     ${q.options.map((opt, oi) => {
-                      let cls = 'bg-slate-50 dark:bg-slate-800 border-slate-200 dark:border-slate-700';
+                      let cls = 'hsk-sub-card';
                       if (isSubmitted) {
                         if (oi === q.answer) cls = 'bg-emerald-600 text-white border-emerald-600';
-                        else if (Number(picked) === oi) cls = 'bg-rose-600 text-white border-rose-600';
+                        else if (Number(picked) === oi) cls = 'hsk-btn-son border-transparent';
                       } else if (Number(picked) === oi) {
-                        cls = 'bg-slate-900 text-white border-slate-900 dark:bg-amber-500 dark:text-slate-950';
+                        cls = 'hsk-char-tile-sel';
                       }
-                      return `<button type="button" data-pl-qid="${escapeHtml(q.id)}" data-pl-opt="${oi}" class="text-left px-3 py-2 rounded-xl border text-xs font-bold cursor-pointer ${cls}">${String.fromCharCode(65 + oi)}. ${escapeHtml(opt)}</button>`;
+                      return `<button type="button" data-pl-qid="${escapeHtml(q.id)}" data-pl-opt="${oi}" class="text-left px-4 py-3 rounded-xl border text-sm sm:text-base font-bold cursor-pointer ${cls}">${String.fromCharCode(65 + oi)}. ${escapeHtml(opt)}</button>`;
                     }).join('')}
                   </div>
-                  ${isSubmitted ? `<div class="text-[11px] font-semibold text-emerald-700 dark:text-emerald-300 bg-emerald-50/70 dark:bg-emerald-950/40 px-2.5 py-1.5 rounded-lg">${escapeHtml(q.explain)}</div>` : ''}
+                  ${isSubmitted ? `<div class="text-sm font-semibold text-emerald-700 dark:text-emerald-300 bg-emerald-50/70 dark:bg-emerald-950/40 px-3 py-2 rounded-lg">${escapeHtml(q.explain)}</div>` : ''}
                 </article>`;
             }).join('')}
           </div>
 
-          <div class="flex flex-wrap items-center gap-2">
-            <button type="button" id="hskSubmitPlacementBtn" class="hsk-btn-son flex-1 py-2.5 px-4 rounded-xl text-xs font-extrabold cursor-pointer shadow-xs">🎯 Chấm Định Bậc &amp; Vẽ Radar 5 Kỹ Năng</button>
-            <button type="button" id="hskResetPlacementBtn" class="hsk-btn-paper py-2.5 px-4 rounded-xl text-xs font-bold cursor-pointer">↺ Làm lại</button>
+          <div class="flex flex-wrap items-center gap-2.5">
+            <button type="button" id="hskSubmitPlacementBtn" class="hsk-btn-son flex-1 py-3 px-5 rounded-xl text-sm sm:text-base font-extrabold cursor-pointer shadow-xs">🎯 Chấm Định Bậc &amp; Vẽ Radar 5 Kỹ Năng</button>
+            <button type="button" id="hskResetPlacementBtn" class="hsk-btn-paper py-3 px-5 rounded-xl text-sm font-bold cursor-pointer">↺ Làm lại</button>
           </div>
         </div>
 
@@ -562,8 +572,11 @@
       </div>
     ` : '';
 
+    const bodyWrapCls = (cleanTopic && (examState.subMode === 'ordering' || (examState.subMode === 'mock' && !examState.mockQuestions.length)))
+      ? 'hsk-center-stage'
+      : 'space-y-4 w-full';
     body.innerHTML = `
-      <div class="space-y-3.5">
+      <div class="${bodyWrapCls}">
         ${isGuided ? `
           <div id="hskExamGuidedInfoBar" class="hsk-paper-card px-4 py-2.5 flex flex-wrap items-center justify-between gap-2">
             <span class="hsk-stage-pill px-2.5 py-1 rounded-lg text-xs font-extrabold">🔒 Lộ trình · ${
@@ -603,7 +616,7 @@
             ? renderDialogueMarkup(curDialogue)
             : (examState.subMode === 'mock'
               ? renderMockExamMarkup(data, mockBank, cleanTopic)
-              : (examState.subMode === 'hskk' ? renderHskkMarkup() : (examState.subMode === 'writing' ? renderWritingMarkup() : renderSentenceDrillsMarkup(drills)))))}
+              : (examState.subMode === 'hskk' ? renderHskkMarkup() : (examState.subMode === 'writing' ? renderWritingMarkup() : renderSentenceDrillsMarkup(drills, cleanTopic)))))}
       </div>
     `;
 
@@ -677,7 +690,7 @@
     } else if (examState.subMode === 'writing') {
       bindWritingEvents(body, ctx);
     } else {
-      bindOrderingEvents(body, drills);
+      bindOrderingEvents(body, drills, ctx);
     }
   }
 
@@ -695,13 +708,13 @@
     const linesHtml = (dlg.lines || []).map((ln, idx) => {
       const isB = ln.speaker === 'B';
       return `
-        <div class="hsk-sub-card p-3 flex items-start gap-2.5 ${isB ? 'bg-[#F5FBF8] dark:bg-slate-800/80 border-[#B8DDD0]' : ''}">
-          <span class="w-7 h-7 rounded-full grid place-items-center text-xs font-black shrink-0" style="background:${isB ? '#D7EFE6' : '#EFE0C8'};color:${isB ? '#2F6F5E' : '#A62B21'}">${escapeHtml(ln.speaker)}</span>
+        <div class="hsk-sub-card p-4 flex items-start gap-3.5 ${isB ? 'bg-[#F5FBF8] dark:bg-slate-800/80 border-[#B8DDD0]' : ''}">
+          <span class="w-9 h-9 rounded-full grid place-items-center text-sm font-black shrink-0" style="background:${isB ? '#D7EFE6' : '#EFE0C8'};color:${isB ? '#2F6F5E' : '#A62B21'}">${escapeHtml(ln.speaker)}</span>
           <div class="flex-1 min-w-0">
-            <div class="text-base font-extrabold leading-loose">${renderSegmentedReadingSentence(ln.zh)}</div>
-            <div class="text-xs font-semibold text-slate-500 dark:text-slate-300 mt-0.5">${escapeHtml(ln.vi)}</div>
+            <div class="hsk-dialogue-zh">${renderSegmentedReadingSentence(ln.zh)}</div>
+            <div class="text-sm font-semibold text-slate-500 dark:text-slate-300 mt-1">${escapeHtml(ln.vi)}</div>
           </div>
-          <button type="button" data-play-dlg-line="${idx}" class="hsk-btn-paper px-2.5 py-1.5 rounded-lg text-xs font-bold cursor-pointer shrink-0" title="Nghe câu này">🔊</button>
+          <button type="button" data-play-dlg-line="${idx}" class="hsk-btn-paper px-3 py-2 rounded-xl text-sm font-bold cursor-pointer shrink-0" title="Nghe câu này">🔊</button>
         </div>
       `;
     }).join('');
@@ -743,23 +756,23 @@
             </div>
             <div class="flex items-center gap-1 shrink-0">${sealsHtml}</div>
           </div>
-          <div class="space-y-3">
+          <div class="space-y-3.5">
             ${(dlg.questions || []).map((q, qi) => {
               const picked = dAns[q.id];
               return `
-                <article class="hsk-sub-card p-3 space-y-2">
-                  <div class="text-xs font-extrabold">${qi + 1}. ${escapeHtml(q.prompt)}</div>
-                  <div class="space-y-1.5">
+                <article class="hsk-sub-card p-4 space-y-2.5">
+                  <div class="text-sm sm:text-base font-extrabold leading-snug">${qi + 1}. ${escapeHtml(q.prompt)}</div>
+                  <div class="space-y-2">
                     ${(q.options || []).map((opt, oi) => {
                       let cls = 'hsk-sub-card';
                       if (picked !== undefined) {
                         if (oi === q.answer) cls = 'bg-emerald-600 text-white border-emerald-600';
                         else if (Number(picked) === oi) cls = 'hsk-btn-son border-transparent';
                       }
-                      return `<button type="button" data-dlg-qid="${escapeHtml(q.id)}" data-dlg-opt="${oi}" class="w-full text-left px-3 py-2 rounded-xl border text-xs font-bold cursor-pointer ${cls}">${String.fromCharCode(65 + oi)}. ${escapeHtml(opt)}</button>`;
+                      return `<button type="button" data-dlg-qid="${escapeHtml(q.id)}" data-dlg-opt="${oi}" class="w-full text-left px-4 py-3 rounded-xl border text-sm sm:text-base font-bold cursor-pointer transition ${cls}">${String.fromCharCode(65 + oi)}. ${escapeHtml(opt)}</button>`;
                     }).join('')}
                   </div>
-                  ${picked !== undefined ? `<div class="text-[11px] font-bold text-emerald-700 dark:text-emerald-300">${escapeHtml(q.explain || '')}</div>` : ''}
+                  ${picked !== undefined ? `<div class="text-sm font-bold text-emerald-700 dark:text-emerald-300 leading-relaxed">${escapeHtml(q.explain || '')}</div>` : ''}
                 </article>
               `;
             }).join('')}
@@ -822,6 +835,21 @@
         if (!examState.dialogueAnswers[dlg.id]) examState.dialogueAnswers[dlg.id] = {};
         if (examState.dialogueAnswers[dlg.id][qid] !== undefined) return;
         examState.dialogueAnswers[dlg.id][qid] = Number(btn.getAttribute('data-dlg-opt'));
+        const qs = dlg.questions || [];
+        const ansMap = examState.dialogueAnswers[dlg.id];
+        if (qs.length > 0 && qs.every(q => ansMap[q.id] !== undefined)) {
+          const correctN = qs.reduce((acc, q) => acc + (Number(ansMap[q.id]) === Number(q.answer) ? 1 : 0), 0);
+          saveHskExamProgress({
+            mockScores: {
+              [dlg.id]: {
+                correct: correctN,
+                total: qs.length,
+                passed: (correctN / qs.length) >= 0.70,
+                at: Date.now()
+              }
+            }
+          }, correctN * 6);
+        }
         renderExamTab(body, ctx);
       });
     });
@@ -861,52 +889,52 @@
             </div>
           ` : ''}
 
-          <div id="hskReadingPassageText" class="space-y-2.5 text-[15px] leading-8 text-slate-900 dark:text-slate-100">
+          <div id="hskReadingPassageText" class="hsk-reading-zh space-y-3">
             ${passage.sentences.map((s, idx) => {
               const isHighlighted = examState.highlightedSid === s.sid;
               return `
-                <p id="hskSent_${escapeHtml(s.sid)}" class="rounded-xl px-2.5 py-1.5 transition ${isHighlighted
+                <p id="hskSent_${escapeHtml(s.sid)}" class="rounded-xl px-3 py-2 transition ${isHighlighted
                   ? 'bg-amber-200/80 dark:bg-amber-600/40 ring-2 ring-amber-500 font-semibold'
-                  : 'hover:bg-slate-50 dark:hover:bg-slate-800/50'}">
-                  <span class="inline-block text-[10px] font-black text-amber-700 dark:text-amber-300 mr-1.5">[${idx + 1}]</span><button type="button" data-play-sent="${idx}" class="inline-block text-[11px] mr-1.5 opacity-75 hover:opacity-100 cursor-pointer" title="Nghe câu ${idx + 1}">🔊</button>${renderSegmentedReadingSentence(s.zh)}
+                  : 'hover:bg-amber-50/60 dark:hover:bg-slate-800/50'}">
+                  <span class="inline-block text-xs font-black text-amber-700 dark:text-amber-300 mr-2 align-middle">[${idx + 1}]</span><button type="button" data-play-sent="${idx}" class="inline-block text-sm mr-2 opacity-80 hover:opacity-100 cursor-pointer align-middle" title="Nghe câu ${idx + 1}">🔊</button>${renderSegmentedReadingSentence(s.zh)}
                 </p>`;
             }).join('')}
           </div>
         </div>
 
         <!-- RIGHT PANE: QUESTIONS & EVIDENCE BUTTONS -->
-        <div class="space-y-3 min-w-0">
+        <div class="space-y-3.5 min-w-0">
           ${passage.questions.map((q, qi) => {
             const picked = pAnswers[q.id];
             return `
-              <article class="rounded-2xl p-4 border bg-white/95 dark:bg-slate-900/85 border-slate-200 dark:border-slate-800 space-y-2.5">
-                <div class="flex items-start justify-between gap-2">
-                  <h4 class="text-xs sm:text-[13px] font-extrabold text-slate-900 dark:text-white">Câu ${qi + 1}. ${escapeHtml(q.prompt)}</h4>
-                  <button type="button" data-ev-sid="${escapeHtml(q.evidenceSid)}" class="shrink-0 px-2.5 py-1 rounded-lg bg-amber-100 hover:bg-amber-200 dark:bg-amber-950/60 text-amber-900 dark:text-amber-300 text-[11px] font-extrabold cursor-pointer">🔍 Dẫn chứng</button>
+              <article class="hsk-paper-card p-5 space-y-3">
+                <div class="flex items-start justify-between gap-2.5">
+                  <h4 class="text-sm sm:text-base font-extrabold leading-snug">Câu ${qi + 1}. ${escapeHtml(q.prompt)}</h4>
+                  <button type="button" data-ev-sid="${escapeHtml(q.evidenceSid)}" class="shrink-0 hsk-btn-paper px-3 py-1.5 rounded-lg text-xs font-extrabold cursor-pointer">🔍 Dẫn chứng</button>
                 </div>
-                <div class="space-y-1.5">
+                <div class="space-y-2">
                   ${q.options.map((opt, oi) => {
-                    let cls = 'bg-slate-50 dark:bg-slate-800 border-slate-200 dark:border-slate-700';
+                    let cls = 'hsk-sub-card';
                     if (examState.readingSubmitted) {
                       if (oi === q.answer) cls = 'bg-emerald-600 text-white border-emerald-600';
-                      else if (Number(picked) === oi) cls = 'bg-rose-600 text-white border-rose-600';
+                      else if (Number(picked) === oi) cls = 'hsk-btn-son border-transparent';
                     } else if (Number(picked) === oi) {
-                      cls = 'bg-slate-900 text-white border-slate-900 dark:bg-amber-500 dark:text-slate-950';
+                      cls = 'hsk-char-tile-sel';
                     }
-                    return `<button type="button" data-rd-qid="${escapeHtml(q.id)}" data-rd-opt="${oi}" class="w-full text-left px-3 py-2 rounded-xl border text-xs font-bold cursor-pointer ${cls}">${String.fromCharCode(65 + oi)}. ${escapeHtml(opt)}</button>`;
+                    return `<button type="button" data-rd-qid="${escapeHtml(q.id)}" data-rd-opt="${oi}" class="w-full text-left px-4 py-3 rounded-xl border text-sm sm:text-base font-bold cursor-pointer transition ${cls}">${String.fromCharCode(65 + oi)}. ${escapeHtml(opt)}</button>`;
                   }).join('')}
                 </div>
-                ${examState.readingSubmitted ? `<div class="text-[11px] font-semibold text-emerald-700 dark:text-emerald-300 bg-emerald-50/70 dark:bg-emerald-950/40 px-2.5 py-1.5 rounded-lg">${escapeHtml(q.explain)}</div>` : ''}
+                ${examState.readingSubmitted ? `<div class="text-sm font-semibold text-emerald-700 dark:text-emerald-300 bg-emerald-50/70 dark:bg-emerald-950/40 px-3 py-2 rounded-lg leading-relaxed">${escapeHtml(q.explain)}</div>` : ''}
               </article>`;
           }).join('')}
 
-          <div class="flex flex-wrap items-center justify-between gap-2 bg-white/95 dark:bg-slate-900/85 rounded-2xl p-3.5 border border-slate-200 dark:border-slate-800">
-            <div id="hskReadingResultStat" class="text-xs font-extrabold text-slate-700 dark:text-slate-200">
+          <div class="hsk-paper-card flex flex-wrap items-center justify-between gap-3 p-4">
+            <div id="hskReadingResultStat" class="text-sm font-extrabold">
               ${examState.readingSubmitted ? `Kết quả bài đọc: <span class="text-emerald-600">${score}/${passage.questions.length} câu đúng</span>` : 'Chọn đáp án rồi bấm Chấm bài đọc'}
             </div>
             <div class="flex items-center gap-2">
-              <button type="button" id="hskSubmitReadingBtn" class="px-4 py-2 rounded-xl bg-rose-600 hover:bg-rose-700 text-white text-xs font-extrabold cursor-pointer">✓ Chấm bài đọc</button>
-              <button type="button" id="hskResetReadingBtn" class="px-3 py-2 rounded-xl bg-slate-200 dark:bg-slate-800 text-xs font-bold cursor-pointer">↺ Làm lại</button>
+              <button type="button" id="hskSubmitReadingBtn" class="hsk-btn-son px-5 py-2.5 rounded-xl text-sm font-extrabold cursor-pointer">✓ Chấm bài đọc</button>
+              <button type="button" id="hskResetReadingBtn" class="hsk-btn-paper px-4 py-2.5 rounded-xl text-sm font-bold cursor-pointer">↺ Làm lại</button>
             </div>
           </div>
         </div>
@@ -989,7 +1017,7 @@
       const pAns = examState.readingAnswers[passage.id] || {};
       const sc = passage.questions.reduce((acc, q) => acc + (Number(pAns[q.id]) === Number(q.answer) ? 1 : 0), 0);
       saveHskExamProgress({
-        mockScores: { [passage.id]: { correct: sc, total: passage.questions.length, at: Date.now() } }
+        mockScores: { [passage.id]: { correct: sc, total: passage.questions.length, passed: passage.questions.length > 0 && (sc / passage.questions.length) >= 0.67, at: Date.now() } }
       }, sc * 8);
       renderExamTab(body, ctx);
     });
@@ -1073,16 +1101,16 @@
     const scaled = computeMockScaledScore(qs, examState.mockAnswers, meta);
 
     return `
-      <div id="hskMockExamWrap" class="hsk-paper-card p-5 space-y-4 max-w-4xl mx-auto">
-        <div class="flex flex-wrap items-center justify-between gap-2">
+      <div id="hskMockExamWrap" class="hsk-paper-card p-6 sm:p-8 space-y-5 w-full ${qs.length ? 'max-w-5xl' : 'max-w-3xl'} mx-auto">
+        <div class="flex flex-wrap items-center justify-between gap-3">
           <div>
-            <h2 class="text-sm font-extrabold" style="color:#A62B21">⏱️ Thi Thử HSK Chuẩn Phòng Thi (Nghe · Đọc · Viết)</h2>
-            <p class="text-xs text-slate-600 dark:text-slate-300">Phần Nghe giới hạn tối đa 2 lượt phát; chấm điểm quy đổi thang chuẩn (${meta.maxScore} điểm · Đậu ≥ ${meta.passScore}).</p>
+            <h2 class="text-lg sm:text-xl font-extrabold" style="color:#A62B21">⏱️ Thi Thử HSK Chuẩn Phòng Thi (Nghe · Đọc)</h2>
+            <p class="text-sm text-slate-600 dark:text-slate-300 mt-0.5">Phần Nghe giới hạn tối đa 2 lượt phát; chấm điểm quy đổi thang chuẩn (${meta.maxScore} điểm · Đậu ≥ ${meta.passScore}).</p>
           </div>
-          <div class="flex items-center gap-2">
-            <span id="hskMockTimerBadge" class="hsk-sub-card px-3 py-1.5 text-sm font-black tabular-nums" style="color:#A62B21">⏱ ${mins}:${secs}</span>
+          <div class="flex items-center gap-2.5">
+            <span id="hskMockTimerBadge" class="hsk-sub-card px-4 py-2 text-base font-black tabular-nums" style="color:#A62B21">⏱ ${mins}:${secs}</span>
             ${!examState.mockRunning && !examState.mockSubmitted ? `
-              <button type="button" id="hskMockStartBtn" class="hsk-btn-son px-4 py-2 rounded-xl text-xs font-extrabold cursor-pointer">▶ Bắt đầu Thi Thử</button>
+              <button type="button" id="hskMockStartBtn" class="hsk-btn-son px-5 py-2.5 rounded-xl text-sm font-extrabold cursor-pointer">▶ Bắt đầu Thi Thử</button>
             ` : ''}
           </div>
         </div>
@@ -1116,10 +1144,10 @@
                     </button>
                   ` : ''}
                 </div>
-                ${q.context ? `<div class="text-xs text-slate-700 dark:text-slate-200 leading-relaxed">${escapeHtml(q.context)}</div>` : ''}
-                ${q.sec === 'listening' && examState.mockSubmitted && q.audioText ? `<div class="text-xs font-bold text-slate-600 dark:text-slate-300 bg-amber-50/70 dark:bg-slate-800 px-2.5 py-1.5 rounded-lg">📝 Script: ${escapeHtml(q.audioText)}</div>` : ''}
-                <div class="text-xs font-extrabold text-slate-900 dark:text-white pt-1">Câu ${qi + 1}. ${escapeHtml(q.prompt)}</div>
-                <div class="grid grid-cols-1 sm:grid-cols-2 gap-1.5">
+                ${q.context ? `<div class="hsk-reading-zh text-slate-800 dark:text-slate-100">${escapeHtml(q.context)}</div>` : ''}
+                ${q.sec === 'listening' && examState.mockSubmitted && q.audioText ? `<div class="text-sm font-bold text-slate-600 dark:text-slate-300 bg-amber-50/70 dark:bg-slate-800 px-3 py-2 rounded-lg">📝 Script: ${escapeHtml(q.audioText)}</div>` : ''}
+                <div class="text-base font-extrabold text-slate-900 dark:text-white pt-1">Câu ${qi + 1}. ${escapeHtml(q.prompt)}</div>
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-2">
                   ${q.options.map((opt, oi) => {
                     const picked = examState.mockAnswers[q.id];
                     let cls = 'hsk-sub-card';
@@ -1129,10 +1157,10 @@
                     } else if (Number(picked) === oi) {
                       cls = 'hsk-char-tile-sel';
                     }
-                    return `<button type="button" data-mock-qid="${escapeHtml(q.id)}" data-mock-opt="${oi}" class="px-3 py-2 rounded-xl border text-left text-xs font-bold cursor-pointer ${cls}">${String.fromCharCode(65 + oi)}. ${escapeHtml(opt)}</button>`;
+                    return `<button type="button" data-mock-qid="${escapeHtml(q.id)}" data-mock-opt="${oi}" class="px-4 py-3 rounded-xl border text-left text-sm sm:text-base font-bold cursor-pointer ${cls}">${String.fromCharCode(65 + oi)}. ${escapeHtml(opt)}</button>`;
                   }).join('')}
                 </div>
-                ${examState.mockSubmitted && q.explain ? `<div class="text-[11px] font-semibold text-emerald-700 dark:text-emerald-300">${escapeHtml(q.explain)}</div>` : ''}
+                ${examState.mockSubmitted && q.explain ? `<div class="text-sm font-semibold text-emerald-700 dark:text-emerald-300">${escapeHtml(q.explain)}</div>` : ''}
               </article>`;
             }).join('')}
           </div>
@@ -1149,7 +1177,7 @@
               ${!examState.mockSubmitted ? `<button type="button" id="hskMockSubmitBtn" class="hsk-btn-son px-4 py-2 rounded-xl text-xs font-extrabold cursor-pointer">✓ Nộp bài Thi Thử</button>` : `<button type="button" id="hskMockRetryBtn" class="hsk-btn-paper px-3.5 py-2 rounded-xl text-xs font-bold cursor-pointer">↺ Thi lại đề này</button>`}
             </div>
           </div>
-        ` : `<div class="hsk-sub-card p-6 text-center text-xs font-semibold text-slate-500">${cleanTopic ? 'Bấm <strong>▶ Bắt đầu Thi Thử</strong> để bắt đầu làm đề Nghe – Đọc – Viết.' : 'Chọn cấp HSK ở trên và bấm <strong>▶ Bắt đầu Thi Thử</strong> để bắt đầu làm đề Nghe – Đọc – Viết.'}</div>`}
+        ` : `<div class="hsk-sub-card p-10 text-center text-base font-semibold text-slate-600 dark:text-slate-300">${cleanTopic ? 'Bấm <strong>▶ Bắt đầu Thi Thử</strong> ở góc phải để làm đề Nghe – Đọc tính giờ.' : 'Chọn cấp HSK ở trên và bấm <strong>▶ Bắt đầu Thi Thử</strong> để làm đề Nghe – Đọc tính giờ.'}</div>`}
       </div>
     `;
   }
@@ -1247,7 +1275,14 @@
       examState.mockSubmitted = true;
       const qs = examState.mockQuestions || [];
       const sc = qs.reduce((acc, q) => acc + (Number(examState.mockAnswers[q.id]) === Number(q.answer) ? 1 : 0), 0);
-      saveHskExamProgress({ mockScores: { [`mock_${examState.mockLevel}`]: { correct: sc, total: qs.length, at: Date.now() } } }, sc * 10);
+      const scaled = computeMockScaledScore(qs, examState.mockAnswers, examState.mockMeta || { label: 'HSK', maxScore: 200, passScore: 120 });
+      const setKey = `mock_${examState.mockLevel}_s${Number(examState.mockSet) || 1}`;
+      saveHskExamProgress({
+        mockScores: {
+          [setKey]: { correct: sc, total: qs.length, score: scaled.total, max: scaled.max, passed: scaled.passed, at: Date.now() },
+          [`mock_${examState.mockLevel}`]: { correct: sc, total: qs.length, score: scaled.total, max: scaled.max, passed: scaled.passed, set: Number(examState.mockSet) || 1, at: Date.now() }
+        }
+      }, sc * 10);
       renderExamTab(body, ctx);
     });
   }
@@ -1480,68 +1515,71 @@
     if (topBtn) topBtn.addEventListener('click', () => startSpeaking(90, false));
   }
 
-  function renderSentenceDrillsMarkup(drills) {
+  function renderSentenceDrillsMarkup(drills, cleanTopic = false) {
     const drill = drills[examState.activeDrillIdx] || drills[0];
     const shuffled = deterministicShuffle(drill.tokens, drill.id);
     const builtIdxs = examState.builtTokensByDrill[drill.id] || [];
     const usedSet = new Set(builtIdxs);
     const builtTokens = builtIdxs.map(i => shuffled[i]);
     const checked = examState.drillCheckedByDrill[drill.id] || null;
+    const lvText = drill.lv >= 7 ? 'HSK 7–9' : `HSK ${drill.lv}`;
 
     return `
-      <div class="max-w-3xl mx-auto bg-white/95 dark:bg-slate-900/85 rounded-2xl p-5 border border-amber-900/10 dark:border-slate-800 space-y-4">
-        <div class="flex flex-wrap items-center justify-between gap-2">
-          <div class="flex flex-wrap gap-1 max-h-[92px] overflow-y-auto pr-1">
-            ${drills.map((d, idx) => `
-              <button type="button" data-pick-drill="${idx}" class="px-2.5 py-1 rounded-lg text-[11px] font-extrabold border cursor-pointer ${idx === examState.activeDrillIdx
-                ? 'bg-slate-900 text-white border-slate-900 dark:bg-amber-500 dark:text-slate-950'
-                : 'bg-white dark:bg-slate-800 border-slate-200 dark:border-slate-700'}">B${idx + 1} · H${d.lv >= 7 ? '7–9' : d.lv}</button>
-            `).join('')}
+      <div class="w-full max-w-4xl mx-auto hsk-paper-card p-6 sm:p-9 space-y-6">
+        ${cleanTopic ? `
+          <div class="flex flex-wrap items-center justify-between gap-2 pb-3 border-b border-amber-900/15 dark:border-amber-700/25">
+            <span class="hsk-room-badge-pill">${lvText} · Sắp xếp trật tự câu</span>
+            <span class="text-sm font-bold text-slate-600 dark:text-slate-300">Chạm từng thẻ theo đúng trật tự chuẩn</span>
           </div>
-          <span class="text-xs font-bold text-slate-500">Ghép trật tự câu chuẩn</span>
-        </div>
+        ` : `
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <span class="hsk-room-badge-pill">${lvText} · Ghép câu</span>
+            <span class="text-sm font-bold text-slate-500">Chạm các thẻ theo đúng trật tự</span>
+          </div>
+        `}
 
-        <div class="text-sm font-extrabold text-slate-900 dark:text-white">${escapeHtml(drill.viPrompt)}</div>
+        <div class="text-lg sm:text-xl font-extrabold text-slate-900 dark:text-white leading-snug">${escapeHtml(drill.viPrompt)}</div>
 
-        <div id="hskDrillDropZone" class="min-h-[60px] rounded-2xl p-3 bg-amber-50/70 dark:bg-slate-800 border-2 border-dashed border-amber-300 dark:border-slate-700 flex flex-wrap gap-1.5 items-center">
+        <div id="hskDrillDropZone" class="min-h-[96px] rounded-2xl p-4 sm:p-5 bg-amber-50/70 dark:bg-slate-800/80 border-2 border-dashed border-amber-400/80 dark:border-amber-700/60 flex flex-wrap gap-2.5 items-center">
           ${builtTokens.length
-            ? builtIdxs.map((origIdx, pos) => `<button type="button" data-unpick-pos="${pos}" class="px-3 py-1.5 rounded-xl bg-rose-600 text-white text-sm font-extrabold cursor-pointer shadow-2xs">${escapeHtml(shuffled[origIdx])}</button>`).join('')
-            : '<span class="text-xs font-semibold text-slate-400">Bấm các thẻ từ bên dưới theo đúng trật tự câu...</span>'}
+            ? builtIdxs.map((origIdx, pos) => `<button type="button" data-unpick-pos="${pos}" class="hsk-drill-tile hsk-btn-son cursor-pointer shadow-xs">${escapeHtml(shuffled[origIdx])}</button>`).join('')
+            : '<span class="text-base font-semibold text-slate-400">Bấm các thẻ từ bên dưới theo đúng trật tự câu...</span>'}
         </div>
 
-        <div id="hskDrillTokenBank" class="flex flex-wrap gap-2">
+        <div id="hskDrillTokenBank" class="flex flex-wrap gap-3">
           ${shuffled.map((tok, idx) => `
-            <button type="button" data-pick-tok="${idx}" ${usedSet.has(idx) ? 'disabled' : ''} class="px-3.5 py-2 rounded-xl border text-sm font-extrabold cursor-pointer ${usedSet.has(idx)
-              ? 'opacity-30 bg-slate-100 border-slate-200'
-              : 'bg-white dark:bg-slate-800 border-slate-300 dark:border-slate-600 hover:border-amber-500'}">${escapeHtml(tok)}</button>
+            <button type="button" data-pick-tok="${idx}" ${usedSet.has(idx) ? 'disabled' : ''} class="hsk-drill-tile border cursor-pointer transition ${usedSet.has(idx)
+              ? 'opacity-30 bg-slate-100 border-slate-200 dark:bg-slate-800'
+              : 'hsk-sub-card hover:border-[#6F181C]'}">${escapeHtml(tok)}</button>
           `).join('')}
         </div>
 
-        <div class="flex flex-wrap items-center gap-2">
-          <button type="button" id="hskCheckDrillBtn" class="px-4 py-2 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-extrabold cursor-pointer">✓ Kiểm tra đáp án</button>
-          <button type="button" id="hskClearDrillBtn" class="px-3 py-2 rounded-xl bg-slate-200 dark:bg-slate-800 text-xs font-bold cursor-pointer">↺ Xếp lại</button>
+        <div class="flex flex-wrap items-center gap-3 pt-1">
+          <button type="button" id="hskCheckDrillBtn" class="hsk-btn-son px-6 py-3 rounded-xl text-sm sm:text-base font-extrabold cursor-pointer">✓ Kiểm tra đáp án</button>
+          <button type="button" id="hskClearDrillBtn" class="hsk-btn-paper px-5 py-3 rounded-xl text-sm sm:text-base font-bold cursor-pointer">↺ Xếp lại</button>
+          ${checked ? `<button type="button" id="hskPlayDrillAnsBtn" class="hsk-btn-bronze px-5 py-3 rounded-xl text-sm sm:text-base font-extrabold cursor-pointer">🔊 Nghe câu chuẩn</button>` : ''}
         </div>
 
         ${checked ? `
-          <div id="hskDrillFeedback" class="rounded-xl p-3 text-xs font-bold border ${checked.ok
-            ? 'bg-emerald-50 text-emerald-800 border-emerald-200 dark:bg-emerald-950/50 dark:text-emerald-300'
-            : 'bg-rose-50 text-rose-800 border-rose-200 dark:bg-rose-950/50 dark:text-rose-300'} space-y-1">
-            <div>${checked.ok ? 'Chính xác tuyệt đối!' : `Chưa đúng thứ tự. Đáp án chuẩn: ${escapeHtml(checked.ansStr)}`}</div>
-            <div class="font-semibold opacity-90">${escapeHtml(drill.explain)}</div>
+          <div id="hskDrillFeedback" class="rounded-2xl p-4 sm:p-5 text-sm sm:text-base font-bold border ${checked.ok
+            ? 'bg-emerald-50 text-emerald-900 border-emerald-300 dark:bg-emerald-950/50 dark:text-emerald-200 dark:border-emerald-700'
+            : 'bg-rose-50 text-rose-900 border-rose-300 dark:bg-rose-950/50 dark:text-rose-200 dark:border-rose-700'} space-y-1.5">
+            <div>${checked.ok ? `✅ Chính xác tuyệt đối! ${escapeHtml(checked.ansStr)}` : `❌ Chưa đúng thứ tự. Đáp án chuẩn: ${escapeHtml(checked.ansStr)}`}</div>
+            <div class="font-semibold opacity-90 text-sm">${escapeHtml(drill.explain)}</div>
           </div>
         ` : ''}
       </div>
     `;
   }
 
-  function bindOrderingEvents(body, drills) {
+  function bindOrderingEvents(body, drills, ctx) {
     const drill = drills[examState.activeDrillIdx] || drills[0];
     const shuffled = deterministicShuffle(drill.tokens, drill.id);
 
     body.querySelectorAll('[data-pick-drill]').forEach(btn => {
       btn.addEventListener('click', () => {
         examState.activeDrillIdx = Number(btn.getAttribute('data-pick-drill')) || 0;
-        renderExamTab(body);
+        renderExamTab(body, ctx);
       });
     });
 
@@ -1552,7 +1590,7 @@
         if (!cur.includes(idx)) {
           examState.builtTokensByDrill[drill.id] = [...cur, idx];
           delete examState.drillCheckedByDrill[drill.id];
-          renderExamTab(body);
+          renderExamTab(body, ctx);
         }
       });
     });
@@ -1564,7 +1602,7 @@
         cur.splice(pos, 1);
         examState.builtTokensByDrill[drill.id] = cur;
         delete examState.drillCheckedByDrill[drill.id];
-        renderExamTab(body);
+        renderExamTab(body, ctx);
       });
     });
 
@@ -1574,15 +1612,20 @@
       const res = gradeSentenceDrill(builtIdxs.map(i => shuffled[i]), drill.answer);
       examState.drillCheckedByDrill[drill.id] = res;
       if (res.ok) saveHskExamProgress({ mockScores: { [drill.id]: { ok: true, at: Date.now() } } }, 15);
-      renderExamTab(body);
+      renderExamTab(body, ctx);
     });
 
     const clrBtn = document.getElementById('hskClearDrillBtn');
     if (clrBtn) clrBtn.addEventListener('click', () => {
       examState.builtTokensByDrill[drill.id] = [];
       delete examState.drillCheckedByDrill[drill.id];
-      renderExamTab(body);
+      renderExamTab(body, ctx);
     });
+
+    const playAns = document.getElementById('hskPlayDrillAnsBtn');
+    if (playAns && ctx && typeof ctx.playCharAudio === 'function') {
+      playAns.addEventListener('click', () => ctx.playCharAudio({ s: drill.answer, p: '', lv: drill.lv || 1 }));
+    }
   }
 
   const HSK_WRITING_PROMPTS = [

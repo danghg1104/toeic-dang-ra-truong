@@ -1435,14 +1435,14 @@ html.dark .hsk-inline-select {
     .hsk-inline-picker .hsk-inline-select { flex: 1 1 120px; width: 0; font-size: 12px; padding: 7px 8px; }
 }
 
-/* === 7. HSK VOGUE TOPIC HUB (Clean Level Filter + Live Search + Topic Cards) === */
+/* === 7. HSK VOGUE TOPIC HUB (Clean Level Filter + Live Search + Uniform Cards) === */
 .hsk-hub-toolbar {
     display: flex;
     flex-wrap: wrap;
     align-items: center;
     justify-content: space-between;
-    gap: 10px;
-    padding: 12px 14px;
+    gap: 12px;
+    padding: 14px 16px;
     border-radius: 16px;
     background: #FCF8F1;
     border: 1px solid rgba(111, 24, 28, 0.14);
@@ -1450,18 +1450,30 @@ html.dark .hsk-inline-select {
 .hsk-hub-filters {
     display: flex;
     flex-wrap: wrap;
-    gap: 6px;
+    gap: 8px;
 }
-.hsk-hub-search {
-    flex: 1 1 250px;
-    max-width: 380px;
-    min-width: 0;
-    padding: 8px 14px;
+.hsk-mode-pill {
+    padding: 8px 16px;
     border-radius: 999px;
     border: 1px solid rgba(111, 24, 28, 0.2);
+    background: #FCF8F1;
+    color: #5C493E;
+    font-size: 13.5px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background-color 0.16s ease, color 0.16s ease, border-color 0.16s ease;
+}
+.hsk-hub-search {
+    flex: 1 1 260px;
+    max-width: 400px;
+    min-width: 0;
+    min-height: 44px;
+    padding: 9px 16px;
+    border-radius: 999px;
+    border: 1px solid rgba(111, 24, 28, 0.22);
     background: #FFFDF9;
     color: #2C221E;
-    font-size: 12.5px;
+    font-size: 14px;
     font-weight: 600;
     outline: none;
 }
@@ -1472,14 +1484,17 @@ html.dark .hsk-inline-select {
 .hsk-hub-grid {
     display: grid;
     grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: 14px;
+    gap: 16px;
+    align-items: stretch;
 }
 .hsk-topic-card {
     text-align: left;
     display: flex;
     flex-direction: column;
-    gap: 8px;
-    padding: 18px 18px 16px;
+    gap: 9px;
+    min-height: 174px;
+    height: 100%;
+    padding: 20px 20px 16px;
     border-radius: 16px;
     border: 1px solid rgba(111, 24, 28, 0.14);
     border-top: 2px solid rgba(167, 130, 70, 0.42);
@@ -1507,13 +1522,13 @@ html.dark .hsk-inline-select {
     font-family: 'Lora', Georgia, serif;
     font-style: italic;
     font-weight: 700;
-    font-size: 13px;
+    font-size: 14px;
     color: #6F181C;
 }
 .hsk-topic-badge {
-    padding: 2px 9px;
+    padding: 3px 10px;
     border-radius: 999px;
-    font-size: 10.5px;
+    font-size: 11.5px;
     font-weight: 800;
     letter-spacing: 0.04em;
     text-transform: uppercase;
@@ -1523,20 +1538,28 @@ html.dark .hsk-inline-select {
 .hsk-topic-title {
     margin: 0;
     font-family: 'Lora', Georgia, serif;
-    font-size: 16.5px;
+    font-size: 18px;
     font-weight: 700;
-    line-height: 1.3;
+    line-height: 1.32;
     color: #231815;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
 }
 .hsk-topic-meta {
     margin: 0;
-    font-size: 12px;
-    line-height: 1.45;
+    font-size: 13.5px;
+    line-height: 1.48;
     color: #6B574C;
     font-weight: 500;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
 }
 .hsk-topic-bar {
-    height: 4px;
+    height: 5px;
     width: 100%;
     border-radius: 999px;
     background: rgba(111, 24, 28, 0.1);
@@ -1549,12 +1572,12 @@ html.dark .hsk-inline-select {
 }
 .hsk-topic-foot {
     margin-top: auto;
-    padding-top: 10px;
+    padding-top: 11px;
     border-top: 1px solid rgba(111, 24, 28, 0.08);
     display: flex;
     align-items: center;
     justify-content: space-between;
-    font-size: 11.5px;
+    font-size: 13px;
     font-weight: 700;
     color: #7A6355;
 }

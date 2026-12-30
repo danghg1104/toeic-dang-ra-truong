@@ -976,15 +976,9 @@
 
                     <div class="space-y-2.5 pb-1">
                       <div class="flex justify-center flex-wrap gap-2">
-                        <button type="button" data-play-word="${escapeHtml(curW.s)}" class="hsk-btn-son px-4 py-2 rounded-xl text-xs font-extrabold cursor-pointer">🔊 Nghe phát âm</button>
-                        <button type="button" id="hskVocabShadowBtn" class="hsk-btn-paper px-3 py-2 rounded-xl text-xs font-extrabold cursor-pointer">${localState.vocabRecording ? '⏹ Dừng thu...' : '🎙️ Đọc thử 2s'}</button>
-                        ${localState.vocabShadowUrl ? `<button type="button" id="hskVocabShadowReplayBtn" class="hsk-btn-bronze px-3 py-2 rounded-xl text-xs font-extrabold cursor-pointer">🔊 Giọng bạn</button>` : ''}
+                        <button type="button" data-play-word="${escapeHtml(curW.s)}" class="hsk-btn-son px-5 py-2.5 rounded-xl text-sm font-extrabold cursor-pointer">🔊 Nghe phát âm</button>
                       </div>
-                      ${localState.vocabShadowStatus ? `<div class="text-[11px] font-bold text-emerald-700 dark:text-emerald-400">${escapeHtml(localState.vocabShadowStatus)}</div>` : ''}
-                      ${localState.vocabShadowResult && typeof window !== 'undefined' && window.HskSpeechScorer ? `
-                        <div class="mx-auto max-w-md">${window.HskSpeechScorer.renderScoreBoxHtml(localState.vocabShadowResult, 'hskVocabShadowScoreBox')}</div>
-                      ` : ''}
-                      <div class="text-xs font-bold" style="color:#766254">🔄 Bấm vào thẻ để lật xem Pinyin &amp; Nghĩa</div>
+                      <div class="text-sm font-bold" style="color:#766254">🔄 Bấm vào thẻ để lật xem Pinyin &amp; Nghĩa</div>
                     </div>
                   </section>
 
@@ -1154,20 +1148,6 @@
       if (rateBtn) rateBtn.addEventListener('click', () => {
         localState.vocabSpeechRate = localState.vocabSpeechRate < 1 ? 1.0 : 0.75;
         renderVocabTab(body, ctx);
-      });
-      const vShadowBtn = document.getElementById('hskVocabShadowBtn');
-      if (vShadowBtn) vShadowBtn.addEventListener('click', ev => {
-        ev.stopPropagation();
-        toggleVocabShadow(() => renderVocabTab(body, ctx), curW);
-      });
-      const vShadowReplayBtn = document.getElementById('hskVocabShadowReplayBtn');
-      if (vShadowReplayBtn) vShadowReplayBtn.addEventListener('click', ev => {
-        ev.stopPropagation();
-        const url = localState.vocabShadowUrl;
-        if (!url) return;
-        const sc = (typeof window !== 'undefined') ? window.HskSpeechScorer : null;
-        if (sc && typeof sc.playExclusiveUrl === 'function') sc.playExclusiveUrl(url);
-        else { try { new Audio(url).play().catch(() => {}); } catch (_) {} }
       });
       bindMissCharAudio(body, ctx, localState.trieInstance);
       body.querySelectorAll('[data-vlisten-opt]').forEach(btn => {
@@ -1402,38 +1382,38 @@
           </div>
         ` : ''}
 
-        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-2.5" id="hskVocabCardsGrid">
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-3.5" id="hskVocabCardsGrid">
           ${slice.length ? slice.map(w => {
             const isLearned = learnedSet.has(w.s);
             const inSrs = !!(tel.srsDeck && tel.srsDeck[w.s]);
             const chars = Array.from(w.s).filter(ch => /[\u4e00-\u9fff]/.test(ch));
             return `
-              <article class="hsk-sub-card p-3.5 ${isLearned ? 'ring-1 ring-emerald-500/60' : ''} flex flex-col justify-between gap-2.5">
-                <div class="space-y-1">
+              <article class="hsk-sub-card p-4 sm:p-5 ${isLearned ? 'ring-1 ring-emerald-500/60' : ''} flex flex-col justify-between gap-3 h-full">
+                <div class="space-y-1.5">
                   <div class="flex items-start justify-between gap-2">
                     <div>
-                      <span class="text-2xl font-black text-slate-900 dark:text-white">${escapeHtml(w.s)}</span>
-                      ${w.t ? `<span class="text-sm font-bold text-slate-400 ml-1">(${escapeHtml(w.t)})</span>` : ''}
+                      <span class="text-3xl font-black text-slate-900 dark:text-white leading-tight">${escapeHtml(w.s)}</span>
+                      ${w.t ? `<span class="text-base font-bold text-slate-400 ml-1">(${escapeHtml(w.t)})</span>` : ''}
                     </div>
                     <div class="flex items-center gap-1 shrink-0">
-                      <span class="px-1.5 py-0.5 rounded bg-slate-100 dark:bg-slate-800 text-[10px] font-extrabold">HSK ${w.lv >= 7 ? '7–9' : w.lv}</span>
-                      ${w.lv25 ? `<span class="px-1.5 py-0.5 rounded bg-rose-50 dark:bg-rose-950 text-rose-700 dark:text-rose-300 text-[10px] font-extrabold">2025</span>` : ''}
+                      <span class="px-2 py-0.5 rounded-full bg-slate-100 dark:bg-slate-800 text-[11px] font-extrabold">HSK ${w.lv >= 7 ? '7–9' : w.lv}</span>
+                      ${w.lv25 ? `<span class="px-2 py-0.5 rounded-full bg-rose-50 dark:bg-rose-950 text-rose-700 dark:text-rose-300 text-[11px] font-extrabold">2025</span>` : ''}
                     </div>
                   </div>
-                  <div class="text-xs font-extrabold text-amber-800 dark:text-amber-300">
+                  <div class="text-sm font-extrabold text-amber-800 dark:text-amber-300">
                     ${escapeHtml(w.p)}${w.hv ? ` · <span class="text-rose-700 dark:text-rose-300 uppercase">HV: ${escapeHtml(w.hv)}</span>` : ''}${w.pos ? ` · <span class="text-slate-400 font-semibold">${escapeHtml(w.pos)}</span>` : ''}
                   </div>
-                  <p class="text-xs text-slate-700 dark:text-slate-200 leading-snug font-medium">${escapeHtml(w.vi || w.en || 'Đang cập nhật nghĩa')}</p>
+                  <p class="text-sm text-slate-700 dark:text-slate-200 leading-relaxed font-medium">${escapeHtml(w.vi || w.en || 'Đang cập nhật nghĩa')}</p>
                 </div>
 
-                <div class="flex flex-wrap items-center gap-1.5 pt-2 border-t border-slate-100 dark:border-slate-800">
-                  <button type="button" data-play-word="${escapeHtml(w.s)}" class="px-2.5 py-1 rounded-lg bg-slate-100 hover:bg-slate-200 dark:bg-slate-800 text-[11px] font-bold cursor-pointer" title="${w.audio ? 'Nghe giọng bản xứ thật' : 'Nghe âm tiết Pinyin'}">🔊 ${w.audio ? 'Nghe' : 'Âm'}</button>
-                  ${!cleanTopic && chars[0] ? `<button type="button" data-write-ch="${escapeHtml(chars[0])}" class="px-2 py-1 rounded-lg bg-amber-50 hover:bg-amber-100 dark:bg-amber-950/60 text-amber-800 dark:text-amber-300 text-[11px] font-bold cursor-pointer">✍️ Viết ${escapeHtml(chars[0])}</button>` : ''}
-                  ${!cleanTopic && chars[0] ? `<button type="button" data-graph-ch="${escapeHtml(chars[0])}" class="px-2 py-1 rounded-lg bg-slate-50 hover:bg-slate-100 dark:bg-slate-800 text-[11px] font-bold cursor-pointer" title="Xem từ ghép chung rễ chữ">🕸️</button>` : ''}
-                  <button type="button" data-learn-word="${escapeHtml(w.s)}" class="ml-auto px-2.5 py-1 rounded-lg text-[11px] font-extrabold cursor-pointer ${isLearned ? 'hsk-btn-done' : 'hsk-btn-son'}">${isLearned ? (inSrs ? '✓ Đã thuộc · SRS' : '✓ Đã thuộc') : '+ Học & SRS'}</button>
+                <div class="flex flex-wrap items-center gap-2 pt-2.5 border-t border-slate-100 dark:border-slate-800 mt-auto">
+                  <button type="button" data-play-word="${escapeHtml(w.s)}" class="px-3.5 py-2 rounded-xl bg-slate-100 hover:bg-slate-200 dark:bg-slate-800 text-xs sm:text-sm font-bold cursor-pointer" title="${w.audio ? 'Nghe giọng bản xứ thật' : 'Nghe âm tiết Pinyin'}">🔊 ${w.audio ? 'Nghe' : 'Âm'}</button>
+                  ${!cleanTopic && chars[0] ? `<button type="button" data-write-ch="${escapeHtml(chars[0])}" class="px-2.5 py-2 rounded-xl bg-amber-50 hover:bg-amber-100 dark:bg-amber-950/60 text-amber-800 dark:text-amber-300 text-xs font-bold cursor-pointer">✍️ Viết ${escapeHtml(chars[0])}</button>` : ''}
+                  ${!cleanTopic && chars[0] ? `<button type="button" data-graph-ch="${escapeHtml(chars[0])}" class="px-2.5 py-2 rounded-xl bg-slate-50 hover:bg-slate-100 dark:bg-slate-800 text-xs font-bold cursor-pointer" title="Xem từ ghép chung rễ chữ">🕸️</button>` : ''}
+                  <button type="button" data-learn-word="${escapeHtml(w.s)}" class="ml-auto px-3.5 py-2 rounded-xl text-xs sm:text-sm font-extrabold cursor-pointer ${isLearned ? 'hsk-btn-done' : 'hsk-btn-son'}">${isLearned ? (inSrs ? '✓ Đã thuộc · SRS' : '✓ Đã thuộc') : '+ Học & SRS'}</button>
                 </div>
               </article>`;
-          }).join('') : '<div class="col-span-full py-10 text-center text-xs text-slate-400 font-bold">Không có từ nào khớp bộ lọc.</div>'}
+          }).join('') : '<div class="col-span-full py-10 text-center text-sm text-slate-400 font-bold">Không có từ nào khớp bộ lọc.</div>'}
         </div>
 
         <div class="flex items-center justify-between text-xs font-bold text-slate-600 dark:text-slate-300 pt-1">
@@ -1718,8 +1698,9 @@
     const showAll = localState.grammarShowAll || slice.length <= 1;
     const visibleItems = showAll ? slice : [slice[localState.grammarFocusIdx]];
 
-    if (gramStep) {
-      const quizCacheKey = `${gramStep.id}|${localState.grammarQuizMode}|${localState.grammarQuizRound}`;
+    const quizScopeKey = gramStep ? gramStep.id : (gramTopic ? `gtopic_${gramTopic.lv}_${gramTopic.group}` : '');
+    if (quizScopeKey) {
+      const quizCacheKey = `${quizScopeKey}|${localState.grammarQuizMode}|${localState.grammarQuizRound}`;
       if (localState.grammarQuizStepId !== quizCacheKey) {
         localState.grammarQuizStepId = quizCacheKey;
         if (!localState.grammarQuizCache[quizCacheKey]) {
@@ -1739,8 +1720,9 @@
       return `<span class="hsk-seal-stamp ${earned ? 'is-earned' : ''}" aria-hidden="true">${earned ? '✓' : '印'}</span>`;
     }).join('') : '';
 
+    const hasGramQuiz = Boolean(quizScopeKey && quizTotalCount > 0);
     body.innerHTML = `
-      <div class="space-y-3.5 ${gramTopic ? 'max-w-[920px]' : 'max-w-[1220px]'} mx-auto">
+      <div class="space-y-4 w-full max-w-[1400px] mx-auto">
         <div class="hsk-paper-card p-3.5 space-y-2.5">
           <div class="flex flex-wrap items-center justify-between gap-2">
             ${ctx && ctx.roadmapStep ? `
@@ -1780,7 +1762,7 @@
           </div>
         ` : ''}
 
-        <div class="${gramTopic && !(gramStep && quizTotalCount) ? '' : 'hsk-pinyin-2col'}">
+        <div class="${hasGramQuiz ? 'hsk-pinyin-2col' : (gramTopic ? '' : 'hsk-pinyin-2col')}">
           <!-- LEFT: GRAMMAR FOCUS CARD -->
           <div class="space-y-3 min-w-0">
             ${slice.length > 1 ? `
@@ -1825,16 +1807,12 @@
                   ${exZh ? `
                     <div class="pt-1 space-y-2.5">
                       <div class="flex flex-wrap items-center justify-between gap-2.5">
-                        <div class="leading-loose flex flex-wrap items-end gap-y-1">${renderRubyExample(exZh, seg, ex.blankAns || '', bilingual)}</div>
-                        <div class="flex flex-wrap items-center gap-1.5 shrink-0">
-                          <button type="button" data-play-gram-zh="${escapeHtml(exZh)}" data-play-gram-py="${escapeHtml(exPy)}" class="hsk-btn-son px-3 py-1.5 rounded-xl text-xs font-extrabold cursor-pointer">🔊 Nghe ví dụ</button>
-                          <button type="button" data-gram-shadow="${g.no}" data-gram-zh="${escapeHtml(exZh)}" data-gram-py="${escapeHtml(exPy)}" class="hsk-btn-paper px-3 py-1.5 rounded-xl text-xs font-extrabold cursor-pointer">${(localState.gramRecording && localState.gramShadowNo === g.no) ? '⏹ Dừng thu...' : '🎙️ Nói lại câu'}</button>
-                          ${(localState.gramShadowUrl && localState.gramShadowNo === g.no) ? `<button type="button" id="hskGramShadowReplayBtn" class="hsk-btn-bronze px-2.5 py-1.5 rounded-xl text-xs font-extrabold cursor-pointer">🔊 Giọng bạn</button>` : ''}
+                        <div class="leading-loose flex flex-wrap items-end gap-y-1 text-lg sm:text-xl">${renderRubyExample(exZh, seg, ex.blankAns || '', bilingual)}</div>
+                        <div class="flex flex-wrap items-center gap-2 shrink-0">
+                          <button type="button" data-play-gram-zh="${escapeHtml(exZh)}" data-play-gram-py="${escapeHtml(exPy)}" class="hsk-btn-son px-4 py-2 rounded-xl text-sm font-extrabold cursor-pointer">🔊 Nghe ví dụ</button>
                         </div>
                       </div>
-                      ${exVi ? `<div class="text-xs font-semibold text-slate-600 dark:text-slate-300">→ ${escapeHtml(exVi)}</div>` : ''}
-                      ${(localState.gramShadowNo === g.no && localState.gramShadowStatus) ? `<div class="text-[11px] font-bold text-emerald-700 dark:text-emerald-400">${escapeHtml(localState.gramShadowStatus)}</div>` : ''}
-                      ${(localState.gramShadowNo === g.no && localState.gramShadowResult && typeof window !== 'undefined' && window.HskSpeechScorer) ? window.HskSpeechScorer.renderScoreBoxHtml(localState.gramShadowResult, 'hskGramShadowScoreBox') : ''}
+                      ${exVi ? `<div class="text-sm sm:text-base font-semibold text-slate-600 dark:text-slate-300">→ ${escapeHtml(exVi)}</div>` : ''}
                     </div>
                   ` : ''}
 
@@ -1857,10 +1835,10 @@
             }).join('')}
           </div>
 
-          ${gramTopic && !(gramStep && quizTotalCount) ? '' : `
+          ${gramTopic && !hasGramQuiz ? '' : `
           <!-- RIGHT: STICKY PRACTICE QUIZ & GUIDE -->
           <aside class="space-y-3.5 min-w-0 hsk-pinyin-sticky">
-            ${gramStep && quizTotalCount ? `
+            ${hasGramQuiz ? `
               <section id="hskGrammarMiniQuiz" class="hsk-paper-card p-4 space-y-3">
                 <div class="flex flex-wrap items-center justify-between gap-2">
                   <h2 class="text-sm font-extrabold" style="color:#A62B21">🎯 Thực hành Ngữ pháp</h2>
@@ -2015,12 +1993,25 @@
         }
       });
     });
+    const persistGrammarQuizScore = () => {
+      if (!quizScopeKey || !localState.grammarQuizQs.length) return;
+      const allAnswered = localState.grammarQuizQs.every(qq => (qq.mode === 'tiles' || qq.mode === 'audio') ? !!qq.checked : !!qq.picked);
+      if (!allAnswered) return;
+      const okN = localState.grammarQuizQs.filter(qq => (qq.mode === 'tiles' || qq.mode === 'audio') ? qq.checked === 'ok' : (qq.picked === qq.ans)).length;
+      const totalN = localState.grammarQuizQs.length;
+      const cur = loadTelemetry();
+      const prev = cur.mockScores && cur.mockScores[quizScopeKey];
+      const passed = (okN / totalN) >= 0.67;
+      cur.mockScores = { ...(cur.mockScores || {}), [quizScopeKey]: { correct: okN, total: totalN, passed, at: Date.now() } };
+      saveTelemetry(cur, (!prev || !prev.passed) && passed ? okN * 5 : 0);
+    };
     body.querySelectorAll('[data-gquiz-i]').forEach(btn => {
       btn.addEventListener('click', () => {
         const qi = Number(btn.getAttribute('data-gquiz-i'));
         const qItem = localState.grammarQuizQs[qi];
         if (!qItem || qItem.picked) return;
         qItem.picked = btn.getAttribute('data-gquiz-opt');
+        persistGrammarQuizScore();
         renderGrammarTab(body, ctx);
       });
     });
@@ -2070,6 +2061,7 @@
         if (!qItem || qItem.checked) return;
         const built = qItem.pickedIndices.map(ti => qItem.tiles[ti]).join('');
         qItem.checked = built === qItem.targetJoined ? 'ok' : 'bad';
+        persistGrammarQuizScore();
         renderGrammarTab(body, ctx);
       });
     });
@@ -2081,24 +2073,6 @@
         }, { rate: localState.vocabSpeechRate || 1.0 });
       });
     });
-    body.querySelectorAll('[data-gram-shadow]').forEach(btn => {
-      btn.addEventListener('click', () => {
-        localState.gramShadowNo = Number(btn.getAttribute('data-gram-shadow')) || 0;
-        const zh = btn.getAttribute('data-gram-zh') || '';
-        const py = btn.getAttribute('data-gram-py') || '';
-        toggleShadowSession('gram', () => renderGrammarTab(body, ctx), { s: zh, p: py }, 3500);
-      });
-    });
-    const gShadowReplayBtn = document.getElementById('hskGramShadowReplayBtn');
-    if (gShadowReplayBtn) {
-      gShadowReplayBtn.addEventListener('click', () => {
-        const url = localState.gramShadowUrl;
-        if (!url) return;
-        const sc = (typeof window !== 'undefined') ? window.HskSpeechScorer : null;
-        if (sc && typeof sc.playExclusiveUrl === 'function') sc.playExclusiveUrl(url);
-        else { try { new Audio(url).play().catch(() => {}); } catch (_) {} }
-      });
-    }
     bindMissCharAudio(body, ctx, seg);
     body.querySelectorAll('[data-seg-tok]').forEach(btn => {
       btn.addEventListener('click', () => {

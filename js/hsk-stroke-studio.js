@@ -246,6 +246,11 @@
     embeddedMockLevel: '',
     embeddedMockSet: 1,
     embeddedOnOpenStroke: null,
+    isRoomMode: false,
+    roomTitle: '',
+    roomSubtitle: '',
+    roomBadge: '',
+    roomOnClose: null,
     isAnimating: false,
     isDrawing: false,
     activePointerId: null,
@@ -601,6 +606,116 @@
         #hskStudioDialog[open] {
           display: flex;
           flex-direction: column;
+        }
+        #hskStudioDialog.hsk-room-mode #hskStudioHeader {
+          min-height: 64px;
+          padding: 10px 24px;
+          flex-wrap: nowrap;
+        }
+        #hskStudioBackBtn, #hskStudioCloseBtn {
+          outline: none;
+        }
+        #hskStudioBackBtn:focus-visible, #hskStudioCloseBtn:focus-visible {
+          box-shadow: 0 0 0 2px #A62B21;
+        }
+        .hsk-back-lbl {
+          display: inline;
+        }
+        #hskStudioDialog.hsk-room-mode #hskStudioTitle {
+          font-family: 'Lora', Georgia, serif;
+          font-size: 19px !important;
+          font-weight: 700 !important;
+        }
+        #hskStudioDialog.hsk-room-mode #hskStudioSubtitle {
+          font-size: 13px !important;
+        }
+        #hskStudioDialog.hsk-room-mode #hskStudioBody {
+          display: flex;
+          flex-direction: column;
+          padding: 24px 28px 40px;
+          font-size: 15px;
+        }
+        .hsk-room-badge-pill {
+          display: inline-flex;
+          align-items: center;
+          padding: 5px 12px;
+          border-radius: 999px;
+          font-size: 12px;
+          font-weight: 800;
+          letter-spacing: 0.03em;
+          background: rgba(111, 24, 28, 0.09);
+          color: #6F181C;
+          white-space: nowrap;
+        }
+        html.dark .hsk-room-badge-pill {
+          background: rgba(242, 207, 160, 0.14);
+          color: #F2CFA0;
+        }
+        .hsk-center-stage {
+          flex: 1 1 auto;
+          width: 100%;
+          max-width: 960px;
+          margin: 0 auto;
+          display: flex;
+          flex-direction: column;
+          justify-content: center;
+          padding: 12px 0;
+        }
+        .hsk-reading-zh {
+          font-size: 22px;
+          line-height: 2.15;
+          font-weight: 600;
+        }
+        .hsk-dialogue-zh {
+          font-size: 21px;
+          line-height: 1.95;
+          font-weight: 700;
+        }
+        .hsk-drill-tile {
+          font-size: 21px !important;
+          font-weight: 800 !important;
+          padding: 12px 20px !important;
+          min-height: 52px;
+          border-radius: 14px !important;
+        }
+        .hsk-room-mode .hsk-split-2col,
+        .hsk-room-mode .hsk-pinyin-2col {
+          width: 100%;
+          max-width: 1400px;
+          margin: 0 auto;
+          gap: 24px;
+        }
+        .hsk-room-mode .hsk-grid-box {
+          width: min(440px, 76vw);
+          height: min(440px, 76vw);
+        }
+        .hsk-room-mode .hsk-char-grid {
+          grid-template-columns: repeat(auto-fill, minmax(88px, 1fr));
+          gap: 10px;
+          max-height: calc(100dvh - 280px);
+        }
+        .hsk-room-mode .hsk-char-tile {
+          padding: 12px 6px !important;
+        }
+        .hsk-room-mode .hsk-char-tile span:first-child {
+          font-size: 26px !important;
+        }
+        .hsk-room-mode .hsk-char-tile span:nth-child(2) {
+          font-size: 12px !important;
+          margin-top: 4px !important;
+        }
+        @media (max-width: 640px) {
+          #hskStudioDialog.hsk-room-mode #hskStudioHeader { padding: 10px 12px; gap: 8px; }
+          #hskStudioDialog.hsk-room-mode #hskStudioTitle { font-size: 15px !important; }
+          #hskStudioDialog.hsk-room-mode #hskStudioSubtitle { font-size: 11.5px !important; }
+          #hskStudioDialog.hsk-room-mode #hskRoomBadgePill { display: none !important; }
+          .hsk-back-lbl { display: none; }
+          #hskStudioBackBtn { padding: 8px 11px !important; }
+          #hskStudioDialog.hsk-room-mode #hskStudioBody { padding: 14px 14px 32px; }
+          .hsk-reading-zh { font-size: 19px; line-height: 2.0; }
+          .hsk-dialogue-zh { font-size: 18px; }
+          .hsk-drill-tile { font-size: 18px !important; padding: 10px 14px !important; min-height: 46px; }
+          .hsk-room-mode .hsk-grid-box { width: min(340px, 86vw); height: min(340px, 86vw); }
         }
         #hskStudioHeader {
           background: rgba(254, 247, 237, 0.96) !important;
@@ -1050,17 +1165,18 @@
     dlg.innerHTML = `
       <header id="hskStudioHeader" class="px-3 sm:px-6 py-2.5 shrink-0 z-20 flex flex-wrap items-center justify-between gap-2.5">
         <div class="flex items-center gap-2.5 sm:gap-3 min-w-0">
-          <button type="button" id="hskStudioBackBtn" class="hsk-btn-paper px-2.5 py-1.5 rounded-xl text-xs font-extrabold inline-flex items-center gap-1.5 transition cursor-pointer shrink-0">
-            <i class="fa-solid fa-arrow-left text-[11px]" aria-hidden="true"></i>
-            <span class="hidden sm:inline">Quay lại</span>
+          <button type="button" id="hskStudioBackBtn" class="hsk-btn-paper px-3.5 py-2 rounded-full text-sm font-extrabold inline-flex items-center gap-1.5 transition cursor-pointer shrink-0">
+            <i class="fa-solid fa-arrow-left text-xs" aria-hidden="true"></i>
+            <span class="hsk-back-lbl" id="hskStudioBackLabel">Quay lại</span>
           </button>
-          <span class="hsk-seal-badge w-9 h-9 rounded-lg font-black text-base flex items-center justify-center shrink-0" aria-hidden="true">汉</span>
+          <span class="hsk-seal-badge w-10 h-10 rounded-xl font-black text-lg flex items-center justify-center shrink-0" aria-hidden="true">汉</span>
           <div class="min-w-0">
-            <h1 id="hskStudioTitle" class="text-xs sm:text-sm font-extrabold tracking-wide truncate">Thư Phòng Tiếng Trung HSK 0 → HSK 9</h1>
-            <p id="hskStudioSubtitle" class="text-[11px] truncate">3.000 chữ Hán viết nét SVG · 413 Pinyin bản xứ · 11.092 từ &amp; 573 ngữ pháp</p>
+            <h1 id="hskStudioTitle" class="text-sm sm:text-base font-extrabold tracking-wide truncate">Phòng Học Tiếng Trung HSK</h1>
+            <p id="hskStudioSubtitle" class="text-xs truncate">Chọn đúng bài học theo từng chuyên đề</p>
           </div>
         </div>
-        <div class="flex flex-wrap items-center gap-2">
+        <div class="flex items-center gap-2.5 shrink-0">
+          <span id="hskRoomBadgePill" class="hsk-room-badge-pill hidden"></span>
           <div id="hskStudioTabsWrap" class="hsk-tabs-wrap flex flex-wrap p-1 rounded-xl gap-0.5" role="tablist" aria-label="Phân hệ HSK">
             <button type="button" id="hskTabBtnStrokes" data-hsk-tab="strokes" class="px-2.5 py-1.5 rounded-lg text-xs font-extrabold transition cursor-pointer">✍️ Viết Nét</button>
             <button type="button" id="hskTabBtnPinyin" data-hsk-tab="pinyin" class="px-2.5 py-1.5 rounded-lg text-xs font-extrabold transition cursor-pointer">🔊 Pinyin HSK 0</button>
@@ -1070,7 +1186,7 @@
             <button type="button" id="hskTabBtnPlacement" data-hsk-tab="placement" class="px-2.5 py-1.5 rounded-lg text-xs font-extrabold transition cursor-pointer">🎯 Định Bậc &amp; Radar</button>
             <button type="button" id="hskTabBtnExam" data-hsk-tab="exam" class="px-2.5 py-1.5 rounded-lg text-xs font-extrabold transition cursor-pointer">📰 Đọc Chia Đôi &amp; Đề</button>
           </div>
-          <button type="button" id="hskStudioCloseBtn" aria-label="Đóng Phòng học HSK" class="hsk-btn-paper w-8 h-8 rounded-full flex items-center justify-center text-sm font-bold cursor-pointer transition">✕</button>
+          <button type="button" id="hskStudioCloseBtn" aria-label="Đóng Phòng học HSK" class="hsk-btn-paper w-9 h-9 rounded-full flex items-center justify-center text-sm font-bold cursor-pointer transition">✕</button>
         </div>
       </header>
       <div class="hsk-dongson-strip" aria-hidden="true"></div>
@@ -1087,9 +1203,14 @@
     dlg.addEventListener('close', () => {
       stopStrokeAnimation();
       stopShadowRecorder(true);
+      const cb = state.roomOnClose;
+      state.isRoomMode = false;
+      state.roomOnClose = null;
+      dlg.classList.remove('hsk-room-mode');
       try { window.dispatchEvent(new CustomEvent('hsk-studio-closed')); } catch (_) {}
       document.body.classList.remove('in-workstation-mode');
       dlg.returnValue = '';
+      if (typeof cb === 'function') { try { cb(); } catch (_) {} }
     });
 
     return dlg;
@@ -1097,20 +1218,38 @@
 
   function updateTabHeaderStyles() {
     if (state.embeddedTarget) return;
+    const dlg = document.getElementById('hskStudioDialog');
     const step = state.activeRoadmapStep;
     const tabsWrap = document.getElementById('hskStudioTabsWrap');
     const titleEl = document.getElementById('hskStudioTitle');
     const subEl = document.getElementById('hskStudioSubtitle');
-    if (tabsWrap) tabsWrap.style.display = step ? 'none' : 'flex';
+    const backLbl = document.getElementById('hskStudioBackLabel');
+    const badgePill = document.getElementById('hskRoomBadgePill');
+    const hideTabs = Boolean(step || state.isRoomMode);
+    if (dlg) dlg.classList.toggle('hsk-room-mode', Boolean(state.isRoomMode || step));
+    if (tabsWrap) tabsWrap.style.display = hideTabs ? 'none' : 'flex';
+    if (backLbl) backLbl.textContent = state.isRoomMode ? 'Danh sách chủ đề' : 'Quay lại';
+    if (badgePill) {
+      if (state.isRoomMode && state.roomBadge) {
+        badgePill.textContent = state.roomBadge;
+        badgePill.classList.remove('hidden');
+      } else {
+        badgePill.classList.add('hidden');
+      }
+    }
     if (titleEl) {
-      titleEl.textContent = step
-        ? `Phòng Học Lộ Trình · Chặng ${step.stageNum || 1} (${step.lvLabel || 'HSK'})`
-        : 'Phòng Học Tiếng Trung HSK 0 → HSK 9';
+      titleEl.textContent = state.isRoomMode && state.roomTitle
+        ? state.roomTitle
+        : (step
+          ? `Phòng Học Lộ Trình · Chặng ${step.stageNum || 1} (${step.lvLabel || 'HSK'})`
+          : 'Phòng Học Tiếng Trung HSK 0 → HSK 9');
     }
     if (subEl) {
-      subEl.textContent = step
-        ? (step.title || 'Đang học bài lộ trình')
-        : '3.000 chữ Hán viết nét SVG · 413 Pinyin bản xứ · 11.092 từ & 573 ngữ pháp';
+      subEl.textContent = state.isRoomMode && state.roomSubtitle
+        ? state.roomSubtitle
+        : (step
+          ? (step.title || 'Đang học bài lộ trình')
+          : '3.000 chữ Hán viết nét SVG · 413 Pinyin bản xứ · 11.092 từ & 573 ngữ pháp');
     }
     const activeCls = 'hsk-tab-active shadow-xs';
     const idleCls = 'hsk-tab-idle';
@@ -1519,10 +1658,10 @@
             <svg id="hskStrokeSvg" viewBox="0 0 1024 1024" aria-label="Khung tập viết chữ Hán từng nét"></svg>
           </div>
 
-          <div class="w-full flex flex-wrap items-center justify-center gap-2">
-            <button type="button" id="hskAnimateStrokeBtn" class="hsk-btn-bronze px-3 py-1.5 rounded-xl text-xs font-extrabold cursor-pointer">▶ Xem mẫu bút thuận</button>
-            <button type="button" id="hskResetPadBtn" class="hsk-btn-paper px-3 py-1.5 rounded-xl text-xs font-bold cursor-pointer">↺ Viết lại</button>
-            <button type="button" id="hskStepHintBtn" class="hsk-btn-paper px-3 py-1.5 rounded-xl text-xs font-bold cursor-pointer">💡 Gợi ý nét kế</button>
+          <div class="w-full flex flex-wrap items-center justify-center gap-2.5">
+            <button type="button" id="hskAnimateStrokeBtn" class="hsk-btn-bronze px-3.5 py-2 rounded-xl text-sm font-extrabold cursor-pointer">▶ Xem mẫu bút thuận</button>
+            <button type="button" id="hskResetPadBtn" class="hsk-btn-paper px-3.5 py-2 rounded-xl text-sm font-bold cursor-pointer">↺&nbsp;&nbsp;Viết lại</button>
+            <button type="button" id="hskStepHintBtn" class="hsk-btn-paper px-3.5 py-2 rounded-xl text-sm font-bold cursor-pointer">💡 Gợi ý nét kế</button>
           </div>
 
           <div id="hskStrokeFeedback" class="w-full text-xs font-bold px-3 py-2 rounded-xl border bg-amber-50/90 text-amber-900 border-amber-200 dark:bg-slate-800 dark:text-amber-200 dark:border-slate-700">
@@ -3242,7 +3381,7 @@
   async function ensureVocabGrammarModule() {
     if (typeof window !== 'undefined' && window.HskVocabGrammarStudio) return window.HskVocabGrammarStudio;
     if (typeof window !== 'undefined' && window.DocumentToolkit && typeof window.DocumentToolkit.loadScript === 'function') {
-      await window.DocumentToolkit.loadScript('/js/hsk-vocab-grammar-studio.js?v=20261230_vogue_v8');
+      await window.DocumentToolkit.loadScript('/js/hsk-vocab-grammar-studio.js?v=20261230_vogue_v10');
     }
     return typeof window !== 'undefined' ? window.HskVocabGrammarStudio : null;
   }
@@ -3250,7 +3389,7 @@
   async function ensureExamModule() {
     if (typeof window !== 'undefined' && window.HskExamStudio) return window.HskExamStudio;
     if (typeof window !== 'undefined' && window.DocumentToolkit && typeof window.DocumentToolkit.loadScript === 'function') {
-      await window.DocumentToolkit.loadScript('/js/hsk-exam-studio.js?v=20261230_vogue_v9');
+      await window.DocumentToolkit.loadScript('/js/hsk-exam-studio.js?v=20261230_vogue_v10');
     }
     return typeof window !== 'undefined' ? window.HskExamStudio : null;
   }
@@ -3279,7 +3418,7 @@
         level: reqExLevel,
         hideChrome: state.embeddedHideChrome,
         cleanTopicMode: state.embeddedCleanTopic,
-        mockLevel: state.embeddedMockLevel || '',
+        mockLevel: state.embeddedMockLevel || state.activeRoadmapStep?.mockLevel || '',
         mockSet: state.embeddedMockSet || 1,
         roadmapStep: state.activeRoadmapStep || null,
         subMode: state.activeRoadmapStep?.subMode || state.requestedSubMode || '',
@@ -3385,6 +3524,60 @@
     await renderActiveTab();
   }
 
+  async function openRoom(opts = {}) {
+    state.embeddedTarget = null;
+    state.embeddedHideChrome = opts.hideChrome !== false;
+    state.embeddedCleanTopic = opts.cleanTopicMode !== false;
+    state.embeddedStrokeSlice = Array.isArray(opts.strokeSlice) ? opts.strokeSlice : null;
+    state.embeddedTopicFilter = opts.topicFilter || null;
+    state.embeddedMockLevel = opts.mockLevel || '';
+    state.embeddedMockSet = Number(opts.mockSet) || 1;
+    state.embeddedOnOpenStroke = typeof opts.onOpenStroke === 'function' ? opts.onOpenStroke : null;
+    state.isRoomMode = true;
+    state.roomTitle = opts.roomTitle || opts.title || 'Phòng học HSK';
+    state.roomSubtitle = opts.roomSubtitle || '';
+    state.roomBadge = opts.roomBadge || '';
+    state.roomOnClose = typeof opts.onClose === 'function' ? opts.onClose : null;
+    state.activeRoadmapStep = null;
+    state.requestedSubMode = opts.subMode || '';
+    state.requestedDialogueIdx = Number.isInteger(opts.dialogueIdx) ? opts.dialogueIdx : null;
+    state.requestedPassageIdx = Number.isInteger(opts.passageIdx) ? opts.passageIdx : null;
+    state.requestedDrillIdx = Number.isInteger(opts.drillIdx) ? opts.drillIdx : null;
+    state.practiceWordChars = null;
+    state.returnFromStrokeTab = null;
+    state.pyShowAllGrid = false;
+    state.quizScore = 0;
+    state.quizTarget = null;
+
+    const dlg = ensureDialogElement();
+    const allowed = ['strokes', 'pinyin', 'vocab', 'grammar', 'srs', 'placement', 'exam'];
+    if (opts.tab && allowed.includes(opts.tab)) state.activeTab = opts.tab;
+    if (opts.level) {
+      const lv = Math.max(1, Math.min(7, Number(opts.level) || 1));
+      state.charLevel = lv;
+      state.requestedLevel = lv;
+    } else {
+      state.requestedLevel = 0;
+    }
+    if (opts.char) {
+      state.currentChar = opts.char;
+    } else if (Array.isArray(state.embeddedStrokeSlice) && state.activeTab === 'strokes') {
+      const chars = await ensureCharsData();
+      const mastered = loadMasteredMap();
+      const sliceChars = chars.filter(c => c.lv === state.charLevel).slice(state.embeddedStrokeSlice[0], state.embeddedStrokeSlice[1]);
+      const firstUn = sliceChars.find(c => !mastered[c.c]) || sliceChars[0];
+      if (firstUn) state.currentChar = firstUn.c;
+    }
+    state.completedStrokes = 0;
+    state.strokeMistakes = 0;
+    state.currentStrokeWrongStreak = 0;
+    stopStrokeAnimation();
+
+    document.body.classList.add('in-workstation-mode');
+    if (!dlg.open) dlg.showModal();
+    await renderActiveTab();
+  }
+
   async function open(opts = {}) {
     state.embeddedTarget = null;
     state.embeddedHideChrome = false;
@@ -3394,6 +3587,11 @@
     state.embeddedMockLevel = '';
     state.embeddedMockSet = 1;
     state.embeddedOnOpenStroke = null;
+    state.isRoomMode = false;
+    state.roomTitle = '';
+    state.roomSubtitle = '';
+    state.roomBadge = '';
+    state.roomOnClose = null;
     state.requestedPassageIdx = null;
     state.requestedDrillIdx = null;
     const dlg = ensureDialogElement();
@@ -3434,6 +3632,7 @@
 
   return {
     open,
+    openRoom,
     renderInline,
     switchTab,
     selectChar,

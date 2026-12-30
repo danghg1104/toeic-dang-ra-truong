@@ -1483,7 +1483,7 @@
                     'doc': 'Đọc hiểu HSK 1–9',
                     'ngu-phap': 'Ngữ pháp HSK',
                     'tu-vung': 'Từ vựng & Hán tự',
-                    'noi-viet': 'Viết nét & HSKK',
+                    'noi-viet': 'Viết nét Hán tự',
                     'thi-thu': 'Thi thử HSK bấm giờ'
                 } : {
                     'nghe': 'Luyện Nghe',
@@ -1533,7 +1533,7 @@
                 sub: 'Chọn từng bài đọc chia đôi màn hình hoặc bài sắp xếp câu theo trình độ.',
                 art: '/assets/vn-editorial/cover-doc.webp?v=1',
                 filters: [['all', 'Tất cả'], ['1_2', 'HSK 0–2'], ['3_4', 'HSK 3–4'], ['5_6', 'HSK 5–6'], ['7_9', 'HSK 7–9'], ['order', 'Sắp xếp câu']],
-                placeholder: 'Tìm bài đọc, chủ đề hoặc cấp độ (vd: Tiểu Minh, video ngắn, HSK 4)...'
+                placeholder: 'Tìm bài đọc, chủ đề, HSK...'
             },
             'ngu-phap': {
                 folio: 'HỌC PHẦN 03 · HSK 1–9',
@@ -1552,12 +1552,12 @@
                 placeholder: 'Tìm chủ đề từ vựng hoặc cấp độ (vd: Gia đình, Thời gian, Du lịch, HSK 1)...'
             },
             'noi-viet': {
-                folio: 'HỌC PHẦN 05 · HSK 0–9',
-                titleHtml: 'Viết nét &amp; <em>HSKK</em>',
-                sub: 'Chọn đúng bộ chữ Hán để tập viết, hoặc đề luyện viết và nói HSKK riêng.',
+                folio: 'HỌC PHẦN 05 · HSK 1–9',
+                titleHtml: 'Viết nét <em>Hán tự</em>',
+                sub: '3.000 chữ Hán viết nét SVG chấm điểm bút thuận trực tiếp theo từng bộ.',
                 art: '/assets/vn-editorial/cover-hsk.webp?v=1',
-                filters: [['all', 'Tất cả'], ['1', 'HSK 1'], ['2', 'HSK 2'], ['3', 'HSK 3'], ['4', 'HSK 4'], ['5', 'HSK 5'], ['6', 'HSK 6'], ['7', 'HSK 7–9'], ['writing', 'Luyện viết'], ['hskk', 'Nói HSKK']],
-                placeholder: 'Tìm bộ chữ viết, luyện viết hoặc HSKK (vd: Bộ 01, HSK 1, HSKK)...'
+                filters: [['all', 'Tất cả'], ['1', 'HSK 1'], ['2', 'HSK 2'], ['3', 'HSK 3'], ['4', 'HSK 4'], ['5', 'HSK 5'], ['6', 'HSK 6'], ['7', 'HSK 7–9']],
+                placeholder: 'Tìm bộ chữ viết hoặc cấp độ (vd: Bộ 01, HSK 2)...'
             },
             'thi-thu': {
                 folio: 'HỌC PHẦN 06 · HSK 1–9',
@@ -1626,12 +1626,15 @@
                 for (let lv = 1; lv <= 6; lv++) {
                     const list = Array.isArray(topics[String(lv)]) ? topics[String(lv)] : [];
                     list.forEach((tp, idx) => {
+                        const dlgId = `dlg_${(lv - 1) * 12 + idx + 1}`;
+                        const sc = tel.mockScores[dlgId] || tel.mockScores[`dlg_h${lv}_${idx + 1}`];
                         items.push({
                             id: `nghe_${lv}_${idx}`, num: String(n++).padStart(2, '0'), filterKey: String(lv), badge: `HSK ${lv}`,
                             title: tp.name || `Chủ đề ${idx + 1}`,
                             meta: `Hội thoại A/B · Tình huống thực tế #${idx + 1}`,
-                            status: 'Luyện nghe đối đáp',
-                            action: { tab: 'exam', subMode: 'dialogue', level: lv, dialogueIdx: idx, title: `HSK ${lv} · ${tp.name}` }
+                            status: sc ? `${sc.passed ? 'Đạt' : 'Chưa đạt'}: ${sc.correct}/${sc.total}` : 'Chưa làm',
+                            done: Boolean(sc && (sc.passed || (sc.total > 0 && sc.correct / sc.total >= 0.7))),
+                            action: { tab: 'exam', subMode: 'dialogue', level: lv, dialogueIdx: idx, title: `HSK ${lv} · ${tp.name}`, subtitle: `Hội thoại A/B · Chủ đề #${idx + 1}`, badge: `HSK ${lv}` }
                         });
                     });
                 }
@@ -1651,27 +1654,32 @@
                     const lv = it.lv;
                     const fk = lv <= 2 ? '1_2' : lv <= 4 ? '3_4' : lv <= 6 ? '5_6' : '7_9';
                     const sc = tel.mockScores[it.p.id];
+                    const passed = Boolean(sc && (sc.passed || (sc.total > 0 && sc.correct / sc.total >= 0.67)));
                     return {
                         id: `doc_${it.origIdx}`, num: String(dispIdx + 1).padStart(2, '0'), filterKey: fk,
                         badge: String(it.p.level || lvTag(lv)).split(' · ')[0],
                         title: it.p.title || `Bài đọc ${dispIdx + 1}`,
                         meta: `${(it.p.questions || []).length} câu hỏi · ${it.p.genre || 'Đọc hiểu song ngữ'}`,
-                        status: sc ? `Đã làm: ${sc.correct}/${sc.total}` : 'Chưa làm',
-                        done: Boolean(sc && sc.correct > 0),
-                        action: { tab: 'exam', subMode: 'reading', level: lv >= 7 ? 7 : Math.max(1, lv), passageIdx: it.origIdx, title: `${String(it.p.level || '').split(' · ')[0]} · ${it.p.title}` }
+                        status: sc ? `${passed ? 'Đạt' : 'Chưa đạt'}: ${sc.correct}/${sc.total}` : 'Chưa làm',
+                        done: passed,
+                        action: { tab: 'exam', subMode: 'reading', level: lv >= 7 ? 7 : Math.max(1, lv), passageIdx: it.origIdx, title: it.p.title || `Bài đọc ${dispIdx + 1}`, subtitle: `${(it.p.questions || []).length} câu hỏi đọc hiểu song ngữ`, badge: String(it.p.level || lvTag(lv)).split(' · ')[0] }
                     };
                 });
                 const drills = (exams && exams.sentenceDrills) || [];
-                drills.slice(0, 6).forEach((dr, idx) => {
+                const sortedDrills = drills.map((dr, origIdx) => ({ dr, origIdx, lv: Number(dr.lv) || 0 }))
+                    .sort((a, b) => a.lv - b.lv || a.origIdx - b.origIdx);
+                sortedDrills.forEach((entry, dispIdx) => {
+                    const dr = entry.dr;
                     const sc = tel.mockScores[dr.id];
+                    const cleanPrompt = String(dr.viPrompt || dr.vi || 'Luyện trật tự ngữ pháp Việt–Trung').replace(/^Xếp câu[^:]*:\s*/i, '');
                     items.push({
-                        id: `ord_${idx}`, num: `S${idx + 1}`, filterKey: 'order',
-                        badge: lvTag(dr.lv || 1),
-                        title: `Sắp xếp câu & Dịch #${idx + 1}`,
-                        meta: dr.vi || 'Luyện trật tự ngữ pháp Việt–Trung',
-                        status: sc && sc.ok ? 'Đã đạt ✓' : 'Luyện ghép câu',
+                        id: `ord_${entry.origIdx}`, num: `S${String(dispIdx + 1).padStart(2, '0')}`, filterKey: 'order',
+                        badge: lvTag(entry.lv),
+                        title: `Sắp xếp câu #${dispIdx + 1}`,
+                        meta: cleanPrompt,
+                        status: sc && sc.ok ? 'Đã đạt ✓' : 'Chưa đạt',
                         done: Boolean(sc && sc.ok),
-                        action: { tab: 'exam', subMode: 'ordering', level: dr.lv || 1, drillIdx: idx, title: `${lvTag(dr.lv || 1)} · Sắp xếp câu #${idx + 1}` }
+                        action: { tab: 'exam', subMode: 'ordering', level: entry.lv || 1, drillIdx: entry.origIdx, title: `Sắp xếp câu #${dispIdx + 1}`, subtitle: cleanPrompt, badge: lvTag(entry.lv) }
                     });
                 });
                 return items;
@@ -1699,7 +1707,7 @@
                         status: `${doneN}/${gObj.items.length} đã nắm`,
                         done: doneN > 0 && doneN === gObj.items.length,
                         pct: Math.round((doneN / Math.max(1, gObj.items.length)) * 100),
-                        action: { tab: 'grammar', level: gObj.lv >= 7 ? 7 : gObj.lv, topicFilter: { lv: gObj.lv, group: gObj.group }, title: `${lvTag(gObj.lv)} · ${gObj.group}` }
+                        action: { tab: 'grammar', level: gObj.lv >= 7 ? 7 : gObj.lv, topicFilter: { lv: gObj.lv, group: gObj.group }, title: `${lvTag(gObj.lv)} · ${gObj.group}`, subtitle: `${gObj.items.length} điểm ngữ pháp · ${doneN}/${gObj.items.length} đã nắm`, badge: lvTag(gObj.lv) }
                     };
                 });
             }
@@ -1712,7 +1720,7 @@
                     title: 'Sổ ôn ngắt quãng FSRS',
                     meta: `${Object.keys(tel.srsDeck).length} thẻ đã lưu · ${due} thẻ đến hạn hôm nay`,
                     status: due > 0 ? `Cần ôn ${due} thẻ` : 'Đã ôn hết',
-                    action: { tab: 'srs', title: 'Sổ ôn SRS FSRS' }
+                    action: { tab: 'srs', title: 'Sổ ôn SRS FSRS', subtitle: `${Object.keys(tel.srsDeck).length} thẻ đã lưu · ${due} thẻ đến hạn hôm nay`, badge: 'FSRS' }
                 }];
                 let n = 1;
                 for (let lv = 1; lv <= 9; lv++) {
@@ -1725,7 +1733,7 @@
                             title: tp.name || `Chủ đề ${idx + 1}`,
                             meta: `${tp.count || (tp.end - tp.start)} từ vựng · Pinyin, Hán-Việt & audio`,
                             status: `Nhóm ${idx + 1} / ${list.length}`,
-                            action: { tab: 'vocab', level: lv >= 7 ? 7 : lv, topicFilter: { lv: lv >= 7 ? 7 : lv, slice: [tp.start, tp.end], name: tp.name }, title: `HSK ${lv} · ${tp.name}` }
+                            action: { tab: 'vocab', level: lv >= 7 ? 7 : lv, topicFilter: { lv: lv >= 7 ? 7 : lv, slice: [tp.start, tp.end], name: tp.name }, title: `HSK ${lv} · ${tp.name}`, subtitle: `${tp.count || (tp.end - tp.start)} từ vựng · Pinyin, Hán-Việt & audio`, badge: `HSK ${lv}` }
                         });
                     });
                 }
@@ -1751,24 +1759,10 @@
                             status: `${doneN}/${slice.length} đã viết`,
                             done: doneN > 0 && doneN === slice.length,
                             pct: Math.round((doneN / Math.max(1, slice.length)) * 100),
-                            action: { tab: 'strokes', level: lv, strokeSlice: [i, i + slice.length], title: `${lvTag(lv)} · Viết nét Bộ ${String(batchIdx).padStart(2, '0')}` }
+                            action: { tab: 'strokes', level: lv, strokeSlice: [i, i + slice.length], title: `${lvTag(lv)} · Viết nét Bộ ${String(batchIdx).padStart(2, '0')}`, subtitle: `Chữ ${i + 1}–${i + slice.length} · ${doneN}/${slice.length} đã viết`, badge: lvTag(lv) }
                         });
                     }
                 }
-                items.push({
-                    id: 'nw_writing', num: 'W', filterKey: 'writing', badge: 'HSK 3–6',
-                    title: 'Luyện viết đoạn văn',
-                    meta: 'Đề viết câu & đoạn ngắn kèm chấm điểm từ khóa',
-                    status: 'Tập viết chuẩn đề',
-                    action: { tab: 'exam', subMode: 'writing', level: 4, title: 'Luyện viết HSK 3–6' }
-                });
-                items.push({
-                    id: 'nw_hskk', num: 'K', filterKey: 'hskk', badge: 'HSKK',
-                    title: 'Luyện nói HSKK',
-                    meta: 'Đọc lặp câu & trả lời chủ đề Sơ/Trung cấp',
-                    status: 'Luyện phát âm & phản xạ',
-                    action: { tab: 'exam', subMode: 'hskk', level: 3, title: 'Luyện nói HSKK' }
-                });
                 return items;
             }
 
@@ -1779,7 +1773,7 @@
                     title: 'Định bậc 15 câu · Radar 5 trục',
                     meta: 'Đo nhanh Nghe, Chữ Hán, Từ vựng, Ngữ pháp & Đọc hiểu',
                     status: plc,
-                    action: { tab: 'placement', title: 'Định bậc năng lực HSK 0–9' }
+                    action: { tab: 'placement', title: 'Định bậc năng lực HSK 0–9', subtitle: 'Kiểm tra 15 câu & vẽ Radar 5 kỹ năng', badge: 'Radar 5 trục' }
                 }];
                 const specs = [
                     ['hsk1', 1, '200đ'], ['hsk2', 2, '200đ'], ['hsk3', 3, '300đ'],
@@ -1788,15 +1782,20 @@
                 let n = 1;
                 specs.forEach(([mk, lv, maxLabel]) => {
                     [1, 2].forEach(setNum => {
-                        const sc = tel.mockScores[`mock_${mk}`];
+                        const setKey = `mock_${mk}_s${setNum}`;
+                        const sc = tel.mockScores[setKey] || (setNum === 1 ? tel.mockScores[`mock_${mk}`] : null);
+                        const passed = Boolean(sc && (sc.passed || (sc.total > 0 && sc.correct / sc.total >= 0.60)));
+                        const statusTxt = sc
+                            ? (typeof sc.score === 'number' && sc.max ? `${passed ? 'Đạt' : 'Chưa đạt'}: ${sc.score}/${sc.max}đ` : `${passed ? 'Đạt' : 'Chưa đạt'}: ${sc.correct}/${sc.total}`)
+                            : 'Chưa thi';
                         items.push({
                             id: `mock_${mk}_${setNum}`, num: String(n++).padStart(2, '0'),
                             filterKey: String(lv), badge: lvTag(lv),
                             title: `${lvTag(lv)} · Đề thi số ${setNum}`,
-                            meta: `Thi bấm giờ Nghe–Đọc–Viết · Thang ${maxLabel}`,
-                            status: sc ? `Gần nhất: ${sc.correct}/${sc.total}` : 'Chưa thi',
-                            done: Boolean(sc && sc.correct > 0),
-                            action: { tab: 'exam', subMode: 'mock', level: lv, mockLevel: mk, mockSet: setNum, title: `${lvTag(lv)} · Đề thi số ${setNum}` }
+                            meta: `Thi bấm giờ Nghe – Đọc · Thang ${maxLabel}`,
+                            status: statusTxt,
+                            done: passed,
+                            action: { tab: 'exam', subMode: 'mock', level: lv, mockLevel: mk, mockSet: setNum, title: `${lvTag(lv)} · Đề thi số ${setNum}`, subtitle: `Thi bấm giờ Nghe – Đọc · Thang ${maxLabel}`, badge: lvTag(lv) }
                         });
                     });
                 });
@@ -1841,46 +1840,42 @@
         }
 
         async function openHskTopicDetail(pageTab, action, shell) {
-            const hubEl = shell.querySelector('.hsk-hub-wrap');
-            const detailEl = shell.querySelector('.hsk-detail-wrap');
-            if (!detailEl) return;
-            if (hubEl) hubEl.classList.add('hidden');
-            detailEl.classList.remove('hidden');
-            detailEl.innerHTML = `
-                <div class="hsk-back-bar">
-                    <button type="button" class="hsk-back-btn">← Danh sách chủ đề</button>
-                    <span class="hsk-back-title">${hskEsc(action.title || '')}</span>
-                </div>
-                <div class="hsk-room-body">
-                    <div class="hsk-paper-card p-8 text-center text-xs font-bold text-slate-400">⏳ Đang mở bài học...</div>
-                </div>
-            `;
-            const backBtn = detailEl.querySelector('.hsk-back-btn');
-            if (backBtn) backBtn.addEventListener('click', () => window.renderHskRoomView(pageTab, { showHub: true }));
-            const host = detailEl.querySelector('.hsk-room-body');
             try {
                 const studio = await window.DocumentToolkit.ensureHskStrokeStudio();
-                await studio.renderInline(host, {
-                    tab: action.tab,
-                    subMode: action.subMode || '',
-                    level: action.level || 0,
-                    char: action.char || '',
-                    dialogueIdx: Number.isInteger(action.dialogueIdx) ? action.dialogueIdx : null,
-                    passageIdx: Number.isInteger(action.passageIdx) ? action.passageIdx : null,
-                    drillIdx: Number.isInteger(action.drillIdx) ? action.drillIdx : null,
-                    strokeSlice: Array.isArray(action.strokeSlice) ? action.strokeSlice : null,
-                    topicFilter: action.topicFilter || null,
-                    mockLevel: action.mockLevel || '',
-                    mockSet: Number(action.mockSet) || 1,
-                    hideChrome: true,
-                    cleanTopicMode: true,
-                    onOpenStroke: (ch, lv) => {
-                        window._pendingHskStroke = { char: ch, level: lv || 1 };
-                        if (typeof switchTab === 'function') switchTab('noi-viet');
-                    }
-                });
+                if (studio && typeof studio.openRoom === 'function') {
+                    await studio.openRoom({
+                        tab: action.tab,
+                        subMode: action.subMode || '',
+                        level: action.level || 0,
+                        char: action.char || '',
+                        dialogueIdx: Number.isInteger(action.dialogueIdx) ? action.dialogueIdx : null,
+                        passageIdx: Number.isInteger(action.passageIdx) ? action.passageIdx : null,
+                        drillIdx: Number.isInteger(action.drillIdx) ? action.drillIdx : null,
+                        strokeSlice: Array.isArray(action.strokeSlice) ? action.strokeSlice : null,
+                        topicFilter: action.topicFilter || null,
+                        mockLevel: action.mockLevel || '',
+                        mockSet: Number(action.mockSet) || 1,
+                        roomTitle: action.title || 'Phòng học HSK',
+                        roomSubtitle: action.subtitle || '',
+                        roomBadge: action.badge || '',
+                        hideChrome: true,
+                        cleanTopicMode: true,
+                        onOpenStroke: (ch, lv) => {
+                            window._pendingHskStroke = { char: ch, level: lv || 1 };
+                            if (typeof switchTab === 'function') switchTab('noi-viet');
+                        },
+                        onClose: () => {
+                            if (pageTab && pageTab !== 'bay-de-thi') {
+                                window.renderHskRoomView(pageTab, { showHub: true });
+                            }
+                        }
+                    });
+                    return;
+                }
+                const detailEl = shell && shell.querySelector('.hsk-detail-wrap');
+                if (detailEl) detailEl.innerHTML = '<div class="hsk-paper-card p-6 text-center text-sm font-bold text-rose-700">Không khởi tạo được Phòng học HSK.</div>';
             } catch (e) {
-                host.innerHTML = `<div class="hsk-paper-card p-6 text-center text-xs font-bold text-rose-700">Không tải được bài học (${hskEsc((e && e.message) || 'lỗi mạng')}).</div>`;
+                if (typeof showToast === 'function') showToast(`Không tải được bài học (${(e && e.message) || 'lỗi mạng'}).`);
             }
         }
 
@@ -1932,9 +1927,6 @@
             }
             if (!opts.showHub && opts.tab === 'srs') {
                 return openHskTopicDetail(pageTab, { tab: 'srs', title: 'Sổ ôn SRS FSRS' }, shell);
-            }
-            if (!opts.showHub && opts.subMode === 'hskk') {
-                return openHskTopicDetail(pageTab, { tab: 'exam', subMode: 'hskk', level: 3, title: 'Luyện nói HSKK' }, shell);
             }
 
             const hubEl = shell.querySelector('.hsk-hub-wrap');
