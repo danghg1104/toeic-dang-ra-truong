@@ -1439,7 +1439,7 @@
                 : 'bg-white dark:bg-slate-800 border-slate-200 dark:border-slate-700'}">B${idx + 1} · H${d.lv >= 7 ? '7–9' : d.lv}</button>
             `).join('')}
           </div>
-          <span class="text-xs font-bold text-slate-500">Ghép trật tự câu chuẩn (0% API)</span>
+          <span class="text-xs font-bold text-slate-500">Ghép trật tự câu chuẩn</span>
         </div>
 
         <div class="text-sm font-extrabold text-slate-900 dark:text-white">${escapeHtml(drill.viPrompt)}</div>
@@ -1558,7 +1558,7 @@
         <div class="flex flex-wrap items-center justify-between gap-2">
           <div>
             <h2 class="text-sm font-extrabold" style="color:#A62B21">✍️ Luyện Viết Tự Luận &amp; Chấm Tiêu Chí (HSK 3–6)</h2>
-            <p class="text-xs text-slate-600 dark:text-slate-300">Kiểm tra tự động số chữ Hán, từ khóa/cấu trúc bắt buộc và dấu câu kết thúc (0% API).</p>
+            <p class="text-xs text-slate-600 dark:text-slate-300">Kiểm tra tự động số chữ Hán, từ khóa/cấu trúc bắt buộc và dấu câu kết thúc.</p>
           </div>
           <div class="flex flex-wrap gap-1">
             ${HSK_WRITING_PROMPTS.map((item, i) => `

@@ -1,5 +1,5 @@
 ﻿// Service Worker cho ứng dụng TOEIC & THPT Việt Nam (Study Studio 2026) - Offline Audio & Dynamic Caching
-const CACHE_NAME = 'study-studio-cache-v170-lacquer-v7';
+const CACHE_NAME = 'study-studio-cache-v172-mag-v2';
 const AUDIO_CACHE_NAME = 'study-studio-audio-offline-v4';
 
 const ASSETS_TO_CACHE = [
@@ -11,6 +11,10 @@ const ASSETS_TO_CACHE = [
   '/app.ico',
   '/assets/vn/logo-vietnam-sm.webp?v=vn4',
   '/assets/vn-story-10/c01_gate.webp',
+  '/assets/vn-editorial/hero-toeic.webp?v=1',
+  '/assets/vn-editorial/cover-cefr.webp?v=1',
+  '/assets/vn-editorial/cover-thpt.webp?v=1',
+  '/assets/vn-editorial/cover-hsk.webp?v=1',
   '/assets/theme/aqua_vinyl_turntable.png',
   '/assets/theme/genz_retro_camera_sticker.png',
   '/assets/theme/moodboard_starry_clouds.jpg',
@@ -20,16 +24,16 @@ const ASSETS_TO_CACHE = [
   '/assets/theme/vintage_ocean_waves_bg.jpg',
   '/css/app.bundle.css?v=20261201_phase4_v2',
   '/css/app.bundle.min.css?v=20261202_g32',
-  '/css/vn-portfolio-3d.css?v=20261227_story_v11',
+  '/css/vn-portfolio-3d.css?v=20261230_mag_v1',
   '/css/fonts-icons.local.css?v=20261202_g26',
   '/css/index-inline-theme.min.css?v=20261202_g30',
-  '/css/viet-lacquer-theme.css?v=20261227_lacquer_v7',
-  '/js/vn-portfolio-3d.js?v=20261227_story_v11',
+  '/css/viet-lacquer-theme.css?v=20261230_mag_v2',
+  '/js/vn-portfolio-3d.js?v=20261230_mag_v1',
   '/js/dist/grammar.bundle.js?v=f8b0b6335c',
   '/js/dist/vocab-dict.bundle.js?v=11289f3857',
-  '/js/dist/listening-roadmap.bundle.js?v=61dae84f5b',
-  '/js/dist/core-ui.bundle.js?v=912a3f3c68',
-  '/js/dist/app-shell.bundle.js?v=86f89ced2d',
+  '/js/dist/listening-roadmap.bundle.js?v=d2409a0cfb',
+  '/js/dist/core-ui.bundle.js?v=fbc5ae459c',
+  '/js/dist/app-shell.bundle.js?v=a50371e18a',
   '/js/local-writing-speaking-grader.js?v=20261205_toeic_sw_c2',
   '/js/speaking-writing-workstation.js?v=20261205_cefr_sw_e3',
   '/js/reading-practice-independent.js?v=20261112_independent3',
@@ -73,7 +77,7 @@ self.addEventListener('fetch', (event) => {
   if (url.pathname.endsWith('.wasm')) return;
 
   // 1. XỬ LÝ AUDIO NGOẠI TUYẾN (Offline Audio Cache)
-  // Với Kokoro Studio (/audio/listening/kokoro/) và HSK Studio (/audio/hsk/), dùng Network-first để luôn lấy bản master mới nhất nếu có nâng cấp giọng
+  // Với bản thu phòng nghe (/audio/listening/kokoro/) và HSK (/audio/hsk/), dùng Network-first để luôn lấy bản mới nhất
   const isAudio = url.pathname.endsWith('.mp3') || url.pathname.endsWith('.wav') || url.pathname.endsWith('.ogg');
   if (isAudio) {
     const isKokoroAudio = url.pathname.includes('/audio/listening/kokoro/') || url.pathname.startsWith('/audio/hsk/');

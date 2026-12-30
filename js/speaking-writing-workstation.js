@@ -3142,7 +3142,7 @@
             }
             this.aiWritingCritique = {
                 loading: false,
-                engine: result.engine || 'Local Grammar & Rubric Engine (0% API)',
+                engine: result.engine || 'Bộ chấm ngữ pháp & Rubric trên máy',
                 feedback: result.feedback || ''
             };
 
@@ -3205,7 +3205,7 @@
             const paragraphs = curText.split(/\r?\n+/).map(p => p.trim()).filter(p => p.length >= 20);
             const grader = typeof window !== 'undefined' ? window.LocalWritingSpeakingGrader : null;
 
-            this.semanticAudit = { loading: true, progress: 0, message: 'Đang nạp Transformers.js ONNX (0% API)...' };
+            this.semanticAudit = { loading: true, progress: 0, message: 'Đang nạp bộ phân tích ngữ nghĩa...' };
             this.render();
 
             let res = null;
@@ -3234,7 +3234,7 @@
 
             if (!res && grader && typeof grader.analyzeTopicAlignmentFallback === 'function') {
                 res = grader.analyzeTopicAlignmentFallback(prompt, curText);
-                res.fallbackNotice = 'Không tải được ONNX CDN — đã dùng đối chiếu ngữ nghĩa gốc từ cục bộ (0% API).';
+                res.fallbackNotice = 'Không tải được mô hình mở rộng — đã dùng đối chiếu ngữ nghĩa trực tiếp trên máy.';
             }
 
             const activeNow = this.getActiveWritingPrompt();
@@ -4160,7 +4160,7 @@
                                             <div class="flex flex-wrap items-center justify-between gap-2">
                                                 <button type="button" id="swwDeepSemanticBtn" onclick="SpeakingWritingWorkstation.runDeepSemanticCheck()" ${this.semanticAudit?.loading ? 'disabled' : ''} class="px-3 py-1.5 rounded-lg bg-indigo-600 hover:bg-indigo-700 disabled:opacity-60 text-white text-[11px] font-extrabold inline-flex items-center gap-1.5 cursor-pointer transition">
                                                     <i class="fa-solid fa-brain"></i>
-                                                    <span>${this.semanticAudit?.loading ? 'Đang phân tích ngữ nghĩa...' : 'Soi bám đề sâu (Local AI · 0% API)'}</span>
+                                                    <span>${this.semanticAudit?.loading ? 'Đang phân tích ngữ nghĩa...' : 'Soi bám đề sâu'}</span>
                                                 </button>
                                                 <span class="text-[10px] text-slate-500 dark:text-slate-400">Tùy chọn: chỉ tải mô hình all-MiniLM (~23 MB cache máy) khi bấm</span>
                                             </div>
@@ -4325,7 +4325,7 @@
                                 ${isRoleplay ? `Hội thoại phân nhánh ${turns.length} lượt · ${speakSec}s/lượt` : isImpromptu ? `Phản xạ bấm giờ · ${prepSec}s chuẩn bị / ${speakSec}s nói` : 'Shadowing theo cụm'}
                             </span>
                         </div>
-                        <span class="text-[11px] font-bold text-emerald-700 dark:text-emerald-300">100% Cục bộ (0% API) · 0% Giọng AI</span>
+                        <span class="text-[11px] font-bold text-emerald-700 dark:text-emerald-300">Xử lý trực tiếp trên trình duyệt</span>
                     </div>
                     <h3 class="text-base sm:text-lg font-extrabold text-slate-900 dark:text-white">${esc(prompt.title)}</h3>
                     <p class="text-xs text-slate-600 dark:text-slate-300">${esc(prompt.tip)}</p>

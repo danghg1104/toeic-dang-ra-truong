@@ -597,7 +597,7 @@ function buildCefrStages() {
                 lp(3, 'cefr_a1_listen_p2', 2, 6, 'Nghe Hỏi – Đáp Phản Xạ Nhanh (Part 2)', 'Bắt từ để hỏi Wh-questions và loại bẫy đồng âm cơ bản.', 6),
                 rd(3, 'cefr_a1_read_p5', 5, 'tenses_voice', 10, 1, 'Part 5 · Thì', 'Thực Hành Chia Thì Cơ Bản (10 câu)', 'Củng cố phản xạ chọn thì Hiện tại trong đề đọc.'),
                 wr(3, 'cefr_a1_write', 'Luyện Viết Câu Ngắn & Thói Quen A1 (Rubric)', 'Viết đoạn 25–55 từ giới thiệu bản thân / hẹn đồng nghiệp (≥ 65 điểm).'),
-                sp(3, 'cefr_a1_speak', 'Luyện Nói Bật Âm Cuối & Số Đếm A1 (Micro)', 'Thu âm qua Micro thật các câu ngắn & nghe lại tự chỉnh âm (0% AI).'),
+                sp(3, 'cefr_a1_speak', 'Luyện Nói Bật Âm Cuối & Số Đếm A1 (Micro)', 'Thu âm qua Micro thật các câu ngắn & nghe lại tự chỉnh âm.'),
 
                 v(4, 'cefr_a1_recall1', 'Kiểm Tra Recall Từ Vựng A1 · Vòng 1 (≥ 80%)', 'Phải đạt qua tab Quiz hoặc Gõ chính tả cho 7 bộ từ A1 đầu tiên.', ['A1 · Family, Friends & People', 'A1 · Numbers, Time & Calendar', 'A1 · School & Classroom Basics', 'A1 · Jobs & Occupations', 'Daily Routines & Home (A1)', 'A1 · Food, Drinks & Groceries', 'A1 · City Places & Directions'], true),
                 v(4, 'cefr_a1_recall2', 'Kiểm Tra Recall Từ Vựng A1 · Vòng 2 (≥ 80%)', 'Kiểm tra nhớ mặt chữ và ngữ cảnh qua Quiz / Chính tả cho 6 bộ từ A1 còn lại.', ['A1 · Clothes, Colors & Appearance', 'A1 · House, Rooms & Furniture', 'A1 · Hobbies, Sports & Free Time', 'A1 · Animals, Plants & Nature', 'A1 · Feelings & Everyday Adjectives', 'A1 · Essential Action Verbs'], true),
@@ -636,7 +636,7 @@ function buildCefrStages() {
                 rd(3, 'cefr_a2_read', 7, 'cefr_a2', 8, 2, '8 Bài đọc · ≥ 70%', 'Đọc Hiểu Tin Tức Cộng Đồng & Đời Sống A2 (8 bài)', 'Đọc trọn 8 bài đời sống chuẩn A2 và đối chiếu dẫn chứng (≥ 70%).'),
                 lp(3, 'cefr_a2_listen_p2', 2, 8, 'Nghe Hỏi – Đáp Gián Tiếp (Part 2 · 8 câu)', 'Làm quen câu trả lời không chứa Yes/No hoặc hỏi ngược lại.', 8),
                 wr(3, 'cefr_a2_write', 'Luyện Viết Email & Phản Hồi Dịch Vụ A2 (Rubric)', 'Viết email 45–85 từ xin dời lịch họp hoặc báo thiếu hàng (≥ 65 điểm).'),
-                sp(3, 'cefr_a2_speak', 'Luyện Nói Nối Âm & Ngữ Điệu Hỏi A2 (Micro)', 'Thu âm Micro luyện nối cụm âm & lên/xuống giọng tự nhiên (0% AI).'),
+                sp(3, 'cefr_a2_speak', 'Luyện Nói Nối Âm & Ngữ Điệu Hỏi A2 (Micro)', 'Thu âm Micro luyện nối cụm âm & lên/xuống giọng tự nhiên.'),
 
                 v(4, 'cefr_a2_recall1', 'Kiểm Tra Recall Từ Vựng A2 · Vòng 1 (≥ 80%)', 'Vượt bài Quiz hoặc Chính tả cho 10 bộ Giao tiếp, Thanh toán, Bếp & Sức khỏe A2.', ['Weather, Health & Body (A2)', 'A2 · Phone Calls & Messaging', 'A2 · Banking, Cash & Payments', 'A2 · Post Office & Delivery', 'A2 · Cooking & Kitchen Tools', 'A2 · Fitness & Healthy Living', 'A2 · Household Chores & Repairs', 'A2 · Community & Neighborhood', 'A2 · Internet, Apps & Online Safety', 'A2 · Workplace Meetings & Schedules'], true),
                 v(4, 'cefr_a2_recall2', 'Kiểm Tra Recall Từ Vựng A2 · Vòng 2 (≥ 80%)', 'Vượt bài Quiz hoặc Chính tả cho 10 bộ Du lịch, Học tập, Thời trang & Phrasal A2.', ['A2 · Holidays, Seasons & Events', 'A2 · Study Skills & Examinations', 'A2 · Weekend Trips & Sightseeing', 'A2 · Complaints, Returns & Refunds', 'A2 · Fashion, Sizes & Materials', 'A2 · Music, Books & Media', 'A2 · Environment & Recycling Basics', 'A2 · Personality & Personal Skills', 'A2 · Connectors, Time & Frequency', 'A2 · Everyday Phrasal & Action Verbs'], true),
@@ -728,7 +728,7 @@ function buildCefrStages() {
                 rd(3, 'cefr_b2_read_dbl', 7, 'double_passage', 3, 4, 'Double · ≥ 75%', 'Đọc Đối Chiếu Chuỗi 2 Văn Bản (Double)', 'Liên kết bảng số liệu và email phản hồi dưới áp lực giờ (≥ 75%).'),
                 rd(3, 'cefr_b2_read_p6', 6, 'sentence_insertion', 3, 4, 'Part 6 · B2', 'Hoàn Thành Đoạn Văn Chèn Câu Nâng Cao (3 đoạn)', 'Chọn câu chuyển ý logic dưới áp lực thời gian.'),
                 wr(3, 'cefr_b2_write', 'Luyện Viết Memo & Lập Luận B2 (Rubric)', 'Viết đoạn phân tích rủi ro hoặc nghị luận 110–170 từ (≥ 65 điểm Rubric).'),
-                sp(3, 'cefr_b2_speak', 'Luyện Nói Đàm Phán & Số Liệu B2 (Micro)', 'Thu âm Micro thương lượng điều khoản & đọc tách chuỗi số liệu (0% AI).'),
+                sp(3, 'cefr_b2_speak', 'Luyện Nói Đàm Phán & Số Liệu B2 (Micro)', 'Thu âm Micro thương lượng điều khoản & đọc tách chuỗi số liệu.'),
 
                 v(4, 'cefr_b2_recall1', 'Kiểm Tra Recall Từ Vựng B2 · Vòng 1 (20 bộ · ≥ 80%)', 'Pass ≥ 80% qua Quiz/Chính tả 20 bộ Hợp đồng, Sản xuất, Dự án & Luật.', ['Contracts', 'Marketing', 'Business Planning', 'Shipping & Receiving', 'Invoices & Billing', 'Product Development', 'Manufacturing', 'Quality Control', 'Warehouse Operations', 'Inventory Management', 'Academic & Research Collocations (B2+)', 'Company Regulations', 'Warranties', 'B2 · Project Management & Risk Control', 'B2 · Negotiations, Tenders & Bids', 'B2 · Supply Chain & Global Trade', 'B2 · Brand Strategy & Advertising', 'B2 · Corporate Law & Ethics', 'B2 · Remote Operations & Cybersecurity', 'B2 · Engineering, Specs & Testing'], true),
                 v(4, 'cefr_b2_recall2', 'Kiểm Tra Recall Từ Vựng B2 · Vòng 2 (20 bộ · ≥ 80%)', 'Pass ≥ 80% qua Quiz/Chính tả 20 bộ Khoa học, Đô thị, Sắc thái & Dễ nhầm.', ['B2 · Urban Infrastructure & Transit Systems', 'B2 · Environmental Science & Policy', 'B2 · Education Research & Evaluation', 'B2 · Public Health & Hospital Systems', 'B2 · Media Analysis & Critical Reading', 'B2 · Workplace Leadership & Coaching', 'B2 · Customer Experience & Data Metrics', 'B2 · Real Estate, Leases & Valuation', 'B2 · Energy Transition & Grid Storage', 'B2 · Academic Argument & Logic Connectors', 'B2 · Phrasal Verbs & Multi-Word Idioms II', 'B2 · Verb-Noun Business Collocations', 'B2 · Adjective-Preposition Precision Pairs', 'B2 · Confusable Pairs & False Friends (B2)', 'B2 · Science Discovery & Space Observation', 'B2 · Architecture, Heritage & Design Ethics', 'B2 · Retail Analytics & Forecasting', 'B2 · Insurance, Claims & Risk Terms', 'B2 · International Events & Conferences', 'B2 · Academic Writing & Formal Nuance'], true),
@@ -768,7 +768,7 @@ function buildCefrStages() {
                 rd(3, 'cefr_c1_read_dbl', 7, 'double_passage', 3, 5, 'Double · ≥ 80%', 'Tổng Hợp 2 Nguồn Thông Tin Tốc Độ C1 (3 bộ)', 'Đối chiếu dữ liệu nhanh dưới áp lực đồng hồ.'),
                 rd(3, 'cefr_c1_read_p6', 6, 'sentence_insertion', 3, 5, 'Part 6 · C1', 'Mạch Liên Kết Đoạn Văn Học Thuật (3 đoạn)', 'Hoàn thành đoạn chèn câu mức khó.'),
                 wr(3, 'cefr_c1_write', 'Luyện Viết Chính Sách & Học Thuật C1 (Rubric)', 'Viết 140–210 từ rào đón học thuật & phản biện dữ liệu (≥ 65 điểm Rubric).'),
-                sp(3, 'cefr_c1_speak', 'Luyện Nói Bài Giảng Học Thuật C1 (Micro)', 'Thu âm Micro shadowing lập luận học thuật đa âm tiết (0% AI).'),
+                sp(3, 'cefr_c1_speak', 'Luyện Nói Bài Giảng Học Thuật C1 (Micro)', 'Thu âm Micro shadowing lập luận học thuật đa âm tiết.'),
 
                 v(4, 'cefr_c1_recall1', 'Kiểm Tra Recall Từ Vựng C1 · Vòng 1 (9 bộ · ≥ 80%)', 'Pass ≥ 80% Quiz/Chính tả 9 bộ Môi trường, Vĩ mô, Tài chính, AI & Quản trị C1.', ['VSTEP Environment & Climate', 'VSTEP Education & Technology', 'Investments', 'Financial Statements', 'C1 · Macroeconomics & Central Banking', 'C1 · Academic Research & Empirical Methods', 'C1 · Climate Science & Carbon Systems', 'C1 · Artificial Intelligence & Data Ethics', 'C1 · Corporate Governance & Compliance'], true),
                 v(4, 'cefr_c1_recall2', 'Kiểm Tra Recall Từ Vựng C1 · Vòng 2 (8 bộ · ≥ 80%)', 'Pass ≥ 80% Quiz/Chính tả 8 bộ Chính sách, Đô thị, Tâm lý, Y sinh & Hedging C1.', ['C1 · Public Policy & Civic Debate', 'C1 · Urban Planning & Architecture Theory', 'C1 · Behavioral Psychology & Cognition', 'C1 · Biomedical Frontiers & Genetics', 'Advanced Phrasal Verbs II (C1)', 'Media & Press', 'C1 · Precision Verbs & Formal Collocations I', 'C1 · Academic Hedging & Logical Transitions'], true),
@@ -810,7 +810,7 @@ function buildCefrStages() {
                 rd(3, 'cefr_c2_read_trp1', 7, 'triple_passage', 3, 6, 'Triple · 3 bộ', 'Đọc Đối Chiếu 3 Văn Bản · Đợt 1 (3 bộ)', 'Tổng hợp hợp đồng – thông báo – email khiếu nại.'),
                 rd(3, 'cefr_c2_read_trp2', 7, 'triple_passage', 6, 6, 'Triple · 6 bộ', 'Đọc Đối Chiếu 3 Văn Bản · Đợt 2 (6 bộ)', 'Rèn tốc độ đọc 3 đoạn dài không bỏ sót chi tiết chéo.'),
                 wr(3, 'cefr_c2_write', 'Luyện Viết Phản Biện & Tu Từ C2 (Rubric)', 'Viết 160–240 từ văn phong pháp lý/tu từ chính xác C2 (≥ 65 điểm Rubric).'),
-                sp(3, 'cefr_c2_speak', 'Luyện Nói Tranh Biện & Đảo Ngữ C2 (Micro)', 'Thu âm Micro luyện nhịp câu đảo ngữ & sắc thái ngụ ý C2 (0% AI).'),
+                sp(3, 'cefr_c2_speak', 'Luyện Nói Tranh Biện & Đảo Ngữ C2 (Micro)', 'Thu âm Micro luyện nhịp câu đảo ngữ & sắc thái ngụ ý C2.'),
 
                 v(4, 'cefr_c2_recall1', 'Kiểm Tra Recall Từ Vựng C2 · Vòng 1 (6 bộ · ≥ 80%)', 'Pass ≥ 80% Quiz/Chính tả 6 bộ Hiến pháp, Văn chương, Triết học, Ngoại giao & Khủng hoảng C2.', ['C2 · Constitutional & Regulatory Law', 'C2 · Literary Style & Classical Allusions', 'C2 · Philosophy, Ethics & Epistemology', 'C2 · Geopolitics & Diplomatic Discourse', 'C2 · Financial Crisis & Systemic Risk', 'C2 · Sociolinguistics & Discourse Pragmatics'], true),
                 v(4, 'cefr_c2_recall2', 'Kiểm Tra Recall Từ Vựng C2 · Vòng 2 (6 bộ · ≥ 80%)', 'Pass ≥ 80% Quiz/Chính tả 6 bộ Dịch tễ, Hợp đồng cấp cao, Thành ngữ & Tu từ C2.', ['C2 · Advanced Medical & Epidemiological Terms', 'C2 · High-Level Judicial & Contract Nuance', 'C2 · Rare Verbs & Lexical Precision II', 'C2 Idioms, Nuance & Rhetoric', 'C2 · Persuasive Rhetoric & Debate Framing', 'C2 · Metaphor, Irony & Stylistic Registers'], true),
@@ -4374,10 +4374,10 @@ window.PersonalizedRoadmapEngine = {
             const audioBadgeText = audioSrc === 'human'
                 ? 'Giọng người thật'
                 : audioSrc === 'hybrid_human_kokoro'
-                    ? 'Người thật + Kokoro-82M'
+                    ? 'Bản thu chuẩn phòng nghe'
                     : audioSrc === 'kokoro'
-                        ? 'Kokoro-82M Studio'
-                        : 'TTS Trình duyệt';
+                        ? 'Giọng đọc phòng nghe'
+                        : 'Âm thanh thiết bị';
             const shortCode = `#${String(t.testNum).padStart(2, '0')}`;
             return `
                 <div class="glass-panel rounded-[20px] p-5 flex flex-col justify-between space-y-4" data-toeic50-card="${t.id}">
@@ -5689,7 +5689,7 @@ window.PersonalizedRoadmapEngine = {
                     </div>
                 </div>
                 <div class="flex flex-col sm:flex-row items-center gap-4">
-                    <svg viewBox="0 0 180 180" class="w-36 h-36 shrink-0" aria-label="Biểu đồ radar 4 kỹ năng CEFR">
+                    <svg viewBox="-36 0 252 180" class="w-44 h-36 shrink-0" aria-label="Biểu đồ radar 4 kỹ năng CEFR">
                         <polygon points="${outerPoly}" fill="none" stroke="rgba(148,163,184,0.45)" stroke-width="1"></polygon>
                         <polygon points="${midPoly}" fill="none" stroke="rgba(148,163,184,0.3)" stroke-width="1" stroke-dasharray="3 2"></polygon>
                         <line x1="${cx}" y1="${cy - rMax}" x2="${cx}" y2="${cy + rMax}" stroke="rgba(148,163,184,0.35)" stroke-width="1"></line>
@@ -6593,79 +6593,67 @@ window.PersonalizedRoadmapEngine = {
             const hskDoneN = (this.calculateHskUnlockState().doneSteps || []).length;
             container.innerHTML = `
                 <div class="rm-shell">
-                    <div class="rm-card p-6 sm:p-8 space-y-6">
+                    <div class="rm-card rm-mag-chooser p-6 sm:p-8 space-y-6">
                         <div class="max-w-3xl space-y-1.5">
-                            <span class="rm-pill rm-pill--cobalt">Hệ thống 4 Lộ Trình Chuyên Biệt</span>
-                            <h2 class="text-xl sm:text-2xl font-extrabold text-slate-900 dark:text-white tracking-tight">Chọn lộ trình bạn muốn theo học</h2>
-                            <p class="text-xs sm:text-sm text-slate-500 dark:text-slate-400">TOEIC, CEFR, THPT Tiếng Anh và Tiếng Trung HSK 0→9 tách bạch rành mạch; giao diện tự đồng bộ theo mục tiêu của bạn.</p>
+                            <span class="rm-mag-kicker">Ấn phẩm Lộ trình · 4 Hệ chuyên biệt</span>
+                            <h2 class="rm-mag-heading">Chọn lộ trình bạn muốn theo học</h2>
+                            <p class="text-xs sm:text-sm text-stone-600 dark:text-stone-300">Mỗi hệ học là một số báo độc lập với từng chặng rõ ràng — TOEIC, CEFR, THPT Tiếng Anh và Tiếng Trung HSK 0→9.</p>
                         </div>
-                        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-2 gap-4">
-                            <button type="button" data-pick-track="toeic" onclick="PersonalizedRoadmapEngine.switchTrack('toeic')" class="group text-left p-5 rounded-2xl border border-slate-200 dark:border-slate-700 bg-slate-50/70 dark:bg-slate-800/60 hover:border-blue-600 dark:hover:border-blue-500 hover:bg-white dark:hover:bg-slate-800 transition space-y-3 cursor-pointer flex flex-col justify-between">
-                                <div class="space-y-2.5">
-                                    <div class="flex items-center justify-between gap-2">
-                                        <span class="px-2.5 py-0.5 rounded-md bg-blue-50 dark:bg-blue-950/60 text-blue-700 dark:text-blue-300 text-xs font-bold">TOEIC (0 → 990)</span>
-                                        <span class="text-xs font-semibold text-slate-400 tabular-nums">${toeicDoneN}/${toeicTotalLessons}</span>
+                        <div class="rm-mag-grid">
+                            <button type="button" data-pick-track="toeic" onclick="PersonalizedRoadmapEngine.switchTrack('toeic')" class="rm-issue-card">
+                                <img src="/assets/vn-editorial/hero-toeic.webp?v=1" alt="" class="rm-issue-art" aria-hidden="true" loading="eager">
+                                <span class="rm-issue-scrim" aria-hidden="true"></span>
+                                <div class="rm-issue-body">
+                                    <div class="rm-issue-top">
+                                        <span>Số 01 · TOEIC</span>
+                                        <span class="rm-issue-count">${toeicDoneN}/${toeicTotalLessons}</span>
                                     </div>
-                                    <div>
-                                        <h3 class="text-base sm:text-lg font-extrabold text-slate-900 dark:text-white group-hover:text-blue-600 transition">Nghe &amp; Đọc (0 → 990)</h3>
-                                        <p class="text-xs text-slate-600 dark:text-slate-300 mt-1 leading-relaxed">${toeicTotalStages} chặng Part 1–7 &amp; 50 bộ đề chuẩn (${toeicTotalLessons} bài).</p>
-                                    </div>
+                                    <h3 class="rm-issue-title">Nghe &amp; Đọc (0 → 990)</h3>
+                                    <p class="rm-issue-desc">${toeicTotalStages} chặng Part 1–7 &amp; 50 bộ đề thi thử (${toeicTotalLessons} bài).</p>
                                 </div>
-                                <div class="pt-1 text-xs font-bold text-blue-600 dark:text-blue-400 inline-flex items-center gap-1.5">
-                                    <span>Vào lộ trình TOEIC</span>
-                                    <i class="fa-solid fa-arrow-right text-[10px]"></i>
-                                </div>
+                                <span class="rm-issue-cta">Mở lộ trình TOEIC →</span>
                             </button>
 
-                            <button type="button" data-pick-track="cefr" onclick="PersonalizedRoadmapEngine.switchTrack('cefr')" class="group text-left p-5 rounded-2xl border border-slate-200 dark:border-slate-700 bg-slate-50/70 dark:bg-slate-800/60 hover:border-emerald-600 dark:hover:border-emerald-500 hover:bg-white dark:hover:bg-slate-800 transition space-y-3 cursor-pointer flex flex-col justify-between">
-                                <div class="space-y-2.5">
-                                    <div class="flex items-center justify-between gap-2">
-                                        <span class="px-2.5 py-0.5 rounded-md bg-emerald-50 dark:bg-emerald-950/60 text-emerald-700 dark:text-emerald-300 text-xs font-bold">CEFR Giao tiếp</span>
-                                        <span class="text-xs font-semibold text-slate-400 tabular-nums">${cefrDoneN}/${totalCefr}</span>
+                            <button type="button" data-pick-track="cefr" onclick="PersonalizedRoadmapEngine.switchTrack('cefr')" class="rm-issue-card">
+                                <img src="/assets/vn-editorial/cover-cefr.webp?v=1" alt="" class="rm-issue-art" aria-hidden="true" loading="lazy">
+                                <span class="rm-issue-scrim" aria-hidden="true"></span>
+                                <div class="rm-issue-body">
+                                    <div class="rm-issue-top">
+                                        <span>Số 02 · CEFR</span>
+                                        <span class="rm-issue-count">${cefrDoneN}/${totalCefr}</span>
                                     </div>
-                                    <div>
-                                        <h3 class="text-base sm:text-lg font-extrabold text-slate-900 dark:text-white group-hover:text-emerald-600 transition">Xây gốc CEFR (A1 → C2)</h3>
-                                        <p class="text-xs text-slate-600 dark:text-slate-300 mt-1 leading-relaxed">6 chặng nền tảng 4 kỹ năng (${totalCefr} bước) · Nghe bản xứ, Ngữ pháp X-Ray, Tự chấm Nói &amp; Viết cục bộ.</p>
-                                    </div>
+                                    <h3 class="rm-issue-title">Xây gốc A1 → C2</h3>
+                                    <p class="rm-issue-desc">6 chặng nền tảng 4 kỹ năng (${totalCefr} bước), chấm Nói &amp; Viết trực tiếp trên máy.</p>
                                 </div>
-                                <div class="pt-1 text-xs font-bold text-emerald-600 dark:text-emerald-400 inline-flex items-center gap-1.5">
-                                    <span>Vào lộ trình CEFR</span>
-                                    <i class="fa-solid fa-arrow-right text-[10px]"></i>
-                                </div>
+                                <span class="rm-issue-cta">Mở lộ trình CEFR →</span>
                             </button>
 
-                            <button type="button" data-pick-track="thpt" onclick="PersonalizedRoadmapEngine.switchTrack('thpt')" class="group text-left p-5 rounded-2xl border border-rose-200/90 dark:border-rose-900/60 bg-rose-50/40 dark:bg-rose-950/20 hover:border-rose-600 dark:hover:border-rose-500 hover:bg-white dark:hover:bg-slate-800 transition space-y-3 cursor-pointer flex flex-col justify-between">
-                                <div class="space-y-2.5">
-                                    <div class="flex items-center justify-between gap-2">
-                                        <span class="px-2.5 py-0.5 rounded-md bg-rose-100 dark:bg-rose-950/80 text-rose-700 dark:text-rose-300 text-xs font-bold">THPT Quốc gia</span>
-                                        <span class="text-xs font-semibold text-slate-400 tabular-nums">${thptDoneN}/${totalThpt}</span>
+                            <button type="button" data-pick-track="thpt" onclick="PersonalizedRoadmapEngine.switchTrack('thpt')" class="rm-issue-card">
+                                <img src="/assets/vn-editorial/cover-thpt.webp?v=1" alt="" class="rm-issue-art" aria-hidden="true" loading="lazy">
+                                <span class="rm-issue-scrim" aria-hidden="true"></span>
+                                <div class="rm-issue-body">
+                                    <div class="rm-issue-top">
+                                        <span>Số 03 · THPT</span>
+                                        <span class="rm-issue-count">${thptDoneN}/${totalThpt}</span>
                                     </div>
-                                    <div>
-                                        <h3 class="text-base sm:text-lg font-extrabold text-slate-900 dark:text-white group-hover:text-rose-600 transition">Tốt nghiệp THPT (0.0 → 10.0)</h3>
-                                        <p class="text-xs text-slate-600 dark:text-slate-300 mt-1 leading-relaxed">${totalThptStages} chặng lặp xoắn ốc 70/30 (${totalThpt} bước) · Từ vựng B2–C2 siêu khó &amp; Form 40 câu / 50 phút.</p>
-                                    </div>
+                                    <h3 class="rm-issue-title">Tốt nghiệp 0.0 → 10.0</h3>
+                                    <p class="rm-issue-desc">${totalThptStages} chặng lặp xoắn ốc 70/30 (${totalThpt} bước), từ vựng B2–C2 &amp; đề 40 câu / 50 phút.</p>
                                 </div>
-                                <div class="pt-1 text-xs font-bold text-rose-600 dark:text-rose-400 inline-flex items-center gap-1.5">
-                                    <span>Vào lộ trình THPT</span>
-                                    <i class="fa-solid fa-arrow-right text-[10px]"></i>
-                                </div>
+                                <span class="rm-issue-cta">Mở lộ trình THPT →</span>
                             </button>
 
-                            <button type="button" data-pick-track="hsk" onclick="PersonalizedRoadmapEngine.switchTrack('hsk')" class="group text-left p-5 rounded-2xl border border-amber-300/90 dark:border-amber-800/60 bg-gradient-to-br from-amber-50/70 to-rose-50/40 dark:from-amber-950/25 dark:to-rose-950/20 hover:border-amber-600 dark:hover:border-amber-500 hover:bg-white dark:hover:bg-slate-800 transition space-y-3 cursor-pointer flex flex-col justify-between">
-                                <div class="space-y-2.5">
-                                    <div class="flex items-center justify-between gap-2">
-                                        <span class="px-2.5 py-0.5 rounded-md bg-amber-100 dark:bg-amber-950/80 text-amber-800 dark:text-amber-300 text-xs font-bold">Tiếng Trung · HSK 0→9</span>
-                                        <span class="text-xs font-semibold text-slate-400 tabular-nums">${hskDoneN}/${totalHsk}</span>
+                            <button type="button" data-pick-track="hsk" onclick="PersonalizedRoadmapEngine.switchTrack('hsk')" class="rm-issue-card">
+                                <img src="/assets/vn-editorial/cover-hsk.webp?v=1" alt="" class="rm-issue-art" aria-hidden="true" loading="lazy">
+                                <span class="rm-issue-scrim" aria-hidden="true"></span>
+                                <div class="rm-issue-body">
+                                    <div class="rm-issue-top">
+                                        <span>Số 04 · HSK 0→9</span>
+                                        <span class="rm-issue-count">${hskDoneN}/${totalHsk}</span>
                                     </div>
-                                    <div>
-                                        <h3 class="text-base sm:text-lg font-extrabold text-slate-900 dark:text-white group-hover:text-amber-700 dark:group-hover:text-amber-400 transition">Tiếng Trung Chuẩn HSK (0 → 9)</h3>
-                                        <p class="text-xs text-slate-600 dark:text-slate-300 mt-1 leading-relaxed">${totalHskStages} chặng chuẩn GF0025-2021 (${totalHsk} bước) · 413 Pinyin, Viết 3.000 chữ từng nét, 11.092 từ &amp; 573 ngữ pháp.</p>
-                                    </div>
+                                    <h3 class="rm-issue-title">Tiếng Trung chuẩn nét</h3>
+                                    <p class="rm-issue-desc">${totalHskStages} chặng GF0025-2021 (${totalHsk} bước), 413 Pinyin, 3.000 chữ viết nét &amp; 11.092 từ.</p>
                                 </div>
-                                <div class="pt-1 text-xs font-bold text-amber-700 dark:text-amber-400 inline-flex items-center gap-1.5">
-                                    <span>Vào lộ trình Tiếng Trung</span>
-                                    <i class="fa-solid fa-arrow-right text-[10px]"></i>
-                                </div>
+                                <span class="rm-issue-cta">Mở lộ trình HSK →</span>
                             </button>
                         </div>
                     </div>
@@ -6684,10 +6672,15 @@ window.PersonalizedRoadmapEngine = {
             hsk: `${totalHskStages} chặng HSK 0–9 · ${totalHsk} bước · 413 Pinyin · 3.000 chữ viết nét · 11.092 từ · 573 ngữ pháp`
         };
         const trackSwitchHtml = `
-            <div class="rm-card" style="padding:12px 18px">
-                <div style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px">
-                    <span class="rm-sec-meta">${trackMetaMap[activeTrack] || trackMetaMap.toeic}</span>
-                    <button type="button" onclick="PersonalizedRoadmapEngine.resetTrackChoice()" class="text-xs font-semibold text-slate-500 hover:text-blue-600 transition cursor-pointer">Đổi lựa chọn</button>
+            <div class="rm-editorial-switch">
+                <div class="rm-switch-pills" role="tablist" aria-label="Chuyển lộ trình học">
+                    ${[['toeic', 'TOEIC'], ['cefr', 'CEFR'], ['thpt', 'THPT'], ['hsk', 'HSK 0–9']].map(([k, lbl]) => `
+                        <button type="button" role="tab" aria-selected="${activeTrack === k}" onclick="PersonalizedRoadmapEngine.switchTrack('${k}')" class="rm-switch-pill ${activeTrack === k ? 'is-active' : ''}">${lbl}</button>
+                    `).join('')}
+                </div>
+                <div class="flex items-center gap-3">
+                    <span class="rm-sec-meta hidden md:inline">${trackMetaMap[activeTrack] || trackMetaMap.toeic}</span>
+                    <button type="button" onclick="PersonalizedRoadmapEngine.resetTrackChoice()" class="text-xs font-bold text-[#6F181C] dark:text-[#F2CFA0] hover:underline transition cursor-pointer whitespace-nowrap">Xem tất cả hệ</button>
                 </div>
             </div>
         `;
@@ -6827,7 +6820,7 @@ window.PersonalizedRoadmapEngine = {
                 </style>
                 <div class="rm-shell" id="hskRoadmapRoot">
                     ${trackSwitchHtml}
-                    <div class="hsk-cult-hero">
+                    <div class="hsk-cult-hero" data-rm-track="hsk">
                         <div class="hsk-cult-hero-grid">
                             <div>
                                 <span class="hsk-cult-seal">汉 · LỘ TRÌNH HÁN NGỮ VĂN HIẾN · HSK 0 → 9</span>
@@ -7016,7 +7009,7 @@ window.PersonalizedRoadmapEngine = {
             container.innerHTML = `
                 <div class="rm-shell">
                     ${trackSwitchHtml}
-                    <div class="rm-card artisan-voyage-banner" style="padding:16px 18px">
+                    <div class="rm-card artisan-voyage-banner" data-rm-track="thpt" style="padding:16px 18px">
                         <div class="rm-hero-grid">
                             <div>
                                 <div class="rm-eyebrow-row">
@@ -7267,7 +7260,7 @@ window.PersonalizedRoadmapEngine = {
             container.innerHTML = `
                 <div class="rm-shell">
                     ${trackSwitchHtml}
-                    <div class="rm-card artisan-voyage-banner" style="padding:16px 18px">
+                    <div class="rm-card artisan-voyage-banner" data-rm-track="cefr" style="padding:16px 18px">
                         <div class="rm-hero-grid">
                             <div>
                                 <div class="rm-eyebrow-row">
@@ -7560,7 +7553,7 @@ window.PersonalizedRoadmapEngine = {
             <div class="rm-shell">
                 ${trackSwitchHtml}
                 <!-- 1. MINIMALIST COMMAND HEADER -->
-                <div class="rm-card artisan-voyage-banner">
+                <div class="rm-card artisan-voyage-banner" data-rm-track="toeic">
                     <div class="rm-hero-grid">
                         <div>
                             <div class="rm-eyebrow-row">

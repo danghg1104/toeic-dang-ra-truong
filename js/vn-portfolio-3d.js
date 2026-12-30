@@ -61,12 +61,12 @@
             phase: 'Qua cầu tre',
             dotColor: '#f59e0b',
             theme: '',
-            kicker: '04 / 10 · KOKORO-82M STUDIO V2',
+            kicker: '04 / 10 · PHÒNG NGHE CHUẨN THI',
             titleHtml: 'Nghe rõ từng chữ <span class="vns-accent">A · B · C · D</span>',
-            sub: '50 đề TOEIC master giọng Studio tự nhiên, hội thoại 2 người tách rõ.',
+            sub: '50 đề TOEIC với ngữ điệu tự nhiên, hội thoại hai giọng tách bạch từng đáp án.',
             audio: [
-                { title: 'TOEIC Part 3 · Hội thoại 2 giọng', sub: 'Kokoro-82M Studio v2 · Đề 02', url: '/audio/listening/kokoro/test_02/p3_item32.mp3', primary: true },
-                { title: 'TOEIC Part 1 · Rõ nét A / B / C / D', sub: 'Kokoro-82M Studio v2 · Đề 50', url: '/audio/listening/kokoro/test_50/p1_item01.mp3' }
+                { title: 'TOEIC Part 3 · Hội thoại 2 giọng', sub: 'Phòng nghe chuẩn · Đề 02', url: '/audio/listening/kokoro/test_02/p3_item32.mp3', primary: true },
+                { title: 'TOEIC Part 1 · Rõ nét A / B / C / D', sub: 'Phòng nghe chuẩn · Đề 50', url: '/audio/listening/kokoro/test_50/p1_item01.mp3' }
             ]
         },
         {
@@ -95,7 +95,7 @@
             titleHtml: 'Giọng Trung <span class="vns-accent">chuẩn thanh điệu</span>',
             sub: 'Hội thoại A/B tự nhiên, luyện nghe đọc và bài thi mô phỏng HSK 1–6.',
             audio: [
-                { title: 'HSK 1 · Hội thoại tiếng Trung A/B', sub: 'Mandarin Studio Neural · Bản xứ', url: '/audio/hsk/dialogues/dlg_1.mp3', primary: true }
+                { title: 'HSK 1 · Hội thoại tiếng Trung A/B', sub: 'Hội thoại phổ thông chuẩn · Thanh điệu rõ nét', url: '/audio/hsk/dialogues/dlg_1.mp3', primary: true }
             ]
         },
         {

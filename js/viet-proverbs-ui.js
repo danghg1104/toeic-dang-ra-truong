@@ -200,8 +200,23 @@
             const text = onHsk ? (currentProverb.vi || '') : (currentProverb.en || '');
             if (!text) return;
             const u = new SpeechSynthesisUtterance(text.replace(/\s*\/\s*/g, '. '));
-            u.lang = onHsk ? 'zh-CN' : 'en-US';
+            const targetLang = onHsk ? 'zh-CN' : 'en-US';
+            u.lang = targetLang;
             u.rate = onHsk ? 0.88 : 0.94;
+            const voices = window.speechSynthesis.getVoices ? window.speechSynthesis.getVoices() : [];
+            const prefix = onHsk ? 'zh' : 'en';
+            const picked = voices
+                .filter(v => String(v.lang || '').toLowerCase().startsWith(prefix))
+                .map(v => {
+                    const name = String(v.name || '');
+                    let score = String(v.lang || '').toLowerCase() === targetLang.toLowerCase() ? 30 : 10;
+                    if (/natural|neural|online|enhanced|premium/i.test(name)) score += 50;
+                    if (/google|xiaoxiao|yunxi|aria|jenny|samantha|ava/i.test(name)) score += 25;
+                    if (/desktop|espeak|zira|david/i.test(name) && !/natural|online/i.test(name)) score -= 25;
+                    return { v, score };
+                })
+                .sort((a, b) => b.score - a.score)[0]?.v;
+            if (picked) u.voice = picked;
             window.speechSynthesis.speak(u);
         } catch (e) {}
     };

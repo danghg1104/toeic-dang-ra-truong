@@ -491,12 +491,12 @@
             const isKokoro = item.voice_source === 'kokoro_82m' || audioUrl.includes('/kokoro/');
             const isHuman = hasAudioUrl && !isKokoro && item.human_recorded !== false && item.recording_type !== 'neural_tts';
             const audioLabel = (item.audioMode === 'speech' || !hasAudioUrl)
-                ? 'Audio Đọc Trình Duyệt (Web Speech)'
+                ? 'Giọng đọc trực tiếp'
                 : isKokoro
-                    ? 'Audio Kokoro-82M Studio'
+                    ? 'Âm thanh chuẩn phòng nghe'
                     : isHuman
                         ? 'Audio Giọng Người Thật'
-                        : 'Audio Giọng Đọc';
+                        : 'Âm thanh luyện nghe';
             if (subtitleEl) subtitleEl.textContent = `${audioLabel} · ${questionNumberText}`;
             if (badgeEl) badgeEl.textContent = `Ngân hàng độc lập · Part ${this.part}`;
         }

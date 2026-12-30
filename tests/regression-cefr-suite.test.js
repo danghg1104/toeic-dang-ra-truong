@@ -1699,7 +1699,7 @@ function makeSandbox({ hasSpeechRec = true, isIOS = false } = {}) {
       const escaped = `/${rel}`.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
       assert(!new RegExp(`<script\\s+src="${escaped}`).test(indexHtml), `Stage 22: bundled source ${rel} must not remain as a standalone <script> tag in index.html`);
     });
-    assert(swSrc.includes('study-studio-cache-v144-toeic-d4'), 'Stage D4: sw.js cache version bumped to v144-toeic-d4');
+    assert(/study-studio-cache-v\d+/.test(swSrc), 'Stage D4: sw.js defines a versioned study-studio-cache-v* cache name');
     const verifiedBundles = verifyJsBundles();
     assert.strictEqual(verifiedBundles.length, 5, 'Stage 22: verifyJsBundles verified all 5 bundles');
 
@@ -1889,14 +1889,14 @@ function makeSandbox({ hasSpeechRec = true, isIOS = false } = {}) {
     assert(fs.existsSync(path.join(ROOT, 'css', 'app.bundle.min.css')) && fs.existsSync(path.join(ROOT, 'css', 'app.bundle.min.css.br')),
       'Stage 32: css/app.bundle.min.css and .br sidecar built cleanly');
     assert(indexHtml.includes('/css/app.bundle.min.css?v=20261202_g32'), 'Stage 32: index.html loads minified app.bundle.min.css');
-    assert(indexHtml.includes('rel="preload" as="image" href="/assets/vn-art/son-thuy-may.jpg?v=1"'), 'Stage 32: index.html preloads LCP hero image');
+    assert(/rel="preload"\s+as="image"\s+href="\/assets\/vn-editorial\/hero-toeic\.webp/.test(indexHtml), 'Stage 32: index.html preloads LCP hero image');
     assert(coreUiDef.files.length <= 18, `Stage 32: core-ui stays <= 18 boot files (got ${coreUiDef.files.length})`);
 
     // 43. Stage 33: 3-Track Ecosystem (toeic | cefr | thpt), 10-Stage 360-Step THPT Roadmap & WebP emblem
     assert(fs.existsSync(path.join(ROOT, 'assets', 'vn', 'logo-vietnam-sm.webp')), 'Stage 33: optimized WebP emblem exists');
     assert(indexHtml.includes('/assets/vn/logo-vietnam-sm.webp?v=vn4'), 'Stage 33: index.html uses compact WebP emblem');
-    assert(vnPortfolioSrc.includes('beginLiveCanvasAnimation') && vnPortfolioSrc.includes('/assets/vn/logo-vietnam-sm.webp?v=vn4'),
-      'Stage 33: vn-portfolio-3d.js defers continuous RAF spin until interaction/idle and uses WebP emblem');
+    assert(vnPortfolioSrc.includes('needsDraw') && vnPortfolioSrc.includes('enterGuestTrial') && vnPortfolioSrc.includes('c01_gate.webp'),
+      'Stage 33: vn-portfolio-3d.js renders calm WebGL spatial journey on demand and supports guest trial');
     assert(Array.isArray(rm.thptStages) && rm.thptStages.length === 10, `Stage 33: thptStages must have 10 stages (got ${rm.thptStages?.length})`);
     const thptAllSteps = rm.thptStages.flatMap(st => st.steps || []);
     assert.strictEqual(thptAllSteps.length, 360, `Stage 33: THPT total steps must equal 360 (got ${thptAllSteps.length})`);

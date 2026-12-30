@@ -1,29 +1,29 @@
 {
-  "name": "Tôi Đi Đâu Đó — Luyện thi TOEIC & VSTEP 2026",
-  "short_name": "Tôi Đi Đâu Đó",
-  "description": "Nền tảng luyện thi TOEIC & VSTEP toàn diện với Sói Mây AI, Dự báo điểm ETS Thích ứng IRT, Flashcard 3D, Editorial Warm Sand và Chế độ Zen Focus.",
+  "name": "VieNT-U — Luyện thi TOEIC, CEFR, THPT & HSK",
+  "short_name": "VieNT-U",
+  "description": "Nền tảng tự học đa lộ trình đậm nét văn hóa Việt: 50 đề TOEIC, CEFR A1–C2, THPT Quốc gia và Tiếng Trung HSK 0–9.",
   "start_url": "/",
   "scope": "/",
   "display": "standalone",
   "orientation": "any",
-  "background_color": "#F4EFEA",
-  "theme_color": "#161E2E",
+  "background_color": "#F5EFE4",
+  "theme_color": "#6B1D1F",
   "categories": ["education", "productivity"],
   "icons": [
     {
-      "src": "/icon-192.png?v=soimay_2026",
+      "src": "/icon-192.png?v=vn_toeic_v3",
       "sizes": "192x192",
       "type": "image/png",
       "purpose": "any"
     },
     {
-      "src": "/icon-512.png?v=soimay_2026",
+      "src": "/icon-512.png?v=vn_toeic_v3",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "any"
     },
     {
-      "src": "/icon-512.png?v=soimay_2026",
+      "src": "/icon-maskable-512.png?v=vn_toeic_v3",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "maskable"
@@ -31,25 +31,25 @@
   ],
   "shortcuts": [
     {
-      "name": "Luyện Từ Vựng Flashcard 3D",
+      "name": "Kho Từ Vựng & Flashcard",
       "short_name": "Từ Vựng",
-      "description": "Học 10 từ vựng cốt lõi hôm nay",
+      "description": "Ôn tập từ vựng theo lộ trình mỗi ngày",
       "url": "/#tu-vung",
-      "icons": [{ "src": "/icon-192.png", "sizes": "192x192" }]
+      "icons": [{ "src": "/icon-192.png?v=vn_toeic_v3", "sizes": "192x192" }]
     },
     {
-      "name": "Lộ Trình S-Curve 6 Chặng",
+      "name": "Lộ Trình Cá Nhân",
       "short_name": "Lộ Trình",
-      "description": "Theo dõi tiến độ chinh phục điểm số",
+      "description": "Theo dõi từng chặng TOEIC, CEFR, THPT & HSK",
       "url": "/#lo-trinh",
-      "icons": [{ "src": "/icon-192.png", "sizes": "192x192" }]
+      "icons": [{ "src": "/icon-192.png?v=vn_toeic_v3", "sizes": "192x192" }]
     },
     {
-      "name": "Luyện Nghe Chép Chính Tả",
-      "short_name": "Nghe Chép",
-      "description": "Luyện phản xạ bắt keyword Part 1 - 4",
+      "name": "Luyện Nghe & Chép Chính Tả",
+      "short_name": "Luyện Nghe",
+      "description": "Rèn phản xạ nghe Part 1–4 và bắt từ khóa",
       "url": "/#nghe-chinh-ta",
-      "icons": [{ "src": "/icon-192.png", "sizes": "192x192" }]
+      "icons": [{ "src": "/icon-192.png?v=vn_toeic_v3", "sizes": "192x192" }]
     }
   ]
 }

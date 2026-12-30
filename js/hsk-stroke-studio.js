@@ -1077,7 +1077,7 @@
     if (subEl) {
       subEl.textContent = step
         ? (step.title || 'Đang học bài lộ trình')
-        : '3.000 chữ Hán viết nét SVG · 413 Pinyin bản xứ · 11.092 từ & 573 ngữ pháp · 0% API ngoài';
+        : '3.000 chữ Hán viết nét SVG · 413 Pinyin bản xứ · 11.092 từ & 573 ngữ pháp';
     }
     const activeCls = 'hsk-tab-active shadow-xs';
     const idleCls = 'hsk-tab-idle';

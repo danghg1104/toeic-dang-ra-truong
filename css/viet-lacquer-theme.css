@@ -1,59 +1,148 @@
-/* VieNT-U Lacquer & Dó Parchment Bento Theme (v5 — seamless hero blend, centered seal, fits above dock) */
+/* VieNT-U Editorial Magazine × Vietnamese Heritage Theme (2026-12-30 · mag_v1)
+ * Inspired by minimalist print magazine covers (Vogue Vietnam / Monocle / Văn Hóa Nghệ Thuật)
+ * paired with warm Dó cotton paper, crimson lacquer silk, Đông Sơn gold, and calm motion.
+ */
 
 :root {
-    --vl-ivory: #F4EBDD;
-    --vl-paper: #FBF6EC;
-    --vl-paper-deep: #EEE2CE;
-    --vl-ink: #1F1412;
-    --vl-ink-soft: #5E4C42;
-    --vl-crimson: #6B1D1F;
-    --vl-crimson-deep: #3E0F10;
-    --vl-crimson-soft: #F3E1DC;
-    --vl-border: #DCC9AF;
-    --vl-lacquer: linear-gradient(145deg, #4B1918 0%, #2B0D0C 100%);
+    --vl-ivory: #F4EDE1;
+    --vl-paper: #FCF8F1;
+    --vl-paper-deep: #ECE1CE;
+    --vl-ink: #1D1412;
+    --vl-ink-soft: #5C4B41;
+    --vl-crimson: #6F181C;
+    --vl-crimson-deep: #3E0D10;
+    --vl-crimson-soft: #F2DFDA;
+    --vl-gold: #A78246;
+    --vl-border: rgba(92, 66, 48, 0.19);
+    --vl-border-strong: rgba(111, 24, 28, 0.30);
+    --vl-lacquer: linear-gradient(150deg, #4A1717 0%, #260B0B 100%);
+    --vl-ease: cubic-bezier(0.22, 1, 0.36, 1);
 }
 
+@keyframes vlRiseIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes vlCoverBreath {
+    from { transform: scale(1.0); }
+    to { transform: scale(1.032); }
+}
+
+/* Global Parchment Canvas */
 html:not(.dark) body {
     background-color: var(--vl-ivory) !important;
     background-image:
-        radial-gradient(ellipse 64% 40% at 94% 0%, rgba(122, 28, 30, 0.11) 0%, rgba(122, 28, 30, 0) 70%),
-        radial-gradient(ellipse 62% 38% at 4% 100%, rgba(107, 29, 31, 0.09) 0%, rgba(107, 29, 31, 0) 72%),
-        linear-gradient(180deg, #F7F0E3 0%, #F1E5D3 100%) !important;
+        radial-gradient(ellipse 68% 42% at 96% 0%, rgba(111, 24, 28, 0.08) 0%, rgba(111, 24, 28, 0) 68%),
+        radial-gradient(ellipse 64% 40% at 2% 100%, rgba(167, 130, 70, 0.09) 0%, rgba(167, 130, 70, 0) 70%),
+        linear-gradient(180deg, #F6F0E6 0%, #EFE4D4 100%) !important;
+    color: var(--vl-ink);
 }
 
-/* Keep #view-hom-nay unisolated so multiply artwork blends smoothly into body parchment */
-html:not(.dark) #view-hom-nay {
+html.dark body {
+    background-color: #120D0C !important;
+    background-image:
+        radial-gradient(ellipse 66% 42% at 92% 0%, rgba(140, 32, 36, 0.24) 0%, transparent 66%),
+        radial-gradient(ellipse 58% 36% at 6% 100%, rgba(167, 130, 70, 0.12) 0%, transparent 72%),
+        linear-gradient(180deg, #150F0E 0%, #0E0A0A 100%) !important;
+}
+
+#view-hom-nay {
     z-index: auto !important;
     isolation: auto !important;
-    padding-bottom: 112px !important;
+    padding-bottom: 108px !important;
 }
-html:not(.dark) #view-hom-nay.space-y-5 > :not([hidden]) ~ :not([hidden]) {
-    margin-top: 12px !important;
+#view-hom-nay.space-y-5 > :not([hidden]) ~ :not([hidden]) {
+    margin-top: 9px !important;
+}
+
+/* Keep decorative corner washes subtle on the magazine cover */
+html:not(.dark) #view-hom-nay .viet-decor-art {
+    opacity: 0.34;
 }
 
 /* Header */
 html:not(.dark) #sanhTopHeaderBar {
-    background: rgba(252, 247, 238, 0.88) !important;
-    border-color: rgba(176, 130, 58, 0.28) !important;
-    box-shadow: 0 8px 24px rgba(67, 16, 18, 0.08) !important;
+    background: rgba(252, 248, 241, 0.90) !important;
+    border: 1px solid rgba(167, 130, 70, 0.26) !important;
+    box-shadow: 0 10px 28px rgba(62, 13, 16, 0.06) !important;
+    backdrop-filter: blur(10px);
 }
-html:not(.dark) #sanhTopHeaderBar button[onclick*="openAuthModal"] {
-    background: linear-gradient(135deg, #6E1C1E 0%, #3E0F10 100%) !important;
+html.dark #sanhTopHeaderBar {
+    background: rgba(24, 17, 16, 0.88) !important;
+    border: 1px solid rgba(212, 175, 110, 0.22) !important;
+    box-shadow: 0 10px 28px rgba(0, 0, 0, 0.42) !important;
+}
+#sanhTopHeaderBar button[onclick*="openAuthModal"] {
+    background: linear-gradient(135deg, #741B1E 0%, #3E0D10 100%) !important;
     color: #FFF8EE !important;
-    border-color: transparent !important;
-    box-shadow: 0 6px 16px rgba(67, 16, 18, 0.26) !important;
+    border-color: rgba(255, 228, 194, 0.24) !important;
+    box-shadow: 0 6px 16px rgba(62, 13, 16, 0.28) !important;
 }
 
-/* === 1. PANORAMIC HERO === */
-.vl-hero {
+/* === 0. MAGAZINE FOLIO STRIP === */
+.vl-mag-folio {
+    position: relative;
+    z-index: 4;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    padding: 4px 2px 7px;
+    border-bottom: 1px solid var(--vl-border-strong);
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    color: var(--vl-ink-soft);
+}
+.vl-mag-folio-mid {
+    color: var(--vl-crimson);
+    font-family: 'Lora', Georgia, serif;
+    font-weight: 700;
+    letter-spacing: 0.14em;
+}
+
+/* === 1. FULL-BLEED EDITORIAL COVER HERO === */
+.vl-hero--cover {
     position: relative;
     display: grid;
-    grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr);
+    grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
     align-items: center;
     gap: 16px;
-    padding: 8px 8px 2px;
-    min-height: 204px;
-    background: transparent;
+    min-height: 212px;
+    padding: 15px 24px;
+    border-radius: 26px;
+    border: 1px solid var(--vl-border);
+    background-color: #F4ECE0;
+    box-shadow: 0 22px 48px rgba(62, 13, 16, 0.10), inset 0 1px 0 rgba(255, 255, 255, 0.85);
+    overflow: hidden;
+    animation: vlRiseIn 0.5s var(--vl-ease) both;
+}
+
+.vl-hero-cover-bg {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: right center;
+    z-index: 0;
+    pointer-events: none;
+    /* Dissolve faint vertical seam smoothly into warm ivory paper on the left */
+    -webkit-mask-image: linear-gradient(to right, transparent 0%, rgba(0, 0, 0, 0.08) 38%, rgba(0, 0, 0, 0.92) 56%, #000 100%);
+    mask-image: linear-gradient(to right, transparent 0%, rgba(0, 0, 0, 0.08) 38%, rgba(0, 0, 0, 0.92) 56%, #000 100%);
+    animation: vlCoverBreath 18s ease-in-out infinite alternate;
+    will-change: transform;
+}
+
+.vl-hero--cover::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+    pointer-events: none;
+    background: linear-gradient(96deg, rgba(248, 242, 232, 0.94) 0%, rgba(248, 242, 232, 0.72) 44%, rgba(248, 242, 232, 0.06) 76%, rgba(62, 13, 16, 0.05) 100%);
 }
 
 .vl-hero-copy {
@@ -63,11 +152,22 @@ html:not(.dark) #sanhTopHeaderBar button[onclick*="openAuthModal"] {
 }
 
 .vl-hero-eyebrow {
-    font-size: 12px;
-    font-weight: 600;
-    color: var(--vl-ink-soft);
-    margin: 0 0 4px;
-    letter-spacing: 0.02em;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 10.5px;
+    font-weight: 800;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--vl-crimson);
+    margin: 0 0 8px;
+}
+.vl-hero-eyebrow::before {
+    content: "";
+    display: inline-block;
+    width: 22px;
+    height: 1px;
+    background: var(--vl-crimson);
 }
 
 .vl-hero-heading {
@@ -81,144 +181,126 @@ html:not(.dark) #sanhTopHeaderBar button[onclick*="openAuthModal"] {
     display: block;
     font-style: italic;
     font-weight: 600;
-    font-size: clamp(26px, 3.2vw, 38px);
+    font-size: clamp(26px, 3vw, 36px);
     letter-spacing: -0.015em;
 }
 
 .vl-hero-bold {
     display: block;
     font-weight: 700;
-    font-size: clamp(44px, 5.2vw, 62px);
+    font-size: clamp(48px, 6vw, 72px);
     color: var(--vl-crimson);
-    letter-spacing: 0.01em;
-    line-height: 0.94;
-    padding-left: 30px;
+    letter-spacing: -0.01em;
+    line-height: 0.92;
+    padding-left: 24px;
+    text-shadow: 0 2px 0 rgba(255, 252, 246, 0.75);
 }
 
 .vl-hero-sub {
-    margin: 9px 0 0;
-    font-size: 12px;
+    margin: 12px 0 0;
+    font-size: 12.5px;
     font-weight: 600;
     color: var(--vl-ink-soft);
+    max-width: 420px;
 }
 
 .vl-hero-actions {
-    margin-top: 13px;
+    margin-top: 16px;
     display: flex;
     flex-wrap: wrap;
     align-items: center;
     gap: 10px;
 }
 
+.vl-hero-aside {
+    position: relative;
+    z-index: 3;
+    min-height: 178px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    justify-content: space-between;
+    pointer-events: none;
+}
+
+.vl-hero-scroll {
+    padding: 11px 13px;
+    border-radius: 3px;
+    background: linear-gradient(180deg, rgba(253, 248, 238, 0.95) 0%, rgba(239, 224, 196, 0.95) 100%);
+    border-top: 3px solid #6E4728;
+    border-bottom: 3px solid #6E4728;
+    box-shadow: 0 12px 26px rgba(62, 13, 16, 0.18);
+    font-family: 'Lora', Georgia, serif;
+    font-style: italic;
+    font-size: 11px;
+    line-height: 1.45;
+    text-align: center;
+    color: #3A221A;
+    transform: rotate(2.5deg);
+}
+
+.vl-hero-issue-mark {
+    padding: 3px 10px;
+    border-radius: 999px;
+    background: rgba(252, 248, 241, 0.88);
+    border: 1px solid rgba(111, 24, 28, 0.24);
+    font-size: 9.5px;
+    font-weight: 800;
+    letter-spacing: 0.16em;
+    color: var(--vl-crimson);
+}
+
+/* Buttons */
 .vl-btn-primary,
+#heroPrimaryCtaBtn,
+html.dark #heroPrimaryCtaBtn,
 html:not(.dark) #heroPrimaryCtaBtn {
     display: inline-flex;
     align-items: center;
     justify-content: center;
     gap: 8px;
-    padding: 9px 20px !important;
+    padding: 9.5px 22px !important;
     border-radius: 999px !important;
-    background: linear-gradient(135deg, #6E1C1E 0%, #3E0F10 100%) !important;
+    background: linear-gradient(135deg, #741B1E 0%, #3E0D10 100%) !important;
     color: #FFF8EE !important;
     font-size: 12.5px !important;
     font-weight: 700 !important;
-    border: 1px solid rgba(255, 232, 200, 0.22) !important;
-    box-shadow: 0 10px 22px rgba(62, 15, 16, 0.28) !important;
+    border: 1px solid rgba(255, 232, 200, 0.24) !important;
+    box-shadow: 0 10px 22px rgba(62, 13, 16, 0.28) !important;
     cursor: pointer;
     white-space: nowrap;
-    transition: transform 0.18s ease, box-shadow 0.18s ease;
+    transition: transform 0.2s var(--vl-ease), box-shadow 0.2s var(--vl-ease), background 0.2s ease;
 }
 .vl-btn-primary:hover,
+#heroPrimaryCtaBtn:hover,
+html.dark #heroPrimaryCtaBtn:hover,
 html:not(.dark) #heroPrimaryCtaBtn:hover {
-    background: linear-gradient(135deg, #7E2225 0%, #4A1214 100%) !important;
-    transform: translateY(-1px);
-    box-shadow: 0 14px 26px rgba(62, 15, 16, 0.34) !important;
+    background: linear-gradient(135deg, #862124 0%, #4E1215 100%) !important;
+    transform: translateY(-2px);
+    box-shadow: 0 14px 28px rgba(62, 13, 16, 0.34) !important;
 }
 
 .vl-btn-ghost {
     display: inline-flex;
     align-items: center;
     gap: 8px;
-    padding: 8px 17px;
+    padding: 9px 18px;
     border-radius: 999px;
-    background: rgba(252, 247, 238, 0.78);
-    border: 1px solid var(--vl-border);
+    background: rgba(252, 248, 241, 0.84);
+    border: 1px solid var(--vl-border-strong);
     color: var(--vl-ink);
     font-size: 12.5px;
     font-weight: 700;
     cursor: pointer;
     white-space: nowrap;
-    transition: background 0.18s ease, border-color 0.18s ease;
+    backdrop-filter: blur(6px);
+    transition: transform 0.2s var(--vl-ease), background 0.18s ease, border-color 0.18s ease, color 0.18s ease;
 }
-.vl-btn-ghost:hover { background: #FFFDF9; border-color: var(--vl-crimson); color: var(--vl-crimson); }
-
-.vl-hero-art {
-    position: relative;
-    height: 214px;
-    pointer-events: none;
-    background: transparent;
-}
-
-.vl-hero-sun {
-    position: absolute;
-    right: 122px;
-    top: 8px;
-    width: 174px;
-    height: 174px;
-    border-radius: 50%;
-    background: radial-gradient(circle at 42% 38%, #B23034 0%, #861F23 62%, #5A1215 100%);
-    z-index: 0;
-}
-
-/* Real <img> with multiply blend & NO filter so Chromium blends straight onto parchment + sun */
-.vl-hero-pavilion {
-    position: absolute;
-    right: 88px;
-    bottom: -16px;
-    width: 490px;
-    max-width: 100%;
-    height: 256px;
-    object-fit: contain;
-    object-position: right bottom;
-    mix-blend-mode: multiply;
-    z-index: 1;
-    -webkit-mask-image: radial-gradient(ellipse 38% 76% at 73% 58%, #000 54%, transparent 94%);
-    mask-image: radial-gradient(ellipse 38% 76% at 73% 58%, #000 54%, transparent 94%);
-}
-
-.vl-hero-scroll {
-    position: absolute;
-    right: 2px;
-    top: 18px;
-    z-index: 2;
-    padding: 13px 14px;
-    border-radius: 4px;
-    background: linear-gradient(180deg, #FCF4E3 0%, #EFE0C4 52%, #E8D5B2 100%);
-    border-left: 1px solid rgba(123, 87, 49, 0.22);
-    border-right: 1px solid rgba(123, 87, 49, 0.22);
-    border-top: 4px solid #6E4728;
-    border-bottom: 4px solid #6E4728;
-    box-shadow: 0 12px 24px rgba(62, 15, 16, 0.16), inset 0 1px 0 rgba(255, 255, 255, 0.65);
-    font-family: 'Lora', Georgia, serif;
-    font-style: italic;
-    font-size: 11px;
-    line-height: 1.45;
-    text-align: center;
-    color: #3B231B;
-    transform: rotate(3.5deg);
-}
-.vl-hero-scroll::before {
-    content: "";
-    position: absolute;
-    top: -12px;
-    left: 50%;
-    width: 34px;
-    height: 10px;
-    transform: translateX(-50%);
-    border-top: 1px solid rgba(110, 71, 40, 0.5);
-    border-left: 1px solid rgba(110, 71, 40, 0.5);
-    border-right: 1px solid rgba(110, 71, 40, 0.5);
-    border-radius: 999px 999px 0 0;
+.vl-btn-ghost:hover {
+    transform: translateY(-1px);
+    background: #FFFDF9;
+    border-color: var(--vl-crimson);
+    color: var(--vl-crimson);
 }
 
 /* === 2. 3-COLUMN BENTO DASHBOARD === */
@@ -235,38 +317,45 @@ html:not(.dark) #heroPrimaryCtaBtn:hover {
     display: flex;
     flex-direction: column;
     border-radius: 22px;
-    padding: 15px 18px;
+    padding: 13px 17px;
     border: 1px solid var(--vl-border);
-    background: linear-gradient(180deg, #FCF7EE 0%, #F6EDE0 100%);
-    box-shadow: 0 14px 32px rgba(62, 15, 16, 0.09), inset 0 1px 0 rgba(255, 255, 255, 0.78);
+    background: linear-gradient(180deg, #FCF8F1 0%, #F5ECDF 100%);
+    box-shadow: 0 14px 30px rgba(62, 13, 16, 0.08), inset 0 1px 0 rgba(255, 255, 255, 0.82);
     min-width: 0;
+    animation: vlRiseIn 0.55s var(--vl-ease) both;
+    transition: transform 0.22s var(--vl-ease), box-shadow 0.22s var(--vl-ease), border-color 0.22s ease;
+}
+.vl-bento > .vl-card:nth-child(2) { animation-delay: 0.06s; }
+.vl-bento > .vl-card:nth-child(3) { animation-delay: 0.12s; }
+.vl-card:hover {
+    border-color: rgba(111, 24, 28, 0.28);
+    box-shadow: 0 18px 38px rgba(62, 13, 16, 0.12), inset 0 1px 0 rgba(255, 255, 255, 0.86);
 }
 
-/* DARK LACQUER CONTRAST CARD (centerpiece matching mockup!) */
-html:not(.dark) #dailyProverbCard.vl-card--lacquer {
+/* Centerpiece Dark Lacquer Card */
+#dailyProverbCard.vl-card--lacquer {
     background: var(--vl-lacquer) !important;
-    border: 1px solid rgba(226, 186, 128, 0.30) !important;
-    box-shadow: 0 18px 38px rgba(43, 13, 12, 0.30), inset 0 1px 0 rgba(255, 232, 200, 0.16) !important;
+    border: 1px solid rgba(212, 175, 110, 0.34) !important;
+    box-shadow: 0 20px 40px rgba(38, 11, 11, 0.32), inset 0 1px 0 rgba(255, 232, 200, 0.18) !important;
     color: #FFF8EE !important;
-    padding: 15px 18px !important;
+    padding: 16px 19px !important;
     min-height: 0 !important;
 }
-
-html:not(.dark) #dailyProverbCard.vl-card--lacquer .viet-proverb-label {
-    color: #FDE68A !important;
-    font-size: 12px !important;
+#dailyProverbCard.vl-card--lacquer .viet-proverb-label {
+    color: #F2D296 !important;
+    font-size: 11.5px !important;
     font-weight: 800 !important;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
 }
-
-html:not(.dark) #dailyProverbCard.vl-card--lacquer #dailyProverbType {
-    background: rgba(255, 236, 204, 0.14) !important;
-    color: #FDE68A !important;
-    border: 1px solid rgba(253, 230, 138, 0.24) !important;
+#dailyProverbCard.vl-card--lacquer #dailyProverbType {
+    background: rgba(255, 236, 204, 0.12) !important;
+    color: #F5DA9F !important;
+    border: 1px solid rgba(245, 218, 159, 0.26) !important;
 }
-
-html:not(.dark) #dailyProverbCard.vl-card--lacquer .viet-proverb-icon-btn {
+#dailyProverbCard.vl-card--lacquer .viet-proverb-icon-btn {
     background: rgba(255, 244, 228, 0.12) !important;
-    border: 1px solid rgba(255, 232, 200, 0.22) !important;
+    border: 1px solid rgba(255, 232, 200, 0.24) !important;
     color: #FFF5E4 !important;
     width: 28px;
     height: 28px;
@@ -274,31 +363,30 @@ html:not(.dark) #dailyProverbCard.vl-card--lacquer .viet-proverb-icon-btn {
     display: inline-grid;
     place-items: center;
     cursor: pointer;
+    transition: background 0.18s ease, transform 0.18s ease;
 }
-html:not(.dark) #dailyProverbCard.vl-card--lacquer .viet-proverb-icon-btn:hover {
-    background: rgba(253, 230, 138, 0.25) !important;
+#dailyProverbCard.vl-card--lacquer .viet-proverb-icon-btn:hover {
+    background: rgba(245, 218, 159, 0.28) !important;
+    transform: translateY(-1px);
 }
-
-html:not(.dark) #dailyProverbCard.vl-card--lacquer #dailyProverbVi {
+#dailyProverbCard.vl-card--lacquer #dailyProverbVi {
     font-family: 'Lora', Georgia, serif !important;
     font-size: 18px !important;
     font-weight: 600 !important;
-    line-height: 1.35 !important;
+    line-height: 1.38 !important;
     color: #FFF9EE !important;
     text-align: left !important;
     margin-top: 6px;
 }
-
-html:not(.dark) #dailyProverbCard.vl-card--lacquer #dailyProverbEn {
+#dailyProverbCard.vl-card--lacquer #dailyProverbEn {
     font-size: 12px !important;
-    color: rgba(255, 236, 210, 0.80) !important;
+    color: rgba(255, 236, 210, 0.84) !important;
     text-align: left !important;
 }
-
-html:not(.dark) #dailyProverbCard.vl-card--lacquer #dailyProverbEn .rounded-full {
-    background: rgba(253, 230, 138, 0.15) !important;
-    color: #FDE68A !important;
-    border: 1px solid rgba(253, 230, 138, 0.28) !important;
+#dailyProverbCard.vl-card--lacquer #dailyProverbEn .rounded-full {
+    background: rgba(245, 218, 159, 0.15) !important;
+    color: #F5DA9F !important;
+    border: 1px solid rgba(245, 218, 159, 0.28) !important;
     margin-top: 6px;
 }
 
@@ -310,15 +398,17 @@ html:not(.dark) #dailyProverbCard.vl-card--lacquer #dailyProverbEn .rounded-full
     gap: 8px;
     margin-bottom: 10px;
 }
-
 .vl-card-title {
     display: inline-flex;
     align-items: center;
     gap: 7px;
-    font-size: 13px;
+    font-size: 12px;
     font-weight: 800;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
     color: var(--vl-ink);
 }
+.vl-card-title i { color: var(--vl-crimson); }
 
 .vl-target-pill {
     display: inline-flex;
@@ -326,23 +416,23 @@ html:not(.dark) #dailyProverbCard.vl-card--lacquer #dailyProverbEn .rounded-full
     gap: 5px;
     padding: 4px 10px;
     border-radius: 999px;
-    background: rgba(255, 252, 245, 0.85);
+    background: rgba(255, 252, 245, 0.86);
     border: 1px solid var(--vl-border);
     font-size: 11px;
     font-weight: 600;
     color: var(--vl-ink-soft);
     cursor: pointer;
+    transition: border-color 0.16s ease, color 0.16s ease;
 }
 .vl-target-pill:hover { border-color: var(--vl-crimson); color: var(--vl-crimson); }
 
-/* Roadmap Circular Progress Ring */
+/* Progress Ring */
 .vl-roadmap-body {
     display: flex;
     align-items: center;
     gap: 16px;
     margin: auto 0;
 }
-
 .vl-ring-wrap {
     width: 92px;
     height: 92px;
@@ -350,41 +440,36 @@ html:not(.dark) #dailyProverbCard.vl-card--lacquer #dailyProverbEn .rounded-full
     flex-shrink: 0;
     display: grid;
     place-items: center;
-    background: conic-gradient(#6B1D1F var(--vl-pct, 0%), #E7DAC4 0);
-    box-shadow: inset 0 2px 6px rgba(62, 15, 16, 0.10);
+    background: conic-gradient(var(--vl-crimson) var(--vl-pct, 0%), #E6D8C2 0);
+    box-shadow: inset 0 2px 6px rgba(62, 13, 16, 0.10);
 }
-
 .vl-ring-inner {
     width: 72px;
     height: 72px;
     border-radius: 50%;
-    background: #FCF7EE;
+    background: #FCF8F1;
     display: flex;
     flex-direction: column;
     align-items: center;
     justify-content: center;
     line-height: 1.1;
 }
-
 .vl-ring-pct {
     font-size: 19px;
     font-weight: 800;
     color: var(--vl-ink);
     font-variant-numeric: tabular-nums;
 }
-
 .vl-ring-sub {
     font-size: 9.5px;
     font-weight: 600;
     color: var(--vl-ink-soft);
 }
-
 #heroLessonBadge {
     background: var(--vl-crimson-soft) !important;
     color: var(--vl-crimson) !important;
-    border: 1px solid rgba(107, 29, 31, 0.18);
+    border: 1px solid rgba(111, 24, 28, 0.18);
 }
-
 .vl-lesson-title {
     font-family: 'Lora', Georgia, serif;
     font-size: 17px;
@@ -393,14 +478,12 @@ html:not(.dark) #dailyProverbCard.vl-card--lacquer #dailyProverbEn .rounded-full
     line-height: 1.25;
     margin: 5px 0 2px;
 }
-
 .vl-lesson-desc {
     font-size: 11.5px;
     color: var(--vl-ink-soft);
     margin: 0;
     line-height: 1.4;
 }
-
 .vl-roadmap-meta {
     display: flex;
     align-items: center;
@@ -409,22 +492,19 @@ html:not(.dark) #dailyProverbCard.vl-card--lacquer #dailyProverbEn .rounded-full
     color: var(--vl-ink-soft);
     margin-top: 6px;
 }
-
 #heroRoadmapProgressBar {
-    background: linear-gradient(90deg, #8F2B2E 0%, #4E1416 100%) !important;
+    background: linear-gradient(90deg, #912B2F 0%, #4E1215 100%) !important;
 }
-
 .vl-roadmap-foot {
     margin-top: 10px;
     padding-top: 10px;
-    border-top: 1px solid rgba(220, 201, 175, 0.6);
+    border-top: 1px solid var(--vl-border);
     display: flex;
     flex-wrap: wrap;
     align-items: center;
     justify-content: space-between;
     gap: 10px;
 }
-
 .vl-link-btn {
     font-size: 11.5px;
     font-weight: 700;
@@ -433,10 +513,11 @@ html:not(.dark) #dailyProverbCard.vl-card--lacquer #dailyProverbEn .rounded-full
     background: none;
     border: none;
     padding: 0;
+    transition: color 0.16s ease;
 }
 .vl-link-btn:hover { color: var(--vl-crimson); }
 
-/* COL 3: Centered Scholar Seal showcase (matches mockup rank emblem layout!) */
+/* Scholar Seal Showcase */
 .vl-seal-host {
     padding: 2px 0;
     display: flex;
@@ -458,11 +539,11 @@ html:not(.dark) #dailyProverbCard.vl-card--lacquer #dailyProverbEn .rounded-full
     width: 68px !important;
     height: 68px !important;
     border-radius: 16px !important;
-    border: 2.5px solid #9E2626 !important;
-    outline: 2px solid rgba(158, 38, 38, 0.24) !important;
+    border: 2.5px solid #962226 !important;
+    outline: 2px solid rgba(150, 34, 38, 0.22) !important;
     outline-offset: 2px;
-    background: radial-gradient(circle at 32% 28%, #FDF3E6 0%, #F2DFD5 100%) !important;
-    color: #8E1E20 !important;
+    background: radial-gradient(circle at 32% 28%, #FDF4E8 0%, #F1DDD3 100%) !important;
+    color: #841B1E !important;
     font-family: 'Lora', Georgia, serif !important;
     font-weight: 800 !important;
     font-size: 12px !important;
@@ -470,23 +551,11 @@ html:not(.dark) #dailyProverbCard.vl-card--lacquer #dailyProverbEn .rounded-full
     display: grid !important;
     place-items: center !important;
     letter-spacing: 0.04em;
-    box-shadow: 0 10px 22px rgba(107, 29, 31, 0.14);
+    box-shadow: 0 10px 22px rgba(111, 24, 28, 0.15);
 }
-.vl-seal-host .viet-seal-info {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    gap: 3px;
-}
-.vl-seal-host .viet-seal-title {
-    font-size: 13px;
-    color: var(--vl-ink);
-}
-.vl-seal-host .viet-seal-title strong {
-    color: var(--vl-crimson);
-    font-family: 'Lora', Georgia, serif;
-    font-size: 15px;
-}
+.vl-seal-host .viet-seal-info { display: flex; flex-direction: column; align-items: center; gap: 3px; }
+.vl-seal-host .viet-seal-title { font-size: 13px; color: var(--vl-ink); }
+.vl-seal-host .viet-seal-title strong { color: var(--vl-crimson); font-family: 'Lora', Georgia, serif; font-size: 15px; }
 .vl-seal-host .viet-seal-tier {
     display: inline-block;
     margin-left: 4px;
@@ -497,10 +566,7 @@ html:not(.dark) #dailyProverbCard.vl-card--lacquer #dailyProverbEn .rounded-full
     background: var(--vl-crimson-soft);
     color: var(--vl-crimson);
 }
-.vl-seal-host .viet-seal-sub {
-    font-size: 11px;
-    color: var(--vl-ink-soft);
-}
+.vl-seal-host .viet-seal-sub { font-size: 11px; color: var(--vl-ink-soft); }
 
 .vl-achieve-foot {
     display: grid;
@@ -508,9 +574,8 @@ html:not(.dark) #dailyProverbCard.vl-card--lacquer #dailyProverbEn .rounded-full
     gap: 8px;
     margin-top: 10px;
     padding-top: 10px;
-    border-top: 1px solid rgba(220, 201, 175, 0.6);
+    border-top: 1px solid var(--vl-border);
 }
-
 .vl-mini-stat {
     display: flex;
     flex-direction: column;
@@ -518,114 +583,564 @@ html:not(.dark) #dailyProverbCard.vl-card--lacquer #dailyProverbEn .rounded-full
     gap: 3px;
     padding: 8px 6px;
     border-radius: 14px;
-    background: rgba(255, 252, 245, 0.72);
+    background: rgba(255, 252, 245, 0.78);
     border: 1px solid var(--vl-border);
     font-size: 11px;
     font-weight: 700;
     color: var(--vl-ink);
     cursor: pointer;
-    transition: border-color 0.16s ease, transform 0.16s ease;
+    transition: border-color 0.18s ease, transform 0.18s var(--vl-ease);
 }
 .vl-mini-stat:hover { border-color: var(--vl-crimson); transform: translateY(-1px); }
 
-/* === 3. EXPLORE SHORTCUT STRIP (7 real existing tabs) === */
+/* === 3. NUMBERED EDITORIAL INDEX STRIP === */
 .vl-explore-wrap {
     position: relative;
     z-index: 4;
-    padding-top: 2px;
+    padding-top: 4px;
+    animation: vlRiseIn 0.6s var(--vl-ease) 0.16s both;
 }
-
 .vl-explore-head {
-    margin-bottom: 8px;
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 12px;
+    margin-bottom: 9px;
 }
-
 .vl-explore-title {
     display: inline-flex;
     align-items: center;
-    gap: 7px;
-    font-size: 12.5px;
+    gap: 8px;
+    font-size: 11.5px;
     font-weight: 800;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
     color: var(--vl-ink);
 }
-
+.vl-explore-rule {
+    display: inline-block;
+    width: 18px;
+    height: 2px;
+    background: var(--vl-crimson);
+}
+.vl-explore-meta {
+    font-size: 11px;
+    color: var(--vl-ink-soft);
+    font-style: italic;
+    font-family: 'Lora', Georgia, serif;
+}
 .vl-explore-grid {
     display: grid;
     grid-template-columns: repeat(7, minmax(0, 1fr));
     gap: 9px;
 }
-
 .vl-tile {
+    position: relative;
     display: flex;
     flex-direction: column;
     align-items: center;
     justify-content: center;
-    gap: 3px;
-    padding: 10px 6px;
+    gap: 2px;
+    padding: 10px 6px 8px;
     border-radius: 16px;
-    background: rgba(252, 247, 238, 0.90);
+    background: rgba(252, 248, 241, 0.90);
     border: 1px solid var(--vl-border);
     color: var(--vl-ink);
     cursor: pointer;
-    box-shadow: 0 8px 18px rgba(62, 15, 16, 0.06);
-    transition: transform 0.16s ease, border-color 0.16s ease, background 0.16s ease;
+    box-shadow: 0 8px 18px rgba(62, 13, 16, 0.05);
+    transition: transform 0.2s var(--vl-ease), border-color 0.2s ease, background 0.2s ease, box-shadow 0.2s ease;
+}
+.vl-tile-num {
+    position: absolute;
+    top: 6px;
+    left: 9px;
+    font-style: normal;
+    font-family: 'Lora', Georgia, serif;
+    font-size: 9.5px;
+    font-weight: 700;
+    color: var(--vl-gold);
 }
 .vl-tile i { font-size: 17px; color: var(--vl-crimson); margin-bottom: 2px; }
 .vl-tile strong { font-size: 11.5px; font-weight: 800; line-height: 1.2; }
 .vl-tile span { font-size: 10px; color: var(--vl-ink-soft); font-weight: 600; }
-.vl-tile:hover { transform: translateY(-2px); border-color: var(--vl-crimson); background: #FFFDF9; }
+.vl-tile:hover {
+    transform: translateY(-3px);
+    border-color: var(--vl-crimson);
+    background: #FFFDF9;
+    box-shadow: 0 14px 26px rgba(62, 13, 16, 0.11);
+}
 
-/* === 4. BOTTOM LACQUER FLOATING DOCK === */
-html:not(.dark) #macosFloatingDock {
-    background: linear-gradient(135deg, rgba(78, 27, 26, 0.96) 0%, rgba(43, 13, 12, 0.98) 100%) !important;
-    border: 1px solid rgba(226, 186, 128, 0.28) !important;
-    box-shadow: 0 18px 42px rgba(43, 13, 12, 0.36), inset 0 1px 0 rgba(255, 238, 214, 0.14) !important;
+/* === 4. ROADMAP EDITORIAL MAGAZINE OVERHAUL (ALL 4 TRACKS + CHOOSER) === */
+.rm-mag-chooser {
+    background: linear-gradient(180deg, #FCF8F1 0%, #F5ECDF 100%) !important;
+    border: 1px solid var(--vl-border) !important;
+    border-radius: 26px !important;
+    box-shadow: 0 20px 44px rgba(62, 13, 16, 0.08) !important;
 }
-html:not(.dark) .mac-dock-icon {
-    background: rgba(255, 244, 228, 0.10) !important;
+.rm-mag-kicker {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 10.5px;
+    font-weight: 800;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    color: var(--vl-crimson);
+}
+.rm-mag-kicker::before {
+    content: "";
+    width: 20px;
+    height: 1px;
+    background: var(--vl-crimson);
+}
+.rm-mag-heading {
+    font-family: 'Lora', Georgia, serif;
+    font-size: clamp(22px, 3vw, 30px);
+    font-weight: 700;
+    color: var(--vl-ink);
+    line-height: 1.15;
+    margin: 6px 0 0;
+}
+.rm-mag-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+}
+.rm-issue-card {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    min-height: 196px;
+    padding: 20px 22px;
+    border-radius: 22px;
+    border: 1px solid var(--vl-border);
+    background-color: #F6EFE3;
+    overflow: hidden;
+    text-align: left;
+    cursor: pointer;
+    box-shadow: 0 12px 26px rgba(62, 13, 16, 0.07);
+    transition: transform 0.24s var(--vl-ease), border-color 0.22s ease, box-shadow 0.24s var(--vl-ease);
+}
+.rm-issue-card:hover {
+    transform: translateY(-4px);
+    border-color: var(--vl-crimson);
+    box-shadow: 0 22px 42px rgba(62, 13, 16, 0.14);
+}
+.rm-issue-art {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: right center;
+    opacity: 0.92;
+    pointer-events: none;
+    -webkit-mask-image: linear-gradient(to right, transparent 0%, rgba(0, 0, 0, 0.18) 38%, #000 72%);
+    mask-image: linear-gradient(to right, transparent 0%, rgba(0, 0, 0, 0.18) 38%, #000 72%);
+    transition: transform 0.45s var(--vl-ease);
+}
+.rm-issue-card:hover .rm-issue-art { transform: scale(1.04); }
+.rm-issue-scrim {
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    background: linear-gradient(96deg, rgba(252, 248, 241, 0.96) 0%, rgba(252, 248, 241, 0.80) 48%, rgba(252, 248, 241, 0.14) 84%);
+}
+.rm-issue-body {
+    position: relative;
+    z-index: 2;
+    max-width: 68%;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+.rm-issue-top {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--vl-crimson);
+}
+.rm-issue-count {
+    padding: 1px 7px;
+    border-radius: 999px;
+    background: rgba(252, 248, 241, 0.9);
+    border: 1px solid var(--vl-border);
+    color: var(--vl-ink-soft);
+    letter-spacing: 0.04em;
+    font-variant-numeric: tabular-nums;
+}
+.rm-issue-title {
+    font-family: 'Lora', Georgia, serif;
+    font-size: clamp(19px, 2.2vw, 24px);
+    font-weight: 700;
+    color: var(--vl-ink);
+    line-height: 1.16;
+    margin: 2px 0 0;
+}
+.rm-issue-desc {
+    font-size: 12px;
+    line-height: 1.48;
+    color: var(--vl-ink-soft);
+    margin: 0;
+}
+.rm-issue-cta {
+    position: relative;
+    z-index: 2;
+    margin-top: 14px;
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    font-size: 12px;
+    font-weight: 800;
+    color: var(--vl-crimson);
+}
+
+/* Editorial Track Switcher Bar */
+.rm-editorial-switch {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    padding: 10px 14px;
+    border-radius: 18px;
+    border: 1px solid var(--vl-border);
+    background: rgba(252, 248, 241, 0.92);
+    box-shadow: 0 6px 18px rgba(62, 13, 16, 0.05);
+}
+.rm-switch-pills { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; }
+.rm-switch-pill {
+    padding: 5px 12px;
+    border-radius: 999px;
+    border: 1px solid transparent;
+    background: transparent;
+    font-size: 11.5px;
+    font-weight: 700;
+    color: var(--vl-ink-soft);
+    cursor: pointer;
+    transition: background 0.16s ease, color 0.16s ease, border-color 0.16s ease;
+}
+.rm-switch-pill:hover { color: var(--vl-crimson); border-color: var(--vl-border-strong); }
+.rm-switch-pill.is-active {
+    background: var(--vl-crimson);
+    color: #FFF8EE;
+    border-color: var(--vl-crimson);
+    box-shadow: 0 4px 12px rgba(111, 24, 28, 0.24);
+}
+
+/* Unified Editorial Artwork Headers on All 4 Track Heroes */
+#view-lo-trinh .rm-card.artisan-voyage-banner,
+#view-lo-trinh .hsk-cult-hero {
+    position: relative;
+    overflow: hidden;
+    border-radius: 24px !important;
+    border: 1px solid var(--vl-border) !important;
+    background-color: #FCF7EE !important;
+    background-image: none !important;
+    box-shadow: 0 18px 36px rgba(62, 13, 16, 0.09) !important;
+}
+#view-lo-trinh [data-rm-track]::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: 0;
+    pointer-events: none;
+    background-position: right center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    opacity: 0.72;
+    -webkit-mask-image: linear-gradient(to right, transparent 0%, transparent 32%, rgba(0, 0, 0, 0.6) 62%, #000 100%);
+    mask-image: linear-gradient(to right, transparent 0%, transparent 32%, rgba(0, 0, 0, 0.6) 62%, #000 100%);
+}
+#view-lo-trinh [data-rm-track="toeic"]::before { background-image: url('/assets/vn-editorial/hero-toeic.webp?v=1'); }
+#view-lo-trinh [data-rm-track="cefr"]::before  { background-image: url('/assets/vn-editorial/cover-cefr.webp?v=1'); }
+#view-lo-trinh [data-rm-track="thpt"]::before  { background-image: url('/assets/vn-editorial/cover-thpt.webp?v=1'); }
+#view-lo-trinh [data-rm-track="hsk"]::before   { background-image: url('/assets/vn-editorial/cover-hsk.webp?v=1'); }
+#view-lo-trinh [data-rm-track] > * { position: relative; z-index: 1; }
+
+#view-lo-trinh .rm-title,
+#view-lo-trinh .hsk-cult-title,
+#view-lo-trinh .rm-sec-title {
+    font-family: 'Lora', Georgia, serif !important;
+}
+#view-lo-trinh .rm-title-accent { color: var(--vl-crimson) !important; }
+html:not(.dark) #view-lo-trinh .rm-card {
+    background: linear-gradient(180deg, #FCF8F1 0%, #F7EFE2 100%);
+    border-color: var(--vl-border);
+    border-radius: 20px;
+}
+html:not(.dark) #view-lo-trinh .rm-btn--primary,
+html:not(.dark) #view-lo-trinh .hsk-cult-btn-primary {
+    background: linear-gradient(135deg, #741B1E 0%, #3E0D10 100%) !important;
+    color: #FFF8EE !important;
+    border-color: rgba(255, 228, 194, 0.24) !important;
+    border-radius: 999px !important;
+    box-shadow: 0 8px 18px rgba(62, 13, 16, 0.22) !important;
+}
+html:not(.dark) #view-lo-trinh .rm-stage {
+    border-color: var(--vl-border) !important;
+    border-radius: 16px !important;
+    background: rgba(255, 252, 246, 0.88) !important;
+}
+html:not(.dark) #view-lo-trinh .rm-stage.is-active-stage {
+    border-color: var(--vl-crimson) !important;
+    box-shadow: 0 8px 22px rgba(111, 24, 28, 0.09);
+}
+html:not(.dark) #view-lo-trinh .rm-stage-num.is-current {
+    background: var(--vl-crimson) !important;
+    border-color: var(--vl-crimson) !important;
+    color: #FFF8EE !important;
+}
+html:not(.dark) #view-lo-trinh .rm-stage-chip.is-current {
+    background: var(--vl-crimson) !important;
+    border-color: var(--vl-crimson) !important;
+    color: #FFF8EE !important;
+}
+html:not(.dark) #view-lo-trinh .rm-lesson-row.is-current {
+    background: rgba(111, 24, 28, 0.055) !important;
+}
+html:not(.dark) #view-lo-trinh .rm-bookmark-ribbon {
+    background: var(--vl-crimson) !important;
+}
+html:not(.dark) #view-lo-trinh .rm-node-dot.is-current {
+    border-color: var(--vl-crimson) !important;
+    color: var(--vl-crimson) !important;
+}
+html:not(.dark) #view-lo-trinh .rm-kpis {
+    background: rgba(252, 248, 241, 0.90) !important;
+    border: 1px solid var(--vl-border) !important;
+    backdrop-filter: blur(6px);
+}
+#view-lo-trinh .rm-kpi-val {
+    font-family: 'Lora', Georgia, serif;
+    color: var(--vl-crimson);
+}
+html:not(.dark) #view-lo-trinh .hsk-cult-kpi {
+    background: rgba(252, 248, 241, 0.90) !important;
+    border-color: var(--vl-border) !important;
+}
+#view-lo-trinh .rm-stage-nav {
+    flex-wrap: wrap !important;
+    overflow: visible !important;
+    gap: 6px !important;
+}
+html:not(.dark) #view-lo-trinh .hsk-cult-hero {
+    color: var(--vl-ink) !important;
+}
+html:not(.dark) #view-lo-trinh .hsk-cult-title { color: var(--vl-ink) !important; text-shadow: none !important; }
+html:not(.dark) #view-lo-trinh .hsk-cult-sub { color: var(--vl-ink-soft) !important; }
+html:not(.dark) #view-lo-trinh .hsk-cult-kpi-val { color: var(--vl-crimson) !important; font-family: 'Lora', Georgia, serif !important; }
+html:not(.dark) #view-lo-trinh .hsk-cult-kpi-lbl { color: var(--vl-ink-soft) !important; }
+html:not(.dark) #view-lo-trinh .hsk-cult-btn-ghost {
+    color: var(--vl-ink) !important;
+    background: rgba(252, 248, 241, 0.90) !important;
+    border: 1px solid var(--vl-border-strong) !important;
+    border-radius: 999px !important;
+}
+html:not(.dark) #view-lo-trinh .hsk-cult-btn-ghost:hover {
+    border-color: var(--vl-crimson) !important;
+    color: var(--vl-crimson) !important;
+}
+html:not(.dark) #view-lo-trinh .hsk-cult-seal {
+    background: var(--vl-crimson-soft) !important;
+    color: var(--vl-crimson) !important;
+    border-color: rgba(111, 24, 28, 0.24) !important;
+}
+
+/* === 5. LACQUER FLOATING DOCK (HIGH SPECIFICITY — WINS OVER APP BUNDLE) === */
+html:not(.dark) #macosFloatingDock,
+html.dark #macosFloatingDock {
+    background: linear-gradient(135deg, rgba(66, 22, 22, 0.96) 0%, rgba(34, 10, 10, 0.98) 100%) !important;
+    border: 1px solid rgba(226, 186, 128, 0.34) !important;
+    box-shadow: 0 20px 44px rgba(34, 10, 10, 0.42), inset 0 1px 0 rgba(255, 238, 214, 0.16) !important;
+    backdrop-filter: blur(12px);
+}
+html:not(.dark) #macosFloatingDock .mac-dock-icon,
+html.dark #macosFloatingDock .mac-dock-icon {
+    background: rgba(255, 244, 228, 0.12) !important;
     color: #F6E8D4 !important;
-    border: 1px solid rgba(255, 232, 202, 0.14) !important;
+    border: 1px solid rgba(255, 232, 202, 0.18) !important;
 }
-html:not(.dark) .mac-dock-item:hover .mac-dock-icon {
-    background: rgba(255, 244, 228, 0.22) !important;
+html:not(.dark) #macosFloatingDock .mac-dock-item:hover .mac-dock-icon,
+html.dark #macosFloatingDock .mac-dock-item:hover .mac-dock-icon {
+    background: rgba(255, 244, 228, 0.24) !important;
     color: #FFFFFF !important;
 }
-html:not(.dark) .mac-dock-item.is-active .mac-dock-icon {
-    background: linear-gradient(135deg, #FCF3E4 0%, #EED9BC 100%) !important;
-    color: #4A1214 !important;
-    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.28) !important;
+html:not(.dark) #macosFloatingDock .mac-dock-item.is-active .mac-dock-icon,
+html.dark #macosFloatingDock .mac-dock-item.is-active .mac-dock-icon {
+    background: linear-gradient(135deg, #FCF4E6 0%, #ECD6B6 100%) !important;
+    color: #4A1113 !important;
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.32) !important;
 }
-html:not(.dark) .mac-dock-item.is-active .mac-dock-dot { background: #F4C46A !important; }
-html:not(.dark) .mac-dock-divider { background: rgba(255, 228, 196, 0.22) !important; }
-html:not(.dark) .mac-dock-tooltip {
-    background: #2D0E0D !important;
+html:not(.dark) #macosFloatingDock .mac-dock-item.is-active .mac-dock-dot,
+html.dark #macosFloatingDock .mac-dock-item.is-active .mac-dock-dot { background: #F4C46A !important; }
+html:not(.dark) #macosFloatingDock .mac-dock-divider,
+html.dark #macosFloatingDock .mac-dock-divider { background: rgba(255, 228, 196, 0.24) !important; }
+html:not(.dark) #macosFloatingDock .mac-dock-tooltip,
+html.dark #macosFloatingDock .mac-dock-tooltip {
+    background: #280C0C !important;
     color: #FFF5E6 !important;
-    border: 1px solid rgba(226, 186, 128, 0.32) !important;
+    border: 1px solid rgba(226, 186, 128, 0.34) !important;
 }
 
-/* Dark mode clean safety */
-html.dark .vl-hero-heading,
+/* === 6. DARK MODE (VĂN HÓA NGHỆ THUẬT MIDNIGHT LACQUER) === */
+html.dark .vl-mag-folio {
+    color: rgba(236, 222, 200, 0.72);
+    border-bottom-color: rgba(212, 175, 110, 0.26);
+}
+html.dark .vl-mag-folio-mid { color: #F2CFA0; }
+html.dark .vl-hero--cover {
+    background-color: #211514;
+    border-color: rgba(212, 175, 110, 0.28);
+    box-shadow: 0 24px 50px rgba(0, 0, 0, 0.48);
+}
+html.dark .vl-hero-cover-bg {
+    opacity: 0.36;
+    filter: saturate(0.95) brightness(0.82);
+}
+html.dark .vl-hero--cover::before {
+    background: linear-gradient(96deg, rgba(28, 18, 17, 0.96) 0%, rgba(28, 18, 17, 0.80) 48%, rgba(28, 18, 17, 0.22) 86%);
+}
+html.dark .vl-hero-eyebrow,
+html.dark .vl-hero-issue-mark { color: #F2CFA0; border-color: rgba(242, 207, 160, 0.32); }
+html.dark .vl-hero-eyebrow::before { background: #F2CFA0; }
+html.dark .vl-hero-heading { color: #FBF4E8; }
+html.dark .vl-hero-bold { color: #E46F73; text-shadow: none; }
+html.dark .vl-hero-sub { color: rgba(242, 228, 210, 0.76); }
+html.dark .vl-hero-issue-mark { background: rgba(28, 18, 17, 0.78); }
+html.dark .vl-btn-ghost {
+    background: rgba(255, 240, 218, 0.08);
+    border-color: rgba(242, 207, 160, 0.30);
+    color: #FBF4E8;
+}
+html.dark .vl-btn-ghost:hover { border-color: #F2CFA0; color: #F2CFA0; background: rgba(242, 207, 160, 0.14); }
+html.dark .vl-card,
+html.dark .vl-tile,
+html.dark #heroActionCardContainer,
+html.dark .rm-editorial-switch,
+html.dark .rm-mag-chooser {
+    background: linear-gradient(180deg, #211716 0%, #191111 100%) !important;
+    border-color: rgba(212, 175, 110, 0.24) !important;
+    color: #FBF4E8 !important;
+    box-shadow: 0 14px 34px rgba(0, 0, 0, 0.36) !important;
+}
+html.dark #heroLessonBadge {
+    background: rgba(228, 111, 115, 0.18) !important;
+    color: #F8C4C6 !important;
+    border-color: rgba(228, 111, 115, 0.34) !important;
+}
+html.dark #heroRoadmapProgressBar {
+    background: linear-gradient(90deg, #E07074 0%, #A93034 100%) !important;
+}
+html.dark #dailyProverbCard.vl-card--lacquer {
+    background: linear-gradient(150deg, #521A1B 0%, #24090A 100%) !important;
+    border-color: rgba(242, 207, 160, 0.34) !important;
+}
 html.dark .vl-card-title,
 html.dark .vl-lesson-title,
 html.dark .vl-ring-pct,
 html.dark .vl-explore-title,
-html.dark .vl-tile { color: #f1f5f9; }
-html.dark .vl-card,
-html.dark .vl-tile { background: #1e293b; border-color: #334155; }
-html.dark .vl-ring-inner { background: #1e293b; }
+html.dark .vl-tile strong,
+html.dark .vl-seal-host .viet-seal-title,
+html.dark .rm-mag-heading,
+html.dark .rm-issue-title { color: #FBF4E8 !important; }
+html.dark .vl-card-title i,
+html.dark .vl-tile i,
+html.dark .vl-seal-host .viet-seal-title strong,
+html.dark .rm-mag-kicker,
+html.dark .rm-issue-top,
+html.dark .rm-issue-cta { color: #F2CFA0 !important; }
+html.dark .vl-lesson-desc,
+html.dark .vl-roadmap-meta,
+html.dark .vl-ring-sub,
+html.dark .vl-explore-meta,
+html.dark .vl-tile span,
+html.dark .vl-link-btn,
+html.dark .vl-seal-host .viet-seal-sub,
+html.dark .rm-issue-desc,
+html.dark .rm-switch-pill { color: rgba(236, 222, 200, 0.72) !important; }
+html.dark .vl-ring-inner { background: #1E1413; }
+html.dark .vl-ring-wrap { background: conic-gradient(#D9686C var(--vl-pct, 0%), #3A2A27 0); }
+html.dark .vl-target-pill,
+html.dark .vl-mini-stat {
+    background: rgba(255, 240, 218, 0.06);
+    border-color: rgba(212, 175, 110, 0.24);
+    color: #FBF4E8;
+}
+html.dark .vl-seal-host .viet-seal-stamp {
+    background: radial-gradient(circle at 32% 28%, #3B1617 0%, #240C0D 100%) !important;
+    border-color: #E07074 !important;
+    color: #F7D4C6 !important;
+}
+html.dark .rm-issue-card {
+    background-color: #211716;
+    border-color: rgba(212, 175, 110, 0.24);
+}
+html.dark .rm-issue-art { opacity: 0.34; }
+html.dark .rm-issue-scrim {
+    background: linear-gradient(96deg, rgba(28, 19, 18, 0.96) 0%, rgba(28, 19, 18, 0.80) 50%, rgba(28, 19, 18, 0.22) 86%);
+}
+html.dark #view-lo-trinh .rm-card.artisan-voyage-banner,
+html.dark #view-lo-trinh .hsk-cult-hero {
+    background-color: #211716 !important;
+    border-color: rgba(212, 175, 110, 0.26) !important;
+    color: #FBF4E8 !important;
+}
+html.dark #view-lo-trinh .hsk-cult-title { color: #FBF4E8 !important; text-shadow: none !important; }
+html.dark #view-lo-trinh .hsk-cult-sub { color: rgba(236, 222, 200, 0.78) !important; }
+html.dark #view-lo-trinh .hsk-cult-kpi {
+    background: rgba(24, 16, 15, 0.84) !important;
+    border-color: rgba(212, 175, 110, 0.26) !important;
+}
+html.dark #view-lo-trinh .hsk-cult-kpi-val { color: #F2CFA0 !important; font-family: 'Lora', Georgia, serif !important; }
+html.dark #view-lo-trinh .hsk-cult-kpi-lbl { color: rgba(236, 222, 200, 0.72) !important; }
+html.dark #view-lo-trinh .hsk-cult-btn-ghost {
+    color: #FBF4E8 !important;
+    background: rgba(255, 240, 218, 0.08) !important;
+    border: 1px solid rgba(242, 207, 160, 0.34) !important;
+    border-radius: 999px !important;
+}
+html.dark #view-lo-trinh [data-rm-track]::before { opacity: 0.26; }
+html.dark #view-lo-trinh .rm-title-accent { color: #F2CFA0 !important; }
+html.dark .vl-mag-folio-mid, html.dark .rm-mag-kicker::before { background-color: transparent; }
+html.dark .rm-mag-kicker::before { background: #F2CFA0; }
 
-/* Responsive */
+/* Respect OS reduced motion */
+@media (prefers-reduced-motion: reduce) {
+    .vl-hero--cover,
+    .vl-hero-cover-bg,
+    .vl-card,
+    .vl-explore-wrap { animation: none !important; }
+}
+
+/* === 7. RESPONSIVE === */
 @media (max-width: 1024px) {
     .vl-bento { grid-template-columns: 1fr 1fr; }
     .vl-card--roadmap { grid-column: span 2; }
     .vl-explore-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+    .rm-mag-grid { grid-template-columns: 1fr; }
 }
 
 @media (max-width: 767px) {
-    .vl-hero { grid-template-columns: 1fr; min-height: 0; padding: 10px 2px 4px; }
-    .vl-hero-art { display: none; }
-    .vl-hero-bold { padding-left: 16px; }
+    .vl-mag-folio { font-size: 8.5px; letter-spacing: 0.1em; }
+    .vl-mag-folio > span:last-child { display: none; }
+    .vl-hero--cover { grid-template-columns: 1fr; min-height: 0; padding: 18px 16px; }
+    .vl-hero-cover-bg {
+        opacity: 0.34;
+        -webkit-mask-image: linear-gradient(to left, #000 10%, transparent 90%);
+        mask-image: linear-gradient(to left, #000 10%, transparent 90%);
+    }
+    .vl-hero-aside { display: none; }
+    .vl-hero-bold { padding-left: 12px; }
     .vl-bento { grid-template-columns: 1fr; }
     .vl-card--roadmap { grid-column: span 1; }
     .vl-roadmap-body { flex-direction: column; align-items: flex-start; }
     .vl-explore-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .rm-issue-body { max-width: 100%; }
+    .rm-issue-art { opacity: 0.25; }
 }

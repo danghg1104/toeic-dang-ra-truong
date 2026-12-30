@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+Disallow: /api/
+Disallow: /data/profiles/
+Disallow: /data/backups/
+
+Sitemap: https://vient-u.onrender.com/sitemap.xml

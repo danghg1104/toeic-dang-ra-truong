@@ -217,8 +217,21 @@
                     u.lang = targetLang;
                     u.rate = Math.max(0.6, Math.min(1.4, Number(rate) || 0.92));
                     const voices = window.speechSynthesis.getVoices ? window.speechSynthesis.getVoices() : [];
-                    const exact = voices.find(v => v.lang && v.lang.toLowerCase() === targetLang.toLowerCase())
-                        || voices.find(v => v.lang && v.lang.toLowerCase().startsWith('en'));
+                    const rankVoice = (v) => {
+                        const lang = String(v.lang || '').toLowerCase();
+                        const name = String(v.name || '');
+                        if (!lang.startsWith('en')) return -1;
+                        let score = lang === targetLang.toLowerCase() ? 40 : 10;
+                        if (/natural|neural|online|enhanced|premium|studio/i.test(name)) score += 50;
+                        if (/google/i.test(name)) score += 30;
+                        if (/aria|jenny|guy|ryan|sonia|samantha|ava|andrew|daniel|karen/i.test(name)) score += 16;
+                        if (/desktop|espeak|zira|david|mark/i.test(name) && !/natural|online/i.test(name)) score -= 25;
+                        return score;
+                    };
+                    const exact = voices
+                        .map(v => ({ v, score: rankVoice(v) }))
+                        .filter(x => x.score >= 0)
+                        .sort((a, b) => b.score - a.score)[0]?.v;
                     if (exact) u.voice = exact;
                     let done = false;
                     const finish = (ok) => {

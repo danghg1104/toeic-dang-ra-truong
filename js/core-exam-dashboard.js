@@ -1526,7 +1526,7 @@
                 const tScore = isHsk ? 'HSK 9' : isThpt ? ((guestTarget && guestTarget.thptTargetScore) || '8.5/10 THPT') : ((guestTarget && guestTarget.targetScore) || 'Chưa đặt');
                 if (targetScoreEl) targetScoreEl.textContent = tScore;
                 if (examDateEl) examDateEl.textContent = (guestTarget && guestTarget.examDate) ? `Thi: ${guestTarget.examDate}` : 'Đặt ngày thi';
-                if (subTextEl) subTextEl.textContent = isHsk ? 'Hệ Tiếng Trung HSK 0→9 · Tự chủ 0% API' : isThpt ? `Hệ Tốt nghiệp THPT · Mục tiêu ${tScore}` : 'Chế độ Khách · Chọn lộ trình để bắt đầu';
+                if (subTextEl) subTextEl.textContent = isHsk ? 'Hệ Tiếng Trung HSK 0→9' : isThpt ? `Hệ Tốt nghiệp THPT · Mục tiêu ${tScore}` : 'Chế độ Khách · Chọn lộ trình để bắt đầu';
             }
 
             if (rm) {
@@ -1593,7 +1593,7 @@
                     const nextStep = (curSt?.steps || []).find(sp => !doneSteps.includes(sp.id)) || curSt?.steps?.[0];
                     if (badgeText) badgeText.textContent = `LUỒNG A · CEFR ${curSt?.level || 'A1'} (${unlockedMaxStage}/6)`;
                     if (titleEl) titleEl.textContent = nextStep ? nextStep.title : `Chặng ${curSt?.level || 'A1'} · Lộ trình CEFR`;
-                    if (countEl) countEl.textContent = nextStep?.desc || 'Bám sát lộ trình 4 kỹ năng A1 → C2 (chấm Nói/Viết 0% API).';
+                    if (countEl) countEl.textContent = nextStep?.desc || 'Bám sát lộ trình 4 kỹ năng A1 → C2 (chấm Nói & Viết trực tiếp trên máy).';
                     if (trackLabelEl) trackLabelEl.textContent = 'Tiến độ CEFR';
                     if (progValEl) progValEl.textContent = `${doneCefr} / ${totalCefr} bài (${pct}%)`;
                     if (progBarEl) progBarEl.style.width = `${pct}%`;
