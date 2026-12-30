@@ -103,38 +103,30 @@ html:not(.dark) #toastBox {
     }
 }
 
-/* Unboxed full-bleed artwork floating freely across the Dó paper canvas (4-side soft fade, ZERO crop box!) */
+/* Full-bleed edge-to-edge panoramic Flow canvas (bridges center gap + bottom corners seamlessly!) */
 .vl-cover-bleed {
-    position: absolute;
-    top: 10px;
-    right: -8vw;
-    width: min(72vw, 980px);
-    height: clamp(320px, 64vh, 600px);
+    position: fixed;
+    inset: 0;
+    width: 100vw;
+    height: 100dvh;
     z-index: 0;
     pointer-events: none;
-    overflow: visible;
+    overflow: hidden;
 }
 .vl-cover-bleed-img {
     width: 100%;
     height: 100%;
-    object-fit: contain;
-    object-position: right top;
+    object-fit: cover;
+    object-position: center 42%;
     mix-blend-mode: multiply;
-    opacity: 0.94;
-    /* 4-direction soft vignette feather — dissolves ALL hard edges into the parchment! */
-    -webkit-mask-image:
-        linear-gradient(to right, transparent 0%, rgba(0,0,0,0.06) 24%, rgba(0,0,0,0.86) 46%, #000 72%, rgba(0,0,0,0.72) 92%, transparent 100%),
-        linear-gradient(to bottom, transparent 0%, #000 10%, #000 72%, transparent 100%);
-    -webkit-mask-composite: source-in;
-    mask-image:
-        linear-gradient(to right, transparent 0%, rgba(0,0,0,0.06) 24%, rgba(0,0,0,0.86) 46%, #000 72%, rgba(0,0,0,0.72) 92%, transparent 100%),
-        linear-gradient(to bottom, transparent 0%, #000 10%, #000 72%, transparent 100%);
-    mask-composite: intersect;
+    opacity: 0.96;
+    -webkit-mask-image: linear-gradient(to bottom, rgba(0,0,0,0.92) 0%, #000 10%, #000 92%, rgba(0,0,0,0.65) 100%);
+    mask-image: linear-gradient(to bottom, rgba(0,0,0,0.92) 0%, #000 10%, #000 92%, rgba(0,0,0,0.65) 100%);
 }
 html.dark .vl-cover-bleed-img {
     mix-blend-mode: normal;
-    opacity: 0.30;
-    filter: brightness(0.9) saturate(0.95);
+    opacity: 0.24;
+    filter: brightness(0.78) saturate(0.88) sepia(0.18);
 }
 
 /* Minimal editorial folio top line */
@@ -695,58 +687,435 @@ html:not(.dark) #view-lo-trinh .hsk-cult-kpi-val { color: var(--vl-crimson) !imp
 html:not(.dark) #view-lo-trinh .hsk-cult-btn-ghost { color: var(--vl-ink) !important; background: rgba(252, 248, 241, 0.90) !important; border: 1px solid var(--vl-border-strong) !important; border-radius: 999px !important; }
 html:not(.dark) #view-lo-trinh .hsk-cult-seal { background: var(--vl-crimson-soft) !important; color: var(--vl-crimson) !important; border-color: rgba(111, 24, 28, 0.24) !important; }
 
-/* === 5. CALM COHESIVE PALETTE ACROSS ALL 5 STUDY MODULES (NGHE · ĐỌC · NGỮ PHÁP · TỪ VỰNG · THI THỬ) === */
-#view-nghe h2, #view-doc h2, #view-ngu-phap h1, #view-thi-thu h1 { font-family: 'Lora', Georgia, serif; }
+/* === 5. VOGUE VIETNAM EDITORIAL SYSTEM ACROSS ALL 5 STUDY MODULES === */
+
+/* Unboxed Magazine Room Masthead (SỐ 02–06 with bespoke Google Flow ink illustrations) */
+.vl-room-masthead {
+    position: relative;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    min-height: clamp(138px, 18vh, 178px);
+    padding: 8px 6px 14px;
+    border-bottom: 1px solid var(--vl-border-strong);
+    margin-bottom: 6px;
+    background: transparent;
+}
+.vl-room-art {
+    position: absolute;
+    inset: -12px -12px -10px 28%;
+    pointer-events: none;
+    z-index: 0;
+}
+.vl-room-art img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: right 48%;
+    mix-blend-mode: multiply;
+    opacity: 0.94;
+    -webkit-mask-image:
+        linear-gradient(to right, transparent 0%, rgba(0,0,0,0.4) 24%, #000 48%, #000 94%, transparent 100%),
+        linear-gradient(to bottom, transparent 0%, #000 14%, #000 80%, transparent 100%);
+    -webkit-mask-composite: source-in;
+    mask-image:
+        linear-gradient(to right, transparent 0%, rgba(0,0,0,0.4) 24%, #000 48%, #000 94%, transparent 100%),
+        linear-gradient(to bottom, transparent 0%, #000 14%, #000 80%, transparent 100%);
+    mask-composite: intersect;
+}
+html.dark .vl-room-art img {
+    mix-blend-mode: normal;
+    opacity: 0.30;
+    filter: brightness(0.84) saturate(0.85) sepia(0.2);
+}
+.vl-room-folio {
+    position: relative;
+    z-index: 2;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    font-size: 9.5px;
+    font-weight: 800;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--vl-ink-soft);
+}
+.vl-room-folio > span:first-child { color: var(--vl-crimson); }
+.vl-room-folio > span:last-child {
+    padding: 2px 9px;
+    border-radius: 999px;
+    background: rgba(246, 240, 230, 0.80);
+    backdrop-filter: blur(4px);
+}
+html.dark .vl-room-folio { color: rgba(236, 222, 200, 0.65); }
+html.dark .vl-room-folio > span:first-child { color: #F2CFA0; }
+html.dark .vl-room-folio > span:last-child { background: rgba(21, 15, 14, 0.68); }
+.vl-room-body { position: relative; z-index: 2; max-width: 62%; margin-top: auto; padding-top: 12px; }
+.vl-room-title {
+    margin: 0;
+    font-family: 'Lora', Georgia, serif;
+    font-size: clamp(32px, 4.2vw, 50px);
+    font-weight: 700;
+    line-height: 0.98;
+    letter-spacing: -0.02em;
+    color: var(--vl-ink);
+}
+.vl-room-title em {
+    font-style: italic;
+    font-weight: 600;
+    color: var(--vl-crimson);
+}
+html.dark .vl-room-title { color: #FBF4E8; }
+html.dark .vl-room-title em { color: #E46F73; }
+.vl-room-sub {
+    margin: 6px 0 0;
+    font-size: 12.5px;
+    font-weight: 500;
+    color: var(--vl-ink-soft);
+    line-height: 1.4;
+}
+html.dark .vl-room-sub { color: rgba(236, 222, 200, 0.78); }
+
+/* Restrained Editorial Typography & Flat Dó Surfaces (De-AI / De-Rainbow across all 5 rooms!) */
+#view-nghe h2, #view-doc h2, #view-ngu-phap h1, #view-thi-thu h1, #view-tu-vung h2 {
+    font-family: 'Lora', Georgia, serif;
+}
+html:not(.dark) #view-nghe .glass-panel,
+html:not(.dark) #view-doc #readingIndependentBankCard,
+html:not(.dark) #view-doc #etsReadingQuickGridCard,
+html:not(.dark) #view-ngu-phap .viet-grammar-panel,
+html:not(.dark) #view-tu-vung .glass-panel,
+html:not(.dark) #view-thi-thu .glass-panel,
+html:not(.dark) #view-thi-thu .banner-mock {
+    border: 1px solid var(--vl-border) !important;
+    background: rgba(252, 248, 241, 0.86) !important;
+    box-shadow: 0 8px 22px rgba(62, 13, 16, 0.04) !important;
+}
+
+/* --- #view-nghe: Strip indigo/fuchsia/teal/sky neon soup → Vogue Ink & Crimson --- */
+#view-nghe .border-t-4 { border-top-width: 1.5px !important; }
 html:not(.dark) #view-nghe .border-t-indigo-500,
 html:not(.dark) #view-nghe .border-t-fuchsia-500,
+html:not(.dark) #view-nghe .border-t-teal-500,
 html:not(.dark) #view-nghe .border-t-sky-500 { border-top-color: var(--vl-crimson) !important; }
-html:not(.dark) #view-nghe .bg-indigo-600,
-html:not(.dark) #view-nghe .bg-fuchsia-600,
-html:not(.dark) #view-nghe .bg-teal-600,
+html.dark #view-nghe .border-t-indigo-500,
+html.dark #view-nghe .border-t-fuchsia-500,
+html.dark #view-nghe .border-t-teal-500,
+html.dark #view-nghe .border-t-sky-500 { border-top-color: rgba(242, 207, 160, 0.55) !important; }
+
+/* Convert Part 1–4 loud colored square icons into refined bordered editorial medallions */
+html:not(.dark) #view-nghe .w-11.h-11.rounded-2xl {
+    background: #FCF8F1 !important;
+    color: var(--vl-crimson) !important;
+    border: 1px solid var(--vl-border-strong) !important;
+    box-shadow: none !important;
+}
+html.dark #view-nghe .w-11.h-11.rounded-2xl {
+    background: rgba(255, 240, 218, 0.06) !important;
+    color: #F2CFA0 !important;
+    border: 1px solid rgba(242, 207, 160, 0.28) !important;
+    box-shadow: none !important;
+}
+
+/* Convert rainbow pastel sub-cards inside Part 1–4 into calm Dó paper editorial tiles */
+html:not(.dark) #view-nghe .listening-topic-card {
+    background: rgba(252, 248, 241, 0.72) !important;
+    border: 1px solid var(--vl-border) !important;
+    border-radius: 14px !important;
+    box-shadow: none !important;
+}
+html:not(.dark) #view-nghe .listening-topic-card:hover {
+    background: #FFFDF9 !important;
+    border-color: var(--vl-crimson) !important;
+    transform: translateY(-2px);
+}
+html.dark #view-nghe .listening-topic-card {
+    background: rgba(28, 20, 19, 0.76) !important;
+    border: 1px solid rgba(212, 175, 110, 0.20) !important;
+    border-radius: 14px !important;
+}
+html.dark #view-nghe .listening-topic-card:hover {
+    border-color: rgba(242, 207, 160, 0.55) !important;
+    background: rgba(38, 26, 25, 0.92) !important;
+}
+
+/* Kill loud utility badges & progress bar colors inside #view-nghe */
+html:not(.dark) #view-nghe .bg-indigo-600:not(.h-full),
+html:not(.dark) #view-nghe .bg-fuchsia-600:not(.h-full),
+html:not(.dark) #view-nghe .bg-teal-600:not(.h-full),
+html:not(.dark) #view-nghe .bg-sky-600:not(.h-full),
 html:not(.dark) #view-nghe .listen-level-btn.bg-teal-600,
 html:not(.dark) #view-nghe .from-indigo-600,
 html:not(.dark) #view-nghe .from-fuchsia-600,
+html:not(.dark) #view-nghe .from-teal-600,
+html:not(.dark) #view-nghe .from-sky-600,
 html:not(.dark) #view-nghe button[onclick*="openFullPartPracticeModal"] {
     background: linear-gradient(135deg, #741B1E 0%, #3E0D10 100%) !important;
     color: #FFF8EE !important;
     border-color: transparent !important;
+    box-shadow: none !important;
 }
-html:not(.dark) #view-nghe button.bg-indigo-50,
-html:not(.dark) #view-nghe button.bg-fuchsia-50,
-html:not(.dark) #view-nghe button.bg-sky-50,
-html:not(.dark) #view-nghe button.bg-teal-50 {
-    background: rgba(252, 248, 241, 0.92) !important;
+html:not(.dark) #view-nghe #part1ProgressBar,
+html:not(.dark) #view-nghe #part2ProgressBar,
+html:not(.dark) #view-nghe #part3ProgressBar,
+html:not(.dark) #view-nghe #part4ProgressBar {
+    background: linear-gradient(90deg, #6F181C 0%, #A78246 100%) !important;
+}
+html.dark #view-nghe #part1ProgressBar,
+html.dark #view-nghe #part2ProgressBar,
+html.dark #view-nghe #part3ProgressBar,
+html.dark #view-nghe #part4ProgressBar {
+    background: linear-gradient(90deg, #D9686C 0%, #F2CFA0 100%) !important;
+}
+html:not(.dark) #view-nghe :is(.bg-indigo-50, .bg-fuchsia-50, .bg-sky-50, .bg-teal-50, .bg-blue-50, .bg-rose-50, .bg-indigo-100, .bg-teal-100) {
+    background: rgba(111, 24, 28, 0.06) !important;
     color: var(--vl-crimson) !important;
+    border-color: rgba(111, 24, 28, 0.16) !important;
+}
+html:not(.dark) #view-nghe button:is(.bg-indigo-50, .bg-fuchsia-50, .bg-sky-50, .bg-teal-50) {
+    background: rgba(252, 248, 241, 0.92) !important;
     border: 1px solid var(--vl-border-strong) !important;
 }
-html:not(.dark) #view-nghe .bg-indigo-100,
-html:not(.dark) #view-nghe .bg-teal-100 {
-    background: var(--vl-crimson-soft) !important;
+html:not(.dark) #view-nghe :is(.text-indigo-600, .text-indigo-500, .text-indigo-700, .text-fuchsia-600, .text-fuchsia-500, .text-fuchsia-700, .text-teal-600, .text-teal-700, .text-sky-600, .text-sky-700, .text-blue-700, .text-rose-600) {
     color: var(--vl-crimson) !important;
 }
-html:not(.dark) #view-nghe .text-indigo-600,
-html:not(.dark) #view-nghe .text-teal-700 {
+html:not(.dark) #view-nghe .listening-topic-card .group-hover\:bg-indigo-600,
+html:not(.dark) #view-nghe .listening-topic-card:hover span.w-6.h-6 {
+    background: var(--vl-crimson) !important;
+    color: #FFF8EE !important;
+}
+html.dark #view-nghe :is(.text-indigo-600, .text-indigo-500, .text-indigo-700, .text-fuchsia-600, .text-fuchsia-500, .text-teal-600, .text-teal-700, .text-sky-600, .text-blue-700, .text-rose-600, .dark\:text-indigo-400, .dark\:text-fuchsia-400, .dark\:text-teal-400, .dark\:text-sky-400, .dark\:text-teal-300, .dark\:text-blue-300, .dark\:text-rose-300) {
+    color: #F2CFA0 !important;
+}
+html.dark #view-nghe :is(.bg-indigo-50, .bg-fuchsia-50, .bg-sky-50, .bg-teal-50, .bg-indigo-100, .bg-teal-100, .dark\:bg-indigo-950\/60, .dark\:bg-teal-950\/60) {
+    background: rgba(242, 207, 160, 0.10) !important;
+    color: #F2CFA0 !important;
+    border-color: rgba(242, 207, 160, 0.24) !important;
+}
+/* Calm the two top listening priority cards (remove loud teal/indigo borders & gradients) */
+html:not(.dark) #listeningPriorityDashboard > div > div {
+    background: rgba(252, 248, 241, 0.88) !important;
+    border: 1px solid var(--vl-border) !important;
+    border-top: 2px solid var(--vl-crimson) !important;
+    box-shadow: none !important;
+}
+html.dark #listeningPriorityDashboard > div > div {
+    background: rgba(28, 20, 19, 0.88) !important;
+    border: 1px solid rgba(212, 175, 110, 0.24) !important;
+    border-top: 2px solid #F2CFA0 !important;
+}
+
+/* --- #view-ngu-phap: Transform loud teal enamel plaques → Vogue Dó Paper Issue Tiles --- */
+html:not(.dark) #view-ngu-phap .gram-hue-card {
+    background: #FCF8F1 !important;
+    border: 1px solid var(--vl-border) !important;
+    border-radius: 16px !important;
+    box-shadow: 0 4px 16px rgba(62, 13, 16, 0.04) !important;
+}
+html:not(.dark) #view-ngu-phap .gram-hue-card:hover {
+    border-color: var(--vl-crimson) !important;
+    box-shadow: 0 12px 26px rgba(62, 13, 16, 0.10) !important;
+}
+html:not(.dark) #view-ngu-phap .gram-hue-plaque {
+    background: linear-gradient(180deg, #F8F1E5 0%, #EFE4D2 100%) !important;
+    border-radius: 10px !important;
+    border: 1px solid rgba(167, 130, 70, 0.24) !important;
+    padding: 14px 14px 48px !important;
+}
+html:not(.dark) #view-ngu-phap .gram-hue-plaque::before {
+    border-color: rgba(111, 24, 28, 0.14) !important;
+}
+html:not(.dark) #view-ngu-phap .gram-hue-num { color: var(--vl-crimson) !important; font-style: italic; }
+html:not(.dark) #view-ngu-phap .gram-hue-exam { color: var(--vl-ink-soft) !important; }
+html:not(.dark) #view-ngu-phap .gram-hue-badge {
+    background: transparent !important;
+    border-color: var(--vl-border-strong) !important;
     color: var(--vl-crimson) !important;
 }
-html:not(.dark) #view-doc button[data-reading-part],
-html:not(.dark) #view-thi-thu .os-btn-primary,
-html:not(.dark) #view-thi-thu button[data-mock-arena].bg-slate-900,
-html:not(.dark) #view-tu-vung button.bg-\[\#1F4E68\],
-html:not(.dark) #view-tu-vung .bg-\[\#1F4E68\],
-html:not(.dark) #view-tu-vung .vis-rate-btn--easy,
+html:not(.dark) #view-ngu-phap .gram-hue-title {
+    color: var(--vl-ink) !important;
+    font-family: 'Lora', Georgia, serif !important;
+    font-weight: 700 !important;
+    font-size: 16px !important;
+}
+html:not(.dark) #view-ngu-phap .gram-hue-motif { opacity: 0.26; filter: invert(0.35) sepia(0.8) saturate(0.7); }
+html:not(.dark) #view-ngu-phap .gram-hue-bar-fill { background: linear-gradient(90deg, #6F181C, #A78246) !important; }
+html:not(.dark) #view-ngu-phap .gram-hue-btn--ghost {
+    background: transparent !important;
+    border: 1px solid var(--vl-border-strong) !important;
+    color: var(--vl-ink) !important;
+    border-radius: 999px !important;
+}
+html:not(.dark) #view-ngu-phap .gram-hue-btn--primary {
+    background: linear-gradient(135deg, #741B1E 0%, #3E0D10 100%) !important;
+    color: #FFF8EE !important;
+    border-radius: 999px !important;
+    border: none !important;
+}
+html.dark #view-ngu-phap .gram-hue-card {
+    background: #1B1312 !important;
+    border-color: rgba(212, 175, 110, 0.24) !important;
+    border-radius: 16px !important;
+}
+html.dark #view-ngu-phap .gram-hue-plaque {
+    background: linear-gradient(180deg, #281B1A 0%, #1F1514 100%) !important;
+    border: 1px solid rgba(242, 207, 160, 0.16) !important;
+}
+html.dark #view-ngu-phap .gram-hue-num { color: #F2CFA0 !important; font-style: italic; }
+html.dark #view-ngu-phap .gram-hue-title { color: #FBF4E8 !important; font-family: 'Lora', Georgia, serif !important; }
+html.dark #view-ngu-phap .gram-hue-btn--primary {
+    background: linear-gradient(135deg, #8A2428 0%, #461013 100%) !important;
+    color: #FFF8EE !important;
+    border-radius: 999px !important;
+}
+html.dark #view-ngu-phap .gram-hue-btn--ghost {
+    background: transparent !important;
+    border: 1px solid rgba(242, 207, 160, 0.30) !important;
+    color: #FBF4E8 !important;
+    border-radius: 999px !important;
+}
 html:not(.dark) #view-ngu-phap .bg-slate-900 {
     background: linear-gradient(135deg, #741B1E 0%, #3E0D10 100%) !important;
     color: #FFF8EE !important;
     border-color: transparent !important;
 }
-html:not(.dark) #view-tu-vung .vis-rate-btn--easy:hover,
-html.dark #view-tu-vung .vis-rate-btn--easy:hover {
-    background: linear-gradient(135deg, #862124 0%, #4E1215 100%) !important;
+
+/* --- #view-doc: Editorial spread hairline styling (strip blue/emerald/amber neon pills) --- */
+html:not(.dark) #view-doc #readingIndependentBankCard > .grid > div {
+    background: rgba(252, 248, 241, 0.72) !important;
+    border: 1px solid var(--vl-border) !important;
+    border-top: 2px solid var(--vl-crimson) !important;
+    border-radius: 14px !important;
+}
+html.dark #view-doc #readingIndependentBankCard > .grid > div {
+    background: rgba(28, 20, 19, 0.80) !important;
+    border: 1px solid rgba(212, 175, 110, 0.22) !important;
+    border-top: 2px solid #F2CFA0 !important;
+    border-radius: 14px !important;
+}
+html:not(.dark) #view-doc :is(.text-blue-700, .text-emerald-700, .text-amber-700, .text-blue-600, .text-rose-600) {
+    color: var(--vl-crimson) !important;
+}
+html:not(.dark) #view-doc :is(.bg-emerald-50, .bg-blue-50, .bg-amber-50) {
+    background: rgba(111, 24, 28, 0.06) !important;
+    color: var(--vl-crimson) !important;
+    border-color: rgba(111, 24, 28, 0.18) !important;
+}
+html.dark #view-doc :is(.text-blue-700, .text-emerald-700, .text-amber-700, .dark\:text-blue-400, .dark\:text-emerald-400, .dark\:text-amber-400, .dark\:text-blue-300, .dark\:text-emerald-300) {
+    color: #F2CFA0 !important;
+}
+html:not(.dark) #view-doc #readingIndependentBankCard button[data-reading-part],
+html:not(.dark) #view-doc button[data-reading-part],
+html.dark #view-doc #readingIndependentBankCard button[data-reading-part],
+html.dark #view-doc button[data-reading-part] {
+    background: linear-gradient(135deg, #741B1E 0%, #3E0D10 100%) !important;
+    color: #FFF8EE !important;
+    border-color: transparent !important;
+    border-radius: 999px !important;
+}
+html.dark #view-ngu-phap .dark\:bg-indigo-600,
+html.dark #view-ngu-phap .bg-slate-900 {
+    background: linear-gradient(135deg, #8A2428 0%, #461013 100%) !important;
+    color: #FFF8EE !important;
+    border-color: rgba(242, 207, 160, 0.24) !important;
+}
+html:not(.dark) #toeic50StageFilters button.bg-slate-900,
+html.dark #toeic50StageFilters button.bg-slate-900,
+html.dark #toeic50StageFilters button.dark\:bg-indigo-600,
+html.dark #toeic50StageFilters button[class*="bg-indigo-600"] {
+    background: linear-gradient(135deg, #741B1E 0%, #3E0D10 100%) !important;
+    color: #FFF8EE !important;
+    border-color: rgba(242, 207, 160, 0.24) !important;
+}
+html.dark #view-nghe .glass-panel,
+html.dark #view-doc #readingIndependentBankCard,
+html.dark #view-doc #etsReadingQuickGridCard,
+html.dark #view-ngu-phap .viet-grammar-panel,
+html.dark #view-tu-vung .glass-panel,
+html.dark #view-thi-thu .glass-panel,
+html.dark #view-thi-thu .banner-mock {
+    background-color: rgba(28, 20, 19, 0.88) !important;
+    border-color: rgba(212, 175, 110, 0.20) !important;
+}
+html.dark #vocabInstantCardSurface {
+    background: linear-gradient(180deg, #211817 0%, #181111 100%) !important;
+    border-color: rgba(212, 175, 110, 0.28) !important;
+}
+html.dark #vocabInstantCardSurface .vis-word,
+html.dark #vocabInstantCardSurface .vis-back-word {
+    color: #FBF4E8 !important;
+}
+
+/* --- #view-tu-vung: Museum parchment index card & calm crimson accents --- */
+html:not(.dark) #vocabInstantCardSurface {
+    background: linear-gradient(180deg, #FDF9F2 0%, #F5ECDC 100%) !important;
+    border: 1px solid var(--vl-border-strong) !important;
+    box-shadow: 0 12px 28px rgba(62, 13, 16, 0.06), inset 0 0 0 5px rgba(252, 248, 241, 0.8), inset 0 0 0 6px rgba(167, 130, 70, 0.22) !important;
+}
+#vocabInstantCardSurface .vis-word,
+#vocabInstantCardSurface .vis-back-word {
+    font-family: 'Lora', Georgia, serif !important;
+    letter-spacing: -0.02em;
+}
+html:not(.dark) #view-tu-vung :is(.bg-cyan-100, .bg-sky-100, .bg-sky-50) {
+    background: rgba(111, 24, 28, 0.06) !important;
+    color: var(--vl-crimson) !important;
+    border-color: rgba(111, 24, 28, 0.20) !important;
+}
+html:not(.dark) #view-tu-vung :is(.bg-cyan-600, .bg-sky-600, button.bg-\[\#1F4E68\], .bg-\[\#1F4E68\], .vis-rate-btn--easy) {
+    background: linear-gradient(135deg, #741B1E 0%, #3E0D10 100%) !important;
+    color: #FFF8EE !important;
+    border-color: transparent !important;
+}
+html:not(.dark) #view-tu-vung .vis-dot.is-now,
+html:not(.dark) #view-tu-vung .vis-dot.is-current,
+html:not(.dark) #view-tu-vung .vis-dot.is-done {
+    background: var(--vl-crimson) !important;
+}
+html.dark #view-tu-vung .vis-dot.is-now,
+html.dark #view-tu-vung .vis-dot.is-current,
+html.dark #view-tu-vung .vis-dot.is-done {
+    background: #F2CFA0 !important;
 }
 html.dark #view-tu-vung .vis-rate-btn--easy {
     background: linear-gradient(135deg, #8F2529 0%, #4B1215 100%) !important;
     color: #FFF8EE !important;
     border-color: rgba(242, 207, 160, 0.28) !important;
+}
+html:not(.dark) #view-tu-vung .vis-rate-btn--easy:hover,
+html.dark #view-tu-vung .vis-rate-btn--easy:hover {
+    background: linear-gradient(135deg, #862124 0%, #4E1215 100%) !important;
+}
+
+/* --- #view-thi-thu: Calm editorial exam tickets (strip blue/indigo/teal badges) --- */
+html:not(.dark) #view-thi-thu :is(.bg-blue-50, .bg-indigo-50) {
+    background: rgba(111, 24, 28, 0.06) !important;
+    color: var(--vl-crimson) !important;
+    border-color: rgba(111, 24, 28, 0.18) !important;
+}
+html.dark #view-thi-thu :is(.bg-blue-50, .bg-indigo-50, .dark\:bg-blue-950\/60, .dark\:bg-indigo-950\/60) {
+    background: rgba(242, 207, 160, 0.10) !important;
+    color: #F2CFA0 !important;
+    border-color: rgba(242, 207, 160, 0.24) !important;
+}
+html:not(.dark) #view-thi-thu :is(.text-teal-600, .text-emerald-600, .text-indigo-700, .text-blue-700, .text-rose-500) {
+    color: var(--vl-crimson) !important;
+}
+html.dark #view-thi-thu :is(.text-teal-600, .text-emerald-600, .dark\:text-indigo-300, .dark\:text-blue-300) {
+    color: #F2CFA0 !important;
+}
+html:not(.dark) #view-thi-thu .os-btn-primary,
+html:not(.dark) #view-thi-thu button[data-mock-arena].bg-slate-900,
+html:not(.dark) #view-thi-thu #etsArenaCardsContainer .bg-slate-900 {
+    background: linear-gradient(135deg, #741B1E 0%, #3E0D10 100%) !important;
+    color: #FFF8EE !important;
+    border-color: transparent !important;
+}
+html.dark #view-thi-thu #etsArenaCardsContainer .bg-slate-900 {
+    background: linear-gradient(135deg, #8A2428 0%, #461013 100%) !important;
+    color: #FFF8EE !important;
 }
 #view-thi-thu [data-toeic50-card] .bg-indigo-950,
 html.dark #view-thi-thu [data-toeic50-card] .bg-indigo-950 {
@@ -754,29 +1123,17 @@ html.dark #view-thi-thu [data-toeic50-card] .bg-indigo-950 {
     color: #FFF8EE !important;
     border: 1px solid rgba(242, 207, 160, 0.25);
 }
-#view-doc,
-#view-nghe,
-#view-ngu-phap,
-#view-tu-vung,
-#view-thi-thu {
-    padding-bottom: 120px;
+html:not(.dark) #view-thi-thu .os-icon-cobalt,
+html.dark #view-thi-thu .os-icon-cobalt {
+    background: linear-gradient(135deg, #741B1E 0%, #3E0D10 100%) !important;
+    color: #F5DA9F !important;
 }
 html:not(.dark) #view-doc #etsReadingQuickGridCard button.os-btn-secondary:hover {
     border-color: var(--vl-crimson) !important;
     background: #FFFDF9 !important;
 }
-html:not(.dark) #view-thi-thu .os-icon-cobalt {
-    background: linear-gradient(135deg, #741B1E 0%, #3E0D10 100%) !important;
-    color: #F5DA9F !important;
-}
-html:not(.dark) #view-nghe .glass-panel,
-html:not(.dark) #view-doc #readingIndependentBankCard,
-html:not(.dark) #view-doc #etsReadingQuickGridCard,
-html:not(.dark) #view-ngu-phap .viet-grammar-panel,
-html:not(.dark) #view-thi-thu .glass-panel,
-html:not(.dark) #view-thi-thu .banner-mock {
-    border-color: var(--vl-border) !important;
-    background-color: rgba(252, 248, 241, 0.94) !important;
+#view-doc, #view-nghe, #view-ngu-phap, #view-tu-vung, #view-thi-thu {
+    padding-bottom: 120px;
 }
 
 /* === 5.5 WORKSTATION HEADERS (FIX INVISIBLE WHITE-ON-WHITE bg-[#0e2238] IN BOTH LISTENING & READING) === */
@@ -807,13 +1164,16 @@ html:not(.dark) #view-thi-thu .banner-mock {
     background: rgba(255, 240, 218, 0.14) !important;
 }
 
-/* Dark Mode Module Button Harmony (replace neon blue/purple/indigo with Lacquer Crimson & Gold) */
-html.dark #view-nghe .bg-indigo-600,
-html.dark #view-nghe .bg-fuchsia-600,
-html.dark #view-nghe .bg-teal-600,
+/* Dark Mode Module Button Harmony */
+html.dark #view-nghe .bg-indigo-600:not(.h-full),
+html.dark #view-nghe .bg-fuchsia-600:not(.h-full),
+html.dark #view-nghe .bg-teal-600:not(.h-full),
+html.dark #view-nghe .bg-sky-600:not(.h-full),
 html.dark #view-nghe .listen-level-btn.bg-teal-600,
 html.dark #view-nghe .from-indigo-600,
 html.dark #view-nghe .from-fuchsia-600,
+html.dark #view-nghe .from-teal-600,
+html.dark #view-nghe .from-sky-600,
 html.dark #view-nghe button[onclick*="openFullPartPracticeModal"],
 html.dark #view-doc button[data-reading-part],
 html.dark #view-thi-thu .os-btn-primary,
@@ -822,27 +1182,12 @@ html.dark #view-thi-thu button[data-mock-arena].dark\:bg-teal-600 {
     background: linear-gradient(135deg, #8A2428 0%, #461013 100%) !important;
     color: #FFF8EE !important;
     border-color: rgba(242, 207, 160, 0.26) !important;
+    box-shadow: none !important;
 }
-html.dark #view-nghe button.bg-indigo-50,
-html.dark #view-nghe button.bg-fuchsia-50,
-html.dark #view-nghe button.bg-sky-50,
-html.dark #view-nghe button.bg-teal-50 {
+html.dark #view-nghe button:is(.bg-indigo-50, .bg-fuchsia-50, .bg-sky-50, .bg-teal-50) {
     background: rgba(255, 240, 218, 0.08) !important;
     color: #F2CFA0 !important;
     border: 1px solid rgba(242, 207, 160, 0.28) !important;
-}
-html.dark #view-nghe .text-indigo-600,
-html.dark #view-nghe .text-teal-700,
-html.dark #view-nghe .dark\:text-indigo-400,
-html.dark #view-nghe .dark\:text-teal-400 {
-    color: #F2CFA0 !important;
-}
-html.dark #view-nghe .bg-indigo-100,
-html.dark #view-nghe .bg-teal-100,
-html.dark #view-nghe .dark\:bg-indigo-950\/60,
-html.dark #view-nghe .dark\:bg-teal-950\/60 {
-    background: rgba(140, 32, 36, 0.28) !important;
-    color: #F7D4C6 !important;
 }
 
 /* === 6. LACQUER FLOATING DOCK (HIGH SPECIFICITY — WINS OVER APP BUNDLE) === */
@@ -957,7 +1302,7 @@ html.dark .rm-mag-kicker::before { background: #F2CFA0; }
 /* === 8. RESPONSIVE (100% clean on 1366x720, 1440x900, and 390x844 mobile) === */
 @media (max-height: 760px) and (min-width: 1024px) {
     #view-hom-nay:not(.hidden) { padding: 6px 2px 114px !important; gap: 6px; }
-    .vl-cover-bleed { top: 14px; height: clamp(270px, 57vh, 430px); }
+    .vl-cover-bleed-img { object-position: center 36%; }
     .vl-hero-bold { font-size: clamp(42px, 5.2vw, 60px); }
     .vl-hero-italic { font-size: clamp(20px, 2.4vw, 27px); }
     .vl-card, #dailyProverbCard.vl-card--lacquer { padding: 9px 14px !important; }
@@ -974,7 +1319,10 @@ html.dark .rm-mag-kicker::before { background: #F2CFA0; }
     #view-hom-nay:not(.hidden) { height: auto; max-height: none; overflow: visible; padding-bottom: 110px !important; }
     .vl-mag-folio { font-size: 8.5px; letter-spacing: 0.1em; }
     .vl-mag-folio > span:last-child { display: none; }
-    .vl-cover-bleed { top: 20px; right: -22vw; width: 120vw; height: 320px; opacity: 0.42; }
+    .vl-cover-bleed-img { object-position: 82% top; opacity: 0.34; }
+    .vl-room-masthead { min-height: 120px; }
+    .vl-room-art { inset: 0 0 0 18%; opacity: 0.45; }
+    .vl-room-body { max-width: 100%; }
     .vl-hero--unboxed { grid-template-columns: 1fr; padding: 18px 4px 8px; }
     .vl-hero-aside { display: none; }
     .vl-hero-bold { padding-left: 12px; }

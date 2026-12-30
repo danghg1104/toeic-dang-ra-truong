@@ -1889,7 +1889,7 @@ function makeSandbox({ hasSpeechRec = true, isIOS = false } = {}) {
     assert(fs.existsSync(path.join(ROOT, 'css', 'app.bundle.min.css')) && fs.existsSync(path.join(ROOT, 'css', 'app.bundle.min.css.br')),
       'Stage 32: css/app.bundle.min.css and .br sidecar built cleanly');
     assert(indexHtml.includes('/css/app.bundle.min.css?v=20261202_g32'), 'Stage 32: index.html loads minified app.bundle.min.css');
-    assert(/rel="preload"\s+as="image"\s+href="\/assets\/vn-editorial\/hero-toeic\.webp/.test(indexHtml), 'Stage 32: index.html preloads LCP hero image');
+    assert(/rel="preload"\s+as="image"\s+href="\/assets\/vn-editorial\/(?:home-bridge-bg|hero-toeic)\.webp/.test(indexHtml), 'Stage 32: index.html preloads LCP hero image');
     assert(coreUiDef.files.length <= 18, `Stage 32: core-ui stays <= 18 boot files (got ${coreUiDef.files.length})`);
 
     // 43. Stage 33: 3-Track Ecosystem (toeic | cefr | thpt), 10-Stage 360-Step THPT Roadmap & WebP emblem

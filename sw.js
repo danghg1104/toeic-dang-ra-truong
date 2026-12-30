@@ -1,5 +1,5 @@
 ﻿// Service Worker cho ứng dụng TOEIC & THPT Việt Nam (Study Studio 2026) - Offline Audio & Dynamic Caching
-const CACHE_NAME = 'study-studio-cache-v177-mag-v7';
+const CACHE_NAME = 'study-studio-cache-v179-vogue-v2';
 const AUDIO_CACHE_NAME = 'study-studio-audio-offline-v4';
 
 const ASSETS_TO_CACHE = [
@@ -12,6 +12,12 @@ const ASSETS_TO_CACHE = [
   '/assets/vn/logo-vietnam-sm.webp?v=vn4',
   '/assets/vn-story-10/c01_gate.webp',
   '/assets/vn-editorial/hero-toeic.webp?v=1',
+  '/assets/vn-editorial/home-bridge-bg.webp?v=1',
+  '/assets/vn-editorial/cover-nghe.webp?v=1',
+  '/assets/vn-editorial/cover-doc.webp?v=1',
+  '/assets/vn-editorial/cover-nguphap.webp?v=1',
+  '/assets/vn-editorial/cover-tuvung.webp?v=1',
+  '/assets/vn-editorial/cover-thithu.webp?v=1',
   '/assets/vn-editorial/cover-cefr.webp?v=1',
   '/assets/vn-editorial/cover-thpt.webp?v=1',
   '/assets/vn-editorial/cover-hsk.webp?v=1',
@@ -27,7 +33,7 @@ const ASSETS_TO_CACHE = [
   '/css/vn-portfolio-3d.css?v=20261230_mag_v1',
   '/css/fonts-icons.local.css?v=20261202_g26',
   '/css/index-inline-theme.min.css?v=20261202_g30',
-  '/css/viet-lacquer-theme.css?v=20261230_mag_v7',
+  '/css/viet-lacquer-theme.css?v=20261230_vogue_v2',
   '/js/vn-portfolio-3d.js?v=20261230_mag_v1',
   '/js/dist/grammar.bundle.js?v=f8b0b6335c',
   '/js/dist/vocab-dict.bundle.js?v=11289f3857',
