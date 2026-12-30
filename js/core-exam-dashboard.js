@@ -1477,8 +1477,55 @@
                     if (track) document.body.setAttribute('data-active-track', track);
                     else document.body.removeAttribute('data-active-track');
                 }
+                const isHsk = track === 'hsk';
+                const dockLabels = isHsk ? {
+                    'nghe': 'Nghe hội thoại HSK',
+                    'doc': 'Đọc hiểu HSK 1–9',
+                    'ngu-phap': 'Ngữ pháp HSK',
+                    'tu-vung': 'Từ vựng & Hán tự',
+                    'noi-viet': 'Viết nét & HSKK',
+                    'thi-thu': 'Thi thử HSK bấm giờ'
+                } : {
+                    'nghe': 'Luyện Nghe',
+                    'doc': 'Luyện Đọc',
+                    'ngu-phap': 'Ngữ pháp trọng tâm',
+                    'tu-vung': 'Kho từ vựng',
+                    'noi-viet': 'Luyện Viết & Nói',
+                    'thi-thu': 'Thi thử Full Test'
+                };
+                Object.keys(dockLabels).forEach(tab => {
+                    const btn = document.querySelector(`#macosFloatingDock .mac-dock-item[data-tab="${tab}"]`);
+                    if (!btn) return;
+                    btn.setAttribute('aria-label', dockLabels[tab]);
+                    const tip = btn.querySelector('.mac-dock-tooltip');
+                    if (tip) tip.textContent = dockLabels[tab];
+                });
+                const dictBtn = document.querySelector('#vlPersonalSheet button[onclick*="tu-dien"] span');
+                if (dictBtn) dictBtn.textContent = isHsk ? 'Từ vựng & tra chữ HSK' : 'Từ điển Anh–Việt';
+                const audioBtn = document.querySelector('#vlPersonalSheet button[onclick*="boc-bang-audio"] span');
+                if (audioBtn) audioBtn.textContent = isHsk ? 'Nghe hội thoại HSK A/B' : 'Trạm Bóc Băng Audio';
+                const drawerMap = isHsk ? {
+                    'nghe': 'Nghe HSK', 'doc': 'Đọc HSK', 'ngu-phap': 'Ngữ pháp HSK', 'noi-viet': 'Viết nét Hán', 'bay-de-thi': 'Định bậc HSK'
+                } : {
+                    'nghe': 'Luyện Nghe', 'doc': 'Luyện Đọc', 'ngu-phap': 'Ngữ pháp', 'noi-viet': 'Viết & Nói', 'bay-de-thi': 'Bộ bẫy ETS'
+                };
+                Object.keys(drawerMap).forEach(tab => {
+                    const el = document.querySelector(`#macDockMobileDrawer button[onclick*="'${tab}'"] span`);
+                    if (el) el.textContent = drawerMap[tab];
+                });
             } catch (e) {}
         };
+
+        function syncHeroProgressRing(pct) {
+            const safePct = Math.max(0, Math.min(100, Math.round(Number(pct) || 0)));
+            const ring = document.getElementById('vlProgressRing');
+            const pctEl = document.getElementById('vlRingPctText');
+            if (ring) ring.style.setProperty('--vl-pct', `${safePct}%`);
+            if (pctEl) pctEl.textContent = `${safePct}%`;
+            if (window.PersonalizedRoadmapEngine && typeof window.PersonalizedRoadmapEngine.renderHomeSeal === 'function') {
+                window.PersonalizedRoadmapEngine.renderHomeSeal();
+            }
+        }
 
         window.updateDashboardStudioHero = function() {
             window.syncTrackAdaptiveUI();
@@ -1541,6 +1588,7 @@
                     if (trackLabelEl) trackLabelEl.textContent = '5 hệ lộ trình';
                     if (progValEl) progValEl.textContent = 'Chưa chọn hệ';
                     if (progBarEl) progBarEl.style.width = '0%';
+                    syncHeroProgressRing(0);
                     if (ctaText) ctaText.textContent = 'Chọn Lộ trình →';
                     window._heroNextTabTarget = 'lo-trinh';
                     window._heroActionRunner = () => { if (typeof switchTab === 'function') switchTab('lo-trinh'); };
@@ -1548,6 +1596,7 @@
                 }
 
                 if (rm.getActiveTrack() === 'hsk' && typeof rm.calculateHskUnlockState === 'function') {
+                    if (typeof rm.ensureHskTopicsLoaded === 'function') rm.ensureHskTopicsLoaded();
                     const { curStage, doneSteps, snap } = rm.calculateHskUnlockState();
                     const totalHsk = (rm.hskStages || []).reduce((s, st) => s + (st.steps?.length || 0), 0) || 40;
                     const pct = totalHsk > 0 ? Math.round((doneSteps.length / totalHsk) * 100) : 0;
@@ -1559,6 +1608,7 @@
                     if (trackLabelEl) trackLabelEl.textContent = 'Tiến độ HSK';
                     if (progValEl) progValEl.textContent = `${doneSteps.length} / ${totalHsk} bước (${pct}%)`;
                     if (progBarEl) progBarEl.style.width = `${pct}%`;
+                    syncHeroProgressRing(pct);
                     if (ctaText) ctaText.textContent = 'Học tiếp HSK →';
                     window._heroNextTabTarget = 'lo-trinh';
                     window._heroActionRunner = () => nextStep ? rm.startHskStep(nextStep.id) : switchTab('lo-trinh');
@@ -1578,6 +1628,7 @@
                     if (trackLabelEl) trackLabelEl.textContent = 'Tiến độ THPT';
                     if (progValEl) progValEl.textContent = `${doneThpt} / ${totalThpt} bước (${pct}%)`;
                     if (progBarEl) progBarEl.style.width = `${pct}%`;
+                    syncHeroProgressRing(pct);
                     if (ctaText) ctaText.textContent = 'Học tiếp THPT →';
                     window._heroNextTabTarget = 'lo-trinh';
                     window._heroActionRunner = () => nextStep ? rm.startThptStep(nextStep.id) : switchTab('lo-trinh');
@@ -1597,6 +1648,7 @@
                     if (trackLabelEl) trackLabelEl.textContent = 'Tiến độ CEFR';
                     if (progValEl) progValEl.textContent = `${doneCefr} / ${totalCefr} bài (${pct}%)`;
                     if (progBarEl) progBarEl.style.width = `${pct}%`;
+                    syncHeroProgressRing(pct);
                     if (ctaText) ctaText.textContent = 'Học tiếp →';
                     window._heroNextTabTarget = 'lo-trinh';
                     window._heroActionRunner = () => nextStep ? rm.startCefrStep(nextStep.id) : switchTab('lo-trinh');
@@ -1616,6 +1668,7 @@
                 if (trackLabelEl) trackLabelEl.textContent = 'Tiến độ TOEIC';
                 if (progValEl) progValEl.textContent = `${doneCount} / ${totalLessons} bài (${pct}%)`;
                 if (progBarEl) progBarEl.style.width = `${pct}%`;
+                syncHeroProgressRing(pct);
                 if (ctaText) ctaText.textContent = activeNode ? 'Học tiếp →' : 'Mở Lộ trình →';
                 window._heroNextTabTarget = 'lo-trinh';
                 window._heroActionRunner = () => activeNode ? rm.startLesson(activeNode.id) : switchTab('lo-trinh');

@@ -440,8 +440,8 @@ html:not(.dark) #heroPrimaryCtaBtn:hover {
     margin: auto 0;
 }
 .vl-ring-wrap {
-    width: 82px;
-    height: 82px;
+    width: 86px;
+    height: 86px;
     border-radius: 50%;
     flex-shrink: 0;
     display: grid;
@@ -449,18 +449,37 @@ html:not(.dark) #heroPrimaryCtaBtn:hover {
     background: conic-gradient(var(--vl-crimson) var(--vl-pct, 0%), #E6D8C2 0);
 }
 .vl-ring-inner {
-    width: 64px;
-    height: 64px;
+    width: 70px;
+    height: 70px;
     border-radius: 50%;
     background: #FCF8F1;
     display: flex;
     flex-direction: column;
     align-items: center;
     justify-content: center;
+    text-align: center;
+    padding: 0 3px;
+    gap: 1px;
     line-height: 1.05;
 }
-.vl-ring-pct { font-size: 17px; font-weight: 800; color: var(--vl-ink); font-variant-numeric: tabular-nums; }
-.vl-ring-sub { font-size: 9px; font-weight: 600; color: var(--vl-ink-soft); }
+.vl-ring-pct {
+    display: block;
+    width: 100%;
+    text-align: center;
+    font-size: 17px;
+    font-weight: 800;
+    color: var(--vl-ink);
+    font-variant-numeric: tabular-nums;
+}
+.vl-ring-sub {
+    display: block;
+    width: 100%;
+    text-align: center;
+    font-size: 8.5px;
+    font-weight: 600;
+    white-space: nowrap;
+    color: var(--vl-ink-soft);
+}
 #heroLessonBadge {
     background: var(--vl-crimson-soft) !important;
     color: var(--vl-crimson) !important;
@@ -1306,8 +1325,10 @@ html.dark .rm-mag-kicker::before { background: #F2CFA0; }
     .vl-hero-bold { font-size: clamp(42px, 5.2vw, 60px); }
     .vl-hero-italic { font-size: clamp(20px, 2.4vw, 27px); }
     .vl-card, #dailyProverbCard.vl-card--lacquer { padding: 9px 14px !important; }
-    .vl-ring-wrap { width: 64px; height: 64px; }
-    .vl-ring-inner { width: 50px; height: 50px; }
+    .vl-ring-wrap { width: 72px; height: 72px; }
+    .vl-ring-inner { width: 58px; height: 58px; }
+    .vl-ring-pct { font-size: 15px; }
+    .vl-ring-sub { font-size: 7.5px; }
     .vl-seal-host .viet-seal-stamp { width: 46px !important; height: 46px !important; font-size: 9.5px !important; }
 }
 @media (max-width: 1024px) {

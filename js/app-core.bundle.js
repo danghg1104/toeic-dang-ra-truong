@@ -691,6 +691,40 @@ if (typeof module !== 'undefined' && module.exports) module.exports.normalizeDic
                 return;
             }
 
+            // Tách bạch hoàn toàn hệ Tiếng Trung HSK 0→9: bấm Nghe/Đọc/Ngữ pháp/Từ vựng/Viết/Thi thử đều mở đúng phòng HSK, không lẫn tiếng Anh
+            const activeTrack = (window.PersonalizedRoadmapEngine && typeof window.PersonalizedRoadmapEngine.hasChosenTrack === 'function' && window.PersonalizedRoadmapEngine.hasChosenTrack())
+                ? window.PersonalizedRoadmapEngine.getActiveTrack()
+                : (document.body?.dataset?.activeTrack || (() => { try { return localStorage.getItem('roadmap_active_track_v1') || ''; } catch (e) { return ''; } })());
+            const HSK_TAB_ROUTES = {
+                'nghe': { tab: 'exam', subMode: 'dialogue' },
+                'nghe-chinh-ta': { tab: 'pinyin' },
+                'boc-bang-audio': { tab: 'exam', subMode: 'dialogue' },
+                'tu-vung-phim': { tab: 'exam', subMode: 'dialogue' },
+                'doc': { tab: 'exam', subMode: 'reading' },
+                'ngu-phap': { tab: 'grammar' },
+                'tu-vung': { tab: 'vocab' },
+                'tu-dien': { tab: 'vocab' },
+                'noi-viet': { tab: 'strokes' },
+                'thi-thu': { tab: 'exam', subMode: 'mock' },
+                'bay-de-thi': { tab: 'placement' },
+                'hoc-tu-vung': { tab: 'vocab' },
+                'vocabulary-study': { tab: 'vocab' },
+                'vocabulary-match': { tab: 'srs' }
+            };
+            if (activeTrack === 'hsk' && HSK_TAB_ROUTES[tabId] && typeof window.openHskStudio === 'function') {
+                const bgTab = (state.currentTab === 'lo-trinh') ? 'lo-trinh' : 'hom-nay';
+                if (state.currentTab !== bgTab) {
+                    state.currentTab = bgTab;
+                    Object.keys(tabConfig).forEach(id => {
+                        const sec = document.getElementById(`view-${id}`);
+                        if (sec) sec.classList.toggle('hidden', id !== bgTab);
+                    });
+                }
+                if (typeof window.syncMacosDockActive === 'function') window.syncMacosDockActive(tabId);
+                window.openHskStudio(HSK_TAB_ROUTES[tabId]);
+                return;
+            }
+
             state.currentTab = tabId;
 
             // Định tuyến URL Hash để hỗ trợ nút Back/Forward & F5 không văng về trang chủ

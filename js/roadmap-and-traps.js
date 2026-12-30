@@ -1777,9 +1777,15 @@ window.PersonalizedRoadmapEngine = {
             met = s.placementLevel > 0;
             label = s.placementLevel > 0 ? `✓ HSK ${s.placementLevel >= 7 ? '7–9' : s.placementLevel}` : 'Làm 15 câu Radar';
         } else if (step.action === 'exam') {
-            const targetKey = step.subMode === 'ordering' ? step.drillId : step.passageId;
+            const targetKey = step.subMode === 'ordering'
+                ? step.drillId
+                : step.subMode === 'mock'
+                    ? (step.mockKey || `mock_hsk${Math.max(1, Number(step.level) || 1)}`)
+                    : step.subMode === 'writing'
+                        ? step.writingId
+                        : step.passageId;
             const entry = targetKey && s.mockScores ? s.mockScores[targetKey] : null;
-            met = Boolean(entry && (entry.ok || Number(entry.correct) > 0));
+            met = Boolean(entry && (entry.ok || Number(entry.correct) > 0 || Number(entry.score) >= 70));
             label = met ? '✓ Đã đạt bài này' : 'Chờ thực hành';
         } else if (step.action === 'srs') {
             met = false;
@@ -1815,6 +1821,23 @@ window.PersonalizedRoadmapEngine = {
             if (curStage < placedStage) curStage = placedStage;
         }
         return { curStage, doneSteps, snap };
+    },
+
+    ensureHskTopicsLoaded() {
+        if (this._hskTopicsTriggered || typeof fetch !== 'function') return;
+        this._hskTopicsTriggered = true;
+        fetch('/data/hsk/roadmap_topics.json')
+            .then(r => (r.ok ? r.json() : null))
+            .then(topicsMap => {
+                if (topicsMap) {
+                    this.hskStages = buildHskStages(topicsMap);
+                    if (this.getActiveTrack() === 'hsk') {
+                        this.renderRoadmapView();
+                        if (typeof window.updateDashboardStudioHero === 'function') window.updateDashboardStudioHero();
+                    }
+                }
+            })
+            .catch(() => { this._hskTopicsTriggered = false; });
     },
 
     syncHskCredits() {
@@ -3174,6 +3197,7 @@ window.PersonalizedRoadmapEngine = {
         list.add(stepId);
         try { localStorage.setItem(this._scopedKey('cefr_completed_steps_v1'), JSON.stringify(Array.from(list))); } catch (e) {}
         this.renderRoadmapView();
+        if (typeof window.updateDashboardStudioHero === 'function') window.updateDashboardStudioHero();
     },
 
     toggleCefrStep(stepId) {
@@ -6686,18 +6710,7 @@ window.PersonalizedRoadmapEngine = {
         `;
 
         if (activeTrack === 'hsk') {
-            if (!this._hskTopicsTriggered && typeof fetch === 'function') {
-                this._hskTopicsTriggered = true;
-                fetch('/data/hsk/roadmap_topics.json')
-                    .then(r => (r.ok ? r.json() : null))
-                    .then(topicsMap => {
-                        if (topicsMap) {
-                            this.hskStages = buildHskStages(topicsMap);
-                            if (this.getActiveTrack() === 'hsk') this.renderRoadmapView();
-                        }
-                    })
-                    .catch(() => {});
-            }
+            this.ensureHskTopicsLoaded();
             const { curStage: hskCurStage, doneSteps: hskDoneSteps, snap } = this.calculateHskUnlockState();
             const hskDoneCount = hskDoneSteps.length;
             const hskPct = totalHsk > 0 ? Math.round((hskDoneCount / totalHsk) * 100) : 0;
@@ -7850,6 +7863,7 @@ window.PersonalizedRoadmapEngine = {
         }
         this.selectedNodeId = nodeId;
         this.renderRoadmapView();
+        if (typeof window.updateDashboardStudioHero === 'function') window.updateDashboardStudioHero();
         if (!skipConfirm && typeof showToast === 'function') {
             showToast(synced ? 'Đã ghi nhận hoàn thành bài học.' : 'Đã lưu trên thiết bị; chưa đồng bộ được máy chủ.');
         }

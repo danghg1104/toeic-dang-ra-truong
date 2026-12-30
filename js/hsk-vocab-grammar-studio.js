@@ -179,7 +179,7 @@
     } else if (typeof document !== 'undefined' && !window.HskStrokeStudio) {
       await new Promise(resolve => {
         const s = document.createElement('script');
-        s.src = '/js/hsk-stroke-studio.js?v=20261206_hsk_h4';
+        s.src = '/js/hsk-stroke-studio.js?v=20261230_vogue_v4';
         s.onload = () => resolve();
         s.onerror = () => resolve();
         document.head.appendChild(s);
@@ -1770,8 +1770,8 @@
           <!-- LEFT: GRAMMAR FOCUS CARD -->
           <div class="space-y-3 min-w-0">
             ${slice.length > 1 ? `
-              <div id="hskGrammarFocusBar" class="hsk-paper-card px-3.5 py-2.5 flex flex-wrap items-center justify-between gap-2">
-                <div class="flex flex-wrap items-center gap-1.5">
+              <div id="hskGrammarFocusBar" class="hsk-paper-card px-3.5 py-2.5 flex flex-wrap items-start justify-between gap-2">
+                <div class="flex flex-wrap items-center gap-1.5 flex-1 min-w-0 pr-1" style="max-height:112px;overflow-y:auto">
                   ${slice.map((item, idx) => {
                     const isActive = !showAll && idx === localState.grammarFocusIdx;
                     const isDone = doneSet.has(item.no);

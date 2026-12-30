@@ -770,6 +770,20 @@
         html.dark .hsk-kicker {
           color: #D6A154;
         }
+        html.dark #hskStudioDialog [style*="color:#A62B21"],
+        html.dark #hskStudioDialog [style*="color: #A62B21"] {
+          color: #F08A7E !important;
+        }
+        html.dark #hskStudioDialog .text-slate-600,
+        html.dark #hskStudioDialog .text-slate-500 {
+          color: #C9B9A8 !important;
+        }
+        html.dark #hskStudioDialog .text-slate-700 {
+          color: #E6DACB !important;
+        }
+        html.dark #hskStudioDialog .text-slate-900 {
+          color: #FBF4E8 !important;
+        }
         .hsk-pinyin-stack {
           max-width: 820px;
           margin: 0 auto;
@@ -1532,8 +1546,8 @@
           <div class="flex flex-wrap gap-1.5" id="hskCharLevelTabs">
             ${[1, 2, 3, 4, 5, 6, 7].map(lv => `
               <button type="button" data-pick-lv="${lv}" class="px-2.5 py-1 rounded-lg text-xs font-extrabold border cursor-pointer ${state.charLevel === lv
-                ? 'bg-slate-900 text-white border-slate-900 dark:bg-amber-500 dark:text-slate-950 dark:border-amber-500'
-                : 'bg-white dark:bg-slate-800 border-slate-200 dark:border-slate-700 text-slate-600 dark:text-slate-300'}">${lv === 7 ? 'HSK 7–9' : 'HSK ' + lv}</button>
+                ? 'hsk-char-tile-sel'
+                : 'hsk-sub-card text-slate-600 dark:text-slate-300'}">${lv === 7 ? 'HSK 7–9' : 'HSK ' + lv}</button>
             `).join('')}
           </div>
           `}
@@ -3027,8 +3041,8 @@
             <div class="flex flex-wrap gap-1" id="hskPyInitialBar">
               ${['all', 'b', 'p', 'm', 'f', 'd', 't', 'n', 'l', 'g', 'k', 'h', 'j', 'q', 'x', 'zh', 'ch', 'sh', 'r', 'z', 'c', 's'].map(ini => `
                 <button type="button" data-py-ini="${ini}" class="px-2 py-0.5 rounded-md text-[11px] font-bold border cursor-pointer ${state.pinyinInitial === ini
-                  ? 'bg-slate-900 text-white border-slate-900 dark:bg-amber-500 dark:text-slate-950'
-                  : 'bg-white dark:bg-slate-800 border-slate-200 dark:border-slate-700 text-slate-600 dark:text-slate-300'}">${ini === 'all' ? 'Tất cả' : ini}</button>
+                  ? 'hsk-char-tile-sel'
+                  : 'hsk-sub-card text-slate-600 dark:text-slate-300'}">${ini === 'all' ? 'Tất cả' : ini}</button>
               `).join('')}
             </div>
 
@@ -3197,7 +3211,7 @@
   async function ensureVocabGrammarModule() {
     if (typeof window !== 'undefined' && window.HskVocabGrammarStudio) return window.HskVocabGrammarStudio;
     if (typeof window !== 'undefined' && window.DocumentToolkit && typeof window.DocumentToolkit.loadScript === 'function') {
-      await window.DocumentToolkit.loadScript('/js/hsk-vocab-grammar-studio.js?v=20261206_hsk_h3');
+      await window.DocumentToolkit.loadScript('/js/hsk-vocab-grammar-studio.js?v=20261230_vogue_v5');
     }
     return typeof window !== 'undefined' ? window.HskVocabGrammarStudio : null;
   }
@@ -3205,7 +3219,7 @@
   async function ensureExamModule() {
     if (typeof window !== 'undefined' && window.HskExamStudio) return window.HskExamStudio;
     if (typeof window !== 'undefined' && window.DocumentToolkit && typeof window.DocumentToolkit.loadScript === 'function') {
-      await window.DocumentToolkit.loadScript('/js/hsk-exam-studio.js?v=20261209_hsk_studio_v1');
+      await window.DocumentToolkit.loadScript('/js/hsk-exam-studio.js?v=20261230_vogue_v4');
     }
     return typeof window !== 'undefined' ? window.HskExamStudio : null;
   }
