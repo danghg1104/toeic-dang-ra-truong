@@ -529,12 +529,37 @@
     const curPassage = passages[safePassageIdx] || passages[0];
     const curDialogue = dialogues[safeDlgIdx] || null;
     const isGuided = !!(ctx && ctx.roadmapStep);
+    const hideChrome = !!(ctx && ctx.hideChrome);
     const parseLvNum = p => {
       const m = String((p && p.level) || '').match(/\d+/);
       return m ? Number(m[0]) : 99;
     };
     const sortedPassages = passages.map((p, origIdx) => ({ p, origIdx, lv: parseLvNum(p) }))
       .sort((a, b) => a.lv - b.lv || a.origIdx - b.origIdx);
+    const curSortedPos = Math.max(0, sortedPassages.findIndex(item => item.origIdx === safePassageIdx));
+    const readingPickerHtml = `
+      <div class="hsk-inline-picker">
+        <button type="button" id="hskPassagePrevBtn" class="hsk-btn-paper px-2.5 py-1.5 rounded-lg text-xs font-extrabold cursor-pointer disabled:opacity-40" ${curSortedPos <= 0 ? 'disabled' : ''}>← Trước</button>
+        <select id="hskPassageSelect" class="hsk-inline-select" aria-label="Chọn bài đọc HSK">
+          ${sortedPassages.map((item, dispIdx) => `<option value="${item.origIdx}" ${item.origIdx === safePassageIdx ? 'selected' : ''}>B${dispIdx + 1} · ${escapeHtml((item.p.level || '').split(' · ')[0])} — ${escapeHtml(item.p.title || '')}</option>`).join('')}
+        </select>
+        <button type="button" id="hskPassageNextBtn" class="hsk-btn-paper px-2.5 py-1.5 rounded-lg text-xs font-extrabold cursor-pointer disabled:opacity-40" ${curSortedPos >= sortedPassages.length - 1 ? 'disabled' : ''}>Sau →</button>
+      </div>
+    `;
+    const dialoguePickerHtml = dialogues.length ? `
+      <div class="hsk-inline-picker">
+        <div class="inline-flex flex-wrap items-center gap-1 pr-2 mr-1 border-r border-amber-900/20">
+          ${[1, 2, 3, 4, 5, 6].map(lv => `
+            <button type="button" data-dlg-level="${lv}" class="px-2.5 py-1 rounded-lg text-xs font-extrabold border cursor-pointer ${Number(examState.dialogueLevel) === lv ? 'hsk-tab-active' : 'hsk-sub-card'}">HSK ${lv}</button>
+          `).join('')}
+        </div>
+        <button type="button" id="hskDlgPrevBtn" class="hsk-btn-paper px-2.5 py-1.5 rounded-lg text-xs font-extrabold cursor-pointer disabled:opacity-40" ${safeDlgIdx <= 0 ? 'disabled' : ''}>←</button>
+        <select id="hskDialogueSelect" class="hsk-inline-select" aria-label="Chọn chủ đề hội thoại HSK">
+          ${dialogues.map((d, idx) => `<option value="${idx}" ${idx === safeDlgIdx ? 'selected' : ''}>CĐ ${idx + 1} — ${escapeHtml(d.title || d.topic || '')}</option>`).join('')}
+        </select>
+        <button type="button" id="hskDlgNextBtn" class="hsk-btn-paper px-2.5 py-1.5 rounded-lg text-xs font-extrabold cursor-pointer disabled:opacity-40" ${safeDlgIdx >= dialogues.length - 1 ? 'disabled' : ''}>→</button>
+      </div>
+    ` : '';
 
     body.innerHTML = `
       <div class="space-y-3.5">
@@ -552,7 +577,11 @@
               examState.subMode === 'dialogue' ? ((curDialogue && curDialogue.title) || '') : ''
             )}</span>
           </div>
-        ` : `
+        ` : hideChrome ? (
+          examState.subMode === 'reading' ? `<div class="hsk-paper-card px-3.5 py-2.5">${readingPickerHtml}</div>`
+          : examState.subMode === 'dialogue' ? `<div class="hsk-paper-card px-3.5 py-2.5">${dialoguePickerHtml}</div>`
+          : ''
+        ) : `
         <div class="hsk-paper-card flex flex-wrap items-center justify-between gap-2 p-3">
           <div class="hsk-tabs-wrap inline-flex flex-wrap p-1 rounded-xl gap-1">
             <button type="button" data-exam-sub="reading" class="px-3 py-1.5 rounded-lg text-xs font-extrabold cursor-pointer ${examState.subMode === 'reading' ? 'hsk-tab-active shadow-2xs' : 'hsk-tab-idle'}">📰 Đọc hiểu chia đôi màn hình (HSK 1–9)</button>
@@ -562,28 +591,7 @@
             <button type="button" data-exam-sub="mock" class="px-3 py-1.5 rounded-lg text-xs font-extrabold cursor-pointer ${examState.subMode === 'mock' ? 'hsk-tab-active shadow-2xs' : 'hsk-tab-idle'}">⏱️ Thi Thử HSK (Bấm giờ)</button>
             <button type="button" data-exam-sub="hskk" class="px-3 py-1.5 rounded-lg text-xs font-extrabold cursor-pointer ${examState.subMode === 'hskk' ? 'hsk-tab-active shadow-2xs' : 'hsk-tab-idle'}">🎤 Luyện Nói HSKK</button>
           </div>
-          ${examState.subMode === 'reading' ? `
-            <div class="flex flex-wrap gap-1 max-h-[92px] overflow-y-auto pr-1">
-              ${sortedPassages.map((item, dispIdx) => `
-                <button type="button" data-pick-pass="${item.origIdx}" class="px-2 py-1 rounded-lg text-[11px] font-extrabold border cursor-pointer ${item.origIdx === examState.activePassageIdx
-                  ? 'hsk-char-tile-sel'
-                  : 'hsk-sub-card'}">B${dispIdx + 1} · ${escapeHtml(item.p.level.split(' · ')[0])}</button>
-              `).join('')}
-            </div>
-          ` : examState.subMode === 'dialogue' && dialogues.length ? `
-            <div class="flex flex-wrap items-center gap-1.5">
-              <div class="inline-flex items-center gap-1 pr-2 mr-1 border-r border-amber-900/20">
-                ${[1, 2, 3, 4, 5, 6].map(lv => `
-                  <button type="button" data-dlg-level="${lv}" class="px-2 py-1 rounded-lg text-[11px] font-extrabold border cursor-pointer ${Number(examState.dialogueLevel) === lv ? 'hsk-tab-active' : 'hsk-sub-card'}">HSK ${lv}</button>
-                `).join('')}
-              </div>
-              ${dialogues.map((d, idx) => `
-                <button type="button" data-pick-dlg="${idx}" class="px-2 py-1 rounded-lg text-[11px] font-extrabold border cursor-pointer ${idx === safeDlgIdx
-                  ? 'hsk-char-tile-sel'
-                  : 'hsk-sub-card'}">CĐ ${idx + 1}</button>
-              `).join('')}
-            </div>
-          ` : ''}
+          ${examState.subMode === 'reading' ? readingPickerHtml : examState.subMode === 'dialogue' ? dialoguePickerHtml : ''}
         </div>
         `}
 
@@ -607,6 +615,53 @@
         examState.subMode = btn.getAttribute('data-exam-sub');
         renderExamTab(body, ctx);
       });
+    });
+
+    const passSel = document.getElementById('hskPassageSelect');
+    if (passSel) passSel.addEventListener('change', () => {
+      examState.activePassageIdx = Number(passSel.value) || 0;
+      examState.readingSubmitted = false;
+      examState.highlightedSid = '';
+      examState.readingLookupToken = null;
+      renderExamTab(body, ctx);
+    });
+    const passPrev = document.getElementById('hskPassagePrevBtn');
+    if (passPrev) passPrev.addEventListener('click', () => {
+      if (curSortedPos <= 0) return;
+      examState.activePassageIdx = sortedPassages[curSortedPos - 1].origIdx;
+      examState.readingSubmitted = false;
+      examState.highlightedSid = '';
+      examState.readingLookupToken = null;
+      renderExamTab(body, ctx);
+    });
+    const passNext = document.getElementById('hskPassageNextBtn');
+    if (passNext) passNext.addEventListener('click', () => {
+      if (curSortedPos >= sortedPassages.length - 1) return;
+      examState.activePassageIdx = sortedPassages[curSortedPos + 1].origIdx;
+      examState.readingSubmitted = false;
+      examState.highlightedSid = '';
+      examState.readingLookupToken = null;
+      renderExamTab(body, ctx);
+    });
+    const dlgSel = document.getElementById('hskDialogueSelect');
+    if (dlgSel) dlgSel.addEventListener('change', () => {
+      examState.activeDialogueIdx = Number(dlgSel.value) || 0;
+      examState.dialogueLookupToken = null;
+      renderExamTab(body, ctx);
+    });
+    const dlgPrev = document.getElementById('hskDlgPrevBtn');
+    if (dlgPrev) dlgPrev.addEventListener('click', () => {
+      if (safeDlgIdx <= 0) return;
+      examState.activeDialogueIdx = safeDlgIdx - 1;
+      examState.dialogueLookupToken = null;
+      renderExamTab(body, ctx);
+    });
+    const dlgNext = document.getElementById('hskDlgNextBtn');
+    if (dlgNext) dlgNext.addEventListener('click', () => {
+      if (safeDlgIdx >= dialogues.length - 1) return;
+      examState.activeDialogueIdx = safeDlgIdx + 1;
+      examState.dialogueLookupToken = null;
+      renderExamTab(body, ctx);
     });
 
     if (examState.subMode === 'reading') {

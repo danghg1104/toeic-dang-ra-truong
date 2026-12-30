@@ -695,33 +695,47 @@ if (typeof module !== 'undefined' && module.exports) module.exports.normalizeDic
             const activeTrack = (window.PersonalizedRoadmapEngine && typeof window.PersonalizedRoadmapEngine.hasChosenTrack === 'function' && window.PersonalizedRoadmapEngine.hasChosenTrack())
                 ? window.PersonalizedRoadmapEngine.getActiveTrack()
                 : (document.body?.dataset?.activeTrack || (() => { try { return localStorage.getItem('roadmap_active_track_v1') || ''; } catch (e) { return ''; } })());
-            const HSK_TAB_ROUTES = {
-                'nghe': { tab: 'exam', subMode: 'dialogue' },
-                'nghe-chinh-ta': { tab: 'pinyin' },
-                'boc-bang-audio': { tab: 'exam', subMode: 'dialogue' },
-                'tu-vung-phim': { tab: 'exam', subMode: 'dialogue' },
-                'doc': { tab: 'exam', subMode: 'reading' },
-                'ngu-phap': { tab: 'grammar' },
-                'tu-vung': { tab: 'vocab' },
-                'tu-dien': { tab: 'vocab' },
-                'noi-viet': { tab: 'strokes' },
-                'thi-thu': { tab: 'exam', subMode: 'mock' },
-                'bay-de-thi': { tab: 'placement' },
-                'hoc-tu-vung': { tab: 'vocab' },
-                'vocabulary-study': { tab: 'vocab' },
-                'vocabulary-match': { tab: 'srs' }
+            const HSK_PAGE_ROUTES = {
+                'nghe': { page: 'nghe', tab: 'exam', subMode: 'dialogue' },
+                'nghe-chinh-ta': { page: 'nghe', tab: 'pinyin' },
+                'boc-bang-audio': { page: 'nghe', tab: 'exam', subMode: 'dialogue' },
+                'tu-vung-phim': { page: 'nghe', tab: 'exam', subMode: 'dialogue' },
+                'doc': { page: 'doc', tab: 'exam', subMode: 'reading' },
+                'ngu-phap': { page: 'ngu-phap', tab: 'grammar' },
+                'tu-vung': { page: 'tu-vung', tab: 'vocab' },
+                'tu-dien': { page: 'tu-vung', tab: 'vocab' },
+                'noi-viet': { page: 'noi-viet', tab: 'strokes' },
+                'thi-thu': { page: 'thi-thu', tab: 'exam', subMode: 'mock' },
+                'bay-de-thi': { page: 'bay-de-thi', tab: 'placement' },
+                'hoc-tu-vung': { page: 'tu-vung', tab: 'vocab' },
+                'vocabulary-study': { page: 'tu-vung', tab: 'vocab' },
+                'vocabulary-match': { page: 'tu-vung', tab: 'srs' }
             };
-            if (activeTrack === 'hsk' && HSK_TAB_ROUTES[tabId] && typeof window.openHskStudio === 'function') {
-                const bgTab = (state.currentTab === 'lo-trinh') ? 'lo-trinh' : 'hom-nay';
-                if (state.currentTab !== bgTab) {
-                    state.currentTab = bgTab;
-                    Object.keys(tabConfig).forEach(id => {
-                        const sec = document.getElementById(`view-${id}`);
-                        if (sec) sec.classList.toggle('hidden', id !== bgTab);
-                    });
+            if (activeTrack === 'hsk' && HSK_PAGE_ROUTES[tabId] && typeof window.renderHskRoomView === 'function') {
+                const route = HSK_PAGE_ROUTES[tabId];
+                const pageTab = route.page;
+                state.currentTab = pageTab;
+                if (!skipHash && typeof window !== 'undefined' && window.location) {
+                    try {
+                        const targetHash = '#' + pageTab;
+                        const p = window.location.pathname || '/';
+                        if (p !== '/' && !p.startsWith('/index')) window.history.pushState({ tab: pageTab }, '', '/' + targetHash);
+                        else if (window.location.hash !== targetHash) window.location.hash = targetHash;
+                    } catch (e) {}
                 }
-                if (typeof window.syncMacosDockActive === 'function') window.syncMacosDockActive(tabId);
-                window.openHskStudio(HSK_TAB_ROUTES[tabId]);
+                Object.keys(tabConfig).forEach(id => {
+                    const sec = document.getElementById(`view-${id}`);
+                    if (sec) sec.classList.toggle('hidden', id !== pageTab);
+                });
+                ['view-grammar-theory', 'view-grammar-practice', 'view-vocabulary-study', 'view-vocabulary-match'].forEach(subId => {
+                    const subEl = document.getElementById(subId);
+                    if (subEl) subEl.classList.add('hidden');
+                });
+                if (typeof window.syncMacosDockActive === 'function') window.syncMacosDockActive(pageTab);
+                window.scrollTo({ top: 0, behavior: 'auto' });
+                const pendingStroke = (pageTab === 'noi-viet' && window._pendingHskStroke) ? window._pendingHskStroke : null;
+                if (pendingStroke) window._pendingHskStroke = null;
+                window.renderHskRoomView(pageTab, pendingStroke ? Object.assign({}, route, pendingStroke) : route);
                 return;
             }
 

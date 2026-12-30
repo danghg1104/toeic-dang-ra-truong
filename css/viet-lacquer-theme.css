@@ -1354,3 +1354,83 @@ html.dark .rm-mag-kicker::before { background: #F2CFA0; }
     .rm-issue-art { opacity: 0.25; }
     #macosFloatingDock .mac-dock-item[data-tab="tai-khoan"] { display: none; }
 }
+
+/* === 6. DEDICATED HSK DOCK PAGES (Separate Vogue Editorial Rooms, Dock Always Visible) === */
+body[data-active-track="hsk"] :is(#view-nghe, #view-doc, #view-ngu-phap, #view-tu-vung, #view-noi-viet, #view-thi-thu, #view-bay-de-thi) > :not(.hsk-room-shell) {
+    display: none !important;
+}
+body:not([data-active-track="hsk"]) .hsk-room-shell {
+    display: none !important;
+}
+body[data-active-track="hsk"]:has(#view-noi-viet:not(.hidden)) #macosFloatingDock {
+    display: flex !important;
+    opacity: 1 !important;
+    visibility: visible !important;
+    pointer-events: auto !important;
+    transform: translateX(-50%) !important;
+}
+.hsk-room-shell {
+    padding-bottom: 120px;
+}
+.hsk-mode-pills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+.hsk-mode-pill {
+    padding: 8px 16px;
+    border-radius: 999px;
+    border: 1px solid rgba(111, 24, 28, 0.2);
+    background: #FCF8F1;
+    color: #5C493E;
+    font-size: 12.5px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background-color 0.16s ease, color 0.16s ease, border-color 0.16s ease;
+}
+.hsk-mode-pill:hover {
+    border-color: rgba(111, 24, 28, 0.5);
+    color: #6F181C;
+}
+.hsk-mode-pill.is-active {
+    background: #6F181C;
+    border-color: #6F181C;
+    color: #FBF4E8;
+}
+html.dark .hsk-mode-pill {
+    background: #241E1A;
+    border-color: rgba(212, 175, 110, 0.26);
+    color: rgba(236, 222, 200, 0.82);
+}
+html.dark .hsk-mode-pill.is-active {
+    background: #8B2327;
+    border-color: #D9686C;
+    color: #FBF4E8;
+}
+.hsk-inline-picker {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+}
+.hsk-inline-select {
+    flex: 1 1 240px;
+    min-width: 0;
+    max-width: 100%;
+    padding: 7px 12px;
+    border-radius: 10px;
+    border: 1px solid #E5D3B8;
+    background: #FFFDF9;
+    color: #2C221E;
+    font-size: 12.5px;
+    font-weight: 700;
+}
+html.dark .hsk-inline-select {
+    background: #1D1815;
+    border-color: #3D322A;
+    color: #F5ECE1;
+}
+@media (max-width: 767px) {
+    .hsk-inline-picker:not(:has([data-dlg-level])) { flex-wrap: nowrap; }
+    .hsk-inline-picker .hsk-inline-select { flex: 1 1 120px; width: 0; font-size: 12px; padding: 7px 8px; }
+}

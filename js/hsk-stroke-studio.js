@@ -238,6 +238,9 @@
     completedStrokes: 0,
     strokeMistakes: 0,
     currentStrokeWrongStreak: 0,
+    embeddedTarget: null,
+    embeddedHideChrome: false,
+    embeddedOnOpenStroke: null,
     isAnimating: false,
     isDrawing: false,
     activePointerId: null,
@@ -559,11 +562,12 @@
     await playWebSpeechFallback();
   }
 
-  function ensureDialogElement() {
-    let dlg = document.getElementById('hskStudioDialog');
-    if (dlg) return dlg;
+  function getActiveBodyEl() {
+    return state.embeddedTarget || document.getElementById('hskStudioBody');
+  }
 
-    if (!document.getElementById('hskStudioStyles')) {
+  function ensureHskStyles() {
+    if (document.getElementById('hskStudioStyles')) return;
       const style = document.createElement('style');
       style.id = 'hskStudioStyles';
       style.textContent = `
@@ -770,18 +774,18 @@
         html.dark .hsk-kicker {
           color: #D6A154;
         }
-        html.dark #hskStudioDialog [style*="color:#A62B21"],
-        html.dark #hskStudioDialog [style*="color: #A62B21"] {
+        html.dark :is(#hskStudioDialog, .hsk-room-shell) [style*="color:#A62B21"],
+        html.dark :is(#hskStudioDialog, .hsk-room-shell) [style*="color: #A62B21"] {
           color: #F08A7E !important;
         }
-        html.dark #hskStudioDialog .text-slate-600,
-        html.dark #hskStudioDialog .text-slate-500 {
+        html.dark :is(#hskStudioDialog, .hsk-room-shell) .text-slate-600,
+        html.dark :is(#hskStudioDialog, .hsk-room-shell) .text-slate-500 {
           color: #C9B9A8 !important;
         }
-        html.dark #hskStudioDialog .text-slate-700 {
+        html.dark :is(#hskStudioDialog, .hsk-room-shell) .text-slate-700 {
           color: #E6DACB !important;
         }
-        html.dark #hskStudioDialog .text-slate-900 {
+        html.dark :is(#hskStudioDialog, .hsk-room-shell) .text-slate-900 {
           color: #FBF4E8 !important;
         }
         .hsk-pinyin-stack {
@@ -1025,7 +1029,13 @@
         }
       `;
       document.head.appendChild(style);
-    }
+  }
+
+  function ensureDialogElement() {
+    let dlg = document.getElementById('hskStudioDialog');
+    if (dlg) return dlg;
+
+    ensureHskStyles();
 
     dlg = document.createElement('dialog');
     dlg.id = 'hskStudioDialog';
@@ -1081,6 +1091,7 @@
   }
 
   function updateTabHeaderStyles() {
+    if (state.embeddedTarget) return;
     const step = state.activeRoadmapStep;
     const tabsWrap = document.getElementById('hskStudioTabsWrap');
     const titleEl = document.getElementById('hskStudioTitle');
@@ -1328,6 +1339,13 @@
       state.returnFromStrokeTab = state.activeTab !== 'strokes' ? state.activeTab : (state.returnFromStrokeTab || 'vocab');
       state.practiceWordChars = ch ? [ch] : null;
     }
+    if (autoSwitchTab && state.embeddedTarget && state.embeddedOnOpenStroke && state.activeTab !== 'strokes') {
+      ensureCharsData().then(() => {
+        const meta = getActiveCharMeta();
+        state.embeddedOnOpenStroke(ch, meta ? meta.lv : state.charLevel, wordChars);
+      }).catch(() => state.embeddedOnOpenStroke(ch, state.charLevel, wordChars));
+      return;
+    }
     if (autoSwitchTab) state.activeTab = 'strokes';
 
     try {
@@ -1348,6 +1366,7 @@
   }
 
   function renderGuidedLessonSlot() {
+    if (state.embeddedTarget) return;
     const slot = document.getElementById('hskGuidedLessonSlot');
     if (!slot) return;
     const step = state.activeRoadmapStep;
@@ -1430,7 +1449,7 @@
 
   async function renderStrokesView() {
     updateTabHeaderStyles();
-    const body = document.getElementById('hskStudioBody');
+    const body = getActiveBodyEl();
     if (!body) return;
 
     await ensureCharsData();
@@ -2670,7 +2689,7 @@
   async function renderPinyinView() {
     updateTabHeaderStyles();
     renderGuidedLessonSlot();
-    const body = document.getElementById('hskStudioBody');
+    const body = getActiveBodyEl();
     if (!body) return;
     const py = await ensurePinyinData();
     const step = state.activeRoadmapStep && state.activeRoadmapStep.action === 'pinyin' && !state.pyShowAllGrid ? state.activeRoadmapStep : null;
@@ -3108,7 +3127,7 @@
         HskSpeechScorer.playExclusiveUrl(state.shadowUrl);
       }
     });
-    const bodyEl = document.getElementById('hskStudioBody');
+    const bodyEl = getActiveBodyEl();
     if (bodyEl) {
       bodyEl.querySelectorAll('[data-play-miss-char]').forEach(btn => {
         btn.addEventListener('click', ev => {
@@ -3211,7 +3230,7 @@
   async function ensureVocabGrammarModule() {
     if (typeof window !== 'undefined' && window.HskVocabGrammarStudio) return window.HskVocabGrammarStudio;
     if (typeof window !== 'undefined' && window.DocumentToolkit && typeof window.DocumentToolkit.loadScript === 'function') {
-      await window.DocumentToolkit.loadScript('/js/hsk-vocab-grammar-studio.js?v=20261230_vogue_v5');
+      await window.DocumentToolkit.loadScript('/js/hsk-vocab-grammar-studio.js?v=20261230_vogue_v6');
     }
     return typeof window !== 'undefined' ? window.HskVocabGrammarStudio : null;
   }
@@ -3219,7 +3238,7 @@
   async function ensureExamModule() {
     if (typeof window !== 'undefined' && window.HskExamStudio) return window.HskExamStudio;
     if (typeof window !== 'undefined' && window.DocumentToolkit && typeof window.DocumentToolkit.loadScript === 'function') {
-      await window.DocumentToolkit.loadScript('/js/hsk-exam-studio.js?v=20261230_vogue_v4');
+      await window.DocumentToolkit.loadScript('/js/hsk-exam-studio.js?v=20261230_vogue_v6');
     }
     return typeof window !== 'undefined' ? window.HskExamStudio : null;
   }
@@ -3234,7 +3253,7 @@
     if (state.activeTab === 'strokes') {
       return renderStrokesView();
     }
-    const body = document.getElementById('hskStudioBody');
+    const body = getActiveBodyEl();
     if (!body) return;
     body.innerHTML = '<div class="p-8 text-center text-xs font-bold text-slate-400">⏳ Đang tải dữ liệu HSK...</div>';
 
@@ -3246,6 +3265,7 @@
       if (reqExLevel > 0) state.requestedLevel = 0;
       return exMod.render(state.activeTab, body, {
         level: reqExLevel,
+        hideChrome: state.embeddedHideChrome,
         roadmapStep: state.activeRoadmapStep || null,
         subMode: state.activeRoadmapStep?.subMode || state.requestedSubMode || '',
         dialogueIdx: Number.isInteger(state.requestedDialogueIdx) ? state.requestedDialogueIdx : null,
@@ -3254,6 +3274,10 @@
         playPinyinFile,
         playCharAudio,
         openCharStroke: (ch, lv) => {
+          if (state.embeddedOnOpenStroke) {
+            state.embeddedOnOpenStroke(ch, lv, null);
+            return;
+          }
           if (lv) state.charLevel = Math.max(1, Math.min(7, Number(lv) || 1));
           selectChar(ch, true);
         },
@@ -3275,6 +3299,10 @@
         : null,
       playCharAudio,
       openCharStroke: (ch, lv, wordChars = null) => {
+        if (state.embeddedOnOpenStroke) {
+          state.embeddedOnOpenStroke(ch, lv, wordChars);
+          return;
+        }
         if (lv) state.charLevel = Math.max(1, Math.min(7, Number(lv) || 1));
         selectChar(ch, true, wordChars);
       }
@@ -3287,7 +3315,47 @@
     renderActiveTab();
   }
 
+  async function renderInline(container, opts = {}) {
+    if (!container) return;
+    ensureHskStyles();
+    const dlg = document.getElementById('hskStudioDialog');
+    if (dlg && dlg.open) {
+      try { dlg.close(); } catch (_) {}
+    }
+    const allowed = ['strokes', 'pinyin', 'vocab', 'grammar', 'srs', 'placement', 'exam'];
+    state.embeddedTarget = container;
+    state.embeddedHideChrome = opts.hideChrome !== false;
+    state.embeddedOnOpenStroke = typeof opts.onOpenStroke === 'function' ? opts.onOpenStroke : null;
+    if (opts.tab && allowed.includes(opts.tab)) state.activeTab = opts.tab;
+    state.activeRoadmapStep = null;
+    state.requestedSubMode = opts.subMode || '';
+    state.requestedDialogueIdx = Number.isInteger(opts.dialogueIdx) ? opts.dialogueIdx : null;
+    state.practiceWordChars = null;
+    state.returnFromStrokeTab = null;
+    state.pyShowAllGrid = false;
+    state.quizScore = 0;
+    state.quizTarget = null;
+    if (opts.level) {
+      const lv = Math.max(1, Math.min(7, Number(opts.level) || 1));
+      state.charLevel = lv;
+      state.requestedLevel = lv;
+    } else {
+      state.requestedLevel = 0;
+    }
+    if (opts.char) {
+      state.currentChar = opts.char;
+      state.completedStrokes = 0;
+      state.strokeMistakes = 0;
+      state.currentStrokeWrongStreak = 0;
+    }
+    stopStrokeAnimation();
+    await renderActiveTab();
+  }
+
   async function open(opts = {}) {
+    state.embeddedTarget = null;
+    state.embeddedHideChrome = false;
+    state.embeddedOnOpenStroke = null;
     const dlg = ensureDialogElement();
     const allowed = ['strokes', 'pinyin', 'vocab', 'grammar', 'srs', 'placement', 'exam'];
     if (opts.tab && allowed.includes(opts.tab)) state.activeTab = opts.tab;
@@ -3326,6 +3394,7 @@
 
   return {
     open,
+    renderInline,
     switchTab,
     selectChar,
     gradeStroke,

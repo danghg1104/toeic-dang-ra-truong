@@ -1,5 +1,5 @@
 ﻿// Service Worker cho ứng dụng TOEIC & THPT Việt Nam (Study Studio 2026) - Offline Audio & Dynamic Caching
-const CACHE_NAME = 'study-studio-cache-v182-vogue-v5';
+const CACHE_NAME = 'study-studio-cache-v184-vogue-v7';
 const AUDIO_CACHE_NAME = 'study-studio-audio-offline-v4';
 
 const ASSETS_TO_CACHE = [
@@ -33,20 +33,20 @@ const ASSETS_TO_CACHE = [
   '/css/vn-portfolio-3d.css?v=20261230_mag_v1',
   '/css/fonts-icons.local.css?v=20261202_g26',
   '/css/index-inline-theme.min.css?v=20261202_g30',
-  '/css/viet-lacquer-theme.css?v=20261230_vogue_v3',
+  '/css/viet-lacquer-theme.css?v=20261230_vogue_v7',
   '/js/vn-portfolio-3d.js?v=20261230_mag_v1',
   '/js/dist/grammar.bundle.js?v=f8b0b6335c',
   '/js/dist/vocab-dict.bundle.js?v=11289f3857',
-  '/js/dist/listening-roadmap.bundle.js?v=62ccf8d91d',
+  '/js/dist/listening-roadmap.bundle.js?v=f6b1fc92f2',
   '/js/dist/core-ui.bundle.js?v=fbc5ae459c',
-  '/js/dist/app-shell.bundle.js?v=351accc924',
+  '/js/dist/app-shell.bundle.js?v=777ade37aa',
   '/js/local-writing-speaking-grader.js?v=20261205_toeic_sw_c2',
   '/js/speaking-writing-workstation.js?v=20261205_cefr_sw_e3',
   '/js/reading-practice-independent.js?v=20261112_independent3',
   '/js/hsk-segmenter.js?v=20261206_hsk_h4',
-  '/js/hsk-stroke-studio.js?v=20261230_vogue_v5',
-  '/js/hsk-vocab-grammar-studio.js?v=20261230_vogue_v5',
-  '/js/hsk-exam-studio.js?v=20261230_vogue_v4',
+  '/js/hsk-stroke-studio.js?v=20261230_vogue_v6',
+  '/js/hsk-vocab-grammar-studio.js?v=20261230_vogue_v6',
+  '/js/hsk-exam-studio.js?v=20261230_vogue_v6',
   '/data/hsk/meta.json',
   '/data/hsk/hsk0_pinyin.json',
   '/data/hsk/exams_hsk.json',

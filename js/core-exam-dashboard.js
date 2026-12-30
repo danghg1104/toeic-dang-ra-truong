@@ -1516,6 +1516,141 @@
             } catch (e) {}
         };
 
+        const HSK_ROOMS_META = {
+            'nghe': {
+                folio: 'HỌC PHẦN 01 · HSK 0–6',
+                titleHtml: 'Nghe <em>hội thoại</em>',
+                sub: 'Đối đáp A/B theo tình huống thực tế và 413 âm tiết Pinyin bản xứ.',
+                art: '/assets/vn-editorial/cover-nghe.webp?v=1',
+                modes: [
+                    { id: 'dialogue', label: 'Hội thoại A/B', tab: 'exam', subMode: 'dialogue' },
+                    { id: 'pinyin', label: 'Pinyin & Thanh điệu', tab: 'pinyin' }
+                ]
+            },
+            'doc': {
+                folio: 'HỌC PHẦN 02 · HSK 1–9',
+                titleHtml: 'Đọc hiểu <em>song ngữ</em>',
+                sub: 'Văn bản chia đôi màn hình, chạm chữ tra Pinyin–Hán Việt và dẫn chứng câu.',
+                art: '/assets/vn-editorial/cover-doc.webp?v=1',
+                modes: [
+                    { id: 'reading', label: 'Đọc chia đôi màn hình', tab: 'exam', subMode: 'reading' },
+                    { id: 'ordering', label: 'Sắp xếp câu & Dịch', tab: 'exam', subMode: 'ordering' }
+                ]
+            },
+            'ngu-phap': {
+                folio: 'HỌC PHẦN 03 · HSK 1–9',
+                titleHtml: 'Ngữ pháp <em>tách từ</em>',
+                sub: '573 điểm ngữ pháp chuẩn với công thức tách từ, audio mẫu và nói nhại.',
+                art: '/assets/vn-editorial/cover-nguphap.webp?v=1',
+                modes: [{ id: 'grammar', label: 'Ngữ pháp HSK', tab: 'grammar' }]
+            },
+            'tu-vung': {
+                folio: 'HỌC PHẦN 04 · HSK 1–9',
+                titleHtml: 'Từ vựng &amp; <em>SRS</em>',
+                sub: '11.092 từ vựng kèm Pinyin, Hán-Việt và thẻ ôn ngắt quãng FSRS.',
+                art: '/assets/vn-editorial/cover-tuvung.webp?v=1',
+                modes: [
+                    { id: 'vocab', label: 'Kho 11.092 từ', tab: 'vocab' },
+                    { id: 'srs', label: 'Sổ ôn SRS', tab: 'srs' }
+                ]
+            },
+            'noi-viet': {
+                folio: 'HỌC PHẦN 05 · HSK 0–9',
+                titleHtml: 'Viết nét &amp; <em>HSKK</em>',
+                sub: '3.000 chữ Hán viết nét SVG chấm bút thuận, luyện viết HSK 3–6 và nói HSKK.',
+                art: '/assets/vn-editorial/cover-hsk.webp?v=1',
+                modes: [
+                    { id: 'strokes', label: 'Viết nét 3.000 chữ', tab: 'strokes' },
+                    { id: 'writing', label: 'Luyện viết HSK 3–6', tab: 'exam', subMode: 'writing' },
+                    { id: 'hskk', label: 'Luyện nói HSKK', tab: 'exam', subMode: 'hskk' }
+                ]
+            },
+            'thi-thu': {
+                folio: 'HỌC PHẦN 06 · HSK 1–9',
+                titleHtml: 'Thi thử <em>bấm giờ</em>',
+                sub: 'Đề thi chuẩn HSK 1–9 giới hạn lượt nghe và bài định bậc 15 câu kèm Radar.',
+                art: '/assets/vn-editorial/cover-thithu.webp?v=1',
+                modes: [
+                    { id: 'mock', label: 'Đề thi thử HSK', tab: 'exam', subMode: 'mock' },
+                    { id: 'placement', label: 'Định bậc & Radar', tab: 'placement' }
+                ]
+            },
+            'bay-de-thi': {
+                folio: 'ĐỊNH BẬC · HSK 0–9',
+                titleHtml: 'Radar <em>năng lực</em>',
+                sub: 'Kiểm tra nhanh 15 câu để đo 5 trục kỹ năng và gợi ý đúng chặng HSK.',
+                art: '/assets/vn-editorial/cover-thithu.webp?v=1',
+                modes: [{ id: 'placement', label: 'Định bậc HSK', tab: 'placement' }]
+            }
+        };
+
+        window.renderHskRoomView = async function(pageTab, opts = {}) {
+            const meta = HSK_ROOMS_META[pageTab];
+            const section = document.getElementById(`view-${pageTab}`);
+            if (!meta || !section) return;
+            if (document.body && document.body.dataset.activeTrack !== 'hsk') {
+                document.body.setAttribute('data-active-track', 'hsk');
+            }
+
+            let shell = section.querySelector(':scope > .hsk-room-shell');
+            if (!shell) {
+                shell = document.createElement('div');
+                shell.className = 'hsk-room-shell space-y-4';
+                shell.innerHTML = `
+                    <header class="vl-room-masthead">
+                        <div class="vl-room-art" aria-hidden="true"><img src="${meta.art}" alt="" loading="lazy"></div>
+                        <div class="vl-room-folio"><span>${meta.folio}</span><span>TIẾNG TRUNG · HSK 0–9</span></div>
+                        <div class="vl-room-body">
+                            <h2 class="vl-room-title">${meta.titleHtml}</h2>
+                            <p class="vl-room-sub">${meta.sub}</p>
+                        </div>
+                    </header>
+                    ${meta.modes.length > 1 ? `<div class="hsk-mode-pills" role="tablist" aria-label="Chế độ ${pageTab}">
+                        ${meta.modes.map(m => `<button type="button" class="hsk-mode-pill" data-hsk-mode="${m.id}">${m.label}</button>`).join('')}
+                    </div>` : ''}
+                    <div class="hsk-room-body"></div>
+                `;
+                section.appendChild(shell);
+            }
+
+            const pickedMode = meta.modes.find(m =>
+                (opts.subMode && m.subMode === opts.subMode) || (!opts.subMode && opts.tab && m.tab === opts.tab)
+            ) || meta.modes[0];
+
+            shell.querySelectorAll('.hsk-mode-pill').forEach(btn => {
+                const isActive = btn.getAttribute('data-hsk-mode') === pickedMode.id;
+                btn.classList.toggle('is-active', isActive);
+                btn.setAttribute('aria-selected', isActive ? 'true' : 'false');
+                if (!btn.dataset.hskBound) {
+                    btn.dataset.hskBound = '1';
+                    btn.addEventListener('click', () => {
+                        const m = meta.modes.find(x => x.id === btn.getAttribute('data-hsk-mode'));
+                        if (m) window.renderHskRoomView(pageTab, m);
+                    });
+                }
+            });
+
+            const host = shell.querySelector('.hsk-room-body');
+            if (!host) return;
+            host.innerHTML = '<div class="hsk-paper-card p-8 text-center text-xs font-bold text-slate-400">⏳ Đang mở phòng học HSK...</div>';
+            try {
+                const studio = await window.DocumentToolkit.ensureHskStrokeStudio();
+                await studio.renderInline(host, {
+                    tab: pickedMode.tab,
+                    subMode: pickedMode.subMode || '',
+                    level: opts.level || 0,
+                    char: opts.char || '',
+                    hideChrome: true,
+                    onOpenStroke: (ch, lv) => {
+                        window._pendingHskStroke = { char: ch, level: lv || 1 };
+                        if (typeof switchTab === 'function') switchTab('noi-viet');
+                    }
+                });
+            } catch (e) {
+                host.innerHTML = `<div class="hsk-paper-card p-6 text-center text-xs font-bold text-rose-700">Không tải được dữ liệu HSK (${(e && e.message) || 'lỗi mạng'}).</div>`;
+            }
+        };
+
         function syncHeroProgressRing(pct) {
             const safePct = Math.max(0, Math.min(100, Math.round(Number(pct) || 0)));
             const ring = document.getElementById('vlProgressRing');

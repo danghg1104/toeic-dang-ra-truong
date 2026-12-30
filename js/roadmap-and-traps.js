@@ -6874,11 +6874,11 @@ window.PersonalizedRoadmapEngine = {
                     <div class="hsk-cult-utilbar">
                         <span class="hsk-cult-util-label">Phòng luyện tự do ngoài lộ trình:</span>
                         <div class="hsk-cult-util-pills">
-                            <button type="button" id="btnHskRoadmapVocab" onclick="window.openHskStudio && window.openHskStudio({ tab: 'vocab' })" class="hsk-cult-pill">📚 Kho 11.092 Từ</button>
-                            <button type="button" onclick="window.openHskStudio && window.openHskStudio({ tab: 'strokes' })" class="hsk-cult-pill">✍️ 3.000 Chữ Viết Nét</button>
-                            <button type="button" onclick="window.openHskStudio && window.openHskStudio({ tab: 'exam', subMode: 'mock' })" class="hsk-cult-pill">⏱️ Thi Thử HSK 1–9</button>
-                            <button type="button" onclick="window.openHskStudio && window.openHskStudio({ tab: 'exam', subMode: 'hskk' })" class="hsk-cult-pill">🎤 Luyện Nói HSKK</button>
-                            <button type="button" id="hskQuickSrsBtn" onclick="window.openHskStudio && window.openHskStudio({ tab: 'srs' })" class="hsk-cult-pill">🧠 Ôn SRS (${snap.srsDue} đến hạn)</button>
+                            <button type="button" id="btnHskRoadmapVocab" onclick="typeof switchTab === 'function' ? switchTab('tu-vung') : window.openHskStudio && window.openHskStudio({ tab: 'vocab' })" class="hsk-cult-pill">📚 Kho 11.092 Từ</button>
+                            <button type="button" onclick="typeof switchTab === 'function' ? switchTab('noi-viet') : window.openHskStudio && window.openHskStudio({ tab: 'strokes' })" class="hsk-cult-pill">✍️ 3.000 Chữ Viết Nét</button>
+                            <button type="button" onclick="typeof switchTab === 'function' ? switchTab('thi-thu') : window.openHskStudio && window.openHskStudio({ tab: 'exam', subMode: 'mock' })" class="hsk-cult-pill">⏱️ Thi Thử HSK 1–9</button>
+                            <button type="button" onclick="window.renderHskRoomView ? (switchTab('noi-viet'), window.renderHskRoomView('noi-viet', { tab: 'exam', subMode: 'hskk' })) : window.openHskStudio && window.openHskStudio({ tab: 'exam', subMode: 'hskk' })" class="hsk-cult-pill">🎤 Luyện Nói HSKK</button>
+                            <button type="button" id="hskQuickSrsBtn" onclick="typeof switchTab === 'function' ? (switchTab('tu-vung'), window.renderHskRoomView && window.renderHskRoomView('tu-vung', { tab: 'srs' })) : window.openHskStudio && window.openHskStudio({ tab: 'srs' })" class="hsk-cult-pill">🧠 Ôn SRS (${snap.srsDue} đến hạn)</button>
                         </div>
                     </div>
 
