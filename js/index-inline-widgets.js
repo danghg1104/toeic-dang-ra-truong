@@ -1283,8 +1283,8 @@
                 const text = document.getElementById('toastText');
                 if (toast && text) {
                     text.textContent = window._miniLofiActive
-                        ? '🎵 Hộp nhạc Sói Mây: Giai điệu Lofi du dương đang phát... Tự động tạm dừng khi vào bài nghe!'
-                        : '⏸️ Đã tạm dừng Hộp nhạc Lofi Sói Mây.';
+                        ? '🎵 Hộp nhạc VieNT-U: Giai điệu Lofi du dương đang phát... Tự động tạm dừng khi vào bài nghe!'
+                        : '⏸️ Đã tạm dừng Hộp nhạc Lofi VieNT-U.';
                     toast.classList.remove('opacity-0', 'translate-y-3', 'pointer-events-none');
                     toast.classList.add('opacity-100', 'translate-y-0');
                     setTimeout(function() {

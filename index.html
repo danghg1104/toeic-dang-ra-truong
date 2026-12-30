@@ -144,7 +144,7 @@
     <!-- Consolidated High-Performance CSS Bundle -->
     <link rel="stylesheet" href="/css/app.bundle.min.css?v=20261202_g32">
     <link rel="stylesheet" href="/css/index-inline-theme.min.css?v=20261202_g30">
-    <link rel="stylesheet" href="/css/viet-lacquer-theme.css?v=20261230_mag_v2">
+    <link rel="stylesheet" href="/css/viet-lacquer-theme.css?v=20261230_mag_v7">
     <link rel="stylesheet" href="/css/vn-portfolio-3d.css?v=20261230_mag_v1">
     <link rel="stylesheet" href="/css/fonts-icons.local.css?v=20261202_g26" media="print" onload="this.media='all'">
     <noscript>
@@ -190,7 +190,7 @@
             _bundleUrls: {
                 grammar: '/js/dist/grammar.bundle.js?v=f8b0b6335c',
                 'vocab-dict': '/js/dist/vocab-dict.bundle.js?v=11289f3857',
-                'listening-roadmap': '/js/dist/listening-roadmap.bundle.js?v=d2409a0cfb'
+                'listening-roadmap': '/js/dist/listening-roadmap.bundle.js?v=ccbc7f7cb4'
             },
             loadScript(url) {
                 if (this._loaded[url]) return Promise.resolve();
@@ -265,7 +265,7 @@
                     '/js/curated-vocab-bank.js?v=studystudio_20261029_step2_perfect',
                     '/js/textbook-curriculum-database.js?v=20261203_sgk_g3',
                     '/js/dynamic-topic-vocab-engine.js?v=studystudio_20261029_step2_perfect',
-                    '/js/vocab-game-workstation.js?v=20261128_os_roadmap_v6'
+                    '/js/vocab-game-workstation.js?v=20261230_mag_v6'
                 ]);
                 return window.VocabGameWorkstation;
             },
@@ -811,9 +811,7 @@
     /* DESKTOP (min-width: 1024px): Single unified sticky global bar with Greeting left & Controls/Account right */
     @media (min-width: 1024px) {
         #sanhTopHeaderBar {
-            position: sticky !important;
-            top: 0.75rem !important;
-            display: flex !important;
+            display: none !important;
             flex-direction: row !important;
             align-items: center !important;
             justify-content: space-between !important;
@@ -961,7 +959,7 @@
         <main class="w-full min-w-0 space-y-3.5 sm:space-y-4">
 
             <!-- 1. TOP HEADER BAR (VIỆT NAM EMBLEM + GREETING + QUICK PILLS + ACCOUNT) -->
-            <header id="sanhTopHeaderBar" class="header-bar-elevation lg:sticky lg:top-4 z-30 rounded-2xl lg:rounded-full bg-[#FEF7ED]/95 dark:bg-slate-900/95 border border-[#EFE3D0] dark:border-slate-800 px-3.5 py-2.5 flex flex-col lg:flex-row lg:items-center lg:justify-between gap-2.5 shadow-sm">
+            <header id="sanhTopHeaderBar" class="hidden" aria-hidden="true">
                 <!-- LEFT: Việt Nam Logo Emblem + Greeting -->
                 <div id="sanhGreetingArea" class="flex items-center gap-3 min-w-0 flex-1 overflow-hidden">
                     <a href="#hom-nay" onclick="switchTab('hom-nay'); return false;" class="w-11 h-11 rounded-xl bg-white border border-[#EADFCB] overflow-hidden p-0.5 flex items-center justify-center shrink-0 shadow-xs hover:scale-105 transition" title="TOEIC & THPT Việt Nam — Trang chủ">
@@ -1103,23 +1101,22 @@
             <!-- ========================================== -->
             <!-- VIEW 1: HÔM NAY (MINIMALIST WORKSPACE)     -->
             <!-- ========================================== -->
-            <section id="view-hom-nay" class="viet-home-section space-y-5 pb-28">
+            <section id="view-hom-nay" class="viet-home-section">
 
-                <!-- BACKGROUND VIBE: TRANH NÉT BÚT LÔNG SƠN THỦY MÂY LÝ-TRẦN & HOA SEN VẼ LỤA -->
-                <div class="viet-page-decor" aria-hidden="true">
-                    <img src="/assets/vn-art/son-thuy-may.jpg?v=1" alt="" class="viet-decor-art viet-decor-art--left" loading="eager" fetchpriority="high" decoding="async">
-                    <img src="/assets/vn-art/sen-lua.jpg?v=1" alt="" class="viet-decor-art viet-decor-art--right" loading="eager" decoding="async">
+                <!-- UNBOXED FULL-BLEED EDITORIAL ARTWORK (floats straight on Dó canvas, 4-side soft fade, ZERO crop box!) -->
+                <div class="vl-cover-bleed" aria-hidden="true">
+                    <img src="/assets/vn-editorial/hero-toeic.webp?v=1" alt="" class="vl-cover-bleed-img" loading="eager" fetchpriority="high" decoding="async">
                 </div>
 
-                <!-- EDITORIAL MAGAZINE COVER HERO (Minimalist Vogue Vietnam × Dó Paper Heritage) -->
+                <!-- Minimal Top Magazine Folio Strip (no bulky header bar!) -->
                 <div class="vl-mag-folio" aria-label="Thông tin chuyên san">
                     <span>SỐ 01 · 2026</span>
                     <span class="vl-mag-folio-mid">VIENT-U · TẠP CHÍ TỰ HỌC VIỆT NAM</span>
                     <span>TOEIC · CEFR · THPT · HSK</span>
                 </div>
 
-                <div class="vl-hero vl-hero--cover">
-                    <img src="/assets/vn-editorial/hero-toeic.webp?v=1" alt="" class="vl-hero-cover-bg" aria-hidden="true" loading="eager" fetchpriority="high" decoding="async">
+                <!-- OPEN EDITORIAL HERO MASTHEAD (no card border, no clipping rectangle!) -->
+                <div class="vl-hero vl-hero--unboxed">
                     <div class="vl-hero-copy">
                         <p class="vl-hero-eyebrow">Ấn phẩm tự học đa lộ trình</p>
                         <h2 class="vl-hero-heading">
@@ -1127,7 +1124,7 @@
                             <span class="vl-hero-bold" id="vlHeroMainWord">TOEIC</span>
                             <span class="vl-hero-italic">theo cách của bạn</span>
                         </h2>
-                        <p class="vl-hero-sub">Lộ trình mạch lạc · Giọng đọc tự nhiên · Học thử không cần tài khoản</p>
+                        <p class="vl-hero-sub">Lộ trình rõ ràng · Giọng đọc tự nhiên · Học thử không cần tài khoản</p>
                         <div class="vl-hero-actions">
                             <button type="button" onclick="window.startHeroNextLesson()" class="vl-btn-primary">
                                 <span>Bắt đầu hành trình →</span>
@@ -1242,11 +1239,11 @@
                         </div>
                     </article>
 
-                    <!-- COL 3: Thành tích & Ấn triện (existing #homeScholarSealSlot!) -->
+                    <!-- COL 3: Thành tích & Ấn triện (no 1v1 Arena clutter — calm single exam CTA) -->
                     <article class="vl-card vl-card--achieve relative overflow-hidden">
                         <div class="vl-card-head">
                             <span class="vl-card-title"><i class="fa-solid fa-award"></i> Thành tích của bạn</span>
-                            <button type="button" onclick="switchTab('tai-khoan')" class="vl-link-btn">Xem thêm →</button>
+                            <button type="button" onclick="window.togglePersonalDockSheet && window.togglePersonalDockSheet(event)" class="vl-link-btn">Cá nhân →</button>
                         </div>
                         <div id="homeScholarSealSlot" class="vl-seal-host my-auto">
                             <div class="viet-seal-strip" title="Dấu Triện học tập · Cấp 1/6">
@@ -1257,69 +1254,13 @@
                                 </div>
                             </div>
                         </div>
-                        <div class="vl-achieve-foot">
-                            <button type="button" onclick="switchTab('pvp-arena')" class="vl-mini-stat">
-                                <i class="fa-solid fa-trophy text-amber-600"></i>
-                                <span>Đấu trường 1v1</span>
-                            </button>
-                            <button type="button" onclick="switchTab('thi-thu')" class="vl-mini-stat">
-                                <i class="fa-solid fa-file-signature text-[#6B1D1F]"></i>
-                                <span>Thi thử ngay</span>
+                        <div class="vl-achieve-foot vl-achieve-foot--single">
+                            <button type="button" onclick="switchTab('thi-thu')" class="vl-mini-stat vl-mini-stat--row">
+                                <i class="fa-solid fa-file-signature text-[#6F181C]"></i>
+                                <span>Thi thử ngay →</span>
                             </button>
                         </div>
                     </article>
-                </div>
-
-                <!-- KHÁM PHÁ CHUYÊN MỤC (7 numbered editorial index cards — existing tabs) -->
-                <div class="vl-explore-wrap">
-                    <div class="vl-explore-head">
-                        <span class="vl-explore-title"><span class="vl-explore-rule"></span>Mục lục chuyên đề</span>
-                        <span class="vl-explore-meta">Chọn nhanh kỹ năng luyện tập</span>
-                    </div>
-                    <div class="vl-explore-grid">
-                        <button type="button" class="vl-tile" onclick="switchTab('nghe')">
-                            <em class="vl-tile-num">01</em>
-                            <i class="fa-solid fa-headphones"></i>
-                            <strong>Luyện nghe</strong>
-                            <span>7 Part TOEIC</span>
-                        </button>
-                        <button type="button" class="vl-tile" onclick="switchTab('thi-thu')">
-                            <em class="vl-tile-num">02</em>
-                            <i class="fa-solid fa-file-lines"></i>
-                            <strong>Luyện đề</strong>
-                            <span>50 đề thi thử</span>
-                        </button>
-                        <button type="button" class="vl-tile" onclick="switchTab('tu-vung')">
-                            <em class="vl-tile-num">03</em>
-                            <i class="fa-solid fa-clone"></i>
-                            <strong>Flashcard</strong>
-                            <span>Kho từ vựng</span>
-                        </button>
-                        <button type="button" class="vl-tile" onclick="switchTab('ngu-phap')">
-                            <em class="vl-tile-num">04</em>
-                            <i class="fa-solid fa-book-open"></i>
-                            <strong>Ngữ pháp</strong>
-                            <span>Chuyên sâu</span>
-                        </button>
-                        <button type="button" class="vl-tile" onclick="switchTab('doc')">
-                            <em class="vl-tile-num">05</em>
-                            <i class="fa-solid fa-newspaper"></i>
-                            <strong>Luyện đọc</strong>
-                            <span>Part 5 · 6 · 7</span>
-                        </button>
-                        <button type="button" class="vl-tile" onclick="switchTab('noi-viet')">
-                            <em class="vl-tile-num">06</em>
-                            <i class="fa-solid fa-microphone-lines"></i>
-                            <strong>Nói &amp; Viết</strong>
-                            <span>CEFR A1–C2</span>
-                        </button>
-                        <button type="button" class="vl-tile" onclick="switchTab('pvp-arena')">
-                            <em class="vl-tile-num">07</em>
-                            <i class="fa-solid fa-trophy"></i>
-                            <strong>Bảng vàng</strong>
-                            <span>Thi Hương·Hội·Đình</span>
-                        </button>
-                    </div>
                 </div>
 
             </section>
@@ -1671,11 +1612,19 @@
             <!-- Đường kẻ dọc ngăn cách mỏng (divider 1px) -->
             <span class="mac-dock-divider" aria-hidden="true"></span>
 
-            <!-- Nhóm 2: Luyện đề thực chiến (Bộ bẫy đặt trong trang Thi thử để dock gọn 8 nút) -->
+            <!-- Nhóm 2: Luyện đề & Cá nhân -->
             <button type="button" class="mac-dock-item" data-tab="thi-thu" onclick="switchTab('thi-thu')" aria-label="Thi thử Full Test">
                 <span class="mac-dock-tooltip">Thi thử Full Test</span>
                 <span class="mac-dock-icon mac-dock-icon--mock">
                     <i class="fa-solid fa-bolt"></i>
+                </span>
+                <span class="mac-dock-dot" aria-hidden="true"></span>
+            </button>
+
+            <button type="button" id="macDockPersonalBtn" class="mac-dock-item" data-tab="tai-khoan" onclick="window.togglePersonalDockSheet && window.togglePersonalDockSheet(event)" aria-label="Cá nhân &amp; Cài đặt" aria-expanded="false" aria-controls="vlPersonalSheet">
+                <span class="mac-dock-tooltip">Cá nhân</span>
+                <span class="mac-dock-icon mac-dock-icon--personal">
+                    <i class="fa-regular fa-user"></i>
                 </span>
                 <span class="mac-dock-dot" aria-hidden="true"></span>
             </button>
@@ -1688,6 +1637,45 @@
             </button>
         </nav>
 
+        <!-- BẢNG CÁ NHÂN TẠI THANH DOCK (thay thế hoàn toàn thanh top bar — dùng cho cả Khách & Thành viên) -->
+        <div id="vlPersonalSheet" class="hidden vl-personal-sheet" role="dialog" aria-label="Cá nhân và cài đặt nhanh">
+            <div class="vl-ps-head">
+                <div class="vl-ps-avatar" id="vlPsAvatar"><i class="fa-regular fa-user"></i></div>
+                <div class="min-w-0 flex-1">
+                    <div class="vl-ps-name" id="vlPsName">Học viên</div>
+                    <div class="vl-ps-sub" id="vlPsSub">Chế độ Khách · Học thử miễn phí</div>
+                </div>
+                <span class="vl-ps-streak" id="vlPsStreak">🔥 0 ngày</span>
+            </div>
+
+            <div class="vl-ps-auth-row" id="vlPsGuestActions">
+                <button type="button" onclick="window.closePersonalDockSheet(); openAuthModal('login')" class="vl-btn-primary vl-ps-cta">Đăng nhập / Lưu tiến độ</button>
+            </div>
+            <div class="hidden vl-ps-member-grid" id="vlPsMemberActions">
+                <button type="button" onclick="window.closePersonalDockSheet(); openAccountProfileView()" class="vl-ps-pill"><i class="fa-regular fa-id-card"></i> Hồ sơ</button>
+                <button type="button" onclick="window.closePersonalDockSheet(); openAccountSettingsView()" class="vl-ps-pill"><i class="fa-solid fa-sliders"></i> Cài đặt</button>
+                <button type="button" onclick="window.closePersonalDockSheet(); handleLogoutUser()" class="vl-ps-pill vl-ps-pill--danger"><i class="fa-solid fa-right-from-bracket"></i> Thoát</button>
+            </div>
+
+            <div class="vl-ps-sec-label">Tiện ích nhanh</div>
+            <div class="vl-ps-quick-grid">
+                <button type="button" onclick="window.closePersonalDockSheet(); window.openMacosSpotlight && window.openMacosSpotlight()" class="vl-ps-quick"><i class="fa-solid fa-magnifying-glass"></i><span>Tìm nhanh</span></button>
+                <button type="button" onclick="typeof toggleDarkMode === 'function' && toggleDarkMode()" class="vl-ps-quick"><i class="fa-solid fa-circle-half-stroke"></i><span>Sáng/Tối</span></button>
+                <button type="button" onclick="window.closePersonalDockSheet(); window.toggleVietZenMode && window.toggleVietZenMode()" class="vl-ps-quick"><i class="fa-solid fa-leaf"></i><span>Tĩnh tâm</span></button>
+                <button type="button" onclick="window.toggleVietRainAudio && window.toggleVietRainAudio()" class="vl-ps-quick"><i class="fa-solid fa-cloud-rain"></i><span>Mưa dịu</span></button>
+                <button type="button" onclick="window.closePersonalDockSheet(); window.toggleNotificationCenter && window.toggleNotificationCenter()" class="vl-ps-quick"><i class="fa-regular fa-bell"></i><span>Thông báo</span></button>
+            </div>
+
+            <div class="vl-ps-sec-label">Công cụ học tập</div>
+            <div class="vl-ps-links">
+                <button type="button" onclick="window.closePersonalDockSheet(); switchTab('take-note')" class="vl-ps-link"><i class="fa-solid fa-book-open-reader"></i><span>Sổ tay Take Note</span></button>
+                <button type="button" onclick="window.closePersonalDockSheet(); switchTab('tu-dien')" class="vl-ps-link"><i class="fa-solid fa-book-atlas"></i><span>Từ điển Anh–Việt</span></button>
+                <button type="button" onclick="window.closePersonalDockSheet(); switchTab('boc-bang-audio')" class="vl-ps-link"><i class="fa-solid fa-wave-square"></i><span>Trạm Bóc Băng Audio</span></button>
+                <button type="button" onclick="window.closePersonalDockSheet(); window.openHskStudio && window.openHskStudio({ tab: 'strokes' })" class="vl-ps-link"><span class="font-serif font-bold text-sm">汉</span><span>HSK 0 · Tập viết chữ Hán</span></button>
+                <button type="button" onclick="window.closePersonalDockSheet(); window.location.hash='#portfolio-3d'" class="vl-ps-link"><i class="fa-solid fa-compass"></i><span>Khám phá hành trình 10 chặng</span></button>
+            </div>
+        </div>
+
         <!-- NGĂN KÉO CÔNG CỤ PHỤ CHO ĐIỆN THOẠI (5 NÚT DOCK CHÍNH + THÊM) -->
         <div id="macDockMobileDrawer" class="hidden mac-dock-mobile-drawer" role="menu" aria-label="Thêm công cụ học tập">
             <button type="button" onclick="switchTab('nghe'); window.closeMobileDockDrawer && window.closeMobileDockDrawer();" class="mac-drawer-btn"><i class="fa-solid fa-headphones"></i><span>Luyện Nghe</span></button>
@@ -1695,6 +1683,7 @@
             <button type="button" onclick="switchTab('ngu-phap'); window.closeMobileDockDrawer && window.closeMobileDockDrawer();" class="mac-drawer-btn"><i class="fa-solid fa-spell-check"></i><span>Ngữ pháp</span></button>
             <button type="button" onclick="switchTab('noi-viet'); window.closeMobileDockDrawer && window.closeMobileDockDrawer();" class="mac-drawer-btn"><i class="fa-solid fa-microphone-lines"></i><span>Viết &amp; Nói</span></button>
             <button type="button" onclick="switchTab('bay-de-thi'); window.closeMobileDockDrawer && window.closeMobileDockDrawer();" class="mac-drawer-btn"><i class="fa-solid fa-triangle-exclamation"></i><span>Bộ bẫy ETS</span></button>
+            <button type="button" onclick="window.closeMobileDockDrawer && window.closeMobileDockDrawer(); window.togglePersonalDockSheet && window.togglePersonalDockSheet(event);" class="mac-drawer-btn"><i class="fa-regular fa-user"></i><span>Cá nhân</span></button>
         </div>
     </div>
 
@@ -2329,7 +2318,7 @@
         </div>
     </div>
 
-    <script src="/js/dist/app-shell.bundle.js?v=a50371e18a" defer></script>
+    <script src="/js/dist/app-shell.bundle.js?v=101d1a497a" defer></script>
     <!-- Cloud Multi-User Realtime Sync (Firestore) -->
     <script type="module" src="/js/cloud-realtime-sync.js?v=studystudio_phase4_cloud"></script>
     <script>

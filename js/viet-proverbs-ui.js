@@ -445,11 +445,70 @@
 
     window.toggleMobileDockDrawer = function (e) {
         if (e && e.stopPropagation) e.stopPropagation();
+        window.closePersonalDockSheet();
         const d = document.getElementById('macDockMobileDrawer');
         if (d) d.classList.toggle('hidden');
     };
 
+    window.syncPersonalDockSheet = function () {
+        const nameEl = document.getElementById('vlPsName');
+        const subEl = document.getElementById('vlPsSub');
+        const streakEl = document.getElementById('vlPsStreak');
+        const avatarEl = document.getElementById('vlPsAvatar');
+        const guestRow = document.getElementById('vlPsGuestActions');
+        const memberRow = document.getElementById('vlPsMemberActions');
+        const loginBtn = document.getElementById('sanhGuestLoginBtn');
+        const isLoggedIn = !!(loginBtn && loginBtn.classList.contains('hidden')) || !!(window.currentUserAccount && window.currentUserAccount.id);
+        const srcName = document.getElementById('sanhMemberGreetingName')?.textContent?.trim() || 'Học viên';
+        const srcSub = document.getElementById('sanhHeaderSubText')?.textContent?.trim() || 'Chế độ Khách · Học thử miễn phí';
+        const srcStreak = document.getElementById('sanhMemberStreakVal')?.textContent?.trim() || '0 ngày';
+        if (nameEl) nameEl.textContent = srcName;
+        if (subEl) subEl.textContent = srcSub;
+        if (streakEl) streakEl.textContent = `🔥 ${srcStreak}`;
+        if (avatarEl) {
+            const ch = (srcName || 'H').charAt(0).toUpperCase();
+            avatarEl.innerHTML = isLoggedIn ? `<span>${escapeHtml(ch)}</span>` : '<i class="fa-regular fa-user"></i>';
+        }
+        if (guestRow) guestRow.classList.toggle('hidden', isLoggedIn);
+        if (memberRow) memberRow.classList.toggle('hidden', !isLoggedIn);
+    };
+
+    window.closePersonalDockSheet = function () {
+        const s = document.getElementById('vlPersonalSheet');
+        const btn = document.getElementById('macDockPersonalBtn');
+        if (s) s.classList.add('hidden');
+        if (btn) {
+            btn.setAttribute('aria-expanded', 'false');
+            if (document.activeElement === btn && typeof btn.blur === 'function') btn.blur();
+        }
+    };
+
+    window.togglePersonalDockSheet = function (e) {
+        if (e && e.stopPropagation) e.stopPropagation();
+        const s = document.getElementById('vlPersonalSheet');
+        const btn = document.getElementById('macDockPersonalBtn');
+        if (!s) return;
+        const willOpen = s.classList.contains('hidden');
+        window.closeMobileDockDrawer();
+        if (willOpen) {
+            window.syncPersonalDockSheet();
+            s.classList.remove('hidden');
+        } else {
+            s.classList.add('hidden');
+        }
+        if (btn) btn.setAttribute('aria-expanded', String(willOpen));
+    };
+
+    document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape') window.closePersonalDockSheet();
+    });
+
     document.addEventListener('click', (e) => {
+        const ps = document.getElementById('vlPersonalSheet');
+        const pBtn = document.getElementById('macDockPersonalBtn');
+        if (ps && !ps.classList.contains('hidden') && !ps.contains(e.target) && (!pBtn || !pBtn.contains(e.target))) {
+            window.closePersonalDockSheet();
+        }
         const d = document.getElementById('macDockMobileDrawer');
         const btn = document.getElementById('macDockMobileMoreBtn');
         if (!d || d.classList.contains('hidden')) return;

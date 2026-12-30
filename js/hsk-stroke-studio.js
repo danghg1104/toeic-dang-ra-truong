@@ -166,8 +166,11 @@
       '\u2FF6': 'Bao dưới: ', '\u2FF7': 'Bao trái: ', '\u2FF8': 'Góc trên-trái: ',
       '\u2FF9': 'Góc trên-phải: ', '\u2FFA': 'Góc dưới-trái: ', '\u2FFB': 'Chồng nét: '
     };
-    let s = String(dec).replace(/[\u2FF0-\u2FFB]/g, ch => labels[ch] || '');
-    return s.replace(/？/g, '?').trim();
+  let s = String(dec);
+    const first = s[0];
+    const outer = labels[first] || '';
+    const rest = (outer ? s.slice(1) : s).replace(/[\u2FF0-\u2FFB]/g, ' ').replace(/\s+/g, ' ').trim();
+    return (outer + rest).replace(/？/g, '?').trim() || 'Chữ đơn';
   }
 
   function buildSvgPathFromPts(pts) {

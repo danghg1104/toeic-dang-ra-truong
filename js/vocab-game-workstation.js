@@ -1625,27 +1625,6 @@
 
             return `
                 <div class="w-full max-w-6xl 2xl:max-w-7xl mx-auto space-y-6 pb-12">
-                <!-- ============================================================== -->
-                <!-- PROMO BANNER: ĐẤU TRƯỜNG TỪ VỰNG PVP 1V1 REALTIME 60 GIÂY -->
-                <!-- ============================================================== -->
-                <div class="rounded-3xl p-5 sm:p-6 bg-gradient-to-r from-red-600 via-orange-600 to-amber-600 text-white shadow-xl flex flex-col md:flex-row items-center justify-between gap-5 relative overflow-hidden">
-                    <div class="relative z-10 flex items-center gap-4">
-                        <div class="w-14 sm:w-16 h-14 sm:h-16 rounded-2xl bg-white/20 backdrop-blur-md border border-white/30 flex items-center justify-center text-3xl shadow-inner shrink-0">
-                            ⚔️
-                        </div>
-                        <div class="space-y-1 text-left">
-                            <div class="flex items-center gap-2">
-                                <span class="px-2.5 py-0.5 rounded-full bg-slate-950/40 text-amber-300 text-[10px] font-black uppercase tracking-wider">Mới Nhất 2026</span>
-                                <h3 class="text-base sm:text-lg font-black tracking-tight">Đấu Trường Từ Vựng 1v1 PvP Thời Gian Thực</h3>
-                            </div>
-                            <p class="text-xs sm:text-sm text-white/90">So tài phản xạ 10 từ vựng cốt lõi trong 60 giây qua kết nối WebSocket với bạn bè hoặc Bot AI Sói Mây!</p>
-                        </div>
-                    </div>
-                    <button type="button" onclick="window.PvPArenaClient && window.PvPArenaClient.open()" class="relative z-10 px-6 sm:px-7 py-3 rounded-2xl bg-slate-950 text-amber-300 hover:bg-slate-900 font-black text-xs uppercase tracking-wider shrink-0 shadow-xl hover:scale-105 active:scale-95 transition-all cursor-pointer flex items-center gap-2">
-                        <i class="fa-solid fa-gamepad text-sm"></i>
-                        <span>Vào Đấu Trường Ngay</span>
-                    </button>
-                </div>
                     <!-- Top Breadcrumb -->
                     <nav class="text-xs font-semibold text-slate-400 dark:text-slate-500 mb-1">
                         <span class="hover:text-emerald-600 cursor-pointer" onclick="switchTab('hom-nay')">Trang chủ</span>

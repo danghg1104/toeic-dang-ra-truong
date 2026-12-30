@@ -7736,20 +7736,6 @@ window.PersonalizedRoadmapEngine = {
                 </div>
 
                 ${this.renderAimGuardCardHtml(currentStageId)}
-
-                <div class="rm-footer-strip">
-                    <div style="display:flex;align-items:center;gap:10px;min-width:0">
-                        <span class="rm-pillar-icon" style="background:#18181B;color:#FBBF24;border-color:#27272A"><i class="fa-solid fa-trophy"></i></span>
-                        <div style="min-width:0">
-                            <div style="font-size:13px;font-weight:700;color:var(--ink-primary)">Đấu trường phản xạ từ vựng 1v1</div>
-                            <div style="font-size:12px;color:var(--ink-secondary)">10 câu · 60 giây · Luyện tốc độ chọn từ Part 5–7 cùng đối thủ hoặc Bot AI</div>
-                        </div>
-                    </div>
-                    <button type="button" onclick="switchTab('pvp-arena')" class="rm-btn rm-btn--ghost">
-                        <span>Mở Đấu trường</span>
-                        <i class="fa-solid fa-arrow-right" style="font-size:10px"></i>
-                    </button>
-                </div>
             </div>
         `;
     },

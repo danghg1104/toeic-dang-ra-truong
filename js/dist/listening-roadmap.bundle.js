@@ -2378,20 +2378,6 @@ NGUYÊN`,name:"Trạng Nguyên",next:"Đỉnh cao học thuật"}],a=i.find(t=>s
                 </div>
 
                 ${this.renderAimGuardCardHtml(y)}
-
-                <div class="rm-footer-strip">
-                    <div style="display:flex;align-items:center;gap:10px;min-width:0">
-                        <span class="rm-pillar-icon" style="background:#18181B;color:#FBBF24;border-color:#27272A"><i class="fa-solid fa-trophy"></i></span>
-                        <div style="min-width:0">
-                            <div style="font-size:13px;font-weight:700;color:var(--ink-primary)">Đấu trường phản xạ từ vựng 1v1</div>
-                            <div style="font-size:12px;color:var(--ink-secondary)">10 câu · 60 giây · Luyện tốc độ chọn từ Part 5–7 cùng đối thủ hoặc Bot AI</div>
-                        </div>
-                    </div>
-                    <button type="button" onclick="switchTab('pvp-arena')" class="rm-btn rm-btn--ghost">
-                        <span>Mở Đấu trường</span>
-                        <i class="fa-solid fa-arrow-right" style="font-size:10px"></i>
-                    </button>
-                </div>
             </div>
         `},renderFloatingActionCard(){},renderAimGuardCardHtml(n){const{dueCount:s,totalCount:i}=this.getSrsStats(),a=s>0?s:i,e=this.getMockExamStats(),t=this._loadActiveFullMock(),o=!!(t&&t.lcCorrect!==null),c=n&&this.roadmapStages.find(l=>l.stageId===Number(n))?.bandMax||null,r=c!==null&&e.bestScore!==null&&e.bestScore>=c;return`
             <div class="rm-foundation-grid" style="grid-template-columns:repeat(2,minmax(0,1fr));border-radius:16px;border:1px solid var(--border-hairline);padding:14px 16px">

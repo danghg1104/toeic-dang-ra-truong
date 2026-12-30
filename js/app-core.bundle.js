@@ -570,6 +570,16 @@ if (typeof module !== 'undefined' && module.exports) module.exports.normalizeDic
                         return loader
                             .then(() => Promise.resolve(window.ensureHostPartialLoaded('lazyWorkstationsHost', '/partials/workstation-reading.html?v=20261202_g27', 'toeicReadingWorkstation')))
                             .then(() => (window.ToeicReadingWorkstation && !window.ToeicReadingWorkstation._isLazyProxy ? window.ToeicReadingWorkstation.open(...args) : null));
+                    },
+                    ensureReadingDatabase(silent = false) {
+                        const loader = (window.DocumentToolkit && typeof window.DocumentToolkit.ensureBundle === 'function')
+                            ? window.DocumentToolkit.ensureBundle('listening-roadmap')
+                            : Promise.resolve();
+                        return loader.then(() => (
+                            window.ToeicReadingWorkstation && !window.ToeicReadingWorkstation._isLazyProxy && typeof window.ToeicReadingWorkstation.ensureReadingDatabase === 'function'
+                                ? window.ToeicReadingWorkstation.ensureReadingDatabase(silent)
+                                : Boolean(window.ReadingPracticeDatabase)
+                        ));
                     }
                 };
             } else if (!window.ToeicReadingWorkstation._isLazyProxy) {
@@ -697,7 +707,7 @@ if (typeof module !== 'undefined' && module.exports) module.exports.normalizeDic
             }
 
             // Prefetch dữ liệu ngân hàng đề khi chuyển sang tab tương ứng
-            if (tabId === 'doc' && window.ToeicReadingWorkstation && !window.ReadingPracticeDatabase) {
+            if (tabId === 'doc' && window.ToeicReadingWorkstation && typeof window.ToeicReadingWorkstation.ensureReadingDatabase === 'function' && !window.ReadingPracticeDatabase) {
                 window.ToeicReadingWorkstation.ensureReadingDatabase(true);
             }
             if (tabId === 'tu-vung' && window.DocumentToolkit && typeof window.DocumentToolkit.ensureVocabBank === 'function') {
