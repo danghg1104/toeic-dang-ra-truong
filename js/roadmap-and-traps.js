@@ -2038,7 +2038,49 @@ window.PersonalizedRoadmapEngine = {
             window.removeEventListener('scroll', onScroll);
             if (scroller) scroller.removeEventListener('scroll', onScroll);
         };
+        this._hskUpdateSpine = updateSpine;
         updateSpine();
+    },
+
+    toggleHskScrollChapter(stageNum, forceOpen = null) {
+        const ch = document.getElementById(`hsk-stage-${stageNum}`);
+        if (!ch) return;
+        const nextOpen = forceOpen === null ? ch.getAttribute('data-open') !== '1' : Boolean(forceOpen);
+        ch.setAttribute('data-open', nextOpen ? '1' : '0');
+        ch.classList.toggle('is-open', nextOpen);
+        const body = ch.querySelector('.hsk-scroll-ch-body');
+        if (body) body.setAttribute('data-open', nextOpen ? '1' : '0');
+        const btn = ch.querySelector('.hsk-scroll-ch-head');
+        if (btn) btn.setAttribute('aria-expanded', nextOpen ? 'true' : 'false');
+        const pill = ch.querySelector('.hsk-scroll-toggle-pill');
+        if (pill) pill.innerHTML = `${nextOpen ? 'Thu cuộn' : 'Mở quyển'} <span class="hsk-scroll-chev">▾</span>`;
+        const chip = document.querySelector(`[data-scroll-jump="${stageNum}"]`);
+        if (chip) chip.classList.toggle('is-open', nextOpen);
+        try {
+            this._loadDetailsState()[`hsk-stage-${stageNum}`] = nextOpen;
+            this._saveDetailsState();
+        } catch (_) {}
+        if (typeof this._hskUpdateSpine === 'function') {
+            setTimeout(() => this._hskUpdateSpine(), 420);
+        }
+    },
+
+    jumpToHskScrollChapter(stageNum) {
+        const ch = document.getElementById(`hsk-stage-${stageNum}`);
+        if (!ch) return;
+        this.toggleHskScrollChapter(stageNum, true);
+        ch.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    },
+
+    replayHskScrollUnroll() {
+        const scroll = document.getElementById('hskAncientScroll');
+        if (!scroll) return;
+        scroll.classList.remove('is-unrolling');
+        void scroll.offsetWidth;
+        scroll.classList.add('is-unrolling');
+        if (typeof this._hskUpdateSpine === 'function') {
+            setTimeout(() => this._hskUpdateSpine(), 980);
+        }
     },
 
     applyHskRoadmapFilter(filterKey = 'all') {
@@ -6810,6 +6852,8 @@ window.PersonalizedRoadmapEngine = {
                 { label: '5. Đọc Hiểu & Thi Thử', val: Math.min(100, Math.round((((snap.readingDone || 0) + (snap.mockPassed || 0) * 2) / 10) * 100)), meta: `${snap.readingDone} bài đọc · ${snap.mockPassed || 0} đề đạt`, tone: 'read' }
             ];
 
+            const ROMAN = ['I', 'II', 'III', 'IV', 'V', 'VI', 'VII', 'VIII', 'IX', 'X'];
+            const ZH_NUM = ['一', '二', '三', '四', '五', '六', '七', '八', '九', '十'];
             container.innerHTML = `
                 <style id="hskCulturalRoadmapCss">
                     @keyframes hskHeroDrift {
@@ -6817,194 +6861,466 @@ window.PersonalizedRoadmapEngine = {
                         50% { transform: scale(1.045) translate3d(-1.2%, -0.6%, 0); }
                     }
                     @keyframes hskSealPulse {
-                        0%, 100% { box-shadow: 0 0 0 0 rgba(184, 51, 42, 0.48), 0 2px 10px rgba(44, 30, 22, 0.24); }
-                        50% { box-shadow: 0 0 0 8px rgba(184, 51, 42, 0), 0 4px 14px rgba(184, 51, 42, 0.36); }
+                        0%, 100% { box-shadow: 0 0 0 0 rgba(138, 28, 28, 0.45), 0 3px 10px rgba(44, 24, 14, 0.2); }
+                        50% { box-shadow: 0 0 0 7px rgba(138, 28, 28, 0), 0 4px 14px rgba(138, 28, 28, 0.34); }
                     }
-                    @keyframes hskAccordionUnfold {
-                        from { opacity: 0; transform: translate3d(0, -8px, 0); }
-                        to { opacity: 1; transform: translate3d(0, 0, 0); }
+                    @keyframes hskScrollUnrollPaper {
+                        0% { clip-path: inset(0 0 88% 0); opacity: 0.92; }
+                        100% { clip-path: inset(0 0 0% 0); opacity: 1; }
                     }
-                    #hskRoadmapRoot { display:flex; flex-direction:column; gap:16px; }
+                    @keyframes hskRollerDrop {
+                        0% { transform: translate3d(0, -14px, 0) scaleX(0.99); opacity: 0.85; }
+                        100% { transform: translate3d(0, 0, 0) scaleX(1); opacity: 1; }
+                    }
+                    #hskRoadmapRoot { display:flex; flex-direction:column; gap:18px; }
+
+                    /* === HERO MASTHEAD (HERITAGE SERIF + CRISP CONTRAST) === */
                     #hskRoadmapRoot .hsk-cult-hero {
-                        position:relative; overflow:hidden; border-radius:24px; padding:28px 30px; color:#FFF8EC;
-                        background-color:#2C1E16;
-                        border:1px solid rgba(212,163,115,0.38);
-                        box-shadow:0 22px 48px -20px rgba(44,30,22,0.5);
+                        position:relative; overflow:hidden; border-radius:22px; padding:30px 32px;
+                        border:1px solid rgba(139,98,52,0.34);
+                        background-color:#FAF3E6;
+                        box-shadow:0 20px 44px -22px rgba(62,24,14,0.22);
                         isolation:isolate;
                     }
                     #hskRoadmapRoot .hsk-cult-hero-bg {
                         position:absolute; inset:-4%; z-index:0; pointer-events:none;
-                        background-image:linear-gradient(96deg, rgba(252,247,238,0.96) 0%, rgba(252,247,238,0.88) 48%, rgba(252,247,238,0.28) 100%), url('/assets/vn-art/khue-van-cac-suong.jpg');
+                        background-image:linear-gradient(96deg, rgba(250,243,230,0.98) 0%, rgba(250,243,230,0.92) 48%, rgba(250,243,230,0.22) 100%), url('/assets/vn-art/khue-van-cac-suong.jpg');
                         background-size:cover; background-position:center right;
                         will-change:transform;
                         animation:hskHeroDrift 22s ease-in-out infinite;
                     }
+                    html.dark #hskRoadmapRoot .hsk-cult-hero {
+                        background-color:#1F1512 !important;
+                        border-color:rgba(212,175,110,0.34) !important;
+                    }
                     html.dark #hskRoadmapRoot .hsk-cult-hero-bg {
-                        background-image:linear-gradient(96deg, rgba(33,23,22,0.95) 0%, rgba(33,23,22,0.86) 52%, rgba(33,23,22,0.34) 100%), url('/assets/vn-art/khue-van-cac-suong.jpg');
+                        background-image:linear-gradient(96deg, rgba(28,18,16,0.97) 0%, rgba(28,18,16,0.88) 52%, rgba(28,18,16,0.34) 100%), url('/assets/vn-art/khue-van-cac-suong.jpg');
                     }
-                    #hskRoadmapRoot .hsk-cult-hero::after {
-                        content:''; position:absolute; inset:0; z-index:0; pointer-events:none;
-                        background:linear-gradient(125deg, transparent 35%, rgba(245,215,153,0.08) 50%, transparent 65%);
-                    }
-                    #hskRoadmapRoot .hsk-cult-hero .viet-seal-strip { position:relative; z-index:1; border-top-color:rgba(111,24,28,0.14); }
-                    html:not(.dark) #hskRoadmapRoot .hsk-cult-hero .viet-seal-title { color:#231815; }
-                    html:not(.dark) #hskRoadmapRoot .hsk-cult-hero .viet-seal-title strong { color:#6F181C; }
-                    html:not(.dark) #hskRoadmapRoot .hsk-cult-hero .viet-seal-sub { color:#5C483B; }
+                    #hskRoadmapRoot .hsk-cult-hero .viet-seal-strip { position:relative; z-index:1; border-top-color:rgba(111,24,28,0.16); margin-top:16px; }
+                    html:not(.dark) #hskRoadmapRoot .hsk-cult-hero .viet-seal-title { color:#2A1310 !important; }
+                    html:not(.dark) #hskRoadmapRoot .hsk-cult-hero .viet-seal-title strong { color:#6F181C !important; }
+                    html:not(.dark) #hskRoadmapRoot .hsk-cult-hero .viet-seal-sub { color:#543E30 !important; }
                     html:not(.dark) #hskRoadmapRoot .hsk-cult-hero .viet-seal-tier { background:rgba(111,24,28,0.1); color:#6F181C; }
-                    html.dark #hskRoadmapRoot .hsk-cult-hero .viet-seal-strip { border-top-color:rgba(245,215,153,0.2); }
-                    html.dark #hskRoadmapRoot .hsk-cult-hero .viet-seal-title { color:#FBF4E8; }
-                    html.dark #hskRoadmapRoot .hsk-cult-hero .viet-seal-sub { color:rgba(236,222,200,0.78); }
-                    #hskRoadmapRoot .hsk-cult-hero-grid { display:grid; grid-template-columns:minmax(0,1.45fr) minmax(0,1fr); gap:22px; align-items:center; position:relative; z-index:1; }
+                    html.dark #hskRoadmapRoot .hsk-cult-hero .viet-seal-strip { border-top-color:rgba(245,215,153,0.22); }
+                    html.dark #hskRoadmapRoot .hsk-cult-hero .viet-seal-title { color:#FBEED5 !important; }
+                    html.dark #hskRoadmapRoot .hsk-cult-hero .viet-seal-title strong { color:#F2CFA0 !important; }
+                    html.dark #hskRoadmapRoot .hsk-cult-hero .viet-seal-sub { color:rgba(240,226,200,0.82) !important; }
+                    #hskRoadmapRoot .hsk-cult-hero-grid { display:grid; grid-template-columns:minmax(0,1.45fr) minmax(0,1fr); gap:24px; align-items:center; position:relative; z-index:1; }
                     #hskRoadmapRoot .hsk-cult-hero-grid > * { min-width:0; }
                     #hskRoadmapRoot .hsk-cult-seal {
-                        display:inline-flex; align-items:center; gap:7px; padding:5px 13px; border-radius:999px; max-width:100%;
-                        background:#9B2C2C; color:#FFF8EC; font-size:10.5px; font-weight:800; letter-spacing:0.08em; text-transform:uppercase;
-                        box-shadow:0 4px 12px rgba(155,44,44,0.45);
+                        display:inline-flex; align-items:center; gap:7px; padding:5px 14px; border-radius:999px; max-width:100%;
+                        background:#6F181C; color:#FDF6E8; font-size:10.5px; font-weight:800; letter-spacing:0.1em; text-transform:uppercase;
                     }
-                    #hskRoadmapRoot .hsk-cult-title { font-family:'Lora',Georgia,serif; font-size:clamp(24px,2.7vw,34px); font-weight:700; line-height:1.18; color:#FFF8EC; margin:12px 0 9px; letter-spacing:-0.015em; }
-                    #hskRoadmapRoot .hsk-cult-sub { font-size:14px; line-height:1.6; color:rgba(255,248,236,0.88); margin:0 0 18px; max-width:580px; }
+                    #hskRoadmapRoot .hsk-cult-title {
+                        font-family:'Cormorant Garamond','Lora',Georgia,serif !important;
+                        font-variant-numeric:lining-nums tabular-nums;
+                        font-size:clamp(32px,3.4vw,46px) !important;
+                        font-weight:700 !important;
+                        line-height:1.06 !important;
+                        letter-spacing:-0.01em !important;
+                        margin:12px 0 10px;
+                    }
+                    #hskRoadmapRoot .hsk-cult-sub { font-size:14.5px; line-height:1.6; margin:0 0 18px; max-width:590px; }
                     #hskRoadmapRoot .hsk-cult-actions { display:flex; flex-wrap:wrap; gap:10px; align-items:center; max-width:100%; }
                     #hskRoadmapRoot .hsk-cult-btn-primary {
-                        display:inline-flex; align-items:center; gap:8px; min-height:42px; padding:9px 18px; border-radius:12px; border:0;
-                        background:linear-gradient(135deg,#B8332A 0%,#8C221B 100%); color:#FFF8EC; font-size:13.5px; font-weight:700; cursor:pointer;
-                        box-shadow:0 8px 20px rgba(184,51,42,0.45); max-width:100%; text-align:left;
+                        display:inline-flex; align-items:center; gap:8px; min-height:42px; padding:9px 20px; border-radius:999px; border:0;
+                        background:linear-gradient(135deg,#7A1D21 0%,#450F12 100%); color:#FFF8EC; font-size:13.5px; font-weight:700; cursor:pointer;
+                        box-shadow:0 8px 20px rgba(70,15,18,0.28); max-width:100%; text-align:left;
                         transition:transform 0.25s cubic-bezier(0.22,1,0.36,1), box-shadow 0.25s ease;
                     }
-                    #hskRoadmapRoot .hsk-cult-btn-primary:hover { transform:translate3d(0,-2px,0); box-shadow:0 12px 26px rgba(184,51,42,0.55); }
+                    #hskRoadmapRoot .hsk-cult-btn-primary:hover { transform:translate3d(0,-2px,0); box-shadow:0 12px 26px rgba(70,15,18,0.38); }
                     #hskRoadmapRoot .hsk-cult-btn-primary span { overflow:hidden; text-overflow:ellipsis; white-space:nowrap; max-width:100%; }
                     #hskRoadmapRoot .hsk-cult-btn-ghost {
-                        display:inline-flex; align-items:center; gap:8px; height:42px; padding:0 16px; border-radius:12px;
-                        border:1px solid rgba(255,248,236,0.34); background:rgba(255,248,236,0.1); color:#FFF8EC; font-size:13px; font-weight:700; cursor:pointer;
+                        display:inline-flex; align-items:center; gap:8px; height:42px; padding:0 18px; border-radius:999px;
+                        font-size:13px; font-weight:700; cursor:pointer;
                         transition:transform 0.25s cubic-bezier(0.22,1,0.36,1), background 0.2s ease;
                     }
-                    #hskRoadmapRoot .hsk-cult-btn-ghost:hover { transform:translate3d(0,-2px,0); background:rgba(255,248,236,0.18); }
+                    #hskRoadmapRoot .hsk-cult-btn-ghost:hover { transform:translate3d(0,-2px,0); }
                     #hskRoadmapRoot .hsk-cult-kpis { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:10px; }
                     #hskRoadmapRoot .hsk-cult-kpi {
-                        background:rgba(255,248,236,0.11); border:1px solid rgba(255,248,236,0.2); border-radius:15px;
-                        padding:14px 8px; text-align:center; backdrop-filter:blur(8px);
+                        border:1px solid rgba(139,98,52,0.26); border-radius:16px;
+                        padding:15px 8px; text-align:center; backdrop-filter:blur(8px);
                         transition:transform 0.3s cubic-bezier(0.22,1,0.36,1), border-color 0.25s ease;
                     }
-                    #hskRoadmapRoot .hsk-cult-kpi:hover { transform:translate3d(0,-2px,0); border-color:rgba(245,215,153,0.5); }
-                    #hskRoadmapRoot .hsk-cult-kpi-val { display:block; font-size:16px; font-weight:800; color:#FFF8EC; line-height:1.25; }
-                    #hskRoadmapRoot .hsk-cult-kpi-lbl { display:block; font-size:10px; font-weight:700; letter-spacing:0.07em; text-transform:uppercase; color:rgba(255,248,236,0.78); margin-top:4px; }
+                    #hskRoadmapRoot .hsk-cult-kpi:hover { transform:translate3d(0,-2px,0); border-color:rgba(139,98,52,0.52); }
+                    #hskRoadmapRoot .hsk-cult-kpi-val { display:block; font-family:'Cormorant Garamond','Lora',Georgia,serif; font-size:21px; font-weight:700; line-height:1.15; font-variant-numeric:lining-nums tabular-nums; }
+                    #hskRoadmapRoot .hsk-cult-kpi-lbl { display:block; font-size:10px; font-weight:700; letter-spacing:0.08em; text-transform:uppercase; margin-top:4px; }
+
+                    /* === UTILITY BAR === */
                     #hskRoadmapRoot .hsk-cult-utilbar {
                         display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:10px;
-                        background:rgba(255,250,242,0.96); border:1px solid #E5D5BE; border-radius:16px; padding:11px 16px;
+                        background:rgba(255,250,242,0.96); border:1px solid #DFCBB0; border-radius:16px; padding:11px 16px;
                     }
-                    #hskRoadmapRoot .hsk-cult-util-label { font-size:11px; font-weight:800; letter-spacing:0.06em; text-transform:uppercase; color:#7C5E44; }
+                    html.dark #hskRoadmapRoot .hsk-cult-utilbar { background:#211714; border-color:rgba(212,175,110,0.24); }
+                    #hskRoadmapRoot .hsk-cult-util-label { font-size:11px; font-weight:800; letter-spacing:0.07em; text-transform:uppercase; color:#7C5E44; }
+                    html.dark #hskRoadmapRoot .hsk-cult-util-label { color:#D9BE8F; }
                     #hskRoadmapRoot .hsk-cult-util-pills { display:flex; flex-wrap:wrap; gap:8px; align-items:center; }
                     #hskRoadmapRoot .hsk-cult-pill {
                         display:inline-flex; align-items:center; gap:6px; height:34px; padding:0 13px; border-radius:999px;
                         border:1px solid #DFCBB0; background:#FFFDF8; color:#2C1E16; font-size:12.5px; font-weight:700; cursor:pointer;
                         transition:transform 0.22s cubic-bezier(0.22,1,0.36,1), border-color 0.2s ease, background 0.2s ease;
                     }
-                    #hskRoadmapRoot .hsk-cult-pill:hover { transform:translate3d(0,-1.5px,0); border-color:#B8332A; color:#8C221B; background:#FEF7ED; }
-                    #hskRoadmapRoot .hsk-cult-timeline { position:relative; padding-left:52px; display:flex; flex-direction:column; gap:18px; }
-                    #hskRoadmapRoot .hsk-cult-spine {
-                        position:absolute; left:18px; top:32px; bottom:32px; width:2.5px; border-radius:999px;
-                        background:rgba(184,132,78,0.24); overflow:hidden; pointer-events:none;
-                    }
-                    #hskRoadmapRoot .hsk-cult-spine-fill {
-                        display:block; width:100%; height:100%; transform-origin:top center;
-                        transform:scaleY(var(--rm-spine-progress, 0.14));
-                        background:linear-gradient(180deg,#B8332A 0%,#D4A359 60%,#8C221B 100%);
-                        transition:transform 0.12s linear; will-change:transform;
-                    }
-                    #hskRoadmapRoot .hsk-cult-stage-wrap {
+                    #hskRoadmapRoot .hsk-cult-pill:hover { transform:translate3d(0,-1.5px,0); border-color:#8C221B; color:#6F181C; background:#FEF7ED; }
+                    html.dark #hskRoadmapRoot .hsk-cult-pill { background:#18110F; border-color:rgba(212,175,110,0.26); color:#F5E8CE; }
+
+                    /* === ANCIENT CALLIGRAPHY SCROLL (TRỤC THƯ PHÁP CỔ) === */
+                    #hskAncientScroll {
                         position:relative;
-                        opacity:0; transform:translate3d(0, 22px, 0);
-                        transition:opacity 0.55s cubic-bezier(0.22,1,0.36,1), transform 0.55s cubic-bezier(0.22,1,0.36,1);
-                        transition-delay:calc(var(--st-idx, 0) * 45ms);
+                        width:100%;
+                        padding:0 18px 116px;
+                        margin:4px auto 0;
+                        font-variant-numeric:lining-nums tabular-nums;
                     }
-                    #hskRoadmapRoot .hsk-cult-stage-wrap.is-revealed { opacity:1; transform:translate3d(0, 0, 0); }
-                    #hskRoadmapRoot .hsk-cult-stage {
-                        position:relative; border-radius:20px !important; border:1px solid #E5D5BE !important;
-                        background:#FFFDF8 !important; overflow:visible !important;
-                        box-shadow:0 10px 28px -16px rgba(44,30,22,0.28);
-                        transition:box-shadow 0.3s ease, border-color 0.3s ease;
+                    #hskAncientScroll .hsk-scroll-filter-lbl { font-size:12px; font-weight:700; color:#6B4A2D; }
+                    html.dark #hskAncientScroll .hsk-scroll-filter-lbl { color:#E4C998; }
+                    #hskAncientScroll .hsk-scroll-roller {
+                        position:relative;
+                        z-index:5;
+                        height:26px;
+                        margin:0 -18px;
+                        border-radius:13px;
+                        background:
+                            repeating-linear-gradient(90deg, rgba(255,220,175,0.06) 0px, rgba(255,220,175,0.06) 2px, transparent 2px, transparent 11px),
+                            linear-gradient(180deg, #2A130C 0%, #6A3A20 26%, #9B6441 44%, #5A2F19 72%, #241009 100%);
+                        box-shadow:0 8px 18px -6px rgba(34,14,6,0.55), inset 0 2px 3px rgba(255,222,180,0.26), inset 0 -3px 6px rgba(15,6,2,0.55);
+                        display:flex;
+                        align-items:center;
+                        justify-content:center;
                     }
-                    #hskRoadmapRoot .hsk-cult-stage-wrap:hover .hsk-cult-stage { box-shadow:0 18px 36px -18px rgba(111,24,28,0.36); border-color:#D4B483 !important; }
-                    #hskRoadmapRoot .hsk-cult-stage[open] > .rm-lessons { animation:hskAccordionUnfold 0.32s cubic-bezier(0.22,1,0.36,1) both; }
-                    #hskRoadmapRoot .hsk-cult-node {
-                        position:absolute; left:-50px; top:34px; width:34px; height:34px; border-radius:999px;
-                        display:flex; align-items:center; justify-content:center; font-size:12.5px; font-weight:800; z-index:2;
-                        background:#FFF8EC; color:#6E533B; border:2px solid #D4B483; box-shadow:0 3px 10px rgba(44,30,22,0.18);
-                        transition:transform 0.3s cubic-bezier(0.22,1,0.36,1);
+                    #hskAncientScroll .hsk-scroll-roller::before,
+                    #hskAncientScroll .hsk-scroll-roller::after {
+                        content:'';
+                        position:absolute;
+                        top:-4px;
+                        width:26px;
+                        height:34px;
+                        border-radius:7px;
+                        background:linear-gradient(180deg, #6E4F1D 0%, #D9B15F 30%, #F7DF9B 48%, #A2762A 72%, #4D3310 100%);
+                        border:1px solid #3D260A;
+                        box-shadow:0 4px 10px rgba(25,10,4,0.45);
                     }
-                    #hskRoadmapRoot .hsk-cult-stage-wrap:hover .hsk-cult-node { transform:scale(1.1); }
-                    #hskRoadmapRoot .hsk-cult-node.is-current { background:#B8332A; color:#FFF8EC; border-color:#FFF8EC; animation:hskSealPulse 2.4s ease-in-out infinite; }
-                    #hskRoadmapRoot .hsk-cult-node.is-done { background:#2F6F5E; color:#FFF8EC; border-color:#FFF8EC; }
-                    #hskRoadmapRoot .hsk-cult-connector {
-                        position:absolute; left:-16px; top:50px; width:16px; height:2px; background:rgba(184,132,78,0.52); pointer-events:none;
+                    #hskAncientScroll .hsk-scroll-roller::before { left:-8px; border-radius:9px 5px 5px 9px; }
+                    #hskAncientScroll .hsk-scroll-roller::after  { right:-8px; border-radius:5px 9px 9px 5px; }
+                    #hskAncientScroll .hsk-scroll-roller--top {
+                        box-shadow:0 12px 22px -6px rgba(34,14,6,0.5), inset 0 2px 3px rgba(255,222,180,0.28);
                     }
-                    #hskRoadmapRoot .hsk-cult-summary {
-                        list-style:none; cursor:pointer; position:relative; overflow:hidden; border-radius:19px;
-                        padding:20px 24px; min-height:104px; display:flex; align-items:center; justify-content:space-between; gap:18px;
-                        background-color:#2C1E16; color:#FFF8EC; isolation:isolate;
+                    #hskAncientScroll .hsk-scroll-roller--bottom {
+                        margin-top:-1px;
+                        scroll-margin-bottom:116px;
+                        cursor:pointer;
+                        transition:transform 0.25s cubic-bezier(0.22,1,0.36,1);
                     }
-                    #hskRoadmapRoot .hsk-cult-summary-bg {
-                        position:absolute; inset:0; z-index:0; background-size:cover; background-position:center right;
-                        transition:transform 0.65s cubic-bezier(0.22,1,0.36,1); will-change:transform; pointer-events:none;
+                    #hskAncientScroll .hsk-scroll-roller--bottom:hover { transform:translate3d(0, 2px, 0); }
+                    #hskAncientScroll .hsk-scroll-roller-label {
+                        padding:3px 14px;
+                        border-radius:999px;
+                        background:linear-gradient(180deg, #521417 0%, #340B0D 100%);
+                        border:1px solid rgba(226,186,112,0.55);
+                        color:#F6E0B5;
+                        font-family:'Cormorant Garamond','Lora',Georgia,serif;
+                        font-size:12.5px;
+                        font-weight:700;
+                        letter-spacing:0.12em;
+                        text-transform:uppercase;
+                        cursor:pointer;
                     }
-                    #hskRoadmapRoot .hsk-cult-summary:hover .hsk-cult-summary-bg { transform:scale(1.045); }
-                    #hskRoadmapRoot .hsk-cult-summary::after {
-                        content:''; position:absolute; top:0; bottom:0; left:-40%; width:35%; z-index:0; pointer-events:none;
-                        background:linear-gradient(100deg, transparent 0%, rgba(255,244,218,0.14) 50%, transparent 100%);
-                        transform:skewX(-18deg) translate3d(-120%,0,0);
-                        transition:transform 0.75s cubic-bezier(0.22,1,0.36,1);
+                    #hskAncientScroll.is-unrolling .hsk-scroll-paper {
+                        animation:hskScrollUnrollPaper 0.88s cubic-bezier(0.22,1,0.36,1) both;
+                        will-change:clip-path, opacity;
                     }
-                    #hskRoadmapRoot .hsk-cult-summary:hover::after { transform:skewX(-18deg) translate3d(520%,0,0); }
-                    #hskRoadmapRoot .hsk-cult-summary > *:not(.hsk-cult-summary-bg) { position:relative; z-index:1; }
-                    #hskRoadmapRoot .hsk-cult-summary::-webkit-details-marker { display:none; }
-                    #hskRoadmapRoot details[open] > .hsk-cult-summary { border-bottom-left-radius:0; border-bottom-right-radius:0; }
-                    #hskRoadmapRoot .hsk-cult-folio {
-                        font-family:'Lora',Georgia,serif; font-style:italic; font-size:32px; font-weight:700; line-height:1;
-                        color:rgba(245,215,153,0.92); letter-spacing:-0.02em; min-width:44px; flex-shrink:0;
+                    #hskAncientScroll.is-unrolling .hsk-scroll-roller--bottom {
+                        animation:hskRollerDrop 0.88s cubic-bezier(0.22,1,0.36,1) both;
                     }
-                    #hskRoadmapRoot .hsk-cult-st-badge {
-                        display:inline-flex; align-items:center; gap:6px; padding:3px 10px; border-radius:999px;
-                        font-size:10.5px; font-weight:800; letter-spacing:0.06em; text-transform:uppercase; margin-bottom:6px;
+                    #hskAncientScroll .hsk-scroll-brocade {
+                        position:relative;
+                        z-index:2;
+                        display:flex;
+                        flex-wrap:wrap;
+                        align-items:center;
+                        justify-content:space-between;
+                        gap:10px;
+                        padding:11px 22px;
+                        background:
+                            repeating-linear-gradient(45deg, rgba(224,183,108,0.08) 0 1px, transparent 1px 12px),
+                            repeating-linear-gradient(-45deg, rgba(224,183,108,0.08) 0 1px, transparent 1px 12px),
+                            linear-gradient(180deg, #5A181B 0%, #3D0F12 100%);
+                        border-left:1px solid #8A6533;
+                        border-right:1px solid #8A6533;
+                        border-bottom:2px solid #C89B54;
+                        color:#F6E3BE;
+                        box-shadow:inset 0 8px 16px -8px rgba(0,0,0,0.45);
                     }
-                    #hskRoadmapRoot .hsk-cult-st-badge--active { background:#B8332A; color:#FFF8EC; }
-                    #hskRoadmapRoot .hsk-cult-st-badge--done { background:#2F6F5E; color:#FFF8EC; }
-                    #hskRoadmapRoot .hsk-cult-st-badge--muted { background:rgba(255,248,236,0.14); color:#F5D799; border:1px solid rgba(245,215,153,0.3); }
-                    #hskRoadmapRoot .hsk-cult-gate {
-                        display:inline-flex; align-items:center; gap:5px; padding:2px 9px; border-radius:999px; margin-left:6px; margin-bottom:6px;
-                        font-size:10.5px; font-weight:700; color:#FBE7B9; background:rgba(255,248,236,0.1); border:1px solid rgba(245,215,153,0.28);
+                    #hskAncientScroll .hsk-scroll-masthead {
+                        font-family:'Cormorant Garamond','Lora',Georgia,serif;
+                        font-variant-numeric:lining-nums tabular-nums !important;
+                        font-feature-settings:"lnum" 1, "tnum" 1 !important;
+                        font-size:17px;
+                        font-weight:700;
+                        letter-spacing:0.12em;
+                        text-transform:uppercase;
+                        color:#F8E6C2;
                     }
-                    #hskRoadmapRoot .hsk-cult-st-title { font-family:'Lora',Georgia,serif; font-size:18px; font-weight:700; color:#FFF8EC; margin:0 0 4px; line-height:1.3; }
-                    #hskRoadmapRoot .hsk-cult-st-desc { font-size:12.5px; color:rgba(255,248,236,0.84); margin:0; line-height:1.5; max-width:640px; }
-                    #hskRoadmapRoot .hsk-cult-st-right { text-align:right; flex-shrink:0; }
-                    #hskRoadmapRoot .hsk-cult-st-count { font-size:21px; font-weight:800; color:#FFF8EC; line-height:1.1; }
-                    #hskRoadmapRoot .hsk-cult-st-sub { font-size:11px; color:rgba(255,248,236,0.78); margin-top:3px; }
-                    #hskRoadmapRoot .hsk-cult-st-openbtn {
-                        display:inline-flex; align-items:center; gap:6px; padding:7px 13px; border-radius:10px;
-                        background:rgba(255,248,236,0.16); border:1px solid rgba(255,248,236,0.34); color:#FFF8EC; font-size:12px; font-weight:700;
+                    #hskAncientScroll .hsk-scroll-replay {
+                        padding:4px 12px;
+                        border-radius:999px;
+                        border:1px solid rgba(242,207,144,0.42);
+                        background:rgba(255,240,210,0.1);
+                        color:#F8E6C2;
+                        font-size:11.5px;
+                        font-weight:700;
+                        cursor:pointer;
                         transition:background 0.2s ease, transform 0.2s ease;
                     }
-                    #hskRoadmapRoot .hsk-cult-summary:hover .hsk-cult-st-openbtn { background:rgba(184,51,42,0.86); border-color:rgba(255,248,236,0.5); }
+                    #hskAncientScroll .hsk-scroll-replay:hover { background:rgba(242,207,144,0.24); transform:translate3d(0,-1px,0); }
+
+                    /* AGED DÓ-PAPER UNROLLED SHEET */
+                    #hskAncientScroll .hsk-scroll-paper {
+                        position:relative;
+                        background-color:#F6ECD6;
+                        background-image:
+                            repeating-linear-gradient(90deg, rgba(145,104,54,0.04) 0px, rgba(145,104,54,0.04) 1px, transparent 1px, transparent 38px),
+                            linear-gradient(180deg, #FBF4E5 0%, #F6ECD6 45%, #F2E4C8 100%);
+                        border-left:1px solid rgba(154,114,62,0.55);
+                        border-right:1px solid rgba(154,114,62,0.55);
+                        box-shadow:
+                            inset 24px 0 36px -22px rgba(78,42,16,0.34),
+                            inset -24px 0 36px -22px rgba(78,42,16,0.34),
+                            inset 0 10px 22px -12px rgba(60,30,10,0.28),
+                            0 24px 48px -28px rgba(48,22,8,0.42);
+                        padding:18px 26px 26px;
+                    }
+                    html.dark #hskAncientScroll .hsk-scroll-paper {
+                        background-color:#19120F;
+                        background-image:
+                            repeating-linear-gradient(90deg, rgba(218,180,118,0.03) 0px, rgba(218,180,118,0.03) 1px, transparent 1px, transparent 38px),
+                            linear-gradient(180deg, #1E1612 0%, #19120F 55%, #150F0C 100%);
+                        border-left-color:rgba(212,175,110,0.28);
+                        border-right-color:rgba(212,175,110,0.28);
+                        box-shadow:
+                            inset 24px 0 38px -22px rgba(0,0,0,0.68),
+                            inset -24px 0 38px -22px rgba(0,0,0,0.68),
+                            inset 0 10px 22px -12px rgba(0,0,0,0.55);
+                    }
+                    #hskAncientScroll .hsk-scroll-frame {
+                        border:1px solid rgba(158,116,60,0.42);
+                        outline:1px solid rgba(158,116,60,0.2);
+                        outline-offset:4px;
+                        border-radius:4px;
+                        padding:16px 20px 10px;
+                    }
+                    html.dark #hskAncientScroll .hsk-scroll-frame {
+                        border-color:rgba(212,175,110,0.28);
+                        outline-color:rgba(212,175,110,0.12);
+                    }
+
+                    /* SCROLL INDEX STRIP (QUYỂN I .. X) */
+                    #hskAncientScroll .hsk-scroll-index {
+                        display:flex;
+                        flex-wrap:wrap;
+                        align-items:center;
+                        justify-content:center;
+                        gap:6px;
+                        padding-bottom:14px;
+                        margin-bottom:10px;
+                        border-bottom:1px double rgba(158,116,60,0.45);
+                    }
+                    #hskAncientScroll .hsk-scroll-idx-btn {
+                        padding:4px 11px;
+                        border-radius:4px;
+                        border:1px solid rgba(158,116,60,0.34);
+                        background:rgba(255,252,244,0.75);
+                        color:#4D3220;
+                        font-family:'Lora',Georgia,serif;
+                        font-size:12px;
+                        font-weight:700;
+                        white-space:nowrap;
+                        flex-shrink:0;
+                        cursor:pointer;
+                        transition:transform 0.2s cubic-bezier(0.22,1,0.36,1), background 0.2s ease, color 0.2s ease;
+                    }
+                    #hskAncientScroll .hsk-scroll-idx-btn:hover { transform:translate3d(0,-1.5px,0); border-color:#7A1D21; color:#6F181C; }
+                    #hskAncientScroll .hsk-scroll-idx-btn.is-current,
+                    #hskAncientScroll .hsk-scroll-idx-btn.is-open {
+                        background:#6F181C;
+                        border-color:#6F181C;
+                        color:#FDF6E8;
+                    }
+                    #hskAncientScroll .hsk-scroll-idx-btn.is-done {
+                        background:#2F6F5E;
+                        border-color:#2F6F5E;
+                        color:#F8FFF9;
+                    }
+                    html.dark #hskAncientScroll .hsk-scroll-idx-btn {
+                        background:rgba(255,240,214,0.06);
+                        border-color:rgba(212,175,110,0.28);
+                        color:#EBDAC0;
+                    }
+
+                    /* INNER TIMELINE SPINE */
+                    #hskAncientScroll .hsk-cult-timeline { position:relative; padding-left:56px; display:flex; flex-direction:column; }
+                    #hskAncientScroll .hsk-cult-spine {
+                        position:absolute; left:19px; top:36px; bottom:36px; width:2px; border-radius:999px;
+                        background:rgba(154,114,62,0.26); overflow:hidden; pointer-events:none;
+                    }
+                    #hskAncientScroll .hsk-cult-spine-fill {
+                        display:block; width:100%; height:100%; transform-origin:top center;
+                        transform:scaleY(var(--rm-spine-progress, 0.14));
+                        background:linear-gradient(180deg,#8C221B 0%,#C8943A 55%,#6F181C 100%);
+                        transition:transform 0.14s linear; will-change:transform;
+                    }
+
+                    /* CHAPTER BOUND INSIDE THE SCROLL SHEET */
+                    #hskAncientScroll .hsk-cult-stage-wrap {
+                        position:relative;
+                        padding:16px 0;
+                        scroll-margin-top:20px;
+                        border-bottom:1px dashed rgba(154,114,62,0.38);
+                        opacity:0;
+                        transform:translate3d(0, 18px, 0);
+                        transition:opacity 0.5s cubic-bezier(0.22,1,0.36,1), transform 0.5s cubic-bezier(0.22,1,0.36,1);
+                        transition-delay:calc(var(--st-idx, 0) * 40ms);
+                    }
+                    #hskAncientScroll .hsk-cult-stage-wrap:last-child { border-bottom:none; padding-bottom:8px; }
+                    #hskAncientScroll .hsk-cult-stage-wrap.is-revealed { opacity:1; transform:translate3d(0, 0, 0); }
+                    #hskAncientScroll .hsk-cult-node {
+                        position:absolute; left:-54px; top:38px; width:36px; height:36px; border-radius:999px;
+                        display:flex; align-items:center; justify-content:center;
+                        font-family:'Noto Serif SC','Songti SC','Lora',Georgia,serif;
+                        font-size:16px; font-weight:700; z-index:3;
+                        background:#FBF4E5; color:#5B3A22; border:2px solid #B88B4A;
+                        box-shadow:0 3px 10px rgba(62,32,12,0.18);
+                        transition:transform 0.25s cubic-bezier(0.22,1,0.36,1);
+                    }
+                    html.dark #hskAncientScroll .hsk-cult-node { background:#241915; color:#E8CFA2; border-color:#A88246; }
+                    #hskAncientScroll .hsk-cult-stage-wrap:hover .hsk-cult-node { transform:scale(1.1); }
+                    #hskAncientScroll .hsk-cult-node.is-current { background:#7A1D21; color:#FDF6E8; border-color:#F2D296; animation:hskSealPulse 2.4s ease-in-out infinite; }
+                    #hskAncientScroll .hsk-cult-node.is-done { background:#2F6F5E; color:#FDF6E8; border-color:#D7EFE5; }
+                    #hskAncientScroll .hsk-cult-connector {
+                        position:absolute; left:-18px; top:55px; width:18px; height:1.5px;
+                        background:rgba(154,114,62,0.52); pointer-events:none;
+                    }
+                    #hskAncientScroll .hsk-scroll-ch-head {
+                        width:100%; text-align:left; cursor:pointer; border:0; background:transparent;
+                        position:relative; overflow:hidden; border-radius:10px;
+                        padding:16px 18px 16px 16px;
+                        display:flex; align-items:center; justify-content:space-between; gap:16px;
+                        transition:background 0.28s ease;
+                    }
+                    #hskAncientScroll .hsk-scroll-ch-head:hover { background:rgba(158,116,60,0.08); }
+                    html.dark #hskAncientScroll .hsk-scroll-ch-head:hover { background:rgba(218,180,118,0.06); }
+                    #hskAncientScroll .hsk-scroll-ch-art {
+                        position:absolute; top:0; right:0; bottom:0; width:44%; z-index:0; pointer-events:none;
+                        background-size:cover; background-position:center right;
+                        opacity:0.42;
+                        -webkit-mask-image:linear-gradient(to left, rgba(0,0,0,0.92) 0%, rgba(0,0,0,0.45) 48%, transparent 100%);
+                        mask-image:linear-gradient(to left, rgba(0,0,0,0.92) 0%, rgba(0,0,0,0.45) 48%, transparent 100%);
+                        transition:transform 0.65s cubic-bezier(0.22,1,0.36,1), opacity 0.35s ease;
+                    }
+                    html.dark #hskAncientScroll .hsk-scroll-ch-art { opacity:0.28; }
+                    #hskAncientScroll .hsk-scroll-ch-head:hover .hsk-scroll-ch-art { transform:scale(1.06); opacity:0.54; }
+                    #hskAncientScroll .hsk-scroll-ch-head > *:not(.hsk-scroll-ch-art) { position:relative; z-index:1; }
+                    #hskAncientScroll .hsk-scroll-roman {
+                        font-family:'Lora',Georgia,serif;
+                        font-style:italic; font-size:24px; font-weight:700; line-height:1;
+                        font-variant-numeric:lining-nums tabular-nums !important;
+                        color:#8C221B; min-width:50px; text-align:center; flex-shrink:0;
+                        border-right:1px solid rgba(154,114,62,0.35); padding-right:12px;
+                    }
+                    html.dark #hskAncientScroll .hsk-scroll-roman { color:#E8C37A; border-right-color:rgba(212,175,110,0.28); }
+                    #hskAncientScroll .hsk-cult-st-badge {
+                        display:inline-flex; align-items:center; gap:5px; padding:2px 9px; border-radius:999px;
+                        font-size:10px; font-weight:800; letter-spacing:0.07em; text-transform:uppercase; margin-bottom:4px;
+                    }
+                    #hskAncientScroll .hsk-cult-st-badge--active { background:#7A1D21; color:#FDF6E8; }
+                    #hskAncientScroll .hsk-cult-st-badge--done { background:#2F6F5E; color:#FDF6E8; }
+                    #hskAncientScroll .hsk-cult-st-badge--muted { background:rgba(122,82,42,0.12); color:#6B4423; border:1px solid rgba(154,114,62,0.34); }
+                    html.dark #hskAncientScroll .hsk-cult-st-badge--muted { background:rgba(212,175,110,0.12); color:#EED7AB; border-color:rgba(212,175,110,0.28); }
+                    #hskAncientScroll .hsk-cult-gate {
+                        display:inline-flex; align-items:center; gap:4px; padding:2px 9px; border-radius:999px; margin-left:6px; margin-bottom:4px;
+                        font-size:10.5px; font-weight:700; color:#6F181C; background:rgba(111,24,28,0.08); border:1px solid rgba(111,24,28,0.22);
+                    }
+                    html.dark #hskAncientScroll .hsk-cult-gate { color:#F2CFA0; background:rgba(242,207,160,0.1); border-color:rgba(242,207,160,0.28); }
+                    #hskAncientScroll .hsk-scroll-ch-title {
+                        font-family:'Cormorant Garamond','Lora',Georgia,serif;
+                        font-variant-numeric:lining-nums tabular-nums !important;
+                        font-feature-settings:"lnum" 1, "tnum" 1 !important;
+                        font-size:clamp(20px,2vw,24px); font-weight:700; line-height:1.18;
+                        color:#26120E; margin:0 0 4px;
+                    }
+                    html.dark #hskAncientScroll .hsk-scroll-ch-title { color:#F8EBD2; }
+                    #hskAncientScroll .hsk-scroll-ch-desc {
+                        font-size:12.5px; line-height:1.5; color:#523A2B; margin:0; max-width:620px;
+                    }
+                    html.dark #hskAncientScroll .hsk-scroll-ch-desc { color:rgba(236,220,194,0.82); }
+                    #hskAncientScroll .hsk-scroll-ch-right { text-align:right; flex-shrink:0; }
+                    #hskAncientScroll .hsk-scroll-ch-count {
+                        font-family:'Lora',Georgia,serif;
+                        font-variant-numeric:lining-nums tabular-nums !important;
+                        font-size:20px; font-weight:700; line-height:1; color:#6F181C;
+                    }
+                    html.dark #hskAncientScroll .hsk-scroll-ch-count { color:#F2CFA0; }
+                    #hskAncientScroll .hsk-scroll-ch-sub { font-size:11px; color:#6B503E; margin-top:2px; font-weight:600; }
+                    html.dark #hskAncientScroll .hsk-scroll-ch-sub { color:rgba(232,214,186,0.72); }
+                    #hskAncientScroll .hsk-scroll-toggle-pill {
+                        display:inline-flex; align-items:center; gap:6px; padding:6px 13px; border-radius:999px;
+                        border:1px solid rgba(111,24,28,0.28); background:rgba(255,250,240,0.92); color:#6F181C;
+                        font-size:11.5px; font-weight:800; transition:all 0.22s ease;
+                    }
+                    #hskAncientScroll .hsk-scroll-ch-head:hover .hsk-scroll-toggle-pill { background:#6F181C; color:#FDF6E8; }
+                    html.dark #hskAncientScroll .hsk-scroll-toggle-pill { background:rgba(28,19,15,0.88); border-color:rgba(242,207,160,0.34); color:#F2CFA0; }
+                    #hskAncientScroll .hsk-scroll-chev { display:inline-block; transition:transform 0.35s cubic-bezier(0.22,1,0.36,1); }
+                    #hskAncientScroll .hsk-scroll-ch-body[data-open="1"],
+                    #hskAncientScroll .hsk-cult-stage-wrap.is-open .hsk-scroll-ch-body { grid-template-rows:1fr; opacity:1; margin-top:10px; }
+                    #hskAncientScroll .hsk-scroll-ch-body {
+                        display:grid; grid-template-rows:0fr; opacity:0; margin-top:0;
+                        transition:grid-template-rows 0.42s cubic-bezier(0.22,1,0.36,1), opacity 0.35s ease, margin-top 0.3s ease;
+                    }
+                    #hskAncientScroll .hsk-scroll-ch-body > .hsk-scroll-ch-inner { overflow:hidden; }
+                    #hskAncientScroll .hsk-scroll-ch-wrap.is-open .hsk-scroll-chev,
+                    #hskAncientScroll .hsk-cult-stage-wrap.is-open .hsk-scroll-chev { transform:rotate(180deg); }
+                    #hskAncientScroll .rm-lessons {
+                        background:rgba(255,252,244,0.84); border:1px solid rgba(154,114,62,0.28);
+                        border-radius:10px; padding:12px; display:flex; flex-direction:column; gap:10px;
+                    }
+                    html.dark #hskAncientScroll .rm-lessons { background:rgba(20,14,11,0.72); border-color:rgba(212,175,110,0.2); }
+                    #hskAncientScroll .hsk-scroll-footer-seal {
+                        text-align:center; padding:14px 10px 4px;
+                        font-family:'Cormorant Garamond','Lora',Georgia,serif;
+                        font-style:italic; font-size:15px; color:#6B4A2D;
+                    }
+                    html.dark #hskAncientScroll .hsk-scroll-footer-seal { color:#D9BE8F; }
+
                     @media (prefers-reduced-motion: reduce) {
-                        #hskRoadmapRoot .hsk-cult-hero-bg, #hskRoadmapRoot .hsk-cult-node.is-current { animation:none !important; }
-                        #hskRoadmapRoot .hsk-cult-stage-wrap { opacity:1 !important; transform:none !important; transition:none !important; }
-                        #hskRoadmapRoot .hsk-cult-spine-fill { transition:none !important; }
+                        #hskRoadmapRoot .hsk-cult-hero-bg, #hskAncientScroll .hsk-cult-node.is-current,
+                        #hskAncientScroll.is-unrolling .hsk-scroll-paper, #hskAncientScroll.is-unrolling .hsk-scroll-roller--bottom { animation:none !important; }
+                        #hskAncientScroll .hsk-cult-stage-wrap { opacity:1 !important; transform:none !important; transition:none !important; }
+                        #hskAncientScroll .hsk-scroll-ch-body { transition:none !important; }
                     }
                     @media (max-width: 768px) {
-                        #hskRoadmapRoot .hsk-cult-hero { padding:18px 15px; border-radius:18px; }
-                        #hskRoadmapRoot .hsk-cult-hero-grid { grid-template-columns:minmax(0,1fr); gap:12px; }
-                        #hskRoadmapRoot .hsk-cult-seal { font-size:9.5px; padding:4px 10px; }
-                        #hskRoadmapRoot .hsk-cult-title { font-size:21px; }
-                        #hskRoadmapRoot .hsk-cult-sub { font-size:13px; }
+                        #hskRoadmapRoot .hsk-cult-hero { padding:18px 16px; border-radius:16px; }
+                        #hskRoadmapRoot .hsk-cult-hero-grid { grid-template-columns:minmax(0,1fr); gap:14px; }
                         #hskRoadmapRoot .hsk-cult-kpis { gap:6px; }
-                        #hskRoadmapRoot .hsk-cult-kpi { padding:10px 4px; border-radius:11px; }
-                        #hskRoadmapRoot .hsk-cult-kpi-val { font-size:13px; }
-                        #hskRoadmapRoot .hsk-cult-kpi-lbl { font-size:9px; }
-                        #hskRoadmapRoot .hsk-cult-timeline { padding-left:34px; }
-                        #hskRoadmapRoot .hsk-cult-spine { left:12px; }
-                        #hskRoadmapRoot .hsk-cult-node { left:-33px; width:26px; height:26px; font-size:10.5px; top:22px; }
-                        #hskRoadmapRoot .hsk-cult-connector { display:none; }
-                        #hskRoadmapRoot .hsk-cult-folio { display:none; }
-                        #hskRoadmapRoot .hsk-cult-summary { padding:15px 15px; flex-direction:column; align-items:flex-start; gap:10px; }
-                        #hskRoadmapRoot .hsk-cult-st-right { width:100%; display:flex; align-items:center; justify-content:space-between; text-align:left; }
+                        #hskRoadmapRoot .hsk-cult-kpi { padding:10px 4px; }
+                        #hskRoadmapRoot .hsk-cult-kpi-val { font-size:15px; }
+                        #hskAncientScroll { padding:0 6px 104px; }
+                        #hskAncientScroll .hsk-scroll-roller { margin:0 -6px; height:22px; }
+                        #hskAncientScroll .hsk-scroll-roller::before, #hskAncientScroll .hsk-scroll-roller::after { width:16px; height:28px; top:-3px; }
+                        #hskAncientScroll .hsk-scroll-paper { padding:12px 10px 18px; }
+                        #hskAncientScroll .hsk-scroll-frame { padding:10px 10px 8px; }
+                        #hskAncientScroll .hsk-scroll-index { flex-wrap:nowrap; overflow-x:auto; justify-content:flex-start; scrollbar-width:none; padding-bottom:10px; }
+                        #hskAncientScroll .hsk-scroll-index::-webkit-scrollbar { display:none; }
+                        #hskAncientScroll .hsk-scroll-brocade { padding:9px 12px; }
+                        #hskAncientScroll .hsk-scroll-masthead { font-size:14px; }
+                        #hskAncientScroll .hsk-cult-timeline { padding-left:34px; }
+                        #hskAncientScroll .hsk-cult-spine { left:12px; }
+                        #hskAncientScroll .hsk-cult-node { left:-33px; width:26px; height:26px; font-size:11px; top:26px; }
+                        #hskAncientScroll .hsk-cult-connector { display:none; }
+                        #hskAncientScroll .hsk-scroll-roman { display:none; }
+                        #hskAncientScroll .hsk-scroll-ch-head { padding:12px 10px; flex-direction:column; align-items:flex-start; gap:10px; }
+                        #hskAncientScroll .hsk-scroll-ch-right { width:100%; display:grid; grid-template-columns:minmax(0,1fr) auto; align-items:center; gap:2px 10px; text-align:left; }
+                        #hskAncientScroll .hsk-scroll-ch-count { grid-column:1; grid-row:1; font-size:17px; white-space:nowrap; }
+                        #hskAncientScroll .hsk-scroll-ch-sub { grid-column:1; grid-row:2; margin-top:0; font-size:10.5px; white-space:nowrap; }
+                        #hskAncientScroll .hsk-scroll-toggle-pill { grid-column:2; grid-row:1 / 3; justify-self:end; padding:5px 11px; font-size:11px; white-space:nowrap; margin-top:0 !important; }
                     }
                 </style>
                 <div class="rm-shell" id="hskRoadmapRoot">
@@ -7013,10 +7329,10 @@ window.PersonalizedRoadmapEngine = {
                         <div class="hsk-cult-hero-bg" aria-hidden="true"></div>
                         <div class="hsk-cult-hero-grid">
                             <div>
-                                <span class="hsk-cult-seal">汉 · ẤN PHẨM LỘ TRÌNH · HSK 0 → 9</span>
+                                <span class="hsk-cult-seal">汉 · THƯ QUYỂN HÁN NGỮ · HSK 0 → 9</span>
                                 <h2 class="hsk-cult-title">Hành Trình Chinh Phục Tiếng Trung</h2>
                                 <p class="hsk-cult-sub">
-                                    Từ 413 âm Pinyin chuẩn xác đến 11.092 từ vựng, 3.000 chữ viết nét SVG và 14 đề thi thử HSK 1–9. Mỗi chặng là một số tạp chí có cổng kiểm tra năng lực rõ ràng.
+                                    Từ 413 âm Pinyin chuẩn xác đến 11.092 từ vựng, 3.000 chữ viết nét SVG và 14 đề thi thử HSK 1–9. Cả 10 quyển nằm gọn trong một cuộn thư cổ — bấm vào từng quyển để mở ra học.
                                 </p>
                                 <div class="hsk-cult-actions">
                                     ${nextHskStep ? `
@@ -7041,7 +7357,7 @@ window.PersonalizedRoadmapEngine = {
                                 </div>
                                 <div class="hsk-cult-kpi">
                                     <span class="hsk-cult-kpi-val">${hskPct}%</span>
-                                    <span class="hsk-cult-kpi-lbl">Chặng ${hskCurStage}/${totalHskStages}</span>
+                                    <span class="hsk-cult-kpi-lbl">Quyển ${ROMAN[Math.max(0, hskCurStage - 1)] || hskCurStage}/${totalHskStages}</span>
                                 </div>
                             </div>
                         </div>
@@ -7049,7 +7365,7 @@ window.PersonalizedRoadmapEngine = {
                     </div>
 
                     <div class="hsk-cult-utilbar">
-                        <span class="hsk-cult-util-label">Phòng luyện tự do ngoài lộ trình:</span>
+                        <span class="hsk-cult-util-label">Phòng luyện tự do ngoài cuộn thư:</span>
                         <div class="hsk-cult-util-pills">
                             <button type="button" id="btnHskRoadmapVocab" onclick="typeof switchTab === 'function' ? switchTab('tu-vung') : window.openHskStudio && window.openHskStudio({ tab: 'vocab' })" class="hsk-cult-pill">📚 Kho 11.092 Từ</button>
                             <button type="button" onclick="typeof switchTab === 'function' ? switchTab('noi-viet') : window.openHskStudio && window.openHskStudio({ tab: 'strokes' })" class="hsk-cult-pill">✍️ 3.000 Chữ Viết Nét</button>
@@ -7058,66 +7374,85 @@ window.PersonalizedRoadmapEngine = {
                         </div>
                     </div>
 
-                    <div id="hskQuickToolbar" class="flex flex-wrap items-center justify-between gap-2 px-3 py-2 rounded-xl" style="background:#FFFDF8;border:1px solid #E5D5BE">
-                        <div class="flex flex-wrap items-center gap-1.5">
-                            <span class="text-[11px] font-bold" style="color:#7C5E44">Lọc ${totalHskStages} Chặng · ${totalHsk} bước:</span>
-                            ${nextHskStep ? `<button type="button" id="hskQuickResumeBtn" onclick="PersonalizedRoadmapEngine.startHskStep('${nextHskStep.id}', this)" class="text-[11px] font-bold underline" style="color:#8C221B">Học tiếp ngay →</button>` : ''}
+                    <!-- TRỤC THƯ PHÁP CỔ — 10 QUYỂN TRONG MỘT CUỘN GIẤY DÓ -->
+                    <div id="hskAncientScroll" class="is-unrolling" role="region" aria-label="Cuộn thư pháp lộ trình HSK 0 đến 9">
+                        <div class="hsk-scroll-roller hsk-scroll-roller--top" aria-hidden="true"></div>
+                        <div class="hsk-scroll-brocade">
+                            <span class="hsk-scroll-masthead">卷 · Hán Ngữ Thư Quyển · ${totalHskStages} Quyển · ${totalHsk} bước</span>
+                            <div class="flex flex-wrap items-center gap-2">
+                                ${nextHskStep ? `<button type="button" id="hskQuickResumeBtn" onclick="PersonalizedRoadmapEngine.startHskStep('${nextHskStep.id}', this)" class="hsk-scroll-replay">▶ Học tiếp ngay</button>` : ''}
+                                <button type="button" id="hskScrollReplayBtn" onclick="PersonalizedRoadmapEngine.replayHskScrollUnroll()" class="hsk-scroll-replay">↺ Mở lại cuộn</button>
+                            </div>
                         </div>
-                        <div class="flex flex-wrap items-center gap-1" role="group" aria-label="Lọc bài học HSK">
-                            ${[
-                                ['all', `Tất cả (${totalHsk})`],
-                                ['todo', 'Chưa xong'],
-                                ['vocab', '📚 Từ'],
-                                ['strokes', '✍️ Nét'],
-                                ['grammar', '📖 Ngữ pháp'],
-                                ['other', '🎧 Khác']
-                            ].map(([fk, fl]) => `
-                                <button type="button" data-hsk-filter="${fk}" onclick="PersonalizedRoadmapEngine.applyHskRoadmapFilter('${fk}')" class="rm-btn ${(this._hskFilter || 'all') === fk ? 'rm-btn--primary' : 'rm-btn--ghost'}" style="height:26px;padding:0 9px;font-size:11px">${fl}</button>
-                            `).join('')}
-                        </div>
-                    </div>
 
-                    <div class="hsk-cult-timeline" id="hskCultTimeline">
-                        <div class="hsk-cult-spine" aria-hidden="true"><span class="hsk-cult-spine-fill" id="hskSpineProgress"></span></div>
-                        ${(this.hskStages || []).map((st, stIdx) => {
-                            const stDone = st.steps.filter(x => hskDoneSteps.includes(x.id)).length;
-                            const isDoneAll = stDone === st.steps.length;
-                            const isActive = st.stageNum === hskCurStage && !isDoneAll;
-                            const isOpen = this._isDetailsOpen(`hsk-stage-${st.stageNum}`, st.stageNum === hskCurStage);
-                            const artUrl = st.art || '/assets/vn-art/khue-van-cac-suong.jpg';
-                            const gateLabel = st.stageNum === 1 ? 'Cần đạt: Định bậc Radar' : `Cần đạt: Thi thử ${st.lvLabel} ≥ 60%`;
-                            const badgeHtml = isDoneAll
-                                ? `<span class="hsk-cult-st-badge hsk-cult-st-badge--done">✓ Hoàn thành · Chặng ${st.stageNum}</span>`
-                                : isActive
-                                    ? `<span class="hsk-cult-st-badge hsk-cult-st-badge--active">Đang học · Chặng ${st.stageNum} / ${totalHskStages}</span>`
-                                    : `<span class="hsk-cult-st-badge hsk-cult-st-badge--muted">Chặng ${st.stageNum} · ${st.lvLabel}</span>`;
-                            return `
-                                <div class="hsk-cult-stage-wrap" style="--st-idx:${Math.min(stIdx, 5)}">
-                                <span class="hsk-cult-node ${isDoneAll ? 'is-done' : isActive ? 'is-current' : ''}" aria-hidden="true">${isDoneAll ? '✓' : st.stageNum}</span>
-                                <span class="hsk-cult-connector" aria-hidden="true"></span>
-                                <details class="rm-stage rm-stage--t${st.stageNum} hsk-cult-stage ${isActive ? 'is-active-stage' : ''}" id="hsk-stage-${st.stageNum}" ${isOpen ? 'open' : ''}>
-                                    <summary class="rm-stage-summary hsk-cult-summary">
-                                        <span class="hsk-cult-summary-bg" aria-hidden="true" style="background-image:linear-gradient(94deg, rgba(38,24,18,0.95) 0%, rgba(40,27,20,0.84) 56%, rgba(40,27,20,0.44) 100%), url('${artUrl}')"></span>
-                                        <span class="hsk-cult-folio" aria-hidden="true">${String(st.stageNum).padStart(2, '0')}</span>
-                                        <div style="min-width:0;flex:1">
-                                            <div class="flex flex-wrap items-center">
-                                                ${badgeHtml}
-                                                <span class="hsk-cult-gate">${gateLabel}</span>
-                                            </div>
-                                            <h4 class="hsk-cult-st-title">${st.title}</h4>
-                                            <p class="hsk-cult-st-desc">${st.description || st.subtitle || ''}</p>
-                                        </div>
-                                        <div class="hsk-cult-st-right">
-                                            ${isActive || isDoneAll ? `
-                                                <div class="hsk-cult-st-count">${stDone} / ${st.steps.length}</div>
-                                                <div class="hsk-cult-st-sub">bước hoàn thành</div>
-                                            ` : `
-                                                <span class="hsk-cult-st-openbtn">Mở Chặng ${st.stageNum} ▾</span>
-                                                <div class="hsk-cult-st-sub" style="margin-top:4px">${stDone}/${st.steps.length} bước</div>
-                                            `}
-                                        </div>
-                                    </summary>
-                                    <div class="rm-lessons" style="gap:10px">
+                        <div class="hsk-scroll-paper">
+                            <div class="hsk-scroll-frame">
+                                <!-- MỤC LỤC NHANH QUYỂN I .. X -->
+                                <div class="hsk-scroll-index" role="navigation" aria-label="Mục lục nhanh các quyển HSK">
+                                    ${(this.hskStages || []).map(st => {
+                                        const stDone = st.steps.filter(x => hskDoneSteps.includes(x.id)).length;
+                                        const isDoneAll = stDone === st.steps.length;
+                                        const isActive = st.stageNum === hskCurStage && !isDoneAll;
+                                        const isOpen = this._isDetailsOpen(`hsk-stage-${st.stageNum}`, st.stageNum === hskCurStage);
+                                        return `<button type="button" data-scroll-jump="${st.stageNum}" onclick="PersonalizedRoadmapEngine.jumpToHskScrollChapter(${st.stageNum})" class="hsk-scroll-idx-btn ${isDoneAll ? 'is-done' : isActive ? 'is-current' : isOpen ? 'is-open' : ''}">Quyển ${ROMAN[st.stageNum - 1] || st.stageNum} · ${st.lvLabel}</button>`;
+                                    }).join('')}
+                                </div>
+
+                                <div id="hskQuickToolbar" class="flex flex-wrap items-center justify-between gap-2 pb-3 mb-2" style="border-bottom:1px dashed rgba(154,114,62,0.32)">
+                                    <span class="hsk-scroll-filter-lbl">Lọc nội dung trong cuộn thư:</span>
+                                    <div class="flex flex-wrap items-center gap-1" role="group" aria-label="Lọc bài học HSK">
+                                        ${[
+                                            ['all', `Tất cả (${totalHsk})`],
+                                            ['todo', 'Chưa xong'],
+                                            ['vocab', '📚 Từ'],
+                                            ['strokes', '✍️ Nét'],
+                                            ['grammar', '📖 Ngữ pháp'],
+                                            ['other', '🎧 Khác']
+                                        ].map(([fk, fl]) => `
+                                            <button type="button" data-hsk-filter="${fk}" onclick="PersonalizedRoadmapEngine.applyHskRoadmapFilter('${fk}')" class="rm-btn ${(this._hskFilter || 'all') === fk ? 'rm-btn--primary' : 'rm-btn--ghost'}" style="height:28px;padding:0 10px;font-size:11.5px">${fl}</button>
+                                        `).join('')}
+                                    </div>
+                                </div>
+
+                                <div class="hsk-cult-timeline" id="hskCultTimeline">
+                                    <div class="hsk-cult-spine" aria-hidden="true"><span class="hsk-cult-spine-fill" id="hskSpineProgress"></span></div>
+                                    ${(this.hskStages || []).map((st, stIdx) => {
+                                        const stDone = st.steps.filter(x => hskDoneSteps.includes(x.id)).length;
+                                        const isDoneAll = stDone === st.steps.length;
+                                        const isActive = st.stageNum === hskCurStage && !isDoneAll;
+                                        const isOpen = this._isDetailsOpen(`hsk-stage-${st.stageNum}`, st.stageNum === hskCurStage);
+                                        const artUrl = st.art || '/assets/vn-art/khue-van-cac-suong.jpg';
+                                        const roman = ROMAN[st.stageNum - 1] || String(st.stageNum);
+                                        const gateLabel = st.stageNum === 1 ? 'Cần đạt: Định bậc Radar' : `Cần đạt: Thi thử ${st.lvLabel} ≥ 60%`;
+                                        const badgeHtml = isDoneAll
+                                            ? `<span class="hsk-cult-st-badge hsk-cult-st-badge--done">✓ Hoàn thành</span>`
+                                            : isActive
+                                                ? `<span class="hsk-cult-st-badge hsk-cult-st-badge--active">Đang mở học</span>`
+                                                : `<span class="hsk-cult-st-badge hsk-cult-st-badge--muted">Quyển ${roman} · ${st.lvLabel}</span>`;
+                                        return `
+                                            <div class="hsk-cult-stage-wrap ${isOpen ? 'is-open' : ''}" id="hsk-stage-${st.stageNum}" data-open="${isOpen ? '1' : '0'}" style="--st-idx:${Math.min(stIdx, 5)}">
+                                                <span class="hsk-cult-node ${isDoneAll ? 'is-done' : isActive ? 'is-current' : ''}" aria-hidden="true">${isDoneAll ? '✓' : (ZH_NUM[st.stageNum - 1] || roman)}</span>
+                                                <span class="hsk-cult-connector" aria-hidden="true"></span>
+                                                <button type="button" class="hsk-scroll-ch-head" aria-expanded="${isOpen ? 'true' : 'false'}" onclick="PersonalizedRoadmapEngine.toggleHskScrollChapter(${st.stageNum})">
+                                                    <span class="hsk-scroll-ch-art" aria-hidden="true" style="background-image:url('${artUrl}')"></span>
+                                                    <span class="hsk-scroll-roman" aria-hidden="true">${String(st.stageNum).padStart(2, '0')}</span>
+                                                    <div style="min-width:0;flex:1">
+                                                        <div class="flex flex-wrap items-center">
+                                                            ${badgeHtml}
+                                                            <span class="hsk-cult-gate">${gateLabel}</span>
+                                                        </div>
+                                                        <h4 class="hsk-scroll-ch-title">${st.title.replace(/^Chặng \d+ · /, `Quyển ${roman} · `)}</h4>
+                                                        <p class="hsk-scroll-ch-desc">${st.description || st.subtitle || ''}</p>
+                                                    </div>
+                                                    <div class="hsk-scroll-ch-right">
+                                                        <div class="hsk-scroll-ch-count">${stDone} / ${st.steps.length}</div>
+                                                        <div class="hsk-scroll-ch-sub">bước hoàn thành</div>
+                                                        <span class="hsk-scroll-toggle-pill mt-1.5">${isOpen ? 'Thu cuộn' : 'Mở quyển'} <span class="hsk-scroll-chev">▾</span></span>
+                                                    </div>
+                                                </button>
+                                                <div class="hsk-scroll-ch-body" data-open="${isOpen ? '1' : '0'}">
+                                                    <div class="hsk-scroll-ch-inner">
+                                                        <div class="rm-lessons">
                                         ${(st.modules || [1, 2, 3, 4]).map((_, mIdx) => {
                                             const modNum = mIdx + 1;
                                             const modSteps = st.steps.filter(s => (s.moduleNum || 1) === modNum);
@@ -7172,11 +7507,19 @@ window.PersonalizedRoadmapEngine = {
                                                 </details>
                                             `;
                                         }).join('')}
-                                    </div>
-                                </details>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        `;
+                                    }).join('')}
                                 </div>
-                            `;
-                        }).join('')}
+                                <div class="hsk-scroll-footer-seal">学无止境 · Hoàn trọn 10 quyển — Tinh thông HSK 0 → 9</div>
+                            </div>
+                        </div>
+                        <div class="hsk-scroll-roller hsk-scroll-roller--bottom" onclick="document.getElementById('hskAncientScroll')?.scrollIntoView({ behavior: 'smooth', block: 'start' })" title="Cuộn về đầu thư quyển">
+                            <span class="hsk-scroll-roller-label">↑ Về đầu cuộn</span>
+                        </div>
                     </div>
                 </div>
             `;

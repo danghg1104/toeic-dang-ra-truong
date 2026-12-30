@@ -3429,7 +3429,7 @@
   async function ensureVocabGrammarModule() {
     if (typeof window !== 'undefined' && window.HskVocabGrammarStudio) return window.HskVocabGrammarStudio;
     if (typeof window !== 'undefined' && window.DocumentToolkit && typeof window.DocumentToolkit.loadScript === 'function') {
-      await window.DocumentToolkit.loadScript('/js/hsk-vocab-grammar-studio.js?v=20261230_vogue_v11');
+      await window.DocumentToolkit.loadScript('/js/hsk-vocab-grammar-studio.js?v=20261230_scroll_v12');
     }
     return typeof window !== 'undefined' ? window.HskVocabGrammarStudio : null;
   }
@@ -3437,7 +3437,7 @@
   async function ensureExamModule() {
     if (typeof window !== 'undefined' && window.HskExamStudio) return window.HskExamStudio;
     if (typeof window !== 'undefined' && window.DocumentToolkit && typeof window.DocumentToolkit.loadScript === 'function') {
-      await window.DocumentToolkit.loadScript('/js/hsk-exam-studio.js?v=20261230_vogue_v11');
+      await window.DocumentToolkit.loadScript('/js/hsk-exam-studio.js?v=20261230_scroll_v12');
     }
     return typeof window !== 'undefined' ? window.HskExamStudio : null;
   }
