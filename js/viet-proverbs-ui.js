@@ -153,6 +153,9 @@
         const meaningEl = document.getElementById('dailyProverbMeaning');
         const meaningWrap = document.getElementById('dailyProverbMeaningWrap');
 
+        const cardEl = document.getElementById('dailyProverbCard');
+        const hskMode = isHskTrack() || /[\u4e00-\u9fff]/.test(String(item.vi || ''));
+        if (cardEl) cardEl.classList.toggle('is-hsk-daily', hskMode);
         if (viEl) viEl.innerHTML = formatMultilineHtml(item.vi);
         if (enEl) {
             const tagLabel = isHskTrack() ? 'Nghĩa Việt:' : 'Collocation:';

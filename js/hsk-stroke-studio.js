@@ -2883,6 +2883,35 @@
         return `<span class="hsk-seal-stamp ${earned ? 'is-earned' : ''}" aria-hidden="true">${earned ? '✓' : '印'}</span>`;
       }).join('');
 
+      const toneHanziMap = { 1: '妈', 2: '麻', 3: '马', 4: '骂', 5: '吗' };
+      const toneSubMap = {
+        1: 'Cao ngang đều (55)',
+        2: 'Lên dứt khoát (35)',
+        3: 'Dấu caron ˇ · trầm lên (214)',
+        4: 'Rơi nhanh mạnh (51)',
+        5: 'Không dấu · nhẹ ngắn'
+      };
+      const toneExampleMap = { 1: 'mẹ', 2: 'cây gai', 3: 'con ngựa', 4: 'mắng', 5: 'không? / nhỉ?' };
+      const maContrastHtml = `
+        <div class="hsk-sub-card p-3.5 mt-1 space-y-2" style="background:linear-gradient(135deg,#FFF9F0 0%,#FEF1E2 100%);border-color:#DFC49B">
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <span class="text-xs sm:text-sm font-extrabold" style="color:#8C221B">🔍 Mẹo phân biệt nhanh: <span style="font-family:monospace">mā</span> · <span style="font-family:monospace">mǎ</span> · <span style="font-family:monospace">ma</span></span>
+            <button type="button" id="hskPlayAllTonesBtn" class="hsk-btn-son px-3 py-1.5 rounded-lg text-xs font-extrabold cursor-pointer">▶ Nghe nối tiếp 5 thanh</button>
+          </div>
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-2 text-xs leading-relaxed text-slate-700 dark:text-slate-200">
+            <div class="rounded-lg bg-white/80 dark:bg-slate-900/60 px-3 py-2 border border-amber-200/70">
+              <strong style="color:#A62B21">mā (妈 · mẹ)</strong>: Thanh ngang trên đầu <code>ā</code> — giữ cao và đều như ngân nốt Sol.
+            </div>
+            <div class="rounded-lg bg-white/80 dark:bg-slate-900/60 px-3 py-2 border border-amber-200/70">
+              <strong style="color:#A62B21">mǎ (马 · ngựa)</strong>: Dấu <strong>caron ˇ</strong> nhọn đáy — <strong>KHÔNG phải dấu ngã “mã” tiếng Việt</strong>; đọc hạ trầm xuống rồi cong lên nhẹ.
+            </div>
+            <div class="rounded-lg bg-white/80 dark:bg-slate-900/60 px-3 py-2 border border-amber-200/70">
+              <strong style="color:#A62B21">ma (吗 · trợ từ hỏi)</strong>: <strong>Không dấu</strong> — bật cực nhẹ và ngắn ở cuối câu (VD: <em>Nǐ hǎo ma?</em>).
+            </div>
+          </div>
+        </div>
+      `;
+
       body.innerHTML = `
         <div class="hsk-pinyin-2col">
           <!-- LEFT: SOUND STAGE & ARTICULATION SVG -->
@@ -2890,21 +2919,23 @@
             ${pyGuide.kind === 'tones' ? `
               <div class="flex flex-wrap items-center justify-between gap-2">
                 <h2 class="hsk-kicker">Bước 1 · Bấm từng thẻ để nghe 5 Thanh điệu</h2>
-                <span class="hsk-kicker">mā · má · mǎ · mà · ma</span>
+                <span class="font-extrabold text-sm" style="color:#A62B21;text-transform:none;letter-spacing:0.04em">mā · má · mǎ · mà · ma</span>
               </div>
-              <div class="grid grid-cols-2 sm:grid-cols-3 gap-2.5">
+              <div class="hsk-tones-grid">
                 ${py.tones.map(t => {
                   const tc = renderToneContourSvg(t.id);
                   return `
-                    <button type="button" data-play-py="ma${t.id}.mp3" class="hsk-sub-card hsk-audio-btn p-3 text-center transition cursor-pointer flex flex-col items-center justify-between gap-1.5">
-                      <span class="text-2xl font-black leading-none" style="color:#A62B21">${escapeHtml(tc.syl)}</span>
-                      <span class="text-xs font-extrabold">${escapeHtml(t.name)}</span>
-                      <span class="text-[11px] text-slate-600 dark:text-slate-300 leading-snug">${escapeHtml(t.desc)}</span>
+                    <button type="button" data-play-py="ma${t.id}.mp3" class="hsk-sub-card hsk-audio-btn p-3 text-center transition cursor-pointer flex flex-col items-center justify-between gap-1.5 h-full">
+                      <div class="text-xs font-black px-2 py-0.5 rounded-full" style="background:rgba(166,43,33,0.08);color:#A62B21">${toneHanziMap[t.id] || ''} · ${escapeHtml(toneExampleMap[t.id] || '')}</div>
+                      <span class="text-3xl font-black leading-none" style="color:#A62B21">${escapeHtml(tc.syl)}</span>
+                      <span class="text-xs font-extrabold">${escapeHtml(t.name.replace(/\s*\(.*\)/, ''))}</span>
+                      <span class="text-[11px] text-slate-600 dark:text-slate-300 leading-snug">${escapeHtml(toneSubMap[t.id] || t.desc)}</span>
                       ${tc.svg}
                     </button>
                   `;
                 }).join('')}
               </div>
+              ${maContrastHtml}
             ` : pyGuide.kind === 'traps' ? `
               <div class="flex flex-wrap items-center justify-between gap-2">
                 <h2 class="hsk-kicker">Bước 1 · Nghe đối chiếu từng cặp Bẫy người Việt hay nhầm</h2>
@@ -3128,26 +3159,27 @@
       <div class="space-y-4">
         <!-- 5 TONES -->
         <section class="hsk-paper-card p-4 space-y-3">
-          <div class="flex items-center justify-between gap-2">
-            <h2 class="text-xs font-extrabold uppercase tracking-wider text-slate-600 dark:text-slate-300">1. Làm quen 4 Thanh điệu + Thanh nhẹ (Nghe mẫu chuẩn ma1–ma5)</h2>
-            <span class="text-[11px] font-bold text-amber-700 dark:text-amber-300">${py.syllableCount} âm tiết · ${py.audioFileCount} audio người thật</span>
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <h2 class="text-sm font-extrabold tracking-wide text-slate-700 dark:text-slate-200">1. Phân biệt 4 Thanh điệu + Thanh nhẹ (<span style="color:#A62B21;text-transform:none">mā · má · mǎ · mà · ma</span>)</h2>
+            <button type="button" id="hskPlayAllTonesBtn" class="hsk-btn-son px-3 py-1.5 rounded-lg text-xs font-extrabold cursor-pointer">▶ Nghe nối tiếp 5 thanh</button>
           </div>
           <div class="hsk-tones-grid">
             ${py.tones.map(t => {
               const tc = renderToneContourSvg(t.id);
+              const hzMap = { 1: '妈 · mẹ', 2: '麻 · cây gai', 3: '马 · con ngựa', 4: '骂 · mắng', 5: '吗 · hỏi' };
               return `
-                <button type="button" data-play-py="ma${t.id}.mp3" class="p-3 rounded-xl border border-slate-200 dark:border-slate-700 bg-amber-50/60 dark:bg-slate-800 hover:border-rose-500 text-left transition cursor-pointer space-y-2">
-                  <div class="flex items-center justify-between gap-2">
-                    <div>
-                      <span class="block text-xl font-black text-rose-700 dark:text-amber-300 leading-none">${escapeHtml(tc.syl)}</span>
-                      <span class="block text-[11px] font-extrabold text-slate-800 dark:text-slate-100 mt-1">${escapeHtml(t.name)}</span>
-                    </div>
-                    ${tc.svg}
-                  </div>
-                  <p class="text-[11px] text-slate-600 dark:text-slate-300 leading-snug">🔊 ${escapeHtml(t.desc)}</p>
+                <button type="button" data-play-py="ma${t.id}.mp3" class="hsk-sub-card hsk-audio-btn p-3.5 rounded-xl text-center transition cursor-pointer flex flex-col items-center justify-between gap-2 h-full">
+                  <span class="text-xs font-black px-2 py-0.5 rounded-full" style="background:rgba(166,43,33,0.08);color:#A62B21">${hzMap[t.id] || ''}</span>
+                  <span class="block text-3xl font-black leading-none" style="color:#A62B21">${escapeHtml(tc.syl)}</span>
+                  <span class="block text-xs font-extrabold text-slate-800 dark:text-slate-100">${escapeHtml(t.name.replace(/\s*\(.*\)/, ''))}</span>
+                  ${tc.svg}
+                  <p class="text-[11.5px] text-slate-600 dark:text-slate-300 leading-snug">🔊 ${escapeHtml(t.desc)}</p>
                 </button>
               `;
             }).join('')}
+          </div>
+          <div class="rounded-xl px-4 py-2.5 text-xs sm:text-[13px] leading-relaxed" style="background:#FFF8EC;border:1px solid #DFC49B;color:#3A261E">
+            <strong style="color:#A62B21">Lưu ý phân biệt:</strong> <strong>mā</strong> (妈 · ngang cao đều) ≠ <strong>mǎ</strong> (马 · dấu <strong>caron ˇ</strong> nhọn đáy hạ trầm rồi lên, <em>không phải dấu ngã “mã”</em>) ≠ <strong>ma</strong> (吗 · <strong>không dấu</strong>, bật khinh thanh cực nhẹ cuối câu hỏi).
           </div>
         </section>
 
@@ -3323,6 +3355,22 @@
         playPinyinFile(btn.getAttribute('data-play-py'));
       });
     });
+    const playAllTonesBtn = document.getElementById('hskPlayAllTonesBtn');
+    if (playAllTonesBtn) {
+      playAllTonesBtn.addEventListener('click', async () => {
+        pulsePlayBtn(playAllTonesBtn);
+        const seqFiles = ['ma1.mp3', 'ma2.mp3', 'ma3.mp3', 'ma4.mp3', 'ma5.mp3'];
+        for (const fn of seqFiles) {
+          const cardBtn = body.querySelector(`[data-play-py="${fn}"]`);
+          if (cardBtn) cardBtn.style.boxShadow = '0 0 0 2.5px #A62B21';
+          await new Promise(resolve => {
+            playAudioUrl(getPinyinUrl(fn), 1.0, resolve, resolve);
+          });
+          if (cardBtn) cardBtn.style.boxShadow = '';
+          await new Promise(r => setTimeout(r, 260));
+        }
+      });
+    }
     body.querySelectorAll('[data-py-ini]').forEach(btn => {
       btn.addEventListener('click', () => {
         state.pinyinInitial = btn.getAttribute('data-py-ini');
@@ -3381,7 +3429,7 @@
   async function ensureVocabGrammarModule() {
     if (typeof window !== 'undefined' && window.HskVocabGrammarStudio) return window.HskVocabGrammarStudio;
     if (typeof window !== 'undefined' && window.DocumentToolkit && typeof window.DocumentToolkit.loadScript === 'function') {
-      await window.DocumentToolkit.loadScript('/js/hsk-vocab-grammar-studio.js?v=20261230_vogue_v10');
+      await window.DocumentToolkit.loadScript('/js/hsk-vocab-grammar-studio.js?v=20261230_vogue_v11');
     }
     return typeof window !== 'undefined' ? window.HskVocabGrammarStudio : null;
   }
@@ -3389,7 +3437,7 @@
   async function ensureExamModule() {
     if (typeof window !== 'undefined' && window.HskExamStudio) return window.HskExamStudio;
     if (typeof window !== 'undefined' && window.DocumentToolkit && typeof window.DocumentToolkit.loadScript === 'function') {
-      await window.DocumentToolkit.loadScript('/js/hsk-exam-studio.js?v=20261230_vogue_v10');
+      await window.DocumentToolkit.loadScript('/js/hsk-exam-studio.js?v=20261230_vogue_v11');
     }
     return typeof window !== 'undefined' ? window.HskExamStudio : null;
   }

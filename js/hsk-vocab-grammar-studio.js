@@ -31,11 +31,13 @@
     grammarLookupToken: null,
     grammarFocusIdx: 0,
     grammarShowAll: false,
+    grammarListOpen: false,
     grammarFocusKey: '',
     grammarBilingual: true,
     grammarBilingualManual: false,
     grammarQuizStepId: '',
     grammarQuizRound: 0,
+    grammarQuizIdx: 0,
     grammarQuizMode: 'blank',
     grammarQuizCache: {},
     grammarQuizQs: [],
@@ -331,6 +333,8 @@
     window.addEventListener('hsk-studio-closed', () => {
       resetShadowState('vocab', true);
       resetShadowState('gram', true);
+      localState.grammarListOpen = false;
+      localState.grammarQuizIdx = 0;
       _missSeqToken += 1;
     });
   }
@@ -1542,18 +1546,31 @@
   }
 
   function renderRubyExample(text, seg, focusWord, bilingual = true) {
-    if (!seg) return `<span class="text-lg font-extrabold text-slate-900 dark:text-white">${escapeHtml(text)}</span>`;
+    if (!seg) return `<span class="text-2xl font-extrabold text-slate-900 dark:text-white">${escapeHtml(text)}</span>`;
     const tokens = seg.segment(text);
-    return tokens.map(tok => {
-      if (!tok.isHanzi) return `<span class="text-base font-bold text-slate-500 dark:text-slate-400 align-bottom mx-0.5">${escapeHtml(tok.text)}</span>`;
+    const out = [];
+    for (let i = 0; i < tokens.length; i++) {
+      const tok = tokens[i];
+      if (!tok.isHanzi) {
+        out.push(`<span class="text-xl font-bold text-slate-500 dark:text-slate-400 align-bottom mx-0.5">${escapeHtml(tok.text)}</span>`);
+        continue;
+      }
       const payload = escapeHtml(JSON.stringify({ text: tok.text, p: tok.p, hv: tok.hv, vi: tok.vi, lv: tok.lv }));
       const isKey = focusWord && tok.text && (tok.text === focusWord || tok.text.includes(focusWord) || focusWord.includes(tok.text));
       const keyCls = isKey
         ? 'bg-[#A62B21]/10 border-b-2 border-[#A62B21] text-[#A62B21] dark:text-rose-300'
         : 'hover:bg-amber-100/70 dark:hover:bg-slate-800 text-slate-900 dark:text-white';
       const shortVi = bilingual && tok.vi ? String(tok.vi).split(/[;,(]/)[0].trim() : '';
-      return `<button type="button" data-seg-tok='${payload}' class="inline-flex flex-col items-center px-1.5 py-0.5 mx-0.5 rounded-lg cursor-pointer transition ${keyCls}"><span class="inline-flex flex-col items-center leading-tight">${bilingual ? `<span class="text-[10px] font-semibold tracking-tight ${isKey ? 'text-[#A62B21] dark:text-rose-300' : 'text-amber-800/85 dark:text-amber-300'} select-none">${escapeHtml(tok.p || '')}</span>` : ''}<span class="text-lg sm:text-xl font-extrabold tracking-wide">${escapeHtml(tok.text)}</span>${shortVi ? `<span class="text-[9.5px] font-semibold text-slate-500 dark:text-slate-400 max-w-[78px] truncate select-none">${escapeHtml(shortVi)}</span>` : ''}</span></button>`;
-    }).join('');
+      const btn = `<button type="button" data-seg-tok='${payload}' class="inline-flex flex-col items-center px-2 py-1 mx-0.5 rounded-xl cursor-pointer transition ${keyCls}"><span class="inline-flex flex-col items-center leading-tight">${bilingual ? `<span class="text-[11.5px] font-bold tracking-tight ${isKey ? 'text-[#A62B21] dark:text-rose-300' : 'text-amber-800/90 dark:text-amber-300'} select-none mb-0.5">${escapeHtml(tok.p || '')}</span>` : ''}<span class="text-2xl sm:text-[28px] font-extrabold tracking-wide leading-tight">${escapeHtml(tok.text)}</span>${shortVi ? `<span class="text-[11px] font-semibold text-slate-500 dark:text-slate-400 max-w-[96px] truncate select-none mt-0.5">${escapeHtml(shortVi)}</span>` : ''}</span></button>`;
+      const next = tokens[i + 1];
+      if (next && !next.isHanzi && /^[。！？，,!?.；;：:、]/.test(next.text)) {
+        out.push(`<span class="inline-flex items-end whitespace-nowrap">${btn}<span class="text-2xl font-bold text-slate-500 dark:text-slate-400 pb-3 -ml-1 mr-0.5">${escapeHtml(next.text)}</span></span>`);
+        i++;
+      } else {
+        out.push(btn);
+      }
+    }
+    return out.join('');
   }
 
   function renderFormulaParts(pattern, seg, bilingual = true) {
@@ -1680,6 +1697,8 @@
       localState.grammarFocusKey = focusKey;
       localState.grammarFocusIdx = 0;
       localState.grammarLookupToken = null;
+      localState.grammarQuizIdx = 0;
+      if (!q && gramTopic) localState.grammarListOpen = false;
       if (!localState.grammarBilingualManual) {
         let savedBil = null;
         try { savedBil = localStorage.getItem('hsk_grammar_bilingual_v1'); } catch (_) {}
@@ -1703,6 +1722,7 @@
       const quizCacheKey = `${quizScopeKey}|${localState.grammarQuizMode}|${localState.grammarQuizRound}`;
       if (localState.grammarQuizStepId !== quizCacheKey) {
         localState.grammarQuizStepId = quizCacheKey;
+        localState.grammarQuizIdx = 0;
         if (!localState.grammarQuizCache[quizCacheKey]) {
           localState.grammarQuizCache[quizCacheKey] = buildGrammarQuizQuestions(slice, grammar, seg, localState.grammarQuizMode, localState.grammarQuizRound);
         }
@@ -1713,73 +1733,158 @@
       localState.grammarQuizQs = [];
     }
 
-    const quizCorrectCount = localState.grammarQuizQs.filter(qq => (qq.mode === 'tiles' || qq.mode === 'audio') ? qq.checked === 'ok' : (qq.picked === qq.ans)).length;
     const quizTotalCount = localState.grammarQuizQs.length;
-    const gramSeals = quizTotalCount ? Array.from({ length: quizTotalCount }, (_, i) => {
-      const earned = i < quizCorrectCount;
-      return `<span class="hsk-seal-stamp ${earned ? 'is-earned' : ''}" aria-hidden="true">${earned ? '✓' : '印'}</span>`;
-    }).join('') : '';
-
+    if (localState.grammarQuizIdx >= quizTotalCount) localState.grammarQuizIdx = Math.max(0, quizTotalCount - 1);
+    const curQIdx = Math.max(0, localState.grammarQuizIdx || 0);
+    const curQ = quizTotalCount ? localState.grammarQuizQs[curQIdx] : null;
+    const quizCorrectCount = localState.grammarQuizQs.filter(qq => (qq.mode === 'tiles' || qq.mode === 'audio') ? qq.checked === 'ok' : (qq.picked === qq.ans)).length;
+    const quizAnsweredCount = localState.grammarQuizQs.filter(qq => (qq.mode === 'tiles' || qq.mode === 'audio') ? !!qq.checked : !!qq.picked).length;
+    const quizPct = quizTotalCount ? Math.round((quizCorrectCount / quizTotalCount) * 100) : 0;
+    const gramDoneInScope = filtered.filter(x => doneSet.has(x.no)).length;
+    const gramPctScope = filtered.length ? Math.round((gramDoneInScope / filtered.length) * 100) : 0;
+    const isScopedRoom = Boolean(gramStep || gramTopic);
     const hasGramQuiz = Boolean(quizScopeKey && quizTotalCount > 0);
-    body.innerHTML = `
-      <div class="space-y-4 w-full max-w-[1400px] mx-auto">
-        <div class="hsk-paper-card p-3.5 space-y-2.5">
-          <div class="flex flex-wrap items-center justify-between gap-2">
-            ${ctx && ctx.roadmapStep ? `
-              <span class="hsk-stage-pill px-2.5 py-1 rounded-lg text-xs font-extrabold">🔒 Ngữ pháp Lộ trình: ${localState.grammarLevel === 7 ? 'HSK 7–9' : (localState.grammarLevel > 0 ? 'HSK ' + localState.grammarLevel : 'Tất cả')}</span>
-            ` : gramTopic ? `
-              <span class="hsk-stage-pill px-2.5 py-1 rounded-lg text-xs font-extrabold">${gramTopic.lv === 7 ? 'HSK 7–9' : 'HSK ' + gramTopic.lv} · ${escapeHtml(gramTopic.group)}</span>
-            ` : `
-            <div class="flex flex-wrap gap-1.5">
-              ${[0, 1, 2, 3, 4, 5, 6, 7].map(lv => `
-                <button type="button" data-hsk-glv="${lv}" class="px-2.5 py-1 rounded-lg text-xs font-extrabold border cursor-pointer ${localState.grammarLevel === lv
-                  ? 'hsk-char-tile-sel'
-                  : 'hsk-sub-card'}">${lv === 0 ? 'Tất cả (573)' : (lv === 7 ? 'HSK 7–9' : 'HSK ' + lv)}</button>
-              `).join('')}
+    const curPointNum = Math.min(slice.length, localState.grammarFocusIdx + 1);
+
+    const renderFocusedQuizCard = (qq, qi) => {
+      if (!qq) return '';
+      if (qq.mode === 'tiles' || qq.mode === 'audio') {
+        const pickedSet = new Set(qq.pickedIndices || []);
+        return `
+          <div class="hsk-sub-card p-5 space-y-4">
+            <div class="flex items-start justify-between gap-3">
+              <div class="text-base font-extrabold text-slate-900 dark:text-white leading-snug">
+                ${qq.mode === 'audio' ? 'Nghe và xếp đúng trật tự câu:' : escapeHtml(qq.viHint || 'Xếp thành câu tiếng Trung hoàn chỉnh:')}
+              </div>
+              ${qq.fullZh ? `<button type="button" data-play-gram-zh="${escapeHtml(qq.fullZh)}" data-play-gram-py="${escapeHtml(qq.fullPy || '')}" class="hsk-btn-son px-3 py-1.5 rounded-lg text-xs font-extrabold cursor-pointer shrink-0">🔊 Nghe</button>` : ''}
             </div>
-            `}
-            <div class="flex flex-wrap items-center gap-2">
-              <button type="button" id="hskGrammarRateBtn" class="hsk-btn-paper px-2.5 py-1 rounded-lg text-xs font-extrabold cursor-pointer" title="Đổi tốc độ đọc">${localState.vocabSpeechRate < 1 ? '🐢 Chậm 0.75x' : '🐇 Chuẩn 1.0x'}</button>
-              <button type="button" id="hskGrammarBilingualToggle" class="px-2.5 py-1 rounded-lg text-xs font-extrabold border cursor-pointer transition ${bilingual ? 'text-white border-[#A62B21]' : 'hsk-sub-card'}" ${bilingual ? 'style="background:#A62B21"' : ''}>${bilingual ? '👁️ Đan xen Việt–Trung' : '🀄 Chỉ chữ Hán'}</button>
-              <span class="text-xs font-bold text-emerald-700 dark:text-emerald-400">${gramTopic ? `Đã nắm: ${filtered.filter(x => doneSet.has(x.no)).length} / ${filtered.length} điểm` : `Đã nắm: ${doneSet.size} / ${grammar.length} điểm ngữ pháp`}</span>
+            <div class="min-h-[58px] p-3 rounded-xl border-2 border-dashed border-amber-900/25 dark:border-slate-600 bg-[#FFFDF9] dark:bg-slate-900/60 flex flex-wrap gap-2 items-center">
+              ${(qq.pickedIndices || []).length ? (qq.pickedIndices || []).map((ti, pos) => `
+                <button type="button" data-gtile-rm="${qi}-${pos}" ${qq.checked ? 'disabled' : ''} class="px-3.5 py-2 rounded-xl text-base font-extrabold border border-amber-700/30 bg-amber-100/90 dark:bg-amber-900/40 text-slate-900 dark:text-amber-100 cursor-pointer disabled:cursor-default">${escapeHtml(qq.tiles[ti])}</button>
+              `).join('') : `<span class="text-sm text-slate-400 font-medium">Chạm các từ bên dưới để ghép câu...</span>`}
             </div>
+            <div class="flex flex-wrap gap-2">
+              ${qq.tiles.map((tok, ti) => {
+                const used = pickedSet.has(ti);
+                const tg = (bilingual && qq.mode === 'tiles') ? glossWord(tok, seg) : { p: '', vi: '' };
+                return `<button type="button" data-gtile-add="${qi}-${ti}" ${used || qq.checked ? 'disabled' : ''} class="px-3.5 py-2 rounded-xl border text-base font-extrabold transition cursor-pointer ${used ? 'opacity-25 cursor-not-allowed bg-slate-100 dark:bg-slate-800' : 'hsk-paper-card hover:border-[#A62B21]'}"><span>${escapeHtml(tok)}</span>${tg.p ? `<span class="block text-[11px] font-semibold opacity-75 leading-tight">${escapeHtml(tg.p)}</span>` : ''}</button>`;
+              }).join('')}
+            </div>
+            ${(qq.pickedIndices || []).length && !qq.checked ? `
+              <div class="flex items-center gap-2 pt-1">
+                <button type="button" data-gtile-check="${qi}" class="hsk-btn-son px-4 py-2 rounded-xl text-sm font-extrabold cursor-pointer">✓ Kiểm tra đáp án</button>
+                <button type="button" data-gtile-clear="${qi}" class="hsk-btn-paper px-3.5 py-2 rounded-xl text-sm font-bold cursor-pointer">Xếp lại</button>
+              </div>
+            ` : ''}
+            ${qq.checked ? `
+              <div class="rounded-xl px-4 py-3 text-sm font-bold ${qq.checked === 'ok' ? 'bg-emerald-50 text-emerald-800 dark:bg-emerald-950/40 dark:text-emerald-300' : 'bg-rose-50 text-rose-800 dark:bg-rose-950/40 dark:text-rose-300'}">
+                <div>${qq.checked === 'ok' ? `✓ Chính xác: ${escapeHtml(qq.fullZh)}` : `✗ Đáp án chuẩn: ${escapeHtml(qq.fullZh)}`}</div>
+                ${qq.mode === 'audio' && qq.viHint ? `<div class="mt-1 font-semibold opacity-90">→ ${escapeHtml(qq.viHint)}</div>` : ''}
+              </div>
+            ` : ''}
+          </div>`;
+      }
+
+      return `
+        <div class="hsk-sub-card p-5 space-y-4">
+          <div class="space-y-1.5">
+            <div class="text-base sm:text-[17px] font-extrabold text-slate-900 dark:text-white leading-relaxed">
+              <span style="color:#A62B21">${renderInlineBilingualPrompt(qq.prompt || '', seg, bilingual)}</span>
+            </div>
+            ${qq.viHint ? `<div class="text-sm font-medium text-slate-600 dark:text-slate-300">Gợi ý nghĩa: ${escapeHtml(qq.viHint)}</div>` : ''}
           </div>
-          <input type="search" id="hskGrammarSearchInput" value="${escapeHtml(localState.grammarQuery)}" placeholder="Lọc theo từ khóa hoặc chữ Hán (把, 虽然, 能愿动词...)"
-            class="w-full px-3.5 py-2 rounded-xl border border-amber-900/15 dark:border-slate-700 bg-[#FFFDF9] dark:bg-slate-800 text-xs font-semibold outline-none focus:border-[#A62B21]">
+          <div class="${qq.mode === 'blank' ? 'grid grid-cols-1 sm:grid-cols-2 gap-2.5' : 'space-y-2'}">
+            ${qq.opts.map(opt => {
+              let cls = 'hsk-sub-card hover:border-[#A62B21]';
+              if (qq.picked) {
+                if (opt === qq.ans) cls = 'bg-emerald-600 text-white border-emerald-600';
+                else if (opt === qq.picked) cls = 'hsk-btn-son border-transparent';
+              }
+              const og = (bilingual && qq.mode === 'blank') ? glossWord(opt, seg) : { p: '', vi: '' };
+              return `<button type="button" data-gquiz-i="${qi}" data-gquiz-opt="${escapeHtml(opt)}" class="w-full px-4 py-3 rounded-xl border text-sm sm:text-[15px] font-extrabold ${qq.mode === 'blank' ? 'text-center' : 'text-left'} cursor-pointer transition ${cls}"><span class="block">${escapeHtml(opt)}</span>${(og.p || og.vi) ? `<span class="block text-xs font-semibold opacity-80 mt-0.5">${escapeHtml(og.p)}${og.vi ? ' · ' + escapeHtml(og.vi) : ''}</span>` : ''}</button>`;
+            }).join('')}
+          </div>
+          ${qq.picked ? `
+            <div class="rounded-xl px-4 py-3 flex flex-wrap items-center justify-between gap-2 text-sm font-bold ${qq.picked === qq.ans ? 'bg-emerald-50 text-emerald-800 dark:bg-emerald-950/40 dark:text-emerald-300' : 'bg-rose-50 text-rose-800 dark:bg-rose-950/40 dark:text-rose-300'}">
+              <span>${qq.picked === qq.ans ? `✓ Chuẩn xác${qq.fullZh ? `: ${escapeHtml(qq.fullZh)}` : ` (${escapeHtml(qq.group)})`}` : `✗ Đáp án đúng: ${escapeHtml(qq.ans)}${qq.fullZh ? ` (${escapeHtml(qq.fullZh)})` : ''}`}</span>
+              ${qq.fullZh ? `<button type="button" data-play-gram-zh="${escapeHtml(qq.fullZh)}" data-play-gram-py="${escapeHtml(qq.fullPy || '')}" class="hsk-btn-paper px-3 py-1 rounded-lg text-xs font-extrabold cursor-pointer">🔊 Nghe câu</button>` : ''}
+            </div>
+          ` : ''}
+        </div>`;
+    };
+
+    body.innerHTML = `
+      <div class="space-y-4 w-full max-w-[1360px] mx-auto">
+        <!-- SINGLE CLEAN COMPACT STUDIO TOOLBAR -->
+        <div class="hsk-paper-card px-4 py-3 flex flex-wrap items-center justify-between gap-3">
+          <div class="flex flex-wrap items-center gap-3 min-w-0">
+            ${!isScopedRoom ? `
+              <div class="flex flex-wrap gap-1.5">
+                ${[0, 1, 2, 3, 4, 5, 6, 7].map(lv => `
+                  <button type="button" data-hsk-glv="${lv}" class="px-2.5 py-1 rounded-lg text-xs font-extrabold border cursor-pointer ${localState.grammarLevel === lv ? 'hsk-char-tile-sel' : 'hsk-sub-card'}">${lv === 0 ? 'Tất cả (573)' : (lv === 7 ? 'HSK 7–9' : 'HSK ' + lv)}</button>
+                `).join('')}
+              </div>
+            ` : `
+              <div class="flex items-center gap-2.5">
+                <span class="text-sm font-extrabold text-slate-900 dark:text-white whitespace-nowrap">Điểm ${curPointNum} / ${slice.length}</span>
+                <div class="w-24 sm:w-36 h-2 rounded-full overflow-hidden" style="background:rgba(166,43,33,0.12)">
+                  <div class="h-full rounded-full transition-all duration-300" style="width:${gramPctScope}%;background:linear-gradient(90deg,#A62B21,#C8923A)"></div>
+                </div>
+                <span class="text-xs font-bold text-emerald-700 dark:text-emerald-400 whitespace-nowrap">${gramDoneInScope}/${filtered.length} đã nắm</span>
+              </div>
+            `}
+          </div>
+          <div class="flex flex-wrap items-center gap-2 shrink-0">
+            ${slice.length > 1 ? `
+              <button type="button" id="hskGramListToggleBtn" class="px-3 py-1.5 rounded-xl text-xs font-extrabold border cursor-pointer transition ${localState.grammarListOpen ? 'hsk-btn-son border-transparent' : 'hsk-btn-paper'}">
+                📋 ${localState.grammarListOpen ? 'Đóng danh sách' : `Mục lục (${slice.length})`}
+              </button>
+            ` : ''}
+            <button type="button" id="hskGrammarRateBtn" class="hsk-btn-paper px-3 py-1.5 rounded-xl text-xs font-extrabold cursor-pointer" title="Đổi tốc độ đọc">${localState.vocabSpeechRate < 1 ? '🐢 0.75x' : '🐇 1.0x'}</button>
+            <button type="button" id="hskGrammarBilingualToggle" class="px-3 py-1.5 rounded-xl text-xs font-extrabold border cursor-pointer transition ${bilingual ? 'text-white border-[#A62B21]' : 'hsk-sub-card'}" ${bilingual ? 'style="background:#A62B21"' : ''}>${bilingual ? '👁️ Việt–Trung' : '🀄 Chỉ Hán'}</button>
+          </div>
         </div>
 
+        <!-- COLLAPSIBLE LESSON DIRECTORY & SEARCH (NO CLIPPED SCROLLBOX BY DEFAULT!) -->
+        ${(localState.grammarListOpen || !isScopedRoom) ? `
+          <div id="hskGrammarFocusBar" class="hsk-paper-card p-4 space-y-3">
+            <div class="flex flex-wrap items-center gap-2.5">
+              <input type="search" id="hskGrammarSearchInput" value="${escapeHtml(localState.grammarQuery)}" placeholder="Tìm nhanh trong chủ đề (vd: 我们, 什么, 因为...)"
+                class="flex-1 min-w-[200px] px-3.5 py-2 rounded-xl border border-amber-900/15 dark:border-slate-700 bg-[#FFFDF9] dark:bg-slate-800 text-sm font-medium outline-none focus:border-[#A62B21]">
+              ${slice.length > 1 ? `<button type="button" id="hskGrammarViewToggle" class="hsk-btn-paper px-3.5 py-2 rounded-xl text-xs font-extrabold cursor-pointer shrink-0">${showAll ? '🎯 Xem từng thẻ' : `📄 Xem tất cả (${slice.length})`}</button>` : ''}
+            </div>
+            ${slice.length > 1 ? `
+              <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 gap-2">
+                ${slice.map((item, idx) => {
+                  const isActive = !showAll && idx === localState.grammarFocusIdx;
+                  const isDone = doneSet.has(item.no);
+                  const chipText = (item.example && item.example.blankAns) ? item.example.blankAns : (item.details || item.category || `#${idx + 1}`).slice(0, 14);
+                  const chipVi = bilingual ? glossWord(chipText, seg).vi : '';
+                  return `<button type="button" data-gram-focus-idx="${idx}" class="px-3 py-2 rounded-xl text-xs font-extrabold border text-left cursor-pointer transition truncate ${isActive ? 'text-white border-[#A62B21]' : 'hsk-sub-card hover:border-amber-600/50'}" ${isActive ? 'style="background:#A62B21"' : ''}>${isDone ? '✓ ' : `${idx + 1}. `}${escapeHtml(chipText)}${chipVi ? ` <span class="font-semibold opacity-80">· ${escapeHtml(chipVi)}</span>` : ''}</button>`;
+                }).join('')}
+              </div>
+            ` : ''}
+          </div>
+        ` : ''}
+
         ${localState.grammarLookupToken ? `
-          <div id="hskGrammarTokenCard" class="hsk-paper-card p-3.5 flex flex-wrap items-center justify-between gap-3">
+          <div id="hskGrammarTokenCard" class="hsk-paper-card p-4 flex flex-wrap items-center justify-between gap-3" style="background:#FFF8EC;border-color:#D4B483">
             <div>
-              <span class="text-xl font-black mr-2" style="color:#A62B21">${escapeHtml(localState.grammarLookupToken.text)}</span>
-              <span class="text-xs font-extrabold text-amber-800 dark:text-amber-300">${escapeHtml(localState.grammarLookupToken.p || '—')} · HV: ${escapeHtml(localState.grammarLookupToken.hv || '—')}</span>
-              <div class="text-xs text-slate-700 dark:text-slate-200 mt-0.5">${escapeHtml(localState.grammarLookupToken.vi || 'Chưa có nghĩa Việt')}</div>
+              <span class="text-2xl font-black mr-2.5" style="color:#A62B21">${escapeHtml(localState.grammarLookupToken.text)}</span>
+              <span class="text-sm font-extrabold text-amber-800 dark:text-amber-300">${escapeHtml(localState.grammarLookupToken.p || '—')} · HV: ${escapeHtml(localState.grammarLookupToken.hv || '—')}</span>
+              <div class="text-sm text-slate-700 dark:text-slate-200 mt-0.5">${escapeHtml(localState.grammarLookupToken.vi || 'Chưa có nghĩa Việt')}</div>
             </div>
             <div class="flex items-center gap-2">
-              <button type="button" id="hskTokWriteBtn" class="hsk-btn-bronze px-3 py-1.5 rounded-xl text-xs font-extrabold cursor-pointer">✍️ Viết nét</button>
-              <button type="button" id="hskTokCloseBtn" class="hsk-btn-paper px-2.5 py-1.5 rounded-xl text-xs font-bold cursor-pointer">Đóng</button>
+              <button type="button" id="hskTokWriteBtn" class="hsk-btn-bronze px-3.5 py-2 rounded-xl text-xs font-extrabold cursor-pointer">✍️ Viết nét</button>
+              <button type="button" id="hskTokCloseBtn" class="hsk-btn-paper px-3 py-2 rounded-xl text-xs font-bold cursor-pointer">Đóng</button>
             </div>
           </div>
         ` : ''}
 
-        <div class="${hasGramQuiz ? 'hsk-pinyin-2col' : (gramTopic ? '' : 'hsk-pinyin-2col')}">
-          <!-- LEFT: GRAMMAR FOCUS CARD -->
-          <div class="space-y-3 min-w-0">
-            ${slice.length > 1 ? `
-              <div id="hskGrammarFocusBar" class="hsk-paper-card px-3.5 py-2.5 flex flex-wrap items-start justify-between gap-2">
-                <div class="flex flex-wrap items-center gap-1.5 flex-1 min-w-0 pr-1" style="max-height:112px;overflow-y:auto">
-                  ${slice.map((item, idx) => {
-                    const isActive = !showAll && idx === localState.grammarFocusIdx;
-                    const isDone = doneSet.has(item.no);
-                    const chipText = (item.example && item.example.blankAns) ? item.example.blankAns : (item.details || item.category || `#${idx + 1}`).slice(0, 12);
-                    const chipVi = bilingual ? glossWord(chipText, seg).vi : '';
-                    return `<button type="button" data-gram-focus-idx="${idx}" class="px-2.5 py-1 rounded-lg text-[11px] font-extrabold border cursor-pointer transition ${isActive ? 'text-white border-[#A62B21]' : 'hsk-sub-card hover:border-amber-600/50'}" ${isActive ? 'style="background:#A62B21"' : ''}>${isDone ? '✓ ' : `${idx + 1}. `}${escapeHtml(chipText)}${chipVi ? ` <span class="font-semibold opacity-80">· ${escapeHtml(chipVi)}</span>` : ''}</button>`;
-                  }).join('')}
-                </div>
-                <button type="button" id="hskGrammarViewToggle" class="hsk-btn-paper px-2.5 py-1 rounded-lg text-[11px] font-extrabold cursor-pointer shrink-0">${showAll ? '🎯 Tập trung 1 thẻ' : `📋 Xem tất cả (${slice.length})`}</button>
-              </div>
-            ` : ''}
-
+        <!-- CLEAN 2-COLUMN STUDY LAYOUT: STEP 1 (LEFT) -> STEP 2 (RIGHT) -->
+        <div class="${hasGramQuiz ? 'hsk-pinyin-2col' : (gramTopic ? 'max-w-4xl mx-auto' : 'hsk-pinyin-2col')}">
+          <!-- LEFT: BƯỚC 1 · HỌC LÝ THUYẾT & VÍ DỤ -->
+          <div class="space-y-4 min-w-0">
             ${visibleItems.map((g, vIdx) => {
               const done = doneSet.has(g.no);
               const ex = g.example || {};
@@ -1789,46 +1894,50 @@
               const titleText = g.details ? `${g.category} · ${g.details}` : g.category;
               const curIdx = showAll ? vIdx : localState.grammarFocusIdx;
               return `
-                <article class="hsk-paper-card p-5 ${done ? 'ring-1 ring-emerald-500/60' : ''} space-y-4">
-                  <div class="flex flex-wrap items-center justify-between gap-2">
-                    <div class="flex flex-wrap items-center gap-2 min-w-0">
-                      <span class="px-2 py-0.5 rounded-md text-[10.5px] font-black shrink-0" style="background:#A62B21;color:#FEF7ED">HSK ${g.lv >= 7 ? '7–9' : g.lv}</span>
-                      <span class="text-sm font-extrabold text-slate-900 dark:text-white">${escapeHtml(titleText)}</span>
+                <article class="hsk-paper-card p-6 sm:p-7 ${done ? 'ring-1 ring-emerald-500/60' : ''} space-y-6">
+                  <div class="flex flex-wrap items-start justify-between gap-3">
+                    <div class="space-y-1.5 min-w-0 flex-1">
+                      <div class="flex flex-wrap items-center gap-2">
+                        <span class="px-2.5 py-0.5 rounded-full text-[11px] font-black tracking-wide uppercase" style="background:rgba(166,43,33,0.1);color:#A62B21">Bước 1 · Lý thuyết</span>
+                        <span class="px-2 py-0.5 rounded-md text-[11px] font-black" style="background:#A62B21;color:#FEF7ED">HSK ${g.lv >= 7 ? '7–9' : g.lv}</span>
+                      </div>
+                      <h3 class="text-lg sm:text-xl font-extrabold text-slate-900 dark:text-white leading-snug" style="font-family:'Lora',Georgia,serif">${escapeHtml(titleText)}</h3>
                     </div>
-                    <button type="button" data-done-gram="${g.no}" class="px-3 py-1 rounded-lg text-[11px] font-extrabold cursor-pointer shrink-0 ${done ? 'hsk-btn-done' : 'hsk-btn-paper'}">${done ? '✓ Đã nắm' : '印 Đánh dấu đã học'}</button>
+                    <button type="button" data-done-gram="${g.no}" class="px-3.5 py-2 rounded-xl text-xs sm:text-sm font-extrabold cursor-pointer shrink-0 ${done ? 'hsk-btn-done' : 'hsk-btn-paper'}">${done ? '✓ Đã nắm' : '印 Đánh dấu xong'}</button>
                   </div>
 
                   ${g.pattern ? `
-                    <div class="px-3.5 py-2.5 rounded-xl border-l-4 text-xs sm:text-[13px] font-extrabold text-slate-800 dark:text-amber-100 leading-relaxed" style="background:rgba(166,43,33,0.05);border-left-color:#A62B21">
-                      <span class="text-[10.5px] uppercase tracking-wider font-black mr-1.5" style="color:#A62B21">Công thức</span>${renderFormulaParts(g.pattern, seg, bilingual)}
+                    <div class="px-4 py-3.5 rounded-2xl border-l-4 text-sm sm:text-[15.5px] font-extrabold text-slate-800 dark:text-amber-100 leading-relaxed" style="background:rgba(166,43,33,0.05);border-left-color:#A62B21">
+                      <div class="text-[11px] uppercase tracking-wider font-black mb-1" style="color:#A62B21">Công thức cấu trúc</div>
+                      <div>${renderFormulaParts(g.pattern, seg, bilingual)}</div>
                     </div>
                   ` : ''}
 
                   ${exZh ? `
-                    <div class="pt-1 space-y-2.5">
-                      <div class="flex flex-wrap items-center justify-between gap-2.5">
-                        <div class="leading-loose flex flex-wrap items-end gap-y-1 text-lg sm:text-xl">${renderRubyExample(exZh, seg, ex.blankAns || '', bilingual)}</div>
-                        <div class="flex flex-wrap items-center gap-2 shrink-0">
-                          <button type="button" data-play-gram-zh="${escapeHtml(exZh)}" data-play-gram-py="${escapeHtml(exPy)}" class="hsk-btn-son px-4 py-2 rounded-xl text-sm font-extrabold cursor-pointer">🔊 Nghe ví dụ</button>
-                        </div>
+                    <div class="rounded-2xl p-5 space-y-3" style="background:#FFFDF9;border:1px solid #E5D3B8">
+                      <div class="flex items-center justify-between gap-2">
+                        <span class="text-[11px] font-black uppercase tracking-wider" style="color:#B47B2B">Ví dụ mẫu (chạm từng từ để tra)</span>
+                        <button type="button" data-play-gram-zh="${escapeHtml(exZh)}" data-play-gram-py="${escapeHtml(exPy)}" class="hsk-btn-son px-4 py-2 rounded-xl text-xs sm:text-sm font-extrabold cursor-pointer shrink-0">🔊 Nghe ví dụ</button>
                       </div>
-                      ${exVi ? `<div class="text-sm sm:text-base font-semibold text-slate-600 dark:text-slate-300">→ ${escapeHtml(exVi)}</div>` : ''}
+                      <div class="flex flex-wrap items-end gap-y-2 py-1">${renderRubyExample(exZh, seg, ex.blankAns || '', bilingual)}</div>
+                      ${exVi ? `<div class="text-sm sm:text-base font-semibold text-slate-700 dark:text-slate-200 pt-2 border-t border-amber-900/10">→ ${escapeHtml(exVi)}</div>` : ''}
                     </div>
                   ` : ''}
 
                   ${g.content ? `
-                    <div class="pt-2.5 border-t border-amber-900/10 dark:border-slate-700/60 flex flex-wrap items-center gap-1.5 text-xs">
-                      <span class="text-[11px] font-bold text-slate-500 dark:text-slate-400 mr-1">Từ khóa:</span>${renderSegmentedContent(g.content, seg, bilingual)}
+                    <div class="space-y-2 pt-1">
+                      <div class="text-xs font-extrabold uppercase tracking-wider text-slate-500 dark:text-slate-400">Từ khóa thường gặp</div>
+                      <div class="flex flex-wrap items-center gap-1.5 text-sm">${renderSegmentedContent(g.content, seg, bilingual)}</div>
                     </div>
                   ` : ''}
 
-                  ${(!g.pattern && !exZh) ? `<div class="text-[11px] font-semibold text-slate-600 dark:text-slate-300">${getGrammarTipByGroup(g.group)}</div>` : ''}
+                  ${(!g.pattern && !exZh) ? `<div class="text-sm font-semibold text-slate-600 dark:text-slate-300 leading-relaxed">${getGrammarTipByGroup(g.group)}</div>` : ''}
 
                   ${(!showAll && slice.length > 1) ? `
-                    <div class="pt-3 border-t border-amber-900/10 dark:border-slate-700/60 flex items-center justify-between gap-2">
-                      <button type="button" id="hskGrammarPrevBtn" ${curIdx <= 0 ? 'disabled' : ''} class="hsk-btn-paper px-3 py-1.5 rounded-xl text-xs font-extrabold cursor-pointer disabled:opacity-40 disabled:cursor-not-allowed">← Điểm trước</button>
-                      <span class="text-xs font-extrabold text-slate-600 dark:text-slate-300">Điểm ${curIdx + 1} / ${slice.length}</span>
-                      <button type="button" id="hskGrammarNextBtn" ${curIdx >= slice.length - 1 ? 'disabled' : ''} class="hsk-btn-son px-3.5 py-1.5 rounded-xl text-xs font-extrabold cursor-pointer disabled:opacity-40 disabled:cursor-not-allowed">Điểm sau →</button>
+                    <div class="pt-4 border-t border-amber-900/10 dark:border-slate-700/60 flex items-center justify-between gap-2">
+                      <button type="button" id="hskGrammarPrevBtn" ${curIdx <= 0 ? 'disabled' : ''} class="hsk-btn-paper px-4 py-2.5 rounded-xl text-sm font-extrabold cursor-pointer disabled:opacity-40 disabled:cursor-not-allowed">← Điểm trước</button>
+                      <span class="text-sm font-extrabold text-slate-600 dark:text-slate-300">${curIdx + 1} / ${slice.length}</span>
+                      <button type="button" id="hskGrammarNextBtn" ${curIdx >= slice.length - 1 ? 'disabled' : ''} class="hsk-btn-son px-5 py-2.5 rounded-xl text-sm font-extrabold cursor-pointer disabled:opacity-40 disabled:cursor-not-allowed">Điểm sau →</button>
                     </div>
                   ` : ''}
                 </article>`;
@@ -1836,100 +1945,65 @@
           </div>
 
           ${gramTopic && !hasGramQuiz ? '' : `
-          <!-- RIGHT: STICKY PRACTICE QUIZ & GUIDE -->
-          <aside class="space-y-3.5 min-w-0 hsk-pinyin-sticky">
+          <!-- RIGHT: BƯỚC 2 · LUYỆN TẬP TẬP TRUNG TỪNG CÂU -->
+          <aside class="space-y-4 min-w-0 hsk-pinyin-sticky">
             ${hasGramQuiz ? `
-              <section id="hskGrammarMiniQuiz" class="hsk-paper-card p-4 space-y-3">
+              <section id="hskGrammarMiniQuiz" class="hsk-paper-card p-5 sm:p-6 space-y-4">
                 <div class="flex flex-wrap items-center justify-between gap-2">
-                  <h2 class="text-sm font-extrabold" style="color:#A62B21">🎯 Thực hành Ngữ pháp</h2>
-                  <div class="flex items-center gap-1.5 shrink-0">
-                    ${gramSeals}
-                    <span class="text-xs font-black text-emerald-700 dark:text-emerald-400 ml-1">${quizCorrectCount}/${quizTotalCount}</span>
-                    ${quizTotalCount > 0 && quizCorrectCount === quizTotalCount ? `<span id="hskGramPassStamp" class="px-1.5 py-0.5 rounded-md text-[10.5px] font-black text-white" style="background:#A62B21">通 Đạt</span>` : ''}
+                  <div>
+                    <span class="px-2.5 py-0.5 rounded-full text-[11px] font-black tracking-wide uppercase" style="background:rgba(166,43,33,0.1);color:#A62B21">Bước 2 · Thực hành</span>
+                    <h2 class="text-lg font-extrabold mt-1" style="font-family:'Lora',Georgia,serif;color:#2C221E">Luyện nhanh đạt ≥ 67%</h2>
+                  </div>
+                  <div class="text-right shrink-0">
+                    <div class="text-lg font-black ${quizPct >= 67 && quizAnsweredCount === quizTotalCount ? 'text-emerald-600' : ''}" style="${quizPct >= 67 && quizAnsweredCount === quizTotalCount ? '' : 'color:#A62B21'}">${quizCorrectCount}/${quizTotalCount}</div>
+                    <div class="text-[11px] font-bold text-slate-500">${quizAnsweredCount}/${quizTotalCount} đã trả lời</div>
                   </div>
                 </div>
 
-                <div class="grid grid-cols-3 gap-1.5">
+                <div class="grid grid-cols-3 gap-2">
                   ${[
                     { id: 'blank', label: '📝 Điền từ' },
                     { id: 'tiles', label: '🧩 Ghép câu' },
                     { id: 'audio', label: '🎧 Nghe ghép' }
                   ].map(m => `
-                    <button type="button" data-gquiz-mode="${m.id}" class="px-2 py-1.5 rounded-lg text-[11px] font-extrabold border cursor-pointer transition ${localState.grammarQuizMode === m.id ? 'text-white border-[#A62B21]' : 'hsk-sub-card hover:border-amber-600/40'}" ${localState.grammarQuizMode === m.id ? 'style="background:#A62B21"' : ''}>${m.label}</button>
+                    <button type="button" data-gquiz-mode="${m.id}" class="px-2.5 py-2 rounded-xl text-xs font-extrabold border cursor-pointer transition ${localState.grammarQuizMode === m.id ? 'text-white border-[#A62B21]' : 'hsk-sub-card hover:border-amber-600/40'}" ${localState.grammarQuizMode === m.id ? 'style="background:#A62B21"' : ''}>${m.label}</button>
                   `).join('')}
                 </div>
 
-                <div class="space-y-2.5 max-h-[520px] overflow-y-auto pr-0.5">
+                <!-- STEPPER DOTS 1..6 -->
+                <div class="flex items-center gap-1.5" role="tablist" aria-label="Chọn câu luyện tập">
                   ${localState.grammarQuizQs.map((qq, qi) => {
-                    if (qq.mode === 'tiles' || qq.mode === 'audio') {
-                      const assembled = (qq.pickedIndices || []).map(ti => qq.tiles[ti]);
-                      const pickedSet = new Set(qq.pickedIndices || []);
-                      return `
-                        <div class="hsk-sub-card p-3 space-y-2">
-                          <div class="flex items-center justify-between gap-2">
-                            <span class="text-xs font-extrabold text-slate-900 dark:text-white">${qi + 1}. ${qq.mode === 'audio' ? 'Nghe và xếp đúng trật tự câu:' : escapeHtml(qq.viHint || 'Xếp thành câu hoàn chỉnh:')}</span>
-                            ${qq.fullZh ? `<button type="button" data-play-gram-zh="${escapeHtml(qq.fullZh)}" data-play-gram-py="${escapeHtml(qq.fullPy || '')}" class="hsk-btn-son px-2 py-0.5 rounded-md text-[10.5px] font-extrabold cursor-pointer shrink-0">🔊 Nghe</button>` : ''}
-                          </div>
-                          <div class="min-h-[36px] p-2 rounded-lg border border-dashed border-amber-900/25 dark:border-slate-600 bg-[#FFFDF9] dark:bg-slate-900/60 flex flex-wrap gap-1.5 items-center">
-                            ${(qq.pickedIndices || []).length ? (qq.pickedIndices || []).map((ti, pos) => `
-                              <button type="button" data-gtile-rm="${qi}-${pos}" ${qq.checked ? 'disabled' : ''} class="px-2 py-1 rounded-md text-xs font-extrabold border border-amber-700/30 bg-amber-100/80 dark:bg-amber-900/40 text-slate-900 dark:text-amber-100 cursor-pointer disabled:cursor-default">${escapeHtml(qq.tiles[ti])}</button>
-                            `).join('') : `<span class="text-[11px] text-slate-400">Chạm các khối từ bên dưới...</span>`}
-                          </div>
-                          <div class="flex flex-wrap gap-1.5">
-                            ${qq.tiles.map((tok, ti) => {
-                              const used = pickedSet.has(ti);
-                              const tg = (bilingual && qq.mode === 'tiles') ? glossWord(tok, seg) : { p: '', vi: '' };
-                              return `<button type="button" data-gtile-add="${qi}-${ti}" ${used || qq.checked ? 'disabled' : ''} class="px-2.5 py-1 rounded-lg border text-xs font-extrabold transition cursor-pointer ${used ? 'opacity-30 cursor-not-allowed bg-slate-100 dark:bg-slate-800' : 'hsk-paper-card hover:border-[#A62B21]'}"><span>${escapeHtml(tok)}</span>${tg.p ? `<span class="block text-[9.5px] font-semibold opacity-75 leading-tight">${escapeHtml(tg.p)}</span>` : ''}</button>`;
-                            }).join('')}
-                          </div>
-                          ${(qq.pickedIndices || []).length && !qq.checked ? `
-                            <div class="flex items-center gap-1.5 pt-0.5">
-                              <button type="button" data-gtile-check="${qi}" class="hsk-btn-son px-2.5 py-1 rounded-lg text-[11px] font-extrabold cursor-pointer">✓ Kiểm tra</button>
-                              <button type="button" data-gtile-clear="${qi}" class="hsk-btn-paper px-2 py-1 rounded-lg text-[11px] font-bold cursor-pointer">Xóa</button>
-                            </div>
-                          ` : ''}
-                          ${qq.checked ? `
-                            <div class="flex flex-wrap items-center justify-between gap-2 text-[11px] font-bold ${qq.checked === 'ok' ? 'text-emerald-700 dark:text-emerald-300' : 'text-rose-700 dark:text-rose-300'}">
-                              <span>${qq.checked === 'ok' ? `✓ Chính xác: ${escapeHtml(qq.fullZh)}` : `✗ Đáp án: ${escapeHtml(qq.fullZh)}`}</span>
-                              ${qq.mode === 'audio' && qq.viHint ? `<span class="text-slate-600 dark:text-slate-300 font-semibold">→ ${escapeHtml(qq.viHint)}</span>` : ''}
-                            </div>
-                          ` : ''}
-                        </div>`;
-                    }
-
-                    return `
-                      <div class="hsk-sub-card p-3 space-y-2">
-                        <div class="text-xs font-extrabold text-slate-900 dark:text-white leading-relaxed">${qi + 1}. <span style="color:#A62B21">${renderInlineBilingualPrompt(qq.prompt || '', seg, bilingual)}</span></div>
-                        ${qq.viHint ? `<div class="text-[11px] text-slate-500 dark:text-slate-400">${escapeHtml(qq.viHint)}</div>` : ''}
-                        <div class="${qq.mode === 'blank' ? 'grid grid-cols-2 gap-1.5' : 'space-y-1'}">
-                          ${qq.opts.map(opt => {
-                            let cls = 'hsk-sub-card';
-                            if (qq.picked) {
-                              if (opt === qq.ans) cls = 'bg-emerald-600 text-white border-emerald-600';
-                              else if (opt === qq.picked) cls = 'hsk-btn-son border-transparent';
-                            }
-                            const og = (bilingual && qq.mode === 'blank') ? glossWord(opt, seg) : { p: '', vi: '' };
-                            return `<button type="button" data-gquiz-i="${qi}" data-gquiz-opt="${escapeHtml(opt)}" class="w-full px-2.5 py-1.5 rounded-lg border text-[11px] font-bold ${qq.mode === 'blank' ? 'text-center' : 'text-left'} cursor-pointer transition ${cls}"><span class="block truncate">${escapeHtml(opt)}</span>${(og.p || og.vi) ? `<span class="block text-[9.5px] font-semibold opacity-80 truncate">${escapeHtml(og.p)}${og.vi ? ' · ' + escapeHtml(og.vi) : ''}</span>` : ''}</button>`;
-                          }).join('')}
-                        </div>
-                        ${qq.picked ? `
-                          <div class="flex flex-wrap items-center justify-between gap-1.5 text-[11px] font-bold ${qq.picked === qq.ans ? 'text-emerald-700 dark:text-emerald-300' : 'text-rose-700 dark:text-rose-300'}">
-                            <span>${qq.picked === qq.ans ? `✓ Đúng${qq.fullZh ? `: ${escapeHtml(qq.fullZh)}` : ` (${escapeHtml(qq.group)})`}` : `✗ Đáp án: ${escapeHtml(qq.ans)}${qq.fullZh ? ` (${escapeHtml(qq.fullZh)})` : ''}`}</span>
-                            ${qq.fullZh ? `<button type="button" data-play-gram-zh="${escapeHtml(qq.fullZh)}" data-play-gram-py="${escapeHtml(qq.fullPy || '')}" class="hsk-btn-paper px-2 py-0.5 rounded-md text-[10.5px] font-extrabold cursor-pointer">🔊 Nghe</button>` : ''}
-                          </div>
-                        ` : ''}
-                      </div>`;
+                    const isAns = (qq.mode === 'tiles' || qq.mode === 'audio') ? !!qq.checked : !!qq.picked;
+                    const isOk = (qq.mode === 'tiles' || qq.mode === 'audio') ? qq.checked === 'ok' : (qq.picked === qq.ans);
+                    const isCur = qi === curQIdx;
+                    let cls = 'hsk-sub-card text-slate-600';
+                    if (isAns) cls = isOk ? 'bg-emerald-600 text-white border-emerald-600' : 'bg-rose-600 text-white border-rose-600';
+                    else if (isCur) cls = 'text-white border-[#A62B21]';
+                    return `<button type="button" data-gquiz-jump="${qi}" class="flex-1 h-9 rounded-xl border text-xs font-black cursor-pointer transition ${cls}" style="${!isAns && isCur ? 'background:#A62B21;' : ''}${isCur ? 'box-shadow:0 0 0 2px rgba(166,43,33,0.28);' : ''}">${isAns ? (isOk ? '✓' : '✗') : (qi + 1)}</button>`;
                   }).join('')}
                 </div>
 
-                <button type="button" id="hskGramNewRoundBtn" class="w-full hsk-btn-paper py-1.5 rounded-xl text-xs font-extrabold cursor-pointer">🔄 Đổi bộ câu khác (Lượt ${localState.grammarQuizRound + 1})</button>
+                ${renderFocusedQuizCard(curQ, curQIdx)}
+
+                <div class="flex items-center justify-between gap-2 pt-1">
+                  <button type="button" id="hskGramQPrevBtn" ${curQIdx <= 0 ? 'disabled' : ''} class="hsk-btn-paper px-3.5 py-2 rounded-xl text-xs font-extrabold cursor-pointer disabled:opacity-40">← Câu trước</button>
+                  ${curQIdx < quizTotalCount - 1
+                    ? `<button type="button" id="hskGramQNextBtn" class="hsk-btn-son px-4 py-2 rounded-xl text-xs font-extrabold cursor-pointer">Câu tiếp (${curQIdx + 2}/${quizTotalCount}) →</button>`
+                    : `<button type="button" id="hskGramNewRoundBtn" class="hsk-btn-bronze px-4 py-2 rounded-xl text-xs font-extrabold cursor-pointer">🔄 Đổi bộ khác (Lượt ${localState.grammarQuizRound + 1})</button>`}
+                </div>
+
+                ${quizTotalCount > 0 && quizAnsweredCount === quizTotalCount ? `
+                  <div id="hskGramPassStamp" class="rounded-xl px-4 py-2.5 text-center text-sm font-black ${quizPct >= 67 ? 'bg-emerald-50 text-emerald-800 border border-emerald-200 dark:bg-emerald-950/40 dark:text-emerald-300' : 'bg-amber-50 text-amber-900 border border-amber-200 dark:bg-amber-950/40 dark:text-amber-300'}">
+                    ${quizPct >= 67 ? `通 Đạt chuẩn ${quizCorrectCount}/${quizTotalCount} (${quizPct}%) · Đã lưu tiến độ!` : `Chưa đạt (${quizCorrectCount}/${quizTotalCount} · ${quizPct}%). Thử đổi bộ mới nhé!`}
+                  </div>
+                ` : ''}
               </section>
             ` : `
-              <section class="hsk-paper-card p-4 space-y-2.5">
+              <section class="hsk-paper-card p-5 space-y-2.5">
                 <h2 class="hsk-kicker">🪷 Phương pháp học Ngữ pháp HSK</h2>
-                <p class="text-xs text-slate-600 dark:text-slate-300 leading-relaxed">1) Bấm <strong>🔊 Nghe mẫu</strong> ở từng thẻ bên trái để quen nhịp câu.</p>
-                <p class="text-xs text-slate-600 dark:text-slate-300 leading-relaxed">2) Bấm trực tiếp lên bất kỳ chữ Hán nào trong khung công thức để tách từ và tra Pinyin/Hán-Việt tức thì.</p>
-                <p class="text-xs text-slate-600 dark:text-slate-300 leading-relaxed">3) Bấm <strong>Đánh dấu đã học</strong> sau khi hiểu công thức để tích lũy +15 XP.</p>
+                <p class="text-sm text-slate-600 dark:text-slate-300 leading-relaxed">1) Bấm <strong>🔊 Nghe ví dụ</strong> bên trái để quen nhịp câu.</p>
+                <p class="text-sm text-slate-600 dark:text-slate-300 leading-relaxed">2) Chạm bất kỳ chữ Hán nào để tra Pinyin, Hán-Việt và nghĩa tức thì.</p>
+                <p class="text-sm text-slate-600 dark:text-slate-300 leading-relaxed">3) Bấm <strong>Đánh dấu xong</strong> sau khi hiểu công thức.</p>
               </section>
             `}
           </aside>
@@ -1950,13 +2024,35 @@
       try { localStorage.setItem('hsk_grammar_bilingual_v1', localState.grammarBilingual ? '1' : '0'); } catch (_) {}
       renderGrammarTab(body, ctx);
     });
+    const gListToggle = document.getElementById('hskGramListToggleBtn');
+    if (gListToggle) gListToggle.addEventListener('click', () => {
+      localState.grammarListOpen = !localState.grammarListOpen;
+      renderGrammarTab(body, ctx);
+    });
     body.querySelectorAll('[data-gram-focus-idx]').forEach(btn => {
       btn.addEventListener('click', () => {
         localState.grammarFocusIdx = Number(btn.getAttribute('data-gram-focus-idx')) || 0;
         localState.grammarShowAll = false;
+        localState.grammarListOpen = false;
         localState.grammarLookupToken = null;
         renderGrammarTab(body, ctx);
       });
+    });
+    body.querySelectorAll('[data-gquiz-jump]').forEach(btn => {
+      btn.addEventListener('click', () => {
+        localState.grammarQuizIdx = Number(btn.getAttribute('data-gquiz-jump')) || 0;
+        renderGrammarTab(body, ctx);
+      });
+    });
+    const gQPrev = document.getElementById('hskGramQPrevBtn');
+    if (gQPrev) gQPrev.addEventListener('click', () => {
+      localState.grammarQuizIdx = Math.max(0, (localState.grammarQuizIdx || 0) - 1);
+      renderGrammarTab(body, ctx);
+    });
+    const gQNext = document.getElementById('hskGramQNextBtn');
+    if (gQNext) gQNext.addEventListener('click', () => {
+      localState.grammarQuizIdx = Math.min(Math.max(0, localState.grammarQuizQs.length - 1), (localState.grammarQuizIdx || 0) + 1);
+      renderGrammarTab(body, ctx);
     });
     const gViewToggle = document.getElementById('hskGrammarViewToggle');
     if (gViewToggle) gViewToggle.addEventListener('click', () => {

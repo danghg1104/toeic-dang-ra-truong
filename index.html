@@ -144,7 +144,7 @@
     <!-- Consolidated High-Performance CSS Bundle -->
     <link rel="stylesheet" href="/css/app.bundle.min.css?v=20261202_g32">
     <link rel="stylesheet" href="/css/index-inline-theme.min.css?v=20261202_g30">
-    <link rel="stylesheet" href="/css/viet-lacquer-theme.css?v=20261230_vogue_v10">
+    <link rel="stylesheet" href="/css/viet-lacquer-theme.css?v=20261230_vogue_v11">
     <link rel="stylesheet" href="/css/vn-portfolio-3d.css?v=20261230_mag_v1">
     <link rel="stylesheet" href="/css/fonts-icons.local.css?v=20261202_g26" media="print" onload="this.media='all'">
     <noscript>
@@ -190,7 +190,7 @@
             _bundleUrls: {
                 grammar: '/js/dist/grammar.bundle.js?v=f8b0b6335c',
                 'vocab-dict': '/js/dist/vocab-dict.bundle.js?v=11289f3857',
-                'listening-roadmap': '/js/dist/listening-roadmap.bundle.js?v=b08365f975'
+                'listening-roadmap': '/js/dist/listening-roadmap.bundle.js?v=07ef5c7b2b'
             },
             loadScript(url) {
                 if (this._loaded[url]) return Promise.resolve();
@@ -561,7 +561,7 @@
             async ensureHskStrokeStudio() {
                 if (window.HskStrokeStudio) return window.HskStrokeStudio;
                 if (typeof showToast === 'function') showToast('⏳ Đang mở HSK 0–9 · Studio Viết Chữ Hán...');
-                await this.loadScript('/js/hsk-stroke-studio.js?v=20261230_vogue_v10');
+                await this.loadScript('/js/hsk-stroke-studio.js?v=20261230_vogue_v11');
                 return window.HskStrokeStudio;
             },
             async ensurePdfJs() {
@@ -2341,7 +2341,7 @@
         </div>
     </div>
 
-    <script src="/js/dist/app-shell.bundle.js?v=33fc69b82b" defer></script>
+    <script src="/js/dist/app-shell.bundle.js?v=cb5754d46d" defer></script>
     <!-- Cloud Multi-User Realtime Sync (Firestore) -->
     <script type="module" src="/js/cloud-realtime-sync.js?v=studystudio_phase4_cloud"></script>
     <script>

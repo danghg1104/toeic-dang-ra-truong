@@ -1977,6 +1977,70 @@ window.PersonalizedRoadmapEngine = {
         };
     },
 
+    _mountHskEditorialMotion() {
+        const root = document.getElementById('hskRoadmapRoot');
+        if (!root) return;
+        const stages = Array.from(root.querySelectorAll('.hsk-cult-stage-wrap'));
+        if (this._hskMotionObserver) {
+            try { this._hskMotionObserver.disconnect(); } catch (_) {}
+            this._hskMotionObserver = null;
+        }
+        if (this._hskMotionScrollCleanup) {
+            try { this._hskMotionScrollCleanup(); } catch (_) {}
+            this._hskMotionScrollCleanup = null;
+        }
+        const timeline = document.getElementById('hskCultTimeline');
+        const spineFill = document.getElementById('hskSpineProgress');
+        const updateSpine = () => {
+            if (!timeline || !spineFill) return;
+            const rect = timeline.getBoundingClientRect();
+            const vh = window.innerHeight || 900;
+            const total = Math.max(1, rect.height - vh * 0.35);
+            const passed = vh * 0.65 - rect.top;
+            const pct = Math.max(0.12, Math.min(1, passed / total));
+            spineFill.style.setProperty('--rm-spine-progress', pct.toFixed(4));
+        };
+        const reduced = typeof window !== 'undefined' && window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+        if (reduced || typeof IntersectionObserver !== 'function') {
+            stages.forEach(el => el.classList.add('is-revealed'));
+            updateSpine();
+            return;
+        }
+        const obs = new IntersectionObserver(entries => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('is-revealed');
+                    obs.unobserve(entry.target);
+                }
+            });
+        }, { threshold: 0.06, rootMargin: '0px 0px -24px 0px' });
+        stages.forEach(el => {
+            const rect = el.getBoundingClientRect();
+            if (rect.top < window.innerHeight * 0.96) el.classList.add('is-revealed');
+            else obs.observe(el);
+        });
+        this._hskMotionObserver = obs;
+        setTimeout(() => {
+            stages.forEach(el => el.classList.add('is-revealed'));
+        }, 700);
+        if (!timeline || !spineFill) return;
+        let rafPending = false;
+        const onScroll = () => {
+            if (!rafPending) {
+                rafPending = true;
+                requestAnimationFrame(() => { rafPending = false; updateSpine(); });
+            }
+        };
+        const scroller = timeline.closest('main') || timeline.closest('.overflow-y-auto') || null;
+        window.addEventListener('scroll', onScroll, { passive: true });
+        if (scroller) scroller.addEventListener('scroll', onScroll, { passive: true });
+        this._hskMotionScrollCleanup = () => {
+            window.removeEventListener('scroll', onScroll);
+            if (scroller) scroller.removeEventListener('scroll', onScroll);
+        };
+        updateSpine();
+    },
+
     applyHskRoadmapFilter(filterKey = 'all') {
         const root = document.getElementById('hskRoadmapRoot');
         if (!root) return;
@@ -6703,6 +6767,7 @@ window.PersonalizedRoadmapEngine = {
                 </div>
             `;
             if (this._hskFilter && this._hskFilter !== 'all') this.applyHskRoadmapFilter(this._hskFilter);
+            this._mountHskEditorialMotion();
             return;
         }
 
@@ -6747,119 +6812,211 @@ window.PersonalizedRoadmapEngine = {
 
             container.innerHTML = `
                 <style id="hskCulturalRoadmapCss">
-                    #hskRoadmapRoot { display:flex; flex-direction:column; gap:14px; }
-                    #hskRoadmapRoot .hsk-cult-hero {
-                        position:relative; overflow:hidden; border-radius:20px; padding:24px 26px; color:#FFF8EC;
-                        background-color:#2C1E16;
-                        background-image:linear-gradient(90deg, rgba(44,30,22,0.96) 0%, rgba(44,30,22,0.88) 56%, rgba(44,30,22,0.46) 100%), url('/assets/vn-art/khue-van-cac-suong.jpg');
-                        background-size:cover; background-position:center right;
-                        border:1px solid rgba(212,163,115,0.34);
-                        box-shadow:0 18px 40px -18px rgba(44,30,22,0.45);
+                    @keyframes hskHeroDrift {
+                        0%, 100% { transform: scale(1) translate3d(0, 0, 0); }
+                        50% { transform: scale(1.045) translate3d(-1.2%, -0.6%, 0); }
                     }
-                    #hskRoadmapRoot .hsk-cult-hero-grid { display:grid; grid-template-columns:minmax(0,1.45fr) minmax(0,1fr); gap:20px; align-items:center; position:relative; z-index:1; }
+                    @keyframes hskSealPulse {
+                        0%, 100% { box-shadow: 0 0 0 0 rgba(184, 51, 42, 0.48), 0 2px 10px rgba(44, 30, 22, 0.24); }
+                        50% { box-shadow: 0 0 0 8px rgba(184, 51, 42, 0), 0 4px 14px rgba(184, 51, 42, 0.36); }
+                    }
+                    @keyframes hskAccordionUnfold {
+                        from { opacity: 0; transform: translate3d(0, -8px, 0); }
+                        to { opacity: 1; transform: translate3d(0, 0, 0); }
+                    }
+                    #hskRoadmapRoot { display:flex; flex-direction:column; gap:16px; }
+                    #hskRoadmapRoot .hsk-cult-hero {
+                        position:relative; overflow:hidden; border-radius:24px; padding:28px 30px; color:#FFF8EC;
+                        background-color:#2C1E16;
+                        border:1px solid rgba(212,163,115,0.38);
+                        box-shadow:0 22px 48px -20px rgba(44,30,22,0.5);
+                        isolation:isolate;
+                    }
+                    #hskRoadmapRoot .hsk-cult-hero-bg {
+                        position:absolute; inset:-4%; z-index:0; pointer-events:none;
+                        background-image:linear-gradient(96deg, rgba(252,247,238,0.96) 0%, rgba(252,247,238,0.88) 48%, rgba(252,247,238,0.28) 100%), url('/assets/vn-art/khue-van-cac-suong.jpg');
+                        background-size:cover; background-position:center right;
+                        will-change:transform;
+                        animation:hskHeroDrift 22s ease-in-out infinite;
+                    }
+                    html.dark #hskRoadmapRoot .hsk-cult-hero-bg {
+                        background-image:linear-gradient(96deg, rgba(33,23,22,0.95) 0%, rgba(33,23,22,0.86) 52%, rgba(33,23,22,0.34) 100%), url('/assets/vn-art/khue-van-cac-suong.jpg');
+                    }
+                    #hskRoadmapRoot .hsk-cult-hero::after {
+                        content:''; position:absolute; inset:0; z-index:0; pointer-events:none;
+                        background:linear-gradient(125deg, transparent 35%, rgba(245,215,153,0.08) 50%, transparent 65%);
+                    }
+                    #hskRoadmapRoot .hsk-cult-hero .viet-seal-strip { position:relative; z-index:1; border-top-color:rgba(111,24,28,0.14); }
+                    html:not(.dark) #hskRoadmapRoot .hsk-cult-hero .viet-seal-title { color:#231815; }
+                    html:not(.dark) #hskRoadmapRoot .hsk-cult-hero .viet-seal-title strong { color:#6F181C; }
+                    html:not(.dark) #hskRoadmapRoot .hsk-cult-hero .viet-seal-sub { color:#5C483B; }
+                    html:not(.dark) #hskRoadmapRoot .hsk-cult-hero .viet-seal-tier { background:rgba(111,24,28,0.1); color:#6F181C; }
+                    html.dark #hskRoadmapRoot .hsk-cult-hero .viet-seal-strip { border-top-color:rgba(245,215,153,0.2); }
+                    html.dark #hskRoadmapRoot .hsk-cult-hero .viet-seal-title { color:#FBF4E8; }
+                    html.dark #hskRoadmapRoot .hsk-cult-hero .viet-seal-sub { color:rgba(236,222,200,0.78); }
+                    #hskRoadmapRoot .hsk-cult-hero-grid { display:grid; grid-template-columns:minmax(0,1.45fr) minmax(0,1fr); gap:22px; align-items:center; position:relative; z-index:1; }
                     #hskRoadmapRoot .hsk-cult-hero-grid > * { min-width:0; }
                     #hskRoadmapRoot .hsk-cult-seal {
-                        display:inline-flex; align-items:center; gap:7px; padding:5px 12px; border-radius:999px; max-width:100%;
-                        background:#9B2C2C; color:#FFF8EC; font-size:10.5px; font-weight:800; letter-spacing:0.06em; text-transform:uppercase;
-                        box-shadow:0 2px 8px rgba(155,44,44,0.45);
+                        display:inline-flex; align-items:center; gap:7px; padding:5px 13px; border-radius:999px; max-width:100%;
+                        background:#9B2C2C; color:#FFF8EC; font-size:10.5px; font-weight:800; letter-spacing:0.08em; text-transform:uppercase;
+                        box-shadow:0 4px 12px rgba(155,44,44,0.45);
                     }
-                    #hskRoadmapRoot .hsk-cult-title { font-family:'Be Vietnam Pro','Plus Jakarta Sans',system-ui,sans-serif; font-size:25px; font-weight:800; line-height:1.25; color:#FFF8EC; margin:12px 0 8px; letter-spacing:-0.01em; }
-                    #hskRoadmapRoot .hsk-cult-sub { font-size:13.5px; line-height:1.55; color:rgba(255,248,236,0.84); margin:0 0 16px; max-width:560px; }
+                    #hskRoadmapRoot .hsk-cult-title { font-family:'Lora',Georgia,serif; font-size:clamp(24px,2.7vw,34px); font-weight:700; line-height:1.18; color:#FFF8EC; margin:12px 0 9px; letter-spacing:-0.015em; }
+                    #hskRoadmapRoot .hsk-cult-sub { font-size:14px; line-height:1.6; color:rgba(255,248,236,0.88); margin:0 0 18px; max-width:580px; }
                     #hskRoadmapRoot .hsk-cult-actions { display:flex; flex-wrap:wrap; gap:10px; align-items:center; max-width:100%; }
                     #hskRoadmapRoot .hsk-cult-btn-primary {
-                        display:inline-flex; align-items:center; gap:8px; min-height:40px; padding:8px 16px; border-radius:12px; border:0;
-                        background:linear-gradient(135deg,#B8332A 0%,#8C221B 100%); color:#FFF8EC; font-size:13px; font-weight:700; cursor:pointer;
-                        box-shadow:0 6px 18px rgba(184,51,42,0.45); max-width:100%; text-align:left;
+                        display:inline-flex; align-items:center; gap:8px; min-height:42px; padding:9px 18px; border-radius:12px; border:0;
+                        background:linear-gradient(135deg,#B8332A 0%,#8C221B 100%); color:#FFF8EC; font-size:13.5px; font-weight:700; cursor:pointer;
+                        box-shadow:0 8px 20px rgba(184,51,42,0.45); max-width:100%; text-align:left;
+                        transition:transform 0.25s cubic-bezier(0.22,1,0.36,1), box-shadow 0.25s ease;
                     }
+                    #hskRoadmapRoot .hsk-cult-btn-primary:hover { transform:translate3d(0,-2px,0); box-shadow:0 12px 26px rgba(184,51,42,0.55); }
                     #hskRoadmapRoot .hsk-cult-btn-primary span { overflow:hidden; text-overflow:ellipsis; white-space:nowrap; max-width:100%; }
                     #hskRoadmapRoot .hsk-cult-btn-ghost {
-                        display:inline-flex; align-items:center; gap:8px; height:40px; padding:0 15px; border-radius:12px;
-                        border:1px solid rgba(255,248,236,0.3); background:rgba(255,248,236,0.1); color:#FFF8EC; font-size:12.5px; font-weight:700; cursor:pointer;
+                        display:inline-flex; align-items:center; gap:8px; height:42px; padding:0 16px; border-radius:12px;
+                        border:1px solid rgba(255,248,236,0.34); background:rgba(255,248,236,0.1); color:#FFF8EC; font-size:13px; font-weight:700; cursor:pointer;
+                        transition:transform 0.25s cubic-bezier(0.22,1,0.36,1), background 0.2s ease;
                     }
+                    #hskRoadmapRoot .hsk-cult-btn-ghost:hover { transform:translate3d(0,-2px,0); background:rgba(255,248,236,0.18); }
                     #hskRoadmapRoot .hsk-cult-kpis { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:10px; }
                     #hskRoadmapRoot .hsk-cult-kpi {
-                        background:rgba(255,248,236,0.11); border:1px solid rgba(255,248,236,0.18); border-radius:14px;
-                        padding:13px 8px; text-align:center; backdrop-filter:blur(6px);
+                        background:rgba(255,248,236,0.11); border:1px solid rgba(255,248,236,0.2); border-radius:15px;
+                        padding:14px 8px; text-align:center; backdrop-filter:blur(8px);
+                        transition:transform 0.3s cubic-bezier(0.22,1,0.36,1), border-color 0.25s ease;
                     }
-                    #hskRoadmapRoot .hsk-cult-kpi-val { display:block; font-size:18px; font-weight:800; color:#FFF8EC; line-height:1.2; }
-                    #hskRoadmapRoot .hsk-cult-kpi-lbl { display:block; font-size:10px; font-weight:700; letter-spacing:0.06em; text-transform:uppercase; color:rgba(255,248,236,0.75); margin-top:4px; }
+                    #hskRoadmapRoot .hsk-cult-kpi:hover { transform:translate3d(0,-2px,0); border-color:rgba(245,215,153,0.5); }
+                    #hskRoadmapRoot .hsk-cult-kpi-val { display:block; font-size:16px; font-weight:800; color:#FFF8EC; line-height:1.25; }
+                    #hskRoadmapRoot .hsk-cult-kpi-lbl { display:block; font-size:10px; font-weight:700; letter-spacing:0.07em; text-transform:uppercase; color:rgba(255,248,236,0.78); margin-top:4px; }
                     #hskRoadmapRoot .hsk-cult-utilbar {
                         display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:10px;
-                        background:rgba(255,250,242,0.94); border:1px solid #E5D5BE; border-radius:14px; padding:10px 16px;
+                        background:rgba(255,250,242,0.96); border:1px solid #E5D5BE; border-radius:16px; padding:11px 16px;
                     }
                     #hskRoadmapRoot .hsk-cult-util-label { font-size:11px; font-weight:800; letter-spacing:0.06em; text-transform:uppercase; color:#7C5E44; }
                     #hskRoadmapRoot .hsk-cult-util-pills { display:flex; flex-wrap:wrap; gap:8px; align-items:center; }
                     #hskRoadmapRoot .hsk-cult-pill {
-                        display:inline-flex; align-items:center; gap:6px; height:32px; padding:0 12px; border-radius:999px;
-                        border:1px solid #DFCBB0; background:#FFFDF8; color:#2C1E16; font-size:12px; font-weight:700; cursor:pointer;
+                        display:inline-flex; align-items:center; gap:6px; height:34px; padding:0 13px; border-radius:999px;
+                        border:1px solid #DFCBB0; background:#FFFDF8; color:#2C1E16; font-size:12.5px; font-weight:700; cursor:pointer;
+                        transition:transform 0.22s cubic-bezier(0.22,1,0.36,1), border-color 0.2s ease, background 0.2s ease;
                     }
-                    #hskRoadmapRoot .hsk-cult-pill:hover { border-color:#B8332A; color:#8C221B; background:#FEF7ED; }
-                    #hskRoadmapRoot .hsk-cult-timeline { position:relative; padding-left:34px; display:flex; flex-direction:column; gap:14px; }
-                    #hskRoadmapRoot .hsk-cult-timeline::before {
-                        content:''; position:absolute; left:13px; top:24px; bottom:24px; width:2px;
-                        background:linear-gradient(180deg,#B8332A 0%,#D9C3A3 40%,#E5D5BE 100%);
+                    #hskRoadmapRoot .hsk-cult-pill:hover { transform:translate3d(0,-1.5px,0); border-color:#B8332A; color:#8C221B; background:#FEF7ED; }
+                    #hskRoadmapRoot .hsk-cult-timeline { position:relative; padding-left:52px; display:flex; flex-direction:column; gap:18px; }
+                    #hskRoadmapRoot .hsk-cult-spine {
+                        position:absolute; left:18px; top:32px; bottom:32px; width:2.5px; border-radius:999px;
+                        background:rgba(184,132,78,0.24); overflow:hidden; pointer-events:none;
                     }
+                    #hskRoadmapRoot .hsk-cult-spine-fill {
+                        display:block; width:100%; height:100%; transform-origin:top center;
+                        transform:scaleY(var(--rm-spine-progress, 0.14));
+                        background:linear-gradient(180deg,#B8332A 0%,#D4A359 60%,#8C221B 100%);
+                        transition:transform 0.12s linear; will-change:transform;
+                    }
+                    #hskRoadmapRoot .hsk-cult-stage-wrap {
+                        position:relative;
+                        opacity:0; transform:translate3d(0, 22px, 0);
+                        transition:opacity 0.55s cubic-bezier(0.22,1,0.36,1), transform 0.55s cubic-bezier(0.22,1,0.36,1);
+                        transition-delay:calc(var(--st-idx, 0) * 45ms);
+                    }
+                    #hskRoadmapRoot .hsk-cult-stage-wrap.is-revealed { opacity:1; transform:translate3d(0, 0, 0); }
                     #hskRoadmapRoot .hsk-cult-stage {
-                        position:relative; border-radius:18px !important; border:1px solid #E5D5BE !important;
+                        position:relative; border-radius:20px !important; border:1px solid #E5D5BE !important;
                         background:#FFFDF8 !important; overflow:visible !important;
-                        box-shadow:0 8px 22px -14px rgba(44,30,22,0.26);
+                        box-shadow:0 10px 28px -16px rgba(44,30,22,0.28);
+                        transition:box-shadow 0.3s ease, border-color 0.3s ease;
                     }
+                    #hskRoadmapRoot .hsk-cult-stage-wrap:hover .hsk-cult-stage { box-shadow:0 18px 36px -18px rgba(111,24,28,0.36); border-color:#D4B483 !important; }
+                    #hskRoadmapRoot .hsk-cult-stage[open] > .rm-lessons { animation:hskAccordionUnfold 0.32s cubic-bezier(0.22,1,0.36,1) both; }
                     #hskRoadmapRoot .hsk-cult-node {
-                        position:absolute; left:-34px; top:22px; width:28px; height:28px; border-radius:999px;
-                        display:flex; align-items:center; justify-content:center; font-size:12px; font-weight:800; z-index:2;
-                        background:#FFF8EC; color:#6E533B; border:2px solid #D4B483; box-shadow:0 2px 8px rgba(44,30,22,0.18);
+                        position:absolute; left:-50px; top:34px; width:34px; height:34px; border-radius:999px;
+                        display:flex; align-items:center; justify-content:center; font-size:12.5px; font-weight:800; z-index:2;
+                        background:#FFF8EC; color:#6E533B; border:2px solid #D4B483; box-shadow:0 3px 10px rgba(44,30,22,0.18);
+                        transition:transform 0.3s cubic-bezier(0.22,1,0.36,1);
                     }
-                    #hskRoadmapRoot .hsk-cult-node.is-current { background:#B8332A; color:#FFF8EC; border-color:#FFF8EC; }
+                    #hskRoadmapRoot .hsk-cult-stage-wrap:hover .hsk-cult-node { transform:scale(1.1); }
+                    #hskRoadmapRoot .hsk-cult-node.is-current { background:#B8332A; color:#FFF8EC; border-color:#FFF8EC; animation:hskSealPulse 2.4s ease-in-out infinite; }
                     #hskRoadmapRoot .hsk-cult-node.is-done { background:#2F6F5E; color:#FFF8EC; border-color:#FFF8EC; }
-                    #hskRoadmapRoot .hsk-cult-summary {
-                        list-style:none; cursor:pointer; position:relative; overflow:hidden; border-radius:17px;
-                        padding:18px 22px; min-height:84px; display:flex; align-items:center; justify-content:space-between; gap:16px;
-                        background-color:#2C1E16; background-size:cover; background-position:center; color:#FFF8EC;
+                    #hskRoadmapRoot .hsk-cult-connector {
+                        position:absolute; left:-16px; top:50px; width:16px; height:2px; background:rgba(184,132,78,0.52); pointer-events:none;
                     }
+                    #hskRoadmapRoot .hsk-cult-summary {
+                        list-style:none; cursor:pointer; position:relative; overflow:hidden; border-radius:19px;
+                        padding:20px 24px; min-height:104px; display:flex; align-items:center; justify-content:space-between; gap:18px;
+                        background-color:#2C1E16; color:#FFF8EC; isolation:isolate;
+                    }
+                    #hskRoadmapRoot .hsk-cult-summary-bg {
+                        position:absolute; inset:0; z-index:0; background-size:cover; background-position:center right;
+                        transition:transform 0.65s cubic-bezier(0.22,1,0.36,1); will-change:transform; pointer-events:none;
+                    }
+                    #hskRoadmapRoot .hsk-cult-summary:hover .hsk-cult-summary-bg { transform:scale(1.045); }
+                    #hskRoadmapRoot .hsk-cult-summary::after {
+                        content:''; position:absolute; top:0; bottom:0; left:-40%; width:35%; z-index:0; pointer-events:none;
+                        background:linear-gradient(100deg, transparent 0%, rgba(255,244,218,0.14) 50%, transparent 100%);
+                        transform:skewX(-18deg) translate3d(-120%,0,0);
+                        transition:transform 0.75s cubic-bezier(0.22,1,0.36,1);
+                    }
+                    #hskRoadmapRoot .hsk-cult-summary:hover::after { transform:skewX(-18deg) translate3d(520%,0,0); }
+                    #hskRoadmapRoot .hsk-cult-summary > *:not(.hsk-cult-summary-bg) { position:relative; z-index:1; }
                     #hskRoadmapRoot .hsk-cult-summary::-webkit-details-marker { display:none; }
                     #hskRoadmapRoot details[open] > .hsk-cult-summary { border-bottom-left-radius:0; border-bottom-right-radius:0; }
+                    #hskRoadmapRoot .hsk-cult-folio {
+                        font-family:'Lora',Georgia,serif; font-style:italic; font-size:32px; font-weight:700; line-height:1;
+                        color:rgba(245,215,153,0.92); letter-spacing:-0.02em; min-width:44px; flex-shrink:0;
+                    }
                     #hskRoadmapRoot .hsk-cult-st-badge {
                         display:inline-flex; align-items:center; gap:6px; padding:3px 10px; border-radius:999px;
-                        font-size:10.5px; font-weight:800; letter-spacing:0.05em; text-transform:uppercase; margin-bottom:6px;
+                        font-size:10.5px; font-weight:800; letter-spacing:0.06em; text-transform:uppercase; margin-bottom:6px;
                     }
                     #hskRoadmapRoot .hsk-cult-st-badge--active { background:#B8332A; color:#FFF8EC; }
                     #hskRoadmapRoot .hsk-cult-st-badge--done { background:#2F6F5E; color:#FFF8EC; }
-                    #hskRoadmapRoot .hsk-cult-st-badge--muted { background:rgba(255,248,236,0.14); color:#F5D799; border:1px solid rgba(245,215,153,0.28); }
-                    #hskRoadmapRoot .hsk-cult-st-title { font-family:'Be Vietnam Pro','Plus Jakarta Sans',system-ui,sans-serif; font-size:16.5px; font-weight:800; color:#FFF8EC; margin:0 0 3px; line-height:1.35; }
-                    #hskRoadmapRoot .hsk-cult-st-desc { font-size:12px; color:rgba(255,248,236,0.82); margin:0; line-height:1.45; }
+                    #hskRoadmapRoot .hsk-cult-st-badge--muted { background:rgba(255,248,236,0.14); color:#F5D799; border:1px solid rgba(245,215,153,0.3); }
+                    #hskRoadmapRoot .hsk-cult-gate {
+                        display:inline-flex; align-items:center; gap:5px; padding:2px 9px; border-radius:999px; margin-left:6px; margin-bottom:6px;
+                        font-size:10.5px; font-weight:700; color:#FBE7B9; background:rgba(255,248,236,0.1); border:1px solid rgba(245,215,153,0.28);
+                    }
+                    #hskRoadmapRoot .hsk-cult-st-title { font-family:'Lora',Georgia,serif; font-size:18px; font-weight:700; color:#FFF8EC; margin:0 0 4px; line-height:1.3; }
+                    #hskRoadmapRoot .hsk-cult-st-desc { font-size:12.5px; color:rgba(255,248,236,0.84); margin:0; line-height:1.5; max-width:640px; }
                     #hskRoadmapRoot .hsk-cult-st-right { text-align:right; flex-shrink:0; }
-                    #hskRoadmapRoot .hsk-cult-st-count { font-size:20px; font-weight:800; color:#FFF8EC; line-height:1.1; }
-                    #hskRoadmapRoot .hsk-cult-st-sub { font-size:11px; color:rgba(255,248,236,0.75); margin-top:2px; }
+                    #hskRoadmapRoot .hsk-cult-st-count { font-size:21px; font-weight:800; color:#FFF8EC; line-height:1.1; }
+                    #hskRoadmapRoot .hsk-cult-st-sub { font-size:11px; color:rgba(255,248,236,0.78); margin-top:3px; }
                     #hskRoadmapRoot .hsk-cult-st-openbtn {
-                        display:inline-flex; align-items:center; gap:6px; padding:6px 12px; border-radius:9px;
-                        background:rgba(255,248,236,0.16); border:1px solid rgba(255,248,236,0.3); color:#FFF8EC; font-size:11.5px; font-weight:700;
+                        display:inline-flex; align-items:center; gap:6px; padding:7px 13px; border-radius:10px;
+                        background:rgba(255,248,236,0.16); border:1px solid rgba(255,248,236,0.34); color:#FFF8EC; font-size:12px; font-weight:700;
+                        transition:background 0.2s ease, transform 0.2s ease;
+                    }
+                    #hskRoadmapRoot .hsk-cult-summary:hover .hsk-cult-st-openbtn { background:rgba(184,51,42,0.86); border-color:rgba(255,248,236,0.5); }
+                    @media (prefers-reduced-motion: reduce) {
+                        #hskRoadmapRoot .hsk-cult-hero-bg, #hskRoadmapRoot .hsk-cult-node.is-current { animation:none !important; }
+                        #hskRoadmapRoot .hsk-cult-stage-wrap { opacity:1 !important; transform:none !important; transition:none !important; }
+                        #hskRoadmapRoot .hsk-cult-spine-fill { transition:none !important; }
                     }
                     @media (max-width: 768px) {
-                        #hskRoadmapRoot .hsk-cult-hero { padding:16px 14px; border-radius:16px; }
+                        #hskRoadmapRoot .hsk-cult-hero { padding:18px 15px; border-radius:18px; }
                         #hskRoadmapRoot .hsk-cult-hero-grid { grid-template-columns:minmax(0,1fr); gap:12px; }
-                        #hskRoadmapRoot .hsk-cult-seal { font-size:9.5px; padding:4px 10px; letter-spacing:0.04em; }
-                        #hskRoadmapRoot .hsk-cult-title { font-size:20px; }
-                        #hskRoadmapRoot .hsk-cult-sub { font-size:12.5px; }
+                        #hskRoadmapRoot .hsk-cult-seal { font-size:9.5px; padding:4px 10px; }
+                        #hskRoadmapRoot .hsk-cult-title { font-size:21px; }
+                        #hskRoadmapRoot .hsk-cult-sub { font-size:13px; }
                         #hskRoadmapRoot .hsk-cult-kpis { gap:6px; }
                         #hskRoadmapRoot .hsk-cult-kpi { padding:10px 4px; border-radius:11px; }
-                        #hskRoadmapRoot .hsk-cult-kpi-val { font-size:13.5px; }
+                        #hskRoadmapRoot .hsk-cult-kpi-val { font-size:13px; }
                         #hskRoadmapRoot .hsk-cult-kpi-lbl { font-size:9px; }
-                        #hskRoadmapRoot .hsk-cult-timeline { padding-left:26px; }
-                        #hskRoadmapRoot .hsk-cult-timeline::before { left:10px; }
-                        #hskRoadmapRoot .hsk-cult-node { left:-26px; width:22px; height:22px; font-size:10.5px; top:18px; }
-                        #hskRoadmapRoot .hsk-cult-summary { padding:14px 14px; flex-direction:column; align-items:flex-start; }
+                        #hskRoadmapRoot .hsk-cult-timeline { padding-left:34px; }
+                        #hskRoadmapRoot .hsk-cult-spine { left:12px; }
+                        #hskRoadmapRoot .hsk-cult-node { left:-33px; width:26px; height:26px; font-size:10.5px; top:22px; }
+                        #hskRoadmapRoot .hsk-cult-connector { display:none; }
+                        #hskRoadmapRoot .hsk-cult-folio { display:none; }
+                        #hskRoadmapRoot .hsk-cult-summary { padding:15px 15px; flex-direction:column; align-items:flex-start; gap:10px; }
                         #hskRoadmapRoot .hsk-cult-st-right { width:100%; display:flex; align-items:center; justify-content:space-between; text-align:left; }
                     }
                 </style>
                 <div class="rm-shell" id="hskRoadmapRoot">
                     ${trackSwitchHtml}
                     <div class="hsk-cult-hero" data-rm-track="hsk">
+                        <div class="hsk-cult-hero-bg" aria-hidden="true"></div>
                         <div class="hsk-cult-hero-grid">
                             <div>
-                                <span class="hsk-cult-seal">汉 · LỘ TRÌNH HÁN NGỮ VĂN HIẾN · HSK 0 → 9</span>
+                                <span class="hsk-cult-seal">汉 · ẤN PHẨM LỘ TRÌNH · HSK 0 → 9</span>
                                 <h2 class="hsk-cult-title">Hành Trình Chinh Phục Tiếng Trung</h2>
                                 <p class="hsk-cult-sub">
-                                    Từ 413 âm Pinyin chuẩn xác đến 11.092 từ vựng, 3.000 chữ viết nét và luyện thi HSK – HSKK. Mỗi chặng là một trạm dừng, bấm vào là học tập trung tuyệt đối.
+                                    Từ 413 âm Pinyin chuẩn xác đến 11.092 từ vựng, 3.000 chữ viết nét SVG và 14 đề thi thử HSK 1–9. Mỗi chặng là một số tạp chí có cổng kiểm tra năng lực rõ ràng.
                                 </p>
                                 <div class="hsk-cult-actions">
                                     ${nextHskStep ? `
@@ -6879,8 +7036,8 @@ window.PersonalizedRoadmapEngine = {
                                     <span class="hsk-cult-kpi-lbl">Định bậc</span>
                                 </div>
                                 <div class="hsk-cult-kpi">
-                                    <span class="hsk-cult-kpi-val">${snap.vocabCount}/${snap.strokeCount}</span>
-                                    <span class="hsk-cult-kpi-lbl">Từ / Nét</span>
+                                    <span class="hsk-cult-kpi-val">${snap.vocabCount} từ · ${snap.strokeCount} nét</span>
+                                    <span class="hsk-cult-kpi-lbl">Đã tích lũy</span>
                                 </div>
                                 <div class="hsk-cult-kpi">
                                     <span class="hsk-cult-kpi-val">${hskPct}%</span>
@@ -6920,24 +7077,33 @@ window.PersonalizedRoadmapEngine = {
                         </div>
                     </div>
 
-                    <div class="hsk-cult-timeline">
-                        ${(this.hskStages || []).map(st => {
+                    <div class="hsk-cult-timeline" id="hskCultTimeline">
+                        <div class="hsk-cult-spine" aria-hidden="true"><span class="hsk-cult-spine-fill" id="hskSpineProgress"></span></div>
+                        ${(this.hskStages || []).map((st, stIdx) => {
                             const stDone = st.steps.filter(x => hskDoneSteps.includes(x.id)).length;
                             const isDoneAll = stDone === st.steps.length;
                             const isActive = st.stageNum === hskCurStage && !isDoneAll;
                             const isOpen = this._isDetailsOpen(`hsk-stage-${st.stageNum}`, st.stageNum === hskCurStage);
                             const artUrl = st.art || '/assets/vn-art/khue-van-cac-suong.jpg';
+                            const gateLabel = st.stageNum === 1 ? 'Cần đạt: Định bậc Radar' : `Cần đạt: Thi thử ${st.lvLabel} ≥ 60%`;
                             const badgeHtml = isDoneAll
                                 ? `<span class="hsk-cult-st-badge hsk-cult-st-badge--done">✓ Hoàn thành · Chặng ${st.stageNum}</span>`
                                 : isActive
                                     ? `<span class="hsk-cult-st-badge hsk-cult-st-badge--active">Đang học · Chặng ${st.stageNum} / ${totalHskStages}</span>`
                                     : `<span class="hsk-cult-st-badge hsk-cult-st-badge--muted">Chặng ${st.stageNum} · ${st.lvLabel}</span>`;
                             return `
+                                <div class="hsk-cult-stage-wrap" style="--st-idx:${Math.min(stIdx, 5)}">
+                                <span class="hsk-cult-node ${isDoneAll ? 'is-done' : isActive ? 'is-current' : ''}" aria-hidden="true">${isDoneAll ? '✓' : st.stageNum}</span>
+                                <span class="hsk-cult-connector" aria-hidden="true"></span>
                                 <details class="rm-stage rm-stage--t${st.stageNum} hsk-cult-stage ${isActive ? 'is-active-stage' : ''}" id="hsk-stage-${st.stageNum}" ${isOpen ? 'open' : ''}>
-                                    <summary class="rm-stage-summary hsk-cult-summary" style="background-image:linear-gradient(90deg, rgba(40,27,20,0.95) 0%, rgba(40,27,20,0.84) 58%, rgba(40,27,20,0.52) 100%), url('${artUrl}')">
-                                        <span class="hsk-cult-node ${isDoneAll ? 'is-done' : isActive ? 'is-current' : ''}">${isDoneAll ? '✓' : st.stageNum}</span>
+                                    <summary class="rm-stage-summary hsk-cult-summary">
+                                        <span class="hsk-cult-summary-bg" aria-hidden="true" style="background-image:linear-gradient(94deg, rgba(38,24,18,0.95) 0%, rgba(40,27,20,0.84) 56%, rgba(40,27,20,0.44) 100%), url('${artUrl}')"></span>
+                                        <span class="hsk-cult-folio" aria-hidden="true">${String(st.stageNum).padStart(2, '0')}</span>
                                         <div style="min-width:0;flex:1">
-                                            ${badgeHtml}
+                                            <div class="flex flex-wrap items-center">
+                                                ${badgeHtml}
+                                                <span class="hsk-cult-gate">${gateLabel}</span>
+                                            </div>
                                             <h4 class="hsk-cult-st-title">${st.title}</h4>
                                             <p class="hsk-cult-st-desc">${st.description || st.subtitle || ''}</p>
                                         </div>
@@ -7008,12 +7174,14 @@ window.PersonalizedRoadmapEngine = {
                                         }).join('')}
                                     </div>
                                 </details>
+                                </div>
                             `;
                         }).join('')}
                     </div>
                 </div>
             `;
             if (this._hskFilter && this._hskFilter !== 'all') this.applyHskRoadmapFilter(this._hskFilter);
+            this._mountHskEditorialMotion();
             return;
         }
 
@@ -7273,6 +7441,7 @@ window.PersonalizedRoadmapEngine = {
                 </div>
             `;
             if (this._hskFilter && this._hskFilter !== 'all') this.applyHskRoadmapFilter(this._hskFilter);
+            this._mountHskEditorialMotion();
             return;
         }
 
@@ -7546,6 +7715,7 @@ window.PersonalizedRoadmapEngine = {
                 </div>
             `;
             if (this._hskFilter && this._hskFilter !== 'all') this.applyHskRoadmapFilter(this._hskFilter);
+            this._mountHskEditorialMotion();
             return;
         }
 

@@ -1620,7 +1620,7 @@
                     title: 'Pinyin & 4 Thanh điệu',
                     meta: '413 âm tiết · Thanh mẫu, vận mẫu & bẫy phát âm',
                     status: 'Nền tảng phát âm',
-                    action: { tab: 'pinyin', level: 1, title: 'HSK 0 · Pinyin & Thanh điệu' }
+                    action: { tab: 'pinyin', level: 1, title: 'HSK 0 · Pinyin & Thanh điệu', subtitle: '413 âm tiết · 5 thanh điệu & mẹo phân biệt mā / mǎ / ma', badge: 'HSK 0' }
                 }];
                 let n = 1;
                 for (let lv = 1; lv <= 6; lv++) {
@@ -1723,17 +1723,33 @@
                     action: { tab: 'srs', title: 'Sổ ôn SRS FSRS', subtitle: `${Object.keys(tel.srsDeck).length} thẻ đã lưu · ${due} thẻ đến hạn hôm nay`, badge: 'FSRS' }
                 }];
                 let n = 1;
+                const tierCache = {};
+                if (tel.learnedWords.size > 0) {
+                    const neededTiers = ['h1', 'h2', 'h3', 'h4', 'h5', 'h6', 'h7_9'];
+                    await Promise.all(neededTiers.map(async tk => {
+                        try { tierCache[tk] = await hskFetchJsonCached(`/data/hsk/vocab_${tk}.json`); }
+                        catch (_) { tierCache[tk] = []; }
+                    }));
+                }
                 for (let lv = 1; lv <= 9; lv++) {
                     const list = Array.isArray(topics[String(lv)]) ? topics[String(lv)] : [];
                     const fk = lv >= 7 ? '7' : String(lv);
+                    const tierKey = lv >= 7 ? 'h7_9' : `h${lv}`;
+                    const tierWords = Array.isArray(tierCache[tierKey]) ? tierCache[tierKey] : [];
                     list.forEach((tp, idx) => {
+                        const count = tp.count || (tp.end - tp.start);
+                        const slice = tierWords.length ? tierWords.slice(tp.start, tp.end) : [];
+                        const doneN = slice.length ? slice.filter(w => w && tel.learnedWords.has(w.s)).length : 0;
+                        const pct = count > 0 ? Math.round((doneN / count) * 100) : 0;
                         items.push({
                             id: `voc_${lv}_${idx}`, num: String(n++).padStart(2, '0'),
-                            filterKey: fk, badge: lv >= 7 ? `HSK ${lv}` : `HSK ${lv}`,
+                            filterKey: fk, badge: `HSK ${lv}`,
                             title: tp.name || `Chủ đề ${idx + 1}`,
-                            meta: `${tp.count || (tp.end - tp.start)} từ vựng · Pinyin, Hán-Việt & audio`,
-                            status: `Nhóm ${idx + 1} / ${list.length}`,
-                            action: { tab: 'vocab', level: lv >= 7 ? 7 : lv, topicFilter: { lv: lv >= 7 ? 7 : lv, slice: [tp.start, tp.end], name: tp.name }, title: `HSK ${lv} · ${tp.name}`, subtitle: `${tp.count || (tp.end - tp.start)} từ vựng · Pinyin, Hán-Việt & audio`, badge: `HSK ${lv}` }
+                            meta: `${count} từ vựng · Pinyin, Hán-Việt & audio`,
+                            status: `${doneN}/${count} đã thuộc`,
+                            done: doneN > 0 && doneN >= count,
+                            pct,
+                            action: { tab: 'vocab', level: lv >= 7 ? 7 : lv, topicFilter: { lv: lv >= 7 ? 7 : lv, slice: [tp.start, tp.end], name: tp.name }, title: `HSK ${lv} · ${tp.name}`, subtitle: `${count} từ vựng · ${doneN}/${count} đã thuộc`, badge: `HSK ${lv}` }
                         });
                     });
                 }

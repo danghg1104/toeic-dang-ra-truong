@@ -378,25 +378,64 @@ html:not(.dark) #heroPrimaryCtaBtn:hover {
     cursor: pointer;
 }
 #dailyProverbCard.vl-card--lacquer .viet-proverb-icon-btn:hover { background: rgba(245, 218, 159, 0.28) !important; }
+#dailyProverbCard.vl-card--lacquer .my-auto {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    gap: 10px;
+    padding: 8px 6px;
+}
 #dailyProverbCard.vl-card--lacquer #dailyProverbVi {
     font-family: 'Lora', Georgia, serif !important;
-    font-size: 17px !important;
+    font-size: 19px !important;
     font-weight: 600 !important;
-    line-height: 1.32 !important;
+    line-height: 1.38 !important;
     color: #FFF9EE !important;
-    text-align: left !important;
-    margin-top: 4px;
+    text-align: center !important;
+    margin: 2px auto 0 !important;
+    max-width: 100%;
+}
+#dailyProverbCard.vl-card--lacquer.is-hsk-daily #dailyProverbVi {
+    font-size: clamp(32px, 3vw, 44px) !important;
+    font-weight: 700 !important;
+    letter-spacing: 0.14em !important;
+    line-height: 1.18 !important;
+    padding: 6px 0 !important;
+    text-shadow: 0 6px 24px rgba(0, 0, 0, 0.32);
+}
+#dailyProverbCard.vl-card--lacquer.is-hsk-daily #dailyProverbVi::after {
+    content: '';
+    display: block;
+    width: 48px;
+    height: 1.5px;
+    margin: 10px auto 0;
+    background: linear-gradient(90deg, transparent, rgba(242, 210, 150, 0.78), transparent);
 }
 #dailyProverbCard.vl-card--lacquer #dailyProverbEn {
-    font-size: 11.5px !important;
-    color: rgba(255, 236, 210, 0.84) !important;
-    text-align: left !important;
+    font-size: 13.5px !important;
+    line-height: 1.45 !important;
+    color: rgba(255, 236, 210, 0.9) !important;
+    text-align: center !important;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 6px;
+}
+#dailyProverbCard.vl-card--lacquer.is-hsk-daily #dailyProverbEn > div:first-child {
+    font-family: 'Lora', Georgia, serif;
+    font-style: italic;
+    font-size: 15px;
+    color: #F6DFB1;
 }
 #dailyProverbCard.vl-card--lacquer #dailyProverbEn .rounded-full {
-    background: rgba(245, 218, 159, 0.15) !important;
-    color: #F5DA9F !important;
-    border: 1px solid rgba(245, 218, 159, 0.28) !important;
-    margin-top: 4px;
+    background: rgba(245, 218, 159, 0.16) !important;
+    color: #F8E3B5 !important;
+    border: 1px solid rgba(245, 218, 159, 0.32) !important;
+    padding: 4px 12px !important;
+    font-size: 12px !important;
+    margin-top: 2px;
 }
 
 .vl-card-head {
@@ -1659,4 +1698,47 @@ html.dark .hsk-room-shell input[type="search"] {
 @media (max-width: 640px) {
     .hsk-hub-grid { grid-template-columns: 1fr; }
     .hsk-hub-search { max-width: 100%; }
+}
+
+/* === 60FPS GPU-ONLY MAGAZINE MOTION CHOREOGRAPHY === */
+@keyframes vlViewReveal {
+    from { opacity: 0; transform: translate3d(0, 12px, 0); }
+    to { opacity: 1; transform: translate3d(0, 0, 0); }
+}
+@keyframes hskCardReveal {
+    from { opacity: 0; transform: translate3d(0, 16px, 0); }
+    to { opacity: 1; transform: translate3d(0, 0, 0); }
+}
+@keyframes hskRoomEnter {
+    from { opacity: 0; transform: scale(0.985) translate3d(0, 10px, 0); }
+    to { opacity: 1; transform: scale(1) translate3d(0, 0, 0); }
+}
+main > section.tab-view.active:not(#view-hom-nay) {
+    animation: vlViewReveal 0.36s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+.hsk-hub-grid .hsk-topic-card {
+    animation: hskCardReveal 0.42s cubic-bezier(0.22, 1, 0.36, 1) both;
+    will-change: transform, opacity;
+}
+.hsk-hub-grid .hsk-topic-card:nth-child(3n+1) { animation-delay: 20ms; }
+.hsk-hub-grid .hsk-topic-card:nth-child(3n+2) { animation-delay: 60ms; }
+.hsk-hub-grid .hsk-topic-card:nth-child(3n)   { animation-delay: 100ms; }
+.hsk-hub-grid .hsk-topic-card:nth-child(n+13) { animation-delay: 0ms; animation-duration: 0.28s; }
+#hskStudioDialog[open] {
+    animation: hskRoomEnter 0.28s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+#macosFloatingDock button {
+    transition: transform 0.22s cubic-bezier(0.22, 1, 0.36, 1), background 0.2s ease, color 0.2s ease !important;
+}
+#macosFloatingDock button:hover {
+    transform: translate3d(0, -4px, 0) scale(1.06);
+}
+@media (prefers-reduced-motion: reduce) {
+    main > section.tab-view.active:not(#view-hom-nay),
+    .hsk-hub-grid .hsk-topic-card,
+    #hskStudioDialog[open] {
+        animation: none !important;
+        transition: none !important;
+    }
+    #macosFloatingDock button:hover { transform: none !important; }
 }
